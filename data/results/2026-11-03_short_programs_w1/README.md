@@ -3,52 +3,52 @@
 ```toml
 jmeno = "short_programs_w1"
 datum = 2026-11-03
-co = "Vlna 1 lamače krátkých programů na f58r (203 úloh, 11 498 programů o 1 až 3 krocích: celé položky a znak pod nití v jednom kvadrantu a `any`, jeden kvadrant na odstavec, cesty +1 / −1 / +2 po písmeni, slově, řádku, řízené cesty, pevné řezy podle niti a okna); floor s latinkou nejlepších nad slovy f58r a slova na `q-`."
-otazka = "Je mezi krátkými programy vlny 1 takový, jehož čtení f58r je čitelný text?"
-mira = "Floor (short_programs_floor.py): pořadí podle V (bity nejlepší cesty stránky), gain_order a gain_words se z přes medián / MAD rodiny; kandidát = oba zisky > 0, zisk na písmeno nad kusy i atomy, >= 50 písmen, z >= 3 v obou. Čitelnost latinky odstavce 1 okem."
-nula = "scoring.py: tytéž kusy mimo pořadí (dealt), slova vcelku (words), atomy; stejný program, stejný kód."
-kontrola = "Praktický test lamače (I260, pevné řezy I263): zasazený program je na obrazovce první v 15 z 15 stavových plantů, čitelně jen kde to text dovolí (pevný kvadrant příznivý 5/5, platný 2/5, cesty 6/15, pevné řezy 10/12); s chybami písaře 0 z 30 (I261). Floor s --gate."
+co = "Wave 1 of the cracker of short programs on f58r (203 jobs, 11,498 programs of 1 to 3 steps: whole items and the sign under the thread in one quadrant and `any`, one quadrant per paragraph, paths +1 / −1 / +2 per letter, word, line, driven paths, fixed cuts by the thread and windows); floor with the Latin text of the best over the words of f58r and the words in `q-`."
+otazka = "Is there among the short programs of wave 1 one whose reading of f58r is legible text?"
+mira = "Floor (short_programs_floor.py): order by V (bits of the best path of the page), gain_order and gain_words as z over the median / MAD of the family; candidate = both gains > 0, gain per letter over pieces and atoms, >= 50 letters, z >= 3 in both. Legibility of the Latin text of paragraph 1 by eye."
+nula = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
+kontrola = "Practical test of the cracker (I260, fixed cuts I263): the planted program is first on the screen in 15 of 15 state plants, legible only where the text allows (fixed quadrant favourable 5/5, valid 2/5, paths 6/15, fixed cuts 10/12); with scribe errors 0 of 30 (I261). Floor with --gate."
 skript = "scripts/bruteforcers/short_programs/short_programs.py"
 commit = "ce957b66"
 verdikt = "slabé"
-vysledek = "Na f58r nic čitelného: z 11 498 programů floor přečetl 5 637, 353 pod 50 písmen, 5 508 shodil filtr; tři kandidáti podle čísel (`q4+thread4+sign`, `q1+below+bench2+sign`, `para+find4+thread1+bench2+sign`) i nejlepší podle V (`place.driven+below+opposite+bench2+sign`) čtou latinsky nesmysl (`latu ametu set`, `dena erina tin`, `ndat dical ica`, `biti odati cet`). Slova na `q-` (28 na stránce) nejlepší programy nečtou (59 z 60 vypsaných žádné); ve vlně je čte aspoň jedno 345 programů z 5 637, většinou krokem na prstenec 1 (297) a všechna týmž místem řady (277). „Nic“ je slabé, ne ne: jedna stránka, 1 až 3 kroky, bez kroku e/i, pevné řezy jen podle niti a okna, nastavení po odstavci."
+vysledek = "Nothing legible on f58r: of 11,498 programs the floor read 5,637, 353 below 50 letters, 5,508 dropped by the filter; three candidates by the numbers (`q4+thread4+sign`, `q1+below+bench2+sign`, `para+find4+thread1+bench2+sign`) and the best by V (`place.driven+below+opposite+bench2+sign`) read Latin nonsense (`latu ametu set`, `dena erina tin`, `ndat dical ica`, `biti odati cet`). The words in `q-` (28 on the page) are not read by the best programs (59 of 60 listed none); in the wave at least one is read by 345 programs of 5,637, mostly by a step to ring 1 (297) and all by the same place of the row (277). \"Nothing\" is slabé, not ne: one page, 1 to 3 steps, no e/i step, fixed cuts only by the thread and windows, setting per paragraph."
 fakta = ["I268"]
 soubory = ["floor_w1_run.txt", "floor_w1_gate_run.txt", "candidates_run.txt", "qo_checkpoints_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (agentka blind_v2, 3. 11. 2026)"
+vyplneno = "by hand (agent blind_v2, 3 Nov 2026)"
 ```
 
-**Co běželo.** Vlna 1 podle `../2026-11-03_short_programs_walks/README.md`, oddíl „Vlna 1“: f58r v jeho čtení, P-A, mezera `letter`, filtr nesmyslů, nastavení kola po odstavci; kód `ce957b66` (registrace `d38092bb…`, všech 203 checkpointů ji má). Floor z `data/`: `short_programs_floor.py 'checkpoints/short_programs_w1*.json' --dropped-names --families` (`floor_w1_run.txt`, 97 čtení: 50 nejlepších podle V, 10 podle gain_words, 3 kandidáti a nejlepší z každé z 34 rodin včetně `any`) a s `--gate --top 60 --read 8` (`floor_w1_gate_run.txt`, 8 nejlepších a 3 kandidáti, verdikt floor: „undecided, 3 candidates“); znovu 4. 11. kódem floor `63d590e4`. `candidates_run.txt` = řádky a čtení tří kandidátů.
+**What ran.** Wave 1 per `../2026-11-03_short_programs_walks/README.md`, section "Wave 1": f58r in his reading, P-A, gap `letter`, nonsense filter, wheel setting per paragraph; code `ce957b66` (registration `d38092bb…`, all 203 checkpoints have it). Floor from `data/`: `short_programs_floor.py 'checkpoints/short_programs_w1*.json' --dropped-names --families` (`floor_w1_run.txt`, 97 readings: 50 best by V, 10 by gain_words, 3 candidates and the best of each of the 34 families including `any`) and with `--gate --top 60 --read 8` (`floor_w1_gate_run.txt`, 8 best and 3 candidates, verdict of the floor: "undecided, 3 candidates"); again on 4 Nov with floor code `63d590e4`. `candidates_run.txt` = lines and readings of the three candidates.
 
-**Oprava floor 4. 11.** Floor při čtení záznamu volil nastavení odstavců znovu (`straighten.read_under` vybral tabulku podle cíle hledání s konečným klíčem), kdežto úloha je zvolila během hledání s dřívějším klíčem. Kde cíl s konečným klíčem chce jinou tabulku, vyjde jiné V a floor se zastavil: `any+next2+below+opposite+wprev2` −6 917,27 pod [65, 65, 44] proti −6 596,43 úlohy pod [154, 65, 154]. Počítala správně úloha: běžela na aarch64 a přepočet na x86 dá −6 596,43, tatáž nastavení a týž klíč; pod nastaveními ze záznamu vyjde V úlohy v 389 z 389 prověřených záznamů (pevný kvadrant 280, jeden kvadrant na odstavec 109); nový výběr by dal jiné V u 0 z 280 a 1 ze 109. Floor teď čte pod nastaveními záznamu. Čísla, pořadí, kandidáti a čtení výše se nemění (prvních 60 čtení je stejných jako před opravou); dřívější floor ten program jen tiskl v tabulce `any`, nečetl ho, proto prošel. Přepočet úloh není potřeba.
+**Floor fix, 4 Nov.** When reading a record the floor chose the paragraph settings anew (`straighten.read_under` picked the table by the target of the search with the final key), whereas the job chose them during the search with an earlier key. Where the target with the final key wants another table, another V comes out and the floor stopped: `any+next2+below+opposite+wprev2` −6,917.27 under [65, 65, 44] against −6,596.43 of the job under [154, 65, 154]. The job counted correctly: it ran on aarch64 and the recount on x86 gives −6,596.43, the same settings and the same key; under the settings from the record the V of the job comes out in 389 of 389 verified records (fixed quadrant 280, one quadrant per paragraph 109); the new choice would give another V in 0 of 280 and 1 of 109. The floor now reads under the settings of the record. The numbers, order, candidates and readings above do not change (the first 60 readings are the same as before the fix); the earlier floor only printed that program in the table of `any`, did not read it, hence it passed. Recounting the jobs is not needed.
 
-**Po rodinách** (přečteno = narovnané programy ve floor; pod 50 písmen = zbytek seznamu rodiny; kandidát = pravidlo floor, ne čitelnost):
+**By families** (read = straightened programs in the floor; below 50 letters = the rest of the list of the family; candidate = rule of the floor, not legibility):
 
-| rodina úloh | vstup ve floor | programů | přečteno | pod 50 písmen | shozeno filtrem | kandidáti |
+| family of jobs | input in the floor | programs | read | below 50 letters | dropped by the filter | candidates |
 |---|---|---|---|---|---|---|
-| `w1` (6 úloh) | `quarter`, celé položky / znak | 907 | 280 | 5 | 622 | 2 |
+| `w1` (6 jobs) | `quarter`, whole items / sign | 907 | 280 | 5 | 622 | 2 |
 | `w1any` (2) | `any` | 573 | 255 | 46 | 272 | 0 |
 | `w1para` (4) | `free per paragraph` | 327 | 109 | 0 | 218 | 1 |
-| `w1step` (40) | `walk by letter / word / line` | 2 943 | 834 | 99 | 2 010 | 0 |
-| `w1drive` (27) | `driven` | 1 635 | 545 | 20 | 1 070 | 0 |
-| `w1cut_*` (62) | `quarter · <řez>` | 2 581 | 1 603 | 71 | 907 | 0 |
-| `w1cutany_*` (37) | `any · <řez>` | 1 629 | 1 396 | 104 | 129 | 0 |
-| `w1cutpara_*` (25) | `free per paragraph · <řez>` | 903 | 615 | 8 | 280 | 0 |
-| celkem (203) | | 11 498 | 5 637 | 353 | 5 508 | 3 |
+| `w1step` (40) | `walk by letter / word / line` | 2,943 | 834 | 99 | 2,010 | 0 |
+| `w1drive` (27) | `driven` | 1,635 | 545 | 20 | 1,070 | 0 |
+| `w1cut_*` (62) | `quarter · <cut>` | 2,581 | 1,603 | 71 | 907 | 0 |
+| `w1cutany_*` (37) | `any · <cut>` | 1,629 | 1,396 | 104 | 129 | 0 |
+| `w1cutpara_*` (25) | `free per paragraph · <cut>` | 903 | 615 | 8 | 280 | 0 |
+| total (203) | | 11,498 | 5,637 | 353 | 5,508 | 3 |
 
-**Kandidáti podle čísel a nejlepší podle V** (z = gain_order / gain_words přes rodinu; latinka nad slovy f58r v abecedě kola, kusy dělí `.`):
+**Candidates by the numbers and the best by V** (z = gain_order / gain_words over the family; Latin text over the words of f58r in the wheel alphabet, pieces separated by `.`):
 
-| program | z | písmen | slov přečteno | latinka, řádek 1 |
+| program | z | letters | words read | Latin text, line 1 |
 |---|---|---|---|---|
-| `q4+thread4+sign` | 3,50 / 3,34 | 678 | 0,44 | `latu ametu set` nad `sh.o.l.y o.t.a.l.y d.a.l` |
-| `q1+below+bench2+sign` | 3,11 / 4,17 | 751 | 0,50 | `dena erina tin` nad `sh.o.l.y o.t.a.l.y d.a.l` |
-| `para+find4+thread1+bench2+sign` | 3,56 / 3,15 | 718 | 0,49 | `ndat dical ica` nad `sh.o.l.y o.t.a.l.y d.a.l` |
-| `place.driven+below+opposite+bench2+sign` (1. podle V) | 3,22 / 1,44 | 969 | 0,64 | `biti odati cet`, dál `ra nuul – eer iet` nad `o.r k.e.e.y olchear ch.a.r t.a.l` |
+| `q4+thread4+sign` | 3.50 / 3.34 | 678 | 0.44 | `latu ametu set` over `sh.o.l.y o.t.a.l.y d.a.l` |
+| `q1+below+bench2+sign` | 3.11 / 4.17 | 751 | 0.50 | `dena erina tin` over `sh.o.l.y o.t.a.l.y d.a.l` |
+| `para+find4+thread1+bench2+sign` | 3.56 / 3.15 | 718 | 0.49 | `ndat dical ica` over `sh.o.l.y o.t.a.l.y d.a.l` |
+| `place.driven+below+opposite+bench2+sign` (1st by V) | 3.22 / 1.44 | 969 | 0.64 | `biti odati cet`, then `ra nuul – eer iet` over `o.r k.e.e.y olchear ch.a.r t.a.l` |
 
-Ani jedno není latina. Floor formálně říká „nerozhodnuto, kandidát musí přečíst druhou stránku“; druhá stránka nemá smysl, když už první čte nesmysl. Prvních 50 podle V jsou řízené cesty a cesty po písmeni, všechny s výstupem znak pod nití.
+None is Latin. The floor formally says "undecided, a candidate must read the second page"; a second page makes no sense when the first already reads nonsense. The first 50 by V are driven paths and paths per letter, all with the output sign under the thread.
 
-**Slova na `q-`.** Na f58r jich je 28 (v odstavcích; I264 počítá 29 ze 373 tokenů). Z 60 programů, které floor vypsal, 59 nečte žádné; `q2+opposite+find3+thread1+sign` (1. podle gain_words, gain_order z 0,34) čte 15. Přes celou vlnu (pole `qo` v záznamech checkpointů, `qo_checkpoints_run.txt`) čte aspoň jedno slovo na `q-` 345 z 5 637 přečtených programů, 14 a víc 55 (z toho 50 `any`), nejvíc 25 (`any`), mimo `any` 16 (`q4+find3+thread1+sign`, `para+find3+thread1+sign`). 297 z 345 takových programů má krok na prstenec 1 (`thread1` nebo `above`) a 277 z 345 čte všechna svá slova na `q-` týmž místem řady (které místo, záleží na programu). Pro nástroj: `q` stojí na kole jednou (`qokar`, I235), takže program vlny 1 bez stavu píše slova na `q-` toutéž položkou, za sebou týž výstup; tak to dělá 277 z 345. Žádný z nich není kandidát ani mezi prvními 50 podle V. Je to mez prostoru vlny 1 (1 až 3 kroky, žádný stav, který by `q` vydal jinak), ne závěr o rukopisu.
+**Words in `q-`.** There are 28 of them on f58r (in the paragraphs; I264 counts 29 of 373 tokens). Of the 60 programs the floor listed, 59 read none; `q2+opposite+find3+thread1+sign` (1st by gain_words, gain_order z 0.34) reads 15. Across the whole wave (field `qo` in the records of the checkpoints, `qo_checkpoints_run.txt`) at least one word in `q-` is read by 345 of 5,637 read programs, 14 or more by 55 (of which 50 `any`), at most 25 (`any`), outside `any` 16 (`q4+find3+thread1+sign`, `para+find3+thread1+sign`). 297 of the 345 such programs have a step to ring 1 (`thread1` or `above`) and 277 of 345 read all their words in `q-` by the same place of the row (which place depends on the program). For the tool: `q` stands on the wheel once (`qokar`, I235), so a program of wave 1 without a state writes the words in `q-` by the same item, the same output one after another; that is what 277 of 345 do. None of them is a candidate or among the first 50 by V. It is a limit of the space of wave 1 (1 to 3 steps, no state that would emit `q` differently), not a conclusion about the manuscript.
 
-**Meze.** Jedna stránka (f58r, jeho čtení; rukopis čtený ještě s `sh` jako lavicí `s|r|d|y`, hlavička výpisu, přepnutí T139). Programy o 1 až 3 krocích, bez kroku e/i (vlna 2), pevné řezy jen podle niti a okna (bez pravidel od okraje položky a řezů řízených stavem), bez cyklů a posloupností kvadrantů, nastavení kola po odstavci. Kontrola má sílu jen v příznivém losu a bez chyb písaře (I260, I261); `any` v kontrole nečetl, jeho čísla jsou nafouknutá a kandidáta nedává. Proto „nic“ = slabé, ne ne.
+**Limits.** One page (f58r, his reading; the manuscript read still with `sh` as the bench `s|r|d|y`, header of the printout, switch T139). Programs of 1 to 3 steps, without the e/i step (wave 2), fixed cuts only by the thread and windows (without rules from the edge of the item and cuts driven by state), without cycles and sequences of quadrants, wheel setting per paragraph. The check has power only in a favourable draw and without scribe errors (I260, I261); `any` was not read in the check, its numbers are inflated and it gives no candidate. Hence "nothing" = slabé, not ne.
 
-**Soubory.** `floor_w1_run.txt` (floor s `--dropped-names --families`: shozené programy jménem, rodiny, tabulky, 97 čtení), `floor_w1_gate_run.txt` (s `--gate --top 60 --read 8`, verdikt floor), `candidates_run.txt` (tři kandidáti), `qo_checkpoints_run.txt` (slova na `q-` přes všechny přečtené programy z checkpointů).
+**Files.** `floor_w1_run.txt` (floor with `--dropped-names --families`: dropped programs by name, families, tables, 97 readings), `floor_w1_gate_run.txt` (with `--gate --top 60 --read 8`, verdict of the floor), `candidates_run.txt` (three candidates), `qo_checkpoints_run.txt` (words in `q-` across all read programs from the checkpoints).

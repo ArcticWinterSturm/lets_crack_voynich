@@ -4,30 +4,30 @@
 jmeno = "vm2_l34"
 datum = 2026-11-02
 rodina = ""
-co = "VM2, vrstvy 3 a 4: úseky, obálka jako vstup, profil wheel, nejlepší cesta přes úsek a součet přes cesty; Program 0 s přepínači; planty každé funkce; Program 0 nad f66r a f58r; vzorek brány vrstvy 2"
-otazka = "Vrací VM2 plant zašifrovaný každou novou funkcí, a bez ní ne? Dává vrstva 2 s vypnutými přepínači dál 0 rozdílů proti staré VM? Čte Program 0 při kresbě rukopis?"
-mira = "Podíl písmen plantu vrácených čtením (latin17.letters_back); skóre = součet nejlepších cest úseků na slovo (log2); součet přes cesty proti nule. Brána: tabulky, zápis, čtení zpět shodně se starou VM."
-nula = "Slova zamíchaná uvnitř úseků, stejný kód (plant i rukopis)."
-kontrola = "Planty: latina plantu (mimo model jazyka), 160 slov, 4 % lokálních chyb písaře (ukazatel o místo vedle, chyba opisu); každá funkce zapnutá / vypnutá / zamíchaný text; vrstva 3 proti výčtu všech cest (tests/vm2/test_sections.py)."
+co = "VM2, layers 3 and 4: segments, envelope as input, profile wheel, best path across a segment and sum over paths; Program 0 with switches; plants of every function; Program 0 over f66r and f58r; sample of the gate of layer 2"
+otazka = "Does VM2 return a plant encrypted by every new function, and not without it? Does layer 2 with the switches off still give 0 differences against the old VM? Does Program 0 read the manuscript under the drawing?"
+mira = "Share of plant letters returned by the reading (latin17.letters_back); score = sum of the best paths of segments per word (log2); sum over paths against the null. Gate: tables, writing, reading back identical with the old VM."
+nula = "Words shuffled within segments, the same code (plant and manuscript)."
+kontrola = "Plants: Latin of the plant (outside the language model), 160 words, 4 % local errors of the scribe (pointer one place off, copy error); every function on / off / shuffled text; layer 3 against an enumeration of all paths (tests/vm2/test_sections.py)."
 skript = "scripts/vm2/run0.py"
 skripty = ["scripts/vm2/vm2.c", "scripts/vm2/core.py", "scripts/vm2/segments.py", "scripts/vm2/lattices.py", "scripts/vm2/program0.py", "scripts/vm2/check.py", "scripts/vm2/run0.py", "scripts/vm2/gate.py"]
 commit = "b7c678f8"
 verdikt = "platí"
-vysledek = "platí pro stroj: každá funkce vrstev 3 a 4 vrací svůj plant (0,61 až 0,82 písmen) a bez ní výrazně hůř (0,00 až 0,50), zamíchaný text má nižší skóre; vzorek brány vrstvy 2 0 rozdílů. Program 0 při kresbě rukopis nečte (zisk proti nule -0,02 bitu na slovo; hledání 170 nastavení dává nahoře jen vlastnost pohledu r4 strana 1, ne klíč)."
+vysledek = "platí for the machine: every function of layers 3 and 4 returns its plant (0.61 to 0.82 letters) and markedly worse without it (0.00 to 0.50), a shuffled text has a lower score; sample of the gate of layer 2 0 differences. Program 0 does not read the manuscript under the drawing (gain against the null -0.02 bits per word; a search of 170 settings gives at the top only a property of the view r4 page 1, not a key)."
 fakta = []
 soubory = ["program0_run.txt", "program0_trace.jsonl", "program0_search_run.txt", "gate_sample_run.txt", "gate_sample_decode_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (agentka vm2_l34, 2. 11. 2026)"
+vyplneno = "by hand (agent vm2_l34, 2 Nov 2026)"
 ```
 
-**Co.** Vrstvy 3 a 4 VM2 (`scripts/vm2/README.md`, oddíly Vrstva 3, Vrstva 4, Kontrola, Program 0 na rukopisu). Zdroj textu: jeho čtení přes `box.sources` (f66r z papíru `papir_prepis.txt`, f58r `remotefox/cteni/f58r.txt`); odstavce `box.sources` = jeho prázdné řádky (ověřeno na f49v, f58r, f85r1, f85r2, f66r pro text odstavců).
+**What.** Layers 3 and 4 of VM2 (`scripts/vm2/README.md`, sections Layer 3, Layer 4, Check, Program 0 on the manuscript). Text source: his reading through `box.sources` (f66r from the paper `papir_prepis.txt`, f58r `remotefox/cteni/f58r.txt`); paragraphs of `box.sources` = his empty lines (verified on f49v, f58r, f85r1, f85r2, f66r for paragraph text).
 
-**Planty** (tests/vm2/test_layer34.py, čísla: plant s funkcí / bez ní / zamíchaný): `gap=next` 0,784 / 0,028 / 0,561; operace znaků 0,822 / 0,126 / 0,539; zásah zobáčku 0,787 / 0,308 / 0,536; lavice jako výjimka 0,748 / 0,020 / 0,171; posun zobáčku 0,606 / 0,001 / 0,213; úseky po řádku / po stránce 0,802 / 0,449; obálka, profil wheel / bench 0,802 / 0,266; kus jako volba s cenou / jen celá položka 0,813 / 0,496; první znak úseku jako nastavení / při kresbě 0,786 / 0,017; slovo = krok / Program 0 / zamíchaný 0,617 / 0,000 / 0,058; chyby písaře (30 % slov): sklouznutý ukazatel přes `CHOOSE` / bez 0,614 / 0,456, chyba opisu přes toleranci / bez 0,740 / 0,065.
+**Plants** (tests/vm2/test_layer34.py, numbers: plant with the function / without it / shuffled): `gap=next` 0.784 / 0.028 / 0.561; sign operations 0.822 / 0.126 / 0.539; beak hit 0.787 / 0.308 / 0.536; bench as an exception 0.748 / 0.020 / 0.171; beak shift 0.606 / 0.001 / 0.213; segments per line / per page 0.802 / 0.449; envelope, profile wheel / bench 0.802 / 0.266; piece as a choice with a cost / only a whole item 0.813 / 0.496; first sign of a segment as a setting / under the drawing 0.786 / 0.017; word = step / Program 0 / shuffled 0.617 / 0.000 / 0.058; scribe errors (30 % of words): pointer slipped through `CHOOSE` / without 0.614 / 0.456, copy error through tolerance / without 0.740 / 0.065.
 
-**Program 0 na rukopisu** (`program0_run.txt`, `--gap bench+next --view r4.whole`, ORIGIN 0, kresba): 660 slov, 35 úseků (f66r po řádku, f58r po odstavcích), skoro každé slovo skluz, zisk proti nule −0,02 bitu na slovo. Hledání (`program0_search_run.txt`): 170 nastavení (ORIGIN × 5 pohledů × strana) při kresbě, nahoře zisk 0,14 bitu na slovo (z 3,4), všech osm nejvyšších r4 / celá položka / strana 1 při různém ORIGIN: vlastnost pohledu proti nule, ne klíč. Trace `program0_trace.jsonl` (1 649 řádků; příklad: `dar` f66r.53 → `g`, místo řady 7, Q 1 → 2, nit na r4:27 `dar`).
+**Program 0 on the manuscript** (`program0_run.txt`, `--gap bench+next --view r4.whole`, ORIGIN 0, drawing): 660 words, 35 segments (f66r per line, f58r per paragraph), almost every word a slip, gain against the null −0.02 bits per word. Search (`program0_search_run.txt`): 170 settings (ORIGIN × 5 views × page) under the drawing, at the top a gain of 0.14 bits per word (z 3.4), all eight highest r4 / whole item / page 1 at different ORIGIN: a property of the view against the null, not a key. Trace `program0_trace.jsonl` (1,649 lines; example: `dar` f66r.53 → `g`, place of the row 7, Q 1 → 2, thread at r4:27 `dar`).
 
-**Brána** (vzorek lokálně, 2 procesy): tabulky 11 140 programů, 1 093 326 304 položek, zápis 10 492 programů, 3 322 244 slov, čtení zpět 5 763 programů, 1 653 981 slov, 0 rozdílů (`gate_sample_run.txt`, první běh čtení zpět utnul strop času; `gate_sample_decode_run.txt` řidší vzorek celý).
+**Gate** (sample locally, 2 processes): tables 11,140 programs, 1,093,326,304 items, writing 10,492 programs, 3,322,244 words, reading back 5,763 programs, 1,653,981 words, 0 differences (`gate_sample_run.txt`, the first run of the reading back was cut off by a time limit; `gate_sample_decode_run.txt` a sparser sample in full).
 
-**Meze:** planty psané týmž strojem, kterým se čtou, se známými dírami (hledá se nanejvýš ORIGIN ze 17); nastavení plantů vybraná tak, aby funkce měnila většinu slov; `CHOOSE` chyb písaře nad tolerancí W přidá jen 0,02; nejlepší cesta úseku vrací písmen o 3 body méně než čtení slovo po slovu (je zato souvislá). Plná brána čeká na deploy.
+**Limits:** plants written by the same machine that reads them, with known holes (the search is at most ORIGIN of 17); settings of the plants chosen so that the function changes most words; `CHOOSE` of scribe errors above the tolerance W adds only 0.02; the best path of a segment returns 3 points fewer letters than reading word by word (but it is continuous). The full gate waits for the deploy.
 
-**Soubory:** `program0_run.txt`, `program0_trace.jsonl`, `program0_search_run.txt`, `gate_sample_run.txt`, `gate_sample_decode_run.txt` (výpisy), `*_err.txt` (průběh).
+**Files:** `program0_run.txt`, `program0_trace.jsonl`, `program0_search_run.txt`, `gate_sample_run.txt`, `gate_sample_decode_run.txt` (printouts), `*_err.txt` (progress).

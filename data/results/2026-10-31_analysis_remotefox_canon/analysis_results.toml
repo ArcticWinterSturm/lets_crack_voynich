@@ -13,13 +13,13 @@ previous = "2026-10-30_analysis_remotefox_canon"
 
 [[result]]
 name = "beak_window_words"
-title = "Dělí zobáčky prstence 1 kolo na výstupní úseky sekcí knihy?"
-question = "Bere každá sekce knihy kusy slov hlavně z jednoho úseku kola mezi dvěma zobáčky (`v`) prstence 1?"
-sentence = "Na úseku U3 (od 195,5°, s `qokar`) z sekcí proti posunům oblouku: herbal A −1,90, herbal B 1,43, astro 0,279, baths 1,38, pharma −0,891, recipes 1,65; nejvýš recipes na U3 se z 1,65 (kusy = běhy ≥ 2 jednotek položky)."
-null = "tentýž oblouk posunutý po 5,00° dokola (z a pořadí); vedle slova rozdaná mezi sekce (200 losů)"
+title = "Do the beaks of ring 1 divide the wheel into output stretches for the book's sections?"
+question = "Does each section of the book take pieces of words mainly from one stretch of the wheel between two beaks (`v`) of ring 1?"
+sentence = "On stretch U3 (from 195.5°, with `qokar`), z of the sections against the arc shifts: herbal A −1.90, herbal B 1.43, astro 0.279, baths 1.38, pharma −0.891, recipes 1.65; the highest is recipes on U3 with z 1.65 (pieces = runs of ≥ 2 units of an item)."
+null = "the same arc shifted in steps of 5.00° all the way around (z and rank); alongside, words dealt among the sections (200 draws)"
 verdict = "kontrola neprošla"
 facts = ["I231"]
-reads = "jednotky abecedy kola se všemi čteními (q na začátku vynechané), slova ≥ 3 jednotek, sekce knihy podle rukou a obrázků; kolo f57v jeho čtením"
+reads = "wheel-alphabet units with all readings (initial q left out), words ≥ 3 units, book sections by hands and pictures; wheel f57v by his reading"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL))"
 script = "scripts/analysis/kolo/beak_window_words.py"
 transcription = "remotefox"
@@ -29,73 +29,73 @@ started = "2026-10-31 00:25:54 UTC"
 seconds = 30.2909734249115
 log = "beak_window_words_run.txt"
 analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "bylinář B s 15 % slov z kusů U3 má být na U3 první mezi posuny se z ≥ 3 a na U1, U2 pod z 2 (z 1,95, pořadí 2,00), neprošla.", numbers = [{ name = "plant z", value = 1.954791036191019, unit = "", label = "z zasazeného textu na U3" }, { name = "plant rank", value = 2.0, unit = "", label = "pořadí zasazeného textu mezi posuny" }], standing = "s rezervou", margin = -8.0, bounds = [{ name = "plant above the shifts at its stretch", value = 1.954791036191019, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the shifts at its stretch: z >= 3 (every)", summary = "every", n = 1, group = "" }, { name = "plant's stretch first", value = 2.0, op = "<=", threshold = 1.0, sigma = 0.125, label = "plant's stretch first: rank <= 1 (every)", summary = "every", n = 1, group = "" }, { name = "plant inside the shifts elsewhere", value = -0.6724492253198493, op = "<", threshold = 2.0, sigma = 1.0, label = "plant inside the shifts elsewhere: z < 2 (every)", summary = "every", n = 2, group = "" }], repeats = [], repeat_margins = [] }
+check = { passed = false, what = "herbal B with 15 % of words made of U3 pieces should be first on U3 among the shifts with z ≥ 3 and below z 2 on U1, U2 (z 1.95, rank 2.00), failed.", numbers = [{ name = "plant z", value = 1.954791036191019, unit = "", label = "z of the planted text on U3" }, { name = "plant rank", value = 2.0, unit = "", label = "rank of the planted text among the shifts" }], standing = "s rezervou", margin = -8.0, bounds = [{ name = "plant above the shifts at its stretch", value = 1.954791036191019, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the shifts at its stretch: z >= 3 (every)", summary = "every", n = 1, group = "" }, { name = "plant's stretch first", value = 2.0, op = "<=", threshold = 1.0, sigma = 0.125, label = "plant's stretch first: rank <= 1 (every)", summary = "every", n = 1, group = "" }, { name = "plant inside the shifts elsewhere", value = -0.6724492253198493, op = "<", threshold = 2.0, sigma = 1.0, label = "plant inside the shifts elsewhere: z < 2 (every)", summary = "every", n = 2, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "value herbal A U1", value = 0.01942409573259696, unit = "", label = "podíl složených slov minus ostatní sekce, herbal A, U1" },
-  { name = "z herbal A U1", value = 1.0635003802152834, unit = "", label = "z proti posunům, herbal A, U1" },
-  { name = "z deal herbal A U1", value = 8.347505350258688, unit = "", label = "z proti slovům rozdaným mezi sekce, herbal A, U1" },
-  { name = "value herbal A U2", value = -0.02398309572578783, unit = "", label = "podíl složených slov minus ostatní sekce, herbal A, U2" },
-  { name = "z herbal A U2", value = -0.04773070439464835, unit = "", label = "z proti posunům, herbal A, U2" },
-  { name = "z deal herbal A U2", value = -3.1309654536321396, unit = "", label = "z proti slovům rozdaným mezi sekce, herbal A, U2" },
-  { name = "value herbal A U3", value = -0.11283489680150596, unit = "", label = "podíl složených slov minus ostatní sekce, herbal A, U3" },
-  { name = "z herbal A U3", value = -1.8992232084295602, unit = "", label = "z proti posunům, herbal A, U3" },
-  { name = "z deal herbal A U3", value = -15.93839557698664, unit = "", label = "z proti slovům rozdaným mezi sekce, herbal A, U3" },
-  { name = "value herbal B U1", value = -0.01626348749102498, unit = "", label = "podíl složených slov minus ostatní sekce, herbal B, U1" },
-  { name = "z herbal B U1", value = -0.6223788300399915, unit = "", label = "z proti posunům, herbal B, U1" },
-  { name = "z deal herbal B U1", value = -4.291560921079759, unit = "", label = "z proti slovům rozdaným mezi sekce, herbal B, U1" },
-  { name = "value herbal B U2", value = 0.004771871422390328, unit = "", label = "podíl složených slov minus ostatní sekce, herbal B, U2" },
-  { name = "z herbal B U2", value = -0.5463653698357672, unit = "", label = "z proti posunům, herbal B, U2" },
-  { name = "z deal herbal B U2", value = 0.2977222063747747, unit = "", label = "z proti slovům rozdaným mezi sekce, herbal B, U2" },
-  { name = "value herbal B U3", value = 0.06015652849374192, unit = "", label = "podíl složených slov minus ostatní sekce, herbal B, U3" },
-  { name = "z herbal B U3", value = 1.4324004503015186, unit = "", label = "z proti posunům, herbal B, U3" },
-  { name = "z deal herbal B U3", value = 5.162840391937573, unit = "", label = "z proti slovům rozdaným mezi sekce, herbal B, U3" },
-  { name = "value astro U1", value = -0.0016046304544559131, unit = "", label = "podíl složených slov minus ostatní sekce, astro, U1" },
-  { name = "z astro U1", value = 0.37003788874223487, unit = "", label = "z proti posunům, astro, U1" },
-  { name = "z deal astro U1", value = -0.3460096051206019, unit = "", label = "z proti slovům rozdaným mezi sekce, astro, U1" },
-  { name = "value astro U2", value = -0.021209169697841812, unit = "", label = "podíl složených slov minus ostatní sekce, astro, U2" },
-  { name = "z astro U2", value = 1.1452646277102343, unit = "", label = "z proti posunům, astro, U2" },
-  { name = "z deal astro U2", value = -1.216003033593465, unit = "", label = "z proti slovům rozdaným mezi sekce, astro, U2" },
-  { name = "value astro U3", value = -0.015229888770283029, unit = "", label = "podíl složených slov minus ostatní sekce, astro, U3" },
-  { name = "z astro U3", value = 0.2792529674230744, unit = "", label = "z proti posunům, astro, U3" },
-  { name = "z deal astro U3", value = -0.913294310535327, unit = "", label = "z proti slovům rozdaným mezi sekce, astro, U3" },
-  { name = "value baths U1", value = -0.012320049184782267, unit = "", label = "podíl složených slov minus ostatní sekce, baths, U1" },
-  { name = "z baths U1", value = -0.7300677905567883, unit = "", label = "z proti posunům, baths, U1" },
-  { name = "z deal baths U1", value = -5.249565979862319, unit = "", label = "z proti slovům rozdaným mezi sekce, baths, U1" },
-  { name = "value baths U2", value = 0.045648853878539786, unit = "", label = "podíl složených slov minus ostatní sekce, baths, U2" },
-  { name = "z baths U2", value = -0.0921987674901824, unit = "", label = "z proti posunům, baths, U2" },
-  { name = "z deal baths U2", value = 5.7671629391737484, unit = "", label = "z proti slovům rozdaným mezi sekce, baths, U2" },
-  { name = "value baths U3", value = 0.07035575489917412, unit = "", label = "podíl složených slov minus ostatní sekce, baths, U3" },
-  { name = "z baths U3", value = 1.3809293338692288, unit = "", label = "z proti posunům, baths, U3" },
-  { name = "z deal baths U3", value = 9.64316673103632, unit = "", label = "z proti slovům rozdaným mezi sekce, baths, U3" },
-  { name = "value pharma U1", value = -0.008377855749367228, unit = "", label = "podíl složených slov minus ostatní sekce, pharma, U1" },
-  { name = "z pharma U1", value = -0.6756608299931963, unit = "", label = "z proti posunům, pharma, U1" },
-  { name = "z deal pharma U1", value = -2.298870329281589, unit = "", label = "z proti slovům rozdaným mezi sekce, pharma, U1" },
-  { name = "value pharma U2", value = 0.047113953841936396, unit = "", label = "podíl složených slov minus ostatní sekce, pharma, U2" },
-  { name = "z pharma U2", value = 0.6156988311175714, unit = "", label = "z proti posunům, pharma, U2" },
-  { name = "z deal pharma U2", value = 3.569904959860909, unit = "", label = "z proti slovům rozdaným mezi sekce, pharma, U2" },
-  { name = "value pharma U3", value = -0.04220696109919986, unit = "", label = "podíl složených slov minus ostatní sekce, pharma, U3" },
-  { name = "z pharma U3", value = -0.890701153315489, unit = "", label = "z proti posunům, pharma, U3" },
-  { name = "z deal pharma U3", value = -3.7331957260930233, unit = "", label = "z proti slovům rozdaným mezi sekce, pharma, U3" },
-  { name = "value recipes U1", value = 0.0011682909347734034, unit = "", label = "podíl složených slov minus ostatní sekce, recipes, U1" },
-  { name = "z recipes U1", value = 0.04765770849711892, unit = "", label = "z proti posunům, recipes, U1" },
-  { name = "z deal recipes U1", value = 0.5847804932158357, unit = "", label = "z proti slovům rozdaným mezi sekce, recipes, U1" },
-  { name = "value recipes U2", value = -0.026985041171567914, unit = "", label = "podíl složených slov minus ostatní sekce, recipes, U2" },
-  { name = "z recipes U2", value = -0.11498055162206718, unit = "", label = "z proti posunům, recipes, U2" },
-  { name = "z deal recipes U2", value = -4.150930794209952, unit = "", label = "z proti slovům rozdaným mezi sekce, recipes, U2" },
-  { name = "value recipes U3", value = 0.03425466967728613, unit = "", label = "podíl složených slov minus ostatní sekce, recipes, U3" },
-  { name = "z recipes U3", value = 1.6514689480275622, unit = "", label = "z proti posunům, recipes, U3" },
-  { name = "z deal recipes U3", value = 5.606789231613643, unit = "", label = "z proti slovům rozdaným mezi sekce, recipes, U3" },
+  { name = "value herbal A U1", value = 0.01942409573259696, unit = "", label = "share of composed words minus other sections, herbal A, U1" },
+  { name = "z herbal A U1", value = 1.0635003802152834, unit = "", label = "z against shifts, herbal A, U1" },
+  { name = "z deal herbal A U1", value = 8.347505350258688, unit = "", label = "z against words dealt among sections, herbal A, U1" },
+  { name = "value herbal A U2", value = -0.02398309572578783, unit = "", label = "share of composed words minus other sections, herbal A, U2" },
+  { name = "z herbal A U2", value = -0.04773070439464835, unit = "", label = "z against shifts, herbal A, U2" },
+  { name = "z deal herbal A U2", value = -3.1309654536321396, unit = "", label = "z against words dealt among sections, herbal A, U2" },
+  { name = "value herbal A U3", value = -0.11283489680150596, unit = "", label = "share of composed words minus other sections, herbal A, U3" },
+  { name = "z herbal A U3", value = -1.8992232084295602, unit = "", label = "z against shifts, herbal A, U3" },
+  { name = "z deal herbal A U3", value = -15.93839557698664, unit = "", label = "z against words dealt among sections, herbal A, U3" },
+  { name = "value herbal B U1", value = -0.01626348749102498, unit = "", label = "share of composed words minus other sections, herbal B, U1" },
+  { name = "z herbal B U1", value = -0.6223788300399915, unit = "", label = "z against shifts, herbal B, U1" },
+  { name = "z deal herbal B U1", value = -4.291560921079759, unit = "", label = "z against words dealt among sections, herbal B, U1" },
+  { name = "value herbal B U2", value = 0.004771871422390328, unit = "", label = "share of composed words minus other sections, herbal B, U2" },
+  { name = "z herbal B U2", value = -0.5463653698357672, unit = "", label = "z against shifts, herbal B, U2" },
+  { name = "z deal herbal B U2", value = 0.2977222063747747, unit = "", label = "z against words dealt among sections, herbal B, U2" },
+  { name = "value herbal B U3", value = 0.06015652849374192, unit = "", label = "share of composed words minus other sections, herbal B, U3" },
+  { name = "z herbal B U3", value = 1.4324004503015186, unit = "", label = "z against shifts, herbal B, U3" },
+  { name = "z deal herbal B U3", value = 5.162840391937573, unit = "", label = "z against words dealt among sections, herbal B, U3" },
+  { name = "value astro U1", value = -0.0016046304544559131, unit = "", label = "share of composed words minus other sections, astro, U1" },
+  { name = "z astro U1", value = 0.37003788874223487, unit = "", label = "z against shifts, astro, U1" },
+  { name = "z deal astro U1", value = -0.3460096051206019, unit = "", label = "z against words dealt among sections, astro, U1" },
+  { name = "value astro U2", value = -0.021209169697841812, unit = "", label = "share of composed words minus other sections, astro, U2" },
+  { name = "z astro U2", value = 1.1452646277102343, unit = "", label = "z against shifts, astro, U2" },
+  { name = "z deal astro U2", value = -1.216003033593465, unit = "", label = "z against words dealt among sections, astro, U2" },
+  { name = "value astro U3", value = -0.015229888770283029, unit = "", label = "share of composed words minus other sections, astro, U3" },
+  { name = "z astro U3", value = 0.2792529674230744, unit = "", label = "z against shifts, astro, U3" },
+  { name = "z deal astro U3", value = -0.913294310535327, unit = "", label = "z against words dealt among sections, astro, U3" },
+  { name = "value baths U1", value = -0.012320049184782267, unit = "", label = "share of composed words minus other sections, baths, U1" },
+  { name = "z baths U1", value = -0.7300677905567883, unit = "", label = "z against shifts, baths, U1" },
+  { name = "z deal baths U1", value = -5.249565979862319, unit = "", label = "z against words dealt among sections, baths, U1" },
+  { name = "value baths U2", value = 0.045648853878539786, unit = "", label = "share of composed words minus other sections, baths, U2" },
+  { name = "z baths U2", value = -0.0921987674901824, unit = "", label = "z against shifts, baths, U2" },
+  { name = "z deal baths U2", value = 5.7671629391737484, unit = "", label = "z against words dealt among sections, baths, U2" },
+  { name = "value baths U3", value = 0.07035575489917412, unit = "", label = "share of composed words minus other sections, baths, U3" },
+  { name = "z baths U3", value = 1.3809293338692288, unit = "", label = "z against shifts, baths, U3" },
+  { name = "z deal baths U3", value = 9.64316673103632, unit = "", label = "z against words dealt among sections, baths, U3" },
+  { name = "value pharma U1", value = -0.008377855749367228, unit = "", label = "share of composed words minus other sections, pharma, U1" },
+  { name = "z pharma U1", value = -0.6756608299931963, unit = "", label = "z against shifts, pharma, U1" },
+  { name = "z deal pharma U1", value = -2.298870329281589, unit = "", label = "z against words dealt among sections, pharma, U1" },
+  { name = "value pharma U2", value = 0.047113953841936396, unit = "", label = "share of composed words minus other sections, pharma, U2" },
+  { name = "z pharma U2", value = 0.6156988311175714, unit = "", label = "z against shifts, pharma, U2" },
+  { name = "z deal pharma U2", value = 3.569904959860909, unit = "", label = "z against words dealt among sections, pharma, U2" },
+  { name = "value pharma U3", value = -0.04220696109919986, unit = "", label = "share of composed words minus other sections, pharma, U3" },
+  { name = "z pharma U3", value = -0.890701153315489, unit = "", label = "z against shifts, pharma, U3" },
+  { name = "z deal pharma U3", value = -3.7331957260930233, unit = "", label = "z against words dealt among sections, pharma, U3" },
+  { name = "value recipes U1", value = 0.0011682909347734034, unit = "", label = "share of composed words minus other sections, recipes, U1" },
+  { name = "z recipes U1", value = 0.04765770849711892, unit = "", label = "z against shifts, recipes, U1" },
+  { name = "z deal recipes U1", value = 0.5847804932158357, unit = "", label = "z against words dealt among sections, recipes, U1" },
+  { name = "value recipes U2", value = -0.026985041171567914, unit = "", label = "share of composed words minus other sections, recipes, U2" },
+  { name = "z recipes U2", value = -0.11498055162206718, unit = "", label = "z against shifts, recipes, U2" },
+  { name = "z deal recipes U2", value = -4.150930794209952, unit = "", label = "z against words dealt among sections, recipes, U2" },
+  { name = "value recipes U3", value = 0.03425466967728613, unit = "", label = "share of composed words minus other sections, recipes, U3" },
+  { name = "z recipes U3", value = 1.6514689480275622, unit = "", label = "z against shifts, recipes, U3" },
+  { name = "z deal recipes U3", value = 5.606789231613643, unit = "", label = "z against words dealt among sections, recipes, U3" },
 ]
 
 [[result]]
 name = "f76r_ruler_line"
-title = "Pravítko kola na řádku f76r.3"
-question = "Kde musí stát pravítko kola f57v, aby vyřízlo slova `qokeey qokey qokeed okedy` (f76r.3), a jak daleko se pohne mezi sousedními slovy?"
-sentence = "Postavení pravítka (rozložení disků 12|34, nejvýš 2 kusy různých položek) na slova `qokeey`, `qokey`, `qokeed`, `okedy`: 6 / 4 / 6 / 36; nejmenší kroky mezi sousedy: `qokeey` → `qokey` 4,65°; `qokey` → `qokeed` 4,65°; `qokeed` → `okedy` 23,2° (cvaknutí řady 5,29°)."
-null = "žádná; test proti zamíchanému kolu je popsaný ve výpisu, nepočítá se"
+title = "Wheel ruler on line f76r.3"
+question = "Where must the ruler of wheel f57v stand to cut out the words `qokeey qokey qokeed okedy` (f76r.3), and how far does it move between adjacent words?"
+sentence = "Ruler placement (disc layout 12|34, at most 2 pieces of different items) for the words `qokeey`, `qokey`, `qokeed`, `okedy`: 6 / 4 / 6 / 36; smallest steps between neighbours: `qokeey` → `qokey` 4.65°; `qokey` → `qokeed` 4.65°; `qokeed` → `okedy` 23.2° (row click 5.29°)."
+null = "none; the test against a shuffled wheel is described in the printout, it is not counted"
 verdict = "popis"
 facts = []
-reads = "všechna čtení slov řádku f76r.3 v abecedě kola, oblouky jednotek kola box.sources.wheel"
+reads = "all readings of the words of line f76r.3 in the wheel alphabet, arcs of the wheel units box.sources.wheel"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/kolo/f76r_ruler_line.py"
 transcription = "remotefox"
@@ -105,26 +105,26 @@ started = "2026-10-31 00:26:25 UTC"
 seconds = 1.7498092651367188
 log = "f76r_ruler_line_run.txt"
 analysis_verdict = "popis"
-check = { what = "žádná, popis jednoho řádku.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
+check = { what = "none, description of one line.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "placements qokeey", value = 6, unit = "", label = "postavení pravítka pro `qokeey` (nejvýš 2 kusy)" },
-  { name = "placements qokey", value = 4, unit = "", label = "postavení pravítka pro `qokey` (nejvýš 2 kusy)" },
-  { name = "placements qokeed", value = 6, unit = "", label = "postavení pravítka pro `qokeed` (nejvýš 2 kusy)" },
-  { name = "placements okedy", value = 36, unit = "", label = "postavení pravítka pro `okedy` (nejvýš 2 kusy)" },
-  { name = "step qokeey qokey", value = 4.649999999999977, unit = "°", label = "nejmenší krok `qokeey` → `qokey`" },
-  { name = "step qokey qokeed", value = 4.649999999999977, unit = "°", label = "nejmenší krok `qokey` → `qokeed`" },
-  { name = "step qokeed okedy", value = 23.160000000000025, unit = "°", label = "nejmenší krok `qokeed` → `okedy`" },
+  { name = "placements qokeey", value = 6, unit = "", label = "ruler placement for `qokeey` (at most 2 pieces)" },
+  { name = "placements qokey", value = 4, unit = "", label = "ruler placement for `qokey` (at most 2 pieces)" },
+  { name = "placements qokeed", value = 6, unit = "", label = "ruler placement for `qokeed` (at most 2 pieces)" },
+  { name = "placements okedy", value = 36, unit = "", label = "ruler placement for `okedy` (at most 2 pieces)" },
+  { name = "step qokeey qokey", value = 4.649999999999977, unit = "°", label = "smallest step `qokeey` → `qokey`" },
+  { name = "step qokey qokeed", value = 4.649999999999977, unit = "°", label = "smallest step `qokey` → `qokeed`" },
+  { name = "step qokeed okedy", value = 23.160000000000025, unit = "°", label = "smallest step `qokeed` → `okedy`" },
 ]
 
 [[result]]
 name = "wheel_atlas"
-title = "Atlas kola: z kolika kusů se skládají běžná slova"
-question = "Z kolika kusů položek kola f57v (nejmenší rozklad) se skládá 200 nejčastějších slov knihy?"
-sentence = "Ze 200 nejčastějších slov knihy (20897 výskytů) se podle výskytů skládá jedním kusem 0,460, dvěma kusy 0,447, třemi kusy 0,038; 4 a více kusy nebo s chybějícím znakem 0,056 (12 slov má znak, který kolo nemá)."
-null = "žádná: atlas ke čtení, ne míra (každý znak stojí na kole pětkrát a víc, složit jde skoro cokoli)"
+title = "Wheel atlas: how many pieces make up common words"
+question = "How many pieces of wheel f57v items (smallest decomposition) make up the 200 most frequent words of the book?"
+sentence = "Of the 200 most frequent words of the book (20897 occurrences), by occurrences 0.460 are made of one piece, 0.447 of two pieces, 0.038 of three pieces; 4 or more pieces or with a missing sign 0.056 (12 words have a sign the wheel does not have)."
+null = "none: an atlas to be read, not a measure (every sign stands on the wheel five times or more, almost anything can be composed)"
 verdict = "popis"
 facts = []
-reads = "200 nejčastějších zapsaných slov knihy (všechny druhy lokusů), čtení skládá box.wheel.atlas v pevných čteních kanonu (profil abecedy se neuplatní)"
+reads = "200 most frequent written words of the book (all kinds of loci), the reading is composed by box.wheel.atlas in the fixed canon readings (the alphabet profile does not apply)"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/kolo/wheel_atlas.py"
 transcription = "remotefox"
@@ -134,29 +134,29 @@ started = "2026-10-31 00:26:26 UTC"
 seconds = 2.123370409011841
 log = "wheel_atlas_run.txt"
 analysis_verdict = "popis"
-check = { what = "žádná, popis; rozklady ručně ověřené v tests/test_wheel_atlas.py.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
+check = { what = "none, description; decompositions checked by hand in tests/test_wheel_atlas.py.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "words", value = 200, unit = "", label = "slov" },
-  { name = "tokens", value = 20897, unit = "", label = "výskytů" },
-  { name = "types 1", value = 61, unit = "", label = "slov složených jedním kusem" },
-  { name = "tokens 1", value = 0.45973106187491025, unit = "", label = "podíl výskytů složených jedním kusem" },
-  { name = "types 2", value = 113, unit = "", label = "slov složených dvěma kusy" },
-  { name = "tokens 2", value = 0.4470498157630282, unit = "", label = "podíl výskytů složených dvěma kusy" },
-  { name = "types 3", value = 14, unit = "", label = "slov složených třemi kusy" },
-  { name = "tokens 3", value = 0.037660908264344164, unit = "", label = "podíl výskytů složených třemi kusy" },
-  { name = "tokens more", value = 0.05555821409771738, unit = "", label = "podíl výskytů se 4 a více kusy nebo s chybějícím znakem" },
-  { name = "missing", value = 12, unit = "", label = "slov, kterým na kole chybí znak" },
+  { name = "tokens", value = 20897, unit = "", label = "occurrences" },
+  { name = "types 1", value = 61, unit = "", label = "words composed of one piece" },
+  { name = "tokens 1", value = 0.45973106187491025, unit = "", label = "share of occurrences composed of one piece" },
+  { name = "types 2", value = 113, unit = "", label = "words composed of two pieces" },
+  { name = "tokens 2", value = 0.4470498157630282, unit = "", label = "share of occurrences composed of two pieces" },
+  { name = "types 3", value = 14, unit = "", label = "words composed of three pieces" },
+  { name = "tokens 3", value = 0.037660908264344164, unit = "", label = "share of occurrences composed of three pieces" },
+  { name = "tokens more", value = 0.05555821409771738, unit = "", label = "share of occurrences with 4 or more pieces or with a missing sign" },
+  { name = "missing", value = 12, unit = "", label = "words with a sign missing on the wheel" },
 ]
 
 [[result]]
 name = "wheel_atlas_page_turn"
-title = "Jedno otočení kola na stránku"
-question = "Skládají se slova jedné stránky z kusů kola, které leží o stejný počet míst řady od sebe, víc než slova rozdaná stránkám náhodně?"
-sentence = "Bez samotných písmen sdílí stránka jeden krok řady s nejlepším podílem 0,631, proti tokenům rozdaným v ruce z 9,65 a proti krokům permutovaným mezi slovy z 1,17; verdikt chce obě nad 3, jeden krok na stránku se tedy nepotvrdil."
-null = "A tokeny rozdané stránkám znovu v ruce, B množiny kroků permutované mezi slovy (20 losů)"
+title = "One turn of the wheel per page"
+question = "Are the words of one page made of wheel pieces that lie the same number of row places apart more than words dealt to pages at random?"
+sentence = "Without single letters a page shares one row step with the best share 0.631, against tokens dealt within the hand z 9.65 and against steps permuted among words z 1.17; the verdict wants both above 3, so one step per page was not confirmed."
+null = "A tokens dealt to pages again within the hand, B sets of steps permuted among words (20 draws)"
 verdict = "hraniční"
 facts = ["I198"]
-reads = "200 nejčastějších zapsaných slov knihy, jejich čtení skládá box.wheel.atlas (`sh` v devíti čteních, profil abecedy se neuplatní); tokeny v textu odstavců"
+reads = "200 most frequent written words of the book, their reading is composed by box.wheel.atlas (`sh` in nine readings, the alphabet profile does not apply); tokens in the paragraph text"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/kolo/wheel_atlas_page_turn.py"
 transcription = "remotefox"
@@ -166,16 +166,16 @@ started = "2026-10-31 00:26:28 UTC"
 seconds = 19.50311589241028
 log = "wheel_atlas_page_turn_run.txt"
 analysis_verdict = "ne"
-check = { passed = true, what = "plant (polovina tokenů stránky přelosovaná na slova jednoho kroku) má být nad oběma nulami se z > 3 v obou průchodech, prošla.", numbers = [], standing = "hraniční", margin = 1.8609302217266865, bounds = [{ name = "plant z A letters", value = 81.06966009126933, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule A (s písmeny)", summary = "median", n = 1, group = "" }, { name = "plant z B letters", value = 4.8609302217266865, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule B (s písmeny)", summary = "median", n = 1, group = "" }, { name = "plant z A pieces", value = 80.80071612674908, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule A (jen kusy)", summary = "median", n = 1, group = "" }, { name = "plant z B pieces", value = 6.629757973399319, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule B (jen kusy)", summary = "median", n = 1, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [0.28735458528808344, 1.0329074166638685, 0.49584058102009854, 0.43022712464699797, 1.2675541745468042] }
+check = { passed = true, what = "plant (half of the tokens of a page redrawn to words of one step) should be above both nulls with z > 3 in both passes, passed.", numbers = [], standing = "hraniční", margin = 1.8609302217266865, bounds = [{ name = "plant z A letters", value = 81.06966009126933, op = ">", threshold = 3.0, sigma = 1.0, label = "z of the plant against null A (with letters)", summary = "median", n = 1, group = "" }, { name = "plant z B letters", value = 4.8609302217266865, op = ">", threshold = 3.0, sigma = 1.0, label = "z of the plant against null B (with letters)", summary = "median", n = 1, group = "" }, { name = "plant z A pieces", value = 80.80071612674908, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule A (jen kusy)", summary = "median", n = 1, group = "" }, { name = "plant z B pieces", value = 6.629757973399319, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule B (jen kusy)", summary = "median", n = 1, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [0.28735458528808344, 1.0329074166638685, 0.49584058102009854, 0.43022712464699797, 1.2675541745468042] }
 numbers = [
-  { name = "words letters", value = 117, unit = "", label = "slov připouští krok (s písmeny)" },
-  { name = "best share letters", value = 0.8119346733668342, unit = "", label = "nejlepší podíl stránky (s písmeny)" },
-  { name = "z A letters", value = 14.23108097154601, unit = "", label = "z proti nule A (s písmeny)" },
-  { name = "z B letters", value = 0.9349110324269397, unit = "", label = "z proti nule B (s písmeny)" },
-  { name = "plant z A letters", value = 81.06966009126933, unit = "", label = "z plantu proti A (s písmeny)" },
-  { name = "plant z B letters", value = 4.8609302217266865, unit = "", label = "z plantu proti B (s písmeny)" },
-  { name = "words pieces", value = 86, unit = "", label = "slov připouští krok (jen kusy)" },
-  { name = "best share pieces", value = 0.6307641085400366, unit = "", label = "nejlepší podíl stránky (jen kusy)" },
+  { name = "words letters", value = 117, unit = "", label = "words admit the step (with letters)" },
+  { name = "best share letters", value = 0.8119346733668342, unit = "", label = "best share of the page (with letters)" },
+  { name = "z A letters", value = 14.23108097154601, unit = "", label = "z against null A (with letters)" },
+  { name = "z B letters", value = 0.9349110324269397, unit = "", label = "z against null B (with letters)" },
+  { name = "plant z A letters", value = 81.06966009126933, unit = "", label = "z of the plant against A (with letters)" },
+  { name = "plant z B letters", value = 4.8609302217266865, unit = "", label = "z of the plant against B (with letters)" },
+  { name = "words pieces", value = 86, unit = "", label = "words admit the step (pieces only)" },
+  { name = "best share pieces", value = 0.6307641085400366, unit = "", label = "best share of the page (pieces only)" },
   { name = "z A pieces", value = 9.654114087837872, unit = "", label = "z proti nule A (jen kusy)" },
   { name = "z B pieces", value = 1.1734854672450363, unit = "", label = "z proti nule B (jen kusy)" },
   { name = "plant z A pieces", value = 80.80071612674908, unit = "", label = "z plantu proti A (jen kusy)" },
@@ -184,13 +184,13 @@ numbers = [
 
 [[result]]
 name = "wheel_atlas_rules"
-title = "Sdílené pravidlo skládání slov z kusů kola"
-question = "Opakuje se mezi slovy knihy jeden způsob, jak brát kusy z kola f57v (sousední položky, paprsek, posun po řadě, rám z dvojice značek), víc než na kole s položkami rozdanými náhodně?"
-sentence = "200 nejčastějších slov knihy, 176 testů pravidel (nula a: položky rozdané v prstenci, b: navíc řada v náhodném pořadí, 20 losů): slova jak čtená, s jednotlivými písmeny nejvýš z 2,41 / 2,38, v obou nad 3: 0; slova jak čtená, jen kusy ≥ 2 jednotek nejvýš z 1,78 / 1,98, v obou nad 3: 0; bez vyrobených znaků (`e`, počáteční `q`), s písmeny nejvýš z 1,40 / 1,39, v obou nad 3: 0; bez vyrobených znaků, jen kusy ≥ 2 jednotek nejvýš z 2,85 / 2,44, v obou nad 3: 0."
-null = "položky kola rozdané znovu v prstenci, a navíc řada v náhodném pořadí (20 losů každá)"
+title = "Shared rule for composing words from wheel pieces"
+question = "Is there one way of taking pieces from wheel f57v (adjacent items, ray, shift along the row, frame from a pair of marks) that repeats across the words of the book more than on a wheel with items dealt at random?"
+sentence = "200 most frequent words of the book, 176 rule tests (null a: items dealt within the ring, b: plus the row in random order, 20 draws): words as read, with single letters highest z 2.41 / 2.38, in both above 3: 0; words as read, only pieces ≥ 2 units highest z 1.78 / 1.98, in both above 3: 0; without made signs (`e`, initial `q`), with letters highest z 1.40 / 1.39, in both above 3: 0; without made signs, only pieces ≥ 2 units highest z 2.85 / 2.44, in both above 3: 0."
+null = "wheel items dealt again within the ring, and in addition the row in random order (20 draws each)"
 verdict = "ne"
 facts = ["I197"]
-reads = "200 nejčastějších zapsaných slov knihy (všechny druhy lokusů), čtení skládá box.wheel.atlas v pevných čteních kanonu (profil abecedy se neuplatní)"
+reads = "200 most frequent written words of the book (all kinds of loci), the reading is composed by box.wheel.atlas in the fixed canon readings (the alphabet profile does not apply)"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/kolo/wheel_atlas_rules.py"
 transcription = "remotefox"
@@ -200,35 +200,35 @@ started = "2026-10-31 00:26:48 UTC"
 seconds = 65.11114072799683
 log = "wheel_atlas_rules_run.txt"
 analysis_verdict = "ne"
-check = { passed = true, what = "vlastní slova prstence 3 vyjdou jako celé položky a rám najde `okeeod` po `o d` a `lkeeol` po `l o` (jinak by skript spadl), prošla.", numbers = [], standing = "s rezervou", margin = inf, bounds = [{ name = "own words whole", value = 1.0, op = ">=", threshold = 1.0, sigma = 0.0, label = "vlastní slova prstence 3 celými položkami (bez losu)", summary = "median", n = 1, group = "" }], repeats = [], repeat_margins = [] }
+check = { passed = true, what = "the own words of ring 3 come out as whole items and the frame finds `okeeod` after `o d` and `lkeeol` after `l o` (otherwise the script would crash), passed.", numbers = [], standing = "s rezervou", margin = inf, bounds = [{ name = "own words whole", value = 1.0, op = ">=", threshold = 1.0, sigma = 0.0, label = "ring 3's own words as whole items (no draw)", summary = "median", n = 1, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "best z a read letters", value = 2.412092238091355, unit = "", label = "nejvyšší z pravidla proti položkám rozdaným v prstenci, slova jak čtená, s jednotlivými písmeny" },
-  { name = "best z b read letters", value = 2.375480254756191, unit = "", label = "nejvyšší z pravidla proti položkám a řadě rozdaným, slova jak čtená, s jednotlivými písmeny" },
-  { name = "rules over 3 read letters", value = 0, unit = "", label = "pravidel nad z 3 v obou nulách, slova jak čtená, s jednotlivými písmeny" },
-  { name = "frame tokens read letters", value = 299, unit = "", label = "výskytů s rámem z dvojice značek, slova jak čtená, s jednotlivými písmeny" },
-  { name = "best z a read pieces", value = 1.7802100412403947, unit = "", label = "nejvyšší z pravidla proti položkám rozdaným v prstenci, slova jak čtená, jen kusy ≥ 2 jednotek" },
-  { name = "best z b read pieces", value = 1.984201318587686, unit = "", label = "nejvyšší z pravidla proti položkám a řadě rozdaným, slova jak čtená, jen kusy ≥ 2 jednotek" },
-  { name = "rules over 3 read pieces", value = 0, unit = "", label = "pravidel nad z 3 v obou nulách, slova jak čtená, jen kusy ≥ 2 jednotek" },
-  { name = "frame tokens read pieces", value = 261, unit = "", label = "výskytů s rámem z dvojice značek, slova jak čtená, jen kusy ≥ 2 jednotek" },
-  { name = "best z a produced letters", value = 1.3999585576702047, unit = "", label = "nejvyšší z pravidla proti položkám rozdaným v prstenci, bez vyrobených znaků (`e`, počáteční `q`), s písmeny" },
-  { name = "best z b produced letters", value = 1.3890565330033675, unit = "", label = "nejvyšší z pravidla proti položkám a řadě rozdaným, bez vyrobených znaků (`e`, počáteční `q`), s písmeny" },
-  { name = "rules over 3 produced letters", value = 0, unit = "", label = "pravidel nad z 3 v obou nulách, bez vyrobených znaků (`e`, počáteční `q`), s písmeny" },
-  { name = "frame tokens produced letters", value = 491, unit = "", label = "výskytů s rámem z dvojice značek, bez vyrobených znaků (`e`, počáteční `q`), s písmeny" },
-  { name = "best z a produced pieces", value = 2.84626241725966, unit = "", label = "nejvyšší z pravidla proti položkám rozdaným v prstenci, bez vyrobených znaků, jen kusy ≥ 2 jednotek" },
-  { name = "best z b produced pieces", value = 2.440338080619839, unit = "", label = "nejvyšší z pravidla proti položkám a řadě rozdaným, bez vyrobených znaků, jen kusy ≥ 2 jednotek" },
-  { name = "rules over 3 produced pieces", value = 0, unit = "", label = "pravidel nad z 3 v obou nulách, bez vyrobených znaků, jen kusy ≥ 2 jednotek" },
-  { name = "frame tokens produced pieces", value = 453, unit = "", label = "výskytů s rámem z dvojice značek, bez vyrobených znaků, jen kusy ≥ 2 jednotek" },
+  { name = "best z a read letters", value = 2.412092238091355, unit = "", label = "highest z of the rule against items dealt within the ring, words as read, with single letters" },
+  { name = "best z b read letters", value = 2.375480254756191, unit = "", label = "highest z of the rule against items and row dealt, words as read, with single letters" },
+  { name = "rules over 3 read letters", value = 0, unit = "", label = "rules above z 3 in both nulls, words as read, with single letters" },
+  { name = "frame tokens read letters", value = 299, unit = "", label = "occurrences with a frame of a pair of marks, words as read, with single letters" },
+  { name = "best z a read pieces", value = 1.7802100412403947, unit = "", label = "highest z of the rule against items dealt within the ring, words as read, only pieces ≥ 2 units" },
+  { name = "best z b read pieces", value = 1.984201318587686, unit = "", label = "highest z of the rule against items and row dealt, words as read, only pieces ≥ 2 units" },
+  { name = "rules over 3 read pieces", value = 0, unit = "", label = "rules above z 3 in both nulls, words as read, only pieces ≥ 2 units" },
+  { name = "frame tokens read pieces", value = 261, unit = "", label = "occurrences with a frame of a pair of marks, words as read, only pieces ≥ 2 units" },
+  { name = "best z a produced letters", value = 1.3999585576702047, unit = "", label = "highest z of the rule against items dealt within the ring, without made signs (`e`, initial `q`), with letters" },
+  { name = "best z b produced letters", value = 1.3890565330033675, unit = "", label = "highest z of the rule against items and row dealt, without made signs (`e`, initial `q`), with letters" },
+  { name = "rules over 3 produced letters", value = 0, unit = "", label = "rules above z 3 in both nulls, without made signs (`e`, initial `q`), with letters" },
+  { name = "frame tokens produced letters", value = 491, unit = "", label = "occurrences with a frame of a pair of marks, without made signs (`e`, initial `q`), with letters" },
+  { name = "best z a produced pieces", value = 2.84626241725966, unit = "", label = "highest z of the rule against items dealt within the ring, without made signs, only pieces ≥ 2 units" },
+  { name = "best z b produced pieces", value = 2.440338080619839, unit = "", label = "highest z of the rule against items and row dealt, without made signs, only pieces ≥ 2 units" },
+  { name = "rules over 3 produced pieces", value = 0, unit = "", label = "rules above z 3 in both nulls, without made signs, only pieces ≥ 2 units" },
+  { name = "frame tokens produced pieces", value = 453, unit = "", label = "occurrences with a frame of a pair of marks, without made signs, only pieces ≥ 2 units" },
 ]
 
 [[result]]
 name = "wheel_coverage_bound"
-title = "Strop: kolik rukopisu kolo vůbec napíše"
-question = "Kolik rukopisu napíše kolo f57v, když smí vzít jakoukoli souvislou část jakékoli položky pro každý kus slova znovu?"
-sentence = "I s úplnou volností napíše kolo z pěti dlouhých stránek podíl jednotek 0,989 a z ruky 2 0,981, podíl celých slov 0,951 a 0,921; kusů na celé slovo 1,92 v ruce 2 proti 1,79 u kola ze slov knihy (z 2,57): je to strop, ne důkaz, že kolo text píše."
-null = "položky kola rozdané znovu po jednotkách a položky nahrazené náhodnými slovy knihy téže délky (20 losů)"
+title = "Ceiling: how much of the manuscript the wheel can write at all"
+question = "How much of the manuscript can wheel f57v write if it may take any contiguous part of any item anew for every piece of a word?"
+sentence = "Even with complete freedom the wheel writes from five long pages a share of units 0.989 and from hand 2 0.981, a share of whole words 0.951 and 0.921; pieces per whole word 1.92 in the hand 2 against 1.79 for a wheel made of book words (z 2.57): it is a ceiling, not proof that the wheel writes the text."
+null = "wheel items dealt again by units and items replaced by random book words of the same length (20 draws)"
 verdict = "popis"
 facts = ["I188"]
-reads = "jednotky abecedy kola se všemi čteními jako alternativami (hlavní podoba slova), pět stránek a ruce 1, 2, 3 (vrstva noise); kolo jeho čtením"
+reads = "wheel-alphabet units with all readings as alternatives (main form of the word), five pages and hands 1, 2, 3 (noise layer); the wheel by its reading"
 banner = "box.sources: remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/kolo/wheel_coverage_bound.py"
 transcription = "remotefox"
@@ -238,42 +238,42 @@ started = "2026-10-31 00:27:53 UTC"
 seconds = 27.309712409973145
 log = "wheel_coverage_bound_run.txt"
 analysis_verdict = "popis"
-check = { passed = true, what = "vlastní text kola pod celými položkami 1,00 (má být 1), ruka 2 s jednotkami zamíchanými ve slově 2,81 kusů na slovo proti 1,92 (má být víc), prošla.", numbers = [], standing = "s rezervou", margin = 3.6634017904160086, bounds = [{ name = "own text", value = 1.0, op = ">=", threshold = 1.0, sigma = 0.0, label = "vlastní text kola pod celými položkami (bez losu)", summary = "median", n = 1, group = "" }, { name = "shuffled over written", value = 1.457925223802001, op = ">", threshold = 1.0, sigma = 0.125, label = "kusů na slovo, ruka 2 zamíchaná / psaná", summary = "median", n = 1, group = "" }], repeats = [], repeat_margins = [] }
+check = { passed = true, what = "the wheel's own text under whole items 1.00 (should be 1), hand 2 with units shuffled within a word 2.81 pieces per word against 1.92 (should be more), passed.", numbers = [], standing = "s rezervou", margin = 3.6634017904160086, bounds = [{ name = "own text", value = 1.0, op = ">=", threshold = 1.0, sigma = 0.0, label = "the wheel's own text under whole items (no draw)", summary = "median", n = 1, group = "" }, { name = "shuffled over written", value = 1.457925223802001, op = ">", threshold = 1.0, sigma = 0.125, label = "pieces per word, hand 2 shuffled / written", summary = "median", n = 1, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "units any five pages", value = 0.9887445887445887, unit = "", label = "podíl jednotek, pět stránek" },
-  { name = "words any five pages", value = 0.9514955537590946, unit = "", label = "celá slova, pět stránek" },
-  { name = "pieces any five pages", value = 2.0203908241291417, unit = "", label = "kusů na slovo, pět stránek" },
-  { name = "units any hand 1", value = 0.982622825032159, unit = "", label = "podíl jednotek, ruka 1" },
-  { name = "words any hand 1", value = 0.93896484375, unit = "", label = "celá slova, ruka 1" },
-  { name = "pieces any hand 1", value = 1.8203848153926157, unit = "", label = "kusů na slovo, ruka 1" },
-  { name = "units any hand 2", value = 0.981229489350139, unit = "", label = "podíl jednotek, ruka 2" },
-  { name = "words any hand 2", value = 0.9210157781719728, unit = "", label = "celá slova, ruka 2" },
-  { name = "pieces any hand 2", value = 1.9249873289406993, unit = "", label = "kusů na slovo, ruka 2" },
-  { name = "units any hand 3", value = 0.9740566944882495, unit = "", label = "podíl jednotek, ruka 3" },
-  { name = "words any hand 3", value = 0.8890518505737209, unit = "", label = "celá slova, ruka 3" },
-  { name = "pieces any hand 3", value = 1.9584667637069384, unit = "", label = "kusů na slovo, ruka 3" },
-  { name = "null dealt pieces any five pages", value = 2.826210705182668, unit = "", label = "kusů na slovo v nule rozdané jednotky, pět stránek" },
-  { name = "null dealt z any five pages", value = -6.793254924446893, unit = "", label = "z kusů na slovo proti nule rozdané jednotky, pět stránek" },
-  { name = "null book pieces any five pages", value = 1.977552560105028, unit = "", label = "kusů na slovo v nule slova knihy, pět stránek" },
-  { name = "null book z any five pages", value = 1.0622669589848546, unit = "", label = "z kusů na slovo proti nule slova knihy, pět stránek" },
-  { name = "null dealt pieces any hand 2", value = 2.732701469842879, unit = "", label = "kusů na slovo v nule rozdané jednotky, ruka 2" },
-  { name = "null dealt z any hand 2", value = -6.238631350978648, unit = "", label = "z kusů na slovo proti nule rozdané jednotky, ruka 2" },
-  { name = "null book pieces any hand 2", value = 1.792531749133289, unit = "", label = "kusů na slovo v nule slova knihy, ruka 2" },
-  { name = "null book z any hand 2", value = 2.5728487947542864, unit = "", label = "z kusů na slovo proti nule slova knihy, ruka 2" },
-  { name = "check written pieces", value = 1.9249873289406993, unit = "", label = "kusů na slovo, ruka 2" },
-  { name = "check shuffled pieces", value = 2.8064875823618856, unit = "", label = "kusů na slovo, ruka 2 zamíchaná" },
-  { name = "check own text", value = 1.0, unit = "", label = "vlastní text kola pod celými položkami" },
+  { name = "units any five pages", value = 0.9887445887445887, unit = "", label = "share of units, five pages" },
+  { name = "words any five pages", value = 0.9514955537590946, unit = "", label = "whole words, five pages" },
+  { name = "pieces any five pages", value = 2.0203908241291417, unit = "", label = "pieces per word, five pages" },
+  { name = "units any hand 1", value = 0.982622825032159, unit = "", label = "share of units, hand 1" },
+  { name = "words any hand 1", value = 0.93896484375, unit = "", label = "whole words, hand 1" },
+  { name = "pieces any hand 1", value = 1.8203848153926157, unit = "", label = "pieces per word, hand 1" },
+  { name = "units any hand 2", value = 0.981229489350139, unit = "", label = "share of units, hand 2" },
+  { name = "words any hand 2", value = 0.9210157781719728, unit = "", label = "whole words, hand 2" },
+  { name = "pieces any hand 2", value = 1.9249873289406993, unit = "", label = "pieces per word, hand 2" },
+  { name = "units any hand 3", value = 0.9740566944882495, unit = "", label = "share of units, hand 3" },
+  { name = "words any hand 3", value = 0.8890518505737209, unit = "", label = "whole words, hand 3" },
+  { name = "pieces any hand 3", value = 1.9584667637069384, unit = "", label = "pieces per word, hand 3" },
+  { name = "null dealt pieces any five pages", value = 2.826210705182668, unit = "", label = "pieces per word in the null of dealt units, five pages" },
+  { name = "null dealt z any five pages", value = -6.793254924446893, unit = "", label = "z of pieces per word against the null of dealt units, five pages" },
+  { name = "null book pieces any five pages", value = 1.977552560105028, unit = "", label = "pieces per word in the null of book words, five pages" },
+  { name = "null book z any five pages", value = 1.0622669589848546, unit = "", label = "z of pieces per word against the null of book words, five pages" },
+  { name = "null dealt pieces any hand 2", value = 2.732701469842879, unit = "", label = "pieces per word in the null of dealt units, hand 2" },
+  { name = "null dealt z any hand 2", value = -6.238631350978648, unit = "", label = "z of pieces per word against the null of dealt units, hand 2" },
+  { name = "null book pieces any hand 2", value = 1.792531749133289, unit = "", label = "pieces per word in the null of book words, hand 2" },
+  { name = "null book z any hand 2", value = 2.5728487947542864, unit = "", label = "z of pieces per word against the null of book words, hand 2" },
+  { name = "check written pieces", value = 1.9249873289406993, unit = "", label = "pieces per word, hand 2" },
+  { name = "check shuffled pieces", value = 2.8064875823618856, unit = "", label = "pieces per word, hand 2 shuffled" },
+  { name = "check own text", value = 1.0, unit = "", label = "the wheel's own text under whole items" },
 ]
 
 [[result]]
 name = "word_start_ring"
-title = "Začátek slova z prstence 1?"
-question = "Bere se začátek každého slova (první dvě jednotky) z položky prstence 1?"
-sentence = "Podíl slov, jejichž začátek je začátkem položky prstence 1, minus totéž pro prstence 3 a 4: −0,051 / −0,047 / −0,103 (ruce 1 / 2 / 3, `q` jako značka; z −1,65 / −1,22 / −1,67 proti prstencům rozdaným náhodně); se začátky braných zevnitř položek −0,051 / −0,047 / −0,103."
-null = "položky rozdané mezi prstence 1, 3, 4 při stejných počtech (200 losů)"
+title = "Word beginning from ring 1?"
+question = "Is the beginning of every word (the first two units) taken from an item of ring 1?"
+sentence = "Share of words whose beginning is the beginning of an item of ring 1, minus the same for rings 3 and 4: −0.051 / −0.047 / −0.103 (hands 1 / 2 / 3, `q` as a mark; z −1.65 / −1.22 / −1.67 against rings dealt at random); with beginnings taken from inside items −0.051 / −0.047 / −0.103."
+null = "items dealt among rings 1, 3, 4 with the same counts (200 draws)"
 verdict = "kontrola neprošla"
 facts = []
-reads = "jednotky abecedy kola se všemi čteními (prvních 64 čtení začátku), text odstavců po rukou; kolo f57v jeho čtením"
+reads = "wheel-alphabet units with all readings (first 64 readings of the beginning), paragraph text by hands; wheel f57v by its reading"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL))"
 script = "scripts/analysis/kolo/word_start_ring.py"
 transcription = "remotefox"
@@ -283,14 +283,14 @@ started = "2026-10-31 00:28:20 UTC"
 seconds = 381.74260425567627
 log = "word_start_ring_run.txt"
 analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "ruka 2 s 30 % slov se začátkem položky prstence 1 má vyjít se z ≥ 3 (z 1,16), neprošla.", numbers = [{ name = "plant z", value = 1.155268176523854, unit = "", label = "z zasazeného textu" }], standing = "na hranici, neprošla", margin = -1.844731823476146, bounds = [{ name = "plant above the dealt rings", value = 1.155268176523854, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the dealt rings: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [false, false, false, false, false], repeat_margins = [-1.6460522479083746, -1.8032049527213272, -1.6437808493189079, -1.7685328206019395, -1.5121968220741748] }
+check = { passed = false, what = "hand 2 with 30 % of words with the beginning of an item of ring 1 should come out with z ≥ 3 (z 1.16), failed.", numbers = [{ name = "plant z", value = 1.155268176523854, unit = "", label = "z of the planted text" }], standing = "na hranici, neprošla", margin = -1.844731823476146, bounds = [{ name = "plant above the dealt rings", value = 1.155268176523854, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the dealt rings: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [false, false, false, false, false], repeat_margins = [-1.6460522479083746, -1.8032049527213272, -1.6437808493189079, -1.7685328206019395, -1.5121968220741748] }
 numbers = [
-  { name = "value sign 1", value = -0.05087825560266507, unit = "", label = "prstenec 1 minus 3+4, `q` jako značka, ruka 1" },
-  { name = "z sign 1", value = -1.6544683520412689, unit = "", label = "z, `q` jako značka, ruka 1" },
-  { name = "value sign 2", value = -0.04679802955665019, unit = "", label = "prstenec 1 minus 3+4, `q` jako značka, ruka 2" },
-  { name = "z sign 2", value = -1.222225061197668, unit = "", label = "z, `q` jako značka, ruka 2" },
-  { name = "value sign 3", value = -0.1033712050661203, unit = "", label = "prstenec 1 minus 3+4, `q` jako značka, ruka 3" },
-  { name = "z sign 3", value = -1.6705164433756787, unit = "", label = "z, `q` jako značka, ruka 3" },
+  { name = "value sign 1", value = -0.05087825560266507, unit = "", label = "ring 1 minus 3+4, `q` as a mark, hand 1" },
+  { name = "z sign 1", value = -1.6544683520412689, unit = "", label = "z, `q` as a mark, hand 1" },
+  { name = "value sign 2", value = -0.04679802955665019, unit = "", label = "ring 1 minus 3+4, `q` as a mark, hand 2" },
+  { name = "z sign 2", value = -1.222225061197668, unit = "", label = "z, `q` as a mark, hand 2" },
+  { name = "value sign 3", value = -0.1033712050661203, unit = "", label = "ring 1 minus 3+4, `q` as a mark, hand 3" },
+  { name = "z sign 3", value = -1.6705164433756787, unit = "", label = "z, `q` as a mark, hand 3" },
   { name = "value piece 1", value = 0.04502321825156469, unit = "", label = "prstenec 1 minus 3+4, `q` jako kus, ruka 1" },
   { name = "z piece 1", value = 0.014846201831946446, unit = "", label = "z, `q` jako kus, ruka 1" },
   { name = "value piece 2", value = 0.15093596059113296, unit = "", label = "prstenec 1 minus 3+4, `q` jako kus, ruka 2" },
@@ -301,13 +301,13 @@ numbers = [
 
 [[result]]
 name = "bench_event"
-title = "Lavice jako událost na kole"
-question = "Otočí se kolo kolem slova s lavicí (o znak, o čtvrtinu, přes střed) nebo přejde na jiný prstenec, proti témuž jádru bez lavice na téže stránce?"
-sentence = "Ruce spojené, lavice minus holý znak proti nule: skok o čtvrtinu z 0,060, přes střed z −0,427, otočení o znak z 0,354, otočení vůbec (same) z 1,69, jiný prstenec z −0,015, podobnost sousedů z 2,89."
-null = "příznak lavice rozdaný uvnitř vrstev (stránka, jádro), 200 losů"
+title = "Bench as an event on the wheel"
+question = "Does the wheel turn around a word with a bench (by a sign, by a quadrant, across the centre) or move to another ring, against the same core without a bench on the same page?"
+sentence = "Hands combined, bench minus bare sign against the null: jump by a quadrant z 0.060, across the centre z −0.427, turn by a sign z 0.354, any turn at all (same) z 1.69, another ring z −0.015, similarity of neighbours z 2.89."
+null = "bench flag dealt within layers (page, core), 200 draws"
 verdict = "hraniční"
 facts = ["I217"]
-reads = "zapsané EVA pro lavici a jádro, úhly z atlasu kola v pevném čtení zapsaného slova (profil abecedy se neuplatní), jednotky abecedy kola pro podobnost sousedů; 10 000 tokenů na ruku (vrstva noise)"
+reads = "written EVA for the bench and the core, angles from the wheel atlas in the fixed reading of the written word (the alphabet profile does not apply), wheel-alphabet units for the similarity of neighbours; 10,000 tokens per hand (noise layer)"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/lavice/bench_event.py"
 transcription = "remotefox"
@@ -317,34 +317,34 @@ started = "2026-10-31 00:34:42 UTC"
 seconds = 661.3805606365204
 log = "bench_event_run.txt"
 analysis_verdict = "slabé"
-check = { passed = true, what = "každá hodnota má svůj zasazený stroj; kontrola neprošla u alike, step, ring ze 6 (ty jsou pod rozlišením a do verdiktu nejdou)", numbers = [{ name = "alike control", value = 0.0, unit = "", label = "kontrola alike prošla" }, { name = "same control", value = 1.0, unit = "", label = "kontrola same prošla" }, { name = "step control", value = 0.0, unit = "", label = "kontrola step prošla" }, { name = "quarter control", value = 1.0, unit = "", label = "kontrola quarter prošla" }, { name = "half control", value = 1.0, unit = "", label = "kontrola half prošla" }, { name = "ring control", value = 0.0, unit = "", label = "kontrola ring prošla" }], standing = "hraniční", margin = 0.2605829315256747, bounds = [{ name = "alike: K1 plant", value = -2.3686931193849294, op = "<=", threshold = -3.0, sigma = 1.0, label = "alike: K1 plant: alike z <= -3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "alike" }, { name = "alike: K2 no turn", value = 1.8969145136745054, op = "<", threshold = 3.0, sigma = 1.0, label = "alike: K2 no turn: |alike z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "alike" }, { name = "same: K1 plant", value = -6.076468046215326, op = "<=", threshold = -3.0, sigma = 1.0, label = "same: K1 plant: same z <= -3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "same" }, { name = "same: K2 no turn", value = 2.7394170684743253, op = "<", threshold = 3.0, sigma = 1.0, label = "same: K2 no turn: |same z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "same" }, { name = "step: K1 plant", value = -0.11874210458639667, op = ">=", threshold = 3.0, sigma = 1.0, label = "step: K1 plant: step z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "step" }, { name = "step: K2 no turn", value = 1.4178122292674948, op = "<", threshold = 3.0, sigma = 1.0, label = "step: K2 no turn: |step z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "step" }, { name = "step: K3 apart", value = 1.4632404378495605, op = "<", threshold = 3.0, sigma = 1.0, label = "step: K3 apart: step z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "step" }, { name = "quarter: K1 plant", value = 5.8342072620807945, op = ">=", threshold = 3.0, sigma = 1.0, label = "quarter: K1 plant: quarter z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "quarter" }, { name = "quarter: K2 no turn", value = 2.031956864173145, op = "<", threshold = 3.0, sigma = 1.0, label = "quarter: K2 no turn: |quarter z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "quarter" }, { name = "quarter: K3 apart", value = 2.3463535401712483, op = "<", threshold = 3.0, sigma = 1.0, label = "quarter: K3 apart: quarter z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "quarter" }, { name = "half: K1 plant", value = 6.179995267495419, op = ">=", threshold = 3.0, sigma = 1.0, label = "half: K1 plant: half z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "half" }, { name = "half: K2 no turn", value = 1.4533948251696318, op = "<", threshold = 3.0, sigma = 1.0, label = "half: K2 no turn: |half z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "half" }, { name = "half: K3 apart", value = 2.43573346898508, op = "<", threshold = 3.0, sigma = 1.0, label = "half: K3 apart: half z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "half" }, { name = "ring: K1 plant", value = 1.4118881900223832, op = ">=", threshold = 3.0, sigma = 1.0, label = "ring: K1 plant: ring z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "ring" }, { name = "ring: K2 no turn", value = 2.493775091234894, op = "<", threshold = 3.0, sigma = 1.0, label = "ring: K2 no turn: |ring z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "ring" }], repeats = [true, true, true, true, true], repeat_margins = [-0.9015638494950111, -0.6223400397447687, 0.3280499518703386, 0.030946041317723605, -0.2787608567258175] }
+check = { passed = true, what = "every value has its own planted machine; the check failed for alike, step, ring out of 6 (they are below the resolution and do not enter the verdict)", numbers = [{ name = "alike control", value = 0.0, unit = "", label = "check alike passed" }, { name = "same control", value = 1.0, unit = "", label = "check same passed" }, { name = "step control", value = 0.0, unit = "", label = "check step passed" }, { name = "quarter control", value = 1.0, unit = "", label = "check quarter passed" }, { name = "half control", value = 1.0, unit = "", label = "check half passed" }, { name = "ring control", value = 0.0, unit = "", label = "check ring passed" }], standing = "hraniční", margin = 0.2605829315256747, bounds = [{ name = "alike: K1 plant", value = -2.3686931193849294, op = "<=", threshold = -3.0, sigma = 1.0, label = "alike: K1 plant: alike z <= -3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "alike" }, { name = "alike: K2 no turn", value = 1.8969145136745054, op = "<", threshold = 3.0, sigma = 1.0, label = "alike: K2 no turn: |alike z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "alike" }, { name = "same: K1 plant", value = -6.076468046215326, op = "<=", threshold = -3.0, sigma = 1.0, label = "same: K1 plant: same z <= -3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "same" }, { name = "same: K2 no turn", value = 2.7394170684743253, op = "<", threshold = 3.0, sigma = 1.0, label = "same: K2 no turn: |same z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "same" }, { name = "step: K1 plant", value = -0.11874210458639667, op = ">=", threshold = 3.0, sigma = 1.0, label = "step: K1 plant: step z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "step" }, { name = "step: K2 no turn", value = 1.4178122292674948, op = "<", threshold = 3.0, sigma = 1.0, label = "step: K2 no turn: |step z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "step" }, { name = "step: K3 apart", value = 1.4632404378495605, op = "<", threshold = 3.0, sigma = 1.0, label = "step: K3 apart: step z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "step" }, { name = "quarter: K1 plant", value = 5.8342072620807945, op = ">=", threshold = 3.0, sigma = 1.0, label = "quarter: K1 plant: quarter z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "quarter" }, { name = "quarter: K2 no turn", value = 2.031956864173145, op = "<", threshold = 3.0, sigma = 1.0, label = "quarter: K2 no turn: |quarter z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "quarter" }, { name = "quarter: K3 apart", value = 2.3463535401712483, op = "<", threshold = 3.0, sigma = 1.0, label = "quarter: K3 apart: quarter z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "quarter" }, { name = "half: K1 plant", value = 6.179995267495419, op = ">=", threshold = 3.0, sigma = 1.0, label = "half: K1 plant: half z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "half" }, { name = "half: K2 no turn", value = 1.4533948251696318, op = "<", threshold = 3.0, sigma = 1.0, label = "half: K2 no turn: |half z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "half" }, { name = "half: K3 apart", value = 2.43573346898508, op = "<", threshold = 3.0, sigma = 1.0, label = "half: K3 apart: half z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "half" }, { name = "ring: K1 plant", value = 1.4118881900223832, op = ">=", threshold = 3.0, sigma = 1.0, label = "ring: K1 plant: ring z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "ring" }, { name = "ring: K2 no turn", value = 2.493775091234894, op = "<", threshold = 3.0, sigma = 1.0, label = "ring: K2 no turn: |ring z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "ring" }], repeats = [true, true, true, true, true], repeat_margins = [-0.9015638494950111, -0.6223400397447687, 0.3280499518703386, 0.030946041317723605, -0.2787608567258175] }
 numbers = [
-  { name = "alike z", value = 2.8882114849124183, unit = "", label = "z, alike, ruce spojené" },
-  { name = "alike plant z", value = -3.2827477028520913, unit = "", label = "z zasazeného textu (turn any), alike" },
-  { name = "same z", value = 1.686607183282095, unit = "", label = "z, same, ruce spojené" },
-  { name = "same plant z", value = -6.21326820810062, unit = "", label = "z zasazeného textu (turn any), same" },
-  { name = "step z", value = 0.3538548354227882, unit = "", label = "z, step, ruce spojené" },
-  { name = "step plant z", value = 0.923338494558981, unit = "", label = "z zasazeného textu (turn 5), step" },
-  { name = "quarter z", value = 0.05961040228616383, unit = "", label = "z, quarter, ruce spojené" },
-  { name = "quarter plant z", value = 5.892106689514146, unit = "", label = "z zasazeného textu (turn 90), quarter" },
-  { name = "half z", value = -0.42655074146826116, unit = "", label = "z, half, ruce spojené" },
-  { name = "half plant z", value = 6.880727457324065, unit = "", label = "z zasazeného textu (turn 180), half" },
-  { name = "ring z", value = -0.015336114308905245, unit = "", label = "z, ring, ruce spojené" },
-  { name = "ring plant z", value = 2.1149236122948913, unit = "", label = "z zasazeného textu (ring), ring" },
-  { name = "alike bench", value = 0.24202127659574468, unit = "", label = "podíl skoro stejných sousedů kolem lavice" },
-  { name = "alike plain", value = 0.1859504132231405, unit = "", label = "podíl skoro stejných sousedů kolem holého znaku" },
-  { name = "bench triples", value = 376.0, unit = "", label = "trojic s lavicí" },
+  { name = "alike z", value = 2.8882114849124183, unit = "", label = "z, alike, hands combined" },
+  { name = "alike plant z", value = -3.2827477028520913, unit = "", label = "z of the planted text (turn any), alike" },
+  { name = "same z", value = 1.686607183282095, unit = "", label = "z, same, hands combined" },
+  { name = "same plant z", value = -6.21326820810062, unit = "", label = "z of the planted text (turn any), same" },
+  { name = "step z", value = 0.3538548354227882, unit = "", label = "z, step, hands combined" },
+  { name = "step plant z", value = 0.923338494558981, unit = "", label = "z of the planted text (turn 5), step" },
+  { name = "quarter z", value = 0.05961040228616383, unit = "", label = "z, quarter, hands combined" },
+  { name = "quarter plant z", value = 5.892106689514146, unit = "", label = "z of the planted text (turn 90), quarter" },
+  { name = "half z", value = -0.42655074146826116, unit = "", label = "z, half, hands combined" },
+  { name = "half plant z", value = 6.880727457324065, unit = "", label = "z of the planted text (turn 180), half" },
+  { name = "ring z", value = -0.015336114308905245, unit = "", label = "z, ring, hands combined" },
+  { name = "ring plant z", value = 2.1149236122948913, unit = "", label = "z of the planted text (ring), ring" },
+  { name = "alike bench", value = 0.24202127659574468, unit = "", label = "share of nearly identical neighbours around a bench" },
+  { name = "alike plain", value = 0.1859504132231405, unit = "", label = "share of nearly identical neighbours around a bare sign" },
+  { name = "bench triples", value = 376.0, unit = "", label = "triples with a bench" },
 ]
 
 [[result]]
 name = "bench_neighbours"
-title = "Lavice a její sousedé"
-question = "Stojí vysoký znak v lavici tam, kde slovo přechází z kusu na samotné znaky řady, a je `sh` totéž zařízení?"
-sentence = "Podíl výskytů, po kterých jdou ve slově už jen znaky řady, je po vysokém znaku v lavici o 0,099 / 0,345 / 0,375 vyšší než po holém (ruce 1 / 2 / 3, z 7,32 / 14,8 / 12,3); totéž u `sh` proti holému s r d z 30,1 / 29,8 / 24,3; krok +4 po řadě z 3,67 / 0,949 / 3,12."
-null = "příznak lavice rozdaný mezi výskyty téhož znaku v ruce (200 losů)"
+title = "Bench and its neighbours"
+question = "Does the gallows in a bench stand where the word passes from a piece to bare row signs, and is `sh` the same device?"
+sentence = "Share of occurrences after which only row signs follow in the word is higher by 0.099 / 0.345 / 0.375 after a gallows in a bench than after a bare one (hands 1 / 2 / 3, z 7.32 / 14.8 / 12.3); the same for `sh` against bare s r d z 30.1 / 29.8 / 24.3; step +4 along the row z 3.67 / 0.949 / 3.12."
+null = "bench flag dealt among occurrences of the same sign within the hand (200 draws)"
 verdict = "hraniční"
 facts = ["I215"]
-reads = "zapsané EVA slova (lavice čtená jako e + znak + e jen pro test řady; profil abecedy se neuplatní), prvních 10 000 slov ruky"
+reads = "written EVA of the word (bench read as e + sign + e only for the row test; the alphabet profile does not apply), first 10,000 words of the hand"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/lavice/bench_neighbours.py"
 transcription = "remotefox"
@@ -354,43 +354,43 @@ started = "2026-10-31 00:45:43 UTC"
 seconds = 700.8221390247345
 log = "bench_neighbours_run.txt"
 analysis_verdict = "platí"
-check = { passed = true, what = "zasazená lavice o síle 0,2 má vyjít se z ≥ 3 (medián z 15,6), náhodně vrácené lavice v každé ruce pod |z| < 2 (medián z 0,374, nejhorší |z| 1,24; nula 200 losů), prošla.", numbers = [{ name = "plant z", value = 15.591590428405343, unit = "", label = "z zasazené lavice 0,2" }, { name = "random z", value = 0.3741325993478958, unit = "", label = "z náhodných lavic" }, { name = "random worst z", value = 1.2401713292104208, unit = "", label = "nejhorší |z| náhodných lavic" }], standing = "hraniční", margin = 0.7598286707895792, bounds = [{ name = "K1 plant", value = 14.714255136392614, op = ">=", threshold = 3.0, sigma = 1.0, label = "K1 plant: z >= 3 (every)", summary = "every", n = 3, group = "" }, { name = "K2 random", value = 1.2401713292104208, op = "<", threshold = 2.0, sigma = 1.0, label = "K2 random: |z| < 2 (every)", summary = "every", n = 3, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.32650465109292, 0.812945202018692, 0.5229286668595017, 1.5247497255998037, 0.5627031605784218] }
+check = { passed = true, what = "planted bench of strength 0.2 should come out with z ≥ 3 (median z 15.6), randomly returned benches in each hand below |z| < 2 (median z 0.374, worst |z| 1.24; null 200 draws), passed.", numbers = [{ name = "plant z", value = 15.591590428405343, unit = "", label = "z of planted bench 0.2" }, { name = "random z", value = 0.3741325993478958, unit = "", label = "z of random benches" }, { name = "random worst z", value = 1.2401713292104208, unit = "", label = "worst |z| of random benches" }], standing = "hraniční", margin = 0.7598286707895792, bounds = [{ name = "K1 plant", value = 14.714255136392614, op = ">=", threshold = 3.0, sigma = 1.0, label = "K1 plant: z >= 3 (every)", summary = "every", n = 3, group = "" }, { name = "K2 random", value = 1.2401713292104208, op = "<", threshold = 2.0, sigma = 1.0, label = "K2 random: |z| < 2 (every)", summary = "every", n = 3, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.32650465109292, 0.812945202018692, 0.5229286668595017, 1.5247497255998037, 0.5627031605784218] }
 numbers = [
-  { name = "value 1", value = 0.09897668692775263, unit = "", label = "jen znaky řady po lavici minus po holém, ruka 1" },
-  { name = "z 1", value = 7.322751562111854, unit = "", label = "z (jen znaky řady po lavici minus po holém), ruka 1" },
-  { name = "first 1", value = 0.3758773392150325, unit = "", label = "první znak na konci řady, ruka 1" },
-  { name = "first z 1", value = 21.587683265683893, unit = "", label = "z (první znak na konci řady), ruka 1" },
+  { name = "value 1", value = 0.09897668692775263, unit = "", label = "row signs only after a bench minus after bare, hand 1" },
+  { name = "z 1", value = 7.322751562111854, unit = "", label = "z (row signs only after a bench minus after bare), hand 1" },
+  { name = "first 1", value = 0.3758773392150325, unit = "", label = "first sign at the end of the row, hand 1" },
+  { name = "first z 1", value = 21.587683265683893, unit = "", label = "z (first sign at the end of the row), hand 1" },
   { name = "step4 1", value = 0.05706075635308363, unit = "", label = "krok +4, ruka 1" },
   { name = "step4 z 1", value = 3.669482063081673, unit = "", label = "z (krok +4), ruka 1" },
-  { name = "plume 1", value = 0.5907164361998549, unit = "", label = "jen znaky řady po `sh` minus po holém s r d, ruka 1" },
-  { name = "plume z 1", value = 30.122293983787998, unit = "", label = "z (jen znaky řady po `sh` minus po holém s r d), ruka 1" },
-  { name = "value 2", value = 0.34480838091114907, unit = "", label = "jen znaky řady po lavici minus po holém, ruka 2" },
-  { name = "z 2", value = 14.797071107648321, unit = "", label = "z (jen znaky řady po lavici minus po holém), ruka 2" },
-  { name = "first 2", value = 0.369633628270693, unit = "", label = "první znak na konci řady, ruka 2" },
-  { name = "first z 2", value = 15.725198499189464, unit = "", label = "z (první znak na konci řady), ruka 2" },
+  { name = "plume 1", value = 0.5907164361998549, unit = "", label = "row signs only after `sh` minus after bare s r d, hand 1" },
+  { name = "plume z 1", value = 30.122293983787998, unit = "", label = "z (row signs only after `sh` minus after bare s r d), hand 1" },
+  { name = "value 2", value = 0.34480838091114907, unit = "", label = "row signs only after a bench minus after bare, hand 2" },
+  { name = "z 2", value = 14.797071107648321, unit = "", label = "z (row signs only after a bench minus after bare), hand 2" },
+  { name = "first 2", value = 0.369633628270693, unit = "", label = "first sign at the end of the row, hand 2" },
+  { name = "first z 2", value = 15.725198499189464, unit = "", label = "z (first sign at the end of the row), hand 2" },
   { name = "step4 2", value = 0.01599436499803608, unit = "", label = "krok +4, ruka 2" },
   { name = "step4 z 2", value = 0.9490672621250152, unit = "", label = "z (krok +4), ruka 2" },
-  { name = "plume 2", value = 0.37823766947209025, unit = "", label = "jen znaky řady po `sh` minus po holém s r d, ruka 2" },
-  { name = "plume z 2", value = 29.78141988887005, unit = "", label = "z (jen znaky řady po `sh` minus po holém s r d), ruka 2" },
-  { name = "value 3", value = 0.374566841031839, unit = "", label = "jen znaky řady po lavici minus po holém, ruka 3" },
-  { name = "z 3", value = 12.32016696108965, unit = "", label = "z (jen znaky řady po lavici minus po holém), ruka 3" },
-  { name = "first 3", value = 0.42586195093855045, unit = "", label = "první znak na konci řady, ruka 3" },
-  { name = "first z 3", value = 13.874652821670404, unit = "", label = "z (první znak na konci řady), ruka 3" },
+  { name = "plume 2", value = 0.37823766947209025, unit = "", label = "row signs only after `sh` minus after bare s r d, hand 2" },
+  { name = "plume z 2", value = 29.78141988887005, unit = "", label = "z (row signs only after `sh` minus after bare s r d), hand 2" },
+  { name = "value 3", value = 0.374566841031839, unit = "", label = "row signs only after a bench minus after bare, hand 3" },
+  { name = "z 3", value = 12.32016696108965, unit = "", label = "z (row signs only after a bench minus after bare), hand 3" },
+  { name = "first 3", value = 0.42586195093855045, unit = "", label = "first sign at the end of the row, hand 3" },
+  { name = "first z 3", value = 13.874652821670404, unit = "", label = "z (first sign at the end of the row), hand 3" },
   { name = "step4 3", value = 0.03940948132447719, unit = "", label = "krok +4, ruka 3" },
   { name = "step4 z 3", value = 3.121409295995498, unit = "", label = "z (krok +4), ruka 3" },
-  { name = "plume 3", value = 0.3813329458490749, unit = "", label = "jen znaky řady po `sh` minus po holém s r d, ruka 3" },
-  { name = "plume z 3", value = 24.293796754191575, unit = "", label = "z (jen znaky řady po `sh` minus po holém s r d), ruka 3" },
+  { name = "plume 3", value = 0.3813329458490749, unit = "", label = "row signs only after `sh` minus after bare s r d, hand 3" },
+  { name = "plume z 3", value = 24.293796754191575, unit = "", label = "z (row signs only after `sh` minus after bare s r d), hand 3" },
 ]
 
 [[result]]
 name = "bench_shape_page"
-title = "Tvar vysokého znaku po stránkách"
-question = "Mění se tvar vysokého znaku (holý, lavice, `ee` spojené či rozepsané, `sh`) se stránkou (konfigurace kola) nad počet `e` a jádro slova?"
-sentence = "I(tvar; stránka | jádro, počet `e`) z 5,41 / 9,31 / 6,71 (ruce 1 / 2 / 3); `ch` u znaku z 5,89 / 6,92 / 5,88; lavice ano / ne z 4,46 / 2,60 / 2,15; `sh` z 0,708 / 0,666 / 1,36; k–t / p–f z 0,383 / 1,57 / 1,11; podíl p–f proti posunu `e` z −1,83 / 0,772 / 0,427."
-null = "stránky zamíchané mezi tokeny téhož jádra (100 losů)"
+title = "Form of the gallows by page"
+question = "Does the form of the gallows (bare, bench, `ee` joined or spelled out, `sh`) change with the page (wheel configuration) beyond the count of `e` and the core of the word?"
+sentence = "I(form; page | core, count of `e`) z 5.41 / 9.31 / 6.71 (hands 1 / 2 / 3); `ch` at the sign z 5.89 / 6.92 / 5.88; bench yes / no z 4.46 / 2.60 / 2.15; `sh` z 0.708 / 0.666 / 1.36; k–t / p–f z 0.383 / 1.57 / 1.11; share of p–f against the shift of `e` z −1.83 / 0.772 / 0.427."
+null = "pages shuffled among tokens of the same core (100 draws)"
 verdict = "kontrola neprošla"
 facts = ["I216"]
-reads = "zapsané EVA hlavní podoby slova, první vysoký znak slova (profil abecedy se neuplatní), text odstavců po rukou"
+reads = "written EVA of the main form of the word, first gallows of the word (the alphabet profile does not apply), paragraph text by hands"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/lavice/bench_shape_page.py"
 transcription = "remotefox"
@@ -400,11 +400,11 @@ started = "2026-10-31 00:57:24 UTC"
 seconds = 56.82135057449341
 log = "bench_shape_page_run.txt"
 analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "zasazený preferovaný tvar stránky 0,2 a 0,4 má vyjít z ≥ 3 (T1b medián z 1,29 a 7,86), rozdané hodnoty a vazba na slovo ne; neprošla v b, c, c2.", numbers = [{ name = "T1b page 0.2 z", value = 1.289624428143011, unit = "", label = "z zasazené stránky 0,200 (T1b)" }, { name = "T1b page 0.4 z", value = 7.864078333274011, unit = "", label = "z zasazené stránky 0,400 (T1b)" }], standing = "s rezervou", margin = -6.454599125291105, bounds = [{ name = "b: K1", value = 1.289624428143011, op = ">=", threshold = 3.0, sigma = 0.6941123360129212, label = "b: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "b: K1 0.4", value = 7.864078333274011, op = ">=", threshold = 3.0, sigma = 1.1654870648046318, label = "b: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "b: K2", value = 1.9974645754626703, op = "<", threshold = 3.0, sigma = 1.0, label = "b: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "c: K1", value = 0.6240175316411516, op = ">=", threshold = 3.0, sigma = 0.3681068990092689, label = "c: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c: K1 0.4", value = 2.9058826167988805, op = ">=", threshold = 3.0, sigma = 0.4042182876518794, label = "c: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c: K2", value = 0.9179486031668629, op = "<", threshold = 3.0, sigma = 1.0, label = "c: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "c2: K1", value = 2.148922657919212, op = ">=", threshold = 3.0, sigma = 0.37959532589679507, label = "c2: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c2: K1 0.4", value = 3.5801013405214297, op = ">=", threshold = 3.0, sigma = 0.5409854535814076, label = "c2: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c2: K2", value = 1.6233438143000591, op = "<", threshold = 3.0, sigma = 1.0, label = "c2: K2: |z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 12, group = "" }], repeats = [], repeat_margins = [] }
+check = { passed = false, what = "planted preferred form of the page 0.2 and 0.4 should come out with z ≥ 3 (T1b median z 1.29 and 7.86), dealt values and the link to the word should not; failed in b, c, c2.", numbers = [{ name = "T1b page 0.2 z", value = 1.289624428143011, unit = "", label = "z of planted page 0.200 (T1b)" }, { name = "T1b page 0.4 z", value = 7.864078333274011, unit = "", label = "z of planted page 0.400 (T1b)" }], standing = "s rezervou", margin = -6.454599125291105, bounds = [{ name = "b: K1", value = 1.289624428143011, op = ">=", threshold = 3.0, sigma = 0.6941123360129212, label = "b: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "b: K1 0.4", value = 7.864078333274011, op = ">=", threshold = 3.0, sigma = 1.1654870648046318, label = "b: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "b: K2", value = 1.9974645754626703, op = "<", threshold = 3.0, sigma = 1.0, label = "b: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "c: K1", value = 0.6240175316411516, op = ">=", threshold = 3.0, sigma = 0.3681068990092689, label = "c: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c: K1 0.4", value = 2.9058826167988805, op = ">=", threshold = 3.0, sigma = 0.4042182876518794, label = "c: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c: K2", value = 0.9179486031668629, op = "<", threshold = 3.0, sigma = 1.0, label = "c: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "c2: K1", value = 2.148922657919212, op = ">=", threshold = 3.0, sigma = 0.37959532589679507, label = "c2: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c2: K1 0.4", value = 3.5801013405214297, op = ">=", threshold = 3.0, sigma = 0.5409854535814076, label = "c2: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c2: K2", value = 1.6233438143000591, op = "<", threshold = 3.0, sigma = 1.0, label = "c2: K2: |z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 12, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "T1b z 1", value = 5.414733930768967, unit = "", label = "z, tvar nad počet `e`, ruka 1" },
-  { name = "T1b z 2", value = 9.314516858812361, unit = "", label = "z, tvar nad počet `e`, ruka 2" },
-  { name = "T1b z 3", value = 6.711612843068065, unit = "", label = "z, tvar nad počet `e`, ruka 3" },
+  { name = "T1b z 1", value = 5.414733930768967, unit = "", label = "z, form beyond the count of `e`, hand 1" },
+  { name = "T1b z 2", value = 9.314516858812361, unit = "", label = "z, form beyond the count of `e`, hand 2" },
+  { name = "T1b z 3", value = 6.711612843068065, unit = "", label = "z, form beyond the count of `e`, hand 3" },
   { name = "T1b ch z 1", value = 5.892839976884523, unit = "", label = "z, `ch` u znaku, ruka 1" },
   { name = "T1b ch z 2", value = 6.923731083574768, unit = "", label = "z, `ch` u znaku, ruka 2" },
   { name = "T1b ch z 3", value = 5.876428191019434, unit = "", label = "z, `ch` u znaku, ruka 3" },
@@ -417,20 +417,20 @@ numbers = [
   { name = "c z 1", value = 0.38267790260617596, unit = "", label = "z, T1c k–t / p–f, ruka 1" },
   { name = "c z 2", value = 1.5713338516806157, unit = "", label = "z, T1c k–t / p–f, ruka 2" },
   { name = "c z 3", value = 1.1077082799053497, unit = "", label = "z, T1c k–t / p–f, ruka 3" },
-  { name = "c2 z 1", value = -1.8316919321621048, unit = "", label = "z, T1c2 r podílu p–f a posunu `e`, ruka 1" },
-  { name = "c2 z 2", value = 0.7721281146731107, unit = "", label = "z, T1c2 r podílu p–f a posunu `e`, ruka 2" },
-  { name = "c2 z 3", value = 0.427338257577548, unit = "", label = "z, T1c2 r podílu p–f a posunu `e`, ruka 3" },
+  { name = "c2 z 1", value = -1.8316919321621048, unit = "", label = "z, T1c2 r of the p–f share and the shift of `e`, hand 1" },
+  { name = "c2 z 2", value = 0.7721281146731107, unit = "", label = "z, T1c2 r of the p–f share and the shift of `e`, hand 2" },
+  { name = "c2 z 3", value = 0.427338257577548, unit = "", label = "z, T1c2 r of the p–f share and the shift of `e`, hand 3" },
 ]
 
 [[result]]
 name = "rosette_roman_read"
-title = "Mapa růžic čtená pod nastaveními, kde je `ddss{sh}x` římské číslo"
-question = "Co napíše kolo f57v z ostatních popisků mapy růžic pod nastaveními (přísný stroj), pod kterými je `ddss{sh}x` římské číslo?"
-sentence = "`ddss{sh}x` je římské číslo pod 2 nastaveními (`ccsssu`, `ccccsu`); 145 z 163 popisků kolo rozřeže a pod nimi dostane popisek průměrně 3,44 otevřených textů, pod dvěma náhodnými nastaveními 3,45 (čtení ve výpisu, ke čtení očima)."
-null = "žádná; vedle dvě náhodná nastavení, aby byl vidět šum"
+title = "Rosette map read under the settings where `ddss{sh}x` is a Roman numeral"
+question = "What does wheel f57v write from the other labels of the rosette map under the settings (strict machine) under which `ddss{sh}x` is a Roman numeral?"
+sentence = "`ddss{sh}x` is a Roman numeral under 2 settings (`ccsssu`, `ccccsu`); the wheel cuts 145 of 163 labels and under them a label gets on average 3.44 plaintexts, under two random settings 3.45 (readings in the printout, to be read by eye)."
+null = "none; alongside two random settings, so that the noise is visible"
 verdict = "popis"
 facts = []
-reads = "popisky (lokusy L) jako zapsané EVA rozřezané rosette_known_text (profil abecedy se neuplatní), jeho čtení levého sloupce a fRos.14, fRos.112, fRos.114 pevně ze skriptu"
+reads = "labels (loci L) as written EVA cut by rosette_known_text (the alphabet profile does not apply), his reading of the left column and fRos.14, fRos.112, fRos.114 fixed from the script"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/popisky/rosette_roman_read.py"
 transcription = "remotefox"
@@ -440,24 +440,24 @@ started = "2026-10-31 00:58:21 UTC"
 seconds = 0.45824360847473145
 log = "rosette_roman_read_run.txt"
 analysis_verdict = "popis"
-check = { what = "žádná, popis ke čtení očima.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
+check = { what = "none, description to be read by eye.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "labels", value = 163, unit = "", label = "popisků mapy" },
-  { name = "cut", value = 145, unit = "", label = "popisků, které kolo rozřeže" },
-  { name = "roman settings", value = 2, unit = "", label = "nastavení, pod kterými je `ddss{sh}x` římské číslo" },
-  { name = "readings roman", value = 3.4379310344827587, unit = "", label = "otevřených textů na popisek pod nastaveními čísla" },
-  { name = "readings random", value = 3.4482758620689653, unit = "", label = "otevřených textů na popisek pod dvěma náhodnými nastaveními" },
+  { name = "labels", value = 163, unit = "", label = "map labels" },
+  { name = "cut", value = 145, unit = "", label = "labels the wheel cuts" },
+  { name = "roman settings", value = 2, unit = "", label = "settings under which `ddss{sh}x` is a Roman numeral" },
+  { name = "readings roman", value = 3.4379310344827587, unit = "", label = "plaintexts per label under the numeral settings" },
+  { name = "readings random", value = 3.4482758620689653, unit = "", label = "plaintexts per label under two random settings" },
 ]
 
 [[result]]
 name = "q_origin"
-title = "Odkud je `q` na začátku slova"
-question = "Je `q` volná předpona, značka nastavení, stopa položky `qokar`, přepis podle místa, nebo šev přes `q`?"
-sentence = "Na pěti dlouhých stránkách (438 slov na `o`, `q` u 0,336) závisí `q` na konci předchozího slova (0,109 bitu, p 0,002) a na jednotce za `o` (0,203 bitu, p 0,002); podpis spustí z položky `qokar`, šev přes `q`; mlčí volná předpona; nerozlišitelné zůstávají značka nastavení, přepis podle místa nebo stránky."
-null = "příznak `q` permutovaný uvnitř stránky (400 permutací), p jednostranné, hranice 0.01"
+title = "Where the initial `q` comes from"
+question = "Is `q` a free prefix, a setting mark, a trace of the item `qokar`, a transcription by place, or a seam across `q`?"
+sentence = "On five long pages (438 words in `o`, `q` in 0.336) `q` depends on the end of the previous word (0.109 bits, p 0.002) and on the unit after `o` (0.203 bits, p 0.002); the signature triggers from the item `qokar`, the seam across `q`; the free prefix is silent; the setting mark, transcription by place or pages remain indistinguishable."
+null = "flag of `q` permuted within the page (400 permutations), p one-sided, bound 0.01"
 verdict = "hraniční"
 facts = ["I160"]
-reads = "jednotky abecedy kola pojmenované prvním čtením (třída čtení), text odstavců a kruhu pěti stránek"
+reads = "wheel-alphabet units named by the first reading (reading class), paragraph text and the circle of five pages"
 banner = "box.sources: remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/q/q_origin.py"
 transcription = "remotefox"
@@ -467,10 +467,10 @@ started = "2026-10-31 00:58:22 UTC"
 seconds = 103.45026969909668
 log = "q_origin_run.txt"
 analysis_verdict = "zčásti"
-check = { passed = true, what = "šest zasazených textů velikosti každého rozsahu (30 na hypotézu, chyby písaře 0,030); hypotéza se počítá, jen když její podpis najde vlastní plant v ≥ 0,500 textů a cizí v ≤ 0,200; nerozlišitelné: 2 z 5.", numbers = [], standing = "hraniční", margin = -0.8121461201353395, bounds = [{ name = "a own plant", value = 0.9, op = ">=", threshold = 0.5, sigma = 0.06038073644245599, label = "podpis a na vlastním plantu (podíl textů)", summary = "median", n = 1, group = "a" }, { name = "a other plants", value = 0.06666666666666667, op = "<=", threshold = 0.2, sigma = 0.05321683239352, label = "podpis a na nejhorším cizím plantu (podíl textů)", summary = "median", n = 1, group = "a" }, { name = "b own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "podpis b na vlastním plantu (podíl textů)", summary = "median", n = 1, group = "b" }, { name = "b other plants", value = 0.8, op = "<=", threshold = 0.2, sigma = 0.07547592055307, label = "podpis b na nejhorším cizím plantu (podíl textů)", summary = "median", n = 1, group = "b" }, { name = "c own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "podpis c na vlastním plantu (podíl textů)", summary = "median", n = 1, group = "c" }, { name = "c other plants", value = 0.13333333333333333, op = "<=", threshold = 0.2, sigma = 0.06629126073623882, label = "podpis c na nejhorším cizím plantu (podíl textů)", summary = "median", n = 1, group = "c" }, { name = "d own plant", value = 0.9333333333333333, op = ">=", threshold = 0.5, sigma = 0.05321683239352, label = "podpis d na vlastním plantu (podíl textů)", summary = "median", n = 1, group = "d" }, { name = "d other plants", value = 0.26666666666666666, op = "<=", threshold = 0.2, sigma = 0.08208703460352311, label = "podpis d na nejhorším cizím plantu (podíl textů)", summary = "median", n = 1, group = "d" }, { name = "e own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "podpis e na vlastním plantu (podíl textů)", summary = "median", n = 1, group = "e" }, { name = "e other plants", value = 0.1, op = "<=", threshold = 0.2, sigma = 0.06038073644245599, label = "podpis e na nejhorším cizím plantu (podíl textů)", summary = "median", n = 1, group = "e" }], repeats = [true, true, true, true, true], repeat_margins = [1.6561573424216502, 0.0, -0.4216370213557838, -1.5375999363337536, 0.46776427696374917] }
+check = { passed = true, what = "six planted texts of the size of each range (30 per hypothesis, scribe errors 0.030); a hypothesis counts only when its signature finds its own plant in ≥ 0.500 of the texts and a foreign one in ≤ 0.200; indistinguishable: 2 of 5.", numbers = [], standing = "hraniční", margin = -0.8121461201353395, bounds = [{ name = "a own plant", value = 0.9, op = ">=", threshold = 0.5, sigma = 0.06038073644245599, label = "signature a on its own plant (share of texts)", summary = "median", n = 1, group = "a" }, { name = "a other plants", value = 0.06666666666666667, op = "<=", threshold = 0.2, sigma = 0.05321683239352, label = "signature a on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "a" }, { name = "b own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature b on its own plant (share of texts)", summary = "median", n = 1, group = "b" }, { name = "b other plants", value = 0.8, op = "<=", threshold = 0.2, sigma = 0.07547592055307, label = "signature b on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "b" }, { name = "c own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature c on its own plant (share of texts)", summary = "median", n = 1, group = "c" }, { name = "c other plants", value = 0.13333333333333333, op = "<=", threshold = 0.2, sigma = 0.06629126073623882, label = "signature c on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "c" }, { name = "d own plant", value = 0.9333333333333333, op = ">=", threshold = 0.5, sigma = 0.05321683239352, label = "signature d on its own plant (share of texts)", summary = "median", n = 1, group = "d" }, { name = "d other plants", value = 0.26666666666666666, op = "<=", threshold = 0.2, sigma = 0.08208703460352311, label = "signature d on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "d" }, { name = "e own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature e on its own plant (share of texts)", summary = "median", n = 1, group = "e" }, { name = "e other plants", value = 0.1, op = "<=", threshold = 0.2, sigma = 0.06038073644245599, label = "signature e on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "e" }], repeats = [true, true, true, true, true], repeat_margins = [1.6561573424216502, 0.0, -0.4216370213557838, -1.5375999363337536, 0.46776427696374917] }
 numbers = [
-  { name = "population", value = 438, unit = "", label = "slov na `o` (jádro)" },
-  { name = "q rate", value = 0.3356164383561644, unit = "", label = "podíl `q`" },
+  { name = "population", value = 438, unit = "", label = "words in `o` (core)" },
+  { name = "q rate", value = 0.3356164383561644, unit = "", label = "share of `q`" },
   { name = "prev_end", value = 0.10924587894149362, unit = "bitu", label = "prev_end" },
   { name = "prev_end p", value = 0.0024937655860349127, unit = "", label = "p prev_end" },
   { name = "prev_end_rs", value = 0.10690176321951415, unit = "bitu", label = "prev_end_rs" },
@@ -489,18 +489,18 @@ numbers = [
   { name = "okar p", value = 0.0024937655860349127, unit = "", label = "p okar" },
   { name = "a_drop z", value = -1.3011834499234514, unit = "", label = "z a_drop" },
   { name = "a_y z", value = 3.220424068293702, unit = "", label = "z a_y" },
-  { name = "fires", value = 2, unit = "", label = "podpisů, které na pěti stránkách spustí" },
+  { name = "fires", value = 2, unit = "", label = "signatures that trigger on five pages" },
 ]
 
 [[result]]
 name = "q_quarter_sign"
-title = "Je `q` značka přechodu do další čtvrtiny řady?"
-question = "Píše se `q`, když zobáček přejde z jedné čtvrtiny řady do další?"
-sentence = "(a) po `qo` jdou jednotky po řadě dopředu proti `o` o −0,018 / −0,088 / −0,107 (z −1,55 / −6,55 / −8,46); (b) R vzdáleností mezi `q`-slovy mod 17 v písmenech z 1,33 / 0,502 / 0,643, v jednotkách z 1,43 / 4,93 / 3,83; (c) `qo-` po `-y` 1,59 / 1,68 / 1,78× (z 11,8 / 28,1 / 25,6), po `-e` 0,719 / 0,496 / 0,465× (ruce 1 / 2 / 3)."
-null = "(a) jednotky po `qo` / `o` zamíchané ve slově, (b) a (c) slova zamíchaná v řádku (200 losů)"
+title = "Is `q` a mark of the transition to the next quadrant of the row?"
+question = "Is `q` written when the beak passes from one quadrant of the row to the next?"
+sentence = "(a) after `qo` the units go forward along the row against `o` by −0.018 / −0.088 / −0.107 (z −1.55 / −6.55 / −8.46); (b) R of the distances between `q`-words mod 17 in letters z 1.33 / 0.502 / 0.643, in units z 1.43 / 4.93 / 3.83; (c) `qo-` after `-y` 1.59 / 1.68 / 1.78× (z 11.8 / 28.1 / 25.6), after `-e` 0.719 / 0.496 / 0.465× (hands 1 / 2 / 3)."
+null = "(a) units after `qo` / `o` shuffled within a word, (b) and (c) words shuffled within a line (200 draws)"
 verdict = "nerozhodnuto"
 facts = ["I232"]
-reads = "první čtení jednotek abecedy kola, text odstavců po rukou"
+reads = "first readings of the wheel-alphabet units, paragraph text by hands"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL))"
 script = "scripts/analysis/q/q_quarter_sign.py"
 transcription = "remotefox"
@@ -510,38 +510,38 @@ started = "2026-10-31 01:00:05 UTC"
 seconds = 47.63118839263916
 log = "q_quarter_sign_run.txt"
 analysis_verdict = "nerozhodnuto"
-check = { passed = true, what = "ruka 2 s `q` vždy po 17 písmenech má mít R ≥ 0,5 a z ≥ 3 (R 0,644, z 29,0), prošla. (a) a (c) zasazený text nemají.", numbers = [{ name = "plant R", value = 0.643532859208176, unit = "", label = "R zasazeného textu" }, { name = "plant z", value = 29.002104536980397, unit = "", label = "z zasazeného textu" }], standing = "s rezervou", margin = 2.2965257473308167, bounds = [{ name = "plant's q on a phase", value = 0.643532859208176, op = ">=", threshold = 0.5, sigma = 0.0625, label = "plant's q on a phase: value >= 0.5 (every)", summary = "every", n = 1, group = "" }, { name = "plant above the dealt lines", value = 29.002104536980397, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the dealt lines: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [], repeat_margins = [] }
+check = { passed = true, what = "hand 2 with `q` always after 17 letters should have R ≥ 0.5 and z ≥ 3 (R 0.644, z 29.0), passed. (a) and (c) have no planted text.", numbers = [{ name = "plant R", value = 0.643532859208176, unit = "", label = "R of the planted text" }, { name = "plant z", value = 29.002104536980397, unit = "", label = "z of the planted text" }], standing = "s rezervou", margin = 2.2965257473308167, bounds = [{ name = "plant's q on a phase", value = 0.643532859208176, op = ">=", threshold = 0.5, sigma = 0.0625, label = "plant's q on a phase: value >= 0.5 (every)", summary = "every", n = 1, group = "" }, { name = "plant above the dealt lines", value = 29.002104536980397, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the dealt lines: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "forward 1", value = -0.018155340910383733, unit = "", label = "(a) dopředu po `qo` minus po `o`, ruka 1" },
-  { name = "forward z 1", value = -1.5491076816404405, unit = "", label = "z, (a) dopředu po `qo` minus po `o`, ruka 1" },
-  { name = "forward 2", value = -0.08801065719360568, unit = "", label = "(a) dopředu po `qo` minus po `o`, ruka 2" },
-  { name = "forward z 2", value = -6.545509954362726, unit = "", label = "z, (a) dopředu po `qo` minus po `o`, ruka 2" },
-  { name = "forward 3", value = -0.1066432271458253, unit = "", label = "(a) dopředu po `qo` minus po `o`, ruka 3" },
-  { name = "forward z 3", value = -8.458826380924824, unit = "", label = "z, (a) dopředu po `qo` minus po `o`, ruka 3" },
-  { name = "phase letters 1", value = 0.27218455625912286, unit = "", label = "(b) R vzdáleností `q` mod 17 v písmenech, ruka 1" },
-  { name = "phase letters z 1", value = 1.3309602970270076, unit = "", label = "z, (b) R vzdáleností `q` mod 17 v písmenech, ruka 1" },
-  { name = "phase letters 2", value = 0.2707990896867137, unit = "", label = "(b) R vzdáleností `q` mod 17 v písmenech, ruka 2" },
-  { name = "phase letters z 2", value = 0.5024715053644327, unit = "", label = "z, (b) R vzdáleností `q` mod 17 v písmenech, ruka 2" },
-  { name = "phase letters 3", value = 0.23054488191116912, unit = "", label = "(b) R vzdáleností `q` mod 17 v písmenech, ruka 3" },
-  { name = "phase letters z 3", value = 0.6432635825348753, unit = "", label = "z, (b) R vzdáleností `q` mod 17 v písmenech, ruka 3" },
-  { name = "phase units 1", value = 0.3391565933255115, unit = "", label = "(b) R vzdáleností `q` mod 17 v jednotkách, ruka 1" },
-  { name = "phase units z 1", value = 1.4270885446364443, unit = "", label = "z, (b) R vzdáleností `q` mod 17 v jednotkách, ruka 1" },
-  { name = "phase units 2", value = 0.40683765656747617, unit = "", label = "(b) R vzdáleností `q` mod 17 v jednotkách, ruka 2" },
-  { name = "phase units z 2", value = 4.929672155265771, unit = "", label = "z, (b) R vzdáleností `q` mod 17 v jednotkách, ruka 2" },
-  { name = "phase units 3", value = 0.34878798193667826, unit = "", label = "(b) R vzdáleností `q` mod 17 v jednotkách, ruka 3" },
-  { name = "phase units z 3", value = 3.832865273865624, unit = "", label = "z, (b) R vzdáleností `q` mod 17 v jednotkách, ruka 3" },
-  { name = "after y 1", value = 1.5850155530610421, unit = "", label = "(c) `qo-` po `-y`, poměr, ruka 1" },
-  { name = "after y z 1", value = 11.838469024811642, unit = "", label = "z, (c) `qo-` po `-y`, poměr, ruka 1" },
-  { name = "after y 2", value = 1.684063303912205, unit = "", label = "(c) `qo-` po `-y`, poměr, ruka 2" },
-  { name = "after y z 2", value = 28.051442102447123, unit = "", label = "z, (c) `qo-` po `-y`, poměr, ruka 2" },
-  { name = "after y 3", value = 1.7785296463264555, unit = "", label = "(c) `qo-` po `-y`, poměr, ruka 3" },
-  { name = "after y z 3", value = 25.561041115131335, unit = "", label = "z, (c) `qo-` po `-y`, poměr, ruka 3" },
-  { name = "after e 1", value = 0.7187104930467761, unit = "", label = "(c) `qo-` po `-e`, poměr, ruka 1" },
-  { name = "after e z 1", value = 0.17122169711696983, unit = "", label = "z, (c) `qo-` po `-e`, poměr, ruka 1" },
-  { name = "after e 2", value = 0.4957225314368171, unit = "", label = "(c) `qo-` po `-e`, poměr, ruka 2" },
-  { name = "after e z 2", value = -0.4895391152888009, unit = "", label = "z, (c) `qo-` po `-e`, poměr, ruka 2" },
-  { name = "after e 3", value = 0.4645005488474205, unit = "", label = "(c) `qo-` po `-e`, poměr, ruka 3" },
-  { name = "after e z 3", value = -0.9229370170996192, unit = "", label = "z, (c) `qo-` po `-e`, poměr, ruka 3" },
+  { name = "forward 1", value = -0.018155340910383733, unit = "", label = "(a) forward after `qo` minus after `o`, hand 1" },
+  { name = "forward z 1", value = -1.5491076816404405, unit = "", label = "z, (a) forward after `qo` minus after `o`, hand 1" },
+  { name = "forward 2", value = -0.08801065719360568, unit = "", label = "(a) forward after `qo` minus after `o`, hand 2" },
+  { name = "forward z 2", value = -6.545509954362726, unit = "", label = "z, (a) forward after `qo` minus after `o`, hand 2" },
+  { name = "forward 3", value = -0.1066432271458253, unit = "", label = "(a) forward after `qo` minus after `o`, hand 3" },
+  { name = "forward z 3", value = -8.458826380924824, unit = "", label = "z, (a) forward after `qo` minus after `o`, hand 3" },
+  { name = "phase letters 1", value = 0.27218455625912286, unit = "", label = "(b) R of distances of `q` mod 17 in letters, hand 1" },
+  { name = "phase letters z 1", value = 1.3309602970270076, unit = "", label = "z, (b) R of distances of `q` mod 17 in letters, hand 1" },
+  { name = "phase letters 2", value = 0.2707990896867137, unit = "", label = "(b) R of distances of `q` mod 17 in letters, hand 2" },
+  { name = "phase letters z 2", value = 0.5024715053644327, unit = "", label = "z, (b) R of distances of `q` mod 17 in letters, hand 2" },
+  { name = "phase letters 3", value = 0.23054488191116912, unit = "", label = "(b) R of distances of `q` mod 17 in letters, hand 3" },
+  { name = "phase letters z 3", value = 0.6432635825348753, unit = "", label = "z, (b) R of distances of `q` mod 17 in letters, hand 3" },
+  { name = "phase units 1", value = 0.3391565933255115, unit = "", label = "(b) R of distances of `q` mod 17 in units, hand 1" },
+  { name = "phase units z 1", value = 1.4270885446364443, unit = "", label = "z, (b) R of distances of `q` mod 17 in units, hand 1" },
+  { name = "phase units 2", value = 0.40683765656747617, unit = "", label = "(b) R of distances of `q` mod 17 in units, hand 2" },
+  { name = "phase units z 2", value = 4.929672155265771, unit = "", label = "z, (b) R of distances of `q` mod 17 in units, hand 2" },
+  { name = "phase units 3", value = 0.34878798193667826, unit = "", label = "(b) R of distances of `q` mod 17 in units, hand 3" },
+  { name = "phase units z 3", value = 3.832865273865624, unit = "", label = "z, (b) R of distances of `q` mod 17 in units, hand 3" },
+  { name = "after y 1", value = 1.5850155530610421, unit = "", label = "(c) `qo-` after `-y`, ratio, hand 1" },
+  { name = "after y z 1", value = 11.838469024811642, unit = "", label = "z, (c) `qo-` after `-y`, ratio, hand 1" },
+  { name = "after y 2", value = 1.684063303912205, unit = "", label = "(c) `qo-` after `-y`, ratio, hand 2" },
+  { name = "after y z 2", value = 28.051442102447123, unit = "", label = "z, (c) `qo-` after `-y`, ratio, hand 2" },
+  { name = "after y 3", value = 1.7785296463264555, unit = "", label = "(c) `qo-` after `-y`, ratio, hand 3" },
+  { name = "after y z 3", value = 25.561041115131335, unit = "", label = "z, (c) `qo-` after `-y`, ratio, hand 3" },
+  { name = "after e 1", value = 0.7187104930467761, unit = "", label = "(c) `qo-` after `-e`, ratio, hand 1" },
+  { name = "after e z 1", value = 0.17122169711696983, unit = "", label = "z, (c) `qo-` after `-e`, ratio, hand 1" },
+  { name = "after e 2", value = 0.4957225314368171, unit = "", label = "(c) `qo-` after `-e`, ratio, hand 2" },
+  { name = "after e z 2", value = -0.4895391152888009, unit = "", label = "z, (c) `qo-` after `-e`, ratio, hand 2" },
+  { name = "after e 3", value = 0.4645005488474205, unit = "", label = "(c) `qo-` after `-e`, ratio, hand 3" },
+  { name = "after e z 3", value = -0.9229370170996192, unit = "", label = "z, (c) `qo-` after `-e`, ratio, hand 3" },
   { name = "e against y 1", value = -0.866305060014266, unit = "", label = "(c) `-e` minus `-y`, ruka 1" },
   { name = "e against y z 1", value = -1.0312250693979732, unit = "", label = "z, (c) `-e` minus `-y`, ruka 1" },
   { name = "e against y 2", value = -1.1883407724753878, unit = "", label = "(c) `-e` minus `-y`, ruka 2" },
@@ -552,13 +552,13 @@ numbers = [
 
 [[result]]
 name = "qo_after_y_pages"
-title = "Vazba `-y` → `qo-` po stránkách"
-question = "Mění se síla vazby `-y` → `qo-` od stránky ke stránce víc, než udělá samo vzorkování?"
-sentence = "Slovo na `qo-` stojí po slově na `-y` 1,58 / 1,68 / 1,78× častěji než jinde (ruce 1 / 2 / 3) a rozptyl té vazby mezi stránkami je proti vzorkování z −2,18 / −0,639 / −0,175."
-null = "vazba stejná na každé stránce, k ~ Binomial(n_y, R × base), 200 losů"
+title = "The `-y` → `qo-` link by page"
+question = "Does the strength of the `-y` → `qo-` link vary from page to page more than sampling alone would make it?"
+sentence = "A word in `qo-` stands after a word in `-y` 1.58 / 1.68 / 1.78× more often than elsewhere (hands 1 / 2 / 3) and the variance of that link between pages is z −2.18 / −0.639 / −0.175 against sampling."
+null = "link the same on every page, k ~ Binomial(n_y, R × base), 200 draws"
 verdict = "kontrola neprošla"
 facts = ["I234"]
-reads = "kanonická (první) čtení jednotek, text odstavců po rukou"
+reads = "canonical (first) readings of the units, paragraph text by hands"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL))"
 script = "scripts/analysis/q/qo_after_y_pages.py"
 transcription = "remotefox"
@@ -568,28 +568,28 @@ started = "2026-10-31 01:00:53 UTC"
 seconds = 6.660675048828125
 log = "qo_after_y_pages_run.txt"
 analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "zasazený text (ruka 2, každá druhá stránka bez vazby) má vyjít nad nulou se z ≥ 3, vyšel se z 0,662.", numbers = [{ name = "plant z", value = 0.6616666514831708, unit = "", label = "z zasazeného textu" }], standing = "s rezervou", margin = -2.338333348516829, bounds = [{ name = "plant's spread above sampling", value = 0.6616666514831708, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant's spread above sampling: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [], repeat_margins = [] }
+check = { passed = false, what = "planted text (hand 2, every second page without the link) should come out above the null with z ≥ 3, came out with z 0.662.", numbers = [{ name = "plant z", value = 0.6616666514831708, unit = "", label = "z of the planted text" }], standing = "s rezervou", margin = -2.338333348516829, bounds = [{ name = "plant's spread above sampling", value = 0.6616666514831708, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant's spread above sampling: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "R 1", value = 1.5790755527061286, unit = "×", label = "poměr ruky 1" },
-  { name = "spread z 1", value = -2.177304587605985, unit = "", label = "z rozptylu stránek, ruka 1" },
-  { name = "pages 1", value = 105.0, unit = "", label = "stránek, ruka 1" },
-  { name = "R 2", value = 1.684063303912205, unit = "×", label = "poměr ruky 2" },
-  { name = "spread z 2", value = -0.6390721028614559, unit = "", label = "z rozptylu stránek, ruka 2" },
-  { name = "pages 2", value = 46.0, unit = "", label = "stránek, ruka 2" },
-  { name = "R 3", value = 1.7785296463264555, unit = "×", label = "poměr ruky 3" },
-  { name = "spread z 3", value = -0.17451831749788363, unit = "", label = "z rozptylu stránek, ruka 3" },
-  { name = "pages 3", value = 31.0, unit = "", label = "stránek, ruka 3" },
+  { name = "R 1", value = 1.5790755527061286, unit = "×", label = "ratio of hand 1" },
+  { name = "spread z 1", value = -2.177304587605985, unit = "", label = "z of page variance, hand 1" },
+  { name = "pages 1", value = 105.0, unit = "", label = "pages, hand 1" },
+  { name = "R 2", value = 1.684063303912205, unit = "×", label = "ratio of hand 2" },
+  { name = "spread z 2", value = -0.6390721028614559, unit = "", label = "z of page variance, hand 2" },
+  { name = "pages 2", value = 46.0, unit = "", label = "pages, hand 2" },
+  { name = "R 3", value = 1.7785296463264555, unit = "×", label = "ratio of hand 3" },
+  { name = "spread z 3", value = -0.17451831749788363, unit = "", label = "z of page variance, hand 3" },
+  { name = "pages 3", value = 31.0, unit = "", label = "pages, hand 3" },
 ]
 
 [[result]]
 name = "seam_table_canon"
-title = "Tabulka švu v abecedě kola"
-question = "Co říká poslední jednotka slova o první jednotce, začátku a koncovce dalšího slova, čtené v abecedě kola, a sedí na tu tabulku skupiny značek prstenců 1 a 3?"
-sentence = "Poslední jednotka slova říká o první jednotce dalšího slova 0,191 bitu nad nulou (0,213 proti 0,022; ruce 1 až 3, poslední rozdělení, 28 381 dvojic); nejsilnější šev `-s`>`aiin` 7,50× (z 17,0); skupiny značek prstenců 1 a 3 (I90) sedí 12 z 14 (ruka 1 12 z 13, s háčkem `r`/`s` 13 z 15)."
-null = "slova přeházená uvnitř řádku (100 losů), stejný kód a filtr; z buňky na liftu"
+title = "Seam table in the wheel alphabet"
+question = "What does the last unit of a word say about the first unit, the beginning and the ending of the next word, read in the wheel alphabet, and do the groups of marks of rings 1 and 3 fit that table?"
+sentence = "The last unit of a word tells 0.191 bits about the first unit of the next word above the null (0.213 against 0.022; hands 1 to 3, last split, 28,381 pairs); strongest seam `-s`>`aiin` 7.50× (z 17.0); groups of marks of rings 1 and 3 (I90) fit 12 of 14 (hand 1 12 of 13, with the `r`/`s` hook 13 of 15)."
+null = "words shuffled within a line (100 draws), the same code and filter; z of the cell on the lift"
 verdict = "popis"
 facts = ["I145", "I90"]
-reads = "jednotky abecedy kola, každé čtení každé varianty slova váhou; poslední rozdělení slov (bucket) na stránkách ZL, jeho dělení na jeho stránkách"
+reads = "wheel-alphabet units, every reading of every variant of a word by weight; last split of words (bucket) on ZL pages, its split on its own pages"
 banner = ""
 script = "scripts/analysis/sev/seam_table_canon.py"
 transcription = "remotefox"
@@ -599,15 +599,15 @@ started = "2026-10-31 01:00:59 UTC"
 seconds = 16.013370752334595
 log = "seam_table_canon_run.txt"
 analysis_verdict = "popis"
-check = { what = "žádná zasazená, tabulka je popis textu; proti náhodě stojí z buněk vůči přeházení slov v řádku.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
+check = { what = "none planted, the table is a description of the text; against chance stands the z of the cells against shuffling words within a line.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "pairs 123", value = 28381.0, unit = "", label = "dvojic slov (ruce 1 až 3)" },
-  { name = "first bits 123", value = 0.21284897230021882, unit = "bitu", label = "první jednotka nese" },
+  { name = "pairs 123", value = 28381.0, unit = "", label = "word pairs (hands 1 to 3)" },
+  { name = "first bits 123", value = 0.21284897230021882, unit = "bitu", label = "first unit carries" },
   { name = "first null bits 123", value = 0.02155745843564419, unit = "bitu", label = "nula" },
-  { name = "first above null 123", value = 0.19129151386457463, unit = "bitu", label = "první jednotka nad nulou" },
-  { name = "start above null 123", value = 0.08538520096712214, unit = "bitu", label = "začátek slova nad nulou" },
+  { name = "first above null 123", value = 0.19129151386457463, unit = "bitu", label = "first unit above the null" },
+  { name = "start above null 123", value = 0.08538520096712214, unit = "bitu", label = "word beginning above the null" },
   { name = "ending above null 123", value = 0.028357033454429914, unit = "bitu", label = "koncovka nad nulou" },
-  { name = "top lift 123", value = 7.497998387947029, unit = "×", label = "nejsilnější šev (-s>aiin)" },
+  { name = "top lift 123", value = 7.497998387947029, unit = "×", label = "strongest seam (-s>aiin)" },
   { name = "lift -s>aiin", value = 7.497998387947029, unit = "×", label = "`-s>aiin`" },
   { name = "z -s>aiin", value = 17.02532566660097, unit = "", label = "z `-s>aiin`" },
   { name = "lift -air>al", value = 5.878265372168284, unit = "×", label = "`-air>al`" },
@@ -620,27 +620,27 @@ numbers = [
   { name = "z -o>r", value = 14.185115310988389, unit = "", label = "z `-o>r`" },
   { name = "lift -o>l", value = 2.9945517155381616, unit = "×", label = "`-o>l`" },
   { name = "z -o>l", value = 13.32043943081101, unit = "", label = "z `-o>l`" },
-  { name = "I90 fits 123", value = 12, unit = "", label = "skupin značek sedí" },
+  { name = "I90 fits 123", value = 12, unit = "", label = "groups of marks fit" },
   { name = "I90 judged 123", value = 14, unit = "", label = "skupin posouzeno" },
-  { name = "I90 fits 1", value = 12, unit = "", label = "skupin sedí, ruka 1" },
+  { name = "I90 fits 1", value = 12, unit = "", label = "groups fit, hand 1" },
   { name = "I90 judged 1", value = 13, unit = "", label = "skupin posouzeno, ruka 1" },
   { name = "lift -s>aiin hook", value = 4.986658020042406, unit = "×", label = "`-s>aiin hook`" },
   { name = "z -s>aiin hook", value = 21.28595722027561, unit = "", label = "z `-s>aiin hook`" },
   { name = "lift -r>aiin hook", value = 4.986658020042406, unit = "×", label = "`-r>aiin hook`" },
   { name = "z -r>aiin hook", value = 21.28595722027561, unit = "", label = "z `-r>aiin hook`" },
-  { name = "I90 fits 123 hook", value = 13, unit = "", label = "skupin sedí s háčkem r/s" },
-  { name = "I90 judged 123 hook", value = 15, unit = "", label = "skupin posouzeno s háčkem r/s" },
+  { name = "I90 fits 123 hook", value = 13, unit = "", label = "groups fit with the r/s hook" },
+  { name = "I90 judged 123 hook", value = 15, unit = "", label = "groups judged with the r/s hook" },
 ]
 
 [[result]]
 name = "seam_without_state"
-title = "Šev bez stavu"
-question = "Je šev rukopisu silnější, než co latina pronese šifrou bez stavu?"
-sentence = "Šev rukou 1 / 2 / 3 je 0,112 / 0,225 / 0,243 bitu, proti stropu šifer bez stavu 0,150 bitu z −13,1 / 16,1 / 29,0; stroj s polohou přenesenou přes slovo dá 0,280 bitu, nejsilnější latina syrová 0,145."
-null = "slova permutovaná v řádku, stejný kód (20 losů nuly v řádku)"
+title = "Seam without state"
+question = "Is the seam of the manuscript stronger than what Latin carries through a cipher without state?"
+sentence = "Seam of hands 1 / 2 / 3 is 0.112 / 0.225 / 0.243 bits, against the ceiling of ciphers without state 0.150 bits, z −13.1 / 16.1 / 29.0; a machine with position carried across the word gives 0.280 bits, strongest raw Latin 0.145."
+null = "words permuted within a line, the same code (20 null draws within a line)"
 verdict = "hraniční"
 facts = ["I214"]
-reads = "jedno čtení typu slova (MDL, box.control.hands), 10 000 tokenů na ruku; vedle háček r/s"
+reads = "one reading of the word type (MDL, box.control.hands), 10,000 tokens per hand; alongside the r/s hook"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/sev/seam_without_state.py"
 transcription = "remotefox"
@@ -650,27 +650,27 @@ started = "2026-10-31 01:01:15 UTC"
 seconds = 164.64601945877075
 log = "seam_without_state_run.txt"
 analysis_verdict = "nerozhodnuto"
-check = { passed = true, what = "stroj se stavem musí strop přeskočit, každý stroj bez stavu a latina pod ním, permutovaný text nad ním ne: prošla.", numbers = [], standing = "hraniční", margin = 0.19830745448718576, bounds = [{ name = "K d", value = 29.342444846866506, op = ">=", threshold = 3.0, sigma = 1.0, label = "K d: ceiling z >= 3 (at least 0.9)", summary = "at least 0.9", n = 20, group = "" }, { name = "K ceiling", value = 0.1445506938613087, op = "<=", threshold = 0.15, sigma = 0.02747907864978126, label = "K ceiling: edge <= 0.15 (every)", summary = "every", n = 160, group = "" }, { name = "K null", value = 1.6588867034962043, op = "<", threshold = 3.0, sigma = 1.0, label = "K null: edge z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [0.2148919799256984, 0.1591317267526204, 0.2025796772751383, 0.23255193909585642, 0.1771174607468349] }
+check = { passed = true, what = "a machine with state must jump the ceiling, every machine without state and Latin must stay below it, the permuted text above it must not: passed.", numbers = [], standing = "hraniční", margin = 0.19830745448718576, bounds = [{ name = "K d", value = 29.342444846866506, op = ">=", threshold = 3.0, sigma = 1.0, label = "K d: ceiling z >= 3 (at least 0.9)", summary = "at least 0.9", n = 20, group = "" }, { name = "K ceiling", value = 0.1445506938613087, op = "<=", threshold = 0.15, sigma = 0.02747907864978126, label = "K ceiling: edge <= 0.15 (every)", summary = "every", n = 160, group = "" }, { name = "K null", value = 1.6588867034962043, op = "<", threshold = 3.0, sigma = 1.0, label = "K null: edge z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [0.2148919799256984, 0.1591317267526204, 0.2025796772751383, 0.23255193909585642, 0.1771174607468349] }
 numbers = [
-  { name = "edge 1", value = 0.11195450050772908, unit = "bitu", label = "šev ruky 1" },
+  { name = "edge 1", value = 0.11195450050772908, unit = "bitu", label = "seam of hand 1" },
   { name = "ceiling z 1", value = -13.139341656267927, unit = "", label = "z nad stropem, ruka 1" },
-  { name = "edge 2", value = 0.22510506817539172, unit = "bitu", label = "šev ruky 2" },
+  { name = "edge 2", value = 0.22510506817539172, unit = "bitu", label = "seam of hand 2" },
   { name = "ceiling z 2", value = 16.053455531055345, unit = "", label = "z nad stropem, ruka 2" },
-  { name = "edge 3", value = 0.2431200253915098, unit = "bitu", label = "šev ruky 3" },
+  { name = "edge 3", value = 0.2431200253915098, unit = "bitu", label = "seam of hand 3" },
   { name = "ceiling z 3", value = 28.967899957358213, unit = "", label = "z nad stropem, ruka 3" },
-  { name = "carried edge", value = 0.2796597357276516, unit = "bitu", label = "stroj s polohou přes slovo" },
-  { name = "latin raw max", value = 0.1445506938613087, unit = "bitu", label = "latina syrová, nejvýš" },
+  { name = "carried edge", value = 0.2796597357276516, unit = "bitu", label = "machine with position across the word" },
+  { name = "latin raw max", value = 0.1445506938613087, unit = "bitu", label = "raw Latin, highest" },
 ]
 
 [[result]]
 name = "abbreviation_law"
-title = "Zákon zkratky"
-question = "Kupuje četnost slova krátkost (zákon zkratky), jako v jazyce, nebo ne, jako u kódu s pevným tvarem slov?"
-sentence = "Spearman log četnosti typu × délka v jednotkách ruce 1 / 2 / 3 −0,310 / −0,246 / −0,274 (z −15,2 / −11,2 / −13,8), latina v písmenech −0,277 (−0,366 až −0,175); sd / průměr délky ruce 0,438 / 0,444 / 0,449, latina 0,492 (0,383 až 0,545)."
-null = "délky permutované mezi typy (200 losů)"
+title = "Law of abbreviation"
+question = "Does word frequency buy brevity (law of abbreviation), as in language, or not, as in a code with fixed word shapes?"
+sentence = "Spearman log type frequency × length in units of hand 1 / 2 / 3 −0.310 / −0.246 / −0.274 (z −15.2 / −11.2 / −13.8), Latin in letters −0.277 (−0.366 to −0.175); sd / mean of the length of hand 0.438 / 0.444 / 0.449, Latin 0.492 (0.383 to 0.545)."
+null = "lengths permuted among types (200 draws)"
 verdict = "platí"
 facts = ["I207"]
-reads = "jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky, délka v jednotkách kanonu; vedle háček r/s"
+reads = "one reading of the word type (MDL), first 10,000 tokens of the hand, length in canon units; alongside the r/s hook"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/slovo/abbreviation_law.py"
 transcription = "remotefox"
@@ -680,30 +680,30 @@ started = "2026-10-31 01:04:00 UTC"
 seconds = 24.957381010055542
 log = "abbreviation_law_run.txt"
 analysis_verdict = "platí"
-check = { passed = true, what = "POS: každý latinský text v písmenech pod nulou (nejvyšší z −8,91); NEG: průměr nuly do 0,01 od nuly (nejvíc 0,005): prošla.", numbers = [], standing = "s rezervou", margin = 4.453894972022041, bounds = [{ name = "POS", value = -8.910301500478067, op = "<", threshold = -3.0, sigma = 1.0, label = "nejvyšší z latinského textu v písmenech", summary = "every", n = 20, group = "" }, { name = "NEG", value = 0.005269976351159129, op = "<=", threshold = 0.01, sigma = 0.001061997123540942, label = "největší |průměr rho nuly| přes texty", summary = "every", n = 58, group = "" }], repeats = [], repeat_margins = [] }
+check = { passed = true, what = "POS: every Latin text in letters below the null (highest z −8.91); NEG: the mean of the null within 0.01 of zero (at most 0.005): passed.", numbers = [], standing = "s rezervou", margin = 4.453894972022041, bounds = [{ name = "POS", value = -8.910301500478067, op = "<", threshold = -3.0, sigma = 1.0, label = "highest z of a Latin text in letters", summary = "every", n = 20, group = "" }, { name = "NEG", value = 0.005269976351159129, op = "<=", threshold = 0.01, sigma = 0.001061997123540942, label = "largest |mean rho of the null| across texts", summary = "every", n = 58, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "rho 1", value = -0.30997356118929337, unit = "", label = "Spearman log četnosti typu × délka, ruka 1" },
-  { name = "z 1", value = -15.242191576860373, unit = "", label = "z proti délkám permutovaným mezi typy, ruka 1" },
-  { name = "cv 1", value = 0.4376807689326412, unit = "", label = "sd / průměr délky tokenu, ruka 1" },
-  { name = "rho 2", value = -0.24551002280972128, unit = "", label = "Spearman log četnosti typu × délka, ruka 2" },
-  { name = "z 2", value = -11.221428168224822, unit = "", label = "z proti délkám permutovaným mezi typy, ruka 2" },
-  { name = "cv 2", value = 0.44393676079324074, unit = "", label = "sd / průměr délky tokenu, ruka 2" },
-  { name = "rho 3", value = -0.27371308989549636, unit = "", label = "Spearman log četnosti typu × délka, ruka 3" },
-  { name = "z 3", value = -13.768395175602807, unit = "", label = "z proti délkám permutovaným mezi typy, ruka 3" },
-  { name = "cv 3", value = 0.44944849530269787, unit = "", label = "sd / průměr délky tokenu, ruka 3" },
-  { name = "latin rho", value = -0.27712532130426315, unit = "", label = "latina v písmenech, medián rho" },
-  { name = "latin cv", value = 0.4923737808401366, unit = "", label = "latina v písmenech, medián sd / průměr délky" },
+  { name = "rho 1", value = -0.30997356118929337, unit = "", label = "Spearman log type frequency × length, hand 1" },
+  { name = "z 1", value = -15.242191576860373, unit = "", label = "z against lengths permuted among types, hand 1" },
+  { name = "cv 1", value = 0.4376807689326412, unit = "", label = "sd / mean token length, hand 1" },
+  { name = "rho 2", value = -0.24551002280972128, unit = "", label = "Spearman log type frequency × length, hand 2" },
+  { name = "z 2", value = -11.221428168224822, unit = "", label = "z against lengths permuted among types, hand 2" },
+  { name = "cv 2", value = 0.44393676079324074, unit = "", label = "sd / mean token length, hand 2" },
+  { name = "rho 3", value = -0.27371308989549636, unit = "", label = "Spearman log type frequency × length, hand 3" },
+  { name = "z 3", value = -13.768395175602807, unit = "", label = "z against lengths permuted among types, hand 3" },
+  { name = "cv 3", value = 0.44944849530269787, unit = "", label = "sd / mean token length, hand 3" },
+  { name = "latin rho", value = -0.27712532130426315, unit = "", label = "Latin in letters, median rho" },
+  { name = "latin cv", value = 0.4923737808401366, unit = "", label = "Latin in letters, median sd / mean length" },
 ]
 
 [[result]]
 name = "e_i_one_knob"
-title = "Jedno nastavení stránky, nebo dva knoflíky (`e` a `i`)?"
-question = "Posouvá stránka (konfigurace kola), která mění počet `e`, zároveň počet `i`?"
-sentence = "Pearsonovo r posunu počtu `e` a posunu počtu `i` po stránkách: ruce 2+3 / ruka 2 / ruka 3 / ruka 1 0,160 / 0,264 / 0,011 / −0,015 (ruce 2+3 z 1,36); rozhoduje ruce 2+3."
-null = "posuny `i` zamíchané mezi stránkami ruky (2000 losů)"
+title = "One page setting, or two knobs (`e` and `i`)?"
+question = "Does a page (wheel configuration) that changes the count of `e` also shift the count of `i`?"
+sentence = "Pearson r of the shift of the count of `e` and the shift of the count of `i` by page: hands 2+3 / hand 2 / hand 3 / hand 1 0.160 / 0.264 / 0.011 / −0.015 (hands 2+3 z 1.36); hands 2+3 decide."
+null = "shifts of `i` shuffled among the pages of the hand (2000 draws)"
 verdict = "hraniční"
 facts = ["I222"]
-reads = "zapsané EVA hlavní podoby slova (počet `e` mimo rodinu `a`, počet `i` v rodině `a`; profil abecedy se neuplatní), text odstavců po rukou, slova s ? vynechaná"
+reads = "written EVA of the main form of the word (count of `e` outside the `a` family, count of `i` in the `a` family; the alphabet profile does not apply), paragraph text by hands, words with ? left out"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/stranka/e_i_one_knob.py"
 transcription = "remotefox"
@@ -713,31 +713,31 @@ started = "2026-10-31 01:04:25 UTC"
 seconds = 168.75969219207764
 log = "e_i_one_knob_run.txt"
 analysis_verdict = "slabé"
-check = { passed = true, what = "zasazený jeden stav 0,4 má vyjít |z| ≥ 3 (medián z 5,62), rozdané hodnoty a dva stavy 0,4 nanejvýš v desetině textů (medián z rozdaných 0,474), prošla.", numbers = [{ name = "one state z", value = 5.621050357950601, unit = "", label = "z zasazeného jednoho stavu 0,4" }, { name = "dealt z", value = 0.4740998114033278, unit = "", label = "z rozdaných hodnot" }], standing = "hraniční", margin = 1.2092259297963563, bounds = [{ name = "K1", value = 5.621050357950601, op = ">=", threshold = 3.0, sigma = 0.35569488778817454, label = "K1: |z| >= 3 (median)", summary = "median", n = 16, group = "" }, { name = "K2", value = 1.7907740702036437, op = "<", threshold = 3.0, sigma = 1.0, label = "K2: |z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 32, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.36705854156041, 1.7821659981071234, 1.2529105685515607, 1.2892476516789833, 1.2401886939667959] }
+check = { passed = true, what = "planted one state 0.4 should come out |z| ≥ 3 (median z 5.62), dealt values and two states 0.4 at most in a tenth of the texts (median z of the dealt 0.474), passed.", numbers = [{ name = "one state z", value = 5.621050357950601, unit = "", label = "z of planted one state 0.4" }, { name = "dealt z", value = 0.4740998114033278, unit = "", label = "z of dealt values" }], standing = "hraniční", margin = 1.2092259297963563, bounds = [{ name = "K1", value = 5.621050357950601, op = ">=", threshold = 3.0, sigma = 0.35569488778817454, label = "K1: |z| >= 3 (median)", summary = "median", n = 16, group = "" }, { name = "K2", value = 1.7907740702036437, op = "<", threshold = 3.0, sigma = 1.0, label = "K2: |z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 32, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.36705854156041, 1.7821659981071234, 1.2529105685515607, 1.2892476516789833, 1.2401886939667959] }
 numbers = [
-  { name = "r hands 2+3", value = 0.15971790106643813, unit = "", label = "r posunů `e` a `i` po stránkách, ruce 2+3" },
+  { name = "r hands 2+3", value = 0.15971790106643813, unit = "", label = "r of the shifts of `e` and `i` by page, hands 2+3" },
   { name = "z hands 2+3", value = 1.358046548748678, unit = "", label = "z, ruce 2+3" },
-  { name = "pages hands 2+3", value = 76.0, unit = "stránek", label = "stránek s oběma posuny, ruce 2+3" },
-  { name = "r hand 2", value = 0.26433846661987237, unit = "", label = "r posunů `e` a `i` po stránkách, ruka 2" },
+  { name = "pages hands 2+3", value = 76.0, unit = "pages", label = "pages with both shifts, hands 2+3" },
+  { name = "r hand 2", value = 0.26433846661987237, unit = "", label = "r of the shifts of `e` and `i` by page, hand 2" },
   { name = "z hand 2", value = 1.8507470242003798, unit = "", label = "z, ruka 2" },
-  { name = "pages hand 2", value = 46.0, unit = "stránek", label = "stránek s oběma posuny, ruka 2" },
-  { name = "r hand 3", value = 0.011130209338279743, unit = "", label = "r posunů `e` a `i` po stránkách, ruka 3" },
+  { name = "pages hand 2", value = 46.0, unit = "pages", label = "pages with both shifts, hand 2" },
+  { name = "r hand 3", value = 0.011130209338279743, unit = "", label = "r of the shifts of `e` and `i` by page, hand 3" },
   { name = "z hand 3", value = 0.013090292242291657, unit = "", label = "z, ruka 3" },
-  { name = "pages hand 3", value = 30.0, unit = "stránek", label = "stránek s oběma posuny, ruka 3" },
-  { name = "r hand 1", value = -0.015424199211992602, unit = "", label = "r posunů `e` a `i` po stránkách, ruka 1" },
+  { name = "pages hand 3", value = 30.0, unit = "pages", label = "pages with both shifts, hand 3" },
+  { name = "r hand 1", value = -0.015424199211992602, unit = "", label = "r of the shifts of `e` and `i` by page, hand 1" },
   { name = "z hand 1", value = -0.12020592119374959, unit = "", label = "z, ruka 1" },
-  { name = "pages hand 1", value = 96.0, unit = "stránek", label = "stránek s oběma posuny, ruka 1" },
+  { name = "pages hand 1", value = 96.0, unit = "pages", label = "pages with both shifts, hand 1" },
 ]
 
 [[result]]
 name = "f66r_column_e"
-title = "Počet `e` a `i` v řádku f66r podle znaku sloupce"
-question = "Váže se počet `e` (a `i`) v řádku f66r ke znaku sloupce vedle řádku, zapsanému nastavení kola?"
-sentence = "F přebytku `e` v řádku mezi znaky sloupce f66r z −0,389, `i` z −0,496; na f49v (vedle) `e` z 1,33; zasazený sloupec v síle stránkového efektu měřidlo najde od 6,00 × σ."
-null = "znaky sloupce zamíchané mezi řádky (2000 losů)"
+title = "Count of `e` and `i` in the line of f66r by column sign"
+question = "Is the count of `e` (and `i`) in a line of f66r tied to the column sign beside the line, the written wheel setting?"
+sentence = "F of the excess of `e` in a line between column signs of f66r z −0.389, `i` z −0.496; on f49v (alongside) `e` z 1.33; a planted column at the strength of the page effect is found by the gauge from 6.00 × σ."
+null = "column signs shuffled among lines (2000 draws)"
 verdict = "kontrola neprošla"
 facts = []
-reads = "f66r jeho čtení z papíru (pravda pro f66r, přepis baterie se ho netýká); f49v, srovnávací jazyk a ruce pro σ z přepisu baterie; zapsané EVA hlavní podoby slova (profil abecedy se neuplatní)"
+reads = "f66r by his reading from paper (true for f66r, the battery transcription does not concern it); f49v, comparison language and hands for σ from the battery transcription; written EVA of the main form of the word (the alphabet profile does not apply)"
 banner = "box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/stranka/f66r_column_e.py"
 transcription = "remotefox"
@@ -747,29 +747,29 @@ started = "2026-10-31 01:07:14 UTC"
 seconds = 46.56714582443237
 log = "f66r_column_e_run.txt"
 analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "zasazený sloupec v síle stránkového efektu (1 × σ) má vyjít z ≥ 3 (medián z `e` 0,119), rozdané hodnoty ne; neprošla u e, i: pod rozlišením.", numbers = [{ name = "e plant 1.0 z", value = 0.1186432163269864, unit = "", label = "z zasazeného sloupce 1 × σ (`e`)" }], standing = "s rezervou", margin = -17.23771165718547, bounds = [{ name = "e: K1", value = 0.1186432163269864, op = ">=", threshold = 3.0, sigma = 0.2995969845056749, label = "e: K1: z >= 3 (median)", summary = "median", n = 40, group = "" }, { name = "e: K2", value = 0.9189797483838937, op = "<", threshold = 3.0, sigma = 1.0, label = "e: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 40, group = "" }, { name = "i: K1", value = -0.41593465795922574, op = ">=", threshold = 3.0, sigma = 0.1981663648803005, label = "i: K1: z >= 3 (median)", summary = "median", n = 40, group = "" }, { name = "i: K2", value = 0.880606607961573, op = "<", threshold = 3.0, sigma = 1.0, label = "i: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 40, group = "" }], repeats = [], repeat_margins = [] }
+check = { passed = false, what = "planted column at the strength of the page effect (1 × σ) should come out with z ≥ 3 (median z of `e` 0.119), dealt values should not; failed for e, i: below the resolution.", numbers = [{ name = "e plant 1.0 z", value = 0.1186432163269864, unit = "", label = "z of planted column 1 × σ (`e`)" }], standing = "s rezervou", margin = -17.23771165718547, bounds = [{ name = "e: K1", value = 0.1186432163269864, op = ">=", threshold = 3.0, sigma = 0.2995969845056749, label = "e: K1: z >= 3 (median)", summary = "median", n = 40, group = "" }, { name = "e: K2", value = 0.9189797483838937, op = "<", threshold = 3.0, sigma = 1.0, label = "e: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 40, group = "" }, { name = "i: K1", value = -0.41593465795922574, op = ">=", threshold = 3.0, sigma = 0.1981663648803005, label = "i: K1: z >= 3 (median)", summary = "median", n = 40, group = "" }, { name = "i: K2", value = 0.880606607961573, op = "<", threshold = 3.0, sigma = 1.0, label = "i: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 40, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
-  { name = "e F f66r", value = 0.8057991129208903, unit = "", label = "F počtu `e` mezi znaky sloupce, f66r" },
+  { name = "e F f66r", value = 0.8057991129208903, unit = "", label = "F of the count of `e` between column signs, f66r" },
   { name = "e z f66r", value = -0.38941779355510875, unit = "", label = "z, `e`, f66r" },
-  { name = "e F f49v", value = 2.5642436893729044, unit = "", label = "F počtu `e` mezi znaky sloupce, f49v (vedle)" },
+  { name = "e F f49v", value = 2.5642436893729044, unit = "", label = "F of the count of `e` between column signs, f49v (alongside)" },
   { name = "e z f49v", value = 1.3347084037451589, unit = "", label = "z, `e`, f49v (vedle)" },
-  { name = "e found from", value = 6.0, unit = "× σ", label = "zasazený sloupec `e` nalezen od síly (NaN = do 8.0 × σ ne)" },
-  { name = "i F f66r", value = 0.7777647327194455, unit = "", label = "F počtu `i` mezi znaky sloupce, f66r" },
+  { name = "e found from", value = 6.0, unit = "× σ", label = "planted column `e` found from strength (NaN = not up to 8.0 × σ)" },
+  { name = "i F f66r", value = 0.7777647327194455, unit = "", label = "F of the count of `i` between column signs, f66r" },
   { name = "i z f66r", value = -0.4956342228641436, unit = "", label = "z, `i`, f66r" },
-  { name = "i F f49v", value = 0.27101840165161256, unit = "", label = "F počtu `i` mezi znaky sloupce, f49v (vedle)" },
+  { name = "i F f49v", value = 0.27101840165161256, unit = "", label = "F of the count of `i` between column signs, f49v (alongside)" },
   { name = "i z f49v", value = -0.707581014981187, unit = "", label = "z, `i`, f49v (vedle)" },
-  { name = "i found from", value = nan, unit = "× σ", label = "zasazený sloupec `i` nalezen od síly (NaN = do 8.0 × σ ne)" },
+  { name = "i found from", value = nan, unit = "× σ", label = "planted column `i` found from strength (NaN = not up to 8.0 × σ)" },
 ]
 
 [[result]]
 name = "i_state_mark"
-title = "Počet `i` v rodině `a` jako vlastnost stránky"
-question = "Je počet `i` v `ain` / `aiin` / `aiiin` vlastností stránky (konfigurace kola), nebo slova?"
-sentence = "Počet `i` v rodině `a` při stejném zbytku slova závisí na stránce se z 1,74 / 10,9 / 10,4 (ruce 1 / 2 / 3), stránka koreluje přes slova se z 2,67 / 28,0 / 49,0 a soused z rodiny v řádku se z 0,125 / 0,687 / 2,51: jde se stránkou (konfigurace kola)."
-null = "stránky permutované mezi tokeny téhož klíče v ruce; u souseda hodnoty permutované v buňce klíč × stránka × první řádek odstavce"
+title = "Count of `i` in the `a` family as a property of the page"
+question = "Is the count of `i` in `ain` / `aiin` / `aiiin` a property of the page (wheel configuration), or of the word?"
+sentence = "The count of `i` in the `a` family, with the same rest of the word, depends on the page with z 1.74 / 10.9 / 10.4 (hands 1 / 2 / 3), the page correlates across words with z 2.67 / 28.0 / 49.0 and the neighbour from the family in the line with z 0.125 / 0.687 / 2.51: it goes with the page (wheel configuration)."
+null = "pages permuted among tokens of the same key in the hand; for the neighbour, values permuted within the cell key × page × first line of the paragraph"
 verdict = "hraniční"
 facts = ["I220"]
-reads = "zapsané EVA hlavní podoby slova (běh `i` uvnitř jednotky rodiny `a`; profil abecedy se neuplatní), text odstavců po rukou, slova s ? vynechaná"
+reads = "written EVA of the main form of the word (run of `i` inside a unit of the `a` family; the alphabet profile does not apply), paragraph text by hands, words with ? left out"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/stranka/i_state_mark.py"
 transcription = "remotefox"
@@ -779,28 +779,28 @@ started = "2026-10-31 01:08:00 UTC"
 seconds = 370.790563583374
 log = "i_state_mark_run.txt"
 analysis_verdict = "platí"
-check = { passed = true, what = "zasazená stránka 0,4 (A, B) a řádek 0,8 (D) musí vyjít, rozdané hodnoty a vazba na slovo ne; prošla.", numbers = [], standing = "hraniční", margin = 0.8016260646345927, bounds = [{ name = "A: K1 0.4", value = 6.515573663478481, op = ">=", threshold = 3.0, sigma = 0.6011981479528301, label = "A: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "A: K2", value = 0.8265406302232292, op = "<", threshold = 3.0, sigma = 1.0, label = "A: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "B: K1", value = 4.128976227147334, op = ">=", threshold = 3.0, sigma = 1.408357683157368, label = "B: K1: cross_z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "B: K1 0.4", value = 13.972157209890218, op = ">=", threshold = 3.0, sigma = 4.38492185273913, label = "B: K1 0.4: cross_z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "B: K2", value = 1.5618220481238516, op = "<", threshold = 3.0, sigma = 1.0, label = "B: K2: cross_z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "D: K1 0.8", value = 7.741499299425641, op = ">=", threshold = 3.0, sigma = 0.9374306739876613, label = "D: K1 0.8: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "D: K2", value = 1.4692241839846558, op = "<", threshold = 3.0, sigma = 1.0, label = "D: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 36, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.135004082516347, 1.2588806805853214, 1.0990700002526748, 0.9003628088817286, 1.5435551326388173] }
+check = { passed = true, what = "planted page 0.4 (A, B) and line 0.8 (D) must come out, dealt values and the link to the word must not; passed.", numbers = [], standing = "hraniční", margin = 0.8016260646345927, bounds = [{ name = "A: K1 0.4", value = 6.515573663478481, op = ">=", threshold = 3.0, sigma = 0.6011981479528301, label = "A: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "A: K2", value = 0.8265406302232292, op = "<", threshold = 3.0, sigma = 1.0, label = "A: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "B: K1", value = 4.128976227147334, op = ">=", threshold = 3.0, sigma = 1.408357683157368, label = "B: K1: cross_z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "B: K1 0.4", value = 13.972157209890218, op = ">=", threshold = 3.0, sigma = 4.38492185273913, label = "B: K1 0.4: cross_z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "B: K2", value = 1.5618220481238516, op = "<", threshold = 3.0, sigma = 1.0, label = "B: K2: cross_z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "D: K1 0.8", value = 7.741499299425641, op = ">=", threshold = 3.0, sigma = 0.9374306739876613, label = "D: K1 0.8: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "D: K2", value = 1.4692241839846558, op = "<", threshold = 3.0, sigma = 1.0, label = "D: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 36, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.135004082516347, 1.2588806805853214, 1.0990700002526748, 0.9003628088817286, 1.5435551326388173] }
 numbers = [
-  { name = "A z hand 1", value = 1.7430102064519464, unit = "", label = "z počtu `i` podle stránky (A), ruka 1" },
-  { name = "A z hand 2", value = 10.920946875579643, unit = "", label = "z počtu `i` podle stránky (A), ruka 2" },
-  { name = "A z hand 3", value = 10.371370262742364, unit = "", label = "z počtu `i` podle stránky (A), ruka 3" },
-  { name = "B cross_z hand 1", value = 2.672151108430255, unit = "", label = "z korelace stránky přes slova (B), ruka 1" },
-  { name = "B cross_z hand 2", value = 27.966558529971056, unit = "", label = "z korelace stránky přes slova (B), ruka 2" },
-  { name = "B cross_z hand 3", value = 48.994954581544214, unit = "", label = "z korelace stránky přes slova (B), ruka 3" },
-  { name = "D z hand 1", value = 0.12515934537154016, unit = "", label = "z souseda v řádku (D), ruka 1" },
-  { name = "D z hand 2", value = 0.6873489199841778, unit = "", label = "z souseda v řádku (D), ruka 2" },
-  { name = "D z hand 3", value = 2.506231373237295, unit = "", label = "z souseda v řádku (D), ruka 3" },
+  { name = "A z hand 1", value = 1.7430102064519464, unit = "", label = "z of the count of `i` by page (A), hand 1" },
+  { name = "A z hand 2", value = 10.920946875579643, unit = "", label = "z of the count of `i` by page (A), hand 2" },
+  { name = "A z hand 3", value = 10.371370262742364, unit = "", label = "z of the count of `i` by page (A), hand 3" },
+  { name = "B cross_z hand 1", value = 2.672151108430255, unit = "", label = "z of page correlation across words (B), hand 1" },
+  { name = "B cross_z hand 2", value = 27.966558529971056, unit = "", label = "z of page correlation across words (B), hand 2" },
+  { name = "B cross_z hand 3", value = 48.994954581544214, unit = "", label = "z of page correlation across words (B), hand 3" },
+  { name = "D z hand 1", value = 0.12515934537154016, unit = "", label = "z of the neighbour in the line (D), hand 1" },
+  { name = "D z hand 2", value = 0.6873489199841778, unit = "", label = "z of the neighbour in the line (D), hand 2" },
+  { name = "D z hand 3", value = 2.506231373237295, unit = "", label = "z of the neighbour in the line (D), hand 3" },
 ]
 
 [[result]]
 name = "minim_agreement"
-title = "Počítá ZL tahy `i` jako jeho čtení?"
-question = "Liší se počet `i` ve slovech jeho čtení f49v a f66r od ZL natolik, že by efekt stránky v počtu `i` (I220) mohl být přepisovatelův?"
-sentence = "Na f49v a f66r má 2 z 415 dvojic slov (0,005; ze slov s `i` 2 z 59) jiný počet `i` v přepisu remotefox než v ZL: ZL počítá tahy `i` spolehlivě (prahy 0,050 a 0,100)."
-null = "žádná, popis (prahy 5 % a 10 % stanovené předem)"
+title = "Does ZL count the strokes of `i` as his reading does?"
+question = "Does the count of `i` in the words of his reading of f49v and f66r differ from ZL so much that the page effect in the count of `i` (I220) could be the transcriber's?"
+sentence = "On f49v and f66r, 2 of 415 word pairs (0.005; of words with `i` 2 of 59) have a different count of `i` in the remotefox transcription than in ZL: ZL counts the strokes of `i` reliably (thresholds 0.050 and 0.100)."
+null = "none, description (thresholds 5 % and 10 % set in advance)"
 verdict = "popis"
 facts = ["I220"]
-reads = "zapsané EVA hlavní podoby slova (abeceda se neuplatní), text odstavců f49v a f66r"
+reads = "written EVA of the main form of the word (the alphabet does not apply), paragraph text of f49v and f66r"
 banner = "box.sources: remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
 script = "scripts/analysis/stranka/minim_agreement.py"
 transcription = "remotefox"
@@ -810,11 +810,11 @@ started = "2026-10-31 01:14:11 UTC"
 seconds = 0.17342662811279297
 log = "minim_agreement_run.txt"
 analysis_verdict = "popis"
-check = { what = "žádná, popis dvou přepisů slovo po slově.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
+check = { what = "none, description of two transcriptions word by word.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "units", value = 415, unit = "", label = "dvojic slov" },
-  { name = "differ", value = 2, unit = "", label = "s jiným počtem `i`" },
-  { name = "share", value = 0.004819277108433735, unit = "", label = "podíl" },
-  { name = "share f49v", value = 0.007692307692307693, unit = "", label = "podíl na f49v" },
-  { name = "share f66r", value = 0.0035087719298245615, unit = "", label = "podíl na f66r" },
+  { name = "differ", value = 2, unit = "", label = "with a different count of `i`" },
+  { name = "share", value = 0.004819277108433735, unit = "", label = "share" },
+  { name = "share f49v", value = 0.007692307692307693, unit = "", label = "share on f49v" },
+  { name = "share f66r", value = 0.0035087719298245615, unit = "", label = "share on f66r" },
 ]

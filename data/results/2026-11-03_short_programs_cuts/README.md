@@ -3,79 +3,79 @@
 ```toml
 jmeno = "short_programs_cuts"
 datum = 2026-11-03
-co = "Pevné řezy jako rodiny: položka pod nití se v programu řeže vždy jedním pravidlem (34 pravidel bez volby, každé samostatná rodina); kontrolní čísla na f58r, řezy řízené stavem, seznam programů a cena, praktický test; sousední slova f58r lišící se jen počtem e/i."
-otazka = "Kolik slov f58r napíšou programy s pevným řezem, kolika způsoby, jdou oil, okain, qokain, daiin, chol, shol, a přečte lamač plant s pevným řezem?"
-mira = "Napsatelné slovo = některý program (1 až 3 kroky, P-A, mezera letter) pod některým nastavením v jednom kvadrantu má kusy, které ho složí; podíl z 373 slov f58r. Jedním způsobem = některý / každý takový program a nastavení ho složí jediným rozkladem. Praktický test: práh practical.py (až na duplikáty >= 0,85, přesně >= 0,70)."
-nula = "Žádná: počet, co pravidlo umí napsat; volné řezy (thread, free) vedle jako srovnání, které čte cokoli."
-kontrola = "Celé položky přes všechny kusy kola 0,614 = 61,4 % z README lamače (sedí). Praktický test: 12 plantů programu brány s pevným řezem unit, afterx, last2, příznivý a platný los, bez chyb písaře."
+co = "Fixed cuts as families: an item under the thread is always cut in a program by one rule (34 rules without a choice, each a separate family); control numbers on f58r, cuts driven by state, list of programs and cost, practical test; neighbouring words of f58r differing only in the count of e/i."
+otazka = "How many words of f58r do programs with a fixed cut write, in how many ways, are oil, okain, qokain, daiin, chol, shol writable, and does the cracker read a plant with a fixed cut?"
+mira = "Writable word = some program (1 to 3 steps, P-A, gap letter) under some setting in one quadrant has pieces that compose it; share of the 373 words of f58r. In one way = some / every such program and setting composes it by a single decomposition. Practical test: threshold of practical.py (except for duplicates >= 0.85, exactly >= 0.70)."
+nula = "None: a count of what the rule can write; free cuts (thread, free) alongside as a comparison that reads anything."
+kontrola = "Whole items over all pieces of the wheel 0.614 = 61.4 % from the README of the cracker (agrees). Practical test: 12 plants of the program of the gate with a fixed cut unit, afterx, last2, favourable and valid draw, without scribe errors."
 skript = "scripts/bruteforcers/short_programs/cut_families.py"
 commit = "5617b356"
 verdikt = "platí jako počet; zčásti jako čtení"
-vysledek = "Žádné pevné pravidlo samo nenapíše oil vedle okain/qokain kromě znaku pod nití (sign), který skládá slovo znak po znaku. Pravidla podle niti píšou hodně slov: unit 95 %, wprev2 93 %, before 83 %; celé položky 42 %. Řez řízený stavem 'první kus slova od začátku položky po niť, zbytek znak pod nití' píše 97 % slov a jedním nastavením oil, okain, qokain i qokaiin. Praktický test: čitelně na obrazovce 10 z 12 plantů (unit 4/4, afterx 4/4, last2 příznivý 2/2, platný 0/2 při čitelném pravém klíči). f58r má 2 dvojice sousedních slov lišících se jen e/i (ar/air, chal/cheal), 5 do vzdálenosti 3."
+vysledek = "No fixed rule alone writes oil next to okain/qokain except the sign under the thread (sign), which composes a word sign by sign. Rules by the thread write many words: unit 95 %, wprev2 93 %, before 83 %; whole items 42 %. A cut driven by state 'first piece of the word from the beginning of the item to the thread, the rest sign under the thread' writes 97 % of words and with one setting oil, okain, qokain and qokaiin. Practical test: legible on the screen 10 of 12 plants (unit 4/4, afterx 4/4, last2 favourable 2/2, valid 0/2 with a legible true key). f58r has 2 pairs of neighbouring words differing only in e/i (ar/air, chal/cheal), 5 up to a distance of 3."
 fakta = ["I263", "I264"]
 soubory = ["coverage_run.txt", "list_run.txt", "cost_run.txt", "practical_cuts_run.txt", "practical_cuts_rows.jsonl", "ei_neighbours.tsv"]
 data_v_gitu = true
-vyplneno = "ručně (agentka blind_v2, řezy, 3. 11. 2026)"
+vyplneno = "by hand (agent blind_v2, cuts, 3 Nov 2026)"
 ```
 
-**Co se dělalo.** RemoteFox 3. 11.: „souhlasím že bysme měli používat pevný řez, akorát nevím který“, „nevím jak vezmeš v textu věci jako oil když nemůžeš udělat divné řezy“, „v textu pak kolem toho budou okainy a tak dál, kde to zase používá skoro celá slova“. Pevný řez je výstup programu: položka, na kterou padne niť, se v celém programu řeže jedním pravidlem (`steps.FIXED_CUTS`). Vyjmenovaná jsou všechna pravidla, která jdou říct bez volby; žádné se nevybírá. Text: jeho čtení f58r, `sh` a `ch` znaky kola.
+**What was done.** RemoteFox 3 Nov: "I agree we should use a fixed cut, I just do not know which", "I do not know how you will take things like oil in the text when you cannot make weird cuts", "in the text then around it there will be okains and so on, where it again uses almost whole words". A fixed cut is the output of a program: the item on which the thread falls is cut in the whole program by one rule (`steps.FIXED_CUTS`). All the rules that can be stated without a choice are listed; none is chosen. Text: his reading of f58r, `sh` and `ch` signs of the wheel.
 
-**Pravidla** (délka podle niti napřed, pak okno kolem niti, pak pevná délka od okraje položky):
+**Rules** (length by the thread first, then a window around the thread, then a fixed length from the edge of the item):
 
-| pravidlo | co písař opíše | slov f58r: pevný kvadrant / kvadrant po písmeni / všechny kusy | jedním způsobem u některého / u každého | oil okain qokain qokaiin daiin chol shol | programů | jádro-hodin |
+| rule | what the scribe copies | words of f58r: fixed quadrant / quadrant per letter / all pieces | in one way for some / for every | oil okain qokain qokaiin daiin chol shol | programs | core-hours |
 |---|---|---|---|---|---|---|
-| `item` | celá položka | 0,421 / 0,483 / 0,614 | 0,421 / 0,383 | − − − − + − + | (vlna w1) | |
-| `sign` | znak pod nití | 0,981 / 0,997 / 1,000 | 0,979 / 0,920 | + + − − + + + | (vlna w1) | |
-| `run` | běh značek | 0,268 / 0,268 / 0,456 | 0,260 / 0,249 | − − − − + − − | (vlna w1) | |
-| `before` | od začátku po niť včetně | 0,831 / 0,895 / 0,992 | 0,828 / 0,531 | − − − − + + + | 517 | 4,9 |
-| `after` | od niti do konce | 0,582 / 0,606 / 0,692 | 0,579 / 0,263 | − − − − + − + | 517 | 4,2 |
-| `beforex` | před nití, bez znaku pod nití | 0,295 / 0,517 / 0,786 | 0,287 / 0,279 | − − − − − − + | 157 | 0,4 |
-| `afterx` | za nití do konce | 0,349 / 0,362 / 0,397 | 0,349 / 0,322 | − − − − + − − | 153 | 0,8 |
-| `unit` | jednotka pod nití (rodina `a` celá) | 0,952 / 0,957 / 0,957 | 0,952 / 0,491 | − − − + + + + | 501 | 6,8 |
-| `unitbefore` | od začátku do konce jednotky pod nití | 0,729 / 0,812 / 0,954 | 0,724 / 0,523 | − − − − + + + | 301 | 1,7 |
-| `unitafter` | od začátku jednotky pod nití do konce | 0,576 / 0,592 / 0,665 | 0,576 / 0,263 | − − − − + − + | 513 | 6,2 |
-| `wnext2` | znak pod nití a další | 0,863 / 0,877 / 0,933 | 0,861 / 0,386 | − + + + + + + | 516 | 6,3 |
-| `wprev2` | předchozí a znak pod nití | 0,925 / 0,968 / 1,000 | 0,925 / 0,397 | − + + + + + + | 517 | 6,3 |
-| `waround3` | předchozí, pod nití, další | 0,735 / 0,775 / 0,845 | 0,735 / 0,456 | − + + − + − + | 518 | 7,0 |
-| `first1` .. `first6` | prvních n znaků | 0,694, 0,496, 0,418, 0,440, 0,421, 0,421 (pevný kvadrant) | | `first1`: chol, shol; `first2`, `first3`: shol; `first4` až `6`: daiin, shol | 3 066 | 20,3 |
-| `last1` .. `last6` | posledních n znaků | 0,375, 0,520, 0,493, 0,437, 0,424, 0,421 | | `last1`: shol; `last2`: okain, shol; `last3` až `6`: daiin, shol | 3 065 | 19,5 |
-| `dropfirst1` .. `6` | bez prvních n | 0,000 až 0,193 | | nic kromě daiin u n = 2 | 844 | 1,2 |
-| `droplast1` .. `6` | bez posledních n | 0,003 až 0,123 | | nic | 844 | 0,0 |
-| `thread` (srovnání) | každý úsek přes niť | 1,000 / 1,000 / 1,000 | 0,992 / 0,029 | všechna | | |
-| `free` (srovnání) | každý úsek | 1,000 / 1,000 / 1,000 | 0,791 / 0,029 | všechna | | |
+| `item` | whole item | 0.421 / 0.483 / 0.614 | 0.421 / 0.383 | − − − − + − + | (wave w1) | |
+| `sign` | sign under the thread | 0.981 / 0.997 / 1.000 | 0.979 / 0.920 | + + − − + + + | (wave w1) | |
+| `run` | run of marks | 0.268 / 0.268 / 0.456 | 0.260 / 0.249 | − − − − + − − | (wave w1) | |
+| `before` | from the beginning to the thread inclusive | 0.831 / 0.895 / 0.992 | 0.828 / 0.531 | − − − − + + + | 517 | 4.9 |
+| `after` | from the thread to the end | 0.582 / 0.606 / 0.692 | 0.579 / 0.263 | − − − − + − + | 517 | 4.2 |
+| `beforex` | before the thread, without the sign under the thread | 0.295 / 0.517 / 0.786 | 0.287 / 0.279 | − − − − − − + | 157 | 0.4 |
+| `afterx` | after the thread to the end | 0.349 / 0.362 / 0.397 | 0.349 / 0.322 | − − − − + − − | 153 | 0.8 |
+| `unit` | unit under the thread (the `a` family whole) | 0.952 / 0.957 / 0.957 | 0.952 / 0.491 | − − − + + + + | 501 | 6.8 |
+| `unitbefore` | from the beginning to the end of the unit under the thread | 0.729 / 0.812 / 0.954 | 0.724 / 0.523 | − − − − + + + | 301 | 1.7 |
+| `unitafter` | from the beginning of the unit under the thread to the end | 0.576 / 0.592 / 0.665 | 0.576 / 0.263 | − − − − + − + | 513 | 6.2 |
+| `wnext2` | sign under the thread and the next | 0.863 / 0.877 / 0.933 | 0.861 / 0.386 | − + + + + + + | 516 | 6.3 |
+| `wprev2` | previous and sign under the thread | 0.925 / 0.968 / 1.000 | 0.925 / 0.397 | − + + + + + + | 517 | 6.3 |
+| `waround3` | previous, under the thread, next | 0.735 / 0.775 / 0.845 | 0.735 / 0.456 | − + + − + − + | 518 | 7.0 |
+| `first1` .. `first6` | first n signs | 0.694, 0.496, 0.418, 0.440, 0.421, 0.421 (fixed quadrant) | | `first1`: chol, shol; `first2`, `first3`: shol; `first4` to `6`: daiin, shol | 3,066 | 20.3 |
+| `last1` .. `last6` | last n signs | 0.375, 0.520, 0.493, 0.437, 0.424, 0.421 | | `last1`: shol; `last2`: okain, shol; `last3` to `6`: daiin, shol | 3,065 | 19.5 |
+| `dropfirst1` .. `6` | without the first n | 0.000 to 0.193 | | nothing except daiin at n = 2 | 844 | 1.2 |
+| `droplast1` .. `6` | without the last n | 0.003 to 0.123 | | nothing | 844 | 0.0 |
+| `thread` (comparison) | every stretch across the thread | 1.000 / 1.000 / 1.000 | 0.992 / 0.029 | all | | |
+| `free` (comparison) | every stretch | 1.000 / 1.000 / 1.000 | 0.791 / 0.029 | all | | |
 
-Plné řádky s mediánem rozkladů přes všechny kusy v `coverage_run.txt`. „Pevný kvadrant“ je přesně, co napíše některý program s pevným kvadrantem; „kvadrant po písmeni“ dovolí každému písmenu jiný kvadrant, je to horní mez všech cest a `any`. `first5`, `first6`, `last6` jsou skoro celá položka (položky mají nejvýš 7 znaků).
+Full rows with the median of decompositions over all pieces in `coverage_run.txt`. "Fixed quadrant" is exactly what some program with a fixed quadrant writes; "quadrant per letter" allows each letter a different quadrant, it is the upper bound of all paths and `any`. `first5`, `first6`, `last6` are almost a whole item (items have at most 7 signs).
 
-**Jedno pravidlo, `oil` i `okain` zároveň** (některý program pod jedním nastavením a kvadrantem): z pevných jen `sign`, který skládá každé slovo znak po znaku (a volné řezy). `oil` jiné pevné pravidlo nenapíše vůbec: samotné `i` dá jen znak pod nití z `aiin`; `unit` bere rodinu `a` celou. `qokain` napíše `wnext2`, `wprev2`, `waround3`, `qokaiin` k tomu `unit`.
+**One rule, `oil` and `okain` at the same time** (some program under one setting and quadrant): of the fixed ones only `sign`, which composes every word sign by sign (and free cuts). `oil` is not written at all by any other fixed rule: a lone `i` gives only the sign under the thread from `aiin`; `unit` takes the `a` family whole. `qokain` is written by `wnext2`, `wprev2`, `waround3`, `qokaiin` in addition by `unit`.
 
-**Řezy řízené stavem** (jako cesty po kvadrantech; hlavní pravidla `item`, `sign` a 7 podle niti = 9). Změřené dvě rodiny, pevný kvadrant:
+**Cuts driven by state** (like paths by quadrants; main rules `item`, `sign` and 7 by thread = 9). Two families measured, fixed quadrant:
 
-| rodina | kolik | nejvíc slov f58r | píše oil s okain/qokain jedním nastavením |
+| family | how many | most words of f58r | writes oil with okain/qokain with one setting |
 |---|---|---|---|
-| první kus slova A, zbytek B (návrat na začátku slova) | 72 | `unit`→`sign` 0,981; `before`→`sign` 0,968; `unitbefore`→`sign` 0,968 | `before`→`sign` a `unitbefore`→`sign`: oil, okain, qokain, qokaiin; s `sign` jako B dalších 5: oil a okain |
-| A a B se střídají po písmeni, start volný | 36 | `sign`/`unit` 0,976; `sign`/`before` 0,938 | `sign`/`after`: oil a okain |
+| first piece of the word A, the rest B (return at the beginning of the word) | 72 | `unit`→`sign` 0.981; `before`→`sign` 0.968; `unitbefore`→`sign` 0.968 | `before`→`sign` and `unitbefore`→`sign`: oil, okain, qokain, qokaiin; with `sign` as B another 5: oil and okain |
+| A and B alternate per letter, free start | 36 | `sign`/`unit` 0.976; `sign`/`before` 0.938 | `sign`/`after`: oil and okain |
 
-U každé rodiny s `sign` je volnost hlavně ve znaku pod nití (slovo skládané znak po znaku), ne v řezu. Nezměřené, jen spočtené: první kus řádku A, zbytek B (72); střídání po slově a po řádku (72; po slově je slovo celé jedním pravidlem, pokrytí slova = sjednocení dvou pevných); posloupnosti délky 2 od začátku slova nebo řádku (216); cykly délky 3 (720, s návratem 2 160); řez podle posledního opsaného kusu (délka 1 nebo víc → A / B: 72; šibenice v kusu → A / B: 72); pravidlo podle kvadrantu cesty (9^4 = 6 561); podle místa řady 9^17 nejde vyjmenovat. Čtení řezů řízených stavem ve VM není postavené (chce registr fáze řezu jako cesta po kvadrantech).
+For every family with `sign` the freedom is mainly in the sign under the thread (a word composed sign by sign), not in the cut. Not measured, only counted: first piece of a line A, the rest B (72); alternation per word and per line (72; per word a word is whole by one rule, the coverage of a word = the union of two fixed ones); sequences of length 2 from the beginning of a word or line (216); cycles of length 3 (720, with a return 2,160); a cut by the last copied piece (length 1 or more → A / B: 72; a gallows in the piece → A / B: 72); a rule by the quadrant of the path (9^4 = 6,561); by place of the row 9^17 cannot be enumerated. The reading of cuts driven by state in the VM is not built (it wants a register of the phase of the cut as a path by quadrants).
 
-**Seznam programů** (`list_run.txt`, `scripts/short_programs_w1cut.json`): 12 029 programů s pevným řezem, knihy různé navzájem i od vlny w1 (celé položky), pevný kvadrant i `any`; 2 629 základů pro cesty. Mezera `letter`, P-A.
+**List of programs** (`list_run.txt`, `scripts/short_programs_w1cut.json`): 12,029 programs with a fixed cut, books different from one another and from wave w1 (whole items), fixed quadrant and `any`; 2,629 bases for paths. Gap `letter`, P-A.
 
-**Cena** (`cost_run.txt`, jedno jádro x86, vzorek: levný stupeň na 10 programech rodiny, plné čtení 1 na rodinu, čas plného čtení zprůměrovaný přes rodiny téhož druhu: 48 s pevný kvadrant a `any`, 84 s cesty; hrubé): všechna pravidla s pevným kvadrantem a `any` 86 jádro-hodin, z toho pravidla podle niti a okna 45. Cesty po kvadrantech nad základy s řezem: odstavec 25,5; +1/−1/+2 po písmeni, slově, řádku 173; řízené 221; cykly do periody 4 4 199; posloupnosti od začátku slova či řádku 25 703. Celkem 30 407.
+**Cost** (`cost_run.txt`, one x86 core, sample: cheap stage on 10 programs of a family, full reading 1 per family, the time of the full reading averaged over families of the same kind: 48 s fixed quadrant and `any`, 84 s paths; rough): all rules with a fixed quadrant and `any` 86 core-hours, of which the rules by thread and windows 45. Paths by quadrants over bases with a cut: paragraph 25.5; +1/−1/+2 per letter, word, line 173; driven 221; cycles up to period 4 4,199; sequences from the beginning of a word or line 25,703. In total 30,407.
 
-**Vlna 1** (RemoteFox 3. 11.: „jo, pusť. zkusíme“; „opiš dva nebo tři znaky pod nití, v podstatě odřízni nití doprava nebo doleva“): pravidla podle niti a okna (`before`, `after`, `beforex`, `afterx`, `unit`, `unitbefore`, `unitafter`, `wnext2`, `wprev2`, `waround3`) v jednom kvadrantu (2 581 programů) a `any` (1 629), k tomu jeden kvadrant na odstavec nad jejich 903 základy; pravidla od okraje položky (`first`, `last`, `drop…`) ne. Úlohy, cena a změřený čas jsou v [README cest](../2026-11-03_short_programs_walks/README.md), oddíl „Vlna 1“.
+**Wave 1** (RemoteFox 3 Nov: "yeah, run it. we will try"; "copy two or three signs under the thread, basically cut off with the thread to the right or to the left"): rules by the thread and windows (`before`, `after`, `beforex`, `afterx`, `unit`, `unitbefore`, `unitafter`, `wnext2`, `wprev2`, `waround3`) in one quadrant (2,581 programs) and `any` (1,629), plus one quadrant per paragraph over their 903 bases; rules from the edge of the item (`first`, `last`, `drop…`) not. Jobs, cost and measured time are in the [README of paths](../2026-11-03_short_programs_walks/README.md), section "Wave 1".
 
-**Praktický test** (`practical_cuts_run.txt`; plant = program brány `q1+next2+thread4` s výstupem řezaným pravidlem, lamač prohledává rodinu toho pravidla a nezná program, klíč ani nastavení):
+**Practical test** (`practical_cuts_run.txt`; plant = program of the gate `q1+next2+thread4` with the output cut by the rule, the cracker searches the family of that rule and does not know the program, key or setting):
 
-| plant | čitelně na obrazovce | místo | pravý klíč čitelný |
+| plant | legible on the screen | place | true key legible |
 |---|---|---|---|
-| `unit`, příznivý | 2/2 | 1, 1 | 2/2 |
-| `unit`, platný | 2/2 | 1, 1 (pravý program 1. a 4.) | 2/2 |
-| `afterx`, příznivý | 2/2 | 1, 1 | 2/2 |
-| `afterx`, platný | 2/2 | 1, 1 | 2/2 |
-| `last2`, příznivý | 2/2 | 1, 1 | 2/2 |
-| `last2`, platný | 0/2 | | 2/2 (lamač 0,900 / 0,620 a 0,848 / 0,691, pod prahem přesně) |
+| `unit`, favourable | 2/2 | 1, 1 | 2/2 |
+| `unit`, valid | 2/2 | 1, 1 (true program 1st and 4th) | 2/2 |
+| `afterx`, favourable | 2/2 | 1, 1 | 2/2 |
+| `afterx`, valid | 2/2 | 1, 1 | 2/2 |
+| `last2`, favourable | 2/2 | 1, 1 | 2/2 |
+| `last2`, valid | 0/2 | | 2/2 (cracker 0.900 / 0.620 and 0.848 / 0.691, below the threshold exactly) |
 
-Příklad (`unit`, příznivý 1): pravda `tre tpu resai iepecer unt prpt ercu`, čteno `tre tou resai ieoener unt orot ercu`.
+Example (`unit`, favourable 1): truth `tre tpu resai iepecer unt prpt ercu`, read `tre tou resai ieoener unt orot ercu`.
 
-**Meze.** Lamač v testu prohledává jen rodinu pravidla, kterým se psalo; jestli pravé pravidlo vyhraje mezi 34 rodinami, test neříká. Bez chyb písaře. Cena má jedno plné čtení na rodinu. Rozklady počítají i alternativní zápisy slova (lavice) jako různé cesty.
+**Limits.** The cracker in the test searches only the family of the rule with which it was written; whether the true rule wins among 34 families the test does not say. Without scribe errors. The cost has one full reading per family. Decompositions count also alternative spellings of a word (bench) as different paths.
 
-**Sousední slova lišící se jen počtem `e` nebo `i`** (`ei_neighbours.tsv`, materiál pro krok e/i; slovo bez všech `e` a `i` stejné, slova různá, v odstavci po sobě i přes konec řádku): vedle sebe 2 dvojice, `ar` / `air` (f58r.16, slova 1 a 2) a `chal` / `cheal` (f58r.29, slova 9 a 10); do vzdálenosti 3 slov ještě `shar` / `sheear` (f58r.12 / f58r.13), `cheal` / `chal` (f58r.13), `cheky` / `cheekey` (f58r.24 / f58r.25).
+**Neighbouring words differing only in the count of `e` or `i`** (`ei_neighbours.tsv`, material for the e/i step; the word without all `e` and `i` the same, the words different, in a paragraph one after another also across the end of a line): next to each other 2 pairs, `ar` / `air` (f58r.16, words 1 and 2) and `chal` / `cheal` (f58r.29, words 9 and 10); up to a distance of 3 words also `shar` / `sheear` (f58r.12 / f58r.13), `cheal` / `chal` (f58r.13), `cheky` / `cheekey` (f58r.24 / f58r.25).

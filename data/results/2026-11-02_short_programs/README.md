@@ -3,34 +3,34 @@
 ```toml
 jmeno = "short_programs"
 datum = 2026-11-02
-co = "Brána krátkých programů nad f58r před poolem: primitivní program zašifruje latinu, pozpátku ji vrátí a lamač ho najde v prostoru 1 519 programů jako prvního; unittest lamače na 22 plantech"
-otazka = "Vrátí složení, čtení VM2 a rovnák text a vyberou jeho program z prostoru, a selžou s vypnutým krokem a na kusech bez pořadí?"
-mira = "Kulatá cesta: podíl písmen zpět pod pravými nastaveními (přesně; až na znaky, které píšou týž kus). Slepě: nastavení a písmena zpět z rovnáku. Prostor: pořadí podle gain_order (bity cesty přes stránku minus totéž na kusech rozdaných mezi přečtená slova)."
-nula = "Kusy plantu rozdané mezi přečtená slova, týž program a kód; vedle atomy odstavce a celá slova."
-kontrola = "Toto je kontrola. Plant: latina latin_bacon_secretum_secretorum vynechaná z modelů, tvar f58r, tři nastavení různých natočení, příznivá volba; druhé kolo 4 % chyb a F 0,1."
+co = "Gate of short programs over f58r before the pool: a primitive program encrypts Latin, returns it backwards and the cracker finds it in the space of 1,519 programs as the first; unit test of the cracker on 22 plants"
+otazka = "Do the composition, the VM2 reading and the straightener return the text and pick out its program from the space, and do they fail with the step switched off and on pieces without order?"
+mira = "Round trip: share of letters back under the true settings (exactly; except for signs that write the same piece). Blind: setting and letters back from the straightener. Space: order by gain_order (bits of the path across the page minus the same on pieces dealt among the read words)."
+nula = "Pieces of the plant dealt among the read words, the same program and code; alongside atoms of the paragraph and whole words."
+kontrola = "This is a check. Plant: Latin latin_bacon_secretum_secretorum left out of the models, shape of f58r, three settings of different turns, favourable choice; second round 4 % errors and F 0.1."
 skript = "scripts/bruteforcers/short_programs/gate.py"
 commit = "a3679cce"
 verdikt = "ne (brána FAILED; nahrazena praktickým testem)"
-vysledek = "Brána neprošla: slepě se vrátí 0,927 písmen a nastavení sedí, ale program brány je v prostoru 4. ze 14 plně spočtených (gain_order 610 proti 660 u dvojčete q2+thread4+sign). Pořadí programů podle gain_order tedy pravý program nevybere; nahradil ho praktický test (2026-11-03_short_programs_walks). Unittest lamače: stabilních 15 z 22 plantů."
+vysledek = "The gate did not pass: blind 0.927 letters come back and the settings fit, but the program of the gate is 4th of 14 fully computed in the space (gain_order 610 against 660 for the twin q2+thread4+sign). The order of programs by gain_order therefore does not pick the true program; it was replaced by a practical test (2026-11-03_short_programs_walks). Unit test of the cracker: 15 of 22 plants stable."
 fakta = ["I260"]
 soubory = ["gate_run_after_repair.txt", "unit_test_run.txt", "unit_test_run_before_repair.txt", "gate_run.txt", "gate_cheap_stages.json"]
 data_v_gitu = true
-vyplneno = "ručně (agentka blind_v2, 2. a 3. 11. 2026)"
+vyplneno = "by hand (agent blind_v2, 2 and 3 Nov 2026)"
 ```
 
-**Co se dělalo.** `q1+next2+thread4+item` (znak na 2 v kvadrantu 1 → týž znak v dalším kvadrantu → opiš ze 4; v seznamu jako `q2+thread4+item`, stejná kódová kniha) zapsal latinu pod třemi nastaveními odstavců. Celý prostor (1 519 programů, pravidlo mezery `letter`) prošel kaskádou: ploché čtení, rychlý rovnák, plné skóre s nulami jen pro nejlepší. Plné skóre tedy neměl každý program. Výpis `gate_run_after_repair.txt` je nad rovnákem po opravě (klíč nad kusy, remízy sečtené, `exact`, dva nezávislé pokusy; README lamače, „Unittest“).
+**What was done.** `q1+next2+thread4+item` (the sign at 2 in quadrant 1 → the same sign in the next quadrant → copy from 4; in the list as `q2+thread4+item`, the same codebook) wrote Latin under three settings of paragraphs. The whole space (1,519 programs, gap rule `letter`) went through a cascade: flat reading, quick straightener, full score with nulls only for the best. So not every program had the full score. The printout `gate_run_after_repair.txt` is over the straightener after the repair (key over pieces, ties summed, `exact`, two independent attempts; README of the cracker, "Unit test").
 
-**Výsledek** (`gate_run_after_repair.txt`):
+**Result** (`gate_run_after_repair.txt`):
 
-| co | číslo |
+| what | number |
 |---|---|
-| slepě, program daný | nastavení [0, 190, 199] = pravá, 0,927 písmen zpět, C −3,639 |
-| pořadí podle gain_order | program brány 4. ze 14 plně spočtených, 610 proti 660; nad ním `q2+thread4+sign` (660), `q2+thread4+bench2+sign` (652), `any+next2+thread4+item` (648) |
-| kusy plantu bez pořadí | 69 proti 610 |
-| verdikt výpisu | gate FAILED |
+| blind, program given | settings [0, 190, 199] = true, 0.927 letters back, C −3.639 |
+| order by gain_order | the program of the gate 4th of 14 fully computed, 610 against 660; above it `q2+thread4+sign` (660), `q2+thread4+bench2+sign` (652), `any+next2+thread4+item` (648) |
+| pieces of the plant without order | 69 against 610 |
+| verdict of the printout | gate FAILED |
 
-**Unittest** (`unit_test_run.txt`, před opravou `unit_test_run_before_repair.txt`; 3 starty na plant, stabilní = nejhorší start ≥ 0,9): stabilních 15 z 22 (před opravou 2 z 22); příznivé 5 z 5, přísné 2 z 2, jiné programy 3 z 3, platné programu brány 5 z 10; ostatní `search` 2, `limit` 2, `ceiling` 3. Je to test lamače, o rukopisu neříká nic.
+**Unit test** (`unit_test_run.txt`, before the repair `unit_test_run_before_repair.txt`; 3 starts per plant, stable = worst start ≥ 0.9): stable 15 of 22 (before the repair 2 of 22); favourable 5 of 5, strict 2 of 2, other programs 3 of 3, valid ones of the program of the gate 5 of 10; others `search` 2, `limit` 2, `ceiling` 3. It is a test of the cracker, it says nothing about the manuscript.
 
-**Meze.** Pořadí mezi dvojčaty (programy, které na plantu píšou skoro stejné kusy) je rozptyl: na témž kole bylo jednou 1., jednou 2. podle semene (`gate_run_wheel_s*.txt`, neverzované). `any` má po opravě nafouklý gain_order (klíč jen přes `pairs`), kandidáta nedává. Rukopis se tu neměřil. Proto se před poolem neptá „je pravý program první“, ale „je zasazený text čitelně v tom, co lamač ukáže“ (`practical.py`).
+**Limits.** The order among twins (programs that write almost the same pieces on the plant) is variance: on the same wheel it was once 1st, once 2nd depending on the seed (`gate_run_wheel_s*.txt`, not versioned). `any` has an inflated gain_order after the repair (key only over `pairs`), it does not give a candidate. The manuscript was not measured here. Hence before the pool the question is not "is the true program first" but "is the planted text legible in what the cracker shows" (`practical.py`).
 
-**Soubory.** `gate_run_after_repair.txt` (brána po opravě), `unit_test_run.txt`, `unit_test_run_before_repair.txt`, `gate_run.txt` (brána před opravou rovnáku, starý prostor 1 388 programů), `gate_cheap_stages.json`. Skript `scripts/bruteforcers/short_programs/gate.py`, `unit_test.py`. Program: [README lamače](../../../scripts/bruteforcers/short_programs/README.md).
+**Files.** `gate_run_after_repair.txt` (gate after the repair), `unit_test_run.txt`, `unit_test_run_before_repair.txt`, `gate_run.txt` (gate before the repair of the straightener, old space of 1,388 programs), `gate_cheap_stages.json`. Script `scripts/bruteforcers/short_programs/gate.py`, `unit_test.py`. Program: [README of the cracker](../../../scripts/bruteforcers/short_programs/README.md).

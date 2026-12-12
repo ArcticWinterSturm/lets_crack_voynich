@@ -3,59 +3,59 @@
 ```toml
 jmeno = "ei_wave2"
 datum = 2026-11-03
-co = "Krok e/i se stavem po odstavci (`opposite`, `i+1`, `i-1`, `e+1`) zapojený do lamače krátkých programů; praktický test před zapojením a po něm, rezerva, cena; vlna 2 nad f58r (`opposite`, `i+1`, `i-1`) jako job soubory s vlastní registrací a floorem."
-otazka = "Najde lamač zasazený program s krokem e/i po odstavci čitelně na obrazovce, když krok zná, a kolik stojí vlna 2 nad f58r?"
-mira = "Čitelně = až na duplikáty >= 0,85 a přesně >= 0,70 zapsaných písmen, slova v pořadí (práh z practical.py). Rezerva = V pravého klíče minus V nalezeného, týž čtenář. Cena = sekundy na program na jednom jádře x86, jedno vlákno."
-nula = "Rezerva: kusy rozdané mezi slova stejným čtenářem. Vlna sama: nuly scoring.py (dealt, words, atoms), stejný program, stejný kód."
-kontrola = "Toto je kontrola nástroje: 17 plantů practical.py --wave 2 (10 s krokem, 1 bez losu, 6 bez kroku) ve tvaru f58r, latina vynechaná z modelů, bez chyb písaře; před zapojením (--search none) a po něm. O rukopisu neříká nic."
+co = "The e/i step with a state per paragraph (`opposite`, `i+1`, `i-1`, `e+1`) wired into the cracker of short programs; practical test before and after the wiring, reserve, cost; wave 2 over f58r (`opposite`, `i+1`, `i-1`) as job files with their own registration and floor."
+otazka = "Does the cracker find a planted program with an e/i step per paragraph legibly on the screen when it knows the step, and how much does wave 2 over f58r cost?"
+mira = "Legibly = except for duplicates >= 0.85 and exactly >= 0.70 of the written letters, words in order (threshold from practical.py). Reserve = V of the true key minus V of the found one, the same reader. Cost = seconds per program on one x86 core, one thread."
+nula = "Reserve: pieces dealt among the words by the same reader. The wave itself: nulls of scoring.py (dealt, words, atoms), the same program, the same code."
+kontrola = "This is a check of the tool: 17 plants of practical.py --wave 2 (10 with a step, 1 without a draw, 6 without a step) in the shape of f58r, Latin left out of the models, without scribe errors; before the wiring (--search none) and after it. It says nothing about the manuscript."
 skript = "scripts/bruteforcers/short_programs/short_programs_ei.py"
 commit = "ab525d81"
 verdikt = "platí"
-vysledek = "S krokem je zasazený program čitelně na 1. místě 10 z 10, bez zapojení kroku 3 z 10; planty bez kroku 5 z 6 na 1. místě před i po. Rezerva: nalezený klíč čitelný při čtení bez kroku 2 z 8, s variantami jako volnou volbou 7 z 8, se stavem po odstavci 8 z 8. Vlna 2 (`opposite`, `i+1`, `i-1`): 140 úloh, ~141 jádro-hodin podle měřených úloh (vzorek ceny říkal ~101), připravená, nezařazená."
+vysledek = "With the step the planted program is legible in 1st place 10 of 10, without the wiring of the step 3 of 10; plants without a step 5 of 6 in 1st place before and after. Reserve: the found key legible when read without the step 2 of 8, with variants as a free choice 7 of 8, with a state per paragraph 8 of 8. Wave 2 (`opposite`, `i+1`, `i-1`): 140 jobs, ~141 core-hours by the measured jobs (the cost sample said ~101), prepared, not scheduled."
 fakta = ["I267"]
 soubory = ["practical_before_run.txt", "practical_before_rows.jsonl", "practical_after_run.txt", "practical_after_rows.jsonl", "practical_probe_run.txt", "practical_probe_rows.jsonl", "reserve_ei_run.txt", "reserve_ei_weak_run.txt", "wave_cost_run.txt", "trial/w2fix_ip1_0000.log", "trial/w2cut_ip1_0000.log", "trial/w2step_opp_0000.log", "trial/floor_trial_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (agentka blind_v2, 3. 11. 2026)"
+vyplneno = "by hand (agent blind_v2, 3 Nov 2026)"
 ```
 
-**Co se dělalo.** Krok e/i (`scripts/bruteforcers/short_programs/ei_step.py`) mění opsaný kus podle stavu: `opposite` = položka naproti přes střed, `i+1` / `i-1` = běh `i` po `a` o jedno delší / kratší, `e+1` / `e-1` totéž pro poslední běh `e`. Ve vlně 2 je jen hodina odstavce: stav se volí na začátku odstavce jako jeho nastavení, takže program s krokem je kniha s nastaveními dvakrát, jednou opsanými a jednou variovanými (`ei_step.ParaProgram`, jméno `<program>~<varianta>@para`). Čtenář, rovnák, kaskáda i plant ji berou jako obyčejnou knihu; `cascade.py` ani `straighten.py` se neměnily. Varianta, která knize nemění žádnou buňku, kterou opis píše, se nevypisuje: ten program je ve vlně 1.
+**What was done.** The e/i step (`scripts/bruteforcers/short_programs/ei_step.py`) changes a copied piece by a state: `opposite` = the item opposite across the centre, `i+1` / `i-1` = the run of `i` after `a` one longer / shorter, `e+1` / `e-1` the same for the last run of `e`. In wave 2 there is only the clock of the paragraph: the state is chosen at the beginning of a paragraph as its setting, so a program with a step is a book with settings twice, once copied and once varied (`ei_step.ParaProgram`, name `<program>~<variant>@para`). The reader, the straightener, the cascade and the plant take it as an ordinary book; `cascade.py` and `straighten.py` were not changed. A variant that changes no cell of the book that the copy writes is not listed: that program is in wave 1.
 
-**Praktický test** (`practical.py --wave 2`, jedna obrazovka přes všechny rodiny vlny 2 seřazená podle V; „před“ = hledání bez variant, `--search none`):
+**Practical test** (`practical.py --wave 2`, one screen across all families of wave 2 ordered by V; "before" = search without variants, `--search none`):
 
-| plant | před: čitelně na 1. místě | po: čitelně na 1. místě |
+| plant | before: legibly in 1st place | after: legibly in 1st place |
 |---|---|---|
-| s krokem (`opposite` 3, `i+1` 4, `i-1` 2, `e+1` 1; pevný kvadrant, cesta, pevný řez) | 3 z 10 | 10 z 10 |
-| `opposite` na pevném řezu | bez losu | bez losu |
-| bez kroku (pevný kvadrant, cesta, řez) | 5 z 6 | 5 z 6 |
+| with a step (`opposite` 3, `i+1` 4, `i-1` 2, `e+1` 1; fixed quadrant, path, fixed cut) | 3 of 10 | 10 of 10 |
+| `opposite` on a fixed cut | without a draw | without a draw |
+| without a step (fixed quadrant, path, cut) | 5 of 6 | 5 of 6 |
 
-Plné čtení pravého programu je čitelné ve všech 10 i před zapojením (obrazovka testu je kaskáda, plné čtení dostanou jen 2 nejlepší podle rychlého; skutečná vlna čte naplno každý program, který projde filtrem).
+The full reading of the true program is legible in all 10 even before the wiring (the screen of the test is a cascade, only the 2 best by the quick one get the full reading; the real wave reads in full every program that passes the filter).
 
-**Rezerva** (`reserve.py ei`, 8 plantů s krokem: 4 varianty × 2 semena; čtenář `copy` = program bez kroku, `free` = varianty jako volná volba místa v každé buňce, `para` = stav po odstavci): nalezený klíč čitelný 2 z 8 / 7 z 8 / 8 z 8. Na 8 plantech bez kroku dává `para` tatáž čísla jako `copy`, až na `i-1` se semenem 1 (nalezený klíč o 3 bity jinde, čitelný v obou). `reserve_ei_weak_run.txt` je dřívější běh téhož na slabších programech plantu (pravý klíč při čtení `copy` vrátí 0,38 / 0,20), hlavní je `reserve_ei_run.txt`.
+**Reserve** (`reserve.py ei`, 8 plants with a step: 4 variants × 2 seeds; reader `copy` = program without a step, `free` = variants as a free choice of place in every cell, `para` = state per paragraph): the found key legible 2 of 8 / 7 of 8 / 8 of 8. On 8 plants without a step `para` gives the same numbers as `copy`, except `i-1` with seed 1 (the found key 3 bits elsewhere, legible in both). `reserve_ei_weak_run.txt` is an earlier run of the same on weaker programs of the plant (the true key returns 0.38 / 0.20 when read with `copy`), the main one is `reserve_ei_run.txt`.
 
-**Vlna 2** (controller 3. 11.: `opposite` a `i±1` po odstavci; `e+1`, `e-1` zatím ne). Na f58r, jeho čtení, P-A, mezera `letter`, filtr nesmyslů. Vstupní bod `short_programs_ei.py` má vlastní registraci (sha sebe a `scoring.score_program`); `short_programs.py`, jeho registrace (`d38092bb…`, v `main` i v této větvi stejná) a floor vlny 1 se neměnily. Seznam programů je zabalený v `scripts/short_programs_w2.json` (všech pět variant), úloha bere prokládaně každý N-tý program své rodiny (`--part k --parts N`).
+**Wave 2** (controller 3 Nov: `opposite` and `i±1` per paragraph; `e+1`, `e-1` not yet). On f58r, his reading, P-A, gap `letter`, nonsense filter. The entry point `short_programs_ei.py` has its own registration (sha of itself and `scoring.score_program`); `short_programs.py`, its registration (`d38092bb…`, the same in `main` and in this branch) and the floor of wave 1 were not changed. The list of programs is packed in `scripts/short_programs_w2.json` (all five variants), a job takes every N-th program of its family in an interleaved way (`--part k --parts N`).
 
-| rodina | jméno úlohy | `opposite` | `i+1` | `i-1` |
+| family | job name | `opposite` | `i+1` | `i-1` |
 |---|---|---|---|---|
-| pevný kvadrant, celé položky | `short_programs_w2fix_<v>_NNNN` | 422 programů, 2 úlohy, 2,1 h | 642, 2, 2,2 h | 445, 1, 0,8 h |
-| pevné řezy podle niti, pevný kvadrant | `short_programs_w2cut_<v>_NNNN` | 697, 13, 13,5 h | 1 522, 25, 25,0 h | 984, 17, 16,7 h |
-| cesty +1 / −1 / +2 po písmeni, slově, řádku | `short_programs_w2step_<v>_NNNN` | 2 394, 33, 33,2 h | 1 926, 8, 8,3 h | 1 494, 13, 13,2 h |
-| řízené cesty | `short_programs_w2drive_<v>_NNNN` | 1 330, 17, 17,1 h | 1 070, 5, 4,8 h | 830, 4, 4,0 h |
-| celkem | | 65,9 h | 40,3 h | 34,7 h |
+| fixed quadrant, whole items | `short_programs_w2fix_<v>_NNNN` | 422 programs, 2 jobs, 2.1 h | 642, 2, 2.2 h | 445, 1, 0.8 h |
+| fixed cuts by thread, fixed quadrant | `short_programs_w2cut_<v>_NNNN` | 697, 13, 13.5 h | 1,522, 25, 25.0 h | 984, 17, 16.7 h |
+| paths +1 / −1 / +2 per letter, word, line | `short_programs_w2step_<v>_NNNN` | 2,394, 33, 33.2 h | 1,926, 8, 8.3 h | 1,494, 13, 13.2 h |
+| driven paths | `short_programs_w2drive_<v>_NNNN` | 1,330, 17, 17.1 h | 1,070, 5, 4.8 h | 830, 4, 4.0 h |
+| total | | 65.9 h | 40.3 h | 34.7 h |
 
-Celkem 140 úloh, 140,9 jádro-hodin (x86, jedno vlákno). `<v>` = `opp`, `ip1`, `im1` (`ep1`, `em1` pro pozdější `e±1`, seznam je má). Job soubory `data/short_programs_w2fix_jobs.txt` (5 řádků), `w2cut` (55), `w2step` (54), `w2drive` (26).
+In total 140 jobs, 140.9 core-hours (x86, one thread). `<v>` = `opp`, `ip1`, `im1` (`ep1`, `em1` for the later `e±1`, the list has them). Job files `data/short_programs_w2fix_jobs.txt` (5 lines), `w2cut` (55), `w2step` (54), `w2drive` (26).
 
-**Úlohy** (měřené lokálně z job souborů, jedno vlákno, tři procesy souběžně na jednom stroji x86; čas = celá úloha se startem; dělení úloh bylo tehdy podle vzorku ceny):
+**Jobs** (measured locally from the job files, one thread, three processes concurrently on one x86 machine; time = the whole job with startup; the division of jobs was then by the cost sample):
 
-| úloha | programů | projde filtrem | plné čtení, průměr | na program | úloha | špička paměti |
+| job | programs | passes the filter | full reading, mean | per program | job | peak memory |
 |---|---|---|---|---|---|---|
-| `w2fix_ip1_0000` (1 ze 3) | 214 | 29 (0,136) | 85 s | 12,5 s | 2 683 s (0,75 h) | 193 MB |
-| `w2cut_ip1_0000` (1 z 20) | 77 | 52 (0,675) | 86 s | 58,3 s | 4 493 s (1,25 h) | 185 MB |
-| `w2step_opp_0000` (1 z 18) | 133 | 45 (0,338) | 142 s | 49,4 s | 6 578 s (1,83 h) | 169 MB |
+| `w2fix_ip1_0000` (1 of 3) | 214 | 29 (0.136) | 85 s | 12.5 s | 2,683 s (0.75 h) | 193 MB |
+| `w2cut_ip1_0000` (1 of 20) | 77 | 52 (0.675) | 86 s | 58.3 s | 4,493 s (1.25 h) | 185 MB |
+| `w2step_opp_0000` (1 of 18) | 133 | 45 (0.338) | 142 s | 49.4 s | 6,578 s (1.83 h) | 169 MB |
 
-Vzorek ceny (`wave_cost_run.txt`, 10 programů na rodinu) podcenil plné čtení (pevný 107 s, řezy 57 s, cesty 123 s) i podíl, který projde (`i±1` na pevném kvadrantu 0 z 10; levný stupeň přes celou rodinu: `i+1` 0,131, `i-1` 0,065; cesty `opposite` 0,20 proti 0,34). Tabulka sekund v `short_programs_ei.py` proto bere plné čtení z měřených úloh (řízené cesty 129 × 142 / 123 = 149 s) a podíly z měření, kde jsou, jinde ze vzorku; podle ní je 140 úloh místo 107.
+The cost sample (`wave_cost_run.txt`, 10 programs per family) underestimated the full reading (fixed 107 s, cuts 57 s, paths 123 s) and the share that passes (`i±1` on a fixed quadrant 0 of 10; the cheap stage over the whole family: `i+1` 0.131, `i-1` 0.065; paths `opposite` 0.20 against 0.34). The table of seconds in `short_programs_ei.py` therefore takes the full reading from the measured jobs (driven paths 129 × 142 / 123 = 149 s) and the shares from the measurement where there is one, elsewhere from the sample; by it there are 140 jobs instead of 107.
 
-**Floor** (`short_programs_ei_floor.py`): jako floor vlny 1 (pořadí podle V, ~50 nejlepších, latinka odstavce 1 nad slovy f58r v abecedě kola, přiřazení znak → písmeno, slova na `q-` pod každým, shozené programy po rodinách a důvodech, `--dropped-names` jménem); rodina = rodina vlny 1 + varianta (`walk by letter · opposite`, `quarter · unit · i+1`), u každého odstavce stav (`as copied` / varianta). Checkpoint jiné registrace odmítne (vlnu 1 taky). Ověřený na čerstvém zkušebním běhu 12 programů ze všech čtyř rodin (`trial/floor_trial_run.txt`): hodnota cesty přečtená floorem sedí se záznamem úlohy. Spuštění po doběhu vlny: `short_programs_ei_floor.py 'checkpoints/short_programs_w2*.json' --dropped-names --gate`.
+**Floor** (`short_programs_ei_floor.py`): like the floor of wave 1 (order by V, ~50 best, Latin text of paragraph 1 over the words of f58r in the wheel alphabet, assignment sign → letter, words in `q-` under each, dropped programs by families and reasons, `--dropped-names` by name); family = family of wave 1 + variant (`walk by letter · opposite`, `quarter · unit · i+1`), at every paragraph the state (`as copied` / variant). A checkpoint of another registration is refused (wave 1 too). Verified on a fresh trial run of 12 programs from all four families (`trial/floor_trial_run.txt`): the value of the path read by the floor agrees with the record of the job. Launch after the wave finishes: `short_programs_ei_floor.py 'checkpoints/short_programs_w2*.json' --dropped-names --gate`.
 
-**Meze.** Test nástroje, o rukopisu neříká nic. Planty bez chyb písaře; tolerance chyb písaře v lamači zapojená není (I261). Jen hodina odstavce; písmeno, slovo, řádek a kvadrant jako hodiny kroku nejsou ve vlně. Program s krokem, jehož nejlepší čtení nechá všechny odstavce `as copied`, je čtením svého programu bez kroku z vlny 1 (ve zkušebním běhu takové jsou). Podíly průchodu u neměřených rodin jsou ze vzorku 10, úlohy těch rodin můžou trvat dvakrát déle nebo kratší. `e±1` je v seznamu, v job souborech ne; `jobs --kind … --variations e+1,e-1` je přidá bez změny kódu, pod stejnou registrací.
+**Limits.** A test of the tool, it says nothing about the manuscript. Plants without scribe errors; the tolerance of scribe errors in the cracker is not wired in (I261). Only the clock of the paragraph; letter, word, line and quadrant as clocks of the step are not in the wave. A program with a step whose best reading leaves all paragraphs `as copied` is a reading of its program without a step from wave 1 (in the trial run there are such). The pass shares for unmeasured families are from a sample of 10, jobs of those families may take twice as long or shorter. `e±1` is in the list, not in the job files; `jobs --kind … --variations e+1,e-1` adds them without a change of code, under the same registration.
 
-**Soubory.** `practical_*` (test před / po, sonda), `reserve_ei*_run.txt`, `wave_cost_run.txt` (vzorek ceny), `trial/` (logy měřených úloh, zkušební běh floor a jeho checkpointy).
+**Files.** `practical_*` (test before / after, probe), `reserve_ei*_run.txt`, `wave_cost_run.txt` (cost sample), `trial/` (logs of the measured jobs, trial run of the floor and its checkpoints).
