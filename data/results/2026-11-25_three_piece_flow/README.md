@@ -3,39 +3,39 @@
 ```toml
 jmeno = "three_piece_flow"
 datum = 2026-11-25
-co = "Flow E: slovo ze tří kusů, všechny počítáním: začátek položky prstence 1 nebo 3 + jeden znak řady samotné + konec položky prstence 4. Celý postup (pisatel, čtenář) ve třech tvarech podle počtu písmen na slovo (E1, E2, E3), s prstem začátků pevným nebo zůstávajícím tam, kde minulé slovo skončilo"
-otazka = "Je prostřední kus slov f66r (po odříznutí začátku položky prstenců 1 / 3 a konce položky prstence 4) jeden znak řady, který text píše, častěji než na kole rozdaném `matched`? Vrátí flow E svou latinu, vypadá jeho výstup jako f66r a napíše řádky f66r z jednoho nastavení na řádek?"
-mira = "Zabiják: slova f66r rozebraná pravidlem čtenáře bez nastavení (nejdelší konec položky prstence 4, pak nejdelší začátek položky prstenců 1 / 3 ve zbytku), počet slov, kde zbude právě jeden znak z `o l d r k t s y e f p`. Vedle: slova řádku napsaná z jednoho nastavení (prstenec začátků a dva prsty, oba kusy do 17 znaků od prstu, písmena volná); back = podíl skupin písmen latiny, které pravidlo čtenáře vrátí; rysy zašifrované latiny ve tvaru f66r."
-nula = "Zabiják: kolo rozdané `matched` NAPŘÍČ prstenci 1, 3, 4 (`box.wheel.dealt_items`, pooled), 100 losů. Rozdání uvnitř prstence nechá každé položce její prstenec, tedy všechny začátky i konce, a rozbor se jím změnit nemůže. Řádky: 20 kol rozdaných uvnitř prstence a 20 napříč."
-kontrola = "`box.control`, registrace před měřením (sha256 pravidla ve výpisu), vyvracející podmínka zapsaná doslova. Zasazený text ve tvaru f66r: podíl 0,5 slov psaný flow E3 z nastavení losovaného na řádek, zbytek slova f66r rozdaná po stránce. PROŠLA: zasazený text nad rozdanými koly v 6 ze 6 (147 slov proti 117 ± 10, p 0,010 až 0,030), text psaný na rozdaném kole v 0 ze 3. Sonda před ostrým během jen na zasazených textech; první sonda, která by tiskla i rukopis, byla zastavená a její výstup nečtený."
-skript = "workbench/b0/2026-11-25_flow/flow_three.py; staví na flow_count.py (pásy, okna) a flow_common.py (kolo jako hodnota, rozdání)"
-commit = "viz git log"
+co = "Flow E: a word of three pieces, all by counting: beginning of an item of ring 1 or 3 + one sign of the row itself + ending of an item of ring 4. The whole procedure (writer, reader) in three shapes by the number of letters per word (E1, E2, E3), with the finger of beginnings fixed or staying where the previous word ended"
+otazka = "Is the middle piece of the words of f66r (after cutting off the beginning of an item of rings 1 / 3 and the ending of an item of ring 4) one sign of the row that the text writes more often than on a wheel dealt as `matched`? Does flow E return its Latin, does its output look like f66r, and does it write the lines of f66r from one setting per line?"
+mira = "Killer: words of f66r taken apart by the reader's rule without a setting (longest ending of an item of ring 4, then longest beginning of an item of rings 1 / 3 in the remainder), the number of words where exactly one sign of `o l d r k t s y e f p` remains. Next to it: words of a line written from one setting (ring of beginnings and two fingers, both pieces within 17 signs of the finger, letters free); back = share of groups of Latin letters that the reader's rule returns; features of the enciphered Latin in the shape of f66r."
+nula = "Killer: wheel dealt as `matched` ACROSS rings 1, 3, 4 (`box.wheel.dealt_items`, pooled), 100 draws. Dealing within a ring leaves each item its ring, so all beginnings and endings, and the analysis cannot be changed by it. Lines: 20 wheels dealt within the ring and 20 across."
+kontrola = "`box.control`, registration before measuring (sha256 of the rule in the output), refuting condition written verbatim. Planted text in the shape of f66r: share 0.5 of the words written by flow E3 from a setting drawn per line, the rest words of f66r dealt across the page. PASSED: the planted text above the dealt wheels in 6 of 6 (147 words against 117 ± 10, p 0.010 to 0.030), text written on a dealt wheel in 0 of 3. A probe before the live run only on planted texts; the first probe, which would also have printed the manuscript, was stopped and its output not read."
+skript = "workbench/b0/2026-11-25_flow/flow_three.py; builds on flow_count.py (bands, windows) and flow_common.py (wheel as a value, dealing)"
+commit = "see git log"
 verdikt = "Ne (kontrola prošla, síla 1,00): prostřední kus není znak řady častěji než na rozdaném kole. Flow E navíc nevypadá jako kniha a tolik slov f66r jako on napíše i rozdané kolo."
-vysledek = "Jeden psaný znak řady uprostřed: f66r 55 slov z 289, kolo rozdané napříč prstenci 58,3 ± 10,1 (p 0,69). Dva kusy bez prostředku 107 (rozdané 83,8 ± 18,0), běh jednoho znaku 4, jiný prostředek 115, bez začátku 3, bez konce 5. Řádky f66r z jednoho nastavení: 93 / 80 / 57 z 289 (řádek / blok / stránka), rozdané uvnitř prstence 96,3 (p 0,76), napříč 86,3 (p 0,29). back: E3 medián 0,737, max 0,966; E2 a E1 max 1,000. Zašifrovaná latina: slovem knihy 0,04 až 0,20, znak, který text nepíše, v 0,39 až 0,48 slov, délka 7,7 až 8,3 proti 5,39."
+vysledek = "One written sign of the row in the middle: f66r 55 words of 289, wheel dealt across rings 58.3 ± 10.1 (p 0.69). Two pieces without a middle 107 (dealt 83.8 ± 18.0), run of one sign 4, other middle 115, without beginning 3, without ending 5. Lines of f66r from one setting: 93 / 80 / 57 of 289 (line / block / page), dealt within the ring 96.3 (p 0.76), across 86.3 (p 0.29). back: E3 median 0.737, max 0.966; E2 and E1 max 1.000. Enciphered Latin: book words 0.04 to 0.20, a sign that the text does not write in 0.39 to 0.48 of the words, length 7.7 to 8.3 against 5.39."
 fakta = ["I403"]
 soubory = ["three_run.txt"]
 data_v_gitu = true
-vyplneno = "stavitelka (worktree flow_1125), 25. 11. 2026"
+vyplneno = "builder (worktree flow_1125), 25 Nov 2026"
 ```
 
-**Odkud to je.** Flow E je hypotéza agentek z lomu flow A až D ([thread_beak_flow](../2026-11-25_thread_beak_flow/README.md)), ne jeho slova. Opírá se o dvě jeho věty z 25. 11. 2026 (chat agentky kola): „mozna mas nejaky specificky vystupni slova, takze z qokaru opisujes qo nebo qok obcas vickrat, protoze po kruhu 1 neskaces nahodne“ a o předpoklad, že slovo nese dvě až čtyři písmena (podle zadání agentky kola; doslovné znění jsem neviděla).
+**Where this comes from.** Flow E is a hypothesis of the agents from the break of flows A to D ([thread_beak_flow](../2026-11-25_thread_beak_flow/README.md)), not his words. It relies on two sentences of his from 25 Nov 2026 (chat of the wheel agent): "mozna mas nejaky specificky vystupni slova, takze z qokaru opisujes qo nebo qok obcas vickrat, protoze po kruhu 1 neskaces nahodne" and on the assumption that a word carries two to four letters (according to the brief of the wheel agent; I did not see the literal wording).
 
-## Flow E jako celý postup
+## Flow E as a whole procedure
 
-- **a) vstup.** Písmeno je číslo svého znaku v řadě, 0 až 16. Řada je počítadlo, nic se podle ní nezarovnává.
-- **b) mezi.** Na každém kruhu prst na značce; počítá se po znacích kruhu od prstu. Tvar `moving`: prst začátků zůstane tam, kde začátek minulého slova skončil.
-- **c) co opsat.** Slovo = začátek (položka prstence 1 nebo 3 po odpočítaný znak) + prostředek (znak řady s tím číslem) + konec (položka prstence 4 od odpočítaného znaku). E3: tři písmena na slovo, každý kus jedno. E2: první písmeno začátek, druhé prostředek i konec. E1: jedno písmeno všechny tři kusy.
-- **d) zpět.** Čtenář odřízne nejdelší konec položky prstence 4 mezi 17 od prstu, pak nejdelší začátek položky mezi 17 od druhého prstu; zbytek je znak řady.
-- **e) f66r.** Nastavení řádku je prstenec začátků a dva prsty.
+- **a) entry.** The letter is the number of its sign in the row, 0 to 16. The row is a counter, nothing is aligned by it.
+- **b) between.** On each circle a finger on the mark; counting goes by signs of the circle from the finger. Shape `moving`: the finger of beginnings stays where the beginning of the previous word ended.
+- **c) what to copy.** Word = beginning (item of ring 1 or 3 up to the counted-off sign) + middle (the sign of the row with that number) + ending (item of ring 4 from the counted-off sign). E3: three letters per word, one for each piece. E2: the first letter the beginning, the second the middle and the ending. E1: one letter all three pieces.
+- **d) back.** The reader cuts off the longest ending of an item of ring 4 among the 17 from the finger, then the longest beginning of an item among the 17 from the second finger; the remainder is a sign of the row.
+- **e) f66r.** The setting of a line is the ring of beginnings and two fingers.
 
-Překreslení se flow E netýká: bere jen pořadí položek a jejich znaky.
+Redrawing does not concern flow E: it takes only the order of the items and their signs.
 
-## Ukázka
+## Example
 
-Nejlepší nastavení E3 (nejvíc zpět × slova knihy): **prst začátků na `t` v `tchor` prstence 3, prst prstence 4 na značce `y`**. Sedmnáct začátků `t tch tcho tchor sh k ke ked kedar d dal 172 d daiin aiin o ot`, sedmnáct konců `y d as s teodar eodar odar dar ar otodal todal odal dal al sheky eky ky`.
+The best setting of E3 (most back × book words): **finger of beginnings on `t` in `tchor` of ring 3, finger of ring 4 on the mark `y`**. Seventeen beginnings `t tch tcho tchor sh k ke ked kedar d dal 172 d daiin aiin o ot`, seventeen endings `y d as s teodar eodar odar dar ar otodal todal odal dal al sheky eky ky`.
 
 ```
-f66r                                                 flow E3, prst začátků pevný
+f66r                                                 flow E3, finger of beginnings fixed
 pdaiin oteedy opchedy chap chefchy shddy ypches …    otfeky o@171;y @172;yeky ot@169;var aiinyteodar dal@172;otodal …
 sair shekey qokeedar okal okedy qokeedy qokal …      kedar@172;sheky @172;otodal daloodal tchofy @172;@170;odal shyeky …
 ykshedy chady cthdy qokees cheeo okchody …           d@170;sheky dxdar kedardky dalsteodar tchokteodar dty @172;dar …
@@ -44,84 +44,84 @@ qokeeody qokeody qokeody qokar sheky qokeeody …      @172;vas tchvodal shydal 
 ykeeody choekeey okeody chekeody qokeey dyky …       drar aiinvas otss ottal tdar dsteodar @172;feodar kedarrteodar
 ```
 
-`@169;v`, `@170;`, `@171;`, `@172;` jsou číslované znaky řady. Výstup jako kniha nevypadá.
+`@169;v`, `@170;`, `@171;`, `@172;` are numbered signs of the row. The output does not look like the book.
 
-## 1. Zabiják (`three_run.txt`)
+## 1. Killer (`three_run.txt`)
 
-Slova f66r rozebraná pravidlem čtenáře bez nastavení:
+Words of f66r taken apart by the reader's rule without a setting:
 
-| co zbude uprostřed | f66r | kolo rozdané napříč prstenci (100 losů) |
+| what remains in the middle | f66r | wheel dealt across rings (100 draws) |
 |---|---|---|
-| nic (dva kusy) | 107 | 83,8 ± 18,0 |
-| **jeden psaný znak řady** | **55** | **58,3 ± 10,1** (p 0,69) |
-| běh jednoho psaného znaku (`ee`) | 4 | 3,1 ± 0,9 |
-| jiný prostředek | 115 | 125,1 ± 12,6 |
-| bez začátku položky | 3 | 6,6 ± 8,0 |
-| bez konce položky | 5 | 12,1 ± 9,2 |
+| nothing (two pieces) | 107 | 83.8 ± 18.0 |
+| **one written sign of the row** | **55** | **58.3 ± 10.1** (p 0.69) |
+| run of one written sign (`ee`) | 4 | 3.1 ± 0.9 |
+| other middle | 115 | 125.1 ± 12.6 |
+| without beginning of an item | 3 | 6.6 ± 8.0 |
+| without ending of an item | 5 | 12.1 ± 9.2 |
 
-- **Jeden znak řady uprostřed má 55 slov, rozdané kolo jich dá 58.** Kontrola prošla (zasazený text 147 proti 117), síla 1,00: ne.
-- Z těch 55 je prostředek `o` u 27 (`she·o·l`, `d·o·r`, `che·o·r`: konec je jednoznaková značka `l` nebo `r`), `e` u 11, `k` 5, `d` 4, `t` 3, `l` 2, `p` 1, `y` 1.
-- **Běh `ee` mají jen čtyři slova**: `qok·ee·dar`, `qok·ee·dy`, `qok·ee·s`, `qok·ee·y`. `-edy` vzniká skoro vždy jako začátek končící na `e` + `dy` (`oke·dy`, `che·dy`, `she·dy`), ne jako `e` z řady.
-- **Jiný prostředek (115 slov)** je nejčastěji `che` (9), `ch` (6), `cth` (5), `ai`, `sh`, `aii`, `she` (po 4), `te`, `ol`, `al` (po 3). Roztříděno: 33 jsou začátek položky prstence 3 (`che`, `ch`, `sh`, `she`, `ke`, `te`, `ot`), 15 lavice s vysokým znakem, 18 jiný kus s `ch` nebo `sh`, 8 konec položky prstence 3, 5 začátek položky prstence 1, 36 ostatní. Tohle roztřídění je popis bez nuly.
+- **One sign of the row in the middle has 55 words, the dealt wheel gives 58.** The check passed (planted text 147 against 117), strength 1.00: ne.
+- Of those 55 the middle is `o` in 27 (`she·o·l`, `d·o·r`, `che·o·r`: the ending is the one-sign mark `l` or `r`), `e` in 11, `k` 5, `d` 4, `t` 3, `l` 2, `p` 1, `y` 1.
+- **Only four words have the run `ee`**: `qok·ee·dar`, `qok·ee·dy`, `qok·ee·s`, `qok·ee·y`. `-edy` arises almost always as a beginning ending in `e` + `dy` (`oke·dy`, `che·dy`, `she·dy`), not as an `e` from the row.
+- **Other middle (115 words)** is most often `che` (9), `ch` (6), `cth` (5), `ai`, `sh`, `aii`, `she` (4 each), `te`, `ol`, `al` (3 each). Sorted: 33 are the beginning of an item of ring 3 (`che`, `ch`, `sh`, `she`, `ke`, `te`, `ot`), 15 bench gallows, 18 another piece with `ch` or `sh`, 8 the ending of an item of ring 3, 5 the beginning of an item of ring 1, 36 others. This sorting is a description without a null.
 
-## 2. Jednoznačnost zpět
+## 2. Unambiguity back
 
-Prsty zkoušené: každý začátek položky prstenců 1 a 3 × pět značek prstence 4 s nejvíc různými konci (410 nastavení), klíč popořadě.
+Fingers tried: every beginning of an item of rings 1 and 3 × five marks of ring 4 with the most different endings (410 settings), key in order.
 
-| tvar | medián | max | nad 0,95 |
+| shape | median | max | above 0.95 |
 |---|---|---|---|
-| E3 | 0,737 | 0,966 | 45 |
-| E2 | 0,745 | 1,000 | 40 |
-| E1 | 0,740 | 1,000 | 40 |
+| E3 | 0.737 | 0.966 | 45 |
+| E2 | 0.745 | 1.000 | 40 |
+| E1 | 0.740 | 1.000 | 40 |
 
-Padá tam, kde stojí kus v okně dvakrát (`o`, `d`, `l`, `s`, `y` jako jednoznakové položky) a kde nejdelší konec ukousne prostřední znak nebo konec začátku (`…d` + `ar` proti `dar`). S prstem, který se hýbe, na textu 0,79 proti 0,86.
+It fails where a piece stands twice in the window (`o`, `d`, `l`, `s`, `y` as one-sign items) and where the longest ending bites off the middle sign or the end of the beginning (`…d` + `ar` against `dar`). With a finger that moves, on text 0.79 against 0.86.
 
-## 3. Vypadá výstup jako kniha
+## 3. Does the output look like the book
 
-| text | různých slov | slova knihy | soused o znak | `-edy` | `-eody` | délka | `ch-` | `sh-` | se znakem, který text nepíše |
+| text | distinct words | book words | neighbour by one sign | `-edy` | `-eody` | length | `ch-` | `sh-` | with a sign the text does not write |
 |---|---|---|---|---|---|---|---|---|---|
-| f66r | 224 | 1,000 | 0,023 | 0,145 | 0,073 | 5,39 | 0,152 | 0,176 | 0,014 |
-| E3, prst pevný | 223 | 0,069 | 0,016 | 0,000 | 0,000 | 8,07 | 0,000 | 0,100 | 0,481 |
-| E3, prst se hýbe | 284 | 0,048 | 0,000 | 0,000 | 0,000 | 8,17 | 0,090 | 0,055 | 0,464 |
-| E2, prst pevný | 101 | 0,111 | 0,000 | 0,000 | 0,000 | 7,70 | 0,000 | 0,183 | 0,408 |
-| E2, prst se hýbe | 227 | 0,035 | 0,004 | 0,000 | 0,000 | 8,01 | 0,090 | 0,052 | 0,436 |
-| E1, prst pevný | 17 | 0,201 | 0,000 | 0,000 | 0,000 | 8,27 | 0,000 | 0,000 | 0,391 |
-| E1, prst se hýbe | 226 | 0,038 | 0,000 | 0,000 | 0,000 | 7,91 | 0,000 | 0,066 | 0,405 |
+| f66r | 224 | 1.000 | 0.023 | 0.145 | 0.073 | 5.39 | 0.152 | 0.176 | 0.014 |
+| E3, finger fixed | 223 | 0.069 | 0.016 | 0.000 | 0.000 | 8.07 | 0.000 | 0.100 | 0.481 |
+| E3, finger moves | 284 | 0.048 | 0.000 | 0.000 | 0.000 | 8.17 | 0.090 | 0.055 | 0.464 |
+| E2, finger fixed | 101 | 0.111 | 0.000 | 0.000 | 0.000 | 7.70 | 0.000 | 0.183 | 0.408 |
+| E2, finger moves | 227 | 0.035 | 0.004 | 0.000 | 0.000 | 8.01 | 0.090 | 0.052 | 0.436 |
+| E1, finger fixed | 17 | 0.201 | 0.000 | 0.000 | 0.000 | 8.27 | 0.000 | 0.000 | 0.391 |
+| E1, finger moves | 226 | 0.038 | 0.000 | 0.000 | 0.000 | 7.91 | 0.000 | 0.066 | 0.405 |
 
-- **Počet různých slov sedí** (223 až 284 proti 224), jakmile je na slovo víc písmen nebo se prst hýbe. Nic dalšího nesedí.
-- **Řada jako prostředek píše znaky, které text nepíše**: sedm ze 17 znaků řady (`v`, `x`, `m`, 169, 170, 171, 172) text skoro nemá, a flow E je klade do 0,39 až 0,48 slov.
-- **Žádné `-edy`, žádné `-eody`, žádné žvatlání**; slova o polovinu delší než v knize.
+- **The number of distinct words fits** (223 to 284 against 224) as soon as there are more letters per word or the finger moves. Nothing else fits.
+- **The row as the middle writes signs that the text does not write**: seven of the 17 signs of the row (`v`, `x`, `m`, 169, 170, 171, 172) the text hardly has, and flow E puts them in 0.39 to 0.48 of the words.
+- **No `-edy`, no `-eody`, no babble**; words half as long again as in the book.
 
-## 4. Řádky f66r z jednoho nastavení
+## 4. Lines of f66r from one setting
 
-93 slov z 289 s nastavením na řádek, 80 na blok, 57 na stránku. Kolo rozdané uvnitř prstence 96,3 (p 0,76), napříč 86,3 (p 0,29). Prostřední znak přidal proti flow D 12 slov (81 → 93) a rozdanému kolu 17 (79,2 → 96,3).
+93 words of 289 with a setting per line, 80 per block, 57 per page. Wheel dealt within the ring 96.3 (p 0.76), across 86.3 (p 0.29). The middle sign added 12 words against flow D (81 → 93) and 17 against the dealt wheel (79.2 → 96.3).
 
-Řádek 5 (`f66r.54`) 7 z 8 (chybí `kodary`): prstenec 1 od `daram`, prstenec 4 od `d` v `teodar`. Slova se tu počítají jako začátek + znak + konec (například `qok·e·eody`), tedy jinak než v rozboru bez nastavení, který je bere jako dva kusy (`qok··eeody`). Značka `teodar` od `d` se vrací na řádcích 4, 5, 12, 16, 18, 23, 27.
+Line 5 (`f66r.54`) 7 of 8 (`kodary` is missing): ring 1 from `daram`, ring 4 from `d` in `teodar`. The words are counted here as beginning + sign + ending (for example `qok·e·eody`), so differently from the analysis without a setting, which takes them as two pieces (`qok··eeody`). The mark `teodar` from `d` returns on lines 4, 5, 12, 16, 18, 23, 27.
 
-## `ch-`, `sh-` a lavice
+## `ch-`, `sh-` and the bench
 
-- **`ch-` a `sh-` na začátku flow E píše**, když je prstenec začátků 3 (`ch`, `che`, `ched`, `chet` z `chedaiin` a `chety`; `sh`, `she` z `shes`) nebo 1 (`sh`, `she`, `shk` z `sh`, `sher`, `shkeal`). Z 44 slov f66r na `ch-` se rozebere jako dva kusy 19, s jedním znakem řady 7; z 51 na `sh-` 19 a 13.
-- **`ch` a `sh` uprostřed slova nepíše** (`ok·ch·ody`, `qok·sh·d`, `op·che·dy`, `qo·che·ky`): to je 33 + 18 slov z „jiného prostředku“. Nejmenší oprava: prostřední kus není znak řady, ale **začátek položky prstence 3** (`ch`, `che`, `sh`, `she`, `ke`, `te`, `ot`).
-- **Lavici s vysokým znakem nepíše nic** (15 + 3 slov): kolo ji nemá. Podle jeho vět ze 14. 11. je lavice nastavení nebo jiný disk; ve flow by byla pokynem (přepni prstenec, posuň prst), ne opsaným kusem. Nezkoušeno.
+- **Flow E writes `ch-` and `sh-` at the beginning** when the ring of beginnings is 3 (`ch`, `che`, `ched`, `chet` from `chedaiin` and `chety`; `sh`, `she` from `shes`) or 1 (`sh`, `she`, `shk` from `sh`, `sher`, `shkeal`). Of the 44 words of f66r in `ch-`, 19 come apart as two pieces, 7 with one sign of the row; of the 51 in `sh-`, 19 and 13.
+- **It does not write `ch` and `sh` in the middle of a word** (`ok·ch·ody`, `qok·sh·d`, `op·che·dy`, `qo·che·ky`): that is 33 + 18 words of the "other middle". The smallest correction: the middle piece is not a sign of the row but the **beginning of an item of ring 3** (`ch`, `che`, `sh`, `she`, `ke`, `te`, `ot`).
+- **Nothing writes the bench gallows** (15 + 3 words): the wheel does not have them. According to his sentences from 14 Nov, the bench is a setting or another disc; in the flow it would be an instruction (switch the ring, move the finger), not a copied piece. Not tried.
 
-## Nový celý flow z lomu (naše hypotéza, nepostavený)
+## A new whole flow from the break (our hypothesis, not built)
 
-Lom: prostředek slova není z řady. Co uprostřed skutečně stojí, je nejčastěji nic (107 slov), a když něco, tak kus položky prstence 3. Kusy slova jdou po kruzích zvenčí dovnitř.
+The break: the middle of a word is not from the row. What really stands in the middle is most often nothing (107 words), and when something, then a piece of an item of ring 3. The pieces of a word go along the circles from outside in.
 
-- **a) vstup.** Písmeno je číslo 0 až 16 odečtené na řadě; řada se nikdy neopisuje.
-- **b) mezi.** Tři prsty, na prstencích 1, 3 a 4. Prst se po slově posune na místo, kde se četlo (jeho „po kruhu 1 neskáčeš náhodně“).
-- **c) co opsat.** Začátek položky prstence 1 + kus položky prstence 3 + konec položky prstence 4, každý počtem od svého prstu. Číslo 0 znamená „z tohohle kruhu nic“: tak vzniknou slova ze dvou kusů i z jednoho.
-- **d) zpět.** Čtenář odřízne konec podle prstence 4, začátek podle prstence 1, zbytek hledá na prstenci 3; každý kus dá číslo.
-- **e) f66r.** Slovo okraje a znak sloupce říkají, kde prsty stojí na začátku bloku a řádku.
+- **a) entry.** The letter is a number 0 to 16 read off the row; the row is never copied.
+- **b) between.** Three fingers, on rings 1, 3 and 4. After a word the finger moves to the place where it read (his "you do not jump randomly along circle 1").
+- **c) what to copy.** Beginning of an item of ring 1 + piece of an item of ring 3 + ending of an item of ring 4, each by a count from its own finger. The number 0 means "nothing from this circle": that is how words of two pieces and of one arise.
+- **d) back.** The reader cuts off the ending by ring 4, the beginning by ring 1, looks for the remainder on ring 3; each piece gives a number.
+- **e) f66r.** The margin word and the column sign say where the fingers stand at the beginning of a block and a line.
 
-Vyvrátilo by ho: prostřední kus slov f66r není kus položky prstence 3 častěji než na kole rozdaném napříč prstenci (týž rozbor, tatáž kontrola). Slabé místo předem: 107 slov ze dvou kusů chce číslo 0 u prostředního písmene ve třetině slov, a rozdané kolo dává dva kusy u 84 ± 18 slov, tedy skoro stejně.
+It would be refuted by: the middle piece of the words of f66r is not a piece of an item of ring 3 more often than on a wheel dealt across rings (the same analysis, the same check). A weak spot in advance: the 107 words of two pieces want the number 0 at the middle letter in a third of the words, and the dealt wheel gives two pieces in 84 ± 18 words, so almost the same.
 
-## Meze
+## Limits
 
-- Rozbor bez nastavení je chamtivý (nejdelší konec, pak nejdelší začátek); slovo s víc čteními bere to nejpříznivější.
-- Nula zabijáka je rozdání napříč prstenci, ne uvnitř prstence, protože to druhé rozbor změnit nemůže.
-- Řádky f66r: písmena volná, prst se v řádku nehýbe; 20 losů na nulu.
-- back jen pro klíč popořadě a 410 nastavení (konce z pěti značek prstence 4); skupiny písmen vážené součinem četností.
-- Roztřídění „jiného prostředku“ a počty u `ch-` / `sh-` jsou popis bez nuly.
-- Jeho čtení, `ch` a `sh` znaky kola, lavice s vysokým znakem mimo kolo.
-- Cena: asi 0,1 jádro-hodiny.
+- The analysis without a setting is greedy (longest ending, then longest beginning); a word with several readings takes the most favourable.
+- The killer's null is dealing across rings, not within a ring, because the latter cannot change the analysis.
+- Lines of f66r: letters free, the finger does not move within a line; 20 draws for the null.
+- back only for the key in order and 410 settings (endings from five marks of ring 4); groups of letters weighted by the product of frequencies.
+- The sorting of the "other middle" and the counts at `ch-` / `sh-` are a description without a null.
+- His reading, `ch` and `sh` signs of the wheel, bench gallows outside the wheel.
+- Cost: about 0.1 core-hours.

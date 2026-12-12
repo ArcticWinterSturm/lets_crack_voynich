@@ -3,35 +3,35 @@
 ```toml
 jmeno = "f57r_two_knobs"
 datum = 2026-12-04
-co = "První odstavec f57r má znak (běh `e` + (`o`) + `d`) u 15 slov ze 41 a všech 15 s `o`. Dvě čtení: odstavec je psaný jako jazyk A, nebo je to B, kde se pohnul jeden ze dvou knoflíků (hustota znaku; `o` ve znaku). Pohled bez verdiktu: slova obou odstavců f57r vedle počtů v A a v B, a oba podíly vedle sebe po složkách, rukou, stránkách a odstavcích."
-otazka = "Jsou slova prvního odstavce f57r běžná slova A, nebo v A skoro nejsou a jejich dvojčata bez `o` jsou běžná slova B? A je kombinace hustoty nad 0,25 a `o` nad 0,6 v knize jediná?"
-mira = "Znak z `paragraph_common.sign_of` (2026-12-04_odstavec_o). Hustota = slova se znakem / slova. Podíl `o` = slova se znakem a s `o` / slova se znakem. Počet slova v A a v B: celé slovo (jednotky prvního čtení), bez f57r. Dvojče: slovo, kterému se `o` posledního místa znaku vyjme, nebo vloží."
-nula = "Žádná."
-kontrola = "Žádná: nic se neregistruje a z žádného čísla se nedělá závěr."
-skript = "workbench/b0/2026-12-04_knofliky/two_knobs.py (části show a table); znak a odstavce z workbench/b0/2026-12-04_odstavec_o/paragraph_common.py"
-commit = "viz git log"
+co = "The first paragraph of f57r has the pattern (run of `e` + (`o`) + `d`) in 15 words of 41 and all 15 with `o`. Two readings: the paragraph is written as language A, or it is B in which one of two knobs moved (density of the pattern; `o` in the pattern). A view without a verdict: the words of both paragraphs of f57r next to the counts in A and in B, and both shares side by side by quires, hands, pages and paragraphs."
+otazka = "Are the words of the first paragraph of f57r ordinary words of A, or are they almost absent from A and their twins without `o` ordinary words of B? And is the combination of density above 0.25 and `o` above 0.6 the only one in the book?"
+mira = "The pattern from `paragraph_common.sign_of` (2026-12-04_odstavec_o). Density = words with the pattern / words. Share of `o` = words with the pattern and with `o` / words with the pattern. Count of a word in A and in B: the whole word (units of the first reading), without f57r. Twin: a word from which the `o` of the last place of the pattern is taken out, or into which it is inserted."
+nula = "None."
+kontrola = "None: nothing is registered and no number becomes a conclusion."
+skript = "workbench/b0/2026-12-04_knofliky/two_knobs.py (parts show and table); pattern and paragraphs from workbench/b0/2026-12-04_odstavec_o/paragraph_common.py"
+commit = "see git log"
 verdikt = "Bez verdiktu (pohled). Ukázka podporuje obě čtení zároveň a tím je nerozliší: slova prvního odstavce jsou v A (28 ze 41 je na tisíc slov častějších v A než v B) a jejich dvojčata bez `o` jsou běžná slova B (12 z 15). Kombinace není jediná: stejnou má odstavec f88v.15 až .20 v jazyce A (ruka 1) a těsněji f105r.14 až .16 v B (ruka 3)."
-vysledek = "A 11 321 slov, B bez f57r 23 092. První odstavec: 41 slov, častější v A 28, v B 6, nikde 7; z 15 slov se znakem častější v A 11, v B 1, nikde 3; dvojčata bez `o`: v B 12, nikde 3, v A žádné. Druhý odstavec: 46 slov, v A 12, v B 23, nikde 11. Oba podíly nahoře (hustota nad 0,25 a `o` nad 0,6) z 40 složek, 107 stránek a 242 odstavců: f57r.1 až .5 (0,37 a 1,00), f88v.15 až .20 (0,30 a 0,93; A), f105r.14 až .16 (0,29 a 0,67). Těsně pod: stránka f88v (0,19 a 0,88), f102v1.19 až .24 (0,24 a 1,00; A), f87r.1 až .10 (0,18 a 0,92; A), f85r1.11 až .16 (0,16 a 0,60)."
+vysledek = "A 11,321 words, B without f57r 23,092. First paragraph: 41 words, more frequent in A 28, in B 6, nowhere 7; of the 15 words with the pattern more frequent in A 11, in B 1, nowhere 3; twins without `o`: in B 12, nowhere 3, in A none. Second paragraph: 46 words, in A 12, in B 23, nowhere 11. Both shares up (density above 0.25 and `o` above 0.6) out of 40 quires, 107 pages and 242 paragraphs: f57r.1 to .5 (0.37 and 1.00), f88v.15 to .20 (0.30 and 0.93; A), f105r.14 to .16 (0.29 and 0.67). Close under: page f88v (0.19 and 0.88), f102v1.19 to .24 (0.24 and 1.00; A), f87r.1 to .10 (0.18 and 0.92; A), f85r1.11 to .16 (0.16 and 0.60)."
 fakta = ["I418"]
 soubory = ["show_run.txt", "table_run.txt"]
 data_v_gitu = true
-vyplneno = "stavitelka (worktree knofliky_1204), 4. 12. 2026"
+vyplneno = "builder (worktree knofliky_1204), 4 Dec 2026"
 ```
 
-> !! Pohled bez verdiktu. Nic tu není registrované, žádná nula, žádné p. f57r je stránka vybraná podle toho, co ukázala.
+> !! A view without a verdict. Nothing here is registered, no null, no p. f57r is a page chosen by what it showed.
 
-**Odkud to je.** [`2026-12-04_e_o_d_by_paragraph`](../2026-12-04_e_o_d_by_paragraph/README.md): první odstavec f57r (ř. 1 až 5) má znak u 15 slov ze 41 a všech 15 s `o`, druhý (ř. 6 až 11) 2 ze 17. V B má znak 22,7 % slov a `o` v něm 9 %; v A znak 2,8 % slov a `o` v něm 89 %. f57r je ze ZL.
+**Where this comes from.** [`2026-12-04_e_o_d_by_paragraph`](../2026-12-04_e_o_d_by_paragraph/README.md): the first paragraph of f57r (lines 1 to 5) has the pattern in 15 words of 41 and all 15 with `o`, the second (lines 6 to 11) 2 of 17. In B the pattern is in 22.7 % of words and `o` in it 9 %; in A the pattern in 2.8 % of words and `o` in it 89 %. f57r is from ZL.
 
-**Dvě čtení.**
+**Two readings.**
 
-- „Text A“: první odstavec je psaný jako jazyk A, jeho slova jsou běžná slova A.
-- „B s jedním knoflíkem“: dva knoflíky jdou od sebe (hustota `d` za `e`; `o` za `e`) a na f57r se mezi odstavci pohnul jen jeden. Slova prvního odstavce v A skoro nejsou a jejich dvojčata bez `o` jsou běžná slova B.
+- "Text A": the first paragraph is written as language A, its words are ordinary words of A.
+- "B with one knob": two knobs go apart (density of `d` after `e`; `o` after `e`) and on f57r only one moved between the paragraphs. The words of the first paragraph are almost absent from A and their twins without `o` are ordinary words of B.
 
-## (a) Ukázka (`show_run.txt`)
+## (a) Example (`show_run.txt`)
 
-Počty celých slov mimo f57r: **A 11 321 slov, B 23 092 slov**. Jeden výskyt je v A 0,088 na tisíc, v B 0,043 na tisíc; stejný počet v obou tedy znamená dvakrát častější v A. `[o]` = znak s `o`, `[-]` = znak bez `o`; dvojče je slovo s `o` vyjmutým (první odstavec) nebo vloženým (druhý). Poslední sloupec: kde je slovo častější na tisíc slov (dvojče v závorce).
+Counts of whole words outside f57r: **A 11,321 words, B 23,092 words**. One occurrence is 0.088 per thousand in A, 0.043 per thousand in B; the same count in both therefore means twice as frequent in A. `[o]` = pattern with `o`, `[-]` = pattern without `o`; the twin is a word with `o` taken out (first paragraph) or inserted (second). Last column: where the word is more frequent per thousand words (twin in brackets).
 
-První odstavec, f57r.1 až .5 (41 slov, 15 se znakem, všech 15 s `o`):
+First paragraph, f57r.1 to .5 (41 words, 15 with the pattern, all 15 with `o`):
 
 ```
 řádek     slovo             A     B  dvojče            A     B  častější v
@@ -86,7 +86,7 @@ slova se znakem: A 11, B 1, nikde 3
 jejich dvojčata: A 0, B 12, nikde 3
 ```
 
-Druhý odstavec, f57r.6 až .11 (46 slov, 17 se znakem, 2 s `o`):
+Second paragraph, f57r.6 to .11 (46 words, 17 with the pattern, 2 with `o`):
 
 ```
 řádek     slovo             A     B  dvojče            A     B  častější v
@@ -147,115 +147,115 @@ slova se znakem: A 2, B 12, nikde 3
 jejich dvojčata: A 9, B 5, nikde 3
 ```
 
-**Věta slovy.** Ukázka nerozhodne: slova prvního odstavce jsou slova, která jazyk A má (**28 ze 41 je na tisíc slov v A častějších než v B**, 6 v B, 7 není nikde; ze slov se znakem 11 z 15), takže předpověď „v A skoro nejsou“ neplatí, a zároveň jsou jejich dvojčata bez `o` nejběžnější slova B (`chedy` 490, `shedy` 420, `qokeedy` 306, `qokedy` 275; 12 z 15), takže platí druhá půlka čtení „B s jedním knoflíkem“. Obě čtení tu říkají totéž jinými slovy.
+**The sentence in words.** The example does not decide: the words of the first paragraph are words that language A has (**28 of 41 are more frequent in A per thousand words than in B**, 6 in B, 7 are nowhere; of the words with the pattern 11 of 15), so the prediction "almost absent from A" does not hold, and at the same time their twins without `o` are the most ordinary words of B (`chedy` 490, `shedy` 420, `qokeedy` 306, `qokedy` 275; 12 of 15), so the second half of the reading "B with one knob" holds. Both readings say the same here in different words.
 
-- Slova se znakem jsou v A častější jen těsně: `cheody` 27 v A je 2,4 na tisíc proti 50 v B = 2,2 na tisíc, `sheody` 1,2 proti 1,1; zřetelně jen `qokeody` (1,5 proti 0,6). V absolutních počtech je všech těch slov víc v B.
-- Stranu A drží hlavně slova BEZ znaku na řádku 2 a 4: `ckhy` 27 : 6, `chockhy` 12 : 6, `kchey` 12 : 8, `s` 197 : 99, `daiin` 498 : 305, `octhody` 2 : 0. Druhý odstavec je má obráceně (`okchdy` 0 : 16, `chckhey` 5 : 31, `al` 27 : 184, `sar` 16 : 50).
-- Druhý odstavec je zrcadlo: 23 slov ze 46 častějších v B, a dvojčata jeho slov (s vloženým `o`) jsou z devíti případů častější v A.
+- Words with the pattern are more frequent in A only narrowly: `cheody` 27 in A is 2.4 per thousand against 50 in B = 2.2 per thousand, `sheody` 1.2 against 1.1; clearly only `qokeody` (1.5 against 0.6). In absolute counts there are more of all those words in B.
+- The side of A is held mainly by words WITHOUT the pattern on lines 2 and 4: `ckhy` 27 : 6, `chockhy` 12 : 6, `kchey` 12 : 8, `s` 197 : 99, `daiin` 498 : 305, `octhody` 2 : 0. The second paragraph has them the other way round (`okchdy` 0 : 16, `chckhey` 5 : 31, `al` 27 : 184, `sar` 16 : 50).
+- The second paragraph is a mirror: 23 words of 46 more frequent in B, and the twins of its words (with an inserted `o`) are more frequent in A in nine cases.
 
-## (b) Dva podíly vedle sebe (`table_run.txt`)
+## (b) Two shares side by side (`table_run.txt`)
 
-Sloupce: slova, se znakem, hustota (znak / slova), s `o`, podíl `o` (s `o` / znak).
+Columns: words, with the pattern, density (pattern / words), with `o`, share of `o` (with `o` / pattern).
 
-| jazyk | slova | znak | hustota | s `o` | podíl `o` |
+| language | words | pattern | density | with `o` | share of `o` |
 |---|---|---|---|---|---|
-| A | 11 321 | 318 | 0,028 | 284 | 0,893 |
-| B | 23 179 | 5 264 | 0,227 | 473 | 0,090 |
-| bez jazyka | 550 | 37 | 0,067 | 25 | 0,676 |
+| A | 11,321 | 318 | 0.028 | 284 | 0.893 |
+| B | 23,179 | 5,264 | 0.227 | 473 | 0.090 |
+| no language | 550 | 37 | 0.067 | 25 | 0.676 |
 
-| ruka, jazyk | slova | znak | hustota | s `o` | podíl `o` |
+| hand, language | words | pattern | density | with `o` | share of `o` |
 |---|---|---|---|---|---|
-| 1 A | 10 573 | 302 | 0,029 | 275 | 0,911 |
-| 2 B | 10 843 | 2 572 | 0,237 | 100 | 0,039 |
-| 3 A | 748 | 16 | 0,021 | 9 | 0,562 |
-| 3 B | 10 967 | 2 324 | 0,212 | 280 | 0,120 |
-| 3 bez jazyka | 45 | 9 | 0,200 | 4 | 0,444 |
-| 4 B | 39 | 5 | 0,128 | 0 | 0,000 |
-| 4 bez jazyka | 505 | 28 | 0,055 | 21 | 0,750 |
-| 5 B | 869 | 252 | 0,290 | 76 | 0,302 |
-| bez ruky, B | 461 | 111 | 0,241 | 17 | 0,153 |
+| 1 A | 10,573 | 302 | 0.029 | 275 | 0.911 |
+| 2 B | 10,843 | 2,572 | 0.237 | 100 | 0.039 |
+| 3 A | 748 | 16 | 0.021 | 9 | 0.562 |
+| 3 B | 10,967 | 2,324 | 0.212 | 280 | 0.120 |
+| 3 no language | 45 | 9 | 0.200 | 4 | 0.444 |
+| 4 B | 39 | 5 | 0.128 | 0 | 0.000 |
+| 4 no language | 505 | 28 | 0.055 | 21 | 0.750 |
+| 5 B | 869 | 252 | 0.290 | 76 | 0.302 |
+| no hand, B | 461 | 111 | 0.241 | 17 | 0.153 |
 
-| složka, ruka, jazyk | slova | znak | hustota | s `o` | podíl `o` |
+| quire, hand, language | words | pattern | density | with `o` | share of `o` |
 |---|---|---|---|---|---|
-| A, 1 A | 1 533 | 18 | 0,012 | 17 | 0,944 |
-| B, 1 A | 1 051 | 5 | 0,005 | 5 | 1,000 |
-| C, 1 A | 1 447 | 9 | 0,006 | 9 | 1,000 |
-| D, 1 A | 884 | 12 | 0,014 | 9 | 0,750 |
-| D, 2 B | 396 | 118 | 0,298 | 15 | 0,127 |
-| E, 1 A | 603 | 1 | 0,002 | 1 | 1,000 |
-| E, 2 B | 965 | 119 | 0,123 | 5 | 0,042 |
-| F, 1 A | 766 | 1 | 0,001 | 1 | 1,000 |
-| F, 2 B | 578 | 137 | 0,237 | 17 | 0,124 |
-| F, 5 B | 379 | 122 | 0,322 | 23 | 0,189 |
-| G, 1 A | 1 095 | 38 | 0,035 | 35 | 0,921 |
-| G, 2 B | 422 | 48 | 0,114 | 9 | 0,188 |
-| H, 3 A | 748 | 16 | 0,021 | 9 | 0,562 |
-| H, 3 bez jazyka | 45 | 9 | 0,200 | 4 | 0,444 |
-| H, 5 B | 490 | 130 | 0,265 | 53 | 0,408 |
-| I, 4 bez jazyka | 368 | 28 | 0,076 | 21 | 0,750 |
-| J, 4 bez jazyka | 137 | 0 | 0,000 | 0 | 0,000 |
-| M, 2 B | 6 821 | 1 907 | 0,280 | 1 | 0,001 |
-| O, 1 A | 1 387 | 106 | 0,076 | 91 | 0,858 |
-| Q, 1 A | 381 | 31 | 0,081 | 31 | 1,000 |
-| Q, 3 B | 535 | 73 | 0,136 | 6 | 0,082 |
-| S, 1 A | 1 426 | 81 | 0,057 | 76 | 0,938 |
-| T, 3 B | 10 432 | 2 251 | 0,216 | 274 | 0,122 |
-| T, bez ruky, B | 461 | 111 | 0,241 | 17 | 0,153 |
-| bez vazby (rozkládací listy), 2 B | 1 661 | 243 | 0,146 | 53 | 0,218 |
-| bez vazby, 4 B | 39 | 5 | 0,128 | 0 | 0,000 |
+| A, 1 A | 1,533 | 18 | 0.012 | 17 | 0.944 |
+| B, 1 A | 1,051 | 5 | 0.005 | 5 | 1.000 |
+| C, 1 A | 1,447 | 9 | 0.006 | 9 | 1.000 |
+| D, 1 A | 884 | 12 | 0.014 | 9 | 0.750 |
+| D, 2 B | 396 | 118 | 0.298 | 15 | 0.127 |
+| E, 1 A | 603 | 1 | 0.002 | 1 | 1.000 |
+| E, 2 B | 965 | 119 | 0.123 | 5 | 0.042 |
+| F, 1 A | 766 | 1 | 0.001 | 1 | 1.000 |
+| F, 2 B | 578 | 137 | 0.237 | 17 | 0.124 |
+| F, 5 B | 379 | 122 | 0.322 | 23 | 0.189 |
+| G, 1 A | 1,095 | 38 | 0.035 | 35 | 0.921 |
+| G, 2 B | 422 | 48 | 0.114 | 9 | 0.188 |
+| H, 3 A | 748 | 16 | 0.021 | 9 | 0.562 |
+| H, 3 no language | 45 | 9 | 0.200 | 4 | 0.444 |
+| H, 5 B | 490 | 130 | 0.265 | 53 | 0.408 |
+| I, 4 no language | 368 | 28 | 0.076 | 21 | 0.750 |
+| J, 4 no language | 137 | 0 | 0.000 | 0 | 0.000 |
+| M, 2 B | 6,821 | 1,907 | 0.280 | 1 | 0.001 |
+| O, 1 A | 1,387 | 106 | 0.076 | 91 | 0.858 |
+| Q, 1 A | 381 | 31 | 0.081 | 31 | 1.000 |
+| Q, 3 B | 535 | 73 | 0.136 | 6 | 0.082 |
+| S, 1 A | 1,426 | 81 | 0.057 | 76 | 0.938 |
+| T, 3 B | 10,432 | 2,251 | 0.216 | 274 | 0.122 |
+| T, no hand, B | 461 | 111 | 0.241 | 17 | 0.153 |
+| without binding (fold-out folios), 2 B | 1,661 | 243 | 0.146 | 53 | 0.218 |
+| without binding, 4 B | 39 | 5 | 0.128 | 0 | 0.000 |
 
-Stránky ruky 5:
+Pages of hand 5:
 
-| stránka | slova | znak | hustota | s `o` | podíl `o` |
+| page | words | pattern | density | with `o` | share of `o` |
 |---|---|---|---|---|---|
-| f41r | 97 | 46 | 0,474 | 4 | 0,087 |
-| f41v | 65 | 17 | 0,262 | 8 | 0,471 |
-| f48r | 89 | 21 | 0,236 | 7 | 0,333 |
-| f48v | 128 | 38 | 0,297 | 4 | 0,105 |
-| f57r | 87 | 32 | 0,368 | 17 | 0,531 |
-| f66r | 289 | 74 | 0,256 | 26 | 0,351 |
-| f66v | 114 | 24 | 0,211 | 10 | 0,417 |
+| f41r | 97 | 46 | 0.474 | 4 | 0.087 |
+| f41v | 65 | 17 | 0.262 | 8 | 0.471 |
+| f48r | 89 | 21 | 0.236 | 7 | 0.333 |
+| f48v | 128 | 38 | 0.297 | 4 | 0.105 |
+| f57r | 87 | 32 | 0.368 | 17 | 0.531 |
+| f66r | 289 | 74 | 0.256 | 26 | 0.351 |
+| f66v | 114 | 24 | 0.211 | 10 | 0.417 |
 
-Odstavce šesti stránek:
+Paragraphs of six pages:
 
-| odstavec | slova | znak | hustota | s `o` | podíl `o` |
+| paragraph | words | pattern | density | with `o` | share of `o` |
 |---|---|---|---|---|---|
-| f41r.1 až .5 | 47 | 16 | 0,340 | 0 | 0,000 |
-| f41r.6 až .11 | 50 | 30 | 0,600 | 4 | 0,133 |
-| f41v.2 až .8 | 65 | 17 | 0,262 | 8 | 0,471 |
-| f48r.1 až .9 | 89 | 21 | 0,236 | 7 | 0,333 |
-| f48v.1 až .6 | 73 | 20 | 0,274 | 2 | 0,100 |
-| f48v.7 až .11 | 55 | 18 | 0,327 | 2 | 0,111 |
-| **f57r.1 až .5** | 41 | 15 | 0,366 | 15 | 1,000 |
-| f57r.6 až .11 | 46 | 17 | 0,370 | 2 | 0,118 |
-| f66r.50 až .56 | 56 | 21 | 0,375 | 8 | 0,381 |
-| f66r.57 až .62 | 56 | 9 | 0,161 | 3 | 0,333 |
-| f66r.63 až .66 | 36 | 8 | 0,222 | 2 | 0,250 |
-| f66r.67 až .69 | 30 | 5 | 0,167 | 3 | 0,600 |
-| f66r.70 až .81 | 111 | 31 | 0,279 | 10 | 0,323 |
+| f41r.1 to .5 | 47 | 16 | 0.340 | 0 | 0.000 |
+| f41r.6 to .11 | 50 | 30 | 0.600 | 4 | 0.133 |
+| f41v.2 to .8 | 65 | 17 | 0.262 | 8 | 0.471 |
+| f48r.1 to .9 | 89 | 21 | 0.236 | 7 | 0.333 |
+| f48v.1 to .6 | 73 | 20 | 0.274 | 2 | 0.100 |
+| f48v.7 to .11 | 55 | 18 | 0.327 | 2 | 0.111 |
+| **f57r.1 to .5** | 41 | 15 | 0.366 | 15 | 1.000 |
+| f57r.6 to .11 | 46 | 17 | 0.370 | 2 | 0.118 |
+| f66r.50 to .56 | 56 | 21 | 0.375 | 8 | 0.381 |
+| f66r.57 to .62 | 56 | 9 | 0.161 | 3 | 0.333 |
+| f66r.63 to .66 | 36 | 8 | 0.222 | 2 | 0.250 |
+| f66r.67 to .69 | 30 | 5 | 0.167 | 3 | 0.600 |
+| f66r.70 to .81 | 111 | 31 | 0.279 | 10 | 0.323 |
 
-Na f57r je hustota v obou odstavcích stejná (0,366 a 0,370) a podíl `o` skočí z 1,00 na 0,12: mezi odstavci se pohnul jen jeden podíl. Že jdou oba od sebe i jinde, je vidět na složkách: složka M (ruka 2) má hustotu 0,28 a `o` 0,001; v A drží `o` 0,86 až 1,00 a hustota jde od 0,001 (složka F) po 0,08 (složky O, Q).
+On f57r the density is the same in both paragraphs (0.366 and 0.370) and the share of `o` jumps from 1.00 to 0.12: between the paragraphs only one share moved. That both go apart elsewhere too is seen in the quires: quire M (hand 2) has density 0.28 and `o` 0.001; in A `o` holds at 0.86 to 1.00 and the density goes from 0.001 (quire F) to 0.08 (quires O, Q).
 
-**Odpověď: není jediná.** Prohlédnuto 40 složek (po ruce a jazyce i celých) a 107 stránek s aspoň 100 slovy a 242 odstavců s aspoň 8 znaky.
+**Answer: it is not the only one.** Looked at: 40 quires (by hand and language and whole), 107 pages with at least 100 words and 242 paragraphs with at least 8 patterns.
 
-Oba podíly nahoře (hustota nad 0,25 a `o` nad 0,6):
+Both shares up (density above 0.25 and `o` above 0.6):
 
-| místo | ruka, jazyk, složka | slova | znak | hustota | s `o` | podíl `o` |
+| place | hand, language, quire | words | pattern | density | with `o` | share of `o` |
 |---|---|---|---|---|---|---|
-| odstavec f57r.1 až .5 | 5 B, H | 41 | 15 | 0,366 | 15 | 1,000 |
-| odstavec f88v.15 až .20 | 1 A, O | 46 | 14 | 0,304 | 13 | 0,929 |
-| odstavec f105r.14 až .16 | 3 B, T | 31 | 9 | 0,290 | 6 | 0,667 |
+| paragraph f57r.1 to .5 | 5 B, H | 41 | 15 | 0.366 | 15 | 1.000 |
+| paragraph f88v.15 to .20 | 1 A, O | 46 | 14 | 0.304 | 13 | 0.929 |
+| paragraph f105r.14 to .16 | 3 B, T | 31 | 9 | 0.290 | 6 | 0.667 |
 
-Těsně pod (hustota nad 0,15 a `o` nad 0,5):
+Close under (density above 0.15 and `o` above 0.5):
 
-| místo | ruka, jazyk, složka | slova | znak | hustota | s `o` | podíl `o` |
+| place | hand, language, quire | words | pattern | density | with `o` | share of `o` |
 |---|---|---|---|---|---|---|
-| stránka f88v | 1 A, O | 131 | 25 | 0,191 | 22 | 0,880 |
-| odstavec f102v1.19 až .24 | 1 A, S | 45 | 11 | 0,244 | 11 | 1,000 |
-| odstavec f87r.1 až .10 | 1 A, O | 67 | 12 | 0,179 | 11 | 0,917 |
-| odstavec f85r1.11 až .16 | 2 B, rozkládací list | 64 | 10 | 0,156 | 6 | 0,600 |
+| page f88v | 1 A, O | 131 | 25 | 0.191 | 22 | 0.880 |
+| paragraph f102v1.19 to .24 | 1 A, S | 45 | 11 | 0.244 | 11 | 1.000 |
+| paragraph f87r.1 to .10 | 1 A, O | 67 | 12 | 0.179 | 11 | 0.917 |
+| paragraph f85r1.11 to .16 | 2 B, fold-out folio | 64 | 10 | 0.156 | 6 | 0.600 |
 
-Žádná složka neprojde ani těsně; ze stránek jen f88v těsně. V jazyce B je první odstavec f57r jediný čistý (15 z 15); f105r.14 až .16 je smíšený odstavec na hraně obou prahů (6 z 9). Stejná kombinace jako na f57r leží v jazyce A, ve složkách O a S (ruka 1):
+No quire passes even narrowly; of the pages only f88v narrowly. In language B the first paragraph of f57r is the only clean one (15 of 15); f105r.14 to .16 is a mixed paragraph on the edge of both thresholds (6 of 9). The same combination as on f57r lies in language A, in quires O and S (hand 1):
 
 ```
 f88v.15 až .20, ruka 1, A
@@ -278,25 +278,25 @@ f105r.14 až .16, ruka 3, B
     f105r.16   yteody[o] oteeeos aiin odal oiir okeedy[-] oral
 ```
 
-## Kde se to láme a nová hypotéza
+## Where it breaks and a new hypothesis
 
-- Čtení „B s jedním knoflíkem“ se láme na předpovědi „slova prvního odstavce v A skoro nejsou“: 11 z 15 slov se znakem v A je a na tisíc slov častěji než v B. Čtení „text A“ se láme na hustotě: A jako celek má znak u 2,8 % slov, první odstavec f57r u 37 %.
-- Obojí zmizí u f88v.15 až .20: odstavec jazyka A s hustotou 0,30 a `o` 0,93, a jeho slova se znakem jsou slova prvního odstavce f57r: `qokeody` (3×), `cheody` (4×), `sheody`, `oteody` (2×), `qoteody` proti `qokeody`, `cheody` (3×), `sheody` (2×), `okeody`, `qoteeody` na f57r. Sedm z patnácti slov se znakem prvního odstavce f57r (`sheody` 2×, `qokeody`, `okeody`, `cheody` 3×) stojí doslova v f88v.15 až .20 nebo v f102v1.19 až .24.
+- The reading "B with one knob" breaks on the prediction "the words of the first paragraph are almost absent from A": 11 of 15 words with the pattern are in A more often per thousand words than in B. The reading "text A" breaks on density: A as a whole has the pattern in 2.8 % of words, the first paragraph of f57r in 37 %.
+- Both disappear at f88v.15 to .20: a paragraph of language A with density 0.30 and `o` 0.93, and its words with the pattern are the words of the first paragraph of f57r: `qokeody` (3×), `cheody` (4×), `sheody`, `oteody` (2×), `qoteody` against `qokeody`, `cheody` (3×), `sheody` (2×), `okeody`, `qoteeody` on f57r. Seven of the fifteen words with the pattern of the first paragraph of f57r (`sheody` 2×, `qokeody`, `okeody`, `cheody` 3×) stand literally in f88v.15 to .20 or in f102v1.19 to .24.
 
-> ?? Hypotéza stavitelky (z f88v.15 až .20, jen pohled): „jazyk“ není jedno přepnutí, jsou to (aspoň) dva knoflíky a první odstavec f57r stojí v témž nastavení jako odstavce konce A ve složkách O a S (f88v.15 až .20, f102v1.19 až .24, f87r.1 až .10): `o` za během `e` zapnuté jako v A, hustota `d` za `e` nahoře jako v B. Ruka 1 tam došla z druhé strany (z A zvedla hustotu: složky O, Q, S mají 0,06 až 0,08 proti 0,001 až 0,014 ve složkách A až F), ruka 5 na f57r z B zapnula `o`. Druhý odstavec f57r je pak týž text s `o` vypnutým, ne jiný jazyk.
+> ?? Builder's hypothesis (from f88v.15 to .20, only a look): "language" is not one switch, there are (at least) two knobs, and the first paragraph of f57r stands in the same setting as the paragraphs of the end of A in quires O and S (f88v.15 to .20, f102v1.19 to .24, f87r.1 to .10): `o` after a run of `e` switched on as in A, the density of `d` after `e` up as in B. Hand 1 got there from the other side (from A it raised the density: quires O, Q, S have 0.06 to 0.08 against 0.001 to 0.014 in quires A to F), hand 5 on f57r switched `o` on from B. The second paragraph of f57r is then the same text with `o` switched off, not another language.
 >
-> Zkouška, beze změny o odstavec dál: (1) okolí slov. Je-li f57r.1 až .5 totéž nastavení jako f88v.15 až .20, mají se shodnout i slova bez znaku: f88v má kolem `chor`, `qockhol`, `okol`, `oteol`, `cheeol`, `chody`, `qotody` (koncovky `-ol`, `-or`, `-ody` bez `e`), f57r.1 až .5 má `ckhy`, `chockhy`, `octhody`, `cheo`, ale žádné `-ol` ani `-or`. To je první místo, kde se hypotéza může zlomit: třetí knoflík (`-ol` / `-or`), který f88v má a f57r ne. (2) Sousední odstavce f88v (.1 až .14) a f102v1 (.1 až .18): mají-li hustotu jako zbytek A a `o` stejné, pohnula se tam mezi odstavci jen hustota, tedy druhý knoflík sám, zrcadlově k f57r. (3) Dvojčata: slova f88v.15 až .20 s vyjmutým `o` (`qokedy`, `chedy`, `shedy`, `otedy`) mají být běžná slova B stejně jako u f57r; `cheedy[-]` na f88v.17 je jediné slovo odstavce, které `o` nemá.
+> Test, unchanged by a paragraph further: (1) the surroundings of the words. If f57r.1 to .5 is the same setting as f88v.15 to .20, the words without the pattern should agree too: f88v has around it `chor`, `qockhol`, `okol`, `oteol`, `cheeol`, `chody`, `qotody` (endings `-ol`, `-or`, `-ody` without `e`), f57r.1 to .5 has `ckhy`, `chockhy`, `octhody`, `cheo`, but no `-ol` or `-or`. That is the first place where the hypothesis can break: a third knob (`-ol` / `-or`) that f88v has and f57r does not. (2) The neighbouring paragraphs of f88v (.1 to .14) and f102v1 (.1 to .18): if they have the density of the rest of A and the same `o`, then only the density moved there between paragraphs, that is the second knob alone, mirrored to f57r. (3) Twins: the words of f88v.15 to .20 with `o` taken out (`qokedy`, `chedy`, `shedy`, `otedy`) should be ordinary words of B just as with f57r; `cheedy[-]` on f88v.17 is the only word of the paragraph that does not have `o`.
 
-## Meze
+## Limits
 
-- Pohled bez verdiktu; f57r i prahy (0,25 a 0,6; 0,15 a 0,5; 100 slov; 8 znaků) jsou ze zadání a z toho, co f57r ukázala.
-- Počty slov jsou celá slova v prvním (kanonickém) čtení; všechny stránky kromě těch s jeho čtením jsou ZL. „Častější na tisíc“ u slov s počty 1 : 0 nebo 1 : 2 nic neváží (`cheotey`, `dchos`, `cheocthy`, `qoteeody`, `cheeodam`); slov s aspoň 5 výskyty v jednom z jazyků je v prvním odstavci 27 ze 41, z nich častějších v A 22.
-- Složka je z proměnných stránek ZL; rozkládací listy vazbu nemají a jsou v řádku „bez vazby“.
-- Odstavce jsou ty z `box.sources`; krátký úsek s `o` uvnitř dlouhého odstavce se ztratí.
+- A view without a verdict; f57r and the thresholds (0.25 and 0.6; 0.15 and 0.5; 100 words; 8 patterns) are from the brief and from what f57r showed.
+- Word counts are whole words in the first (canonical) reading; all pages except those with his reading are ZL. "More frequent per thousand" for words with counts 1 : 0 or 1 : 2 weighs nothing (`cheotey`, `dchos`, `cheocthy`, `qoteeody`, `cheeodam`); words with at least 5 occurrences in one of the languages are 27 of 41 in the first paragraph, of them more frequent in A 22.
+- The quire is from the ZL page variables; fold-out folios have no binding and are in the row "without binding".
+- The paragraphs are those from `box.sources`; a short stretch with `o` inside a long paragraph is lost.
 
-## Jak to pustit
+## How to run it
 
-Z `data/`, jeden proces, každá část pár vteřin:
+From `data/`, one process, each part a few seconds:
 
 ```
 cd data
@@ -307,4 +307,4 @@ W=../workbench/b0/2026-12-04_knofliky
 ~/voynich_venv/bin/python3 $W/two_knobs.py table > $R/table_run.txt
 ```
 
-**Soubory:** `show_run.txt` (oba odstavce f57r po řádcích, slovo a dvojče s počty v A a v B, souhrn podle strany), `table_run.txt` (oba podíly po jazyce, ruce, složce, stránkách ruky 5 a odstavcích šesti stránek; místa, kde jsou oba podíly nahoře nebo těsně pod, a jejich řádky).
+**Files:** `show_run.txt` (both paragraphs of f57r by lines, the word and the twin with counts in A and in B, summary by side), `table_run.txt` (both shares by language, hand, quire, pages of hand 5 and paragraphs of six pages; places where both shares are up or close under, and their lines).

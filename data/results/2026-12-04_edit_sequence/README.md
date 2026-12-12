@@ -3,141 +3,141 @@
 ```toml
 jmeno = "edit_sequence"
 datum = 2026-12-04
-co = "Má posloupnost úprav strukturu textu? Z každého slova se vezme jen úprava (běhy `e`, konec, předpona), kmen se zahodí jako symbol a nechá jen jako podmínka, a řetěz úprav po řádku se ptá, jestli symbol ví o symbolech před sebou; proti tomu úpravy rozdané mezi slovy téhož kmene a zasazená zpráva."
-otazka = "Kolik bitů na symbol vezmou úpravy slov 1, 2 a 3 místa zpět z předpovědi úpravy slova na odložených stránkách, nad tím, co dá kmen slova, poloha v řádku, šev a kmen souseda; a je to víc než u úprav rozdaných mezi slovy téhož kmene a stejně jako u zasazené zprávy z latiny?"
-mira = "`window w` = o kolik bitů na symbol klesne křížová ztráta na ODLOŽENÝCH STRÁNKÁCH (pět dílů střídavě), když se k základu přidají tabulky [symbol k míst zpět][symbol] pro k = 1..w (iterační škálování, 2 průchody, vyhlazení 20). Základ = počty po vnořených kontextech kmen → poloha → šev → kmen souseda (Dirichlet 2) a jedna tabulka [poloha a šev][symbol] společná všem kmenům. Hlavní hodnota `window 3` na S1 = (běhy `e`, konec), řádky kromě prvních řádků odstavců, všechna slova. `same 3` = totéž, když tabulka smí říct jen „stejný symbol jako k míst zpět“; `beyond 3` = `window 3` − `same 3`."
-nula = "Týž kód na textu, kde jsou úpravy rozdané mezi slovy téhož kmene (a) uvnitř stránky, (b) uvnitř řádku, (s) jako (a), ale jen mezi slovy téže polohy v řádku, téhož druhu řádku a téhož švu před sebou; (c) řádky stránky v novém pořadí (jen pro krok přes konec řádku). 200 losů pro rukopis, 100 pro zasazené texty; p = (1 + počet nul ≥ hodnota) / (1 + losů)."
-kontrola = "`box.control`, registrace před měřením rukopisu (rule sha256 6858a06c…, každá část tiskne tutéž). NEPROŠLA, jak bylo zapsáno v předpovědi: zasazenou zprávu (latina v ternárních číslicích `e` × konec, písmeno přes tři slova, bez stavu, 5 % lokálních chyb) míra vidí nad nulou (a) při p ≤ 0,01 u 1 z 20 textů; texty bez paměti u 0 z 20 (prošlo); texty z okolí a švu nad nulou (s) u 1 ze 4 (rozdíl 0,0014 bitu, neprošlo). Vedle: třídu písmene na slovo vidí u 2 z 5 textů, zředěnou na 0,7 u 2 z 5, na 0,5 a 0,35 u žádného."
-skript = "workbench/b0/2026-12-04_retez/chain_common.py (řetězy, rozložení, základ, míra, nuly, zasazené texty), chain_sequence.py (registrace, části běhu, brána), chain_battery.py (baterie), chain_show.py (ukázka na slovech), test_chain_common.py; kmen a úprava importem z workbench/b0/2026-12-04_kmen/stem_common.py a workbench/b0/2026-12-04_uprava/edit_common.py"
-commit = "viz git log"
+co = "Does the sequence of edits have a structure of text? From each word only the edit is taken (runs of `e`, ending, prefix), the stem is discarded as a symbol and kept only as a condition, and the chain of edits along a line asks whether a symbol knows about the symbols before it; against that, edits dealt among words of the same stem and a planted message."
+otazka = "How many bits per symbol do the edits of the words 1, 2 and 3 places back take off the prediction of the edit of a word on held-out pages, over what the stem of the word, the position in the line, the seam and the stem of the neighbour give; and is it more than for edits dealt among words of the same stem and the same as for a planted message from Latin?"
+mira = "`window w` = by how many bits per symbol the cross-validated loss on HELD-OUT PAGES (five folds in rotation) falls when tables [symbol k places back][symbol] for k = 1..w are added to the baseline (iterative scaling, 2 passes, smoothing 20). Baseline = counts by nested contexts stem → position → seam → stem of the neighbour (Dirichlet 2) and one table [position and seam][symbol] common to all stems. Main value `window 3` on S1 = (runs of `e`, ending), lines except the first lines of paragraphs, all words. `same 3` = the same when the table may say only \"the same symbol as k places back\"; `beyond 3` = `window 3` − `same 3`."
+nula = "The same code on a text where the edits are dealt among words of the same stem (a) within a page, (b) within a line, (s) as (a), but only among words of the same position in the line, the same kind of line and the same seam before them; (c) lines of a page in a new order (only for the step across the end of a line). 200 draws for the manuscript, 100 for planted texts; p = (1 + number of nulls ≥ value) / (1 + draws)."
+kontrola = "`box.control`, registration before measuring the manuscript (rule sha256 6858a06c…, every part prints the same). FAILED, as written in the prediction: the measure sees the planted message (Latin in ternary digits `e` × ending, a letter over three words, without state, 5 % local errors) above null (a) at p ≤ 0.01 in 1 of 20 texts; texts without memory in 0 of 20 (passed); texts from surroundings and seam above null (s) in 1 of 4 (difference 0.0014 bit, failed). On the side: the letter class per word is seen in 2 of 5 texts, diluted to 0.7 in 2 of 5, at 0.5 and 0.35 in none."
+skript = "workbench/b0/2026-12-04_retez/chain_common.py (chains, layout, baseline, measure, nulls, planted texts), chain_sequence.py (registration, parts of the run, gate), chain_battery.py (battery), chain_show.py (example on words), test_chain_common.py; stem and edit by import from workbench/b0/2026-12-04_kmen/stem_common.py and workbench/b0/2026-12-04_uprava/edit_common.py"
+commit = "see git log"
 verdikt = "Nerozhodnuto podle registrace (kontrola neprošla): zpráva v číslicích bez stavu je v pořadí neviditelná, takže ji pořadí nevyloučí ani nepotvrdí. Co data říkají vedle: ruka 2 není „volba bez paměti“ (0,0273 bitu proti 0,0099 u nuly a, p 0,005; proti nule s 0,0184, p 0,005) a leží nad rozsahem zasazené zprávy (0,0024 až 0,0138); ruka 3 má 0,0083 proti 0,0034 (p 0,075) a nad nulami (b) a (s) nic; A nic. Je to 1 % bitů úpravy, ze 40 % opakování téhož symbolu, a přežije rozdání uvnitř řádku (p 0,030 a 0,915): úpravy se drží po řádcích, pořadí uvnitř řádku vidět není."
-vysledek = "S1, ostatní řádky, okno 1 / 2 / 3: ruka 2 0,0145 / 0,0219 / 0,0273 (nula a 0,0061 / 0,0081 / 0,0099, vše p 0,005; nula b 0,0125 / 0,0189 / 0,0240, p 0,050 / 0,025 / 0,030; nula s 0,0087 / 0,0141 / 0,0184, p 0,005); ruka 3 0,0108 / 0,0122 / 0,0083 (nula a 0,0050 / 0,0050 / 0,0034, p 0,005 / 0,005 / 0,075; nula b p 0,095 / 0,448 / 0,915; nula s p 0,010 / 0,015 / 0,572); A 0,0099 / 0,0141 / 0,0165 (nula a p 0,070 / 0,229 / 0,532). Běhy slov téhož kmene v B (611 dvojic): okno 1 0,118 proti 0,040 (p 0,005), z toho opakování 0,092. Stejný symbol u sousedů v B: 4 118 z 20 701 dvojic proti 3 889 u nuly a (z +8,5). Baterie: rukopis nic (C z +0,24 a −0,97), zasazenou zprávu v číslicích nepozná (z +0,23)."
+vysledek = "S1, other lines, window 1 / 2 / 3: hand 2 0.0145 / 0.0219 / 0.0273 (null a 0.0061 / 0.0081 / 0.0099, all p 0.005; null b 0.0125 / 0.0189 / 0.0240, p 0.050 / 0.025 / 0.030; null s 0.0087 / 0.0141 / 0.0184, p 0.005); hand 3 0.0108 / 0.0122 / 0.0083 (null a 0.0050 / 0.0050 / 0.0034, p 0.005 / 0.005 / 0.075; null b p 0.095 / 0.448 / 0.915; null s p 0.010 / 0.015 / 0.572); A 0.0099 / 0.0141 / 0.0165 (null a p 0.070 / 0.229 / 0.532). Runs of words of the same stem in B (611 pairs): window 1 0.118 against 0.040 (p 0.005), of which repetition 0.092. The same symbol in neighbours in B: 4,118 of 20,701 pairs against 3,889 for null a (z +8.5). Battery: the manuscript nothing (C z +0.24 and −0.97), it does not recognize the planted message in digits (z +0.23)."
 fakta = ["I413"]
 soubory = ["plants_1_run.txt", "plants_2_run.txt", "plants_3_run.txt", "plants_4_run.txt", "plants_5_run.txt", "manuscript_B_hand_2_run.txt", "manuscript_B_hand_3_run.txt", "beside_A_hand_1_run.txt", "beside_B_hands_2_and_3_run.txt", "beside_f66r_run.txt", "battery_B_hand_2_run.txt", "battery_B_hand_3_run.txt", "battery_planted_message_run.txt", "battery_planted_reduced_run.txt", "show_run.txt", "rows_plants-1.json", "rows_plants-2.json", "rows_plants-3.json", "rows_plants-4.json", "rows_plants-5.json", "rows_manuscript_B_hand_2.json", "rows_manuscript_B_hand_3.json", "rows_beside_A_hand_1.json", "rows_beside_B_hands_2_and_3.json", "rows_beside_f66r.json"]
 data_v_gitu = true
-vyplneno = "stavitelka (worktree retez_1204), 4. 12. 2026"
+vyplneno = "builder (worktree retez_1204), 4 Dec 2026"
 ```
 
-**Hypotéza „nosný kmen a úprava“.** Kmen slova je nosič, zpráva sedí v úpravě. `stem_edit_capacity` změřil, že úprava je vůči okolí volná (zbývá jí 96 % bitů). Volná není nosná: písař, který volí délku běhu `e` a konec bez paměti, dá totéž. Tahle zkouška ty dvě možnosti rozlišuje podle pořadí: text má mezi sousedy závislosti, volba bez paměti ne.
+**The hypothesis "carrier stem and edit".** The stem of a word is the carrier, the message sits in the edit. `stem_edit_capacity` measured that the edit is free with respect to its surroundings (96 % of its bits remain). Free is not carrying: a scribe who chooses the length of the run of `e` and the ending without memory gives the same. This test tells the two possibilities apart by order: a text has dependences between neighbours, a choice without memory does not.
 
-**Výsledek.** Rozlišit se to pořadím nedá, a je vidět proč. Zpráva psaná bez stavu po číslicích (písmeno přes tři slova, na slovo ~0,7 bitu) má mezi sousedními číslicemi 0,009 až 0,014 bitu už v čisté latině a po rozředění slovy, která nic nenesou, ji míra vidí u 1 z 20 textů. Rukopis sám přitom bez paměti není: v ruce 2 ví úprava slova o úpravách tří slov před sebou 0,027 bitu, proti 0,010 u úprav rozdaných po stránce. Je to málo (1 % z 1,74 bitu), ze 40 % je to opakování téhož symbolu a skoro celé to přežije rozdání uvnitř řádku: úpravy drží řádek, ne pořadí slov v něm. Ruka 3 to má třikrát slabší a nad nulami (b) a (s) nic.
+**Result.** It cannot be told apart by order, and it is visible why. A message written without state in digits (a letter over three words, ~0.7 bit per word) has 0.009 to 0.014 bit between neighbouring digits already in pure Latin, and after dilution with words that carry nothing the measure sees it in 1 of 20 texts. The manuscript itself is not without memory, though: in hand 2 the edit of a word knows about the edits of the three words before it 0.027 bit, against 0.010 for edits dealt by page. It is little (1 % of 1.74 bits), 40 % of it is repetition of the same symbol and almost all of it survives dealing within a line: edits hold a line, not the order of words in it. Hand 3 has it three times weaker and nothing above nulls (b) and (s).
 
-> !! Verdikt podle registrace je „nerozhodnuto“, protože kontrola neprošla (bylo to zapsáno předem jako očekávané). Čísla rukopisu níž jsou popis, ne verdikt.
+> !! The verdict by registration is "nerozhodnuto", because the check failed (it was written in advance as expected). The numbers of the manuscript below are a description, not a verdict.
 
-## Co je řetěz a co míra (zapsáno před měřením)
+## What the chain and the measure are (written before measuring)
 
-- **Slovo** = (kmen N4, předpona, běhy `e`, konec) z `stem_common` a `edit_common`, první čtení slova z `box.sources`. `qokeedy` = kmen `k y`, `qo` / `2` / `dy`.
-- **Řetězy:** S1 = (běhy `e`, konec), S2 = (předpona, běhy `e`, konec), S3 = běhy `e`, S4 = konec, S5 = předpona. Symbol, který jednotka má méně než pětkrát, je `other`. Řetěz jde po slovech řádku, konec řádku ho ukončí. První řádky odstavců se měří zvlášť.
-- **Základ** (co se ví bez úprav před slovem): kmen slova, jeho poloha v řádku (první / poslední / uvnitř / jediné, třetina), šev (poslední jednotka slova napsaného před ním) a kmen slova o jedno zpět. Šev kmenů ani poloha se tak nepočítají jako pořadí.
-- **Míra** je popsaná v hlavičce. Hodnoty jsou malé a u textu bez paměti nejsou nula (odhad na 8 000 symbolech dá u nul +0,002 až +0,010), proto se čte jen rozdíl proti nule týmž kódem.
-- **Nula (b)** hýbe jen slovy, jejichž kmen je v řádku víckrát, takže má málo síly: u zasazené třídy písmene nechá 60 % toho, co je nad nulou (a).
-- **Nula (s)** drží polohu a šev: co určuje poloha nebo šev, zůstane na místě. Míra totiž hlásí i pravidlo polohy nebo švu, které platí napříč kmeny (většina kmenů je vzácná a základ se ho po kmenech nenaučí).
-- **Varianty:** „jen slova s kmenem položky kola“ = řetěz jen z těch slov (slova mezi nimi se přeskočí; kmeny prstenců 1, 3, 4), proti 30 náhodným sadám jiných kmenů nejbližších četností; „běhy slov téhož kmene“ = jen slovo, jehož kmen je kmen slova před ním; „přes konec řádku“ = první slovo řádku po posledních slovech řádku nad ním, proti nule (c).
+- **Word** = (stem N4, prefix, runs of `e`, ending) from `stem_common` and `edit_common`, the first reading of a word from `box.sources`. `qokeedy` = stem `k y`, `qo` / `2` / `dy`.
+- **Chains:** S1 = (runs of `e`, ending), S2 = (prefix, runs of `e`, ending), S3 = runs of `e`, S4 = ending, S5 = prefix. A symbol that a unit has fewer than five times is `other`. A chain goes along the words of a line, the end of a line ends it. First lines of paragraphs are measured separately.
+- **Baseline** (what is known without the edits before the word): the stem of the word, its position in the line (first / last / inside / sole, third), the seam (last unit of the word written before it) and the stem of the word one back. The seam of stems and the position are thus not counted as order.
+- **Measure** is described in the header. The values are small and for a text without memory they are not zero (the estimate on 8,000 symbols gives +0.002 to +0.010 for nulls), so only the difference against a null by the same code is read.
+- **Null (b)** moves only words whose stem is in the line several times, so it has little strength: for a planted letter class it leaves 60 % of what is above null (a).
+- **Null (s)** holds position and seam: what position or seam determines stays in place. The measure also reports a rule of position or seam valid across stems (most stems are rare and the baseline does not learn it by stems).
+- **Variants:** "only words with the stem of a wheel item" = a chain only of those words (words between them are skipped; stems of rings 1, 3, 4), against 30 random sets of other stems of the nearest frequencies; "runs of words of the same stem" = only a word whose stem is the stem of the word before it; "across the end of a line" = the first word of a line after the last words of the line above, against null (c).
 
-## Verdikt předem
+## Verdict in advance
 
-Pro B ruku 2 a ruku 3, z rozsahu `window 3` dvaceti zasazených zpráv na slovech té ruky: „`e` a konec nenesou písmena zprávy po řadě bez stavu“, když je ruka pod rozsahem a p proti nulám (a) i (b) je přes 0,05; „má pořadí jako zasazený text“, když leží v rozsahu; jinak nerozhodnuto. Slovo jen s prošlou kontrolou. V předpovědi registrace stálo, že proud ternárních číslic latiny má mezi dvěma číslicemi 0,009 až 0,014 bitu (změřeno na čisté latině), že zpráva v číslicích bude skoro neviditelná, kontrola „message seen“ neprojde a verdikt bude z konstrukce nerozhodnuto. Tak to vyšlo.
+For B hand 2 and hand 3, from the range of `window 3` of twenty planted messages on the words of that hand: "`e` and ending do not carry the letters of a message along the row without state" when the hand is under the range and p against nulls (a) and (b) is over 0.05; "has order like a planted text" when it lies within the range; otherwise nerozhodnuto. The word only with a passed check. The registration's prediction said that a stream of ternary digits of Latin has 0.009 to 0.014 bit between two digits (measured on pure Latin), that a message in digits would be almost invisible, the check "message seen" would fail and the verdict would be nerozhodnuto by construction. That is how it came out.
 
-## Kontrola (`plants_1_run.txt` až `plants_5_run.txt`)
+## Check (`plants_1_run.txt` to `plants_5_run.txt`)
 
-Zasazené texty mají slova a kmeny ruky 2 (10 843 slov, 8 249 symbolů v ostatních řádcích; ruka má dosazovací H(S1 | kmen) 0,937 bitu na slovo); mění se jen úprava.
+Planted texts have the words and stems of hand 2 (10,843 words, 8,249 symbols in the other lines; the hand has a plug-in H(S1 | stem) of 0.937 bit per word); only the edit changes.
 
-- **Zpráva (hlavní):** písmeno latiny = jeho pořadí podle četnosti v textu (0 až 22) jako tři číslice o základu 3, první číslice první; každé nesoucí slovo napíše další číslici. Hodnoty S1 ruky jsou očíslované podle četnosti a hodnota číslo r patří číslici r mod 3; slovo napíše nejčastější hodnotu SVÉHO kmene mezi hodnotami té číslice (číslice má tedy víc hodnot podle toho, co kmen bere), a když kmen žádnou nemá, svou nejčastější hodnotu. Kmen nese, když má hodnoty aspoň dvou číslic (0,572 slov ruky 2). Ostatní slova a předpona každého slova se losují z rozdělení kmene. 5 % nesoucích slov napíše místo číslice hodnotu losovanou z kmene (číslice se spotřebuje, nic se neposune). Kapacita vyšla H(S1 | kmen) 0,71 až 0,72 bitu na slovo.
-- **Třída písmene na slovo (vedle):** týž zápis, písmena rozdělená podle četnosti do tří tříd zhruba stejné váhy, třída je číslice (H 0,77 až 0,78).
-- Zkusila jsem obojí; hlavní je číslicová zpráva, jak bylo zadáno. Čtenář by tenhle zápis nepřečetl jednoznačně (kmen bez hodnoty číslice píše svou nejčastější), na zjištění pořadí to nevadí.
+- **Message (main):** a letter of Latin = its rank by frequency in the text (0 to 22) as three digits of base 3, first digit first; each carrying word writes the next digit. The values of S1 of the hand are numbered by frequency and the value number r belongs to the digit r mod 3; a word writes the most frequent value OF ITS stem among the values of that digit (a digit thus has several values according to what the stem takes), and when the stem has none, its own most frequent value. A stem carries when it has values of at least two digits (0.572 of the words of hand 2). The other words and the prefix of each word are drawn from the distribution of the stem. 5 % of carrying words write instead of the digit a value drawn from the stem (the digit is consumed, nothing shifts). The capacity came out H(S1 | stem) 0.71 to 0.72 bit per word.
+- **Letter class per word (on the side):** the same notation, the letters divided by frequency into three classes of roughly equal weight, the class is the digit (H 0.77 to 0.78).
+- I tried both; the main one is the digit message, as specified. A reader would not read this notation unambiguously (a stem without a value of the digit writes its most frequent), which does not matter for finding the order.
 
-| zasazeno | textů | `window 3` medián [min, max] | nula (a), medián | p ≤ 0,01 proti (a) | kontrola |
+| planted | texts | `window 3` median [min, max] | null (a), median | p ≤ 0.01 against (a) | check |
 |---|---|---|---|---|---|
-| zpráva v číslicích, ruka 2 | 20 | 0,0072 [0,0024, 0,0138] | 0,0052 | 1 z 20 (okno 1: 2 z 20) | má být aspoň 18: NEPROŠLA |
-| zpráva v číslicích, ruka 3 (jen rozsah) | 20 | 0,0010 [−0,0041, 0,0055] | | | |
-| bez paměti (úprava náhodného slova téhož kmene) | 20 | 0,0016 [−0,0033, 0,0068] | 0,0022 | 0 z 20 (nejmenší p 0,030) | prošla |
-| z okolí (poloha, první řádek) | 2 | 0,0378 a 0,0444 | 0,0117 a 0,0106 | 2 z 2; proti nule (s) p 1,000 | |
-| ze švu (konec slova před, poloha) | 2 | 0,0530 a 0,0704 | 0,0138 a 0,0186 | 2 z 2; proti nule (s) 0,0516 (p 0,010) a 0,0701 (p 0,505) | proti (s) 1 ze 4: NEPROŠLA |
-| třída písmene na slovo | 5 | 0,0232, 0,0267, 0,0060, 0,0046, 0,0056 | 0,0050, 0,0052, 0,0027, 0,0046, 0,0031 | 2 z 5 (okno 1: 4 z 5); proti (b) 2 z 5 | |
-| třída písmene, 0,7 slov | 5 | 0,0025 [−0,0010, 0,0106] | 0,0020 | 2 z 5 | |
-| třída písmene, 0,5 slov | 5 | 0,0025 [−0,0025, 0,0054] | 0,0024 | 0 z 5 | |
-| třída písmene, 0,35 slov | 5 | 0,0015 [0,0012, 0,0030] | 0,0018 | 0 z 5 | |
+| message in digits, hand 2 | 20 | 0.0072 [0.0024, 0.0138] | 0.0052 | 1 of 20 (window 1: 2 of 20) | should be at least 18: FAILED |
+| message in digits, hand 3 (range only) | 20 | 0.0010 [−0.0041, 0.0055] | | | |
+| without memory (edit of a random word of the same stem) | 20 | 0.0016 [−0.0033, 0.0068] | 0.0022 | 0 of 20 (smallest p 0.030) | passed |
+| from surroundings (position, first line) | 2 | 0.0378 and 0.0444 | 0.0117 and 0.0106 | 2 of 2; against null (s) p 1.000 | |
+| from seam (ending of the word before, position) | 2 | 0.0530 and 0.0704 | 0.0138 and 0.0186 | 2 of 2; against null (s) 0.0516 (p 0.010) and 0.0701 (p 0.505) | against (s) 1 of 4: FAILED |
+| letter class per word | 5 | 0.0232, 0.0267, 0.0060, 0.0046, 0.0056 | 0.0050, 0.0052, 0.0027, 0.0046, 0.0031 | 2 of 5 (window 1: 4 of 5); against (b) 2 of 5 | |
+| letter class, 0.7 of words | 5 | 0.0025 [−0.0010, 0.0106] | 0.0020 | 2 of 5 | |
+| letter class, 0.5 of words | 5 | 0.0025 [−0.0025, 0.0054] | 0.0024 | 0 of 5 | |
+| letter class, 0.35 of words | 5 | 0.0015 [0.0012, 0.0030] | 0.0018 | 0 of 5 | |
 
-- **Síla z 20:** 1. Zprávu v číslicích bez stavu o kapacitě rukopisu míra nevidí.
-- **Nejmenší viditelná vazba:** nula (a) má sd 0,002 až 0,003 bitu, vidět je tedy přebytek od ~0,007 bitu na symbol (nejslabší zasazený text, který prošel: třída písmene na 0,7 slov, 0,0087 proti 0,0020). Třída písmene na každém nesoucím slově dá přebytek 0,018 až 0,022 u dvou textů a 0,000 až 0,003 u tří: i ta závisí na tom, jak se písmena textu rozpadnou do tříd.
-- **Okolí a šev:** proti nulám (a) a (b) je míra hlásí (0,04 až 0,07 bitu). Nula (s) je srovná; u jednoho textu ze švu zbývá 0,0014 bitu (sd nuly 0,0005), protože úprava slova před mění šev. Hodnota rukopisu nad (a) a (b) se proto čte s nulou (s) vedle.
-- Nástroj se před registrací měnil třikrát podle zasazených textů (vyhlazení 1 → 20, sdílená tabulka polohy a švu, nula (s)); je to v poli `changes` registrace. Rukopis byl změřen jednou.
+- **Strength out of 20:** 1. A message in digits without state of the capacity of the manuscript is not seen by the measure.
+- **Smallest visible link:** null (a) has sd 0.002 to 0.003 bit, so an excess from ~0.007 bit per symbol is visible (the weakest planted text that passed: letter class at 0.7 of words, 0.0087 against 0.0020). A letter class on every carrying word gives an excess of 0.018 to 0.022 in two texts and 0.000 to 0.003 in three: even that depends on how the letters of the text fall into classes.
+- **Surroundings and seam:** against nulls (a) and (b) the measure reports them (0.04 to 0.07 bit). Null (s) evens them out; for one text from the seam 0.0014 bit remains (sd of the null 0.0005), because the edit of the word before changes the seam. The value of the manuscript above (a) and (b) is therefore read with null (s) beside it.
+- The tool was changed three times before registration according to planted texts (smoothing 1 → 20, shared table of position and seam, null (s)); that is in the field `changes` of the registration. The manuscript was measured once.
 
-## Rukopis (`manuscript_*_run.txt`, `beside_*_run.txt`)
+## Manuscript (`manuscript_*_run.txt`, `beside_*_run.txt`)
 
-**S1, ostatní řádky, všechna slova: okna** (bity na symbol; v závorce p)
+**S1, other lines, all words: windows** (bits per symbol; p in brackets)
 
-| jednotka | symbolů | základ | okno 1 | okno 2 | okno 3 | rozsah zasazené zprávy |
+| unit | symbols | baseline | window 1 | window 2 | window 3 | range of the planted message |
 |---|---|---|---|---|---|---|
-| B ruka 2 | 8 249 | 1,737 | 0,0145 | 0,0219 | 0,0273 | 0,0024 až 0,0138 |
-| nula (a) | | | 0,0061 (0,005) | 0,0081 (0,005) | 0,0099 (0,005) | |
-| nula (b) | | | 0,0125 (0,050) | 0,0189 (0,025) | 0,0240 (0,030) | |
-| nula (s) | | | 0,0087 (0,005) | 0,0141 (0,005) | 0,0184 (0,005) | |
-| B ruka 3 | 7 121 | 1,840 | 0,0108 | 0,0122 | 0,0083 | −0,0041 až 0,0055 |
-| nula (a) | | | 0,0050 (0,005) | 0,0050 (0,005) | 0,0034 (0,075) | |
-| nula (b) | | | 0,0094 (0,095) | 0,0120 (0,448) | 0,0109 (0,915) | |
-| nula (s) | | | 0,0068 (0,010) | 0,0082 (0,015) | 0,0086 (0,572) | |
-| A ruka 1 | 7 449 | 1,173 | 0,0099 | 0,0141 | 0,0165 | |
-| nula (a) | | | 0,0081 (0,070) | 0,0129 (0,229) | 0,0165 (0,532) | |
-| nula (b) | | | 0,0093 (0,154) | 0,0136 (0,318) | 0,0160 (0,338) | |
-| nula (s) | | | 0,0096 (0,323) | 0,0145 (0,701) | 0,0172 (0,806) | |
+| B hand 2 | 8,249 | 1.737 | 0.0145 | 0.0219 | 0.0273 | 0.0024 to 0.0138 |
+| null (a) | | | 0.0061 (0.005) | 0.0081 (0.005) | 0.0099 (0.005) | |
+| null (b) | | | 0.0125 (0.050) | 0.0189 (0.025) | 0.0240 (0.030) | |
+| null (s) | | | 0.0087 (0.005) | 0.0141 (0.005) | 0.0184 (0.005) | |
+| B hand 3 | 7,121 | 1.840 | 0.0108 | 0.0122 | 0.0083 | −0.0041 to 0.0055 |
+| null (a) | | | 0.0050 (0.005) | 0.0050 (0.005) | 0.0034 (0.075) | |
+| null (b) | | | 0.0094 (0.095) | 0.0120 (0.448) | 0.0109 (0.915) | |
+| null (s) | | | 0.0068 (0.010) | 0.0082 (0.015) | 0.0086 (0.572) | |
+| A hand 1 | 7,449 | 1.173 | 0.0099 | 0.0141 | 0.0165 | |
+| null (a) | | | 0.0081 (0.070) | 0.0129 (0.229) | 0.0165 (0.532) | |
+| null (b) | | | 0.0093 (0.154) | 0.0136 (0.318) | 0.0160 (0.338) | |
+| null (s) | | | 0.0096 (0.323) | 0.0145 (0.701) | 0.0172 (0.806) | |
 
-- **Ruka 2:** slovo o 1, 2, 3 místa zpět přidá 0,0145, 0,0074 a 0,0054 bitu (u nuly a 0,0061, 0,0020, 0,0018). Nad nulou (a) je to 0,017 bitu, nad nulou (s) 0,009: polovinu vysvětlí poloha a šev. Nad nulou (b) 0,003 (p 0,030).
-- **Ruka 3:** nad nulou (a) jen okno 1 a 2 (0,006 a 0,007 bitu); poloha a šev to vysvětlí skoro celé (nula s 0,0068 a 0,0082) a okno 3 se od žádné nuly neliší.
-- **A:** nic.
-- **Brána:** obě ruce leží NAD rozsahem zasazené zprávy; podle registrace nerozhodnuto (kontrola neprošla). Podle pevného p z prvního zadání (obě ruce, nuly a i b pod 0,01) taky nerozhodnuto: největší p 0,915, nejmenší 0,005.
+- **Hand 2:** a word 1, 2, 3 places back adds 0.0145, 0.0074 and 0.0054 bit (for null a 0.0061, 0.0020, 0.0018). Above null (a) it is 0.017 bit, above null (s) 0.009: half is explained by position and seam. Above null (b) 0.003 (p 0.030).
+- **Hand 3:** above null (a) only windows 1 and 2 (0.006 and 0.007 bit); position and seam explain almost all of it (null s 0.0068 and 0.0082) and window 3 does not differ from any null.
+- **A:** nothing.
+- **Gate:** both hands lie ABOVE the range of the planted message; by registration nerozhodnuto (the check failed). By the fixed p from the first brief (both hands, nulls a and b under 0.01) also nerozhodnuto: the largest p 0.915, the smallest 0.005.
 
-**Řetězy S1 až S5, ostatní řádky: `window 3` proti nulám, s opakováním i bez** (hodnota; nula a (p); nula b (p))
+**Chains S1 to S5, other lines: `window 3` against nulls, with and without repetition** (value; null a (p); null b (p))
 
-| řetěz | B ruka 2: `window 3` | `same 3` | `beyond 3` | B ruka 3: `window 3` | `same 3` | `beyond 3` | A ruka 1: `window 3` |
+| chain | B hand 2: `window 3` | `same 3` | `beyond 3` | B hand 3: `window 3` | `same 3` | `beyond 3` | A hand 1: `window 3` |
 |---|---|---|---|---|---|---|---|
-| S1 `e`, konec | 0,0273; 0,0099 (0,005); 0,0240 (0,030) | 0,0102 | 0,0171; 0,0083 (0,005); 0,0160 (0,199) | 0,0083; 0,0034 (0,075); 0,0109 (0,915) | 0,0045 | 0,0038; 0,0019 (0,244); 0,0065 (0,945) | 0,0165; 0,0165 (0,532); 0,0160 (0,338) |
-| S2 předpona, `e`, konec | 0,0291; 0,0064 (0,005); 0,0253 (0,035) | 0,0041 | 0,0251; 0,0049 (0,005); 0,0220 (0,060) | 0,0085; 0,0006 (0,020); 0,0094 (0,687) | 0,0030 | 0,0055; −0,0009 (0,025); 0,0063 (0,682) | 0,0089; 0,0063 (0,134); 0,0076 (0,139) |
-| S3 `e` | 0,0083; 0,0031 (0,005); 0,0072 (0,060) | 0,0043 | 0,0040; 0,0020 (0,015); 0,0034 (0,149) | 0,0063; 0,0033 (0,010); 0,0068 (0,776) | 0,0022 | 0,0041; 0,0024 (0,055); 0,0045 (0,716) | 0,0210; 0,0175 (0,005); 0,0207 (0,294) |
-| S4 konec | 0,0156; 0,0055 (0,005); 0,0140 (0,025) | 0,0080 | 0,0076; 0,0026 (0,005); 0,0070 (0,139) | 0,0119; 0,0063 (0,005); 0,0110 (0,194) | 0,0066 | 0,0052; 0,0024 (0,020); 0,0048 (0,249) | 0,0014; 0,0016 (0,647); 0,0011 (0,109) |
-| S5 předpona | 0,0120; 0,0065 (0,005); 0,0101 (0,015) | 0,0074 | 0,0046; 0,0021 (0,020); 0,0035 (0,035) | 0,0085; 0,0034 (0,005); 0,0073 (0,050) | 0,0045 | 0,0040; 0,0010 (0,005); 0,0029 (0,015) | 0,0020; 0,0013 (0,239); 0,0019 (0,433) |
+| S1 `e`, ending | 0.0273; 0.0099 (0.005); 0.0240 (0.030) | 0.0102 | 0.0171; 0.0083 (0.005); 0.0160 (0.199) | 0.0083; 0.0034 (0.075); 0.0109 (0.915) | 0.0045 | 0.0038; 0.0019 (0.244); 0.0065 (0.945) | 0.0165; 0.0165 (0.532); 0.0160 (0.338) |
+| S2 prefix, `e`, ending | 0.0291; 0.0064 (0.005); 0.0253 (0.035) | 0.0041 | 0.0251; 0.0049 (0.005); 0.0220 (0.060) | 0.0085; 0.0006 (0.020); 0.0094 (0.687) | 0.0030 | 0.0055; −0.0009 (0.025); 0.0063 (0.682) | 0.0089; 0.0063 (0.134); 0.0076 (0.139) |
+| S3 `e` | 0.0083; 0.0031 (0.005); 0.0072 (0.060) | 0.0043 | 0.0040; 0.0020 (0.015); 0.0034 (0.149) | 0.0063; 0.0033 (0.010); 0.0068 (0.776) | 0.0022 | 0.0041; 0.0024 (0.055); 0.0045 (0.716) | 0.0210; 0.0175 (0.005); 0.0207 (0.294) |
+| S4 ending | 0.0156; 0.0055 (0.005); 0.0140 (0.025) | 0.0080 | 0.0076; 0.0026 (0.005); 0.0070 (0.139) | 0.0119; 0.0063 (0.005); 0.0110 (0.194) | 0.0066 | 0.0052; 0.0024 (0.020); 0.0048 (0.249) | 0.0014; 0.0016 (0.647); 0.0011 (0.109) |
+| S5 prefix | 0.0120; 0.0065 (0.005); 0.0101 (0.015) | 0.0074 | 0.0046; 0.0021 (0.020); 0.0035 (0.035) | 0.0085; 0.0034 (0.005); 0.0073 (0.050) | 0.0045 | 0.0040; 0.0010 (0.005); 0.0029 (0.015) | 0.0020; 0.0013 (0.239); 0.0019 (0.433) |
 
-- **Která složka:** v B nese přebytek nad nulou (a) hlavně konec (S4: 0,010 v ruce 2, 0,006 v ruce 3), pak předpona (0,006 a 0,005) a běhy `e` (0,005 a 0,003). Předponu jedinou vidí i nula (b) v obou rukou (p 0,015 a 0,050), což sedí na šev. V A je vidět jen `e` (0,0035 nad nulou a, p 0,005).
-- **Opakování:** „stejný symbol jako slovo před“ dá v S1 0,0102 bitu z 0,0273 (ruka 2) a 0,0045 z 0,0083 (ruka 3). Bez opakování zbývá v ruce 2 nad nulou (a) 0,009 bitu (p 0,005), nad nulou (b) nic (p 0,199); v ruce 3 nic (p 0,244).
-- **Proti I394** (sousední slova mají častěji stejný běh `e`, +0,08): v B má stejný symbol S1 4 118 z 20 701 dvojic sousedů, u nuly (a) 3 889 (sd 27; z +8,5), tedy o 1,1 procentního bodu víc. Je to týž jev: „drží se stejné“. Nad ním je v ruce 2 dalších 0,009 bitu jiné vazby, která ale nepřežije rozdání uvnitř řádku.
+- **Which component:** in B the excess above null (a) is carried mainly by the ending (S4: 0.010 in hand 2, 0.006 in hand 3), then the prefix (0.006 and 0.005) and the runs of `e` (0.005 and 0.003). The prefix alone is seen also by null (b) in both hands (p 0.015 and 0.050), which fits the seam. In A only `e` is seen (0.0035 above null a, p 0.005).
+- **Repetition:** "the same symbol as the word before" gives in S1 0.0102 bit of 0.0273 (hand 2) and 0.0045 of 0.0083 (hand 3). Without repetition in hand 2 there remains above null (a) 0.009 bit (p 0.005), above null (b) nothing (p 0.199); in hand 3 nothing (p 0.244).
+- **Against I394** (neighbouring words have the same run of `e` more often, +0.08): in B the same symbol of S1 is in 4,118 of 20,701 pairs of neighbours, for null (a) 3,889 (sd 27; z +8.5), so 1.1 percentage points more. It is the same phenomenon: "it keeps the same". Above it in hand 2 there is another 0.009 bit of a different link, which however does not survive dealing within a line.
 
-**Varianty (S1)**
+**Variants (S1)**
 
-| varianta | B ruka 2 | B ruka 3 | A ruka 1 | B ruce 2 a 3 |
+| variant | B hand 2 | B hand 3 | A hand 1 | B hands 2 and 3 |
 |---|---|---|---|---|
-| první řádky odstavců, `window 3` | 0,0306 (1 366 symbolů); a 0,0112 (0,010); b 0,0274 (0,204) | 0,0168 (2 746); a −0,0015 (0,005); b 0,0135 (0,129) | 0,0265 (1 647); a 0,0170 (0,010); b 0,0283 (0,881) | |
-| jen slova s kmenem položky, `window 3` | 0,0166 (1 747); a −0,0060 (0,005); b 0,0171 (0,522); `same 3` 0,0193 | −0,0039 (1 379); a −0,0114 (0,144); b −0,0060 (0,343) | 0,0079 (820); a 0,0026 (0,124) | 0,0242 (3 126); a −0,0015 (0,005); b 0,0252 (0,622); `same 3` 0,0224 |
-| totéž nad nulou (a) proti 30 náhodným sadám kmenů stejných četností | +0,0235; sady medián 0,0000, rozsah −0,0115 až +0,0142; 0 z 30 stejně nebo víc | +0,0056; medián +0,0114; 19 z 30 | +0,0050; medián −0,0047; 3 z 30 | +0,0243; medián +0,0055, rozsah −0,0048 až +0,0252; 1 z 30 |
-| běhy slov téhož kmene, okno 1 / `window 3` | 0,0913 / 0,1188 (324 dvojic); a 0,0408 / 0,0596 (0,015 / 0,005); b 0,0791 / 0,0985 (0,214 / 0,080) | 0,0843 / 0,1307 (287); a 0,0442 / 0,0854 (0,010); b 0,0537 / 0,0928 (0,005) | 0,0676 / 0,0772 (166); a 0,0537 / 0,0584 (0,070 / 0,060) | 0,1182 / 0,1390 (611); a 0,0402 / 0,0578 (0,005); b 0,0920 / 0,1113 (0,030 / 0,025) |
-| přes konec řádku, `window 3` | −0,0031 (1 182); c −0,0072 (0,328) | −0,0072 (1 072); c −0,0085 (0,443) | 0,0066 (1 365); c 0,0001 (0,149) | |
+| first lines of paragraphs, `window 3` | 0.0306 (1,366 symbols); a 0.0112 (0.010); b 0.0274 (0.204) | 0.0168 (2,746); a −0.0015 (0.005); b 0.0135 (0.129) | 0.0265 (1,647); a 0.0170 (0.010); b 0.0283 (0.881) | |
+| only words with a stem of an item, `window 3` | 0.0166 (1,747); a −0.0060 (0.005); b 0.0171 (0.522); `same 3` 0.0193 | −0.0039 (1,379); a −0.0114 (0.144); b −0.0060 (0.343) | 0.0079 (820); a 0.0026 (0.124) | 0.0242 (3,126); a −0.0015 (0.005); b 0.0252 (0.622); `same 3` 0.0224 |
+| the same above null (a) against 30 random sets of stems of the same frequencies | +0.0235; sets median 0.0000, range −0.0115 to +0.0142; 0 of 30 equally or more | +0.0056; median +0.0114; 19 of 30 | +0.0050; median −0.0047; 3 of 30 | +0.0243; median +0.0055, range −0.0048 to +0.0252; 1 of 30 |
+| runs of words of the same stem, window 1 / `window 3` | 0.0913 / 0.1188 (324 pairs); a 0.0408 / 0.0596 (0.015 / 0.005); b 0.0791 / 0.0985 (0.214 / 0.080) | 0.0843 / 0.1307 (287); a 0.0442 / 0.0854 (0.010); b 0.0537 / 0.0928 (0.005) | 0.0676 / 0.0772 (166); a 0.0537 / 0.0584 (0.070 / 0.060) | 0.1182 / 0.1390 (611); a 0.0402 / 0.0578 (0.005); b 0.0920 / 0.1113 (0.030 / 0.025) |
+| across the end of a line, `window 3` | −0.0031 (1,182); c −0.0072 (0.328) | −0.0072 (1,072); c −0.0085 (0.443) | 0.0066 (1,365); c 0.0001 (0.149) | |
 
-- **Slova s kmenem položky kola:** v ruce 2 mají ve svém řetězu o 0,0235 bitu víc než po rozdání a žádná z 30 náhodných sad kmenů stejných četností tolik nemá. Je to celé opakování (`same 3` 0,0193, `beyond 3` −0,0026) a přežije rozdání uvnitř řádku (p 0,522): slova kmenů `k y` a `t y` mají na řádku častěji tutéž úpravu. V ruce 3 to není (19 z 30 sad má víc), v A slabě.
-- **Běhy slov téhož kmene** (žvatlání; 611 dvojic v B): druhé slovo ví o úpravě prvního 0,118 bitu, proti 0,040 po rozdání na stránce a 0,092 po rozdání v řádku (p 0,030). Z 0,139 bitu okna 3 je 0,092 opakování; bez něj zbývá 0,047 proti 0,025 (nula a, p 0,010) a 0,041 (nula b, p 0,224). V ruce 3 stojí běhy i nad nulou (b) (p 0,005): tam pořadí uvnitř běhu něco nese, a je to opakování.
-- **Přes konec řádku** nic: první slovo řádku o konci řádku nad sebou neví.
-- **f66r** (257 symbolů, všechny řádky, díly po řádcích): 0,009 / −0,007 / −0,015, nula (a) 0,012 / 0,002 / −0,010 (p 0,62 až 0,73). Na jedné stránce se nedá říct nic.
+- **Words with the stem of a wheel item:** in hand 2 they have in their chain 0.0235 bit more than after dealing and none of the 30 random sets of stems of the same frequencies has so much. It is all repetition (`same 3` 0.0193, `beyond 3` −0.0026) and survives dealing within a line (p 0.522): words of the stems `k y` and `t y` have the same edit more often on a line. In hand 3 it is not there (19 of 30 sets have more), in A weakly.
+- **Runs of words of the same stem** (babble; 611 pairs in B): the second word knows about the edit of the first 0.118 bit, against 0.040 after dealing on the page and 0.092 after dealing in the line (p 0.030). Of the 0.139 bit of window 3, 0.092 is repetition; without it there remains 0.047 against 0.025 (null a, p 0.010) and 0.041 (null b, p 0.224). In hand 3 the runs stand even above null (b) (p 0.005): there the order inside a run carries something, and it is repetition.
+- **Across the end of a line** nothing: the first word of a line knows nothing about the end of the line above it.
+- **f66r** (257 symbols, all lines, folds by lines): 0.009 / −0.007 / −0.015, null (a) 0.012 / 0.002 / −0.010 (p 0.62 to 0.73). On one page nothing can be said.
 
-## Baterie (`battery_*_run.txt`)
+## Battery (`battery_*_run.txt`)
 
-Řetěz S1 jednotky jako čtení `box.battery`: stránka = úsek, řádek = slovo, symbol = místo řady. Symboly jsou položené na 17 míst podle četnosti (nejčastější symbol na místo nejčastější třídy latiny v 17 třídách baterie; symboly od sedmnáctého dál sdílejí poslední místo). `decrypt.measure(shifts=False, null="inside")`, jak je; vedle totéž proti nule (a), která drží kmeny (A na 40 rozdáních, C na 4).
+The chain S1 of a unit as a reading of `box.battery`: page = section, line = word, symbol = place of the row. The symbols are laid on 17 places by frequency (the most frequent symbol on the place of the most frequent class of Latin in the 17 classes of the battery; symbols from the seventeenth on share the last place). `decrypt.measure(shifts=False, null="inside")` as it is; on the side the same against null (a), which holds stems (A on 40 dealings, C on 4).
 
-Použité míry: **A** = log-poměr trigramů jazyka proti společnému modelu 27 dobových jazyků (abeceda položená popořadě); **C** = bity na písmeno latiny po volné záměně místo → písmeno, kterou najde řešič (pořadí abecedy tedy neřeším já); **E** = podíl písmen, která po slití textu padnou do latinských tvarů slov. d1 až d3 srovnávají SLOVA s latinskými tvary a slovo je tu řádek, takže nic neznamenají (ve výpisech jsou).
+Measures used: **A** = log-ratio of trigrams of the language against a common model of 27 period languages (alphabet laid in order); **C** = bits per letter of Latin after a free substitution place → letter that the solver finds (the order of the alphabet is thus not for me to solve); **E** = share of letters that after merging the text fall into Latin word shapes. d1 to d3 compare WORDS with Latin shapes and here a word is a line, so they mean nothing (they are in the outputs).
 
-| text | C proti `inside` (z) | C proti nule a (z) | A latina proti `inside` / nule a (z) | A nejlepší jazyk proti nule a | E (z) |
+| text | C against `inside` (z) | C against null a (z) | A Latin against `inside` / null a (z) | A best language against null a | E (z) |
 |---|---|---|---|---|---|
-| B ruka 2 | −4,642 proti −4,649 (+0,24) | −0,71 | −2,44 / −1,57 | enhg, z +1,08 | +1,90 |
-| B ruka 3 | −4,774 proti −4,743 (−0,97) | −2,55 | −2,51 / −1,39 | piedmontese, z +1,93 | −0,91 |
-| zasazená zpráva v číslicích | −4,494 proti −4,499 (+0,23) | −0,19 | −0,28 / −0,25 | sicilian, z +0,92 | +0,95 |
-| zasazená třída písmene na slovo | −4,421 proti −4,490 (+3,60) | +3,19 | +3,17 / +1,50 | navarro, z +3,19 | −0,63 |
+| B hand 2 | −4.642 against −4.649 (+0.24) | −0.71 | −2.44 / −1.57 | enhg, z +1.08 | +1.90 |
+| B hand 3 | −4.774 against −4.743 (−0.97) | −2.55 | −2.51 / −1.39 | piedmontese, z +1.93 | −0.91 |
+| planted message in digits | −4.494 against −4.499 (+0.23) | −0.19 | −0.28 / −0.25 | sicilian, z +0.92 | +0.95 |
+| planted letter class per word | −4.421 against −4.490 (+3.60) | +3.19 | +3.17 / +1.50 | navarro, z +3.19 | −0.63 |
 
-- Rukopis baterie nevidí: po záměně není latině blíž než řádky se symboly v jiném pořadí ani než úpravy rozdané po stránce.
-- Zasazenou zprávu v číslicích nevidí taky, takže její mlčení o rukopisu tu hypotézu nevyvrací. Třídu písmene na slovo zaznamená jako pořadí (C z +3,2 až +3,6), text nepřečte (tři třídy písmen se na latinku převést nedají; E pod nulou).
-- Na běhy slov téhož kmene baterie puštěná nebyla (611 dvojic); jsou jen v ukázce a počtech.
+- The battery does not see the manuscript: after substitution it is not closer to Latin than lines with symbols in another order or than edits dealt by page.
+- It does not see the planted message in digits either, so its silence on the manuscript does not refute that hypothesis. The letter class per word it records as order (C z +3.2 to +3.6), the text it does not read (three classes of letters cannot be converted to the Latin alphabet; E under the null).
+- The battery was not run on the runs of words of the same stem (611 pairs); they are only in the example and in the counts.
 
-## Ukázka na slovech (`show_run.txt`; celé B, všechny ruce, 23 179 slov; popis bez registrace)
+## Example on words (`show_run.txt`; the whole of B, all hands, 23,179 words; description without registration)
 
-**Písmena symbolů S1 podle četnosti v B:** a = `-/-` (7 461), b = `1/dy` (3 020), c = `-/aiin` (1 752), d = `1/y` (1 709), e = `-/y` (1 616), f = `1/-` (1 552), g = `2/y` (1 243), h = `2/dy` (1 191), i = `-/ain` (1 126), j = `-/dy` (1 002), k = `2/-` (556), l = `1/aiin` (152), m = `3/y` (132), n = `1/ain` (114), o = `1,1/y` (104), p = `1,1/dy` (84), q = `3/dy` (64), r = `3/-` (46), s = `2/aiin` (40), t = `1,2/y` (37), dalších 9 symbolů (151 slov) a `other` (27 slov).
+**Letters of the symbols S1 by frequency in B:** a = `-/-` (7,461), b = `1/dy` (3,020), c = `-/aiin` (1,752), d = `1/y` (1,709), e = `-/y` (1,616), f = `1/-` (1,552), g = `2/y` (1,243), h = `2/dy` (1,191), i = `-/ain` (1,126), j = `-/dy` (1,002), k = `2/-` (556), l = `1/aiin` (152), m = `3/y` (132), n = `1/ain` (114), o = `1,1/y` (104), p = `1,1/dy` (84), q = `3/dy` (64), r = `3/-` (46), s = `2/aiin` (40), t = `1,2/y` (37), another 9 symbols (151 words) and `other` (27 words).
 
-**f66r, řádky 50 až 56** (jeho čtení; pod slovem kmen, symbol S1 = běhy `e` / konec, písmeno):
+**f66r, lines 50 to 56** (his reading; under a word the stem, symbol S1 = runs of `e` / ending, letter):
 
 ```
 f66r.50 (první řádek odstavce)
@@ -177,7 +177,7 @@ f66r.56
   řetěz   f c l
 ```
 
-**Jeden řádek z f76r** (čtení ZL; první řádek stránky se dvěma slovy téhož kmene po sobě):
+**One line from f76r** (ZL reading; the first line of a page with two words of the same stem in a row):
 
 ```
 f76r.1 (první řádek odstavce)
@@ -187,28 +187,28 @@ f76r.1 (první řádek odstavce)
   řetěz   a j j a e j d e j i a a
 ```
 
-Na f66r.54 je vidět, o čem je řeč: tři slova kmene `k e o y` po sobě mají `2/dy`, `1/dy`, `1/dy` a čtvrté o dvě slova dál zase `2/dy`.
+On f66r.54 it is visible what is meant: three words of the stem `k e o y` in a row have `2/dy`, `1/dy`, `1/dy` and the fourth, two words further, again `2/dy`.
 
-**Deset nejčastějších dvojic sousedních symbolů S1 v B** (20 701 dvojic uvnitř řádků; nula (a), 200 losů):
+**Ten most frequent pairs of neighbouring symbols S1 in B** (20,701 pairs within lines; null (a), 200 draws):
 
-| dvojice | písmena | počet | nula (a) | sd | z |
+| pair | letters | count | null (a) | sd | z |
 |---|---|---|---|---|---|
-| `-/-` → `-/-` | aa | 2 593 | 2 593,0 | 0,0 | daná kmeny (slovo bez `e` a bez konce jinou úpravu nemá) |
-| `-/-` → `1/dy` | ab | 796 | 784,6 | 13,5 | +0,8 |
-| `1/dy` → `-/-` | ba | 708 | 736,2 | 15,3 | −1,8 |
-| `1/dy` → `1/dy` | bb | 559 | 461,9 | 15,7 | +6,2 |
-| `-/aiin` → `-/-` | ca | 540 | 535,6 | 9,2 | +0,5 |
-| `1/-` → `-/-` | fa | 467 | 464,7 | 4,0 | +0,6 |
-| `-/-` → `1/y` | ad | 448 | 478,7 | 12,1 | −2,5 |
-| `1/y` → `-/-` | da | 437 | 423,8 | 12,0 | +1,1 |
-| `-/-` → `-/y` | ae | 422 | 412,4 | 8,2 | +1,2 |
-| `-/-` → `1/-` | af | 400 | 401,2 | 3,4 | −0,4 |
+| `-/-` → `-/-` | aa | 2,593 | 2,593.0 | 0.0 | given by stems (a word without `e` and without an ending has no other edit) |
+| `-/-` → `1/dy` | ab | 796 | 784.6 | 13.5 | +0.8 |
+| `1/dy` → `-/-` | ba | 708 | 736.2 | 15.3 | −1.8 |
+| `1/dy` → `1/dy` | bb | 559 | 461.9 | 15.7 | +6.2 |
+| `-/aiin` → `-/-` | ca | 540 | 535.6 | 9.2 | +0.5 |
+| `1/-` → `-/-` | fa | 467 | 464.7 | 4.0 | +0.6 |
+| `-/-` → `1/y` | ad | 448 | 478.7 | 12.1 | −2.5 |
+| `1/y` → `-/-` | da | 437 | 423.8 | 12.0 | +1.1 |
+| `-/-` → `-/y` | ae | 422 | 412.4 | 8.2 | +1.2 |
+| `-/-` → `1/-` | af | 400 | 401.2 | 3.4 | −0.4 |
 
-Z deseti nejčastějších dvojic stojí nad nulou jediná: `1/dy` po `1/dy` (o 97 víc, než dá rozdání po stránce).
+Of the ten most frequent pairs only one stands above the null: `1/dy` after `1/dy` (97 more than dealing by page gives).
 
-**Pět nejdelších běhů slov téhož kmene v B** (566 běhů, 640 dvojic; 510 běhů o dvou slovech, 42 o třech, 11 o čtyřech, 2 o pěti, 1 o šesti; úprava = předpona/`e`/konec):
+**Five longest runs of words of the same stem in B** (566 runs, 640 pairs; 510 runs of two words, 42 of three, 11 of four, 2 of five, 1 of six; edit = prefix/`e`/ending):
 
-| místo | kmen | slova | úpravy |
+| place | stem | words | edits |
 |---|---|---|---|
 | f81v.11 | `k y` | `qokeey okeey oky ykeey qoky oky` | qo/2/y, o/2/y, o/-/y, y/2/y, qo/-/y, o/-/y |
 | f75r.13 | `k y` | `keedy qokedy qokedy qokedy qokedy` | -/2/dy, qo/1/dy, qo/1/dy, qo/1/dy, qo/1/dy |
@@ -216,29 +216,29 @@ Z deseti nejčastějších dvojic stojí nad nulou jediná: `1/dy` po `1/dy` (o 
 | f103r.4 | `k y` | `qokedy okedy qokeey okey` | qo/1/dy, o/1/dy, qo/2/y, o/1/y |
 | f104v.44 | `k y` | `okeeey qokeeey okeey okeey` | o/3/y, qo/3/y, o/2/y, o/2/y |
 
-Všech pět je kmen `k y`. Konec se uvnitř běhu drží (v f81v.11 šestkrát `y`, v f75r třikrát celý běh `dy`), mění se běh `e` a předpona.
+All five are the stem `k y`. The ending holds within a run (in f81v.11 six times `y`, in f75r three times the whole run `dy`), the run of `e` and the prefix change.
 
-## Meze
+## Limits
 
-- **Kontrola neprošla.** Míra nevidí zprávu psanou bez stavu po číslicích o kapacitě rukopisu, takže „úprava nese zprávu“ touhle zkouškou padnout nemůže. Kapacita zasazené zprávy (0,71 bitu na slovo) je pod dosazovací hodnotou rukopisu (0,94).
-- Hodnoty jsou setiny bitu a u textu bez paměti nejsou nula; čte se jen rozdíl proti nule. Nula (b) má málo síly (hýbe jen slovy s kmenem, který je v řádku víckrát).
-- Míra hlásí i pravidlo polohy nebo švu platné napříč kmeny; nula (s) to srovná až na 0,0014 bitu u jednoho textu ze čtyř. V ruce 2 zbývá nad nulou (s) 0,009 bitu.
-- Zápis písmene do číslic (pořadí podle četnosti, základ 3) je volba stavitelky; jiný kód (číslice podle abecedy, první číslice jako samohláska / souhláska) může mít mezi číslicemi vazbu větší. Nezkoušeno.
-- Okna jsou kumulativní (tabulky 1..w dohromady); slovo o 2 a 3 místa zpět samo se neměřilo, jen jako přírůstek.
-- Nuly pro zasazené texty mají 100 losů (nejmenší p 0,0099), nula (s) jen u hlavního řetězu S1. Rozsah zasazené zprávy v ruce 3 je bez nul.
-- Kromě stránek, které přečetl sám (jmenuje je první řádek každého výpisu), je text ZL. f66r není v jednotkách verdiktu.
-- Baterie má slovník a řešič jen pro latinu a řádek bere jako slovo; d1 až d3 tu nic neříkají.
-- Čas na jednom jádru: části kontroly 4 až 12 minut, ruka rukopisu 10 až 11, A 9,5, baterie 5,5 minuty na text; dohromady asi 1,7 jádro-hodiny.
+- **The check failed.** The measure does not see a message written without state in digits of the capacity of the manuscript, so "the edit carries a message" cannot fail by this test. The capacity of the planted message (0.71 bit per word) is below the plug-in value of the manuscript (0.94).
+- The values are hundredths of a bit and for a text without memory they are not zero; only the difference against a null is read. Null (b) has little strength (it moves only words with a stem that is in the line several times).
+- The measure also reports a rule of position or seam valid across stems; null (s) evens it out down to 0.0014 bit in one text of four. In hand 2 there remains 0.009 bit above null (s).
+- The notation of a letter in digits (rank by frequency, base 3) is a choice of the builder; another code (digits by alphabet, first digit as vowel / consonant) may have a larger link between digits. Not tried.
+- The windows are cumulative (tables 1..w together); a word 2 and 3 places back alone was not measured, only as an increment.
+- Nulls for planted texts have 100 draws (smallest p 0.0099), null (s) only for the main chain S1. The range of the planted message in hand 3 is without nulls.
+- Except for the pages he read himself (named in the first line of each output), the text is ZL. f66r is not among the units of the verdict.
+- The battery has a dictionary and a solver only for Latin and takes a line as a word; d1 to d3 say nothing here.
+- Time on one core: parts of the check 4 to 12 minutes, a manuscript hand 10 to 11, A 9.5, battery 5.5 minutes per text; together about 1.7 core-hours.
 
-## Kde se to láme a hypotéza
+## Where it breaks and a hypothesis
 
-Úprava slova o úpravách před sebou něco ví, ale to, co ví, přežije zamíchání slov téhož kmene uvnitř řádku, a přes konec řádku se to nepřenáší. Láme se to tedy na řádku: řádek má svou směs úprav (na jednom řádku víc `1/dy`, na jiném `2/y`), slova v něm pořadí nemají.
+The edit of a word knows something about the edits before it, but what it knows survives shuffling words of the same stem within a line, and it is not carried across the end of a line. So it breaks on the line: a line has its own mixture of edits (more `1/dy` on one line, `2/y` on another), the words in it have no order.
 
-> ?? Hypotéza stavitelky (neměřená): úprava není proud symbolů, ale stav, který se drží po řádku a s novým řádkem se nastaví znovu; totéž, co I219 říká o počtu `e` po stránce, o úroveň níž. Zkouška: kolik bitů o úpravě slova dá řádek nad kmenem a stránkou (úpravy rozdané mezi řádky stránky), jestli sousední řádky mají směs podobnější než vzdálené, a jestli směs řádku jde s jeho prvním slovem. A k otázce zprávy: pořadí ji nerozhodne, rozhodla by čitelnost, tedy jestli existuje tabulka (kmen, úprava) → číslice, při které se běhy slov téhož kmene čtou stejně na dvou místech textu.
+> ?? Builder's hypothesis (not measured): the edit is not a stream of symbols but a state that is held along a line and is set anew with a new line; the same as I219 says about the number of `e` along a page, one level lower. Test: how many bits about the edit of a word the line gives over the stem and the page (edits dealt between the lines of a page), whether neighbouring lines have a mixture more alike than distant ones, and whether the mixture of a line goes with its first word. And to the question of the message: order will not decide it, legibility would, that is whether there is a table (stem, edit) → digit under which the runs of words of the same stem are read the same at two places of the text.
 
-## Jak to pustit
+## How to run it
 
-Z `data/`; `chain_common.py` bere kmen a úpravu z `edit_common.py` a `stem_common.py` a ten nuly z `order_common.py`, takže v `PYTHONPATH` musí být čtyři složky workbenche:
+From `data/`; `chain_common.py` takes stem and edit from `edit_common.py` and `stem_common.py` and that takes nulls from `order_common.py`, so four workbench folders must be in `PYTHONPATH`:
 
 ```
 cd data
@@ -261,4 +261,4 @@ timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest ../workbench/b0/2026-12
 ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-04_retez/chain_show.py > results/2026-12-04_edit_sequence/show_run.txt
 ```
 
-Části `chain_sequence.py` jdou v tomto pořadí: každá si řádky dřívějších částí načte z `rows_*.json` a odmítne je, když mají jinou registraci; druhá ruka si načte i řádky první, aby brána viděla obě.
+The parts of `chain_sequence.py` go in this order: each loads the rows of the earlier parts from `rows_*.json` and rejects them if they have another registration; the second hand loads also the rows of the first so that the gate sees both.

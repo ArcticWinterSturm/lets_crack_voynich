@@ -3,138 +3,138 @@
 ```toml
 jmeno = "ending_held_by_stretch"
 datum = 2026-12-04
-co = "Je konec slova (`dy` proti `y`) volba na slovo, nebo nastavení držené po úseku textu, které se přepíná skokem? Hypotéza (kolegyně, do té doby neměřená): konec je nastavení (který kus položky je pod značkou), držené po úseku a přepínané skokem, ne driftem; pak v konci zpráva není. Levnější vysvětlení, které muselo padnout první: konec jde s kmenem slova za (I414) a „úsek“ je úsek stejných sousedů."
-otazka = "Shodují se dvě slova téhož kmene na stránce v konci častěji, než dá konec rozdaný mezi slovy téhož kmene s týmž kmenem za sebou; a když ano, padá ta shoda při stejné vzdálenosti právě na hranici řádku nebo odstavce (skok), nebo jen se vzdáleností (drift)?"
-mira = "Dvojice slov téhož kmene (N4) na jedné stránce, 1 až 10 slov od sebe, podle toho, co mezi nimi leží: týž řádek / hranice řádku uvnitř odstavce / hranice odstavce. Tabulka i sloučení `pooled` jsou z nástroje, kterým se měřil I394 (`workbench/b0/2026-11-24_meze/meze_line_unit.py`), s kmenem jako podmínkou. Hodnoty: `hold` = podíl dvojic se stejným koncem na vzdálenosti 2 až 10; `line drop` = týž řádek minus přes hranici řádku při stejné vzdálenosti; `paragraph drop` = přes hranici řádku minus přes hranici odstavce (vzdálenosti 1 až 30 po třech); oba poklesy nad shodou, jakou by měla dvě slova toho kmene vzatá ze stránky; `drops` = větší z obou v rozptylech nuly; `distance fall` = shoda na 2 až 10 slovech minus na 21 až 60 slovech téže stránky. Dvě rodiny konců se nemíchají: hlavní `y` / `dy` (kmeny psané s oběma), vedle `ain` / `aiin`."
-nula = "Týmž kódem, kmeny zůstávají na místě. Konce rozdané mezi slovy téhož kmene ve stránce: (a) nic dalšího se nedrží; (n) jen mezi slovy s týmž kmenem slova za (nad ní se čte držení); (s) jen mezi slovy téže polohy v řádku a téže první jednotky slova za; (sn) týž kmen před i za. Pro poklesy nula (b): nic se nerozdává, hranice řádků a odstavců každé stránky se posunou po jejích slovech o náhodný počet slov (drží, co se drží, a bere jen místo hranic). 1 000 losů pro rukopis, 200 pro zasazené texty; p = (1 + počet nul ≥ hodnota) / (1 + losů)."
-kontrola = "`box.control`, registrace před měřením rukopisu (rule sha256 e0dfa775…, každá část tiskne tutéž). PROŠLA: zasazené texty na slovech, kmenech a tvaru B ruky 2, 5 % lokálních chyb, 20 od každého. Volba na slovo se sousedským opakováním 0,1 čtena jako volba v 19 z 20, držená v 0 z 20; skok po řádku, po třech řádcích a po odstavci čten jako skok ve 20, 20 a 20 z 20; drift s pamětí řádku, tří řádků a odstavce čten jako drift v 19, 19 a 19 z 20 a jako skok v 1, 1 a 1 z 20."
-skript = "workbench/b0/2026-12-04_konec/ending_common.py (dvojice, tabulka, hodnoty, nuly, zasazené texty), ending_held.py (registrace, části běhu, tabulky, brána), ending_show.py (ukázka na slovech), ending_beside.py (post hoc řádky), test_ending_common.py; kmen a konec importem z workbench/b0/2026-12-04_kmen/stem_common.py a workbench/b0/2026-12-04_uprava/edit_common.py, rozdávání z workbench/b0/2026-12-04_fraze/phrase_common.py, tabulka a `pooled` z workbench/b0/2026-11-24_meze/meze_line_unit.py"
-commit = "viz git log"
+co = "Is the ending of a word (`dy` against `y`) a choice per word, or a setting held along a stretch of text that switches by a jump? Hypothesis (the colleague's, unmeasured until then): the ending is a setting (which piece of the item is under the mark), held along a stretch and switched by a jump, not by drift; then there is no message in the ending. A cheaper explanation that had to fall first: the ending goes with the stem of the word after it (I414) and the \"stretch\" is a stretch of the same neighbours."
+otazka = "Do two words of the same stem on a page agree in the ending more often than an ending dealt among words of the same stem with the same stem after it gives; and if so, does that agreement fall at the same distance exactly at the boundary of a line or paragraph (jump), or only with distance (drift)?"
+mira = "Pairs of words of the same stem (N4) on one page, 1 to 10 words apart, by what lies between them: the same line / a line boundary within a paragraph / a paragraph boundary. The table and the `pooled` merge are from the tool with which I394 was measured (`workbench/b0/2026-11-24_meze/meze_line_unit.py`), with the stem as a condition. Values: `hold` = share of pairs with the same ending at distance 2 to 10; `line drop` = the same line minus across a line boundary at the same distance; `paragraph drop` = across a line boundary minus across a paragraph boundary (distances 1 to 30 by threes); both drops above the agreement that two words of that stem taken from the page would have; `drops` = the larger of the two in sds of the null; `distance fall` = agreement at 2 to 10 words minus at 21 to 60 words of the same page. Two families of endings are not mixed: main `y` / `dy` (stems written with both), on the side `ain` / `aiin`."
+nula = "By the same code, stems stay in place. Endings dealt among words of the same stem within a page: (a) nothing else is held; (n) only among words with the same stem of the word after (above it the holding is read); (s) only among words of the same position in the line and the same first unit of the word after; (sn) the same stem before and after. For drops null (b): nothing is dealt, the boundaries of lines and paragraphs of each page are shifted along its words by a random number of words (what holds, holds, and only the place of the boundaries is taken). 1,000 draws for the manuscript, 200 for planted texts; p = (1 + number of nulls ≥ value) / (1 + draws)."
+kontrola = "`box.control`, registration before measuring the manuscript (rule sha256 e0dfa775…, every part prints the same). PASSED: planted texts on the words, stems and shape of B hand 2, 5 % local errors, 20 of each. A choice per word with neighbour repetition 0.1 read as a choice in 19 of 20, as held in 0 of 20; a jump per line, per three lines and per paragraph read as a jump in 20, 20 and 20 of 20; drift with the memory of a line, three lines and a paragraph read as drift in 19, 19 and 19 of 20 and as a jump in 1, 1 and 1 of 20."
+skript = "workbench/b0/2026-12-04_konec/ending_common.py (pairs, table, values, nulls, planted texts), ending_held.py (registration, parts of the run, tables, gate), ending_show.py (example on words), ending_beside.py (post hoc lines), test_ending_common.py; stem and ending by import from workbench/b0/2026-12-04_kmen/stem_common.py and workbench/b0/2026-12-04_uprava/edit_common.py, dealing from workbench/b0/2026-12-04_fraze/phrase_common.py, table and `pooled` from workbench/b0/2026-11-24_meze/meze_line_unit.py"
+commit = "see git log"
 verdikt = "Podle registrace NEROZHODNUTO na hlavní variantě (B ruka 2, N4, `y` / `dy`): držení má p 0,014, tedy mezi prahem „drží“ (0,01) a „volba na slovo“ (0,05). Věcně: nastavení držené po řádku nebo odstavci a přepínané skokem to není. Pokles na hranici řádku ani odstavce není (p 0,62; zasazený skok dává 5 až 13 rozptylů nuly, rukopis 0,3) a shoda je o 1,6 bodu nad nulou, ne o 6 až 13 jako u zasazeného nastavení. Vedle, na obou rukou B dohromady: drift (držení p 0,001, pokles p 0,71, místní p 0,001)."
-vysledek = "B ruka 2, 2 377 dvojic: `hold` 0,6012 proti nule n 0,5849 (p 0,014), nule a 0,5835 (p 0,049), nule s 0,5869 (p 0,062), nule sn 0,6000 (p 0,363; ta pohne jen 10 % slov); `line drop` −0,0096 proti nule b −0,0034 (p 0,584); `paragraph drop` +0,0031 proti −0,0034 (p 0,362); `drops` +0,33 (p 0,616); `distance fall` +0,0128 proti nule n −0,0036 (p 0,015). B ruce 2 a 3, 4 155 dvojic: `hold` 0,5845 proti 0,5670 (p 0,001), `drops` +0,12 (p 0,710), `distance fall` p 0,001. Post hoc (po pohledu): celý přebytek je u dvojic v jednom řádku do 4 slov v buňce „stejný konec i stejný běh `e`“ (ruka 2: 0,407 proti 0,360, p 0,001; B: 0,375 proti 0,333, p 0,001); „stejný konec, jiný běh `e`“ nad nulou není (0,238 proti 0,247). Přepnutí konce mezi dvěma po sobě jdoucími slovy téhož kmene: v řádku 0,379, přes hranici řádku 0,396, přes hranici odstavce 0,388."
+vysledek = "B hand 2, 2,377 pairs: `hold` 0.6012 against null n 0.5849 (p 0.014), null a 0.5835 (p 0.049), null s 0.5869 (p 0.062), null sn 0.6000 (p 0.363; that one moves only 10 % of the words); `line drop` −0.0096 against null b −0.0034 (p 0.584); `paragraph drop` +0.0031 against −0.0034 (p 0.362); `drops` +0.33 (p 0.616); `distance fall` +0.0128 against null n −0.0036 (p 0.015). B hands 2 and 3, 4,155 pairs: `hold` 0.5845 against 0.5670 (p 0.001), `drops` +0.12 (p 0.710), `distance fall` p 0.001. Post hoc (after looking): the whole excess is in pairs within one line up to 4 words in the cell \"same ending and same run of `e`\" (hand 2: 0.407 against 0.360, p 0.001; B: 0.375 against 0.333, p 0.001); \"same ending, different run of `e`\" is not above null (0.238 against 0.247). Switch of the ending between two consecutive words of the same stem: within a line 0.379, across a line boundary 0.396, across a paragraph boundary 0.388."
 fakta = ["I415"]
 soubory = ["counts_run.txt", "plants_1_run.txt", "plants_2_run.txt", "plants_3_run.txt", "manuscript_run.txt", "beside_post_hoc_run.txt", "show_run.txt", "rows_plants-1.json", "rows_plants-2.json", "rows_plants-3.json", "rows_manuscript.json"]
 data_v_gitu = true
-vyplneno = "stavitelka (worktree konec_1204), 4. 12. 2026"
+vyplneno = "builder (worktree konec_1204), 4 Dec 2026"
 ```
 
-**Hypotéza.** Konec slova není volba na slovo, ale nastavení kola (který kus položky je pod značkou): drží se po úseku textu a přepíná skokem. Pak by v konci nebyla zpráva a byla by to stopa stavu kola.
+**Hypothesis.** The ending of a word is not a choice per word but a setting of the wheel (which piece of the item is under the mark): it is held along a stretch of text and switches by a jump. Then there would be no message in the ending and it would be a trace of the state of the wheel.
 
-**Výsledek.** Tak, jak je napsaná, hypotéza neobstála. Slova téhož kmene blízko sebe mají stejný konec jen o 1,6 bodu častěji, než dá konec rozdaný po stránce s drženým kmenem slova za (0,601 proti 0,585), a ta shoda na hranici řádku ani odstavce nepadá. Zasazené nastavení držené po řádku, třech řádcích nebo odstavci dává shodu 0,67 až 0,93 a pokles na hranici 5 až 13 rozptylů nuly; rukopis 0,3. Co se drží, drží se nakrátko: do čtyř slov v řádku, a jen tam, kde se shodne i běh `e`, tedy kde se slovo píše znovu skoro celé.
+**Result.** As written, the hypothesis did not hold. Words of the same stem near each other have the same ending only 1.6 points more often than an ending dealt by page with the stem of the word after held gives (0.601 against 0.585), and that agreement does not fall at the boundary of a line or paragraph. A planted setting held per line, three lines or paragraph gives an agreement of 0.67 to 0.93 and a drop at the boundary of 5 to 13 sds of the null; the manuscript 0.3. What is held, is held briefly: within four words in a line, and only where the run of `e` also agrees, that is where the word is written again almost whole.
 
-> !! Slovo registrace je „nerozhodnuto“ (p 0,014 leží mezi oběma prahy). „Není to nastavení po řádku ani odstavci“ stojí na registrované kontrole (zasazený skok čten 20 z 20) a na `drops`; „drží se celé slovo nakrátko“ je popis po pohledu, ne změřený výsledek.
+> !! The registration's word is "nerozhodnuto" (p 0.014 lies between the two thresholds). "It is not a setting per line or paragraph" stands on the registered check (planted jump read 20 of 20) and on `drops`; "the whole word is held briefly" is a description after looking, not a measured result.
 
-## Co se měří (zapsáno před měřením)
+## What is measured (written before measuring)
 
-- **Slovo** = (kmen, konec) ze `stem_common.stem` a `edit_common.parts_of`, první čtení slova z `box.sources`. `qokeedy` = kmen `k y`, konec `dy`; `qokeey` = kmen `k y`, konec `y`.
-- **Dvě rodiny konců, nikdy dohromady:** `y` (kmen končí na `y`: krátký `y`, dlouhý `dy`) a `ain` (krátký `ain`, dlouhý `aiin`). Kmen je **volný**, když ho jednotka píše s oběma konci své rodiny. Hlavní varianta je jen `y` / `dy`.
-- **Dvojice** = dvě slova téhož volného kmene na jedné stránce, 1 až 10 slov od sebe v pořadí čtení. Druh: týž řádek / hranice řádku uvnitř odstavce / hranice odstavce.
-- **Co chybělo nástroji I394** a je doplněno vedle (`ending_common.py`, s testy): podmínka kmene, nuly rozdáním, nula posunutých hranic, tabulka po třech slovech pro hranici odstavce, pokles se vzdáleností.
-- **Jak se čte slovo verdiktu** (B ruka 2, N4, `y` / `dy`): „volba na slovo“, když `hold` má nad nulou n p > 0,05; „drží po úseku se skokem“, když `hold` p ≤ 0,01 a `drops` nad nulou b p ≤ 0,01; „drift“, když `hold` p ≤ 0,01, `drops` p > 0,01 a `distance fall` nad nulou n p ≤ 0,05; jinak nerozhodnuto.
-- **Co slova neříkají:** skok, jehož úseky nezačínají s řádkem, a nastavení dodržované volně čte míra jako drift (řádky `hidden` a `hold 0,5` / `0,3` níž). „Skok“ znamená skok na začátku řádku nebo odstavce.
+- **Word** = (stem, ending) from `stem_common.stem` and `edit_common.parts_of`, the first reading of a word from `box.sources`. `qokeedy` = stem `k y`, ending `dy`; `qokeey` = stem `k y`, ending `y`.
+- **Two families of endings, never together:** `y` (the stem ends in `y`: short `y`, long `dy`) and `ain` (short `ain`, long `aiin`). A stem is **free** when the unit writes it with both endings of its family. The main variant is only `y` / `dy`.
+- **Pair** = two words of the same free stem on one page, 1 to 10 words apart in reading order. Kind: the same line / a line boundary within a paragraph / a paragraph boundary.
+- **What the tool of I394 lacked** and is added on the side (`ending_common.py`, with tests): the condition of the stem, nulls by dealing, the null of shifted boundaries, the table by threes of words for the paragraph boundary, the drop with distance.
+- **How the word of the verdict is read** (B hand 2, N4, `y` / `dy`): "choice per word" when `hold` has p > 0.05 above null n; "held along a stretch with a jump" when `hold` p ≤ 0.01 and `drops` above null b p ≤ 0.01; "drift" when `hold` p ≤ 0.01, `drops` p > 0.01 and `distance fall` above null n p ≤ 0.05; otherwise nerozhodnuto.
+- **What the words do not say:** a jump whose stretches do not begin with a line, and a setting kept loosely, the measure reads as drift (the rows `hidden` and `hold 0.5` / `0.3` below). "Jump" means a jump at the beginning of a line or paragraph.
 
-## Počty (`counts_run.txt`; jen kmeny, žádný konec se neporovnává)
+## Counts (`counts_run.txt`; only stems, no ending is compared)
 
-| jednotka, N4 | slov, řádků, odstavců, stránek | úseků s 5+ slovy jednoho kmene: řádek / odstavec / stránka | volných kmenů `y`, slov | dvojic do 10 slov: řádek / hranice řádku / hranice odstavce | dvojic do 30 slov přes hranici odstavce |
+| unit, N4 | words, lines, paragraphs, pages | stretches with 5+ words of one stem: line / paragraph / page | free stems `y`, words | pairs within 10 words: line / line boundary / paragraph boundary | pairs within 30 words across a paragraph boundary |
 |---|---|---|---|---|---|
-| B ruka 2 | 10 843, 1 228, 169, 46 | 8 / 113 / 46 | 129, 4 619 | 2 377: 1 038 / 1 236 / 103 | 944 |
-| B ruka 3 | 10 967, 1 100, 285, 28 | 11 / 84 / 26 | 123, 3 680 | 1 776: 921 / 700 / 155 | 1 468 |
-| B ruce 2 a 3 | 21 810, 2 328, 454, 74 | 19 / 197 / 72 | 214, 8 603 | 4 155: 1 959 / 1 938 / 258 | 2 414 |
-| A ruka 1 | 10 573, 1 477, 227, 112 | 1 / 73 / 87 | 55, 1 947 | 469: 222 / 236 / 11 | 182 |
+| B hand 2 | 10,843, 1,228, 169, 46 | 8 / 113 / 46 | 129, 4,619 | 2,377: 1,038 / 1,236 / 103 | 944 |
+| B hand 3 | 10,967, 1,100, 285, 28 | 11 / 84 / 26 | 123, 3,680 | 1,776: 921 / 700 / 155 | 1,468 |
+| B hands 2 and 3 | 21,810, 2,328, 454, 74 | 19 / 197 / 72 | 214, 8,603 | 4,155: 1,959 / 1,938 / 258 | 2,414 |
+| A hand 1 | 10,573, 1,477, 227, 112 | 1 / 73 / 87 | 55, 1,947 | 469: 222 / 236 / 11 | 182 |
 
-- **Řádků s pěti slovy jednoho kmene je v B 19** (ruka 2 má 8). Řádek se proto podle jednomyslnosti soudit nedá a míru nesou dvojice.
-- Při N3 má ruka 2 1 410 dvojic, rodina `ain` 439 (ruka 2), 446 (ruka 3), 472 (A).
-- **Kolik dvojic míra potřebuje** (zasazené texty na každé, každé druhé a každé čtvrté stránce ruky 2; správně čteno z 20):
+- **Lines with five words of one stem number 19 in B** (hand 2 has 8). A line therefore cannot be judged by unanimity and the measure is carried by pairs.
+- At N3 hand 2 has 1,410 pairs, the family `ain` 439 (hand 2), 446 (hand 3), 472 (A).
+- **How many pairs the measure needs** (planted texts on every, every second and every fourth page of hand 2; read correctly out of 20):
 
-| velikost | skok řádek | skok 3 řádky | skok odstavec | drift řádek | drift 3 řádky | drift odstavec |
+| size | jump line | jump 3 lines | jump paragraph | drift line | drift 3 lines | drift paragraph |
 |---|---|---|---|---|---|---|
-| 2 376 dvojic | 20 | 20 | 20 | 19 | 19 | 19 |
-| 1 210 | 19 | 20 | 20 | 16 | 19 | 16 |
+| 2,376 pairs | 20 | 20 | 20 | 19 | 19 | 19 |
+| 1,210 | 19 | 20 | 20 | 16 | 19 | 16 |
 | 602 | 13 | 6 | 20 | 7 | 11 | 7 |
 
-Všech šest je správně v 18 z 20 jen na celé ruce 2. Podle registrace se proto měří jen jednotky s aspoň 2 376 dvojicemi: B ruka 2 a B ruce 2 a 3. **B ruka 3 (1 776), A ruka 1 (469), N3 a rodina `ain` se neměřily.**
+All six are correct in 18 of 20 only on the whole of hand 2. By the registration, therefore, only units with at least 2,376 pairs are measured: B hand 2 and B hands 2 and 3. **B hand 3 (1,776), A hand 1 (469), N3 and the family `ain` were not measured.**
 
-## Kontrola (`plants_1_run.txt`, síla `plants_2_run.txt`, velikost `plants_3_run.txt`)
+## Check (`plants_1_run.txt`, strength `plants_2_run.txt`, size `plants_3_run.txt`)
 
-Zasazené texty mají slova, kmeny a tvar B ruky 2 (10 843 slov); kmen zůstává, slovo se přepíše slovem ruky s týmž kmenem a chtěným koncem. Medián přes 20 textů; `drops` v rozptylech nuly b.
+Planted texts have the words, stems and shape of B hand 2 (10,843 words); the stem stays, the word is rewritten by a word of the hand with the same stem and the desired ending. Median over 20 texts; `drops` in sds of null b.
 
-| zasazeno | `hold` / nula n | p držení | `drops` | čteno jako: volba / skok / drift / nerozhodnuto |
+| planted | `hold` / null n | p of holding | `drops` | read as: choice / jump / drift / nerozhodnuto |
 |---|---|---|---|---|
-| volba na slovo (slovo nuly n), konec slova před opakován v 0,1 | 0,585 / 0,584 | 0,33 | −0,4 | **19** / 0 / 0 / 1 |
-| skok po řádku | 0,669 / 0,606 | 0,005 | +12,7 | 0 / **20** / 0 / 0 |
-| skok po třech řádcích | 0,851 / 0,718 | 0,005 | +5,2 | 0 / **20** / 0 / 0 |
-| skok po odstavci | 0,927 / 0,802 | 0,005 | +12,6 | 0 / **20** / 0 / 0 |
-| drift, paměť řádku (8,8 slova) | 0,611 / 0,576 | 0,005 | +0,9 | 0 / 1 / **19** / 0 |
-| drift, paměť tří řádků | 0,654 / 0,604 | 0,005 | +0,8 | 0 / 1 / **19** / 0 |
-| drift, paměť odstavce (64 slov) | 0,676 / 0,625 | 0,005 | +0,6 | 0 / 1 / **19** / 0 |
+| choice per word (word of null n), ending of the word before repeated at 0.1 | 0.585 / 0.584 | 0.33 | −0.4 | **19** / 0 / 0 / 1 |
+| jump per line | 0.669 / 0.606 | 0.005 | +12.7 | 0 / **20** / 0 / 0 |
+| jump per three lines | 0.851 / 0.718 | 0.005 | +5.2 | 0 / **20** / 0 / 0 |
+| jump per paragraph | 0.927 / 0.802 | 0.005 | +12.6 | 0 / **20** / 0 / 0 |
+| drift, line memory (8.8 words) | 0.611 / 0.576 | 0.005 | +0.9 | 0 / 1 / **19** / 0 |
+| drift, memory of three lines | 0.654 / 0.604 | 0.005 | +0.8 | 0 / 1 / **19** / 0 |
+| drift, paragraph memory (64 words) | 0.676 / 0.625 | 0.005 | +0.6 | 0 / 1 / **19** / 0 |
 
-Vedle, bez kontroly (síla):
+On the side, without a check (strength):
 
-| zasazeno | čteno jako: volba / skok / drift / nerozhodnuto |
+| planted | read as: choice / jump / drift / nerozhodnuto |
 |---|---|
-| volba, opakování 0,3 / 0 | 17 / 0 / 0 / 3; 19 / 0 / 0 / 1 |
-| skok po 25 slovech, slepý k řádkům (`hidden`) | 0 / 0 / **20** / 0 |
-| skok po řádku, nastavení dodrženo v 0,5 / 0,3 | 7 / 6 / 3 / 4; 16 / 0 / 1 / 3 |
-| skok po třech řádcích, 0,5 / 0,3 | 0 / 3 / 17 / 0; 9 / 2 / 6 / 3 |
-| skok po odstavci, 0,5 / 0,3 | 1 / 18 / 0 / 1; 11 / 1 / 1 / 7 |
-| drift s polovičním rozkmitem, řádek / 3 řádky / odstavec | 4 / 0 / 8 / 8; 3 / 0 / 14 / 3; 4 / 0 / 5 / 11 |
+| choice, repetition 0.3 / 0 | 17 / 0 / 0 / 3; 19 / 0 / 0 / 1 |
+| jump per 25 words, blind to lines (`hidden`) | 0 / 0 / **20** / 0 |
+| jump per line, setting kept at 0.5 / 0.3 | 7 / 6 / 3 / 4; 16 / 0 / 1 / 3 |
+| jump per three lines, 0.5 / 0.3 | 0 / 3 / 17 / 0; 9 / 2 / 6 / 3 |
+| jump per paragraph, 0.5 / 0.3 | 1 / 18 / 0 / 1; 11 / 1 / 1 / 7 |
+| drift with half the swing, line / 3 lines / paragraph | 4 / 0 / 8 / 8; 3 / 0 / 14 / 3; 4 / 0 / 5 / 11 |
 
-- **Dosah:** nastavení dodržené vždy (s 5 % chyb) míra pozná jako skok vždy; dodržené napůl jen u odstavce; dodržené ve třetině případů čte jako volbu na slovo. Slabé nastavení je tedy pod dosahem a skok od driftu se u něj nepozná.
-- **Proč mají poklesy vlastní nulu.** Tři piloty na zasazených textech před registrací (jsou v ní vypsané): nad nulou rozdaných konců byl skok po třech řádcích čten v 15 z 20 a drift s pamětí řádku jako skok ve 4 z 20, protože co se drží, shlukuje shody a rozdání ukáže pokles užší, než je. Nula posunutých hranic to srovnala.
+- **Reach:** a setting always kept (with 5 % errors) the measure recognizes as a jump always; kept by half only at the paragraph; kept in a third of cases it reads as a choice per word. A weak setting is thus below reach and a jump cannot be told from drift in it.
+- **Why the drops have a null of their own.** Three pilots on planted texts before registration (they are listed in it): above the null of dealt endings a jump per three lines was read in 15 of 20 and drift with line memory as a jump in 4 of 20, because what is held clusters agreements and dealing shows a drop narrower than it is. The null of shifted boundaries evened that out.
 
-## Rukopis (`manuscript_run.txt`; změřeno jednou)
+## Manuscript (`manuscript_run.txt`; measured once)
 
-**B ruka 2, N4, `y` / `dy` (hlavní varianta), 2 377 dvojic.** Nula n pohne koncem 46 % slov, nula s 79 %, nula sn 10 %.
+**B hand 2, N4, `y` / `dy` (main variant), 2,377 pairs.** Null n moves the ending of 46 % of the words, null s 79 %, null sn 10 %.
 
-| hodnota | rukopis | nula n (p) | nula a (p) | nula s (p) | nula sn (p) |
+| value | manuscript | null n (p) | null a (p) | null s (p) | null sn (p) |
 |---|---|---|---|---|---|
-| `near` (sousedé v řádku) | 0,6680 | 0,6455 (0,170) | 0,5858 (0,004) | 0,6239 (0,049) | 0,6733 (0,869) |
-| **`hold`** | **0,6012** | **0,5849 (0,014)** | 0,5835 (0,049) | 0,5869 (0,062) | 0,6000 (0,363) |
-| `distance fall` | +0,0128 | −0,0036 (0,015) | +0,0028 (0,203) | +0,0069 (0,275) | +0,0110 (0,319) |
-| jednomyslné řádky (8 skupin) | 0,375 | 0,099 (0,013) | 0,095 (0,029) | 0,132 (0,067) | 0,314 (0,507) |
-| jednomyslné odstavce (204 skupin) | 0,137 | 0,130 (0,317) | 0,121 (0,181) | 0,119 (0,117) | 0,133 (0,273) |
+| `near` (neighbours in a line) | 0.6680 | 0.6455 (0.170) | 0.5858 (0.004) | 0.6239 (0.049) | 0.6733 (0.869) |
+| **`hold`** | **0.6012** | **0.5849 (0.014)** | 0.5835 (0.049) | 0.5869 (0.062) | 0.6000 (0.363) |
+| `distance fall` | +0.0128 | −0.0036 (0.015) | +0.0028 (0.203) | +0.0069 (0.275) | +0.0110 (0.319) |
+| unanimous lines (8 groups) | 0.375 | 0.099 (0.013) | 0.095 (0.029) | 0.132 (0.067) | 0.314 (0.507) |
+| unanimous paragraphs (204 groups) | 0.137 | 0.130 (0.317) | 0.121 (0.181) | 0.119 (0.117) | 0.133 (0.273) |
 
-| pokles | rukopis | nula b (p) |
+| drop | manuscript | null b (p) |
 |---|---|---|
-| `line drop` | −0,0096 | −0,0034 (0,584) |
-| `paragraph drop` | +0,0031 | −0,0034 (0,362) |
-| **`drops`** | **+0,33 rozptylu** | **(0,616)** |
+| `line drop` | −0.0096 | −0.0034 (0.584) |
+| `paragraph drop` | +0.0031 | −0.0034 (0.362) |
+| **`drops`** | **+0.33 sd** | **(0.616)** |
 
-Shoda podle vzdálenosti (podíl stejných konců / nula n / dvojic):
+Agreement by distance (share of the same endings / null n / pairs):
 
-| vzdálenost | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| distance | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| týž řádek | 0,67 / 0,65 / 247 | 0,67 / 0,61 / 227 | 0,60 / 0,57 / 174 | 0,62 / 0,57 / 145 | 0,55 / 0,57 / 93 | 0,71 / 0,63 / 75 | 0,39 / 0,44 / 41 | 0,50 / 0,50 / 20 | 0,46 / 0,40 / 13 | 0,67 / 0,56 / 3 |
-| přes hranici řádku | 0,60 / 0,59 / 10 | 0,54 / 0,55 / 37 | 0,58 / 0,58 / 62 | 0,67 / 0,63 / 110 | 0,57 / 0,59 / 118 | 0,59 / 0,57 / 152 | 0,60 / 0,62 / 174 | 0,55 / 0,57 / 184 | 0,65 / 0,62 / 188 | 0,59 / 0,58 / 201 |
+| the same line | 0.67 / 0.65 / 247 | 0.67 / 0.61 / 227 | 0.60 / 0.57 / 174 | 0.62 / 0.57 / 145 | 0.55 / 0.57 / 93 | 0.71 / 0.63 / 75 | 0.39 / 0.44 / 41 | 0.50 / 0.50 / 20 | 0.46 / 0.40 / 13 | 0.67 / 0.56 / 3 |
+| across a line boundary | 0.60 / 0.59 / 10 | 0.54 / 0.55 / 37 | 0.58 / 0.58 / 62 | 0.67 / 0.63 / 110 | 0.57 / 0.59 / 118 | 0.59 / 0.57 / 152 | 0.60 / 0.62 / 174 | 0.55 / 0.57 / 184 | 0.65 / 0.62 / 188 | 0.59 / 0.58 / 201 |
 
-- **Slovo brány: NEROZHODNUTO.** `hold` p 0,014 není ani pod 0,01, ani nad 0,05.
-- Přebytek sedí v jednom řádku na vzdálenosti 1 až 4 slov (793 dvojic). Přes hranici řádku je na té vzdálenosti jen 219 dvojic, takže „končí to řádkem“ se odtud říct nedá: `line drop` vidí jen vzdálenosti, kde jsou obě skupiny, a tam nic není.
-- Nula sn (týž kmen před i za) držení bere, ale pohne jen desetinou slov; její mlčení je slabé.
+- **The word of the gate: NEROZHODNUTO.** `hold` p 0.014 is neither under 0.01 nor over 0.05.
+- The excess sits within one line at a distance of 1 to 4 words (793 pairs). Across a line boundary there are only 219 pairs at that distance, so "it ends with the line" cannot be said from here: `line drop` sees only distances where both groups exist, and there is nothing there.
+- Null sn (the same stem before and after) takes the holding away, but moves only a tenth of the words; its silence is weak.
 
-**B ruce 2 a 3, N4, `y` / `dy` (vedle), 4 155 dvojic: DRIFT.** `hold` 0,5845 proti nule n 0,5670 (p 0,001), nule a 0,5642 (p 0,004), nule s 0,5677 (p 0,010), nule sn 0,5858 (p 0,718); `drops` +0,12 (p 0,710); `distance fall` +0,0110 proti −0,0045 (p 0,001); `near` 0,6499 proti 0,6094 (p 0,005). Jednomyslné řádky 5 z 18 (0,278 proti 0,148, p 0,055).
+**B hands 2 and 3, N4, `y` / `dy` (on the side), 4,155 pairs: DRIFT.** `hold` 0.5845 against null n 0.5670 (p 0.001), null a 0.5642 (p 0.004), null s 0.5677 (p 0.010), null sn 0.5858 (p 0.718); `drops` +0.12 (p 0.710); `distance fall` +0.0110 against −0.0045 (p 0.001); `near` 0.6499 against 0.6094 (p 0.005). Unanimous lines 5 of 18 (0.278 against 0.148, p 0.055).
 
-### Post hoc (`beside_post_hoc_run.txt`; po pohledu, bez verdiktu)
+### Post hoc (`beside_post_hoc_run.txt`; after looking, without a verdict)
 
-**B ruce 2 a 3 bez krajních slov řádku** (3 231 dvojic): `hold` 0,5927 proti nule n 0,5708 (p 0,001); `drops` +1,06 (p 0,262). **Bez prvních řádků odstavců** (3 208 dvojic): `hold` 0,5850 proti 0,5685 (p 0,006); `drops` −0,48 (p 0,903). Držení nedělají krajní slova (poučení z I394) ani první řádky odstavců (I395). Tytéž dva řádky pro ruku 2 samotnou hlavní skript vynechal: bránu velikosti uplatnil na každý řádek, ne na jednotku (1 771 a 1 998 dvojic); na ruce 2 se neměřily.
+**B hands 2 and 3 without the outermost words of a line** (3,231 pairs): `hold` 0.5927 against null n 0.5708 (p 0.001); `drops` +1.06 (p 0.262). **Without first lines of paragraphs** (3,208 pairs): `hold` 0.5850 against 0.5685 (p 0.006); `drops` −0.48 (p 0.903). The holding is not made by the outermost words (a lesson of I394) nor by the first lines of paragraphs (I395). The main script left out the same two rows for hand 2 alone: it applied the size gate to every row, not to the unit (1,771 and 1,998 pairs); on hand 2 they were not measured.
 
-**Kde držení sedí: konec spolu s během `e`.** Dvojice téhož volného kmene; podíl dvojic řádku tabulky, v závorce nula n a p.
+**Where the holding sits: the ending together with the run of `e`.** Pairs of the same free stem; share of pairs in the row of the table, in brackets null n and p.
 
-| dvojice | počet (ruka 2 / B) | stejný konec i `e` | stejný konec, jiné `e` | jiný konec, stejné `e` | totéž slovo celé |
+| pairs | count (hand 2 / B) | same ending and `e` | same ending, different `e` | different ending, same `e` | the same word whole |
 |---|---|---|---|---|---|
-| týž řádek, 1 až 4 slova, ruka 2 | 793 | **0,407 (0,360; 0,001)** | 0,238 (0,247; 0,820) | 0,172 (0,182; 0,897) | 0,270 (0,242; 0,002) |
-| týž řádek, 1 až 4 slova, B | 1 465 | **0,375 (0,333; 0,001)** | 0,248 (0,253; 0,747) | 0,196 (0,205; 0,916) | 0,241 (0,218; 0,002) |
-| týž řádek, 5 až 10, ruka 2 | 245 | 0,351 (0,335; 0,208) | 0,212 (0,217; 0,631) | 0,208 (0,209; 0,592) | 0,241 (0,232; 0,345) |
-| přes hranici řádku, 1 až 4, ruka 2 | 219 | 0,338 (0,336; 0,495) | 0,283 (0,265; 0,218) | 0,119 (0,130; 0,807) | 0,247 (0,224; 0,122) |
-| přes hranici řádku, 1 až 4, B | 307 | 0,326 (0,318; 0,368) | 0,290 (0,264; 0,088) | 0,156 (0,165; 0,759) | 0,215 (0,198; 0,149) |
-| přes hranici řádku, 5 až 10, ruka 2 | 1 017 | 0,336 (0,338; 0,575) | 0,257 (0,253; 0,385) | 0,182 (0,184; 0,617) | viz výpis |
+| the same line, 1 to 4 words, hand 2 | 793 | **0.407 (0.360; 0.001)** | 0.238 (0.247; 0.820) | 0.172 (0.182; 0.897) | 0.270 (0.242; 0.002) |
+| the same line, 1 to 4 words, B | 1,465 | **0.375 (0.333; 0.001)** | 0.248 (0.253; 0.747) | 0.196 (0.205; 0.916) | 0.241 (0.218; 0.002) |
+| the same line, 5 to 10, hand 2 | 245 | 0.351 (0.335; 0.208) | 0.212 (0.217; 0.631) | 0.208 (0.209; 0.592) | 0.241 (0.232; 0.345) |
+| across a line boundary, 1 to 4, hand 2 | 219 | 0.338 (0.336; 0.495) | 0.283 (0.265; 0.218) | 0.119 (0.130; 0.807) | 0.247 (0.224; 0.122) |
+| across a line boundary, 1 to 4, B | 307 | 0.326 (0.318; 0.368) | 0.290 (0.264; 0.088) | 0.156 (0.165; 0.759) | 0.215 (0.198; 0.149) |
+| across a line boundary, 5 to 10, hand 2 | 1,017 | 0.336 (0.338; 0.575) | 0.257 (0.253; 0.385) | 0.182 (0.184; 0.617) | see the output |
 
-Nastavení konce by přidalo dvojice se stejným koncem bez ohledu na `e`. Přidává je jen buňka, kde se shodne konec i běh `e`; část z nich má i stejnou předponu (totéž slovo), část jinou (ruka 2: 0,137 proti 0,118, p 0,008).
+A setting of the ending would add pairs with the same ending regardless of `e`. It is added only by the cell where both the ending and the run of `e` agree; part of them has the same prefix too (the same word), part another (hand 2: 0.137 against 0.118, p 0.008).
 
-## Ukázka na slovech (`show_run.txt`; popis)
+## Example on words (`show_run.txt`; description)
 
-f66r je z jeho čtení z papíru (`box.sources.f66r.lines("paper")`, soubor `papir_prepis.txt`), f75r jak ji dává `box.sources` (ZL). `[konec]` za slovem; `*` = konec jiný než u posledního slova téhož kmene N4 výš na stránce; `P` = první řádek odstavce. Celé stránky jsou ve výpisu; tady řádky, o které jde.
+f66r is from his reading from paper (`box.sources.f66r.lines("paper")`, file `papir_prepis.txt`), f75r as `box.sources` gives it (ZL). `[ending]` after a word; `*` = an ending different from that of the last word of the same stem N4 higher on the page; `P` = first line of a paragraph. Whole pages are in the output; here the lines that matter.
 
-**f66r, řádky 50 až 55** (I371):
+**f66r, lines 50 to 55** (I371):
 
 ```
 P f66r.50  pdaiin[aiin] oteedy[dy] opchedy[dy] chap chefchy[y] shddy[dy] ypches cholpchd okedals            dy:y 3:1, -eody:-edy 0:2
@@ -145,10 +145,10 @@ P f66r.50  pdaiin[aiin] oteedy[dy] opchedy[dy] chap chefchy[y] shddy[dy] ypches 
   f66r.55  ykeeody[dy] choekeey[y] okeody[dy] chekeody[dy] *qokeey[y] dyky[y] chctho rotaiin[aiin]          dy:y 3:3, -eody:-edy 3:0
 ```
 
-- **I371 není přepnutí konce.** `-eody` : `-edy` je 0 : 9 na řádcích 50 až 53 a 7 : 1 na řádcích 54 a 55, přesně jak fakt říká; konec `dy` : `y` je přitom po řádcích 3:1, 3:1, 5:2, 5:1, 5:2, 3:3. Co se na řádku 54 přepne, je `o` před `dy`, a to pravidlo kmene N4 počítá do kmene (`k e o y` proti `k y`), ne do konce. Skok, ze kterého hypotéza vzešla, je skutečný, ale leží v jiné části slova.
-- Na celé f66r (32 řádků) se konec `y` / `dy` uvnitř téhož kmene přepne u 25 slov; na f75r (53 řádků) u 67.
+- **I371 is not a switch of the ending.** `-eody` : `-edy` is 0 : 9 on lines 50 to 53 and 7 : 1 on lines 54 and 55, exactly as the fact says; the ending `dy` : `y` is by lines 3:1, 3:1, 5:2, 5:1, 5:2, 3:3. What switches on line 54 is the `o` before `dy`, and the rule of stem N4 counts that into the stem (`k e o y` against `k y`), not into the ending. The jump from which the hypothesis arose is real, but lies in another part of the word.
+- On the whole of f66r (32 lines) the ending `y` / `dy` within the same stem switches in 25 words; on f75r (53 lines) in 67.
 
-**f75r, řádky 11 až 14:**
+**f75r, lines 11 to 14:**
 
 ```
   f75r.11  qokeedy[dy] qokair oly[y] qokeedy[dy] dy[y] qokal okar *shedy[dy] dor chekam                     dy:y 3:2
@@ -157,76 +157,76 @@ P f66r.50  pdaiin[aiin] oteedy[dy] opchedy[dy] chap chefchy[y] shddy[dy] ypches 
   f75r.14  sain[ain] al keishy[y] qokain[ain] dy[y] olshedy[dy] qokain[ain] chckhy[y] qokain[ain] otar aly[y]   dy:y 1:4
 ```
 
-Řádek 12 je skoro celý `y`, řádek 13 celý `dy` (čtyřikrát `qokedy`), řádek 14 zase `y`. Takhle vypadá „řádek drží“; v počtu přes celou ruku to ale nad nulou nestojí.
+Line 12 is almost all `y`, line 13 all `dy` (four times `qokedy`), line 14 `y` again. This is what "a line holds" looks like; in the count over the whole hand, however, it does not stand above the null.
 
-**Deset nejdelších úseků v B, kde slova téhož kmene drží stejný konec** (rodina `y`; v závorce podíl dlouhého konce toho kmene v B):
+**Ten longest stretches in B where words of the same stem hold the same ending** (family `y`; in brackets the share of the long ending of that stem in B):
 
-| slov | kmen, konec | odkud kam | řádků, odstavců | slova |
+| words | stem, ending | from where to where | lines, paragraphs | words |
 |---|---|---|---|---|
-| 17 | `k y`, `y` (0,55) | f103v.20 až .35 | 12, 4 | `qokeey qokey keey ykeey qokeey qokeey okeey okeey ykeey qokeey okeey qokeey qokeey qokeeey okey ykeey okeey` |
-| 15 | `t y`, `dy` (0,58) | f76v.5 až .22 | 8, 3 | `otedy oteedy otedy otedy oteedy qoteedy qotedy qoteedy otedy otedy qoteedy otedy qoteedy qotedy teedy` |
-| 14 | `sh y`, `dy` (0,61) | f75r.27 až .46 | 11, 2 | viz výpis |
-| 13 | `k y`, `dy` | f76v.2 až .8 | 6, 1 | `keedy qokeedy qokeedy qokeedy kedy okedy okeedy okeedy qokedy qokeedy qokeedy okeedy okeedy` |
-| 13 | `k y`, `dy` | f76v.11 až .23 | 10, 2 | `qokedy qokedy qokeedy okeeedy qokeedy qokedy qokedy qokedy qokedy qokeedy qokeedy qokedy qokeedy` |
-| 13 | `k y`, `dy` | f78r.11 až .24 | 8, 1 | `okeedy qokedy kedy okedy kedy kedy qokedy okedy kedy okeedy okeedy qokeedy kedy` |
-| 13 | `k y`, `y` | f103r.24 až .32 | 8, 3 | `oky okeeey okeey okeey qokeey qokeey qokeey okeey qokeeey qokeey qokeey qokey okeey` |
-| 12 | `k y`, `dy` | f26r.3 až .9 | 7, 2 | `ykeedy qokedy qokedy qokeedy qokedy qokedy qokedy qokeedy qokeedy qokedy okedy okeedy` |
-| 12 | `k e o y`, `dy` (0,95) | f66r.54 až .72 | 7, 4 | `qokeeody qokeody qokeody qokeeody ykeeody okeody qokeody okeody keody keody qokeody ykeeody` |
-| 12 | `k y`, `dy` | f75r.37 až .41 | 5, 1 | viz výpis |
+| 17 | `k y`, `y` (0.55) | f103v.20 to .35 | 12, 4 | `qokeey qokey keey ykeey qokeey qokeey okeey okeey ykeey qokeey okeey qokeey qokeey qokeeey okey ykeey okeey` |
+| 15 | `t y`, `dy` (0.58) | f76v.5 to .22 | 8, 3 | `otedy oteedy otedy otedy oteedy qoteedy qotedy qoteedy otedy otedy qoteedy otedy qoteedy qotedy teedy` |
+| 14 | `sh y`, `dy` (0.61) | f75r.27 to .46 | 11, 2 | see the output |
+| 13 | `k y`, `dy` | f76v.2 to .8 | 6, 1 | `keedy qokeedy qokeedy qokeedy kedy okedy okeedy okeedy qokedy qokeedy qokeedy okeedy okeedy` |
+| 13 | `k y`, `dy` | f76v.11 to .23 | 10, 2 | `qokedy qokedy qokeedy okeeedy qokeedy qokedy qokedy qokedy qokedy qokeedy qokeedy qokedy qokeedy` |
+| 13 | `k y`, `dy` | f78r.11 to .24 | 8, 1 | `okeedy qokedy kedy okedy kedy kedy qokedy okedy kedy okeedy okeedy qokeedy kedy` |
+| 13 | `k y`, `y` | f103r.24 to .32 | 8, 3 | `oky okeeey okeey okeey qokeey qokeey qokeey okeey qokeeey qokeey qokeey qokey okeey` |
+| 12 | `k y`, `dy` | f26r.3 to .9 | 7, 2 | `ykeedy qokedy qokedy qokeedy qokedy qokedy qokedy qokeedy qokeedy qokedy okedy okeedy` |
+| 12 | `k e o y`, `dy` (0.95) | f66r.54 to .72 | 7, 4 | `qokeeody qokeody qokeody qokeeody ykeeody okeody qokeody okeody keody keody qokeody ykeeody` |
+| 12 | `k y`, `dy` | f75r.37 to .41 | 5, 1 | see the output |
 
-Nejdelší úseky jdou přes 2 až 4 odstavce a leží na stránkách s převahou jednoho konce (`dy` : `y` na f76v 154 : 84, na f78r 106 : 43, na f103v 84 : 156, na f103r 110 : 186). Podíl stránky všechny nuly drží, protože rozdávají uvnitř stránky; dlouhý úsek sám tedy nad nulou nic neříká.
+The longest stretches go across 2 to 4 paragraphs and lie on pages with a preponderance of one ending (`dy` : `y` on f76v 154 : 84, on f78r 106 : 43, on f103v 84 : 156, on f103r 110 : 186). The share of the page is held by all the nulls, because they deal within a page; a long stretch alone therefore says nothing above the null.
 
-**Kde se konec přepíná** (dvě po sobě jdoucí slova téhož kmene na stránce, celé B):
+**Where the ending switches** (two consecutive words of the same stem on a page, the whole of B):
 
-| mezi nimi | přepnutí z dvojic | podíl |
+| between them | switch out of pairs | share |
 |---|---|---|
-| nic, týž řádek | 591 z 1 559 | 0,379 |
-| hranice řádku | 1 073 z 2 710 | 0,396 |
-| hranice odstavce | 844 z 2 173 | 0,388 |
+| nothing, the same line | 591 of 1,559 | 0.379 |
+| line boundary | 1,073 of 2,710 | 0.396 |
+| paragraph boundary | 844 of 2,173 | 0.388 |
 
-Rodina `ain`: 0,366 / 0,351 / 0,355. Konec se mezi dvěma slovy téhož kmene přepne ve čtyřech případech z deseti, ať mezi nimi leží cokoli.
+Family `ain`: 0.366 / 0.351 / 0.355. The ending switches between two words of the same stem in four cases out of ten, whatever lies between them.
 
-**Deset skoků mezi nejdelšími úseky** (rodina `y`; slovo po skoku neotvírá řádek ani v jednom z deseti):
+**Ten jumps among the longest stretches** (family `y`; the word after the jump opens a line in none of the ten):
 
-| kmen | před → po | hranic řádku mezi | hranice odstavce | řádek skoku začíná vysokým znakem | řádek před / řádek skoku |
+| stem | before → after | line boundaries between | paragraph boundary | the line of the jump begins with a gallows | line before / line of the jump |
 |---|---|---|---|---|---|
-| `sh y` | 7× `y` → 14× `dy`, f75r.25 → .27 | 2 | ano, první řádek odstavce | ano (`pdalshor`) | `dain ol sheol dain ol qoly dar ajy` / `pdalshor shtol qoty pshar >>shedy<< okaldy dar otar otody dy rol` |
-| `k y` | 7× `y` → 7× `dy`, f81v.11 → .12 | 1 | ne | ne (`qol`) | `yshey qokeey okeey oky ykeey qoky oky lky olchy ky dsholyd` / `qol ol chdy shedy >>qokedy<< ytedy chetedy lkedey ytedy` |
-| `ch y` | 9× `dy` → 6× `y`, f104v.16 → .17 | 1 | ne | ne (`ycheechy`) | `… chdy qokchedy olkchy qokain dadam` / `ycheechy >>cheey<< cheos ais otkchedy …` |
-| `ch y` | 9× `dy` → 6× `y`, f111v.42 → .46 | 4 | ano | ne (`sol`) | `pollaiin okain sheal pchedain opchey …` / `sol >>chey<< lkeey rolkeey chckhy …` |
-| `k y` | 6× `y` → 7× `dy`, f108v.28 → .29 | 1 | ne | ne (`dar`) | `paror aiin shedy qokey qol eees aiin …` / `dar chey o cheol chedeey >>qokeedy<< chea?` |
-| `t y` | 6× `y` → 6× `dy`, f79r.28 → .32 | 4 | ano | ne (`sol`) | `polshey oltshedy sheol ykeey okeey …` / `sol cheedy >>qoteedy<< okaiin ol olaiin …` |
-| `t y` | 6× `y` → 6× `dy`, f81r.8 → .9 | 1 | ne | ne (`qoteesy`) | `pchedy qokeey oty qotey oteey oly` / `qoteesy >>qotedy<< qokeedy chcphey` |
-| `ch y` | 5× `y` → 9× `dy`, f111v.38 | 0 | ne | ne (`ycheey`) | `ycheey o aiin checkhey otain qotl chear >>chedy<< qokeey okeedy lkeey` |
-| `ch y` | 7× `dy` → 5× `y`, f76r.24 → .25 | 1 | ne | ne (`qoloin`) | `… olain chedy shecthy qokey lor` / `qoloin >>chey<< qokeey lchedy chckhy chey ky chey …` |
-| `k y` | 5× `dy` → 6× `y`, f115r.10 → .20 | 10 | ano | ne (`lcheod`) | `pcheodain qokchey qotchedy …` / `lcheod lkchedy chockhy chedy qokchedy >>qoky<< …` |
+| `sh y` | 7× `y` → 14× `dy`, f75r.25 → .27 | 2 | yes, first line of a paragraph | yes (`pdalshor`) | `dain ol sheol dain ol qoly dar ajy` / `pdalshor shtol qoty pshar >>shedy<< okaldy dar otar otody dy rol` |
+| `k y` | 7× `y` → 7× `dy`, f81v.11 → .12 | 1 | no | no (`qol`) | `yshey qokeey okeey oky ykeey qoky oky lky olchy ky dsholyd` / `qol ol chdy shedy >>qokedy<< ytedy chetedy lkedey ytedy` |
+| `ch y` | 9× `dy` → 6× `y`, f104v.16 → .17 | 1 | no | no (`ycheechy`) | `… chdy qokchedy olkchy qokain dadam` / `ycheechy >>cheey<< cheos ais otkchedy …` |
+| `ch y` | 9× `dy` → 6× `y`, f111v.42 → .46 | 4 | yes | no (`sol`) | `pollaiin okain sheal pchedain opchey …` / `sol >>chey<< lkeey rolkeey chckhy …` |
+| `k y` | 6× `y` → 7× `dy`, f108v.28 → .29 | 1 | no | no (`dar`) | `paror aiin shedy qokey qol eees aiin …` / `dar chey o cheol chedeey >>qokeedy<< chea?` |
+| `t y` | 6× `y` → 6× `dy`, f79r.28 → .32 | 4 | yes | no (`sol`) | `polshey oltshedy sheol ykeey okeey …` / `sol cheedy >>qoteedy<< okaiin ol olaiin …` |
+| `t y` | 6× `y` → 6× `dy`, f81r.8 → .9 | 1 | no | no (`qoteesy`) | `pchedy qokeey oty qotey oteey oly` / `qoteesy >>qotedy<< qokeedy chcphey` |
+| `ch y` | 5× `y` → 9× `dy`, f111v.38 | 0 | no | no (`ycheey`) | `ycheey o aiin checkhey otain qotl chear >>chedy<< qokeey okeedy lkeey` |
+| `ch y` | 7× `dy` → 5× `y`, f76r.24 → .25 | 1 | no | no (`qoloin`) | `… olain chedy shecthy qokey lor` / `qoloin >>chey<< qokeey lchedy chckhy chey ky chey …` |
+| `k y` | 5× `dy` → 6× `y`, f115r.10 → .20 | 10 | yes | no (`lcheod`) | `pcheodain qokchey qotchedy …` / `lcheod lkchedy chockhy chedy qokchedy >>qoky<< …` |
 
-Pět z deseti skoků leží přesně na jedné hranici řádku (f81v.11 → .12 je nejčistší: sedm slov kmene `k y` s koncem `y` na jednom řádku, od dalšího řádku `dy`). To jsou vybraná místa; v počtu přes všechna přepnutí (tabulka výš) hranice řádku nic nepřidává.
+Five of the ten jumps lie exactly on one line boundary (f81v.11 → .12 is the cleanest: seven words of the stem `k y` with the ending `y` on one line, from the next line `dy`). These are selected places; in the count over all switches (the table above) the line boundary adds nothing.
 
-## Kde se to láme a nová hypotéza
+## Where it breaks and a new hypothesis
 
-- Držení je krátké (do 4 slov), sedí v řádku a nese ho jen dvojice se stejným koncem i stejným během `e`.
-- Řádků, kde stojí pět slov jednoho kmene, je málo (8 v ruce 2, 18 v B), ale jsou jednomyslné třikrát častěji, než dá nula (3 z 8 proti 0,10; 5 z 18 proti 0,15): f81v.11, f75r.13.
-- Skok z I371 je v `o` před `dy`, tedy v kmeni podle N4, ne v konci.
+- The holding is short (within 4 words), sits in a line and is carried only by a pair with the same ending and the same run of `e`.
+- Lines where five words of one stem stand are few (8 in hand 2, 18 in B), but they are unanimous three times more often than the null gives (3 of 8 against 0.10; 5 of 18 against 0.15): f81v.11, f75r.13.
+- The jump from I371 is in the `o` before `dy`, so in the stem by N4, not in the ending.
 
-> ?? Hypotéza stavitelky (neměřená): konec není nastavení úseku textu, ale vlastnost položky, na které prst právě stojí. Když se do čtyř slov vrátí slovo téhož kmene, píše se znovu skoro celé (konec i běh `e`, často i předpona): značka na položce zůstala, jak byla. Jakmile prst mezitím obejde víc položek, značka je položená znovu a konec je zase volný (přepne se ve 4 případech z 10). „Úsek“ je pak dávka návratů na tutéž položku, ne řádek ani odstavec. Zkouška: u dvojic téhož kmene do 4 slov rozdělit podle toho, kolik slov JINÝCH kmenů leží mezi nimi (0, 1, 2, 3). „Značka zůstává na položce“ dá shodu celého slova i přes cizí slova a pokles s počtem cizích kmenů, ne se vzdáleností ve slovech; „prst stojí“ (žvatlání) ji dá jen při 0. A zvlášť: zda dávka končí řádkem; v ruce 2 je na to 219 dvojic, v celém B 307, chce to B i A dohromady a vlastní zasazený text.
+> ?? Builder's hypothesis (not measured): the ending is not a setting of a stretch of text but a property of the item on which the finger stands at the moment. When a word of the same stem returns within four words, it is written again almost whole (ending and run of `e`, often the prefix too): the mark on the item stayed as it was. As soon as the finger goes round more items in the meantime, the mark is laid again and the ending is free again (it switches in 4 cases out of 10). A "stretch" is then a batch of returns to the same item, not a line or a paragraph. Test: for pairs of the same stem within 4 words, divide by how many words of OTHER stems lie between them (0, 1, 2, 3). "The mark stays on the item" gives agreement of the whole word even across foreign words and a drop with the number of foreign stems, not with distance in words; "the finger stands" (babble) gives it only at 0. And separately: whether the batch ends with a line; in hand 2 there are 219 pairs for it, in the whole of B 307, it needs B and A together and a planted text of its own.
 
-> ?? Druhá (neměřená): to, co I371 viděl jako přepnutí, je vložené `o` před koncem (`qokeody` proti `qokedy`). Úroveň N4 ho počítá do kmene. Otázka úseku se má položit znovu pro `o` před `dy`: drží se po řádcích (f66r.54 a .55 proti .50 až .53) a přepíná skokem? Kmenů s oběma tvary je míň, napřed počty.
+> ?? Second (not measured): what I371 saw as a switch is an inserted `o` before the ending (`qokeody` against `qokedy`). Level N4 counts it into the stem. The question of the stretch should be asked again for `o` before `dy`: is it held along lines (f66r.54 and .55 against .50 to .53) and does it switch by a jump? There are fewer stems with both forms, counts first.
 
-## Meze
+## Limits
 
-- Verdikt registrace je „nerozhodnuto“; práh „drží“ (0,01) hlavní varianta minula o 0,004.
-- Nula n pohne koncem 46 % slov, takže proti ní je vidět jen asi polovina toho, co se drží.
-- Nastavení dodržované ve třetině případů a skok, který nezačíná s řádkem, jsou pod dosahem: první se čte jako volba, druhý jako drift. „Není to skok“ platí pro nastavení dodržované aspoň napůl a zarovnané na řádek nebo odstavec.
-- B ruka 3, A ruka 1, N3 a rodina `ain` / `aiin` se neměřily (málo dvojic). Řádky „bez krajních slov“ a „bez prvních řádků“ pro ruku 2 samotnou také ne; pro B dohromady jsou post hoc.
-- Drift na B dohromady je vedlejší řádek, ne verdikt; ruka 3 v něm zvlášť souzená není.
-- Prahy tvaru (0,05 pro volbu, žádné pásmo mezi skokem a driftem) byly nastavené po třech pilotech na zasazených textech, před rukopisem; je to v registraci.
-- Všechny stránky B kromě f66r jsou ZL; f66r je v jednotkách z `remotefox/cteni`, v ukázce z papíru.
-- Konec je čtený z prvního čtení slova; kmen N4 slučuje `-ey` a `-eey` s `-y`, takže „`y`“ tu znamená `qoky`, `qokey` i `qokeey`.
+- The registration's verdict is "nerozhodnuto"; the threshold of "holds" (0.01) was missed by the main variant by 0.004.
+- Null n moves the ending of 46 % of the words, so against it only about half of what is held is visible.
+- A setting kept in a third of cases and a jump that does not begin with a line are below reach: the first is read as a choice, the second as drift. "It is not a jump" holds for a setting kept at least by half and aligned to a line or paragraph.
+- B hand 3, A hand 1, N3 and the family `ain` / `aiin` were not measured (too few pairs). The rows "without outermost words" and "without first lines" for hand 2 alone were not either; for B together they are post hoc.
+- Drift on B together is a row on the side, not a verdict; hand 3 is not judged separately in it.
+- The thresholds of the shape (0.05 for a choice, no band between a jump and drift) were set after three pilots on planted texts, before the manuscript; it is in the registration.
+- All pages of B except f66r are ZL; f66r is in the units from `remotefox/cteni`, in the example from paper.
+- The ending is read from the first reading of a word; stem N4 merges `-ey` and `-eey` with `-y`, so "`y`" here means `qoky`, `qokey` and `qokeey`.
 
-## Jak to pustit
+## How to run it
 
-Z `data/`, jeden proces, každá část do 10 minut na jednom jádru (dohromady asi 20 minut):
+From `data/`, one process, each part within 10 minutes on one core (about 20 minutes together):
 
 ```
 cd data
@@ -241,6 +241,6 @@ timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest ../workbench/b0/2026-12
 ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-04_konec/ending_show.py > results/2026-12-04_ending_held_by_stretch/show_run.txt
 ```
 
-Části `plants-*` ukládají řádky do `rows_plants-*.json`; část `manuscript` je načte, ověří registraci, a když kontrola neprošla nebo jednotka nemá dost dvojic, rukopis nezměří.
+The parts `plants-*` save rows into `rows_plants-*.json`; the part `manuscript` loads them, verifies the registration, and when the check failed or the unit does not have enough pairs, it does not measure the manuscript.
 
-**Soubory:** `counts_run.txt` (počty úseků a dvojic, jen kmeny), `plants_1_run.txt` (registrace a sedm kontrolovaných zasazených textů po 20), `plants_2_run.txt` (síla: slabší nastavení, slepý skok, slabší drift), `plants_3_run.txt` (velikost: každá druhá a čtvrtá stránka), `manuscript_run.txt` (brána počtů, rukopis, tabulky po vzdálenosti, brána verdiktu), `beside_post_hoc_run.txt` (post hoc: bez krajních slov, bez prvních řádků, konec s během `e`), `show_run.txt` (f66r a f75r po řádcích, nejdelší úseky, přepnutí, skoky s kontextem; obě rodiny), `rows_*.json` (řádky částí pro bránu).
+**Files:** `counts_run.txt` (counts of stretches and pairs, only stems), `plants_1_run.txt` (registration and seven checked planted texts of 20 each), `plants_2_run.txt` (strength: weaker setting, blind jump, weaker drift), `plants_3_run.txt` (size: every second and fourth page), `manuscript_run.txt` (gate of counts, manuscript, tables by distance, gate of the verdict), `beside_post_hoc_run.txt` (post hoc: without outermost words, without first lines, ending with the run of `e`), `show_run.txt` (f66r and f75r by lines, longest stretches, switches, jumps with context; both families), `rows_*.json` (rows of the parts for the gate).

@@ -3,100 +3,100 @@
 ```toml
 jmeno = "homofon_reader"
 datum = 2026-12-05
-co = "Čtečka mnoho-na-1: každé slovo nese jedno písmeno určené třídou slova (kmen N4 + úprava, nebo typ slova), K nejčastějších tříd se skládá do 17 písmen; klíč hledaný na lichých stránkách úseku, čtení sudých stránek přes baterii"
-otazka = "Dá se souvislý úsek jedné ruky přečíst jako jazyk, když každé slovo nese jedno písmeno a K = 48 nebo 64 nejčastějších tříd slov stojí mnoho-na-1 za 17 písmen?"
-mira = "C (bity latiny na písmeno po řešiči baterie) a E (podíl písmen v latinských tvarech o 3 a více písmenech) na odložených stránkách; vedle vlastní hodnota čtečky `order` (trigram minus unigram na odložené písmeno), která nerozhoduje"
-nula = "týmž kódem, 20 losů každá, každý los s vlastním hledáním klíče a vlastním během řešiče: `line` (slova uvnitř řádku v novém pořadí, první a poslední na místě), `deal` (třídy rozdané mezi typy slov při zachovaných velikostech tříd); doplněk `all` (celý úsek zamíchaný), na kterém verdikt nestojí"
-kontrola = "sonda síly a brána se zasazeným textem před rukopisem: latina na tvaru rukopisu projde od 12 stran (4 481 a 5 589 slov), na 3 stranách a na 376 slovech ne; osa „slova mimo K jako společná třída“ neprojde nikdy"
-skript = "workbench/b0/2026-12-05_homofon/homofon_run.py (společné homofon_common.py; ukázka homofon_show.py); komponenty scripts/box/battery/many_to_one.py, scripts/box/control/line_nulls.py, scripts/box/plaintext/folded17.py"
-commit = "viz git log"
+co = "A many-to-1 reader: each word carries one letter determined by the class of the word (stem N4 + edit, or word type), the K most frequent classes are folded into 17 letters; the key searched on the odd pages of a section, the reading of the even pages through the battery"
+otazka = "Can a continuous section of one hand be read as language when each word carries one letter and the K = 48 or 64 most frequent word classes stand many-to-1 for 17 letters?"
+mira = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin shapes of 3 or more letters) on held-out pages; on the side the reader's own value `order` (trigram minus unigram per held-out letter), which does not decide"
+nula = "by the same code, 20 draws each, every draw with its own key search and its own run of the solver: `line` (words within a line in a new order, first and last in place), `deal` (classes dealt among word types with the class sizes kept); supplement `all` (the whole section shuffled), on which the verdict does not stand"
+kontrola = "probe of strength and gate with a planted text before the manuscript: Latin on the shape of the manuscript passes from 12 pages (4,481 and 5,589 words), on 3 pages and on 376 words it does not; the axis \"words outside K as one common class\" never passes"
+skript = "workbench/b0/2026-12-05_homofon/homofon_run.py (common homofon_common.py; example homofon_show.py); components scripts/box/battery/many_to_one.py, scripts/box/control/line_nulls.py, scripts/box/plaintext/folded17.py"
+commit = "see git log"
 verdikt = "ne (na 12 stranách ruky 2 a ruky 3, osa „vynechat“, latina; italština, okcitánština a středohornoněmčina na K64): žádný z 11 registrovaných pohledů nečte, obě ruce leží v nulách; f57r + f66r a délky 1 000 až 1 500 slov nerozhodnuto (brána tam neprošla, neměřeno)"
-vysledek = "rukopis: C nad všemi 20 losy obou nul a zároveň E nad všemi 20 losy ani v jedné z 22 buněk; z proti `line` u C −1,4 až +2,5, u E −0,9 až +2,1 (nejslabší poznaný plant: C 3,9 a 5,2, E 1,4 a 1,6). Ruka 2 leží při horním kraji nul (C nad 16 až 20 losy `line` v 7 z 8 latinských pohledů), ruka 3 uprostřed (0 až 11)"
+vysledek = "manuscript: C above all 20 draws of both nulls and at the same time E above all 20 draws in none of the 22 cells; z against `line` for C −1.4 to +2.5, for E −0.9 to +2.1 (the weakest recognized plant: C 3.9 and 5.2, E 1.4 and 1.6). Hand 2 lies at the upper edge of the nulls (C above 16 to 20 draws of `line` in 7 of 8 Latin views), hand 3 in the middle (0 to 11)"
 fakta = ["I419"]
 soubory = ["registration.json", "registration_void_1.json", "probe.jsonl", "gate.jsonl", "manuscript.jsonl", "verdict_run.txt", "show_run.txt"]
 data_v_gitu = true
-vyplneno = "stavitelka (větev homofon_1205), 5. 12. 2026"
+vyplneno = "builder (branch homofon_1205), 5 Dec 2026"
 ```
 
-**Odkud zadání.** Zadání převzaté přes vnější čtenářku, znění neověřeno. Na pozadí stojí: F27 / F29 / F30 (tabulka typ slova → písmeno s volným klíčem nic nad zamíchaným textem), I117 (7 000 typů), I398 (slovo za slovo po jednotkách), I386 / I397 (k čemu je slepá nula `words`), I412 (úprava slova unese ~0,4 písmene na slovo). Nové tu je jen pevné malé K a klíč mnoho-na-1 do 17 písmen.
+**Where the brief comes from.** A brief relayed through the outer reader, wording not verified. In the background stand: F27 / F29 / F30 (a table word type → letter with a free key gives nothing above a shuffled text), I117 (7,000 types), I398 (word for word by units), I386 / I397 (what the blind null `words` is for), I412 (the edit of a word carries ~0.4 of a letter per word). New here is only a fixed small K and a many-to-1 key into 17 letters.
 
-**Otázka.** Slovo → třída → písmeno. Třída je dvojice (kmen N4, úprava) podle `workbench/b0/2026-12-04_kmen/stem_common.py` (úprava = předpona, běhy `e`, konec), nebo celý typ slova. K nejčastějších tříd nese písmena abecedy `a b c d e f g i l m n o p r s t u` (`j y` → `i`, `v w` → `u`, `k q` → `c`, `x z` → `s`, bez `h`), víc tříd smí nést totéž písmeno.
+**Question.** Word → class → letter. The class is a pair (stem N4, edit) by `workbench/b0/2026-12-04_kmen/stem_common.py` (edit = prefix, runs of `e`, ending), or the whole word type. The K most frequent classes carry the letters of the alphabet `a b c d e f g i l m n o p r s t u` (`j y` → `i`, `v w` → `u`, `k q` → `c`, `x z` → `s`, no `h`), several classes may carry the same letter.
 
-## Jak se čte
+## How it is read
 
-- **Text** jen z `box.sources`, první čtení slova (`ch`, `sh` znaky kola, lavice s vysokým znakem jedna jednotka). Ruka 2: f75r až f80v (12 stran složky s lázněmi, 4 481 slov). Ruka 3: f103r až f108v (12 stran oddílu s hvězdami, 5 589 slov); ruka 3 ve složce s lázněmi žádnou stránku nemá.
-- **Dělení** po stránkách střídavě: 1., 3., 5. … stránka úseku je učení, 2., 4., … odložená část. K tříd je K nejčastějších tříd učení. Slovo odložené části, jehož třída mezi nimi není, je slovo mimo K jako každé jiné (pravidlo stejné pro rukopis, plant i nuly).
-- **Osy** (16): K 48 / 64; jednotka dvojice / typ; slova mimo K vynechat / jedna společná třída s vlastním písmenem; se sjednocením `e o d y` → `e d y` (vyjmuté vložené `o`, pravidlo sondy `2026-12-04_vlozene_o`) / bez.
-- **Hledání** (`box.battery.many_to_one`): skóre = trigram jazyka nad písmeny + kanál homofonů (třída podle své četnosti mezi třídami téhož písmene); 20 startů, žíhání po jednom tahu (100 teplot, 40 tahů na třídu), stoupání, 10 kopanců. Stejný rozpočet pro rukopis, planty i každý los každé nuly.
-- **Konec je baterie.** Odložená písmena jdou jako `decrypt.Reading` (úsek = odložená stránka, každé přečtené slovo rukopisu je slovo o jednom místě) do `decrypt.solve(shifts=False)`, který 17 tříd písmen volně přeznačí (pořadí abecedy je věc řešiče), a `decrypt.segment`. Na samotném textu ještě `decrypt.measure(null="words")`.
-- **Jak se vyrovnávám se slepotou nuly `words`** (I386 / I397): tam nula `words` nechává řešiči celá latinská slova. Tady má každé slovo jedno místo, takže `words` rozhází jednotlivá písmena: slepá není, je naopak shovívavá (projde jí jakékoli pořadí). Verdikt proto stojí na nulách tohoto pokusu, které drží slova každého řádku a jdou toutéž cestou včetně řešiče.
-- **Plant** (`homofon_common.planted`): odložený text jazyka zapsaný na tvar rukopisu. Homofony jsou K nejčastějších tříd úseku se svými četnostmi; písmena dostanou tak, aby součty seděly na jazyk. Slovo úseku, které je v K, nese další písmeno; slovo mimo K zůstává, jak ho má rukopis. Řádky, stránky, místa slov mimo K i entropie tříd jsou rukopisné (ruka 2, K48: 5,30 bitu rukopis, 5,26 plant). Opakované písmeno píše táž třída a slovo se navíc zdvojuje tak často, aby podíl stejných sousedů mezi čtenými slovy seděl na rukopis (ruka 2: rukopis 0,054, plant 0,048). Podoby: třída losovaná četností (`free`) / přednostně nejbližší po třídě před ní na pevném kruhu (`near`); čistý / 5 % lokálních chyb (půl špatná třída, půl prohozené sousední slovo).
+- **Text** only from `box.sources`, the first reading of a word (`ch`, `sh` signs of the wheel, a gallows bench one unit). Hand 2: f75r to f80v (12 pages of the quire with the baths, 4,481 words). Hand 3: f103r to f108v (12 pages of the section with stars, 5,589 words); hand 3 has no page in the quire with the baths.
+- **Split** by pages in turn: the 1st, 3rd, 5th … page of the section is for learning, the 2nd, 4th, … the held-out part. K classes are the K most frequent classes of the learning part. A word of the held-out part whose class is not among them is a word outside K like any other (the same rule for the manuscript, the plant and the nulls).
+- **Axes** (16): K 48 / 64; unit pair / type; words outside K omitted / one common class with a letter of its own; with the merging `e o d y` → `e d y` (the inserted `o` taken out, the rule of the probe `2026-12-04_vlozene_o`) / without.
+- **Search** (`box.battery.many_to_one`): score = trigram of the language over letters + a channel of homophones (a class by its frequency among the classes of the same letter); 20 starts, annealing by single moves (100 temperatures, 40 moves per class), climbing, 10 kicks. The same budget for the manuscript, the plants and every draw of every null.
+- **The end is the battery.** The held-out letters go as `decrypt.Reading` (section = held-out page, every read word of the manuscript is a word of one place) into `decrypt.solve(shifts=False)`, which freely relabels the 17 classes of letters (the order of the alphabet is the solver's business), and `decrypt.segment`. On the text itself also `decrypt.measure(null="words")`.
+- **How I deal with the blindness of the null `words`** (I386 / I397): there the null `words` leaves the solver whole Latin words. Here every word has one place, so `words` scatters single letters: it is not blind, on the contrary it is lenient (any order passes it). The verdict therefore stands on the nulls of this experiment, which hold the words of each line and go the same way including the solver.
+- **Plant** (`homofon_common.planted`): a held-out text of a language written on the shape of the manuscript. The homophones are the K most frequent classes of the section with their frequencies; letters get them so that the sums fit the language. A word of the section that is in K carries another letter; a word outside K stays as the manuscript has it. Lines, pages, places of words outside K and the entropy of classes are the manuscript's (hand 2, K48: 5.30 bits manuscript, 5.26 plant). A repeated letter is written by the same class and a word is moreover doubled so often that the share of equal neighbours among the read words fits the manuscript (hand 2: manuscript 0.054, plant 0.048). Forms: the class drawn by frequency (`free`) / preferably the nearest after the class before it on a fixed circle (`near`); clean / 5 % local errors (half a wrong class, half a swapped neighbouring word).
 
-## Sonda síly a brána
+## Probe of strength and gate
 
-Sonda (`probe.jsonl`, jen hledání a nula `line`, latina; „projde“ = `order` nad všemi 20 losy a z ≥ 5):
+Probe (`probe.jsonl`, only search and null `line`, Latin; "passes" = `order` above all 20 draws and z ≥ 5):
 
-| délka | osa mimo K | ruka 2 | ruka 3 | písmen zpět | odložených písmen |
+| length | axis outside K | hand 2 | hand 3 | letters back | held-out letters |
 |---|---|---|---|---|---|
-| f57r + f66r, 376 slov | vynechat | 0 z 8 | | 0,00 až 0,35 | 20 až 25 |
-| f57r + f66r, 376 slov | společná třída | 0 z 8 | | 0,00 až 0,21 | 87 |
-| 3 strany, 1 303 / 1 434 slov | vynechat | 1 z 8 | 0 z 8 | 0,24 až 0,91 | 149 až 220 |
-| 6 stran, 2 345 / 2 689 slov | vynechat | 6 z 8 | 1 z 8 | 0,22 až 0,90 | 418 až 554 |
-| 12 stran, 4 481 / 5 589 slov | vynechat | 8 z 8 | 8 z 8 | 0,91 až 1,00 | 941 až 1 145 |
-| 3, 6 i 12 stran | společná třída | 0 z 8 | 0 z 8 | 0,00 až 0,34 | 324 až 2 817 |
+| f57r + f66r, 376 words | omit | 0 of 8 | | 0.00 to 0.35 | 20 to 25 |
+| f57r + f66r, 376 words | common class | 0 of 8 | | 0.00 to 0.21 | 87 |
+| 3 pages, 1,303 / 1,434 words | omit | 1 of 8 | 0 of 8 | 0.24 to 0.91 | 149 to 220 |
+| 6 pages, 2,345 / 2,689 words | omit | 6 of 8 | 1 of 8 | 0.22 to 0.90 | 418 to 554 |
+| 12 pages, 4,481 / 5,589 words | omit | 8 of 8 | 8 of 8 | 0.91 to 1.00 | 941 to 1,145 |
+| 3, 6 and 12 pages | common class | 0 of 8 | 0 of 8 | 0.00 to 0.34 | 324 to 2,817 |
 
-Brána přes baterii (`gate.jsonl`, obě nuly; 45 buněk):
+Gate through the battery (`gate.jsonl`, both nulls; 45 cells):
 
-- **376 slov:** ne. Písmen zpět 0,09, odložená část 23 písmen, C a E pod mediánem nul. **f57r + f66r se jako samostatný text neměří.**
-- **3 strany:** ne. U ruky 2 hledání klíč vrátí (0,92), ale baterie na 149 písmenech nevidí (E nad 3 a 1 z 20 losů). **Délky 1 000 až 1 500 slov z původního zadání brána nepoznala**, verdikt se pro ně nedává.
-- **12 stran, „vynechat“:** základní plant přečten v 16 ze 16 buněk (C −3,53 až −3,98 proti nulám kolem −4,6; E 0,50 až 0,70 proti 0,42). Podoby `near` a 5 % chyb: 11 z 12 (ruka 2, K48, `free` s chybami: E nad 19 z 20 losů `deal`). Jiné jazyky: ruka 2 6 z 6, ruka 3 jen K64 (u K48 E nad 19 z 20). Proto jsou italština, okcitánština a středohornoněmčina registrované jen na K64.
-- **12 stran, „společná třída“:** ne (písmen zpět 0,22 a 0,07; C nad 18 a 15 losy). Ta osa si odporuje sama: slova mimo K jsou 41 až 59 % slov, takže by text měl skoro polovinu písmen stejnou; latinu tak zapsat nejde a plant jí nese zprávu jen ve slovech v K. Na rukopisu se nepouští.
+- **376 words:** no. Letters back 0.09, held-out part 23 letters, C and E under the median of the nulls. **f57r + f66r is not measured as a separate text.**
+- **3 pages:** no. For hand 2 the search returns the key (0.92), but the battery on 149 letters does not see (E above 3 and 1 of 20 draws). **The lengths of 1,000 to 1,500 words from the original brief the gate did not recognize**, no verdict is given for them.
+- **12 pages, "omit":** the basic plant read in 16 of 16 cells (C −3.53 to −3.98 against nulls around −4.6; E 0.50 to 0.70 against 0.42). Forms `near` and 5 % errors: 11 of 12 (hand 2, K48, `free` with errors: E above 19 of 20 draws of `deal`). Other languages: hand 2 6 of 6, hand 3 only K64 (at K48 E above 19 of 20). That is why Italian, Occitan and Middle High German are registered only at K64.
+- **12 pages, "common class":** no (letters back 0.22 and 0.07; C above 18 and 15 draws). That axis contradicts itself: words outside K are 41 to 59 % of the words, so the text would have almost half the letters the same; Latin cannot be written so and the plant carries the message in it only in the words in K. It is not run on the manuscript.
 
-> !! **Změna pravidla brány, udělaná na plantech před registrací a před rukopisem.** Do kódu jsem předem dala pravidlo z `2026-11-24_wordwise_units`: přečteno = C i E nad všemi losy a z ≥ 5 proti oběma nulám. Na plantech se ukázalo, že E stojí nad všemi 20 losy, ale s malým z (losy E mají velký rozptyl): pravidlo by přečetlo 7 ze 16 základních plantů, přestože se klíč vrací z 0,91 až 1,00. Vzala jsem pořadové pravidlo: **přečteno = C i E nad všemi 20 losy obou nul**. Falešný průchod odhadnutý z uložených losů (každý los jako text proti ostatním losům obou nul): 4 z 1 680. Staré pravidlo zůstává v každém řádku jako `read_z5`.
+> !! **Change of the gate rule, made on the plants before registration and before the manuscript.** I had put into the code in advance the rule from `2026-11-24_wordwise_units`: read = C and E above all draws and z ≥ 5 against both nulls. On the plants it turned out that E stands above all 20 draws but with a small z (the draws of E have a large variance): the rule would have read 7 of 16 basic plants even though the key comes back at 0.91 to 1.00. I took the rank rule: **read = C and E above all 20 draws of both nulls**. A false pass estimated from the stored draws (each draw as a text against the other draws of both nulls): 4 of 1,680. The old rule stays in every row as `read_z5`.
 
-## Registrace
+## Registration
 
-`registration.json` (sha256 `e424f716…`, zapsaná po bráně a před prvním během na rukopisu, s otisky osmi souborů a čtecí vrstvy; běh rukopisu ji ověřuje a po změně souboru odmítne). `registration_void_1.json` je neplatná: shell z její poznámky vymazal jedno slovo; pravidla, buňky i otisky má stejné a rukopis pod ní neběžel.
+`registration.json` (sha256 `e424f716…`, written after the gate and before the first run on the manuscript, with fingerprints of eight files and of the reading layer; the manuscript run verifies it and refuses after a change of a file). `registration_void_1.json` is void: the shell erased one word from its note; the rules, cells and fingerprints are the same and the manuscript did not run under it.
 
-Verdikt předem: „čte“ = pohled (osa × jazyk) přečtený v obou rukou a každé z (C a E proti `line` a `deal`) aspoň takové, jaké má na té ruce nejslabší plant, který brána poznala; „ne“ = ruce přečtené nejsou a brána plant téhož pohledu, ruky a délky poznala; „nerozhodnuto“ = brána tam neprošla, a takové osy a délky se na rukopisu nepouštějí. Pohledů je 11 (8 os „vynechat“ v latině, tři další jazyky na K64), každý potřebuje obě ruce.
+Verdict in advance: "reads" = a view (axis × language) read in both hands and each of (C and E against `line` and `deal`) at least as good as the weakest plant that the gate recognized has on that hand; "ne" = the hands are not read and the gate recognized the plant of the same view, hand and length; "nerozhodnuto" = the gate did not pass there, and such axes and lengths are not run on the manuscript. There are 11 views (8 axes "omit" in Latin, three more languages at K64), each needs both hands.
 
-## Rukopis
+## Manuscript
 
-`manuscript.jsonl`, `verdict_run.txt`; 22 buněk. Text | z proti `line` / `deal` | nad kolika z 20 losů:
+`manuscript.jsonl`, `verdict_run.txt`; 22 cells. Text | z against `line` / `deal` | above how many of 20 draws:
 
-| pohled | ruka 2 C | ruka 2 E | ruka 3 C | ruka 3 E |
+| view | hand 2 C | hand 2 E | hand 3 C | hand 3 E |
 |---|---|---|---|---|
-| K48 dvojice, latina | −4,52 \| +0,8 / +1,9 \| 18 / 20 | 0,45 \| +0,7 / +0,7 \| 18 / 19 | −4,73 \| −0,1 / +0,4 \| 8 / 15 | 0,39 \| −0,2 / −0,4 \| 8 / 6 |
-| K48 dvojice se sjednocením | −4,57 \| +1,1 / +1,4 \| 18 / 20 | 0,45 \| +0,9 / +0,6 \| 20 / 16 | −4,74 \| −0,2 / +0,8 \| 8 / 17 | 0,44 \| +0,7 / +0,6 \| 16 / 16 |
-| K48 typ | −4,60 \| +0,6 / +1,6 \| 17 / 20 | 0,43 \| +0,3 / +0,6 \| 16 / 16 | −4,81 \| −0,5 / −0,2 \| 5 / 6 | 0,44 \| +0,7 / +0,5 \| 16 / 14 |
-| K48 typ se sjednocením | −4,47 \| +2,5 / +2,5 \| 20 / 20 | 0,42 \| +0,4 / +0,0 \| 14 / 10 | −4,73 \| +0,1 / +0,5 \| 11 / 16 | 0,43 \| +0,5 / +0,1 \| 15 / 11 |
-| K64 dvojice, latina | −4,65 \| +0,6 / +0,8 \| 16 / 17 | 0,44 \| +1,0 / +0,2 \| 17 / 13 | −4,82 \| −1,4 / −0,2 \| 0 / 9 | 0,43 \| +1,0 / +0,6 \| 18 / 17 |
-| K64 dvojice se sjednocením | −4,63 \| +1,3 / +1,4 \| 19 / 19 | 0,41 \| +0,2 / +0,0 \| 11 / 10 | −4,80 \| −1,0 / +0,1 \| 2 / 12 | 0,40 \| −0,3 / −0,4 \| 8 / 5 |
-| K64 typ | −4,77 \| −0,9 / −0,2 \| 3 / 4 | 0,39 \| −0,7 / −0,5 \| 3 / 5 | −4,84 \| −0,8 / −0,5 \| 3 / 3 | 0,37 \| −0,9 / −1,5 \| 3 / 1 |
-| K64 typ se sjednocením | −4,59 \| +0,9 / +1,2 \| 20 / 20 | 0,41 \| +0,0 / −0,2 \| 10 / 8 | −4,83 \| −0,6 / −0,2 \| 5 / 6 | 0,39 \| −0,1 / −0,7 \| 9 / 3 |
-| K64 dvojice, italština | z +0,1 / +0,3 \| 11 / 12 | z −0,6 / −0,5 \| 7 / 7 | z −0,6 / −0,2 \| 3 / 9 | z +0,8 / +1,1 \| 18 / 19 |
-| K64 dvojice, okcitánština | z −0,1 / +0,1 \| 8 / 10 | z +2,1 / +1,7 \| 20 / 20 | z −1,4 / −0,5 \| 0 / 7 | z +0,2 / +0,0 \| 13 / 10 |
-| K64 dvojice, středohornoněmčina | z −0,3 / +0,3 \| 9 / 12 | z −0,1 / −0,4 \| 9 / 6 | z −0,6 / +0,1 \| 2 / 14 | z +1,7 / +1,9 \| 20 / 20 |
+| K48 pair, Latin | −4.52 \| +0.8 / +1.9 \| 18 / 20 | 0.45 \| +0.7 / +0.7 \| 18 / 19 | −4.73 \| −0.1 / +0.4 \| 8 / 15 | 0.39 \| −0.2 / −0.4 \| 8 / 6 |
+| K48 pair with merging | −4.57 \| +1.1 / +1.4 \| 18 / 20 | 0.45 \| +0.9 / +0.6 \| 20 / 16 | −4.74 \| −0.2 / +0.8 \| 8 / 17 | 0.44 \| +0.7 / +0.6 \| 16 / 16 |
+| K48 type | −4.60 \| +0.6 / +1.6 \| 17 / 20 | 0.43 \| +0.3 / +0.6 \| 16 / 16 | −4.81 \| −0.5 / −0.2 \| 5 / 6 | 0.44 \| +0.7 / +0.5 \| 16 / 14 |
+| K48 type with merging | −4.47 \| +2.5 / +2.5 \| 20 / 20 | 0.42 \| +0.4 / +0.0 \| 14 / 10 | −4.73 \| +0.1 / +0.5 \| 11 / 16 | 0.43 \| +0.5 / +0.1 \| 15 / 11 |
+| K64 pair, Latin | −4.65 \| +0.6 / +0.8 \| 16 / 17 | 0.44 \| +1.0 / +0.2 \| 17 / 13 | −4.82 \| −1.4 / −0.2 \| 0 / 9 | 0.43 \| +1.0 / +0.6 \| 18 / 17 |
+| K64 pair with merging | −4.63 \| +1.3 / +1.4 \| 19 / 19 | 0.41 \| +0.2 / +0.0 \| 11 / 10 | −4.80 \| −1.0 / +0.1 \| 2 / 12 | 0.40 \| −0.3 / −0.4 \| 8 / 5 |
+| K64 type | −4.77 \| −0.9 / −0.2 \| 3 / 4 | 0.39 \| −0.7 / −0.5 \| 3 / 5 | −4.84 \| −0.8 / −0.5 \| 3 / 3 | 0.37 \| −0.9 / −1.5 \| 3 / 1 |
+| K64 type with merging | −4.59 \| +0.9 / +1.2 \| 20 / 20 | 0.41 \| +0.0 / −0.2 \| 10 / 8 | −4.83 \| −0.6 / −0.2 \| 5 / 6 | 0.39 \| −0.1 / −0.7 \| 9 / 3 |
+| K64 pair, Italian | z +0.1 / +0.3 \| 11 / 12 | z −0.6 / −0.5 \| 7 / 7 | z −0.6 / −0.2 \| 3 / 9 | z +0.8 / +1.1 \| 18 / 19 |
+| K64 pair, Occitan | z −0.1 / +0.1 \| 8 / 10 | z +2.1 / +1.7 \| 20 / 20 | z −1.4 / −0.5 \| 0 / 7 | z +0.2 / +0.0 \| 13 / 10 |
+| K64 pair, Middle High German | z −0.3 / +0.3 \| 9 / 12 | z −0.1 / −0.4 \| 9 / 6 | z −0.6 / +0.1 \| 2 / 14 | z +1.7 / +1.9 \| 20 / 20 |
 
-Nejslabší plant, který brána poznala (z): ruka 2 C 3,9 / 2,4 a E 1,4 / 1,7; ruka 3 C 5,2 / 3,0 a E 1,6 / 1,1. Planty mají C −3,5 až −4,0 a E 0,50 až 0,70.
+The weakest plant that the gate recognized (z): hand 2 C 3.9 / 2.4 and E 1.4 / 1.7; hand 3 C 5.2 / 3.0 and E 1.6 / 1.1. Plants have C −3.5 to −4.0 and E 0.50 to 0.70.
 
-**Verdikt podle registrace: ne.** Doslova: „no: the hands are not read and the gate read the plant of that axis, language, hand and length“. Čte 0 z 11 pohledů. Platí pro 12 stran každé ruky, osu „vynechat“ a čtyři jazyky hledání; pro f57r + f66r a pro úseky 1 000 až 1 500 slov je to **nerozhodnuto** (měřidlo je na té délce slepé).
+**Verdict by registration: ne.** Literally: "no: the hands are not read and the gate read the plant of that axis, language, hand and length". It reads 0 of 11 views. It holds for 12 pages of each hand, the axis "omit" and four languages of the search; for f57r + f66r and for sections of 1,000 to 1,500 words it is **nerozhodnuto** (the instrument is blind at that length).
 
-- **Levnější vysvětlení napřed:** kolik dá samotné rozložení četností K tříd bez pořadí, říká nula `all`. Ruka 2, K48: text C −4,52, `all` −4,66, `line` −4,62; E 0,45 / 0,41 / 0,41. Ruka 3: text −4,73, `all` −4,65, `line` −4,72; E 0,39 / 0,43 / 0,40. Nuly `all` a `line` leží na sobě: skoro všechno, co baterie v rukopisu vidí, dají četnosti tříd, a klíč mnoho-na-1 je srovná s latinou zadarmo (C kolem −4,6 a E kolem 0,41 má i úplně zamíchaný text).
-- **Ruka 2 není přesně uprostřed nul.** C je nad 16 až 20 losy `line` v 7 z 8 latinských pohledů a vlastní `order` nad 17 až 20 losy v 7 z 8; ruka 3 leží uprostřed. Posun je malý (C o 0,04 až 0,21 bitu nad mediánem nuly, plant o 0,7 až 1,0) a nedrží v E. Je to pořadí slov uvnitř řádku ruky 2, které nula `line` ruší; jazyk podle baterie ne.
-- **Baterie na samotném čtení** (`measure(null="words")`, shovívavá nula): ruka 2 K48 C z 2,1, E z 1,1, nejlepší jazyk ve 27 „katalánština“ z 2,3; ruka 3 C z 0,1, E z 0,0. Nejlepší jazyk je v každé buňce jiný (katalánština, navarrština, dolnoněmčina, leonština, lombardština …), z 0,8 až 2,5.
-- **Co řešič píše** (ruka 2, K48, odložené stránky): „iaacummiariucercdstueecsiusespsueruascuiitseetaaurauemauuuseeoacuuenenaraieieis…“. Podíl písmen v latinských tvarech o 3 a více písmenech 0,45 (nuly 0,41, plant 0,54).
+- **The cheaper explanation first:** how much the distribution of frequencies of the K classes alone gives without order is said by the null `all`. Hand 2, K48: text C −4.52, `all` −4.66, `line` −4.62; E 0.45 / 0.41 / 0.41. Hand 3: text −4.73, `all` −4.65, `line` −4.72; E 0.39 / 0.43 / 0.40. The nulls `all` and `line` lie on each other: almost all that the battery sees in the manuscript is given by the frequencies of the classes, and a many-to-1 key brings them to Latin for free (C around −4.6 and E around 0.41 is had by a completely shuffled text too).
+- **Hand 2 is not exactly in the middle of the nulls.** C is above 16 to 20 draws of `line` in 7 of 8 Latin views and the own `order` above 17 to 20 draws in 7 of 8; hand 3 lies in the middle. The shift is small (C by 0.04 to 0.21 bit above the median of the null, the plant by 0.7 to 1.0) and does not hold in E. It is the order of words within a line of hand 2 that the null `line` destroys; language according to the battery it is not.
+- **The battery on the reading itself** (`measure(null="words")`, the lenient null): hand 2 K48 C z 2.1, E z 1.1, the best language in 27 "Catalan" z 2.3; hand 3 C z 0.1, E z 0.0. The best language is different in every cell (Catalan, Navarrese, Low German, Leonese, Lombard …), z 0.8 to 2.5.
+- **What the solver writes** (hand 2, K48, held-out pages): "iaacummiariucercdstueecsiusespsueruascuiitseetaaurauemauuuseeoacuuenenaraieieis…". Share of letters in Latin shapes of 3 or more letters 0.45 (nulls 0.41, plant 0.54).
 
-## Nález o zadání: dvě osy jsou skoro prázdné
+## A finding about the brief: two axes are almost empty
 
-- **Jednotka.** Dvojice (kmen N4, úprava) a typ slova dávají skoro tytéž třídy: ruka 2 (3 strany) 452 proti 454, ruka 3 665 proti 667, f57r + f66r 282 proti 282. Úprava spolu s kmenem slovo určuje až na `f` / `p`. „Dvojice“ a „typ“ nejsou dva pohledy, ale skoro jeden dvakrát.
-- **Sjednocení `e o d`.** V ruce 2 mezi K nejčastější třídy nesáhne (pokrytí K48 0,537 s ním i bez něj); v ruce 3 zvedne pokrytí z 0,414 na 0,421. Slova na `-eody` v lázních a hvězdách mezi častými nejsou.
+- **The unit.** Pair (stem N4, edit) and word type give almost the same classes: hand 2 (3 pages) 452 against 454, hand 3 665 against 667, f57r + f66r 282 against 282. The edit together with the stem determines the word except for `f` / `p`. "Pair" and "type" are not two views but almost one twice.
+- **Merging `e o d`.** In hand 2 it does not reach the K most frequent classes (coverage of K48 0.537 with it and without); in hand 3 it raises the coverage from 0.414 to 0.421. Words in `-eody` are not among the frequent ones in the baths and stars.
 
-## Ukázka na slovech
+## Example on words
 
-`show_run.txt`. f57r a f66r nejsou stránky rukou, na kterých se klíče hledaly: klíč je třída → písmeno a čte každé slovo, jehož třída je mezi K; ostatní jsou mimo K (`.`). Na f57r + f66r se nehledalo. Písmena jsou třídy písmen (řešič je přeznačuje), ne tvrzení, že `a` je a. Vedle klíč jednoho losu nuly `line` téže buňky.
+`show_run.txt`. f57r and f66r are not pages of the hands on which the keys were searched: the key is class → letter and reads every word whose class is among K; the others are outside K (`.`). On f57r + f66r nothing was searched. The letters are classes of letters (the solver relabels them), not a claim that `a` is a. On the side the key of one draw of the null `line` of the same cell.
 
-Klíč ruky 2 (K48, dvojice, latina; nejvyšší nejnižší z ruky 2, 0,69):
+Key of hand 2 (K48, pair, Latin; highest lowest of hand 2, 0.69):
 
 ```
 f66r.54   slovo      třída (kmen + úprava)   klíč  nula
@@ -121,7 +121,7 @@ f57r.5    qokcho daiin cheeodam
           klíč: .e.           nula: .i.              (jen `daiin`)
 ```
 
-Klíč ruky 3 (K48, typ se sjednocením, latina; nejvyšší nejnižší z ruky 3, 0,07), kde se `qokeody` čte jako třída `qokedy`:
+Key of hand 3 (K48, type with merging, Latin; highest lowest of hand 3, 0.07), where `qokeody` is read as the class `qokedy`:
 
 ```
 f66r.54   qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
@@ -131,27 +131,27 @@ f57r.3    qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
           klíč: t.suue..      nula: o.rtui..
 ```
 
-Klíč lázní ze 49 slov těchto šesti řádků přečte 5. Ne proto, že by nesedělo písmeno, ale proto, že slova na `-eody` nejsou mezi 48 třídami lázní vůbec. Se sjednocením se řádek `f66r.54` přečte jako „t s s r . t u .“: žvatlání přepsané do písmen, stejně jako u I398.
+The key of the baths reads 5 of the 49 words of these six lines. Not because the letter would not fit, but because words in `-eody` are not among the 48 classes of the baths at all. With the merging the line `f66r.54` reads as "t s s r . t u .": babble rewritten into letters, as in I398.
 
-## Kde se to láme a jedna hypotéza z místa textu
+## Where it breaks and one hypothesis from the place in the text
 
-- Čtečka stojí na tom, že třída slova je stálá jednotka napříč stránkami. `f66r.54` ukazuje, že není: `qokeeody qokeody qokeody qokar sheky qokeeody` má v lázních dvojče `f75r.38` `qokeedy qokeedy qokedy qokedy qokeedy ldy`. Po vyjmutí `o` je to tentýž rám (dvě `e`, jedno, jedno, …, dvě `e`), jen f66r má před `dy` na každém slově `o` a lázně na žádném.
-- > ?? Hypotéza (moje, neměřená): vložené `o` před `dy` není součást jednotky, která by nesla písmeno, ale nastavení úseku; jednotka je kmen s počtem `e`, a žvatlavý rám `ee e e … ee` je táž posloupnost kroků psaná na f66r s `o` a na f75r bez něj. Zkouška na místě, ne statistika: vzít rám `f75r.38` a `f66r.54` slovo po slově a ve VM najít nastavení, při kterém tentýž program o třech krocích napíše oba řádky a liší se jen jedním přepínačem (`o` před `dy`); pak totéž beze změny o řádek níž (`f66r.55`, `f75r.39`). Kdyby přepínač musel být jiný pro každé slovo, hypotéza padá.
+- The reader stands on the class of a word being a stable unit across pages. `f66r.54` shows that it is not: `qokeeody qokeody qokeody qokar sheky qokeeody` has in the baths a twin `f75r.38` `qokeedy qokeedy qokedy qokedy qokeedy ldy`. After taking out `o` it is the same frame (two `e`, one, one, …, two `e`), only f66r has `o` before `dy` on every word and the baths on none.
+- > ?? Hypothesis (mine, not measured): the inserted `o` before `dy` is not a part of a unit that would carry a letter, but a setting of a stretch; the unit is the stem with the count of `e`, and the babbling frame `ee e e … ee` is the same sequence of steps written on f66r with `o` and on f75r without it. A test in place, not statistics: take the frame of `f75r.38` and `f66r.54` word by word and find in the VM a setting under which the same program of three steps writes both lines and they differ only by one switch (`o` before `dy`); then the same unchanged one line further (`f66r.55`, `f75r.39`). If the switch had to be different for every word, the hypothesis falls.
 
-## Co jsem neudělala nebo zúžila
+## What I did not do or narrowed
 
-- **Délka.** Zadání chtělo 1 000 až 1 500 slov na ruku; brána tam neprošla, verdikt je pro 12 stran (4 481 a 5 589 slov). Bránu přes baterii na 6 stranách jsem nepouštěla (jen sondu).
-- **Ruka 3** není ze složky s lázněmi (nemá tam stránku), ale z hvězd.
-- **f57r + f66r** neměřeno (brána na 376 slovech neprošla); ukázka je čte cizími klíči.
-- **Nula držící oba sousedy přes `dealt_values`** z prvního znění zadání není: opravené zadání ji nahradilo nulami `line` a `deal`. `dealt_values` by rozdávalo úpravu mezi slovy téhož kmene; u jednotky, která je skoro typ slova, by to byla skoro nula `deal`.
-- **Jiné jazyky** než latina jen na K64 dvojice; baterie (řešič a slovník) je latinská, ostatní jazyky vidí jen její test A.
-- **Jedno semínko** hledání na buňku, jeden plant na buňku brány. Pravidlo „nad všemi 20 losy“ má rozlišení 1 / 21.
-- **Úsek jako jeden klíč:** klíč je jeden na 12 stran. Klíč, který se mění po stránce nebo odstavci (nastavení kola), tahle čtečka nevidí; to je mez verdiktu, ne jeho část.
-- 17 písmen a skládání jazykového modelu: nápad převzatý ze sondy jiné agentky (`disc_offset_unrotator.py`), napsaný znovu jako `box.plaintext.folded17` s testy; její čísla nepoužita.
+- **Length.** The brief wanted 1,000 to 1,500 words per hand; the gate did not pass there, the verdict is for 12 pages (4,481 and 5,589 words). The gate through the battery on 6 pages I did not run (only the probe).
+- **Hand 3** is not from the quire with the baths (it has no page there), but from the stars.
+- **f57r + f66r** not measured (the gate on 376 words did not pass); the example reads them with foreign keys.
+- **The null holding both neighbours through `dealt_values`** from the first wording of the brief is not there: the corrected brief replaced it with the nulls `line` and `deal`. `dealt_values` would deal the edit among words of the same stem; for a unit that is almost a word type it would be almost the null `deal`.
+- **Languages other than Latin** only at K64 pair; the battery (solver and dictionary) is Latin, the other languages see only its test A.
+- **One seed** of the search per cell, one plant per cell of the gate. The rule "above all 20 draws" has a resolution of 1 / 21.
+- **A section as one key:** there is one key per 12 pages. A key that changes by page or paragraph (a setting of the wheel) this reader does not see; that is a limit of the verdict, not a part of it.
+- 17 letters and folding the language model: an idea taken from the probe of another agent (`disc_offset_unrotator.py`), written again as `box.plaintext.folded17` with tests; her numbers not used.
 
-## Jak to pustit
+## How to run it
 
-Z `data/`, jeden proces; každý příkaz zpracuje buňky, které v `.jsonl` ještě nejsou, a po `--minutes` skončí (pustit znovu):
+From `data/`, one process; each command processes the cells that are not yet in the `.jsonl` and ends after `--minutes` (run again):
 
 ```
 X="PYTHONPATH=../scripts:../workbench/b0/2026-11-25_poradi:../workbench/b0/2026-12-04_kmen:../workbench/b0/2026-12-05_homofon"
@@ -163,6 +163,6 @@ env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-05_homofon/homofon_run
 env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-05_homofon/homofon_show.py > results/2026-12-05_homofon_reader/show_run.txt
 ```
 
-Testy: `timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest tests/box/battery/test_many_to_one.py tests/box/test_control_line_nulls.py -q` z kořene s `PYTHONPATH=scripts` (11), a z `data/` s cestami výš `../workbench/b0/2026-12-05_homofon/test_homofon_common.py` (9). Po změně `many_to_one_native.c` znovu postavit: `python -c "from box.battery import many_to_one; many_to_one.build()"`.
+Tests: `timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest tests/box/battery/test_many_to_one.py tests/box/test_control_line_nulls.py -q` from the root with `PYTHONPATH=scripts` (11), and from `data/` with the paths up `../workbench/b0/2026-12-05_homofon/test_homofon_common.py` (9). After a change of `many_to_one_native.c` build again: `python -c "from box.battery import many_to_one; many_to_one.build()"`.
 
-Výpočet: sonda 57 min, brána 175 min, rukopis 121 min, jeden proces; asi 5,9 jádro-hodiny (x86).
+Computation: probe 57 min, gate 175 min, manuscript 121 min, one process; about 5.9 core-hours (x86).
