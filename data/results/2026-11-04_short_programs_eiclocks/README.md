@@ -3,90 +3,90 @@
 ```toml
 jmeno = "short_programs_eiclocks"
 datum = 2026-11-04
-co = "Krok e/i podle hodiny čtení (písmeno slova, slovo, řádek s periodou 2 až 4, kvadrant cesty; varianty `opposite`, `i±1`, `e±1`) zapojený do lamače krátkých programů jako registr VM2; praktický test, rezerva pravdy, cena; vlna 3 nad f58r jako job soubory s vlastní registrací a floorem."
-otazka = "Najde lamač zasazený program s krokem e/i podle hodiny čitelně na obrazovce mezi rodinami vlny, aniž by zhoršil programy bez kroku, a kolik stojí vlna 3 nad f58r?"
-mira = "Čitelně = až na duplikáty >= 0,85 a přesně >= 0,70 zapsaných písmen, slova v pořadí (práh z practical.py, beze změny). Rezerva = V pravého klíče minus V nalezeného, týž čtenář. Cena = sekundy na program na jednom jádře x86, jedno vlákno."
-nula = "Rezerva: kusy rozdané mezi slova stejným čtenářem. Vlna sama: nuly scoring.py (dealt, words, atoms), stejný program, stejný kód."
-kontrola = "Toto je kontrola nástroje: 18 plantů ei_clock_practical.py (12 s hodinou, 6 bez kroku) ve tvaru f58r, latina vynechaná z modelů, bez chyb písaře; obrazovka vlny 1 (před) a s prostory hodin (po) z téhož běhu. O rukopisu neříká nic."
+co = "The e/i step by the reading hour (letter of the word, word, line with period 2 to 4, quadrant of the path; variants `opposite`, `i±1`, `e±1`) plugged into the short-program cracker as a VM2 register; practical test, margin of the truth, cost; wave 3 over f58r as job files with its own registration and floor."
+otazka = "Does the cracker find a planted program with an e/i step by the hour readable on the screen among the families of the wave, without worsening the programs without a step, and how much does wave 3 over f58r cost?"
+mira = "Readable = up to duplicates >= 0.85 and exactly >= 0.70 of the written letters, words in order (threshold from practical.py, unchanged). Margin = V of the true key minus V of the found one, the same reader. Cost = seconds per program on one x86 core, one thread."
+nula = "Margin: pieces dealt among the words by the same reader. The wave itself: the nulls of scoring.py (dealt, words, atoms), the same program, the same code."
+kontrola = "This is a check of the tool: 18 plants of ei_clock_practical.py (12 with a clock, 6 without a step) in the shape of f58r, Latin left out of the models, without scribe errors; the screen of wave 1 (before) and with the clock spaces (after) from the same run. It says nothing about the manuscript."
 skript = "scripts/bruteforcers/short_programs/short_programs_eiclock.py"
 commit = "8b6f12ab"
 verdikt = "platí; podmnožina slovo a řádek s periodou 2 doběhla, na f58r nic čitelného (slabé, I279, 2026-11-05_short_programs_w3ei/)"
-vysledek = "S hodinami je zasazený program čitelně na 1. místě 11 z 12, bez nich 1 z 12; dvanáctý (`opposite` po písmenu) je na hraně textu: pravý klíč přečte přesně 0,702, nalezený 0,696. Planty bez kroku před i po stejně (5 z 6 na 1. místě, šestý nečitelný i s daným programem). Rezerva: s hodinou nalezený klíč čitelný 5 z 6 (rezerva V −17,8 až +5,9), čtenář bez kroku 0 z 6. Vlna 3: 145 rodin, 902 894 programů, 7 315 úloh, ~7 315 jádro-hodin celá; podmnožiny od 349 jádro-hodin; připravená, nezařazená."
+vysledek = "With the clocks the planted program is readable in 1st place in 11 of 12, without them in 1 of 12; the twelfth (`opposite` by letter) is on the edge of the text: the true key reads exactly 0.702, the found one 0.696. Plants without a step before and after the same (5 of 6 in 1st place, the sixth unreadable even with the given program). Margin: with the clock the found key is readable in 5 of 6 (margin V −17.8 to +5.9), the reader without a step 0 of 6. Wave 3: 145 families, 902,894 programs, 7,315 jobs, ~7,315 core-hours in all; subsets from 349 core-hours; prepared, not enqueued."
 fakta = ["I271"]
 soubory = ["practical_run.txt", "practical_rows.jsonl", "practical_plain_run.txt", "practical_plain_rows.jsonl", "practical_summary.txt", "reserve_eiclock_run.txt", "wave_cost_run.txt", "cost_run.txt", "trial/w3eifix_word2_ip1_0000.log", "trial/w3eistep_quarter_opp_0000.log", "trial/floor_trial_job.log", "trial/floor_trial_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (agentka blind_v2, 4. 11. 2026)"
+vyplneno = "by hand (agent blind_v2, 4 Nov 2026)"
 ```
 
-**Co se dělalo.** Ve vlně 2 měl krok e/i jen hodinu odstavce: stav se volil na začátku odstavce jako nastavení, takže program s krokem byl kniha s nastaveními dvakrát a rovnák ve dvojnásobném prostoru tabulek ztrácel (877 z 4 392 programů horší než bez kroku, I269). Tady je stav **registr čtení VM2 vedle nastavení**, ne volná volba: nastavení odstavce zůstává jedno a stav se posouvá hodinou (`ei_step.ClockProgram`, jméno `<program>~<varianta>@<hodina>:<vzor>`, vzor 1 = variovaný, 0 = opsaný).
+**What was done.** In wave 2 the e/i step had only the hour of the paragraph: the state was chosen at the start of the paragraph as a setting, so a program with a step was a book with settings twice and the straightener lost in the doubled space of tables (877 of 4,392 programs worse than without the step, I269). Here the state is a **VM2 reading register next to the setting**, not a free choice: the setting of the paragraph stays one and the state is shifted by the hour (`ei_step.ClockProgram`, name `<program>~<variant>@<hour>:<pattern>`, pattern 1 = varied, 0 = copied).
 
-| hodina | jak se posouvá | vzory | kde |
+| hour | how it shifts | patterns | where |
 |---|---|---|---|
-| písmeno | počítadlo písmen slova od jeho začátku | periody 2 / 3 / 4: 2 / 6 / 12 (bez konstantních a bez opakovaného kratšího) | pevný kvadrant, pevné řezy, vedle cesty |
-| slovo | počítadlo slov, volný začátek odstavce | 1 / 2 / 3 (do rotace) | totéž |
-| řádek | počítadlo řádků, volný začátek odstavce | 1 / 2 / 3 (do rotace) | totéž |
-| kvadrant | kvadrant, na kterém cesta stojí | 14 vzorů nad čtyřmi kvadranty, jen ty, které knize báze něco mění | cesty +1 / −1 / +2, řízené cesty |
+| letter | counter of the letters of the word from its start | periods 2 / 3 / 4: 2 / 6 / 12 (without constant ones and without a repeated shorter one) | fixed quadrant, fixed cuts, next to the path |
+| word | counter of words, free start of the paragraph | 1 / 2 / 3 (up to rotation) | the same |
+| line | counter of lines, free start of the paragraph | 1 / 2 / 3 (up to rotation) | the same |
+| quadrant | the quadrant the path stands on | 14 patterns over four quadrants, only those that change something in the base book | paths +1 / −1 / +2, driven paths |
 
-Na pevném kvadrantu a pevném řezu čte hodinu čtenář cest nad knihou se dvěma bloky (opsaný, variovaný); hodina kvadrantu je kniha, v níž jsou kvadranty vzoru variované; hodina vedle cesty jsou dva registry (W cesty, E hodiny) nad knihou s osmi bloky (`ei_step.ClockWalk`, háček `reading.walk_blocks` v čtenáři a rovnáku). Všechny tři čtou tytéž bity jako stroj stavu `ei_step.compiled` (testy). Řízená cesta má jen hodinu kvadrantu: druhý registr vedle tahu podle kusu postavený není. Varianty všech pět nad seznamem vlny 2 (`scripts/short_programs_w2.json`, jen programy, kterým varianta knihu mění).
+On a fixed quadrant and a fixed cut the hour is read by the path reader over a book with two blocks (copied, varied); the quadrant hour is a book in which the quadrants of the pattern are varied; the hour next to the path is two registers (W of the path, E of the hour) over a book with eight blocks (`ei_step.ClockWalk`, the hook `reading.walk_blocks` in the reader and the straightener). All three read the same bits as the state machine `ei_step.compiled` (tests). A driven path has only the quadrant hour: a second register next to the move by piece is not built. All five variants over the list of wave 2 (`scripts/short_programs_w2.json`, only programs for which the variant changes the book).
 
-**Praktický test** (`ei_clock_practical.py`, práh z `practical.py` beze změny; obrazovka vlny 1 = pevný kvadrant, cesty +1 / −1 / +2 a řízené, pevné řezy podle niti; po = s prostory hodin, seřazeno podle V; jeden běh dá obojí):
+**Practical test** (`ei_clock_practical.py`, threshold from `practical.py` unchanged; screen of wave 1 = fixed quadrant, paths +1 / −1 / +2 and driven, fixed cuts by thread; after = with the clock spaces, ordered by V; one run gives both):
 
-| plant | před: čitelně na 1. místě | po: čitelně na 1. místě | program daný |
+| plant | before: readable in 1st place | after: readable in 1st place | program given |
 |---|---|---|---|
-| slovo, pevný kvadrant (`i+1` 01, `i-1` 011, `e-1` 0001) | 1 z 3 | 3 z 3 | 3 z 3 |
-| písmeno, pevný kvadrant (`i+1` 01 platný los; `opposite` 001 příznivý) | 0 z 2 | 1 z 2 | 1 z 2 |
-| řádek, pevný kvadrant (`e+1` 01) | 0 z 1 | 1 z 1 | 1 z 1 |
-| slovo, pevný řez `unit` (`i+1` 01) | 0 z 1 | 1 z 1 | 1 z 1 |
-| kvadrant cesty (`next.letter` `i+1` 0101, `next.word` `opposite` 0011) | 0 z 2 | 2 z 2 | 2 z 2 |
-| registr vedle cesty (`next.letter` `i+1` slovo 01, `next.word` `opposite` řádek 01) | 0 z 2 | 2 z 2 | 2 z 2 |
-| kvadrant řízené cesty (`place.driven` `i+1` 0110) | 0 z 1 | 1 z 1 | 1 z 1 |
-| **s hodinou celkem** | **1 z 12** | **11 z 12** | 11 z 12 |
-| bez kroku (pevný kvadrant 4, cesta 1, řez 1) | 5 z 6 | 5 z 6 | 5 z 6 |
+| word, fixed quadrant (`i+1` 01, `i-1` 011, `e-1` 0001) | 1 of 3 | 3 of 3 | 3 of 3 |
+| letter, fixed quadrant (`i+1` 01 valid draw; `opposite` 001 favourable) | 0 of 2 | 1 of 2 | 1 of 2 |
+| line, fixed quadrant (`e+1` 01) | 0 of 1 | 1 of 1 | 1 of 1 |
+| word, fixed cut `unit` (`i+1` 01) | 0 of 1 | 1 of 1 | 1 of 1 |
+| quadrant of the path (`next.letter` `i+1` 0101, `next.word` `opposite` 0011) | 0 of 2 | 2 of 2 | 2 of 2 |
+| register next to the path (`next.letter` `i+1` word 01, `next.word` `opposite` line 01) | 0 of 2 | 2 of 2 | 2 of 2 |
+| quadrant of the driven path (`place.driven` `i+1` 0110) | 0 of 1 | 1 of 1 | 1 of 1 |
+| **with a clock in all** | **1 of 12** | **11 of 12** | 11 of 12 |
+| without a step (fixed quadrant 4, path 1, cut 1) | 5 of 6 | 5 of 6 | 5 of 6 |
 
-Kde neprošlo, číslem: `q2+opposite+opposite2+below+item~opposite@letter:001` — i pravý klíč přečte přesně jen 0,702 (až na duplikáty 1,000: kusy opisu a položky naproti se kryjí), program daný 1,000 / 0,696, pod prahem přesně o 0,004. Při čtení každého programu celého (ostrá vlna) by byl první (V −1 745,5 proti −1 800,1 vedoucího falešného), obrazovka testu ho vyřadila na sítu (39. z 384, drží se 20). Plant `plain fixed val` (`q1+next2+thread4+item`, seme 11) nečte ani daný program (0,918 / 0,653) před i po, stejně jako ve vlně 2. Na plantech bez kroku se programy s hodinou objeví pod pravým (#2 až #4, například `~e+1@letter:0001`, který na textu skoro nemění nic), ne nad ním. Jediný plant s hodinou čitelný už před zapojením (`e-1` po slově 0001, varianta řídká) přečetl program bez kroku: opis tam čte 0,92 až 0,96 slov. Plant trvá 1 180 až 2 326 s.
+Where it failed, by number: `q2+opposite+opposite2+below+item~opposite@letter:001` — even the true key reads exactly only 0.702 (up to duplicates 1.000: the pieces of the copy and of the item opposite coincide), the program given 1.000 / 0.696, under the threshold exactly by 0.004. With every program read whole (a live wave) it would be first (V −1,745.5 against −1,800.1 of the leading false one), the screen of the test dropped it at the sieve (39th of 384, 20 are kept). The plant `plain fixed val` (`q1+next2+thread4+item`, seed 11) is not read even by the given program (0.918 / 0.653) before and after, as in wave 2. On the plants without a step the programs with a clock appear below the true one (#2 to #4, for example `~e+1@letter:0001`, which changes almost nothing on the text), not above it. The only plant with a clock readable already before plugging in (`e-1` by word 0001, a sparse variant) was read by a program without a step: the copy reads 0.92 to 0.96 of the words there. A plant takes 1,180 to 2,326 s.
 
-**Rezerva** (`reserve.py eiclock`; čtenář `copy` = program bez kroku, `clock` = s hodinou plantu; na plantech bez kroku čte `clock` hodinou `i+1@word:01` nebo `i+1@quarter:0101`):
+**Margin** (`reserve.py eiclock`; reader `copy` = program without a step, `clock` = with the plant's clock; on the plants without a step `clock` reads with the hour `i+1@word:01` or `i+1@quarter:0101`):
 
-| plant | `copy`: nalezený klíč | `clock`: nalezený klíč | rezerva V `clock` |
+| plant | `copy`: found key | `clock`: found key | margin V `clock` |
 |---|---|---|---|
-| `i+1` po slově 01, semena 11 / 12 | 0,610 / 0,571; 0,816 / 0,779 | 0,998 / 0,932; 0,990 / 0,952 | +5,9; −6,5 |
-| `e+1` po řádku 01 | 0,811 / 0,799 | 0,982 / 0,967 | +1,5 |
-| `opposite` po písmenu 001 | 0,779 / 0,546 | 1,000 / 0,696 (pravý 1,000 / 0,702) | −4,5 |
-| `i+1` kvadrant cesty 0101 | 0,839 / 0,817 | 1,000 / 0,973 | 0,0 |
-| `opposite` po řádku vedle cesty | 0,082 / 0,076 | 0,957 / 0,922 | −17,8 |
-| bez kroku (3 planty) | 0,967; 0,998; 1,000 | 0,770; 0,622; 0,825 | |
+| `i+1` by word 01, seeds 11 / 12 | 0.610 / 0.571; 0.816 / 0.779 | 0.998 / 0.932; 0.990 / 0.952 | +5.9; −6.5 |
+| `e+1` by line 01 | 0.811 / 0.799 | 0.982 / 0.967 | +1.5 |
+| `opposite` by letter 001 | 0.779 / 0.546 | 1.000 / 0.696 (true 1.000 / 0.702) | −4.5 |
+| `i+1` quadrant of the path 0101 | 0.839 / 0.817 | 1.000 / 0.973 | 0.0 |
+| `opposite` by line next to the path | 0.082 / 0.076 | 0.957 / 0.922 | −17.8 |
+| without a step (3 plants) | 0.967; 0.998; 1.000 | 0.770; 0.622; 0.825 | |
 
-S hodinou čitelný 5 z 6, bez kroku 0 z 6. Rezerva V s hodinou −17,8 až +5,9 bitů: rovnák pod hodinou dojde k pravému klíči (u `para` se prostor tabulek zdvojil, tady ne). Program s hodinou není nadmnožina programu bez kroku (vzor nutí variaci na svých místech), na textu bez kroku proto nečte: obojí je v prostoru a program bez kroku tam vyhraje o 1 506 až 2 546 bitů V.
+With a clock readable 5 of 6, without a step 0 of 6. The margin V with a clock −17.8 to +5.9 bits: the straightener under the clock arrives at the true key (at `para` the space of tables was doubled, here it is not). A program with a clock is not a superset of the program without a step (the pattern forces a variation at its places), so on the text without a step it does not read: both are in the space and the program without a step wins there by 1,506 to 2,546 bits of V.
 
-**Vlna 3** (RemoteFox 4. 11.: „udělal bych to pozpátku, ale všechno“). Na f58r, jeho čtení, P-A, mezera `letter`, filtr nesmyslů. Vstupní bod `short_programs_eiclock.py` s vlastní registrací `a0e6853b…` (sha sebe a `scoring.score_program`); registrace vlny 1 `d38092bb…` a vlny 2 `795b9410…` beze změny (ověřeno proti jejich checkpointům). Rodina = druh × hodina × perioda × varianta (145), úloha bere prokládaně každý N-tý program rodiny (`--part k --parts N`), jména `short_programs_w3ei<druh>_<hodina><perioda>_<v>_NNNN` (`fix`, `cut`, `step`, `drive`; `opp`, `ip1`, `im1`, `ep1`, `em1`). Vzory hodiny kvadrantu ponechané po bázích jsou zabalené v `scripts/short_programs_w3ei.json`.
+**Wave 3** (RemoteFox 4 Nov: "I'd do it backwards, but all of it"). On f58r, his reading, P-A, gap `letter`, nonsense filter. Entry point `short_programs_eiclock.py` with its own registration `a0e6853b…` (sha of itself and `scoring.score_program`); the registration of wave 1 `d38092bb…` and of wave 2 `795b9410…` unchanged (verified against their checkpoints). Family = kind × hour × period × variant (145), a job takes every N-th program of the family interleaved (`--part k --parts N`), names `short_programs_w3ei<kind>_<hour><period>_<v>_NNNN` (`fix`, `cut`, `step`, `drive`; `opp`, `ip1`, `im1`, `ep1`, `em1`). The quadrant-hour patterns kept per base are packed in `scripts/short_programs_w3ei.json`.
 
-Cena (`cost_run.txt`; sekundy na program po druhu × hodině ze vzorku `wave_cost_run.txt`, 8 levných na rodinu a 3 plná čtení na druh × hodinu, pevný × slovo a cesty × kvadrant z měřených úloh):
+Cost (`cost_run.txt`; seconds per program by kind × hour from the sample `wave_cost_run.txt`, 8 cheap per family and 3 full readings per kind × hour, fixed × word and paths × quadrant from the measured jobs):
 
-| druh | písmeno 2 / 3 / 4 | slovo 2 / 3 / 4 | řádek 2 / 3 / 4 | kvadrant | celkem |
+| kind | letter 2 / 3 / 4 | word 2 / 3 / 4 | line 2 / 3 / 4 | quadrant | total |
 |---|---|---|---|---|---|
-| pevný kvadrant (s/program: 23,8 / 9,9 / 13,3) | 42 / 126 / 252 | 9 / 18 / 26 | 12 / 23 / 35 | | 543 h, 101 632 programů |
-| pevné řezy (54,9 / 40,3 / 40,7) | 189 / 566 / 1 132 | 69 / 138 / 208 | 70 / 140 / 210 | | 2 720 h, 197 856 |
-| cesty +1 / −1 / +2 (17,5 / 19,3 / 39,8 / kvadrant 33,7) | 112 / 336 / 672 | 62 / 124 / 185 | 127 / 255 / 382 | 1 413 | 3 668 h, 519 561 |
-| řízené cesty (16,5) | | | | 384 | 384 h, 83 845 |
-| celkem | 3 426 | 838 | 1 254 | 1 797 | **7 315 jádro-hodin, 902 894 programů** |
+| fixed quadrant (s/program: 23.8 / 9.9 / 13.3) | 42 / 126 / 252 | 9 / 18 / 26 | 12 / 23 / 35 | | 543 h, 101,632 programs |
+| fixed cuts (54.9 / 40.3 / 40.7) | 189 / 566 / 1,132 | 69 / 138 / 208 | 70 / 140 / 210 | | 2,720 h, 197,856 |
+| paths +1 / −1 / +2 (17.5 / 19.3 / 39.8 / quadrant 33.7) | 112 / 336 / 672 | 62 / 124 / 185 | 127 / 255 / 382 | 1,413 | 3,668 h, 519,561 |
+| driven paths (16.5) | | | | 384 | 384 h, 83,845 |
+| total | 3,426 | 838 | 1,254 | 1,797 | **7,315 core-hours, 902,894 programs** |
 
-Rozumné podmnožiny (jádro-hodiny, všech pět variant): slovo a řádek s periodou 2 nad všemi druhy (sousední slova, žvatlání) **349**; perioda 2 všech hodin kromě kvadrantu 691; celý pevný kvadrant 543; pevný kvadrant a řezy, slovo a řádek všech period 957; hodina kvadrantu 1 797; registr vedle cesty 2 255; periody 2 a 3 bez kvadrantu 2 416. Výběr jde grepem podle jména úlohy (`grep -E '_(word|line)2_' data/short_programs_w3ei*_jobs.txt`).
+Reasonable subsets (core-hours, all five variants): word and line with period 2 over all kinds (neighbouring words, babble) **349**; period 2 of all hours except the quadrant 691; the whole fixed quadrant 543; fixed quadrant and cuts, word and line of all periods 957; the quadrant hour 1,797; the register next to the path 2,255; periods 2 and 3 without the quadrant 2,416. The selection goes by grep on the job name (`grep -E '_(word|line)2_' data/short_programs_w3ei*_jobs.txt`).
 
-Job soubory (úloha ≈ 1 jádro-hodina): `data/short_programs_w3eifix_jobs.txt` (542 řádků), `w3eicut` (2 720), `w3eistep` (3 668), `w3eidrive` (385); 7 315 úloh.
+Job files (a job ≈ 1 core-hour): `data/short_programs_w3eifix_jobs.txt` (542 lines), `w3eicut` (2,720), `w3eistep` (3,668), `w3eidrive` (385); 7,315 jobs.
 
-**Úlohy** (z job souborů, lokálně, jedno vlákno, na stroji x86 běžely souběžně 3 procesy; čas = celá úloha se startem):
+**Jobs** (from the job files, locally, one thread, 3 processes ran concurrently on an x86 machine; time = the whole job with start):
 
-| úloha | programů | projde filtrem | plné čtení, průměr | na program | úloha | špička paměti |
+| job | programs | passes the filter | full reading, mean | per program | job | peak memory |
 |---|---|---|---|---|---|---|
-| `w3eifix_word2_ip1_0000` (1 ze 2) | 321 | 43 (0,134) | 72 s | 9,9 s | 3 182 s (0,88 h) | 143 MB |
-| `w3eistep_quarter_opp_0000` (1 z 332) | 101 | 31 (0,307) | 108 s | 33,7 s | 3 404 s (0,95 h) | 167 MB |
+| `w3eifix_word2_ip1_0000` (1 of 2) | 321 | 43 (0.134) | 72 s | 9.9 s | 3,182 s (0.88 h) | 143 MB |
+| `w3eistep_quarter_opp_0000` (1 of 332) | 101 | 31 (0.307) | 108 s | 33.7 s | 3,404 s (0.95 h) | 167 MB |
 
-Vzorek ceny pevný × slovo nadsadil (13,1 s), cesty × kvadrant sedí (35,7 s); ostatní druhy jsou ze vzorku a jejich úlohy můžou trvat o třetinu kratší nebo delší.
+The cost sample overstated fixed × word (13.1 s), paths × quadrant fits (35.7 s); the other kinds are from the sample and their jobs may take a third shorter or longer.
 
-**Floor** (`short_programs_eiclock_floor.py`): jako floor vlny 2, rodina = rodina vlny 1 + varianta@hodina (`quarter · i+1@word2`, `walk by line · opposite@quarter`), u čtení popis vzoru (`i+1 by the word: as copied varied`). Checkpoint jiné registrace odmítne. Ověřený na zkušebním běhu 4 programů z měřených úloh (`trial/floor_trial_run.txt`): hodnota cesty přečtená floorem sedí se záznamem úlohy. Spuštění po doběhu: `short_programs_eiclock_floor.py 'checkpoints/short_programs_w3ei*.json' --dropped-names --gate --families`.
+**Floor** (`short_programs_eiclock_floor.py`): like the floor of wave 2, family = family of wave 1 + variant@hour (`quarter · i+1@word2`, `walk by line · opposite@quarter`), at the reading the description of the pattern (`i+1 by the word: as copied varied`). It rejects a checkpoint of another registration. Verified on a trial run of 4 programs from the measured jobs (`trial/floor_trial_run.txt`): the value of the path read by floor agrees with the job record. Launch after the run: `short_programs_eiclock_floor.py 'checkpoints/short_programs_w3ei*.json' --dropped-names --gate --families`.
 
-**Podmnožina slovo a řádek s periodou 2 doběhla** (5. 11. ~7:00, 347 úloh): na f58r nic čitelného, slabé; 19 kandidátů podle čísel i nejlepší ze 100 rodin čtou latinsky nesmysl, nejlepší V (−8 478,5) pod vlnami 1 až 3. Výsledek v podsložce [`2026-11-05_short_programs_w3ei/`](2026-11-05_short_programs_w3ei/README.md), FAKTA I279. Zbytek vlny (~6 966 jádro-hodin) neběžel.
+**The subset word and line with period 2 finished** (5 Nov ~7:00, 347 jobs): nothing readable on f58r, weak; 19 candidates by numbers and the best of 100 families read Latin nonsense, the best V (−8,478.5) under waves 1 to 3. The result in the subfolder [`2026-11-05_short_programs_w3ei/`](2026-11-05_short_programs_w3ei/README.md), FAKTA I279. The rest of the wave (~6,966 core-hours) did not run.
 
-**Meze.** Test nástroje, o rukopisu neříká nic. Planty bez chyb písaře (tolerance v lamači není, I261). Obrazovka testu je kaskáda (pokrytí, síto na 30 slovech pod 8 nastaveními nejvíc pokrývajícími, 20 programů rovnáku); ostrá vlna čte celý každý program, který projde filtrem, takže výsledek testu je dolní mez. Jeden plant na hodinu a druh, dva planty kvadrantu cesty a dva registru. Řízená cesta jen s hodinou kvadrantu. Ceny mimo dvě měřené rodiny jsou ze vzorku 8 + 3.
+**Limits.** A test of the tool, it says nothing about the manuscript. Plants without scribe errors (there is no tolerance in the cracker, I261). The screen of the test is a cascade (coverage, a sieve on 30 words under the 8 settings that cover the most, 20 programs of the straightener); a live wave reads every program that passes the filter whole, so the result of the test is a lower bound. One plant per hour and kind, two plants of the quadrant of the path and two of the register. A driven path only with the quadrant hour. Costs outside the two measured families are from the sample of 8 + 3.
 
-**Soubory.** `practical_run.txt` a `practical_rows.jsonl` (planty s hodinou; první řádek ze sondy), `practical_plain_*` (bez kroku), `practical_summary.txt` (souhrn obou), `reserve_eiclock_run.txt`, `wave_cost_run.txt` (vzorek), `cost_run.txt` (cena po rodinách), `trial/` (logy měřených úloh, zkušební běh floor).
+**Files.** `practical_run.txt` and `practical_rows.jsonl` (plants with a clock; the first line from the probe), `practical_plain_*` (without a step), `practical_summary.txt` (summary of both), `reserve_eiclock_run.txt`, `wave_cost_run.txt` (sample), `cost_run.txt` (cost by family), `trial/` (logs of the measured jobs, trial run of floor).

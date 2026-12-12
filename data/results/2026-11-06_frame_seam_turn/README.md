@@ -3,50 +3,50 @@
 ```toml
 jmeno = "frame_seam_turn"
 datum = 2026-11-06
-co = "Rám a šev přes prstence pod otočením disků (položka 3 plánu vlákna kola): značky jednoho prstence ležící radiálně nad začátkem a koncem slova jiného prstence při každém natočení, rozdělení 12|34 a 1|2|34, nuly a kontrola zasazenými rámy a švy."
-otazka = "Rámy (I68) a švy (I90) sedí jen uvnitř jednoho prstence. Sjednotí je natočení disku: oblékají a švují značky jednoho prstence slova jiného prstence, když disk stojí v určité poloze?"
-mira = "Pro každý pár (slovo prstence 1/3/4, značky jiného prstence) a natočení (68 kliků řady): značka, kterou protne čára středem prvního (posledního) znaku slova (do půl kliku od znaku). Rám = slovo začíná značkou nad začátkem a končí značkou nad koncem. Silný šev = konec značky a první jednotka slova jsou silný šev tabulky I145 (lift ≥ 2, z ≥ 3, ≥ 20 výskytů, kritérium I193). Šev podle I90 (`seam_table.fit`) jen vypsaný. Součet přes páry napříč disky, maximum přes natočení."
-nula = "Položky prstenců 1, 3, 4 rozdané mezi místa svého prstence (délky a pořadí mezer drží, řada stojí) a každý prstenec otočený o vlastní náhodný úhel (disky přestanou být pevné), po 200 losech; maximum přes stejná natočení."
-kontrola = "Na rozdaném kole zasazeno 4 / 6 / 8 / 12 slov v jedné poloze (rám: první a poslední znak = značky nad nimi; šev: slovo kola, které se značkou tvoří silný šev), 5 základních kol, nuly 100 a 40 losů. Projde, když je zasazená poloha jediná první a nad 95. percentilem obou nul. 12|34: rám od 6 slov, silný šev od 8; 1|2|34: rám od 12, silný šev 12 jen 4 z 5. Šev podle I90 neprojde ani s 12."
+co = "Frame and seam across rings under the turning of the discs (item 3 of the thread plan of the wheel): the marks of one ring lying radially above the start and the end of a word of another ring at every turn, the divisions 12|34 and 1|2|34, nulls and a check with planted frames and seams."
+otazka = "Frames (I68) and seams (I90) fit only inside one ring. Does the turning of a disc unite them: do the marks of one ring dress and seam the words of another ring when the disc stands in a certain position?"
+mira = "For every pair (a word of ring 1/3/4, the marks of another ring) and turn (68 clicks of the row): the mark that the line through the center of the first (last) sign of the word crosses (within half a click of the sign). Frame = the word starts with a mark above the start and ends with a mark above the end. Strong seam = the end of the mark and the first unit of the word are a strong seam of the table I145 (lift ≥ 2, z ≥ 3, ≥ 20 occurrences, criterion I193). The seam by I90 (`seam_table.fit`) only printed. The sum over pairs across discs, the maximum over turns."
+nula = "The items of rings 1, 3, 4 dealt among the places of their ring (the lengths and the order of the gaps hold, the row stands) and each ring turned by its own random angle (the discs cease to be fixed), 200 draws each; the maximum over the same turns."
+kontrola = "On a dealt wheel 4 / 6 / 8 / 12 words planted in one position (frame: the first and the last sign = the marks above them; seam: a word of the wheel that forms a strong seam with the mark), 5 base wheels, nulls 100 and 40 draws. It passes when the planted position is the only first one and above the 95th percentile of both nulls. 12|34: frame from 6 words, strong seam from 8; 1|2|34: frame from 12, strong seam 12 only 4 of 5. The seam by I90 does not pass even with 12."
 skript = "scripts/analysis/kolo/frame_seam_turn.py"
 commit = "aef2ddf8"
 verdikt = "ne pro 12|34 (efekt ≥ 6 rámů / ≥ 8 silných švů); slabé pro 1|2|34 a pro menší efekt"
-vysledek = "Žádné natočení nesjednotí rámy ani švy přes prstence. 12|34: nejlíp 2 rámy (nuly průměr 2,0 / 2,1, p 0,88 / 0,94) a 3 silné švy (nuly 3,9 / 3,9, p 1,0). 1|2|34: nejlíp 5 rámů (nuly 3,9 / 4,2, p 0,15 / 0,22) a 5 silných švů (p 0,99 / 1,0). V nakreslené poloze je přes prstence 0 rámů a 0 silných švů napříč disky; uvnitř prstence drží I68 (2 rámy) a I90 (13 ze 14)."
+vysledek = "No turn unites frames or seams across rings. 12|34: at best 2 frames (null mean 2.0 / 2.1, p 0.88 / 0.94) and 3 strong seams (nulls 3.9 / 3.9, p 1.0). 1|2|34: at best 5 frames (nulls 3.9 / 4.2, p 0.15 / 0.22) and 5 strong seams (p 0.99 / 1.0). In the drawn position there are across rings 0 frames and 0 strong seams across discs; inside a ring I68 (2 frames) and I90 (13 of 14) hold."
 fakta = ["I286"]
 soubory = ["frame_seam_turn_control.txt", "frame_seam_turn_run.txt"]
 data_v_gitu = true
 ```
 
-**Míra.** Každé slovo prstence X má první a poslední znak (znaky jako ve VM: `ch`, `sh`, `169v` jeden znak, `171'` vlastní, `r` ≠ `s`; úhly změřené na skenu). Při natočení d vede čára středem znaku na prstenec Y. Znak, do kterého padne (nebo nejbližší do půl kliku, 2,65°), je značka, když jeho položka je značka nebo číslovaný znak. Rám: slovo začíná značkou nad začátkem a končí značkou nad koncem. Šev podle I90: značka nad začátkem je konec předchozího slova a slovo má začátek, který text po tom konci píše nejčastěji (`seam_table.fit` ≥ 0,5; text rukou 1–3, odstavce, `box.sources` s jeho čtením, kanon). Silný šev: dvojice (konec značky, první jednotka slova) je v tabulce I145 silná (17 švů, `-s` > `aiin` 8,8×, `-o` > `l` 3,3×, `-o` > `k` 3,0×, …). Rozdělení `12|34`: prstence 3 a 4 se točí o a proti 1 a 2, páry napříč disky (1,3), (1,4), (3,1), (3,2), (4,1), (4,2). `1|2|34`: navíc prstenec 2 o b proti 1, 68 × 68 nastavení.
+**Measure.** Every word of ring X has a first and a last sign (signs as in the VM: `ch`, `sh`, `169v` one sign, `171'` its own, `r` ≠ `s`; angles measured on the scan). At turn d the line goes through the center of a sign to ring Y. The sign it falls into (or the nearest within half a click, 2.65°) is a mark when its item is a mark or a numbered sign. Frame: the word starts with a mark above the start and ends with a mark above the end. Seam by I90: the mark above the start is the end of the previous word and the word has a start that the text writes most often after that end (`seam_table.fit` ≥ 0.5; the text of hands 1–3, paragraphs, `box.sources` with his reading, canon). Strong seam: the pair (end of the mark, first unit of the word) is strong in the table I145 (17 seams, `-s` > `aiin` 8.8×, `-o` > `l` 3.3×, `-o` > `k` 3.0×, …). Division `12|34`: rings 3 and 4 turn by a and against 1 and 2, pairs across discs (1,3), (1,4), (3,1), (3,2), (4,1), (4,2). `1|2|34`: in addition ring 2 by b against 1, 68 × 68 settings.
 
-**Proč silný šev.** Šev podle I90 sedí snadno. Po skoro každém konci je nejčastější začátek „nic“ nebo `o`, když je dané další písmeno (výhrada I90: „začátek nic sedí snadno“). Na rozdaném kole proto sedí 20 až 30 slov v každém nastavení a 12 zasazených se v tom ztratí (kontrola 0 z 5 při každé velikosti). Silný šev je vzácný (náhodné maximum 4 v 12|34).
+**Why a strong seam.** The seam by I90 fits easily. After almost every end the most frequent start is "nothing" or `o` when the next letter is given (the reservation of I90: "start nothing fits easily"). On a dealt wheel therefore 20 to 30 words fit in every setting and 12 planted ones get lost in it (check 0 of 5 at every size). A strong seam is rare (random maximum 4 in 12|34).
 
-**Kontrola** (`frame_seam_turn_control.txt`, rozdané kolo, poloha losovaná, 5 základů):
+**Check** (`frame_seam_turn_control.txt`, dealt wheel, position drawn, 5 bases):
 
-| rozdělení, míra | náhodné maximum (průměr / 95 %) | 4 | 6 | 8 | 12 |
+| division, measure | random maximum (mean / 95 %) | 4 | 6 | 8 | 12 |
 |---|---|---|---|---|---|
-| 12\|34 rám | 2,0 / 3 | 4 z 5 | 5 z 5 | 5 z 5 | 5 z 5 |
-| 12\|34 silný šev | 4,0 / 5 | 1 z 5 | 2 z 5 | 5 z 5 | 5 z 5 |
-| 12\|34 šev I90 | 21,2 / 23 | 0 | 0 | 0 | 0 |
-| 1\|2\|34 rám | 3,8 / 5 | 1 z 5 | 4 z 5 | 4 z 5 | 5 z 5 |
-| 1\|2\|34 silný šev | 6,2 / 7 | 0 | 1 z 5 | 1 z 5 | 4 z 5 |
-| 1\|2\|34 šev I90 | 29,9 / 32 | 0 | 0 | 0 | 0 |
+| 12\|34 frame | 2.0 / 3 | 4 of 5 | 5 of 5 | 5 of 5 | 5 of 5 |
+| 12\|34 strong seam | 4.0 / 5 | 1 of 5 | 2 of 5 | 5 of 5 | 5 of 5 |
+| 12\|34 seam I90 | 21.2 / 23 | 0 | 0 | 0 | 0 |
+| 1\|2\|34 frame | 3.8 / 5 | 1 of 5 | 4 of 5 | 4 of 5 | 5 of 5 |
+| 1\|2\|34 strong seam | 6.2 / 7 | 0 | 1 of 5 | 1 of 5 | 4 of 5 |
+| 1\|2\|34 seam I90 | 29.9 / 32 | 0 | 0 | 0 | 0 |
 
-**Kolo** (`frame_seam_turn_run.txt`, nuly po 200 losech):
+**Wheel** (`frame_seam_turn_run.txt`, nulls of 200 draws):
 
-| rozdělení, míra | nejlepší (natočení) | nakreslená poloha | rozdané: průměr [rozsah], p | otočené zvlášť: průměr [rozsah], p |
+| division, measure | best (turn) | drawn position | dealt: mean [range], p | turned separately: mean [range], p |
 |---|---|---|---|---|
-| 12\|34 rám | 2 (6 natočení) | 0 | 2,00 [1 4], 0,88 | 2,14 [1 4], 0,94 |
-| 12\|34 silný šev | 3 (16, 19, 35) | 0 | 3,88 [3 6], 1,00 | 3,87 [3 7], 1,00 |
-| 12\|34 šev I90 | 23 z 38 (27) | 11 | 20,99 [18 25], 0,15 | 21,14 [19 25], 0,17 |
-| 1\|2\|34 rám | 5 (60, 67) | 0 | 3,92 [3 6], 0,15 | 4,17 [3 5], 0,22 |
-| 1\|2\|34 silný šev | 5 (11 nastavení) | 1 | 5,99 [4 9], 0,99 | 5,66 [4 7], 0,99 |
-| 1\|2\|34 šev I90 | 28 z 48 | 15 | 30,05 [27 36], 0,98 | 29,50 [27 34], 0,95 |
+| 12\|34 frame | 2 (6 turns) | 0 | 2.00 [1 4], 0.88 | 2.14 [1 4], 0.94 |
+| 12\|34 strong seam | 3 (16, 19, 35) | 0 | 3.88 [3 6], 1.00 | 3.87 [3 7], 1.00 |
+| 12\|34 seam I90 | 23 of 38 (27) | 11 | 20.99 [18 25], 0.15 | 21.14 [19 25], 0.17 |
+| 1\|2\|34 frame | 5 (60, 67) | 0 | 3.92 [3 6], 0.15 | 4.17 [3 5], 0.22 |
+| 1\|2\|34 strong seam | 5 (11 settings) | 1 | 5.99 [4 9], 0.99 | 5.66 [4 7], 0.99 |
+| 1\|2\|34 seam I90 | 28 of 48 | 15 | 30.05 [27 36], 0.98 | 29.50 [27 34], 0.95 |
 
-Pět nejlepších natočení obou rozdělení se slovy, značkami a úhly je ve výpisu (pro pásy). Nejčastěji se opakuje: `okeeod` (prstenec 3) pod `o` … `d` řady druhé čtvrtiny (46,2° a 55,9°) a `otal` pod `o` … `l` řady čtvrté čtvrtiny (306,0° a 313,9°), obojí při natočení prstence 3 o 7 kliků (37°). Pár (3,2) má tam 2 rámy proti průměru 1,0 (p 0,02 pro jeden pár ze šesti, po opravě na počet párů ne). `1|2|34` k tomu přidá `daiir`, `yty`, `sos` na 5 a pořád je pod nulou.
+The five best turns of both divisions with words, marks and angles are in the printout (for the bands). Most often repeated: `okeeod` (ring 3) under `o` … `d` of the row of the second quadrant (46.2° and 55.9°) and `otal` under `o` … `l` of the row of the fourth quadrant (306.0° and 313.9°), both at the turn of ring 3 by 7 clicks (37°). The pair (3,2) has there 2 frames against a mean of 1.0 (p 0.02 for one pair of six, after the correction for the number of pairs not). `1|2|34` adds to that `daiir`, `yty`, `sos` to 5 and is still under the null.
 
-**Co z toho plyne.** Rámy a švy nevznikají tak, že by značky jednoho prstence ležely nad slovy jiného prstence v jedné poloze disku. Rozdíl mezi dvěma rámy uvnitř prstence 3 a ostatními skupinami tedy otočení disku o kliky nevysvětlí, aspoň ne pro 6 rámů a víc (`12|34`). Na pevnou polohu do dalších programů z toho kandidát není.
+**What follows.** Frames and seams do not arise by the marks of one ring lying above the words of another ring in one position of the disc. The difference between the two frames inside ring 3 and the other groups is therefore not explained by the turning of a disc by clicks, at least not for 6 frames and more (`12|34`). A fixed position is thus not a candidate for further programs.
 
-**Meze:** síla jen pro efekt aspoň 6 rámů nebo 8 silných švů v `12|34` a 12 v `1|2|34`. Menší sjednocení (2–5 párů) test neodliší od náhody. Natočení jen po 68 klicích; mezipolohy kryje jen tolerance půl kliku, krok po stupni (`--grid 360`) neběžel. Značka jen přímo nad prvním a posledním znakem slova, ne skupina značek před slovem po obvodu jako v I68. Šev podle I90 nemá sílu a verdikt k němu není. Čtení `ch` = `ee` v tabulce švu (kód čte postaru, T139). Kontrola běžela nad verzí skriptu před doplněním výpisu (stejná míra, sha `d612220e`).
+**Limits:** the power only for an effect of at least 6 frames or 8 strong seams in `12|34` and 12 in `1|2|34`. A smaller unification (2–5 pairs) the test does not tell from chance. Turns only by 68 clicks; the intermediate positions are covered only by the half-click tolerance, a step by a degree (`--grid 360`) did not run. A mark only directly above the first and the last sign of the word, not a group of marks before the word around the circumference as in I68. The seam by I90 has no power and there is no verdict for it. The reading `ch` = `ee` in the seam table (the code reads the old way, T139). The check ran over the version of the script before the printout was completed (the same measure, sha `d612220e`).
 
-**Soubory:** `frame_seam_turn_control.txt` (kontrola), `frame_seam_turn_run.txt` (kolo).
+**Files:** `frame_seam_turn_control.txt` (check), `frame_seam_turn_run.txt` (wheel).

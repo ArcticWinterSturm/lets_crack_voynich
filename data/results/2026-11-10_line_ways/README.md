@@ -1,29 +1,29 @@
-# Řádek jako řada způsobů: co kolo o třech discích napíše a co zbyde po škrtání (10. 11. 2026)
+# A line as a series of ways: what the wheel of three discs writes and what is left after striking out (10 Nov 2026)
 
 ```toml
 jmeno = "line_ways"
 datum = 2026-11-10
-co = "Bez programu: každé slovo dostane všechny způsoby, jak ho kolo `12|3|4` napíše z jednoho až tří kusů prstenců při jedné poloze (kus celý / před značkou / za ní, znak pod značkou se vynechá). Mezi sousedními slovy se smí otočit nejvýš jeden disk; způsob, ke kterému se od sousedů nedá dojít, se škrtá."
-otazka = "Která slova mají jediný způsob (říkají, kde kolo stálo), co po škrtání zbyde a kde se řada přetrhne?"
-mira = "Na zapojení (disk, jehož značka řeže každý z prstenců 1 až 4; šestnáct možností): způsoby před a po, slova bez způsobu, slova s jediným způsobem, přetržení uvnitř řádků. Jedno zapojení čtené řádek po řádku se znakem pod každým řezem."
-nula = "Žádná: je to čtení, ne verdikt."
-kontrola = "`tests/box/wheel/test_ways.py`: způsob proti skutečnému kolu, škrtání proti hledání přes všechny volby způsobů, ř. 5."
-skript = "scripts/analysis/kolo/line_ways.py, modul scripts/box/wheel/ways.py"
+co = "Without a program: every word gets all the ways in which the wheel `12|3|4` writes it from one to three pieces of the rings at one position (a piece whole / before the mark / after it, the sign under the mark is omitted). Between neighbouring words at most one disc may turn; a way that cannot be reached from the neighbours is struck out."
+otazka = "Which words have a single way (they say where the wheel stood), what is left after striking out and where does the series break?"
+mira = "Per wiring (the disc whose mark cuts each of the rings 1 to 4; sixteen possibilities): the ways before and after, words without a way, words with a single way, breaks inside lines. One wiring read line by line with the sign under each cut."
+nula = "None: it is a reading, not a verdict."
+kontrola = "`tests/box/wheel/test_ways.py`: a way against the real wheel, the striking out against a search over all choices of ways, l. 5."
+skript = "scripts/analysis/kolo/line_ways.py, module scripts/box/wheel/ways.py"
 commit = "da67f830"
 verdikt = "nerozhodnuto"
-vysledek = "f66r, 287 slov: se třemi kusy 64 až 93 slov nenapíše žádný způsob, škrtání ubere zhruba polovinu způsobů (zapojení 1,2,2,0: 4 324 na 1 991), slov s jediným způsobem je 26 a po škrtání 58. Řada se uvnitř řádků trhá na 128 až 167 z 255 míst. Na ř. 5 je v řadě šesti slov bez přetržení pět přišpendlených na jediný způsob (`qokar` uprostřed má sedm); souvislý přišpendlený úsek jsou tam tři slova, nejdelší na stránce je pět slov na ř. 11 (`qopchy qoty chedaiir chees kardy`)."
+vysledek = "f66r, 287 words: with three pieces 64 to 93 words are not written by any way, the striking out removes roughly half of the ways (wiring 1,2,2,0: 4,324 to 1,991), there are 26 words with a single way and 58 after the striking out. Inside the lines the series breaks at 128 to 167 of 255 places. On l. 5 in the series of six words without a break five are pinned to a single way (`qokar` in the middle has seven); the continuous pinned stretch there is three words, the longest on the page is five words on l. 11 (`qopchy qoty chedaiir chees kardy`)."
 fakta = ["I303", "I304"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 10. 11. 2026)"
+vyplneno = "by hand (wheel agent, 10 Nov 2026)"
 ```
 
-## Co se zkoušelo
+## What was tried
 
-RemoteFox 10. 11. 2026: „ideálně bych chtěl nějaký constrain solver nebo nápady jak eliminovat možnosti až ti zbydou jen ty co je vidět že se v textu používají“; „ř 5 nebude náhoda, je to specifické chování … naopak to chce najít nastavení rotací takové, kdy ti to bude vycházet i u dalších řádků“.
+RemoteFox 10 Nov 2026: "ideally I'd like some constraint solver or ideas how to eliminate options until only those remain that you can see are used in the text"; "line 5 won't be a coincidence, it's a specific behaviour … on the contrary you want to find a setting of the rotations such that it works out for the other lines too".
 
-Nevybírá se žádný program. Kolo `12|3|4` (prstence 1 a 2 základ, prstenec 3 a prstenec 4 dva disky), každý prstenec řeže značka jednoho ze dvou cizích disků (zapojení). Na místě značky na jejím disku nezáleží.
+No program is chosen. The wheel `12|3|4` (rings 1 and 2 the base, ring 3 and ring 4 two discs), every ring is cut by the mark of one of the two foreign discs (the wiring). The place of the mark on its disc does not matter.
 
-## Ř. 5 (zapojení 1,2,2,0)
+## L. 5 (wiring 1,2,2,0)
 
 ```
 f66r.54  qokeeody 1>1  qokeody 1>1  qokeody 1>1  qokar 22>7  sheky 23>1  qokeeody 1>1  // okedy 23>16  kodary 7>7
@@ -34,136 +34,136 @@ f66r.54  qokeeody 1>1  qokeody 1>1  qokeody 1>1  qokar 22>7  sheky 23>1  qokeeod
       qokeeody   qok = before r1 qokar[a]  +  eeody = after r4 oteeody[t]
 ```
 
-- `qokeeody` a `qokeody` mají na celém kole jediný způsob; nikdo ho nevybral.
-- `sheky` má 23 způsobů a po škrtání jediný: celá položka `sheky` prstence 4, která na kole stojí mezi `teodar` a `oteeody`.
-- `qokar` zbyde sedm způsobů, mezi nimi `qok` z `qokar` + `ar` z `teodar`.
-- Značka na prstenci 1 se u pěti určených slov nehne (stojí na `a` v `qokar`; ze sedmi způsobů `qokar` ji nechá stát `qok` + `ar` z `teodar`); pod druhou značkou se točí prstenec 4 přes sousední položky `oteeody`, `teodar`, `sheky`.
-- Před `okedy` se řada trhá.
+- `qokeeody` and `qokeody` have a single way on the whole wheel; nobody chose it.
+- `sheky` has 23 ways and after the striking out a single one: the whole item `sheky` of ring 4, which on the wheel stands between `teodar` and `oteeody`.
+- `qokar` is left with seven ways, among them `qok` from `qokar` + `ar` from `teodar`.
+- The mark on ring 1 does not move at the five determined words (it stands on the `a` in `qokar`; of the seven ways of `qokar` it leaves it standing in `qok` + `ar` from `teodar`); under the second mark ring 4 turns over the neighbouring items `oteeody`, `teodar`, `sheky`.
+- Before `okedy` the series breaks.
 
-## Celá stránka
+## The whole page
 
-| | tři kusy | dva kusy |
+| | three pieces | two pieces |
 |---|---|---|
-| slov bez způsobu (z 287) | 64 až 93 | 112 až 128 |
-| způsoby před a po škrtání (zapojení 1,2,2,0) | 4 324 → 1 991 | 2 088 → 1 342 |
-| slov s jediným způsobem před a po | 26 → 58 | 24 → 45 |
-| přetržení uvnitř řádků (z 255 míst) | 128 až 167 | 168 až 187 |
+| words without a way (of 287) | 64 to 93 | 112 to 128 |
+| ways before and after the striking out (wiring 1,2,2,0) | 4,324 → 1,991 | 2,088 → 1,342 |
+| words with a single way before and after | 26 → 58 | 24 → 45 |
+| breaks inside lines (of 255 places) | 128 to 167 | 168 to 187 |
 
-Řady bez přetržení při zapojení 1,2,2,0 a třech kusech: 39 o jednom slově, 17 o dvou, 19 o třech, 11 o čtyřech, 7 o pěti, jedna o šesti (ř. 5) a jedna o sedmi (ř. 19, `sair ol daiin daiin dal dol cheody`, tam ale skoro nic přišpendlené není).
+Series without a break at the wiring 1,2,2,0 and three pieces: 39 of one word, 17 of two, 19 of three, 11 of four, 7 of five, one of six (l. 5) and one of seven (l. 19, `sair ol daiin daiin dal dol cheody`, but there almost nothing is pinned).
 
-## Co to říká a neříká
+## What this says and does not say
 
-- Ř. 5 je zvláštní tím, že tři slova tam mají jediný způsob sama od sebe, bez sousedů. Nejdelší určený úsek to není: tři slova za sebou, pak `qokar` se sedmi způsoby, pak další dvě. Pět určených slov za sebou má ř. 11 (f66r.60), tam je ale určí až škrtání.
-- Jinde se řada trhá zhruba na každém druhém místě a čtvrtinu až třetinu slov nenapíše žádný způsob. Tvar „slovo = až tři kusy při jedné poloze, mezi slovy jeden disk“ tedy stránku nepíše.
-- Počty závisí na pravidle pro znak pod značkou (tady vynechat), na nejvyšším počtu kusů a na tom, že kratší složení nemá přednost.
-- Žádná nula: není to tvrzení, že kolo píše víc než jiné kolo.
+- L. 5 is special in that three words there have a single way by themselves, without neighbours. It is not the longest determined stretch: three words in a row, then `qokar` with seven ways, then two more. Five determined words in a row are had by l. 11 (f66r.60), but there they are determined only by the striking out.
+- Elsewhere the series breaks at roughly every second place and a quarter to a third of the words are not written by any way. The shape "a word = up to three pieces at one position, between words one disc" thus does not write the page.
+- The counts depend on the rule for the sign under the mark (here omit), on the highest number of pieces and on the fact that a shorter composition has no priority.
+- No null: it is not a claim that the wheel writes more than another wheel.
 
-## Lavice jako pokyn (doplněno večer)
+## The bench as an instruction (added in the evening)
 
-RemoteFox 10. 11. 2026: „o lavici mame nekolik teorii; mozna je to oznaceni skoku na jiny kvadrant v prstenci 2, mozna je to skok na jiny prstence, mozna je to nastaveni prstencu nekam jinam“. Lavice s vysokým znakem na kole není; čtení ji teď bere jako pokyn: slovo se píše z úseku před lavicí a z úseku za ní, každý při své poloze, a kolo se u lavice nastavuje znovu (`[cth]` ve výpisu). `--no-benches` čte postaru.
+RemoteFox 10 Nov 2026: "we have several theories about the bench; maybe it's a marking of a jump to another quadrant in ring 2, maybe it's a jump to another ring, maybe it's a setting of the rings somewhere else". A bench with a gallows is not on the wheel; the reading now takes it as an instruction: a word is written from the stretch before the bench and from the stretch after it, each at its own position, and the wheel is set again at the bench (`[cth]` in the printout). `--no-benches` reads the old way.
 
-Čtyři stránky (f66r, f58r, f49v, f85r1), 53 lavic (`cth` 18, `ckh` 13, `cph` 10, `cfh` 3), zapojení 1,2,2,0:
+Four pages (f66r, f58r, f49v, f85r1), 53 benches (`cth` 18, `ckh` 13, `cph` 10, `cfh` 3), wiring 1,2,2,0:
 
-- **Před lavicí** stojí `ch` 16×, `sh` 7×, `qo` 6×, konec předchozího slova nebo začátek řádku 11×, jinak delší kmeny (`sheo`, `cho`, …).
-- `ch` před lavicí má jediný způsob: kus před značkou z prstence 3, značka na `e` hned za `ch` (položka `chety`, kde za tím `e` následuje `t`; stejná písmena dává i `chedaiin`). `qo` má jediný způsob: `qokar` prstence 1, značka na `k`.
-- **Za lavicí** stojí `y` 18×, pak `dy`, `ey`, `edy`. To jsou konce se spoustou způsobů, takže poloha za lavicí skoro nikdy není určená.
-- Dvě slova s lavicí jsou přesně položky kola, když se lavice přečte jako `e` + vysoký znak: `ch cth y` = `chety` (3×), `sh ckh y` = `sheky` (1×). `sh cth y` (3×) tak nevyjde.
+- **Before the bench** stand `ch` 16×, `sh` 7×, `qo` 6×, the end of the previous word or the start of a line 11×, otherwise longer stems (`sheo`, `cho`, …).
+- `ch` before the bench has a single way: a piece before the mark from ring 3, the mark on the `e` right after `ch` (the item `chety`, where that `e` is followed by `t`; the same letters are also given by `chedaiin`). `qo` has a single way: `qokar` of ring 1, the mark on `k`.
+- **After the bench** stand `y` 18×, then `dy`, `ey`, `edy`. These are ends with a lot of ways, so the position after the bench is almost never determined.
+- Two words with a bench are exactly items of the wheel when the bench is read as `e` + a gallows: `ch cth y` = `chety` (3×), `sh ckh y` = `sheky` (1×). `sh cth y` (3×) does not come out so.
 
-Tři teorie se z toho rozlišit nedají: k tomu je potřeba znát polohu před lavicí i za ní, a ta za ní určená není. Co je vidět: lavice přichází po kmeni, který jde na kole jen z jednoho místa, a to místo má vysoký znak pod značkou nebo hned za ní.
+The three theories cannot be told apart from this: for that we need to know the position before the bench and after it, and the one after it is not determined. What is seen: the bench comes after a stem that goes on the wheel from only one place, and that place has a gallows under the mark or right after it.
 
-## Další stránky (f80r, f85r1, f85r2; zapojení 1,2,2,0, tři kusy, lavice jako pokyn)
+## Other pages (f80r, f85r1, f85r2; wiring 1,2,2,0, three pieces, the bench as an instruction)
 
-Zdroj: f85r1 je jeho čtení; f80r a f85r2 jeho čtení vyplněné nemají a jdou z přepisu ZL (hlavička výpisů: `not filled yet (= ZL)`). Co se o f80r říká níž, platí nad ZL.
+Source: f85r1 is his reading; f80r and f85r2 do not have his reading filled in and go from the ZL transcription (the header of the printouts: `not filled yet (= ZL)`). What is said below about f80r holds over ZL.
 
-| stránka | slov a úseků | bez způsobu | přetržení uvnitř řádků | s jediným způsobem, před → po | nejdelší řada bez přetržení |
+| page | words and stretches | without a way | breaks inside lines | with a single way, before → after | the longest series without a break |
 |---|---|---|---|---|---|
-| f66r | 287 | 65 | 128 z 255 | 26 → 58 | 7 |
-| f80r | 473 | 63 | 173 z 430 | 32 → 80 | 11 |
-| f85r1 | 355 | 70 | 146 z 320 | 36 → 64 | 11 |
-| f85r2 | 112 | 23 | 39 z 90 | 8 → 13 | 6 |
+| f66r | 287 | 65 | 128 of 255 | 26 → 58 | 7 |
+| f80r | 473 | 63 | 173 of 430 | 32 → 80 | 11 |
+| f85r1 | 355 | 70 | 146 of 320 | 36 → 64 | 11 |
+| f85r2 | 112 | 23 | 39 of 90 | 8 → 13 | 6 |
 
-(f66r je tu bez lavic jako pokynu, jak běžela první; s nimi má 4 lavice navíc jako místa nového nastavení.)
+(f66r is here without benches as an instruction, as it ran first; with them it has 4 benches more as places of a new setting.)
 
-- f80r se drží nejlíp: bez způsobu 13 % a řada se trhá na 40 % míst (f66r 22 % a 50 %).
-- Přišpendlené úseky jsou i tam krátké: čtyři slova na f80r (`shedy qol shedy qokain`, f80r.35; `okchey qoky chedy qokain`, f80r.29), pět na f85r1 ř. 23 (`yteody ypar ches aiin chol`), nejvýš dvě na f85r2. Tam ale žádné slovo nemá jediný způsob samo od sebe; určí je až škrtání.
-- Stejná místa kola se vracejí na všech stránkách: `qokar` prstence 1 jako zdroj `q`, `qo`, `qok`, `qoka` (řez na `o`, `k`, `a`, `r`), `she` z `shes` prstence 3, `dy` z `dshdy` prstence 1, `ch` / `che` z `chety` a `chedaiin` prstence 3.
+- f80r holds best: without a way 13 % and the series breaks at 40 % of places (f66r 22 % and 50 %).
+- The pinned stretches are short there too: four words on f80r (`shedy qol shedy qokain`, f80r.35; `okchey qoky chedy qokain`, f80r.29), five on f85r1 l. 23 (`yteody ypar ches aiin chol`), at most two on f85r2. There, however, no word has a single way by itself; they are determined only by the striking out.
+- The same places of the wheel return on all pages: `qokar` of ring 1 as the source of `q`, `qo`, `qok`, `qoka` (a cut at `o`, `k`, `a`, `r`), `she` from `shes` of ring 3, `dy` from `dshdy` of ring 1, `ch` / `che` from `chety` and `chedaiin` of ring 3.
 
-## Slova bez způsobu: co jim chybí (šest stránek, zapojení 1,2,2,0)
+## Words without a way: what they lack (six pages, wiring 1,2,2,0)
 
-f66r, f80r, f85r1, f85r2, f58r, f49v: 338 slov a úseků nenapíše žádný způsob ze tří kusů. U každého zkoušeno: o kus víc, jeden znak vypuštěný, dva sousední znaky prohozené.
+f66r, f80r, f85r1, f85r2, f58r, f49v: 338 words and stretches are not written by any way of three pieces. For each tried: one piece more, one sign dropped, two neighbouring signs swapped.
 
-- 76 pomůže čtvrtý kus, 48 nepomůže nic z toho.
-- Většině pomůže vypustit jeden znak, ale často kterýkoli z několika, což nic neurčuje. Právě jedna úprava pomůže 57 slovům:
+- For 76 a fourth piece helps, for 48 nothing of this helps.
+- For most dropping one sign helps, but often any of several, which determines nothing. Exactly one edit helps 57 words:
 
-| co pomůže | kolikrát |
+| what helps | how many times |
 |---|---|
-| vypustit `ch` uvnitř slova | 17 |
-| vypustit první `q` | 9 |
-| vypustit první `ch` | 5 |
-| vypustit `e` uvnitř | 4 |
-| ostatní (po 1 až 3) | 22 |
+| dropping `ch` inside a word | 17 |
+| dropping the first `q` | 9 |
+| dropping the first `ch` | 5 |
+| dropping `e` inside | 4 |
+| others (1 to 3 each) | 22 |
 
-- `q` a `ch` jsou znaky, které má kolo jen na pár místech (`q` jen v `qokar`, `ch` v šesti položkách). Slovo jako `qotchdy` (třikrát na třech stránkách) chce `q` z `qokar` a zároveň jiný kus z téhož prstence; jedna značka nemůže řezat prstenec na dvou místech najednou, takže při jedné poloze kola nevyjde.
-- Čte se to jako mez tvaru „všechny kusy slova při jedné poloze“: u `q` a `ch` na začátku by šlo o zvláštní krok s vlastní polohou.
+- `q` and `ch` are signs that the wheel has in only a few places (`q` only in `qokar`, `ch` in six items). A word like `qotchdy` (three times on three pages) wants `q` from `qokar` and at the same time another piece from the same ring; one mark cannot cut a ring in two places at once, so at one position of the wheel it does not come out.
+- It is read as a limit of the shape "all pieces of a word at one position": for `q` and `ch` at the start it would be a special step with its own position.
 
-## `q` a `ch` na začátku slova s vlastní polohou (11. 11., šest stránek, zapojení 1,2,2,0)
+## `q` and `ch` at the start of a word with their own position (11 Nov, six pages, wiring 1,2,2,0)
 
-Jedno uvolnění (`--heads q,ch`): slovo bez způsobu, které začíná `q` nebo `ch`, se čte jako dva členy řady, hlava a zbytek, každý při své poloze, a mezi nimi se smí otočit nejvýš jeden disk, stejně jako mezi dvěma slovy. Nic dalšího se neuvolnilo.
+One relaxation (`--heads q,ch`): a word without a way that starts with `q` or `ch` is read as two members of the series, the head and the rest, each at its own position, and between them at most one disc may turn, as between two words. Nothing else was relaxed.
 
-- Takových slov je 143. U 104 jde napsat hlava i zbytek, u 86 se kolo od hlavy ke zbytku dostane jedním diskem (44 s `q`, 42 s `ch`). Slov bez způsobu ubylo z 343 na 239 členů řady.
-- **Spoj za `q` sám nic neurčuje.** U všech 44 slov se otočí disk 1, a to plyne z geometrie: `q` drží značku disku 1 na `o` v `qokar`, zbytek slova potřebuje jiný kus prstence 1 (jinak by slovo mělo způsob už bez uvolnění), takže se disk 1 pohnout musí. Ostatní dvě vzájemná otočení `q` nechává volná.
-- **Kam disk 1 z `qokar` skočí, vzor nemá.** Zbytek se bere z `okal` (`qokalam`, `qokalor`, `qokail`), `oty` (`qokeedy`, `qotchy`), `otey` (`qotedy`, `qoteoly`), `opaiin` (`qopaiin`, `qopaim`), `dydas` (`qotchdy`), `dal` (`qotedal`), `saiin` (`qokeeodain`): pokaždé jinam.
-- U 18 slov spoj nedrží, protože ho váže slovo před hlavou: `qotchdy` vyjde na f85r1 ř. 8 a ř. 32, na f85r2 ř. 9 ne.
-- Počty „s jediným způsobem“ (132 → 286 před škrtáním) tímhle uvolněním rostou mechanicky: samotné `q` i samotné `ch` má vždy jediný způsob. Přišpendlené úseky se tím neprodlužují o nic, co by neurčila už hlava sama.
+- There are 143 such words. For 104 both the head and the rest can be written, for 86 the wheel gets from the head to the rest by one disc (44 with `q`, 42 with `ch`). Words without a way decreased from 343 to 239 members of the series.
+- **The join after `q` alone determines nothing.** For all 44 words disc 1 turns, and that follows from the geometry: `q` holds the mark of disc 1 on the `o` in `qokar`, the rest of the word needs another piece of ring 1 (otherwise the word would have a way even without the relaxation), so disc 1 must move. The other two mutual turns `q` leaves free.
+- **Where disc 1 jumps from `qokar` has no pattern.** The rest is taken from `okal` (`qokalam`, `qokalor`, `qokail`), `oty` (`qokeedy`, `qotchy`), `otey` (`qotedy`, `qoteoly`), `opaiin` (`qopaiin`, `qopaim`), `dydas` (`qotchdy`), `dal` (`qotedal`), `saiin` (`qokeeodain`): each time elsewhere.
+- For 18 words the join does not hold because it is bound by the word before the head: `qotchdy` comes out on f85r1 l. 8 and l. 32, on f85r2 l. 9 not.
+- The counts "with a single way" (132 → 286 before the striking out) grow mechanically by this relaxation: `q` alone and `ch` alone always have a single way. The pinned stretches are not lengthened by anything that the head alone would not already determine.
 
-Co to říká: `q` jako kus uříznutý z `qokar` při vlastní poloze kola slova napíše, ale je to volnost, ne pravidlo; skok za ním nic nepředpovídá. Co to neříká: že `q` není zvláštní krok. Zbytek za `q` začíná skoro vždy `o` a je to obyčejné slovo prstence 1 (`okal`, `opaiin`, `otey`, `oty`); `qo` je i nejčastější věc před lavicí. Hypotéza k vyzkoušení (moje): `q` není kus, ale pokyn jako lavice, a to, co za ním stojí, by pak mělo jít číst bez něj z téže polohy jako sousední slova.
+What this says: `q` as a piece cut from `qokar` at its own position of the wheel writes the word, but it is freedom, not a rule; the jump after it predicts nothing. What it does not say: that `q` is not a special step. The rest after `q` starts almost always with `o` and is an ordinary word of ring 1 (`okal`, `opaiin`, `otey`, `oty`); `qo` is also the most frequent thing before a bench. A hypothesis to try (mine): `q` is not a piece but an instruction like the bench, and what stands after it should then be readable without it from the same position as the neighbouring words.
 
-Výpis: `heads_six_pages_run.txt`.
+Printout: `heads_six_pages_run.txt`.
 
-## Nula: slova stránky rozdaná znovu (11. 11., šest stránek, zapojení 1,2,2,0, 20 losů)
+## Null: the words of a page dealt again (11 Nov, six pages, wiring 1,2,2,0, 20 draws)
 
-Na podnět druhého vlákna. Slova každé stránky se rozdají znovu po místech té stránky, řádky drží délku, a čte je tentýž kód (`line_ways.py dealt`).
+At the prompt of the other thread. The words of each page are dealt again over the places of that page, the lines keep their length, and the same code reads them (`line_ways.py dealt`).
 
-| | text | rozdané stránky (20 losů) |
+| | text | dealt pages (20 draws) |
 |---|---|---|
-| slova s jediným zbylým způsobem | 280 | 253 až 301 |
-| způsoby po škrtání | 15 417 | 14 500 až 16 327 |
-| přetržení uvnitř řádků | 624 | 653 až 700 |
+| words with a single remaining way | 280 | 253 to 301 |
+| ways after the striking out | 15,417 | 14,500 to 16,327 |
+| breaks inside lines | 624 | 653 to 700 |
 
-- **Přišpendlená slova pořadí nenese.** Rozdaná stránka jich má stejně. Určené úseky tedy vybírá tvar solveru a slovník stránky, ne to, co stojí vedle čeho. Platí to i pro ř. 5 f66r jako „pevný bod“: tři slova s jediným způsobem mají jediný způsob kdekoli.
-- **Přetržení je v textu míň než v kterémkoli losu**, asi o 7 %. Sousední slova se k sobě jedním diskem dostanou o něco častěji než náhodná. Nejlevnější vysvětlení je známé: sousedé jsou si podobní častěji než náhodná dvojice (stejné slovo, slovo lišící se znakem), a podobná slova mají společné způsoby. Že jde o krok kola, z toho neplyne.
-- Mez: jedno zapojení, jedno pravidlo pro znak pod značkou, tři kusy; dvacet losů.
+- **The order does not carry the pinned words.** A dealt page has as many. The determined stretches are thus selected by the shape of the solver and the vocabulary of the page, not by what stands next to what. This holds also for l. 5 of f66r as a "fixed point": three words with a single way have a single way anywhere.
+- **There are fewer breaks in the text than in any draw**, by about 7 %. Neighbouring words get to each other by one disc a little more often than random ones. The cheapest explanation is known: neighbours are similar more often than a random pair (the same word, a word differing by a sign), and similar words have common ways. That it is a step of the wheel does not follow from this.
+- Limit: one wiring, one rule for the sign under the mark, three pieces; twenty draws.
 
-Výpis: `dealt_six_pages_run.txt`.
+Printout: `dealt_six_pages_run.txt`.
 
-## Blízcí sousedé: udělá změnu jeden kus kola? (11. 11., šest stránek, zapojení 1,2,2,0)
+## Close neighbours: does one piece of the wheel make the change? (11 Nov, six pages, wiring 1,2,2,0)
 
-Dvojice sousedních slov, která se liší nejvýš jedním znakem, vybralo druhé vlákno bez kola (`analysis.kolo.small_steps`, větev `kroky`; 73 dvojic textu a tytéž tabulky pro dvacet rozdání slov po stránkách). Tady se u každé dvojice ptám (`line_ways.py moved`): existuje způsob prvního slova a způsob druhého z týchž částí kola, které se liší jediným kusem, a dostane se kolo od jednoho k druhému otočením nejvýš jednoho disku? A je ten rozdíl řez posunutý o jeden znak?
+The pairs of neighbouring words that differ by at most one sign were chosen by the other thread without the wheel (`analysis.kolo.small_steps`, branch `kroky`; 73 pairs of the text and the same tables for twenty dealings of words by pages). Here for each pair I ask (`line_ways.py moved`): is there a way of the first word and a way of the second from the same parts of the wheel that differ by a single piece, and does the wheel get from one to the other by turning at most one disc? And is that difference a cut shifted by one sign?
 
-| | text | rozdání (průměr, rozsah) |
+| | text | dealings (mean, range) |
 |---|---|---|
-| dvojic | 73 | 61,6 (46 až 76) |
-| liší se jedním kusem | 32 | 28,2 (18 až 38) |
-| z toho řez posunutý o jeden znak | 8 | 6,5 (3 až 11) |
-| změněný kus na prstenci 1 / 2 / 3 / 4 | 22 / 5 / 17 / 16 | 18,2 / 5,1 / 18,2 / 12,6 |
+| pairs | 73 | 61.6 (46 to 76) |
+| differ by one piece | 32 | 28.2 (18 to 38) |
+| of them a cut shifted by one sign | 8 | 6.5 (3 to 11) |
+| the changed piece on ring 1 / 2 / 3 / 4 | 22 / 5 / 17 / 16 | 18.2 / 5.1 / 18.2 / 12.6 |
 
-- **Nic nad nulou.** Blízké sousedy kolo udělá jedním kusem stejně často v textu jako na rozdaných stránkách, a žádný druh změny nepadá na jeden prstenec. Záměna `k`↔`t` uvnitř: 4 z 9 dvojic, na prstencích 1, 3 i 4 (rozdání 2,0 ze 7,2).
-- Řez posunutý o jeden znak v textu: `chdy`→`chedy`, `qokeeody`→`qokeody` (ř. 5, jen prstenec 4), `sheol`→`shol`, `okain`→`okaiin`, `ar`→`air`, `tal`→`al`, `chal`→`cheal`, `daiin`→`dain`. Většina jde na třech prstencích zároveň, takže prstenec neurčí.
-- `qokedy`→`qokeedy`, `qokain`→`qotain`, `oty`→`qoty` nevyjdou vůbec: slova s `q` nemají v tomhle tvaru způsob nebo mají jediný.
-- Mez: 73 dvojic je málo a rozdání jich dá skoro stejně; jedno zapojení, tři kusy. Je to „slabé“, ne „vyloučeno“.
+- **Nothing above the null.** Close neighbours are made by the wheel by one piece as often in the text as on the dealt pages, and no kind of change falls on one ring. The substitution `k`↔`t` inside: 4 of 9 pairs, on rings 1, 3 and 4 (dealing 2.0 of 7.2).
+- A cut shifted by one sign in the text: `chdy`→`chedy`, `qokeeody`→`qokeody` (l. 5, only ring 4), `sheol`→`shol`, `okain`→`okaiin`, `ar`→`air`, `tal`→`al`, `chal`→`cheal`, `daiin`→`dain`. Most go on three rings at once, so the ring does not determine it.
+- `qokedy`→`qokeedy`, `qokain`→`qotain`, `oty`→`qoty` do not come out at all: words with `q` have in this shape no way or a single one.
+- Limit: 73 pairs is few and the dealing gives almost as many; one wiring, three pieces. It is "weak", not "excluded".
 
-Výpis: `moved_six_pages_run.txt` (tabulky dvojic leží ve větvi `kroky`, `data/results/2026-11-10_small_steps/near_pairs_six_pages*.tsv`).
+Printout: `moved_six_pages_run.txt` (the tables of pairs lie in the branch `kroky`, `data/results/2026-11-10_small_steps/near_pairs_six_pages*.tsv`).
 
-## Soubory
+## Files
 
-- `moved_six_pages_run.txt`: blízké dvojice sousedů a kus kola, kterým se liší, text proti dvaceti rozdáním.
-- `dealt_six_pages_run.txt`: text a dvacet rozdání slov po stránkách, tytéž počty.
-- `heads_six_pages_run.txt`: každé slovo čtené jako hlava a zbytek, s diskem, který se mezi nimi otočil.
-- `misses_six_pages_run.txt`: každé slovo bez způsobu s tím, co by ho napsalo.
+- `moved_six_pages_run.txt`: close pairs of neighbours and the piece of the wheel by which they differ, the text against twenty dealings.
+- `dealt_six_pages_run.txt`: the text and twenty dealings of words by pages, the same counts.
+- `heads_six_pages_run.txt`: every word read as a head and a rest, with the disc that turned between them.
+- `misses_six_pages_run.txt`: every word without a way with what would write it.
 
-- `read_f80r_wiring_1220_run.txt`, `read_f85r1_wiring_1220_run.txt`, `read_f85r2_wiring_1220_run.txt`: další stránky řádek po řádku.
+- `read_f80r_wiring_1220_run.txt`, `read_f85r1_wiring_1220_run.txt`, `read_f85r2_wiring_1220_run.txt`: further pages line by line.
 
-- `benches_four_pages_run.txt`: každá lavice čtyř stránek s tím, co zbylo před ní a za ní.
+- `benches_four_pages_run.txt`: every bench of the four pages with what is left before it and after it.
 
-- `wirings_f66r_run.txt`, `wirings_f66r_most2_run.txt`: šestnáct zapojení, tři a dva kusy.
-- `read_f66r_wiring_1220_run.txt`: celá stránka řádek po řádku.
+- `wirings_f66r_run.txt`, `wirings_f66r_most2_run.txt`: sixteen wirings, three and two pieces.
+- `read_f66r_wiring_1220_run.txt`: the whole page line by line.

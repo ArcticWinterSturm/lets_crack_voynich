@@ -3,21 +3,21 @@
 ```toml
 jmeno = "column_beak"
 datum = 2026-11-09
-co = "Sloupec f66r jako nastavení zobáčku na začátku řádku: šest ukazatelů (zobáčky r1, r3, r4 na řadu, nit na řadě, zobáčky r3, r4 na prstenec 1), chamtivý čtenář (`thread.greedy`, remízy lazy / row = A3), vydržení se dvěma svázanými stojícími disky (`moves.hold`), cíl = buňka; plant P-drž / P-volný a síla přes 10 semínek"
-otazka = "Říká znak sloupce vedle řádku, kam míří zobáček na začátku řádku, a vydrží to nastavení do řádku dál než nastavení na jiné písmeno?"
-mira = "Pořadí sloupce mezi cíli téže úrovně (18 písmen řady, 10 značek prstence 1) podle počtu slov, která nastavení od začátku řádku napíše; průměr přes řádky"
-nula = "Cíle sloupce zamíchané mezi řádky, kterých se ukazatel týká (1 000 losů, síla 10 000)"
-kontrola = "Plant P-drž prošel u 10 z 12 kombinací (ne 1:row, 3:lazy), s rozlišením 5: 4:lazy, 4:row, 5:lazy, 5:row, 6:lazy; síla přes 10 semínek 1,00 / 1,00 / 1,00 / 0,90 / 0,90"
-skript = "scripts/analysis/kolo/four_discs.py column (plant, power, f66r), moduly scripts/box/wheel/thread.py a moves.py"
+co = "The f66r column as the setting of the beak at the start of a line: six pointers (beaks of r1, r3, r4 on the row, the thread on the row, beaks of r3, r4 on ring 1), a greedy reader (`thread.greedy`, ties lazy / row = A3), holding with two bound standing discs (`moves.hold`), target = a cell; plant P-hold / P-free and the power over 10 seeds"
+otazka = "Does the sign of the column beside a line say where the beak points at the start of the line, and does that setting hold further into the line than a setting on another letter?"
+mira = "The rank of the column among the targets of the same level (18 letters of the row, 10 marks of ring 1) by the number of words that the setting writes from the start of the line; the mean over lines"
+nula = "The targets of the column shuffled among the lines that the pointer concerns (1,000 draws, power 10,000)"
+kontrola = "The plant P-hold passed at 10 of 12 combinations (not 1:row, 3:lazy), with resolution 5: 4:lazy, 4:row, 5:lazy, 5:row, 6:lazy; the power over 10 seeds 1.00 / 1.00 / 1.00 / 0.90 / 0.90"
+skript = "scripts/analysis/kolo/four_discs.py column (plant, power, f66r), modules scripts/box/wheel/thread.py and moves.py"
 commit = "378bb464"
 verdikt = "ne"
-vysledek = "Pod wlr sloupec nastavení zobáčku nenese: u pěti kombinací s verdiktem p zleva 0,36 / 0,83 / 0,50 / 0,58 / 0,36 při síle ≥ 0,8; ani jako vzájemný úhel dvojice při niti, která se hýbe (bod 7: 2:row 0,29, 5:lazy 1,00, 6:row 0,91 při síle ≥ 0,9; 3:row bez rozlišení; (i) bez síly, úhel váže jen 0,06–0,18 slov). Podlaha: pod lazy se poloha r1 s r3/r4 mění každé slovo, pod row na podlaze (převis jen z prasklin). Anomálie ř. 21 a 26"
+vysledek = "Under wlr the column does not carry the setting of the beak: at five combinations with a verdict p from the left 0.36 / 0.83 / 0.50 / 0.58 / 0.36 at power ≥ 0.8; not even as a mutual angle of a pair with a thread that moves (point 7: 2:row 0.29, 5:lazy 1.00, 6:row 0.91 at power ≥ 0.9; 3:row without resolution; (i) without power, the angle binds only 0.06–0.18 of the words). The floor: under lazy the position of r1 with r3/r4 changes every word, under row on the floor (the excess only from cracks). Anomalies l. 21 and 26"
 fakta = []
 data_v_gitu = true
-vyplneno = "ručně (subagentka (a), 9. 11. 2026; zápis do FAKTA až po smyčce)"
+vyplneno = "by hand (subagent (a), 9 Nov 2026; write to FAKTA only after the loop)"
 ```
 
-Task `zadani_sloupec_zobacek` of 9 Nov 2026 (path (a) after his "nevím. asi oboje?") with its addenda of 18:24 and 19:01
+Task `zadani_sloupec_zobacek` of 9 Nov 2026 (path (a) after his "I don't know. maybe both?") with its addenda of 18:24 and 19:01
 and Fable's clarification of 19:05. The question: does the sign of the column beside a line of f66r tell where the
 beak points at the start of the line? The reader knows the decomposition (greedy) and reads the setting from the
 column. Measured is only how far into the line the setting holds while the two bound discs stand. The rule of turning

@@ -3,25 +3,25 @@
 ```toml
 jmeno = "h2_tworot"
 datum = 2026-11-05
-co = "H2 agentky (zápis kolo_pouziti_2026-11-04, oddíl 2): sloupec f66r natáčí prstenec 1 proti řadě; bloky se slovem, které stojí v prstenci 1 (`saly`: ř. 12, 13; `saiin`: ř. 25, 26), popisují nakreslenou polohu. Čtení f66r zpět po řádcích pod dvěma natočeními `1|2|34q` (pár 1 = prstenec 1 proti řadě jen jak nakresleno nebo ± čtvrtina)."
-otazka = "Volí čtení f66r na řádcích bloků `saly` a `saiin` pár 1 jak nakresleno častěji než na jiných řádcích?"
-mira = "Řádky f66r (jeho čtení z papíru) jako oddíly rovnáku (rychlý), nastavení po řádku, klíč pro stránku; řádky pod 3 přečtenými slovy neurčené. h2 = kolik ze čtyř řádků H2 zvolí pár 1 jak nakresleno; vedle colops.statistic nad hodnotou páru 1 (abs, rel+o)."
-nula = "h2: čtyři určené řádky losované náhodně (5 000); abs, rel+o: sloupec rozdaný mezi řádky (2 000). Volnost: týž program na slovech rozdaných mezi řádky a na jednotkách rozdaných mezi slova (h2_null53)."
-kontrola = "Plant z latiny psaný nejlepším programem po řádcích s párem 1 jak nakresleno na řádcích H2 a čtvrtinou jinde, proti páru 1 losovanému na řádek, 2 losy. Bez registrace (sonda zápisu)."
+co = "H2 of the agent (write-up kolo_pouziti_2026-11-04, section 2): the f66r column turns ring 1 against the row; the blocks with the word that stands in ring 1 (`saly`: l. 12, 13; `saiin`: l. 25, 26) describe the drawn position. Reading f66r back by lines under two turns `1|2|34q` (pair 1 = ring 1 against the row only as drawn or ± a quadrant)."
+otazka = "Does the reading of f66r on the lines of the blocks `saly` and `saiin` choose pair 1 as drawn more often than on other lines?"
+mira = "The lines of f66r (his reading from the paper) as sections of the straightener (quick), a setting per line, a key for the page; lines under 3 words read undetermined. h2 = how many of the four H2 lines choose pair 1 as drawn; next to it colops.statistic over the value of pair 1 (abs, rel+o)."
+nula = "h2: four determined lines drawn at random (5,000); abs, rel+o: the column dealt among the lines (2,000). Freedom: the same program on words dealt among the lines and on units dealt among the words (h2_null53)."
+kontrola = "A plant from Latin written by the best program line by line with pair 1 as drawn on the H2 lines and a quadrant elsewhere, against pair 1 drawn per line, 2 draws. Without registration (a probe of the write-up)."
 skript = "scripts/analysis/f66r/h2_tworot.py"
 commit = "0fc39d33"
 verdikt = "nic (kontrola prošla); slabé, čtení f66r stojí na volnosti"
-vysledek = "Kontrola: plant H2 4 ze 4, p 0,0002 u obou losů, pár 1 zpět 32 z 32; losovaný pár 1 h2 3/4 a 1/4 (p 0,25 a 0,70). f66r, 24 programů s nejvyšším pokrytím ze všech, jejichž kniha závisí na páru 1: nejlepší `q1+find4+thread1+unit^1.2.34q` h2 2/4 (p 0,046), čtyři programy `q1+opposite…sign` 2/2 (p 0,107, jedno čtení), zbytek nic; jedno p ≈ 0,05 ze 24 je náhodou čekané. Čtení f66r 0,29 až 0,55 slov. Nula se stejnou volností u `q3+find4+thread1+sign`: f66r 0,526, slova rozdaná mezi řádky 0,467 až 0,474, jednotky rozdané mezi slova 0,523 až 0,551; jedno natočení 0,429 / 0,411 až 0,463 / 0,488 až 0,505."
+vysledek = "Check: the H2 plant 4 of 4, p 0.0002 in both draws, pair 1 back 32 of 32; the drawn pair 1 h2 3/4 and 1/4 (p 0.25 and 0.70). f66r, the 24 programs with the highest coverage of all whose book depends on pair 1: the best `q1+find4+thread1+unit^1.2.34q` h2 2/4 (p 0.046), four programs `q1+opposite…sign` 2/2 (p 0.107, one reading), the rest nothing; one p ≈ 0.05 of 24 is expected by chance. The reading of f66r 0.29 to 0.55 of words. A null with the same freedom at `q3+find4+thread1+sign`: f66r 0.526, words dealt among the lines 0.467 to 0.474, units dealt among the words 0.523 to 0.551; one turn 0.429 / 0.411 to 0.463 / 0.488 to 0.505."
 fakta = []
 soubory = ["h2_tworot_run.txt", "h2_null53_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 5. 11. 2026)"
+vyplneno = "by hand (wheel agent, 5 Nov 2026)"
 ```
 
-**Co se dělalo.** H2 z rozhovoru s RemoteFoxem 4. 11. (jeho tři díly, spodek f66r): „slovo nad znak“ ve sloupci f66r je pokyn, jak položit prstenec 1 proti řadě; `saiin` leží v prstenci 1 nad 172, `saly` nad `l d`, a obě dvojice popisují nakreslenou polohu. Dvě natočení (`two_turns.py`, I276) to umí jako `1|2|34q`.
+**What was done.** H2 from the conversation with RemoteFox of 4 Nov (his three parts, bottom of f66r): "word above sign" in the f66r column is an instruction how to lay ring 1 against the row; `saiin` lies in ring 1 above 172, `saly` above `l d`, and both pairs describe the drawn position. Two turns (`two_turns.py`, I276) can do that as `1|2|34q`.
 
-**Výsledek:** Kontrola prošla (pravý pár 1 rovnák vrátí celý), na f66r H2 nic: jedno p ≈ 0,05 ze 24 programů. Proč je to slabé, ukazuje nula se stejnou volností: dvě natočení čtou f66r z 53 %, ale stejně tak i text s jednotkami rozházenými uvnitř slov; čtení na stavbě slov nestojí, je to víc tabulek. Slova na svých řádcích dají proti rozdaným o 0,05 víc, to je místní slovník řádku (žvatlání).
+**Result:** The check passed (the true pair 1 is returned whole by the straightener), on f66r H2 nothing: one p ≈ 0.05 of 24 programs. Why it is weak is shown by the null with the same freedom: two turns read f66r at 53 %, but so does a text with the units scattered inside the words; the reading does not stand on the structure of words, it is more tables. The words on their own lines give 0.05 more against the dealt ones, that is the local vocabulary of the line (babble).
 
-**Meze:** jen `1|2|34q`, 24 programů do dvou kroků, rychlý rovnák, bez chyb písaře v plantu; H2 testuje jen čtyři řádky, protože jen dvě slova sloupce stojí v prstenci 1 doslova.
+**Limits:** only `1|2|34q`, 24 programs of up to two steps, the quick straightener, without scribe errors in the plant; H2 tests only four lines, because only two words of the column stand in ring 1 literally.
 
-**Soubory:** `h2_tworot_run.txt` (try, řádky `C` kontroly, `R` programy s párem 1 po řádcích), `h2_null53_run.txt`; skripty `scripts/analysis/f66r/h2_tworot.py`, `scripts/analysis/f66r/h2_null53.py`.
+**Files:** `h2_tworot_run.txt` (try, the rows `C` of the check, `R` programs with pair 1 by lines), `h2_null53_run.txt`; scripts `scripts/analysis/f66r/h2_tworot.py`, `scripts/analysis/f66r/h2_null53.py`.

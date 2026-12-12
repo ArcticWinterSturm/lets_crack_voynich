@@ -3,70 +3,70 @@
 ```toml
 jmeno = "short_programs_w3ei"
 datum = 2026-11-05
-co = "Vlna hodin e/i lamače krátkých programů na f58r, podmnožina slovo a řádek s periodou 2 (krok e/i jako registr VM2, hodina slova nebo řádku, vzor 01; varianty `opposite`, `i+1`, `i-1`, `e+1`, `e-1`; pevný kvadrant, pevné řezy, cesty +1 / −1 / +2; 347 úloh, 41 758 programů ve 110 rodinách); floor s latinkou nejlepších, kandidátů a nejlepšího programu každé rodiny nad slovy f58r, s tolerantním druhým stupněm."
-otazka = "Je mezi krátkými programy s krokem e/i podle hodiny slova nebo řádku takový, jehož čtení f58r je čitelný text?"
-mira = "Floor (short_programs_eiclock_floor.py): pořadí podle V (bity nejlepší cesty stránky), gain_order a gain_words se z přes medián / MAD rodiny (rodina vlny 1 · varianta@hodina); kandidát = oba zisky > 0, zisk na písmeno nad kusy i atomy, >= 200 písmen, z >= 3 v obou. Čitelnost latinky odstavce 1 okem, přesně i s tolerancí chyb písaře (I272)."
-nula = "scoring.py: tytéž kusy mimo pořadí (dealt), slova vcelku (words), atomy; stejný program, stejný kód."
-kontrola = "Praktický test hodin (I271): zasazený program s hodinou čitelně na 1. místě 11 z 12 plantů, bez kroku 5 z 6 jako dřív; bez chyb písaře. Floor s --gate."
+co = "Wave of e/i clocks of the short-program cracker on f58r, subset word and line clock with period 2 (the e/i step as a VM2 register, the hour of the word or line, pattern 01; variants `opposite`, `i+1`, `i-1`, `e+1`, `e-1`; fixed quadrant, fixed cuts, paths +1 / −1 / +2; 347 jobs, 41,758 programs in 110 families); floor with the Latin text of the best, of the candidates and of the best program of each family over the f58r words, with a tolerant second tier."
+otazka = "Among the short programs with an e/i step by the hour of the word or line, is there one whose reading of f58r is readable text?"
+mira = "Floor (short_programs_eiclock_floor.py): ordering by V (bits of the best path of the page), gain_order and gain_words are z-scored over the median / MAD of the family (family of wave 1 · variant@clock); candidate = both gains > 0, gain per letter over pieces and atoms, >= 200 letters, z >= 3 in both. Readability of the Latin of paragraph 1 by eye, exactly and with scribe error tolerance (I272)."
+nula = "scoring.py: the same pieces out of order (dealt), whole words (words), atoms; the same program, the same code."
+kontrola = "Practical test of the clocks (I271): a planted program with a clock readable in 1st place in 11 of 12 plants, without the step 5 of 6 as before; without scribe errors. Floor with --gate."
 skript = "scripts/bruteforcers/short_programs/short_programs_eiclock.py"
 commit = "277b4893"
 verdikt = "slabé"
-vysledek = "Na f58r nic čitelného: ze 41 758 programů floor narovnal 13 847, 791 pod 50 písmen, 27 120 shodil filtr; 19 kandidátů podle čísel (13 pevný kvadrant, 3 pevné řezy, 3 cesty; např. `q1+below+bench2+sign~e-1@line:01` `mes eresinta dena erina tin`), 1. podle V `opp.letter+below+sign~e-1@line:01` −8 478,5 `bem etemusco lesi atero ler` ani nejlepší ze 100 rodin nejsou latina; nejlepší V je pod vlnami 1 až 3, tolerance přidá slova, ne smysl, slova na `q-` nečte žádný vypsaný program. „Nic“ je slabé, ne ne: jedna stránka, jen hodina slova a řádku s periodou 2, kontrola bez chyb písaře; zbytek vlny (~6 966 z ~7 315 jádro-hodin odhadu) neběžel."
+vysledek = "Nothing readable on f58r: of 41,758 programs floor straightened 13,847, 791 under 50 letters, 27,120 dropped by the filter; 19 candidates by numbers (13 fixed quadrant, 3 fixed cuts, 3 paths; e.g. `q1+below+bench2+sign~e-1@line:01` `mes eresinta dena erina tin`), 1st by V `opp.letter+below+sign~e-1@line:01` −8,478.5 `bem etemusco lesi atero ler` and not even the best of the 100 families are Latin; the best V is under waves 1 to 3, the tolerance adds words, not sense, no printed program reads the words on `q-`. \"Nothing\" is weak, not no: one page, only the hour of the word and line with period 2, a check without scribe errors; the rest of the wave (~6,966 of the ~7,315 core-hours of the estimate) did not run."
 fakta = ["I279"]
 soubory = ["floor_w3ei_summary.txt", "families_best.tsv"]
 data_v_gitu = false
-vyplneno = "ručně (agentka zapis_ei, zápis vlny hodin e/i, 5. 11. 2026)"
+vyplneno = "by hand (agent zapis_ei, write-up of the e/i clock wave, 5 Nov 2026)"
 ```
 
-**Co běželo.** Podmnožina vlny 3 hodin e/i podle `../README.md` (příprava, praktický test, cena, úlohy): krok e/i je registr čtení VM2 vedle nastavení, posouvá se hodinou slova nebo řádku s periodou 2 (vzor 01: opsané, variované; volný začátek odstavce), varianty `opposite`, `i±1`, `e±1`; jen druhy pevný kvadrant, pevné řezy a cesty +1 / −1 / +2 (řízené cesty mají jen hodinu kvadrantu, tady nejsou). Úlohy vybrané z job souborů přípravy grepem `_(word|line)2_` (347: `w3eifix` 20, `w3eicut` 139, `w3eistep` 188) doběhly 4. 11. ~19:40 až 5. 11. ~7:00, kód úloh `3bbc4a8c`, registrace `a0e6853b…`, všech 347 checkpointů ji má a je dokončených. Floor z `data/`: `short_programs_eiclock_floor.py 'checkpoints/short_programs_w3ei*.json' --dropped-names --gate --families --tolerant` (kód floor `277b4893`).
+**What ran.** A subset of wave 3 of the e/i clocks per `../README.md` (preparation, practical test, cost, jobs): the e/i step is a VM2 reading register next to the setting, shifted by the hour of the word or line with period 2 (pattern 01: copied, varied; free start of the paragraph), variants `opposite`, `i±1`, `e±1`; only the kinds fixed quadrant, fixed cuts and paths +1 / −1 / +2 (driven paths have only the quadrant clock, they are not here). Jobs selected from the job files of the preparation by grep `_(word|line)2_` (347: `w3eifix` 20, `w3eicut` 139, `w3eistep` 188) finished 4 Nov ~19:40 to 5 Nov ~7:00, job code `3bbc4a8c`, registration `a0e6853b…`, all 347 checkpoints have it and are complete. Floor from `data/`: `short_programs_eiclock_floor.py 'checkpoints/short_programs_w3ei*.json' --dropped-names --gate --families --tolerant` (floor code `277b4893`).
 
-**Po druhu** (narovnáno = floor přečetl, >= 50 písmen; pod 50 písmen = přečteno, ale kratší; shozeno = filtr nesmyslů; rodiny = s aspoň jedním narovnaným programem; programů a pod 50 písmen po druhu z checkpointů, zbytek z výpisu):
+**By kind** (straightened = floor read, >= 50 letters; under 50 letters = read but shorter; dropped = nonsense filter; families = with at least one straightened program; programs and under 50 letters by kind from the checkpoints, the rest from the printout):
 
-| druh | rodin (s narovnaným) | úloh | programů | narovnáno | pod 50 písmen | shozeno filtrem | kandidátů | nejlepší podle V |
+| kind | families (with straightened) | jobs | programs | straightened | under 50 letters | dropped by filter | candidates | best by V |
 |---|---|---|---|---|---|---|---|---|
-| pevný kvadrant | 10 (10) | 20 | 6 352 | 1 404 | 49 | 4 899 (degenerované 116, čte málo 4 783) | 13 | `q2+below+bench2+sign~e-1@line:01` −8 606,0 `pen ecenorta dera ecora mor` |
-| pevné řezy | 70 (60) | 139 | 12 366 | 7 330 | 275 | 4 761 (1 051 / 3 710) | 3 | `q2+below+unit~i-1@word:01` −8 950,5 `mul usuleti uspi re rdure ul` |
-| cesty +1 / −1 / +2 | 30 (30) | 188 | 23 040 | 5 113 | 467 | 17 460 (592 / 16 868) | 3 | `opp.letter+below+sign~e-1@line:01` −8 478,5 `bem etemusco lesi atero ler lleius` |
-| celkem | 110 (100) | 347 | 41 758 | 13 847 | 791 | 27 120 | 19 | |
+| fixed quadrant | 10 (10) | 20 | 6,352 | 1,404 | 49 | 4,899 (degenerate 116, reads little 4,783) | 13 | `q2+below+bench2+sign~e-1@line:01` −8,606.0 `pen ecenorta dera ecora mor` |
+| fixed cuts | 70 (60) | 139 | 12,366 | 7,330 | 275 | 4,761 (1,051 / 3,710) | 3 | `q2+below+unit~i-1@word:01` −8,950.5 `mul usuleti uspi re rdure ul` |
+| paths +1 / −1 / +2 | 30 (30) | 188 | 23,040 | 5,113 | 467 | 17,460 (592 / 16,868) | 3 | `opp.letter+below+sign~e-1@line:01` −8,478.5 `bem etemusco lesi atero ler lleius` |
+| total | 110 (100) | 347 | 41,758 | 13,847 | 791 | 27,120 | 19 | |
 
-Nejlepší V vlny (−8 478,5) je pod vlnou 1 (−7 996,9, I268), vlnou 2 (−8 018,35, I269) i vlnou 3 řezů (−8 282,1, I274): krok e/i po slově nebo řádku čtení f58r nezlepšil. Nejlepší podle varianty: `e-1` −8 478,5, `e+1` −8 506,0, `i-1` −8 950,5, `opposite` −8 971,2, `i+1` −9 137,2; podle hodiny řádek −8 478,5, slovo −8 506,0. Součet časů v záznamech ~521 jádro-hodin (pevný kvadrant 47, řezy 220, cesty 254; odhad přípravy 349 = 21 / 139 / 189).
+The best V of the wave (−8,478.5) is under wave 1 (−7,996.9, I268), wave 2 (−8,018.35, I269) and wave 3 of the cuts (−8,282.1, I274): the e/i step by word or line did not improve the reading of f58r. Best by variant: `e-1` −8,478.5, `e+1` −8,506.0, `i-1` −8,950.5, `opposite` −8,971.2, `i+1` −9,137.2; by clock line −8,478.5, word −8,506.0. The sum of the times in the records is ~521 core-hours (fixed quadrant 47, cuts 220, paths 254; the preparation estimate 349 = 21 / 139 / 189).
 
-**Kolik programů krok použilo**, floor nevypisuje. Náhradou z checkpointů: z 7 118 dvojic, které se liší jen hodinou (`@word` proti `@line`, týž základ a varianta, obě narovnané), má jiné V 6 779 a stejné 339; u stejných krok nejspíš nic nezměnil (vypsané `#9` / `#10` `mes eresinth dura dic a us tib`, kandidáti `#64` / `#72`). Na rozdíl od vlny 2 (variovaný odstavec v 260 z 4 455 čtení) se tu krok do čtení u většiny programů promítne.
+**How many programs used the step** is not printed by floor. A substitute from the checkpoints: of 7,118 pairs that differ only in the clock (`@word` against `@line`, the same base and variant, both straightened), 6,779 have a different V and 339 the same; for the same ones the step probably changed nothing (printed `#9` / `#10` `mes eresinth dura dic a us tib`, candidates `#64` / `#72`). Unlike wave 2 (a varied paragraph in 260 of 4,455 readings), here the step shows in the reading of most programs.
 
-**Kandidáti podle čísel** (19; floor formálně „nerozhodnuto, kandidát musí přečíst druhou stránku“; registrace předpověděla, že žádný nebude; latinka = první přečtená slova odstavce 1, slov přečteno přesně → s tolerancí):
+**Candidates by numbers** (19; floor formally "undecided, a candidate must read a second page"; the registration predicted there would be none; Latin = the first words read of paragraph 1, words read exactly → with tolerance):
 
-| program | rodina | slov | latinka |
+| program | family | words | Latin |
 |---|---|---|---|
-| `q2+below+bench2+sign~e+1@line:01` | `quarter · e+1@line2` | 0,601 → 0,794 | `lem etemorca dera etura tur tdetur em` |
-| `q1+opposite+thread4+unitbefore~e-1@line:01` | `quarter · unitbefore · e-1@line2` | 0,249 → 0,525 | `erumo cum rum orum ora erumo n` |
-| `q4+opposite+next2+find4+unitafter~e-1@line:01` | `quarter · unitafter · e-1@line2` | 0,220 → 0,582 | `lam arie ti n am ulue ri` |
-| `q4+opposite+prev2+find4+unitafter~e-1@word:01` | `quarter · unitafter · e-1@word2` | 0,220 → 0,585 | `nem estu at q em iniu st` |
-| `q1+below+bench2+sign~e-1@line:01` | `quarter · e-1@line2` | 0,499 → 0,662 | `mes eresinta dena erina tin tdetin es` |
-| `q2+find4+opposite+thread1+sign~e-1@line:01` | `quarter · e-1@line2` | 0,445 → 0,740 | `cen pera mor mpemor en ton ertecor` |
-| `q2+opposite+thread4+sign~e-1@line:01` | `quarter · e-1@line2` | 0,386 → 0,633 | `mon datu alitu ret rdoret an lit` |
-| `q4+below+bench2+sign~e-1@line:01` | `quarter · e-1@line2` | 0,493 → 0,662 | `mes eresinca dena erina tin tdetin es` |
-| `q1+find4+above+opposite+sign~e-1@line:01` | `quarter · e-1@line2` | 0,520 → 0,721 | `ecenorta lera ecora mor mlemor en ton` |
-| `q4+find4+opposite+thread1+sign~e+1@line:01` | `quarter · e+1@line2` | 0,391 → 0,724 | `tusla culta tultus cusa res rcures um` |
-| `q2+find4+opposite+thread1+sign~e+1@line:01` | `quarter · e+1@line2` | 0,456 → 0,756 | `cen pera mor mpemor en ica ton` |
-| `q4+thread4+sign~e+1@line:01` | `quarter · e+1@line2` | 0,410 → 0,740 | `mur cuti useti det scuset ur ami` |
-| `q1+below+bench2+sign~e-1@word:01` | `quarter · e-1@word2` | 0,499 → 0,662 | totéž čtení jako `~e-1@line:01` |
-| `q4+opposite+thread4+sign~e-1@word:01` | `quarter · e-1@word2` | 0,410 → 0,756 | `bur cati umeti set scuset ur boli` |
-| `q4+opposite+thread4+sign~e+1@word:01` | `quarter · e+1@word2` | 0,415 → 0,740 | `ras cone adine tin tcatin as pore` |
-| `q4+find4+thread1+bench2+sign~e+1@word:01` | `quarter · e+1@word2` | 0,424 → 0,735 | `cen mor en ica ertion ton ertecor` |
-| `prev.word+find4+above+sign~e+1@line:01` | `walk by word · e+1@line2` | 0,289 → 0,593 | `per tuetin et cia sin d assu` |
-| `opp.word+find4+find3+thread1+sign~e+1@line:01` | `walk by word · e+1@line2` | 0,279 → 0,550 | `ten lia cer oncolin p tenca ten` |
-| `opp.line+find4+above+opposite+sign~opposite@line:01` | `walk by line · opposite@line2` | 0,373 → 0,563 | `atasumce dame atume rum tr cate atce` |
+| `q2+below+bench2+sign~e+1@line:01` | `quarter · e+1@line2` | 0.601 → 0.794 | `lem etemorca dera etura tur tdetur em` |
+| `q1+opposite+thread4+unitbefore~e-1@line:01` | `quarter · unitbefore · e-1@line2` | 0.249 → 0.525 | `erumo cum rum orum ora erumo n` |
+| `q4+opposite+next2+find4+unitafter~e-1@line:01` | `quarter · unitafter · e-1@line2` | 0.220 → 0.582 | `lam arie ti n am ulue ri` |
+| `q4+opposite+prev2+find4+unitafter~e-1@word:01` | `quarter · unitafter · e-1@word2` | 0.220 → 0.585 | `nem estu at q em iniu st` |
+| `q1+below+bench2+sign~e-1@line:01` | `quarter · e-1@line2` | 0.499 → 0.662 | `mes eresinta dena erina tin tdetin es` |
+| `q2+find4+opposite+thread1+sign~e-1@line:01` | `quarter · e-1@line2` | 0.445 → 0.740 | `cen pera mor mpemor en ton ertecor` |
+| `q2+opposite+thread4+sign~e-1@line:01` | `quarter · e-1@line2` | 0.386 → 0.633 | `mon datu alitu ret rdoret an lit` |
+| `q4+below+bench2+sign~e-1@line:01` | `quarter · e-1@line2` | 0.493 → 0.662 | `mes eresinca dena erina tin tdetin es` |
+| `q1+find4+above+opposite+sign~e-1@line:01` | `quarter · e-1@line2` | 0.520 → 0.721 | `ecenorta lera ecora mor mlemor en ton` |
+| `q4+find4+opposite+thread1+sign~e+1@line:01` | `quarter · e+1@line2` | 0.391 → 0.724 | `tusla culta tultus cusa res rcures um` |
+| `q2+find4+opposite+thread1+sign~e+1@line:01` | `quarter · e+1@line2` | 0.456 → 0.756 | `cen pera mor mpemor en ica ton` |
+| `q4+thread4+sign~e+1@line:01` | `quarter · e+1@line2` | 0.410 → 0.740 | `mur cuti useti det scuset ur ami` |
+| `q1+below+bench2+sign~e-1@word:01` | `quarter · e-1@word2` | 0.499 → 0.662 | the same reading as `~e-1@line:01` |
+| `q4+opposite+thread4+sign~e-1@word:01` | `quarter · e-1@word2` | 0.410 → 0.756 | `bur cati umeti set scuset ur boli` |
+| `q4+opposite+thread4+sign~e+1@word:01` | `quarter · e+1@word2` | 0.415 → 0.740 | `ras cone adine tin tcatin as pore` |
+| `q4+find4+thread1+bench2+sign~e+1@word:01` | `quarter · e+1@word2` | 0.424 → 0.735 | `cen mor en ica ertion ton ertecor` |
+| `prev.word+find4+above+sign~e+1@line:01` | `walk by word · e+1@line2` | 0.289 → 0.593 | `per tuetin et cia sin d assu` |
+| `opp.word+find4+find3+thread1+sign~e+1@line:01` | `walk by word · e+1@line2` | 0.279 → 0.550 | `ten lia cer oncolin p tenca ten` |
+| `opp.line+find4+above+opposite+sign~opposite@line:01` | `walk by line · opposite@line2` | 0.373 → 0.563 | `atasumce dame atume rum tr cate atce` |
 
-Ani jeden není latina. Variantou `e-1` 10, `e+1` 8, `opposite` 1, `i±1` žádný; hodinou řádku 14, slova 5. Kandidáti čtou z velké části totéž co jejich základ bez kroku: `q1+below+bench2+sign` (kandidát vlny 1 `dena erina tin`) je tu třikrát (`q1` / `q4`, `@line` / `@word`), `ecenorta … ecora mor` čte i vlna 3 řezů.
+Not one is Latin. By variant `e-1` 10, `e+1` 8, `opposite` 1, `i±1` none; by clock line 14, word 5. The candidates read for the most part the same as their base without the step: `q1+below+bench2+sign` (a candidate of wave 1 `dena erina tin`) is here three times (`q1` / `q4`, `@line` / `@word`), `ecenorta … ecora mor` is also read by wave 3 of the cuts.
 
-**Nejlepší podle V** (prvních pět; 44 z prvních 50 jsou cesty po písmeni, 6 pevný kvadrant `q2+below`, všech 50 se `sign`): 1. `opp.letter+below+sign~e-1@line:01` −8 478,5 `bem etemusco lesi atero ler lleius`, 2. `prev.letter+find4+opposite+thread1+sign~e+1@word:01` −8 506,0 `mes eresindo tura tic a us dig`, 3. `opp.letter+find4+opposite+thread1+sign~e-1@line:01` −8 509,4 `les teoten decu dic u es tig`, 4. `next.letter+find4+opposite+thread1+sign~e-1@line:01` −8 512,9 `les tonga mepta mena mic a es`, 5. `next.letter+find4+opposite+thread1+sign~e+1@word:01` −8 517,9 `lus compa tuxca tuma tem a us`. Dál v tabulce: `mes eresinth dura dic a us tib` (#9, #10), `lon amonitpe catu emore cor ccauit` (#11).
+**Best by V** (the first five; 44 of the first 50 are paths by letter, 6 fixed quadrant `q2+below`, all 50 with `sign`): 1. `opp.letter+below+sign~e-1@line:01` −8,478.5 `bem etemusco lesi atero ler lleius`, 2. `prev.letter+find4+opposite+thread1+sign~e+1@word:01` −8,506.0 `mes eresindo tura tic a us dig`, 3. `opp.letter+find4+opposite+thread1+sign~e-1@line:01` −8,509.4 `les teoten decu dic u es tig`, 4. `next.letter+find4+opposite+thread1+sign~e-1@line:01` −8,512.9 `les tonga mepta mena mic a es`, 5. `next.letter+find4+opposite+thread1+sign~e+1@word:01` −8,517.9 `lus compa tuxca tuma tem a us`. Further in the table: `mes eresinth dura dic a us tib` (#9, #10), `lon amonitpe catu emore cor ccauit` (#11).
 
-**Nejlepší z každé rodiny** (`families_best.tsv`: 100 rodin s narovnaným programem, nejlepší podle V, slov přečteno přesně a s tolerancí, prvních šest přečtených slov odstavce 1). Žádná rodina nečte latinsky.
+**Best of each family** (`families_best.tsv`: 100 families with a straightened program, the best by V, words read exactly and with tolerance, the first six words read of paragraph 1). No family reads Latin.
 
-**Tolerantní čtení** (druhý stupeň I272: klíč a nastavení z přesného čtení, nejvýš jedna úprava na slovo, jen u nepřečtených slov; 171 vypsaných programů): přečtená slova medián 0,381 → 0,625 (0,080 až 0,601 → 0,279 až 0,796), latinská míra C se zhorší u 167 ze 171. Zachráněno 16 760 slov, z toho vložená jednotka 11 225, záměna 4 529, vypuštěná 71; nejčastější úpravy v odstavci 1 `+ch` (257), `+m` (196), `+sh` (193), `+f` (172), `+t` (121), `+[k]` (79), `+q` (58). Zachráněná slova jsou nesmysl: 1. podle V 0,493 → 0,657 slov, přibude `LESCO CACAR LERERIU` k `bem etemusco lesi`. Tolerance přidá slova, ne smysl, jako u vln 1 až 3.
+**Tolerant reading** (second tier of I272: key and setting from the exact reading, at most one edit per word, only for unread words; 171 printed programs): words read median 0.381 → 0.625 (0.080 to 0.601 → 0.279 to 0.796), the Latin measure C gets worse in 167 of 171. 16,760 words rescued, of which an inserted unit 11,225, a substitution 4,529, a deleted one 71; the most frequent edits in paragraph 1 `+ch` (257), `+m` (196), `+sh` (193), `+f` (172), `+t` (121), `+[k]` (79), `+q` (58). The rescued words are nonsense: the 1st by V 0.493 → 0.657 of words, `LESCO CACAR LERERIU` is added to `bem etemusco lesi`. The tolerance adds words, not sense, as with waves 1 to 3.
 
-**Slova na `q-`.** Na f58r jich je 28. Ze 171 vypsaných nečte žádný ani jedno. Přes celou vlnu (pole `qo` v checkpointech, 14 545 programů za filtrem): aspoň jedno 323, všechna týmž písmenem 270, 14 a víc 15, nejvíc 17 (`q1+find4+opposite+thread1+sign~e-1@line:01`). Krok e/i `qo-` neřeší.
+**Words on `q-`.** There are 28 of them on f58r. Of the 171 printed, none reads even one. Over the whole wave (the field `qo` in the checkpoints, 14,545 programs behind the filter): at least one 323, all with the same letter 270, 14 or more 15, the most 17 (`q1+find4+opposite+thread1+sign~e-1@line:01`). The e/i step does not solve `qo-`.
 
-**Meze.** Jedna stránka (f58r, jeho čtení; rukopis ve výpisu ještě s `sh` jako lavicí `s|r|d|y`, hlavička výpisu, přepnutí T139). Jen hodina slova a řádku s periodou 2 a jen pevný kvadrant, pevné řezy a cesty +1 / −1 / +2; hodina písmene, periody 3 a 4, hodina kvadrantu, registr vedle cesty a řízené cesty neběžely (~6 966 z ~7 315 jádro-hodin odhadu celé vlny). Nejlepší program vlny 1 (`place.driven…`, řízená cesta) v téhle podmnožině nemá protějšek, srovnání V s vlnou 1 je proto horní mez rozdílu. Kontrola I271 bez chyb písaře; tolerance je až druhý stupeň nad klíčem z přesného čtení. Kolik programů krok použilo, floor nevypisuje (výše jen náhrada přes dvojice hodin). Proto „nic“ = slabé, ne ne.
+**Limits.** One page (f58r, his reading; the manuscript in the printout still with `sh` as the bench `s|r|d|y`, header of the printout, switch T139). Only the hour of the word and line with period 2 and only fixed quadrant, fixed cuts and paths +1 / −1 / +2; the hour of the letter, periods 3 and 4, the hour of the quadrant, a register next to the path and driven paths did not run (~6,966 of the ~7,315 core-hours of the estimate of the whole wave). The best program of wave 1 (`place.driven…`, a driven path) has no counterpart in this subset, so the comparison of V with wave 1 is an upper bound of the difference. The check I271 without scribe errors; the tolerance is only a second tier over the key from the exact reading. How many programs used the step is not printed by floor (above only a substitute via pairs of clocks). Hence "nothing" = weak, not no.
 
-**Soubory.** `floor_w3ei_summary.txt` (výtah výpisu floor: registrace, shozené po rodinách a důvodu, rodiny, tabulky podle V, gain_order a gain_words, čtení #1 až #7 a 19 kandidátů s nastavením, latinkou, slovy na `q-` a tolerantním čtením, verdikt), `families_best.tsv` (nejlepší z každé rodiny). Celý výpis `floor_w3ei_run.txt` (2,5 MB, 16 346 řádků: navíc shozené programy jménem, čtení #8 až #60 a nejlepší z rodin #79 až #171) je jen v synchronizované složce, ne v gitu (`.gitignore`).
+**Files.** `floor_w3ei_summary.txt` (an extract of the floor printout: registration, dropped by family and reason, families, tables by V, gain_order and gain_words, readings #1 to #7 and 19 candidates with the setting, Latin, words on `q-` and the tolerant reading, verdict), `families_best.tsv` (the best of each family). The whole printout `floor_w3ei_run.txt` (2.5 MB, 16,346 lines: in addition the dropped programs by name, readings #8 to #60 and the best of the families #79 to #171) is only in the synchronized folder, not in git (`.gitignore`).

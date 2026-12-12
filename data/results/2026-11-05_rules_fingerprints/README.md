@@ -3,30 +3,30 @@
 ```toml
 jmeno = "rules_fingerprints"
 datum = 2026-11-05
-co = "Dvě ostré stopy pravidel kola (wheel_rules.py, I278) místo celkového V: (1) zdvojená slova při otáčení o čtvrtinu po slově (RemoteFoxova anti-písmena), (2) menší rozmanitost ocasů q-slov při skoku pod qokar (q_aim). Dopředně: planty ve tvaru f58r psané týmž strojem s pravidlem a bez, proti f58r."
-otazka = "Liší se podíl zdvojených slov, resp. rozmanitost ocasů q-slov, mezi plantem s pravidlem a bez něj natolik, aby rukopis jednu stranu vybral?"
-mira = "(1) podíl sousedních slov řádku, která jsou stejná (přesně, a se sloučenými běhy e/i); (2) entropie první a druhé jednotky ocasu q-slov (po předponě qok) dělená entropií téže jednotky ostatních slov."
-nula = "plant bez pravidla (1: pravidla vypnutá; 2: jen odříznutá předpona qok, kontrola skoku podle wheel_rules)"
-kontrola = "planty: (1) turn word o 17, 34, 51 míst a turn line o 17 proti vypnutým; (2) q_prefix qok s q_aim proti bez; 3 až 4 losy, 3 až 4 programy (s řezem unit i bez), bez chyb písaře, ztráta písmen jako sonda pravidel"
+co = "Two sharp traces of the wheel rules (wheel_rules.py, I278) instead of the total V: (1) doubled words when turning by a quadrant per word (RemoteFox's anti-letters), (2) a smaller variety of the tails of q-words at the jump under qokar (q_aim). Forward: plants in the shape of f58r written by the same machine with the rule and without, against f58r."
+otazka = "Does the share of doubled words, or the variety of the tails of q-words, differ between a plant with the rule and without it enough that the manuscript would choose one side?"
+mira = "(1) the share of neighbouring words of a line that are the same (exactly, and with merged e/i runs); (2) the entropy of the first and second unit of the tail of q-words (after the prefix qok) divided by the entropy of the same unit of the other words."
+nula = "a plant without the rule (1: rules off; 2: only the cut-off prefix qok, a check of the jump by wheel_rules)"
+kontrola = "plants: (1) turn word by 17, 34, 51 places and turn line by 17 against off; (2) q_prefix qok with q_aim against without; 3 to 4 draws, 3 to 4 programs (with the cut unit and without), without scribe errors, loss of letters as a probe of the rules"
 skript = "scripts/analysis/kolo/rules_doublets.py, scripts/analysis/kolo/rules_qtail.py, scripts/analysis/kolo/rules_qtail_pages.py"
 commit = ""
 verdikt = "nerozlišitelné (kontrola neprošla: planty s pravidlem a bez se překrývají)"
-vysledek = "(1) f58r 0,6 % zdvojených sousedních slov (2 z ~330); planty 0 až 5,7 % podle losu s pravidlem i bez, bez odlišení. (2) f58r 28 q-slov, poměr entropií 0,91 / 0,83; plant se skokem 0,75 až 0,99, jen předpona 0,79 až 1,12, překryv. Obě stopy jsou na jedné stránce pod rozlišením; u (2) navíc entropie z 28 výskytů vychází posunutá dolů, proto poměr pod 1 i bez skoku."
+vysledek = "(1) f58r 0.6 % doubled neighbouring words (2 of ~330); plants 0 to 5.7 % by draw with the rule and without, no distinction. (2) f58r 28 q-words, entropy ratio 0.91 / 0.83; a plant with the jump 0.75 to 0.99, only the prefix 0.79 to 1.12, overlap. Both traces are below the resolution on one page; in (2) moreover the entropy from 28 occurrences comes out shifted down, hence a ratio below 1 even without the jump."
 fakta = []
 soubory = ["rules_doublets_run.txt", "rules_qtail_run.txt", "rules_qtail_pages_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 5. 11. 2026)"
+vyplneno = "by hand (wheel agent, 5 Nov 2026)"
 ```
 
-**Co se dělalo.** Sonda pravidel (I278, `try` `708b77` a `dafadb`) dala u otáčení, skoku `q` i autoklíče nic nad nulou se stejnou volností: celkové V pravidlo nevidí, protože pravidlo přidává volnost. Tady dvě úzké předpovědi, každá s plantem psaným týmž strojem (`wheel_rules.write`) s pravidlem a bez.
+**What was done.** The probe of the rules (I278, `try` `708b77` and `dafadb`) gave for the turning, the jump `q` and the autokey nothing above the null with the same freedom: the total V does not see the rule, because the rule adds freedom. Here two narrow predictions, each with a plant written by the same machine (`wheel_rules.write`) with the rule and without.
 
-**Výsledek:** Ani jedna stopa na jedné stránce pravidlo od jeho vypnutí neodliší; rozptyl mezi losy je větší než rozdíl mezi pravidly. Nerozlišitelné, ne „ne“.
+**Result:** Neither trace on one page tells the rule from its switching off; the spread between draws is larger than the difference between the rules. Indistinguishable, not "no".
 
-**Meze:** jedna stránka (f58r) a málo událostí (2 zdvojení, 28 q-slov); dopředný chod jen pro jedno číslo; bez chyb písaře. Víc dat dá jen víc stránek, a ty mají podle teorie každá vlastní nastavení, takže by se míra musela počítat po stránkách a sčítat.
+**Limits:** one page (f58r) and few events (2 doublings, 28 q-words); the forward run for only one number; without scribe errors. More data will come only from more pages, and those have by the theory each its own setting, so the measure would have to be computed per page and summed.
 
-**Soubory:** `rules_doublets_run.txt`, `rules_qtail_run.txt`.
+**Files:** `rules_doublets_run.txt`, `rules_qtail_run.txt`.
 
-**Po stránkách ruky 2** (`rules_qtail_pages.py`, `rules_qtail_pages_run.txt`; 44 ze 46 stránek s aspoň 5 q-slovy):
-- **Míra:** d = entropie první (druhé) jednotky ocasu q-slov minus průměrná entropie stejně velkých náhodných výběrů ostatních slov stránky; S = součet přes stránky.
-- **Kontrola neprošla, a ne počtem stránek.** Plant se skokem (`q_aim`) vyšel u první jednotky ve 3 ze 4 losů *rozmanitější* než plant jen s předponou (−0,35 proti −2,26; −0,53 proti −3,29; −2,49 proti −0,18; −0,74 proti −2,00). Pevná poloha disku je pevná záměna, takže rozmanitost ocasu kopíruje rozmanitost písmen, ne polohu. Předpověď „skok zúží ocasy“ byla chybná a žádný počet stránek ji nezachrání.
-- **Rukopis:** S −12,4 / −37,3, ale to dělá poloha ve slově (po šibenici přijde skoro vždy `e`, `a` nebo `ch`). Při srovnání stejné polohy (ocas po `qok` proti ocasu po `ok` u slov bez `q`; 12 stránek, 97 a 151 slov) je S jen −1,0 / −2,3, zhruba −0,1 / −0,2 bitu na stránku. Ocasy q-slov jsou skoro stejné jako ocasy ok-slov: `q` se chová jako předpona na obyčejném ok-slově, ne jako samostatný režim ocasu.
+**By pages of hand 2** (`rules_qtail_pages.py`, `rules_qtail_pages_run.txt`; 44 of 46 pages with at least 5 q-words):
+- **Measure:** d = the entropy of the first (second) unit of the tail of q-words minus the mean entropy of equally large random samples of the other words of the page; S = the sum over pages.
+- **The check failed, and not because of the number of pages.** A plant with the jump (`q_aim`) came out at the first unit in 3 of 4 draws *more varied* than a plant with only the prefix (−0.35 against −2.26; −0.53 against −3.29; −2.49 against −0.18; −0.74 against −2.00). A fixed position of the disc is a fixed substitution, so the variety of the tail copies the variety of letters, not the position. The prediction "the jump will narrow the tails" was wrong and no number of pages saves it.
+- **Manuscript:** S −12.4 / −37.3, but that is done by the position in the word (after a gallows there almost always comes `e`, `a` or `ch`). Comparing the same position (the tail after `qok` against the tail after `ok` in words without `q`; 12 pages, 97 and 151 words) S is only −1.0 / −2.3, roughly −0.1 / −0.2 bits per page. The tails of q-words are almost the same as the tails of ok-words: `q` behaves as a prefix on an ordinary ok-word, not as a separate regime of the tail.

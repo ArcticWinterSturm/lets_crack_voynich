@@ -3,31 +3,31 @@
 ```toml
 jmeno = "four_discs"
 datum = 2026-11-08
-co = "Čtyři otočné disky (`1|2|3|4`) a tři po třech (`1|2|34`, `1|23|4`, `12|3|4`): které slovo jde z jedné polohy čtení na každém disku, řešič tahů disků mezi slovy (volný režim a režim krok, `box.wheel.moves`), f66r ř. 5 a 13 slovo po slovu, dělení nenapsatelných slov na slova knihy, brána `ch|` na plantech"
-otazka = "Jak se disky mezi slovy točí, aby text napsal tentýž krok i o řádek níž? Pozná řešič z volby `chedaiin`/`chety` u slov `ch-`, že se r3 otočil?"
-mira = "Slovo z jedné polohy (každý disk jedna poloha čtení, řezy wlr, jeden kus z položky na polohu); tahy disků na řádek; v bráně podíl párů `ch-` slov bez tahu r3 a změněná volba položky"
-nula = "Slova rozdaná mezi řádky stránky a oblouky pootočené po typech slov (ř. 5 jen jeden dokončený los, proto horní mez bez nuly); plant psaný volně"
-kontrola = "Plant v rozložení f66r (~4 % chyb, počty kusů jako rukopis): pravý krok 53/53, jiný disk 35, jiný úhel 32; plant psaný volně 12 / 11 / 12 z 27. Volný režim pravé tahy nerekonstruuje (17 tahů na 47 hranicích, pravých 9)"
-skript = "scripts/analysis/kolo/four_discs.py (data, walk, plant, gate, breaks, probe), modul scripts/box/wheel/moves.py"
+co = "Four turning discs (`1|2|3|4`) and three by three (`1|2|34`, `1|23|4`, `12|3|4`): which word goes from one reading position on each disc, a solver of the moves of the discs between words (free mode and mode step, `box.wheel.moves`), f66r l. 5 and 13 word by word, a division of the unwritable words into words of the book, the gate `ch|` on plants"
+otazka = "How do the discs turn between words so that the text writes the same step one line lower as well? Does the solver recognize from the choice `chedaiin`/`chety` at the words `ch-` that r3 has turned?"
+mira = "A word from one position (every disc one reading position, cuts wlr, one piece from an item per position); moves of the discs per line; in the gate the share of the pairs of `ch-` words without a move of r3 and the changed choice of the item"
+nula = "Words dealt among the lines of the page and the arcs turned by word types (l. 5 only one finished draw, hence an upper bound without a null); a plant written freely"
+kontrola = "A plant in the layout of f66r (~4 % errors, counts of pieces as the manuscript): the true step 53/53, another disc 35, another angle 32; a plant written freely 12 / 11 / 12 of 27. The free mode does not reconstruct the true moves (17 moves at 47 boundaries, 9 true)"
+skript = "scripts/analysis/kolo/four_discs.py (data, walk, plant, gate, breaks, probe), module scripts/box/wheel/moves.py"
 commit = "d77bb7b6"
 verdikt = "ne"
-vysledek = "Pod 1|2|3|4 jde z jedné polohy f66r 283/287 a f58r 367/373 slov; z 10 nenapsatelných se 5 rozpadne na slova knihy (chckhedy, ykechod, yshealkair, yroleeey, dolarshydor), zbývá sholfosdaiin, shekeefy, toleeshal, olseem, ytaipom. f66r ř. 5: šest slov z jednoho nastavení, jediný tah disk 3 před okedy (horní mez, bez nuly); ř. 13 na úrovni nul. Brána ch| ne: na 32 řádcích P2 (zasazená volba se mění u 42 % párů) řešič změní u 1 %, P3 u 2 %; text volbu chedaiin/chety nenese"
+vysledek = "Under 1|2|3|4 f66r goes from one position at 283/287 words and f58r at 367/373; of 10 unwritable ones 5 fall apart into words of the book (chckhedy, ykechod, yshealkair, yroleeey, dolarshydor), what remains is sholfosdaiin, shekeefy, toleeshal, olseem, ytaipom. f66r l. 5: six words from one setting, a single move disc 3 before okedy (an upper bound, without a null); l. 13 at the level of the nulls. The gate ch| no: on 32 lines P2 (the planted choice changes at 42 % of pairs) the solver changes it at 1 %, P3 at 2 %; the text does not carry the choice chedaiin/chety"
 fakta = []
 data_v_gitu = true
-vyplneno = "ručně (controller, 8. 11. 2026, z hlášení subagentky čtyř disků; zápis do FAKTA až po smyčce)"
+vyplneno = "by hand (controller, 8 Nov 2026, from the report of the four-discs subagent; write to FAKTA only after the loop)"
 ```
 
-Čtyři otočné disky (`1|2|3|4`, RemoteFox 8. 11.: „no, tak holt budeme muset predpokladat ze se toci vsechny 4. nebo tri.“), nástroj `box.wheel.moves` a skript `scripts/analysis/kolo/four_discs.py`. Text: f66r jeho papírový přepis (`papir_prepis.txt`), f58r `remotefox/cteni/f58r.txt`, přes `box.sources`, kanon se všemi variantami, řezy `wlr`.
+Four turning discs (`1|2|3|4`, RemoteFox 8 Nov: "well, then we'll just have to assume that all 4 rotate. or three."), the tool `box.wheel.moves` and the script `scripts/analysis/kolo/four_discs.py`. Text: f66r his paper transcription (`papir_prepis.txt`), f58r `remotefox/cteni/f58r.txt`, via `box.sources`, the canon with all variants, cuts `wlr`.
 
-**Mez volného režimu.** Volný režim pravé tahy nerekonstruuje: na plantu, který točil diskem na každé hranici slov (round robin o čtvrtku), našel 17 tahů na 47 hranicích a pravých z nich bylo 9. Jeho tahy jsou dolní mez, ne popis procesu; proces se zkouší jen režimem krok (`f66r_plant_tool_run.txt`: pravý krok 53/53, jiný disk 35, jiný úhel 32; plant psaný volně 12 / 11 / 12 z 27).
+**The limit of the free mode.** The free mode does not reconstruct the true moves: on a plant that turned a disc at every word boundary (round robin by a quadrant) it found 17 moves at 47 boundaries and 9 of them were true. Its moves are a lower bound, not a description of the process; the process is tried only by the mode step (`f66r_plant_tool_run.txt`: the true step 53/53, another disc 35, another angle 32; a plant written freely 12 / 11 / 12 of 27).
 
-**f66r ř. 5 je horní mez, bez nuly.** Pod `1|2|3|4` jde prvních šest slov z jednoho nastavení, jediný tah je disk 3 před `okedy`. Nula „slova rozdaná ze stránky“ má jen jeden dokončený los z deseti (ostatní přes strop 30 s), proto ji neuvádím jako srovnání. Obě skladby `qokeeody` vedle sebe:
+**f66r l. 5 is an upper bound, without a null.** Under `1|2|3|4` the first six words go from one setting, the single move is disc 3 before `okedy`. The null "words dealt from the page" has only one finished draw of ten (the others over the ceiling of 30 s), so I do not give it as a comparison. Both compositions of `qokeeody` side by side:
 
-| | skladba |
+| | composition |
 |---|---|
-| I290 | `qok` (r1 `qokar` levá) + `eeody` (r4 `oteeody` pravá) |
-| volný režim pod `1\|2\|3\|4` | `qok` (r1 `qokar` levá) + `eeod` (r3 `okeeod` pravá) + `y` (r4 `sheky` pravá) |
+| I290 | `qok` (r1 `qokar` left) + `eeody` (r4 `oteeody` right) |
+| free mode under `1\|2\|3\|4` | `qok` (r1 `qokar` left) + `eeod` (r3 `okeeod` right) + `y` (r4 `sheky` right) |
 
-**Soubory.** `f66r_f58r_data_run.txt` (oddíl 1: slova z jedné polohy pod každým seskupením, co nejde ani pod čtyřmi disky a jejich dělení na slova knihy, praskliny textu, sloupec f66r), `f66r_paper_walk_line05_run.txt` a `f66r_paper_walk_line13_run.txt` (oddíl 3 s nulami), `f66r_plant_tool_run.txt` (kontrola nástroje), `f66r_plant_gate_run.txt` (brána `ch|` na plantech P1 / P2 / P3).
+**Files.** `f66r_f58r_data_run.txt` (section 1: words from one position under every grouping, what does not go even under four discs and its division into words of the book, cracks of the text, the f66r column), `f66r_paper_walk_line05_run.txt` and `f66r_paper_walk_line13_run.txt` (section 3 with nulls), `f66r_plant_tool_run.txt` (check of the tool), `f66r_plant_gate_run.txt` (the gate `ch|` on plants P1 / P2 / P3).
 
-**Brána `ch|` (Fable 14:0x, Opus 14:11), výsledek ne.** Slovo s `ch` bere `ch|` z `chedaiin` nebo `chety` na r3, ostatní volné; planty v rozložení f66r, 32 řádků, míra volný režim („drž, toč jen když musíš“). P1 (vše drží řádek): r3 0,00 tahu na řádek, páry `ch-` slov bez tahu r3 1,00 (67 párů). P2 (r3 náhodně střídá `chedaiin` / `chety`, ostatní drží): 0,09 tahu na řádek (vše vynucené), bez tahu 0,99, volba změněná 0,01 při zasazených 0,42 (72 párů). P3 (vše náhodně): 0,53 tahu na řádek, vynucených 0,19, bez tahu 0,96, volba změněná 0,02 při zasazených 0,47 (49 párů). P1 a P2 se nerozliší, míra r3 u slov `ch-` sílu nemá; podle Opus (14:20) je to vlastnost textu (písmena `ch` jsou v obou položkách stejná), ne volného režimu, na rukopis se nepouští.
+**The gate `ch|` (Fable 14:0x, Opus 14:11), the result no.** A word with `ch` takes `ch|` from `chedaiin` or `chety` on r3, the others free; plants in the layout of f66r, 32 lines, the measure the free mode ("hold, turn only when you must"). P1 (everything holds per line): r3 0.00 moves per line, pairs of `ch-` words without a move of r3 1.00 (67 pairs). P2 (r3 randomly alternates `chedaiin` / `chety`, the others hold): 0.09 moves per line (all forced), without a move 0.99, the choice changed 0.01 at the planted 0.42 (72 pairs). P3 (everything random): 0.53 moves per line, forced 0.19, without a move 0.96, the choice changed 0.02 at the planted 0.47 (49 pairs). P1 and P2 are not told apart, the measure of r3 at the words `ch-` has no power; according to Opus (14:20) it is a property of the text (the letters `ch` are the same in both items), not of the free mode, it is not run on the manuscript.

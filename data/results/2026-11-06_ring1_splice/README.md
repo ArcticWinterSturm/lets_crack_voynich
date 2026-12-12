@@ -3,26 +3,26 @@
 ```toml
 jmeno = "ring1_splice"
 datum = 2026-11-06
-co = "První kus slova jako levá část položky prstence 1 uříznutá čarou (RemoteFox 6. 11., vodítko `qokar`), zbytek z prstenců 2–4 na téže čáře; pokrytí slov f58r tvary F1 / F2 / F3, discs 1|2|34, natočení volné pro každé slovo."
-otazka = "Složí tenhle postup (skoro) každé slovo f58r, jak žádá „žádná výplň“, a víc než kolo s přeházenými položkami?"
-mira = "podíl slov f58r, která jedna čára (pravítko nebo nit) složí tvarem F1 (prstenec 1 před čarou + 1 kus prstence 3/4), F2 (+ 1–2 kusy prstenců 2–4), F3 (1–3 libovolné kusy jedné čáry)"
-nula = "kolo s položkami každého prstence rozdanými mezi jeho místa (oblouky míst zůstávají)"
-kontrola = "plant 200 slov psaných tvarem F1 z kusů pravého kola"
+co = "The first piece of a word as the left part of an item of ring 1 cut by a line (RemoteFox 6 Nov, the clue `qokar`), the rest from rings 2–4 on the same line; coverage of the words of f58r by the shapes F1 / F2 / F3, discs 1|2|34, the turn free for every word."
+otazka = "Does this procedure compose (almost) every word of f58r, as \"no filler\" demands, and more than a wheel with shuffled items?"
+mira = "the share of the words of f58r that one line (ruler or thread) composes by the shape F1 (ring 1 before the line + 1 piece of ring 3/4), F2 (+ 1–2 pieces of rings 2–4), F3 (1–3 arbitrary pieces of one line)"
+nula = "a wheel with the items of each ring dealt among its places (the arcs of the places stay)"
+kontrola = "a plant of 200 words written by the shape F1 from the pieces of the true wheel"
 skript = "scripts/analysis/kolo/ring1_splice.py"
 verdikt = "ne pro F1 a F2 jako celé skládání slova (bez výplně); ne pro slovo z 1–3 kusů jedné čáry při natočení vnitřního disku společném řádku (kontrola prošla)"
-vysledek = "F1 složí 24 % slov f58r, F2 39 %, F3 88 %; přeházené kolo dá totéž (0,244 / 0,381 / 0,879) a plant F1 se složí celý na pravém i přeházeném kole: s natočením volným pro každé slovo je pokrytí vlastnost zásoby kusů, ne geometrie. Bez výplně F1 a F2 nemůžou být celé skládání slova (61 až 76 % slov nevysvětlí); slova na `ch-` (68 z 226 nesložených) prstenec 1 levou částí nezačne, žádná jeho položka na `ch` nezačíná."
+vysledek = "F1 composes 24 % of the words of f58r, F2 39 %, F3 88 %; the shuffled wheel gives the same (0.244 / 0.381 / 0.879) and a plant F1 is composed whole on both the true and the shuffled wheel: with the turn free for every word the coverage is a property of the stock of pieces, not of the geometry. Without filler F1 and F2 cannot be the whole composition of a word (61 to 76 % of the words they do not explain); words on `ch-` (68 of 226 not composed) ring 1 does not start with its left part, no item of it starts with `ch`."
 fakta = ["I282"]
 data_v_gitu = true
 ```
 
-**Meze.** Jeden los přeházeného kola (z konstrukce stejné pokrytí, 20 losů nepouštěno); F1/F2 vyžadují aspoň dva kusy, takže jednokusová slova (`ar`, `aiin`, `s`, `al`) nesložením padají z definice; geometrii rozliší až natočení společné řádku (krok 2, nestavěno). Výpis nesložených slov je v hlášení agentce kola. **Soubory:** `ring1_splice_cover_run.txt`.
+**Limits.** One draw of the shuffled wheel (by construction the same coverage, 20 draws not run); F1/F2 require at least two pieces, so one-piece words (`ar`, `aiin`, `s`, `al`) fail by definition; the geometry will be told apart only by a turn common to a line (step 2, not built). The printout of the uncomposed words is in the report to the wheel agent. **Files:** `ring1_splice_cover_run.txt`.
 
-## Krok 2: natočení vnitřního disku společné řádku (`line_turn.py`, `line_turn_run.txt`)
+## Step 2: the turn of the inner disc common to a line (`line_turn.py`, `line_turn_run.txt`)
 
-Discs `12|34`, natočení prstenců 3+4 po kliku řady (68, čtvrtiny mezi nimi), na řádek nejlepší společné; míra = průměr přes řádky (odstavce) podílu slov, která to natočení složí. Slovo z kusů jednoho disku sedí s každým natočením; informaci nesou jen slova přes oba disky.
+Discs `12|34`, the turn of rings 3+4 by a click of the row (68, quadrants among them), the best common one per line; measure = the mean over lines (paragraphs) of the share of words that the turn composes. A word of pieces of one disc fits with every turn; information is carried only by the words across both discs.
 
-**Kontrola prošla:** plant psaný jedním natočením na řádek (kus prstenců 1–2 + kus prstenců 3–4 téže čáry) 1,000 proti slovům rozdaným mezi řádky 0,901 (0 z 200) a přeházeným kolům 0,854 (0 z 20).
+**The check passed:** a plant written by one turn per line (a piece of rings 1–2 + a piece of rings 3–4 of the same line) 1.000 against the words dealt among the lines 0.901 (0 of 200) and the shuffled wheels 0.854 (0 of 20).
 
-**f58r: ne** pro F3 (1–3 kusy jedné čáry) s natočením společným řádku: 0,779 proti 0,787 (171 z 200 ≥) a 0,774 (6 z 20); po odstavcích 0,693 proti 0,701 / 0,683. F2 po řádcích 0,313 proti 0,329 / 0,285, po odstavcích 0,255 proti 0,240 (2 z 200) / 0,211 (0 z 20): jedna buňka z osmi, tři odstavce, po řádcích opačně; náznak, ne nález.
+**f58r: no** for F3 (1–3 pieces of one line) with the turn common to a line: 0.779 against 0.787 (171 of 200 ≥) and 0.774 (6 of 20); by paragraphs 0.693 against 0.701 / 0.683. F2 by lines 0.313 against 0.329 / 0.285, by paragraphs 0.255 against 0.240 (2 of 200) / 0.211 (0 of 20): one cell of eight, three paragraphs, by lines the opposite; a hint, not a finding.
 
-**Meze:** plant bez chyb písaře (rezerva kontroly jen +0,10 nad nulou), jedna stránka, natočení po klicích řady, jen rozvržení `12|34`.
+**Limits:** a plant without scribe errors (the margin of the check only +0.10 above the null), one page, turns by clicks of the row, only the layout `12|34`.

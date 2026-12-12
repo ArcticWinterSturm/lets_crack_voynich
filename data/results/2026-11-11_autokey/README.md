@@ -1,68 +1,68 @@
-# Autoklíč: značka na znaku, kterým končí slovo před (11. 11. 2026)
+# Autokey: a mark on the sign with which the previous word ends (11 Nov 2026)
 
 ```toml
 jmeno = "autokey"
 datum = 2026-11-11
-co = "Nastavení kola se mění slovo od slova: značka jednoho prstence kola `12|3|4` leží na znaku, kterým končí (nebo začíná) slovo před, a slovo se musí napsat při tom nastavení (jeden až tři kusy, znak pod značkou se vynechá). Zkoušeno pro zbytek slova za `q`, za `ch` a pro celá slova bez pokynu, každý ze čtyř prstenců zvlášť."
-otazka = "Určuje poslední znak předchozího slova, kde kolo stojí, když se píše další slovo?"
-mira = "Pro každý prstenec počet slov, která se napíšou se značkou toho prstence na klíčovém znaku (na kterémkoli jeho výskytu na prstenci)."
-nula = "Stejným kódem: tytéž klíče rozdané znovu mezi tatáž slova (20 losů, u tří běhů 200). Slova i počty klíčů zůstávají, ztratí se jen, kdo stojí před kým. Vedle toho nejlepší jeden znak držený pro všechna slova."
-kontrola = "Zasazený text ne. `tests/box/wheel/test_ways.py` (`dial_of` proti skutečnému kolu), `tests/analysis/test_line_ways.py`."
-skript = "scripts/analysis/kolo/line_ways.py autokey, modul scripts/box/wheel/ways.py"
+co = "The setting of the wheel changes from word to word: a mark of one ring of the wheel `12|3|4` lies on the sign with which the previous word ends (or starts), and the word must be written at that setting (one to three pieces, the sign under the mark is omitted). Tried for the rest of a word after `q`, after `ch` and for whole words without an instruction, each of the four rings separately."
+otazka = "Does the last sign of the previous word determine where the wheel stands when the next word is written?"
+mira = "For each ring the number of words that are written with the mark of that ring on the key sign (on any of its occurrences on the ring)."
+nula = "By the same code: the same keys dealt again among the same words (20 draws, for three runs 200). The words and the counts of keys stay, only who stands before whom is lost. Next to it the best single sign held for all words."
+kontrola = "No planted text. `tests/box/wheel/test_ways.py` (`dial_of` against the real wheel), `tests/analysis/test_line_ways.py`."
+skript = "scripts/analysis/kolo/line_ways.py autokey, module scripts/box/wheel/ways.py"
 commit = "e8cc66cb"
 verdikt = "ne pro tenhle tvar (slabé: bez zasazené kontroly; 80 ze 112 klíčů před `q` je `y`)"
-vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení. `q`, klíč poslední znak: podle prstence 67 / 71 / 61 / 81 slov ze 112, klíče rozdané znovu 64,0 / 71,5 / 63,4 / 79,4. Celá slova: 489 / 473 / 437 / 565 z 988 proti 488,9 / 457,4 / 424,4 / 550,6 (200 losů, vše uvnitř rozsahu). Jeden znak držený pro všechna slova napíše vždy víc než klíč."
+vysledek = "f66r, f58r, f49v, f85r1 in his reading. `q`, key the last sign: by ring 67 / 71 / 61 / 81 words of 112, keys dealt again 64.0 / 71.5 / 63.4 / 79.4. Whole words: 489 / 473 / 437 / 565 of 988 against 488.9 / 457.4 / 424.4 / 550.6 (200 draws, all inside the range). A single sign held for all words always writes more than the key."
 fakta = ["I306"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026)"
+vyplneno = "by hand (wheel agent, 11 Nov 2026)"
 ```
 
-Skript `scripts/analysis/kolo/line_ways.py autokey`, nad `box.wheel.ways` (`Wired.dial_of`, `set_at`). Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.
+The script `scripts/analysis/kolo/line_ways.py autokey`, over `box.wheel.ways` (`Wired.dial_of`, `set_at`). Only pages in his reading: f66r, f58r, f49v, f85r1.
 
-## Otázka
+## The question
 
-RemoteFox 10. 11.: „ty patterny můžou být asi složitější, speciálně pokud se tam používá nějaký autokey ala nastavím disk na poslední písmeno předchozího slova, nebo tak něco.“ Dopolední běh (`../2026-11-11_orders/`) zkoušel `q` jako pokyn na jedno pevné místo a nevyšel. Tady se cíl mění slovo od slova: je to znak, kterým končí slovo před.
+RemoteFox 10 Nov: "those patterns can probably be more complicated, especially if some autokey is used there like I set the disc to the last letter of the previous word, or something like that." The morning run (`../2026-11-11_orders/`) tried `q` as an instruction at one fixed place and did not come out. Here the target changes from word to word: it is the sign with which the previous word ends.
 
-## Míra a nula
+## The measure and the null
 
-- Značka, která řeže prstenec, leží na znaku s textem klíče, na kterémkoli jeho výskytu na tom prstenci (klíč jmenuje znak, ne místo). To drží jednu vzájemnou polohu dvou disků, třetí disk je volný.
-- Slovo (nebo jeho zbytek za `q` / `ch`, po první lavici) se musí při tom napsat z jednoho až tří kusů.
-- První slovo řádku klíč nemá a nepočítá se.
-- Nula stejným kódem: tytéž klíče rozdané znovu mezi tatáž slova.
-- Vedle toho „jeden znak pro všechny“: kolik slov napíše nejlepší pevný znak na tomtéž prstenci. Klíč, který nepřekoná ani jeden držený znak, nic nenese.
+- The mark that cuts a ring lies on a sign with the text of the key, on any of its occurrences on that ring (the key names a sign, not a place). That holds one mutual position of two discs, the third disc is free.
+- The word (or its rest after `q` / `ch`, after the first bench) must be written at that from one to three pieces.
+- The first word of a line has no key and is not counted.
+- The null by the same code: the same keys dealt again among the same words.
+- Next to it "one sign for all": how many words are written by the best fixed sign on the same ring. A key that does not beat even one held sign carries nothing.
 
-## Výsledek: ne pro tenhle tvar
+## Result: no for this shape
 
-Zapojení 1,2,2,0, klíč poslední znak slova před. Napsáno | klíče rozdané znovu (rozsah) | jeden znak pro všechny.
+Wiring 1,2,2,0, key the last sign of the previous word. Written | keys dealt again (range) | one sign for all.
 
-| | slov | prstenec 1 | prstenec 2 | prstenec 3 | prstenec 4 |
+| | words | ring 1 | ring 2 | ring 3 | ring 4 |
 |---|---|---|---|---|---|
-| `q`, čtyři stránky | 112 | 67 \| 64,0 (57–69) \| 84 | 71 \| 71,5 (66–76) \| 81 | 61 \| 63,4 (58–67) \| 88 | 81 \| 79,4 (76–83) \| 85 |
-| `q`, bez f66r (200 losů) | 72 | 38 \| 34,2 (30–39) \| 41 | 41 \| 41,3 (36–47) \| 49 | 36 \| 38,7 (34–43) \| 48 | 46 \| 45,2 (42–51) \| 48 |
-| `ch`, čtyři stránky | 186 | 128 \| 130,9 (124–137) \| 149 | 94 \| 95,0 (91–99) \| 144 | 129 \| 128,8 (125–138) \| 151 | 130 \| 128,0 (123–132) \| 150 |
-| celá slova, čtyři stránky (200 losů) | 988 | 489 \| 488,9 (474–505) \| 620 | 473 \| 457,4 (430–477) \| 543 | 437 \| 424,4 (406–444) \| 634 | 565 \| 550,6 (527–571) \| 597 |
-| celá slova, bez f66r (200 losů) | 736 | 361 \| 361,3 (342–377) \| 460 | 345 \| 334,7 (316–355) \| 401 | 320 \| 312,3 (297–331) \| 469 | 413 \| 405,3 (387–424) \| 444 |
+| `q`, four pages | 112 | 67 \| 64.0 (57–69) \| 84 | 71 \| 71.5 (66–76) \| 81 | 61 \| 63.4 (58–67) \| 88 | 81 \| 79.4 (76–83) \| 85 |
+| `q`, without f66r (200 draws) | 72 | 38 \| 34.2 (30–39) \| 41 | 41 \| 41.3 (36–47) \| 49 | 36 \| 38.7 (34–43) \| 48 | 46 \| 45.2 (42–51) \| 48 |
+| `ch`, four pages | 186 | 128 \| 130.9 (124–137) \| 149 | 94 \| 95.0 (91–99) \| 144 | 129 \| 128.8 (125–138) \| 151 | 130 \| 128.0 (123–132) \| 150 |
+| whole words, four pages (200 draws) | 988 | 489 \| 488.9 (474–505) \| 620 | 473 \| 457.4 (430–477) \| 543 | 437 \| 424.4 (406–444) \| 634 | 565 \| 550.6 (527–571) \| 597 |
+| whole words, without f66r (200 draws) | 736 | 361 \| 361.3 (342–377) \| 460 | 345 \| 334.7 (316–355) \| 401 | 320 \| 312.3 (297–331) \| 469 | 413 \| 405.3 (387–424) \| 444 |
 
-Další běhy (výpisy vedle): `q` se zapojením 2,2,2,0: 48 / 60 / 49 / 57 proti 51,6 / 56,5 / 48,5 / 57,0. Klíč první znak slova před, `q`: 57 / 31 / 55 / 46 proti 56,2 / 31,2 / 54,6 / 47,5; celá slova: 475 / 243 / 407 / 350 proti 477,8 / 255,2 / 399,6 / 353,7.
+Other runs (printouts alongside): `q` with the wiring 2,2,2,0: 48 / 60 / 49 / 57 against 51.6 / 56.5 / 48.5 / 57.0. The key the first sign of the previous word, `q`: 57 / 31 / 55 / 46 against 56.2 / 31.2 / 54.6 / 47.5; whole words: 475 / 243 / 407 / 350 against 477.8 / 255.2 / 399.6 / 353.7.
 
-Všechno leží uvnitř rozsahu rozdaných klíčů. U celých slov jsou prstence 2, 3 a 4 v horní části rozsahu (asi o 3 %); přes maximum 200 losů nejde žádný.
+Everything lies inside the range of the dealt keys. For whole words rings 2, 3 and 4 are in the upper part of the range (by about 3 %); none goes over the maximum of 200 draws.
 
-## Ukázka na slovech
+## A demonstration on words
 
-`q`, čtyři stránky, prstenec 4 (nejvíc napsaných). Před `q` končí slovo 80× na `y`, 14× na `l`, 6× na `n`, 4× na `r`, 3× na `d`, 3× na `m`, jednou na `o` a `s`.
+`q`, four pages, ring 4 (the most written). Before `q` the word ends 80× in `y`, 14× in `l`, 6× in `n`, 4× in `r`, 3× in `d`, 3× in `m`, once in `o` and `s`.
 
-- Klíč `y`: z 80 slov napíše 59. Značka na `y` ale napíše 82 ze všech 112 zbytků, tedy stejný podíl (74 % proti 73 %).
-- Klíč `l`: 11 ze 14; značka na `l` napíše 76 ze 112.
-- Ř. 5 f66r: `qokeeody` → `qokeody` → `qokeody` → `qokar` se klíčem `y` napíše na prstencích 1, 2 i 4. Totéž ale dělá `y` u většiny slov.
+- The key `y`: of 80 words it writes 59. But the mark on `y` writes 82 of all 112 rests, so the same share (74 % against 73 %).
+- The key `l`: 11 of 14; the mark on `l` writes 76 of 112.
+- L. 5 of f66r: `qokeeody` → `qokeody` → `qokeody` → `qokar` is written with the key `y` on rings 1, 2 and 4. But `y` does the same for most words.
 
-## Co to neříká
+## What this does not say
 
-- Síla je malá: klíčem je ze 71 % `y`, takže rozdané klíče jsou skoro tytéž jako pravé. Test by viděl jen silnou vazbu u ostatních klíčů (32 slov u `q`).
-- Zasazená kontrola neproběhla.
-- Zkoušen jeden tvar: značka jednoho prstence na znaku, slovo z nejvýš tří kusů při tom nastavení, rozvržení `12|3|4`. Klíč, který nastavuje jiný díl, klíč z otevřeného textu, klíč ze dvou znaků nebo jiné rozvržení to nezasahuje.
-- Rozvržení `12|3|4` je předpoklad solveru, ne jeho slovo; viz `../2026-11-11_layouts/`.
+- The power is small: the key is 71 % `y`, so the dealt keys are almost the same as the true ones. The test would see only a strong linkage at the other keys (32 words at `q`).
+- No planted check was run.
+- One shape was tried: a mark of one ring on a sign, a word of at most three pieces at that setting, the layout `12|3|4`. A key that sets another part, a key from the plaintext, a key from two signs or another layout it does not touch.
+- The layout `12|3|4` is an assumption of the solver, not its word; see `../2026-11-11_layouts/`.
 
-## Výpisy
+## Printouts
 
 - `autokey_q_last_four_pages_run.txt`, `autokey_q_last_without_f66r_run.txt`, `autokey_q_last_without_f66r_200_draws_run.txt`
 - `autokey_q_last_four_pages_wiring_2220_run.txt`, `autokey_q_first_four_pages_run.txt`

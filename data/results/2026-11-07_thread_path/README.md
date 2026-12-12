@@ -3,62 +3,62 @@
 ```toml
 jmeno = "thread_path"
 datum = 2026-11-07
-co = "Cesta niti: kolik po sobě jdoucích slov řádku složí jedna poloha kola (jeden úhel niti, jedno otočení vnitřního disku) a z kterých kusů; tvar „po vnějším prstenci k niti, skok dolů, po vnitřním od niti“ proti zrcadlu a ostatním dvoukusovým tvarům na všech slovech f66r a f58r"
-otazka = "Složí jedna poloha kola (nit, řez 12|34) několik sousedních slov řádku f66r a f58r? Je slovo nahoře od začátku položky k niti a dole od niti do konce položky (jedna cesta, nit = místo, kde se přeskakuje prstenec)? Složí ten tvar víc slov stránky než zrcadlo (nahoře od niti, dole k niti)?"
-mira = "žádná: pozorování. První výpis: běhy po sobě jdoucích slov, jejichž umístění (do 3 kusů, každé čtení kanonu) sdílejí jeden box úhel niti × psi disku, a řetěz s nejmenším počtem kusů. Druhý výpis: počet slov stránky, která složí dvoukusové umístění daného tvaru (pravidlo, zrcadlo, před+před, za+za), otočení disku volné na slovo a jedno otočení na odstavec (nejlepší pro každý tvar zvlášť)."
-nula = "žádná (pozorování); zrcadlový tvar týmž kódem na všech slovech stránky stojí místo nuly tvaru; přeházené kolo chybí"
-kontrola = "žádná; skládání kusů z kola testují testy box.wheel; ch a sh znaky kola (WheelSigns), lavice v kanonu"
+co = "The path of the thread: how many consecutive words of a line are composed by one position of the wheel (one angle of the thread, one turn of the inner disc) and from which pieces; the shape \"along the outer ring to the thread, a jump down, along the inner one from the thread\" against the mirror and the other two-piece shapes on all words of f66r and f58r"
+otazka = "Does one position of the wheel (thread, cut 12|34) compose several neighbouring words of a line of f66r and f58r? Is the word at the top from the start of the item to the thread and at the bottom from the thread to the end of the item (one path, thread = the place where the ring is skipped)? Does that shape compose more words of the page than the mirror (at the top from the thread, at the bottom to the thread)?"
+mira = "none: an observation. First printout: runs of consecutive words whose placements (up to 3 pieces, every reading of the canon) share one box thread angle × psi of the disc, and the chain with the fewest pieces. Second printout: the number of words of the page that a two-piece placement of the given shape composes (rule, mirror, before+before, after+after), the turn of the disc free per word and one turn per paragraph (the best for each shape separately)."
+nula = "none (an observation); the mirror shape by the same code on all words of the page stands in place of a null of the shape; the shuffled wheel is missing"
+kontrola = "none; the composition of pieces from the wheel is tested by the tests box.wheel; ch and sh signs of the wheel (WheelSigns), benches in the canon"
 skript = "scripts/analysis/kolo/thread_path.py"
 verdikt = "pozorování"
-vysledek = "f66r, odstavec 1, řádek 4: první čtyři slova `qokeeody qokeody qokeody qokar` složí jedna poloha kola, nit 224,6 až 231,4°, vnitřní disk otočený o −32,7 až −24,6°; slovo = nahoře `qok` (`qokar` k niti) + dole `eeody` (`oteeody` od niti), `qokeody` totéž s glyfem pod nití nechaným nahoře (společný box 1,1°), `qokar` celá položka; šesté slovo `qokeeody` táž poloha, `sheky` (celá položka prstence 4) ji přeruší. Týž tvar u dvoukusových umístění `okedy`, `okeody`, `qokaldy`, `shedy`; `psheody` do tří kusů nesloží. Jako pravidlo stránky ne: při otočení volném na slovo pravidlo f66r 126 z 287 (0,439), f58r 113 z 373 (0,303), zrcadlo 112 (0,390) a 130 (0,349), ostatní dvoukusové tvary 0,15 až 0,26; při jednom otočení na odstavec pravidlo 57 (0,199) a 54 (0,145), zrcadlo 45 (0,157) a 58 (0,155), hluboko pod 0,90; `ch` a `sh` jako znaky kola"
+vysledek = "f66r, paragraph 1, line 4: the first four words `qokeeody qokeody qokeody qokar` are composed by one position of the wheel, thread 224.6 to 231.4°, the inner disc turned by −32.7 to −24.6°; word = at the top `qok` (`qokar` to the thread) + at the bottom `eeody` (`oteeody` from the thread), `qokeody` the same with the glyph under the thread left at the top (common box 1.1°), `qokar` the whole item; the sixth word `qokeeody` the same position, `sheky` (the whole item of ring 4) interrupts it. The same shape at the two-piece placements `okedy`, `okeody`, `qokaldy`, `shedy`; `psheody` is not composed in up to three pieces. As a rule of the page no: with the turn free per word the rule f66r 126 of 287 (0.439), f58r 113 of 373 (0.303), the mirror 112 (0.390) and 130 (0.349), the other two-piece shapes 0.15 to 0.26; with one turn per paragraph the rule 57 (0.199) and 54 (0.145), the mirror 45 (0.157) and 58 (0.155), deep under 0.90; `ch` and `sh` as signs of the wheel"
 fakta = ["I290"]
 soubory = ["thread_path_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (Fable, agentka kola 2, 7. 11. 2026); přepočítáno 7. 11. s ch, sh jako znaky kola"
+vyplneno = "by hand (Fable, wheel agent 2, 7 Nov 2026); recomputed 7 Nov with ch, sh as signs of the wheel"
 ```
 
-**Co je vidět.** RemoteFox 7. 11.: „žádná druhá nit, to je sračka na použití a zamotá se ti to. jsou to kroky“; „co ti způsobí že uřízneš jednou levou část a podruhé pravou?“. Na f66r, odstavec 1, řádek 4 jeho čtení (`qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary`) složí první čtyři slova jedna poloha kola (řez 12|34, nit): nit 224,6 až 231,4° (znak řady `d` čtvrté čtvrtiny, 225 až 228°), vnitřní disk (prstence 3 + 4) otočený o −32,7 až −24,6° proti kresbě. Pod nití: prstenec 1 (pevný) `qokar`, nit prochází jeho `a`; prstenec 4 `oteeody`, nit prochází jeho prvním `e`; prstenec 3 začátek `aiin`. Slovo = nahoře od začátku položky k niti (`qok`) + dole od niti do konce položky (`eeody`) = `qokeeody`. `qokeody` = totéž, glyf pod nití (`e`) nechaný nahoře; společný box obou umístění je 1,1° (pětina kliku). `qokar` = celá položka. Jedna cesta: po vnějším prstenci k niti, skok dolů, po vnitřním prstenci od niti dál; nit je místo, kde se přeskakuje prstenec. Žvatlání (sousední slova o glyf jiná) v téhle poloze = glyf, kterým nit prochází, patří nahoru nebo dolů; žádná druhá nit, žádná změna znaku uprostřed. Páté slovo `sheky` je celá položka prstence 4 a chce jiné otočení (psi 228,8 až 243,8), šesté `qokeeody` je zase v téže poloze jako první čtyři.
+**What is seen.** RemoteFox 7 Nov: "no second thread, that's shit to use and it gets tangled. they are steps"; "what makes you cut off the left part once and the right one the other time?". On f66r, paragraph 1, line 4 of his reading (`qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary`) the first four words are composed by one position of the wheel (cut 12|34, thread): thread 224.6 to 231.4° (the row sign `d` of the fourth quadrant, 225 to 228°), the inner disc (rings 3 + 4) turned by −32.7 to −24.6° against the drawing. Under the thread: ring 1 (fixed) `qokar`, the thread passes through its `a`; ring 4 `oteeody`, the thread passes through its first `e`; ring 3 the start of `aiin`. Word = at the top from the start of the item to the thread (`qok`) + at the bottom from the thread to the end of the item (`eeody`) = `qokeeody`. `qokeody` = the same, the glyph under the thread (`e`) left at the top; the common box of both placements is 1.1° (a fifth of a click). `qokar` = the whole item. One path: along the outer ring to the thread, a jump down, along the inner ring from the thread onward; the thread is the place where the ring is skipped. Babble (neighbouring words different by a glyph) in this position = the glyph that the thread passes through belongs to the top or to the bottom; no second thread, no change of a sign in the middle. The fifth word `sheky` is the whole item of ring 4 and wants another turn (psi 228.8 to 243.8), the sixth `qokeeody` is again in the same position as the first four.
 
-Jediné `q` kola (`qokar`, 222,3 až 231,5°) leží nad místy `o l d r` čtvrté čtvrtiny; nit na nich dává slovo na `qo…`. Hypotéza k ověření: `qot-` ↔ nit na `l` (přes `o` z `qokar`, dole `ot…`), `qok-` ↔ `d` (přes `a`), `qoka-` ↔ `r`.
+The only `q` of the wheel (`qokar`, 222.3 to 231.5°) lies above the places `o l d r` of the fourth quadrant; the thread on them gives a word in `qo…`. A hypothesis to verify: `qot-` ↔ thread on `l` (through the `o` of `qokar`, at the bottom `ot…`), `qok-` ↔ `d` (through `a`), `qoka-` ↔ `r`.
 
-**Běhy slov z jedné polohy** (první výpis; nit = úhel niti, disk = otočení vnitřního disku proti kresbě; r1 až r4 = prstence, „před“ / „za“ = kus položky před nití / za nití, bez údaje = celá položka):
+**Runs of words from one position** (first printout; thread = the angle of the thread, disc = the turn of the inner disc against the drawing; r1 to r4 = rings, "before" / "after" = the piece of the item before the thread / after the thread, without a note the whole item):
 
-| řádek | slova | nit | disk | kusy |
+| line | words | thread | disc | pieces |
 |---|---|---|---|---|
-| f58r 0/4 | `otar otar` | volná | psi 270,2 až 292,4 | střed `otardaly` před (`otar`), 2× |
-| f58r 0/4 | `char ar` | 338,0 až 341,1° | +230,9 až +238,7° | `char` = r3 `chedaiin` před (`ch`) + r1 `ar` celá; `ar` = r1 `ar` celá |
-| f58r 0/4 | `al` | 176,6 až 180,7° | volný | r1 `dal` za (`al`) |
-| f58r 0/4 | `char ar` | 338,0 až 341,1° | +230,9 až +238,7° | jako slova 3 a 4 |
-| f58r 0/4 | `ary ytalar` | 338,0 až 341,1° | +69,0 až +73,4° | `ary` = r1 `ar` celá + r4 `oteeody` za (`y`); `ytalar` = r4 `oteeody` za (`y`) + r3 `otal` za (`tal`) + r1 `ar` celá |
-| f66r 0/4 | `qokeeody qokeody qokeody qokar` | 224,6 až 231,4° | −32,7 až −24,6° | r1 `qokar` před (`qok`) + r4 `oteeody` za (`eeody` / `eody`); `qokar` celá |
-| f66r 0/4 | `sheky` | volná | psi 228,8 až 243,8 | r4 `sheky` celá |
-| f66r 0/4 | `qokeeody` | 224,6 až 231,4° | −32,7 až −19,9° | r1 `qokar` před (`qok`) + r4 `oteeody` za (`eeody`) |
-| f66r 0/4 | `okedy` | 346,4 až 348,2° | +79,6 až +88,4° | r1 `okees` před (`oke`) + r4 `oteeody` za (`dy`) |
-| f66r 3/0 | `psheody` | – | – | do tří kusů žádné umístění (přeskočeno) |
-| f66r 3/0 | `cfhol` | 37,0 až 40,1° | −2,0 až +4,9° | r1 `f` + r3 `lkeeol` za (`eeol`) |
-| f66r 3/0 | `shofol` | 61,8 až 67,2° | −141,6 až −131,7° | r3 `sh` celá + r1 `ofol` celá |
-| f66r 3/0 | `okeody` | 234,8 až 239,1° | −25,1 až −17,0° | r1 `okal` před (`ok`) + r4 `oteeody` za (`eody`) |
-| f66r 3/0 | `qokaldy` | 224,2 až 226,2° | −96,0 až −90,8° | r1 `qokar` před (`qo`) + střed `arkaldy` za (`kaldy`) |
-| f66r 3/0 | `ytarody` | 184,2 až 187,1° | +42,7 až +51,4° | r3 `chety` za (`y`) + r2 `t` + r1 `karody` za (`arody`) |
-| f66r 3/0 | `shedy shedy dair` | 313,7 až 316,6° | −39,4 až −36,3° | `shedy` = r3 `shes` před (`she`) + r4 `d` + r1 `saly` za (`y`), 2×; `dair` = vně `dairal` před (`dair`) |
+| f58r 0/4 | `otar otar` | free | psi 270.2 to 292.4 | center `otardaly` before (`otar`), 2× |
+| f58r 0/4 | `char ar` | 338.0 to 341.1° | +230.9 to +238.7° | `char` = r3 `chedaiin` before (`ch`) + r1 `ar` whole; `ar` = r1 `ar` whole |
+| f58r 0/4 | `al` | 176.6 to 180.7° | free | r1 `dal` after (`al`) |
+| f58r 0/4 | `char ar` | 338.0 to 341.1° | +230.9 to +238.7° | as words 3 and 4 |
+| f58r 0/4 | `ary ytalar` | 338.0 to 341.1° | +69.0 to +73.4° | `ary` = r1 `ar` whole + r4 `oteeody` after (`y`); `ytalar` = r4 `oteeody` after (`y`) + r3 `otal` after (`tal`) + r1 `ar` whole |
+| f66r 0/4 | `qokeeody qokeody qokeody qokar` | 224.6 to 231.4° | −32.7 to −24.6° | r1 `qokar` before (`qok`) + r4 `oteeody` after (`eeody` / `eody`); `qokar` whole |
+| f66r 0/4 | `sheky` | free | psi 228.8 to 243.8 | r4 `sheky` whole |
+| f66r 0/4 | `qokeeody` | 224.6 to 231.4° | −32.7 to −19.9° | r1 `qokar` before (`qok`) + r4 `oteeody` after (`eeody`) |
+| f66r 0/4 | `okedy` | 346.4 to 348.2° | +79.6 to +88.4° | r1 `okees` before (`oke`) + r4 `oteeody` after (`dy`) |
+| f66r 3/0 | `psheody` | – | – | no placement in up to three pieces (skipped) |
+| f66r 3/0 | `cfhol` | 37.0 to 40.1° | −2.0 to +4.9° | r1 `f` + r3 `lkeeol` after (`eeol`) |
+| f66r 3/0 | `shofol` | 61.8 to 67.2° | −141.6 to −131.7° | r3 `sh` whole + r1 `ofol` whole |
+| f66r 3/0 | `okeody` | 234.8 to 239.1° | −25.1 to −17.0° | r1 `okal` before (`ok`) + r4 `oteeody` after (`eody`) |
+| f66r 3/0 | `qokaldy` | 224.2 to 226.2° | −96.0 to −90.8° | r1 `qokar` before (`qo`) + center `arkaldy` after (`kaldy`) |
+| f66r 3/0 | `ytarody` | 184.2 to 187.1° | +42.7 to +51.4° | r3 `chety` after (`y`) + r2 `t` + r1 `karody` after (`arody`) |
+| f66r 3/0 | `shedy shedy dair` | 313.7 to 316.6° | −39.4 to −36.3° | `shedy` = r3 `shes` before (`she`) + r4 `d` + r1 `saly` after (`y`), 2×; `dair` = outside `dairal` before (`dair`) |
 
-**Nula tvaru** (druhý výpis; všechna slova stránky v jeho čtení, dvoukusová umístění ze dvou různých prstenců, nit, řez 12|34; „otočení volné“ = disk se smí pro každé slovo otočit jinak, „jedno otočení“ = nejlepší jedno otočení na odstavec pro každý tvar zvlášť):
+**The null of the shape** (second printout; all words of the page in his reading, two-piece placements from two different rings, thread, cut 12|34; "turn free" = the disc may be turned differently for every word, "one turn" = the best single turn per paragraph for each shape separately):
 
-| stránka | tvar | otočení volné na slovo | jedno otočení na odstavec |
+| page | shape | turn free per word | one turn per paragraph |
 |---|---|---|---|
-| f66r (287 slov, 5 odstavců) | pravidlo (nahoře k niti + dole od niti) | 126 (0,439) | 57 (0,199) |
-| f66r | zrcadlo (nahoře od niti + dole k niti) | 112 (0,390) | 45 (0,157) |
-| f66r | před + před | 75 (0,261) | 27 (0,094) |
-| f66r | za + za | 53 (0,185) | 24 (0,084) |
-| f58r (373 slov, 3 odstavce) | pravidlo | 113 (0,303) | 54 (0,145) |
-| f58r | zrcadlo | 130 (0,349) | 58 (0,155) |
-| f58r | před + před | 56 (0,150) | 19 (0,051) |
-| f58r | za + za | 86 (0,231) | 38 (0,102) |
+| f66r (287 words, 5 paragraphs) | rule (at the top to the thread + at the bottom from the thread) | 126 (0.439) | 57 (0.199) |
+| f66r | mirror (at the top from the thread + at the bottom to the thread) | 112 (0.390) | 45 (0.157) |
+| f66r | before + before | 75 (0.261) | 27 (0.094) |
+| f66r | after + after | 53 (0.185) | 24 (0.084) |
+| f58r (373 words, 3 paragraphs) | rule | 113 (0.303) | 54 (0.145) |
+| f58r | mirror | 130 (0.349) | 58 (0.155) |
+| f58r | before + before | 56 (0.150) | 19 (0.051) |
+| f58r | after + after | 86 (0.231) | 38 (0.102) |
 
-Jen pravidlem (zrcadlo nesloží) 47 slov f66r / 42 f58r, jen zrcadlem 33 / 59 (týmž kódem, mimo tenhle výpis). Slova na `q` jdou všechna jen pravidlem (24 ze 47 na f66r, 16 ze 42 na f58r), ale to je triviální: `q` stojí jen na začátku `qokar` na vnějším prstenci.
+Only by the rule (the mirror does not compose) 47 words of f66r / 42 of f58r, only by the mirror 33 / 59 (by the same code, outside this printout). The words in `q` all go only by the rule (24 of 47 on f66r, 16 of 42 on f58r), but that is trivial: `q` stands only at the start of `qokar` on the outer ring.
 
-**Závěr.** Na jednom řádku f66r je cesta niti vidět, s `ch` a `sh` jako znaky kola beze změny (první čtyři slova a šesté v téže poloze, týmiž kusy); jako pravidlo celé stránky ne: zrcadlo pořád skládá stejně jako pravidlo, na f66r o málo méně (0,390 proti 0,439 při otočení volném na slovo, 0,157 proti 0,199 při jednom otočení na odstavec), na f58r o málo víc (0,349 proti 0,303, 0,155 proti 0,145), a pokrytí 0,145 až 0,199 při jednom otočení na odstavec je hluboko pod hranicí 0,90. Proti čtení `ch` = `ee` klesla všechna pokrytí o 0,01 až 0,09 (nejvíc za + za), pořadí pravidla a zrcadla na obou stránkách zůstalo.
+**Conclusion.** On one line of f66r the path of the thread is seen, with `ch` and `sh` as signs of the wheel unchanged (the first four words and the sixth in the same position, by the same pieces); as a rule of the whole page no: the mirror still composes the same as the rule, on f66r slightly less (0.390 against 0.439 with the turn free per word, 0.157 against 0.199 with one turn per paragraph), on f58r slightly more (0.349 against 0.303, 0.155 against 0.145), and the coverage 0.145 to 0.199 with one turn per paragraph is deep below the limit 0.90. Against the reading `ch` = `ee` all coverages fell by 0.01 to 0.09 (most for after + after), the order of the rule and the mirror stayed on both pages.
 
-**Meze.** Bez nuly přeházeným kolem; zrcadlo týmž kódem stojí místo nuly tvaru. `ch` a `sh` jsou znaky kola na obou stranách, v položkách i ve slovech, nikdy `ee` ani lavice (abeceda WheelSigns ve skriptu, RemoteFox 1. 11. a 7. 11.), lavice s vysokým znakem zůstávají v kanonu (`tee` / `ete` / `eet`). První výpis ukazuje jen řetěz s nejmenším počtem kusů ve společném boxu, ne všechna umístění slova; `ary` (f58r) tam stojí jako celá položka + za, `ytarody` (f66r) jako za + za, `shedy` (f66r 3/0) třemi kusy kvůli společné poloze s `dair`, přestože dvoukusové umístění tvaru pravidla má (`she` z `sher` + `dy` z `oteeody`). Tři řádky, slova zapsaná ve skriptu z jeho čtení (f58r 0/4, f66r 0/4, f66r 3/0): f66r 3/0 celý, f66r 0/4 bez posledního slova `kodary`, f58r 0/4 jen prostředek řádku (bez `qor dchairam` na začátku a `cham` na konci). Řetěz se po 400 kandidátech ořezává.
+**Limits.** Without a null by a shuffled wheel; the mirror by the same code stands in place of a null of the shape. `ch` and `sh` are signs of the wheel on both sides, in items and in words, never `ee` or a bench (the alphabet WheelSigns in the script, RemoteFox 1 Nov and 7 Nov), benches with a gallows stay in the canon (`tee` / `ete` / `eet`). The first printout shows only the chain with the fewest pieces in the common box, not all placements of a word; `ary` (f58r) stands there as a whole item + after, `ytarody` (f66r) as after + after, `shedy` (f66r 3/0) by three pieces because of the common position with `dair`, although it has a two-piece placement of the shape of the rule (`she` from `sher` + `dy` from `oteeody`). Three lines, words written in the script from his reading (f58r 0/4, f66r 0/4, f66r 3/0): f66r 3/0 whole, f66r 0/4 without the last word `kodary`, f58r 0/4 only the middle of the line (without `qor dchairam` at the start and `cham` at the end). The chain is trimmed after 400 candidates.
 
-**Soubory.** `thread_path_run.txt` (oba výpisy). Skript `scripts/analysis/kolo/thread_path.py`.
+**Files.** `thread_path_run.txt` (both printouts). Script `scripts/analysis/kolo/thread_path.py`.

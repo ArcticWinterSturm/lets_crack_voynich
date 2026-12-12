@@ -1,58 +1,58 @@
-# Dvě značky jako nože, bez niti (10. 11. 2026)
+# Two marks as knives, without a thread (10 Nov 2026)
 
 ```toml
 jmeno = "knife_sieve"
 datum = 2026-11-10
-co = "Program o dvou částech bez niti: značka na jednom disku řeže položku prstence na jiném disku, slovo = kus první části + kus druhé při jednom otočení vnitřního disku; tytéž dvě části pro každé slovo. Kolo o dvou discích (`1|234`, `12|34`, `123|4`), značky = 36 zvláštních znaků a zobáčků (`v`, `x`, 169v, 170, 171, 171', 172), znak pod značkou před ni / za ni / vynechat."
-otazka = "Napíše nějaká dvojice značek kola slova stránek, slovo za slovem, a dělají to zvláštní znaky lépe než značky stojící kdekoli?"
-mira = "Na program počet slov (tokenů), která napíše při nějakém otočení (mřížka 0,05°, otočení volné pro každé slovo); nejlepší program pak řádek po řádku přesnými oblouky: nejdelší řada v řádku, kolik sousedních napsaných slov sdílí otočení"
-nula = "Týž kód, každá značka posunutá na úhel losovaný rovnoměrně na svém prstenci (20 losů na rozložení a pravidlo); nejlepší program skutečných značek vedle nejlepšího programu každého losu"
-kontrola = "Bez plantu: síto je proti přesným obloukům `box.wheel.knife.writes` (test `tests/analysis/test_knife_sieve.py`), nůž proti jádru řezu (`tests/box/wheel/test_knife.py`)"
-skript = "scripts/analysis/kolo/knife_sieve.py sieve, modul scripts/box/wheel/knife.py"
+co = "A program of two parts without a thread: a mark on one disc cuts an item of a ring on another disc, word = a piece of the first part + a piece of the second at one turn of the inner disc; the same two parts for every word. A wheel of two discs (`1|234`, `12|34`, `123|4`), marks = 36 special signs and beaks (`v`, `x`, 169v, 170, 171, 171', 172), the sign under the mark before it / after it / omit."
+otazka = "Does any pair of marks of the wheel write the words of the pages, word by word, and do special signs do it better than marks standing anywhere?"
+mira = "Per program the number of words (tokens) that it writes at some turn (a grid of 0.05°, the turn free for every word); then the best program line by line by exact arcs: the longest run in a line, how many neighbouring written words share the turn"
+nula = "The same code, every mark shifted to an angle drawn uniformly on its ring (20 draws per layout and rule); the best program of the real marks next to the best program of each draw"
+kontrola = "Without a plant: the sieve is against the exact arcs `box.wheel.knife.writes` (test `tests/analysis/test_knife_sieve.py`), the knife against the core of the cut (`tests/box/wheel/test_knife.py`)"
+skript = "scripts/analysis/kolo/knife_sieve.py sieve, module scripts/box/wheel/knife.py"
 commit = "dcd3a813"
 verdikt = "ne"
-vysledek = "Nejlepší dvojice zvláštních znaků napíše 90 až 114 z 1 135 slov (f66r, f58r, f49v, f85r1), nejlepší dvojice značek na náhodných úhlech 77 až 116 (mediány 88 až 113); v žádném z devíti běhů skutečné značky náhodné nepřevyšují. S kusy o dvou a více znacích 43 až 52 proti 37 až 52. Nejdelší řada v řádku 3 až 4 slova, sousední napsaná slova sdílejí otočení ve 2 z 10."
+vysledek = "The best pair of special signs writes 90 to 114 of 1,135 words (f66r, f58r, f49v, f85r1), the best pair of marks at random angles 77 to 116 (medians 88 to 113); in none of the nine runs do the real marks exceed the random ones. With pieces of two or more signs 43 to 52 against 37 to 52. The longest run in a line 3 to 4 words, neighbouring written words share the turn in 2 of 10."
 fakta = ["I301"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 10. 11. 2026)"
+vyplneno = "by hand (wheel agent, 10 Nov 2026)"
 ```
 
-## Co se zkoušelo
+## What was tried
 
-RemoteFox 10. 11. 2026: „mozna zadna nit neni … mozna jak rotujes tak mas na necem zobacek a uriznes nejakou cast podle toho kde je zobacek?“; „to nemusi byt zobacek. treba je to pismeno co oznacujeme jako "x", nebo 169v; zadani neni jestli tam sedi zobacek, ale jestli tam sedi neco“; „no tak to zkus na vic radcich“.
+RemoteFox 10 Nov 2026: "maybe there is no thread … maybe as you rotate you have a beak on something and you cut off some part according to where the beak is?"; "it doesn't have to be a beak. maybe it's the letter that we mark as "x", or 169v; the assignment is not whether a beak sits there, but whether something sits there"; "well then try it on more lines".
 
-Nejtužší podoba toho nápadu: dvě pevné značky, každá řeže jeden pevný prstenec a bere pevný druh kusu (celou položku, kus před značkou, kus za ní), a mezi slovy se smí jen otočit jeden disk. Odkud to vzešlo: na ř. 5 f66r položí zobáček `vo` prstence 3 na `a` v `qokar` nulový zobáček `v` prstence 1 na `t e e` v `oteeody`, takže `qok` + `eeody` / `eody` vyjde z jednoho otočení o necelé 3° (`tests/box/wheel/test_knife.py`).
+The most rigid form of that idea: two fixed marks, each cuts one fixed ring and takes a fixed kind of piece (the whole item, the piece before the mark, the piece after it), and between words only one disc may turn. Where it came from: on l. 5 of f66r the beak `vo` of ring 3 laid on the `a` in `qokar` the null beak `v` of ring 1 on `t e e` in `oteeody`, so `qok` + `eeody` / `eody` comes out from one turn by less than 3° (`tests/box/wheel/test_knife.py`).
 
-## Co vyšlo
+## What came out
 
-Stránky v jeho čtení, 1 135 slov ve 134 řádcích. Sloupec „nula“ je nejlepší program losu značek na náhodných úhlech (nejmenší až největší, medián); „losů ≥“ je, kolik z 20 losů dosáhlo na nejlepší program skutečných značek.
+Pages in his reading, 1,135 words in 134 lines. The column "null" is the best program of a draw of marks at random angles (smallest to largest, median); "draws ≥" is how many of the 20 draws reached the best program of the real marks.
 
-| disky | znak pod značkou | programů | nejlepší skutečný | nula | losů ≥ |
+| discs | the sign under the mark | programs | best real | null | draws ≥ |
 |---|---|---|---|---|---|
-| `1\|234` | před | 15 876 | 103 | 102 až 116, 108 | 19 |
-| `1\|234` | za | 15 876 | 113 | 101 až 113, 109 | 5 |
-| `1\|234` | vynechat | 15 876 | 112 | 105 až 112, 112 | 14 |
-| `12\|34` | před | 46 656 | 106 | 95 až 116, 113 | 17 |
-| `12\|34` | za | 46 656 | 114 | 99 až 114, 112 | 2 |
-| `12\|34` | vynechat | 46 656 | 103 | 98 až 112, 109 | 18 |
-| `123\|4` | před | 19 044 | 90 | 80 až 107, 93 | 14 |
-| `123\|4` | za | 19 044 | 101 | 81 až 101, 88 | 1 |
-| `123\|4` | vynechat | 19 044 | 98 | 77 až 112, 93 | 3 |
+| `1\|234` | before | 15,876 | 103 | 102 to 116, 108 | 19 |
+| `1\|234` | after | 15,876 | 113 | 101 to 113, 109 | 5 |
+| `1\|234` | omit | 15,876 | 112 | 105 to 112, 112 | 14 |
+| `12\|34` | before | 46,656 | 106 | 95 to 116, 113 | 17 |
+| `12\|34` | after | 46,656 | 114 | 99 to 114, 112 | 2 |
+| `12\|34` | omit | 46,656 | 103 | 98 to 112, 109 | 18 |
+| `123\|4` | before | 19,044 | 90 | 80 to 107, 93 | 14 |
+| `123\|4` | after | 19,044 | 101 | 81 to 101, 88 | 1 |
+| `123\|4` | omit | 19,044 | 98 | 77 to 112, 93 | 3 |
 
-Dva běhy, kde skutečné značky stojí na horním okraji nuly (`123|4` za, `12|34` za), jsou při devíti bězích to, co dá náhoda. S kusy o dvou a více znacích (`sieve_four_pages_min2_run.txt`) je strop 43 až 52 slov a nula ho dosáhne skoro vždy; 47 z toho jsou slova, která jsou celou položkou prstence 3 (program „kus před + kus za touž značkou“ je celá položka, na značce nezáleží).
+Two runs where the real marks stand at the upper edge of the null (`123|4` after, `12|34` after) are, with nine runs, what chance gives. With pieces of two or more signs (`sieve_four_pages_min2_run.txt`) the ceiling is 43 to 52 words and the null reaches it almost always; 47 of that are words that are a whole item of ring 3 (the program "a piece before + a piece after the same mark" is a whole item, the mark does not matter).
 
-Co programy píšou, jsou hlavně častá krátká slova (`shedy`, `dar`, `daiin`, `ol`, `qoky`), pokaždé ze stejného místa. Řada v řádku nepřesáhne 4 slova.
+What the programs write are mainly frequent short words (`shedy`, `dar`, `daiin`, `ol`, `qoky`), each time from the same place. A run in a line does not exceed 4 words.
 
-## Co to říká a co ne
+## What this says and what not
 
-- **Říká:** dvě pevné značky s jedním otočným diskem text nenapíšou a zvláštní znaky v té roli nejsou lepší než značka kdekoli. Je to další tuhý tvar, stejná zeď jako jedna nit na slovo.
-- **Neříká nic o třech discích.** RemoteFox 10. 11.: „s dvema diskama to das asi jen tezko, ta ilustrace dole na 66 naznacuje ze disky jsou 3; jeden staticky, a dva na tom“. Tři díly mají dvě volná otočení; `box.wheel.knife.turns` je zatím neřeší.
-- **Neříká nic o značce, která se mění podle stavu** (jiný nůž podle toho, co leží jinde), ani o slově ze tří kusů nebo z jednoho.
-- Počet s volným otočením na každé slovo je nutná podmínka, ne čtení; proto je vedle něj řada v řádku a sdílené otočení.
+- **It says:** two fixed marks with one turning disc do not write the text and special signs in that role are not better than a mark anywhere. It is another rigid shape, the same wall as one thread per word.
+- **It says nothing about three discs.** RemoteFox 10 Nov: "with two discs you'll hardly pull it off, the illustration at the bottom of 66 suggests that the discs are 3; one static, and two on it". Three parts have two free turns; `box.wheel.knife.turns` does not solve them yet.
+- **It says nothing about a mark that changes by a state** (another knife according to what lies elsewhere), nor about a word of three pieces or of one.
+- The count with a free turn for every word is a necessary condition, not a reading; hence next to it the run in a line and the shared turn.
 
-## Soubory
+## Files
 
-- `sieve_four_pages_run.txt`: všech devět běhů, kusy od jednoho znaku, nejlepší program každého běhu čtený řádek po řádku.
-- `sieve_four_pages_min2_run.txt`: totéž s kusy od dvou znaků.
+- `sieve_four_pages_run.txt`: all nine runs, pieces from one sign, the best program of each run read line by line.
+- `sieve_four_pages_min2_run.txt`: the same with pieces from two signs.
 
-Spuštění (z `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/knife_sieve.py sieve --pages f66r,f58r,f49v,f85r1 --read 1`
+Run (from `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/knife_sieve.py sieve --pages f66r,f58r,f49v,f85r1 --read 1`

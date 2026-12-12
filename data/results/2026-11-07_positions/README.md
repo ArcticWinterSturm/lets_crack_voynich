@@ -3,117 +3,117 @@
 ```toml
 jmeno = "positions"
 datum = 2026-11-07
-co = "Krok 2 loupání posledního kroku (položka 10 vlákna kola, plán šesti kroků; RemoteFox 7. 11.: „matchujeme ciphertext na mista kola a hledame v tom pattern“, „nepůjde jednou o 32° a podruhé o 84°. půjde po čtvrtkách a půlkách, nebo po znacích nadtím a podtím“). Úsek (f58r po odstavcích, f66r po řádcích i po odstavcích) čtený najednou VM2, výstup posloupnost poloh. Napřed volné čtení s polohou jako volbou na písmeno; kontrola neprošla. Pak pravidlo dané čtenáři jako program: posun O (písmeno x na místě (x + O) mod 68 řady) drží k slov a pak krokuje. Rodiny zvlášť: R1 jeden blok (prstenec a řez, mezi nimi blok I290: jedna nit, r1 po nit + r4 od niti), R2 bloky na kus pravidlem (`word`, `section`, dvojice I290 `first_rest`), R3 kus mezi nitěmi. VM2 rozšířená o čtenáře knih s víc prstenci a o pravidla posunu, střed kola jako výstup."
-otazka = "Bere písař místa kola podle pravidla, které drží přes odstavec, kroky v lidských jednotkách (týž znak, sousední znak, čtvrtina, půlka) a které rozdané kolo ani zamíchaná slova nedají? Nebo jak se zrovna hodilo?"
-mira = "Volné čtení: statistiky poloh (a) sdílená poloha sousedních slov, (b) entropie kroků v lidských jednotkách, (c) stálost bodu, čtvrtiny a bloku, (d) pokrytí, čtení na slovo, remízy (losem). Pravidla: 46 pravidel (k = 1–8 nebo řádek × krok +1, −1, +17, −17, +34, a statické), pokrytí bez výplně s nejlepším startem na úsek (`Coverage.written` nad tabulkami posunu; VM čte totéž, test), nejlepší (konfigurace, pravidlo) rodiny; pak VM pod pravidlem: čtení na slovo a remízy proti volnému čtení téže konfigurace; hladově druhé pravidlo nad zbytkem; nepokrytá slova po třídách a rozkladech obálky."
-nula = "rozdané kolo (`angle_rings.dealt`: položky prstenců 1, 3, 4 rozdané mezi oblouky; střed a řada stojí) se stejnou rodinou pravidel a týmž výběrem nastavení, 20 losů, u nejlepšího pravidla rodiny 50 (f66r po odstavcích u R3 20); slova zamíchaná uvnitř úseku (pravidlo závisí na pořadí), 20 losů, hladově 50. Pravidlo platí jen nad oběma nulami a nad statickým pravidlem téže konfigurace."
-kontrola = "volné čtení: planty tvaru f58r (latina, 4 % slov s lokální chybou, bez výplně) `held` (čtvrtina, bod a blok drží 4 slova, pak čtvrtina dál) a `random` se přečtou stejně, neprošlo (remíza rozhodne 52–81 % poloh, 249–266 z 273 nastavení napíše celý odstavec plantu). Pravidla: plant `held` = pravidlo k = 4, +17; pravé pravidlo první ve své konfiguraci a nad oběma nulami v R1, R2, R3; plant `random` nad zamíchanými slovy v žádné rodině; VM pod pravidlem přečte přesně tolik slov, kolik spočítá prohledání (test, 4 konfigurace × 3 pravidla)"
-skript = "scripts/bruteforcers/short_programs/positions.py (`control`, `demo`, `rules-control`, `rules`, `rules-greedy`, `rules-uncovered`, `rules-read`, `rules-demo`, `i290`); čtenáři VM2 reading.py (`blocks_reader`, `offset_reader`, `Coverage.written`), spans.py (`ring_copies_reader`, `offset_span_reader`); střed kola box/wheel/angle_rings.py (`centre`), steps.py (`Wheel(centre=True)`, `thread0`, `ray0`)"
+co = "Step 2 of peeling the last step (item 10 of the thread of the wheel, a plan of six steps; RemoteFox 7 Nov: \"we match the ciphertext to the places of the wheel and look for a pattern in it\", \"it won't go once by 32° and the next time by 84°. it will go by quarters and halves, or by the signs above and below it\"). A section (f58r by paragraphs, f66r by lines and by paragraphs) read at once by VM2, the output a sequence of positions. First a free reading with the position as a choice per letter; the check failed. Then a rule given to the reader as a program: a shift O (a letter x at the place (x + O) mod 68 of the row) holds for k words and then steps. Families separately: R1 one block (a ring and a cut, between them the block I290: one thread, r1 up to the thread + r4 from the thread), R2 blocks per piece by a rule (`word`, `section`, the pair I290 `first_rest`), R3 a piece between the threads. VM2 extended by a reader of books with more rings and by rules of the shift, the center of the wheel as an output."
+otazka = "Does the scribe take the places of the wheel by a rule that holds across a paragraph, with steps in human units (the same sign, a neighbouring sign, a quadrant, a half) and that a dealt wheel and shuffled words do not give? Or as it happened to suit?"
+mira = "Free reading: statistics of positions (a) the shared position of neighbouring words, (b) the entropy of steps in human units, (c) the stability of a point, a quadrant and a block, (d) coverage, readings per word, ties (by draw). Rules: 46 rules (k = 1–8 or line × step +1, −1, +17, −17, +34, and static), coverage without filler with the best start per section (`Coverage.written` over the tables of the shift; the VM reads the same, test), the best (configuration, rule) of a family; then the VM under a rule: readings per word and ties against the free reading of the same configuration; greedily a second rule over the remainder; the uncovered words by classes and decompositions of the envelope."
+nula = "a dealt wheel (`angle_rings.dealt`: the items of rings 1, 3, 4 dealt among the arcs; the center and the row stand) with the same family of rules and the same choice of settings, 20 draws, 50 for the best rule of a family (f66r by paragraphs at R3 20); words shuffled inside the section (the rule depends on the order), 20 draws, greedily 50. A rule holds only above both nulls and above the static rule of the same configuration."
+kontrola = "free reading: plants of the shape of f58r (Latin, 4 % of words with a local error, without filler) `held` (the quadrant, the point and the block hold for 4 words, then the quadrant on) and `random` are read the same, failed (a tie decides 52–81 % of the positions, 249–266 of 273 settings write the whole paragraph of the plant). Rules: the plant `held` = the rule k = 4, +17; the true rule first in its configuration and above both nulls in R1, R2, R3; the plant `random` above the shuffled words in no family; the VM under a rule reads exactly as many words as the search counts (test, 4 configurations × 3 rules)"
+skript = "scripts/bruteforcers/short_programs/positions.py (`control`, `demo`, `rules-control`, `rules`, `rules-greedy`, `rules-uncovered`, `rules-read`, `rules-demo`, `i290`); readers of VM2 reading.py (`blocks_reader`, `offset_reader`, `Coverage.written`), spans.py (`ring_copies_reader`, `offset_span_reader`); the center of the wheel box/wheel/angle_rings.py (`centre`), steps.py (`Wheel(centre=True)`, `thread0`, `ray0`)"
 commit = "279e820a"
 verdikt = "ne"
-vysledek = "Krokující pravidlo posunu (±1, ±17, +34 po k slovech nebo po řádku) nepřekoná na f58r ani f66r statické pravidlo nad oběma nulami v žádné ze tří rodin; nejlepší je všude statické (jeden posun a bod na úsek), pokrytí 0,12–0,41, a i to je nad rozdaným kolem jen u kusu mezi nitěmi na f58r (0,169 proti max 0,161, p 0,02). Pod pravidlem čtenář čte jednoznačně (dvojice I290 na f66r: medián 1 čtení na slovo, 51 % jediné, proti 288 a 0 % volně), ale napíše jen 0,1–0,4 slov; nepokrytá je táž třída jako v 10a (`qo-`, `ch-`/`sh-`, lavice, dlouhá slova)."
+vysledek = "A stepping rule of the shift (±1, ±17, +34 after k words or after a line) does not beat on f58r or f66r the static rule above both nulls in any of the three families; the best is everywhere the static one (one shift and point per section), coverage 0.12–0.41, and even that is above the dealt wheel only for the piece between the threads on f58r (0.169 against max 0.161, p 0.02). Under a rule the reader reads unambiguously (the pair I290 on f66r: median 1 reading per word, 51 % a single one, against 288 and 0 % freely), but it writes only 0.1–0.4 of the words; the uncovered are the same class as in 10a (`qo-`, `ch-`/`sh-`, benches, long words)."
 fakta = ["I292"]
 soubory = ["control_run.txt", "demo_run.txt", "rules_control_R1R2_run.txt", "rules_control_R3_run.txt", "rules_f58r_paragraph_R1.txt", "rules_f58r_paragraph_R2.txt", "rules_f58r_paragraph_R3.txt", "rules_f66r_line_R1.txt", "rules_f66r_line_R2.txt", "rules_f66r_line_R3.txt", "rules_f66r_paragraph_R1.txt", "rules_f66r_paragraph_R2.txt", "rules_f66r_paragraph_R3.txt", "greedy_f58r_paragraph_R1.txt", "greedy_f58r_paragraph_R2.txt", "greedy_f58r_paragraph_R3.txt", "greedy_f66r_line_R1.txt", "greedy_f66r_line_R2.txt", "greedy_f66r_line_R3.txt", "greedy_f66r_paragraph_R1.txt", "greedy_f66r_paragraph_R2.txt", "greedy_f66r_paragraph_R3.txt", "uncovered_f58r_paragraph_R1.txt", "uncovered_f58r_paragraph_R2.txt", "uncovered_f66r_line_R1.txt", "uncovered_f66r_line_R2.txt", "uncovered_f66r_paragraph_R1.txt", "uncovered_f66r_paragraph_R2.txt", "read_f58r_paragraph_R2.txt", "read_f66r_line_R2.txt", "read_f66r_paragraph_R2.txt", "read_f66r_line_pair.txt", "read_f58r_paragraph_pair.txt", "rules_demo_pair.txt", "rules_demo_R2.txt", "i290_run.txt", "positions_rules.jsonl"]
 data_v_gitu = true
 ```
 
-**Operace.** Písař položí nit písmene x na místo (x + O) mod 68 řady: O = 17q je kopie q (týž znak v jiné čtvrtině), O + 1 je sousední znak. Bod niti ve znaku (začátek, střed, konec) drží úsek. O drží k slov (nebo řádek) a pak se posune o krok. Statické pravidlo O nemění. Kus písmene bere blok (prstenec a řez) podle rodiny:
-- R1 jeden blok: nit na r1, r3, r4 nebo oblouk středu s výstupem celá položka, po nit nebo od niti; paprsek středu celý; blok I290 = r1 po nit + r4 od niti jako jeden kus.
-- R2 blok na kus pravidlem: 13 bloků R1 jeden na slovo nebo na odstavec; dvojice I290 `first_rest` (první kus slova r1 před nití, zbytek r4 od niti).
-- R3 kus mezi nití písmene a nití dalšího, jeden prstenec nebo prstenec na slovo či odstavec.
+**Operation.** The scribe lays the thread of the letter x at the place (x + O) mod 68 of the row: O = 17q is a copy q (the same sign in another quadrant), O + 1 is a neighbouring sign. The point of the thread in the sign (start, middle, end) holds for the section. O holds for k words (or lines) and then moves by a step. The static rule does not change O. The piece of a letter is taken by a block (a ring and a cut) according to the family:
+- R1 one block: a thread on r1, r3, r4 or an arc of the center with the output the whole item, up to the thread or from the thread; the ray of the center whole; block I290 = r1 up to the thread + r4 from the thread as one piece.
+- R2 a block per piece by a rule: 13 blocks R1 one per word or per paragraph; the pair I290 `first_rest` (the first piece of the word r1 before the thread, the rest r4 from the thread).
+- R3 a piece between the thread of the letter and the thread of the next, one ring or a ring per word or paragraph.
 
-Ve VM2 jsou nastavení a bod díry, krok díra, okamžik kroku vstup WORD0, posun stav.
+In VM2 the setting and the point are holes, the step is a hole, the moment of the step is the input WORD0, the shift is the state.
 
-**Kontrola volného čtení (neprošla).** Volba čtvrtiny a bodu na písmeno (`any` × 3 body, 12 kopií). Plant f58r `held` / `random`, (a) sdílená poloha přečteno proti nule rozdaného kola (5 losů):
+**Check of the free reading (failed).** The choice of the quadrant and the point per letter (`any` × 3 points, 12 copies). Plant f58r `held` / `random`, (a) the shared position read against the null of the dealt wheel (5 draws):
 
-| rodina | pravda held / random | přečteno held / random | rozdané kolo held / random | remízy |
+| family | truth held / random | read held / random | dealt wheel held / random | ties |
 |---|---|---|---|---|
-| R1 r4 celá položka | 0,205 / 0,054 | 0,24 / 0,164 | 0,277 / 0,164 | 0,81 / 0,77 |
-| R3 r1/3/4 po slovech, mód kroku mezi slovy | 0,703 / 0,07 | 0,148 / 0,085 | 0,078 / 0,07 (p 0,167) | 0,63 / 0,60 |
-| NEG r4 `sign` | 0,459 / 0,184 | 0,581 / 0,527 | 0,616 / 0,595 | 0,76 / 0,80 |
+| R1 r4 whole item | 0.205 / 0.054 | 0.24 / 0.164 | 0.277 / 0.164 | 0.81 / 0.77 |
+| R3 r1/3/4 by words, step mode between words | 0.703 / 0.07 | 0.148 / 0.085 | 0.078 / 0.07 (p 0.167) | 0.63 / 0.60 |
+| NEG r4 `sign` | 0.459 / 0.184 | 0.581 / 0.527 | 0.616 / 0.595 | 0.76 / 0.80 |
 
-Rozdané kolo přečte plant R1 a NEG stejně dobře jako skutečné (pokrytí 0,995 / 0,995 a 1,0 / 1,0). Polohy volného čtení proto o písaři nic neříkají a rukopis se jimi neměřil.
+The dealt wheel reads the plant R1 and NEG as well as the real one (coverage 0.995 / 0.995 and 1.0 / 1.0). The positions of the free reading therefore say nothing about the scribe and the manuscript was not measured by them.
 
-**Kontrola pravidel (prošla).** Plant f58r, pokrytí pravého pravidla (k = 4, +17), max rozdaného kola / max zamíchaných slov (20 losů, p 0,048):
+**Check of the rules (passed).** Plant f58r, the coverage of the true rule (k = 4, +17), max of the dealt wheel / max of the shuffled words (20 draws, p 0.048):
 
-| rodina, konfigurace plantu | held | pořadí v konfiguraci / rodině | nula | random: nejlepší pravidlo |
+| family, configuration of the plant | held | rank in the configuration / family | null | random: the best rule |
 |---|---|---|---|---|
-| R1 blok I290 | 0,322 (statické 0,217) | 1 / 1 | 0,268 / 0,225 | statické 0,201, p 0,24 / 1,0 |
-| R2 dvojice I290 | 0,44 (statické 0,271) | 1 / 2 (první 13 bloků po slovech, týž krok, 0,464) | 0,397 / 0,349 | k = 2, +34 0,252, p 0,33 / 0,14 |
-| R3 po slovech | 0,877 (statické 0,544) | 1 / 2 (první r4, týž krok, 0,89) | 0,536 / 0,566 | k = 1, −17 0,496, p 0,048 / 1,0 |
+| R1 block I290 | 0.322 (static 0.217) | 1 / 1 | 0.268 / 0.225 | static 0.201, p 0.24 / 1.0 |
+| R2 pair I290 | 0.44 (static 0.271) | 1 / 2 (first 13 blocks by words, the same step, 0.464) | 0.397 / 0.349 | k = 2, +34 0.252, p 0.33 / 0.14 |
+| R3 by words | 0.877 (static 0.544) | 1 / 2 (first r4, the same step, 0.89) | 0.536 / 0.566 | k = 1, −17 0.496, p 0.048 / 1.0 |
 
-Plant `random` R3 je nad rozdaným kolem, protože je psaný skutečným kolem. Rozdané kolo tak měří shodu textu s kolem a pravidlo měří zamíchaná slova.
+The plant `random` R3 is above the dealt wheel, because it is written by the real wheel. The dealt wheel thus measures the agreement of the text with the wheel and the rule measures the shuffled words.
 
-**Rukopis, nejlepší pravidlo rodiny.** Rozdané kolo i zamíchaná slova po 50 losech, f66r po odstavcích u R3 po 20:
+**Manuscript, the best rule of a family.** The dealt wheel and the shuffled words after 50 draws, f66r by paragraphs at R3 after 20:
 
-| text | rodina | nejlepší | pokrytí | statické | rozdané kolo p (max) | zamíchaná p |
+| text | family | best | coverage | static | dealt wheel p (max) | shuffled p |
 |---|---|---|---|---|---|---|
-| f58r | R1 | statické | 0,271 | 0,271 | 0,18 (0,327) | 1,0 |
-| f58r | R2 | statické | 0,346 | 0,346 | 0,24 (0,416) | 1,0 |
-| f58r | R3 | statické | 0,169 | 0,169 | 0,02 (0,161) | 1,0 |
-| f66r po řádku | R1 | statické | 0,247 | 0,247 | 0,59 (0,331) | 1,0 |
-| f66r po řádku | R2 | k = 6, +34 | 0,411 | 0,404 | 0,33 (0,463) | 0,69 |
-| f66r po řádku | R3 | k = 1, −17 | 0,150 | 0,139 | 0,078 (0,153) | 0,63 |
-| f66r po odstavcích | R1 | statické | 0,181 | 0,181 | 0,69 (0,279) | 1,0 |
-| f66r po odstavcích | R2 | statické | 0,282 | 0,282 | 0,59 (0,408) | 1,0 |
-| f66r po odstavcích | R3 | k = 5, −17 | 0,118 | 0,101 | 0,095 (0,118) | 0,71 |
+| f58r | R1 | static | 0.271 | 0.271 | 0.18 (0.327) | 1.0 |
+| f58r | R2 | static | 0.346 | 0.346 | 0.24 (0.416) | 1.0 |
+| f58r | R3 | static | 0.169 | 0.169 | 0.02 (0.161) | 1.0 |
+| f66r by line | R1 | static | 0.247 | 0.247 | 0.59 (0.331) | 1.0 |
+| f66r by line | R2 | k = 6, +34 | 0.411 | 0.404 | 0.33 (0.463) | 0.69 |
+| f66r by line | R3 | k = 1, −17 | 0.150 | 0.139 | 0.078 (0.153) | 0.63 |
+| f66r by paragraphs | R1 | static | 0.181 | 0.181 | 0.69 (0.279) | 1.0 |
+| f66r by paragraphs | R2 | static | 0.282 | 0.282 | 0.59 (0.408) | 1.0 |
+| f66r by paragraphs | R3 | k = 5, −17 | 0.118 | 0.101 | 0.095 (0.118) | 0.71 |
 
-Krok nad statické pravidlo přidá nejvýš 0,017. Zamíchaná slova statické pravidlo nezmění, proto u něj p 1,0. Druhé pravidlo nad zbytkem (hladově) je všude statické: f58r R2 dohromady 0,45, f66r po řádku R2 0,547, vše v pásmu nul. Ve dvojici I290 je na f66r po řádku nejlepší krok o sousední znak po každém slově (k = 1, +1): 0,286 proti statickému 0,275.
+A step over the static rule adds at most 0.017. Shuffled words do not change the static rule, hence p 1.0 for it. The second rule over the remainder (greedily) is everywhere the static one: f58r R2 together 0.45, f66r by line R2 0.547, all within the band of the nulls. In the pair I290 the best on f66r by line is a step by a neighbouring sign after each word (k = 1, +1): 0.286 against the static 0.275.
 
-**Pod pravidlem proti volnému čtení** (pokrytí, medián čtení na slovo, podíl slov s jediným čtením, remízy):
+**Under a rule against the free reading** (coverage, median readings per word, share of words with a single reading, ties):
 
-| text, konfigurace, pravidlo | pod pravidlem | volně |
+| text, configuration, rule | under a rule | freely |
 |---|---|---|
-| f66r po řádku, dvojice I290, k = 1, +1 | 0,286, 1, 0,512, 0 | 0,638, 288, 0, 0,514 |
-| f58r, dvojice I290, statické | 0,172, 3, 0,141, 0 | 0,582, 212, 0, 0,581 |
-| f58r, R2 13 bloků po slovech, statické | 0,338, 15, 0,079, 0,585 | 0,885, 1001, 0,003, 0,55 |
-| f66r po řádku, R2 13 bloků po slovech, k = 6, +34 | 0,411, 9, 0,076, 0,383 | 0,882, 1001, 0, 0,469 |
+| f66r by line, pair I290, k = 1, +1 | 0.286, 1, 0.512, 0 | 0.638, 288, 0, 0.514 |
+| f58r, pair I290, static | 0.172, 3, 0.141, 0 | 0.582, 212, 0, 0.581 |
+| f58r, R2 13 blocks by words, static | 0.338, 15, 0.079, 0.585 | 0.885, 1001, 0.003, 0.55 |
+| f66r by line, R2 13 blocks by words, k = 6, +34 | 0.411, 9, 0.076, 0.383 | 0.882, 1001, 0, 0.469 |
 
-**Co pravidla nepokryjí.** f58r, R2 statické, podíl napsaných slov ve třídě:
+**What the rules do not cover.** f58r, R2 static, the share of words written in a class:
 
-| třída | slov | napsáno |
+| class | words | written |
 |---|---|---|
-| vše | 373 | 0,338 |
+| all | 373 | 0.338 |
 | `qo-` | 28 | 0 |
-| `ch-` / `sh-` | 104 | 0,106 |
-| lavice | 11 | 0 |
-| ≤ 3 glyfy | 97 | 0,608 |
-| ≥ 7 glyfů | 54 | 0,019 |
-| začátek řádku | 41 | 0,39 |
+| `ch-` / `sh-` | 104 | 0.106 |
+| benches | 11 | 0 |
+| ≤ 3 glyphs | 97 | 0.608 |
+| ≥ 7 glyphs | 54 | 0.019 |
+| start of a line | 41 | 0.39 |
 
-Nepokrytá slova obálka rozloží do 2,6–2,7 kusu, pokrytá do 1,6. Kusy nepokrytých jsou častěji řezy (celá položka 0,34–0,41 proti 0,46–0,57). `qo-` začíná 12–25 % z nich a `ch-`/`sh-` 33–44 %. Příklady (nejlevnější rozklad):
+The envelope decomposes the uncovered words into 2.6–2.7 pieces, the covered into 1.6. The pieces of the uncovered are more often cuts (a whole item 0.34–0.41 against 0.46–0.57). `qo-` starts 12–25 % of them and `ch-`/`sh-` 33–44 %. Examples (the cheapest decomposition):
 - `cholfy` = `cho` (r3 t·cho·r) + `l` + `f` + `y`;
 - `shofchy` = `sh` + `ofch` (r3 ofch·ey) + `y`;
 - `chofchol` = `ch` (r1 soef·ch·ees, pch·ch·y) + `ofch` + `ol`;
 - `otoralchy` = `oto` (r4 oto·dal) + `r` + `al` + `chy` (r1 pch·chy).
 
-Druhé pravidlo bere na f58r spíš slova `ch-`/`sh-` (0,15 proti 0,10 celkem). Začátek ani konec řádku, konec předchozího slova ani znak sloupce f66r první od druhého ani od nepokrytých zřetelně neodliší. Popisky f66r (54, `kind L`, každý zvlášť, bez pořadí) napíše statické pravidlo z 0,87. f58r popisky nemá. Čísla výš jsou čistě souvislý text.
+The second rule takes on f58r rather the words `ch-`/`sh-` (0.15 against 0.10 overall). Neither the start nor the end of a line, the end of the previous word nor the sign of the f66r column tell the first from the second or from the uncovered clearly. The labels of f66r (54, `kind L`, each separately, without order) are written by the static rule from 0.87. f58r has no labels. The numbers above are purely continuous text.
 
-**f66r ř. 4** (`qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary`):
-- Dvojice I290 pod pravidlem k = 1, +1, kolo jak je nakreslené: `qokeody` = r1 `qok` (nit na `d`, místo 53, začátek znaku) + r4 `eody` (nit na `169v`, místo 60). Druhé `qokeody` jde z týchž dvou nití, posun je o 1 dál a tytéž nitě nesou jiná písmena (k → x, 171 → 170). `qokar` = r1 celé `qokar` (nit na `r`, místo 54), `sheky` = r1 `she` (`e`, místo 66) + r4 `ky` (`x`, místo 56). `qokeeody`, `okedy`, `kodary` pravidlo nenapíše.
-- Volně pod nastavením I290 (řez 12|34, disk −33,75°): `qokeeody` = r1 `qok` (`d` 53, začátek) + r4 `eeody` (`l` 52, střed), `qokeody` totéž s nití na konci `l`. Rozdíl jednoho `e` je bod niti v témže znaku.
-- `sign` (r4 znak pod nití) slova `qo-` nenapíše a `okedy` čte po glyfu ze značek r4.
+**f66r l. 4** (`qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary`):
+- The pair I290 under the rule k = 1, +1, the wheel as drawn: `qokeody` = r1 `qok` (the thread on `d`, place 53, the start of the sign) + r4 `eody` (the thread on `169v`, place 60). The second `qokeody` goes from the same two threads, the shift is by 1 further and the same threads carry other letters (k → x, 171 → 170). `qokar` = r1 the whole `qokar` (the thread on `r`, place 54), `sheky` = r1 `she` (`e`, place 66) + r4 `ky` (`x`, place 56). `qokeeody`, `okedy`, `kodary` the rule does not write.
+- Freely under the setting I290 (cut 12|34, disc −33.75°): `qokeeody` = r1 `qok` (`d` 53, start) + r4 `eeody` (`l` 52, middle), `qokeody` the same with the thread at the end of `l`. The difference of one `e` is the point of the thread in the same sign.
+- `sign` (r4 the sign under the thread) does not write the words `qo-` and reads `okedy` by glyph from the marks of r4.
 
-Statistiky (a), (b) volného čtení pod nastavením I290 (dvojice I290, blok I290, `sign`; 20 losů rozdaného kola, 10 zamíchání) leží v pásmu nul: z 24 testů jeden p 0,048 (mód kroku mezi slovy, f66r po řádku), který u zamíchaných slov nevyjde. Dvojice napíše volně 0,58–0,64 slov, `sign` 0,60–0,62, blok I290 0,05–0,06.
+The statistics (a), (b) of the free reading under the setting I290 (pair I290, block I290, `sign`; 20 draws of the dealt wheel, 10 shufflings) lie in the band of the nulls: of 24 tests one p 0.048 (step mode between words, f66r by line), which does not come out with the shuffled words. The pair writes freely 0.58–0.64 of the words, `sign` 0.60–0.62, block I290 0.05–0.06.
 
-**Meze:**
-- Volné čtení neprošlo kontrolou a jeho statistiky (a) až (c) se na rukopisu neměřily.
-- `first_rest` je jen dvojice I290. Přes 13 bloků by tabulka bloku SEGMENT ve VM2 měla miliardy položek.
-- Pokrytí pravidel 0,1–0,4 je kus vnější vrstvy, ne pravidlo písaře. Pravidlo písaře musí bez výplně napsat ≥ 0,95 a podmínka platí pro všechna pravidla vnější vrstvy dohromady.
-- Bod drží úsek. Krok je jen v posunu, jedna z pěti hodnot po k slovech nebo po řádku. Nastavení se vybírá ze 3 nejlepších podle pokrytí s volnými volbami (u kusu mezi nitěmi z 1).
-- Statické pravidlo zamíchaná slova nerozliší.
-- Nula rozdaného kola nechává střed a řadu na místě.
-- Rozklady nepokrytých slov jsou jen pro R1 a R2.
-- Čtení s `ch` a `sh` jako znaky kola (T139), jeho čtení.
+**Limits:**
+- The free reading failed the check and its statistics (a) to (c) were not measured on the manuscript.
+- `first_rest` is only the pair I290. Over 13 blocks the table of the block SEGMENT in VM2 would have billions of entries.
+- The coverage of the rules 0.1–0.4 is a piece of the outer layer, not a rule of the scribe. A rule of the scribe must without filler write ≥ 0.95 and the condition holds for all rules of the outer layer together.
+- The point holds for the section. The step is only in the shift, one of five values after k words or after a line. The setting is chosen from the 3 best by coverage with free choices (for the piece between the threads from 1).
+- The static rule does not tell the shuffled words apart.
+- The null of the dealt wheel leaves the center and the row in place.
+- The decompositions of the uncovered words are only for R1 and R2.
+- Reading with `ch` and `sh` as signs of the wheel (T139), his reading.
 
-**Soubory:**
-- `control_run.txt`: kontrola volného čtení;
-- `demo_run.txt`: volné čtení, ř. 4 a f58r ve čtyřech rodinách;
-- `rules_control_*_run.txt`: kontrola pravidel;
-- `rules_<text>_<rodina>.txt`: prohledání 46 pravidel s nulami, 20 losů;
-- `greedy_<text>_<rodina>.txt`: první a druhé pravidlo, nuly 50 losů, přepínání;
-- `uncovered_<text>_<rodina>.txt`: třídy a rozklady nepokrytých slov, popisky;
-- `read_*.txt`: pod pravidlem proti volnému čtení;
-- `rules_demo_pair.txt`, `rules_demo_R2.txt`: ukázka pod pravidlem;
-- `i290_run.txt`: nastavení I290;
-- `positions_rules.jsonl`: posloupnost poloh pod pravidlem, řádek na písmeno (místo řady, čtvrtina, bod, prstenec, výstup, kus, nastavení, remíza).
+**Files:**
+- `control_run.txt`: check of the free reading;
+- `demo_run.txt`: free reading, l. 4 and f58r in four families;
+- `rules_control_*_run.txt`: check of the rules;
+- `rules_<text>_<family>.txt`: a search of the 46 rules with nulls, 20 draws;
+- `greedy_<text>_<family>.txt`: the first and the second rule, nulls of 50 draws, switching;
+- `uncovered_<text>_<family>.txt`: classes and decompositions of the uncovered words, labels;
+- `read_*.txt`: under a rule against the free reading;
+- `rules_demo_pair.txt`, `rules_demo_R2.txt`: a demonstration under a rule;
+- `i290_run.txt`: the setting I290;
+- `positions_rules.jsonl`: the sequence of positions under a rule, a line per letter (place of the row, quadrant, point, ring, output, piece, setting, tie).
