@@ -1,183 +1,183 @@
-# Čtení lázní „přes věci“, část 1: f75v, f77r, f77v, f78r
+# Reading the baths "through the things", part 1: f75v, f77r, f77v, f78r
 
-Nápad RemoteFox: v textu u každého slova, které někde stojí jako popisek, připsat, u čeho stojí, a číst věci místo slov. Tady je pokus na čtyřech stránkách. Četl jsem očima, řádek po řádku, z `data/cteni_popisky/` a z obrázků v `images/popisky/` a `data/scans/`. Počty jsou z prostého dohledání slova, ne ze statistiky.
+RemoteFox's idea: in the text, next to every word that stands somewhere as a label, write what it stands at, and read the things instead of the words. Here is an attempt on four pages. I read by eye, line by line, from `data/cteni_popisky/` and from the pictures in `images/popisky/` and `data/scans/`. The counts come from plain look-up of the word, not from statistics.
 
-Krátce: smysl nevzniká. Důvody jsou v oddílu Verdikt.
+In brief: no sense emerges. The reasons are in the section Verdict.
 
-## Poznámka k podkladům
+## Note on the sources
 
-Červené značky v `images/popisky/<stránka>.jpg` nesedí na popisky. Na f75v leží značky 7–26 v textu nad bazénem, popisky jsou přitom ve sloupcích pod nimi. Na f78r leží značky 3–6 uprostřed textu. Výřezy (`images/popisky/f75v_13.jpg`, `f77v_2.jpg`, `f78r_3.jpg`) proto popisek neukazují. Polohu popisků jsem si určil sám ze skenu. Souřadnice značek stojí za opravu dřív, než s nimi bude pracovat další čtenář.
+The red marks in `images/popisky/<stránka>.jpg` do not sit on the labels. On f75v marks 7–26 lie in the text above the pool, while the labels are in columns below it. On f78r marks 3–6 lie in the middle of the text. The crops (`images/popisky/f75v_13.jpg`, `f77v_2.jpg`, `f78r_3.jpg`) therefore do not show the label. I determined the position of the labels myself from the scan. The coordinates of the marks are worth fixing before another reader works with them.
 
-Druhá věc: na f75v jsou popisky 7–26 vedené jako „u postavy“. Ve skutečnosti jsou napsané uvnitř deseti sloupců (rour), které vedou z horní nádrže na hlavu každé ženy, vždy dvě slova pod sebou. Stejně dobře to jsou popisky rour.
+Second thing: on f75v labels 7–26 are recorded as "at a figure". In reality they are written inside ten columns (pipes) that lead from the upper tank to the head of every woman, always two words one under the other. They are just as well labels of pipes.
 
 ## f75v
 
-**Obrázek.** Shora vede šupinatá trubka do dlouhé nádrže s modrou vodou. Z nádrže visí deset sloupců, každý končí nad hlavou jedné ženy. Deset žen stojí po pás v zelené vodě v dlouhé kádi. V každém sloupci jsou dvě slova pod sebou, zleva: `okshy`/`saral`, `dokal`/`darol`, `daldy`/`dal shd`, `dalkar`/`qokal`, `dly`/`ory`, `oty`/`lchy`, `dary`/`dal`, `daldy`/`qoted`, `rkal`/`ykedy`, `olkchy`/`otoly`. Dole je druhý bazén, asi dvacet žen namačkaných ve vodě. Kolem něj: `otal opal`, `okeey lol`, `olol` nahoře, a vlevo pod sebou `ytedy`, `otedy`, `oteey`, `qotedy`. Na pravém okraji horního textu stojí jednotlivé znaky `s l l o r s`.
+**Picture.** From above a scaly tube leads into a long tank with blue water. Ten columns hang from the tank, each ends above the head of one woman. Ten women stand waist-deep in green water in a long tub. In every column there are two words one under the other, from the left: `okshy`/`saral`, `dokal`/`darol`, `daldy`/`dal shd`, `dalkar`/`qokal`, `dly`/`ory`, `oty`/`lchy`, `dary`/`dal`, `daldy`/`qoted`, `rkal`/`ykedy`, `olkchy`/`otoly`. Below is a second pool, about twenty women crowded in water. Around it: `otal opal`, `okeey lol`, `olol` at the top, and on the left one under the other `ytedy`, `otedy`, `oteey`, `qotedy`. On the right edge of the upper text stand single signs `s l l o r s`.
 
-![Stránka f75v: nádrž, deset sloupců nad ženami a dolní bazén](../../data/scans/f75v.jpg)
+![Page f75v: tank, ten columns above the women and the lower pool](../../data/scans/f75v.jpg)
 
-**Text.** 323 slov, 77 označených. Popisky z téže stránky se v textu vracejí takto:
+**Text.** 323 words, 77 marked. Labels from the same page return in the text as follows:
 
-| slovo | u čeho stojí na f75v | kde v textu f75v |
+| word | what it stands at on f75v | where in the text of f75v |
 |---|---|---|
-| `dal` | sloupec 3 a 7 nad ženou | f75v.3, f75v.7, f75v.40, f75v.46, f75v.48 |
-| `qokal` | sloupec 4 nad ženou | f75v.7, f75v.12, f75v.13, f75v.38, f75v.39, f75v.65 |
-| `otedy` | vlevo u dolního bazénu | f75v.7, f75v.10, f75v.13 |
-| `qotedy` | vlevo u dolního bazénu | f75v.7, f75v.43 |
-| `oteey` | vlevo u dolního bazénu | f75v.63 |
-| `olol` | nad dolním bazénem | f75v.40 |
-| `lol` | nad dolním bazénem | f75v.60 |
-| `okshy`, `saral`, `dokal`, `darol`, `daldy`, `dalkar`, `dly`, `ory`, `oty`, `lchy`, `dary`, `qoted`, `rkal`, `ykedy`, `olkchy`, `otoly`, `ytedy` | sloupce a bazén | na stránce nikde |
+| `dal` | column 3 and 7 above a woman | f75v.3, f75v.7, f75v.40, f75v.46, f75v.48 |
+| `qokal` | column 4 above a woman | f75v.7, f75v.12, f75v.13, f75v.38, f75v.39, f75v.65 |
+| `otedy` | left at the lower pool | f75v.7, f75v.10, f75v.13 |
+| `qotedy` | left at the lower pool | f75v.7, f75v.43 |
+| `oteey` | left at the lower pool | f75v.63 |
+| `olol` | above the lower pool | f75v.40 |
+| `lol` | above the lower pool | f75v.60 |
+| `okshy`, `saral`, `dokal`, `darol`, `daldy`, `dalkar`, `dly`, `ory`, `oty`, `lchy`, `dary`, `qoted`, `rkal`, `ykedy`, `olkchy`, `otoly`, `ytedy` | columns and pool | nowhere on the page |
 
-Označená slova z jiných stránek: `shedy` (trubka f77v) 6×, `dar` (trubka f78r) 5×, `chey` 6×, `daiin` 4×, `sal` 3×, `okal`, `okain`, `okar`, `okedy`, `otar`, `okeedy`, `otey` a další.
+Marked words from other pages: `shedy` (pipe f77v) 6×, `dar` (pipe f78r) 5×, `chey` 6×, `daiin` 4×, `sal` 3×, `okal`, `okain`, `okar`, `okedy`, `otar`, `okeedy`, `otey` and others.
 
-Ze dvaceti slov nad ženami se na stránce vracejí dvě. Jsou to ta dvě, která jsou běžná v celé knize (`dal` na 201 řádcích, `qokal` na 180). Sedmnáct slov z popisků se na stránce nevrátí ani jednou.
+Of the twenty words above the women two return on the page. They are the two that are common in the whole book (`dal` on 201 lines, `qokal` on 180). Seventeen words from the labels do not return on the page even once.
 
-Nejhustší řádek je f75v.7: `qokal dal`, pak `otedy qotedy`. Čtyři popisky téže stránky v jednom řádku, dva z horní kresby vedle sebe a dva z dolní vedle sebe.
+The densest line is f75v.7: `qokal dal`, then `otedy qotedy`. Four labels of the same page in one line, two from the upper drawing side by side and two from the lower side by side.
 
 ## f77r
 
-**Obrázek.** Nahoře oblouk trubky s pěti výtoky dolů. Na levém konci stojí žena v rouře a drží ústí trubky, na pravém konci druhá žena ve válcové kádi drží druhý konec. Z výtoků teče různé: modrá voda, červené chuchvalce, tečky. Popisky nahoře: `darchdar` u levé ženy, `olkchs`, `otedy`, `otork`, `otol`, `dchdy`, `soral` u výtoků, `dotedy` u pravé ženy. Uprostřed vlevo třetí žena sedí v rozvětvené trubce se čtyřmi ústími (`otchdy`), dole čtvrtá žena v kádi drží modrou kouli, pod ní šupinatý útvar a déšť (`otolaiin o`).
+**Picture.** At the top an arch of a pipe with five outlets downwards. At the left end a woman stands in a pipe and holds the mouth of the tube, at the right end a second woman in a cylindrical tub holds the other end. Different things flow from the outlets: blue water, red clumps, dots. Labels at the top: `darchdar` at the left woman, `olkchs`, `otedy`, `otork`, `otol`, `dchdy`, `soral` at the outlets, `dotedy` at the right woman. In the middle on the left a third woman sits in a branched tube with four mouths (`otchdy`), at the bottom a fourth woman in a tub holds a blue ball, below her a scaly formation and rain (`otolaiin o`).
 
-![Stránka f77r: oblouk trubky s pěti výtoky a ženy v kádích](../../data/scans/f77r.jpg)
+![Page f77r: arch of a pipe with five outlets and women in tubs](../../data/scans/f77r.jpg)
 
-**Text.** 321 slov, 71 označených.
+**Text.** 321 words, 71 marked.
 
-| slovo | u čeho stojí na f77r | kde v textu f77r |
+| word | what it stands at on f77r | where in the text of f77r |
 |---|---|---|
-| `otedy` | výtok trubky | f77r.25 |
-| `darchdar`, `olkchs`, `otork`, `otol`, `dchdy`, `soral`, `dotedy`, `otchdy`, `otolaiin` | ženy a výtoky | na stránce nikde |
+| `otedy` | outlet of the pipe | f77r.25 |
+| `darchdar`, `olkchs`, `otork`, `otol`, `dchdy`, `soral`, `dotedy`, `otchdy`, `otolaiin` | women and outlets | nowhere on the page |
 
-Označená slova z jiných stránek: `shedy` 12×, `qotedy` 9× (f77r.10, 14, 20, 27, 31 dvakrát, 41, 42, 43), `daiin` 6×, `lol` 4×, `chey` 3×, `okaiin` 3×, `dal` 3×, `qokal` 2×.
+Marked words from other pages: `shedy` 12×, `qotedy` 9× (f77r.10, 14, 20, 27, 31 twice, 41, 42, 43), `daiin` 6×, `lol` 4×, `chey` 3×, `okaiin` 3×, `dal` 3×, `qokal` 2×.
 
-`qotedy` má na f77r nejvíc výskytů ze všech stránek lázní (9; jinde 0–4, jen f84r 8). Na stránce přitom stojí popisky `otedy` a `dotedy`. Jestli jsou `otedy`, `qotedy`, `dotedy` jedno slovo v různé poloze, pak je tohle jediné místo na mých čtyřech stránkách, kde se slovo z popisku na své stránce opravdu hromadí.
+`qotedy` has on f77r the most occurrences of all bath pages (9; elsewhere 0–4, only f84r 8). On the page there stand the labels `otedy` and `dotedy`. If `otedy`, `qotedy`, `dotedy` are one word in a different position, then this is the only place on my four pages where a word from a label really accumulates on its own page.
 
-`lol` stojí čtyřikrát a pokaždé jako poslední slovo řádku: f77r.15, f77r.16, f77r.17 (tři řádky pod sebou), f77r.30.
+`lol` stands four times and each time as the last word of a line: f77r.15, f77r.16, f77r.17 (three lines one under the other), f77r.30.
 
 ## f77v
 
-**Obrázek.** Nahoře tři ženy spojené vodorovnou trubkou: levá stojí v kádi a drží konec trubky, prostřední stojí nad modrou tůní a drží trubku oběma rukama, pravá sedí ve vlnách. Trubka má dva výtoky dolů. Popisky: `okain y kal` nad levou ženou, `otol shedy` pod trubkou vlevo, `olkeedal`, `otolor`, `orchedal` vpravo nahoře. Pod tím čtyři jednotlivé ženy po stranách textu, každá ve své nádobě s trubkou: vlevo dvě (`saroral`, jedna má vysokou čelenku), vpravo dvě (`okalo` u ženy se svinutou trubkou; dole žena v zelené kádi pod mrakem).
+**Picture.** At the top three women joined by a horizontal pipe: the left one stands in a tub and holds the end of the pipe, the middle one stands above a blue pool and holds the pipe with both hands, the right one sits in the waves. The pipe has two outlets downwards. Labels: `okain y kal` above the left woman, `otol shedy` under the pipe on the left, `olkeedal`, `otolor`, `orchedal` at the top right. Below that four single women at the sides of the text, each in her own vessel with a pipe: on the left two (`saroral`, one has a tall headband), on the right two (`okalo` at a woman with a coiled pipe; below a woman in a green tub under a cloud).
 
-![Stránka f77v: tři ženy s trubkou a čtyři ženy v nádobách](../../data/scans/f77v.jpg)
+![Page f77v: three women with a pipe and four women in vessels](../../data/scans/f77v.jpg)
 
-**Text.** 321 slov, 93 označených. Nejhustší stránka z mých čtyř.
+**Text.** 321 words, 93 marked. The densest page of my four.
 
-| slovo | u čeho stojí na f77v | kde v textu f77v |
+| word | what it stands at on f77v | where in the text of f77v |
 |---|---|---|
-| `shedy` | pod trubkou, druhé slovo popisku `otol shedy` | 17× (f77v.6, 8, 10 dvakrát, 11, 12, 13, 16, 17, 23, 25, 26, 31, 36, 38, 39, 40) |
-| `okain`, `kal`, `otol`, `olkeedal`, `otolor`, `orchedal`, `saroral`, `okalo` | ženy a trubky | na stránce nikde |
+| `shedy` | under the pipe, second word of the label `otol shedy` | 17× (f77v.6, 8, 10 twice, 11, 12, 13, 16, 17, 23, 25, 26, 31, 36, 38, 39, 40) |
+| `okain`, `kal`, `otol`, `olkeedal`, `otolor`, `orchedal`, `saroral`, `okalo` | women and pipes | nowhere on the page |
 
-Označená slova z jiných stránek: `qokal` 17× (popisek sloupce 4 na f75v), `dal` 10× (sloupec 3 a 7 na f75v), `dar` 6× (trubka f78r), `daiin` 7×, `sheol` 4×, `chdy` 3×.
+Marked words from other pages: `qokal` 17× (label of column 4 on f75v), `dal` 10× (column 3 and 7 on f75v), `dar` 6× (pipe f78r), `daiin` 7×, `sheol` 4×, `chdy` 3×.
 
-`qokal` má na f77v nejvíc výskytů v celých lázních (17 z 321 slov; na f75v, kde je popiskem, 6; na f78r 1). Stojí ve čtyřech řádcích pod sebou f77v.10–13 a pak skoro v každém druhém řádku až do konce. Opakované sousedství: `qokal dar` (f77v.22, f77v.33, f77v.41), `qokal dal` (f77v.18), `qokal shedy` (f77v.12, f77v.36, f77v.39), `shedy qokal` (f77v.10), `qokal chedy` (f77v.10, 11, 12, 13).
+`qokal` has on f77v the most occurrences in the whole baths (17 of 321 words; on f75v, where it is a label, 6; on f78r 1). It stands in four lines one under the other f77v.10–13 and then in almost every second line until the end. Repeated adjacency: `qokal dar` (f77v.22, f77v.33, f77v.41), `qokal dal` (f77v.18), `qokal shedy` (f77v.12, f77v.36, f77v.39), `shedy qokal` (f77v.10), `qokal chedy` (f77v.10, 11, 12, 13).
 
 ## f78r
 
-**Obrázek.** Nahoře dva šupinaté kužely (vlevo a vpravo), z každého vede řada válcových článků s červeným vnitřkem; obě řady se spojí a voda teče dolů do horního kulatého bazénu se zelenou vodou, kde je osm žen. Z něj teče modrý pramen do dolního bazénu, kde je devět žen. Popisky: `okchdldlo` u levého kuželu, `okchdy` u pravého, `dar aloifhy` a `dchedaly` u svislých článků, `otarodlay orory` pod horním bazénem, `okaral` u pramene nad dolním bazénem. U žen popisek není žádný.
+**Picture.** At the top two scaly cones (left and right), from each a row of cylindrical segments with a red inside leads; both rows join and the water flows down into the upper round pool with green water, where there are eight women. From it a blue stream flows into the lower pool, where there are nine women. Labels: `okchdldlo` at the left cone, `okchdy` at the right, `dar aloifhy` and `dchedaly` at the vertical segments, `otarodlay orory` under the upper pool, `okaral` at the stream above the lower pool. At the women there is no label.
 
-![Stránka f78r: dva šupinaté kužely, trubky a dva bazény se ženami](../../data/scans/f78r.jpg)
+![Page f78r: two scaly cones, pipes and two pools with women](../../data/scans/f78r.jpg)
 
-**Text.** 287 slov, 72 označených.
+**Text.** 287 words, 72 marked.
 
-| slovo | u čeho stojí na f78r | kde v textu f78r |
+| word | what it stands at on f78r | where in the text of f78r |
 |---|---|---|
-| `dar` | svislý článek trubky, první slovo popisku `dar aloifhy` | f78r.18, f78r.34, f78r.43 |
-| `okchdldlo`, `okchdy`, `aloifhy`, `dchedaly`, `otarodlay`, `orory`, `okaral` | trubky, bazén, pramen | na stránce nikde |
+| `dar` | vertical segment of the pipe, first word of the label `dar aloifhy` | f78r.18, f78r.34, f78r.43 |
+| `okchdldlo`, `okchdy`, `aloifhy`, `dchedaly`, `otarodlay`, `orory`, `okaral` | pipes, pool, stream | nowhere on the page |
 
-Označená slova z jiných stránek: `shedy` 10×, `daiin` 6×, `otedy` 4×, `okeedy` 3×, `dshedy` 3× (vždy první v řádku: f78r.8, f78r.10, f78r.34), `dal` 3×, `otey` 2×, `otar` 2×, `otal` 2×, `qokal` 1×.
+Marked words from other pages: `shedy` 10×, `daiin` 6×, `otedy` 4×, `okeedy` 3×, `dshedy` 3× (always first in the line: f78r.8, f78r.10, f78r.34), `dal` 3×, `otey` 2×, `otar` 2×, `otal` 2×, `qokal` 1×.
 
-Na stránce se sedmnácti ženami stojí `qokal` jednou (f78r.7) a `okal` jednou (f78r.33).
+On the page with seventeen women `qokal` stands once (f78r.7) and `okal` once (f78r.33).
 
-## Čtení „přes věci“: pět řádků
+## Reading "through the things": five lines
 
-Označené slovo nahrazuji tím, u čeho stojí. Neoznačená nechávám.
+I replace a marked word by what it stands at. Unmarked ones I leave.
 
-**f75v.7** (nad horní kádí s deseti ženami)
+**f75v.7** (above the upper tub with ten women)
 
 `qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar`
 
-→ `qokchdy` [sloupec 4] [sloupec 3/7] `ol chety lchdy` [trubka f77v] `ched` [u dolního bazénu] [u dolního bazénu] [hvězda f67r2]
+→ `qokchdy` [column 4] [column 3/7] `ol chety lchdy` [pipe f77v] `ched` [at the lower pool] [at the lower pool] [star f67r2]
 
-Tohle je nejlepší řádek, který mám. Dvě slova z horní kresby vedle sebe, dvě z dolní vedle sebe, vše na téže stránce. Dalo by se to číst jako „roura čtvrtá, roura třetí … dolní bazén“. Jenže: `dal` stojí nad dvěma různými ženami, takže neukazuje na jednu. `otedy qotedy` jsou podle pravidla o začátku slova tatáž věc dvakrát. A `otedy` je jinde v knize na 130 řádcích, nejvíc v receptech, kde žádný bazén není.
+This is the best line I have. Two words from the upper drawing side by side, two from the lower side by side, all on the same page. It could be read as "pipe four, pipe three … lower pool". But: `dal` stands above two different women, so it does not point to one. `otedy qotedy` are, by the rule about the start of the word, the same thing twice. And `otedy` is elsewhere in the book on 130 lines, mostly in recipes, where there is no pool.
 
-**f77v.13** (pod kresbou tří žen s trubkou)
+**f77v.13** (under the drawing of three women with a pipe)
 
 `sor sheol chdy qokeedy dar shedy chedy qokal chedy qokey lshedy dal`
 
-→ `sor` [postava zodiaku] [popisek f69r] `qokeedy` [trubka f78r] [pod trubkou, tato stránka] `chedy` [sloupec nad ženou f75v] `chedy qokey lshedy` [sloupec nad ženou f75v]
+→ `sor` [zodiac figure] [label f69r] `qokeedy` [pipe f78r] [under the pipe, this page] `chedy` [column above a woman f75v] `chedy qokey lshedy` [column above a woman f75v]
 
-Šest z dvanácti slov je označených. Vyjde „trubka, trubka, žena, žena“ proložené slovem `chedy`. Věty to nedělá: není tu nic, co by říkalo, co se s trubkou a ženou děje. Slova mezi nimi (`chedy`, `qokeedy`, `qokey`) jsou tři nejběžnější slova celé [podoby B](../../RUKOPIS.md#dve-podoby-textu-a-a-b) a stojí stejně mezi čímkoli.
+Six of twelve words are marked. It comes out as "pipe, pipe, woman, woman" interleaved with the word `chedy`. It does not make a sentence: there is nothing that would say what happens with the pipe and the woman. The words between them (`chedy`, `qokeedy`, `qokey`) are the three most common words of the whole [form B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) and stand equally between anything.
 
-**f77v.33** (vedle ženy v zelené kádi dole)
+**f77v.33** (next to the woman in the green tub at the bottom)
 
 `qokaiin cheky rar chedy qokal dar y qotal dal rain`
 
-→ `qokaiin cheky rar chedy` [sloupec nad ženou] [trubka] `y qotal` [sloupec nad ženou] `rain`
+→ `qokaiin cheky rar chedy` [column above a woman] [pipe] `y qotal` [column above a woman] `rain`
 
-`qokal dar` a hned `qotal dal`: dvakrát stejná stavba, `qo` + vysoký znak + `al`, pak `da` + `r`/`l`. Vypadá to jako jedna dvojice slov řečená dvakrát s obměnou znaků, které projekt zná jako [zaměnitelné](../archiv/EXPERIMENTY_do_2026-10-29.md#ktere-dvojice-znaku-jsou-zamenitelne) (`k`/`t`) nebo sousední (`r`/`l`). Jestli `dar` je trubka a `dal` žena, rozdíl mezi nimi je jeden tah na konci. To sedí spíš na dvě podoby jednoho slova než na dvě věci.
+`qokal dar` and immediately `qotal dal`: twice the same structure, `qo` + gallows + `al`, then `da` + `r`/`l`. It looks like one pair of words said twice with a variation of signs that the project knows as [interchangeable](../archiv/EXPERIMENTY_do_2026-10-29.md#ktere-dvojice-znaku-jsou-zamenitelne) (`k`/`t`) or neighbouring (`r`/`l`). If `dar` is a pipe and `dal` a woman, the difference between them is one stroke at the end. That fits two forms of one word rather than two things.
 
-**f77r.14 a f77r.27** (vedle levé ženy s trubkou)
+**f77r.14 and f77r.27** (next to the left woman with a pipe)
 
 `sokcheey sain sheeol qoteedy qokaiin shedy qokeedy qotedy`
 `solchedy qokain okaiin shedy qokeedy qotedy`
 
-→ … [trubka f77v] `qokeedy` [u bazénu f75v; na této stránce `otedy` u výtoku]
+→ … [pipe f77v] `qokeedy` [at the pool f75v; on this page `otedy` at the outlet]
 
-Rámec `…aiin shedy qokeedy qotedy` se vrací doslova po třinácti řádcích, pokaždé na konci řádku. K tomu f77r.11 začíná `qoteedy qokaiin shedy` stejně jako prostředek f77r.14. Je to skutečné opakování. Skládá se ale ze čtyř nejčastějších slov stránky a neříká nic o pěti výtocích, které jsou nakreslené hned nad textem a mají každý vlastní popisek (`otork`, `otol`, `dchdy`, `soral`), z nichž se v textu neobjeví žádný.
+The frame `…aiin shedy qokeedy qotedy` returns verbatim after thirteen lines, each time at the end of the line. In addition f77r.11 begins `qoteedy qokaiin shedy` the same as the middle of f77r.14. It is a real repetition. But it is composed of the four most common words of the page and says nothing about the five outlets that are drawn right above the text and each have their own label (`otork`, `otol`, `dchdy`, `soral`), of which none appears in the text.
 
-**f78r.34** (vedle dolního bazénu)
+**f78r.34** (next to the lower pool)
 
 `dshedy qokeedy qopchedy qokaly dar okaiin o keeal am`
 
-→ [postava f84r] `qokeedy qopchedy qokaly` [článek trubky, tato stránka] [trubka f83v] `o keeal am`
+→ [figure f84r] `qokeedy qopchedy qokaly` [segment of a pipe, this page] [pipe f83v] `o keeal am`
 
-`dshedy` je na f78r třikrát a pokaždé první v řádku; v celých lázních je první v řádku 18× z 19. Je to `shedy` s písmenem, [které se přidává na začátek řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic). „Postava z f84r“ je tedy poloha v řádku, ne věc. `dar` na téže stránce stojí u trubky, ale v textu je zrovna u dolního bazénu, daleko od ní.
+`dshedy` is on f78r three times and each time first in the line; in the whole baths it is first in the line 18× out of 19. It is `shedy` with a letter [that is added at the start of a line](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic). "The figure from f84r" is thus a position in the line, not a thing. `dar` on the same page stands at a pipe, but in the text it is right at the lower pool, far from it.
 
-## Hypotézy o významu slov
+## Hypotheses about the meaning of words
 
-**`shedy` = voda nebo trubka.**
-Pro: popisek `otol shedy` pod trubkou na f77v; na f77v 17×; na f77r dvakrát `shedy X shedy` (f77r.11, f77r.15).
-Proti: je to třetí nejčastější slovo podoby B a stojí na 109 řádcích receptů a 33 řádcích herbáře. Na f77v tvoří 5,3 % slov, na f76r 5,0 %, na f84r 5,1 %: stránka s popiskem nevyčnívá. Na f75v, kde je vody nakresleno nejvíc, je ho nejméně (6 z 323). A v popisku je to druhé slovo ze dvou.
-Stav: nedrží.
+**`shedy` = water or pipe.**
+For: the label `otol shedy` under the pipe on f77v; on f77v 17×; on f77r twice `shedy X shedy` (f77r.11, f77r.15).
+Against: it is the third most common word of form B and stands on 109 lines of recipes and 33 lines of the herbal. On f77v it makes up 5.3 % of words, on f76r 5.0 %, on f84r 5.1 %: the page with a label does not stand out. On f75v, where the most water is drawn, there is the least of it (6 of 323). And in the label it is the second word of two.
+Status: does not hold.
 
-**`qokal` (a `okal`) = žena, postava.**
-Pro: popisek nad ženou na f75v, `okal` u postavy na f82r; na f77v 17×, kde je sedm žen, každá u své trubky; `qokal dar` by bylo „žena u trubky“ (f77v.22, f77v.33, f77v.41, f75v.12, f75v.38).
-Proti: na f78r je 17 žen a `qokal` jednou. Na f75v je asi 30 žen a `qokal` 6×. Na f76v ani jednou. `qokal dar` stojí i v herbáři (f39r.16), `qokal dal` v receptech (f103r.41) a v herbáři (f54v.10). Počet slova nejde za počtem postav.
-Stav: nedrží jako „žena“. Hromadění na f77v je skutečné, ale [shlukování častých slov po stránkách](../archiv/EXPERIMENTY_do_2026-10-29.md#shlukuji-se-casta-slova) projekt zná i bez kreseb.
+**`qokal` (and `okal`) = woman, figure.**
+For: the label above a woman on f75v, `okal` at a figure on f82r; on f77v 17×, where there are seven women, each at her own pipe; `qokal dar` would be "woman at a pipe" (f77v.22, f77v.33, f77v.41, f75v.12, f75v.38).
+Against: on f78r there are 17 women and `qokal` once. On f75v there are about 30 women and `qokal` 6×. On f76v not once. `qokal dar` stands also in the herbal (f39r.16), `qokal dal` in recipes (f103r.41) and in the herbal (f54v.10). The count of the word does not follow the count of figures.
+Status: does not hold as "woman". The accumulation on f77v is real, but the project knows [clustering of common words by pages](../archiv/EXPERIMENTY_do_2026-10-29.md#shlukuji-se-casta-slova) even without drawings.
 
-**`dal` = žena, `dar` = trubka.**
-Pro: `dal` nad ženou (f75v, dvakrát), `dar` u trubky (f78r); dvojice `qokal dar` a `qokal dal`.
-Proti: obě slova jsou všude (`dar` na 110 řádcích herbáře). Na f77r, kde je trubka hlavní věcí obrázku, není `dar` ani jednou. Nad ženami na f75v stojí i `dary`, `darol`, `dalkar`, `daldy`: celá rodina `da-` s různými konci, v níž se `dal` a `dar` neliší víc než ostatní.
-Stav: nedrží.
+**`dal` = woman, `dar` = pipe.**
+For: `dal` above a woman (f75v, twice), `dar` at a pipe (f78r); the pairs `qokal dar` and `qokal dal`.
+Against: both words are everywhere (`dar` on 110 lines of the herbal). On f77r, where the pipe is the main thing of the picture, `dar` is not there even once. Above the women on f75v there stand also `dary`, `darol`, `dalkar`, `daldy`: a whole family `da-` with different endings, in which `dal` and `dar` do not differ more than the others.
+Status: does not hold.
 
-**`otedy` / `qotedy` = výtok, místo, kam teče voda.**
-Pro: `otedy` u výtoku na f77r, `otedy` a `qotedy` u dolního bazénu na f75v; `qotedy` 9× na f77r, nejvíc v lázních; často na konci řádku, tam, kde řádek doléhá ke kresbě (f77r.14, f77r.27).
-Proti: `otedy` je nejvíc v receptech (58 řádků), kde voda nakreslená není. Na f75v stojí pod sebou `ytedy`, `otedy`, `oteey`, `qotedy`: čtyři podoby jednoho jádra, které se v textu střídají podle sousedního slova. Čtyři popisky pod sebou, které se liší jen začátkem, vypadají jako výčet tvarů, ne čtyři věci.
-Stav: nejslabší „ne“ ze všech. Stojí za spočítání (níže).
+**`otedy` / `qotedy` = outlet, the place where water flows.**
+For: `otedy` at an outlet on f77r, `otedy` and `qotedy` at the lower pool on f75v; `qotedy` 9× on f77r, the most in the baths; often at the end of a line, where the line adjoins the drawing (f77r.14, f77r.27).
+Against: `otedy` is most in recipes (58 lines), where no water is drawn. On f75v there stand one under the other `ytedy`, `otedy`, `oteey`, `qotedy`: four forms of one core that alternate in the text according to the neighbouring word. Four labels one under the other that differ only in the start look like an enumeration of shapes, not four things.
+Status: the weakest "no" of all. Worth counting (below).
 
-**`lol` = něco u bazénu (popisek `okeey lol` na f75v).**
-Proti: v lázních 22×, z toho 11× poslední a 6× první v řádku. Na f77r čtyřikrát poslední v řádku. Je to značka okraje řádku.
-Stav: padá.
+**`lol` = something at the pool (label `okeey lol` on f75v).**
+Against: in the baths 22×, of which 11× last and 6× first in the line. On f77r four times last in the line. It is a mark of the line edge.
+Status: fails.
 
-## Verdikt
+## Verdict
 
-Nezačíná to dávat smysl. Rozpadá se to na šesti místech:
+It does not start to make sense. It falls apart in six places:
 
-1. **Vracejí se jen běžná slova.** Ze zhruba padesáti různých slov, která stojí jako popisek na mých čtyřech stránkách, se na vlastní stránce v textu vrací devět: `dal`, `qokal`, `otedy`, `qotedy`, `oteey`, `olol`, `lol`, `shedy`, `dar`. Většina z nich patří k častým slovům celé knihy. Slova, která vypadají jako jména (`darchdar`, `otork`, `saroral`, `olkeedal`, `orchedal`, `okchdldlo`, `otarodlay`, `aloifhy`), se v běžném textu neobjeví vůbec, ani jinde v rukopisu; `soral` jen na dvou řádcích mimo lázně.
-2. **Označeno je příliš mnoho.** Čtvrtina až třetina slov každé stránky (77/323, 71/321, 93/321, 72/287). Po dosazení věcí vyjde „trubka, žena, trubka, hvězda, kus rostliny“ bez čehokoli mezi tím, co by neslo děj.
-3. **Text u kresby nemluví o kresbě.** Pět výtoků na f77r má pět popisků a v textu pod nimi není žádný. Na f78r stojí `dar` u trubky nahoře a v textu u bazénu dole.
-4. **Počet slova nejde za počtem věcí.** `qokal`: 17× na stránce se sedmi ženami, 1× na stránce se sedmnácti.
-5. **Část „věcí“ je poloha v řádku.** `lol` na konci řádku, `dshedy` (18 z 19) a často `daiin`, `sal` na začátku.
-6. **Popisky samy vypadají jako tvary jednoho slova.** `ytedy`/`otedy`/`oteey`/`qotedy` pod sebou; `dal`/`dary`/`darol`/`daldy`/`dalkar` nad ženami; `daldy` nad dvěma ženami, `dal` nad dvěma. To jde proti čtení popisku jako jména jednotlivé věci.
+1. **Only common words return.** Of about fifty different words that stand as a label on my four pages, nine return on their own page in the text: `dal`, `qokal`, `otedy`, `qotedy`, `oteey`, `olol`, `lol`, `shedy`, `dar`. Most of them belong to the common words of the whole book. The words that look like names (`darchdar`, `otork`, `saroral`, `olkeedal`, `orchedal`, `okchdldlo`, `otarodlay`, `aloifhy`) do not appear in the ordinary text at all, not even elsewhere in the manuscript; `soral` only on two lines outside the baths.
+2. **Too many are marked.** A quarter to a third of the words of every page (77/323, 71/321, 93/321, 72/287). After substituting the things it comes out "pipe, woman, pipe, star, piece of plant" without anything between that would carry an action.
+3. **The text at a drawing does not speak about the drawing.** Five outlets on f77r have five labels and in the text under them there is none. On f78r `dar` stands at a pipe at the top and in the text at the pool at the bottom.
+4. **The count of the word does not follow the count of things.** `qokal`: 17× on a page with seven women, 1× on a page with seventeen.
+5. **Part of the "things" is a position in the line.** `lol` at the end of the line, `dshedy` (18 of 19) and often `daiin`, `sal` at the start.
+6. **The labels themselves look like forms of one word.** `ytedy`/`otedy`/`oteey`/`qotedy` one under the other; `dal`/`dary`/`darol`/`daldy`/`dalkar` above women; `daldy` above two women, `dal` above two. That goes against reading a label as the name of an individual thing.
 
-Co z nápadu zbylo: dvě místa, kde se slovo blízké popisku na své stránce opravdu hromadí (`qotedy` na f77r, `qokal dal otedy qotedy` v f75v.7). Na čtení to nestačí, na jedno měření ano.
+What remains of the idea: two places where a word close to a label really accumulates on its own page (`qotedy` on f77r, `qokal dal otedy qotedy` in f75v.7). That is not enough for reading, but enough for one measurement.
 
-## Co by stálo za to spočítat
+## What would be worth counting
 
-1. **Sloučit podoby a zkusit to znovu.** Brát `otedy`, `qotedy`, `ytedy`, `dotedy` jako jedno slovo (začátek pryč) a zeptat se, jestli je slovo popisku na své stránce častější než na ostatních stránkách téhož archu. [Arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) jako kontrola je nutný, protože slovník jde za archem.
-2. **Běžná proti vzácným.** Rozdělit popisky podle toho, jak časté je slovo v knize. Jestli se na vlastní stránce vracejí jen ta častá, je celý přebytek „popisek na své stránce“ jen shlukování častých slov.
-3. **Poloha v řádku.** U každého popiskového slova podíl výskytů na začátku a na konci řádku. Slova jako `lol`, `dshedy`, `sal`, `daiin` z čtení „přes věci“ vyřadit předem.
-4. **Počet postav proti počtu slova.** Na dvaceti stránkách lázní ručně spočítat ženy a trubky a porovnat s počtem `qokal`, `okal`, `dal`, `dar`, `shedy`. Na mých čtyřech stránkách to nesedí; dvacet stránek řekne, jestli je to pravidlo.
-5. **Dvojice `qokal dar` / `qokal dal`.** V celé knize 12×, z toho 8× v lázních. Je to víc, než dají četnosti obou slov a šev mezi `-l` a `d-`?
-6. **Popisky ve sloupci jako text.** Číst popisky téže kresby v pořadí, jak stojí (deset dvojic na f75v), a změřit, jestli se chovají jako řádek běžného textu (šev mezi prvním a druhým slovem dvojice), nebo jako samostatná slova.
-7. **Opravit souřadnice značek** v `images/popisky/` a druh popisků 7–26 na f75v (sloupec, ne postava).
+1. **Merge the forms and try again.** Take `otedy`, `qotedy`, `ytedy`, `dotedy` as one word (start removed) and ask whether the label word is more frequent on its own page than on the other pages of the same sheet. [Sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) as a check is necessary, because the vocabulary follows the sheet.
+2. **Common against rare.** Split the labels by how frequent the word is in the book. If only the frequent ones return on their own page, the whole excess "label on its own page" is just clustering of frequent words.
+3. **Position in the line.** For every label word the share of occurrences at the start and at the end of a line. Words like `lol`, `dshedy`, `sal`, `daiin` to be removed in advance from the reading "through the things".
+4. **Count of figures against count of the word.** On twenty bath pages count women and pipes by hand and compare with the counts of `qokal`, `okal`, `dal`, `dar`, `shedy`. On my four pages it does not fit; twenty pages will say whether it is a rule.
+5. **The pair `qokal dar` / `qokal dal`.** In the whole book 12×, of which 8× in the baths. Is it more than the frequencies of both words and the seam between `-l` and `d-` give?
+6. **Labels in a column as text.** Read the labels of the same drawing in the order they stand (ten pairs on f75v) and measure whether they behave like a line of ordinary text (seam between the first and second word of a pair), or like independent words.
+7. **Fix the coordinates of the marks** in `images/popisky/` and the kind of labels 7–26 on f75v (column, not figure).

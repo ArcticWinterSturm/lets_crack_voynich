@@ -1,74 +1,74 @@
-# Pořadí slov ve Voynichově rukopisu: slovo neříká sousedovi nic
+# Word order in the Voynich manuscript: a word says nothing to its neighbour
 
-*Writeup, 30. 9. 2026. Přepis ZL3b (EVA, sloučené volné varianty), dobové korpusy v `data/period`. Skripty: `lexical_share.py`, `order_null.py`, `lm_gain.py`, `lm_scan.py`, `class_search.py`. Čísla v `log.md`, literatura v `word_order_literature.md`.*
+*Writeup, 30 Sep 2026. Transcription ZL3b (EVA, free variants merged), period corpora in `data/period`. Scripts: `lexical_share.py`, `order_null.py`, `lm_gain.py`, `lm_scan.py`, `class_search.py`. Numbers in `log.md`, literature in `word_order_literature.md`.*
 
-## Shrnutí
+## Summary
 
-Jazykový model trénovaný na polovině textu a testovaný na druhé: když ke třídě předchozího slova (jeho poslední znak a první znak po předponě) přidáme i to, **které** slovo to bylo, předpověď dalšího slova se u Voynichu zlepší o 0,003–0,005 bitu. U 412 dobových textů je to 0,031–0,67 bitu, medián 0,24. Voynich je tedy desetkrát pod nejnižším skutečným textem.
+A language model trained on half of the text and tested on the other: when to the class of the previous word (its last sign and the first sign after the prefix) we add also **which** word it was, the prediction of the next word improves for the Voynich by 0.003–0.005 bit. For 412 period texts it is 0.031–0.67 bit, median 0.24. The Voynich is thus ten times below the lowest real text.
 
-Nejde o nový objev: podobně měřili [Reddy & Knight (2011)](../reserse/word_order_literature.md#reddy-knight-2011-v) a [Rozanova & Temerev (2026)](../reserse/word_order_literature.md#rozanova-temerev-2026-nejblizsi-prakticky-totozny-nalez-v). Přidáváme přísnější provedení a hlavně kalibrace, které říkají, **co z toho plyne a co ne**.
+It is not a new discovery: similar measurements were made by [Reddy & Knight (2011)](../reserse/word_order_literature.md#reddy-knight-2011-v) and [Rozanova & Temerev (2026)](../reserse/word_order_literature.md#rozanova-temerev-2026-nejblizsi-prakticky-totozny-nalez-v). We add a stricter execution and above all calibrations that say **what follows from it and what does not**.
 
-## 1. Rozklad vazby sousedů
+## 1. Decomposition of neighbour coupling
 
-Vzájemná informace předchozího slova a dalšího slova se dá rozložit na dvě části. Jedna je informace o tom, jak další slovo začíná. Druhá je informace o tom, které slovo to je. Tu druhou očišťujeme od tématu (slova ob dvě):
+The mutual information of the previous word and the next word can be decomposed into two parts. One is information about how the next word begins. The other is information about which word it is. The second one we clean of the topic (words two apart):
 
-| | slovní vazba nad tématem (mbit) | hranice poslední→první znak |
+| | word coupling above topic (mbit) | boundary last→first sign |
 |---|---|---|
 | Voynich B / A | 14 / 21 | 245 / 132 |
-| jazyky (vzorky) | 57–195 | 19–85 |
-| jazyky bez funkčních slov | −10–33 | 11–33 |
-| jednotlivé texty (herbáře, kuchařky, verše, hebrejština, arabština) | 43–376 | |
+| languages (samples) | 57–195 | 19–85 |
+| languages without function words | −10–33 | 11–33 |
+| individual texts (herbals, cookbooks, verse, Hebrew, Arabic) | 43–376 | |
 
-Voynich B má skoro celou vazbu sousedů na hranici. Pravidlo `qo-/ok-` z ní vysvětlí čtvrtinu. Zbytek je volba třídy slova podle konce předchozího: po `-n` přichází `ch-`, po `-y` spíš ne.
+Voynich B has almost the whole neighbour coupling at the boundary. The rule `qo-/ok-` explains a quarter of it. The rest is a choice of the class of the word according to the end of the previous one: after `-n` comes `ch-`, after `-y` rather not.
 
-## 2. Held-out jazykový model
+## 2. Held-out language model
 
-[Zisk slovního bigramu](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) nad třídním bigramem (bity na slovo):
+[Gain of the word bigram](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) over the class bigram (bits per word):
 
-- Voynich B 0,005, A 0,003. Když se předchozí slovo redukuje na jádro a konec, vychází 0,008 / 0,005. Když se na jádra redukuje i cíl, 0,001.
-- 412 dobových textů (≥ 12k slov): minimum 0,031 (latinský *Philobiblon*). Nejníž leží raně novohornoněmecké verše s rozkolísaným pravopisem. Mezi texty se stejně chudým slovníkem (unigram < 10 bitů) je minimum 0,054.
-- Souhláskové kostry jednotlivých textů: 0,13–0,32.
-- Velikost vzorku to nevysvětlí: *Aldobrandino* má stejně malý trénink jako Voynich A a zisk 0,62.
+- Voynich B 0.005, A 0.003. When the previous word is reduced to the core and ending, it comes out 0.008 / 0.005. When the target is reduced to cores as well, 0.001.
+- 412 period texts (≥ 12k words): minimum 0.031 (the Latin *Philobiblon*). Lowest lie early New High German verses with a fluctuating spelling. Among texts with an equally poor vocabulary (unigram < 10 bits) the minimum is 0.054.
+- Consonant skeletons of individual texts: 0.13–0.32.
+- The sample size does not explain it: *Aldobrandino* has as small a training set as Voynich A and a gain of 0.62.
 
-## 3. Co z toho plyne — kalibrace
+## 3. What follows from it: calibration
 
-| model | zisk slova |
+| model | word gain |
 |---|---|
-| [opisovací generátor (Timm & Schinner)](../archiv/EXPERIMENTY_do_2026-10-29.md#opisovani-s-obmenou-timm-schinner) | 0,000 |
-| **písmeno italského textu → náhodně vybrané voynichovské slovo z „jeho“ sady** | **0,011** |
-| totéž se zamíchanými písmeny | 0,000 |
-| italský text, každé slovo v k náhodných zápisech (k = 2 / 4 / 8) | 0,19 / 0,055 / 0,012 |
+| [copying generator (Timm & Schinner)](../archiv/EXPERIMENTY_do_2026-10-29.md#opisovani-s-obmenou-timm-schinner) | 0.000 |
+| **a letter of an Italian text → a randomly chosen Voynich word from "its" set** | **0.011** |
+| the same with shuffled letters | 0.000 |
+| Italian text, every word in k random spellings (k = 2 / 4 / 8) | 0.19 / 0.055 / 0.012 |
 
-**Závěr:** voynichovské slovo **není slovo otevřeného textu**. To vylučuje přirozený jazyk zapsaný vlastním písmem i každou šifru, která zachovává slova: záměnu písmen, kódovou knihu, zkratky i slabiky zapsané 1:1. Záchrana přes volné varianty zápisu by potřebovala asi 8 zápisů na slovo. Výchozí jazyk by pak měl kolem 6,8 bitu na slovo, což je chudší než kterýkoli skutečný text.
+**Conclusion:** the Voynich word is **not a word of the plaintext**. That excludes a natural language written in its own script and every cipher that preserves words: letter substitution, a code book, abbreviations and syllables written 1:1. Rescue through free spelling variants would need about 8 spellings per word. The source language would then have about 6.8 bits per word, which is poorer than any real text.
 
-**Nerozliší to:** nesmysl od šifry, kde slovo nese menší jednotku (písmeno) plus náhodnou výplň. [Hledání nejlepšího rozdělení slov do tříd](../archiv/EXPERIMENTY_do_2026-10-29.md#hledani-skrytych-trid-slov) (výměnný algoritmus) má na takové šifře tak malou sílu, že simulace (0,045) i Voynich B (0,046) vycházejí stejně.
+**It does not distinguish:** nonsense from a cipher where a word carries a smaller unit (a letter) plus random filler. [A search for the best division of words into classes](../archiv/EXPERIMENTY_do_2026-10-29.md#hledani-skrytych-trid-slov) (exchange algorithm) has so little power on such a cipher that the simulation (0.045) and Voynich B (0.046) come out the same.
 
-## 3b. Přímý útok na šifru „písmeno na slovo“
+## 3b. A direct attack on the "letter per word" cipher
 
-HMM se skrytými stavy = písmena, s přechody pevně z bigramů písmen šesti jazyků (s mezerou jako písmenem i bez ní). Emise P(slovo | písmeno) se učí EM na sudých odstavcích, hodnotí se na lichých. Srovnává se se stejným textem zamíchaným v odstavcích.
+An HMM with hidden states = letters, with transitions fixed from the letter bigrams of six languages (with the space as a letter and without it). Emissions P(word | letter) are learned by EM on even paragraphs, evaluated on odd ones. Compared with the same text shuffled across paragraphs.
 
-| text | skutečný − zamíchaný (bity/slovo) |
+| text | real − shuffled (bits/word) |
 |---|---|
-| simulovaná šifra, italština pod ní | italština **+0,28**, ostatní jazyky +0,11 až +0,21 |
-| Voynich B | +0,01 až +0,07 (žádný jazyk nevede) |
-| Voynich A | −0,02 až +0,08 |
+| simulated cipher, Italian underneath | Italian **+0.28**, other languages +0.11 to +0.21 |
+| Voynich B | +0.01 to +0.07 (no language leads) |
+| Voynich A | −0.02 to +0.08 |
 
-Na simulaci útok najde správný jazyk. Ve Voynichu není skrytý řetězec písmen o síle přirozeného jazyka ani pro nesprávný jazyk. Varianta (b) s písmenem na slovo je tím silně oslabená.
+On the simulation the attack finds the right language. In the Voynich there is no hidden chain of letters with the strength of a natural language, not even for a wrong language. Variant (b) with a letter per word is thereby strongly weakened.
 
-## 4. Opakování ob jedno slovo
+## 4. Repetition every other word
 
-Voynich B [opakuje slovo ob jedno](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovani-slova-ob-jedno-aba) (`chedy qokain chedy`) 2,6× častěji, než by dal řetězec prvního řádu. U A je to 1,9×. Jazyky mají 0,5–1,15, simulovaná šifra 0,8 a opisovací generátor 49. Opisovací generátor je tím vyloučený i z druhé strany (zarovnaná opakování 4–6× na všech vzdálenostech, Voynich jen na vzdálenosti 2).
+Voynich B [repeats a word every other word](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovani-slova-ob-jedno-aba) (`chedy qokain chedy`) 2.6× more often than a first-order chain would give. For A it is 1.9×. Languages have 0.5–1.15, the simulated cipher 0.8 and the copying generator 49. The copying generator is thereby excluded from the other side as well (aligned repetitions 4–6× at all distances, Voynich only at distance 2).
 
-## 5. Popisky
+## 5. Labels
 
-[87 % z 1029 popisků je jednoslovných](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedno-slovo). Kdyby slovo neslo slabiku, jméno rostliny nebo hvězdy by mělo jednu slabiku. Kdyby neslo písmeno, popisky by musely být klíčová písmena odkazující do textu.
+[87 % of 1,029 labels are single-word](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedno-slovo). If a word carried a syllable, the name of a plant or star would have one syllable. If it carried a letter, labels would have to be key letters pointing into the text.
 
-## Dopad na dosavadní hypotézu
+## Impact on the hypothesis so far
 
-[Italská obdoba hláskového spojování](hranice_slov.md#6-italska-obdoba) (`writeup_sandhi.md`) předpokládala, že voynichovská slova jsou slova. Tenhle výsledek to vylučuje. Pravidlo na hranici slov je tedy buď konvence zápisu (šifry nebo generátoru), nebo spojování přes hranice jednotek, které nejsou slovy jazyka. Jako doklad konkrétního jazyka ztrácí váhu.
+[The Italian analogue of phonetic joining](hranice_slov.md#6-italska-obdoba) (`writeup_sandhi.md`) assumed that the Voynich words are words. This result excludes it. The rule at the word boundary is thus either a convention of the spelling (of a cipher or a generator), or joining across the boundaries of units that are not words of a language. As evidence for a specific language it loses weight.
 
-## Literatura
+## Literature
 
-- Reddy, S. & Knight, K. (2011): What we know about the Voynich manuscript. ACL LaTeCH workshop. Kontext předchozího slova zlepší predikci VMS B o 8,85 %, angličtiny o 151 %.
-- Rozanova, L. & Temerev, A. (2026): arXiv 2608.17096. Token→token MI přibližně nulová, hrana last→first 0,197 bitu.
-- Gaskell, D. & Bowern, C. (2022): lidský „gibberish“ (CEUR 3313). Slovní bigramy neměřili a jejich vzorky jsou na tento test krátké.
+- Reddy, S. & Knight, K. (2011): What we know about the Voynich manuscript. ACL LaTeCH workshop. The context of the previous word improves the prediction of VMS B by 8.85 %, of English by 151 %.
+- Rozanova, L. & Temerev, A. (2026): arXiv 2608.17096. Token→token MI approximately zero, the edge last→first 0.197 bit.
+- Gaskell, D. & Bowern, C. (2022): human "gibberish" (CEUR 3313). They did not measure word bigrams and their samples are short for this test.

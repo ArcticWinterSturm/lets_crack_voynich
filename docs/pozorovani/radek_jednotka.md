@@ -1,199 +1,199 @@
-# Řádek jako jednotka
+# The line as a unit
 
-> !! **Část o konci řádku je od 5. 10. odpoledne překonaná** ([Konec řádku: `m`, `ly`, `ry`](konec_radku_m.md)). Kontroly, které tu jsou popsané, byly podle recenze špatně a jsou opravené: „opravitelných“ posledních slov je 17,7 % a předposledních 4,7 % (tady 15,7 a 3,5). Že se na konci řádku znak přidává nebo zaměňuje, z počtů rozhodnout nejde.
+> !! **The part about the line end has been superseded since the afternoon of 5 Oct** ([Line end: `m`, `ly`, `ry`](konec_radku_m.md)). The checks described here were wrong according to the review and are fixed: "correctable" last words are 17.7 % and second-to-last 4.7 % (here 15.7 and 3.5). Whether a sign is added or substituted at the end of a line cannot be decided from the counts.
 
-Tři otázky, které zbyly po 4. 10. 2026: co říká místo slova v řádku o slově samém, jestli se na konci řádku se slovem něco dělá (jako se na začátku přidává znak navíc), a jestli signál v testu mřížky na rozděleném textu je něco víc než místo slova v řádku. Měřeno 4. a 5. 10. 2026, skript `scripts/archive/analysis/line_unit.py`, výpis `data/results/2026-10-05_line_unit/line_unit_run.txt`. Čtyři korpusy podle [stránky o korpusech](../distributed/korpusy/korpusy.md) (jak je psán, očištěný, opatrně rozdělený, volně rozdělený), text odstavců, ruce 1, 2 a 3.
+Three questions that were left after 4 Oct 2026: what the place of a word in the line says about the word itself, whether something is done to a word at the end of a line (as an extra sign is added at the start), and whether the signal in the grille test on the split text is anything more than the place of a word in the line. Measured 4 and 5 Oct 2026, script `scripts/archive/analysis/line_unit.py`, output `data/results/2026-10-05_line_unit/line_unit_run.txt`. Four corpora according to the [page about corpora](../distributed/korpusy/korpusy.md) (as written, cleaned, carefully split, freely split), paragraph text, hands 1, 2 and 3.
 
-## Krátce
+## In brief
 
-- **Zvláštní jsou okraje řádku, vnitřek skoro ne.** Místo v řádku říká o začátku slova 0,02 až 0,11 bitu, o jádru 0,04 až 0,09 a o koncovce 0,06 až 0,09. Bez prvního a posledního slova z toho zbyde desetina až necelá polovina (0,003 až 0,026 bitu). O délce slova, o slovech psaných jednou a o slitých slovech říká místo něco jen na okrajích.
-- **Druhé slovo řádku má začátků míň a první slovo za to nemůže, kromě ruky 2.** U rukou 1 a 3 má druhé slovo začátek ve 33 a 37 % případů (uvnitř řádku 48 a 49 %), ať první slovo začátek má, nebo ne. U ruky 2 je druhé slovo chudší jen tam, kde první slovo má vlastní začátek (44 % proti 57 %). Z prvního slova se to předpovědět nedá: podle jeho posledního znaku by druhé slovo mělo mít začátek ve 47 až 55 %.
-- **Na konci řádku se se slovem něco dělá u šestiny řádků.** Poslední znak se buď přidá (`ol` → `oly`, `ar` → `ary`, `dal` → `daly`), nebo zamění (`okal` nebo `okar` → `okam`). Pravidlo zasáhne u 15,7 % posledních slov, u předposledních (plané zásahy) u 3,5 %. Zkrácené poslední slovo vidět není (1,3 % proti 1,4 %).
-- **Co `m` na konci řádku nahrazuje, se zpátky poznat nedá.** `okam` může být `okal` i `okar`; zasazenou záměnu pravidlo pozná v polovině případů a správné slovo vrátí ve třetině. Jako vrstva korpusu se proto hodí přidané `y` a značka „konec řádku“ u `m`, ne oprava slova.
-- **Přebytek slov psaných jednou na konci řádku pravidlem nezmizí.** Poslední slovo je psané jednou v 17,3 % případů, slovo uvnitř v 7,1 %. Po pravidlu 15,9 %, při nejvolnějším čtení 14,1 %; délka slova nevysvětlí nic. Po opatrném řezu zbývá 8,4 % proti 3,8 %, po volném 6,7 % proti 2,1 %.
-- **Poslední slovo řádku je dvakrát častěji slité.** Opatrný řez dělí 29 % posledních slov, 17 % předposledních a 15 % slov uvnitř; u rukou 2 a 3 je to 34 a 38 % proti 15 a 18 %.
-- **Signál v testu mřížky je místo slova v řádku.** Jakmile zamíchání drží místo slova od začátku řádku, to, jestli je slovo poslední, a první řádek odstavce, leží rukopis uvnitř rozptylu zamíchaného textu (−1,2 až +1,0 odchylky u velikostí 8 až 12, ve všech třech podobách textu a u všech rukou). To, co zbývalo nad zamícháním držícím jen místo od začátku (u volného řezu ruky 3 přes 5 odchylek), dělá poslední slovo řádku.
-- **Vyloučení mřížky tím nezesílilo.** Proti nule, která drží místo, test vidí jen mřížku přes všechny bloky, a i tu ve čtyřech případech ze šesti a slabě (3 až 5 odchylek). Mřížku ve čtvrtině nebo polovině bloků nevidí.
+- **The edges of the line are special, the interior almost not.** The place in the line says about the start of a word 0.02 to 0.11 bit, about the core 0.04 to 0.09 and about the ending 0.06 to 0.09. Without the first and last word a tenth to under a half of that remains (0.003 to 0.026 bit). About the length of a word, about words written once and about fused words the place says something only at the edges.
+- **The second word of a line has fewer starts and the first word is not to blame, except for hand 2.** For hands 1 and 3 the second word has a start in 33 and 37 % of cases (inside a line 48 and 49 %), whether the first word has a start or not. For hand 2 the second word is poorer only where the first word has its own start (44 % against 57 %). It cannot be predicted from the first word: by its last sign the second word should have a start in 47 to 55 %.
+- **At the end of a line something is done to a word in a sixth of the lines.** The last sign is either added (`ol` → `oly`, `ar` → `ary`, `dal` → `daly`), or substituted (`okal` or `okar` → `okam`). The rule hits in 15.7 % of last words, in second-to-last (false hits) in 3.5 %. A shortened last word is not visible (1.3 % against 1.4 %).
+- **What `m` replaces at the end of a line cannot be told back.** `okam` can be `okal` and `okar`; a planted substitution is recognised by the rule in half of the cases and the correct word is returned in a third. As a layer of the corpus, an added `y` and a mark "line end" at `m` are therefore suitable, not a correction of the word.
+- **The excess of words written once at the end of a line does not vanish with the rule.** The last word is written once in 17.3 % of cases, a word inside in 7.1 %. After the rule 15.9 %, with the loosest reading 14.1 %; word length explains nothing. After the careful cut 8.4 % against 3.8 % remain, after the free one 6.7 % against 2.1 %.
+- **The last word of a line is fused twice as often.** The careful cut divides 29 % of last words, 17 % of second-to-last and 15 % of words inside; for hands 2 and 3 it is 34 and 38 % against 15 and 18 %.
+- **The signal in the grille test is the place of the word in the line.** As soon as the shuffle keeps the place of the word from the start of the line, whether the word is last, and the first line of a paragraph, the manuscript lies inside the spread of the shuffled text (−1.2 to +1.0 deviations for sizes 8 to 12, in all three forms of the text and for all hands). What remained above the shuffle keeping only the place from the start (for the free cut of hand 3 over 5 deviations) is done by the last word of the line.
+- **The exclusion of the grille did not get stronger by it.** Against a null that keeps the place, the test sees only a grille over all blocks, and even that in four cases of six and weakly (3 to 5 deviations). A grille in a quarter or a half of the blocks it does not see.
 
-## 1. Místo slova v řádku
+## 1. The place of a word in the line
 
-Řádky aspoň šesti slov, bez prvních řádků odstavců (ty mají `p` a `f` a patří jinam). Místa: první, druhé, třetí, uvnitř, třetí od konce, předposlední, poslední. Slovo se dělí na začátek (`qo o q d y s`), jádro a koncovku jako všude (`word_parts`). Volné varianty jsou sloučené. Tabulka je z očištěného korpusu (bez šumu a bez znaku navíc před prvním slovem řádku), tři čísla jsou ruce 1 / 2 / 3.
+Lines of at least six words, without the first lines of paragraphs (those have `p` and `f` and belong elsewhere). Places: first, second, third, inside, third from the end, second-to-last, last. A word is divided into a start (`qo o q d y s`), core and ending as everywhere (`word_parts`). Free variants are merged. The table is from the cleaned corpus (without noise and without the extra sign before the first word of a line), the three numbers are hands 1 / 2 / 3.
 
-| místo | se začátkem | holé `ch`, `sh` v čele | s vysokým znakem | délka (znaků) | psané jednou | slité |
+| place | with a start | bare `ch`, `sh` at the head | with a gallows | length (signs) | written once | fused |
 |---|---|---|---|---|---|---|
-| první | 65 / 64 / 64 % | 27 / 22 / 25 % | 41 / 37 / 28 % | 4,03 / 4,46 / 4,42 | 9,0 / 7,6 / 12,6 % | 10 / 17 / 18 % |
-| druhé | 33 / 48 / 37 % | 43 / 34 / 39 % | 41 / 45 / 39 % | 3,66 / 4,21 / 4,31 | 6,5 / 3,6 / 6,8 % | 10 / 13 / 19 % |
-| třetí | 40 / 55 / 48 % | 36 / 29 / 30 % | 47 / 53 / 53 % | 3,80 / 4,45 / 4,58 | 6,3 / 4,7 / 5,2 % | 11 / 16 / 20 % |
-| uvnitř | 48 / 56 / 49 % | 30 / 26 / 27 % | 42 / 49 / 55 % | 3,80 / 4,18 / 4,49 | 7,6 / 3,7 / 6,3 % | 9 / 15 / 18 % |
-| třetí od konce | 50 / 60 / 50 % | 27 / 23 / 24 % | 43 / 54 / 56 % | 3,74 / 4,30 / 4,43 | 7,8 / 4,6 / 4,9 % | 11 / 15 / 21 % |
-| předposlední | 48 / 55 / 49 % | 29 / 24 / 22 % | 43 / 54 / 55 % | 3,80 / 4,35 / 4,37 | 7,7 / 4,1 / 6,5 % | 12 / 18 / 20 % |
-| poslední | 58 / 59 / 46 % | 18 / 13 / 18 % | 36 / 37 / 42 % | 3,87 / 4,07 / 4,40 | 16,1 / 11,4 / 18,9 % | 18 / 34 / 38 % |
+| first | 65 / 64 / 64 % | 27 / 22 / 25 % | 41 / 37 / 28 % | 4.03 / 4.46 / 4.42 | 9.0 / 7.6 / 12.6 % | 10 / 17 / 18 % |
+| second | 33 / 48 / 37 % | 43 / 34 / 39 % | 41 / 45 / 39 % | 3.66 / 4.21 / 4.31 | 6.5 / 3.6 / 6.8 % | 10 / 13 / 19 % |
+| third | 40 / 55 / 48 % | 36 / 29 / 30 % | 47 / 53 / 53 % | 3.80 / 4.45 / 4.58 | 6.3 / 4.7 / 5.2 % | 11 / 16 / 20 % |
+| inside | 48 / 56 / 49 % | 30 / 26 / 27 % | 42 / 49 / 55 % | 3.80 / 4.18 / 4.49 | 7.6 / 3.7 / 6.3 % | 9 / 15 / 18 % |
+| third from the end | 50 / 60 / 50 % | 27 / 23 / 24 % | 43 / 54 / 56 % | 3.74 / 4.30 / 4.43 | 7.8 / 4.6 / 4.9 % | 11 / 15 / 21 % |
+| second-to-last | 48 / 55 / 49 % | 29 / 24 / 22 % | 43 / 54 / 55 % | 3.80 / 4.35 / 4.37 | 7.7 / 4.1 / 6.5 % | 12 / 18 / 20 % |
+| last | 58 / 59 / 46 % | 18 / 13 / 18 % | 36 / 37 / 42 % | 3.87 / 4.07 / 4.40 | 16.1 / 11.4 / 18.9 % | 18 / 34 / 38 % |
 
-Řádků je 797 / 910 / 800. V korpusu, jak je psán, má první slovo začátek v 75 / 74 / 78 % případů; rozdíl proti tabulce dělá znak navíc, který očištěný korpus snímá.
+There are 797 / 910 / 800 lines. In the corpus as written the first word has a start in 75 / 74 / 78 % of cases; the difference against the table is made by the extra sign that the cleaned corpus removes.
 
-Co je vidět:
+What can be seen:
 
-- **První slovo:** začátek o 9 až 17 bodů častěji než uvnitř i po sejmutí znaku navíc, vysokých znaků míň.
-- **Druhé slovo:** nejmíň začátků a nejvíc holých `ch`, `sh` ze všech míst. Třetí slovo leží mezi druhým a vnitřkem, takže je to spíš náběh přes první tři slova než jedno zvláštní místo.
-- **Poslední slovo:** holé `ch`, `sh` nejvzácnější, vysokých znaků míň, slov psaných jednou a slitých dvakrát víc. U ruky 1 začíná poslední slovo na `d` ve 30 % případů (uvnitř 14 %): `dain`, `dy`, `dar`, `dal`, `dam`.
-- **Koncovky posledního slova:** u ruky 2 `-y` 23 % (uvnitř 12 %) a `-edy` 8 % (16 %); u ruky 3 `-y` 16 % (7 %) a `-ain` 12 % (20 %).
+- **First word:** a start 9 to 17 points more often than inside, even after removing the extra sign, fewer gallows.
+- **Second word:** the fewest starts and the most bare `ch`, `sh` of all places. The third word lies between the second and the interior, so it is rather a ramp over the first three words than one special place.
+- **Last word:** bare `ch`, `sh` the rarest, fewer gallows, words written once and fused twice as many. For hand 1 the last word begins with `d` in 30 % of cases (inside 14 %): `dain`, `dy`, `dar`, `dal`, `dam`.
+- **Endings of the last word:** for hand 2 `-y` 23 % (inside 12 %) and `-edy` 8 % (16 %); for hand 3 `-y` 16 % (7 %) and `-ain` 12 % (20 %).
 
-### Kolik bitů
+### How many bits
 
-Vzájemná informace mezi místem (sedm míst) a částí slova, od které je odečtená táž míra na řádcích se slovy zamíchanými uvnitř řádku (60 zamíchání). Očištěný korpus, ruce 1 / 2 / 3; v závorce odchylky od zamíchaného.
+Mutual information between the place (seven places) and a part of the word, from which the same measure on lines with words shuffled inside the line is subtracted (60 shuffles). Cleaned corpus, hands 1 / 2 / 3; in parentheses deviations from the shuffled.
 
-| část slova | všechna místa | bez prvního a posledního |
+| part of the word | all places | without first and last |
 |---|---|---|
-| začátek | 0,044 / 0,024 / 0,064 (29 až 68) | 0,017 / 0,006 / 0,006 (6 až 18) |
-| jádro | 0,067 / 0,067 / 0,089 (18 až 34) | 0,016 / 0,008 / 0,023 (3 až 8) |
-| koncovka | 0,064 / 0,060 / 0,090 (39 až 82) | 0,007 / 0,006 / 0,016 (3 až 11) |
-| délka | 0,006 / 0,009 / 0,008 (5 až 8) | 0,001 / 0,002 / 0,000 (pod 2) |
-| psané jednou | 0,006 / 0,007 / 0,013 (17 až 34) | 0,000 (pod 1) |
-| slité | 0,003 / 0,013 / 0,012 (8 až 43) | 0,000 (pod 1) |
-| vysoký znak | 0,001 / 0,010 / 0,024 (2 až 73) | 0,000 / 0,002 / 0,007 (0 / 6 / 27) |
+| start | 0.044 / 0.024 / 0.064 (29 to 68) | 0.017 / 0.006 / 0.006 (6 to 18) |
+| core | 0.067 / 0.067 / 0.089 (18 to 34) | 0.016 / 0.008 / 0.023 (3 to 8) |
+| ending | 0.064 / 0.060 / 0.090 (39 to 82) | 0.007 / 0.006 / 0.016 (3 to 11) |
+| length | 0.006 / 0.009 / 0.008 (5 to 8) | 0.001 / 0.002 / 0.000 (below 2) |
+| written once | 0.006 / 0.007 / 0.013 (17 to 34) | 0.000 (below 1) |
+| fused | 0.003 / 0.013 / 0.012 (8 to 43) | 0.000 (below 1) |
+| gallows | 0.001 / 0.010 / 0.024 (2 to 73) | 0.000 / 0.002 / 0.007 (0 / 6 / 27) |
 
-Ve čtyřech korpusech stejný obraz. Začátek přes všechna místa: jak je psán 0,062 / 0,061 / 0,114, očištěný 0,044 / 0,024 / 0,064, opatrně rozdělený 0,045 / 0,025 / 0,050, volně 0,035 / 0,022 / 0,044; znak navíc tedy nese třetinu až polovinu toho, co místo říká o začátku. Jádro 0,044 až 0,091, koncovka 0,059 až 0,094 ve všech čtyřech. Bez okrajů: začátek 0,003 až 0,017, jádro 0,008 až 0,026, koncovka 0,006 až 0,022.
+In the four corpora the same picture. Start across all places: as written 0.062 / 0.061 / 0.114, cleaned 0.044 / 0.024 / 0.064, carefully split 0.045 / 0.025 / 0.050, freely 0.035 / 0.022 / 0.044; the extra sign thus carries a third to a half of what the place says about the start. Core 0.044 to 0.091, ending 0.059 to 0.094 in all four. Without the edges: start 0.003 to 0.017, core 0.008 to 0.026, ending 0.006 to 0.022.
 
-V rozdělených korpusech vyjde uvnitř řádku i délka slova (ruce 2 a 3: 0,004 až 0,008 bitu, 5 až 11 odchylek) a „slité“ (0,003 až 0,008). To je tím, že kus po řezu stojí hned vedle svého druhého kusu; o řádku to nic neříká.
+In the split corpora also the length of the word comes out inside the line (hands 2 and 3: 0.004 to 0.008 bit, 5 to 11 deviations) and "fused" (0.003 to 0.008). That is because a piece after the cut stands right next to its other piece; it says nothing about the line.
 
-**Kontrola.** Do zamíchaného textu se na třetí místo přesunulo slovo se začátkem v desetině, ve třech desetinách a v šesti desetinách řádků. Posun o 4 až 5 bodů test spolehlivě nevidí (−1,2 až +5,6 odchylky), posun o 11 až 18 bodů vidí (5 až 16 odchylek, 0,006 až 0,012 bitu), posun o 24 až 35 bodů vidí vždy (28 až 65 odchylek). Rozdíl mezi druhým slovem a vnitřkem řádku je 8 až 15 bodů, tedy v dosahu.
+**Check.** Into the shuffled text a word with a start was moved to the third place in a tenth, in three tenths and in six tenths of the lines. A shift of 4 to 5 points the test does not reliably see (−1.2 to +5.6 deviations), a shift of 11 to 18 points it sees (5 to 16 deviations, 0.006 to 0.012 bit), a shift of 24 to 35 points it always sees (28 to 65 deviations). The difference between the second word and the interior of the line is 8 to 15 points, that is within reach.
 
-### Proč má druhé slovo začátků míň
+### Why the second word has fewer starts
 
-Tři možná vysvětlení a co na ně říkají čísla (očištěný korpus, ruce 1 / 2 / 3):
+Three possible explanations and what the numbers say about them (cleaned corpus, hands 1 / 2 / 3):
 
-| | ruka 1 | ruka 2 | ruka 3 |
+| | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| druhé slovo se začátkem | 33,2 % | 48,4 % | 37,1 % |
-| slovo uvnitř řádku se začátkem | 48,3 % | 56,4 % | 49,0 % |
-| předpověď z posledního znaku prvního slova (šev) | 46,7 % | 55,1 % | 46,8 % |
-| předpověď z toho, jestli první slovo má začátek | 50,2 % | 56,0 % | 49,6 % |
-| první slovo má začátek → druhé | 34,6 % | 43,7 % | 36,5 % |
-| první slovo nemá začátek → druhé | 30,7 % | 56,6 % | 38,2 % |
-| rozdíl (odchylek proti druhým slovům rozdaným jiným řádkům) | +3,9 (+1,2) | −12,8 (−3,7) | −1,7 (−0,4) |
-| prvnímu slovu byl sejmut znak navíc → druhé | 35,5 % | 54,9 % | 41,5 % |
-| nebyl sejmut → druhé | 32,6 % | 45,9 % | 35,8 % |
-| rozdíl | +2,8 (+0,7) | +9,0 (+2,4) | +5,7 (+1,4) |
+| second word with a start | 33.2 % | 48.4 % | 37.1 % |
+| word inside the line with a start | 48.3 % | 56.4 % | 49.0 % |
+| prediction from the last sign of the first word (seam) | 46.7 % | 55.1 % | 46.8 % |
+| prediction from whether the first word has a start | 50.2 % | 56.0 % | 49.6 % |
+| first word has a start → second | 34.6 % | 43.7 % | 36.5 % |
+| first word has no start → second | 30.7 % | 56.6 % | 38.2 % |
+| difference (deviations against second words dealt to other lines) | +3.9 (+1.2) | −12.8 (−3.7) | −1.7 (−0.4) |
+| the first word had an extra sign removed → second | 35.5 % | 54.9 % | 41.5 % |
+| not removed → second | 32.6 % | 45.9 % | 35.8 % |
+| difference | +2.8 (+0.7) | +9.0 (+2.4) | +5.7 (+1.4) |
 
-- **Šev to není.** Kdyby se druhé slovo řídilo posledním znakem prvního slova tak, jak se slova uvnitř řádku řídí slovem před sebou, mělo by začátek ve 47 až 55 % případů.
-- **„První slovo začátek dostalo, druhému se ubralo“ platí jen u ruky 2.** Tam je druhé slovo chudší jen za prvním slovem s vlastním začátkem (43,7 %); za prvním slovem bez začátku je jako uvnitř řádku (56,6 %). Na řádcích, kde žádné z prvních dvou slov není slité, je rozdíl ještě větší (40,1 % proti 59,8 %, −5,2 odchylky). Uvnitř řádku ruka 2 střídá taky, ale slaběji (54 % po slově se začátkem, 60 % po slově bez).
-- **U rukou 1 a 3 je druhé slovo chudé vždycky.** Na prvním slovu nezáleží (+1,2 a −0,4 odchylky) a na znaku navíc taky ne.
-- **Znak navíc jde opačným směrem, než by čekalo „ubrání“.** Kde byl prvnímu slovu sejmut, má druhé slovo začátků spíš víc (u ruky 2 +9 bodů, 2,4 odchylky). Souhlasí to s předchozím: slovo se sejmutým znakem je slovo bez vlastního začátku.
+- **It is not the seam.** If the second word followed the last sign of the first word the way words inside the line follow the word before them, it would have a start in 47 to 55 % of cases.
+- **"The first word got a start, the second one lost one" holds only for hand 2.** There the second word is poorer only after a first word with its own start (43.7 %); after a first word without a start it is as inside the line (56.6 %). On lines where none of the first two words is fused the difference is even larger (40.1 % against 59.8 %, −5.2 deviations). Inside the line hand 2 also alternates, but more weakly (54 % after a word with a start, 60 % after a word without).
+- **For hands 1 and 3 the second word is poor always.** It does not depend on the first word (+1.2 and −0.4 deviations) nor on the extra sign.
+- **The extra sign goes the opposite way than "taking away" would expect.** Where it was removed from the first word, the second word has rather more starts (for hand 2 +9 points, 2.4 deviations). That agrees with the previous: a word with a removed sign is a word without its own start.
 
-U ruky 2 to drží ve všech čtyřech korpusech (na řádcích bez slitých slov: jak je psán −9 bodů a −2,0 odchylky, očištěný −20 a −5,2, opatrně rozdělený −20 a −5,2, volně −19 a −4,4). U rukou 1 a 3 se záporná závislost objeví až ve volně rozděleném korpusu (−14 a −17 bodů) a je z velké části umělá: druhé „slovo“ je tam často zadní půlka rozříznutého prvního. Na řádcích bez slitých slov z ní zbyde −6 bodů (−1,7 odchylky) a −11 bodů (−2,6).
+For hand 2 it holds in all four corpora (on lines without fused words: as written −9 points and −2.0 deviations, cleaned −20 and −5.2, carefully split −20 and −5.2, freely −19 and −4.4). For hands 1 and 3 the negative dependence appears only in the freely split corpus (−14 and −17 points) and is largely artificial: the second "word" there is often the rear half of a cut first one. On lines without fused words −6 points (−1.7 deviations) and −11 points (−2.6) remain of it.
 
-## 2. Konec řádku jako vrstva
+## 2. The line end as a layer
 
-Pravidlo je dvojče pravidla pro znak navíc na začátku řádku (`corpus.py`, `mark_letters`) a je napsané ve skriptu jako funkce `end_tails`, `marked`, `inside_words`, `final_glyphs` a `restored`, které jdou přenést. Do `corpus.py` se nezasahovalo.
+The rule is a twin of the rule for the extra sign at the start of a line (`corpus.py`, `mark_letters`) and is written in the script as the functions `end_tails`, `marked`, `inside_words`, `final_glyphs` and `restored`, which can be transferred. `corpus.py` was not touched.
 
-1. **Označené konce.** Konec slova o jednom nebo dvou znacích je označený, když jím poslední slovo řádku končí aspoň 1,5krát častěji než slovo před koncem řádku (a aspoň dvacetkrát). V očištěném korpusu: `am` 20krát častěji, `m` 18krát, `ry` 12krát, `im` 12krát, `om` 10krát, `ly` 5krát, `ls` 5krát, `an` 4krát, `ty`, `ky` a `d` necelé dvakrát.
-2. **Tři druhy zásahu** u slova s označeným koncem: *sejmutí* posledního znaku (`oly` → `ol`), *záměna* posledního znaku za jiný (`okam` → `okal`), a bez ohledu na konec *doplnění* koncovky (`lched` → `lchedy`), kdyby poslední slovo bylo zkrácené.
-3. **Podmínka** je stejná jako u znaku navíc: výsledné slovo stojí před koncem řádků aspoň pětkrát a aspoň desetkrát častěji než slovo, jak je psáno.
+1. **Marked endings.** A word ending of one or two signs is marked when the last word of a line ends in it at least 1.5 times more often than the word before the end of the line (and at least twenty times). In the cleaned corpus: `am` 20 times more often, `m` 18 times, `ry` 12 times, `im` 12 times, `om` 10 times, `ly` 5 times, `ls` 5 times, `an` 4 times, `ty`, `ky` and `d` under twice.
+2. **Three kinds of hit** on a word with a marked ending: *removal* of the last sign (`oly` → `ol`), *substitution* of the last sign by another (`okam` → `okal`), and regardless of the ending *completion* of an ending (`lched` → `lchedy`), if the last word were shortened.
+3. **The condition** is the same as for the extra sign: the resulting word stands before the end of lines at least five times and at least ten times more often than the word as written.
 
-Text odstavců všech rukou, řádky aspoň čtyř slov, slova jak jsou v přepisu.
+Paragraph text of all hands, lines of at least four words, words as in the transcription.
 
-| korpus | sejmutí: poslední / předposlední | záměna: poslední / předposlední | doplnění: poslední / předposlední | vše: poslední / předposlední |
+| corpus | removal: last / second-to-last | substitution: last / second-to-last | completion: last / second-to-last | all: last / second-to-last |
 |---|---|---|---|---|
-| jak je psán | 8,0 / 1,2 % | 9,8 / 1,4 % | 1,3 / 1,3 % | 16,7 / 3,3 % |
-| očištěný | 7,6 / 1,4 % | 8,9 / 1,4 % | 1,3 / 1,4 % | 15,7 / 3,5 % |
-| opatrně rozdělený | 6,8 / 0,9 % | 10,6 / 0,5 % | 0,4 / 0,7 % | 16,4 / 2,1 % |
-| volně rozdělený | 7,6 / 1,0 % | 11,0 / 0,5 % | 0,8 / 2,0 % | 17,7 / 3,4 % |
+| as written | 8.0 / 1.2 % | 9.8 / 1.4 % | 1.3 / 1.3 % | 16.7 / 3.3 % |
+| cleaned | 7.6 / 1.4 % | 8.9 / 1.4 % | 1.3 / 1.4 % | 15.7 / 3.5 % |
+| carefully split | 6.8 / 0.9 % | 10.6 / 0.5 % | 0.4 / 0.7 % | 16.4 / 2.1 % |
+| freely split | 7.6 / 1.0 % | 11.0 / 0.5 % | 0.8 / 2.0 % | 17.7 / 3.4 % |
 
-- **Sejmutí** je skoro celé `y` za `l` nebo `r` (198 z 295 v očištěném korpusu): `oly` → `ol` 39krát, `ary` → `ar` 16krát, `daly` → `dal` 13krát, `dary` → `dar` 10krát, `aly` → `al` 10krát, `ory` → `or` 9krát. Zbytek `m` (`om` → `o`), `d` a `s` (`ols` → `ol`). Ruce 1 / 2 / 3: 6,7 / 9,6 / 6,3 %.
-- **Záměna** je skoro celá `m`: `m` → `r` 146krát, `m` → `l` 115krát, `m` → `n` 18krát; `am` → `ar` 57krát, `qokam` → `qokal` 20krát, `okam` → `okal` 20krát. Ruce 1 / 2 / 3: 8,1 / 7,1 / 11,6 %.
-- **Doplnění** zasáhne stejně často na předposledním slově jako na posledním. Zkrácené poslední slovo tedy vidět není.
-- **Poslední řádek odstavce** má zásahů míň (sejmutí 5,1 %, záměna 5,3 %).
+- **Removal** is almost entirely `y` after `l` or `r` (198 of 295 in the cleaned corpus): `oly` → `ol` 39 times, `ary` → `ar` 16 times, `daly` → `dal` 13 times, `dary` → `dar` 10 times, `aly` → `al` 10 times, `ory` → `or` 9 times. The rest `m` (`om` → `o`), `d` and `s` (`ols` → `ol`). Hands 1 / 2 / 3: 6.7 / 9.6 / 6.3 %.
+- **Substitution** is almost entirely `m`: `m` → `r` 146 times, `m` → `l` 115 times, `m` → `n` 18 times; `am` → `ar` 57 times, `qokam` → `qokal` 20 times, `okam` → `okal` 20 times. Hands 1 / 2 / 3: 8.1 / 7.1 / 11.6 %.
+- **Completion** hits as often on the second-to-last word as on the last. A shortened last word is thus not visible.
+- **The last line of a paragraph** has fewer hits (removal 5.1 %, substitution 5.3 %).
 
-**Kontrola.** Změny, které pravidlo našlo, se udělaly obráceně na desetině předposledních slov (kde vznikl označený konec) a pravidlo, naučené znovu, je mělo vrátit. Očištěný korpus:
+**Check.** The changes that the rule found were made in reverse on a tenth of the second-to-last words (where a marked ending arose) and the rule, learned anew, was supposed to return them. Cleaned corpus:
 
-| druh | zasazeno | pravidlo zasáhlo | vrátilo správné slovo | u slov psaných aspoň pětkrát | vrátilo jiné slovo | zásahy na nezměněných |
+| kind | planted | the rule hit | returned the correct word | for words written at least five times | returned another word | hits on unchanged |
 |---|---|---|---|---|---|---|
-| sejmutí | 186 | 69 % | 69 % | 91 % | 0 | 1,5 % |
-| záměna | 66 | 52 % | 32 % | 43 % | 13 | 1,4 % |
-| doplnění | 78 | 77 % | 54 % | 63 % | 18 | 1,4 % |
+| removal | 186 | 69 % | 69 % | 91 % | 0 | 1.5 % |
+| substitution | 66 | 52 % | 32 % | 43 % | 13 | 1.4 % |
+| completion | 78 | 77 % | 54 % | 63 % | 18 | 1.4 % |
 
-Sejmutí je spolehlivé. Záměna pozná polovinu a správné slovo vrátí ve třetině, protože `okam` jde číst jako `okal` i `okar` a pravidlo bere častější. Pravidlo nemůže zasáhnout u vzácných slov (výsledek musí stát jinde aspoň pětkrát), takže 15,7 % je spodní odhad: označený konec má 30,8 % posledních slov a 6,6 % slov uvnitř řádku.
+Removal is reliable. Substitution recognises a half and returns the correct word in a third, because `okam` can be read as `okal` and `okar` and the rule takes the more frequent. The rule cannot hit for rare words (the result must stand elsewhere at least five times), so 15.7 % is a lower estimate: a marked ending is had by 30.8 % of last words and 6.6 % of words inside the line.
 
-### Slova psaná jednou
+### Words written once
 
-Podíl slov psaných jednou (volné varianty sloučené, počítáno přes celý text odstavců) podle místa a po zásahu pravidla. „Volně“ je horní mez: sejmutí nebo záměna bez spodní hranice, kdykoliv vyjde častější slovo.
+The share of words written once (free variants merged, counted over the whole paragraph text) by place and after a hit of the rule. "Freely" is the upper bound: removal or substitution without a lower limit, whenever a more frequent word comes out.
 
-| korpus | uvnitř | předposlední | poslední | poslední po pravidlu | poslední „volně“ | předposlední po pravidlu / „volně“ |
+| corpus | inside | second-to-last | last | last after the rule | last "freely" | second-to-last after the rule / "freely" |
 |---|---|---|---|---|---|---|
-| jak je psán | 7,6 % | 8,7 % | 19,2 % | 17,2 % | 15,0 % | 8,3 / 8,2 % |
-| očištěný | 7,1 % | 8,2 % | 17,3 % | 15,9 % | 14,1 % | 7,8 / 7,7 % |
-| opatrně rozdělený | 3,8 % | 3,7 % | 8,4 % | 7,8 % | 7,3 % | 3,5 / 3,6 % |
-| volně rozdělený | 2,1 % | 2,2 % | 6,7 % | 6,2 % | 5,8 % | 2,1 / 2,1 % |
+| as written | 7.6 % | 8.7 % | 19.2 % | 17.2 % | 15.0 % | 8.3 / 8.2 % |
+| cleaned | 7.1 % | 8.2 % | 17.3 % | 15.9 % | 14.1 % | 7.8 / 7.7 % |
+| carefully split | 3.8 % | 3.7 % | 8.4 % | 7.8 % | 7.3 % | 3.5 / 3.6 % |
+| freely split | 2.1 % | 2.2 % | 6.7 % | 6.2 % | 5.8 % | 2.1 / 2.1 % |
 
-- **Přebytek je skutečný:** poslední minus uvnitř +10,2 bodu v očištěném korpusu, 18,5 odchylky proti slovům zamíchaným uvnitř řádku; v rozdělených +4,5 bodu (10,5 a 14,6 odchylky).
-- **Délka slova ho nevysvětlí:** slova uvnitř řádku stejně dlouhá jako poslední slova jsou psaná jednou v 7,1 % případů.
-- **Pravidlo konce řádku vezme 1,4 bodu z deseti,** nejvolnější čtení 3,2 bodu.
-- **Řez vezme víc, ale poměr drží:** poslední slovo je psané jednou 2,2krát až 3,2krát častěji než slovo uvnitř ve všech čtyřech korpusech.
-- **I poslední slova bez označeného konce** jsou psaná jednou dvakrát častěji (14,6 % proti 6,4 % uvnitř).
-- **První slovo řádku** má po sejmutí znaku navíc pořád 14,7 % (jak je psán 17,2 %).
+- **The excess is real:** last minus inside +10.2 points in the cleaned corpus, 18.5 deviations against words shuffled inside the line; in the split ones +4.5 points (10.5 and 14.6 deviations).
+- **Word length does not explain it:** words inside the line of the same length as last words are written once in 7.1 % of cases.
+- **The line-end rule takes 1.4 points of ten,** the loosest reading 3.2 points.
+- **The cut takes more, but the ratio holds:** the last word is written once 2.2 to 3.2 times more often than a word inside in all four corpora.
+- **Even last words without a marked ending** are written once twice as often (14.6 % against 6.4 % inside).
+- **The first word of a line** after removing the extra sign still has 14.7 % (as written 17.2 %).
 
-Čísla jsou jiná než v `docs/FAKTA.md` A20 (12,3 % a 5,7 %): tam se počítalo v celém rukopisu po opatrném řezu bez sloučení variant, tady jen v textu odstavců a se sloučením.
+The numbers are different from `docs/FAKTA.md` A20 (12.3 % and 5.7 %): there it was counted in the whole manuscript after the careful cut without merging variants, here only in the paragraph text and with merging.
 
-Co ta zbylá slova jsou: v očištěném korpusu je mezi posledními slovy psanými jednou a bez označeného konce 61 % slitých (uvnitř řádku 40 %) a 88 % jich nesedí do vzorce slova (uvnitř 81 %): `ctholdar`, `lchiody`, `ckholsy`, `daiildy`, `dolody`. Vypadají jako slepence ze tří kusů, které řez nerozdělí celé.
+What those remaining words are: in the cleaned corpus among the last words written once and without a marked ending, 61 % are fused (inside the line 40 %) and 88 % of them do not fit the word pattern (inside 81 %): `ctholdar`, `lchiody`, `ckholsy`, `daiildy`, `dolody`. They look like conglomerates of three pieces that the cut does not divide fully.
 
-## 3. Kontrola k testu mřížky
+## 3. A check for the grille test
 
-Test periody (`scripts/archive/analysis/grille_test.py`) hledá velikost bloku N, při které se vazba mezi předním kusem jednoho slova a zadním kusem slova o 1 až 12 míst vedle opakuje na stejných místech bloku. Na rozděleném textu ukázal u rukou 2 a 3 signál 9 až 17 odchylek s nejlepší velikostí 8 až 9, když bloky začínají od druhého slova řádku (`data/results/2026-10-04_recheck/grille_test_*.txt`). Řádek má kolem deseti slov, takže blok té velikosti je skoro řádek a místo v bloku je skoro místo v řádku.
+The period test (`scripts/archive/analysis/grille_test.py`) looks for the block size N at which the coupling between the front piece of one word and the rear piece of a word 1 to 12 places away repeats at the same places of the block. On the split text it showed for hands 2 and 3 a signal of 9 to 17 deviations with the best size 8 to 9, when the blocks start from the second word of a line (`data/results/2026-10-04_recheck/grille_test_*.txt`). A line has about ten words, so a block of that size is almost a line and the place in the block is almost the place in the line.
 
-Tady se stejná statistika (stejné funkce, N od 8 do 100) měří proti pěti zamícháním, která drží čím dál víc. Slova se rozdávají jen mezi místy se stejným klíčem; 30 zamíchání pro každé. Mezipaměť `data/grille_test_*.jsonl` se nečte ani nepíše, všechno se počítá znovu z textu (`unglued.read_as_manuscript`). Čísla rukopisu se shodují s `data/results/2026-10-04_recheck/` (ruka 2 opatrně: N 71, 15,1; volně: N 9, 12,6; ruka 3 volně: N 8, 17,1).
+Here the same statistic (the same functions, N from 8 to 100) is measured against five shuffles that keep more and more. Words are dealt only among places with the same key; 30 shuffles for each. The cache `data/grille_test_*.jsonl` is neither read nor written, everything is computed anew from the text (`unglued.read_as_manuscript`). The numbers of the manuscript agree with `data/results/2026-10-04_recheck/` (hand 2 carefully: N 71, 15.1; freely: N 9, 12.6; hand 3 freely: N 8, 17.1).
 
-Bloky od druhého slova řádku, nejvyšší hodnota přes N 8 až 12. U každého zamíchání průměr ± rozptyl a v závorce, o kolik odchylek nad ním rukopis stojí:
+Blocks from the second word of a line, the highest value over N 8 to 12. For every shuffle the mean ± spread and in parentheses by how many deviations the manuscript stands above it:
 
-| text | rukopis | celá stránka | místo od začátku, první řádek odstavce (stránka) | a poslední, nebo ne (stránka) | místo, délka řádku, první řádek (ruka) | místo, poslední, první řádek, šev (ruka) |
+| text | manuscript | whole page | place from start, first line of paragraph (page) | and last or not (page) | place, line length, first line (hand) | place, last, first line, seam (hand) |
 |---|---|---|---|---|---|---|
-| jak je psán, ruka 1 | 4,1 | 2,5 ± 1,5 (+1,0) | 4,6 ± 1,6 (−0,3) | 6,0 ± 1,5 (−1,2) | 6,4 ± 2,1 (−1,0) | 6,7 ± 1,5 (−1,7) |
-| jak je psán, ruka 2 | 9,9 | 2,9 ± 1,4 (+4,9) | 7,4 ± 1,9 (+1,3) | 12,8 ± 2,4 (−1,2) | 12,0 ± 1,5 (−1,4) | 15,7 ± 2,0 (−2,9) |
-| jak je psán, ruka 3 | 6,0 | 1,8 ± 1,2 (+3,4) | 4,6 ± 1,5 (+0,9) | 6,4 ± 2,1 (−0,2) | 8,7 ± 2,0 (−1,3) | 7,8 ± 1,3 (−1,4) |
-| opatrně, ruka 1 | 7,0 | 2,2 ± 1,3 (+3,7) | 3,7 ± 1,2 (+2,7) | 5,7 ± 1,5 (+0,9) | 6,8 ± 1,7 (+0,1) | 8,0 ± 1,7 (−0,6) |
-| opatrně, ruka 2 | 10,4 | 2,0 ± 1,2 (+7,0) | 5,4 ± 1,7 (+3,0) | 8,4 ± 2,1 (+1,0) | 10,1 ± 1,8 (+0,2) | 13,0 ± 2,0 (−1,3) |
-| opatrně, ruka 3 | 6,4 | 1,9 ± 1,3 (+3,5) | 4,5 ± 2,0 (+1,0) | 8,4 ± 1,7 (−1,1) | 12,2 ± 1,9 (−3,1) | 9,4 ± 1,6 (−1,9) |
-| volně, ruka 1 | 6,3 | 2,0 ± 1,3 (+3,5) | 3,0 ± 1,2 (+2,9) | 6,6 ± 1,6 (−0,2) | 9,7 ± 2,4 (−1,4) | 11,9 ± 1,8 (−3,1) |
-| volně, ruka 2 | 12,6 | 1,9 ± 1,1 (+9,7) | 7,7 ± 1,6 (+3,2) | 13,9 ± 2,3 (−0,5) | 17,3 ± 2,2 (−2,1) | 18,3 ± 2,7 (−2,1) |
-| volně, ruka 3 | 17,1 | 1,6 ± 1,3 (+11,8) | 7,2 ± 1,9 (+5,3) | 18,2 ± 2,2 (−0,5) | 20,1 ± 2,1 (−1,4) | 20,8 ± 2,0 (−1,9) |
+| as written, hand 1 | 4.1 | 2.5 ± 1.5 (+1.0) | 4.6 ± 1.6 (−0.3) | 6.0 ± 1.5 (−1.2) | 6.4 ± 2.1 (−1.0) | 6.7 ± 1.5 (−1.7) |
+| as written, hand 2 | 9.9 | 2.9 ± 1.4 (+4.9) | 7.4 ± 1.9 (+1.3) | 12.8 ± 2.4 (−1.2) | 12.0 ± 1.5 (−1.4) | 15.7 ± 2.0 (−2.9) |
+| as written, hand 3 | 6.0 | 1.8 ± 1.2 (+3.4) | 4.6 ± 1.5 (+0.9) | 6.4 ± 2.1 (−0.2) | 8.7 ± 2.0 (−1.3) | 7.8 ± 1.3 (−1.4) |
+| carefully, hand 1 | 7.0 | 2.2 ± 1.3 (+3.7) | 3.7 ± 1.2 (+2.7) | 5.7 ± 1.5 (+0.9) | 6.8 ± 1.7 (+0.1) | 8.0 ± 1.7 (−0.6) |
+| carefully, hand 2 | 10.4 | 2.0 ± 1.2 (+7.0) | 5.4 ± 1.7 (+3.0) | 8.4 ± 2.1 (+1.0) | 10.1 ± 1.8 (+0.2) | 13.0 ± 2.0 (−1.3) |
+| carefully, hand 3 | 6.4 | 1.9 ± 1.3 (+3.5) | 4.5 ± 2.0 (+1.0) | 8.4 ± 1.7 (−1.1) | 12.2 ± 1.9 (−3.1) | 9.4 ± 1.6 (−1.9) |
+| freely, hand 1 | 6.3 | 2.0 ± 1.3 (+3.5) | 3.0 ± 1.2 (+2.9) | 6.6 ± 1.6 (−0.2) | 9.7 ± 2.4 (−1.4) | 11.9 ± 1.8 (−3.1) |
+| freely, hand 2 | 12.6 | 1.9 ± 1.1 (+9.7) | 7.7 ± 1.6 (+3.2) | 13.9 ± 2.3 (−0.5) | 17.3 ± 2.2 (−2.1) | 18.3 ± 2.7 (−2.1) |
+| freely, hand 3 | 17.1 | 1.6 ± 1.3 (+11.8) | 7.2 ± 1.9 (+5.3) | 18.2 ± 2.2 (−0.5) | 20.1 ± 2.1 (−1.4) | 20.8 ± 2.0 (−1.9) |
 
-- **Proti zamíchané stránce** (tak se měřilo dosud) signál je: až +11,8 odchylky.
-- **Když zamíchání drží místo od začátku řádku,** spadne na −0,3 až +5,3. Zbytek je největší u volného řezu rukou 2 a 3.
-- **Když drží i to, jestli je slovo poslední,** nezbyde nic: −1,2 až +1,0. Zbytek z předchozího řádku tedy dělalo poslední slovo řádku (oddíl 2).
-- **Přísnější zamíchání napříč rukou** (stejná délka řádku; první a poslední znak slova, tedy šev) dají totéž nebo víc než rukopis (−3,1 až +0,2).
-- **Bloky od prvního slova řádku** (tam měl test až 26,8): proti zamíchání držícímu místo −2,4 až +1,1.
-- **Nejvyšší hodnota přes všechna N** (8 až 100) dá nejvíc +3,2 (opatrný řez, ruka 1, N 76) a +2,6 (opatrný řez, ruka 2, N 71) nad zamícháním uvnitř stránky; je to nejvyšší z 93 zkoušených velikostí proti nejvyšší ze stejného počtu, a nejpřísnější zamíchání (se švem) dá +0,6 a +1,1.
+- **Against a shuffled page** (the way it was measured so far) there is a signal: up to +11.8 deviations.
+- **When the shuffle keeps the place from the start of the line,** it falls to −0.3 to +5.3. The remainder is largest for the free cut of hands 2 and 3.
+- **When it keeps also whether the word is last,** nothing remains: −1.2 to +1.0. The remainder from the previous line was thus made by the last word of the line (section 2).
+- **Stricter shuffles across the hand** (the same line length; first and last sign of the word, that is the seam) give the same or more than the manuscript (−3.1 to +0.2).
+- **Blocks from the first word of a line** (where the test had up to 26.8): against the shuffle keeping the place −2.4 to +1.1.
+- **The highest value over all N** (8 to 100) gives at most +3.2 (careful cut, hand 1, N 76) and +2.6 (careful cut, hand 2, N 71) above the shuffle inside the page; it is the highest of 93 tried sizes against the highest of the same number, and the strictest shuffle (with the seam) gives +0.6 and +1.1.
 
-Zamíchání, která drží místo, mají samy 6 až 30 odchylek: test periody tedy u textu s řádky hlásí „periodu“ pokaždé, když se slova na různých místech řádku liší, a s pořadím slov to nemá nic společného.
+The shuffles that keep the place have 6 to 30 deviations themselves: the period test thus reports a "period" in a text with lines every time that words at different places of the line differ, and it has nothing to do with the order of words.
 
-**Kontrola.** Rukopis sám zapsaný přes mřížku o devíti oknech: v blocích devíti slov od druhého slova řádku se slova přeskládají pevným pořadím (ve čtvrtině, polovině a ve všech blocích). To, co text mezi sousedními slovy má (šev), pak leží na pevných místech bloku, jako po mřížce. Hodnota při N 9 proti zasazenému textu rozdanému podle místa (poslední, nebo ne; první řádek; uvnitř stránky), v odchylkách:
+**Check.** The manuscript itself written across a grille of nine windows: in blocks of nine words from the second word of a line the words are rearranged by a fixed order (in a quarter, a half and in all blocks). What the text has between neighbouring words (the seam) then lies at fixed places of the block, as after a grille. The value at N 9 against the planted text dealt by place (last or not; first line; inside the page), in deviations:
 
-| text | bez mřížky | čtvrtina bloků | polovina | všechny bloky |
+| text | without a grille | a quarter of blocks | a half | all blocks |
 |---|---|---|---|---|
-| opatrně, ruka 1 | +2,4 | +2,2 | +1,0 | +3,2 |
-| opatrně, ruka 2 | +0,2 | +1,0 | +1,5 | +5,4 |
-| opatrně, ruka 3 | −2,3 | −1,4 | −0,9 | −0,1 |
-| volně, ruka 1 | −0,7 | +0,5 | −0,9 | +2,6 |
-| volně, ruka 2 | −0,1 | +0,8 | −0,1 | +4,0 |
-| volně, ruka 3 | +0,6 | +0,2 | +0,1 | +3,7 |
+| carefully, hand 1 | +2.4 | +2.2 | +1.0 | +3.2 |
+| carefully, hand 2 | +0.2 | +1.0 | +1.5 | +5.4 |
+| carefully, hand 3 | −2.3 | −1.4 | −0.9 | −0.1 |
+| freely, hand 1 | −0.7 | +0.5 | −0.9 | +2.6 |
+| freely, hand 2 | −0.1 | +0.8 | −0.1 | +4.0 |
+| freely, hand 3 | +0.6 | +0.2 | +0.1 | +3.7 |
 
-Test proti téhle nule vidí jen plnou mřížku (čtyřikrát ze šesti nad 3 odchylky, u ruky 3 po opatrném řezu vůbec) a částečnou nevidí. Důvod je v textu: mezi slovy je jen šev, a ten je slabý. Mřížka nad textem, kde na sebe slova navazují jako v jazyce, dává v původním testu 29 až 36 odchylek; takový text ale rukopis není.
+The test against this null sees only a full grille (four times of six above 3 deviations, for hand 3 after the careful cut not at all) and a partial one it does not see. The reason is in the text: between words there is only the seam, and that is weak. A grille over a text where words follow each other as in a language gives in the original test 29 to 36 deviations; but the manuscript is not such a text.
 
-**Co z toho plyne pro tabulku vyloučených tříd.** „Nejisté“ u otočné mřížky pevné velikosti stálo na signálu 9 až 17 odchylek po řezu. Ten signál je místo slova v řádku a s mřížkou nesouvisí. Vyloučení samo zůstává tak silné, jak bylo na textu, jak je psán: mřížka nad textem s návazností slov by vidět byla, mřížka nad textem bez návaznosti (jen se švem) by vidět nebyla ani předtím.
+**What follows for the table of excluded classes.** "Uncertain" for a rotating grille of fixed size stood on a signal of 9 to 17 deviations after the cut. That signal is the place of the word in the line and has nothing to do with a grille. The exclusion itself stays as strong as it was on the text as written: a grille over a text with word linkage would be visible, a grille over a text without linkage (only with a seam) would not have been visible even before.
 
-## Co test nevidí
+## What the test does not see
 
-- **Malé posuny uvnitř řádku.** Posun podílu o 4 až 5 bodů na jednom místě je pod prahem; „vnitřek řádku skoro nic“ znamená „nic nad 0,005 bitu“.
-- **Co `m` nahrazuje.** Pravidlo vrací častější z možných slov; které slovo písař mínil, z textu nepozná.
-- **Zásahy u vzácných slov.** Pravidlo chce výsledek aspoň pětkrát jinde. Slovo psané jednou, které je na konci řádku pozměněné, a jeho základ je taky vzácný, zůstane.
-- **Zkrácení jinak než o koncovku.** Zkoušelo se jen doplnění jedné z koncovek vzorce. Zkratka uprostřed slova nebo vypuštěné jádro by vidět nebyly.
-- **Proč je poslední slovo slité.** Měří se, že ho řez dělí častěji; jestli písař na konci řádku slova stahuje k sobě, nebo tam stojí jiná slova, se nerozlišuje.
-- **Mřížku nad textem bez návaznosti slov.** Proti nule, která drží místo v řádku, je vidět jen mřížka přes všechny bloky a slabě. Částečná mřížka, mřížka jiné velikosti než 9 a mřížka, jejíž bloky nezačínají na řádku, se nezkoušely.
-- **Rozptyl nul je z 30 zamíchání,** takže odchylky v závorkách jsou na půl odchylky nejisté.
+- **Small shifts inside the line.** A shift of a share by 4 to 5 points at one place is below the threshold; "the interior of the line almost nothing" means "nothing above 0.005 bit".
+- **What `m` replaces.** The rule returns the more frequent of the possible words; which word the scribe meant it cannot tell from the text.
+- **Hits for rare words.** The rule wants the result at least five times elsewhere. A word written once that is altered at the end of a line, and whose base is also rare, remains.
+- **Shortening other than of an ending.** Only the completion of one of the endings of the pattern was tried. An abbreviation in the middle of a word or a dropped core would not be visible.
+- **Why the last word is fused.** It is measured that the cut divides it more often; whether the scribe at the end of the line pulls words together, or other words stand there, is not distinguished.
+- **A grille over a text without word linkage.** Against a null that keeps the place in the line only a grille across all blocks is visible, and weakly. A partial grille, a grille of a size other than 9 and a grille whose blocks do not start at a line were not tried.
+- **The spread of the nulls is from 30 shuffles,** so the deviations in parentheses are uncertain by half a deviation.
 
-## Co dál
+## What next
 
-1. **Vrstva `end` do korpusu:** sejmout `y` za `l`, `r` (spolehlivé, 91 % u běžných slov) a `m` jen označit, ne opravovat. Kontrola planých zásahů je hotová (předposlední slovo), zbývá sloupec v tabulce a řádek ve `STACKS`.
-2. **Opakovaný řez na posledním slově.** Zbylá slova psaná jednou na konci řádku vypadají jako slepence ze tří kusů; pustit řez opakovaně jen na posledním slově a podívat se, jestli přebytek zmizí.
-3. **Je `y` za `l`, `r` jen na konci řádku?** Uvnitř řádku stojí `oly` a `ary` taky (označený konec má 6,6 % slov uvnitř). Zjistit, jestli stojí před nejistou mezerou nebo před kresbou, tedy před „malým koncem“.
-4. **Ruka 2 a druhé slovo.** Jen u ní se druhé slovo řídí prvním. Zkusit totéž na dvojicích slov po kresbě uprostřed řádku: začíná se tam znovu?
-5. **Ruka 1 a `d` na konci řádku** (30 % posledních slov proti 14 %): je to stejný zvyk jako `m` u rukou 2 a 3, jen jiným znakem?
+1. **An `end` layer into the corpus:** remove `y` after `l`, `r` (reliable, 91 % for common words) and only mark `m`, not correct it. The check of false hits is done (second-to-last word), the column in the table and the line in `STACKS` remain.
+2. **A repeated cut on the last word.** The remaining words written once at the end of a line look like conglomerates of three pieces; run the cut repeatedly on the last word only and see whether the excess vanishes.
+3. **Is `y` after `l`, `r` only at the end of a line?** Inside the line `oly` and `ary` stand as well (a marked ending is had by 6.6 % of words inside). Find out whether they stand before an uncertain space or before a drawing, that is before a "small end".
+4. **Hand 2 and the second word.** Only for it does the second word follow the first. Try the same on pairs of words after a drawing in the middle of a line: does it start anew there?
+5. **Hand 1 and `d` at the end of a line** (30 % of last words against 14 %): is it the same habit as `m` for hands 2 and 3, only with a different sign?

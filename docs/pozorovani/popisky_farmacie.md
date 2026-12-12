@@ -1,273 +1,273 @@
-# Popisky farmacie v textu herbáře: čtení očima
+# Pharmaceutical labels in the herbal text: reading by eye
 
-Nápad RemoteFox: slovo, které ve farmacii stojí jako [popisek](../archiv/SIFRA_2026-10-13.md#popisky) u kusu rostliny, by mohlo být jméno rostliny nebo její části. Pak by totéž slovo mělo v herbáři stát na stránce rostliny, která takový kus má.
+RemoteFox's idea: a word that stands in the pharmaceutical section as a [label](../archiv/SIFRA_2026-10-13.md#popisky) at a piece of a plant might be the name of the plant or of its part. Then the same word should stand in the herbal on the page of a plant that has such a piece.
 
-[Zkoušeno očima](../archiv/EXPERIMENTY_do_2026-10-29.md#stoji-slovo-z-popisku-korene-u-rostliny-ktera-takovy-koren-ma), bez počítání. Vybral jsem 13 popiskových slov z farmacie (16 kusů rostlin), která jsou v herbáři vzácná, a prošel všechny herbářové stránky, kde stojí. Celkem 25 dvojic „slovo → stránka“ a k tomu 9 druhých stran týchž listů. Podklady: `docs/popisky/<stránka>.md`, `images/popisky/`, `data/cteni_popisky/`, skeny `data/scans/`.
+[Tried by eye](../archiv/EXPERIMENTY_do_2026-10-29.md#stoji-slovo-z-popisku-korene-u-rostliny-ktera-takovy-koren-ma), without counting. I picked 13 label words from the pharmaceutical section (16 plant pieces) that are rare in the herbal, and went through all the herbal pages where they stand. In total 25 pairs "word → page" and 9 reverse sides of the same folios. Sources: `docs/popisky/<stránka>.md`, `images/popisky/`, `data/cteni_popisky/`, scans `data/scans/`.
 
-Slova „zřetelná / slabá / žádná“ znamenají podobu kresby, jak ji vidím já. Nikdo druhý to neposuzoval.
+The words "clear / weak / none" mean the likeness of the drawing as I see it. Nobody else judged it.
 
-## Výsledek předem
+## Result up front
 
-- Na stránce, kde slovo stojí, jsem zřetelnou podobu nenašel ani jednou z 25. Slabou třikrát (`sary` → f47v, `sodar` → f53r, `otoldy` → f22r).
-- Zřetelnou podobu jsem našel dvakrát na **druhé straně téhož listu**: `otoldy` (f99v.2) stojí na f44v a podobný kořen je na f44r; `opchor` (f100v.3) stojí na f13r a podobná rostlina je na f13v. Oba obrazové páry navrhli jiní lidé dřív a nezávisle na slově (`docs/reserse/pharma_herbal_matches.md`, řádky 31 a 32).
-- Popisková slova se v textu chovají podle místa v řádku, ne podle rostliny: `sary` a `okary` stojí skoro vždy jako poslední slovo řádku, `opchor` v prvním řádku stránky.
-- Táž slova jsou popisky i jinde než u rostlin (`otoldy` v rozetách fRos.45, `sary` v diagramu f67v2.20, `okos` u hvězdy f68r3.13). Jméno rostliny by tam stát nemělo.
+- On the page where the word stands I did not find a clear likeness even once out of 25. A weak one three times (`sary` → f47v, `sodar` → f53r, `otoldy` → f22r).
+- I found a clear likeness twice on the **reverse side of the same folio**: `otoldy` (f99v.2) stands on f44v and a similar root is on f44r; `opchor` (f100v.3) stands on f13r and a similar plant is on f13v. Both picture pairs were proposed by other people earlier and independently of the word (`docs/reserse/pharma_herbal_matches.md`, rows 31 and 32).
+- The label words behave in the text according to their place in the line, not according to the plant: `sary` and `okary` stand almost always as the last word of a line, `opchor` in the first line of a page.
+- The same words are labels elsewhere than at plants (`otoldy` in the rosettes fRos.45, `sary` in the diagram f67v2.20, `okos` at a star f68r3.13). A plant name should not stand there.
 
-## Zkoumané popisky
+## Examined labels
 
 ### 1. `otoldy` (f99v.2, f99r.14, f89r1.4)
 
-Jediné slovo, které stojí u tří různých kusů. V herbáři na pěti stránkách.
+The only word that stands at three different pieces. In the herbal on five pages.
 
-![f99v, popisek otoldy](../../images/popisky/f99v_2.jpg)
-![f99r, popisek otoldy](../../images/popisky/f99r_14.jpg)
-![f89r1, popisek otoldy](../../images/popisky/f89r1_4.jpg)
+![f99v, label otoldy](../../images/popisky/f99v_2.jpg)
+![f99r, label otoldy](../../images/popisky/f99r_14.jpg)
+![f89r1, label otoldy](../../images/popisky/f89r1_4.jpg)
 
-Co je na výřezech:
-- f99v.2: první kus v řadě, dlouhý rovný červený kořen, po celé délce krátké postranní kořínky (vypadá jako stonožka).
-- f99r.14: slovo je vepsané pod tmavě hnědý kořen se dvěma rameny a nad velký bledě zelený ležatý kořen s dlouhými prameny. Ke kterému patří, nejde z kresby poznat; spíš k zelenému.
-- f89r1.4: tlustý zelený ležatý kořen prohnutý jako had, nahoře s „hlavou“, nad ním zelený hvězdicový list.
+What is in the crops:
+- f99v.2: first piece in the row, a long straight red root, short side rootlets along its whole length (looks like a centipede).
+- f99r.14: the word is written under a dark brown root with two arms and above a large pale green lying root with long strands. Which one it belongs to cannot be told from the drawing; more likely the green one.
+- f89r1.4: a thick green lying root bent like a snake, with a "head" at the top, above it a green star-shaped leaf.
 
-Ty tři kusy si nejsou podobné. Jen f99r.14 (je-li to ten zelený) a f89r1.4 mají společné, že jsou zelené, tlusté a ležaté. Červený kořen z f99v.2 je úplně jiný. Už to mluví proti „jedno slovo = jedna rostlina“.
+These three pieces do not resemble one another. Only f99r.14 (if it is the green one) and f89r1.4 have in common that they are green, thick and lying. The red root from f99v.2 is completely different. That already speaks against "one word = one plant".
 
-Kde slovo stojí v textu a co je tam nakresleno:
+Where the word stands in the text and what is drawn there:
 
-| adresa | místo v řádku | rostlina na stránce | podoba s kusy |
+| address | place in line | plant on the page | likeness to the pieces |
 |---|---|---|---|
-| f22r.11 | uprostřed řádku | tři stonky ze společného místa, půlměsícové listy, hrozny červených bobulek, tenké červené rozprostřené kořeny | slabá (jen červená barva kořene jako f99v.2) |
-| f28r.7 | uprostřed řádku | jeden velký zelený list jako růžice, červený kořen jako chobotnice | žádná |
-| f44v.1 | poslední slovo prvního řádku | tlustý žlutohnědý kmen se třemi rovnými kořeny, kadeřavé listy | žádná |
-| f48v.9 | uprostřed řádku | keřík s laločnatými listy, tenké bledé kořeny | žádná |
-| f53v.13 | poslední slovo stránky | hnědý pahýl s tenkými kořínky, úzké zubaté listy | žádná |
+| f22r.11 | middle of line | three stems from a common point, crescent leaves, clusters of red berries, thin red spread-out roots | weak (only the red colour of the root as in f99v.2) |
+| f28r.7 | middle of line | one big green leaf like a rosette, red root like an octopus | none |
+| f44v.1 | last word of the first line | thick yellow-brown trunk with three straight roots, curly leaves | none |
+| f48v.9 | middle of line | small shrub with lobed leaves, thin pale roots | none |
+| f53v.13 | last word of the page | brown stump with thin rootlets, narrow toothed leaves | none |
 
-Druhá strana listu: **f44r** má dlouhý červený kořen s postranními trny po celé délce, velmi podobný kusu f99v.2. Tento obrazový pár (f99v #95 ↔ f44r) je [v rešerši](../reserse/pharma_herbal_matches.md) jako řádek 31, navržený bez ohledu na slovo. Na f44r samotné slovo `otoldy` není ani v obměně; nejbližší je `otoloaiin` (f44r.1). Stojí až na rubu, f44v.1.
+Reverse side of the folio: **f44r** has a long red root with side thorns along its whole length, very similar to the piece f99v.2. This picture pair (f99v #95 ↔ f44r) is [in the survey](../reserse/pharma_herbal_matches.md) as row 31, proposed regardless of the word. On f44r itself the word `otoldy` is not there even as a variant; the nearest is `otoloaiin` (f44r.1). It stands only on the verso, f44v.1.
 
 ![f44r](../../data/scans/f44r.jpg)
 
-Na f22v (rub f22r) je také červený ležatý kořen s trny, ale kratší a obloukem; podoba slabá.
+On f22v (verso of f22r) there is also a red lying root with thorns, but shorter and curved; likeness weak.
 
-Sousedé v textu:
-- f22r.10 končí slovem `oldam` a f22r.11 má `otoldy`. Ve farmacii stojí `oldam` (f89r1.3) a `otoldy` (f89r1.4) hned vedle sebe v jedné řadě kusů. To je jediný případ, kdy jsem viděl dva sousední popisky i jako sousedy v textu.
-- f48v.8–9: `oldy` (popisek f99v.4), `otoly` (popisek f101v.8), `oly`, `loldy`, `lol`, `otoldy` těsně za sebou. To vypadá spíš jako řetěz podobně znějících slov než jako výčet rostlin.
-- f28r.9, dva řádky pod `otoldy`: `ytchol` (popisek f100v.11).
+Neighbours in the text:
+- f22r.10 ends with the word `oldam` and f22r.11 has `otoldy`. In the pharmaceutical section `oldam` (f89r1.3) and `otoldy` (f89r1.4) stand right next to each other in one row of pieces. This is the only case where I saw two neighbouring labels also as neighbours in the text.
+- f48v.8–9: `oldy` (label f99v.4), `otoly` (label f101v.8), `oly`, `loldy`, `lol`, `otoldy` right after one another. That looks more like a chain of similar-sounding words than like an enumeration of plants.
+- f28r.9, two lines below `otoldy`: `ytchol` (label f100v.11).
 
-Kus f89r1.4 jiní párovali s f57r (rešerše, řádek 21). f57r má chlupatý bledý kopcovitý kořen, zelenému hadu se nepodobá a `otoldy` tam není.
+The piece f89r1.4 was paired by others with f57r (survey, row 21). f57r has a hairy pale hilly root, does not resemble the green snake, and `otoldy` is not there.
 
-Verdikt: na vlastních stránkách **nesedí** (0 zřetelných z 5). Na druhé straně listu jednou zřetelně (f44r).
+Verdict: on its own pages **does not fit** (0 clear out of 5). On the reverse side of the folio once clearly (f44r).
 
 ### 2. `olsy` (f99v.7)
 
-![f99v, popisek olsy](../../images/popisky/f99v_7.jpg)
+![f99v, label olsy](../../images/popisky/f99v_7.jpg)
 
-Malý červený hrbolatý kořen s několika tenkými nožkami. V textu jednou: f5r.1, šesté slovo prvního řádku (`oaiin oar olsy chody dkshy dy`). Na f5r je jeden velký okrouhlý list z laloků a bledý, jen obrysem kreslený kořen s tečkovanými boulemi. Červený není, hrbolatý není.
+A small red bumpy root with several thin little legs. In the text once: f5r.1, sixth word of the first line (`oaiin oar olsy chody dkshy dy`). On f5r there is one big round leaf made of lobes and a pale root drawn only in outline, with dotted bumps. Not red, not bumpy.
 
-Verdikt: **nesedí** (1 stránka, podoba žádná).
+Verdict: **does not fit** (1 page, likeness none).
 
-Poznámka: tečkovaný kořen z f5r se podobá jinému kusu farmacie, tečkovanému zkříženému kořeni u `okos` (f99r.33). Slovo `okos` ale na f5r není. Obrázky se tedy podobají i tam, kde slovo chybí.
+Note: the dotted root from f5r resembles another piece of the pharmaceutical section, the dotted crossed root at `okos` (f99r.33). But the word `okos` is not on f5r. So pictures resemble each other even where the word is missing.
 
-![f5r, bledý tečkovaný kořen](../../data/scans/f5r.jpg)
+![f5r, pale dotted root](../../data/scans/f5r.jpg)
 
 ### 3. `okos` (f99r.33)
 
-![f99r, popisek okos](../../images/popisky/f99r_24.jpg)
+![f99r, label okos](../../images/popisky/f99r_24.jpg)
 
-Bledý kořen se dvěma zkříženými nohama, celý tečkovaný. V herbáři jednou: f13v.4, uprostřed krátkého řádku (`o l s chey okos oaiin okshy qocky`). Na f13v jsou dva sloupce listů kladených přes sebe jako šupiny a hnědý kořen s prsty, bez teček. Totéž slovo je popisek u hvězdy (f68r3.13).
+A pale root with two crossed legs, all dotted. In the herbal once: f13v.4, in the middle of a short line (`o l s chey okos oaiin okshy qocky`). On f13v there are two columns of leaves laid over one another like scales and a brown root with fingers, without dots. The same word is a label at a star (f68r3.13).
 
-Verdikt: **nesedí** (1 stránka, podoba žádná).
+Verdict: **does not fit** (1 page, likeness none).
 
 ### 4. `sary` (f99v.17)
 
-![f99v, popisek sary](../../images/popisky/f99v_13.jpg)
+![f99v, label sary](../../images/popisky/f99v_13.jpg)
 
-Tmavě hnědý až olivový kořen jako hvězda nebo pavouk: z jednoho středu jde do stran pět šest ramen.
+A dark brown to olive root like a star or a spider: five or six arms go sideways from one centre.
 
-| adresa | místo v řádku | rostlina | podoba |
+| address | place in line | plant | likeness |
 |---|---|---|---|
-| f9r.1 | předposlední třetina prvního řádku | tlustý oranžový ležatý kořen s ostny, vykrajované listy na červených stoncích | žádná |
-| f47v.1 | poslední slovo prvního řádku | tmavě olivově hnědý kořen, z jednoho středu pět širokých ramen do stran; velké hladké listy, tři modré květy | slabá až zřetelná |
-| f47v.5 | poslední slovo řádku | táž stránka | |
-| f48v.11 | poslední slovo stránky | tenké bledé kořeny | žádná |
-| f90r1.3 | uprostřed řádku | bledé tenké kořeny do stran z pahýlu s „obličejem“, modré koule | žádná |
+| f9r.1 | second-to-last third of the first line | thick orange lying root with spines, cut-out leaves on red stems | none |
+| f47v.1 | last word of the first line | dark olive-brown root, five wide arms sideways from one centre; big smooth leaves, three blue flowers | weak to clear |
+| f47v.5 | last word of the line | same page | |
+| f48v.11 | last word of the page | thin pale roots | none |
+| f90r1.3 | middle of line | pale thin roots going sideways from a stump with a "face", blue balls | none |
 
-f47v je jediná stránka, kde slovo stojí dvakrát, a je to zároveň ta, kde kořen sedí tvarem i barvou. To je nejlepší shoda „na vlastní stránce“, jakou jsem viděl. Proti ní: f47v má v rešerši svůj silný obrazový pár jinde (f102r2 #205, kus bez popisku), takže hvězdicový kořen z f99v by musel být druhá kresba téže rostliny. A `sary` stojí skoro vždy na konci řádku (f47v.1, f47v.5, f48v.11, mimo herbář f85r2.18), což je známá vlastnost tvaru slova, ne obsahu. Slovo je také popisek v diagramu f67v2.20.
+f47v is the only page where the word stands twice, and it is also the one where the root fits in shape and colour. This is the best match "on its own page" that I have seen. Against it: f47v has its strong picture pair in the survey elsewhere (f102r2 #205, a piece without a label), so the star root from f99v would have to be a second drawing of the same plant. And `sary` stands almost always at the end of a line (f47v.1, f47v.5, f48v.11, outside the herbal f85r2.18), which is a known property of the word shape, not of the content. The word is also a label in the diagram f67v2.20.
 
-![f47v, tmavý hvězdicový kořen](../../data/scans/f47v.jpg)
+![f47v, dark star root](../../data/scans/f47v.jpg)
 
-Verdikt: **nelze říct**. 1 ze 4 stránek sedí slabě až zřetelně, 3 vůbec.
+Verdict: **cannot say**. 1 of 4 pages fits weakly to clearly, 3 not at all.
 
 ### 5. `okcheor` (f100v.10)
 
-![f100v, popisek okcheor](../../images/popisky/f100v_10.jpg)
+![f100v, label okcheor](../../images/popisky/f100v_10.jpg)
 
-Malá celá rostlinka: dva modré zubaté listy, nahoře zelený laločnatý, drobný červenohnědý kořen s vodorovnými vlásky. V textu jednou: f93r.12 (`qokor shey okcheor sheodom`), uprostřed úzkého sloupce textu vlevo od rostliny. Na f93r je velký tečkovaný květ jako slunečnice, řada velkých obloukových zelených listů a tenké červené kořeny. Nic modrého, listy jiné.
+A small whole plant: two blue toothed leaves, a green lobed one at the top, a tiny red-brown root with horizontal hairs. In the text once: f93r.12 (`qokor shey okcheor sheodom`), in the middle of a narrow column of text left of the plant. On f93r there is a big dotted flower like a sunflower, a row of big arched green leaves and thin red roots. Nothing blue, the leaves are different.
 
-Verdikt: **nesedí** (1 stránka, podoba žádná).
+Verdict: **does not fit** (1 page, likeness none).
 
 ### 6. `chokam` (f89v2.6)
 
-![f89v2, popisek chokam](../../images/popisky/f89v2_6.jpg)
+![f89v2, label chokam](../../images/popisky/f89v2_6.jpg)
 
-Hnědá hlíza, na ní zelené vykrajované listy, dolů mnoho dlouhých tenkých bledých kořenů a druhý trs kořenů vpravo dole. V herbáři jednou: f52r.6, uprostřed řádku. Na f52r je červenohnědý kořen ve tvaru kruhu s vodorovným břevnem a listy jako ruce s prsty. Žádná podoba.
+A brown tuber, on it green cut-out leaves, downwards many long thin pale roots and a second tuft of roots at the lower right. In the herbal once: f52r.6, in the middle of a line. On f52r there is a red-brown root in the shape of a ring with a horizontal bar and leaves like hands with fingers. No likeness.
 
-Jiní tento kus párují s f48v ([rešerše](../reserse/pharma_herbal_matches.md), řádek 8, silný pár). f48v opravdu má vykrajované listy a tenké bledé kořeny. Slovo `chokam` tam ale není, ani žádné jiné na `-kam`. Tady tedy obrázek sedí jinam, než kam ukazuje slovo.
+Others pair this piece with f48v ([survey](../reserse/pharma_herbal_matches.md), row 8, strong pair). f48v really does have cut-out leaves and thin pale roots. But the word `chokam` is not there, nor any other ending in `-kam`. So here the picture fits somewhere other than where the word points.
 
-Verdikt: **nesedí** (1 stránka, podoba žádná).
+Verdict: **does not fit** (1 page, likeness none).
 
 ### 7. `sodar` (f89r2.17)
 
-![f89r2, popisek sodar](../../images/popisky/f89r2_10.jpg)
+![f89r2, label sodar](../../images/popisky/f89r2_10.jpg)
 
-Pískově hnědý kořen, dvě tlusté nohy překroucené přes sebe s okem uprostřed, nahoře hřebínkové zelené listy. V herbáři jednou: f53r.7, první slovo řádku. Na f53r je hnědý hranatý kořen zauzlený do smyčky, listy jsou ostnaté hnědé a zelené „housenky“, květy bílé s červeným. Kořen zauzlený s okem je společný rys, listy ne.
+A sand-brown root, two thick legs twisted over each other with an eye in the middle, comb-like green leaves at the top. In the herbal once: f53r.7, first word of the line. On f53r there is a brown angular root knotted into a loop, the leaves are spiny brown and green "caterpillars", the flowers white with red. A root knotted with an eye is a common feature, the leaves are not.
 
-Verdikt: **nelze říct** (1 stránka, podoba slabá). Jiní párují f53r s kusem f102r2 #209 (bez popisku).
+Verdict: **cannot say** (1 page, likeness weak). Others pair f53r with the piece f102r2 #209 (without a label).
 
 ### 8. `sarol` (f102v2.14)
 
-![f102v2, popisek sarol](../../images/popisky/f102v2_13.jpg)
+![f102v2, label sarol](../../images/popisky/f102v2_13.jpg)
 
-Jeden zelený list s okrouhlými laloky (jako obláček) na dlouhém stonku. V herbáři jednou: f39v.11, první slovo řádku. Na f39v jsou dlouhé zelené listy s vykousnutými oky, modré květy v chomáčích a červené kořeny. Laločnatý list tam není. Jiní párují tento kus s f36r; `sarol` tam není.
+One green leaf with round lobes (like a little cloud) on a long stem. In the herbal once: f39v.11, first word of the line. On f39v there are long green leaves with bitten-out eyes, blue flowers in tufts and red roots. A lobed leaf is not there. Others pair this piece with f36r; `sarol` is not there.
 
-Verdikt: **nesedí** (1 stránka, podoba žádná).
+Verdict: **does not fit** (1 page, likeness none).
 
 ### 9. `opchor` (f100v.3)
 
-![f100v, popisek opchor](../../images/popisky/f100v_3.jpg)
+![f100v, label opchor](../../images/popisky/f100v_3.jpg)
 
-Celá rostlinka: drobné zelené listy kladené přes sebe jako šupiny nebo půlměsíce, žlutohnědý kořen jako hvězdice.
+A whole small plant: tiny green leaves laid over one another like scales or crescents, a yellow-brown root like a starfish.
 
-| adresa | místo | rostlina | podoba |
+| address | place | plant | likeness |
 |---|---|---|---|
-| f13r.1 | první řádek | velké okrouhlé listy zelené a hnědé, červený baňatý kořen s okem | žádná |
-| f49r.1 | první řádek | dva zelené „oblaky“ listů s vroubkovaným okrajem, červené kvítky, kořen jako had | žádná až slabá |
+| f13r.1 | first line | big round leaves green and brown, red bulbous root with an eye | none |
+| f49r.1 | first line | two green "clouds" of leaves with a notched edge, small red flowers, root like a snake | none to weak |
 
-Obě místa jsou první řádek stránky a slovo má uvnitř `p`. Slova s `p` stojí v prvních řádcích obecně (`VLASTNOSTI.md`), takže `opchor` tu skoro jistě stojí kvůli místu, ne kvůli rostlině. Na f13r.1 je vedle něj ještě `opchy` (popisek f102v2.13), `qopchy`, `dypchy`.
+Both places are the first line of a page and the word has `p` inside. Words with `p` stand in first lines in general (`VLASTNOSTI.md`), so `opchor` almost certainly stands here because of the place, not because of the plant. On f13r.1 there is next to it also `opchy` (label f102v2.13), `qopchy`, `dypchy`.
 
-Druhá strana listu: **f13v** má listy kladené přes sebe jako šupiny ve dvou sloupcích a hnědý kořen s prsty. To se kusu f100v.3 podobá zřetelně. Pár f100v #133 ↔ f13v je v rešerši (řádek 32 a C2), tam už je poznamenáno, že slovo je na líci a obrázek na rubu.
+Reverse side of the folio: **f13v** has leaves laid over one another like scales in two columns and a brown root with fingers. That clearly resembles the piece f100v.3. The pair f100v #133 ↔ f13v is in the survey (row 32 and C2), where it is already noted that the word is on the recto and the picture on the verso.
 
-![f13v, šupinaté listy a hnědý kořen s prsty](../../data/scans/f13v.jpg)
+![f13v, scaly leaves and brown root with fingers](../../data/scans/f13v.jpg)
 
-Verdikt: na vlastních stránkách **nesedí** (0 ze 2). Na druhé straně listu jednou zřetelně (f13v).
+Verdict: on its own pages **does not fit** (0 of 2). On the reverse side of the folio once clearly (f13v).
 
 ### 10. `chols` (f100v.2)
 
-![f100v, popisek chols](../../images/popisky/f100v_2.jpg)
+![f100v, label chols](../../images/popisky/f100v_2.jpg)
 
-Rostlinka se čtyřmi olivovými půlměsícovými listy po dvou a červeným rozprostřeným kořenem. V herbáři: f5v.1 (první řádek; zubaté trojlaločné listy, pískově hnědá hlíza) a f27r.6 (tři velké kopinaté listy, hnědé obloukové kořeny, vedle malá rostlinka se třemi okrouhlými listy).
+A small plant with four olive crescent leaves in twos and a red spread-out root. In the herbal: f5v.1 (first line; toothed three-lobed leaves, sand-brown tuber) and f27r.6 (three big lanceolate leaves, brown arched roots, next to it a small plant with three round leaves).
 
-Verdikt: **nesedí** (2 stránky, podoba žádná).
+Verdict: **does not fit** (2 pages, likeness none).
 
-### 11. `okary` (f99r.11) a `arol` (f99v.8)
+### 11. `okary` (f99r.11) and `arol` (f99v.8)
 
-![f99r, popisek okary](../../images/popisky/f99r_11.jpg)
-![f99v, popisek arol](../../images/popisky/f99v_8.jpg)
+![f99r, label okary](../../images/popisky/f99r_11.jpg)
+![f99v, label arol](../../images/popisky/f99v_8.jpg)
 
-`okary` stojí mezi tmavě hnědým kořenem s rameny a pruhovaným vějířovým kořenem; ke kterému patří, nejde poznat. `arol` stojí u tmavě olivového kořene ve tvaru obráceného Y.
+`okary` stands between a dark brown root with arms and a striped fan root; which one it belongs to cannot be told. `arol` stands at a dark olive root in the shape of an inverted Y.
 
-Obě slova stojí na jednom řádku f40v.18 (`saiin otain chckhy okal okair arol qokey okary`), o řádek výš ještě `okeos` (popisek f102v2.6). Na f40v je velký květ s modrobílým věncem a trs kulatých hnědých cibulek. Ani jeden z těch kořenů.
+Both words stand on one line f40v.18 (`saiin otain chckhy okal okair arol qokey okary`), one line higher also `okeos` (label f102v2.6). On f40v there is a big flower with a blue-white wreath and a cluster of round brown bulbs. Neither of those roots.
 
-`okary` dál: f3v.10 (červený ležatý článkovaný kořen s kroužky; žádná podoba), f33v.8 (kořeny s kulatými „koly“; žádná). Na pěti ze šesti míst v celém rukopisu je `okary` poslední slovo řádku.
+`okary` further: f3v.10 (red lying jointed root with rings; likeness none), f33v.8 (roots with round "wheels"; none). In five of six places in the whole manuscript `okary` is the last word of a line.
 
-Verdikt: **nesedí** (`okary` 3 stránky, `arol` 1 stránka, podoba žádná). Tři popisky na dvou řádcích f40v vypadají zajímavě, ale všechna tři slova jsou z hnízda `ok-`/`-ar`/`-ol`, které je na té stránce husté.
+Verdict: **does not fit** (`okary` 3 pages, `arol` 1 page, likeness none). Three labels on two lines of f40v look interesting, but all three words are from the nest `ok-`/`-ar`/`-ol`, which is dense on that page.
 
 ### 12. `olkor` (f101v.15)
 
-![f101v, popisek olkor](../../images/popisky/f101v_15.jpg)
+![f101v, label olkor](../../images/popisky/f101v_15.jpg)
 
-Větvička se čtyřmi okrouhlými vroubkovanými listy, malý hnědý kořínek. V herbáři: f95r1.8 (první slovo řádku; vějíř úzkých listů, čtyři kořeny jako semena na šňůrkách) a f95r2.6 (drobné párové lístky v obloucích, červený kořen). Okrouhlé vroubkované listy nikde.
+A twig with four round notched leaves, a small brown rootlet. In the herbal: f95r1.8 (first word of the line; a fan of narrow leaves, four roots like seeds on strings) and f95r2.6 (tiny paired leaflets in arcs, red root). Round notched leaves nowhere.
 
-Verdikt: **nesedí** (2 stránky, podoba žádná).
+Verdict: **does not fit** (2 pages, likeness none).
 
-## Tabulka všech prošlých párů
+## Table of all pairs examined
 
-„Stran“ = kolik herbářových stránek má to slovo celkem a kolik jsem jich viděl (vždy všechny).
+"Pages" = how many herbal pages have that word in total and how many of them I saw (always all).
 
-| popisek | kus | stránka textu | místo slova | podoba kresby | stran |
+| label | piece | text page | place of the word | likeness of the drawing | pages |
 |---|---|---|---|---|---|
-| `otoldy` f99v.2 / f99r.14 / f89r1.4 | červený kořen s kořínky / zelený ležatý / zelený had | f22r.11 | uprostřed | slabá | 5 |
-| | | f28r.7 | uprostřed | žádná | |
-| | | f44v.1 | konec 1. řádku | žádná (rub f44r: zřetelná) | |
-| | | f48v.9 | uprostřed | žádná | |
-| | | f53v.13 | konec stránky | žádná | |
-| `olsy` f99v.7 | červený hrbolatý kořen | f5r.1 | 1. řádek | žádná | 1 |
-| `okos` f99r.33 | tečkovaný zkřížený kořen | f13v.4 | uprostřed | žádná | 1 |
-| `sary` f99v.17 | tmavý hvězdicový kořen | f9r.1 | 1. řádek | žádná | 4 |
-| | | f47v.1, f47v.5 | konec řádku, 2× | slabá až zřetelná | |
-| | | f48v.11 | konec stránky | žádná | |
-| | | f90r1.3 | uprostřed | žádná | |
-| `okcheor` f100v.10 | rostlinka s modrými listy | f93r.12 | uprostřed | žádná | 1 |
-| `chokam` f89v2.6 | hlíza, vykrajované listy | f52r.6 | uprostřed | žádná | 1 |
-| `sodar` f89r2.17 | zkroucený kořen s okem | f53r.7 | začátek řádku | slabá | 1 |
-| `sarol` f102v2.14 | laločnatý list | f39v.11 | začátek řádku | žádná | 1 |
-| `opchor` f100v.3 | šupinaté lístky, hvězdicový kořen | f13r.1 | 1. řádek | žádná (rub f13v: zřetelná) | 2 |
-| | | f49r.1 | 1. řádek | žádná až slabá | |
-| `chols` f100v.2 | půlměsícové listy, červený kořen | f5v.1 | 1. řádek | žádná | 2 |
-| | | f27r.6 | uprostřed | žádná | |
-| `okary` f99r.11 | hnědý kořen s rameny nebo vějíř | f3v.10 | konec řádku | žádná | 3 |
-| | | f33v.8 | konec řádku | žádná | |
-| | | f40v.18 | konec řádku | žádná | |
-| `arol` f99v.8 | kořen jako obrácené Y | f40v.18 | uprostřed | žádná | 1 |
-| `olkor` f101v.15 | okrouhlé vroubkované listy | f95r1.8 | začátek řádku | žádná | 2 |
-| | | f95r2.6 | 2. slovo | žádná | |
+| `otoldy` f99v.2 / f99r.14 / f89r1.4 | red root with rootlets / green lying / green snake | f22r.11 | middle | weak | 5 |
+| | | f28r.7 | middle | none | |
+| | | f44v.1 | end of 1st line | none (verso f44r: clear) | |
+| | | f48v.9 | middle | none | |
+| | | f53v.13 | end of page | none | |
+| `olsy` f99v.7 | red bumpy root | f5r.1 | 1st line | none | 1 |
+| `okos` f99r.33 | dotted crossed root | f13v.4 | middle | none | 1 |
+| `sary` f99v.17 | dark star root | f9r.1 | 1st line | none | 4 |
+| | | f47v.1, f47v.5 | end of line, 2× | weak to clear | |
+| | | f48v.11 | end of page | none | |
+| | | f90r1.3 | middle | none | |
+| `okcheor` f100v.10 | small plant with blue leaves | f93r.12 | middle | none | 1 |
+| `chokam` f89v2.6 | tuber, cut-out leaves | f52r.6 | middle | none | 1 |
+| `sodar` f89r2.17 | twisted root with an eye | f53r.7 | start of line | weak | 1 |
+| `sarol` f102v2.14 | lobed leaf | f39v.11 | start of line | none | 1 |
+| `opchor` f100v.3 | scaly leaflets, star root | f13r.1 | 1st line | none (verso f13v: clear) | 2 |
+| | | f49r.1 | 1st line | none to weak | |
+| `chols` f100v.2 | crescent leaves, red root | f5v.1 | 1st line | none | 2 |
+| | | f27r.6 | middle | none | |
+| `okary` f99r.11 | brown root with arms or fan | f3v.10 | end of line | none | 3 |
+| | | f33v.8 | end of line | none | |
+| | | f40v.18 | end of line | none | |
+| `arol` f99v.8 | root like an inverted Y | f40v.18 | middle | none | 1 |
+| `olkor` f101v.15 | round notched leaves | f95r1.8 | start of line | none | 2 |
+| | | f95r2.6 | 2nd word | none | |
 
-Součet: 25 dvojic slovo → stránka. Zřetelná podoba 0, slabá až zřetelná 1 (`sary` → f47v), slabá 2, žádná 22.
+Total: 25 pairs word → page. Clear likeness 0, weak to clear 1 (`sary` → f47v), weak 2, none 22.
 
-Druhé strany listů, které jsem prohlédl: f44r, f13v, f22v, f28v, f52v, f93v, f39r, f47r, f5v. Zřetelná podoba 2 (f44r, f13v), slabá 1 (f22v), žádná 6.
+Reverse sides of folios that I looked at: f44r, f13v, f22v, f28v, f52v, f93v, f39r, f47r, f5v. Clear likeness 2 (f44r, f13v), weak 1 (f22v), none 6.
 
-## Čtení herbářové stránky „přes věci“
+## Reading a herbal page "through the things"
 
-Vzal jsem tři stránky a místo každého popiskového slova z farmacie dosadil kus, u kterého stojí.
+I took three pages and in place of every label word from the pharmaceutical section substituted the piece at which it stands.
 
-**f47v** (velké hladké listy, tři modré květy, tmavý kořen s pěti rameny). 14 řádků.
-- f47v.1: … `cheor` [hřebínkový zelený list, f102v2.11] … `sary` [tmavý hvězdicový kořen].
-- f47v.3: `shol` [velký propletený kořen, f89r2.10] … `oteol` [slovo mezi okrouhlým vroubkovaným a zubatým listem, f100r.20] …
-- f47v.5: … `chor` [růžový ležatý kořen s nožkami, f99v.28] … `sary` [tmavý hvězdicový kořen].
-- f47v.6: `chody` [červený zkroucený kořen se zeleným listem, f89v2.12] `cheor` [hřebínkový list] …
-- f47v.10: … `chody` [červený zkroucený kořen].
+**f47v** (big smooth leaves, three blue flowers, dark root with five arms). 14 lines.
+- f47v.1: … `cheor` [comb-like green leaf, f102v2.11] … `sary` [dark star root].
+- f47v.3: `shol` [big tangled root, f89r2.10] … `oteol` [word between a round notched and a toothed leaf, f100r.20] …
+- f47v.5: … `chor` [pink lying root with little legs, f99v.28] … `sary` [dark star root].
+- f47v.6: `chody` [red twisted root with a green leaf, f89v2.12] `cheor` [comb-like leaf] …
+- f47v.10: … `chody` [red twisted root].
 
-Na jedné stránce by tak stálo pět různých kořenů a dva různé listy. Rostlině se podobá jen `sary`. Hřebínkový list (`cheor`, na stránce třikrát) rostlina nemá; `cheor` je prostě běžné slovo.
+On one page there would thus stand five different roots and two different leaves. Only `sary` resembles the plant. A comb-like leaf (`cheor`, three times on the page) the plant does not have; `cheor` is simply a common word.
 
-**f5r** (jeden velký laločnatý list, bledý tečkovaný kořen). 7 řádků.
-- f5r.1: … `olsy` [červený hrbolatý kořen] `chody` [červený zkroucený kořen] …
-- f5r.4 a f5r.6: `cheor` [hřebínkový list].
+**f5r** (one big lobed leaf, pale dotted root). 7 lines.
+- f5r.1: … `olsy` [red bumpy root] `chody` [red twisted root] …
+- f5r.4 and f5r.6: `cheor` [comb-like leaf].
 
-Rostlina nemá nic červeného ani hřebínkového. Ostatní vyznačená slova na stránce jsou popisky postav zodiaku a hvězd (`oaiin`, `ochey`, `okey`, `otol`, `otain`).
+The plant has nothing red or comb-like. The other marked words on the page are labels of zodiac figures and stars (`oaiin`, `ochey`, `okey`, `otol`, `otain`).
 
-**f44v** (tlustý kmen, tři rovné kořeny, kadeřavé listy). 13 řádků.
-- f44v.1: … `chor` [růžový kořen s nožkami] `otol` [hvězda] `shol` [propletený kořen] `tol` [diagram] … `otoldy` [červený kořen s kořínky / zelený had].
-- `shol` ještě pětkrát (f44v.2, 5, 8, 13), `choky` [pruhovaný kořen, f99r.23] v f44v.11.
+**f44v** (thick trunk, three straight roots, curly leaves). 13 lines.
+- f44v.1: … `chor` [pink root with little legs] `otol` [star] `shol` [tangled root] `tol` [diagram] … `otoldy` [red root with rootlets / green snake].
+- `shol` five more times (f44v.2, 5, 8, 13), `choky` [striped root, f99r.23] in f44v.11.
 
-Žádný z těch kusů se rostlině na f44v nepodobá. `shol` je tu šestkrát, protože je to jedno z nejběžnějších slov herbáře.
+None of those pieces resembles the plant on f44v. `shol` is here six times because it is one of the most common words of the herbal.
 
-Čtení přes věci tedy smysl nedává. Většina vyznačených slov jsou běžná slova (`chor`, `shol`, `cheor`, `chody`, `daiin`), která jsou popiskem jen mimochodem, a na jedné stránce vychází směs kusů, které k sobě nepatří.
+So reading through the things makes no sense. Most of the marked words are common words (`chor`, `shol`, `cheor`, `chody`, `daiin`) that are labels only incidentally, and on one page a mixture of pieces that do not belong together comes out.
 
-## Slova lišící se začátkem nebo koncem
+## Words differing in beginning or ending
 
-- f44r (obrázek sedí ke kusu `otoldy`): žádné `otoldy`, `toldy`, `qotoldy`, `otold-`. Jen `otoloaiin` (f44r.1) a `otchol ol` (f44r.9).
-- f48v (obrázek sedí ke kusu `chokam`): žádné `chokam` ani jiné slovo na `-kam`; nejbližší jsou `qokar`, `okar`, `tokar`.
-- f13v (obrázek sedí ke kusu `opchor`): žádné `opchor`, `qopchor`, `pchor`.
-- f5r (tečkovaný kořen jako u `okos`): žádné `okos`, `qokos`, `okeos`.
+- f44r (the picture fits the piece `otoldy`): no `otoldy`, `toldy`, `qotoldy`, `otold-`. Only `otoloaiin` (f44r.1) and `otchol ol` (f44r.9).
+- f48v (the picture fits the piece `chokam`): no `chokam` nor any other word in `-kam`; the nearest are `qokar`, `okar`, `tokar`.
+- f13v (the picture fits the piece `opchor`): no `opchor`, `qopchor`, `pchor`.
+- f5r (dotted root as at `okos`): no `okos`, `qokos`, `okeos`.
 
-Na stránkách, kam ukazuje obrázek, tedy slovo není ani v obměně. Stojí buď jinde, nebo na druhé straně listu.
+So on the pages where the picture points, the word is not there even as a variant. It stands either elsewhere or on the other side of the folio.
 
-## Celkový verdikt
+## Overall verdict
 
-V podobě „slovo z popisku stojí na stránce rostliny, která takový kus má“ nápad na těchto 13 slovech **nesedí**: 22 z 25 dvojic bez jakékoli podoby, žádná zřetelná. To se shoduje s `docs/FAKTA.md` I17 a s rychlým testem v rešerši (0 zásahů).
+In the form "a word from a label stands on the page of a plant that has such a piece" the idea on these 13 words **does not fit**: 22 of 25 pairs without any likeness, none clear. That agrees with `docs/FAKTA.md` I17 and with the quick test in the survey (0 hits).
 
-Co mluví proti tomu, že popisek je jméno rostliny:
-- totéž slovo u tří různě vypadajících kusů (`otoldy`);
-- táž slova jako popisky hvězd, rozet a diagramů;
-- kde obrázek zřetelně sedí (f48v, f5r), slovo chybí;
-- slova stojí tam, kam je posílá jejich tvar (konec řádku, první řádek).
+What speaks against a label being a plant name:
+- the same word at three differently looking pieces (`otoldy`);
+- the same words as labels of stars, rosettes and diagrams;
+- where the picture clearly fits (f48v, f5r), the word is missing;
+- the words stand where their shape sends them (end of line, first line).
 
-Co zůstává otevřené:
-1. `otoldy` → f44v, obrázek na f44r; `opchor` → f13r, obrázek na f13v. Dva případy „slovo na jedné straně listu, rostlina na druhé“. Oba obrazové páry existovaly předem. Dva případy jsou málo a hledal jsem je až potom, co vlastní stránky neseděly, takže to může být náhoda. Stojí za spočítání.
-2. `sary` dvakrát na f47v, kde je podobný kořen.
-3. `oldam` a `otoldy`: sousedé v řadě kusů na f89r1 a sousedé v textu f22r.10–11.
+What stays open:
+1. `otoldy` → f44v, picture on f44r; `opchor` → f13r, picture on f13v. Two cases of "word on one side of the folio, plant on the other". Both picture pairs existed beforehand. Two cases are few and I looked for them only after the pages themselves did not fit, so it may be chance. Worth counting.
+2. `sary` twice on f47v, where there is a similar root.
+3. `oldam` and `otoldy`: neighbours in the row of pieces on f89r1 and neighbours in the text f22r.10–11.
 
-## Co by stálo za to spočítat
+## What would be worth counting
 
-1. **Líc a rub.** Pro obrazové páry z rešerše (seznam je pevný, sestavený předem): stojí popisek kusu na líci nebo rubu listu spárované rostliny častěji než na náhodném listu herbáře? Brát jen slova s nejvýš asi deseti výskyty. Dosavadní testy (I4, I17) braly jen stránku samu, ne celý list.
-2. **Místo v řádku.** Jaký díl výskytů popiskových slov v herbáři je poslední slovo řádku nebo slovo prvního řádku, proti stejně častým slovům, která popisky nejsou. Jestli je díl stejný, je výskyt popisku v textu dán tvarem slova.
-3. **Sousední popisky jako sousedé v textu.** Kolikrát stojí dva popisky sousedící v jedné řadě kusů do dvou řádků od sebe v textu, proti dvojicím popisků z různých stránek farmacie.
-4. **Stejné slovo, víc kusů.** Slova stojící u dvou a více kusů (`otoldy` 3×, `otaly` f88r.6 a f99v.6, `otaldy` f88r.12 a f101v.2): posoudit naslepo, jestli si kusy jsou podobné víc než náhodné dvojice kusů.
-5. **Popisky jen rostlinné.** Vyřadit slova, která jsou zároveň popisky hvězd, postav nebo diagramů, a běžná slova (`chor`, `shol`, `cheor`, `chody`). Kolik čistě „farmaceutických“ slov pak v herbáři vůbec zbude a na kolika stránkách.
+1. **Recto and verso.** For the picture pairs from the survey (the list is fixed, assembled beforehand): does the label of the piece stand on the recto or verso of the folio of the paired plant more often than on a random folio of the herbal? Take only words with at most about ten occurrences. The tests so far (I4, I17) took only the page itself, not the whole folio.
+2. **Place in the line.** What share of the occurrences of label words in the herbal is the last word of a line or a word of the first line, against equally frequent words that are not labels. If the share is the same, the occurrence of a label in the text is given by the word shape.
+3. **Neighbouring labels as neighbours in the text.** How many times do two labels neighbouring in one row of pieces stand within two lines of each other in the text, against pairs of labels from different pages of the pharmaceutical section.
+4. **Same word, several pieces.** Words standing at two or more pieces (`otoldy` 3×, `otaly` f88r.6 and f99v.6, `otaldy` f88r.12 and f101v.2): judge blind whether the pieces resemble one another more than random pairs of pieces.
+5. **Plant-only labels.** Remove words that are at the same time labels of stars, figures or diagrams, and common words (`chor`, `shol`, `cheor`, `chody`). How many purely "pharmaceutical" words then remain in the herbal at all, and on how many pages.
