@@ -3,9 +3,9 @@
 ```toml
 jmeno = "rare_stream"
 datum = 2026-10-01
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Je obsah jen ve vzácných slovech?"
+co = "Is the content only in rare words?"
 otazka = "Are the frequent Voynich words padding and the rare ones the content? (labels are rare words)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/rare_stream.py"
 skripty = ["scripts/archive/analysis/rare_stream.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí (není). Po vyhození 50 a 200 nejčastějších slov zisk 0,000 a 0,000; opakované dvojice 1,8–1,9× a 1,2–1,5×. · F13: Ani proud vzácných slov nemá návaznost (po vyhození 50 / 200 nejčastějších typů: zisk slova 0,000 / 0,000 (503 textů: 5 % 0,037 / 0,011, medián 0,145 / 0,065); opakované dvojice 1,8–1,9× / 1,2–1,5× nad zamíchané (texty 5 % 5,9× / 14,5×, medián 10× / 33×))"
+vysledek = "platí (it is not). After throwing out the 50 and 200 most frequent words the gain is 0.000 and 0.000; repeated pairs 1.8–1.9× and 1.2–1.5×. · F13: Not even the stream of rare words has continuity (after throwing out the 50 / 200 most frequent types: word gain 0.000 / 0.000 (503 texts: 5 % 0.037 / 0.011, median 0.145 / 0.065); repeated pairs 1.8–1.9× / 1.2–1.5× above shuffled (texts 5 % 5.9× / 14.5×, median 10× / 33×))"
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Je obsah jen ve vzácných slovech?; docs/fakta/fakta.toml F13"
 fakta = ["F13"]
 soubory = ["rare_stream.tsv"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je obsah jen ve vzácných slovech?
+Is the content only in rare words?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [rare_stream.tsv](rare_stream.tsv).
+Files: [rare_stream.tsv](rare_stream.tsv).

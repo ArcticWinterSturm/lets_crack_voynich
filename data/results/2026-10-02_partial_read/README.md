@@ -3,9 +3,9 @@
 ```toml
 jmeno = "partial_read"
 datum = 2026-10-02
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Poznají čtenáři jazyk pod napůl špatným klíčem?"
+co = "Do readers recognize the language under a half-wrong key?"
 otazka = "Control for the blind reading: would a reader recognize a real text that the solver got only partly right?"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/read_samples_partial.py"
 skripty = ["scripts/archive/read_samples_partial.py"]
 commit = "3c3488a4"
 verdikt = "slabé"
-vysledek = "slabé. Jazyk se 40–63 % zaměněných písmen poznali a věty obnovili ve 3 nezávislých případech, Voynich odmítli."
+vysledek = "slabé. The language with 40–63 % of letters swapped was recognized and the sentences restored in 3 independent cases, Voynich was rejected."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Poznají čtenáři jazyk pod napůl špatným klíčem?"
 fakta = []
 soubory = ["arabic_abu_bakr_baytar_kamil_sinaatayn_a.txt", "arabic_abu_bakr_baytar_kamil_sinaatayn_b.txt", "arabic_abu_bakr_baytar_kamil_sinaatayn_c.txt", "judeoarabic_maimonides_guide_a.txt", "judeoarabic_maimonides_guide_b.txt", "judeoarabic_maimonides_guide_c.txt", "latin_aegidius_corboliensis_medicaminum_a.txt", "latin_aegidius_corboliensis_medicaminum_b.txt", "latin_aegidius_corboliensis_medicaminum_c.txt", "partial_read_key.txt"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Poznají čtenáři jazyk pod napůl špatným klíčem?
+Do readers recognize the language under a half-wrong key?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [arabic_abu_bakr_baytar_kamil_sinaatayn_a.txt](arabic_abu_bakr_baytar_kamil_sinaatayn_a.txt), [arabic_abu_bakr_baytar_kamil_sinaatayn_b.txt](arabic_abu_bakr_baytar_kamil_sinaatayn_b.txt), [arabic_abu_bakr_baytar_kamil_sinaatayn_c.txt](arabic_abu_bakr_baytar_kamil_sinaatayn_c.txt), [judeoarabic_maimonides_guide_a.txt](judeoarabic_maimonides_guide_a.txt), [judeoarabic_maimonides_guide_b.txt](judeoarabic_maimonides_guide_b.txt), [judeoarabic_maimonides_guide_c.txt](judeoarabic_maimonides_guide_c.txt), [latin_aegidius_corboliensis_medicaminum_a.txt](latin_aegidius_corboliensis_medicaminum_a.txt), [latin_aegidius_corboliensis_medicaminum_b.txt](latin_aegidius_corboliensis_medicaminum_b.txt), [latin_aegidius_corboliensis_medicaminum_c.txt](latin_aegidius_corboliensis_medicaminum_c.txt), [partial_read_key.txt](partial_read_key.txt).
+Files: [arabic_abu_bakr_baytar_kamil_sinaatayn_a.txt](arabic_abu_bakr_baytar_kamil_sinaatayn_a.txt), [arabic_abu_bakr_baytar_kamil_sinaatayn_b.txt](arabic_abu_bakr_baytar_kamil_sinaatayn_b.txt), [arabic_abu_bakr_baytar_kamil_sinaatayn_c.txt](arabic_abu_bakr_baytar_kamil_sinaatayn_c.txt), [judeoarabic_maimonides_guide_a.txt](judeoarabic_maimonides_guide_a.txt), [judeoarabic_maimonides_guide_b.txt](judeoarabic_maimonides_guide_b.txt), [judeoarabic_maimonides_guide_c.txt](judeoarabic_maimonides_guide_c.txt), [latin_aegidius_corboliensis_medicaminum_a.txt](latin_aegidius_corboliensis_medicaminum_a.txt), [latin_aegidius_corboliensis_medicaminum_b.txt](latin_aegidius_corboliensis_medicaminum_b.txt), [latin_aegidius_corboliensis_medicaminum_c.txt](latin_aegidius_corboliensis_medicaminum_c.txt), [partial_read_key.txt](partial_read_key.txt).

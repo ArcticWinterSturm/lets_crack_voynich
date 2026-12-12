@@ -3,9 +3,9 @@
 ```toml
 jmeno = "group_keys"
 datum = 2026-10-03
-datum_zdroj = "git: commit 3c3488a4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 3c3488a4, which added the oldest file"
 rodina = ""
-co = "Jsou za skupinami textu klíče nebo pootočené rotory? (počasí jako klíč)"
+co = "Are there keys or turned rotors behind the groups of the text? (weather as a key)"
 otazka = "Are there keys or turned rotors behind the groups of the text? (RemoteFox, 3 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/group_keys.py"
 skripty = ["scripts/archive/analysis/group_keys.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí (klíč ani rotor to není), s jednou výjimkou u počtu čárek. Uvnitř ruky se nepřejmenuje nic (0 koncovek, 0 jader); zasazený rotor test najde. Počasí je obliba: index koincidence koncovek po arších o 12 až 16 % vyšší, celých slov o 27 až 36 %. Přejmenování jen `ain` ↔ `aiin` na archu T3 ruky 3 (f105, f114): `aiin` 17,7 % proti 10,7 %, `ain` 3,1 % proti 7,1 %. · H17: Počasí archu je obliba, ne klíč: mezi skupinami se tvary nepřejmenovávají (párování koncovek podle profilu přes jádra mezi stránkami z obou konců osy počasí: přesunuto 0 koncovek a 0 jader u rukou 1 / 2 / 3; zasazené pootočení osmi koncovek o krok z > +180. Arch proti ostatním: 40 srovnání, medián z −0,2, nad +3 dva. Index koincidence uvnitř skupin proti rozdání: po arších koncovky +12,3 / +16,5 / +12,5 %, slova +35,8 / +33,0 / +27,1 %; po stránkách koncovky +5,5 / +4,0 / +4,4 %; podle prvního znaku řádku koncovky −0,1 / +0,8 / +1,0 %. Přejmenovává se jen `ain` ↔ `aiin` (arch T3 ruky 3; ruka 1 proti 2 a 3: `ain` → `aiin` 0,78 proti 0,49, `or` → `ol`, `cho` → `cheo`))"
+vysledek = "platí (it is neither a key nor a rotor), with one exception in the count of commas. Inside a hand nothing is renamed (0 endings, 0 cores); the test finds a planted rotor. Weather is a preference: the index of coincidence of endings by sheets is 12 to 16 % higher, of whole words 27 to 36 %. Renaming only `ain` ↔ `aiin` on sheet T3 of hand 3 (f105, f114): `aiin` 17.7 % against 10.7 %, `ain` 3.1 % against 7.1 %. · H17: The weather of a sheet is a preference, not a key: between groups forms are not renamed (pairing of endings by profile across cores between pages from both ends of the weather axis: moved 0 endings and 0 cores in hands 1 / 2 / 3; planted turn of eight endings by one step z > +180. A sheet against the others: 40 comparisons, median z −0.2, above +3 two. Index of coincidence inside groups against the deal: by sheets endings +12.3 / +16.5 / +12.5 %, words +35.8 / +33.0 / +27.1 %; by pages endings +5.5 / +4.0 / +4.4 %; by the first sign of the line endings −0.1 / +0.8 / +1.0 %. Only `ain` ↔ `aiin` is renamed (sheet T3 of hand 3; hand 1 against 2 and 3: `ain` → `aiin` 0.78 against 0.49, `or` → `ol`, `cho` → `cheo`))"
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Jsou za skupinami textu klíče nebo pootočené rotory? (počasí jako klíč); docs/fakta/fakta.toml H17"
 fakta = ["H17"]
 soubory = ["group_keys_run.txt", "group_keys_run_text_only.txt"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Jsou za skupinami textu klíče nebo pootočené rotory? (počasí jako klíč)
+Are there keys or turned rotors behind the groups of the text? (weather as a key)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [group_keys_run.txt](group_keys_run.txt), [group_keys_run_text_only.txt](group_keys_run_text_only.txt).
+Files: [group_keys_run.txt](group_keys_run.txt), [group_keys_run_text_only.txt](group_keys_run_text_only.txt).

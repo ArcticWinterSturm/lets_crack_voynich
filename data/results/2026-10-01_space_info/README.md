@@ -3,9 +3,9 @@
 ```toml
 jmeno = "space_info"
 datum = 2026-10-01
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Je mezera daná okolními znaky?"
+co = "Is the space determined by the surrounding signs?"
 otazka = "Does the space carry information? Delete all spaces and try to put them back from the neighbouring glyphs."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/space_info.py"
 skripty = ["scripts/archive/analysis/space_info.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí. Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). V literatuře známé. · E11: Mezera je z velké části dána okolními znaky (po smazání mezer je jde vrátit ze 2 znaků vlevo a vpravo s přesností 94–96 %; okolí odstraní 68–80 % nejistoty mezery; 503 textů: medián 58 %, 95 % 65 %; víc než Voynich B jen klasická čínština v pinyinu (88–89 %) a kastilské astronomické tabulky (83 %); vietnamština 78–80 %; `gen_a` 78 %)"
+vysledek = "platí. Accuracy 94–96 %; texts median 58 %, more than Voynich B only Chinese in pinyin (88–89 %) and Castilian tables (83 %). Known from the literature. · E11: The space is largely determined by the surrounding signs (after deleting the spaces they can be restored from 2 signs to the left and right with an accuracy of 94–96 %; the surroundings remove 68–80 % of the uncertainty of the space; 503 texts: median 58 %, 95 % 65 %; more than Voynich B only classical Chinese in pinyin (88–89 %) and Castilian astronomical tables (83 %); Vietnamese 78–80 %; `gen_a` 78 %)"
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Je mezera daná okolními znaky?; docs/fakta/fakta.toml E11"
 fakta = ["E11"]
 soubory = ["space_info.tsv"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je mezera daná okolními znaky?
+Is the space determined by the surrounding signs?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [space_info.tsv](space_info.tsv).
+Files: [space_info.tsv](space_info.tsv).

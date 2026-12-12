@@ -3,9 +3,9 @@
 ```toml
 jmeno = "glossary_f66r"
 datum = 2026-10-02
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Je f66r slovník? (znak ↔ slovo)"
+co = "Is f66r a glossary? (sign ↔ word)"
 otazka = "Is the pair of columns on f66r a glossary: a word explained by, or standing for, the glyph next to it?"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/glossary_f66r.py"
 skripty = ["scripts/archive/analysis/glossary_f66r.py"]
 commit = "3c3488a4"
 verdikt = "slabé"
-vysledek = "slabé. Glosa k textu to není (0 z 15 slov v řádku vedle sebe) a „jeden znak = jedno slovo“ taky ne. Slovo končí znakem u sebe 4krát z 15 (při rozdání 1,66; 3,3 %), začíná jím 1krát; osm měr na patnácti slovech. · I25: Sloupec slov na f66r není glosa k textu ani slovník „znak = slovo“; slabě vypadá jako příklady ke značkám (slovo končí znakem, u kterého stojí, 4 z 15 (při novém rozdání 1,66; stejně nebo víc 662 z 20 000); končí tím znakem nebo znakem pod ním 5 (2,19; 405 z 20 000); začíná jím 1 (1,74); podobnost slov u stejné dvojice znaků 0,75 proti 0,25 (1 138 z 20 000); slovo v řádku textu ve své výšce 0 z 15; na stránce stojí 2 z 15 slov. Polohy přeměřené na skenu: 12 slov sedí jednoznačně, 3 na hraně; při posunu hraničních slov zůstává 4 z 15 a 3,3 %)"
+vysledek = "slabé. It is not a gloss to the text (0 of 15 words in the line next to each other) and \"one sign = one word\" is not either. The word ends with the sign beside it 4 times of 15 (on a new deal 1.66; 3.3 %), begins with it 1 time; eight measures on fifteen words. · I25: The column of words on f66r is neither a gloss to the text nor a \"sign = word\" glossary; it weakly looks like examples for the marks (the word ends with the sign it stands next to, 4 of 15 (on a new deal 1.66; the same or more 662 of 20,000); ends with that sign or the sign below it 5 (2.19; 405 of 20,000); begins with it 1 (1.74); similarity of words at the same pair of signs 0.75 against 0.25 (1,138 of 20,000); a word in a line of the text at its own height 0 of 15; 2 of the 15 words stand on the page. Positions remeasured on the scan: 12 words sit unambiguously, 3 on the edge; when the boundary words are shifted, 4 of 15 and 3.3 % remain)"
 zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Je f66r slovník? (znak ↔ slovo); docs/fakta/fakta.toml I25"
 fakta = ["I25"]
 soubory = ["glossary_f66r_run.txt"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je f66r slovník? (znak ↔ slovo)
+Is f66r a glossary? (sign ↔ word)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [glossary_f66r_run.txt](glossary_f66r_run.txt).
+Files: [glossary_f66r_run.txt](glossary_f66r_run.txt).

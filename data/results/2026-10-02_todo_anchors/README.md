@@ -3,9 +3,9 @@
 ```toml
 jmeno = "todo_anchors"
 datum = 2026-10-02
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Opakované řady slov ruky 2: co to je"
+co = "Repeated runs of words of hand 2: what they are"
 otazka = "Deferred questions about anchors (plants, real texts, repeated runs, the scribe's recipe), one function each."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/todo_anchors.py"
 skripty = ["scripts/archive/analysis/todo_anchors.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí, že je jich víc. Čtveřic 29 z tisíce proti 18 ze švu a 3–4 z generátoru, na dolním okraji skutečných textů; návraty několika slov, ne formule. · P41: Opakované řady slov ruky 2: víc, než dá šev a generátor, ale jsou to návraty několika slov"
+vysledek = "platí that there are more of them. Quadruples 29 of a thousand against 18 from the seam and 3–4 from the generator, at the lower edge of real texts; returns of a few words, not formulas. · P41: Repeated runs of words of hand 2: more than the seam and the generator give, but they are returns of a few words"
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Opakované řady slov ruky 2: co to je; docs/fakta/fakta.toml P41"
 fakta = ["P41"]
 soubory = ["todo_anchors.tsv"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Opakované řady slov ruky 2: co to je
+Repeated runs of words of hand 2: what they are
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [todo_anchors.tsv](todo_anchors.tsv).
+Files: [todo_anchors.tsv](todo_anchors.tsv).

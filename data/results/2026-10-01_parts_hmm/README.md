@@ -3,9 +3,9 @@
 ```toml
 jmeno = "parts_hmm"
 datum = 2026-10-01
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Útok na „část slova = písmeno“"
+co = "Attack on \"part of a word = letter\""
 otazka = "Attack on a verbose homophonic cipher: every part of a Voynich word writes one plaintext letter."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/parts_hmm.py"
 skripty = ["scripts/archive/parts_hmm.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí. Voynich +0,13 až +0,19, generátor bez obsahu +0,14 až +0,17, simulovaná šifra +0,035 až +0,044. Vazby částí jsou stavba slova, stopa písmen žádná."
+vysledek = "platí. Voynich +0.13 to +0.19, content-free generator +0.14 to +0.17, simulated cipher +0.035 to +0.044. The couplings of the parts are word construction, no trace of letters."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Útok na „část slova = písmeno“"
 fakta = []
 soubory = ["parts_hmm.tsv"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Útok na „část slova = písmeno“
+Attack on "part of a word = letter"
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [parts_hmm.tsv](parts_hmm.tsv).
+Files: [parts_hmm.tsv](parts_hmm.tsv).

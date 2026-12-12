@@ -3,9 +3,9 @@
 ```toml
 jmeno = "substitution_solver"
 datum = 2026-10-02
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Lamač přísné záměny proti 463 textům"
+co = "Strict-substitution cracker against 463 texts"
 otazka = "Simple substitution, solved by brute search, against every text of the corpus. (RemoteFox, 2 Oct 2026: \"map the glyphs to our alphabet, rotate letters until it starts to sound like a language\")"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/substitution_solver.py"
 skripty = ["scripts/archive/substitution_solver.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí jen pro přísnou záměnu 1:1 se slovními mezerami. Lamač rozlomí každý text (nejhůř 96,5 % písmen), Voynich pod žádným (nejníž 3,77–3,88; jiná kniha téhož jazyka 2,8–3,7). Latina s volnými tvary a ligaturami dá 3,4–5,9, takže takové písmo vyloučené není."
+vysledek = "platí only for strict 1:1 substitution with word spaces. The cracker cracks every text (worst 96.5 % of letters), Voynich under none (lowest 3.77–3.88; another book of the same language 2.8–3.7). Latin with free forms and ligatures gives 3.4–5.9, so such a script is not excluded."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Lamač přísné záměny proti 463 textům"
 fakta = []
 soubory = ["substitution_solver.tsv"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Lamač přísné záměny proti 463 textům
+Strict-substitution cracker against 463 texts
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [substitution_solver.tsv](substitution_solver.tsv).
+Files: [substitution_solver.tsv](substitution_solver.tsv).

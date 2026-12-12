@@ -3,9 +3,9 @@
 ```toml
 jmeno = "cipher_family"
 datum = 2026-10-02
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Může rukopis vyrobit úsporná šifra na třech částech slova?"
+co = "Can the manuscript be made by a compact cipher on three parts of the word?"
 otazka = "Could a compact cipher built on the three parts of the word make the manuscript? (RemoteFox, 2 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/cipher_family.py"
 skripty = ["scripts/archive/cipher_family.py"]
 commit = "3c3488a4"
 verdikt = "padá / sedí ve čtyřech mírách, padá na slovníku"
-vysledek = "padá, v rozsahu vyzkoušených devíti šifer. Šifry v pořadí řeči nechají návaznost slov 0,07 až 0,64 bitu (rukopis 0,005). Šifry se stavem pořadí schovají ve třech případech z pěti, ale stav je vidět (0,2 bitu proti 0,03 až 0,08), nebo se jádra srovnají naplocho (čtyři nejčastější 9–34 % proti 45–53 %). Kontrola se zamíchanými písmeny splní 14 z 21 faktů, šifry 7 až 13. · padá. Čím víc slov klíč zakryje, tím plošší jádra: čtvrtina 0,198 bitu a 21 %, polovina 0,032 a 17 %, tři čtvrtiny 0,000 a 9 % (rukopis 0,005 a 45–53 %). Nejblíž indikátor (14 z 21 faktů, návaznost 0,042), ale zápis je 3,3krát delší než vstup. · sedí ve čtyřech mírách, padá na slovníku. Podoba B: návaznost slov 0,003 (rukopis 0,005), čtyři jádra 51 % (45–53 %). Umí nejvýš 867 slov, napíše 855, jen 2 % jednou; rukopis B 3 290 a 65 %. Podoba A píše v pořadí řeči (0,277). Splní 10 a 9 z 21 faktů (jednou za arch)."
+vysledek = "fails, within the range of the nine ciphers tried. Ciphers in speech order leave word continuity of 0.07 to 0.64 bits (manuscript 0.005). Ciphers with an order state hide it in three cases of five, but the state is visible (0.2 bits against 0.03 to 0.08), or the cores flatten out (the four most frequent 9–34 % against 45–53 %). The check with shuffled letters fulfils 14 of 21 facts, the ciphers 7 to 13. · fails. The more words the key covers, the flatter the cores: a quarter 0.198 bits and 21 %, a half 0.032 and 17 %, three quarters 0.000 and 9 % (manuscript 0.005 and 45–53 %). Closest is the indicator (14 of 21 facts, continuity 0.042), but the notation is 3.3 times longer than the input. · fits in four measures, fails on the vocabulary. Form B: word continuity 0.003 (manuscript 0.005), four cores 51 % (45–53 %). It can produce at most 867 words, writes 855, only 2 % once; manuscript B 3,290 and 65 %. Form A writes in speech order (0.277). It fulfils 10 and 9 of 21 facts (once per sheet)."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Může rukopis vyrobit úsporná šifra na třech částech slova?; docs/archiv/EXPERIMENTY_do_2026-10-29.md: Jde zachovat nerovné četnosti jader a přitom schovat pořadí řeči? (druhá dávka úsporných šifer); docs/archiv/EXPERIMENTY_do_2026-10-29.md: Vyrobí rukopis dva kotouče po sedmnácti a počítadlo e? (M7, třetí dávka)"
 fakta = []
 soubory = ["cipher_family_run1.txt", "cipher_family_run2.txt", "cipher_family_run3.txt"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Může rukopis vyrobit úsporná šifra na třech částech slova?
+Can the manuscript be made by a compact cipher on three parts of the word?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [cipher_family_run1.txt](cipher_family_run1.txt), [cipher_family_run2.txt](cipher_family_run2.txt), [cipher_family_run3.txt](cipher_family_run3.txt).
+Files: [cipher_family_run1.txt](cipher_family_run1.txt), [cipher_family_run2.txt](cipher_family_run2.txt), [cipher_family_run3.txt](cipher_family_run3.txt).

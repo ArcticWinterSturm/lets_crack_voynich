@@ -1,20 +1,20 @@
 # MANIFEST_candidates
 
-## Stav k 13. 10. 2026
+## Status as of 13 Oct 2026
 
-Manifest popisuje 44 souborů v 6 skupinách; všechny jsou na disku a všechny jsou v tabulce níže, nic nechybí ani nepřebývá. Skupiny `italian` (dalších 15 souborů v `MANIFEST_italic.md`), `lombard` (dalších 6 v `MANIFEST_apocope.md`) a `northitalian` (další 2 v `MANIFEST_apocope.md`) jsou rozdělené mezi manifesty; `italian_moise_*`, `italian_rusio_*` a `italian_zambrini_*` jsou jen tady.
+The manifest describes 44 files in 6 groups; all are on disk and all are in the table below, nothing is missing or extra. The groups `italian` (a further 15 files in `MANIFEST_italic.md`), `lombard` (a further 6 in `MANIFEST_apocope.md`) and `northitalian` (a further 2 in `MANIFEST_apocope.md`) are split between manifests; `italian_moise_*`, `italian_rusio_*` and `italian_zambrini_*` are only here.
 
-| skupina | souborů | slov (`wc -w`) | slov (`\w+`) |
+| group | files | words (`wc -w`) | words (`\w+`) |
 |---|---|---|---|
-| `venetian` | 11 | 448 980 | 460 857 |
-| `northitalian` | 7 | 148 090 | 148 815 |
-| `lombard` | 1 | 19 052 | 20 100 |
-| `francoitalian` | 3 | 80 066 | 83 242 |
-| `occitan` | 19 | 480 579 | 493 854 |
-| `italian` | 3 | 81 199 | 81 176 |
-| celkem | 44 | 1 257 966 | 1 288 044 |
+| `venetian` | 11 | 448,980 | 460,857 |
+| `northitalian` | 7 | 148,090 | 148,815 |
+| `lombard` | 1 | 19,052 | 20,100 |
+| `francoitalian` | 3 | 80,066 | 83,242 |
+| `occitan` | 19 | 480,579 | 493,854 |
+| `italian` | 3 | 81,199 | 81,176 |
+| total | 44 | 1,257,966 | 1,288,044 |
 
-Počty slov v tabulkách níže jsou `\w+` tokeny, jak říká úvod, a s dnešními soubory se shodují přesně; `wc -w` dává u 24 souborů o víc než 2 % jiné číslo jen kvůli jinému dělení slov (apostrofy, spojovníky), ne kvůli změně textu, proto je v řádcích souborů nahrazeno nebylo. Čtou to skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`; berou texty s aspoň 12 000 slovy, z tohoto manifestu jich je 21) a vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech).
+The word counts in the tables below are `\w+` tokens, as the introduction says, and match the current files exactly; `wc -w` gives a number that differs by more than 2 % for 24 files only because of different word splitting (apostrophes, hyphens), not because of a change in the text, so it was not substituted in the file rows. They are read by the per-text scans (`lm_scan.py`, `burst_scan.py`; they take texts with at least 12,000 words, of which 21 come from this manifest) and the per-group samples (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30,000 words per group, the same portion from each work, in chunks of 2,000 words).
 
 Second batch of period corpora for the Voynich statistics project (weak-data languages: Venetian, northern Italian, Franco-Italian, Occitan, Italian medical). Word count = regex \w+ tokens of the saved file (apostrophes split words). Downloaded 2026-09-30. All files UTF-8; prose as paragraphs (source print line breaks joined for OCR sources), verse one line per line. Files listed in MANIFEST_italic.md were NOT duplicated. Sources marked 'Wikisource' are volunteer transcriptions of modern editions (original spelling kept, editorial punctuation).
 

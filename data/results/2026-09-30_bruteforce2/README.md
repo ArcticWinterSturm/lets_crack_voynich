@@ -3,9 +3,9 @@
 ```toml
 jmeno = "bruteforce2"
 datum = 2026-09-30
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Hrubá síla přes 912 mechanismů"
+co = "Brute force over 912 mechanisms"
 otazka = "nezapsáno"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "nezapsáno"
 skripty = []
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí. „Písmeno na slovo + 4 zápisy podle hranice + 50 % nul“ prošlo 18 z 19 na starém sítu; na shlucích a počasí koncovek padá (síto)."
+vysledek = "platí. \"One letter per word + 4 spellings by boundary + 50 % nulls\" passed 18 of 19 on the old sieve; it fails on clusters and on the weather of the endings (sieve)."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Hrubá síla přes 912 mechanismů"
 fakta = []
 soubory = ["bruteforce2.tsv"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Hrubá síla přes 912 mechanismů
+Brute force over 912 mechanisms
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [bruteforce2.tsv](bruteforce2.tsv).
+Files: [bruteforce2.tsv](bruteforce2.tsv).

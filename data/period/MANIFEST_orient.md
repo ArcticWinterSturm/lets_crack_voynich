@@ -1,21 +1,21 @@
 # MANIFEST_orient
 
-## Stav k 13. 10. 2026
+## Status as of 13 Oct 2026
 
-Manifest pokrývá skupiny `arabic`, `persian`, `hebrew`, `judeoarabic` a z `greek` jeden soubor (Anna Komnéna); druhý soubor skupiny `greek`, `greek_dioscorides_materia_medica.txt`, je popsaný v `MANIFEST_mediterranean.md`, tabulka výše ho nepočítá.
+The manifest covers the groups `arabic`, `persian`, `hebrew`, `judeoarabic` and one file from `greek` (Anna Komnene); the other file of the group `greek`, `greek_dioscorides_materia_medica.txt`, is described in `MANIFEST_mediterranean.md`, the table above does not count it.
 
-| skupina | souborů | slov (`\w+`, jako v `docs/distributed/korpusy/jazyky_skupiny.md`) | slov (`wc -w`) | do skenů |
+| group | files | words (`\w+`, as in `docs/distributed/korpusy/jazyky_skupiny.md`) | words (`wc -w`) | to scans |
 |---|---|---|---|---|
 | arabic | 20 | 3366095 | 3503567 | 20 |
 | greek | 1 | 145836 | 146887 | 1 |
 | hebrew | 17 | 2268747 | 2249011 | 17 |
 | judeoarabic | 2 | 215405 | 189140 | 2 |
 | persian | 8 | 740032 | 749706 | 8 |
-| celkem | 48 | 6736115 | 6838311 | 48 |
+| total | 48 | 6736115 | 6838311 | 48 |
 
-Počty slov v manifestu jsou `wc -w` (bílé znaky) a s diskem sedí u všech 48 souborů; sloupec `\w+` je ten, který čtou skripty. Žádný počet jsem neměnila.
+The word counts in the manifest are `wc -w` (whitespace) and match the disk for all 48 files; the column `\w+` is the one the scripts read. I did not change any count.
 
-Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `docs/distributed/korpusy/jazyky_skupiny.md`.
+Readers: the per-text scans (`lm_scan.py`, `burst_scan.py`) take every text with at least 12,000 words (column "to scans"), the per-group samples (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) take 30,000 words per group, the same portion from each work, in chunks of 2,000 words; the overview is in `docs/distributed/korpusy/jazyky_skupiny.md`.
 
 Oriental/Greek period corpora (agent: orient). Cleaned: headers, page/milestone markers, HTML, footnotes, diacritics/nikud/tatweel, Latin script, digits stripped; punctuation and paragraph breaks kept. Words = whitespace tokens.
 

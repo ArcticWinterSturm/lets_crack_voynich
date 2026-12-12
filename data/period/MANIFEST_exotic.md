@@ -1,10 +1,10 @@
 # MANIFEST_exotic
 
-## Stav k 13. 10. 2026
+## Status as of 13 Oct 2026
 
-Manifest pokrývá 36 skupin od `amharic` po `zulu` (seznam v tabulce); všech 57 souborů těchto skupin na disku v manifestu je. Dva soubory, které manifest popisoval, ve složce `data/period/` nejsou (viz „Není na disku“ na konci).
+The manifest covers 36 groups from `amharic` to `zulu` (list in the table); all 57 files of these groups on disk are in the manifest. Two files that the manifest described are not in the folder `data/period/` (see "Not on disk" at the end).
 
-| skupina | souborů | slov (`\w+`, jako v `docs/distributed/korpusy/jazyky_skupiny.md`) | slov (`wc -w`) | do skenů |
+| group | files | words (`\w+`, as in `docs/distributed/korpusy/jazyky_skupiny.md`) | words (`wc -w`) | to scans |
 |---|---|---|---|---|
 | amharic | 1 | 99903 | 99902 | 1 |
 | breton | 1 | 89317 | 89757 | 1 |
@@ -42,11 +42,11 @@ Manifest pokrývá 36 skupin od `amharic` po `zulu` (seznam v tabulce); všech 5
 | xhosa | 1 | 110618 | 110309 | 1 |
 | yoruba | 1 | 209526 | 208529 | 1 |
 | zulu | 1 | 97638 | 96745 | 1 |
-| celkem | 57 | 5603665 | 5694365 | 53 |
+| total | 57 | 5603665 | 5694365 | 53 |
 
-Počty slov v manifestu jsou regex `\w+` a sedí s diskem u všech 57 souborů; proti `wc -w` se liší hlavně u sanskrtu, tibetštiny, mongolštiny a irštiny (přepis letters-only s pomlčkami a tečkami). Žádný počet jsem neměnila.
+The word counts in the manifest are the regex `\w+` and match the disk for all 57 files; against `wc -w` they differ mainly for Sanskrit, Tibetan, Mongolian and Irish (letters-only transcription with hyphens and dots). I did not change any count.
 
-Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `docs/distributed/korpusy/jazyky_skupiny.md`.
+Readers: the per-text scans (`lm_scan.py`, `burst_scan.py`) take every text with at least 12,000 words (column "to scans"), the per-group samples (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) take 30,000 words per group, the same portion from each work, in chunks of 2,000 words; the overview is in `docs/distributed/korpusy/jazyky_skupiny.md`.
 
 Typologically 'exotic' comparison languages (agent: exotic, downloaded 2026-10-01): monosyllabic tonal languages, written sandhi, initial mutation, agglutinating/polysynthetic, Polynesian, Bantu, designed. Historical plausibility for 15th-c. Italy was NOT a criterion. Cleaned: headers, licences, page/verse/chapter numbers, digits, markup, footnotes, apparatus, translations removed; punctuation and line breaks kept; NFC; one script per file. Words = regex `\w+` tokens of the saved file. Scripts needing it are re-encoded letters-only (schemes below). MODERN PROXY = modern text standing in for an unavailable premodern one.
 
@@ -201,8 +201,8 @@ All schemes are letters-only and case-insensitive-safe, so they survive `NFD -> 
 - **sanskrit (Susruta, Mahabharata)**: not needed after Vagbhata/Pancatantra/Caraka; GRETIL's Caraka is only a selection with commentary.
 - **welsh (cy.wikisource Brut y Tywysogion, modernised)**: available, not saved (Red Book version used).
 
-## Není na disku
+## Not on disk
 
-- `esperanto_fundamenta_krestomatio.txt` (Fundamenta Krestomatio, 1903, Gutenberg 8224, 120405 slov `\w+`): ve `data/period/` není; kopie je v `data/controls/esperanto_fundamenta_krestomatio.txt` (120120 slov `wc -w`). Řádek byl v tabulce souborů.
-- `esperanto_sorcxisto_de_oz.txt` (La Mirinda Sorcxisto de Oz, Gutenberg 31348, 34786 slov `\w+`): ve `data/period/` není; kopie je v `data/controls/esperanto_sorcxisto_de_oz.txt` (34721 slov `wc -w`). Řádek byl v tabulce souborů.
-- Skupina `esperanto` (2 soubory, 155191 slov, „1903 anthology + modern novel“): řádek tabulky Totals; ve `data/period/` není a `docs/distributed/korpusy/jazyky_skupiny.md` ji nepočítá. Schéma přepisu `esperanto` v oddílu Re-encoding schemes platí jen pro kopie v `data/controls/`.
+- `esperanto_fundamenta_krestomatio.txt` (Fundamenta Krestomatio, 1903, Gutenberg 8224, 120405 words `\w+`): not in `data/period/`; a copy is in `data/controls/esperanto_fundamenta_krestomatio.txt` (120120 words `wc -w`). The row was in the file table.
+- `esperanto_sorcxisto_de_oz.txt` (La Mirinda Sorcxisto de Oz, Gutenberg 31348, 34786 words `\w+`): not in `data/period/`; a copy is in `data/controls/esperanto_sorcxisto_de_oz.txt` (34721 words `wc -w`). The row was in the file table.
+- The group `esperanto` (2 files, 155191 words, "1903 anthology + modern novel"): a row of the Totals table; not in `data/period/`, and `docs/distributed/korpusy/jazyky_skupiny.md` does not count it. The transcription scheme of `esperanto` in the section Re-encoding schemes holds only for the copies in `data/controls/`.

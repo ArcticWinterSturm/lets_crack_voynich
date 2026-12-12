@@ -3,9 +3,9 @@
 ```toml
 jmeno = "turing"
 datum = 2026-10-02
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Slepé srovnání rukopis × návod"
+co = "Blind comparison manuscript × guide"
 otazka = "nezapsáno"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "nezapsáno"
 skripty = []
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí. Devět čtenářů ve třech kolech: osm poznalo rukopis (jistota 65–88 %), devátý označil za rukopis text návodu."
+vysledek = "platí. Nine readers in three rounds: eight recognized the manuscript (certainty 65–88 %), the ninth marked the text of the guide as the manuscript."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Slepé srovnání rukopis × návod"
 fakta = []
 soubory = ["pair1_x.txt", "pair1_y.txt", "pair2_x.txt", "pair2_y.txt", "pair3_x.txt", "pair3_y.txt", "pair4_x.txt", "pair4_y.txt", "pair5_x.txt", "pair5_y.txt", "pair6_x.txt", "pair6_y.txt", "pair7_x.txt", "pair7_y.txt", "pair8_x.txt", "pair8_y.txt", "pair9_x.txt", "pair9_y.txt", "turing_key.txt"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Slepé srovnání rukopis × návod
+Blind comparison manuscript × guide
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [pair1_x.txt](pair1_x.txt), [pair1_y.txt](pair1_y.txt), [pair2_x.txt](pair2_x.txt), [pair2_y.txt](pair2_y.txt), [pair3_x.txt](pair3_x.txt), [pair3_y.txt](pair3_y.txt), [pair4_x.txt](pair4_x.txt), [pair4_y.txt](pair4_y.txt), [pair5_x.txt](pair5_x.txt), [pair5_y.txt](pair5_y.txt), [pair6_x.txt](pair6_x.txt), [pair6_y.txt](pair6_y.txt), [pair7_x.txt](pair7_x.txt), [pair7_y.txt](pair7_y.txt), [pair8_x.txt](pair8_x.txt), [pair8_y.txt](pair8_y.txt), [pair9_x.txt](pair9_x.txt), [pair9_y.txt](pair9_y.txt), [turing_key.txt](turing_key.txt).
+Files: [pair1_x.txt](pair1_x.txt), [pair1_y.txt](pair1_y.txt), [pair2_x.txt](pair2_x.txt), [pair2_y.txt](pair2_y.txt), [pair3_x.txt](pair3_x.txt), [pair3_y.txt](pair3_y.txt), [pair4_x.txt](pair4_x.txt), [pair4_y.txt](pair4_y.txt), [pair5_x.txt](pair5_x.txt), [pair5_y.txt](pair5_y.txt), [pair6_x.txt](pair6_x.txt), [pair6_y.txt](pair6_y.txt), [pair7_x.txt](pair7_x.txt), [pair7_y.txt](pair7_y.txt), [pair8_x.txt](pair8_x.txt), [pair8_y.txt](pair8_y.txt), [pair9_x.txt](pair9_x.txt), [pair9_y.txt](pair9_y.txt), [turing_key.txt](turing_key.txt).

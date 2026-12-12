@@ -3,9 +3,9 @@
 ```toml
 jmeno = "line_key_relations"
 datum = 2026-10-03
-datum_zdroj = "git: commit 3c3488a4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 3c3488a4, which added the oldest file"
 rodina = ""
-co = "Mění první znak řádku vztahy uvnitř řádku, když četnosti nechá?"
+co = "Does the first sign of a line change the relations inside the line when the frequencies are left?"
 otazka = "Does the first glyph of a line change the relations inside the line, with the frequencies left as they are?"
 mira = "nezapsáno"
 nula = "the first glyphs dealt anew among the lines of the same page (the lines stay as they are)."
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/line_key_relations.py"
 skripty = ["scripts/archive/analysis/line_key_relations.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí (nemění). Všech 39 políček (13 vztahů, 3 ruce) leží mezi −1,5 a +2,8 odchylky; zasazený posun test najde s +5 až +37."
+vysledek = "platí (it does not). All 39 cells (13 relations, 3 hands) lie between −1.5 and +2.8 deviations; the test finds a planted shift with +5 to +37."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Mění první znak řádku vztahy uvnitř řádku, když četnosti nechá?"
 fakta = []
 soubory = ["line_key_relations_run.txt", "line_key_relations_run_first.txt"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Mění první znak řádku vztahy uvnitř řádku, když četnosti nechá?
+Does the first sign of a line change the relations inside the line when the frequencies are left?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [line_key_relations_run.txt](line_key_relations_run.txt), [line_key_relations_run_first.txt](line_key_relations_run_first.txt).
+Files: [line_key_relations_run.txt](line_key_relations_run.txt), [line_key_relations_run_first.txt](line_key_relations_run_first.txt).

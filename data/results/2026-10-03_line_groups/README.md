@@ -3,9 +3,9 @@
 ```toml
 jmeno = "line_groups"
 datum = 2026-10-03
-datum_zdroj = "git: commit 3c3488a4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 3c3488a4, which added the oldest file"
 rodina = ""
-co = "Nesou řádky se stejným prvním písmenem jiná slova?"
+co = "Do lines with the same first letter carry different words?"
 otazka = "Do lines that begin with the same letter carry different words? (RemoteFox, 3 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/line_groups.py"
 skripty = ["scripts/archive/analysis/line_groups.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí (nenesou). Liší se jen řádky začínající vysokým znakem; řádky na `y`, `d`, `s`, `o` se neliší (náhoda 25 až 70 %)."
+vysledek = "platí (they do not). Only lines beginning with a gallows differ; lines on `y`, `d`, `s`, `o` do not differ (chance 25 to 70 %)."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Nesou řádky se stejným prvním písmenem jiná slova?"
 fakta = []
 soubory = ["line_groups_run.txt"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Nesou řádky se stejným prvním písmenem jiná slova?
+Do lines with the same first letter carry different words?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [line_groups_run.txt](line_groups_run.txt).
+Files: [line_groups_run.txt](line_groups_run.txt).

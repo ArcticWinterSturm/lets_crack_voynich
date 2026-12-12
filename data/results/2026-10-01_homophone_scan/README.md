@@ -3,9 +3,9 @@
 ```toml
 jmeno = "homophone_scan"
 datum = 2026-10-01
-datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+datum_zdroj = "mtime of the oldest file (in git only since the initial import 3c3488a4)"
 rodina = ""
-co = "Víc náhodných zápisů téhož slova"
+co = "More random spellings of the same word"
 otazka = "Which real text, written with several spellings per word, gives Voynich's pair \"9 bits per word, no word-to-word gain\"?"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/homophone_scan.py"
 skripty = ["scripts/archive/analysis/homophone_scan.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí (nevyrobí). Do okna 8,4–9,6 bitu na slovo a zisku do 0,025 se netrefí žádný text při 1, 4, 8, 16 zápisech. · F12: Víc náhodných zápisů téhož slova Voynich nevyrobí z žádného textu (503 textů, 1 / 4 / 8 / 16 zápisů na slovo: do okna „8,4–9,6 bitu na slovo a zisk slova ≤ 0,025“ se netrefí žádný; texty s chudým slovníkem mají při 4 zápisech pořád 0,14–0,86, při 8 zápisech už žádný text není pod 9,6 bitu)"
+vysledek = "platí (it does not produce it). Into the window of 8.4–9.6 bits per word and a gain up to 0.025 no text lands at 1, 4, 8, 16 spellings. · F12: More random spellings of the same word do not produce Voynich from any text (503 texts, 1 / 4 / 8 / 16 spellings per word: no text lands in the window \"8.4–9.6 bits per word and word gain ≤ 0.025\"; texts with a poor vocabulary still have 0.14–0.86 at 4 spellings, at 8 spellings no text is below 9.6 bits any more)"
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Víc náhodných zápisů téhož slova; docs/fakta/fakta.toml F12"
 fakta = ["F12"]
 soubory = ["homophone_scan.tsv"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Víc náhodných zápisů téhož slova
+More random spellings of the same word
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [homophone_scan.tsv](homophone_scan.tsv).
+Files: [homophone_scan.tsv](homophone_scan.tsv).
