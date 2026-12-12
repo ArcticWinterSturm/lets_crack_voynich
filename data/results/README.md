@@ -2,12 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-858 běhů, 45 obalů rodin; výsledek zapsaný u 548, „nezapsáno“ u 310.
+859 běhů, 45 obalů rodin; výsledek zapsaný u 549, „nezapsáno“ u 310.
 
 ## 2026-12-09
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
+| [end_sets_next_start](2026-12-09_end_sets_next_start/README.md) | — | slabé: v podobě, jak byla hypotéza vyslovena (ukazatel na KONCI dopsané položky), ne; ostatní konce při natočení, které klade `y` pod `q`, drží stejně nebo hůř než na rozdaných kolech. S bodem na ZAČÁTKU položky (natočení 64 až 66) drží ostatní konce častěji než na rozdaných kolech v ruce 3 a po odstavcích i v ruce 2; rozdíl je malý (3 až 6 švů ze sta) a nesou ho hlavně `-n` / `-l` → `she-`. Je to jedna ze tří zkoušených podob bodu; čtečka se nestavěla | I445 | `workbench/b0/2026-12-09_lom/above_run.py, dodatek above_more.py (společné above_common.py, testy test_above_common.py; kolo box.wheel.two_discs a two_beats, nuly kol workbench/b0/2026-12-08_slozeni/beat_common.py, text a osa `clean` workbench/b0/2026-12-08_jednotky/unit_common.py, zamíchání řádků workbench/b0/2026-12-09_sev/seam_common.py)` |
 | [prefix_as_transition](2026-12-09_prefix_as_transition/README.md) | — | zčásti (popis, bez verdiktu o čtení): na předponě `qo` + `o` leží polovina švu ruky 2 a třetina švu ruky 3, s `l`, `y` 0,64 a 0,50, a celá ta část je `q`; `o` šev nenese. Předpona ale není funkce konce předchozího slova: ten o ní ví 0,14 z 1,52 bitu, vlastní jádro 0,67. V ruce 1 na předponě neleží skoro nic | I441 | `workbench/b0/2026-12-09_sev/seam_run.py (společné seam_common.py, testy test_seam_common.py; texty a očištění z workbench/b0/2026-12-08_stav/state_common.py)` |
 
 ## 2026-12-08
