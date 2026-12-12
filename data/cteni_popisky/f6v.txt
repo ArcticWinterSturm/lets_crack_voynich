@@ -1,23 +1,23 @@
-# f6v: herbář, ruka 1, arch A3
+# f6v: herbal, hand 1, sheet A3
 
-f6v.1: koary [sar](Popisek f100r.5, u kusu rostliny.) cheekar qoor shor chapchy s chear [char](Popisek f69r.9, popisek; a 3 dalších.) otchy
-f6v.2: [oees](Popisek f72v1.8, u postavy v zodiaku.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chckhy qoekchar cheas odaiiin [kchey](Popisek f67r2.7, popisek.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chaiin
-f6v.3: qoair ckhy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) oechockhy chekchoy ckhy [okol](Popisek f67v1.5, popisek; a 6 dalších.) rychos
-f6v.4: y shckhy ytchoy s os y jajy dchy dey [okody](Popisek f70v2.12, u postavy v zodiaku; a 3 dalších.) ytody
-f6v.5: [dair](Popisek f69r.14, popisek; a 1 dalších.) cha chodam [dam](Popisek f65r.1, u rostliny; a 1 dalších.) [okor](Popisek f82r.34, u postavy; a 2 dalších.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) doldom
+f6v.1: koary [sar](Label f100r.5, at a piece of a plant.) cheekar qoor shor chapchy s chear [char](Label f69r.9, label; and 3 more.) otchy
+f6v.2: [oees](Label f72v1.8, at a figure in the zodiac.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) chckhy qoekchar cheas odaiiin [kchey](Label f67r2.7, label.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) chaiin
+f6v.3: qoair ckhy [chol](Label f68r2.25, at a star; and 1 more.) oechockhy chekchoy ckhy [okol](Label f67v1.5, label; and 6 more.) rychos
+f6v.4: y shckhy ytchoy s os y jajy dchy dey [okody](Label f70v2.12, at a figure in the zodiac; and 3 more.) ytody
+f6v.5: [dair](Label f69r.14, label; and 1 more.) cha chodam [dam](Label f65r.1, at a plant; and 1 more.) [okor](Label f82r.34, at a figure; and 2 more.) [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) doldom
 f6v.6: tchody shocthol chocthhy s
-f6v.7: ychos ychol [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthol dol
-f6v.8: ychor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) okchey qokom
-f6v.9: oeeo [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthom s
+f6v.7: ychos ychol [daiin](Label f66r.82, label; and 4 more.) cthol dol
+f6v.8: ychor [chor](Label f99v.28, at a piece of a plant; and 1 more.) okchey qokom
+f6v.9: oeeo [dal](Label f67r2.58, at a star; and 3 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) cthom s
 f6v.10: qokchod ychear kchdy
-f6v.11: lor [char](Popisek f69r.9, popisek; a 3 dalších.) [otam](Popisek f72r2.29, u postavy v zodiaku.) ctho m dy
+f6v.11: lor [char](Label f69r.9, label; and 3 more.) [otam](Label f72r2.29, at a figure in the zodiac.) ctho m dy
 f6v.12: ytchos shy qokam cthy
-f6v.13: yodaiin cthy s [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [oees](Popisek f72v1.8, u postavy v zodiaku.) or
-f6v.14: qokor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthol tchalody
-f6v.15: [chockhy](Popisek f73r.2, u postavy v zodiaku.) s or chy s [ain](Popisek fRos.3, popisek; a 1 dalších.) ar
+f6v.13: yodaiin cthy s [chor](Label f99v.28, at a piece of a plant; and 1 more.) [oees](Label f72v1.8, at a figure in the zodiac.) or
+f6v.14: qokor [chol](Label f68r2.25, at a star; and 1 more.) cthol tchalody
+f6v.15: [chockhy](Label f73r.2, at a figure in the zodiac.) s or chy s [ain](Label fRos.3, label; and 1 more.) ar
 f6v.16: ochy cthar cthar cthy
 f6v.17: y chaies ckhal cthodam dy
-f6v.18: ytchocthol [ches](Popisek f72r3.7, u postavy v zodiaku; a 1 dalších.) ithor
-f6v.19: ocholy kchos chy [dor](Popisek fRos.146, popisek.)
-f6v.20: [dchor](Popisek fRos.9, popisek.) choldar [okol](Popisek f67v1.5, popisek; a 6 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f6v.21: ycheor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) octham
+f6v.18: ytchocthol [ches](Label f72r3.7, at a figure in the zodiac; and 1 more.) ithor
+f6v.19: ocholy kchos chy [dor](Label fRos.146, label.)
+f6v.20: [dchor](Label fRos.9, label.) choldar [okol](Label f67v1.5, label; and 6 more.) [daiin](Label f66r.82, label; and 4 more.)
+f6v.21: ycheor [chor](Label f99v.28, at a piece of a plant; and 1 more.) octham

@@ -1,16 +1,16 @@
-# f39v: herbář, ruka 2, arch E2
+# f39v: herbal, hand 2, sheet E2
 
-f39v.1: pdair [chdy](Popisek f69r.14, popisek; a 2 dalších.) fdykain or [air](Popisek f66r.26, popisek; a 4 dalších.) sheykaiiin ofchy [kar](Popisek f73r.31, u postavy v zodiaku.) or aiin dolky oshdy
-f39v.2: sor shy [kar](Popisek f73r.31, u postavy v zodiaku.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) qoty kchdy [olky](Popisek f80r.7, u postavy; a 1 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) [ykar](Popisek f67r2.9, popisek.) olkedaiin [ody](Popisek f70v2.6, u postavy v zodiaku.) dy
-f39v.3: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [okain](Popisek f67r2.28, popisek; a 3 dalších.) okaii fchody [saiin](Popisek f66r.12, popisek.) or aiin qokaiin ytodaiin [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.)
-f39v.4: y [okeey](Popisek f69r.8, popisek; a 5 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) [cheor](Popisek f102v2.11, u kusu rostliny.) aiin [okody](Popisek f70v2.12, u postavy v zodiaku; a 3 dalších.) chodal [ykedy](Popisek f75v.35, u postavy; a 1 dalších.) qokedy [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) o d aiin shky
-f39v.5: ytedykor or sheky kain [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) or aiin [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) ckhol ol kor [oto](Popisek f69r.7, popisek.) r ofchy
-f39v.6: lkedy okchey shor qoykam cho ckhcfhhy or [aly](Popisek f71v.9, u postavy v zodiaku.) shody
-f39v.7: pardy [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokar sheedy oraly olaiir [okar](Popisek f67r2.3, popisek; a 4 dalších.) ar
-f39v.8: oekar aiin olkaiin [olky](Popisek f80r.7, u postavy; a 1 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) ald shek [chek](Popisek f73r.29, u postavy v zodiaku.) qokchy [dar](Popisek f67v1.4, popisek; a 4 dalších.) [ain](Popisek fRos.3, popisek; a 1 dalších.)
-f39v.9: [tar](Popisek f70v1.2, u postavy v zodiaku.) aiin [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) ar [ain](Popisek fRos.3, popisek; a 1 dalších.) [cheor](Popisek f102v2.11, u kusu rostliny.) ydam shody [okal](Popisek f67r2.22, popisek; a 6 dalších.) shd y kshy or
-f39v.10: [dar](Popisek f67v1.4, popisek; a 4 dalších.) ar [ykar](Popisek f67r2.9, popisek.) or yky [chdy](Popisek f69r.14, popisek; a 2 dalších.) fchor qokain ar sheedy olchef
-f39v.11: [sarol](Popisek f102v2.14, u kusu rostliny.) chedy shekam qokar chl [ykeedy](Popisek f72v1.21, u postavy v zodiaku; a 1 dalších.) chckhy dalor dy
-f39v.12: paiin alaiin [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) chd [okar](Popisek f67r2.3, popisek; a 4 dalších.) am [okar](Popisek f67r2.3, popisek; a 4 dalších.) cheodal [ockhy](Popisek f68r1.21, u hvězdy.)
-f39v.13: dain ockhedy [otedy](Popisek f73r.3, u postavy v zodiaku; a 9 dalších.) [okedy](Popisek f72v1.28, u postavy v zodiaku; a 3 dalších.) lchdy [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) daiiin y
-f39v.14: [tar](Popisek f70v1.2, u postavy v zodiaku.) aiin [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) cholody
+f39v.1: pdair [chdy](Label f69r.14, label; and 2 more.) fdykain or [air](Label f66r.26, label; and 4 more.) sheykaiiin ofchy [kar](Label f73r.31, at a figure in the zodiac.) or aiin dolky oshdy
+f39v.2: sor shy [kar](Label f73r.31, at a figure in the zodiac.) [chol](Label f68r2.25, at a star; and 1 more.) qoty kchdy [olky](Label f80r.7, at a figure; and 1 more.) [dar](Label f67v1.4, label; and 4 more.) [chdy](Label f69r.14, label; and 2 more.) [ykar](Label f67r2.9, label.) olkedaiin [ody](Label f70v2.6, at a figure in the zodiac.) dy
+f39v.3: [daiin](Label f66r.82, label; and 4 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) [okain](Label f67r2.28, label; and 3 more.) okaii fchody [saiin](Label f66r.12, label.) or aiin qokaiin ytodaiin [okam](Label f72r2.25, at a figure in the zodiac; and 2 more.)
+f39v.4: y [okeey](Label f69r.8, label; and 5 more.) [chody](Label f89v2.12, at a piece of a plant.) [cheor](Label f102v2.11, at a piece of a plant.) aiin [okody](Label f70v2.12, at a figure in the zodiac; and 3 more.) chodal [ykedy](Label f75v.35, at a figure; and 1 more.) qokedy [dal](Label f67r2.58, at a star; and 3 more.) o d aiin shky
+f39v.5: ytedykor or sheky kain [otar](Label f67r2.57, at a star; and 5 more.) or aiin [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) ckhol ol kor [oto](Label f69r.7, label.) r ofchy
+f39v.6: lkedy okchey shor qoykam cho ckhcfhhy or [aly](Label f71v.9, at a figure in the zodiac.) shody
+f39v.7: pardy [shedy](Label f77v.2, at a pipe, a tub or water.) qokar sheedy oraly olaiir [okar](Label f67r2.3, label; and 4 more.) ar
+f39v.8: oekar aiin olkaiin [olky](Label f80r.7, at a figure; and 1 more.) [dar](Label f67v1.4, label; and 4 more.) ald shek [chek](Label f73r.29, at a figure in the zodiac.) qokchy [dar](Label f67v1.4, label; and 4 more.) [ain](Label fRos.3, label; and 1 more.)
+f39v.9: [tar](Label f70v1.2, at a figure in the zodiac.) aiin [dal](Label f67r2.58, at a star; and 3 more.) ar [ain](Label fRos.3, label; and 1 more.) [cheor](Label f102v2.11, at a piece of a plant.) ydam shody [okal](Label f67r2.22, label; and 6 more.) shd y kshy or
+f39v.10: [dar](Label f67v1.4, label; and 4 more.) ar [ykar](Label f67r2.9, label.) or yky [chdy](Label f69r.14, label; and 2 more.) fchor qokain ar sheedy olchef
+f39v.11: [sarol](Label f102v2.14, at a piece of a plant.) chedy shekam qokar chl [ykeedy](Label f72v1.21, at a figure in the zodiac; and 1 more.) chckhy dalor dy
+f39v.12: paiin alaiin [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) chd [okar](Label f67r2.3, label; and 4 more.) am [okar](Label f67r2.3, label; and 4 more.) cheodal [ockhy](Label f68r1.21, at a star.)
+f39v.13: dain ockhedy [otedy](Label f73r.3, at a figure in the zodiac; and 9 more.) [okedy](Label f72v1.28, at a figure in the zodiac; and 3 more.) lchdy [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) daiiin y
+f39v.14: [tar](Label f70v1.2, at a figure in the zodiac.) aiin [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) cholody

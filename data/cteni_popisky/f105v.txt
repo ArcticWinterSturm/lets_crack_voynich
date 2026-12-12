@@ -1,40 +1,40 @@
-# f105v: recepty, ruka 3, arch T3
+# f105v: recipes, hand 3, sheet T3
 
-f105v.1: polairy oair olpcheey ykaiin olpchedy [opchedaiin](Popisek fRos.74, popisek.) dairody ypcheddy sairy
-f105v.2: ysheod ykeeedy keshed qodaiin oteodair or chkar [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) chpor or otchy [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.)
-f105v.3: [dshedy](Popisek f84r.12, u postavy.) qoedaiin ytoiin [okair](Popisek f69r.15, popisek.) qotol dol [okoldy](Popisek f68r1.28, u hvězdy; a 1 dalších.) qokedy opched [oteedy](Popisek f73v.3, u postavy v zodiaku; a 3 dalších.) qotaiin
+f105v.1: polairy oair olpcheey ykaiin olpchedy [opchedaiin](Label fRos.74, label.) dairody ypcheddy sairy
+f105v.2: ysheod ykeeedy keshed qodaiin oteodair or chkar [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) chpor or otchy [otor](Label f68r1.26, at a star; and 2 more.)
+f105v.3: [dshedy](Label f84r.12, at a figure.) qoedaiin ytoiin [okair](Label f69r.15, label.) qotol dol [okoldy](Label f68r1.28, at a star; and 1 more.) qokedy opched [oteedy](Label f73v.3, at a figure in the zodiac; and 3 more.) qotaiin
 f105v.4: olkeeol orchsey qokeedy chdor olar ol keeol chedaiin
-f105v.5: pchedal qopchdy [daiin](Popisek f66r.82, popisek; a 4 dalších.) chedy [daiin](Popisek f66r.82, popisek; a 4 dalších.) okaildy [opchedaiin](Popisek fRos.74, popisek.) opcheo [olkeedy](Popisek f82v.39, u postavy.) sairom
-f105v.6: dcheo fcheeody ckheey [dar](Popisek f67v1.4, popisek; a 4 dalších.) aiin al [dar](Popisek f67v1.4, popisek; a 4 dalších.) ar daiiidy [otedy](Popisek f73r.3, u postavy v zodiaku; a 9 dalších.) [oteody](Popisek f73v.2, u postavy v zodiaku; a 1 dalších.) ykaiin g
-f105v.7: ycheeo lkaiin [otair](Popisek f72r2.14, u postavy v zodiaku; a 1 dalších.) ol olkaiin okairody lchedr
-f105v.8: fodal kedar olpchesd araiin ksheeol opchedy pchedy opcheddl pchdar [air](Popisek f66r.26, popisek; a 4 dalších.) odar
-f105v.9: lcheey qoeees y [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okairy](Popisek f72r2.4, u postavy v zodiaku.) otchedy ockhedy otchey [daiin](Popisek f66r.82, popisek; a 4 dalších.) or r ail l [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.)
-f105v.10: ykeey ky che oiiin [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) kaiin okairo l kair chedy s odar [air](Popisek f66r.26, popisek; a 4 dalších.) al oral odam
-f105v.11: roees aiiin ol [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) os aiin chckhodu qoteedy ckhddl aiir ypar kaiiihdy
-f105v.12: ysheedy aiin [okeol](Popisek f72v1.32, u postavy v zodiaku.) ykedor ar ar alkair [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) tair am
-f105v.13: [saiin](Popisek f66r.12, popisek.) opchedy qokchdy [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) al kair [okees](Popisek f70v2.20, u postavy v zodiaku.) lkchdal
-f105v.14: pchedaiin chckhdy qokaiir olpchedy olord aiiin tail odar kard [chtchy](Popisek f89v2.25, u kusu rostliny.)
-f105v.15: ycheey [kar](Popisek f73r.31, u postavy v zodiaku.) ykeey [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) ot al [dar](Popisek f67v1.4, popisek; a 4 dalších.) chdor kalchedy [opchdy](Popisek fRos.96, popisek; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [oraiin](Popisek fRos.91, popisek.) r
-f105v.16: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheey [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) chl [okair](Popisek f69r.15, popisek.) aiin [cpheor](Popisek f88v.3, u kusu rostliny.) aiin [okal](Popisek f67r2.22, popisek; a 6 dalších.) chodaiin [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) opaiim
-f105v.17: olr aiin [chey](Popisek f69r.8, popisek.) l raiin lkl dl lklor diiin olkaiin
-f105v.18: pchor chedaiin [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) cholkal qolkaiin oltchdy qopchsd opair orair karaim
-f105v.19: ycheey aiin otleey lkaiir cheeo taiin okeed ail [kchey](Popisek f67r2.7, popisek.) rokaix am
-f105v.20: porair chopchdy chedain [otair](Popisek f72r2.14, u postavy v zodiaku; a 1 dalších.) otchod aiin alol cheo ypchedy kairodl lpaim
-f105v.21: ykeeo daiim [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) qokaiin cheot [daiin](Popisek f66r.82, popisek; a 4 dalších.) qoek eeykeody qopaiin or aiikam
-f105v.22: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheodaiin chedal [air](Popisek f66r.26, popisek; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) cheey
-f105v.23: tcholkaiin [odal](Popisek f72v1.10, u postavy v zodiaku; a 1 dalších.) kl chees aiiin shees qopdaiin chods alkeey paradam
-f105v.24: alcheey [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [oto](Popisek f69r.7, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) ckheol [lkol](Popisek f84r.9, u postavy.) fchedypaiin
-f105v.25: kchdaldy alfo lfcheedy ofoiir [opchey](Popisek f70v1.3, u postavy v zodiaku.) fchedy qotor oeeeodr qopar aifhhy dl
-f105v.26: lkl sheeodees [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) or aiin chedor alkaiin chs alkaiin ry
-f105v.27: sheoe arxor eesy qopcheo [ain](Popisek fRos.3, popisek; a 1 dalších.) orkchdy [daiin](Popisek f66r.82, popisek; a 4 dalších.) [oteedy](Popisek f73v.3, u postavy v zodiaku; a 3 dalších.) ko lkair otaiilody
-f105v.28: oeoar ar al [odor](Popisek f101v.17, u kusu rostliny.) aiil [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.)
-f105v.29: tdol tor oaldar aiir okokeedy karody qoeedy sho qopchedy [daiin](Popisek f66r.82, popisek; a 4 dalších.) opairam
-f105v.30: dchedy cheey qokor [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [otair](Popisek f72r2.14, u postavy v zodiaku; a 1 dalších.) [otair](Popisek f72r2.14, u postavy v zodiaku; a 1 dalších.) [okeedy](Popisek f73r.11, u postavy v zodiaku.) kaiin aiin s aiin sy
-f105v.31: ychtaiir aiichy dol aiin [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) aiidy okchd [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f105v.5: pchedal qopchdy [daiin](Label f66r.82, label; and 4 more.) chedy [daiin](Label f66r.82, label; and 4 more.) okaildy [opchedaiin](Label fRos.74, label.) opcheo [olkeedy](Label f82v.39, at a figure.) sairom
+f105v.6: dcheo fcheeody ckheey [dar](Label f67v1.4, label; and 4 more.) aiin al [dar](Label f67v1.4, label; and 4 more.) ar daiiidy [otedy](Label f73r.3, at a figure in the zodiac; and 9 more.) [oteody](Label f73v.2, at a figure in the zodiac; and 1 more.) ykaiin g
+f105v.7: ycheeo lkaiin [otair](Label f72r2.14, at a figure in the zodiac; and 1 more.) ol olkaiin okairody lchedr
+f105v.8: fodal kedar olpchesd araiin ksheeol opchedy pchedy opcheddl pchdar [air](Label f66r.26, label; and 4 more.) odar
+f105v.9: lcheey qoeees y [daiin](Label f66r.82, label; and 4 more.) [okairy](Label f72r2.4, at a figure in the zodiac.) otchedy ockhedy otchey [daiin](Label f66r.82, label; and 4 more.) or r ail l [okam](Label f72r2.25, at a figure in the zodiac; and 2 more.)
+f105v.10: ykeey ky che oiiin [dal](Label f67r2.58, at a star; and 3 more.) kaiin okairo l kair chedy s odar [air](Label f66r.26, label; and 4 more.) al oral odam
+f105v.11: roees aiiin ol [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) os aiin chckhodu qoteedy ckhddl aiir ypar kaiiihdy
+f105v.12: ysheedy aiin [okeol](Label f72v1.32, at a figure in the zodiac.) ykedor ar ar alkair [otar](Label f67r2.57, at a star; and 5 more.) [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) tair am
+f105v.13: [saiin](Label f66r.12, label.) opchedy qokchdy [otar](Label f67r2.57, at a star; and 5 more.) al kair [okees](Label f70v2.20, at a figure in the zodiac.) lkchdal
+f105v.14: pchedaiin chckhdy qokaiir olpchedy olord aiiin tail odar kard [chtchy](Label f89v2.25, at a piece of a plant.)
+f105v.15: ycheey [kar](Label f73r.31, at a figure in the zodiac.) ykeey [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) ot al [dar](Label f67v1.4, label; and 4 more.) chdor kalchedy [opchdy](Label fRos.96, label; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) [oraiin](Label fRos.91, label.) r
+f105v.16: [daiin](Label f66r.82, label; and 4 more.) cheey [dal](Label f67r2.58, at a star; and 3 more.) chl [okair](Label f69r.15, label.) aiin [cpheor](Label f88v.3, at a piece of a plant.) aiin [okal](Label f67r2.22, label; and 6 more.) chodaiin [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) opaiim
+f105v.17: olr aiin [chey](Label f69r.8, label.) l raiin lkl dl lklor diiin olkaiin
+f105v.18: pchor chedaiin [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) cholkal qolkaiin oltchdy qopchsd opair orair karaim
+f105v.19: ycheey aiin otleey lkaiir cheeo taiin okeed ail [kchey](Label f67r2.7, label.) rokaix am
+f105v.20: porair chopchdy chedain [otair](Label f72r2.14, at a figure in the zodiac; and 1 more.) otchod aiin alol cheo ypchedy kairodl lpaim
+f105v.21: ykeeo daiim [sheey](Label f68r2.29, at a star; and 1 more.) qokaiin cheot [daiin](Label f66r.82, label; and 4 more.) qoek eeykeody qopaiin or aiikam
+f105v.22: [daiin](Label f66r.82, label; and 4 more.) cheodaiin chedal [air](Label f66r.26, label; and 4 more.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) cheey
+f105v.23: tcholkaiin [odal](Label f72v1.10, at a figure in the zodiac; and 1 more.) kl chees aiiin shees qopdaiin chods alkeey paradam
+f105v.24: alcheey [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [otar](Label f67r2.57, at a star; and 5 more.) [oto](Label f69r.7, label.) [daiin](Label f66r.82, label; and 4 more.) ckheol [lkol](Label f84r.9, at a figure.) fchedypaiin
+f105v.25: kchdaldy alfo lfcheedy ofoiir [opchey](Label f70v1.3, at a figure in the zodiac.) fchedy qotor oeeeodr qopar aifhhy dl
+f105v.26: lkl sheeodees [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) [otar](Label f67r2.57, at a star; and 5 more.) [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) or aiin chedor alkaiin chs alkaiin ry
+f105v.27: sheoe arxor eesy qopcheo [ain](Label fRos.3, label; and 1 more.) orkchdy [daiin](Label f66r.82, label; and 4 more.) [oteedy](Label f73v.3, at a figure in the zodiac; and 3 more.) ko lkair otaiilody
+f105v.28: oeoar ar al [odor](Label f101v.17, at a piece of a plant.) aiil [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.)
+f105v.29: tdol tor oaldar aiir okokeedy karody qoeedy sho qopchedy [daiin](Label f66r.82, label; and 4 more.) opairam
+f105v.30: dchedy cheey qokor [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) [otair](Label f72r2.14, at a figure in the zodiac; and 1 more.) [otair](Label f72r2.14, at a figure in the zodiac; and 1 more.) [okeedy](Label f73r.11, at a figure in the zodiac.) kaiin aiin s aiin sy
+f105v.31: ychtaiir aiichy dol aiin [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) aiidy okchd [otar](Label f67r2.57, at a star; and 5 more.) [daiin](Label f66r.82, label; and 4 more.)
 f105v.32: poar keeodaiin qoair ar aiphhey qoeedeody qokaiin qotedair apo rairapy
-f105v.33: lsheody tair [oteey](Popisek f72r3.9, u postavy v zodiaku; a 3 dalších.) oteeo o l [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [okeey](Popisek f69r.8, popisek; a 5 dalších.) qokaiin or aiir al [dar](Popisek f67v1.4, popisek; a 4 dalších.)
-f105v.34: sheeo [daiin](Popisek f66r.82, popisek; a 4 dalších.) chsd qokeeey [dair](Popisek f69r.14, popisek; a 1 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) chedaiin [olkal](Popisek f81v.28, u trubky, kádě nebo vody.) lkldain
-f105v.35: doee okcheeo l taiin otcheedy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) aiin [odaiin](Popisek f68r2.9, u hvězdy.) chedy [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) al kaishd
-f105v.36: laiin sheod [okeeody](Popisek f73r.24, u postavy v zodiaku.) qoaiin ytaiin [otair](Popisek f72r2.14, u postavy v zodiaku; a 1 dalších.) chdal dy daim chdaiin ockhhy
-f105v.37: yshey ckhy sheo qoeeo lkaiin chs [okol](Popisek f67v1.5, popisek; a 6 dalších.) tchdy sheeey [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) ar aildy
-f105v.38: [cheody](Popisek f89r2.19, u kusu rostliny.) oaiir [ain](Popisek fRos.3, popisek; a 1 dalších.) okshey
+f105v.33: lsheody tair [oteey](Label f72r3.9, at a figure in the zodiac; and 3 more.) oteeo o l [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) [okeey](Label f69r.8, label; and 5 more.) qokaiin or aiir al [dar](Label f67v1.4, label; and 4 more.)
+f105v.34: sheeo [daiin](Label f66r.82, label; and 4 more.) chsd qokeeey [dair](Label f69r.14, label; and 1 more.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) chedaiin [olkal](Label f81v.28, at a pipe, a tub or water.) lkldain
+f105v.35: doee okcheeo l taiin otcheedy [chor](Label f99v.28, at a piece of a plant; and 1 more.) aiin [odaiin](Label f68r2.9, at a star.) chedy [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) al kaishd
+f105v.36: laiin sheod [okeeody](Label f73r.24, at a figure in the zodiac.) qoaiin ytaiin [otair](Label f72r2.14, at a figure in the zodiac; and 1 more.) chdal dy daim chdaiin ockhhy
+f105v.37: yshey ckhy sheo qoeeo lkaiin chs [okol](Label f67v1.5, label; and 6 more.) tchdy sheeey [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) ar aildy
+f105v.38: [cheody](Label f89r2.19, at a piece of a plant.) oaiir [ain](Label fRos.3, label; and 1 more.) okshey

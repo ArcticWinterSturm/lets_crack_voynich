@@ -1,13 +1,13 @@
-# f32v: herbář, ruka 1, arch D1
+# f32v: herbal, hand 1, sheet D1
 
-f32v.1: kcheodaiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) kechy qotaiin daiioam o chofchody
-f32v.2: [daiin](Popisek f66r.82, popisek; a 4 dalších.) odar chy [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chey](Popisek f69r.8, popisek.) tchy l dy dain teor
-f32v.3: shor [daiin](Popisek f66r.82, popisek; a 4 dalších.) chckhy dsho dain [daiin](Popisek f66r.82, popisek; a 4 dalších.) s shokey ka
-f32v.4: or chr [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [dor](Popisek fRos.146, popisek.) chaiin qotcho r chy [dcho](Popisek f69r.9, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f32v.5: chokchy [daiin](Popisek f66r.82, popisek; a 4 dalších.) shy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) qo kaiin dain [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) dosg
-f32v.6: o kchan [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) shal dchcthy
+f32v.1: kcheodaiin [chol](Label f68r2.25, at a star; and 1 more.) kechy qotaiin daiioam o chofchody
+f32v.2: [daiin](Label f66r.82, label; and 4 more.) odar chy [daiin](Label f66r.82, label; and 4 more.) [chey](Label f69r.8, label.) tchy l dy dain teor
+f32v.3: shor [daiin](Label f66r.82, label; and 4 more.) chckhy dsho dain [daiin](Label f66r.82, label; and 4 more.) s shokey ka
+f32v.4: or chr [chor](Label f99v.28, at a piece of a plant; and 1 more.) [dor](Label fRos.146, label.) chaiin qotcho r chy [dcho](Label f69r.9, label.) [daiin](Label f66r.82, label; and 4 more.)
+f32v.5: chokchy [daiin](Label f66r.82, label; and 4 more.) shy [chor](Label f99v.28, at a piece of a plant; and 1 more.) qo kaiin dain [dchol](Label f68r2.12, at a star; and 1 more.) dosg
+f32v.6: o kchan [chol](Label f68r2.25, at a star; and 1 more.) shal dchcthy
 f32v.7: ksho cphos she sheaiin otshcho r dain shckhy s odan
-f32v.8: otchol [daiin](Popisek f66r.82, popisek; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) ctho [daiin](Popisek f66r.82, popisek; a 4 dalších.) qotaiin otchy d shan
-f32v.9: qotchy cfhy skey chocthy [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f32v.10: sho keol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) cpho l cthol da ar
+f32v.8: otchol [daiin](Label f66r.82, label; and 4 more.) [daiin](Label f66r.82, label; and 4 more.) ctho [daiin](Label f66r.82, label; and 4 more.) qotaiin otchy d shan
+f32v.9: qotchy cfhy skey chocthy [daiin](Label f66r.82, label; and 4 more.) cthaiin [daiin](Label f66r.82, label; and 4 more.)
+f32v.10: sho keol [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) cpho l cthol da ar
 f32v.11: ol sho chy

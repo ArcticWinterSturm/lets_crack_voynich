@@ -1,15 +1,15 @@
-# f20r: herbář, ruka 1, arch C4
+# f20r: herbal, hand 1, sheet C4
 
-f20r.1: kdchody chopy cheey qotchol qotoeey [dchor](Popisek fRos.9, popisek.) chaiin
+f20r.1: kdchody chopy cheey qotchol qotoeey [dchor](Label fRos.9, label.) chaiin
 f20r.2: chod ey cthey chotol odaiir qotchy cthody chodchy
-f20r.3: qoteey cho chodaiin sho qochy [chey](Popisek f69r.8, popisek.) tcheodal [daral](Popisek fRos.69, popisek.)
-f20r.4: [ochol](Popisek f72r1.11, u postavy v zodiaku.) ol teey otolchey
-f20r.5: pchocthy chokoaiin cpy cheeeb [opchey](Popisek f70v1.3, u postavy v zodiaku.) shosaiin
-f20r.6: choees [okchor](Popisek f68r2.15, u hvězdy.) qotol cheey [daiin](Popisek f66r.82, popisek; a 4 dalších.) chy choiin [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f20r.7: ocho lshod [daiin](Popisek f66r.82, popisek; a 4 dalších.) choteol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dol [shol](Popisek f89r2.10, u kusu rostliny.) [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.)
-f20r.8: schodain cheo r [cheody](Popisek f89r2.19, u kusu rostliny.)
+f20r.3: qoteey cho chodaiin sho qochy [chey](Label f69r.8, label.) tcheodal [daral](Label fRos.69, label.)
+f20r.4: [ochol](Label f72r1.11, at a figure in the zodiac.) ol teey otolchey
+f20r.5: pchocthy chokoaiin cpy cheeeb [opchey](Label f70v1.3, at a figure in the zodiac.) shosaiin
+f20r.6: choees [okchor](Label f68r2.15, at a star.) qotol cheey [daiin](Label f66r.82, label; and 4 more.) chy choiin [daiin](Label f66r.82, label; and 4 more.)
+f20r.7: ocho lshod [daiin](Label f66r.82, label; and 4 more.) choteol [chol](Label f68r2.25, at a star; and 1 more.) dol [shol](Label f89r2.10, at a piece of a plant.) [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.)
+f20r.8: schodain cheo r [cheody](Label f89r2.19, at a piece of a plant.)
 f20r.9: fchodees shody qotchey qokchey qocphy chokoldy
-f20r.10: ochoaiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) sody pchodaiin chetody [choky](Popisek f99r.23, u kusu rostliny.) dchy toy
-f20r.11: dchod qoteeody ytchy qo tshey dchaiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [ody](Popisek f70v2.6, u postavy v zodiaku.)
-f20r.12: shoiin [cheody](Popisek f89r2.19, u kusu rostliny.) otchey otchy tchy qoteey [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.)
-f20r.13: ochaiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cheey tchey
+f20r.10: ochoaiin [chor](Label f99v.28, at a piece of a plant; and 1 more.) sody pchodaiin chetody [choky](Label f99r.23, at a piece of a plant.) dchy toy
+f20r.11: dchod qoteeody ytchy qo tshey dchaiin [chol](Label f68r2.25, at a star; and 1 more.) [ody](Label f70v2.6, at a figure in the zodiac.)
+f20r.12: shoiin [cheody](Label f89r2.19, at a piece of a plant.) otchey otchy tchy qoteey [daiin](Label f66r.82, label; and 4 more.) [dar](Label f67v1.4, label; and 4 more.)
+f20r.13: ochaiin [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) cheey tchey

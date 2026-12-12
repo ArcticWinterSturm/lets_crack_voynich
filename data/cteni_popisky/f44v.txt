@@ -1,15 +1,15 @@
-# f44v: herbář, ruka 1, arch F4
+# f44v: herbal, hand 1, sheet F4
 
-f44v.1: tsho qotshy cthol d [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) [tol](Popisek f67r2.56, u hvězdy.) qotshol [otoldy](Popisek fRos.45, popisek; a 3 dalších.)
-f44v.2: yolkol cheol qokchain [daly](Popisek fRos.37, popisek.) otchol [daiin](Popisek f66r.82, popisek; a 4 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) qotor ar
-f44v.3: [tol](Popisek f67r2.56, u hvězdy.) [okchor](Popisek f68r2.15, u hvězdy.) shcthy [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthy cthy
-f44v.4: yokalod shaiin shor shorody shky sho y tchy opchod [opy](Popisek fRos.64, popisek; a 1 dalších.)
-f44v.5: oain [shol](Popisek f89r2.10, u kusu rostliny.) cthy cphaiin ykchor otchy qoty ytchear cthain
-f44v.6: [tol](Popisek f67r2.56, u hvězdy.) [dair](Popisek f69r.14, popisek; a 1 dalších.) ytaiin dol y kchain [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) keey otchol ytaiin dy
-f44v.7: [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) tchaiin cthol dy cheol ololy
-f44v.8: tsheody cthaiin [odaiin](Popisek f68r2.9, u hvězdy.) [shol](Popisek f89r2.10, u kusu rostliny.) shey cthy ykoda ol
+f44v.1: tsho qotshy cthol d [chor](Label f99v.28, at a piece of a plant; and 1 more.) [otol](Label f68r1.25, at a star; and 4 more.) [shol](Label f89r2.10, at a piece of a plant.) [tol](Label f67r2.56, at a star.) qotshol [otoldy](Label fRos.45, label; and 3 more.)
+f44v.2: yolkol cheol qokchain [daly](Label fRos.37, label.) otchol [daiin](Label f66r.82, label; and 4 more.) [shol](Label f89r2.10, at a piece of a plant.) qotor ar
+f44v.3: [tol](Label f67r2.56, at a star.) [okchor](Label f68r2.15, at a star.) shcthy [otol](Label f68r1.25, at a star; and 4 more.) [daiin](Label f66r.82, label; and 4 more.) cthy cthy
+f44v.4: yokalod shaiin shor shorody shky sho y tchy opchod [opy](Label fRos.64, label; and 1 more.)
+f44v.5: oain [shol](Label f89r2.10, at a piece of a plant.) cthy cphaiin ykchor otchy qoty ytchear cthain
+f44v.6: [tol](Label f67r2.56, at a star.) [dair](Label f69r.14, label; and 1 more.) ytaiin dol y kchain [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) keey otchol ytaiin dy
+f44v.7: [oky](Label f68r3.15, at a star; and 7 more.) tchaiin cthol dy cheol ololy
+f44v.8: tsheody cthaiin [odaiin](Label f68r2.9, at a star.) [shol](Label f89r2.10, at a piece of a plant.) shey cthy ykoda ol
 f44v.9: dshor cthees l o lkeees ckhy chcthy lo
-f44v.10: lsho qokchy tshy cphaiin cthal [kal](Popisek f77v.1, u trubky, kádě nebo vody.)
-f44v.11: [okal](Popisek f67r2.22, popisek; a 6 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [choky](Popisek f99r.23, u kusu rostliny.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) cthy [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.)
+f44v.10: lsho qokchy tshy cphaiin cthal [kal](Label f77v.1, at a pipe, a tub or water.)
+f44v.11: [okal](Label f67r2.22, label; and 6 more.) [chol](Label f68r2.25, at a star; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) [choky](Label f99r.23, at a piece of a plant.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) cthy [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.)
 f44v.12: ychey teol chaiin chcthy ctho cthol
-f44v.13: lchor [shol](Popisek f89r2.10, u kusu rostliny.) dairl
+f44v.13: lchor [shol](Label f89r2.10, at a piece of a plant.) dairl

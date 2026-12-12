@@ -1,18 +1,18 @@
-# f88r: farmacie, ruka 1, arch O2
+# f88r: pharmacy, hand 1, sheet O2
 
-f88r.7: dorsheoy ctheol qockhey dory sheor sholfchor [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) chcthol
-f88r.8: ral sheom keol chear shekor qokor [daiin](Popisek f66r.82, popisek; a 4 dalších.) [sar](Popisek f100r.5, u kusu rostliny.) s aiin [oky](Popisek f99r.4, u kusu rostliny; a 7 dalších.) sam
-f88r.9: oain or om [otam](Popisek f72r2.29, u postavy v zodiaku.) okeom cheeor qokeody [dar](Popisek f99r.35, u kusu rostliny; a 4 dalších.) or om [cheody](Popisek f89r2.19, u kusu rostliny.)
-f88r.10: qokeol cheol [saiin](Popisek f66r.12, popisek.) cheos cheol doleeey or cheom cheojam
+f88r.7: dorsheoy ctheol qockhey dory sheor sholfchor [dal](Label f67r2.58, at a star; and 3 more.) chcthol
+f88r.8: ral sheom keol chear shekor qokor [daiin](Label f66r.82, label; and 4 more.) [sar](Label f100r.5, at a piece of a plant.) s aiin [oky](Label f99r.4, at a piece of a plant; and 7 more.) sam
+f88r.9: oain or om [otam](Label f72r2.29, at a figure in the zodiac.) okeom cheeor qokeody [dar](Label f99r.35, at a piece of a plant; and 4 more.) or om [cheody](Label f89r2.19, at a piece of a plant.)
+f88r.10: qokeol cheol [saiin](Label f66r.12, label.) cheos cheol doleeey or cheom cheojam
 f88r.11: yokeody cheom qoor cheeb ykeor shy sam
-f88r.18: koaiphhy cphol orchor pcheoly otchol [oldy](Popisek f99v.4, u kusu rostliny.) salsaly
-f88r.19: dchey chokol [daiin](Popisek f66r.82, popisek; a 4 dalších.) qoekol qoekol qockhol [okol](Popisek f88r.15, u kusu rostliny; a 6 dalších.) cheol
-f88r.20: dsheol qokeey s chy s aiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) oteor aiin chosals
-f88r.21: teol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) olsheody qokeol shoikhy ol sheeol sheoldg
-f88r.22: ychey [okaiin](Popisek f88v.14, u kusu rostliny; a 4 dalších.) [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) [cheor](Popisek f102v2.11, u kusu rostliny.) ol chorcholsal
-f88r.26: poeear sheoky olkeey cthol poldy s [okoldy](Popisek f68r1.28, u hvězdy; a 1 dalších.)
-f88r.27: qokol [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) qokol qokol [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) cheey or aiin oldal
-f88r.28: [ykar](Popisek f67r2.9, popisek.) cheol [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) [chey](Popisek f69r.8, popisek.) ckhey s or shear ar alsy
-f88r.29: kor [chey](Popisek f69r.8, popisek.) qokol cheol [chody](Popisek f89v2.12, u kusu rostliny.) qokol kchor [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f88r.30: ykeeey [cheor](Popisek f102v2.11, u kusu rostliny.) cheotey cheol qokeor chetchy ofal
-f88r.31: [dar](Popisek f99r.35, u kusu rostliny; a 4 dalších.) chear [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) dol qoekeor cheom
+f88r.18: koaiphhy cphol orchor pcheoly otchol [oldy](Label f99v.4, at a piece of a plant.) salsaly
+f88r.19: dchey chokol [daiin](Label f66r.82, label; and 4 more.) qoekol qoekol qockhol [okol](Label f88r.15, at a piece of a plant; and 6 more.) cheol
+f88r.20: dsheol qokeey s chy s aiin [chor](Label f99v.28, at a piece of a plant; and 1 more.) oteor aiin chosals
+f88r.21: teol [chor](Label f99v.28, at a piece of a plant; and 1 more.) olsheody qokeol shoikhy ol sheeol sheoldg
+f88r.22: ychey [okaiin](Label f88v.14, at a piece of a plant; and 4 more.) [chol](Label f89r1.12, at a piece of a plant; and 1 more.) [cheor](Label f102v2.11, at a piece of a plant.) ol chorcholsal
+f88r.26: poeear sheoky olkeey cthol poldy s [okoldy](Label f68r1.28, at a star; and 1 more.)
+f88r.27: qokol [chol](Label f89r1.12, at a piece of a plant; and 1 more.) qokol qokol [chol](Label f89r1.12, at a piece of a plant; and 1 more.) cheey or aiin oldal
+f88r.28: [ykar](Label f67r2.9, label.) cheol [chol](Label f89r1.12, at a piece of a plant; and 1 more.) [chey](Label f69r.8, label.) ckhey s or shear ar alsy
+f88r.29: kor [chey](Label f69r.8, label.) qokol cheol [chody](Label f89v2.12, at a piece of a plant.) qokol kchor [chol](Label f89r1.12, at a piece of a plant; and 1 more.) [dal](Label f67r2.58, at a star; and 3 more.)
+f88r.30: ykeeey [cheor](Label f102v2.11, at a piece of a plant.) cheotey cheol qokeor chetchy ofal
+f88r.31: [dar](Label f99r.35, at a piece of a plant; and 4 more.) chear [chol](Label f89r1.12, at a piece of a plant; and 1 more.) dol qoekeor cheom

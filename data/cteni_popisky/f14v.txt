@@ -1,11 +1,11 @@
-# f14v: herbář, ruka 1, arch B3
+# f14v: herbal, hand 1, sheet B3
 
-f14v.1: pdychoiin yfodain otyshy dy ypchor [daiin](Popisek f66r.82, popisek; a 4 dalších.) kol ydain
-f14v.2: [okchor](Popisek f68r2.15, u hvězdy.) d chytshy [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) chy cthy otchy ty [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f14v.3: ychy dy [daiin](Popisek f66r.82, popisek; a 4 dalších.) chcthy yk ykaiin dytchy ykhhy ky dy
-f14v.4: ytychy ksho [ykshy](Popisek f67r2.1, popisek.) shokshor [yty](Popisek f72v3.32, u postavy v zodiaku.) darody dyoty ds
-f14v.5: [okshy](Popisek f75v.18, u postavy.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okchor](Popisek f68r2.15, u hvězdy.) [chky](Popisek f67r2.11, popisek; a 1 dalších.) qotchy [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthor [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
-f14v.6: qoty [choky](Popisek f99r.23, u kusu rostliny.) cthy chokchy dy dy dy chckhy dchyd n
-f14v.7: oy kshy cho ty dydy odyd otchy o [kchy](Popisek f67r2.10, popisek.) dshy dardy
-f14v.8: chokshor [daiin](Popisek f66r.82, popisek; a 4 dalších.) okshody [daiin](Popisek f66r.82, popisek; a 4 dalších.) dol [dair](Popisek f69r.14, popisek; a 1 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f14v.1: pdychoiin yfodain otyshy dy ypchor [daiin](Label f66r.82, label; and 4 more.) kol ydain
+f14v.2: [okchor](Label f68r2.15, at a star.) d chytshy [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) chy cthy otchy ty [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.)
+f14v.3: ychy dy [daiin](Label f66r.82, label; and 4 more.) chcthy yk ykaiin dytchy ykhhy ky dy
+f14v.4: ytychy ksho [ykshy](Label f67r2.1, label.) shokshor [yty](Label f72v3.32, at a figure in the zodiac.) darody dyoty ds
+f14v.5: [okshy](Label f75v.18, at a figure.) [daiin](Label f66r.82, label; and 4 more.) [okchor](Label f68r2.15, at a star.) [chky](Label f67r2.11, label; and 1 more.) qotchy [daiin](Label f66r.82, label; and 4 more.) cthor [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.)
+f14v.6: qoty [choky](Label f99r.23, at a piece of a plant.) cthy chokchy dy dy dy chckhy dchyd n
+f14v.7: oy kshy cho ty dydy odyd otchy o [kchy](Label f67r2.10, label.) dshy dardy
+f14v.8: chokshor [daiin](Label f66r.82, label; and 4 more.) okshody [daiin](Label f66r.82, label; and 4 more.) dol [dair](Label f69r.14, label; and 1 more.) [dam](Label f65r.1, at a plant; and 1 more.)
 f14v.9: dykchy ctholdg dchckhy

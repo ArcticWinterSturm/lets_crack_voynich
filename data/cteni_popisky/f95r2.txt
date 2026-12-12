@@ -1,11 +1,11 @@
-# f95r2: herbář, ruka 3, arch Q2
+# f95r2: herbal, hand 3, sheet Q2
 
-f95r2.1: kshedy or [chdy](Popisek f69r.14, popisek; a 2 dalších.) dalfchy qodaiin chckhyfchy daraiin dalal
-f95r2.2: [daiin](Popisek f66r.82, popisek; a 4 dalších.) shody chkain [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chckhy [otain](Popisek f72r1.9, u postavy v zodiaku; a 1 dalších.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) [oteedy](Popisek f73v.3, u postavy v zodiaku; a 3 dalších.) [kar](Popisek f73r.31, u postavy v zodiaku.) [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.)
-f95r2.3: todaiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chckhy qokol chkar ol [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [ofar](Popisek f67r2.34, popisek.) [okain](Popisek f67r2.28, popisek; a 3 dalších.) [aram](Popisek f67r2.1, popisek.)
-f95r2.4: [daiin](Popisek f66r.82, popisek; a 4 dalších.) shody tor or [okain](Popisek f67r2.28, popisek; a 3 dalších.) chckhey
-f95r2.5: tshod [qokal](Popisek f66r.13, popisek; a 2 dalších.) [ody](Popisek f70v2.6, u postavy v zodiaku.) chcfhol [okal](Popisek f67r2.22, popisek; a 6 dalších.) chedy dalshdy qopchdy [kary](Popisek fRos.90, popisek.)
-f95r2.6: y [olkor](Popisek f101v.15, u kusu rostliny.) ol [shol](Popisek f89r2.10, u kusu rostliny.) qotar [chdy](Popisek f69r.14, popisek; a 2 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) qokar [okar](Popisek f67r2.3, popisek; a 4 dalších.) qokar odaly
-f95r2.7: [dshedy](Popisek f84r.12, u postavy.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [qokal](Popisek f66r.13, popisek; a 2 dalších.) dol or eeedy [okeedy](Popisek f73r.11, u postavy v zodiaku.) okedyted [otam](Popisek f72r2.29, u postavy v zodiaku.)
-f95r2.8: tedykaiin y cheol [okal](Popisek f67r2.22, popisek; a 6 dalších.) chedy [shdy](Popisek fRos.66, popisek.) qokchdy [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) chctham
-f95r2.9: poiin [okar](Popisek f67r2.3, popisek; a 4 dalších.) qokol shsdy [okar](Popisek f67r2.3, popisek; a 4 dalších.) chdaiin [olky](Popisek f80r.7, u postavy; a 1 dalších.)
+f95r2.1: kshedy or [chdy](Label f69r.14, label; and 2 more.) dalfchy qodaiin chckhyfchy daraiin dalal
+f95r2.2: [daiin](Label f66r.82, label; and 4 more.) shody chkain [chol](Label f68r2.25, at a star; and 1 more.) chckhy [otain](Label f72r1.9, at a figure in the zodiac; and 1 more.) [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) [oteedy](Label f73v.3, at a figure in the zodiac; and 3 more.) [kar](Label f73r.31, at a figure in the zodiac.) [okam](Label f72r2.25, at a figure in the zodiac; and 2 more.)
+f95r2.3: todaiin [chor](Label f99v.28, at a piece of a plant; and 1 more.) chckhy qokol chkar ol [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) [ofar](Label f67r2.34, label.) [okain](Label f67r2.28, label; and 3 more.) [aram](Label f67r2.1, label.)
+f95r2.4: [daiin](Label f66r.82, label; and 4 more.) shody tor or [okain](Label f67r2.28, label; and 3 more.) chckhey
+f95r2.5: tshod [qokal](Label f66r.13, label; and 2 more.) [ody](Label f70v2.6, at a figure in the zodiac.) chcfhol [okal](Label f67r2.22, label; and 6 more.) chedy dalshdy qopchdy [kary](Label fRos.90, label.)
+f95r2.6: y [olkor](Label f101v.15, at a piece of a plant.) ol [shol](Label f89r2.10, at a piece of a plant.) qotar [chdy](Label f69r.14, label; and 2 more.) [chdy](Label f69r.14, label; and 2 more.) qokar [okar](Label f67r2.3, label; and 4 more.) qokar odaly
+f95r2.7: [dshedy](Label f84r.12, at a figure.) [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) [qokal](Label f66r.13, label; and 2 more.) dol or eeedy [okeedy](Label f73r.11, at a figure in the zodiac.) okedyted [otam](Label f72r2.29, at a figure in the zodiac.)
+f95r2.8: tedykaiin y cheol [okal](Label f67r2.22, label; and 6 more.) chedy [shdy](Label fRos.66, label.) qokchdy [otar](Label f67r2.57, at a star; and 5 more.) chctham
+f95r2.9: poiin [okar](Label f67r2.3, label; and 4 more.) qokol shsdy [okar](Label f67r2.3, label; and 4 more.) chdaiin [olky](Label f80r.7, at a figure; and 1 more.)

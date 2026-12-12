@@ -1,6 +1,6 @@
-# f69r: kosmologie, ruka 4, arch J1
+# f69r: cosmology, hand 4, sheet J1
 
-f69r.1: tcheeos shey [opaiin](Popisek fRos.49, popisek; a 1 dalších.) [chey](Popisek f69r.8, popisek.) shey qokeeyshdy ol ot [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [sar](Popisek f100r.5, u kusu rostliny.)
-f69r.2: [daiin](Popisek f69r.19, popisek; a 4 dalších.) shey [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) shkechy [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) tey chy cthy [otol](Popisek fRos.149, popisek; a 4 dalších.) cham
-f69r.3: sheos aiin choetey [okal](Popisek f67r2.22, popisek; a 6 dalších.) chy [ykar](Popisek f67r2.9, popisek.) ytchey cheotam
-f69r.4: ycheoraiin ychey [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [okchor](Popisek f68r2.15, u hvězdy.) [yty](Popisek f72v3.32, u postavy v zodiaku.) chkal [shol](Popisek f89r2.10, u kusu rostliny.)
+f69r.1: tcheeos shey [opaiin](Label fRos.49, label; and 1 more.) [chey](Label f69r.8, label.) shey qokeeyshdy ol ot [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) [sar](Label f100r.5, at a piece of a plant.)
+f69r.2: [daiin](Label f69r.19, label; and 4 more.) shey [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) shkechy [sheey](Label f68r2.29, at a star; and 1 more.) tey chy cthy [otol](Label fRos.149, label; and 4 more.) cham
+f69r.3: sheos aiin choetey [okal](Label f67r2.22, label; and 6 more.) chy [ykar](Label f67r2.9, label.) ytchey cheotam
+f69r.4: ycheoraiin ychey [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) [okchor](Label f68r2.15, at a star.) [yty](Label f72v3.32, at a figure in the zodiac.) chkal [shol](Label f89r2.10, at a piece of a plant.)

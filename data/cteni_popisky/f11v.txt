@@ -1,8 +1,8 @@
-# f11v: herbář, ruka 1, arch B3
+# f11v: herbal, hand 1, sheet B3
 
-f11v.1: poldchody shcphy shordy qoty [shol](Popisek f89r2.10, u kusu rostliny.) cphar [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.) y
-f11v.2: [shol](Popisek f89r2.10, u kusu rostliny.) dy chckhy shcthy [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.) [ykchy](Popisek f67r2.7, popisek.) dain dchy
-f11v.3: otchor dy [kchy](Popisek f67r2.10, popisek.) tchy qokchd [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) choldy dy
+f11v.1: poldchody shcphy shordy qoty [shol](Label f89r2.10, at a piece of a plant.) cphar [dan](Label f71v.10, at a figure in the zodiac; and 1 more.) y
+f11v.2: [shol](Label f89r2.10, at a piece of a plant.) dy chckhy shcthy [daiin](Label f66r.82, label; and 4 more.) [dam](Label f65r.1, at a plant; and 1 more.) [ykchy](Label f67r2.7, label.) dain dchy
+f11v.3: otchor dy [kchy](Label f67r2.10, label.) tchy qokchd [oky](Label f68r3.15, at a star; and 7 more.) choldy dy
 f11v.4: qokchor chololcr chyky dchy qoky ctho tchey tu
-f11v.6: soydy qoteey qot [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) dy ddy cthor shy arg
-f11v.7: ycheor ksho [dor](Popisek fRos.146, popisek.) cthey s chold
+f11v.6: soydy qoteey qot [chor](Label f99v.28, at a piece of a plant; and 1 more.) dy ddy cthor shy arg
+f11v.7: ycheor ksho [dor](Label fRos.146, label.) cthey s chold

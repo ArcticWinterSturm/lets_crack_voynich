@@ -1,17 +1,17 @@
-# f51r: herbář, ruka 1, arch G3
+# f51r: herbal, hand 1, sheet G3
 
 f51r.1: tsholdchy qotchy opchear ypchedy
-f51r.2: dcheodaiin ckheody ckhody [chody](Popisek f89v2.12, u kusu rostliny.)
-f51r.3: ydchody ckhey [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) ckheodar qoky
-f51r.4: [daiin](Popisek f66r.82, popisek; a 4 dalších.) ctes [okol](Popisek f67v1.5, popisek; a 6 dalších.) [cheody](Popisek f89r2.19, u kusu rostliny.) ckhy cheeey
-f51r.5: tcheody qodaiin [okeey](Popisek f69r.8, popisek; a 5 dalších.) qockhey taiin
-f51r.6: ycho [daiin](Popisek f66r.82, popisek; a 4 dalších.) chokaiin ykchodaiin ykald
+f51r.2: dcheodaiin ckheody ckhody [chody](Label f89v2.12, at a piece of a plant.)
+f51r.3: ydchody ckhey [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) ckheodar qoky
+f51r.4: [daiin](Label f66r.82, label; and 4 more.) ctes [okol](Label f67v1.5, label; and 6 more.) [cheody](Label f89r2.19, at a piece of a plant.) ckhy cheeey
+f51r.5: tcheody qodaiin [okeey](Label f69r.8, label; and 5 more.) qockhey taiin
+f51r.6: ycho [daiin](Label f66r.82, label; and 4 more.) chokaiin ykchodaiin ykald
 f51r.7: ychos ar eeckhy kcho qokchy qotal
-f51r.8: oshol [odaiin](Popisek f68r2.9, u hvězdy.) ckhey ckheody qokey [otydy](Popisek f68r1.15, u hvězdy.)
-f51r.9: [tol](Popisek f67r2.56, u hvězdy.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) daim qchodal [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) qody qoetam
-f51r.10: ykchol [dor](Popisek fRos.146, popisek.) shey qokeol [kchey](Popisek f67r2.7, popisek.) [shol](Popisek f89r2.10, u kusu rostliny.) [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.)
+f51r.8: oshol [odaiin](Label f68r2.9, at a star.) ckhey ckheody qokey [otydy](Label f68r1.15, at a star.)
+f51r.9: [tol](Label f67r2.56, at a star.) [daiin](Label f66r.82, label; and 4 more.) daim qchodal [dal](Label f67r2.58, at a star; and 3 more.) qody qoetam
+f51r.10: ykchol [dor](Label fRos.146, label.) shey qokeol [kchey](Label f67r2.7, label.) [shol](Label f89r2.10, at a piece of a plant.) [okam](Label f72r2.25, at a figure in the zodiac; and 2 more.)
 f51r.11: tchodaiin opheody qokol oteodaiin kol otag
-f51r.12: yoees ckheey kol cheeal [okeor](Popisek f73v.10, u postavy v zodiaku.) qockhey pchodal
-f51r.13: [oaiin](Popisek f72r1.4, u postavy v zodiaku.) ckhol ykieol otchey cpheo [daiin](Popisek f66r.82, popisek; a 4 dalších.) ykeoldy
-f51r.14: daiiithy qodaiin kaiiidal cphodal s al [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f51r.15: qokol [cheor](Popisek f102v2.11, u kusu rostliny.) ckhal s or [aldy](Popisek f67v1.5, popisek.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.)
+f51r.12: yoees ckheey kol cheeal [okeor](Label f73v.10, at a figure in the zodiac.) qockhey pchodal
+f51r.13: [oaiin](Label f72r1.4, at a figure in the zodiac.) ckhol ykieol otchey cpheo [daiin](Label f66r.82, label; and 4 more.) ykeoldy
+f51r.14: daiiithy qodaiin kaiiidal cphodal s al [dam](Label f65r.1, at a plant; and 1 more.)
+f51r.15: qokol [cheor](Label f102v2.11, at a piece of a plant.) ckhal s or [aldy](Label f67v1.5, label.) [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.)

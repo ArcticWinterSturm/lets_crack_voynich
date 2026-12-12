@@ -1,13 +1,13 @@
-# fRos: kosmologie, ruka 4, arch N1
+# fRos: cosmology, hand 4, sheet N1
 
 fRos.39: kechy qolchedar ar
-fRos.40: [otedy](Popisek fRos.72, popisek; a 9 dalších.) chdaiin [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
-fRos.137: [otam](Popisek f72r2.29, u postavy v zodiaku.) opchody [oteey](Popisek fRos.61, popisek; a 3 dalších.)
-fRos.138: chepchey [oteedy](Popisek fRos.63, popisek; a 3 dalších.) [olaiin](Popisek f72r3.24, u postavy v zodiaku; a 2 dalších.) osshy
-fRos.139: [tol](Popisek f67r2.56, u hvězdy.) [ofar](Popisek f67r2.34, popisek.) chefaiin ol
-fRos.140: [okchy](Popisek fRos.51, popisek; a 1 dalších.) qokedy qokedy
-fRos.141: [tol](Popisek f67r2.56, u hvězdy.) teoor o l chekor
-fRos.142: [okar](Popisek fRos.131, popisek; a 4 dalších.) olchety [daiin](Popisek f69r.19, popisek; a 4 dalších.)
+fRos.40: [otedy](Label fRos.72, label; and 9 more.) chdaiin [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.)
+fRos.137: [otam](Label f72r2.29, at a figure in the zodiac.) opchody [oteey](Label fRos.61, label; and 3 more.)
+fRos.138: chepchey [oteedy](Label fRos.63, label; and 3 more.) [olaiin](Label f72r3.24, at a figure in the zodiac; and 2 more.) osshy
+fRos.139: [tol](Label f67r2.56, at a star.) [ofar](Label f67r2.34, label.) chefaiin ol
+fRos.140: [okchy](Label fRos.51, label; and 1 more.) qokedy qokedy
+fRos.141: [tol](Label f67r2.56, at a star.) teoor o l chekor
+fRos.142: [okar](Label fRos.131, label; and 4 more.) olchety [daiin](Label f69r.19, label; and 4 more.)
 fRos.143: qokcho chfady oro
-fRos.144: okeechy [okol](Popisek f67v1.5, popisek; a 6 dalších.) sheeo tolfchd
+fRos.144: okeechy [okol](Label f67v1.5, label; and 6 more.) sheeo tolfchd
 fRos.145: saiir shodaiin

@@ -1,12 +1,12 @@
-# f100r: farmacie, ruka 1, arch S2
+# f100r: pharmacy, hand 1, sheet S2
 
-f100r.12: pcheol sheod qocpheeckhy shodol [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) chcthho s
-f100r.13: dsheor cthey qokeey [oteey](Popisek f72r3.9, u postavy v zodiaku; a 3 dalších.) ykeeodain rorarydaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) deeomchol
-f100r.14: shor chkeey qoteey qokeody qoteold qokeol so raiin [otal](Popisek f99v.27, u kusu rostliny; a 6 dalších.) ykeeeo
-f100r.15: dcheor [shol](Popisek f89r2.10, u kusu rostliny.) qokeeol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) qokeeody dareu
+f100r.12: pcheol sheod qocpheeckhy shodol [sheey](Label f68r2.29, at a star; and 1 more.) chcthho s
+f100r.13: dsheor cthey qokeey [oteey](Label f72r3.9, at a figure in the zodiac; and 3 more.) ykeeodain rorarydaiin [daiin](Label f66r.82, label; and 4 more.) deeomchol
+f100r.14: shor chkeey qoteey qokeody qoteold qokeol so raiin [otal](Label f99v.27, at a piece of a plant; and 6 more.) ykeeeo
+f100r.15: dcheor [shol](Label f89r2.10, at a piece of a plant.) qokeeol [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chol](Label f89r1.12, at a piece of a plant; and 1 more.) qokeeody dareu
 f100r.22: folshody choldaiin fchod ycheol cphol qotees shey aseso alcfhy
-f100r.23: soiin [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) cphol [shol](Popisek f89r2.10, u kusu rostliny.) [shol](Popisek f89r2.10, u kusu rostliny.) qockhol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) sho keey chkhhy ykeeam
-f100r.24: saiichor sheor qockhody odeor yk [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) cholsheody sai cheol raiin
-f100r.25: sheor qkeeody [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) ctheol olcheol cheky cheol cheockhy [okeol](Popisek f72v1.32, u postavy v zodiaku.)
-f100r.26: yaiin chekeey [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) cholody [chos](Popisek f100v.13, u kusu rostliny.) olchor qokeol [okeeol](Popisek f72v3.16, u postavy v zodiaku.) cheols al
-f100r.27: [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) cheol cho chckheody otolchey
+f100r.23: soiin [chol](Label f89r1.12, at a piece of a plant; and 1 more.) cphol [shol](Label f89r2.10, at a piece of a plant.) [shol](Label f89r2.10, at a piece of a plant.) qockhol [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chol](Label f89r1.12, at a piece of a plant; and 1 more.) sho keey chkhhy ykeeam
+f100r.24: saiichor sheor qockhody odeor yk [sheey](Label f68r2.29, at a star; and 1 more.) cholsheody sai cheol raiin
+f100r.25: sheor qkeeody [chol](Label f89r1.12, at a piece of a plant; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) ctheol olcheol cheky cheol cheockhy [okeol](Label f72v1.32, at a figure in the zodiac.)
+f100r.26: yaiin chekeey [chol](Label f89r1.12, at a piece of a plant; and 1 more.) cholody [chos](Label f100v.13, at a piece of a plant.) olchor qokeol [okeeol](Label f72v3.16, at a figure in the zodiac.) cheols al
+f100r.27: [chol](Label f89r1.12, at a piece of a plant; and 1 more.) cheol cho chckheody otolchey

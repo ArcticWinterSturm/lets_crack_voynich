@@ -1,25 +1,25 @@
-# f42r: herbář, ruka 1, arch F2
+# f42r: herbal, hand 1, sheet F2
 
 f42r.1: ofaiin otcheey pchear
-f42r.2: solkaiin [char](Popisek f69r.9, popisek; a 3 dalších.) cheky otshaiin daiiry
-f42r.3: toshy chtshar chotar chain [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f42r.4: shor [chetar](Popisek f69r.17, popisek.) chotais [dar](Popisek f67v1.4, popisek; a 4 dalších.) cthaiin
-f42r.5: qokar [chockhy](Popisek f73r.2, u postavy v zodiaku.) chotor chy [kary](Popisek fRos.90, popisek.)
+f42r.2: solkaiin [char](Label f69r.9, label; and 3 more.) cheky otshaiin daiiry
+f42r.3: toshy chtshar chotar chain [dal](Label f67r2.58, at a star; and 3 more.)
+f42r.4: shor [chetar](Label f69r.17, label.) chotais [dar](Label f67v1.4, label; and 4 more.) cthaiin
+f42r.5: qokar [chockhy](Label f73r.2, at a figure in the zodiac.) chotor chy [kary](Label fRos.90, label.)
 f42r.6: dorain ihar
 f42r.7: pcho chy kshaiin shotaiin cham shan
-f42r.8: yshol chees cthol shor [shol](Popisek f89r2.10, u kusu rostliny.) ety [char](Popisek f69r.9, popisek; a 3 dalších.) y
+f42r.8: yshol chees cthol shor [shol](Label f89r2.10, at a piece of a plant.) ety [char](Label f69r.9, label; and 3 more.) y
 f42r.9: qotchar otchol ctho kchodan chkchory
-f42r.10: choty dol ksheo cthor [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) cthol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) dain
-f42r.11: qotor cho [chody](Popisek f89v2.12, u kusu rostliny.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) ctheey [dar](Popisek f67v1.4, popisek; a 4 dalších.) chy daiidy
-f42r.12: dcheey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) chokaiin choeky dcky dain [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f42r.13: qopor [shol](Popisek f89r2.10, u kusu rostliny.) shot [shol](Popisek f89r2.10, u kusu rostliny.) [shol](Popisek f89r2.10, u kusu rostliny.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) dain s cheam
-f42r.14: sho kshey choty [chdain](Popisek fRos.110, popisek.) chodaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f42r.15: pchody [otshey](Popisek f68r1.14, u hvězdy.) dodaiin
+f42r.10: choty dol ksheo cthor [otol](Label f68r1.25, at a star; and 4 more.) cthol [chol](Label f68r2.25, at a star; and 1 more.) [shol](Label f89r2.10, at a piece of a plant.) dain
+f42r.11: qotor cho [chody](Label f89v2.12, at a piece of a plant.) [daiin](Label f66r.82, label; and 4 more.) [shol](Label f89r2.10, at a piece of a plant.) ctheey [dar](Label f67v1.4, label; and 4 more.) chy daiidy
+f42r.12: dcheey [chol](Label f68r2.25, at a star; and 1 more.) [shol](Label f89r2.10, at a piece of a plant.) chokaiin choeky dcky dain [dal](Label f67r2.58, at a star; and 3 more.)
+f42r.13: qopor [shol](Label f89r2.10, at a piece of a plant.) shot [shol](Label f89r2.10, at a piece of a plant.) [shol](Label f89r2.10, at a piece of a plant.) [daiin](Label f66r.82, label; and 4 more.) dain s cheam
+f42r.14: sho kshey choty [chdain](Label fRos.110, label.) chodaiin [daiin](Label f66r.82, label; and 4 more.) [dam](Label f65r.1, at a plant; and 1 more.)
+f42r.15: pchody [otshey](Label f68r1.14, at a star.) dodaiin
 f42r.16: pydaiin sheor shaiin tsh olchy sholy
-f42r.17: shotol [shol](Popisek f89r2.10, u kusu rostliny.) chety [daiin](Popisek f66r.82, popisek; a 4 dalších.) chokchy chkaiin
-f42r.18: qody cthochy [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) shy kshes chorain
-f42r.19: otchoty [daiin](Popisek f66r.82, popisek; a 4 dalších.) chot sho cty s os
-f42r.20: [shol](Popisek f89r2.10, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) shoky [okol](Popisek f67v1.5, popisek; a 6 dalších.) sho [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) chal
-f42r.21: [shol](Popisek f89r2.10, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) ctoiin cos odan
-f42r.22: kchaiin [chos](Popisek f100v.13, u kusu rostliny.) ckhaiin choro r chaiin
-f42r.23: okchol [shol](Popisek f89r2.10, u kusu rostliny.) kolschees
+f42r.17: shotol [shol](Label f89r2.10, at a piece of a plant.) chety [daiin](Label f66r.82, label; and 4 more.) chokchy chkaiin
+f42r.18: qody cthochy [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) shy kshes chorain
+f42r.19: otchoty [daiin](Label f66r.82, label; and 4 more.) chot sho cty s os
+f42r.20: [shol](Label f89r2.10, at a piece of a plant.) [chol](Label f68r2.25, at a star; and 1 more.) shoky [okol](Label f67v1.5, label; and 6 more.) sho [chol](Label f68r2.25, at a star; and 1 more.) [shol](Label f89r2.10, at a piece of a plant.) chal
+f42r.21: [shol](Label f89r2.10, at a piece of a plant.) [chol](Label f68r2.25, at a star; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) [shol](Label f89r2.10, at a piece of a plant.) ctoiin cos odan
+f42r.22: kchaiin [chos](Label f100v.13, at a piece of a plant.) ckhaiin choro r chaiin
+f42r.23: okchol [shol](Label f89r2.10, at a piece of a plant.) kolschees

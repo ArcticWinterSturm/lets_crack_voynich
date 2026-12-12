@@ -1,9 +1,9 @@
-# f10v: herbář, ruka 1, arch B2
+# f10v: herbal, hand 1, sheet B2
 
-f10v.1: paiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) sheo pcheey qoty [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthor [otydy](Popisek f68r1.15, u hvězdy.) sain
-f10v.2: dain [daiin](Popisek f66r.82, popisek; a 4 dalších.) ckhy chcthor choiin qot chodaiin cthy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f10v.3: dsho [ytey](Popisek f69r.13, popisek.) kchol ol ty [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dy
-f10v.4: qotchytor shoiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) qotchey shcthhy ytor dain
-f10v.5: sho ykeey [daiin](Popisek f66r.82, popisek; a 4 dalších.) qotchy qotor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokchy ky
-f10v.6: shoiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) shcthy qoty qotoiin qokol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) aiin
-f10v.7: qokol chy ky [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cheky [daiin](Popisek f66r.82, popisek; a 4 dalších.) dain chckhan
+f10v.1: paiin [daiin](Label f66r.82, label; and 4 more.) sheo pcheey qoty [daiin](Label f66r.82, label; and 4 more.) cthor [otydy](Label f68r1.15, at a star.) sain
+f10v.2: dain [daiin](Label f66r.82, label; and 4 more.) ckhy chcthor choiin qot chodaiin cthy [daiin](Label f66r.82, label; and 4 more.)
+f10v.3: dsho [ytey](Label f69r.13, label.) kchol ol ty [chol](Label f68r2.25, at a star; and 1 more.) dy
+f10v.4: qotchytor shoiin [daiin](Label f66r.82, label; and 4 more.) qotchey shcthhy ytor dain
+f10v.5: sho ykeey [daiin](Label f66r.82, label; and 4 more.) qotchy qotor [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) qokchy ky
+f10v.6: shoiin [chor](Label f99v.28, at a piece of a plant; and 1 more.) shcthy qoty qotoiin qokol [chor](Label f99v.28, at a piece of a plant; and 1 more.) aiin
+f10v.7: qokol chy ky [chol](Label f68r2.25, at a star; and 1 more.) cheky [daiin](Label f66r.82, label; and 4 more.) dain chckhan

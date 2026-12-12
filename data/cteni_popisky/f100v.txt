@@ -1,11 +1,11 @@
-# f100v: farmacie, ruka 1, arch S2
+# f100v: pharmacy, hand 1, sheet S2
 
-f100v.14: sheocphy qoteody ckhoor ar [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [oteey](Popisek f72r3.9, u postavy v zodiaku; a 3 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokomo
-f100v.15: sor cheey [dair](Popisek f69r.14, popisek; a 1 dalších.) ol cheol qoolkeey [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) cheey qokeol chotol s
-f100v.16: ykeeol [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) [chey](Popisek f69r.8, popisek.) eeoseeo s sheeo [okeol](Popisek f72v1.32, u postavy v zodiaku.) [ches](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) [okeor](Popisek f73v.10, u postavy v zodiaku.) [okeol](Popisek f72v1.32, u postavy v zodiaku.) dy
-f100v.17: chockhey sholkcheol qokeol [okol](Popisek f101v.10, u kusu rostliny; a 6 dalších.) [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) chotor chso solcthy
-f100v.18: tachso s ol cheo cheeor odaidy ckhod sh chod qokeol [sal](Popisek f70v1.3, u postavy v zodiaku.)
-f100v.19: sain cheokeos [chockhy](Popisek f73r.2, u postavy v zodiaku.) chocthey keody chockhhor chckhey du
-f100v.20: ycheoky shokeesy qokeey chokeol saraloaly [cheor](Popisek f102v2.11, u kusu rostliny.) ol chockhar
-f100v.21: [soral](Popisek f77r.7, u trubky, kádě nebo vody.) [okor](Popisek f99r.8, u kusu rostliny; a 2 dalších.) ol choy ly araroy [okar](Popisek f99r.2, u kusu rostliny; a 4 dalších.) cheeeal cheokeol orey
-f100v.22: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheky chory
+f100v.14: sheocphy qoteody ckhoor ar [chor](Label f99v.28, at a piece of a plant; and 1 more.) [oteey](Label f72r3.9, at a figure in the zodiac; and 3 more.) [daiin](Label f66r.82, label; and 4 more.) qokomo
+f100v.15: sor cheey [dair](Label f69r.14, label; and 1 more.) ol cheol qoolkeey [chol](Label f89r1.12, at a piece of a plant; and 1 more.) cheey qokeol chotol s
+f100v.16: ykeeol [chol](Label f89r1.12, at a piece of a plant; and 1 more.) [chey](Label f69r.8, label.) eeoseeo s sheeo [okeol](Label f72v1.32, at a figure in the zodiac.) [ches](Label f89r1.12, at a piece of a plant; and 1 more.) [okeor](Label f73v.10, at a figure in the zodiac.) [okeol](Label f72v1.32, at a figure in the zodiac.) dy
+f100v.17: chockhey sholkcheol qokeol [okol](Label f101v.10, at a piece of a plant; and 6 more.) [chol](Label f89r1.12, at a piece of a plant; and 1 more.) chotor chso solcthy
+f100v.18: tachso s ol cheo cheeor odaidy ckhod sh chod qokeol [sal](Label f70v1.3, at a figure in the zodiac.)
+f100v.19: sain cheokeos [chockhy](Label f73r.2, at a figure in the zodiac.) chocthey keody chockhhor chckhey du
+f100v.20: ycheoky shokeesy qokeey chokeol saraloaly [cheor](Label f102v2.11, at a piece of a plant.) ol chockhar
+f100v.21: [soral](Label f77r.7, at a pipe, a tub or water.) [okor](Label f99r.8, at a piece of a plant; and 2 more.) ol choy ly araroy [okar](Label f99r.2, at a piece of a plant; and 4 more.) cheeeal cheokeol orey
+f100v.22: [daiin](Label f66r.82, label; and 4 more.) cheky chory

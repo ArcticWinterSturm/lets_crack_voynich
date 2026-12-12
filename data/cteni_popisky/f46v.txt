@@ -1,15 +1,15 @@
-# f46v: herbář, ruka 2, arch F3
+# f46v: herbal, hand 2, sheet F3
 
-f46v.1: pody lshed ypdy [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) opchedy [ytedy](Popisek f75v.53, u trubky, kádě nebo vody.) oepchol yfchey tochsy [okas](Popisek fRos.38, popisek.) [ykchdy](Popisek f68r1.29, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f46v.2: ytair aiin [otchdy](Popisek f67v2.1, v diagramu; a 5 dalších.) [okaly](Popisek f72r2.10, u postavy v zodiaku; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokedy [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) ar [oldy](Popisek f99v.4, u kusu rostliny.) [otedy](Popisek f73r.3, u postavy v zodiaku; a 9 dalších.) saim [okey](Popisek f72v3.5, u postavy v zodiaku.) tody [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f46v.3: ytchey keody chockhdy chotal okalshdy qokar [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) qoty [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) chedy [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f46v.4: ydaiin chckhy chdal olar chckhdy chdody [tar](Popisek f70v1.2, u postavy v zodiaku.) cham kedy [daiin](Popisek f66r.82, popisek; a 4 dalších.) y kaiir shckhefy
-f46v.5: lodaiin [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokedy [chdy](Popisek f69r.14, popisek; a 2 dalších.) [okedy](Popisek f72v1.28, u postavy v zodiaku; a 3 dalších.) dykaly [daiin](Popisek f66r.82, popisek; a 4 dalších.) chedy [okeedy](Popisek f73r.11, u postavy v zodiaku.) s ar [air](Popisek f66r.26, popisek; a 4 dalších.) cthy
-f46v.6: tor aiirchar [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) [olaiin](Popisek f72r3.24, u postavy v zodiaku; a 2 dalších.) [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) sheedy qokaldy qokedy doir [chody](Popisek f89v2.12, u kusu rostliny.) cthey m
-f46v.7: dchedy cheeky [dam](Popisek f65r.1, u rostliny; a 1 dalších.) ched lchedy chedy
+f46v.1: pody lshed ypdy [shedy](Label f77v.2, at a pipe, a tub or water.) opchedy [ytedy](Label f75v.53, at a pipe, a tub or water.) oepchol yfchey tochsy [okas](Label fRos.38, label.) [ykchdy](Label f68r1.29, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.)
+f46v.2: ytair aiin [otchdy](Label f67v2.1, in a diagram; and 5 more.) [okaly](Label f72r2.10, at a figure in the zodiac; and 4 more.) [daiin](Label f66r.82, label; and 4 more.) qokedy [otar](Label f67r2.57, at a star; and 5 more.) ar [oldy](Label f99v.4, at a piece of a plant.) [otedy](Label f73r.3, at a figure in the zodiac; and 9 more.) saim [okey](Label f72v3.5, at a figure in the zodiac.) tody [daiin](Label f66r.82, label; and 4 more.)
+f46v.3: ytchey keody chockhdy chotal okalshdy qokar [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) qoty [shedy](Label f77v.2, at a pipe, a tub or water.) chedy [dam](Label f65r.1, at a plant; and 1 more.)
+f46v.4: ydaiin chckhy chdal olar chckhdy chdody [tar](Label f70v1.2, at a figure in the zodiac.) cham kedy [daiin](Label f66r.82, label; and 4 more.) y kaiir shckhefy
+f46v.5: lodaiin [shedy](Label f77v.2, at a pipe, a tub or water.) qokedy [chdy](Label f69r.14, label; and 2 more.) [okedy](Label f72v1.28, at a figure in the zodiac; and 3 more.) dykaly [daiin](Label f66r.82, label; and 4 more.) chedy [okeedy](Label f73r.11, at a figure in the zodiac.) s ar [air](Label f66r.26, label; and 4 more.) cthy
+f46v.6: tor aiirchar [shedy](Label f77v.2, at a pipe, a tub or water.) [olaiin](Label f72r3.24, at a figure in the zodiac; and 2 more.) [qotedy](Label f75v.56, at a pipe, a tub or water.) sheedy qokaldy qokedy doir [chody](Label f89v2.12, at a piece of a plant.) cthey m
+f46v.7: dchedy cheeky [dam](Label f65r.1, at a plant; and 1 more.) ched lchedy chedy
 f46v.8: okeedchsy qokeedy chetedar or aickyy
-f46v.9: [yteedy](Popisek f72v2.30, u postavy v zodiaku.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) checkedy chtedy daim
-f46v.10: [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) ar [chey](Popisek f69r.8, popisek.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) daim [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) om
-f46v.11: tolshey [otedy](Popisek f73r.3, u postavy v zodiaku; a 9 dalších.) chocpheod [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f46v.12: [dair](Popisek f69r.14, popisek; a 1 dalších.) [aly](Popisek f71v.9, u postavy v zodiaku.) chdam chcthy chdam
-f46v.13: [ykar](Popisek f67r2.9, popisek.) chedy
+f46v.9: [yteedy](Label f72v2.30, at a figure in the zodiac.) [shedy](Label f77v.2, at a pipe, a tub or water.) checkedy chtedy daim
+f46v.10: [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) ar [chey](Label f69r.8, label.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) daim [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) om
+f46v.11: tolshey [otedy](Label f73r.3, at a figure in the zodiac; and 9 more.) chocpheod [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) [dam](Label f65r.1, at a plant; and 1 more.)
+f46v.12: [dair](Label f69r.14, label; and 1 more.) [aly](Label f71v.9, at a figure in the zodiac.) chdam chcthy chdam
+f46v.13: [ykar](Label f67r2.9, label.) chedy

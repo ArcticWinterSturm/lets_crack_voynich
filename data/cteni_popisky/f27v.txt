@@ -1,10 +1,10 @@
-# f27v: herbář, ruka 1, arch D3
+# f27v: herbal, hand 1, sheet D3
 
-f27v.1: pochof chof cho sho soly [shol](Popisek f89r2.10, u kusu rostliny.) ytchar opchory kchor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.)
-f27v.2: dchy chkar otchy shy shy dchy dshy [kchy](Popisek f67r2.10, popisek.) cheo daidy dchy
-f27v.3: [kchey](Popisek f67r2.7, popisek.) [kchy](Popisek f67r2.10, popisek.) dchokchy dsho dcar chodchy etcheody shld
-f27v.4: okcho chy kcheed chl [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) kod o oksho do cheesg
-f27v.5: qoky sh keeo scho [dar](Popisek f67v1.4, popisek; a 4 dalších.) shkol chotchy ctho dol
-f27v.6: dsho kchrrr [okeedy](Popisek f73r.11, u postavy v zodiaku.) dchschy sotchdy
-f27v.7: sho shoykcho [shdy](Popisek fRos.66, popisek.) dchd chschsy [otchdy](Popisek f67v2.1, v diagramu; a 5 dalších.)
+f27v.1: pochof chof cho sho soly [shol](Label f89r2.10, at a piece of a plant.) ytchar opchory kchor [chor](Label f99v.28, at a piece of a plant; and 1 more.)
+f27v.2: dchy chkar otchy shy shy dchy dshy [kchy](Label f67r2.10, label.) cheo daidy dchy
+f27v.3: [kchey](Label f67r2.7, label.) [kchy](Label f67r2.10, label.) dchokchy dsho dcar chodchy etcheody shld
+f27v.4: okcho chy kcheed chl [chol](Label f68r2.25, at a star; and 1 more.) kod o oksho do cheesg
+f27v.5: qoky sh keeo scho [dar](Label f67v1.4, label; and 4 more.) shkol chotchy ctho dol
+f27v.6: dsho kchrrr [okeedy](Label f73r.11, at a figure in the zodiac.) dchschy sotchdy
+f27v.7: sho shoykcho [shdy](Label fRos.66, label.) dchd chschsy [otchdy](Label f67v2.1, in a diagram; and 5 more.)
 f27v.8: okshes okchokshy

@@ -1,16 +1,16 @@
-# f6r: herbář, ruka 1, arch A3
+# f6r: herbal, hand 1, sheet A3
 
-f6r.1: foar y [shol](Popisek f89r2.10, u kusu rostliny.) cholor cphol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chck chopchol otcham
-f6r.2: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chckhy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [kar](Popisek f73r.31, u postavy v zodiaku.) cthy cthor chotols
-f6r.3: foeear kshor [choky](Popisek f99r.23, u kusu rostliny.) os cheoeees ykeor ytaiin [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f6r.4: [dar](Popisek f67v1.4, popisek; a 4 dalších.) cho s sheor choithy otcham yaiir chy
-f6r.5: [tar](Popisek f70v1.2, u postavy v zodiaku.) okoiin shees [ytaly](Popisek f72v1.17, u postavy v zodiaku.) cthaiin odam
-f6r.6: or al [daiin](Popisek f66r.82, popisek; a 4 dalších.) ckham okom cthaiin ydaiin
-f6r.7: [daiin](Popisek f66r.82, popisek; a 4 dalších.) qodaiin cho s [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) s
+f6r.1: foar y [shol](Label f89r2.10, at a piece of a plant.) cholor cphol [chor](Label f99v.28, at a piece of a plant; and 1 more.) chck chopchol otcham
+f6r.2: [daiin](Label f66r.82, label; and 4 more.) chckhy [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) [kar](Label f73r.31, at a figure in the zodiac.) cthy cthor chotols
+f6r.3: foeear kshor [choky](Label f99r.23, at a piece of a plant.) os cheoeees ykeor ytaiin [dam](Label f65r.1, at a plant; and 1 more.)
+f6r.4: [dar](Label f67v1.4, label; and 4 more.) cho s sheor choithy otcham yaiir chy
+f6r.5: [tar](Label f70v1.2, at a figure in the zodiac.) okoiin shees [ytaly](Label f72v1.17, at a figure in the zodiac.) cthaiin odam
+f6r.6: or al [daiin](Label f66r.82, label; and 4 more.) ckham okom cthaiin ydaiin
+f6r.7: [daiin](Label f66r.82, label; and 4 more.) qodaiin cho s [chol](Label f68r2.25, at a star; and 1 more.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) s
 f6r.8: ychol ckhor pchar sheo ckhaiin
-f6r.9: [dar](Popisek f67v1.4, popisek; a 4 dalších.) [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) skaiiodar [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) chory
+f6r.9: [dar](Label f67v1.4, label; and 4 more.) [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) skaiiodar [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) chory
 f6r.10: tchor ctheod chy shor od she od
 f6r.11: ychar olchaj ol chokaiin
-f6r.12: or [shol](Popisek f89r2.10, u kusu rostliny.) cthom [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthy
+f6r.12: or [shol](Label f89r2.10, at a piece of a plant.) cthom [chor](Label f99v.28, at a piece of a plant; and 1 more.) cthy
 f6r.13: qocthol yodaiin cthy
 f6r.14: ysho taiin y kaiim

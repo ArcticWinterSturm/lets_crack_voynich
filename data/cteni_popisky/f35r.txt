@@ -1,17 +1,17 @@
-# f35r: herbář, ruka 1, arch E3
+# f35r: herbal, hand 1, sheet E3
 
-f35r.1: r choly choty [char](Popisek f69r.9, popisek; a 3 dalších.) dy
-f35r.2: qokeeaiin chokaiin qo tchy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f35r.1: r choly choty [char](Label f69r.9, label; and 3 more.) dy
+f35r.2: qokeeaiin chokaiin qo tchy [daiin](Label f66r.82, label; and 4 more.)
 f35r.3: dchaiin cthey qotchey taiin cthory
-f35r.4: qotchy shet chy ckhol cheey [daiin](Popisek f66r.82, popisek; a 4 dalších.) dainl
-f35r.5: otchor sho tcheey scheey [daiin](Popisek f66r.82, popisek; a 4 dalších.) dain or
-f35r.6: schaiin [char](Popisek f69r.9, popisek; a 3 dalších.) chan [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f35r.7: shosaiin tchor [choky](Popisek f99r.23, u kusu rostliny.)
-f35r.8: qokeey ky kaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f35r.4: qotchy shet chy ckhol cheey [daiin](Label f66r.82, label; and 4 more.) dainl
+f35r.5: otchor sho tcheey scheey [daiin](Label f66r.82, label; and 4 more.) dain or
+f35r.6: schaiin [char](Label f69r.9, label; and 3 more.) chan [daiin](Label f66r.82, label; and 4 more.)
+f35r.7: shosaiin tchor [choky](Label f99r.23, at a piece of a plant.)
+f35r.8: qokeey ky kaiin [daiin](Label f66r.82, label; and 4 more.)
 f35r.9: paiin chear aiin chear shorchaiin
-f35r.10: o aiin chaiin ckhy r chl s chochy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f35r.11: shoheaiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthaiin l chaiin lchal [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [dair](Popisek f69r.14, popisek; a 1 dalších.) [aldy](Popisek f67v1.5, popisek.) n
-f35r.12: [olor](Popisek f68r1.20, u hvězdy.) chy chaiin chy taiin [kchey](Popisek f67r2.7, popisek.) koldy chetchaiin
-f35r.13: qokoiin chaiin qokchaiin lshy lodaly [oteey](Popisek f72r3.9, u postavy v zodiaku; a 3 dalších.) taiin
-f35r.14: cthol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) aiin qotchy otchor [daiin](Popisek f66r.82, popisek; a 4 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) qotaiin
-f35r.15: ochor s chiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) ytain
+f35r.10: o aiin chaiin ckhy r chl s chochy [daiin](Label f66r.82, label; and 4 more.)
+f35r.11: shoheaiin [chol](Label f68r2.25, at a star; and 1 more.) cthaiin l chaiin lchal [dal](Label f67r2.58, at a star; and 3 more.) [dair](Label f69r.14, label; and 1 more.) [aldy](Label f67v1.5, label.) n
+f35r.12: [olor](Label f68r1.20, at a star.) chy chaiin chy taiin [kchey](Label f67r2.7, label.) koldy chetchaiin
+f35r.13: qokoiin chaiin qokchaiin lshy lodaly [oteey](Label f72r3.9, at a figure in the zodiac; and 3 more.) taiin
+f35r.14: cthol [chol](Label f68r2.25, at a star; and 1 more.) aiin qotchy otchor [daiin](Label f66r.82, label; and 4 more.) [shol](Label f89r2.10, at a piece of a plant.) qotaiin
+f35r.15: ochor s chiin [daiin](Label f66r.82, label; and 4 more.) ytain

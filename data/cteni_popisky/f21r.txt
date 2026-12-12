@@ -1,14 +1,14 @@
-# f21r: herbář, ruka 1, arch C4
+# f21r: herbal, hand 1, sheet C4
 
-f21r.1: pchor o eeockhy o fychey ypchey qopcheody [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) chan
-f21r.2: [saiin](Popisek f66r.12, popisek.) chcphy [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) sheaiin qotchol [oteos](Popisek f69r.5, popisek; a 1 dalších.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) cthy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f21r.3: qotol shy o l [cheor](Popisek f102v2.11, u kusu rostliny.) chy qokchey [chey](Popisek f69r.8, popisek.) keey dy
-f21r.4: pchofychy [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthain o tolosheey qocthey tolchory
-f21r.5: ykeey [daiin](Popisek f66r.82, popisek; a 4 dalších.) chosy qokoiin [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) qotcheol okeoaiin
-f21r.6: [dchor](Popisek fRos.9, popisek.) y kol y ky [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) kol qokeol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ol qoteeol dady
-f21r.7: shoeor [cheor](Popisek f102v2.11, u kusu rostliny.) chokeody cho cthor shy
-f21r.8: fcho kshy [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) ocphal opsheas cthodaiin [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
-f21r.9: [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) sho tshaiin chkaiin sh cthey cthody cthy s
-f21r.10: totchy keor chy ky qotaiin qotchol ty ctheey [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.)
-f21r.11: [shol](Popisek f89r2.10, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) tchol chcthy otyky shey yteol shody
-f21r.12: ykeey [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) ysheol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) chkaiin
+f21r.1: pchor o eeockhy o fychey ypchey qopcheody [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) chan
+f21r.2: [saiin](Label f66r.12, label.) chcphy [oky](Label f68r3.15, at a star; and 7 more.) sheaiin qotchol [oteos](Label f69r.5, label; and 1 more.) [sheey](Label f68r2.29, at a star; and 1 more.) cthy [daiin](Label f66r.82, label; and 4 more.)
+f21r.3: qotol shy o l [cheor](Label f102v2.11, at a piece of a plant.) chy qokchey [chey](Label f69r.8, label.) keey dy
+f21r.4: pchofychy [daiin](Label f66r.82, label; and 4 more.) cthain o tolosheey qocthey tolchory
+f21r.5: ykeey [daiin](Label f66r.82, label; and 4 more.) chosy qokoiin [otol](Label f68r1.25, at a star; and 4 more.) [chol](Label f68r2.25, at a star; and 1 more.) qotcheol okeoaiin
+f21r.6: [dchor](Label fRos.9, label.) y kol y ky [chol](Label f68r2.25, at a star; and 1 more.) kol qokeol [chol](Label f68r2.25, at a star; and 1 more.) ol qoteeol dady
+f21r.7: shoeor [cheor](Label f102v2.11, at a piece of a plant.) chokeody cho cthor shy
+f21r.8: fcho kshy [otor](Label f68r1.26, at a star; and 2 more.) [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) ocphal opsheas cthodaiin [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.)
+f21r.9: [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) sho tshaiin chkaiin sh cthey cthody cthy s
+f21r.10: totchy keor chy ky qotaiin qotchol ty ctheey [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.)
+f21r.11: [shol](Label f89r2.10, at a piece of a plant.) [chol](Label f68r2.25, at a star; and 1 more.) [shol](Label f89r2.10, at a piece of a plant.) tchol chcthy otyky shey yteol shody
+f21r.12: ykeey [chor](Label f99v.28, at a piece of a plant; and 1 more.) [sheey](Label f68r2.29, at a star; and 1 more.) ysheol [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) chkaiin

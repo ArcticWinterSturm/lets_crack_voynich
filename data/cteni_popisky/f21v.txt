@@ -1,10 +1,10 @@
-# f21v: herbář, ruka 1, arch C4
+# f21v: herbal, hand 1, sheet C4
 
-f21v.1: toldshy chofchy qofshey shckhol [odaiin](Popisek f68r2.9, u hvězdy.) shey ckholy
-f21v.2: oeeesoy qokchy [chody](Popisek f89v2.12, u kusu rostliny.) qotchy qokchy choty tchol [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f21v.3: qotol keeees chotchy tcho choty [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) qotol [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f21v.4: sho chodaiin choty [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chty](Popisek f66r.82, popisek.) chtol
-f21v.5: osho deey ctho l sho cthy [daiin](Popisek f66r.82, popisek; a 4 dalších.) dait [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.)
-f21v.6: sho tsho chotshol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) todaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f21v.1: toldshy chofchy qofshey shckhol [odaiin](Label f68r2.9, at a star.) shey ckholy
+f21v.2: oeeesoy qokchy [chody](Label f89v2.12, at a piece of a plant.) qotchy qokchy choty tchol [daiin](Label f66r.82, label; and 4 more.)
+f21v.3: qotol keeees chotchy tcho choty [chor](Label f99v.28, at a piece of a plant; and 1 more.) qotol [daiin](Label f66r.82, label; and 4 more.) [dal](Label f67r2.58, at a star; and 3 more.)
+f21v.4: sho chodaiin choty [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) [daiin](Label f66r.82, label; and 4 more.) [chty](Label f66r.82, label.) chtol
+f21v.5: osho deey ctho l sho cthy [daiin](Label f66r.82, label; and 4 more.) dait [oky](Label f68r3.15, at a star; and 7 more.)
+f21v.6: sho tsho chotshol [chol](Label f68r2.25, at a star; and 1 more.) todaiin [daiin](Label f66r.82, label; and 4 more.)
 f21v.7: ykcho lchol cho l chaiin otchy s sheaiin
 f21v.8: cho l kchochaiin

@@ -1,15 +1,15 @@
-# f16v: herbář, ruka 1, arch B1
+# f16v: herbal, hand 1, sheet B1
 
 f16v.1: pchroiin otchor chpchol chpchey s pchocty
 f16v.2: ytchor y ky chokchy qokchocthor shory
-f16v.3: [ykchy](Popisek f67r2.7, popisek.) dy choy qoty chy [kchy](Popisek f67r2.10, popisek.) koshet
-f16v.4: [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) chcthody cphod chotol [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f16v.5: ytchy chyty [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ytchy [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.)
-f16v.6: sor ch [kar](Popisek f73r.31, u postavy v zodiaku.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) chkar [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dairin
+f16v.3: [ykchy](Label f67r2.7, label.) dy choy qoty chy [kchy](Label f67r2.10, label.) koshet
+f16v.4: [dchol](Label f68r2.12, at a star; and 1 more.) chcthody cphod chotol [dal](Label f67r2.58, at a star; and 3 more.)
+f16v.5: ytchy chyty [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) ytchy [dan](Label f71v.10, at a figure in the zodiac; and 1 more.)
+f16v.6: sor ch [kar](Label f73r.31, at a figure in the zodiac.) [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) chkar [chol](Label f68r2.25, at a star; and 1 more.) dairin
 f16v.7: pchocthy chypchy qotchy chcfhhy sy
-f16v.8: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) y [daiin](Popisek f66r.82, popisek; a 4 dalších.) chcthy qot [char](Popisek f69r.9, popisek; a 3 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) sholo
-f16v.9: dshy [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthor ty [chody](Popisek f89v2.12, u kusu rostliny.)
-f16v.10: qokchy chy dy [ykchy](Popisek f67r2.7, popisek.) chckhy [otain](Popisek f72r1.9, u postavy v zodiaku; a 1 dalších.) cthor cthy
-f16v.11: okytaiin chkchy [saiin](Popisek f66r.12, popisek.)
-f16v.12: [daiin](Popisek f66r.82, popisek; a 4 dalších.) yky [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.)
+f16v.8: [daiin](Label f66r.82, label; and 4 more.) [chol](Label f68r2.25, at a star; and 1 more.) y [daiin](Label f66r.82, label; and 4 more.) chcthy qot [char](Label f69r.9, label; and 3 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) sholo
+f16v.9: dshy [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [chol](Label f68r2.25, at a star; and 1 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) cthor ty [chody](Label f89v2.12, at a piece of a plant.)
+f16v.10: qokchy chy dy [ykchy](Label f67r2.7, label.) chckhy [otain](Label f72r1.9, at a figure in the zodiac; and 1 more.) cthor cthy
+f16v.11: okytaiin chkchy [saiin](Label f66r.12, label.)
+f16v.12: [daiin](Label f66r.82, label; and 4 more.) yky [otor](Label f68r1.26, at a star; and 2 more.) [chody](Label f89v2.12, at a piece of a plant.)
 f16v.13: sokar oaorar

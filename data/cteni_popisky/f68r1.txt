@@ -1,9 +1,9 @@
-# f68r1: astronomie, ruka 4, arch I1
+# f68r1: astronomy, hand 4, sheet I1
 
-f68r1.1: shokchy chteey choteey cphol [cheor](Popisek f102v2.11, u kusu rostliny.) opcheeol [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) choctheeey okchoal
-f68r1.2: tochso otchl qokeeedy cheey cheeteey [yteody](Popisek f72v2.14, u postavy v zodiaku.) chpor cheokorchey chod
-f68r1.3: ykor shey qocheey chokal [okeey](Popisek f69r.8, popisek; a 5 dalších.) ror eckhear daram
-f68r1.4: [dchor](Popisek fRos.9, popisek.) okaiiin
+f68r1.1: shokchy chteey choteey cphol [cheor](Label f102v2.11, at a piece of a plant.) opcheeol [otor](Label f68r1.26, at a star; and 2 more.) choctheeey okchoal
+f68r1.2: tochso otchl qokeeedy cheey cheeteey [yteody](Label f72v2.14, at a figure in the zodiac.) chpor cheokorchey chod
+f68r1.3: ykor shey qocheey chokal [okeey](Label f69r.8, label; and 5 more.) ror eckhear daram
+f68r1.4: [dchor](Label fRos.9, label.) okaiiin
 f68r1.5: yky
-f68r1.6: [dary](Popisek f66r.4, popisek; a 2 dalších.)
+f68r1.6: [dary](Label f66r.4, label; and 2 more.)
 f68r1.7: chkchykoly

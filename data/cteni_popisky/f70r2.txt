@@ -1,16 +1,16 @@
-# f70r2: kosmologie, ruka 4, arch J1
+# f70r2: cosmology, hand 4, sheet J1
 
-f70r2.1: otchey [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) chkey shep al r ar chly sheteal [aram](Popisek f67r2.1, popisek.)
-f70r2.2: [dair](Popisek f69r.14, popisek; a 1 dalších.) cheey s cheotey dshy [dam](Popisek f65r.1, u rostliny; a 1 dalších.) chchet al ykecy
-f70r2.3: ykeeo y s ald shey cthy shekey [qokal](Popisek fRos.157, popisek; a 2 dalších.) aiir oteog
-f70r2.4: [daiin](Popisek f69r.19, popisek; a 4 dalších.) [okeey](Popisek f69r.8, popisek; a 5 dalších.) shoaiin ckhhey [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) shshy tal [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f70r2.5: tal cheeog [dal](Popisek f69r.19, popisek; a 3 dalších.) chcthy qotal ddlar chal [dal](Popisek f69r.19, popisek; a 3 dalších.)
+f70r2.1: otchey [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) chkey shep al r ar chly sheteal [aram](Label f67r2.1, label.)
+f70r2.2: [dair](Label f69r.14, label; and 1 more.) cheey s cheotey dshy [dam](Label f65r.1, at a plant; and 1 more.) chchet al ykecy
+f70r2.3: ykeeo y s ald shey cthy shekey [qokal](Label fRos.157, label; and 2 more.) aiir oteog
+f70r2.4: [daiin](Label f69r.19, label; and 4 more.) [okeey](Label f69r.8, label; and 5 more.) shoaiin ckhhey [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) shshy tal [dam](Label f65r.1, at a plant; and 1 more.)
+f70r2.5: tal cheeog [dal](Label f69r.19, label; and 3 more.) chcthy qotal ddlar chal [dal](Label f69r.19, label; and 3 more.)
 f70r2.6: ytar ar al yol al aloees ytaiir otaldal
-f70r2.7: [daiin](Popisek f69r.19, popisek; a 4 dalších.) [daiin](Popisek f69r.19, popisek; a 4 dalších.) she tal [qokal](Popisek fRos.157, popisek; a 2 dalších.) cholckhhy dy
-f70r2.8: ytals alal [dalam](Popisek f67v2.19, v diagramu.) [dal](Popisek f69r.19, popisek; a 3 dalších.) cthol oparam
-f70r2.9: dolshol [shol](Popisek f89r2.10, u kusu rostliny.) [shol](Popisek f89r2.10, u kusu rostliny.) shocthhy dalal y
-f70r2.10: shokal [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) kshody [tol](Popisek f67r2.56, u hvězdy.) cheey [okal](Popisek f67r2.22, popisek; a 6 dalších.)
-f70r2.11: [daiin](Popisek f69r.19, popisek; a 4 dalších.) chotal [qokal](Popisek fRos.157, popisek; a 2 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chotals
-f70r2.12: [qokal](Popisek fRos.157, popisek; a 2 dalších.) shkal [dal](Popisek f69r.19, popisek; a 3 dalších.) shy [qokal](Popisek fRos.157, popisek; a 2 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.)
-f70r2.13: qotal che y key [okechy](Popisek f99v.26, u kusu rostliny.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) cham
-f70r2.14: [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [chcthhy](Popisek f72v3.23, u postavy v zodiaku.) s or [ary](Popisek fRos.73, popisek; a 5 dalších.)
+f70r2.7: [daiin](Label f69r.19, label; and 4 more.) [daiin](Label f69r.19, label; and 4 more.) she tal [qokal](Label fRos.157, label; and 2 more.) cholckhhy dy
+f70r2.8: ytals alal [dalam](Label f67v2.19, in a diagram.) [dal](Label f69r.19, label; and 3 more.) cthol oparam
+f70r2.9: dolshol [shol](Label f89r2.10, at a piece of a plant.) [shol](Label f89r2.10, at a piece of a plant.) shocthhy dalal y
+f70r2.10: shokal [chol](Label f68r2.25, at a star; and 1 more.) kshody [tol](Label f67r2.56, at a star.) cheey [okal](Label f67r2.22, label; and 6 more.)
+f70r2.11: [daiin](Label f69r.19, label; and 4 more.) chotal [qokal](Label fRos.157, label; and 2 more.) [chol](Label f68r2.25, at a star; and 1 more.) chotals
+f70r2.12: [qokal](Label fRos.157, label; and 2 more.) shkal [dal](Label f69r.19, label; and 3 more.) shy [qokal](Label fRos.157, label; and 2 more.) [chdy](Label f69r.14, label; and 2 more.)
+f70r2.13: qotal che y key [okechy](Label f99v.26, at a piece of a plant.) [chdy](Label f69r.14, label; and 2 more.) cham
+f70r2.14: [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [chcthhy](Label f72v3.23, at a figure in the zodiac.) s or [ary](Label fRos.73, label; and 5 more.)

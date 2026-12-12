@@ -1,13 +1,13 @@
-# f50v: herbář, ruka 2, arch G2
+# f50v: herbal, hand 2, sheet G2
 
-f50v.1: tchy do ldar shotchdy qokchdy opchedy qokol shor [ofar](Popisek f67r2.34, popisek.) fardam
-f50v.2: tchodain oeeey [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokaly [chdy](Popisek f69r.14, popisek; a 2 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) keody cheey [okain](Popisek f67r2.28, popisek; a 3 dalších.)
-f50v.3: pochedy qokody checkhy shckhy dalol ykeeey qokedy [okain](Popisek f67r2.28, popisek; a 3 dalších.) [okal](Popisek f67r2.22, popisek; a 6 dalších.)
-f50v.4: [dar](Popisek f67v1.4, popisek; a 4 dalších.) qoain [olaiin](Popisek f72r3.24, u postavy v zodiaku; a 2 dalších.) [ols](Popisek f67r2.2, popisek; a 2 dalších.) aiin o l [okeedy](Popisek f73r.11, u postavy v zodiaku.) [okchdy](Popisek f78r.2, u trubky, kádě nebo vody; a 3 dalších.) [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) chckhey or
+f50v.1: tchy do ldar shotchdy qokchdy opchedy qokol shor [ofar](Label f67r2.34, label.) fardam
+f50v.2: tchodain oeeey [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [shedy](Label f77v.2, at a pipe, a tub or water.) qokaly [chdy](Label f69r.14, label; and 2 more.) [oky](Label f68r3.15, at a star; and 7 more.) keody cheey [okain](Label f67r2.28, label; and 3 more.)
+f50v.3: pochedy qokody checkhy shckhy dalol ykeeey qokedy [okain](Label f67r2.28, label; and 3 more.) [okal](Label f67r2.22, label; and 6 more.)
+f50v.4: [dar](Label f67v1.4, label; and 4 more.) qoain [olaiin](Label f72r3.24, at a figure in the zodiac; and 2 more.) [ols](Label f67r2.2, label; and 2 more.) aiin o l [okeedy](Label f73r.11, at a figure in the zodiac.) [okchdy](Label f78r.2, at a pipe, a tub or water; and 3 more.) [otar](Label f67r2.57, at a star; and 5 more.) chckhey or
 f50v.5: y chy tair chckhy qekaiin qodaiin olcheky chedy chkedy okedyd
-f50v.6: [daiin](Popisek f66r.82, popisek; a 4 dalších.) kedair [okal](Popisek f67r2.22, popisek; a 6 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) qokedy [okar](Popisek f67r2.3, popisek; a 4 dalších.) okchey [okedy](Popisek f72v1.28, u postavy v zodiaku; a 3 dalších.) [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) chkeey
-f50v.7: tedaiin [odaiin](Popisek f68r2.9, u hvězdy.) or [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) ykor [daiin](Popisek f66r.82, popisek; a 4 dalších.) [choky](Popisek f99r.23, u kusu rostliny.) qotchdy kcy dairam
-f50v.8: [ykar](Popisek f67r2.9, popisek.) [okair](Popisek f69r.15, popisek.) [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) qokedy ykchol [kar](Popisek f73r.31, u postavy v zodiaku.) chckhy olkaiin [okain](Popisek f67r2.28, popisek; a 3 dalších.) qod
-f50v.9: ytsheod [ain](Popisek fRos.3, popisek; a 1 dalších.) sheshy echedy kchdy [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.)
-f50v.10: dchedy [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [olchdy](Popisek f80r.2, u postavy.) oloeedy ykeeod ar arood
-f50v.11: lchey [kar](Popisek f73r.31, u postavy v zodiaku.) [ykchy](Popisek f67r2.7, popisek.) kchdy
+f50v.6: [daiin](Label f66r.82, label; and 4 more.) kedair [okal](Label f67r2.22, label; and 6 more.) [chody](Label f89v2.12, at a piece of a plant.) qokedy [okar](Label f67r2.3, label; and 4 more.) okchey [okedy](Label f72v1.28, at a figure in the zodiac; and 3 more.) [otar](Label f67r2.57, at a star; and 5 more.) chkeey
+f50v.7: tedaiin [odaiin](Label f68r2.9, at a star.) or [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) ykor [daiin](Label f66r.82, label; and 4 more.) [choky](Label f99r.23, at a piece of a plant.) qotchdy kcy dairam
+f50v.8: [ykar](Label f67r2.9, label.) [okair](Label f69r.15, label.) [otor](Label f68r1.26, at a star; and 2 more.) qokedy ykchol [kar](Label f73r.31, at a figure in the zodiac.) chckhy olkaiin [okain](Label f67r2.28, label; and 3 more.) qod
+f50v.9: ytsheod [ain](Label fRos.3, label; and 1 more.) sheshy echedy kchdy [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [oky](Label f68r3.15, at a star; and 7 more.)
+f50v.10: dchedy [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [olchdy](Label f80r.2, at a figure.) oloeedy ykeeod ar arood
+f50v.11: lchey [kar](Label f73r.31, at a figure in the zodiac.) [ykchy](Label f67r2.7, label.) kchdy

@@ -1,45 +1,45 @@
-# f80r: lázně, ruka 2, arch M5
+# f80r: baths, hand 2, sheet M5
 
-f80r.11: pdol fshedy octhor [okchdy](Popisek f78r.2, u trubky, kádě nebo vody; a 3 dalších.) qokeedy qopcheol olkoiin y darshey
-f80r.12: dykshy ol otchedy qokain qotain chckhey qokain [okal](Popisek f82r.36, u postavy; a 6 dalších.) qotain [okedy](Popisek f84r.4, u postavy; a 3 dalších.) qo l r
-f80r.13: tchedy qotair cheol [qokal](Popisek f75v.25, u postavy; a 2 dalších.) [qokal](Popisek f75v.25, u postavy; a 2 dalších.) cheety qokaiin qokar qokain chedy qokam
-f80r.14: solkain shl lky chcthy qokain qotchy qotal dy chckhy lchey qotar [otal](Popisek f75v.50, u trubky, kádě nebo vody; a 6 dalších.)
-f80r.15: qokedy qokeedy checkhy olchedy qokain [chey](Popisek f69r.8, popisek.) qokechckhy [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) cheoltain sy
-f80r.16: solchedy qokeedy qokar ol chedy qokain shecthy qokeedy saltar chkain [oty](Popisek f75v.28, u postavy; a 2 dalších.)
-f80r.17: solky sheckhy sheky shkeol qokar sheky chetain ol [olkar](Popisek f72v2.26, u postavy v zodiaku.) [okain](Popisek f77v.1, u trubky, kádě nebo vody; a 3 dalších.) sheky [qokal](Popisek f75v.25, u postavy; a 2 dalších.)
-f80r.18: paiin [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) qokain chety qokeedy qokar shcthy qotol shecthy qokain olkam
-f80r.19: dcheol [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokeel qotaiin chtal schcthy [qokal](Popisek f75v.25, u postavy; a 2 dalších.) chcthy qokain [okain](Popisek f77v.1, u trubky, kádě nebo vody; a 3 dalších.) oloky
-f80r.20: qoteedy keey qokain chckhy qoty dalched [otain](Popisek f81v.28, u trubky, kádě nebo vody; a 1 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokair shey dalom
-f80r.21: [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokey shckhey qotar chckhy [otol](Popisek f77r.5, u trubky, kádě nebo vody; a 4 dalších.) teol [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) qotal oltain chcthy
-f80r.22: qokeedy qol shecthy qokalkeol qoky [qokal](Popisek f75v.25, u postavy; a 2 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) [sal](Popisek f70v1.3, u postavy v zodiaku.) olkain shey qokl
-f80r.23: yshey l shey kaiin lor aiiin shcthy pchey ty ol keedy [tar](Popisek f70v1.2, u postavy v zodiaku.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) lar
-f80r.24: [lol](Popisek f75v.51, u trubky, kádě nebo vody.) [chey](Popisek f69r.8, popisek.) rchy r ol dain [oty](Popisek f75v.28, u postavy; a 2 dalších.) qoty otalor sheckhy olkeey ral chedyor
-f80r.25: [dar](Popisek f78r.44, u trubky, kádě nebo vody; a 4 dalších.) sheal cheeky [okain](Popisek f77v.1, u trubky, kádě nebo vody; a 3 dalších.) sol lshedy dol checthy [orol](Popisek f100r.18, u kusu rostliny.) eeesal olo teol [ory](Popisek f75v.27, u postavy; a 1 dalších.)
-f80r.26: lchol [dar](Popisek f78r.44, u trubky, kádě nebo vody; a 4 dalších.) shecthy [otedy](Popisek f75v.54, u trubky, kádě nebo vody; a 9 dalších.) qol olcheedy opcheeky qotchy qokaiin [otair](Popisek f72r2.14, u postavy v zodiaku; a 1 dalších.) [olky](Popisek f80r.7, u postavy; a 1 dalších.)
-f80r.27: [lol](Popisek f75v.51, u trubky, kádě nebo vody.) [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) olkaiin ol olkain [oraiin](Popisek fRos.91, popisek.) [olor](Popisek f68r1.20, u hvězdy.) checthy [olor](Popisek f68r1.20, u hvězdy.)
-f80r.28: pcheolkal [dal](Popisek f75v.23, u postavy; a 3 dalších.) korchy qotey qoty rchedy [qokal](Popisek f75v.25, u postavy; a 2 dalších.) olkolshedy [chty](Popisek f66r.82, popisek.)
-f80r.29: okchey qoky chedy qokain [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qol [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) [qokal](Popisek f75v.25, u postavy; a 2 dalších.) [dar](Popisek f78r.44, u trubky, kádě nebo vody; a 4 dalších.) [ary](Popisek f67v1.3, popisek; a 5 dalších.)
-f80r.30: [dshedy](Popisek f84r.12, u postavy.) [qokal](Popisek f75v.25, u postavy; a 2 dalších.) chcthy qokain [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) [okaiin](Popisek f83v.35, u trubky, kádě nebo vody; a 4 dalších.) shey dainol
-f80r.31: [qokal](Popisek f75v.25, u postavy; a 2 dalších.) checthy sol [chey](Popisek f69r.8, popisek.) okalol [okaly](Popisek f80r.3, u postavy; a 4 dalších.) qokeedy [oly](Popisek f69r.16, popisek.)
-f80r.32: solchey qoky r cheykain sheckhy qokain [okain](Popisek f77v.1, u trubky, kádě nebo vody; a 3 dalších.) ol
-f80r.33: solchey qokeey lkar [otal](Popisek f75v.50, u trubky, kádě nebo vody; a 6 dalších.) olkeey [okain](Popisek f77v.1, u trubky, kádě nebo vody; a 3 dalších.) shecthy ol
+f80r.11: pdol fshedy octhor [okchdy](Label f78r.2, at a pipe, a tub or water; and 3 more.) qokeedy qopcheol olkoiin y darshey
+f80r.12: dykshy ol otchedy qokain qotain chckhey qokain [okal](Label f82r.36, at a figure; and 6 more.) qotain [okedy](Label f84r.4, at a figure; and 3 more.) qo l r
+f80r.13: tchedy qotair cheol [qokal](Label f75v.25, at a figure; and 2 more.) [qokal](Label f75v.25, at a figure; and 2 more.) cheety qokaiin qokar qokain chedy qokam
+f80r.14: solkain shl lky chcthy qokain qotchy qotal dy chckhy lchey qotar [otal](Label f75v.50, at a pipe, a tub or water; and 6 more.)
+f80r.15: qokedy qokeedy checkhy olchedy qokain [chey](Label f69r.8, label.) qokechckhy [otar](Label f67r2.57, at a star; and 5 more.) cheoltain sy
+f80r.16: solchedy qokeedy qokar ol chedy qokain shecthy qokeedy saltar chkain [oty](Label f75v.28, at a figure; and 2 more.)
+f80r.17: solky sheckhy sheky shkeol qokar sheky chetain ol [olkar](Label f72v2.26, at a figure in the zodiac.) [okain](Label f77v.1, at a pipe, a tub or water; and 3 more.) sheky [qokal](Label f75v.25, at a figure; and 2 more.)
+f80r.18: paiin [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) qokain chety qokeedy qokar shcthy qotol shecthy qokain olkam
+f80r.19: dcheol [shedy](Label f77v.2, at a pipe, a tub or water.) qokeel qotaiin chtal schcthy [qokal](Label f75v.25, at a figure; and 2 more.) chcthy qokain [okain](Label f77v.1, at a pipe, a tub or water; and 3 more.) oloky
+f80r.20: qoteedy keey qokain chckhy qoty dalched [otain](Label f81v.28, at a pipe, a tub or water; and 1 more.) [shedy](Label f77v.2, at a pipe, a tub or water.) qokair shey dalom
+f80r.21: [shedy](Label f77v.2, at a pipe, a tub or water.) qokey shckhey qotar chckhy [otol](Label f77r.5, at a pipe, a tub or water; and 4 more.) teol [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) qotal oltain chcthy
+f80r.22: qokeedy qol shecthy qokalkeol qoky [qokal](Label f75v.25, at a figure; and 2 more.) [shedy](Label f77v.2, at a pipe, a tub or water.) [sal](Label f70v1.3, at a figure in the zodiac.) olkain shey qokl
+f80r.23: yshey l shey kaiin lor aiiin shcthy pchey ty ol keedy [tar](Label f70v1.2, at a figure in the zodiac.) [oky](Label f68r3.15, at a star; and 7 more.) lar
+f80r.24: [lol](Label f75v.51, at a pipe, a tub or water.) [chey](Label f69r.8, label.) rchy r ol dain [oty](Label f75v.28, at a figure; and 2 more.) qoty otalor sheckhy olkeey ral chedyor
+f80r.25: [dar](Label f78r.44, at a pipe, a tub or water; and 4 more.) sheal cheeky [okain](Label f77v.1, at a pipe, a tub or water; and 3 more.) sol lshedy dol checthy [orol](Label f100r.18, at a piece of a plant.) eeesal olo teol [ory](Label f75v.27, at a figure; and 1 more.)
+f80r.26: lchol [dar](Label f78r.44, at a pipe, a tub or water; and 4 more.) shecthy [otedy](Label f75v.54, at a pipe, a tub or water; and 9 more.) qol olcheedy opcheeky qotchy qokaiin [otair](Label f72r2.14, at a figure in the zodiac; and 1 more.) [olky](Label f80r.7, at a figure; and 1 more.)
+f80r.27: [lol](Label f75v.51, at a pipe, a tub or water.) [shar](Label f71v.16, at a figure in the zodiac; and 1 more.) [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) olkaiin ol olkain [oraiin](Label fRos.91, label.) [olor](Label f68r1.20, at a star.) checthy [olor](Label f68r1.20, at a star.)
+f80r.28: pcheolkal [dal](Label f75v.23, at a figure; and 3 more.) korchy qotey qoty rchedy [qokal](Label f75v.25, at a figure; and 2 more.) olkolshedy [chty](Label f66r.82, label.)
+f80r.29: okchey qoky chedy qokain [shedy](Label f77v.2, at a pipe, a tub or water.) qol [sheey](Label f68r2.29, at a star; and 1 more.) [qokal](Label f75v.25, at a figure; and 2 more.) [dar](Label f78r.44, at a pipe, a tub or water; and 4 more.) [ary](Label f67v1.3, label; and 5 more.)
+f80r.30: [dshedy](Label f84r.12, at a figure.) [qokal](Label f75v.25, at a figure; and 2 more.) chcthy qokain [shedy](Label f77v.2, at a pipe, a tub or water.) [okaiin](Label f83v.35, at a pipe, a tub or water; and 4 more.) shey dainol
+f80r.31: [qokal](Label f75v.25, at a figure; and 2 more.) checthy sol [chey](Label f69r.8, label.) okalol [okaly](Label f80r.3, at a figure; and 4 more.) qokeedy [oly](Label f69r.16, label.)
+f80r.32: solchey qoky r cheykain sheckhy qokain [okain](Label f77v.1, at a pipe, a tub or water; and 3 more.) ol
+f80r.33: solchey qokeey lkar [otal](Label f75v.50, at a pipe, a tub or water; and 6 more.) olkeey [okain](Label f77v.1, at a pipe, a tub or water; and 3 more.) shecthy ol
 f80r.34: rcheky shepchedy qokar ol qockhey olchey qokedy koroiin y
-f80r.35: olkeey l [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) qokeey [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qol [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokain shey qoty qokain qokady
-f80r.36: qokeey rchey tain [oteey](Popisek f75v.55, u trubky, kádě nebo vody; a 3 dalších.) qokain shekaiin sheckhy qolshey qokain ol lom
-f80r.37: sol olkeeey [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [orchey](Popisek f72v3.3, u postavy v zodiaku.) qokeey ltalor [olor](Popisek f68r1.20, u hvězdy.) qokaiin ol shey qotor alom
-f80r.38: sor [olky](Popisek f80r.7, u postavy; a 1 dalších.) qoty ty tor sheyky t [otol](Popisek f77r.5, u trubky, kádě nebo vody; a 4 dalších.) opchedy qokain sheky qokain ol
-f80r.39: qokeedy qokail [oteey](Popisek f75v.55, u trubky, kádě nebo vody; a 3 dalších.) [otain](Popisek f81v.28, u trubky, kádě nebo vody; a 1 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) ykeey rar alshees
-f80r.40: torolshsdy [opchey](Popisek f70v1.3, u postavy v zodiaku.) shepchy qotain shcthy qokedy [daly](Popisek fRos.37, popisek.)
-f80r.41: tolkain [otal](Popisek f75v.50, u trubky, kádě nebo vody; a 6 dalších.) chedy qokar ol [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) checkhy or [oly](Popisek f69r.16, popisek.)
+f80r.35: olkeey l [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) qokeey [shedy](Label f77v.2, at a pipe, a tub or water.) qol [shedy](Label f77v.2, at a pipe, a tub or water.) qokain shey qoty qokain qokady
+f80r.36: qokeey rchey tain [oteey](Label f75v.55, at a pipe, a tub or water; and 3 more.) qokain shekaiin sheckhy qolshey qokain ol lom
+f80r.37: sol olkeeey [otar](Label f67r2.57, at a star; and 5 more.) [orchey](Label f72v3.3, at a figure in the zodiac.) qokeey ltalor [olor](Label f68r1.20, at a star.) qokaiin ol shey qotor alom
+f80r.38: sor [olky](Label f80r.7, at a figure; and 1 more.) qoty ty tor sheyky t [otol](Label f77r.5, at a pipe, a tub or water; and 4 more.) opchedy qokain sheky qokain ol
+f80r.39: qokeedy qokail [oteey](Label f75v.55, at a pipe, a tub or water; and 3 more.) [otain](Label f81v.28, at a pipe, a tub or water; and 1 more.) [shedy](Label f77v.2, at a pipe, a tub or water.) ykeey rar alshees
+f80r.40: torolshsdy [opchey](Label f70v1.3, at a figure in the zodiac.) shepchy qotain shcthy qokedy [daly](Label fRos.37, label.)
+f80r.41: tolkain [otal](Label f75v.50, at a pipe, a tub or water; and 6 more.) chedy qokar ol [shedy](Label f77v.2, at a pipe, a tub or water.) checkhy or [oly](Label f69r.16, label.)
 f80r.42: y cheeytal checthy qokain qokain checthy qokain ol
-f80r.43: sor sheckhy qokar checkhy [okain](Popisek f77v.1, u trubky, kádě nebo vody; a 3 dalších.) sheckhy qokeey ly
+f80r.43: sor sheckhy qokar checkhy [okain](Label f77v.1, at a pipe, a tub or water; and 3 more.) sheckhy qokeey ly
 f80r.44: qokain shckhy qokolkain chedy qokain checthy lor
-f80r.45: [okain](Popisek f77v.1, u trubky, kádě nebo vody; a 3 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokan chedy qotain cheky lteey lolom
-f80r.46: qokain cheey olkain [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokain [orol](Popisek f100r.18, u kusu rostliny.) s
-f80r.47: polchy efaloir [okain](Popisek f77v.1, u trubky, kádě nebo vody; a 3 dalších.) [okaiin](Popisek f83v.35, u trubky, kádě nebo vody; a 4 dalších.) cheey kaiin ylor olkeey [qokal](Popisek f75v.25, u postavy; a 2 dalších.)
-f80r.48: [sal](Popisek f70v1.3, u postavy v zodiaku.) shy loiin cheey qotl shety sheoky qokaiin cheey ram
-f80r.49: tiiin [chey](Popisek f69r.8, popisek.) ral [kar](Popisek f73r.31, u postavy v zodiaku.) [chey](Popisek f69r.8, popisek.) lkl ol shees [okaiin](Popisek f83v.35, u trubky, kádě nebo vody; a 4 dalších.) [olky](Popisek f80r.7, u postavy; a 1 dalších.) oklor
-f80r.50: [lol](Popisek f75v.51, u trubky, kádě nebo vody.) [chey](Popisek f69r.8, popisek.) [saiin](Popisek f66r.12, popisek.) shety okaiiin sheor tchey lkaiin okainy
-f80r.51: talkl ol s al cheoly [daiin](Popisek f66r.82, popisek; a 4 dalších.) [otaly](Popisek f84r.47, u trubky, kádě nebo vody; a 8 dalších.) [otain](Popisek f81v.28, u trubky, kádě nebo vody; a 1 dalších.) [chey](Popisek f69r.8, popisek.) lkain olom
-f80r.52: sol tl shey qoklcheey lkaiin ol [olor](Popisek f68r1.20, u hvězdy.) aiin y [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheol kain
-f80r.53: [lol](Popisek f75v.51, u trubky, kádě nebo vody.) [eey](Popisek fRos.91, popisek.) lchey [qokal](Popisek f75v.25, u postavy; a 2 dalších.) cheol lchor otlol
+f80r.45: [okain](Label f77v.1, at a pipe, a tub or water; and 3 more.) [shedy](Label f77v.2, at a pipe, a tub or water.) qokan chedy qotain cheky lteey lolom
+f80r.46: qokain cheey olkain [shedy](Label f77v.2, at a pipe, a tub or water.) qokain [orol](Label f100r.18, at a piece of a plant.) s
+f80r.47: polchy efaloir [okain](Label f77v.1, at a pipe, a tub or water; and 3 more.) [okaiin](Label f83v.35, at a pipe, a tub or water; and 4 more.) cheey kaiin ylor olkeey [qokal](Label f75v.25, at a figure; and 2 more.)
+f80r.48: [sal](Label f70v1.3, at a figure in the zodiac.) shy loiin cheey qotl shety sheoky qokaiin cheey ram
+f80r.49: tiiin [chey](Label f69r.8, label.) ral [kar](Label f73r.31, at a figure in the zodiac.) [chey](Label f69r.8, label.) lkl ol shees [okaiin](Label f83v.35, at a pipe, a tub or water; and 4 more.) [olky](Label f80r.7, at a figure; and 1 more.) oklor
+f80r.50: [lol](Label f75v.51, at a pipe, a tub or water.) [chey](Label f69r.8, label.) [saiin](Label f66r.12, label.) shety okaiiin sheor tchey lkaiin okainy
+f80r.51: talkl ol s al cheoly [daiin](Label f66r.82, label; and 4 more.) [otaly](Label f84r.47, at a pipe, a tub or water; and 8 more.) [otain](Label f81v.28, at a pipe, a tub or water; and 1 more.) [chey](Label f69r.8, label.) lkain olom
+f80r.52: sol tl shey qoklcheey lkaiin ol [olor](Label f68r1.20, at a star.) aiin y [daiin](Label f66r.82, label; and 4 more.) cheol kain
+f80r.53: [lol](Label f75v.51, at a pipe, a tub or water.) [eey](Label fRos.91, label.) lchey [qokal](Label f75v.25, at a figure; and 2 more.) cheol lchor otlol

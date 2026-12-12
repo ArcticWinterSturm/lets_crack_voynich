@@ -1,12 +1,12 @@
-# f13r: herbář, ruka 1, arch B4
+# f13r: herbal, hand 1, sheet B4
 
-f13r.1: torshor [opchy](Popisek f102v2.13, u kusu rostliny.) [shol](Popisek f89r2.10, u kusu rostliny.) dy qopchy [shol](Popisek f89r2.10, u kusu rostliny.) [opchor](Popisek f100v.3, u kusu rostliny.) dypchy dchg
-f13r.2: [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dol shkchy ydal shy [ykchy](Popisek f67r2.7, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) s y
-f13r.3: s y [dchor](Popisek fRos.9, popisek.) shaiin [oeees](Popisek f72v1.6, u postavy v zodiaku.) ykor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ytshy [ykchy](Popisek f67r2.7, popisek.) [kchy](Popisek f67r2.10, popisek.) [dar](Popisek f67v1.4, popisek; a 4 dalších.)
+f13r.1: torshor [opchy](Label f102v2.13, at a piece of a plant.) [shol](Label f89r2.10, at a piece of a plant.) dy qopchy [shol](Label f89r2.10, at a piece of a plant.) [opchor](Label f100v.3, at a piece of a plant.) dypchy dchg
+f13r.2: [dchol](Label f68r2.12, at a star; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) dol shkchy ydal shy [ykchy](Label f67r2.7, label.) [daiin](Label f66r.82, label; and 4 more.) s y
+f13r.3: s y [dchor](Label fRos.9, label.) shaiin [oeees](Label f72v1.6, at a figure in the zodiac.) ykor [chor](Label f99v.28, at a piece of a plant; and 1 more.) ytshy [ykchy](Label f67r2.7, label.) [kchy](Label f67r2.10, label.) [dar](Label f67v1.4, label; and 4 more.)
 f13r.4: qodchy ytchy otchor
 f13r.5: shorodo shy tshy kchol dpchy qopchy otchol cfholdy
-f13r.6: tchor [dor](Popisek fRos.146, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) qotchol [okchy](Popisek f67r2.5, popisek; a 1 dalších.) [okchor](Popisek f68r2.15, u hvězdy.) oiin chckhy d
-f13r.7: dchy qoky [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dy qokhy d [oldy](Popisek f99v.4, u kusu rostliny.) [okchor](Popisek f68r2.15, u hvězdy.) doaiin
-f13r.8: shochy qokchy torchy kchky s okchey [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f13r.9: [oldy](Popisek f99v.4, u kusu rostliny.) shey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) doiin ykoly okchal [daldy](Popisek f75v.22, u postavy; a 1 dalších.)
-f13r.10: sotchy [kchy](Popisek f67r2.10, popisek.) okorory
+f13r.6: tchor [dor](Label fRos.146, label.) [daiin](Label f66r.82, label; and 4 more.) qotchol [okchy](Label f67r2.5, label; and 1 more.) [okchor](Label f68r2.15, at a star.) oiin chckhy d
+f13r.7: dchy qoky [chol](Label f68r2.25, at a star; and 1 more.) dy qokhy d [oldy](Label f99v.4, at a piece of a plant.) [okchor](Label f68r2.15, at a star.) doaiin
+f13r.8: shochy qokchy torchy kchky s okchey [daiin](Label f66r.82, label; and 4 more.)
+f13r.9: [oldy](Label f99v.4, at a piece of a plant.) shey [chol](Label f68r2.25, at a star; and 1 more.) doiin ykoly okchal [daldy](Label f75v.22, at a figure; and 1 more.)
+f13r.10: sotchy [kchy](Label f67r2.10, label.) okorory

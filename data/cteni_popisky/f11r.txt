@@ -1,9 +1,9 @@
-# f11r: herbář, ruka 1, arch B3
+# f11r: herbal, hand 1, sheet B3
 
 f11r.1: tshol schoal cfhy shfydaiin cphy shey tchody shoyty
-f11r.2: socthody qodor y kshy [daiin](Popisek f66r.82, popisek; a 4 dalších.) ytchy ytchoky kchol [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f11r.3: qoty [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthy [dor](Popisek fRos.146, popisek.) ykychy choty dain chaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) dod
-f11r.4: [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) chy [kchy](Popisek f67r2.10, popisek.) dy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f11r.5: tchol shor shor dky [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthy d y chodl [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f11r.6: [odl](Popisek fRos.59, popisek.) d s y [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) chaiin ykchor [dair](Popisek f69r.14, popisek; a 1 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) cthy s [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f11r.2: socthody qodor y kshy [daiin](Label f66r.82, label; and 4 more.) ytchy ytchoky kchol [daiin](Label f66r.82, label; and 4 more.)
+f11r.3: qoty [chol](Label f68r2.25, at a star; and 1 more.) cthy [dor](Label fRos.146, label.) ykychy choty dain chaiin [daiin](Label f66r.82, label; and 4 more.) dod
+f11r.4: [dchol](Label f68r2.12, at a star; and 1 more.) chy [kchy](Label f67r2.10, label.) dy [daiin](Label f66r.82, label; and 4 more.)
+f11r.5: tchol shor shor dky [daiin](Label f66r.82, label; and 4 more.) cthy d y chodl [daiin](Label f66r.82, label; and 4 more.)
+f11r.6: [odl](Label fRos.59, label.) d s y [otol](Label f68r1.25, at a star; and 4 more.) chaiin ykchor [dair](Label f69r.14, label; and 1 more.) [chody](Label f89v2.12, at a piece of a plant.) cthy s [daiin](Label f66r.82, label; and 4 more.)
 f11r.7: qotchy okchol cthy dy
