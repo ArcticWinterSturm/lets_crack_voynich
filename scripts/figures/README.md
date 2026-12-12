@@ -1,62 +1,62 @@
-# Obrázky: `figures`
+# Figures: `figures`
 
-Balík obrázků projektu. Ve fázi 1b refaktoringu (30. 10. 2026) v něm jsou jen pomocníci, které obrázky na toplevelu `scripts/` braly z archivovaných modulů (těla doslova); obrázky samotné se sem přestěhovaly ve fázi 3 (30. 10.).
+The package of figures of the project. In phase 1b of the refactoring (30 Oct 2026) it held only the helpers that the figures at the top level of `scripts/` took from archived modules (bodies verbatim); the figures themselves moved here in phase 3 (30 Oct).
 
-| modul | co | odkud |
+| module | what | from |
 |---|---|---|
-| `f66r_signs` | znaky f66r, jak je obrázky kreslí: `tokens`, `Token`, `groups_of_signs`, `shown`, `glyphs` | `f66r_wheel_match.py` (archiv) |
-| `ring_words` | `is_word`: položka prstence f57v se čte jako slovo | `f57v_ring_order.py` (archiv) |
-| `device_tables` | tabulky zařízení s krokem 2: `start_table`, `rest_of` | `wheel_device_step2.py` (archiv) |
-| `device_text` | krátký text, na kterém se zařízení zkoušelo: `PLAIN`, `MADE_UP`, `LINE`, `ROW`, `units_of` | `wheel_device_trial.py` (archiv) |
+| `f66r_signs` | signs of f66r as the figures draw them: `tokens`, `Token`, `groups_of_signs`, `shown`, `glyphs` | `f66r_wheel_match.py` (archive) |
+| `ring_words` | `is_word`: an item of a ring of f57v is read as a word | `f57v_ring_order.py` (archive) |
+| `device_tables` | tables of the device with step 2: `start_table`, `rest_of` | `wheel_device_step2.py` (archive) |
+| `device_text` | the short text on which the device was tried: `PLAIN`, `MADE_UP`, `LINE`, `ROW`, `units_of` | `wheel_device_trial.py` (archive) |
 
-Příklad: `from figures.f66r_signs import groups_of_signs`.
+Example: `from figures.f66r_signs import groups_of_signs`.
 
-## Obrázky
+## Figures
 
-Spouští se z `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/figures/<skript>.py`; co z nich staví web a kam, říká `scripts/tools/site/config.py`.
+Run from `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/figures/<script>.py`; what the web builds from them and where is told by `scripts/tools/site/config.py`.
 
-| skript | co dělá |
+| script | what it does |
 |---|---|
-| `abeceda_table.py` | Vyrábí tabulku znaků EVA abecedy: četnost znaku v knize, jeho místo na kole f57v, výskyt ve sloupci znaků f66r a vzorky znaku vystřižené ze skenů (pro stránku remotefox_abeceda.md). |
-| `alberti_formula_figure.py` | Kreslí Albertiho šifrovací kotouč podle De componendis cifris v jednom nastavení, s vytištěnými abecedami a zašifrovaným příkladem (do kapitoly o kole jako šifrovací pomůcce). |
-| `alphabet_figure.py` | Skládá obrázek všech znaků přepisu vystřižených ze skenů, včetně vzácných písmen, běhů čárek a číslovaných znaků kola, a tiskne tabulku četností pro RUKOPIS.md. |
-| `alphabet_sheet.py` | Vyrábí abecedu rukopisu k tisku na jedno A4: ke každému znaku písmeno, černou kresbu a vzorky vystřižené ze skenů podle rámečků řádků. |
-| `bare_c_figure.py` | Vystřihuje ze skenů deset náhodných výskytů holého `c` v odstavcovém textu i se sousedními slovy a skládá je do jednoho obrázku pro oko. |
-| `f49v_figure.py` | Kreslí sken listu f49v s přepisem sloupce značek před řádky (červeně) a slovy řádků (modře) pro stránku analýzy kola. |
-| `f57v_beaks_figure.py` | Vyřezává z skenu každé v kola f57v (prstence 1 až 4) rozbalené a zvětšené, aby šlo posoudit, kam ukazuje zobáček; nic se neměří. |
-| `f57v_contained_words.py` | Kreslí na sken kola s přepisem místa, kde slovo stojící samostatně leží uvnitř delšího slova kola; slovo ar má vlastní obrázek (dar do 2. 11. 2026, kdy se čte d as). |
-| `f57v_frames_figure.py` | Kreslí dva obrázky k hypotéze, že prstence 1 a 3 ukazují rámce kolem jednoho jádra: úsek prstence 3 rozbalený z skenu s lavicí psanou jako e a závorky nad symetrickými slovy prstence 1. |
-| `f57v_odd_signs_figure.py` | Vyřezává ze skenů znaky kola f57v, které přepis čte r, s nebo a a RemoteFox ne: úsek 4. prstence rozbalený a zvětšený a znaky druhého sloupce f66r čtené s, r nebo sh. |
-| `f57v_quarters.py` | Kreslí čtvrtiny kola f57v: sken s hranicemi čtvrtin, začátek prstenců s čarami písaře, každou čtvrtinu narovnanou do řádků, paprsky přes řadu sedmnácti a čáry ze středových nápisů ven k okraji, s tabulkami, co protínají. |
-| `f57v_readings_figure.py` | Vyřezává ze skenu každé místo, kde projekt čte kolo jinak než přepis (blok na řádek tabulky: pás prstence kolem položky se čtením pod ním), včetně e proti c. |
-| `f57v_row_two_r_figure.py` | Čtvrté a dvanácté místo řady, které přepis čte oboje `r`, vyříznuté ze skenu vedle sebe, s osamělými znaky `s` a `r` prstenců 3 a 4 na srovnání. |
-| `f57v_sign_192_figure.py` | Znak dvanáctého místa řady vedle míst, kde přepis píše znak 192: začátky řádků f49v, řádek 19 f1r a jeho páté slovo, vyříznuté ze skenů. |
-| `f57v_strips.py` | Kolo f57v jako pásy pro agenty: sken rozvinutý po úhlu, pět pásů nad sebou (`dairal`, prstence 1 až 4), co stojí na jednom paprsku, stojí v jednom sloupci; dílky na naměřených začátcích položek řady číslované 1 až 17 ve čtvrtině, červeně začátky čtvrtin (nula 308,55° je čára začátku disků na pergamenu, ne zobáček; podle RemoteFoxe nejspíš pozdější, zobáčky jsou holá `v` vedle ní: r1 309,2°, r4 307,1°, r3 294,0°), pod každým pásem čtení položek z `box.sources.wheel`; šedé, po čtvrtinách ~120 kB. Výstupy `images/teorie/f57v_strips_q1.jpg` až `q4.jpg`, `f57v_strips_all.jpg` |
-| `f57v_turntable.py` | Kolo f57v rozřezané na střed a čtyři prstence k ručnímu otáčení v prohlížeči; zapisuje stránku, SVG vrstvy a obrázky prstenců, nabízí `ring_items()` ostatním scriptům. |
-| `f57v_v_arrows_figure.py` | Znak `v` kola čtený jako šipka ven z kola a jako proměnná: obrázky osamělých `v`, párů s jiným znakem, vsuvky `dairal` a čtvrtého prstence se seznamem toho, co čára od středu protíná. |
-| `f57v_virtual_wheel.py` | Virtuální kolo f57v k ručnímu otáčení v kódu: čtyři prstence a nápisy středu, kroky `show`, `find`, `ray`, `turn`, `step`, `align`, `same`, `word`, `clicks`, `settings` z příkazové řádky. |
-| `f66r_blocks_figure.py` | Které znaky druhého sloupce f66r patří ke kterému slovu prvního: čtení projektu a čtení RemoteFoxe nakreslené vedle skenu, s vyznačením slov, kde se pravidlo projektu a poloha rozcházejí. |
-| `f66r_column_words_turned_figure.py` | Patnáct slov levého sloupce f66r vyříznutých ze skenu, každé čtyřikrát: jak stojí, zrcadlově, převrácené a otočené o půl otáčky. |
-| `f66r_compound_signs_figure.py` | Dva obrázky k hypotézám o složených znacích: hrazda v lavici (`cth`, `ckh`) jako složenina a `ain`, `air`, `aiin` jako jeden znak, vyříznuté ze skenu spolu s odpovídajícími místy kola. |
-| `f66r_corner_drawing_figure.py` | Kresba v levém dolním rohu f66r (ležící postava, dva kruhy, válec) zvětšená s popisky a rozměry inkoustu každé z tří věcí na skenu. |
-| `f66r_corner_words_figure.py` | Slova latinkou u kresby v levém dolním rohu f66r vyříznutá ze skenu: roh listu a pod ním tři slova zvětšená se zvýšeným kontrastem. |
-| `f66r_figure.py` | List f66r s přepisem napsaným přes sken: čtení slov, sloupce slov a znaků; poskytuje `read_rows()`, `paired_off` a polohy slov podél řádků pro scripty o f66r. |
-| `f66r_paper_diff_figure.py` | Místa f66r, kde se papírový přepis RemoteFoxe liší od přepisu ZL, vyříznutá ze skenu a zvětšená, s oběma čteními pod každým výřezem. |
-| `f66r_wheel_lines.py` | Kreslí kolo f57v s čtením vlevo a list f66r vpravo a spojuje čárami slova sloupce f66r s nejbližšími místy kola podle ručně vedené tabulky LINKS. |
-| `f66r_wheel_parts.py` | Řeže slova sloupce f66r na části pravidly projektu a kreslí čárami, kde na kole f57v každá část stojí; nic se nevolí ručně. |
-| `f76r_figure.py` | List f76r s přepisem napsaným přes sken: nad každým slovem čtení v notaci RemoteFox (normalizovaný přepis), vlevo červeně devět znaků okraje; obrázek pro stránku o kole. |
-| `grammar_tables.py` | Vypisuje textem tabulky gramatiky slov dvou písařů (začátky, jádra, koncovky a co smí následovat přes šev); pro ruce 1 a 5, tedy kolo f57v a list f66r. |
-| `label_crops.py` | Skládá pro každé slovo popisku použité aspoň MINIMUM_USES krát obrázek s dlaždicí na každé použití (popisek v červeném rámečku, kresba, miniatura skenu) k posouzení okem. |
-| `label_images.py` | Kreslí pro stránky s popisky mapu stránky s očíslovanými popisky v kroužcích a detail každého popisku podle data/labels/<stránka>.json. |
-| `label_pages.py` | Vyrábí stránku pro každý list s popisky: sken s očíslovanými popisky, u každého slova řádky textu se stejným slovem, přehled a slovník popisků, čtení po stránkách s vyznačenými popisky. Funkce `read` čtou i jiné scripty. |
-| `lamac_design_figures.py` | Schémata pro `docs/distributed/system.md`: tok od textu přes jednotky, stav každé jednotky a klíč stavu k písmenům a skóre, a dvě místa, kde se klíč porovnává (náhodné stavy, kontrola). |
-| `lamac_system_figures.py` | Kreslí obrázky pro stránky o lamači: architekturu lamače a život jedné úlohy, tři rodiny lamače, síto (měr z 36 proti nule), kontrolu lamače kola před opravou a po ní a jeden běh teorie po kusech s verdiktem. |
-| `ring_strips.py` | Rozbalí čtyři prstence kola f57v do rovných pásů se společnou osou úhlu a podepíše je slovy z f57v_prstence.tsv v jejich úhlech. |
-| `scribe_transitions.py` | Kreslí tabulky a obrázky přechodů mezi slovy pro ruce 1, 2, 3 a 5 a stejné tabulky s osami v pořadí prstenců kola f57v; list k prohlížení, ne test. |
-| `seam_table_figure.py` | Kreslí šev jako tabulku: co poslední znak slova říká o začátku, prvním znaku a konci dalšího slova (sousední slova v řádku, obě delší než jeden znak). |
-| `state_tagged_words_figure.py` | Kreslí k state_tagged_words.py dva pásy bodů v bitech na slovo: co říká sousední slovo tak, jak je napsáno, a po označení stavem. |
-| `system_diagram.py` | Kreslí SVG schéma měřicího systému: zdroje textu, podoby korpusu, sada měr a porovnání dvou zdrojů; každé políčko odkazuje na svou stránku. |
-| `theory_page_figures.py` | Kreslí obrázky a tabulky kola f57v pro stránky teorie a analýzy kola: kolo na skenu, přepis na bílé, přepis přes sken, pásy prstenců, stejná slova v prstencích, sken f66r. |
-| `wheel_as_manual_figures.py` | Osm obrázků ke zkoušce 27: co z sedmi změřených pravidel textu stojí na kole (slova bez značky, řada sedmnácti, hranice kopií řady, o l d r, počty e, vysoké znaky). |
+| `abeceda_table.py` | Makes a table of the signs of the EVA alphabet: frequency of the sign in the book, its place on the f57v wheel, occurrence in the column of signs of f66r and samples of the sign cut from the scans (for the page remotefox_abeceda.md). |
+| `alberti_formula_figure.py` | Draws Alberti's cipher disc after De componendis cifris in one setting, with the printed alphabets and an enciphered example (into the chapter on the wheel as a cipher aid). |
+| `alphabet_figure.py` | Composes a picture of all signs of the transcription cut from the scans, including rare letters, runs of commas and numbered signs of the wheel, and prints a table of frequencies for RUKOPIS.md. |
+| `alphabet_sheet.py` | Makes the alphabet of the manuscript for printing on one A4: for each sign a letter, a black drawing and samples cut from the scans by the boxes of lines. |
+| `bare_c_figure.py` | Cuts from the scans ten random occurrences of a bare `c` in paragraph text with the neighbouring words and composes them into one picture for the eye. |
+| `f49v_figure.py` | Draws the scan of folio f49v with the transcription of the column of marks before the lines (in red) and the words of the lines (in blue) for the page of the analysis of the wheel. |
+| `f57v_beaks_figure.py` | Cuts from the scan every `v` of the f57v wheel (rings 1 to 4) unrolled and enlarged, so that one can judge where the beak points; nothing is measured. |
+| `f57v_contained_words.py` | Draws on the scan of the wheel with the transcription the places where a word standing by itself lies inside a longer word of the wheel; the word ar has its own picture (dar until 2 Nov 2026, when it is read d as). |
+| `f57v_frames_figure.py` | Draws two pictures for the hypothesis that rings 1 and 3 show frames around one core: a section of ring 3 unrolled from the scan with the bench written as e and brackets above the symmetric words of ring 1. |
+| `f57v_odd_signs_figure.py` | Cuts from the scans the signs of the f57v wheel that the transcription reads r, s or a and RemoteFox does not: a section of ring 4 unrolled and enlarged and the signs of the second column of f66r read s, r or sh. |
+| `f57v_quarters.py` | Draws the quadrants of the f57v wheel: the scan with the boundaries of quadrants, the start of the rings with the scribe's lines, every quadrant straightened into lines, rays across the row of seventeen and lines from the inscriptions of the centre outward to the edge, with tables of what they cross. |
+| `f57v_readings_figure.py` | Cuts from the scan every place where the project reads the wheel differently from the transcription (a block per table row: the band of the ring around the item with the reading under it), including e against c. |
+| `f57v_row_two_r_figure.py` | The fourth and the twelfth place of the row, which the transcription reads both as `r`, cut from the scan side by side, with the lone signs `s` and `r` of rings 3 and 4 for comparison. |
+| `f57v_sign_192_figure.py` | The sign of the twelfth place of the row next to the places where the transcription writes sign 192: the starts of lines of f49v, line 19 of f1r and its fifth word, cut from the scans. |
+| `f57v_strips.py` | The f57v wheel as strips for agents: the scan unrolled by angle, five strips one above another (`dairal`, rings 1 to 4), what stands on one ray stands in one column; ticks at the measured starts of the items of the row numbered 1 to 17 in a quadrant, quadrant starts in red (the null 308.55° is the line of the start of the discs on the parchment, not the beak; according to RemoteFox probably later, the beaks are the bare `v` next to it: r1 309.2°, r4 307.1°, r3 294.0°), under each strip the reading of the items from `box.sources.wheel`; grey, ~120 kB per quadrant. Outputs `images/teorie/f57v_strips_q1.jpg` to `q4.jpg`, `f57v_strips_all.jpg` |
+| `f57v_turntable.py` | The f57v wheel cut into the centre and four rings for manual turning in a browser; writes the page, the SVG layers and the images of the rings, offers `ring_items()` to other scripts. |
+| `f57v_v_arrows_figure.py` | The sign `v` of the wheel read as an arrow out of the wheel and as a variable: pictures of lone `v`, of pairs with another sign, of the `dairal` insertion and of the fourth ring with a list of what the line from the centre crosses. |
+| `f57v_virtual_wheel.py` | A virtual f57v wheel for manual turning in code: four rings and the inscriptions of the centre, steps `show`, `find`, `ray`, `turn`, `step`, `align`, `same`, `word`, `clicks`, `settings` from the command line. |
+| `f66r_blocks_figure.py` | Which signs of the second column of f66r belong to which word of the first: the reading of the project and the reading of RemoteFox drawn next to the scan, with the words marked where the rule of the project and the position diverge. |
+| `f66r_column_words_turned_figure.py` | Fifteen words of the left column of f66r cut from the scan, each four times: as it stands, mirrored, flipped and turned by half a turn. |
+| `f66r_compound_signs_figure.py` | Two pictures for hypotheses about compound signs: the crossbar in the bench (`cth`, `ckh`) as a compound and `ain`, `air`, `aiin` as one sign, cut from the scan together with the corresponding places of the wheel. |
+| `f66r_corner_drawing_figure.py` | The drawing in the lower left corner of f66r (a lying figure, two circles, a cylinder) enlarged with labels and the ink dimensions of each of the three things on the scan. |
+| `f66r_corner_words_figure.py` | The words in Latin script by the drawing in the lower left corner of f66r cut from the scan: the corner of the folio and under it three words enlarged with raised contrast. |
+| `f66r_figure.py` | Folio f66r with the transcription written over the scan: reading of words, columns of words and signs; provides `read_rows()`, `paired_off` and the positions of words along the lines for scripts about f66r. |
+| `f66r_paper_diff_figure.py` | The places of f66r where RemoteFox's paper transcription differs from the ZL transcription, cut from the scan and enlarged, with both readings under each crop. |
+| `f66r_wheel_lines.py` | Draws the f57v wheel with the reading on the left and folio f66r on the right and connects with lines the words of the f66r column to the nearest places of the wheel by the hand-drawn table LINKS. |
+| `f66r_wheel_parts.py` | Cuts the words of the f66r column into parts by the rules of the project and draws with lines where on the f57v wheel each part stands; nothing is chosen by hand. |
+| `f76r_figure.py` | Folio f76r with the transcription written over the scan: above every word the reading in RemoteFox's notation (normalized transcription), on the left in red nine signs of the margin; a picture for the page about the wheel. |
+| `grammar_tables.py` | Prints as text the tables of the grammar of words of two scribes (beginnings, cores, endings and what may follow across the seam); for hands 1 and 5, i.e. the f57v wheel and folio f66r. |
+| `label_crops.py` | For every label word used at least MINIMUM_USES times composes a picture with a tile for each use (the label in a red box, the drawing, a thumbnail of the scan) for judging by eye. |
+| `label_images.py` | Draws for pages with labels a map of the page with numbered labels in circles and the detail of each label by data/labels/<page>.json. |
+| `label_pages.py` | Makes a page for every folio with labels: the scan with numbered labels, for each word lines of text with the same word, an overview and a dictionary of labels, reading by pages with the labels marked. The functions `read` are also read by other scripts. |
+| `lamac_design_figures.py` | Diagrams for `docs/distributed/system.md`: the flow from the text through units, the state of each unit and the key of the state to letters and score, and the two places where the key is compared (random states, check). |
+| `lamac_system_figures.py` | Draws pictures for the pages about the cracker: the architecture of the cracker and the life of one job, three families of the cracker, the sieve (36 measures against the null), the check of the wheel cracker before and after the repair and one run of a theory by pieces with a verdict. |
+| `ring_strips.py` | Unrolls the four rings of the f57v wheel into straight strips with a common axis of the angle and signs them with the words from f57v_prstence.tsv at their angles. |
+| `scribe_transitions.py` | Draws tables and pictures of transitions between words for hands 1, 2, 3 and 5 and the same tables with axes in the order of the rings of the f57v wheel; a sheet for viewing, not a test. |
+| `seam_table_figure.py` | Draws the seam as a table: what the last sign of a word says about the start, the first sign and the end of the next word (neighbouring words in a line, both longer than one sign). |
+| `state_tagged_words_figure.py` | Draws for state_tagged_words.py two strips of points in bits per word: what the neighbouring word says as written, and after marking by the state. |
+| `system_diagram.py` | Draws an SVG diagram of the measuring system: sources of text, forms of the corpus, the set of measures and the comparison of two sources; every box links to its page. |
+| `theory_page_figures.py` | Draws pictures and tables of the f57v wheel for the pages of theory and analysis of the wheel: the wheel on the scan, the transcription on white, the transcription over the scan, strips of rings, the same words in the rings, the scan of f66r. |
+| `wheel_as_manual_figures.py` | Eight pictures for trial 27: what of the seven measured rules of the text stands on the wheel (words without a mark, the row of seventeen, boundaries of copies of the row, o l d r, counts of e, gallows). |
 
-Popisy jsou ze stránek [scripts/INDEX.md](../INDEX.md) (psali je agenti z docstringů, řádek po řádku je nikdo neověřil); co dělá skript přesně, říká jeho docstring.
+The descriptions come from the pages of [scripts/INDEX.md](../INDEX.md) (agents wrote them from docstrings, nobody verified them line by line); what a script does exactly is told by its docstring.

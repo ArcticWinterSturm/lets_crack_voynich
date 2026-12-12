@@ -1,33 +1,33 @@
-# Paměť úlohy: `box.memory`
+# Job memory: `box.memory`
 
-Kolik paměti úloha v poolu bere a s jakým odhadem ji runner (`lamac_queue.py`) pustí na stroj. Runner drží jen provoz (čtení a zápis špiček ve store, místo na stroji, tlak); měření, rodina a odhad jsou tady (fáze 2 refaktoringu, 30. 10. 2026).
+How much memory a pool job takes and with what estimate the runner (`lamac_queue.py`) launches it on a machine. The runner keeps only operations (reading and writing peaks in the store, space on the machine, pressure); the measurement, the family and the estimate are here (phase 2 of the refactoring, 30 Oct 2026).
 
-## Jak to zavolat
+## How to call it
 
 ```python
 from box import memory
 
-rss, hwm = memory.tree_memory_mb(pid)                  # VmRSS a VmHWM stromu procesů úlohy v MB
+rss, hwm = memory.tree_memory_mb(pid)                  # VmRSS and VmHWM of the job's process tree in MB
 family = memory.family("geo_readback3d_3aq_power_qq_05")   # geo_readback3d_3aq_power_qq_N
 need = memory.estimate(name, peak_mb, memory.trusted(samples, jobs), memory.inherited_mb(family, stored, programs))
 ```
 
-## Co a proč
+## What and why
 
-| jméno | co |
+| name | what |
 |---|---|
-| `tree_memory_mb(pid)` | (VmRSS, VmHWM) procesu a jeho potomků v MB; VmHWM = špička, kterou úloha kdy držela (krátká špička mezi dvěma koly runneru se neztratí) |
-| `available_mb()` | MemAvailable z `/proc/meminfo` |
-| `family(name)` | rodina paměti: úlohy se zhruba stejnou pamětí; hvězdička za číslo dílu (`NofM`, koncové `_05`), fázi a semínko kusu; kostra podle floru, síto l2xd podle prostoru a režimu |
-| `program_of`, `relative_key` | program (prefix runneru), štítek vlny (`3d`, `2b2`) a role (`3aq_power_qq_N`); příbuzná rodina = stejná role téhož programu v jiné vlně |
-| `inherited_mb(family, stored, programs)` | největší špička příbuzných rodin ve store (i starých klíčů téže rodiny po dílech, před 30. 10.) |
-| `trusted(samples, jobs)` | rodina je důvěryhodná po `MEM_MIN_SAMPLES` vzorcích nebo `MEM_MIN_JOBS` změřených úlohách, které doběhly |
-| `estimate(...)` | odhad: důvěryhodná rodina = její špička; jinak špička příbuzných × `RELATIVE_MARGIN`; jinak `MEM_UNTRUSTED_FAMILY_MB` podle prefixu nebo `MEM_DEFAULT_MB`; nikdy pod tím, co rodina už ukázala; úloha zastavená tlakem `MEMNEED_GROWTH` × co držela |
+| `tree_memory_mb(pid)` | (VmRSS, VmHWM) of the process and its descendants in MB; VmHWM = the peak the job ever held (a short peak between two rounds of the runner is not lost) |
+| `available_mb()` | MemAvailable from `/proc/meminfo` |
+| `family(name)` | memory family: jobs with roughly the same memory; an asterisk replaces the part number (`NofM`, trailing `_05`), the phase and the seed of a piece; skeleton by floor, sieve l2xd by space and mode |
+| `program_of`, `relative_key` | program (runner prefix), wave label (`3d`, `2b2`) and role (`3aq_power_qq_N`); a related family = the same role of the same program in another wave |
+| `inherited_mb(family, stored, programs)` | the largest peak of related families in the store (including old keys of the same family by parts, before 30 Oct) |
+| `trusted(samples, jobs)` | a family is trusted after `MEM_MIN_SAMPLES` samples or `MEM_MIN_JOBS` measured jobs that finished |
+| `estimate(...)` | estimate: trusted family = its peak; otherwise the peak of related ones × `RELATIVE_MARGIN`; otherwise `MEM_UNTRUSTED_FAMILY_MB` by prefix or `MEM_DEFAULT_MB`; never below what the family has already shown; a job stopped by pressure gets `MEMNEED_GROWTH` × what it held |
 
-**Dědění od příbuzné (30. 10.):** do 30. 10. byla rodinou úlohy vlny celé jméno i s číslem dílu, takže každý díl byl nová rodina a startoval na 600 MB; ve store bylo 20 492 rodin, z toho 4 578 vlnových. Díly vln přitom braly 160 až 2 760 MB (síla 3d až 2 764 MB, síla 2e až 1 349 MB). Teď je číslo dílu pod hvězdičkou a nová rodina bere špičku stejné role v dřívější vlně × 1,25. Stejná role ve dvou a více vlnách (324 rolí ve store 30. 10.) měla poměr největší a nejmenší špičky medián 1,11, 90. percentil 1,41, maximum 1,99: rezerva 1,25 pokryje typický případ, ocas chytí hlídač tlaku runneru (zastaví úlohu nad odhadem a zvedne její rodinu).
+**Inheritance from a related family (30 Oct):** until 30 Oct the family of a wave job was the whole name including the part number, so every part was a new family and started at 600 MB; the store held 20,492 families, of which 4,578 were wave families. The wave parts, however, took 160 to 2,760 MB (power 3d up to 2,764 MB, power 2e up to 1,349 MB). Now the part number sits under an asterisk and a new family takes the peak of the same role in an earlier wave × 1.25. The same role in two or more waves (324 roles in the store on 30 Oct) had a ratio of the largest to the smallest peak with median 1.11, 90th percentile 1.41, maximum 1.99: the margin 1.25 covers the typical case, the tail is caught by the runner's pressure guard (it stops the job above the estimate and raises its family).
 
-**Nikdy špička cizí rodiny** (20. 10.: paměť hrubé síly šla s korpusem jazyka, 155 MB latina až 1 150 MB kastilština, a jedna špička programu nutila každou novou rodinu počítat s kastilštinou): příbuzná je jen stejná role téhož programu, jiný program, prostor ani role ne.
+**Never the peak of a foreign family** (20 Oct: the memory of brute force went with the language corpus, 155 MB Latin up to 1,150 MB Castilian, and one program peak forced every new family to count with Castilian): related is only the same role of the same program, not another program or role.
 
-## Testy
+## Tests
 
-`tests/box/memory/test_memory.py`; chování runneru (`need_mb`, čtení příbuzných jednou za `MEM_READ_EVERY` na program) `tests/test_lamac_queue.py::test_a_new_wave_inherits_its_relatives_peak_until_it_is_trusted`.
+`tests/box/memory/test_memory.py`; runner behaviour (`need_mb`, reading related ones once per `MEM_READ_EVERY` per program) `tests/test_lamac_queue.py::test_a_new_wave_inherits_its_relatives_peak_until_it_is_trusted`.

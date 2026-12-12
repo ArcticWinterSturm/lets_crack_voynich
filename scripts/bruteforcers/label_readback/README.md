@@ -1,11 +1,11 @@
-# Lamač `label_readback`: `bruteforcers/label_readback/`
+# Cracker `label_readback`: `bruteforcers/label_readback/`
 
-Čtení zpátky nad popisky (blok popisku = jeho řádek dvakrát); úlohy poolu `label_readback:`.
+Reading back over the labels (a label block = its line twice); pool jobs `label_readback:`.
 
-Ruční běh z `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/label_readback/<skript>.py`; rodiny a jména úloh v [docs/distributed/rodiny/rodiny.toml](../../../docs/distributed/rodiny/rodiny.toml).
+Manual run from `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/label_readback/<script>.py`; families and job names in [docs/distributed/rodiny/rodiny.toml](../../../docs/distributed/rodiny/rodiny.toml).
 
-| skript | co dělá |
+| script | what it does |
 |---|---|
-| `label_readback.py` | Popisky jako druhé svědectví vlny 1 (RemoteFox 26. 10.: první písmeno popisku diktuje nastavení): stroje `geo_readback` (importován, neměněn) čtou popisky ruky zpět do latiny s klíčem z prvního glyfu každého popisku týmž pravidlem znak → nastavení; popisek = řádek o jednom slově, tělo bez prvního glyfu (`--body whole` celý); nuly = první glyfy rozdané mezi popisky, přeházené kolo; plant v tvaru popisků, Timm negativ; režimy check / run / jobs / merge. Výstup `data/label_readback_run.txt` Jednotka `fRos` (26. 10. večer): popisky mapy růžic s čtením RemoteFoxe ze skenu (`FROS_READINGS` = kopie `data/fRos_remotefox_readings.tsv`, test hlídá shodu) místo ZL, zbytek ZL; job soubor `data/results/2026-10-26_label_readback/2026-10-26_label_readback_fRos/label_readback_fRos_jobs.txt`. |
+| `label_readback.py` | Labels as the second witness of wave 1 (RemoteFox 26 Oct: the first letter of a label dictates the setting): the `geo_readback` machines (imported, unchanged) read the labels of a hand back into Latin with a key from the first glyph of each label by the same rule sign → setting; a label = a one-word line, the body without the first glyph (`--body whole` the whole one); nulls = first glyphs dealt among the labels, shuffled wheel; plant in the shape of the labels, Timm negative; modes check / run / jobs / merge. Output `data/label_readback_run.txt` Unit `fRos` (26 Oct evening): labels of the rosette map with RemoteFox's reading from the scan (`FROS_READINGS` = a copy of `data/fRos_remotefox_readings.tsv`, a test guards the match) instead of ZL, the rest ZL; job file `data/results/2026-10-26_label_readback/2026-10-26_label_readback_fRos/label_readback_fRos_jobs.txt`. |
 
-Popisy jsou ze stránek [scripts/INDEX.md](../../INDEX.md) (psali je agenti z docstringů, řádek po řádku je nikdo neověřil); co dělá skript přesně, říká jeho docstring.
+The descriptions come from the pages of [scripts/INDEX.md](../../INDEX.md) (agents wrote them from docstrings, nobody verified them line by line); what a script does exactly is told by its docstring.

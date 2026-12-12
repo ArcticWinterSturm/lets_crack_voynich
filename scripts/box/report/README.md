@@ -1,12 +1,12 @@
-# Průběh úlohy a `try`: `box.report`
+# Job progress and `try`: `box.report`
 
-**Každá úloha v poolu i každý `try` hlásí průběh tudy, jinak ne.** Krabička napíše hlavu stavu ve tvaru, který čte dashboard (`lamac_view.PROGRESS`), pošle ji přes `box.job.put_status` nejvýš 1× za 20 s a poslední vynuceně, a když úloha má checkpoint, uloží ho nejvýš 1× za minutu (`box.job.push_due`), vynuceně na konci fáze a při stopu; na SIGTERM uloží checkpoint a skončí kódem `box.job.STOPPED`, takže ji runner vrátí do fronty.
+**Every job in the pool and every `try` reports progress through here, or not at all.** The box writes the status head in the shape that the dashboard reads (`lamac_view.PROGRESS`), sends it through `box.job.put_status` at most once per 20 s and the last one forced, and if the job has a checkpoint it saves it at most once a minute (`box.job.push_due`), forced at the end of a phase and on a stop; on SIGTERM it saves the checkpoint and exits with the code `box.job.STOPPED`, so the runner puts the job back in the queue.
 
-Proč: každý skript si průběh opisoval (`solver_kolo.Progress`, `sieve_pool.Progress`, `geo_readback.Progress` …) a opisy se rozešly; `geo_readback` psal `… left N min` bez rychlosti a dashboard u `geo_readback_*` a `label_readback_*` ukazoval „no status yet“ (RemoteFox 26. 10. potřetí: „věci mají používat standardní komponenty“).
+Why: every script copied the progress for itself (`solver_kolo.Progress`, `sieve_pool.Progress`, `geo_readback.Progress` …) and the copies drifted apart; `geo_readback` wrote `… left N min` without a rate and the dashboard showed "no status yet" for `geo_readback_*` and `label_readback_*` (RemoteFox 26 Oct, for the third time: "things should use standard components").
 
-## Jak to zavolat
+## How to call it
 
-Úloha v poolu (jméno = stem `--checkpoint`, který dává runner):
+A pool job (name = the stem of `--checkpoint`, which the runner supplies):
 
 ```python
 from box import report
@@ -18,7 +18,7 @@ for item in items:
 progress.finish()
 ```
 
-`try` (jméno = jméno try, runner ukládá skript jako `<jméno try>.py`; bez checkpointu SIGTERM úlohu prostě zabije a runner ji vrátí do fronty):
+`try` (name = the name of the try, the runner stores the script as `<try name>.py`; without a checkpoint SIGTERM simply kills the job and the runner puts it back in the queue):
 
 ```python
 progress = report.Progress(report.job_name(), total=len(items))
@@ -28,43 +28,43 @@ for item in items:
 progress.finish()
 ```
 
-Lokální běh bez checkpointu a mimo `try` nepíše nic (`job_name()` vrátí `None`), takže testy a lokální kontroly se na dashboardu neobjeví. Skripty se pouštějí z `data/` (`PYTHONPATH=../scripts`), stav bez store jde do `data/lamac_status/<job>.txt`.
+A local run without a checkpoint and outside `try` writes nothing (`job_name()` returns `None`), so tests and local checks do not appear on the dashboard. Scripts are run from `data/` (`PYTHONPATH=../scripts`), the status without a store goes to `data/lamac_status/<job>.txt`.
 
-## Rozhraní
+## Interface
 
-| volání | co dělá |
+| call | what it does |
 |---|---|
-| `report.job_name(checkpoint=None)` | jméno stavu: stem checkpointu; bez něj stem skriptu, když začíná `try_`; jinak `None` |
-| `report.Progress(name, total, part="part", unit="conf", done=0, checkpoint=None, status_dir=Path("lamac_status"))` | `part` a `unit` jedno slovo; `done` = práce, kterou už má obnovený checkpoint (počítá se do %, ne do rychlosti); `checkpoint` = funkce bez argumentů, která stav uloží a pošle do store vynuceně (`box.job.push_checkpoint_bytes(..., force=True)`), kdy ji zavolat, rozhoduje krabička |
-| `progress.expect(work)` | práce se dopočítá za běhu (`total += work`) |
-| `progress.advance(work=1, what="", step=None, detail="")` | hotovo `work` jednotek, `what` = co běží teď |
-| `progress.put(what="", done=None, step=None, detail="", force=False)` | totéž, když skript počítá hotovou práci sám (`done=`); `force=True` = konec fáze: stav i checkpoint hned |
-| `progress.finish(what="done", detail="")` | 100 %, stav i checkpoint vynuceně |
+| `report.job_name(checkpoint=None)` | status name: the stem of the checkpoint; without it the stem of the script if it starts with `try_`; otherwise `None` |
+| `report.Progress(name, total, part="part", unit="conf", done=0, checkpoint=None, status_dir=Path("lamac_status"))` | `part` and `unit` one word; `done` = work that the restored checkpoint already has (counted into %, not into the rate); `checkpoint` = a function without arguments that saves the state and sends it to the store forced (`box.job.push_checkpoint_bytes(..., force=True)`), when to call it is decided by the box |
+| `progress.expect(work)` | the work is added up during the run (`total += work`) |
+| `progress.advance(work=1, what="", step=None, detail="")` | `work` units done, `what` = what runs now |
+| `progress.put(what="", done=None, step=None, detail="", force=False)` | the same, when the script counts the finished work itself (`done=`); `force=True` = end of a phase: status and checkpoint at once |
+| `progress.finish(what="done", detail="")` | 100 %, status and checkpoint forced |
 
-- `step=(k, n)`: k/n v hlavě, když to není hotovo/celkem (k-tý z n textů, fází); procento a zbývající čas jdou dál z práce.
-- `detail`: řádky pod hlavou (souhrn, `meaning: …`); dashboard bere `meaning:` / `co to znamená:` jako vysvětlivku.
-- `name=None`: nic se nepíše, checkpoint se nevolá, SIGTERM se neinstaluje.
+- `step=(k, n)`: k/n in the head when it is not done/total (the k-th of n texts, phases); the percentage and the remaining time keep coming from the work.
+- `detail`: lines under the head (summary, `meaning: …`); the dashboard takes `meaning:` / `co to znamená:` as an explanation.
+- `name=None`: nothing is written, the checkpoint is not called, SIGTERM is not installed.
 
-Hlava stavu (anglicky, jako všechny výstupy skriptů):
+The status head (in English, like all outputs of scripts):
 
 ```
 <job> @<host>  <part> k/n <what>  NN%  <rate> <unit>/s  left N min  running M min  HH:MM:SS
 ```
 
-Rychlost a zbývající čas jsou z práce tohoto běhu (od spuštění procesu, včetně přípravy), `left ?`, dokud se nic neudělalo.
+The rate and the remaining time come from the work of this run (from the start of the process, including preparation), `left ?` until anything has been done.
 
-## Rohatka
+## Tripwire
 
-`tests/box/test_report_only_door.py` projde `scripts/*.py` (bez `scripts/box/`) a shodí test, když skript má vlastní `class Progress` nebo sám volá `put_status(` (`box.job.put_status`, `api.put_status`, vlastní pomocník). Dnešní výjimky stojí v `tests/box/report_allowlist.txt` s důvodem a datem a seznam smí jen ubývat: nový skript na seznam nejde, výjimka, jejíž skript už průběh hlásí přes krabičku, test shodí taky a smaže se.
+`tests/box/test_report_only_door.py` walks through `scripts/*.py` (without `scripts/box/`) and fails the test when a script has its own `class Progress` or calls `put_status(` itself (`box.job.put_status`, `api.put_status`, a custom helper). Today's exceptions stand in `tests/box/report_allowlist.txt` with a reason and a date, and the list may only shrink: a new script does not go on the list; an exception whose script already reports progress through the box also fails the test and is deleted.
 
-Výjimky 26. 10.: skripty živých rodin (`reads` v `docs/distributed/rodiny/rodiny.toml` nebo běží v poolu): `kostra_fingerprints.py` (sdílený stav všech pater kostry), `kostra_sieve.py`, `lamac_hruba.py`, `lamac_verdict.py`, `sieve_pool.py`, `sieve_survivor_read.py`, `solver_kolo.py`; `lamac.py` (`Job.status` žíhacích lamačů).
+Exceptions of 26 Oct: scripts of live families (`reads` in `docs/distributed/rodiny/rodiny.toml` or running in the pool): `kostra_fingerprints.py` (shared state of all tiers of the skeleton), `kostra_sieve.py`, `lamac_hruba.py`, `lamac_verdict.py`, `sieve_pool.py`, `sieve_survivor_read.py`, `solver_kolo.py`; `lamac.py` (`Job.status` of the annealing crackers).
 
-Starý průběh vlny 1 (`Progress` z `geo_readback.py`, hlava `part k/n …  NN%  … left N min`) stojí od fáze 1b refaktoringu v `box/report/legacy.py` a píše přes `box.job.put_status`; hlásí přes něj ještě `label_readback.py` a `wheel_vm.py` (`Progress(None, 0)` = jen stderr). Rohatka `box/` neprochází, převod na `report.Progress` patří do fáze 2.
+The old progress of wave 1 (`Progress` from `geo_readback.py`, head `part k/n …  NN%  … left N min`) has stood since phase 1b of the refactoring in `box/report/legacy.py` and writes through `box.job.put_status`; `label_readback.py` and `wheel_vm.py` still report through it (`Progress(None, 0)` = only stderr). The tripwire does not walk through `box/`, the conversion to `report.Progress` belongs to phase 2.
 
-Převedeno 26. 10.: `box_bundle_probe.py`, `cipher_units_slots.py`, `sieve_grammar.py` (pilot značky), `lamac_f66r.py`, `lamac_solver.py`, `lamac_sito.py`, `sito_stateful.py`.
+Converted on 26 Oct: `box_bundle_probe.py`, `cipher_units_slots.py`, `sieve_grammar.py` (pilot of the mark), `lamac_f66r.py`, `lamac_solver.py`, `lamac_sito.py`, `sito_stateful.py`.
 
 ## Dashboard
 
-`lamac_view.PROGRESS` bere rychlost jako volitelnou a jednotku jako libovolné slovo, takže čte i hlavy bez rychlosti (`box.report.legacy.Progress`: `NN%  … left N min`, `sieve_survivor_read`: `NN%  left N min`); `row.speed` je pak `None`.
+`lamac_view.PROGRESS` takes the rate as optional and the unit as any word, so it also reads heads without a rate (`box.report.legacy.Progress`: `NN%  … left N min`, `sieve_survivor_read`: `NN%  left N min`); `row.speed` is then `None`.
 
-Testy: `tests/box/test_report_progress.py` (hlava proti `lamac_view.PROGRESS`, 20 s, `job_name`, kadence checkpointu, skutečný SIGTERM → checkpoint a `STOPPED`), `tests/box/test_report_only_door.py` (rohatka).
+Tests: `tests/box/test_report_progress.py` (the head against `lamac_view.PROGRESS`, 20 s, `job_name`, checkpoint cadence, real SIGTERM → checkpoint and `STOPPED`), `tests/box/test_report_only_door.py` (tripwire).
