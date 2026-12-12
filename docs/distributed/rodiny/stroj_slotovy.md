@@ -1,50 +1,50 @@
-# Slotový stroj s obsahem (kolo-assembly dopředu)
+# Slot machine with content (wheel assembly forward)
 
-## Myšlenka
+## The idea
 
-Obrátit pořadí: místo luštit rukopis zařízením z kola napřed najít *jakýkoli* malý stroj, který nese otevřený text a píše text tvaru rukopisu, a teprve ten přiřadit dílům kola. Každá rodina z kola dosud končí na 10 až 20 z 36 měr a mine vždy totéž: stavbu slova (pozice znaků, „mimo vzorec“), šev, lokalitu (shluky, barva odstavce, obliba archu) a `k`-kmeny po `-y`/`-n` ([brána kostry, I135](../../archiv/EXPERIMENTY_do_2026-10-29.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135), staženo). Stroj je proto slotový: slovo = předpona + jádro + koncovka ze sad, písmena otevřeného textu volí jádro (a se skupinou i koncovku nebo předponu), šev, místo v řádku a stránka nastavují zbytek. Návrh „kolo-assembly“ je RemoteFoxův (16. 10.), tohle je jeho dopředná půlka.
+Reverse the order: instead of deciphering the manuscript with a device from the wheel first, find *any* small machine that carries a plaintext and writes a text of the manuscript's shape, and only then assign it to the parts of the wheel. Every family from the wheel so far ends at 10 to 20 of 36 measures and always misses the same things: word construction (positions of signs, "off-pattern"), the seam, locality (clusters, paragraph colour, sheet preference) and the `k`-stems after `-y`/`-n` ([forward gate of the skeleton, I135](../../archiv/EXPERIMENTY_do_2026-10-29.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135), withdrawn). The machine is therefore slotted: word = prefix + core + ending from sets, the letters of the plaintext choose the core (and with a group also the ending or prefix), the seam, the place in the line and the page set the rest. The "wheel assembly" proposal is RemoteFox's (16 Oct), this is its forward half.
 
-## Jak
+## How
 
-- **Stroj** (`scripts/archive/wheel_assembly.py`): 16 parametrů, každý hypotéza čitelná slovy: písmen na slovo 1 až 3 nebo celé slovo jako jednotka; tabulka jader 10 / 25 / 50 / 100 nejčastějších jader tréninkové půlky; koncovka podle písmene, počítadla v řádku, švu nebo stránky; předpona podle švu z kola (prstence 1 a 3), švu naučeného z knihy, písmene, jen na začátku řádku, nebo žádná; pravděpodobnost švu 1,0 / 0,8 / 0,6; písmeno navíc na začátku řádku 0 / 25 / 50 %; otočení tabulky po slově o 0 až 3; nový start po řádku; nastavení po stránce; homofony; tiché písmeno 0 / 10 / 20 %; posun koncovky po čtvrtinách řádku; ozvěna slova; kolísání písaře (`e`, `i` ± 1); sdružená volba `qo`/`o` před `k`-jádrem po `-y`/`-n`.
-- **Sady** z tréninkové půlky knihy (sudé stránky B, podoba `careful`, sloučené volné tvary); klíč podle četnosti (nejčastější písmeno → nejčastější jádro), nastavení otáčí index.
-- **Otevřený text** stará francouzština (odložená slova), 3 000 slov do řádků a odstavců knihy; odstavec = stránka.
-- **Míra** 36 měr `metrics.measured` proti rozsahům tréninkové půlky (`even`, `q0`, `q2`); 24 měr řídí hledání (OPT), 12 je odložených (VAL), aby bylo vidět, jestli se stroj naučil tvar, nebo tabuli. Strop: liché stránky proti týmž rozsahům **34/36**. Pokrytí = podíl slov lichých stránek, která stroj umí napsat.
-- **Hledání** žíhání, 600 tahů na seed, 24 seedů; tah = zašifruj 3 000 slov a změř (asi 2 s).
-- **Nula** totéž hledání proti rozsahům z knihy se zamíchanými glyfy uvnitř slov (slovník a délky zůstanou, stavba slova zmizí), 8 seedů po 400 tazích.
-- **Kontrola** zasazený náhodný stroj píše tři okna, rozsahy jsou z nich, hledání startuje jinde a musí dojít na ≥ 30/36; 8 seedů.
+- **Machine** (`scripts/archive/wheel_assembly.py`): 16 parameters, each a hypothesis readable in words: letters per word 1 to 3 or the whole word as a unit; table of cores 10 / 25 / 50 / 100 of the commonest cores of the training half; ending by letter, line counter, seam or page; prefix by the seam from the wheel (rings 1 and 3), a seam learnt from the book, a letter, only at the start of a line, or none; probability of the seam 1.0 / 0.8 / 0.6; an extra letter at the start of a line 0 / 25 / 50%; turn of the table after a word by 0 to 3; new start per line; setting per page; homophones; silent letter 0 / 10 / 20%; shift of the ending by quarters of the line; word echo; scribe's wobble (`e`, `i` ± 1); joint choice `qo`/`o` before a `k`-core after `-y`/`-n`.
+- **Sets** from the training half of the book (even pages B, form `careful`, merged free forms); key by frequency (commonest letter → commonest core), the setting turns the index.
+- **Plaintext** Old French (held-out words), 3,000 words into the lines and paragraphs of the book; paragraph = page.
+- **Measure** the 36 measures `metrics.measured` against the ranges of the training half (`even`, `q0`, `q2`); 24 measures drive the search (OPT), 12 are held out (VAL), to show whether the machine learned the shape or the answer board. Ceiling: odd pages against the same ranges **34/36**. Coverage = the share of words of the odd pages that the machine can write.
+- **Search** annealing, 600 moves per seed, 24 seeds; a move = encipher 3,000 words and measure (about 2 s).
+- **Null** the same search against the ranges from the book with shuffled glyphs inside words (the dictionary and lengths stay, the word construction disappears), 8 seeds of 400 moves each.
+- **Check** a planted random machine writes three windows, the ranges are from them, the search starts elsewhere and must reach ≥ 30/36; 8 seeds.
 
-## Kontrola
+## Check
 
-| kolo | kontrola prošla | všech měr | parametrů shodných se zasazeným |
+| round | check passed | all measures | parameters matching the planted one |
 |---|---|---|---|
-| 1 (13 parametrů) | 4 z 8 | 19 až 35, medián 28,5 | medián 8 z 13 |
-| 2 (16 parametrů) | 5 z 8 | 14 až 34, medián 32 | medián 10 z 16 |
+| 1 (13 parameters) | 4 of 8 | 19 to 35, median 28.5 | median 8 of 13 |
+| 2 (16 parameters) | 5 of 8 | 14 to 34, median 32 | median 10 of 16 |
 
-Hledání tedy stroj své třídy najde, když tam je; 400 tahů někdy nestačí (žíhání uvízne na 14 až 22).
+So the search finds a machine of its class when there is one; 400 moves sometimes are not enough (the annealing gets stuck at 14 to 22).
 
-## Co vyšlo
+## What came out
 
-| cíl | kolo 1: všech měr (24 seedů) | kolo 2: všech měr (24 seedů) | pokrytí |
+| target | round 1: all measures (24 seeds) | round 2: all measures (24 seeds) | coverage |
 |---|---|---|---|
-| rukopis (strop 34) | 10 až 16, medián 14 | **12 až 20, medián 15,5** | 0,80 až 0,96 |
-| zamíchané glyfy (nula) | 12 až 17, medián 13,5 | 10 až 17, medián 14 | 0,17 až 0,31 |
+| manuscript (ceiling 34) | 10 to 16, median 14 | **12 to 20, median 15.5** | 0.80 to 0.96 |
+| shuffled glyphs (null) | 12 to 17, median 13.5 | 10 to 17, median 14 | 0.17 to 0.31 |
 
-- **Verdikt: staženo** (19. 10., [FAKTA N23](../../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)): test četl rukopis jedním čtením na knihu a skládal slovo z pevných sad; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla jako data: slotový stroj s obsahem dojde proti rukopisu nejvýš na 20/36 (seed 103: jednotka slovo, 100 jader, předpona ze švu kola 0,8, koncovka podle písmene, sdružené `qo`/`o`, kolísání 0,1, nastavení po stránce), medián 15,5; proti textu bez stavby slova 14. Rukopis leží na úrovni nuly, strop je 34. Odložené míry: nejvýš 6 z 12.
-- **Co blokuje ve všech 24 seedech kola 2:** čtyři nejčastější jádra pod 0,65 (24/24), vazba předpona × koncovka 0,3 bitu proti 0,62 až 0,77 (24/24), návrat ob jedno 0 proti 1,8 až 2,2 (22), poslední znak předpovídá slovo moc (20), shluky častých slov 1,0 proti 1,55 až 1,89 (20), „mimo vzorec“ nad 0,10 (20), deset nejčastějších slov kryje míň než 29 % (19), hapaxy pod 57 % (17). V kole 1 navíc `qok` po `-y` a `ok` po `-n` (24/24, sdružená volba to spravila), klima koncovek a obliba archu (24/24), předpona před `ch`-jádrem, kterou kniha nepíše (22).
-- **Co z toho plyne pro stroj:** obsah z jazyka dává stroji buď málo opakování (hapaxy 29 %, shluky 1,0, návrat ob jedno 0) nebo moc pořadí slov (0,13 bitu proti ≤ 0,034); rukopis má obojí naráz: strmou hlavu slovníku s lokálními shluky a žádné pořadí. Uvnitř slova nejsou sloty nezávislé: předpona jde s typem jádra (`k`-jádra berou `qo`/`o`, `ch`-jádra nic) a s koncovkou.
+- **Verdict: withdrawn** (19 Oct, [FAKTA N23](../../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)): the test read the manuscript by a single reading for the book and composed a word from fixed sets; the wheel, however, writes a word in steps (`e` twice = `ee`, `e`+`d`+`e` = a bench with `d`), so the "no" is a property of the test, not of the wheel. The numbers as data: a slot machine with content reaches at most 20/36 against the manuscript (seed 103: unit word, 100 cores, prefix from the wheel seam 0.8, ending by letter, joint `qo`/`o`, wobble 0.1, setting per page), median 15.5; against a text without word construction 14. The manuscript lies at the level of the null, the ceiling is 34. Held-out measures: at most 6 of 12.
+- **What blocks in all 24 seeds of round 2:** the four commonest cores under 0.65 (24/24), the prefix × ending link 0.3 bits against 0.62 to 0.77 (24/24), return every other one 0 against 1.8 to 2.2 (22), the last sign predicts the word too much (20), clusters of common words 1.0 against 1.55 to 1.89 (20), "off-pattern" above 0.10 (20), the ten commonest words cover less than 29% (19), hapaxes under 57% (17). In round 1 additionally `qok` after `-y` and `ok` after `-n` (24/24, the joint choice fixed it), the climate of endings and sheet preference (24/24), a prefix before a `ch`-core that the book does not write (22).
+- **What follows for the machine:** content from a language gives the machine either too little repetition (hapaxes 29%, clusters 1.0, return every other one 0) or too much word order (0.13 bits against ≤ 0.034); the manuscript has both at once: a steep head of the dictionary with local clusters and no order. Inside a word the slots are not independent: the prefix goes with the type of core (`k`-cores take `qo`/`o`, `ch`-cores nothing) and with the ending.
 
-## Meze
+## Limits
 
-- Sady jader, koncovek a předpon jsou z knihy (tréninková půlka), ne z kola; z kola je jen šev prstenců 1 a 3. Pokrytí a strop se měří na lichých stránkách, které stroj neviděl.
-- 36 měr je 36 měr: stroj tuněný na 24 z nich dosáhl na odložených 12 nejvýš 6; ověření jinou sadou měr (otisky mechanismu I128) neproběhlo.
-- Hledání 600 tahů, 24 seedů, jeden jazyk; kontrola prošla v 4 a 5 z 8.
-- Práh „≥ 30/36“ pro kontrolu je volba (strop rukopisu 34).
+- The sets of cores, endings and prefixes are from the book (training half), not from the wheel; from the wheel there is only the seam of rings 1 and 3. Coverage and ceiling are measured on odd pages, which the machine has not seen.
+- 36 measures is 36 measures: a machine tuned on 24 of them reached at most 6 on the held-out 12; verification by another set of measures (fingerprints of the mechanism I128) did not take place.
+- Search of 600 moves, 24 seeds, one language; the check passed in 4 and 5 of 8.
+- The threshold "≥ 30/36" for the check is a choice (ceiling of the manuscript 34).
 
-## Soubory
+## Files
 
-- Scripty: `scripts/archive/wheel_assembly.py`, `scripts/archive/wheel_assembly_summary.py`, `tests/archive/test_wheel_assembly.py`.
-- Výpisy: `data/results/2026-10-19_wheel_assembly/wheel_assembly_run.txt` (obě kola, běh po běhu s tabulkou měr nejlepšího programu), `data/results/2026-10-19_wheel_assembly_summary/wheel_assembly_summary_run.txt`.
-- FAKTA: I136. Zápis: [EXPERIMENTY](../../archiv/EXPERIMENTY_do_2026-10-29.md#slotovy-stroj-s-obsahem-nedosahne-tvaru-rukopisu-i136).
+- Scripts: `scripts/archive/wheel_assembly.py`, `scripts/archive/wheel_assembly_summary.py`, `tests/archive/test_wheel_assembly.py`.
+- Printouts: `data/results/2026-10-19_wheel_assembly/wheel_assembly_run.txt` (both rounds, run by run with the table of measures of the best program), `data/results/2026-10-19_wheel_assembly_summary/wheel_assembly_summary_run.txt`.
+- FAKTA: I136. Write-up: [EXPERIMENTY](../../archiv/EXPERIMENTY_do_2026-10-29.md#slotovy-stroj-s-obsahem-nedosahne-tvaru-rukopisu-i136).
 
-Stav: **staženo** (19. 10. 2026, [FAKTA N23](../../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)): test četl rukopis jedním čtením na knihu a skládal slovo z pevných sad; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola.
+Status: **withdrawn** (19 Oct 2026, [FAKTA N23](../../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)): the test read the manuscript by a single reading for the book and composed a word from fixed sets; the wheel, however, writes a word in steps (`e` twice = `ee`, `e`+`d`+`e` = a bench with `d`), so the "no" is a property of the test, not of the wheel.

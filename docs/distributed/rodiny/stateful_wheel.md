@@ -1,49 +1,49 @@
-# Stateful Wheel na f66r
+# Stateful Wheel on f66r
 
-## Myšlenka
+## The idea
 
-Kolo se otáčí během psaní: po každém písmenu, slově, čtvrtině nebo podle toho, co se zrovna napsalo. Bezstavové kolo nápis latinkou na f66r vylučuje už úvahou ([studie a](../../studie/f66r_a_latinsky_napis.md)): když `uen mue clef` šifruje `otcheo daiin chty` písmeno po položce, musí `e` na konci `mue` dát konec `daiin`, a ten by musel stát i v `otcheo` a `chty`; nestojí. Kolo se stavem to dovolí. Stránka f66r je pro to nejlepší zkušební kámen, protože má vedle sebe latinku a písmo knihy.
+The wheel turns during writing: after every letter, word, quadrant or by what has just been written. A stateless wheel is already ruled out for the Latin inscription on f66r by reasoning alone ([study a](../../studie/f66r_a_latinsky_napis.md)): if `uen mue clef` enciphers `otcheo daiin chty` letter by item, the `e` at the end of `mue` must give the end of `daiin`, and that would have to stand in `otcheo` and `chty` too; it does not. A wheel with a state allows it. The page f66r is the best touchstone for this because it has Latin script and the script of the book side by side.
 
-## Jak
+## How
 
-Prostor: programy kruhu 2 i 4 s cestami do 5 kroků (370 678 různých tabulek) × 77 pravidel otáčení po písmenech nebo 145 po slovech × 68 startů kola. Tři testy:
+Space: programs of ring 2 and ring 4 with paths of up to 5 steps (370,678 different tables) × 77 turning rules by letters or 145 by words × 68 starts of the wheel. Three tests:
 
-- **Rosetta**: latinka `u en mue clef` → `otcheodaiin chty ykeeschem` / `ykeischem` (dvě čtení posledního slova). Hledá konfiguraci a klíč, pod kterými latinka dá přesně tenhle text.
-- **Parallel Line**: 13 párů řádků bloku f66r, které se liší nejvýš o slovo, jako tatáž posloupnost položek ze dvou startů kola.
-- **Page Key**: jeden program a klíč na celou stránku, soudí jazykový model.
+- **Rosetta**: Latin `u en mue clef` → `otcheodaiin chty ykeeschem` / `ykeischem` (two readings of the last word). It looks for a configuration and key under which the Latin gives exactly this text.
+- **Parallel Line**: 13 pairs of lines of the f66r block that differ by at most one word, as the same sequence of items from two starts of the wheel.
+- **Page Key**: one program and key for the whole page, judged by a language model.
 
-**Nuly**: tři zamíchaná kola, pět náhodných cílů místo nápisu, zamíchané páry řádků.
+**Nulls**: three shuffled wheels, five random targets instead of the inscription, shuffled pairs of lines.
 
-## Kontrola
+## Check
 
-- Rosetta: kontrola našla zasazenou konfiguraci (`k2 below whole`, otáčení `char+17`, start 5) mezi 89 konfiguracemi, které nápis složí. **Prošla.**
-- Parallel Line: **prošla.**
-- Page Key: **neprošla.** Jazykový soudce zasazený klíč nenajde (5,95 bitu na písmeno proti 3,06 otevřeného textu, 9 písmen správně ze 120).
+- Rosetta: the check found the planted configuration (`k2 below whole`, turning `char+17`, start 5) among 89 configurations that compose the inscription. **Passed.**
+- Parallel Line: **passed.**
+- Page Key: **failed.** The language judge does not find the planted key (5.95 bits per letter against 3.06 of the plaintext, 9 letters right of 120).
 
-## Co vyšlo
+## What came out
 
-- Rosetta, vzorek každého 2000. programu: **0 zásahů** na rukopisu, na zamíchaných kolech i na náhodných cílech.
-- Rosetta, plný běh přes všechny programy (715 kusů ze 715: kruh 2 625, kruh 4 90): **0 skládajících konfigurací** rukopisu ze 3 881 740 016 zkoušených slitě a 7 309 770 160 po slovech (oba cíle dohromady); zamíchaná kola 0 z 11 645 220 048 / 21 929 310 480, náhodné cíle 0 z 9 704 350 040 / 18 274 425 400.
-- Parallel Line, vzorek (44 dvojic program × pravidlo): 0 párů na rukopisu, 0 na nule.
-- Page Key: bez prošlé kontroly, bez verdiktu.
+- Rosetta, sample of every 2000th program: **0 hits** on the manuscript, on shuffled wheels and on random targets.
+- Rosetta, full run over all programs (715 pieces of 715: ring 2 625, ring 4 90): **0 composing configurations** of the manuscript out of 3,881,740,016 tried joined and 7,309,770,160 by words (both targets together); shuffled wheels 0 of 11,645,220,048 / 21,929,310,480, random targets 0 of 9,704,350,040 / 18,274,425,400.
+- Parallel Line, sample (44 pairs program × rule): 0 pairs on the manuscript, 0 on the null.
+- Page Key: without a passed check, without a verdict.
 
-Verdikt: **Rosetta ne** (kontrola prošla, plný běh 0 zásahů); Parallel Line jen vzorek, Page Key bez verdiktu.
+Verdict: **Rosetta no** (check passed, full run 0 hits); Parallel Line only a sample, Page Key without a verdict.
 
-## Co z toho plyne pro stroj
+## What follows for the machine
 
-Kolo se stavem v téhle rodině (jedna cesta po kole do 5 tahů, jeden výpis, klíč písmeno → jedna položka, řez 2/3) `u en mue clef` do nápisu nezašifruje při žádném pravidle otáčení a startu. Spolu s kostrou kola (I130, I131) zbývají pro nápis jiné rodiny: substituční tabulka z prstenců 1 a 3, homofony, dvě cesty po kole, další řezy.
+A wheel with a state in this family (one path along the wheel of up to 5 moves, one printout, key letter → one item, cut 2/3) does not encipher `u en mue clef` into the inscription at any turning rule and start. Together with the skeleton of the wheel (I130, I131), other families remain for the inscription: a substitution table from rings 1 and 3, homophones, two paths along the wheel, other cuts.
 
-## Meze
+## Limits
 
-- Rosetta jen řez 2/3 a jedno čtení latinky; kusy plného běhu kontrolu nenesou (kontrola je běh `plant`); Parallel Line jen vzorek; dvouvětvové programy (asi 1,4·10¹¹) se nevyčíslují.
-- Page Key nemá soudce, který by prošel kontrolou.
-- Nápis se čte dvěma způsoby (`ykeeschem` / `ykeischem`); Rosetta zkouší jen čtení `u en mue clef`. Ostatních 299 čtení latinky a čtení písmeno po písmenu zkouší [kostra kola](kostra.md) (0 z 2 950 272 a 0 z 11 801 088 konfigurací).
+- Rosetta only cut 2/3 and one reading of the Latin; the pieces of the full run do not carry the check (the check is the `plant` run); Parallel Line only a sample; two-branch programs (about 1.4·10¹¹) are not enumerated.
+- Page Key has no judge that would pass the check.
+- The inscription is read in two ways (`ykeeschem` / `ykeischem`); Rosetta tries only the reading `u en mue clef`. The other 299 readings of the Latin and the letter-by-letter reading are tried by the [skeleton of the wheel](kostra.md) (0 of 2,950,272 and 0 of 11,801,088 configurations).
 
-## Soubory a kódy
+## Files and codes
 
-- Scripty: `scripts/archive/analysis/f66r_stateful_wheel.py`, `scripts/archive/lamac_f66r.py` (plný běh po kusech).
-- Výpisy: `data/f66r_stateful_wheel_run.txt` (kontroly a vzorek), `data/results/2026-10-17_f66r_rosetta_summary/f66r_rosetta_summary_run.txt` (součet plného běhu, `scripts/archive/f66r_rosetta_summary.py`), `data/pool/lamac_f66r_k*_c23_*_run.txt` (kusy plného běhu, řádek `SUMMARY`).
-- FAKTA: I129 v [tabulkách měření](../../FAKTA.md).
-- Zápis: [Stateful Wheel na f66r](../../archiv/EXPERIMENTY_do_2026-10-29.md#stateful-wheel-na-f66r-i129); studie [a nápis](../../studie/f66r_a_latinsky_napis.md), [b stejný text dvakrát](../../studie/f66r_b_stejny_text_dvakrat.md), [c otočení per řádek](../../studie/f66r_c_rotace_per_radek.md).
+- Scripts: `scripts/archive/analysis/f66r_stateful_wheel.py`, `scripts/archive/lamac_f66r.py` (full run by pieces).
+- Printouts: `data/f66r_stateful_wheel_run.txt` (checks and sample), `data/results/2026-10-17_f66r_rosetta_summary/f66r_rosetta_summary_run.txt` (total of the full run, `scripts/archive/f66r_rosetta_summary.py`), `data/pool/lamac_f66r_k*_c23_*_run.txt` (pieces of the full run, line `SUMMARY`).
+- FAKTA: I129 in the [measurement tables](../../FAKTA.md).
+- Write-up: [Stateful Wheel on f66r](../../archiv/EXPERIMENTY_do_2026-10-29.md#stateful-wheel-na-f66r-i129); studies [a the inscription](../../studie/f66r_a_latinsky_napis.md), [b the same text twice](../../studie/f66r_b_stejny_text_dvakrat.md), [c turn per line](../../studie/f66r_c_rotace_per_radek.md).
 
-Stav: **hotovo** (Rosetta 17. 10., plný běh 715 kusů, 0 zásahů).
+Status: **done** (Rosetta 17 Oct, full run 715 pieces, 0 hits).

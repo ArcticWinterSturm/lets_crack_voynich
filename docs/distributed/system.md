@@ -1,295 +1,295 @@
-# Systém: jak měříme a jak to běží
+# System: how we measure and how it runs
 
-Systém má dvě části. **Dešifrování** je hlavní: stroje kola z f57v, postavené z gramatiky lidských operací, čtou rukopis v abecedě kola a hledá se, který z nich ho přečte jako jazyk líp než nula. Běží v poolu jako rodiny úloh a každá rodina má kontrolu se zasazeným textem. **Popis textu** je starší a slouží dál: jedna sada měr přes několik podob korpusu, kterou se srovná cokoli s čímkoli (kus rukopisu, stroj, skutečný jazyk). Z popisu vznikly podmínky síta strojů. Měření má smysl jen jako zúžení hrubé síly; cíl je rukopis přečíst (RemoteFox 19. 10.).
+The system has two parts. **Deciphering** is the main one: wheel machines from f57v, built from a grammar of human operations, read the manuscript in the wheel alphabet, and we look for which of them reads it as a language better than the null. It runs in the pool as task families, and every family has a check with a planted text. **Text description** is older and still in use: one set of measures over several forms of the corpus, with which anything can be compared with anything (a piece of the manuscript, a machine, a real language). The conditions of the sieve of machines came out of the description. Measuring makes sense only as a narrowing of brute force; the goal is to read the manuscript (RemoteFox 19 Oct).
 
-Co lamače měří a co vyšlo, je na stránce [Bruteforcer](bruteforcer.md); tahle stránka říká, jak měříme a jak pool běží. Dohody z 13. 10., podle kterých vznikl první lamač, jsou v [archivu](../archiv/lamac_design_2026-10-15.md).
+What the crackers measure and what came out is on the page [Bruteforcer](bruteforcer.md); this page says how we measure and how the pool runs. The agreements of 13 Oct, by which the first cracker came about, are in the [archive](../archiv/lamac_design_2026-10-15.md).
 
-## Řetěz dešifrování
+## Deciphering chain
 
-1. **[Čtení rukopisu podle kanonu](#cteni-rukopisu).** Přepis ZL3b se nikdy nečte jako holá EVA: slovo se skládá z kroků kola a každé slovo nese všechna svá čtení jako alternativy.
-2. **[Stroj z gramatiky](#gramatika-stroju).** Program kola (vstup, pohyb nebo úprava kusu, výstup), pravidlo otočení, jednotka otevřeného textu, klíč a písař. Co k mechanismu řekl RemoteFox, je pevné; co doplnil agent nebo kód, je osa hledání, ne pevná volba.
-3. **[Rodina v poolu](#rodiny-uloh).** Jedna představa o šifrování a nástroj, který ji projde celou: hrubá síla po programech, síto strojů, kostra kola se stavem, měkký solver. Úlohy jsou kusy do hodiny a běží na strojích poolu ([jak to běží](#jak-bezi-pool)).
-4. **[Kontrola se zasazeným textem](#kontrola).** Nástroj musí naslepo najít náš text zašifrovaný známým strojem, ve tvaru rukopisu, s cizími kusy a s lokálními chybami písaře. Dokud kontrola neprojde, „rukopis nečte“ znamená jen „slabé“.
-5. **[Soudci čteného textu](#soudci-cteneho-textu).** Trigramy a slovník dobových jazyků, vazba slovo → slovo a rozmanitost slov proti pásmu jazyků téhož tvaru.
-6. **Verdikt a zápis.** Zisk rukopisu nad nulou spočítanou týmž kódem, kandidát jako odlehlá hodnota proti celé rodině; výsledek jde do [EXPERIMENTY](../archiv/EXPERIMENTY_do_2026-10-29.md), [FAKTA](../FAKTA.md), [rejstříku teorií](../teorie/README.md) a na stránku rodiny ([rodiny pokusů](rodiny/README.md)).
+1. **[Reading the manuscript by the canon](#reading-the-manuscript).** The ZL3b transcription is never read as bare EVA: a word is composed of wheel steps and every word carries all its readings as alternatives.
+2. **[Machine from the grammar](#grammar-of-machines).** A wheel program (input, move or edit of a piece, output), a turning rule, a unit of the plaintext, a key and a scribe. What RemoteFox said about the mechanism is fixed; what the agent or the code added is a search axis, not a fixed choice.
+3. **[Family in the pool](#task-families).** One idea about enciphering and a tool that goes through all of it: brute force by programs, sieve of machines, skeleton of the wheel with a state, soft solver. Jobs are pieces of up to an hour and run on the machines of the pool ([how it runs](#how-the-pool-runs)).
+4. **[Check with a planted text](#check).** The tool must find blind our text enciphered by a known machine, in the shape of the manuscript, with foreign pieces and with local scribe errors. Until the check passes, "does not read the manuscript" means only "weak".
+5. **[Judges of the read text](#judges-of-the-read-text).** Trigrams and a dictionary of period languages, word → word linkage and word diversity against the band of languages of the same shape.
+6. **Verdict and write-up.** The manuscript's gain over the null computed by the same code, a candidate as an outlier against the whole family; the result goes to [EXPERIMENTY](../archiv/EXPERIMENTY_do_2026-10-29.md), [FAKTA](../FAKTA.md), the [register of theories](../teorie/README.md) and the page of the family ([families of experiments](rodiny/README.md)).
 
-## Čtení rukopisu
+## Reading the manuscript
 
-Kanon je [Abeceda](../../remotefox/remotefox_abeceda.md); kód je jedna sdílená knihovna, `scripts/canon_alphabet.py` (`unit_readings`), a `scripts/archive/fingerprints.py` (`readings`, abeceda jednotek). Rukopis se čte ze souboru `data/ZL3b-n.txt`, jak ho čte `scripts/figures/label_pages.py`, ne přes sloučení v korpusu.
+The canon is the [Alphabet](../../remotefox/remotefox_abeceda.md); the code is one shared library, `scripts/canon_alphabet.py` (`unit_readings`), and `scripts/archive/fingerprints.py` (`readings`, alphabet of units). The manuscript is read from the file `data/ZL3b-n.txt`, as `scripts/figures/label_pages.py` reads it, not through the merging in the corpus.
 
-- **Jednotky slova:** rodina `a` (`ain`, `aiin`, `air`, `ar`, `al`, `am` …) je jedna jednotka, jak je psána; jiný běh `i` je `i`.
-- **Lavice:** `ch` = `e e`; znak vepsaný do lavice (`ckh`, `cth`, `cph`, `cfh`) = `e` + znak + `e` ve všech třech pořadích; `sh` = lavice s `s`, `r` nebo `d` (devět čtení).
-- **Ostatní:** holé `c` je `e`, před holým vysokým znakem i načatá lavice s ním (I111); `g` = `m`, holé `h` a `I` = `e`, `j` = `d`, `b` = `i n`, `u` = `an`; číslovaný znak jeden znak.
-- **`k` a `t` jsou dvě písmena**, `p` a `f` zvlášť, sloučení jen jako volba (`merge_pf`). **`r` a `s` jsou dvě písmena**, ale přepis je plete; měření, na kterých něco stojí, se uvádějí i s `rs_hook` (holé `r`/`s` jako obě čtení).
-- **Alternativy po výskytu:** slovo bere to čtení, které program kola složí (nejméně nepokrytých glyfů, pak nejméně kusů); jedno pevné čtení na celou knihu jen jako výslovně zapsaná dočasná mez.
+- **Word units:** the family `a` (`ain`, `aiin`, `air`, `ar`, `al`, `am` …) is one unit as written; another run of `i` is `i`.
+- **Bench:** `ch` = `e e`; a sign written into a bench (`ckh`, `cth`, `cph`, `cfh`) = `e` + sign + `e` in all three orders; `sh` = a bench with `s`, `r` or `d` (nine readings).
+- **Others:** a bare `c` is `e`, before a bare gallows also a begun bench with it (I111); `g` = `m`, a bare `h` and `I` = `e`, `j` = `d`, `b` = `i n`, `u` = `an`; a numbered sign is one sign.
+- **`k` and `t` are two letters**, `p` and `f` separately, merging only as an option (`merge_pf`). **`r` and `s` are two letters**, but the transcription confuses them; measurements on which something stands are reported also with `rs_hook` (a bare `r`/`s` as both readings).
+- **Alternatives per occurrence:** a word takes the reading that the wheel program composes (the fewest uncovered glyphs, then the fewest pieces); one fixed reading for the whole book only as an explicitly recorded temporary bound.
 
-Kusy, které píše kolo, jdou týmž převodem. Lamač, síto nebo měření, které čte přepis jinak, do poolu nejde.
+The pieces that the wheel writes go through the same conversion. A cracker, sieve or measurement that reads the transcription differently does not go into the pool.
 
-## Gramatika strojů
+## Grammar of machines
 
-Stroj je program kola a pravidlo otočení (`scripts/archive/analysis/sieve_grammar.py`, s osami `scripts/archive/sieve_axes.py`):
+A machine is a wheel program and a turning rule (`scripts/archive/analysis/sieve_grammar.py`, with axes `scripts/archive/sieve_axes.py`):
 
-| díl | co volí | kolik |
+| part | what it chooses | how many |
 |---|---|---|
-| vstup | prstenec 1 až 4 × zrno (položka, jen jednoznakové položky, jednotka uvnitř položky); buňka klíče je znak, ne položka: všechny položky téhož znaku nesou totéž písmeno | 12 |
-| pohyb | posun polohy před výstupem: pod, nad, naproti, čtvrtina, proti, další, předchozí, dvojče | 8 |
-| úprava | co se z kusu napíše: půlka, první nebo poslední 1 až 3 jednotky, značka, řez před nebo za jednotkou, přepis krajní jednotky položkou o prstenec výš nebo níž | 43 |
-| výstup | prstenec 1 až 4 × kde (na paprsku, kus sousedního prstence nad nebo pod položkou, přesně pod obloukem písmene) | 12 a víc |
-| otočení | kdy a o kolik: žádné, na stránku, na řádek, po slově, po písmenu, podle poslední jednotky předchozího slova, indikátor řádku; krok k 0 až 16 | |
+| input | ring 1 to 4 × grain (item, only one-sign items, unit inside an item); the cell of the key is a sign, not an item: all items of the same sign carry the same letter | 12 |
+| move | shift of the position before the output: below, above, opposite, quadrant, against, next, previous, twin | 8 |
+| edit | what is written from the piece: half, first or last 1 to 3 units, mark, cut before or after a unit, transcription of the extreme unit by the item one ring up or down | 43 |
+| output | ring 1 to 4 × where (on the ray, a piece of the neighbouring ring above or below the item, exactly under the arc of the letter) | 12 and more |
+| turn | when and by how much: none, per page, per line, after a word, after a letter, by the last unit of the previous word, line indicator; step k 0 to 16 | |
 
-Program je vstup, 0 až 2 pohyby nebo úpravy a výstup: délky 2, 3 a 4 dávají 144, 7 344 a 374 544 programů. Nad tím stojí osy, které se prochází, ne volí:
+A program is an input, 0 to 2 moves or edits and an output: lengths 2, 3 and 4 give 144, 7,344 and 374,544 programs. Above that stand axes that are walked through, not chosen:
 
-- **buňka:** kterou položku znaku písař vezme (kteroukoli, první, nejbližší zobáčku, ve čtvrtině 1);
-- **automat čtvrtin:** graf přechodů mezi čtyřmi čtvrtinami středu (nápisy, ruce, pohledy, volný), spouštěný písmenem, slovem nebo řádkem, řídí vstup, výstup nebo obojí;
-- **písař:** jednotka otevřeného textu (písmeno, skupina 1 až 3 písmen, slabika, slovo), podíl cizích kusů F 0,14 až 0,5 a kam jdou (uvnitř slova, celé slovo, slovo nesoucí šev), jestli cizí kus posune stav, odkud `q` (jen z kola, před `o` po slově na `-y`, před `o` s `k`, `t`, `p`, `f` za ním), značka nastavení (první znak řádku, první nebo poslední znak slova; stavová, nebo pseudonáhodná);
-- **chyby písaře jen lokální:** špatný kus nebo chyba opisu uvnitř kusu, ~4 % písmen; nikdy uklouznuté otočení ani vynechaný krok, které by rozhodily stav pro zbytek řádku (RemoteFox 22. 10.: co rozhodí řádek, písař seškrabe a přepíše);
-- **ruka:** každý písař mohl mít své nastavení a svůj postup, podmínky se proto soudí po rukách 1, 2 a 3; ruce 4 a 5 mají na podmínky málo textu a nikdy se neřežou.
+- **cell:** which item of the sign the scribe takes (any, the first, the nearest to the beak, in quadrant 1);
+- **quadrant automaton:** a graph of transitions between the four quadrants of the centre (inscriptions, hands, views, free), triggered by a letter, word or line, drives the input, the output or both;
+- **scribe:** the unit of the plaintext (letter, group of 1 to 3 letters, syllable, word), the share of foreign pieces F 0.14 to 0.5 and where they go (inside a word, a whole word, a word carrying the seam), whether a foreign piece moves the state, where `q` comes from (only from the wheel, before `o` after a word in `-y`, before `o` with `k`, `t`, `p`, `f` after it), the setting mark (first sign of a line, first or last sign of a word; stateful or pseudorandom);
+- **scribe errors only local:** a wrong piece or a copying error inside a piece, ~4% of letters; never a slipped turn or a skipped step that would throw the state off for the rest of the line (RemoteFox 22 Oct: what throws off a line, the scribe scrapes off and rewrites);
+- **hand:** every scribe could have had his own setting and procedure, so the conditions are judged by hands 1, 2 and 3; hands 4 and 5 have too little text for the conditions and are never cut.
 
-Osy teorií (A vstup stavu až L směr obcházení a start) a pravidlo „co řekl RemoteFox vs co doplnil agent“ jsou v [rejstříku teorií](../teorie/README.md).
+The axes of theories (A input of the state to L direction of walking and start) and the rule "what RemoteFox said vs what the agent added" are in the [register of theories](../teorie/README.md).
 
-## Rodiny úloh
+## Task families
 
-Rodina = jedna představa o tom, jak se kolem šifruje, s nástrojem a kontrolou. Rejstřík je `docs/distributed/rodiny/rodiny.toml`: vzor jména úlohy, stránka, stav, a pole `remotefox` (co k mechanismu řekl RemoteFox, s datem) a `agent` (co doplnil agent nebo vynutil kód: osa hledání, ne pevná volba). Přehled poolu bere rodinu podle první shody vzoru; úlohu, kterou žádný vzor nezná, ukáže nahoře. Prefix řádku úlohy (`hruba:`, `sieve_pool:`, `kostra_p2v4:` …) určuje script, který úlohu pustí. Stránky a verdikty jsou v [rodinách pokusů](rodiny/README.md). Dnes běží nebo stojí na řadě:
+A family = one idea about how the wheel enciphers, with a tool and a check. The register is `docs/distributed/rodiny/rodiny.toml`: the pattern of the job name, the page, the status, and the fields `remotefox` (what RemoteFox said about the mechanism, with a date) and `agent` (what the agent added or the code forced: a search axis, not a fixed choice). The dashboard takes the family by the first match of the pattern; a job that no pattern knows is shown at the top. The prefix of the job line (`hruba:`, `sieve_pool:`, `kostra_p2v4:` …) determines the script that runs the job. The pages and verdicts are in [families of experiments](rodiny/README.md). Today these are running or standing in line:
 
-- **[Hrubá síla po programech](rodiny/hruba_sila.md)** (`scripts/archive/lamac_hruba.py`): každý program kola dá tabulku kusů, rukopis se do ní rozseká a klíč (položka → písmeno) se žíhá pod trigramy jazyka, v devíti dobových jazycích; v poolu po střípcích programů. Skóre s3c: zisk na napsaný kus proti nule, která kusy programu přeskupí do buněk se stejným obsazením, průměr přes pět losů; program, u kterého se nula od vlastního rozdělení nedostane dál, je neměřitelný. Skóre s2 částečnou šifru nevidí (I140), s3b má hlučnou nulu z jednoho losu. Každý záznam nese i vazbu slovo → slovo (pole `wl_*`: přebytek vzájemné informace sousedních slov v řádku nad přeházením pro celá slova, vnitřek, jádro, délku a 20 nejčastějších, jeho z, rozmanitost slov a třída `degenerate` / `garbage` / `language` / `none` proti pásmu dobových jazyků téhož tvaru); pořadí programů pole nemění. Při vyzvednutí výsledků se hlídá, jestli se nějaké čtení dostalo mimo `degenerate` (zatím vždy artefakt, ne čtení).
-- **[Síto strojů](rodiny/sito_stroju.md)** (`scripts/archive/sieve_pool.py`): stroje z gramatiky se všemi osami, které nemůžou napsat text s vlastnostmi rukopisu, hrubá síla nemusí zkoušet. Patro 1 bez klíče a textu na programu, čtení zpět (čtenář s kolem, klíčem a nastavením musí text rozsekat jednoznačně, `scripts/archive/analysis/sieve_readback.py`), patra 2 a 3 na vygenerovaném textu proti pásmu rukopisu po rukách. Podmínky M1 až M28 měří `scripts/archive/analysis/sieve_targets.py` v hrubé abecedě, ve které alternativy kanonu splynou, s tolerancí z rozdílu sudých a lichých stránek; kontrola nechala 13 (I168). V poolu po stovkách jader na úlohu: napřed řez jen nad stroji, které jde přečíst zpět, za ním doplněk nad ostatními. Cíle síta jedou s balíkem kódu jako `scripts/archive/sieve_targets.json`.
-- **[Kostra kola se stavem](rodiny/kostra.md)** (`scripts/kostra_*.py`): jeden postup z dílů kola pro celou knihu, mění se jen nastavení; patra od nejlevnějšího, patro 4 je nápis latinkou na f66r (Rosetta).
-- **[Měkký solver](rodiny/solver.md)** (`scripts/archive/solver_kolo.py`, `scripts/archive/solver_kolo_motion.py`): HMM s polohou na kole pod každým slovem a pohybem mezi slovy.
-- **Lamač klíče podle stavu** (`scripts/archive/lamac.py`, ze 13. 10.): klíč znak → písmena pro každý stav zařízení; čte znaky jako glyfy přepisu, ne v kanonu, takže dnes do poolu nejde.
+- **[Brute force by programs](rodiny/hruba_sila.md)** (`scripts/archive/lamac_hruba.py`): every wheel program gives a table of pieces, the manuscript is chopped into it and the key (item → letter) is annealed under the trigrams of a language, in nine period languages; in the pool by shards of programs. Score s3c: gain per written piece against a null that regroups the pieces of the program into cells with the same occupancy, an average over five draws; a program for which the null does not get away from its own split is not measurable. Score s2 does not see a partial cipher (I140), s3b has a noisy null from a single draw. Every record also carries the word → word linkage (fields `wl_*`: the excess of mutual information of neighbouring words in a line over shuffling for whole words, inside, core, length and the 20 commonest, its z, word diversity and the class `degenerate` / `garbage` / `language` / `none` against the band of period languages of the same shape); the order of programs does not change the fields. When results are collected it is watched whether some reading got outside `degenerate` (so far always an artifact, not a reading).
+- **[Sieve of machines](rodiny/sito_stroju.md)** (`scripts/archive/sieve_pool.py`): machines from the grammar with all the axes that cannot write a text with the properties of the manuscript, brute force need not try. Tier 1 without a key and text on the program, read-back (a reader with the wheel, key and setting must chop the text unambiguously, `scripts/archive/analysis/sieve_readback.py`), tiers 2 and 3 on the generated text against the band of the manuscript by hands. The conditions M1 to M28 are measured by `scripts/archive/analysis/sieve_targets.py` in the coarse alphabet in which the alternatives of the canon merge, with a tolerance from the difference of even and odd pages; the check left 13 (I168). In the pool by hundreds of cores per job: first a cut only over the machines that can be read back, after it a complement over the others. The targets of the sieve go with the code bundle as `scripts/archive/sieve_targets.json`.
+- **[Skeleton of the wheel with a state](rodiny/kostra.md)** (`scripts/kostra_*.py`): one procedure from the parts of the wheel for the whole book, only the setting changes; tiers from the cheapest, tier 4 is the Latin inscription on f66r (Rosetta).
+- **[Soft solver](rodiny/solver.md)** (`scripts/archive/solver_kolo.py`, `scripts/archive/solver_kolo_motion.py`): an HMM with a position on the wheel under every word and a motion between words.
+- **Cracker of the key by state** (`scripts/archive/lamac.py`, of 13 Oct): a key sign → letters for every state of the device; it reads signs as glyphs of the transcription, not in the canon, so today it does not go into the pool.
 
-Do poolu se rodina dostane přes [`try`](#rychla-zkouska-try) (kontrolní běh a změření času kusu) a job soubor `data/<rodina>_jobs.txt`; zařazuje controller po nasazení kódu.
+A family gets into the pool via [`try`](#quick-trial-try) (a check run and a measurement of the time of a piece) and the job file `data/<family>_jobs.txt`; the controller enqueues it after the code is deployed.
 
-## Kontrola
+## Check
 
-Než cokoli jde do poolu, musí nástroj najít zasazený stroj (`--plant`, kontroly `check` v sítu):
+Before anything goes into the pool, the tool must find a planted machine (`--plant`, the `check` checks in the sieve):
 
-- **plant ve tvaru rukopisu:** stránky a počty slov v řádcích z rukopisu, délky slov v kusech jako v rukopisu, otevřený text přes hranice slov;
-- **částečná šifra:** cizí kusy vložené mezi písmena (F 0,3 až 0,8), vzaté z rukopisu, aby pokrytí programu vypadalo jako na rukopisu;
-- **lokální chyby písaře** (~4 %); tolerance, která dovolí uklouznout stav, dělá falešné zásahy (Rosetta 22. 10.: všech 990 zásahů stálo na uklouznutí);
-- plant musí vyjít první se zřetelným ziskem, zamíchaný text nesmí vyhrát; předpověď se píše do výpisu před rukopisem. Neprojde-li, opravuje se nástroj.
+- **plant in the shape of the manuscript:** pages and word counts in lines from the manuscript, word lengths in pieces as in the manuscript, plaintext across word boundaries;
+- **partial cipher:** foreign pieces inserted between letters (F 0.3 to 0.8), taken from the manuscript so that the coverage of the program looks like on the manuscript;
+- **local scribe errors** (~4%); a tolerance that lets the state slip makes false hits (Rosetta 22 Oct: all 990 hits stood on a slip);
+- the plant must come out first with a clear gain, a shuffled text must not win; the prediction is written into the printout before the manuscript. If it fails, the tool is fixed.
 
-Verdikt je zisk rukopisu nad nulou spočítanou stejným kódem (zamíchaný text, přeskupené buňky, zamíchaná kola, nula švu, která drží šev, nula stránky). Kandidát z velké rodiny je odlehlá hodnota proti rozložení celé rodiny (z přes medián a MAD, s počtem programů); „signifikantní“ až po druhé půlce rukopisu nebo v příbuzném jazyce. Počítají se různé programy, ne záznamy.
+The verdict is the manuscript's gain over the null computed by the same code (shuffled text, regrouped cells, shuffled wheels, a seam null that keeps the seam, a page null). A candidate from a large family is an outlier against the distribution of the whole family (z over the median and MAD, with the number of programs); "significant" only after the second half of the manuscript or in a related language. Distinct programs are counted, not records.
 
-## Soudci čteného textu
+## Judges of the read text
 
-- **Jazykový model** (`scripts/language_model.py`): skupina textů z `data/period` přes středověké sloučení abecedy; bity na symbol pod trigramy, rozsekání na slova slovníku, index koincidence; tichá sada (písař vynechal třeba samohlásky) jako volba.
-- **Vazba slovo → slovo** (`scripts/word_link.py`, zkušební míra RemoteFoxe z 23. 10.): vzájemná informace sousedních slov v řádku (celá slova, vnitřek bez krajních jednotek, jádro bez dvou jednotek z každé strany, délka, 20 nejčastějších) nad přeházením slov v řádku nebo nad nulou, která drží šev; vedle ní rozmanitost slov proti pásmu dobových jazyků stejného tvaru. Třída `degenerate` (opakování typu `aiai aiaia`) a `garbage` (nad horní hranou pásma) se nikdy nepovyšuje. Míra vidí správnost stavu a otočení, ke klíči je slepá (I162); rukopis sám má vazbu ~0 a všechna dosavadní čtení lamačů jsou `degenerate` (I163). Jestli bude standardem, se rozhodne podle falešných poplachů v hrubé síle.
+- **Language model** (`scripts/language_model.py`): a group of texts from `data/period` through the medieval merging of the alphabet; bits per symbol under trigrams, chopping into dictionary words, index of coincidence; a quiet set (the scribe left out, say, the vowels) as an option.
+- **Word → word linkage** (`scripts/word_link.py`, RemoteFox's trial measure of 23 Oct): mutual information of neighbouring words in a line (whole words, inside without the extreme units, core without two units from each side, length, the 20 commonest) over shuffling the words in a line or over a null that keeps the seam; beside it word diversity against the band of period languages of the same shape. The class `degenerate` (repetition of the type `aiai aiaia`) and `garbage` (above the upper edge of the band) is never promoted. The measure sees the correctness of the state and turn, it is blind to the key (I162); the manuscript itself has a linkage of ~0 and all the readings of the crackers so far are `degenerate` (I163). Whether it becomes the standard will be decided by false alarms in brute force.
 
-## Jak běží pool
+## How the pool runs
 
-Stránka pro člověka, který systém nikdy neviděl: třeba pro někoho, kdo půjčuje stroj, nebo kdo chce vědět, kde se počítá. Lamače běží naráz na strojích poolu (kolem osmi, x86 i aarch64, od 2 do 14 míst). Nemají sdílenou složku a nechodí se na ně přes ssh: všechno jde přes frontu úloh a úložiště klíč → hodnota, které stojí mimo pool. Řídí je controller, jeden stroj, na kterém běží hlavní vlákno Claude.
+A page for a person who has never seen the system: say, someone who lends a machine, or who wants to know where the computing happens. The crackers run at once on the machines of the pool (around eight, x86 and aarch64, from 2 to 14 slots). They have no shared folder and are not reached over ssh: everything goes through a job queue and a key → value store that stands outside the pool. They are driven by the controller, one machine on which the main Claude thread runs.
 
-### Celek
+### Overall
 
-![Architektura: dole stroje poolu, na každém jeden runner; uprostřed fronta a úložiště: fronta úloh (témata, zprávy v letu, výsledky, pády), kv (balík kódu, stroje, pauza, rozkazy, checkpointy) a metriky (jádro-čas, fronta v čase). Stroje si z fronty berou úlohy a vracejí hotové i pády, z kv čtou rozkazy a kód a píšou do něj checkpointy a tepy, do metrik hlásí jádro-čas; při připojení si stáhnou bootstrap a datový balík ze storage. Nahoře controller: Claude ovládá řídicí rovinu lamac_api.py (zařazení do fronty, rozkazy, nasazení kódu) a dělá hodinovou kontrolu, vyzvednutí výsledků přenese výsledky a checkpointy do data/checkpoints/ a Claude je ověří a zapíše do zápisů a stránek. Přehled lamac_dashboard.py čte frontu co 30 s a zapisuje frontu v čase.](../../images/lamac/architektura.svg)
+![Architecture: at the bottom the machines of the pool, one runner on each; in the middle the queue and the store: the job queue (topics, messages in flight, results, failures), kv (code bundle, machines, pause, orders, checkpoints) and metrics (core-time, queue over time). The machines take jobs from the queue and return finished ones and failures, from kv they read orders and code and write checkpoints and heartbeats into it, to metrics they report core-time; when connecting they download the bootstrap and the data bundle from storage. At the top the controller: Claude drives the control plane lamac_api.py (enqueueing, orders, code deployment) and does the hourly check, collecting results moves results and checkpoints to data/checkpoints/ and Claude verifies them and writes them into the write-ups and pages. The dashboard lamac_dashboard.py reads the queue every 30 s and writes the queue over time.](../../images/lamac/architektura.svg)
 
-Úloha je jeden řádek argumentů lamače, například `hruba: --shard 1 --shards 75 --lang latin --cap 1 --turns prevring --score s3c --sample 18 …` nebo `sieve_pool: run --space l2 --readback cut --shard 0 --shards 17323 …`. Řádek se pošle do fronty a první volné místo na kterémkoli stroji si ho vezme. Stroj počítá a průběžně ukládá checkpoint do úložiště, takže úlohu může dopočítat kdokoli jiný. Hotový výsledek čeká ve frontě výsledků, než si ho controller vyzvedne a zapíše.
+A job is one line of cracker arguments, for example `hruba: --shard 1 --shards 75 --lang latin --cap 1 --turns prevring --score s3c --sample 18 …` or `sieve_pool: run --space l2 --readback cut --shard 0 --shards 17323 …`. The line is sent to the queue and the first free slot on any machine takes it. The machine computes and keeps saving a checkpoint to the store, so anyone else can finish the job. A finished result waits in the result queue until the controller collects and records it.
 
-### Stroje
+### Machines
 
-Jeden ze strojů poolu je zároveň controller. Stroj, který má na sobě i jinou práci, dostane míst schválně míň než jader; stroj, který majitel vypíná, se nehlídá.
+One of the machines of the pool is also the controller. A machine that carries other work too gets deliberately fewer slots than cores; a machine that its owner switches off is not watched.
 
-Runner nepustí víc úloh, než má stroj jader (výchozí nechá jedno jádro volné). Další úlohu spustí jen tehdy, když se vejde do paměti: každé kolo čte paměť běžících úloh a pro každou rodinu si pamatuje nejvyšší špičku, kterou kdy ukázala (sdílí ji přes úložiště, takže nový stroj začne s tím, co se pool už naučil). Úloha se pustí, když její rodina vejde do volné paměti nad malou rezervou pro systém; na to, co běžící úlohy ještě můžou nabrat, se nerezervuje nic (RemoteFox 20. 10.: „když to chcípne, tak to chcípne“). Každá úloha má `oom_score_adj` 1000, takže když dojde paměť, jádro zabije úlohu, ne runner.
+The runner does not start more jobs than the machine has cores (by default it leaves one core free). It starts another job only when it fits in memory: every round it reads the memory of the running jobs and for every family remembers the highest peak it ever showed (it shares it via the store, so a new machine starts with what the pool has already learnt). A job is started when its family fits into the free memory above a small reserve for the system; nothing is reserved for what the running jobs may still take (RemoteFox 20 Oct: "if it dies, it dies"). Every job has `oom_score_adj` 1000, so when memory runs out the kernel kills the job, not the runner.
 
-### Fronta a úložiště
+### Queue and store
 
-| kde | co tam je | jak dlouho |
+| where | what is there | how long |
 |---|---|---|
-| fronta úloh | zpráva = řádek úlohy + téma | do hotova; vzatá zpráva se po 48 h vrátí sama |
-| fronta výsledků | hotová úloha: jméno, řádek, stroj, čas, poslední stav; u `try` celý výstup | než se vyzvedne |
-| fronta pádů | úloha, která spadla: řádek, stroj, konec chybového výpisu | než se opraví a pošle znovu |
-| úložiště, za úlohu | kdo ji drží (stroj, PID), tep, stav pro přehled, checkpoint | tep 15 min, stav den, checkpoint 30 dní |
-| úložiště, za stroj | tep stroje (místa, volná paměť, běží / pozastaven, verze kódu), posledních 200 řádků logu, čekající rozkaz | tep 2 min, log den |
-| úložiště, za rodinu | nejvyšší paměťová špička rodiny | |
-| úložiště, společné | priorita témat, balík kódu s manifestem, skripty `try` | `try` den |
+| job queue | message = job line + topic | until done; a taken message returns by itself after 48 h |
+| result queue | a finished job: name, line, machine, time, last state; for `try` the whole output | until collected |
+| failure queue | a job that failed: line, machine, the end of the error printout | until fixed and sent again |
+| store, per job | who holds it (machine, PID), heartbeat, state for the dashboard, checkpoint | heartbeat 15 min, state a day, checkpoint 30 days |
+| store, per machine | heartbeat of the machine (slots, free memory, running / paused, code version), the last 200 lines of the log, a waiting order | heartbeat 2 min, log a day |
+| store, per family | the highest memory peak of the family | |
+| store, shared | priority of topics, code bundle with a manifest, `try` scripts | `try` a day |
 
-**Témata** jsou pořadí, ve kterém se runner ptá fronty: rychlé zkoušky `try` vždy první, pak běžné úlohy, nakonec pomalé; úlohy, které potřebují data jen některých strojů (seznam programů kola, tabulky kola), si berou jen ty stroje. **Priorita** je zpráva v úložišti, kterou runner čte každé kolo: pořadí témat, které rodiny jsou pomalé (vezmou se jako poslední) a které se teď nemají brát vůbec (zaparkují se stranou a po změně se vrátí). Úloha, které chybí výsledek nižšího patra, chvíli počká a vrátí se sama; když nižší patro nepřijde do 12 hodin, jde do pádů.
+**Topics** are the order in which the runner asks the queue: quick trials `try` always first, then ordinary jobs, last the slow ones; jobs that need data of only some machines (the list of wheel programs, the tables of the wheel) are taken only by those machines. **Priority** is a message in the store that the runner reads every round: the order of topics, which families are slow (taken last) and which are not to be taken at all now (parked aside and returned after a change). A job that lacks the result of a lower tier waits a while and returns by itself; if the lower tier does not arrive within 12 hours, it goes to failures.
 
-**Na úlohu je 48 hodin.** Zpráva, kterou si runner vzal, se po 48 hodinách vrátí do fronty sama, i kdyby se všechno ostatní ztratilo. Proto žádná úloha nesmí běžet déle, a proto jsou úlohy rozřezané na kusy do hodiny (lépe 10 až 30 minut), které jedou naráz všude.
+**A job has 48 hours.** A message that the runner took returns to the queue by itself after 48 hours, even if everything else were lost. Hence no job may run longer, and hence the jobs are cut into pieces of up to an hour (better 10 to 30 minutes) that run everywhere at once.
 
-### Život jedné úlohy
+### Life of one job
 
-![Život úlohy: ve frontě → vzatá (záznam v letu, tep každou minutu) → běží (checkpoint do store nejvýš jednou za minutu) → hotovo (zpráva do fronty výsledků) → vyzvednutá (collect-results) → zapsaná → odložená (lamac_put_aside.py). Zastavená, ztracená nebo po pádu opravená úloha se vrací do fronty a pokračuje z checkpointu.](../../images/lamac/zivot_ulohy.svg)
+![Life of a job: in the queue → taken (record in flight, heartbeat every minute) → running (checkpoint to the store at most once a minute) → done (message to the result queue) → collected (collect-results) → written up → put aside (lamac_put_aside.py). A stopped, lost or after-a-failure repaired job returns to the queue and continues from the checkpoint.](../../images/lamac/zivot_ulohy.svg)
 
-Úloha, která se zastaví (stroj se vypíná, nasazuje se nový kód, nebo čeká úloha vyššího tématu), uloží checkpoint a její zpráva jde zpět do fronty. Když stroj zmizí, jeho tep do čtvrt hodiny vyprší a zprávu vrátí kterýkoli jiný runner. Úloha, která spadne s chybou, jde do fronty pádů, ne zpátky: chyba by jinak obcházela stroje dokola. Úloha, kterou jádro zabije pro nedostatek paměti, se vrátí do fronty; při třetím zabití jde do pádů.
+A job that stops (the machine is shutting down, new code is being deployed, or a job of a higher topic is waiting) saves a checkpoint and its message goes back to the queue. When a machine disappears, its heartbeat expires within a quarter of an hour and any other runner returns the message. A job that fails with an error goes to the failure queue, not back: the error would otherwise circle round the machines. A job that the kernel kills for lack of memory returns to the queue; at the third kill it goes to failures.
 
-Než runner zprávu potvrdí nebo vrátí, přečte znovu záznam, kdo úlohu drží; jedná jen tehdy, když tam pořád stojí jeho stroj a PID. O tom, jestli je úloha hotová, rozhoduje checkpoint v úložišti, ne lokální soubor na stroji.
+Before the runner confirms or returns a message, it re-reads the record of who holds the job; it acts only if its machine and PID still stand there. Whether a job is done is decided by the checkpoint in the store, not by a local file on the machine.
 
-Každá úloha hlásí průběh jedním řádkem (`<úloha> @<stroj>  <část> k/n <popis>  NN %  … left N min  running M min`) přes `box.report`, nejvýš jednou za 20 s; přehled ho ukazuje u stroje, na kterém úloha běží.
+Every job reports progress in one line (`<job> @<machine>  <part> k/n <description>  NN %  … left N min  running M min`) through `box.report`, at most once per 20 s; the dashboard shows it at the machine on which the job runs.
 
-### Runner: jeden na stroj
+### Runner: one per machine
 
-Na každém stroji běží právě jeden runner jako služba systému (`scripts/lamac_queue.py`). Každých 20 sekund:
+On every machine exactly one runner runs as a system service (`scripts/lamac_queue.py`). Every 20 seconds:
 
-1. Úlohy, které skončily: hotová se potvrdí, spadlá jde do fronty pádů, zabitá zpět do fronty.
-2. Tep, stav a paměť každé běžící úlohy do úložiště.
-3. Úlohy, jejichž držitel přestal tepat, vrátí do fronty.
-4. Volná místa doplní podle priority, dokud se rodina vejde do paměti. Když jsou místa plná a čeká úloha vyššího tématu, zastaví jednu úlohu nejnižšího tématu a místo uvolní.
-5. Přečte rozkaz, který pro něj čeká, a odpoví na něj.
+1. Jobs that ended: a finished one is confirmed, a failed one goes to the failure queue, a killed one back to the queue.
+2. Heartbeat, state and memory of every running job to the store.
+3. Jobs whose holder stopped beating are returned to the queue.
+4. Free slots are filled by priority as long as the family fits in memory. When the slots are full and a job of a higher topic waits, it stops one job of the lowest topic and frees the slot.
+5. It reads the order that waits for it and answers it.
 
-Zastavení služby je slušné vypnutí: runner požádá všechny úlohy o uložení, po dvou minutách dorazí ty, které se neozvaly (jejich checkpoint je z posledního uložení), vrátí zprávy do fronty a skončí. Příznak pauzy po sobě nenechá: totéž posílá systém při každém vypnutí stroje, restartu služby i nasazení přes ssh, a stroj se má potom vrátit do poolu sám. Po startu si runner nejdřív přečte z úložiště pauzu, počet míst a jader; dokud úložiště neodpovídá, čeká (řekne to jednou) a nebere nic, ani podle výchozího počtu míst. Pak převezme úlohy svého stroje, které běží dál.
+Stopping the service is a polite shutdown: the runner asks all jobs to save, after two minutes it finishes off those that did not respond (their checkpoint is from the last save), returns the messages to the queue and ends. It leaves no pause flag behind: the system sends the same thing at every machine shutdown, service restart and deployment over ssh, and the machine is then to return to the pool by itself. After starting, the runner first reads the pause, number of slots and cores from the store; until the store answers it waits (says so once) and takes nothing, not even by the default number of slots. Then it takes over the jobs of its machine that are still running.
 
-### Řídicí rovina a nový kód
+### Control plane and new code
 
-Pool se ovládá zprávami z controlleru (`scripts/lamac_api.py`), ne přes ssh: pozastavit a zase pustit stroj, restart runneru, nasazení nové verze kódu, zastavení jedné úlohy, údržba (úlohy uložit, vrátit a skončit), priorita a počet míst. Runner drží na stroj jen jeden čekající rozkaz: druhý rozkaz témuž stroji první přepíše. Pauza i údržba zapíšou do úložiště příznak pauzy, který přežije restart runneru i stroje: stroj poslaný rozkazem z poolu po dalším startu nic nebere, dokud nepřijde `resume` (5. 11.: stroj ráno odešel údržbou, po poledni nastartoval a vzal si jedenáct úloh podle uloženého počtu míst).
+The pool is controlled by messages from the controller (`scripts/lamac_api.py`), not over ssh: pausing and resuming a machine, restarting the runner, deploying a new version of the code, stopping one job, maintenance (save jobs, return them and end), priority and the number of slots. The runner holds only one waiting order per machine: a second order to the same machine overwrites the first. Both pause and maintenance write into the store a pause flag that survives a restart of the runner and of the machine: a machine sent an order from the pool takes nothing after the next start until `resume` arrives (5 Nov: a machine left in the morning for maintenance, started after noon and took eleven jobs by the saved number of slots).
 
-**Nový kód:** všechny scripty (`scripts/*.py`), krabička `scripts/box/` a data, která úlohy čtou vedle nich (`scripts/*.json`, například cíle síta), se zabalí, ke každému souboru se zapíše sha256 do manifestu a balík jde do úložiště jako číslovaná verze. Jiné soubory balík neveze; úloha čte svá data přes `lamac.bundle_file(jméno)`, vedle nasazených scriptů, nikdy podle cesty svého hlavního skriptu. Runner balík stáhne, zkontroluje každý soubor proti manifestu, postaví vedle novou složku `scripts`, zkontroluje ji, vymění ji se starou jedním přejmenováním a zkontroluje znovu; když něco nesedí, vrátí starou. V úložišti zůstávají tři poslední verze jako návrat zpět. Stroj, který byl při nasazení vypnutý, si nový balík doinstaluje sám při startu; přehled označí stroj, který nejede na poslední verzi. Běžící úlohy dojedou se starým kódem, proto oprava měření jde jako pozastavit → nasadit → pustit.
+**New code:** all scripts (`scripts/*.py`), the `scripts/box/` kit and the data that jobs read beside them (`scripts/*.json`, for example the sieve targets) are packed, a sha256 of every file is written into the manifest and the bundle goes to the store as a numbered version. Other files the bundle does not carry; a job reads its data via `lamac.bundle_file(name)`, beside the deployed scripts, never by the path of its main script. The runner downloads the bundle, checks every file against the manifest, builds a new `scripts` folder beside, checks it, swaps it with the old one by a single rename and checks again; if something does not match, it restores the old one. The three last versions stay in the store as a way back. A machine that was off during deployment installs the new bundle itself at start; the dashboard marks a machine that is not on the latest version. Running jobs finish with the old code, so a fix of a measurement goes as pause → deploy → resume.
 
-### Rychlá zkouška: `try`
+### Quick trial: `try`
 
-`scripts/lamac_api.py try [--hosts …] [--timeout s] <script.py> [args…]` pustí script na poolu bez nasazení: script jde do úložiště, řádek do fronty před vším ostatním, první volné místo ho stáhne, zkontroluje sha256 a spustí z dočasné složky s pracovním adresářem `data/` a nasazenými scripty na cestě importů. Výstup (stdout a stderr, nejvýš 40 000 znaků) jde do fronty výsledků a při vyzvednutí se uloží do `data/try/<jméno>.txt`. Checkpoint `try` nemá: zastavený se vrátí a začne znovu. Slouží ke kontrolnímu běhu nové rodiny a ke změření, jak dlouho trvá jeden kus; hromadná práce jde jako úlohy.
+`scripts/lamac_api.py try [--hosts …] [--timeout s] <script.py> [args…]` runs a script on the pool without deployment: the script goes to the store, the line to the queue before everything else, the first free slot downloads it, checks the sha256 and runs it from a temporary folder with the working directory `data/` and the deployed scripts on the import path. The output (stdout and stderr, at most 40,000 characters) goes to the result queue and on collection is saved to `data/try/<name>.txt`. `try` has no checkpoint: a stopped one returns and starts again. It serves for a check run of a new family and for measuring how long one piece takes; bulk work goes as jobs.
 
-### Přehled
+### Dashboard
 
-`scripts/lamac_dashboard.py` → `data/lamac_dashboard.html` je stránka, ze které se čte, co se děje: nahoře živý obrázek architektury (controller, fronta, úložiště a metriky, stroje s pláství po jádrech, poslední rozkaz), pod ním stroje a jejich jádra, výpočetní čas, fronta za 24 hodin (po tématech nebo po rodinách), co kde běží a rodiny úloh v pořadí, v jakém na ně runnery dojdou: co běží, co čeká, hotovo z celku, pády, odkaz na stránku rodiny. Generuje se každých 30 s na jednom stroji poolu; vedle času vygenerování červeně počítá, jak je obsah starý. Čtení fronty (jeden průchod za obnovení), checkpointy a postup úloh sdílí `scripts/pool/lamac_view.py`.
+`scripts/lamac_dashboard.py` → `data/lamac_dashboard.html` is the page from which one reads what is going on: at the top a live picture of the architecture (controller, queue, store and metrics, machines with a honeycomb of cores, the last order), under it the machines and their cores, computing time, the queue over 24 hours (by topics or by families), what runs where and the task families in the order in which the runners get to them: what runs, what waits, done of the total, failures, a link to the family page. It is generated every 30 s on one machine of the pool; beside the time of generation it counts in red how old the content is. The reading of the queue (one pass per refresh), the checkpoints and the progress of jobs are shared by `scripts/pool/lamac_view.py`.
 
-### Výsledky: od hotové úlohy k zápisu
+### Results: from a finished job to a write-up
 
-Vyzvednutí výsledků (z `data/`) projde frontu výsledků: checkpoint každé hotové úlohy zkopíruje z úložiště do `data/checkpoints/`, výstup `try` do `data/try/`, zprávu zapíše do `data/results_log.jsonl` a teprve potom ji z fronty potvrdí. Pak se výsledek ověří (výpis, kontrola prošla?, verdikt) a zapíše podle protokolu (EXPERIMENTY, FAKTA, ZMENY). Nakonec `scripts/pool/lamac_put_aside.py <úloha>`: nejdřív lokální kopie checkpointu, pak přesun do `data/checkpoints/zpracovano/`, a až potom smazání z úložiště. Úloha tím zmizí z přehledu.
+Collecting results (from `data/`) goes through the result queue: it copies the checkpoint of every finished job from the store to `data/checkpoints/`, the `try` output to `data/try/`, writes the message to `data/results_log.jsonl` and only then confirms it in the queue. Then the result is verified (printout, check passed?, verdict) and written up by the protocol (EXPERIMENTY, FAKTA, ZMENY). Finally `scripts/pool/lamac_put_aside.py <job>`: first a local copy of the checkpoint, then a move to `data/checkpoints/zpracovano/`, and only then deletion from the store. The job thereby disappears from the dashboard.
 
-**Pády** mají ve frontě pádů řádek úlohy, stroj a konec chybového výpisu. Příčina se opraví v kódu (s testem), nasadí a úloha jde zpátky do fronty.
+**Failures** have in the failure queue the job line, the machine and the end of the error printout. The cause is fixed in the code (with a test), deployed and the job goes back to the queue.
 
-### Jak se připojí nový stroj
+### How a new machine connects
 
-Controller vydá stroji jméno a přístup. Na novém stroji (Debian nebo Ubuntu, Python 3.9 a víc, bez sudo) pak stačí pustit jeden skript, `scripts/pool/lamac_bootstrap.py`, který udělá sám, a při druhém spuštění jen aktualizuje:
+The controller issues the machine a name and access. On the new machine (Debian or Ubuntu, Python 3.9 and up, no sudo) it is then enough to run one script, `scripts/pool/lamac_bootstrap.py`, which does it by itself and on a second run only updates:
 
-1. nainstaluje uv do `~/.local/bin`;
-2. zapíše přístupový soubor jen pro vlastníka;
-3. stáhne balík kódu a zkontroluje každý soubor proti manifestu;
-4. stáhne datový balík (texty jazyků, seznam programů kola) a zkontroluje jeho sha256;
-5. `uv sync` (Python 3.14, jinak 3.13);
-6. založí službu runneru: pro běžného uživatele jako uživatelskou službu, která běží i bez přihlášení;
-7. nechá majiteli v domovském adresáři README a scripty na start, stop a počet míst;
-8. vypíše stav služby a konec logu.
+1. installs uv into `~/.local/bin`;
+2. writes the access file for the owner only;
+3. downloads the code bundle and checks every file against the manifest;
+4. downloads the data bundle (texts of languages, the list of wheel programs) and checks its sha256;
+5. `uv sync` (Python 3.14, otherwise 3.13);
+6. sets up the runner service: for an ordinary user as a user service that runs even without a login;
+7. leaves the owner in the home directory a README and scripts to start, stop and set the number of slots;
+8. prints the state of the service and the end of the log.
 
-Kdo stroj půjčuje: úlohy běží pod jeho běžným uživatelem s nejnižší prioritou, berou nejvýš tolik míst, kolik má stroj jader, a když dojde paměť, padá úloha, ne jeho věci. Zastavit službu je kdykoli bezpečné: rozpracované úlohy se uloží a dopočítají jinde.
+For whoever lends a machine: jobs run under his ordinary user with the lowest priority, take at most as many slots as the machine has cores, and when memory runs out the job fails, not his things. Stopping the service is safe at any time: jobs in progress are saved and finished elsewhere.
 
-### Poučení, která daly systému tvar
+### Lessons that shaped the system
 
-- **Kusy na hodinu.** První běhy teorie trvaly na jednom jádru dny a týdny (RemoteFox 15. 10.: „22 dní na nic čekat nebudu“). Teď je každá fáze × seed vlastní úloha a verdikt skládá přehled; hrubá síla a síto jsou střípky po stovkách.
-- **Jeden runner = jedna služba.** Restart je zastavení a spuštění služby, nic se nezabíjí podle PID. Dva runnery na jednom stroji se pak navzájem nevidí a úlohy běží dvakrát.
-- **Zprávy místo ssh.** Zastavit, pustit, nasadit kód, číst log a pády jde přes rozkazy v úložišti; ssh je jen na připojení stroje a ladění.
-- **O hotovosti rozhoduje úložiště.** 15. 10. odpoledne runnery na třech strojích odškrtly 43 kusů teorií jako hotové podle ranních lokálních kopií. Teď platí jen checkpoint v úložišti a lokální kopii, o které úložiště neví, runner smaže.
-- **Data mazat až po vyzvednutí.** Výsledek se potvrdí až poté, co je jeho checkpoint u controlleru; z úložiště se maže až po zápisu.
-- **Šetřit frontu.** Ráno 15. 10. stroje posílaly přes 80 dotazů za sekundu a fronta přestávala odpovídat. Teď drží runner jedno spojení, tepe z vlákna jednou za minutu a checkpoint pošle nejvýš jednou za minutu.
-- **Paměť po rodinách.** Jedna společná špička dělala z každé nové rodiny tu nejtěžší (20. 10.: paměť hrubé síly jde za korpusem jazyka, 155 MB latina, 1 150 MB kastilština); teď má každá rodina svou a rezerva na růst se nedrží.
-- **Data úlohy jedou s balíkem.** 22. 10. padly tři dávky síta, protože hledaly svůj soubor s cíli vedle skriptu, který `try` pustil z dočasné složky; od té doby balík veze i `scripts/*.json` a úlohy je hledají přes `lamac.bundle_file`.
+- **Pieces of an hour.** The first runs of the theory took days and weeks on one core (RemoteFox 15 Oct: "I'm not waiting 22 days for nothing"). Now every phase × seed is its own job and the verdict is assembled by the dashboard; brute force and the sieve are shards by hundreds.
+- **One runner = one service.** A restart is stopping and starting the service, nothing is killed by PID. Two runners on one machine would not see each other and the jobs would run twice.
+- **Messages instead of ssh.** Stopping, starting, deploying code, reading the log and failures goes through orders in the store; ssh is only for connecting a machine and for debugging.
+- **The store decides what is done.** On the afternoon of 15 Oct the runners on three machines ticked off 43 pieces of theories as done by the morning's local copies. Now only the checkpoint in the store counts, and a local copy that the store does not know about the runner deletes.
+- **Delete data only after collection.** A result is confirmed only after its checkpoint is at the controller; it is deleted from the store only after the write-up.
+- **Spare the queue.** On the morning of 15 Oct the machines sent over 80 queries a second and the queue stopped responding. Now the runner keeps one connection, beats from a thread once a minute and sends a checkpoint at most once a minute.
+- **Memory per family.** One common peak made every new family the heaviest (20 Oct: the memory of brute force follows the corpus of the language, 155 MB Latin, 1,150 MB Castilian); now every family has its own and the reserve for growth is not held.
+- **Job data travel with the bundle.** On 22 Oct three batches of the sieve failed because they looked for their file with targets beside the script that `try` ran from a temporary folder; since then the bundle carries `scripts/*.json` too and jobs look for them via `lamac.bundle_file`.
 
-## Popis textu jednou cestou
+## Describing text by one route
 
-Text z kteréhokoli zdroje (kus rukopisu, stroj, skutečný jazyk) projde stejnou úpravou, změří se stejnou sadou měr a pak se dva takové texty srovnají: jeden dá rozsah, druhý se do něj má vejít. Každé políčko schématu vede na stránku, která ho popisuje. Tahle část čte přepis tak, jak je psán (EVA, `sh` a lavice jako jeden glyf), ne v kanonu; čísla jsou popis tvaru textu, ne test teorie. Podmínky síta z ní berou podoby korpusu a míry, ale měří je znovu v abecedě kola. Stránky jsou ve složce [Korpusy a míry](korpusy/korpusy.md).
+A text from any source (a piece of the manuscript, a machine, a real language) goes through the same treatment, is measured by the same set of measures, and then two such texts are compared: one gives a range, the other is to fit into it. Every cell of the scheme leads to a page that describes it. This part reads the transcription as it is written (EVA, `sh` and bench as one glyph), not in the canon; the numbers describe the shape of the text, they are not a test of a theory. The conditions of the sieve take the forms of the corpus and the measures from it, but measure them again in the wheel alphabet. The pages are in the folder [Corpora and measures](korpusy/korpusy.md).
 
-![Schéma měření: zdroje textu, podoby textu, jedna sada měr, srovnání dvou zdrojů](korpusy/system.svg)
+![Scheme of measuring: sources of text, forms of text, one set of measures, comparison of two sources](korpusy/system.svg)
 
-Tři zásady:
+Three principles:
 
-- **Mezery jsou nejméně spolehlivá věc v přepisu.** Slitá slova jsou zvyk písaře a za kresbou uprostřed řádku se začíná psát znovu jako na začátku řádku. Proto je tu podoba textu rozdělená na samostatná slova, příznak řádku přerušeného kresbou a tři vzorky, které drží souvislý a přerušený text zvlášť.
-- **Podoba textu si místo musí zasloužit.** Než se proti nějaké podobě cokoli měří, musí v ní míry poznat rukopis od textu beze slov ([čtvrtá recenze](../pozorovani/recenze_2026-10-06_b.md): po rozdělení slov „až do konce“ vyjde podíl slov psaných jednou stejně pro rukopis i pro jeho znaky v náhodném pořadí). Rozdělení do konce tím neprošlo a korpusem není; mezery nalezené znovu neprošly kontrolou na jazycích. Obojí je popsané v [korpusech](korpusy/korpusy.md#co-se-korpusem-nestalo).
-- **Srovnává se cokoli s čímkoli.** Srovnání je funkce dvou textů a v systému jsou i texty skutečných jazyků, také poškozené stejně jako rukopis (slepené, slepené a znovu rozdělené).
+- **Spaces are the least reliable thing in the transcription.** Glued words are a habit of the scribe and after a drawing in the middle of a line writing starts again as at the start of a line. Hence there is a form of the text split into separate words, a flag of a line interrupted by a drawing and three samples that keep continuous and interrupted text apart.
+- **A form of the text must earn its place.** Before anything is measured against a form, the measures in it must tell the manuscript from a text without words ([fourth review](../pozorovani/recenze_2026-10-06_b.md): after splitting words "to the end" the share of words written once comes out the same for the manuscript and for its signs in random order). The split to the end thereby failed and is not a corpus; the spaces found again failed the check on languages. Both are described in the [corpora](korpusy/korpusy.md#co-se-korpusem-nestalo).
+- **Anything is compared with anything.** A comparison is a function of two texts and the system also holds texts of real languages, also damaged in the same way as the manuscript (glued, glued and split again).
 
-### Čtyři boxy
+### Four boxes
 
-1. **Zdroje textu.** Kusy rukopisu (jazyk A a B, ruce, půlky, [souvislý a kresbou přerušený text](korpusy/korpusy.md#radky-prerusene-kresbou)), [stroje a šifry](korpusy/stroje.md) a [texty jazyků](korpusy/jazyky.md), jak jsou i slepené zvykem rukopisu.
-2. **[Podoby textu](korpusy/korpusy.md).** Přepis se nemění. Všechna slova jsou v jedné tabulce (`data/corpus/tokens.tsv`) s polohou a s vrstvami úprav; podoba je seznam vrstev, které se zapnou. Je jich šest: jak je psán, očištěný, opatrně rozdělený, volně rozdělený, rozdělený na samostatná slova a [bucket korpus](korpusy/korpusy.md#bucket-korpus), kde je každá jednotka jeden bucket začátek, jádro, koncovka. Text stroje projde týmiž vrstvami; proti bucket korpusu stroje zatím změřené nejsou.
-3. **[Míry](korpusy/miry.md).** Jedna funkce vezme text (odstavce, řádky, slova) a vrátí 38 čísel. Je jí jedno, kdo text napsal. U každé podoby je změřeno, [které míry v ní poznají rukopis od textu beze slov](korpusy/miry.md#ktere-miry-plati-ve-ktere-podobe).
-4. **[Srovnání](korpusy/srovnani.md).** Rozsah se bere z toho, jak se liší celek a dvě půlky téhož textu. Výsledkem je počet měr, které druhý text v rozsahu má, a seznam těch, které nemá; počítá se oběma směry. Hotové výsledky: [tabulky rukopisu](korpusy/tabulky.md), [stroje](korpusy/vysledky_stroju.md) (822 běhů: 66 strojů z [přehledu strojů](../hypotezy_agenti/mechanismus.md), dvě podoby šifry Naibbe, návod pro písaře a čtyři kontroly), [jazyky](korpusy/vysledky_jazyku.md).
+1. **Sources of text.** Pieces of the manuscript (language A and B, hands, halves, [continuous and drawing-interrupted text](korpusy/korpusy.md#radky-prerusene-kresbou)), [machines and ciphers](korpusy/stroje.md) and [texts of languages](korpusy/jazyky.md), as they are and also glued by the habit of the manuscript.
+2. **[Forms of the text](korpusy/korpusy.md).** The transcription does not change. All words are in one table (`data/corpus/tokens.tsv`) with a position and with layers of edits; a form is a list of layers that are switched on. There are six: as written, cleaned, carefully split, freely split, split into separate words and the [bucket corpus](korpusy/korpusy.md#bucket-korpus), where every unit is one bucket start, core, ending. The text of a machine goes through the same layers; against the bucket corpus the machines have not been measured yet.
+3. **[Measures](korpusy/miry.md).** One function takes a text (paragraphs, lines, words) and returns 38 numbers. It does not matter to it who wrote the text. For every form it is measured [which measures in it tell the manuscript from a text without words](korpusy/miry.md#ktere-miry-plati-ve-ktere-podobe).
+4. **[Comparison](korpusy/srovnani.md).** The range is taken from how the whole and the two halves of the same text differ. The result is the number of measures that the second text has in the range and a list of those that it does not; it is counted both ways. Finished results: [tables of the manuscript](korpusy/tabulky.md), [machines](korpusy/vysledky_stroju.md) (822 runs: 66 machines from the [overview of machines](../hypotezy_agenti/mechanismus.md), two forms of the Naibbe cipher, the manual for scribes and four checks), [languages](korpusy/vysledky_jazyku.md).
 
-### Pojistky
+### Safeguards
 
-- **Stejný text jako dřív.** Korpus „jak je psán“ dává do slova stejné odstavce jako starý čtenář přepisu (`tests/test_corpus.py`). Staré sloupce tabulky slov jsou po přidání nových bajt po bajtu stejné a staré buňky tabulek měr také.
-- **Uložené běhy strojů jdou zopakovat.** Stroje mají pevná semínka; při přidání nové podoby se staré podoby nepočítají znovu. Ověřeno na prvním textu každého ze 73 strojů ve starých podobách: každé číslo vyšlo stejně.
-- **Každá vrstva má kontrolu na textu se známou odpovědí.** Znak navíc: 24,1 % prvních slov řádku proti 2,1 % u druhých slov. Opatrný řez: 85 až 90 % hranic správně. Řez na samostatná slova: 74 % slepených dvojic správně, 9 % jinak, 12 % nechá celé. Bucket korpus: 96,8 % pravých jednotek vrácených celých, 78,1 % slitých hranic nalezeno, 77,7 % zvlášť psaných kusů přilepeno; dvojici slepenou přes mezeru píše rukopis jinde jako jedno slovo v 64 %, u kontrolních slov ve 23 %.
-- **Škála má změřené reference.** Stejnorodý vzorek téhož textu (každá druhá stránka B) má 36 měr z 36, mimo vzorek 30 až 35; jiná část rukopisu 21 až 28; jazyk A 17 až 24; dvě díla v téže skutečné řeči 18 až 25, nepříbuzné jazyky 8 až 12 ([srovnání](korpusy/srovnani.md#pravitko-mezi-jazyky)). Text z řetězu znaků rukopisu má sám 17 až 23 (A46): škála z velké části měří tvar slova.
-- **Rozsahy jsou z dat.** Od nejnižší po nejvyšší hodnotu textu a jeho dvou půlek, na obě strany rozšířeno o jejich rozpětí, nejméně o 5 % hodnoty.
+- **The same text as before.** The corpus "as written" gives into a word the same paragraphs as the old reader of the transcription (`tests/test_corpus.py`). The old columns of the word table are byte for byte the same after adding new ones, and the old cells of the tables of measures too.
+- **Stored runs of machines can be repeated.** The machines have fixed seeds; when a new form is added, the old forms are not recomputed. Verified on the first text of each of the 73 machines in the old forms: every number came out the same.
+- **Every layer has a check on a text with a known answer.** Extra sign: 24.1% of the first words of a line against 2.1% for the second words. Careful cut: 85 to 90% of boundaries correct. Cut into separate words: 74% of glued pairs correct, 9% otherwise, 12% left whole. Bucket corpus: 96.8% of true units returned whole, 78.1% of merged boundaries found, 77.7% of separately written pieces glued back; a pair glued across a space the manuscript writes elsewhere as one word in 64%, for the control words in 23%.
+- **The scale has measured references.** A homogeneous sample of the same text (every second page B) has 36 measures of 36, outside the sample 30 to 35; another part of the manuscript 21 to 28; language A 17 to 24; two works in the same real speech 18 to 25, unrelated languages 8 to 12 ([comparison](korpusy/srovnani.md#pravitko-mezi-jazyky)). A text from the chain of signs of the manuscript has 17 to 23 itself (A46): the scale largely measures the shape of the word.
+- **Ranges are from the data.** From the lowest to the highest value of the text and its two halves, extended on both sides by their span, by at least 5% of the value.
 
-## Jak se to pouští
+## How to run it
 
-Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python projektu (`uv run --project .. python`, nebo venv). Těžké běhy patří do poolu přes [`try`](#rychla-zkouska-try); výsledek přistane v `data/try/`.
+Everything from the directory `data/`, before the command `PYTHONPATH=../scripts` and the project's Python (`uv run --project .. python`, or a venv). Heavy runs belong in the pool via [`try`](#quick-trial-try); the result lands in `data/try/`.
 
-| krok | příkaz | co vznikne |
+| step | command | what comes out |
 |---|---|---|
-| cíle síta (podmínky M1 až M28) | `../scripts/archive/analysis/sieve_targets.py` (`--add M28 …` jen nové) | `scripts/archive/sieve_targets.json`, jede s balíkem kódu na stroje |
-| kontrola síta v poolu | `try ../scripts/archive/sieve_pool.py check --plants 0:5`, pak `sieve_pool.py check-summary try/…` | `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `scripts/archive/sieve_pool_check.json` |
-| úlohy síta | `../scripts/archive/sieve_pool.py jobs --space l2 --cores-per-job 100` | job soubor; souhrn `sieve_pool.py summary` |
-| kontrola hrubé síly | `try ../scripts/archive/lamac_hruba.py … --plant "<program>" --plant-shape manuscript --plant-foreign 0.8 --plant-foreign-mode insert --plant-errors 0.04` | výpis s FOUND / close / MISSED a rankem plantu |
-| vazba slovo → slovo | `../scripts/archive/analysis/word_link_check.py` | kontrola, rukopis a zpětné čtení |
-| postavit korpus | `../scripts/corpus.py build` | `data/corpus/tokens.tsv` |
-| slovník po vrstvách | `../scripts/corpus.py table` | `data/corpus/table_run.txt` |
-| změřit kusy rukopisu | `../scripts/metrics.py tables` | `data/metrics/tables/*.tsv` (asi čtyři minuty) |
-| změřit stroje | `../scripts/metrics.py machines` | `data/metrics/machines.jsonl`; dopočítá jen podoby, které u běhu chybí, a text stroje si nechá v `data/metrics/texts/` (mimo git) |
-| ověřit uložené běhy | `../scripts/metrics.py verify` | text stroje napíše znovu a čísla musí vyjít do posledního místa |
-| změřit jazyky | `../scripts/metrics.py languages` | `data/metrics/languages.jsonl` (hodiny; navazuje, kde skončil) |
-| srovnat výběr zdrojů oběma směry | `../scripts/metrics.py compare` | `data/metrics/sources.jsonl`, výpis `data/metrics/compare_run.txt` |
-| seřadit stroje a jazyky | `../scripts/metrics.py summary` | `data/metrics/machines_*.tsv`, `data/metrics/languages_summary.txt` |
-| stránky s tabulkami | `../scripts/metrics.py markdown` | `docs/distributed/korpusy/tabulky.md`, `vysledky_stroju.md`, `vysledky_jazyku.md` |
-| kontrola podob | `../scripts/archive/analysis/extreme_corpora.py earn` | které míry kde poznají rukopis od textu beze slov |
-| schéma popisu textu | `../scripts/figures/system_diagram.py` | `docs/distributed/korpusy/system.svg` (podoby bere ze seznamu v `metrics.py`) |
+| sieve targets (conditions M1 to M28) | `../scripts/archive/analysis/sieve_targets.py` (`--add M28 …` only the new ones) | `scripts/archive/sieve_targets.json`, goes with the code bundle to the machines |
+| sieve check in the pool | `try ../scripts/archive/sieve_pool.py check --plants 0:5`, then `sieve_pool.py check-summary try/…` | `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `scripts/archive/sieve_pool_check.json` |
+| sieve jobs | `../scripts/archive/sieve_pool.py jobs --space l2 --cores-per-job 100` | job file; summary `sieve_pool.py summary` |
+| brute force check | `try ../scripts/archive/lamac_hruba.py … --plant "<program>" --plant-shape manuscript --plant-foreign 0.8 --plant-foreign-mode insert --plant-errors 0.04` | printout with FOUND / close / MISSED and the rank of the plant |
+| word → word linkage | `../scripts/archive/analysis/word_link_check.py` | check, manuscript and read-back |
+| build the corpus | `../scripts/corpus.py build` | `data/corpus/tokens.tsv` |
+| dictionary by layers | `../scripts/corpus.py table` | `data/corpus/table_run.txt` |
+| measure pieces of the manuscript | `../scripts/metrics.py tables` | `data/metrics/tables/*.tsv` (about four minutes) |
+| measure machines | `../scripts/metrics.py machines` | `data/metrics/machines.jsonl`; computes only the forms missing from a run and keeps the machine's text in `data/metrics/texts/` (outside git) |
+| verify stored runs | `../scripts/metrics.py verify` | writes the machine's text again and the numbers must come out to the last digit |
+| measure languages | `../scripts/metrics.py languages` | `data/metrics/languages.jsonl` (hours; resumes where it ended) |
+| compare a selection of sources both ways | `../scripts/metrics.py compare` | `data/metrics/sources.jsonl`, printout `data/metrics/compare_run.txt` |
+| sort machines and languages | `../scripts/metrics.py summary` | `data/metrics/machines_*.tsv`, `data/metrics/languages_summary.txt` |
+| pages with tables | `../scripts/metrics.py markdown` | `docs/distributed/korpusy/tabulky.md`, `vysledky_stroju.md`, `vysledky_jazyku.md` |
+| check of forms | `../scripts/archive/analysis/extreme_corpora.py earn` | which measures tell the manuscript from a text without words, and where |
+| scheme of text description | `../scripts/figures/system_diagram.py` | `docs/distributed/korpusy/system.svg` (takes the forms from the list in `metrics.py`) |
 
-## Jak přidat další věc
+## How to add something
 
-- **Nová rodina úloh:** řádek v `docs/distributed/rodiny/rodiny.toml` s poli `remotefox` (co k mechanismu řekl on, s datem) a `agent` (co doplnil agent nebo kód: osa, ne pevná volba), prefix programu v `lamac_queue.SCRIPTS`, vzorek jména do testu přehledu; čtení přes `canon_alphabet`; kontrola se zasazeným textem; kusy do hodiny; data úlohy jako `scripts/<jméno>.json`, čtená přes `lamac.bundle_file`.
-- **Nová teorie:** řádek v `docs/teorie/teorie.toml` (kdo, stav, verdikt, kódy FAKTA, osy).
-- **Nová podmínka síta:** řádek v `CONDITIONS` ve `scripts/archive/analysis/sieve_targets.py`, `--add` ji dopočítá bez změny starých cílů; do síta až po kontrole, kterou projdou zasazené stroje v ≥ 95 %.
-- **Nová úprava textu:** nový sloupec a vrstva v `scripts/corpus.py`, s kontrolou na textu se známou odpovědí. Pak ji zapsat do `STUDIED` v `scripts/metrics.py`, pustit `tables` a `extreme_corpora.py earn`. Do `STACKS` (a tím ke strojům i k cílům síta) patří, až když v ní míry poznají rukopis od jeho zamíchaných znaků.
-- **Nová míra popisu:** řádek do funkce `measured` v `scripts/metrics.py` a český název do `MEASURES`.
-- **Nový stroj popisu:** zápis do seznamu `MACHINES` v `scripts/archive/analysis/unglued_machines.py`; stačí funkce, která vrátí text jako odstavce řádků slov.
-- **Nové srovnání:** `metrics.source_of(název, text, podoba)` pro oba texty a `metrics.similar(reference, text, podoba)`.
+- **A new task family:** a row in `docs/distributed/rodiny/rodiny.toml` with the fields `remotefox` (what he said about the mechanism, with a date) and `agent` (what the agent or the code added: an axis, not a fixed choice), the prefix of the program in `lamac_queue.SCRIPTS`, the name pattern into the dashboard test; reading through `canon_alphabet`; a check with a planted text; pieces of up to an hour; the job's data as `scripts/<name>.json`, read via `lamac.bundle_file`.
+- **A new theory:** a row in `docs/teorie/teorie.toml` (who, status, verdict, FAKTA codes, axes).
+- **A new sieve condition:** a row in `CONDITIONS` in `scripts/archive/analysis/sieve_targets.py`, `--add` computes it without changing the old targets; into the sieve only after a check that the planted machines pass in ≥ 95%.
+- **A new text edit:** a new column and layer in `scripts/corpus.py`, with a check on a text with a known answer. Then write it into `STUDIED` in `scripts/metrics.py`, run `tables` and `extreme_corpora.py earn`. It belongs in `STACKS` (and thereby to the machines and the sieve targets) only when the measures in it tell the manuscript from its shuffled signs.
+- **A new description measure:** a row in the function `measured` in `scripts/metrics.py` and a Czech name into `MEASURES`.
+- **A new description machine:** an entry in the list `MACHINES` in `scripts/archive/analysis/unglued_machines.py`; a function that returns the text as paragraphs of lines of words is enough.
+- **A new comparison:** `metrics.source_of(name, text, form)` for both texts and `metrics.similar(reference, text, form)`.
 
-## Co v systému zatím není
+## What the system does not have yet
 
-- **Most mezi sítem a hrubou silou:** přeživší síta (programy gramatiky) se zatím nepřekládají na programy hrubé síly; hrubá síla jede nad svými rodinami programů zvlášť.
-- **Vazba slovo → slovo v sítu:** M28 je změřené v cílech, do kontroly síta zatím nevstoupilo.
-- **Ruce 4 a 5 v sítu:** 544 a 874 slov odstavců na podmínky nestačí, nerozhodnutelné.
-- **Pokrytí 0,2 až 0,4 v hrubé síle:** hlavní běh žíhá jen programy, které napíšou aspoň 0,4 kusů rukopisu; řidší šifra je doplněk.
-- **Tabulka „co text žádá po zařízení“** z `docs/hypotezy_agenti/mechanismus.md` (kotouče, políčka tabulky, skutečné archy). Čte skutečné archy a složky, které stroj nemá.
-- **Jednorázové pokusy** v `EXPERIMENTY.md` zůstávají, jak byly, se svým čtením a svým výpisem; co stojí na čtení před kanonem nebo na vadném skóre, je v [auditu přeměření](../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md).
-- **Čtyři odvážnější vrstvy** (konec řádku, počet čárek, pravopis ruky, začátek slova podle předchozího konce) jsou popsané v [korpusech](korpusy/korpusy.md#co-jeste-neni-vrstva).
-- **Stroje popisu proti bucket korpusu.** Podoba má tabulku a prošla kontrolou se zamíchanými znaky, ale uložené běhy strojů ji ještě nemají: dopočítá je `metrics.py machines` (jen chybějící podobu), pak `summary` a `markdown`. Do té doby skripty, které čtou výsledky strojů po všech podobách (`scripts/archive/analysis/machines_rerank.py`, `scripts/archive/analysis/extreme_corpora.py machines`), na podobě bez běhů spadnou.
-- **Společná půda pro rukopis a jazyky.** Podoba, která by nezávisela na písařových mezerách ani na vzorci slova (mezery nalezené znovu), kontrolou neprošla; jazyky se proto srovnávají s rukopisem, jak je psán, a jako poškozené stejným zvykem.
-- **Kus psaní jako řádek.** Vzorky přerušeného textu berou řádek, jak je v přepisu; část řádku po jedné straně kresby se jako samostatný řádek neměří.
-- **Oprava jedné míry.** „Koncovka → další jádro“ se měří proti zamíchání, které nedrží první a poslední slovo řádku; přepočet je v `TODO.md`.
+- **A bridge between the sieve and brute force:** the survivors of the sieve (programs of the grammar) are not yet translated into programs of brute force; brute force runs over its own families of programs separately.
+- **Word → word linkage in the sieve:** M28 is measured in the targets, it has not yet entered the check of the sieve.
+- **Hands 4 and 5 in the sieve:** 544 and 874 words of paragraphs are not enough for the conditions, undecidable.
+- **Coverage 0.2 to 0.4 in brute force:** the main run anneals only programs that write at least 0.4 of the pieces of the manuscript; a sparser cipher is a complement.
+- **The table "what the text asks of the device"** from `docs/hypotezy_agenti/mechanismus.md` (discs, cells of the table, real sheets). It reads real sheets and quires that the machine does not have.
+- **One-off experiments** in `EXPERIMENTY.md` stay as they were, with their reading and their printout; what stands on a reading before the canon or on a defective score is in the [remeasurement audit](../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md).
+- **Four bolder layers** (end of line, number of commas, spelling of the hand, start of a word by the previous ending) are described in the [corpora](korpusy/korpusy.md#co-jeste-neni-vrstva).
+- **Machines of description against the bucket corpus.** The form has a table and passed the check with shuffled signs, but the stored runs of machines do not have it yet: `metrics.py machines` computes it (only the missing form), then `summary` and `markdown`. Until then the scripts that read the results of machines across all forms (`scripts/archive/analysis/machines_rerank.py`, `scripts/archive/analysis/extreme_corpora.py machines`) crash on a form without runs.
+- **Common ground for the manuscript and languages.** A form that would not depend on the scribe's spaces or on the pattern of the word (spaces found again) failed the check; languages are therefore compared with the manuscript as it is written, and as damaged by the same habit.
+- **A piece of writing as a line.** The samples of interrupted text take a line as it is in the transcription; the part of a line on one side of a drawing is not measured as a separate line.
+- **Fix of one measure.** "Ending → next core" is measured against a shuffle that does not keep the first and last word of a line; the recomputation is in `TODO.md`.
 
-**Soubory:** `scripts/lamac_queue.py` (runner), `scripts/lamac_api.py` (fronta, úložiště, řídicí rovina, `try`, výsledky), `scripts/pool/lamac_api_setup.py`, `scripts/pool/lamac_bootstrap.py` (připojení stroje), `scripts/lamac_dashboard.py` (přehled), `scripts/pool/lamac_view.py` (co přehledy čtou), `scripts/pool/lamac_metrics.py` (jádro-čas a fronta v čase), `scripts/pool/lamac_put_aside.py` (odložení po zápisu), `scripts/pool/lamac_deploy.py` (záložní nasazení, když řídicí rovina leží), `scripts/archive/lamac_hruba_resplit.py` (dělení hrubé síly na hodinové střípky), `scripts/archive/lamac_hruba_read.py` (čtení záznamů hrubé síly), `docs/distributed/rodiny/rodiny.toml` (rodiny úloh); obrázky `scripts/figures/lamac_system_figures.py` → `images/lamac/`.
+**Files:** `scripts/lamac_queue.py` (runner), `scripts/lamac_api.py` (queue, store, control plane, `try`, results), `scripts/pool/lamac_api_setup.py`, `scripts/pool/lamac_bootstrap.py` (connecting a machine), `scripts/lamac_dashboard.py` (dashboard), `scripts/pool/lamac_view.py` (what the dashboards read), `scripts/pool/lamac_metrics.py` (core-time and queue over time), `scripts/pool/lamac_put_aside.py` (putting aside after write-up), `scripts/pool/lamac_deploy.py` (backup deployment when the control plane is down), `scripts/archive/lamac_hruba_resplit.py` (splitting brute force into hour shards), `scripts/archive/lamac_hruba_read.py` (reading the records of brute force), `docs/distributed/rodiny/rodiny.toml` (task families); pictures `scripts/figures/lamac_system_figures.py` → `images/lamac/`.
 
-## Jak pokusy spustit
+## How to run experiments
 
-Skripty jsou ve `scripts/`, každý má v hlavičce, co měří. Pouštějí se ze složky `data/`, protože cesty k datům jsou relativní k ní; výpis jde do vlastní složky `data/results/YYYY-MM-DD_<jmeno>/` (s `README.md` výsledku):
+The scripts are in `scripts/`, each has in its header what it measures. They are run from the folder `data/`, because the paths to data are relative to it; the printout goes to its own folder `data/results/YYYY-MM-DD_<jmeno>/` (with a result `README.md`):
 
 ```
 cd data && mkdir -p results/$(date +%F)_<jmeno> && PYTHONPATH=../scripts uv run --project .. python ../scripts/<skript>.py > results/$(date +%F)_<jmeno>/<jmeno>_run.txt
-timeout -s KILL 300 uv run pytest -q tests/<dotčená část>   # ne celou sadu: agent pouští jen testy svého kódu, celou sadu controller při slévání
+timeout -s KILL 300 uv run pytest -q tests/<dotčená část>   # not the whole suite: the agent runs only the tests of her code, the controller runs the whole suite when merging
 ```
 
-Závislosti jsou v `pyproject.toml` (`uv sync`). Testy ve `tests/` jsou [síto faktů](../archiv/EXPERIMENTY_do_2026-10-29.md#sito-faktu): 21 změřených vlastností Voynichu B s rozsahy, kterými musí projít obě půlky textu.
+The dependencies are in `pyproject.toml` (`uv sync`). The tests in `tests/` are the [sieve of facts](../archiv/EXPERIMENTY_do_2026-10-29.md#sito-faktu): 21 measured properties of Voynich B with ranges that both halves of the text must pass.
 
-Sdílené moduly, na kterých stojí skoro všechno:
+Shared modules on which almost everything stands:
 
-- `scripts/q_marker.py`: čtení přepisu (formát IVTFF).
-- `scripts/lines.py`: odstavce, řádky a dělení slova na znaky.
-- `scripts/pages.py`: stránky s oddílem, rukou, složkou a archem.
-- `scripts/word_parts.py`: dělení slova na začátek, jádro a koncovku.
-- `scripts/variants.py`: slučování volných tvarů.
-- `scripts/archive/facts.py`: síto faktů.
-- `scripts/lm_gain.py`: návaznost slov a čtení srovnávacích textů.
+- `scripts/q_marker.py`: reading the transcription (IVTFF format).
+- `scripts/lines.py`: paragraphs, lines and the division of a word into signs.
+- `scripts/pages.py`: pages with section, hand, quire and sheet.
+- `scripts/word_parts.py`: division of a word into start, core and ending.
+- `scripts/variants.py`: merging free forms.
+- `scripts/archive/facts.py`: sieve of facts.
+- `scripts/lm_gain.py`: word linkage and reading of comparison texts.
 
-Generované stránky: `scripts/archive/part_catalog.py` ([katalog částí slova](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([paralelní místa](../gramatika/PARALELY.md)), `scripts/figures/label_pages.py` ([popisky](../popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([návod pro písaře](../gramatika/navod_pisare.md)), `scripts/tools/corpus_table.py` (přehled srovnávacích textů); [FAKTA](../FAKTA.md) a [TODO](../../TODO.md) z `docs/fakta/fakta.toml` a `docs/todo/todo.toml` (ručně se píše jen do TOML), [Pokusy](../POKUSY.md) z hlaviček README výsledků. Prezentaci staví `uv run python scripts/build_site.py` z kořene projektu; po změně dokumentů se pouští znovu.
+Generated pages: `scripts/archive/part_catalog.py` ([catalogue of word parts](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([parallel places](../gramatika/PARALELY.md)), `scripts/figures/label_pages.py` ([labels](../popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([manual for scribes](../gramatika/navod_pisare.md)), `scripts/tools/corpus_table.py` (overview of comparison texts); [FAKTA](../FAKTA.md) and [TODO](../../TODO.md) from `docs/fakta/fakta.toml` and `docs/todo/todo.toml` (one writes by hand only into the TOML), [Pokusy](../POKUSY.md) from the headers of the result READMEs. The presentation is built by `uv run python scripts/build_site.py` from the project root; after a change of the documents it is run again.
 
-## Pasti při měření
+## Pitfalls in measuring
 
-- Bootstrap po stránkách s vracením je u měr o opakování slov a dvojic nepoužitelný: opakované stránky samy vyrobí opakovaná slova. Místo něj náhodné půlky stránek bez opakování.
+- Bootstrap by pages with replacement is unusable for the measures of repetition of words and pairs: repeated pages themselves produce repeated words. Instead of it random halves of pages without repetition.
 
-Na čem jsme se spálili a co je dobré vědět, než se něco přeměří:
+What burned us and what is good to know before anything is remeasured:
 
-- Graph matching dvou půlek Voynichu je nestabilní (±10–20 bodů); nic nevyvozovat z menších rozdílů.
-- Vzorek jazyka slepený z více děl kolísá víc než jednotlivý text (dvakrát to už zkreslilo závěr).
-- EVA ≠ glyfy (`ch`, `sh`, `cth`, `iin`); mezera `.` jistá, `,` nejistá; `<->` přerušení obrázkem; odstavec `<%>`; lokus `P` odstavec, `L` popisek, `C` kruh, `R` paprsek; proměnné stránky `$L` jazyk, `$H` ruka, `$I` sekce (H herbář, B lázně, S hvězdy, P farmacie, Z zodiak, C kosmo, A astro, T text), `$Q` složka, `$B` arch, `$F` list.
-- Model s volnými parametry si najde rytmus stavby slova a vydává ho za jazyk (útok `parts_hmm.py`, první běh): útok vždy s kalibrací a s kontrolou na textu bez obsahu.
-- Wikimedia API vrací 429: jen s User-Agentem, po jednom, s pauzami.
-- `.venv` se mezi stroji nepřenáší (Syncthing): `uv run` ho na novém stroji vytvoří znovu.
-- Sloupec `letter` korpusu (znak navíc před řádkem) je prázdný u lokusů o jednom slově, protože pravidlo se počítá jen z delších řádků. Prázdno tam neznamená „znak navíc nemá“ (I48, noc na 7. 10. 2026: „1 z 29“ nebylo měření).
-- Nula pro podmnožinu se rozdává uvnitř té podmnožiny. Rozdat přes celý text a pak vybrat druhá slova řádku dá falešný rozdíl, protože druhé slovo má jiné začátky než zbytek řádku (I59, první běh).
-- „Rozdíl proti textu rozdanému znovu“ není zisk hádání. Stav s mnoha hodnotami (stránka) hádání samo zhorší a číslo jen říká, že stav nese něco, co vyváží řídké počty; a nula, která ruší všechno, připíše stavu i to, co má společného se stránkou nebo rukou (I57).
-- Poměr šancí není poměr četností: „0,10“ u začátku `o` po `-o` je čtyřikrát řidčeji, ne desetkrát (I47).
-- Jeden běh lamače na jednom rozdělení řádků kolísá o desítky procentních bodů (I58); stejně tak jedno rozdání zasazené kontroly o polovinu (I50, I51). Kontrolu aspoň třikrát.
-- Zasazená kontrola se srovnává s náhodnými děleními téhož zasazeného textu, ne jen s pár jmenovanými špatnými (I50, I51).
-- Než se něco změří, přečíst pozorování k témuž listu: mezery značek na kole stály v `docs/pozorovani/f57v_kotouc.md` od 2. 10. (I60).
+- Graph matching of two halves of Voynich is unstable (±10–20 points); infer nothing from smaller differences.
+- A sample of a language glued from several works fluctuates more than a single text (it has twice already distorted a conclusion).
+- EVA ≠ glyphs (`ch`, `sh`, `cth`, `iin`); space `.` certain, `,` uncertain; `<->` interruption by a picture; paragraph `<%>`; locus `P` paragraph, `L` label, `C` circle, `R` ray; page variables `$L` language, `$H` hand, `$I` section (H herbal, B baths, S stars, P pharmacy, Z zodiac, C cosmo, A astro, T text), `$Q` quire, `$B` sheet, `$F` folio.
+- A model with free parameters finds the rhythm of word construction and passes it off as a language (attack `parts_hmm.py`, first run): an attack always with a calibration and with a check on a text without content.
+- The Wikimedia API returns 429: only with a User-Agent, one at a time, with pauses.
+- `.venv` is not carried between machines (Syncthing): `uv run` creates it again on a new machine.
+- The column `letter` of the corpus (extra sign before a line) is empty for loci of one word, because the rule is computed only from longer lines. Empty there does not mean "has no extra sign" (I48, night of 7 Oct 2026: "1 of 29" was not a measurement).
+- The null for a subset is dealt inside that subset. Dealing across the whole text and then selecting the second words of lines gives a false difference, because the second word has different starts than the rest of the line (I59, first run).
+- "The difference against a text dealt again" is not a gain of guessing. A state with many values (the page) makes guessing worse by itself and the number says only that the state carries something that offsets sparse counts; and a null that cancels everything credits the state also with what it has in common with the page or hand (I57).
+- An odds ratio is not a ratio of frequencies: "0.10" for the start `o` after `-o` is four times rarer, not ten times (I47).
+- One run of a cracker on one split of lines fluctuates by tens of percentage points (I58); likewise one dealing of a planted check by a half (I50, I51). Check at least three times.
+- A planted check is compared with random splits of the same planted text, not just with a few named wrong ones (I50, I51).
+- Before anything is measured, read the observations on the same folio: the gaps of the marks on the wheel had stood in `docs/pozorovani/f57v_kotouc.md` since 2 Oct (I60).

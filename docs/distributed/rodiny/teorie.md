@@ -1,47 +1,47 @@
-# Stroj podle teorie
+# Machine by the theory
 
-## Myšlenka
+## The idea
 
-[Stránka teorie](../../../remotefox/remotefox_teorie.md#latinka-na-rade-postup-sifrovani) popisuje konkrétní stroj: latinka leží na řadě sedmnácti míst (otevřená strana), písmeno se přes kolo převede do písma knihy na prstenci 1, nebo na prstencích 1 i 3, a kolo se otočí na stránku, případně ještě na řádek. Když je to ono, musí rukopis pod správným klíčem a otočením vypadat jako jazyk.
+The [theory page](../../../remotefox/remotefox_teorie.md#latinka-na-rade-postup-sifrovani) describes a concrete machine: Latin lies on a row of seventeen places (the plaintext side), a letter is converted through the wheel into the script of the book on ring 1, or on rings 1 and 3, and the wheel is turned to the page, possibly also to the line. If this is it, the manuscript must look like a language under the right key and turn.
 
-## Jak
+## How
 
-Lamač jde pozpátku: vezme rukopis (6 stránek), postaví stroj podle teorie a žíháním hledá otočení kola a klíč, pod kterým se text čte nejvíc jako jazyk. Míra jsou bity na kus podle trigramů jazyka: čím méně, tím víc to vypadá jako jazyk.
+The cracker goes backwards: it takes the manuscript (6 pages), builds the machine by the theory and by annealing searches for the turn of the wheel and the key under which the text reads most like a language. The measure is bits per piece by the trigrams of the language: the fewer, the more it looks like a language.
 
-- Varianty: psaný prstenec 1 (`v1`) nebo 1 i 3 (`v13`), otočení na stránku (`page`) nebo stránku a řádek (`pageline`).
-- Jazyky: stará francouzština a latina, pak dalších osm (střední horní němčina, stará čeština, střední francouzština, raná nová horní němčina, střední angličtina, kastilština, okcitánština, středověká italština).
-- **Nula**: totéž hledání na kole se zpřeházenými položkami. Verdikt = zisk rukopisu nad nulou; „ano“ by bylo až od 0,10 bitu a nad dvojnásobkem rozpětí nul.
-- Navíc srovnání s jedním pevným klíčem bez kola.
+- Variants: written ring 1 (`v1`) or 1 and 3 (`v13`), turn per page (`page`) or page and line (`pageline`).
+- Languages: Old French and Latin, then eight more (Middle High German, Old Czech, Middle French, Early New High German, Middle English, Castilian, Occitan, medieval Italian).
+- **Null**: the same search on a wheel with shuffled items. Verdict = the manuscript's gain over the null; "yes" would be only from 0.10 bits and above twice the spread of the nulls.
+- Plus a comparison with a single fixed key without the wheel.
 
-## Kontrola
+## Check
 
-Text jazyka zašifrovaný týmž strojem se známým klíčem a otočením; lamač ho musí najít naslepo. Prošla v 18 z 20 běhů: zisk +0,16 až +0,67 nad nulou, otočení 6 z 6 (na stránku) a 248 z 248 (na stránku a řádek), klíč zpět 13 až 17 ze 17 písmen. Neprošla u střední angličtiny v obou variantách.
+A text of a language enciphered by the same machine with a known key and turn; the cracker must find it blind. Passed in 18 of 20 runs: gain +0.16 to +0.67 above the null, turn 6 of 6 (per page) and 248 of 248 (per page and line), key back 13 to 17 of 17 letters. Failed for Middle English in both variants.
 
-## Co vyšlo
+## What came out
 
-Rukopis vychází jen −0,02 až +0,04 bitu nad zpřeházeným kolem; zasazená šifra přitom dává +0,16 až +0,67. Kolo navíc čte všude hůř než jeden pevný klíč bez kola (3,23 až 3,54 proti 3,03 až 3,40 bitu).
+The manuscript comes out only −0.02 to +0.04 bits above the shuffled wheel; the planted cipher meanwhile gives +0.16 to +0.67. The wheel moreover reads worse everywhere than a single fixed key without the wheel (3.23 to 3.54 against 3.03 to 3.40 bits).
 
-- **Ne**: 17 běhů.
-- **Nerozhodnuto**: střední francouzština s otočením na stránku (+0,06 při rozpětí nul 0,03, 12 seedů): nad nulami, ale pod 0,10, které dává zasazený klíč.
-- **Slabé**: střední angličtina v obou variantách (kontrola neprošla).
+- **No**: 17 runs.
+- **Undecided**: Middle French with turn per page (+0.06 at a null spread of 0.03, 12 seeds): above the nulls, but under the 0.10 that the planted key gives.
+- **Weak**: Middle English in both variants (check failed).
 
-Verdikt: **slabé, přepočítává se**: rukopis čten přes `lamac.lines_of` a `lines.GLYPHS` nad EVA (`ee` a lavice jako glyfy, rodina `a` řezaná; [audit](../../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) ř. 14).
+Verdict: **weak, being recomputed**: the manuscript read through `lamac.lines_of` and `lines.GLYPHS` over EVA (`ee` and benches as glyphs, family `a` cut; [audit](../../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) line 14).
 
-## Co z toho plyne pro stroj
+## What follows for the machine
 
-V téhle podobě (písmeno = položka, otočení jen se stránkou a řádkem) kolo obsah nenese. Lamač by tu šifru našel, kdyby jí byla.
+In this form (letter = item, turn only with the page and line) the wheel does not carry content. The cracker would find the cipher if it were one.
 
-## Meze
+## Limits
 
-- Jen 6 stránek, jen otevřená strana řady sedmnácti (`o2`).
-- Kolo se uvnitř řádku neotáčí; obcházení čtvrtin po znaku nebo slově je mimo tyhle běhy.
-- Starší běhy z 14. a 15. 10. jely přes chybu v hledání (počítání zahazovaných znaků, chybějící prohození dvou písmen) a jsou stažené; platí jen tyto po opravě.
+- Only 6 pages, only the plaintext side of the row of seventeen (`o2`).
+- The wheel does not turn within a line; walking the quadrants by sign or word is outside these runs.
+- The older runs of 14 and 15 Oct went through a bug in the search (counting of discarded signs, a missing swap of two letters) and are withdrawn; only these after the fix hold.
 
-## Soubory a kódy
+## Files and codes
 
 - Script: `scripts/archive/lamac_teorie.py`.
-- Výpisy: `data/pool/lamac_teorie_*_run.txt`.
-- FAKTA: I123 v [tabulkách měření](../../FAKTA.md).
-- Zápisy: [stroj podle teorie](../../archiv/EXPERIMENTY_do_2026-10-29.md#stroj-podle-teorie-s-proslou-kontrolou-i123), tabulka po bězích na [stránce lamače](../bruteforcer.md#stroj-podle-teorie-prvni-verdikty-s-proslou-kontrolou).
+- Printouts: `data/pool/lamac_teorie_*_run.txt`.
+- FAKTA: I123 in the [measurement tables](../../FAKTA.md).
+- Write-ups: [machine by the theory](../../archiv/EXPERIMENTY_do_2026-10-29.md#stroj-podle-teorie-s-proslou-kontrolou-i123), table by runs on the [cracker page](../bruteforcer.md#stroj-podle-teorie-prvni-verdikty-s-proslou-kontrolou).
 
-Stav: **hotovo** (14. až 16. 10.; platí běhy po opravě lamače z 15. 10.).
+Status: **done** (14 to 16 Oct; the runs after the cracker fix of 15 Oct hold).
