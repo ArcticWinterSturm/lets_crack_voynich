@@ -453,9 +453,9 @@ def language_page() -> None:
     if not rows:
         return
 
-    out = ["# Jazyky proti tabulkám", "", "Vyrobeno skriptem `scripts/metrics.py markdown` z `data/metrics/languages.jsonl`; ručně se neupravuje. Jak se texty jazyků měří, je v [popisu](stroje.md#jazyky-stejnou-cestou), co z toho plyne, v [krajních korpusech](../../pozorovani/krajni_korpusy.md).", ""]
-    out += [f"Změřeno {len(rows)} textů z {len({row['group'] for row in rows})} jazykových skupin (prvních {count(LANGUAGE_WORDS)} slov, v řádcích a odstavcích dlouhých jako v jazyce B). Každý text ve třech podobách: jak je; slepený zvykem rukopisu (mezera za slovem vypadne tak často, jak ji rukopis vynechává za slovem téže délky); slepený a znovu rozdělený opatrným řezem (jen latinka). První dvě se čtou proti tabulce „jak je psán“, třetí proti „opatrně rozdělený“. Reference škály: stejnorodý vzorek rukopisu 36 z 36, jiná část rukopisu 21 až 28, jazyk A proti B 17 až 24.", ""]
-    out += ["Jedenáct měr je šitých na znaky rukopisu (`qok` po `-y`, jádra, přední a zadní kus) a na jiném písmu mnoho neříká; jsou označené křížkem a druhý počet je bez nich.", ""]
+    out = ["# Languages against the tables", "", "Made by the script `scripts/archive/metrics_machines.py markdown` from `data/metrics/languages.jsonl`; not edited by hand. How the texts of languages are measured is in the [description](stroje.md#languages-by-the-same-route), what follows from it in the [extreme corpora](../../pozorovani/krajni_korpusy.md).", ""]
+    out += [f"Measured {len(rows)} texts from {len({row['group'] for row in rows})} language groups (the first {count(LANGUAGE_WORDS)} words, in lines and paragraphs as long as in language B). Each text in three forms: as it is; glued by the habit of the manuscript (a space after a word drops out as often as the manuscript leaves it out after a word of the same length); glued and split again by a careful cut (Latin letters only). The first two are read against the table \"as written\", the third against \"carefully split\". Reference of the scale: a homogeneous sample of the manuscript 36 of 36, another part of the manuscript 21 to 28, language A against B 17 to 24.", ""]
+    out += ["Eleven measures are tailored to the signs of the manuscript (`qok` after `-y`, cores, front and back piece) and say little in another script; they are marked with a dagger and the second count is without them.", ""]
     for form, stack in FORMS.items():
         have = [row for row in rows if row.get(form)]
         if not have:
@@ -465,22 +465,22 @@ def language_page() -> None:
         free = [name for name in bounds if name not in SCRIPT_BOUND]
         counts = sorted(len(inside(row[form], bounds)) for row in have)
         apart = sorted(len([name for name in inside(row[form], bounds) if name in free]) for row in have)
-        out += [f"## {CZECH_FORMS[form]}", "", f"{len(have)} textů proti tabulce „{CZECH_STACKS[stack].lower()}“. Měr v rozsahu B z {len(bounds)}: medián {statistics.median(counts):.0f}, devět textů z deseti mezi {counts[len(counts) // 20]} a {counts[len(counts) * 19 // 20]}, nejvíc {counts[-1]}. Bez měr šitých na znaky rukopisu, z {len(free)}: medián {statistics.median(apart):.0f}, nejvíc {apart[-1]}.", ""]
-        out += ["| míra | rukopis B | rozsah B | texty: medián | 5 % až 95 % textů | textů v rozsahu |", "|---|---|---|---|---|---|"]
+        out += [f"## {CZECH_FORMS[form]}", "", f"{len(have)} texts against the table \"{CZECH_STACKS[stack].lower()}\". Measures in the range of B out of {len(bounds)}: median {statistics.median(counts):.0f}, nine texts of ten between {counts[len(counts) // 20]} and {counts[len(counts) * 19 // 20]}, at most {counts[-1]}. Without the measures tailored to the signs of the manuscript, out of {len(free)}: median {statistics.median(apart):.0f}, at most {apart[-1]}.", ""]
+        out += ["| measure | manuscript B | range of B | texts: median | 5 % to 95 % of texts | texts in range |", "|---|---|---|---|---|---|"]
         table = stored_table(stack)
         for name, (low, high) in bounds.items():
             kind, czech_name = MEASURES[name][0], MEASURES[name][1]
             found = sorted(row[form][name] for row in have if not math.isnan(row[form][name]))
             within_ = sum(low <= value <= high for value in found)
-            out.append(f"| {czech_name}{' †' if name in SCRIPT_BOUND else ''} | {told(table[name]['B'], kind)} | {several([low, high], kind, ' až ', floor=True)} | {told(statistics.median(found), kind)} | {several([found[len(found) // 20], found[len(found) * 19 // 20]], kind, ' až ')} | {within_} z {len(found)} |")
+            out.append(f"| {czech_name}{' †' if name in SCRIPT_BOUND else ''} | {told(table[name]['B'], kind)} | {several([low, high], kind, ' to ', floor=True)} | {told(statistics.median(found), kind)} | {several([found[len(found) // 20], found[len(found) * 19 // 20]], kind, ' to ')} | {within_} of {len(found)} |")
         out.append("")
     nulls = [row for row in every if row.get("null")]
     if nulls:
-        out += ["## Kontroly beze slov a bez pořadí", "", "Největší text každé skupiny se slovy zamíchanými a se znaky zamíchanými uvnitř každého slova, stejnou cestou. Měr v rozsahu B (medián):", "", "| kontrola | jak je | slepený | slepený a rozdělený |", "|---|---|---|---|"]
-        for null, label in (("words", "slova zamíchaná"), ("letters", "znaky zamíchané ve slovech")):
+        out += ["## Checks without words and without order", "", "The largest text of each group with the words shuffled and with the signs shuffled inside each word, by the same route. Measures in the range of B (median):", "", "| check | as it is | glued | glued and split |", "|---|---|---|---|"]
+        for null, label in (("words", "words shuffled"), ("letters", "signs shuffled within words")):
             mine = [row for row in nulls if row["null"] == null]
             cells = " | ".join(f"{statistics.median(len(inside(row[form], ranges(FORMS[form]))) for row in mine if row.get(form)):.0f}" if any(row.get(form) for row in mine) else "–" for form in BY_LENGTH)
-            out.append(f"| {label} ({len(mine)} textů) | {cells} |")
+            out.append(f"| {label} ({len(mine)} texts) | {cells} |")
         out.append("")
     (DOCS / "vysledky_jazyku.md").write_text("\n".join(out))
 
@@ -489,21 +489,21 @@ def how_to_read(table: dict[str, dict[str, float]]) -> list[str]:
     seam = table["seam (bits)"]
     once = table["of them once"]
     return [
-        "## Jak tabulky číst",
+        "## How to read the tables",
         "",
-        "Každý řádek je jedna míra, každá tabulka jedna skupina měr. Co která míra počítá podrobně, je v [seznamu měr](miry.md).",
+        "Each row is one measure, each table one group of measures. What each measure computes in detail is in the [list of measures](miry.md).",
         "",
-        "Stránka má dvě osy. **Korpus** říká, jak je text upravený (jak je psán, očištěný, opatrně nebo volně rozdělený, rozdělený na samostatná slova, bucket korpus); každý korpus má níž vlastní oddíl. **Sloupce** uvnitř oddílu říkají, která část rukopisu se měřila:",
+        "The page has two axes. The **corpus** says how the text is edited (as written, cleaned, carefully or loosely split, split into standalone words, bucket corpus); each corpus has its own section below. The **columns** inside a section say which part of the manuscript was measured:",
         "",
-        "- **A, B:** dva „jazyky“ rukopisu, tedy dvě skupiny stránek, které se liší slovníkem a pravopisem (A píše hlavně ruka 1, B ruce 2 a 3). Měří se jen text odstavců, bez popisků.",
-        "- **Půlky B:** jazyk B rozdělený v půli na první a druhou část. Rozdíl mezi nimi ukazuje, jak moc míra kolísá uvnitř jednoho textu.",
-        "- **Ruce 1 / 2 / 3:** tři písaři, kteří napsali většinu textu.",
-        "- **Stroj musí být mezi:** rozsah, do kterého se musí vejít stroj, aby v té míře „seděl“. Bere se od nejnižší po nejvyšší hodnotu z B a jeho dvou půlek a na obě strany se rozšíří o jejich rozpětí, nejméně o 5 % hodnoty.",
-        "- **Jednotky:** procenta jsou podíly; bity a milibity říkají, kolik informace jedna věc nese o druhé (0 = nic); „krát“ je poměr proti náhodě nebo proti zamíchanému textu (1 = jako náhoda).",
+        "- **A, B:** the two \"languages\" of the manuscript, that is two groups of pages that differ in vocabulary and spelling (A is written mostly by hand 1, B by hands 2 and 3). Only the text of paragraphs is measured, without labels.",
+        "- **Halves of B:** language B split in the middle into a first and a second part. The difference between them shows how much a measure varies inside one text.",
+        "- **Hands 1 / 2 / 3:** the three scribes who wrote most of the text.",
+        "- **Machine must be between:** the range a machine has to fit into to \"fit\" in that measure. It is taken from the lowest to the highest value of B and its two halves and widened on both sides by their spread, at least by 5 % of the value.",
+        "- **Units:** percentages are shares; bits and millibits say how much information one thing carries about another (0 = nothing); \"times\" is a ratio against chance or against a shuffled text (1 = as chance).",
         "",
-        f"Příklad, šev v podobě „jak je psán“: poslední znak slova říká o prvním znaku dalšího slova {told(seam['A'], 'bits')} v jazyce A a {told(seam['B'], 'bits')} v jazyce B. Půlky B mají {told(seam['B1'], 'bits')} a {told(seam['B2'], 'bits')}, takže stroj sedí, když má {told(seam['B low'], 'bits')} až {told(seam['B high'], 'bits')}. Stroj bez švu (0 bitů) na té míře padá.",
+        f"An example, the seam in the form \"as written\": the last sign of a word says {told(seam['A'], 'bits')} about the first sign of the next one in language A and {told(seam['B'], 'bits')} in language B. The halves of B have {told(seam['B1'], 'bits')} and {told(seam['B2'], 'bits')}, so a machine fits when it has {told(seam['B low'], 'bits')} to {told(seam['B high'], 'bits')}. A machine without a seam (0 bits) fails on that measure.",
         "",
-        f"Druhý příklad, slova psaná jednou: v prvních 9 000 slovech B se {told(once['B'], 'share')} různých slov vyskytne jen jednou; stroj musí mít {told(once['B low'], 'share')} až {told(once['B high'], 'share')}.",
+        f"A second example, words written once: in the first 9,000 words of B, {told(once['B'], 'share')} of the distinct words occur only once; a machine must have {told(once['B low'], 'share')} to {told(once['B high'], 'share')}.",
         "",
     ]
 
@@ -514,7 +514,7 @@ def stored_table(stack: str) -> dict[str, dict[str, float]]:
 
 
 def corpus_anchor(stack: str) -> str:
-    return {"written": "jak-je-psan", "clean": "ocisteny", "careful": "opatrne-rozdeleny", "loose": "volne-rozdeleny", "standing": "rozdeleny-na-samostatna-slova", "pieces": "rozdeleny-do-konce-jen-studie", "bucket": "bucket-korpus"}[stack]
+    return {"written": "as-written", "clean": "cleaned", "careful": "carefully-split", "loose": "loosely-split", "standing": "split-into-standalone-words", "pieces": "split-to-the-end-study-only", "bucket": "bucket-corpus"}[stack]
 
 
 def several(values: list[float], kind: str, between: str = " / ", floor: bool = False) -> str:
@@ -527,12 +527,12 @@ def several(values: list[float], kind: str, between: str = " / ", floor: bool = 
 
 
 def count(value: float) -> str:
-    return f"{value:,.0f}".replace(",", " ")
+    return f"{value:,.0f}"
 
 
 def told(value: float, kind: str, floor: bool = False) -> str:
     """
-    A value in the Czech form of its kind; floor keeps the low end of a range of a share or a count at zero.
+    A value in the form of its kind; floor keeps the low end of a range of a share or a count at zero.
     """
     if math.isnan(value):
         return "–"
@@ -547,86 +547,86 @@ def told(value: float, kind: str, floor: bool = False) -> str:
     elif kind == "mbit":
         shown_ = f"{value:.0f} mbit"
     elif kind == "bits":
-        shown_ = f"{value:.3f} bitu"
+        shown_ = f"{value:.3f} bits"
     elif kind == "times":
-        shown_ = f"{value:.2f}krát"
+        shown_ = f"{value:.2f} times"
     else:
         shown_ = f"{value:.2f}"
-    return shown_.replace(".", ",").replace("-", "−")
+    return shown_.replace("-", "−")
 
 
 CZECH_HELD = {
-    "odd pages of B against the range of the even pages": "liché stránky B proti rozsahu ze sudých",
-    "even pages of B against the range of the odd pages": "sudé stránky B proti rozsahu z lichých",
-    "odd pages of B against the range of B": "liché stránky B proti rozsahu B z tabulky",
-    "B2 against the range of B1": "druhá půlka B proti rozsahu z první",
-    "B1 against the range of B2": "první půlka B proti rozsahu z druhé",
-    "A against the range of B": "jazyk A proti rozsahu B",
-    "hand 1 against the range of B": "ruka 1 proti rozsahu B",
-    "B continuous against the range of B": "B souvislý proti rozsahu B",
-    "B against the range of B continuous": "B proti rozsahu ze souvislého B",
-    "A against the range of B continuous": "A proti rozsahu ze souvislého B",
-    "A unbroken against the range of B continuous": "A nepřerušené proti rozsahu ze souvislého B",
-    "A broken against the range of B continuous": "A přerušené proti rozsahu ze souvislého B",
-    "A unbroken against the range of B": "A nepřerušené proti rozsahu B",
-    "A broken against the range of B": "A přerušené proti rozsahu B",
+    "odd pages of B against the range of the even pages": "odd pages of B against the range of the even ones",
+    "even pages of B against the range of the odd pages": "even pages of B against the range of the odd ones",
+    "odd pages of B against the range of B": "odd pages of B against the range of B from the table",
+    "B2 against the range of B1": "the second half of B against the range of the first",
+    "B1 against the range of B2": "the first half of B against the range of the second",
+    "A against the range of B": "language A against the range of B",
+    "hand 1 against the range of B": "hand 1 against the range of B",
+    "B continuous against the range of B": "B continuous against the range of B",
+    "B against the range of B continuous": "B against the range of continuous B",
+    "A against the range of B continuous": "A against the range of continuous B",
+    "A unbroken against the range of B continuous": "A unbroken against the range of continuous B",
+    "A broken against the range of B continuous": "A broken against the range of continuous B",
+    "A unbroken against the range of B": "A unbroken against the range of B",
+    "A broken against the range of B": "A broken against the range of B",
 }
 CZECH_STACKS = {
-    "written": "Jak je psán",
-    "clean": "Očištěný",
-    "careful": "Opatrně rozdělený",
-    "loose": "Volně rozdělený",
-    "standing": "Rozdělený na samostatná slova",
-    "pieces": "Rozdělený do konce (jen studie)",
-    "bucket": "Bucket korpus",
+    "written": "As written",
+    "clean": "Cleaned",
+    "careful": "Carefully split",
+    "loose": "Loosely split",
+    "standing": "Split into standalone words",
+    "pieces": "Split to the end (study only)",
+    "bucket": "Bucket corpus",
 }
 CZECH_REASONS: dict[str, str] = {}
 CZECH_FORMS = {
-    "natural": "Jak je",
-    "glued": "Slepený zvykem rukopisu",
-    "cut": "Slepený a znovu rozdělený",
-    "glued by rank": "Slepený podle pořadí krátkých slov",
-    "cut by rank": "Slepený podle pořadí a znovu rozdělený",
+    "natural": "As it is",
+    "glued": "Glued by the habit of the manuscript",
+    "cut": "Glued and split again",
+    "glued by rank": "Glued by the rank of short words",
+    "cut by rank": "Glued by rank and split again",
 }
-UNITS = {"share": " %", "mbit": " mbit", "bits": " bitu", "times": "krát"}
-GROUPS = ("Znaky a slovo", "Slovník", "Šev mezi slovy", "Pořadí slov", "Stránka a arch")
+UNITS = {"share": " %", "mbit": " mbit", "bits": " bits", "times": " times"}
+GROUPS = ("Signs and the word", "Vocabulary", "The seam between words", "Word order", "Page and sheet")
 MEASURES = {
-    "bits per glyph": ("number", "bity na znak", "kolik informace nese jeden znak, když znám znak před ním", GROUPS[0]),
-    "positional rigidity": ("share", "pevnost pozic znaků", "jak často stojí znak na svém obvyklém místě ve slově (začátek, vnitřek, konec)", GROUPS[0]),
-    "word length": ("number", "délka slova", "průměrný počet znaků ve slově", GROUPS[0]),
-    "word length spread": ("number", "rozptyl délky slova", "jak moc se délky slov liší (první část textu)", GROUPS[0]),
-    "word length spread (all words)": ("number", "rozptyl délky, celý text", "totéž na celém textu", GROUPS[0]),
-    "Zipf top-20 length ratio": ("times", "délka nejčastějších slov", "délka dvaceti nejčastějších slov proti průměru; pod 1 jsou častá slova kratší", GROUPS[0]),
-    "outside the pattern": ("share", "slova mimo vzorec", "slova, která nejdou zapsat jako přední kus + počet `e` + zadní kus", GROUPS[0]),
-    "four commonest cores": ("share", "čtyři nejčastější jádra", "kolik slov má jedno ze čtyř nejčastějších jader", GROUPS[0]),
-    "front ~ back piece (bits)": ("bits", "vazba předního a zadního kusu", "co přední kus slova říká o zadním", GROUPS[0]),
-    "words": ("count", "slov ve vzorku", "kolik slov se měřilo", GROUPS[1]),
-    f"different words in {VOCABULARY}": ("count", "různých slov", "kolik různých slov je v prvních 9 000 slovech", GROUPS[1]),
-    "of them once": ("share", "z nich jednou", "kolik z těch různých slov se vyskytne jen jednou", GROUPS[1]),
-    "words written once": ("share", "jednou ze všech slov", "jak často čtenář narazí na slovo, které se už neopakuje", GROUPS[1]),
-    "hapax share": ("share", "jednou z různých slov (síto)", "totéž jako „z nich jednou“, na prvních 9 000 slovech", GROUPS[1]),
-    "type/token (9000 words)": ("share", "různých slov na slovo textu", "bohatost slovníku na prvních 9 000 slovech", GROUPS[1]),
-    "word entropy (bits)": ("number", "entropie slov", "jak rovnoměrně se slova střídají, v bitech na slovo", GROUPS[1]),
-    "top-10 word coverage": ("share", "deset nejčastějších slov", "kolik textu dělá deset nejčastějších slov", GROUPS[1]),
-    "words found in B": ("share", "slova známá z B", "kolik slov vzorku se vyskytuje i v jazyce B", GROUPS[1]),
-    "seam (bits)": ("bits", "šev", "co poslední znak slova říká o prvním znaku dalšího, nad zamíchaný text", GROUPS[2]),
-    "word boundary coupling": ("bits", "vazba přes mezeru (síto)", "totéž bez odečtení náhody", GROUPS[2]),
-    "coupling inside line (mbit)": ("mbit", "šev uvnitř řádku", "šev jen mezi slovy téhož řádku", GROUPS[2]),
-    "coupling across line (mbit)": ("mbit", "šev přes konec řádku", "šev mezi posledním slovem řádku a prvním slovem dalšího", GROUPS[2]),
-    "last glyph / word as predictor": ("times", "poslední znak proti slovu", "kolikrát líp předpoví začátek dalšího slova poslední znak než celé slovo", GROUPS[2]),
-    "k-stems: qok after -y": ("share", "`qok` po `-y`", "jak často má slovo na `k` po slově na `-y` podobu `qok`", GROUPS[2]),
-    "k-stems: ok after -n": ("share", "`ok` po `-n`", "jak často má slovo na `k` po slově na `-n` podobu `ok`", GROUPS[2]),
-    "ch-stems with a prefix": ("share", "`ch` s předponou", "jak často má slovo na `ch` před sebou `o` nebo `qo`", GROUPS[2]),
-    "ending -> next core (bits)": ("bits", "koncovka → další jádro", "co koncovka slova říká o jádru dalšího slova", GROUPS[2]),
-    "word-bigram gain (bits)": ("bits", "návaznost slov", "co předchozí slovo říká o dalším nad to, co řekne jeho první a poslední znak", GROUPS[3]),
-    "core gain (bits)": ("bits", "návaznost jader", "totéž pro jádra slov", GROUPS[3]),
-    "repeated bigrams vs shuffled": ("times", "opakované dvojice", "kolikrát častěji se dvojice sousedních slov opakuje než v zamíchaném textu", GROUPS[3]),
-    "ABA vs last-glyph chain": ("times", "slovo ob jedno", "kolikrát častěji se slovo vrátí ob jedno, než by dal samotný šev", GROUPS[3]),
-    "ending agreement (neighbours)": ("times", "shoda koncovek sousedů", "kolikrát častěji mají sousední slova stejnou koncovku než náhodou", GROUPS[3]),
-    "frequent words in bursts": ("times", "shluky častých slov", "drží se častá slova v sousedních blocích 200 slov; 1 = hod mincí", GROUPS[4]),
-    "ending climate (mbit)": ("mbit", "obliba koncovek", "co blok sta slov říká o koncovce slova", GROUPS[4]),
-    "sheet -> back piece (bits)": ("bits", "arch → zadní kus", "co blok 300 slov říká o zadním kusu slova", GROUPS[4]),
-    "own repeated words": ("share", "vlastní opakovaná slova", "kolik úseků po 90 slovech má slovo, které se opakuje jen v nich (téma)", GROUPS[4]),
-    "words bound to a paragraph": ("times", "slova vázaná na úsek", "kolikrát víc se slova drží svého úseku než při rozdání náhodou; 1 = žádné téma", GROUPS[4]),
-    "once: line start / inside": ("times", "jednou: začátek řádku", "kolikrát častěji stojí slovo psané jednou na začátku řádku než uvnitř", GROUPS[4]),
+    "bits per glyph": ("number", "bits per sign", "how much information one sign carries when the previous sign is known", GROUPS[0]),
+    "positional rigidity": ("share", "firmness of sign positions", "how often a sign stands at its usual place in the word (beginning, inside, end)", GROUPS[0]),
+    "word length": ("number", "word length", "average number of signs in a word", GROUPS[0]),
+    "word length spread": ("number", "spread of word length", "how much the lengths of words differ (first part of the text)", GROUPS[0]),
+    "word length spread (all words)": ("number", "spread of length, whole text", "the same on the whole text", GROUPS[0]),
+    "Zipf top-20 length ratio": ("times", "length of the most frequent words", "length of the twenty most frequent words against the average; below 1 the frequent words are shorter", GROUPS[0]),
+    "outside the pattern": ("share", "words outside the pattern", "words that cannot be written as front piece + number of `e` + back piece", GROUPS[0]),
+    "four commonest cores": ("share", "four most frequent cores", "how many words have one of the four most frequent cores", GROUPS[0]),
+    "front ~ back piece (bits)": ("bits", "coupling of front and back piece", "what the front piece of a word says about the back one", GROUPS[0]),
+    "words": ("count", "words in the sample", "how many words were measured", GROUPS[1]),
+    f"different words in {VOCABULARY}": ("count", "distinct words", "how many distinct words there are in the first 9,000 words", GROUPS[1]),
+    "of them once": ("share", "of them once", "how many of those distinct words occur only once", GROUPS[1]),
+    "words written once": ("share", "once of all words", "how often a reader meets a word that does not repeat", GROUPS[1]),
+    "hapax share": ("share", "once of the distinct words (sieve)", "the same as \"of them once\", on the first 9,000 words", GROUPS[1]),
+    "type/token (9000 words)": ("share", "distinct words per word of the text", "richness of the vocabulary on the first 9,000 words", GROUPS[1]),
+    "word entropy (bits)": ("number", "entropy of words", "how evenly the words alternate, in bits per word", GROUPS[1]),
+    "top-10 word coverage": ("share", "the ten most frequent words", "how much of the text the ten most frequent words make up", GROUPS[1]),
+    "words found in B": ("share", "words known from B", "how many words of the sample also occur in language B", GROUPS[1]),
+    "seam (bits)": ("bits", "seam", "what the last sign of a word says about the first sign of the next, over a shuffled text", GROUPS[2]),
+    "word boundary coupling": ("bits", "coupling across the space (sieve)", "the same without subtracting chance", GROUPS[2]),
+    "coupling inside line (mbit)": ("mbit", "seam inside a line", "the seam only between words of the same line", GROUPS[2]),
+    "coupling across line (mbit)": ("mbit", "seam across the end of a line", "the seam between the last word of a line and the first word of the next", GROUPS[2]),
+    "last glyph / word as predictor": ("times", "last sign against the word", "how many times better the last sign predicts the beginning of the next word than the whole word", GROUPS[2]),
+    "k-stems: qok after -y": ("share", "`qok` after `-y`", "how often a word in `k` after a word in `-y` has the form `qok`", GROUPS[2]),
+    "k-stems: ok after -n": ("share", "`ok` after `-n`", "how often a word in `k` after a word in `-n` has the form `ok`", GROUPS[2]),
+    "ch-stems with a prefix": ("share", "`ch` with a prefix", "how often a word in `ch` has `o` or `qo` before it", GROUPS[2]),
+    "ending -> next core (bits)": ("bits", "ending → next core", "what the ending of a word says about the core of the next word", GROUPS[2]),
+    "word-bigram gain (bits)": ("bits", "word linkage", "what the previous word says about the next beyond what its first and last sign say", GROUPS[3]),
+    "core gain (bits)": ("bits", "core linkage", "the same for the cores of words", GROUPS[3]),
+    "repeated bigrams vs shuffled": ("times", "repeated pairs", "how many times more often a pair of neighbouring words repeats than in a shuffled text", GROUPS[3]),
+    "ABA vs last-glyph chain": ("times", "word after one", "how many times more often a word returns after one than the seam alone would give", GROUPS[3]),
+    "ending agreement (neighbours)": ("times", "agreement of neighbours' endings", "how many times more often neighbouring words have the same ending than by chance", GROUPS[3]),
+    "frequent words in bursts": ("times", "clusters of frequent words", "do frequent words keep to neighbouring blocks of 200 words; 1 = a coin toss", GROUPS[4]),
+    "ending climate (mbit)": ("mbit", "preference for endings", "what a block of a hundred words says about the ending of a word", GROUPS[4]),
+    "sheet -> back piece (bits)": ("bits", "sheet → back piece", "what a block of 300 words says about the back piece of a word", GROUPS[4]),
+    "own repeated words": ("share", "own repeated words", "how many sections of 90 words have a word that repeats only in them (the topic)", GROUPS[4]),
+    "words bound to a paragraph": ("times", "words bound to a section", "how many times more the words keep to their section than when dealt by chance; 1 = no topic", GROUPS[4]),
+    "once: line start / inside": ("times", "once: line beginning", "how many times more often a word written once stands at the beginning of a line than inside", GROUPS[4]),
 }
