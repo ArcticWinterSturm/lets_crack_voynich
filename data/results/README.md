@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-859 runs, 45 family envelopes; result written for 549, "not written" for 310.
+860 runs, 45 family envelopes; result written for 550, "not written" for 310.
 
 ## 2026-12-09
 
@@ -10,6 +10,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 |---|---|---|---|---|
 | [end_sets_next_start](2026-12-09_end_sets_next_start/README.md) | — | weak: in the form in which the hypothesis was stated (pointer at the END of the item just written), no; the other endings at the turn that puts `y` under `q` hold the same or worse than on dealt wheels. With the point at the START of the item (turns 64 to 66) the other endings hold more often than on dealt wheels in hand 3 and, per paragraph, in hand 2 too; the difference is small (3 to 6 seams per hundred) and is carried mainly by `-n` / `-l` → `she-`. It is one of three tested forms of the point; a reader was not built | I445 | `workbench/b0/2026-12-09_lom/above_run.py, addendum above_more.py (shared above_common.py, tests test_above_common.py; wheel box.wheel.two_discs and two_beats, wheel nulls workbench/b0/2026-12-08_slozeni/beat_common.py, text and axis `clean` workbench/b0/2026-12-08_jednotky/unit_common.py, line shuffle workbench/b0/2026-12-09_sev/seam_common.py)` |
 | [prefix_as_transition](2026-12-09_prefix_as_transition/README.md) | — | partly (description, no verdict on reading): on the prefix `qo` + `o` lies half of the seam of hand 2 and a third of the seam of hand 3, with `l`, `y` 0.64 and 0.50, and that whole part is `q`; `o` does not carry the seam. But the prefix is not a function of the ending of the previous word: that knows 0.14 of 1.52 bits of it, its own core 0.67. In hand 1 almost nothing lies on the prefix | I441 | `workbench/b0/2026-12-09_sev/seam_run.py (common seam_common.py, tests test_seam_common.py; texts and cleaning from workbench/b0/2026-12-08_stav/state_common.py)` |
+| [syllable_reader](2026-12-09_syllable_reader/README.md) | — | no (form K with a small catalogue, the whole hand 2 and hand 3, Latin, cleaned and raw text, two seeds): none of 10 registered views reads. 84 views undecided (plant not read), among them the full catalogue, all of form S, Italian, the model of letters and the stretch with f66r. Fact I386 is a limit of its solver, not of the battery: a syllable solver reads its texts | I446, I447, I448 | `workbench/b0/2026-12-09_slabiky/syll_run.py (shared syll_common.py and syll_text.py; the texts of I386 syll_i386.py; parts for the pool syll_pool.py; lines syll_show.py; counts syll_capacity.py); component scripts/box/battery/syllable_key.py` |
 
 ## 2026-12-08
 
