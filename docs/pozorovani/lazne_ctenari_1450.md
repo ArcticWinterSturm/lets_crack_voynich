@@ -1,53 +1,53 @@
-# Lázně očima šesti čtenářů z roku 1450
+# The baths through the eyes of six readers from the year 1450
 
-Malý pokus z 5. 10. 2026, námět RemoteFox: dát subagentům jen obrázky a žádné informace z projektu a zeptat se „žiješ v roce 1450 s tehdejším poznáním světa, co tohle pro tebe znamená?“. Zkoušela se forma, ne padesát čtení.
+A small experiment from 5 Oct 2026, RemoteFox's suggestion: give subagents only the pictures and no information from the project and ask "you live in the year 1450 with the knowledge of the world of that time, what does this mean to you?". The form was tested, not fifty readings.
 
-## Co dostali
+## What they got
 
-- **Šest čtenářů**, každý s řemeslem a krajem: lazebník z Norimberka, lékař z Padovy, apatykář z Benátek, hvězdář z Prahy, alchymista z Porýní, porodní bába z Florencie.
-- **Dvacet listů lázní** (f75r až f84v), zamíchaných, pod náhodnými jmény `list_01` až `list_20`, se zakrytým číslem listu. Z projektu nic.
-- **Úkol:** popsat, co je nakresleno a dá se spočítat; říct, co je to za knihu; seřadit listy; napsat tři věci, které by musely platit o písmu, kdyby čtení bylo správné.
+- **Six readers**, each with a trade and a region: a bathkeeper from Nuremberg, a physician from Padua, an apothecary from Venice, an astronomer from Prague, an alchemist from the Rhineland, a midwife from Florence.
+- **Twenty folios of the baths** (f75r to f84v), shuffled, under random names `list_01` to `list_20`, with the folio number covered. Nothing from the project.
+- **The task:** describe what is drawn and can be counted; say what kind of book it is; put the folios in order; write three things that would have to hold about the script if the reading were correct.
 
-Zadání je v `data/readers_1450/zadani.txt`, odpovědi v `data/readers_1450/<čtenář>.json`, klíč jmen v `data/readers_1450/key.json`. Vyhodnocení dělá `scripts/archive/analysis/readers_1450.py`, výpis je v `data/results/2026-10-05_readers/readers_1450_run.txt`.
+The assignment is in `data/readers_1450/zadani.txt`, the answers in `data/readers_1450/<reader>.json`, the key of names in `data/readers_1450/key.json`. The evaluation is done by `scripts/archive/analysis/readers_1450.py`, the output is in `data/results/2026-10-05_readers/readers_1450_run.txt`.
 
-## Co vyšlo
+## What came out
 
-### Popis kreseb je opakovatelný
+### The description of the drawings is repeatable
 
-Počet postav na listu udalo všech šest čtenářů stejně nebo s rozdílem jedné postavy na 16 listech z 20. Liší se jen přeplněné nádrže (f75v 26 až 28, f84r 31 až 33, f82r 14 až 16, f78r 15 až 17). Barvu vody udali stejně na 18 listech z 20.
+The number of figures on a folio was given by all six readers the same or with a difference of one figure on 16 folios of 20. Only the overcrowded tanks differ (f75v 26 to 28, f84r 31 to 33, f82r 14 to 16, f78r 15 to 17). The colour of the water was given the same on 18 folios of 20.
 
-Pozor: šest čtenářů je šest běhů téhož modelu. Shoda říká, že popis jde zopakovat, ne že je správně. Proti skenu jsme počty nekontrolovaly.
+Mind: six readers are six runs of the same model. Agreement says that the description can be repeated, not that it is correct. We did not check the counts against the scan.
 
-### Pořadí listů tenhle pokus neměří
+### This experiment does not measure the order of folios
 
-Čtenáři složili pořadí skoro správně (11 až 17 sousedství z 19 jako ve vazbě), ale všichni sami píšou, že ne z děje: na okraji každého snímku je vidět proužek protější strany a na rubu prosakuje barva. Zakrýt číslo listu nestačilo. Kdo chce měřit, jestli kresby vyprávějí děj v nějakém pořadí, musí snímky oříznout na samotnou stranu.
+The readers put the order together almost correctly (11 to 17 adjacencies of 19 as in the binding), but all of them write themselves that it was not from the story: at the edge of each image a strip of the opposite page is visible and on the verso colour bleeds through. Covering the folio number was not enough. Whoever wants to measure whether the drawings tell a story in some order must crop the images to the page itself.
 
-### Co je to za knihu: dvě čtení a stejné námitky
+### What kind of book it is: two readings and the same objections
 
-Všech šest došlo ke stejným dvěma čtením a nerozhodlo mezi nimi:
+All six arrived at the same two readings and did not decide between them:
 
-1. **Kniha o lázních a vodách pro ženy.** Zelená voda je bylinný odvar nebo minerální voda, modrá čistá. Patřila by lékaři bohaté paní, ne lazebníkovi.
-2. **Podobenství vnitřku těla.** Trubky se větví jako žíly a kroutí jako střeva, končí váčky a koulemi. Lékař a bába v nich vidí dělohu a cesty krve a šťáv; apatykář a alchymista destilaci (dvě baně hrdlem k sobě na f83v, stočená roura jako chladič na f77v).
+1. **A book on baths and waters for women.** Green water is a herbal decoction or mineral water, blue clean. It would belong to the physician of a rich lady, not to a bathkeeper.
+2. **A parable of the inside of the body.** The pipes branch like veins and twist like intestines, ending in sacs and balls. The physician and the midwife see in them the womb and the paths of blood and humours; the apothecary and the alchemist distillation (two flasks neck to neck on f83v, a coiled pipe like a cooler on f77v).
 
-A stejné námitky proti obojímu: není tu jediný muž, dítě, nemocný ani lazebník; žádný oheň, pec, kotel, bylina ani nářadí; ženy jsou proti nádobám příliš malé; nikde není číslo, znamení ani měsíc. Nikomu nesedí zvířata a žena v rybě na f79v, duhy na f82v a hvězdy na šňůře na f82r.
+And the same objections against both: there is not a single man, child, sick person or bathkeeper; no fire, furnace, cauldron, herb or tool; the women are too small against the vessels; nowhere is there a number, a sign or a month. To nobody do the animals and the woman in the fish on f79v, the rainbows on f82v and the stars on a string on f82r fit.
 
-Tahle shoda nejspíš říká víc o modelu než o rukopisu: totéž stojí v literatuře o rukopisu a model ji zná, i když ji měl zapomenout. Rámec roku 1450 pomohl v tom, že čtenáři mluvili o řemesle a o tom, co jim chybí, místo aby vypočítávali novodobé teorie.
+This agreement probably says more about the model than about the manuscript: the same stands in the literature on the manuscript and the model knows it, though it was to have forgotten it. The frame of the year 1450 helped in that the readers spoke about the trade and about what they miss, instead of listing modern theories.
 
-### Předpovědi o písmu
+### Predictions about the script
 
-| předpověď | kdo | výsledek |
+| prediction | who | result |
 |---|---|---|
-| existuje slovo, které je na každém listu se zelenou vodou a na listech jen s modrou je aspoň třikrát řidší | lazebník, apatykář, bába, alchymista | **neprůkazné.** Tři taková slova jsou (`chckhy`, `dy`, `okar`), ale když se týchž jedenáct listů rozdělí náhodně 7 ku 4, vyjdou aspoň tři v 7,5 % případů. Navíc zelené listy leží na arších 1 a 4 a modré hlavně na arších 2 a 3, takže rozdíl může být obliba archu |
-| nápisy u postav na f75v jsou navzájem různé | všichni | **neplatí.** Z 36 slov se šest opakuje (`dal`, `daldy`, `ykedy`, `okeey`, `l`, `s`) |
-| aspoň dva nápisy z f75v se vrátí mezi nápisy na f84r | pět čtenářů | **platí, ale nic neříká.** Vrací se `okedy` a `okoly`; `okedy` je jedno z nejčastějších slov oddílu a jako popisek stojí na čtyřech z dvaceti listů |
-| víc než polovina nápisů začíná stejným znakem | lékař, bába | **platí** (`o` u 76 slov ze 134) a víme to dávno: popisky jsou slova na `ok-` a `ot-` |
-| odstavce jsou předpisy, takže víc než polovina začíná stejným znakem | apatykář | **platí** a víme to dávno: první slovo odstavce začíná vysokým znakem v 85 % případů. Předpis to nedokazuje |
-| řádky se značkou na okraji f76r začínají stejným slovem častěji než ostatní | lazebník, hvězdář, lékař | neměřeno; značek je devět |
+| there is a word that is on every folio with green water and on folios with blue only at least three times rarer | bathkeeper, apothecary, midwife, alchemist | **inconclusive.** There are three such words (`chckhy`, `dy`, `okar`), but when the same eleven folios are split at random 7 to 4, at least three come out in 7.5% of cases. Moreover the green folios lie on sheets 1 and 4 and the blue mainly on sheets 2 and 3, so the difference may be the preference of a sheet |
+| the inscriptions by the figures on f75v differ from each other | all | **does not hold.** Of 36 words six repeat (`dal`, `daldy`, `ykedy`, `okeey`, `l`, `s`) |
+| at least two inscriptions from f75v return among the inscriptions on f84r | five readers | **holds, but says nothing.** `okedy` and `okoly` return; `okedy` is one of the most frequent words of the section and stands as a label on four folios of twenty |
+| more than half of the inscriptions begin with the same sign | physician, midwife | **holds** (`o` in 76 words of 134) and we have long known it: the labels are words in `ok-` and `ot-` |
+| the paragraphs are prescriptions, so more than half begin with the same sign | apothecary | **holds** and we have long known it: the first word of a paragraph begins with a gallows in 85% of cases. It does not prove a prescription |
+| lines with a mark at the margin of f76r begin with the same word more often than the others | bathkeeper, astronomer, physician | not measured; there are nine marks |
 
-Čtenáři si všimli sloupce osamělých znaků na okraji f76r a spočítali je (devět až jedenáct; přepis jich má devět). To je místo, které máme v [zápisech pokusů](../../remotefox_analyza_kola_pokusy.md).
+The readers noticed the column of lone signs at the margin of f76r and counted them (nine to eleven; the transcription has nine). That is a place we have in the [write-ups of experiments](../../remotefox_analyza_kola_pokusy.md).
 
-## Co si z toho vzít
+## What to take from this
 
-- **Jako zdroj hypotéz slabé.** Předpovědi buď opakují, co už víme, nebo padají na obecných slovech, nebo je nejde odlišit od obliby archu. Nic nového o textu z nich nevyšlo.
-- **Jako zdroj popisu kreseb použitelné.** Počty postav, nádob a barvy vody po listech jsou opakovatelné a dosud jsme je neměly v tabulce. Dají se použít tam, kde se ptáme, jestli text jde s kresbou.
-- **Pro další kolo:** oříznout snímky na samotnou stranu, jinak pořadí nic neměří; chtít od čtenářů jen popis a předpovědi; vybrat oddíl, kde jsme se dívaly míň (růžice, kosmologické kruhy, nádoby ve farmacii).
+- **Weak as a source of hypotheses.** The predictions either repeat what we already know, or fail on general words, or cannot be told from the preference of a sheet. Nothing new about the text came out of them.
+- **Usable as a source of a description of the drawings.** The counts of figures, vessels and colours of water by folio are repeatable and we have not had them in a table so far. They can be used where we ask whether the text goes with the drawing.
+- **For the next round:** crop the images to the page itself, otherwise the order measures nothing; ask the readers only for a description and predictions; choose a section where we looked less (rosettes, cosmological circles, vessels in the pharmacy).

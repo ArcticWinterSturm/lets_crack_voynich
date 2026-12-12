@@ -1,71 +1,71 @@
-# Normalizovaný korpus
+# Normalised corpus
 
-Jedna tabulka všech slov rukopisu s polohou a s vrstvami úprav. Přepis se nemění; každá úprava je vrstva, která jde zapnout a vypnout, a skript si řekne o text s těmi vrstvami, které chce. Postaveno 4. 10. 2026 (`scripts/corpus.py`, tabulka `data/corpus/tokens.tsv`, 39 026 slov).
+One table of all words of the manuscript with position and with layers of edits. The transcription does not change; each edit is a layer that can be switched on and off, and a script asks for the text with the layers it wants. Built on 4 Oct 2026 (`scripts/corpus.py`, table `data/corpus/tokens.tsv`, 39,026 words).
 
-Korpus je první box [systému měření](../distributed/system.md). Čtyři korpusy, které se z vrstev skládají (jak je psán, očištěný, opatrně rozdělený, volně rozdělený), popisuje [stránka o korpusech](../distributed/korpusy/korpusy.md).
+The corpus is the first box of the [measurement system](../distributed/system.md). The four corpora composed from the layers (as written, cleaned, carefully split, freely split) are described by the [page on corpora](../distributed/korpusy/korpusy.md).
 
-## Krátce
+## In brief
 
-- **Znak navíc před prvním slovem řádku je skutečný.** Pravidlo ho sejme u 24,1 % prvních slov řádku, u druhých slov řádku (kontrola) u 2,1 %. Jsou to `y`, `d`, `t`, `s`, `p`.
-- **Vysoký znak před prvním slovem odstavce taky.** Pravidlo ho sejme u 45,5 % prvních slov odstavce: `p` 182krát, `t` 94krát, `k` 34krát, `f` 14krát.
-- **Slovník se vrstvami zmenší na polovinu až třetinu, podíl slov psaných jednou skoro ne.** Prvních 20 000 slov B se sloučenými variantami: 3 342 různých slov a 65 % jednou, po všech vrstvách s opatrným řezem 1 708 a 63 %, s volným 1 317 a 53 %.
-- **Odhad, že po odečtení slití a šumu zbyde 38 až 40 % slov psaných jednou, nevyšel.** Řez rozpustí i slova psaná víckrát a kusy po řezu dají nová slova psaná jednou, takže podíl drží. Klesá podíl ze všech slov textu: z 10,9 % na 5,4 % a 3,5 %.
+- **The extra sign before the first word of a line is real.** The rule strips it from 24.1% of first words of a line, from second words of a line (the check) 2.1%. They are `y`, `d`, `t`, `s`, `p`.
+- **A gallows before the first word of a paragraph too.** The rule strips it from 45.5% of first words of a paragraph: `p` 182 times, `t` 94 times, `k` 34 times, `f` 14 times.
+- **The vocabulary shrinks with the layers to a half or a third, the share of words written once hardly.** The first 20,000 words of B with merged variants: 3,342 different words and 65% once, after all layers with the careful cut 1,708 and 63%, with the free cut 1,317 and 53%.
+- **The estimate that after subtracting fusion and noise 38 to 40% of words written once remain did not come out.** The cut dissolves also words written several times and the pieces after the cut give new words written once, so the share holds. The share of all words of the text falls: from 10.9% to 5.4% and 3.5%.
 
-## Vrstvy
+## Layers
 
-| vrstva | co dělá | kolik slov | jak je ověřená |
+| layer | what it does | how many words | how it is verified |
 |---|---|---|---|
-| `unreadable` | vynechá jen slovo s nečitelným znakem; tak čtou přepis staré skripty a tak je složený korpus „jak je psán“ | 308 slov | `tests/test_corpus.py`: do slova text starého čtenáře |
-| `noise` | vynechá slovo s nečitelným znakem (308) nebo se vzácným znakem a rozpadlou ligaturou (588) | 2,3 % | jen příznak |
-| `letters` | sejme znak před prvním slovem řádku nebo odstavce, když zbytek stojí uvnitř řádků aspoň pětkrát a desetkrát častěji než celé slovo | 1 125 slov | totéž pravidlo na druhém slově řádku: 2,1 % |
-| `careful` | rozdělí slité slovo, jen kusy, které rukopis píše i zvlášť | 6 929 slov | `docs/pozorovani/odlity_korpus.md`: 85 až 90 % hranic správně |
-| `loose` | rozdělí každé slovo, které jde rozdělit na dvě slova vzorce | 9 297 slov | tamtéž: 82 až 95 %, řeže i vedle |
-| `standing` | od 5. 10.: rozdělí slovo mimo vzorec, jen když je celé řetízkem slov, která rukopis píše samostatně aspoň desetkrát; nezastaví se u dvou kusů. Podoba „na samostatná slova“ v systému měření | 4 522 slov | [korpusy](../distributed/korpusy/korpusy.md#rozdeleny-na-samostatna-slova): slepené dvojice slov vzorce vrátí správně v 74,0 %, jinak rozdělí 9,3 %, celé nechá 12,0 % |
-| `pieces` | od 5. 10.: rozdělí každé slovo mimo vzorec na slova vzorce až do konce. Jen studie, do měření nepatří: po ní vyjde slovník rukopisu stejně jako slovník jeho zamíchaných znaků | 10 668 slov | [korpusy](../distributed/korpusy/korpusy.md#rozdeleny-do-konce-jen-studie): slepené dvojice vrátí správně v 93,7 %; kontrolou textem beze slov neprošla (`docs/FAKTA.md` A45) |
-| `merged` | sloučí volné varianty (`t`→`k`, `f`→`p`, `sh`→`ch`, `ii`→`i`) | při čtení | oddíl 2 v `EXPERIMENTY.md` |
+| `unreadable` | omits only the word with an unreadable sign; that is how old scripts read the transcription and how the corpus "as written" is composed | 308 words | `tests/test_corpus.py`: word for word the text of the old reader |
+| `noise` | omits a word with an unreadable sign (308) or with a rare sign and a broken ligature (588) | 2.3% | flag only |
+| `letters` | strips the sign before the first word of a line or paragraph when the rest stands inside lines at least five times and ten times more often than the whole word | 1,125 words | the same rule on the second word of a line: 2.1% |
+| `careful` | splits a fused word, only pieces that the manuscript also writes separately | 6,929 words | `docs/pozorovani/odlity_korpus.md`: 85 to 90% of boundaries correct |
+| `loose` | splits every word that can be split into two words of the pattern | 9,297 words | ibid.: 82 to 95%, also cuts beside |
+| `standing` | from 5 Oct: splits a word outside the pattern only when it is wholly a chain of words that the manuscript writes standalone at least ten times; does not stop at two pieces. The form "into standalone words" in the measurement system | 4,522 words | [corpora](../distributed/korpusy/korpusy.md#rozdeleny-na-samostatna-slova): glued pairs of words of the pattern it returns correctly in 74.0%, otherwise splits 9.3%, leaves whole 12.0% |
+| `pieces` | from 5 Oct: splits every word outside the pattern into words of the pattern to the end. Study only, does not belong to the measurement: after it the vocabulary of the manuscript comes out the same as the vocabulary of its shuffled signs | 10,668 words | [corpora](../distributed/korpusy/korpusy.md#rozdeleny-do-konce-jen-studie): glued pairs it returns correctly in 93.7%; it failed the check with text without words (`docs/FAKTA.md` A45) |
+| `merged` | merges free variants (`t`→`k`, `f`→`p`, `sh`→`ch`, `ii`→`i`) | on reading | section 2 in `EXPERIMENTY.md` |
 
-Znaky řádku se berou podle toho, kolikrát častěji začínají první slovo řádku než slovo uvnitř: `s` 4,9krát, `y` 4,8krát, `t` 3,6krát, `p` 2,7krát, `d` 2,2krát. U odstavce `p` 93krát, `f` 18krát, `t` 13krát, `k` 3krát. Příklady: `yshey` → `shey`, `dchar` → `char`, `schey` → `chey`; `pcheol` → `cheol`, `tchor` → `chor`.
+The signs of a line are taken by how many times more often they begin the first word of a line than a word inside: `s` 4.9 times, `y` 4.8 times, `t` 3.6 times, `p` 2.7 times, `d` 2.2 times. For a paragraph `p` 93 times, `f` 18 times, `t` 13 times, `k` 3 times. Examples: `yshey` → `shey`, `dchar` → `char`, `schey` → `chey`; `pcheol` → `cheol`, `tchor` → `chor`.
 
-## Co vrstvy udělají se slovníkem
+## What the layers do to the vocabulary
 
-Prvních 20 000 slov odstavců jazyka B, volné varianty sloučené (vzorek, proti kterému se měří stroje):
+The first 20,000 words of paragraphs of language B, free variants merged (the sample against which machines are measured):
 
-| text | různých slov | z nich jednou | jednou ze všech slov |
+| text | different words | of them once | once of all words |
 |---|---|---|---|
-| jak je psán | 3 342 | 65 % | 10,9 % |
-| bez šumu | 3 176 | 64 % | 10,1 % |
-| a bez znaků navíc | 3 058 | 65 % | 9,9 % |
-| a opatrně rozdělený | 1 708 | 63 % | 5,4 % |
-| a volně rozdělený | 1 317 | 53 % | 3,5 % |
+| as written | 3,342 | 65% | 10.9% |
+| without noise | 3,176 | 64% | 10.1% |
+| and without extra signs | 3,058 | 65% | 9.9% |
+| and carefully split | 1,708 | 63% | 5.4% |
+| and freely split | 1,317 | 53% | 3.5% |
 
-Celý rukopis, jak je přepsán (bez slučování): 8 291 různých slov a 70 % jednou; po všech vrstvách s opatrným řezem 4 648 a 67 %, s volným 3 603 a 55 %. Slov mimo vzorec je 28,4 %, pak 8,9 % a 1,9 %.
+The whole manuscript, as transcribed (without merging): 8,291 different words and 70% once; after all layers with the careful cut 4,648 and 67%, with the free cut 3,603 and 55%. Words outside the pattern are 28.4%, then 8.9% and 1.9%.
 
-## Sloupce tabulky
+## Columns of the table
 
-| sloupec | význam |
+| column | meaning |
 |---|---|
-| `page`, `locus` | stránka a číslo řádku přepisu |
-| `kind` | druh textu: `P` odstavec, `L` popisek, `C` kruh, `R` paprsek |
-| `mark` | značka lokusu z přepisu, hlavně `@`, `+`, `*`, `=`; `@` a `*` začínají nový odstavec. Sloupec přibyl dodatečně |
-| `language`, `hand`, `picture`, `quire` | jazyk A nebo B, ruka, druh stránky, složka (z hlavičky stránky) |
-| `place`, `length` | pořadí slova v řádku a počet slov řádku |
-| `opens`, `closes` | řádek začíná nebo končí odstavec |
-| `before`, `after` | co je před slovem a za ním: `.` jistá mezera, `,` nejistá, `/` přerušení kresbou, `\|` okraj řádku |
-| `written` | slovo, jak je přepsáno |
-| `noise` | `unreadable`, `rare`, nebo `-` |
-| `letter`, `stem` | sejmutý znak (`L:y` řádek, `P:p` odstavec) a slovo bez něj |
-| `careful`, `loose` | slovo po řezu, kusy oddělené mezerou |
-| `careful_stem`, `loose_stem` | totéž na slově bez znaku navíc |
-| `end`, `restored`, `careful_restored`, `loose_restored` | pomocná vrstva `ends` pro poslední slovo řádku na `-m` (viz [Co v korpusu není](#co-v-korpusu-neni)) |
-| `broken` | od 5. 10.: řádek přerušuje kresba (značky `<->` a `<~>` přepisu) |
-| `part` | kolikátý kus psaní v řádku to je; kus psaní je řádek nebo část řádku po jedné straně kresby |
-| `part_place`, `part_length` | místo slova v kusu psaní a počet slov kusu |
-| `pieces`, `standing` | slovo po řezu do konce a po řezu na samostatná slova, kusy oddělené mezerou |
-| `pieces_stem`, `standing_stem` | totéž na slově bez znaku navíc |
+| `page`, `locus` | page and line number of the transcription |
+| `kind` | kind of text: `P` paragraph, `L` label, `C` circle, `R` ray |
+| `mark` | the mark of the locus from the transcription, mainly `@`, `+`, `*`, `=`; `@` and `*` begin a new paragraph. The column was added afterwards |
+| `language`, `hand`, `picture`, `quire` | language A or B, hand, kind of page, quire (from the page header) |
+| `place`, `length` | order of the word in the line and the number of words of the line |
+| `opens`, `closes` | the line begins or ends a paragraph |
+| `before`, `after` | what is before the word and after it: `.` certain space, `,` uncertain, `/` interruption by a drawing, `\|` line margin |
+| `written` | the word as transcribed |
+| `noise` | `unreadable`, `rare`, or `-` |
+| `letter`, `stem` | the stripped sign (`L:y` line, `P:p` paragraph) and the word without it |
+| `careful`, `loose` | the word after the cut, pieces separated by a space |
+| `careful_stem`, `loose_stem` | the same on the word without the extra sign |
+| `end`, `restored`, `careful_restored`, `loose_restored` | the auxiliary layer `ends` for the last word of a line in `-m` (see [What is not in the corpus](#what-is-not-in-the-corpus)) |
+| `broken` | from 5 Oct: the line is interrupted by a drawing (marks `<->` and `<~>` of the transcription) |
+| `part` | which piece of writing in the line it is; a piece of writing is a line or part of a line on one side of a drawing |
+| `part_place`, `part_length` | place of the word in the piece of writing and the number of words of the piece |
+| `pieces`, `standing` | the word after the cut to the end and after the cut into standalone words, pieces separated by a space |
+| `pieces_stem`, `standing_stem` | the same on the word without the extra sign |
 
-Starých 26 sloupců je po přidání nových bajt po bajtu stejných. Popis nových sloupců a vzorků souvislého a přerušeného textu: [korpusy, řádky přerušené kresbou](../distributed/korpusy/korpusy.md#radky-prerusene-kresbou).
+The old 26 columns are byte for byte the same after adding the new ones. Description of the new columns and of the samples of continuous and interrupted text: [corpora, lines interrupted by a drawing](../distributed/korpusy/korpusy.md#radky-prerusene-kresbou).
 
-## Jak číst
+## How to read
 
 ```python
 import corpus
@@ -78,19 +78,19 @@ paragraphs = corpus.paragraphs(("unreadable", "merged"), language="B")
 cleaned = corpus.letters_off(machine_text)
 ```
 
-- `corpus.lines(layers, kind, hands, language)` vrací text po řádcích.
-- `corpus.paragraphs(layers, language, hands)` vrací text odstavců jako odstavce řádků slov, řezaný stejně jako `lines.voynich_paragraphs`. Tenhle tvar berou míry v `scripts/metrics.py`.
-- `corpus.letters_off(text)` použije pravidlo znaku navíc na text, který v tabulce není, tedy na výstup stroje. Bere odstavce řádků slov a pravidlo se učí z toho textu samotného.
+- `corpus.lines(layers, kind, hands, language)` returns the text by lines.
+- `corpus.paragraphs(layers, language, hands)` returns the text of paragraphs as paragraphs of lines of words, cut the same as `lines.voynich_paragraphs`. This shape is taken by the measures in `scripts/metrics.py`.
+- `corpus.letters_off(text)` applies the extra-sign rule to a text that is not in the table, that is, to the output of a machine. It takes paragraphs of lines of words and the rule is learned from that text itself.
 
-Spouští se z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus.py build` postaví tabulku, `table` změří slovník.
+Run from `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus.py build` builds the table, `table` measures the vocabulary.
 
-## Co v korpusu není
+## What is not in the corpus
 
-Čtyři úpravy, které jsou samy hypotézou a každá potřebuje vlastní kontrolu:
+Four edits that are hypotheses themselves and each needs its own check:
 
-- **Konec řádku.** Poslední slovo řádku je psané jednou dvakrát častěji než slovo uvnitř. Od 5. 10. má korpus pro konec řádku pomocnou vrstvu `ends` (sloupce `end`, `restored`, `careful_restored`, `loose_restored` v `data/corpus/tokens.tsv`): poslední slovo řádku na `-m`, jehož tvar na `-r` nebo `-l` je uvnitř řádků běžný, označí, a jen v 15 případech z 381 rozhodne, který znak by tam byl. Do korpusů měření nepatří, protože není jisté, že se na konci řádku něco mění ([dokument](konec_radku_m.md), `docs/FAKTA.md` A30, A31).
-- **Počet čárek.** `aiin` proti `aiiin`, `ee` proti `eee`.
-- **Pravopis ruky.** Ruka 1 píše `ain`, `or`, `cho`, kde ruce 2 a 3 píšou `aiin`, `ol`, `cheo` (H17).
-- **Začátek slova podle předchozího konce.** `k`, `ok` a `qok` se střídají podle toho, čím končí slovo před nimi (D2).
+- **The line end.** The last word of a line is written once twice as often as a word inside. From 5 Oct the corpus has for the line end an auxiliary layer `ends` (columns `end`, `restored`, `careful_restored`, `loose_restored` in `data/corpus/tokens.tsv`): the last word of a line in `-m` whose shape in `-r` or `-l` is common inside lines it marks, and only in 15 cases of 381 does it decide which sign would be there. It does not belong to the measurement corpora, because it is not certain that anything changes at the line end ([document](konec_radku_m.md), `docs/FAKTA.md` A30, A31).
+- **The number of strokes.** `aiin` against `aiiin`, `ee` against `eee`.
+- **Spelling of a hand.** Hand 1 writes `ain`, `or`, `cho`, where hands 2 and 3 write `aiin`, `ol`, `cheo` (H17).
+- **The beginning of a word by the preceding ending.** `k`, `ok` and `qok` alternate by what the word before them ends in (D2).
 
-Pravidlo pro znak navíc sejme jen znak, po kterém zbyde běžné slovo; znak před vzácným slovem nechá. Řez používá kusy naučené na textu se znaky navíc.
+The rule for the extra sign strips only a sign after which an ordinary word remains; a sign before a rare word it leaves. The cut uses pieces learned on text with extra signs.

@@ -1,192 +1,192 @@
-# Koncovky, které si po řezu mění strany obliby: klíč, obliba, nebo konec řádku?
+# Endings that swap preference sides after the cut: key, preference, or line end?
 
-*Pozorování, 5. 10. 2026. Když se přeměřovala čtyři vyloučení šifer na textu s rozdělenými slitými slovy ([zápis](vylouceni_po_rezu.md)), objevila se jedna nová věc: několik podobných koncovek (`al`, `am`, `ar`, `ol`, `or`, `aiin`) si mezi dvěma polovinami stránek „vymění místa“. Tady je rozhodnuto, co to je. Skript `scripts/archive/analysis/ending_swap.py`, výpis `data/results/2026-10-05_ending_swap/ending_swap_run.txt`.*
+*Observation, 5 Oct 2026. When the four exclusions of ciphers were re-measured on text with the fused words split ([write-up](vylouceni_po_rezu.md)), one new thing appeared: several similar endings (`al`, `am`, `ar`, `ol`, `or`, `aiin`) "swap places" between two halves of the pages. Here it is decided what this is. Script `scripts/archive/analysis/ending_swap.py`, output `data/results/2026-10-05_ending_swap/ending_swap_run.txt`.*
 
-> !! **Opraveno po nezávislé recenzi ([recenze](recenze_2026-10-06_b.md), nález 4).** Závěr „obliba, ne klíč“ stojí pro klíč nad celou stranou obliby nebo celým archem. Věta „klíč na jedné stránce z dvanácti by byl vidět“ a celý sloupec „klíč vidět od“ jsou špatně. Síla se měřila tak, že se klíč zasadil do rozdaného textu a srovnal s rozdáními bez klíče. Rukopis se ale měří proti nule udělané z něho samého, a ta by prohozená slova rozdala na obě strany také. Když se zasazený text měří stejně jako rukopis, dá klíč `al` ↔ `am` na jedné stránce z dvanácti u ruky 3 +0,3 odchylky místo +8,6, na čtyřech +6,2 místo +27,0 a na celé straně +31,8 místo +69,0. Vidět je tedy až od třetiny stránek jedné strany u ruky 3 a od poloviny u ruky 2 (11 stránek z 22: +8,4, nejméně +2,0). Stejnou vadu má sloupec „jako kdyby bylo prohozeno“. Co na nule nezávisí a platí dál: mez z místa v řádku (u dvojic s `am` nejvýš 6,2 % prohozeného textu ruky 3) a zkouška po arších. Nově k mezím: klíč, po kterém se šev teprve píše, test nevidí.
+> !! **Corrected after an independent review ([review](recenze_2026-10-06_b.md), finding 4).** The conclusion "preference, not key" stands for a key over a whole preference side or a whole sheet. The sentence "a key on one page of twelve would be visible" and the whole column "key visible from" are wrong. The power was measured by planting a key into dealt text and comparing with deals without a key. The manuscript, however, is measured against a null made from itself, and that would deal the swapped words onto both sides as well. When the planted text is measured the same way as the manuscript, the key `al` ↔ `am` on one page of twelve gives for hand 3 +0.3 deviations instead of +8.6, on four +6.2 instead of +27.0 and on a whole side +31.8 instead of +69.0. So it is visible only from a third of the pages of one side for hand 3 and from half for hand 2 (11 pages of 22: +8.4, at least +2.0). The column "as if swapped" has the same flaw. What does not depend on the null and still holds: the bound from the place in the line (for pairs with `am` at most 6.2% swapped text of hand 3) and the per-sheet test. New to the bounds: a key after which the seam is only then written is not seen by the test.
 
-## Krátce
+## In brief
 
-**Je to obliba slov, ne klíč nad celou stranou obliby nebo celým archem, a konec řádku za tím není. Klíč na malé části stránek test nevidí.**
+**It is a preference of words, not a key over a whole preference side or a whole sheet, and the line end is not behind it. A key on a small part of the pages the test does not see.**
 
-| otázka | odpověď | číslo a jeho kontrola |
+| question | answer | the number and its check |
 |---|---|---|
-| je to malý klíč (na části archů se dvě koncovky přejmenují)? | **ne** u všech dvojic s `am` a u `al`/`ar`, `ol`/`or` | ruka 3, stránky bez kreseb, `al`/`am`: koncovka drží svou společnost na −1,99 bitu na slovo; text se zasazenou oblibou a bez přejmenování dá −2,00 ± 0,06; text, kde je `al` ↔ `am` prohozené na celé jedné straně, by ležel o 72 odchylek výš (proti nule z téhož textu, jak se měří rukopis, o 32) |
-| je to obliba (mění se jen, jak často se co píše)? | **ano** u ruky 3; u ruky 2 je to rozdíl mezi lázněmi a herbářem | text, kde se nic nepřejmenuje a stránky si jen drží své počty holých kusů a delších slov, dá ve starém testu „výměnu“ `al` ↔ `am` ve 34 pokusech ze 40 a zisk 0,055 ± 0,018; rukopis má 0,062 |
-| je to vedlejší účinek konce řádku (slova na `-am` stojí hlavně tam)? | **ne** jako délka řádku; u ruky 2 ale výměna na posledních slovech řádku stojí | u ruky 3 mají obě strany stejně dlouhé řádky (12,54 a 12,44 slova po volném řezu) a stejně `am` na konci řádku (15,7 a 15,6 na tisíc slov); bez posledních slov výměna u ruky 3 zůstane |
-| odkud je vidět zasazený klíč? | ruka 3: od **třetiny stránek jedné strany**; ruka 2: od poloviny; u ruky 1 síla po opravě přepočítaná není (starým způsobem u `al`/`am` „od třetiny až poloviny“). Dřív tu stálo „ruka 3 od jedné stránky z dvanácti, ruka 2 od desetiny až pětiny“; to bylo špatně | síla měřená stejně jako rukopis: zasazený text proti nule z téhož textu, 60 rozdání a 8 zasazení na každou sílu (přepočet recenze, opatrný řez) |
-| kde test nerozhodne | `ain`/`aiin` (obě koncovky mají skoro stejnou společnost), ruka 1 (málo slov), arch H2 ruky 3 (34 slov) | viz oddíl „Co data neřeknou“ |
+| is it a small key (on part of the sheets two endings are renamed)? | **no** for all pairs with `am` and for `al`/`ar`, `ol`/`or` | hand 3, pages without drawings, `al`/`am`: the ending keeps its company at −1.99 bits per word; text with a planted preference and without renaming gives −2.00 ± 0.06; text where `al` ↔ `am` is swapped on a whole side would lie 72 deviations higher (against a null from the same text, as the manuscript is measured, 32) |
+| is it a preference (only how often what is written changes)? | **yes** for hand 3; for hand 2 it is the difference between the baths and the herbal | text where nothing is renamed and the pages merely keep their counts of bare pieces and longer words gives in the old test the "swap" `al` ↔ `am` in 34 trials of 40 and a gain of 0.055 ± 0.018; the manuscript has 0.062 |
+| is it a side effect of the line end (words in `-am` stand mainly there)? | **no** as line length; for hand 2, however, the swap on the last words of a line stands | for hand 3 both sides have equally long lines (12.54 and 12.44 words after the free cut) and equal `am` at the end of a line (15.7 and 15.6 per thousand words); without the last words the swap of hand 3 stays |
+| from where is a planted key visible? | hand 3: from **a third of the pages of one side**; hand 2: from half; for hand 1 the power after the correction has not been recomputed (the old way for `al`/`am` "from a third to a half"). Earlier it said "hand 3 from one page of twelve, hand 2 from a tenth to a fifth"; that was wrong | power measured the same way as the manuscript: planted text against a null from the same text, 60 deals and 8 plants for each strength (review recomputation, careful cut) |
+| where the test does not decide | `ain`/`aiin` (both endings have nearly the same company), hand 1 (few words), sheet H2 of hand 3 (34 words) | see the section "What the data do not say" |
 
-## Co je obliba archu a co znamená „vyměnit si strany“
+## What a sheet's preference is and what "swapping sides" means
 
-**Obliba archu.** Arch je velký list pergamenu přeložený napůl. Stránky jednoho archu se podobají tím, jak často se na nich píše která koncovka: na jednom archu je hodně slov na `-al`, na jiném hodně na `-aiin`. Dosud platí čtení, že je to obliba (četnost), ne klíč (jiný význam tvaru): řádek H17 v `docs/FAKTA.md`.
+**A sheet's preference.** A sheet is a large piece of parchment folded in half. The pages of one sheet resemble each other in how often which ending is written on them: on one sheet many words in `-al`, on another many in `-aiin`. So far the reading holds that it is a preference (frequency), not a key (a different meaning of the shape): line H17 in `docs/FAKTA.md`.
 
-**Jak se to zkoušelo.** Stránky jedné ruky se seřadí podle toho, jak moc se liší podíly koncovek, a rozdělí se v půli. Tomu říkám dvě **strany obliby**. Pak se na každé straně zvlášť spočítá, s jakými jádry která koncovka stojí (`al` stojí za `k` v `okal`, za `ch` v `chal`, nebo samo). Když je to klíč a na jedné straně se píše `am` tam, kde druhá píše `al`, bude `am` jedné strany stát s těmi jádry, se kterými na druhé straně stojí `al`. Test tedy páruje koncovky jedné strany s koncovkami druhé podle jader. „Vyměnit si strany“ znamená, že se `al` jedné strany hodí líp k `am` druhé strany než k `al`.
+**How it was tested.** The pages of one hand are ordered by how much the shares of endings differ and split in half. That I call two **preference sides**. Then on each side separately it is computed with which cores each ending stands (`al` stands after `k` in `okal`, after `ch` in `chal`, or alone). If it is a key and on one side `am` is written where the other writes `al`, then `am` of one side will stand with the cores with which `al` stands on the other side. The test thus pairs the endings of one side with the endings of the other by cores. "Swapping sides" means that the `al` of one side fits the `am` of the other side better than it fits `al`.
 
-Na textu, jak je psán, se takhle nevyměnila žádná koncovka. Po rozdělení slitých slov ano, nejsilněji u ruky 3 na stránkách bez kreseb: `al` ↔ `am`.
+On the text as it is written, no ending swapped like this. After the split of the fused words some did, most strongly for hand 3 on pages without drawings: `al` ↔ `am`.
 
-**Příklad na dvou arších ruky 3** (opatrný řez; řádky aspoň o třech slovech):
+**An example on two sheets of hand 3** (careful cut; lines of at least three words):
 
-| | arch T6 (f108, f111), 2 713 slov | arch T3 (f105, f114), 1 891 slov |
+| | sheet T6 (f108, f111), 2,713 words | sheet T3 (f105, f114), 1,891 words |
 |---|---|---|
-| `al` celkem | 222 | 106 |
-| z toho holé `al` (celé slovo) | 89 (40 %) | 59 (56 %) |
-| z toho v delším slově (`okal`, `qokal`, `chal`) | 133 | 47 |
-| `am` celkem | 65 | 30 |
-| z toho holé `am` | 29 (45 %) | 9 (30 %) |
-| `al` jako poslední slovo řádku | 19 (9 %) | 10 (9 %) |
-| `am` jako poslední slovo řádku | 47 (72 %) | 25 (83 %) |
+| `al` in total | 222 | 106 |
+| of which bare `al` (the whole word) | 89 (40%) | 59 (56%) |
+| of which in a longer word (`okal`, `qokal`, `chal`) | 133 | 47 |
+| `am` in total | 65 | 30 |
+| of which bare `am` | 29 (45%) | 9 (30%) |
+| `al` as the last word of a line | 19 (9%) | 10 (9%) |
+| `am` as the last word of a line | 47 (72%) | 25 (83%) |
 
-Na T6 je častěji holé `am` než `al` (45 % proti 40 %), na T3 naopak (30 % proti 56 %). Starý test dělá z každé koncovky jeden profil „s čím stojí“, a po řezu v tom profilu převažuje jediná položka: „stojí sama“. Proto mu `am` z T6 připadá jako `al` z T3. Poslední dva řádky tabulky ale říkají, že se nevyměnilo nic: `am` končí řádek na obou arších, `al` na žádném.
+On T6 bare `am` is more frequent than `al` (45% against 40%), on T3 the opposite (30% against 56%). The old test makes from each ending one profile "with what it stands", and after the cut a single item prevails in that profile: "stands alone". That is why the `am` of T6 looks to it like the `al` of T3. The last two rows of the table, however, say that nothing was swapped: `am` ends a line on both sheets, `al` on neither.
 
-Na psaném textu se to nestane, protože holých kusů je málo: na T6 je holé `al` v 19 % a `am` v 15 %, na T3 ve 26 % a 13 %; pořadí je na obou arších stejné.
+In the written text this does not happen, because bare pieces are few: on T6 bare `al` is 19% and `am` 15%, on T3 26% and 13%; the order is the same on both sheets.
 
-## Tři čtení a co které předpovídá
+## Three readings and what each predicts
 
-- **Malý klíč.** Na části archů se dvě podobné koncovky přejmenují. Přejmenovaná koncovka pak převezme všechno, co patřilo té druhé: místo v řádku, slovo před sebou a po sobě, kmeny. Kdyby se na T3 psalo `al` místo `am`, končilo by tam `al` řádky v sedmi případech z deseti.
-- **Obliba.** Archy se liší jen tím, jak často se které slovo píše. Každá koncovka si svou společnost nechá.
-- **Konec řádku** (hypotéza zadaná k vyvrácení). Slova na `-am` stojí hlavně na konci řádku, slova na `-ol` a `-or` se mu vyhýbají ([konec řádku](konec_radku_m.md)). Arch s kratšími řádky má víc konců řádku na slovo, tedy víc `am` a míň `ol` a `or`; výměna by pak byla jen stín délky řádku. Hypotéza původně počítala i s tím, že `am` na konci řádku je přepsané `al` nebo `ar`. To se mezitím nepotvrdilo (tamtéž), takže se o to tady nic neopírá: úbytek `al` tam, kde přibývá `am`, by potřeboval vlastní důkaz, a u ruky 3 ani není (viz níž).
+- **A small key.** On part of the sheets two similar endings are renamed. The renamed ending then takes over everything that belonged to the other: the place in the line, the word before and after, the stems. If `al` were written on T3 instead of `am`, `al` would end the line there in seven cases of ten.
+- **Preference.** The sheets differ only in how often which word is written. Each ending keeps its company.
+- **Line end** (a hypothesis entered to be refuted). Words in `-am` stand mainly at the end of a line, words in `-ol` and `-or` avoid it ([line end](konec_radku_m.md)). A sheet with shorter lines has more line ends per word, so more `am` and fewer `ol` and `or`; the swap would then be only a shadow of line length. The hypothesis originally also counted on `am` at the end of a line being a rewritten `al` or `ar`. That has meanwhile not been confirmed (ibid.), so nothing here rests on it: a loss of `al` where `am` grows would need proof of its own, and for hand 3 it is not there (see below).
 
-## Proč se výměna objeví až po řezu
+## Why the swap appears only after the cut
 
-Řez oddělí krátké kusy, které rukopis píše dohromady se sousedním slovem. Koncovky, o které jde, se tím z velké části stanou celými slovy:
+The cut separates short pieces that the manuscript writes together with the neighbouring word. The endings in question thereby largely become whole words:
 
-| ruka 3 | `al` | `am` | `ar` | `aiin` |
+| hand 3 | `al` | `am` | `ar` | `aiin` |
 |---|---|---|---|---|
-| jak je psán: holý kus | 17 % | 12 % | 16 % | 16 % |
-| opatrný řez: holý kus | 39 % | 41 % | 37 % | 34 % |
-| volný řez: holý kus | 34 % | 37 % | 31 % | 28 % |
+| as written: bare piece | 17% | 12% | 16% | 16% |
+| careful cut: bare piece | 39% | 41% | 37% | 34% |
+| free cut: bare piece | 34% | 37% | 31% | 28% |
 
-U ruky 2 je to po opatrném řezu 23 až 33 % (psaný text 7 až 17 %), u ruky 1 17 až 20 % (psaný 6 až 8 %). Koncovky `ol` a `or` jsou jiný případ: holé `ol` a `or` čte dělení slova jako začátek `o` s koncovkou `l` nebo `r`, takže „koncovky `ol` a `or`“ jsou v testu jen konce delších slov (`chol`, `cheor`) a holých kusů mezi nimi není.
+For hand 2 it is 23 to 33% after the careful cut (written text 7 to 17%), for hand 1 17 to 20% (written 6 to 8%). The endings `ol` and `or` are a different case: bare `ol` and `or` are read by the word division as the beginning `o` with the ending `l` or `r`, so "the endings `ol` and `or`" are in the test only the ends of longer words (`chol`, `cheor`) and there are no bare pieces among them.
 
-Tím se profily koncovek slijí. Měřeno podobností profilů (1 = stejné) na dvou náhodných polovinách řádků ruky 3:
+This merges the profiles of the endings. Measured by the similarity of profiles (1 = identical) on two random halves of the lines of hand 3:
 
-| | `al` se sebou a `am` se sebou | `al` s `am` |
+| | `al` with itself and `am` with itself | `al` with `am` |
 |---|---|---|
-| jak je psán | 0,972 | 0,962 |
-| opatrný řez | 0,994 | 0,993 |
-| volný řez | 0,994 | 0,993 |
+| as written | 0.972 | 0.962 |
+| careful cut | 0.994 | 0.993 |
+| free cut | 0.994 | 0.993 |
 
-Po řezu se `al` podobá `am` stejně jako samo sobě. Párování pak rozhoduje třetí desetinné místo a stačí malý posun, aby koncovky „vyměnilo“.
+After the cut `al` resembles `am` as much as itself. The pairing is then decided by the third decimal place and a small shift is enough for the endings to "swap".
 
-**Co z toho plyne pro starý test.** Na rozděleném textu ruky 3 přejmenování `al` ↔ `am` vůbec nevidí: když jsem obě koncovky na celé jedné straně prohodila (v textu bez obliby), dal zisk 0,005 ± 0,008, tedy tolik co text bez klíče (0,005 ± 0,005). Rukopis má 0,062. Takový zisk malý klíč vyrobit neumí; obliba ano (další oddíl).
+**What follows for the old test.** On the split text of hand 3 it does not see the renaming `al` ↔ `am` at all: when I swapped both endings on a whole side (in text without preference), it gave a gain of 0.005 ± 0.008, that is, as much as text without a key (0.005 ± 0.005). The manuscript has 0.062. A small key cannot produce such a gain; a preference can (next section).
 
-## Starý test na textech se známou odpovědí
+## The old test on texts with a known answer
 
-Zasazená obliba: řádky ruky se rozdají znovu mezi stránky tak, aby každá stránka měla stejně řádků s holým `al`, s `al` v delším slově, s holým `am` a s `am` v delším slově jako ve skutečnosti. Nic se nepřejmenuje; každé slovo si nese svůj řádek, tedy své sousedy a své místo. Při jednom rozdání skončí 84 až 85 % těch slov na jiné stránce.
+Planted preference: the lines of a hand are dealt anew among pages so that each page has the same number of lines with bare `al`, with `al` in a longer word, with bare `am` and with `am` in a longer word as in reality. Nothing is renamed; each word carries its line, so its neighbours and its place. With one deal 84 to 85% of those words end up on another page.
 
-Ruka 3, stránky bez kreseb:
+Hand 3, pages without drawings:
 
-| | zisk párování | co se „vymění“ |
+| | pairing gain | what "swaps" |
 |---|---|---|
-| rukopis, opatrný řez | 0,062 | `al` ↔ `am` |
-| zasazená obliba, 40 rozdání | 0,055 ± 0,018, nejvýš 0,104 | `al` ↔ `am` ve 34 ze 40 |
-| zasazený klíč `al` ↔ `am` na jedné straně, bez obliby | 0,005 ± 0,008 | |
-| řádky rozdané mezi strany (stará nula) | 0,005 ± 0,005 | |
-| celé stránky rozdané mezi strany | 0,016 ± 0,022 | |
-| rukopis, volný řez | 0,065 | `al` ↔ `am` |
-| zasazená obliba, volný řez | 0,043 ± 0,019, nejvýš 0,085 | `al` ↔ `am` ve 29 ze 40 |
+| manuscript, careful cut | 0.062 | `al` ↔ `am` |
+| planted preference, 40 deals | 0.055 ± 0.018, at most 0.104 | `al` ↔ `am` in 34 of 40 |
+| planted key `al` ↔ `am` on one side, without preference | 0.005 ± 0.008 | |
+| lines dealt among sides (the old null) | 0.005 ± 0.005 | |
+| whole pages dealt among sides | 0.016 ± 0.022 | |
+| manuscript, free cut | 0.065 | `al` ↔ `am` |
+| planted preference, free cut | 0.043 ± 0.019, at most 0.085 | `al` ↔ `am` in 29 of 40 |
 
-Rukopis leží +0,4 odchylky (opatrně) a +1,2 (volně) od zasazené obliby. Starý údaj „+10,7 nad náhodou“ byl proti nule, která rozdává jednotlivé řádky a oblibu stránek nedrží; proti celým stránkám je to +2,1 a +3,1.
+The manuscript lies +0.4 deviations (careful) and +1.2 (free) from the planted preference. The old figure "+10.7 above chance" was against a null that deals individual lines and does not hold the preference of pages; against whole pages it is +2.1 and +3.1.
 
-**Ruka 3, všechny oddíly:** rukopis 0,028 (opatrně) a 0,046 (volně), zasazená obliba 0,030 ± 0,013 a 0,035 ± 0,017; rozdíl −0,1 a +0,6 odchylky.
+**Hand 3, all sections:** manuscript 0.028 (careful) and 0.046 (free), planted preference 0.030 ± 0.013 and 0.035 ± 0.017; difference −0.1 and +0.6 deviations.
 
-**Ruka 2.** Strany obliby jsou tu skoro přesně dva oddíly: lázně (archy M1 až M5) proti herbáři a rozkládacím listům (D2, E1, E2, F3, G2, N1). Uvnitř lázní a uvnitř herbáře zvlášť výměna není: přesunuto 0, jen u lázní po opatrném řezu `ol` ↔ `or` v mezích náhody (+0,4 odchylky). Mezi oddíly: opatrný řez 0,053 proti zasazené oblibě 0,068 ± 0,025 (−0,6), volný řez 0,105 proti 0,045 ± 0,019 (+3,2). U volného řezu tedy obliba kusů vysvětlí necelou polovinu, a tahle kontrola je navíc slabší než u ruky 3: hlídá šest koncovek naráz, takže na jinou stránku přemístí jen 52 % slov. Zbytek připisuju tomu, že lázně a herbář píšou koncovky na jiných slovech (v lázních je `qokain` 181 ze 456 `ain`, na druhé straně 10 z 83); to je odhad, změřené to není.
+**Hand 2.** The preference sides are here almost exactly two sections: the baths (sheets M1 to M5) against the herbal and the fold-out folios (D2, E1, E2, F3, G2, N1). Within the baths and within the herbal separately there is no swap: moved 0, only for the baths after the careful cut `ol` ↔ `or` within chance (+0.4 deviations). Between sections: careful cut 0.053 against planted preference 0.068 ± 0.025 (−0.6), free cut 0.105 against 0.045 ± 0.019 (+3.2). With the free cut the preference of pieces thus explains less than half, and this check is moreover weaker than for hand 3: it guards six endings at once, so it moves only 52% of the words to another page. The rest I ascribe to the baths and the herbal writing the endings on different words (in the baths `qokain` is 181 of 456 `ain`, on the other side 10 of 83); that is an estimate, not measured.
 
-**Ruka 1.** Nad náhodou nic: po opatrném řezu přesunuto 0, po volném `al` ↔ `am` se ziskem 0,008 proti 0,009 ± 0,009.
+**Hand 1.** Nothing above chance: after the careful cut moved 0, after the free cut `al` ↔ `am` with a gain of 0.008 against 0.009 ± 0.009.
 
-## Nový test: čí společnost koncovka drží
+## The new test: whose company an ending keeps
 
-**Míra.** Pro dvojici koncovek X, Y a dvě sady řádků se každého slova na X nebo Y ptám: hodí se jeho společnost víc k tomu, jak se v druhé sadě chová jeho vlastní koncovka, nebo ta druhá? Společnost jsou tři věci mimo slovo samo: místo v řádku (první, uvnitř, před kresbou, poslední), poslední znak slova před ním a první znak slova za ním. Čtvrtá, kmen slova, se vypisuje zvlášť. Výsledek je v bitech na slovo: **pod nulou drží každá koncovka svou společnost, nad nulou převzala cizí.** Když se koncovky v jedné sadě prohodí, číslo přesně otočí znaménko.
+**The measure.** For a pair of endings X, Y and two sets of lines I ask of each word in X or Y: does its company fit better with how its own ending behaves in the other set, or the other one? The company is three things outside the word itself: the place in the line (first, inside, before a drawing, last), the last sign of the word before it and the first sign of the word after it. A fourth, the stem of the word, is listed separately. The result is in bits per word: **below zero each ending keeps its company, above zero it has taken over a foreign one.** When the endings in one set are swapped, the number exactly flips its sign.
 
-**Kontroly.** Zasazená obliba jako výš (200 rozdání). Zasazený klíč: na vršku zasazené obliby se X a Y prohodí na části stránek jedné strany (5 až 100 %, nejmíň jedna stránka; 40 pokusů na každou sílu). „Vidět“ znamená aspoň tři odchylky nad zasazenými oblibami v devíti pokusech z deseti.
+**Checks.** Planted preference as above (200 deals). Planted key: on top of the planted preference X and Y are swapped on part of the pages of one side (5 to 100%, at least one page; 40 trials for each strength). "Visible" means at least three deviations above the planted preferences in nine trials of ten.
 
-**Ruka 3, stránky bez kreseb** (kde byla výměna nejsilnější):
+**Hand 3, pages without drawings** (where the swap was strongest):
 
-| dvojice | rukopis, opatrně | zasazená obliba | rozdíl | jako kdyby bylo prohozeno | klíč na celé straně | klíč vidět od |
+| pair | manuscript, careful | planted preference | difference | as if swapped | key on a whole side | key visible from |
 |---|---|---|---|---|---|---|
-| `al` / `am` | −1,99 | −2,00 ± 0,06 | +0,2 | 0,3 % ± 1,4 % stránek | +72 odchylek | jedné stránky z dvanácti |
-| `ar` / `am` | −2,68 | −2,70 ± 0,06 | +0,4 | 0,4 % ± 1,1 % | +94 | jedné stránky |
-| `al` / `ar` | −0,52 | −0,53 ± 0,02 | +0,7 | 1,0 % ± 1,5 % | +67 | jedné stránky |
-| `ol` / `or` | −0,63 | −0,69 ± 0,04 | +1,3 | 3,9 % ± 3,0 % | +33 | pětiny stránek |
-| `aiin` / `al` | −0,46 | −0,49 ± 0,01 | +2,9 | 3,8 % ± 1,3 % | +77 | jedné stránky |
-| `aiin` / `ain` | −0,09 | −0,10 ± 0,01 | +0,5 | 3,3 % ± 6,1 % | +16 | třetiny stránek |
+| `al` / `am` | −1.99 | −2.00 ± 0.06 | +0.2 | 0.3% ± 1.4% of pages | +72 deviations | one page of twelve |
+| `ar` / `am` | −2.68 | −2.70 ± 0.06 | +0.4 | 0.4% ± 1.1% | +94 | one page |
+| `al` / `ar` | −0.52 | −0.53 ± 0.02 | +0.7 | 1.0% ± 1.5% | +67 | one page |
+| `ol` / `or` | −0.63 | −0.69 ± 0.04 | +1.3 | 3.9% ± 3.0% | +33 | a fifth of the pages |
+| `aiin` / `al` | −0.46 | −0.49 ± 0.01 | +2.9 | 3.8% ± 1.3% | +77 | one page |
+| `aiin` / `ain` | −0.09 | −0.10 ± 0.01 | +0.5 | 3.3% ± 6.1% | +16 | a third of the pages |
 
-> !! Poslední tři sloupce tabulky neplatí tak, jak jsou nadepsané. „Klíč na celé straně“ a „klíč vidět od“ jsou měřené proti rozdáním bez klíče; rukopis se měří proti nule ze sebe sama. Stejně jako rukopis měřeno (přepočet recenze, ruka 3, stránky bez kreseb, `al` / `am`): klíč na 1 stránce z 12 dá +0,3 odchylky (−0,4 až +1,2), na 2 stránkách +0,9 (−1,3 až +2,7), na 4 stránkách +6,2 (+3,5 až +8,7), na 6 stránkách +9,9, na všech 12 +31,8. U `al` / `ar` jedna stránka +1,3 a čtyři +5,4; u `ol` / `or` jedna stránka −0,8 a šest +3,1 (nejméně +0,1). Důvod: klíč na jedné stránce posune hodnotu z −2,00 na −1,50, ale nula udělaná z takového textu leží na −1,51. Sloupec „jako kdyby bylo prohozeno“ měří vzdálenost od nuly, která prohození obsahuje, a má tutéž vadu. První tři sloupce (hodnota rukopisu, zasazená obliba, rozdíl) recenze přepočítala a sedí.
+> !! The last three columns of the table do not hold as headed. "Key on a whole side" and "key visible from" are measured against deals without a key; the manuscript is measured against a null from itself. Measured the same way as the manuscript (review recomputation, hand 3, pages without drawings, `al` / `am`): a key on 1 page of 12 gives +0.3 deviations (−0.4 to +1.2), on 2 pages +0.9 (−1.3 to +2.7), on 4 pages +6.2 (+3.5 to +8.7), on 6 pages +9.9, on all 12 +31.8. For `al` / `ar` one page +1.3 and four +5.4; for `ol` / `or` one page −0.8 and six +3.1 (at least +0.1). The reason: a key on one page moves the value from −2.00 to −1.50, but a null made from such text lies at −1.51. The column "as if swapped" measures the distance from a null that contains the swap, and has the same flaw. The first three columns (the value of the manuscript, planted preference, difference) were recomputed by the review and stand.
 
-Volný řez dává totéž (`al` / `am`: −2,02 proti −2,04 ± 0,06, +0,4 odchylky; klíč +73). Na psaném textu taky (−1,83 proti −1,85 ± 0,03): koncovky svou společnost držely před řezem i po něm, řez na tom nic nezměnil.
+The free cut gives the same (`al` / `am`: −2.02 against −2.04 ± 0.06, +0.4 deviations; key +73). On written text too (−1.83 against −1.85 ± 0.03): the endings kept their company before the cut and after it, the cut changed nothing in that.
 
-**Z čeho ta jistota je.** U dvojic s `am` skoro celá z místa v řádku (−1,71 z −1,99 bitu): `am` je poslední slovo řádku v 71 % na jedné straně a v 83 % na druhé, `al` v 8 % a v 10 %. U `al` / `ar` a `ol` / `or` z prvního znaku dalšího slova (−0,44 a −0,63 bitu): po `-l` a po `-r` začíná další slovo jinak, a to drží na obou stranách.
+**What the certainty is made of.** For pairs with `am` almost wholly the place in the line (−1.71 of −1.99 bits): `am` is the last word of a line in 71% on one side and in 83% on the other, `al` in 8% and in 10%. For `al` / `ar` and `ol` / `or` the first sign of the next word (−0.44 and −0.63 bits): after `-l` and after `-r` the next word begins differently, and this holds on both sides.
 
-**Po arších.** Každý arch proti ostatním archům ruky. U ruky 3 nemá žádný arch u žádné dvojice číslo nad nulou. Kdyby byl jeden arch prohozený celý, ležel by u `al` / `am` nejmíň +15 odchylek nad svou zasazenou oblibou (prostřední arch +34).
+**By sheets.** Each sheet against the other sheets of the hand. For hand 3 no sheet has a number above zero for any pair. If one sheet were swapped whole, for `al` / `am` it would lie at least +15 deviations above its planted preference (the middle sheet +34).
 
-**Mez bez ohledu na jednotku klíče.** `am` je u ruky 3 poslední slovo řádku v 77 %, `al` v 9 %. I kdyby pravé `am` stálo na konci řádku vždy a pravé `al` nikdy, mohlo by být prohozeno nejvýš 6,2 % textu ruky 3 (ruka 2: 5,9 %, ruka 1: 16,6 %; opatrný řez). To platí pro klíč po arších, stránkách, řádcích i slovech.
+**A bound regardless of the unit of the key.** `am` is for hand 3 the last word of a line in 77%, `al` in 9%. Even if the true `am` always stood at the end of a line and the true `al` never, at most 6.2% of the text of hand 3 could be swapped (hand 2: 5.9%, hand 1: 16.6%; careful cut). This holds for a key by sheets, pages, lines and words.
 
-**Ruka 2** (opatrný řez, všechny oddíly): `al` / `am` −1,76 proti −1,88 ± 0,05 (+2,5; jako 3,1 % ± 1,3 %; klíč na celé straně +80, vidět od desetiny stránek; měřeno stejně jako rukopis dá klíč na 2 stránkách z 22 +0,7, na 7 stránkách +2,4 a na 11 stránkách +8,4, nejméně +2,0, takže vidět je až od poloviny); `ar` / `am` −2,55 proti −2,47 ± 0,17 (−0,5); `al` / `ar` −0,34 proti −0,41 ± 0,02 (+3,9; jako 9,1 % ± 2,4 %; klíč +43); `ol` / `or` −0,56 proti −0,62 ± 0,06 (+1,0). Všechno hluboko pod nulou, ale ne vždy přesně na zasazené oblibě; viz další oddíl.
+**Hand 2** (careful cut, all sections): `al` / `am` −1.76 against −1.88 ± 0.05 (+2.5; as 3.1% ± 1.3%; key on a whole side +80, visible from a tenth of the pages; measured the same way as the manuscript a key on 2 pages of 22 gives +0.7, on 7 pages +2.4 and on 11 pages +8.4, at least +2.0, so visible only from half); `ar` / `am` −2.55 against −2.47 ± 0.17 (−0.5); `al` / `ar` −0.34 against −0.41 ± 0.02 (+3.9; as 9.1% ± 2.4%; key +43); `ol` / `or` −0.56 against −0.62 ± 0.06 (+1.0). All deep below zero, but not always exactly at the planted preference; see the next section.
 
-**Ruka 1** (opatrný řez): `al` / `am` −0,87 proti −0,72 ± 0,10 (−1,4), `ol` / `or` −0,30 proti −0,27 ± 0,02 (−1,1). Test tu má málo síly: klíč na celé straně dá jen +13 až +25 odchylek a vidět je podle dvojice od desetiny až poloviny stránek (u `al` / `am` od třetiny; síla měřená starým způsobem, viz upozornění nahoře; stejně jako rukopis ji u ruky 1 nikdo nepřeměřil); jeden prohozený arch by u `al` / `am` vyšel nejmíň +3,1, prostřední +4,9.
+**Hand 1** (careful cut): `al` / `am` −0.87 against −0.72 ± 0.10 (−1.4), `ol` / `or` −0.30 against −0.27 ± 0.02 (−1.1). The test has little power here: a key on a whole side gives only +13 to +25 deviations and is visible, depending on the pair, from a tenth to a half of the pages (for `al` / `am` from a third; power measured the old way, see the warning above; measured the same way as the manuscript nobody has re-measured it for hand 1); one swapped sheet would come out at least +3.1 for `al` / `am`, the middle one +4.9.
 
-## Co se od zasazené obliby odchyluje
+## What deviates from the planted preference
 
-Z 219 změřených kombinací (korpus × ruka nebo oddíl × dvojice) leží 22 aspoň tři odchylky nad zasazenou oblibou a jedna pod ní. Dvacet z těch 22 je u ruky 2. Nikde to není převzetí cizí společnosti; koncovka svou společnost drží, jen o 4 až 24 % míň ostře, než dá samotná obliba počtů (u `aiin` / `ain`, kde test skoro nemá sílu, vychází až 44 %).
+Of 219 measured combinations (corpus × hand or section × pair) 22 lie at least three deviations above the planted preference and one below it. Twenty of those 22 are for hand 2. Nowhere is it a takeover of a foreign company; the ending keeps its company, only 4 to 24% less sharply than the preference of counts alone gives (for `aiin` / `ain`, where the test has almost no power, up to 44% comes out).
 
-- **`ain` / `am` u ruky 2: +6 odchylek, jako kdyby bylo prohozeno 10 až 13 % stránek.** Je to stejné na psaném textu (+6,9), takže to není z řezu. Příčina je v `am`: v lázních stojí `am` jen na konci řádku (48 z 50), v herbáři a na rozkládacích listech i uvnitř řádku (39 ze 125). Ta `am` mimo konec řádku jsou `dam` 9krát, `okam` 9krát, `chdam` 4krát a holé `am` 4krát, tedy obvyklá slova na `am`. Kdyby to byla přejmenovaná `ain`, muselo by mezi nimi převažovat `qokam`, protože v lázních je `qokain` 181 ze 456 `ain`; `qokam` je tam 2krát. Je to tedy volnější vazba `am` na konec řádku v jednom oddílu, ne přejmenování.
-- **`aiin` / `ain` u ruky 2: +2,3 až +3,5, na arších M3 a M4 číslo těsně nad nulou (+0,07 až +0,19).** Tahle dvojice má skoro stejnou společnost (−0,04 až −0,10 bitu), takže test tu sílu nemá: klíč na celé straně dá jen +8 až +11 odchylek, v lázních samotných nic. Že se `ain` a `aiin` mezi rukama a archy zaměňují, je známé (H17, „počet čárek“); tenhle test k tomu nic nepřidá.
-- **Arch H2 ruky 3 (f58r, f58v): +4,5 až +5,5 u `al` / `am`.** Číslo je pořád hluboko pod nulou (−1,47 proti −2,06 jinde). `am` tam stojí na konci řádku jen v 17 případech z 34 (jinde 77 %), a uvnitř řádku jsou to `ykam`, `okam`, `kam`, `cham`, tedy kmeny, na kterých tam stojí `al`. Stránka f58 je navíc `al` plná (193 z 969 slov po řezu). Na 34 slovech se to rozhodnout nedá.
+- **`ain` / `am` for hand 2: +6 deviations, as if 10 to 13% of the pages were swapped.** It is the same on written text (+6.9), so it is not from the cut. The cause is in `am`: in the baths `am` stands only at the end of a line (48 of 50), in the herbal and on the fold-out folios also inside a line (39 of 125). Those `am` outside the line end are `dam` 9 times, `okam` 9 times, `chdam` 4 times and bare `am` 4 times, that is, ordinary words in `am`. If it were a renamed `ain`, `qokam` would have to prevail among them, because in the baths `qokain` is 181 of 456 `ain`; `qokam` is there 2 times. It is thus a looser tie of `am` to the line end in one section, not a renaming.
+- **`aiin` / `ain` for hand 2: +2.3 to +3.5, on sheets M3 and M4 a number just above zero (+0.07 to +0.19).** This pair has nearly the same company (−0.04 to −0.10 bits), so the test has no power here: a key on a whole side gives only +8 to +11 deviations, in the baths alone nothing. That `ain` and `aiin` are interchanged between hands and sheets is known (H17, "the number of strokes"); this test adds nothing to it.
+- **Sheet H2 of hand 3 (f58r, f58v): +4.5 to +5.5 for `al` / `am`.** The number is still deep below zero (−1.47 against −2.06 elsewhere). `am` stands at the line end there in only 17 cases of 34 (elsewhere 77%), and inside a line they are `ykam`, `okam`, `kam`, `cham`, that is, the stems on which `al` stands there. Page f58 is moreover full of `al` (193 of 969 words after the cut). On 34 words this cannot be decided.
 
-## Hypotéza konce řádku
+## The line-end hypothesis
 
-**Co mluví pro.**
+**What speaks for it.**
 
-- Předpoklad platí: `am` je slovo konce řádku. Mezi slovy na `al`, `ar`, `am` je `am` na konci řádku 39 % / 53 % / 62 % (ruce 1 / 2 / 3), uvnitř řádku 10 % / 2,7 % / 3,5 %. Před kresbou, která řádek přeruší, je to u ruky 2 5 z 21 (24 %) a u ruky 1 8 z 54 (15 %), tedy mezi tím.
-- U ruky 3 jde to málo, čím se archy v podílu `am` liší, opravdu za místem v řádku: shoda podílu `am` s tím, co dá místo samo, je +0,82 (osm archů), a rozptyl mezi archy klesne z 1,20 na 0,37 (1 = losování).
-- **U ruky 2 výměna na posledních slovech stojí.** Bez posledního slova každého řádku zbude po opatrném i volném řezu jen `ol` ↔ `or` v mezích náhody (−0,1 odchylky); kolečko `aiin` → `al` → `am` zmizí.
+- The assumption holds: `am` is a word of the line end. Among words in `al`, `ar`, `am`, `am` is at the line end 39% / 53% / 62% (hands 1 / 2 / 3), inside a line 10% / 2.7% / 3.5%. Before a drawing that interrupts a line it is for hand 2 5 of 21 (24%) and for hand 1 8 of 54 (15%), that is, in between.
+- For hand 3 it is not much, by which the sheets differ in the share of `am`, really behind the place in the line: the agreement of the share of `am` with what the place alone gives is +0.82 (eight sheets), and the variance between sheets falls from 1.20 to 0.37 (1 = draw).
+- **For hand 2 the swap on the last words stands.** Without the last word of each line only `ol` ↔ `or` within chance remains after both the careful and the free cut (−0.1 deviations); the loop `aiin` → `al` → `am` vanishes.
 
-**Co mluví proti.**
+**What speaks against.**
 
-- **Délka řádku to není, u žádné ruky.** Ruka 3: strany obliby mají 12,54 a 12,44 slova na řádek (volný řez; bez kreseb opatrně 12,13 a 12,01) a `am` na konci řádku 15,7 a 15,6 na tisíc slov. Co se mezi stranami liší, je `al` uvnitř řádku: 82,3 proti 45,7 na tisíc. Ruka 2: strana s víc `am` má řádky delší, ne kratší (11,12 proti 10,70). Ruka 1: strana s delšími řádky (9,08 proti 7,56) má `am` víc, opačně než hypotéza čeká.
-- **Podíl `am` po arších nejde za podílem konců řádku.** Shoda podílu `am` s podílem posledních slov: ruka 1 +0,39, ruka 2 −0,31, ruka 3 −0,53 (volný řez; kladná a silná by měla být u všech). U rukou 1 a 2 místo v řádku rozptyl mezi archy nevysvětlí vůbec: 3,14 → 3,53 a 6,27 → 6,62.
-- **U ruky 3 se podíl `am` mezi archy skoro nehýbe** (10 až 17 %, rozptyl 1,20), takže tam není co vysvětlovat. Výměna u ruky 3 je věc `al`, ne `am`.
-- **Bez posledních slov výměna u ruky 3 zůstane**, jen se `am` (kterého uvnitř řádku skoro není) vystřídá za `ar`: `al` ↔ `ar`, zisk 0,019 a 0,022, +5,3 a +7,1 odchylky proti rozdaným řádkům (stránky bez kreseb, opatrně a volně). Na posledních slovech samotných se nevymění nic (přesunuto 0).
-- **U ruky 2 se liší, čím řádek končí, ne kolik konců je.** Na `am` končí 6,0 % řádků v lázních (48 ze 796) a 21,7 % řádků na druhé straně (86 z 396). To je obliba oddílu na konci řádku.
-- **`ol` ↔ `or` a `aiin` hypotéza vysvětlit nemá a nevysvětluje**: `ol` ↔ `or` zůstane i bez posledních slov, a u ruky 1 po volném řezu se bez posledních slov vymění `aiin` ↔ `al` (+9,8 odchylky).
+- **Line length it is not, for any hand.** Hand 3: the preference sides have 12.54 and 12.44 words per line (free cut; without drawings careful 12.13 and 12.01) and `am` at the end of a line 15.7 and 15.6 per thousand words. What differs between the sides is `al` inside a line: 82.3 against 45.7 per thousand. Hand 2: the side with more `am` has longer lines, not shorter (11.12 against 10.70). Hand 1: the side with longer lines (9.08 against 7.56) has more `am`, the opposite of what the hypothesis expects.
+- **The share of `am` by sheets does not follow the share of line ends.** Agreement of the share of `am` with the share of last words: hand 1 +0.39, hand 2 −0.31, hand 3 −0.53 (free cut; it should be positive and strong for all). For hands 1 and 2 the place in the line does not explain the variance between sheets at all: 3.14 → 3.53 and 6.27 → 6.62.
+- **For hand 3 the share of `am` hardly moves between sheets** (10 to 17%, variance 1.20), so there is nothing to explain there. The swap for hand 3 is a matter of `al`, not `am`.
+- **Without the last words the swap of hand 3 stays**, only `am` (which is almost absent inside a line) is replaced by `ar`: `al` ↔ `ar`, gain 0.019 and 0.022, +5.3 and +7.1 deviations against dealt lines (pages without drawings, careful and free). On the last words alone nothing is swapped (moved 0).
+- **For hand 2 what the line ends with differs, not how many ends there are.** `am` ends 6.0% of the lines in the baths (48 of 796) and 21.7% of the lines on the other side (86 of 396). That is the section's preference at the line end.
+- **`ol` ↔ `or` and `aiin` the hypothesis does not have to explain and does not explain**: `ol` ↔ `or` stays even without the last words, and for hand 1 after the free cut without the last words `aiin` ↔ `al` is swapped (+9.8 deviations).
 
-**Co by muselo platit, aby hypotéza byla správně, a jak to dopadlo.** (1) Bez posledních slov výměna zmizí: u ruky 2 ano, u rukou 1 a 3 ne. (2) Podíl `am` po arších jde za podílem konců řádku: ne u žádné ruky. (3) Strany obliby se liší délkou řádku: u rukou 2 a 3 ne, u ruky 1 ano, ale opačným směrem. Jako „stín délky řádku“ tedy hypotéza neplatí nikde; slabší podoba („výměna u ruky 2 je věc `am` na konci řádku, které je v herbáři víc“) platí.
+**What would have to hold for the hypothesis to be right, and how it turned out.** (1) Without the last words the swap vanishes: for hand 2 yes, for hands 1 and 3 no. (2) The share of `am` by sheets follows the share of line ends: no for any hand. (3) The preference sides differ in line length: for hands 2 and 3 no, for hand 1 yes, but in the opposite direction. As a "shadow of line length" the hypothesis thus holds nowhere; a weaker form ("the swap for hand 2 is a matter of `am` at the line end, of which there is more in the herbal") holds.
 
-**Totéž pro `ol` a `or` proti `al`, `ar`, `am`.** Slova na `-ol` a `-or` se konci řádku vyhýbají a slova na `-al`, `-ar`, `-am` se tam sbíhají, takže délka řádku by mohla mezi archy hýbat i jednou skupinou proti druhé. Nehýbe: podíl `al` + `ar` + `am` mezi těmi pěti koncovkami se mezi archy liší hodně (rozptyl 5,6 až 9,9 na psaném textu, 5,8 až 9,7 po volném řezu; 1 = losování), ale s podílem konců řádku nejde (shoda +0,04 / −0,30 / −0,35 u rukou 1 / 2 / 3 na psaném textu) a místo v řádku z rozptylu neubere u rukou 2 a 3 nic (9,88 → 10,19 a 5,61 → 5,88). U ruky 1 ubere desetinu (8,79 → 7,78).
+**The same for `ol` and `or` against `al`, `ar`, `am`.** Words in `-ol` and `-or` avoid the line end and words in `-al`, `-ar`, `-am` converge there, so line length could move one group against the other between sheets too. It does not: the share of `al` + `ar` + `am` among those five endings differs a lot between sheets (variance 5.6 to 9.9 on written text, 5.8 to 9.7 after the free cut; 1 = draw), but it does not go with the share of line ends (agreement +0.04 / −0.30 / −0.35 for hands 1 / 2 / 3 on written text) and the place in the line takes nothing from the variance for hands 2 and 3 (9.88 → 10.19 and 5.61 → 5.88). For hand 1 it takes a tenth (8.79 → 7.78).
 
-**K řádku A30.** Rodiny tvarů na `-r`, `-l`, `-m` jsem rozdělila podle poslední samohlásky kmene, než přišlo přeměření v [dokumentu o konci řádku](konec_radku_m.md), a vyšlo totéž co tam: stejná váha rodiny na konci řádku a uvnitř (270 a 275 na tisíc slov) je součet dvou opačných pohybů.
+**On line A30.** I split the families of shapes in `-r`, `-l`, `-m` by the last vowel of the stem before the re-measurement came in the [document on the line end](konec_radku_m.md), and the same came out as there: the same weight of the family at the line end and inside (270 and 275 per thousand words) is the sum of two opposite movements.
 
-| rodiny (všechny ruce), na tisíc slov: poslední slovo / uvnitř | tvar na `-m` | tvary na `-r`, `-l` | rodina |
+| families (all hands), per thousand words: last word / inside | shape in `-m` | shapes in `-r`, `-l` | family |
 |---|---|---|---|
-| všechny kmeny (88 rodin) | 114 / 6 | 156 / 269 | 270 / 275 |
-| kmen na `a` (`da-`, `oka-`; 34 rodin) | 91 / 4 | 89 / 104 | **179 / 108** |
-| kmen na `o` (`cho-`, `o-`; 42 rodin) | 19 / 2 | 59 / 151 | **78 / 152** |
+| all stems (88 families) | 114 / 6 | 156 / 269 | 270 / 275 |
+| stem in `a` (`da-`, `oka-`; 34 families) | 91 / 4 | 89 / 104 | **179 / 108** |
+| stem in `o` (`cho-`, `o-`; 42 families) | 19 / 2 | 59 / 151 | **78 / 152** |
 
-Na konci řádku přibývá slov na `-am` a ubývá slov na `-ol` a `-or`; slov na `-al` a `-ar` ubude jen o 15. Že je `am` přepsané `al` nebo `ar`, z toho neplyne, a žádný závěr tady na tom nestojí. Čísla se od druhého dokumentu trochu liší, protože tady jsou jen rodiny s běžným kmenem (jako v A30), tam všechna slova.
+At the line end words in `-am` grow and words in `-ol` and `-or` decrease; words in `-al` and `-ar` decrease by only 15. That `am` is a rewritten `al` or `ar` does not follow from this, and no conclusion here rests on it. The numbers differ a little from the other document, because here only families with an ordinary stem are included (as in A30), there all words.
 
-## Co data neřeknou
+## What the data do not say
 
-- **Dvojice se stejnou společností.** Kde se dvě koncovky chovají skoro stejně (`aiin` / `ain`: −0,04 až −0,10 bitu), nejde přejmenování od obliby poznat ničím, co se tu měří. U `aiin` / `ain` je klíč vidět až od třetiny stránek, u ruky 2 vůbec (síla měřená starým způsobem; viz upozornění nahoře).
-- **Klíč na malé části textu.** U ruky 3 pod třetinou stránek jedné strany, u ruky 2 pod polovinou; klíč na jedné až dvou stránkách ruky 3 test stranami nevidí vůbec. U ruky 1 síla po opravě přepočítaná není. Mez z místa v řádku (nejvýš 6 % textu u `al` / `am`) platí jen pro dvojice s `am`. Chybí zkouška po stránkách (každá stránka proti ostatním), která by na malý klíč sílu měla.
-- **Klíč, po kterém se šev teprve píše.** Zasazený klíč přehodí jméno koncovky a slovo nechá, kde stálo, se stejnými sousedy. U dvojic bez `am` (`al` / `ar`, `ol` / `or`) dělá celou sílu testu první znak dalšího slova. Šev ale čteme jako zvyk psaní: další slovo se řídí tím, co je napsáno. Kdyby písař na některých stránkách psal `ar` místo `al`, další slovo by šlo za napsaným `r` a test by neviděl nic. Vyloučen je tedy klíč, který přejmenovává hotový text, ne klíč, po kterém se šev teprve píše.
-- **Klíč, který mění i místo v řádku.** Test stojí na tom, že přejmenovaná koncovka zůstane tam, kde v řádku byla. Jestli je `am` na konci řádku jiné slovo, nebo jinak napsané `al` či `ar`, tenhle test neřeší a nepotřebuje to vědět: vazbu `am` na konec řádku bere jen jako společnost koncovky, podle které se pozná, že se mezi archy nic neprohodilo.
-- **Zasazená obliba drží jen počty čtyř druhů slov na stránce** (holé a delší X a Y). Rozdíl mezi stranami v tom, jak pevně se jedna koncovka drží svého místa (ruka 2, `am` uvnitř řádku), ji posune stejným směrem jako slabý klíč. Rozlišit to šlo jen pohledem na kmeny, ne mírou.
-- **U ruky 2 po volném řezu** zasazená obliba kusů starý zisk celý nevyrobí (0,045 ± 0,019 proti 0,105). Že zbytek je rozdíl mezi lázněmi a herbářem, je odhad.
-- **Ruka 1** má na všechno málo slov na `am` (158) a mnoho malých archů; záporný výsledek je tam „slabé“, ne „vyloučeno“.
-- Nula starého testu (řádky rozdané mezi strany) nadsazuje: +11,2 proti ní je +2,1 proti celým stránkám a +0,4 proti zasazené oblibě.
+- **Pairs with the same company.** Where two endings behave nearly the same (`aiin` / `ain`: −0.04 to −0.10 bits), renaming cannot be told from preference by anything measured here. For `aiin` / `ain` a key is visible only from a third of the pages, for hand 2 not at all (power measured the old way; see the warning above).
+- **A key on a small part of the text.** For hand 3 below a third of the pages of one side, for hand 2 below a half; a key on one or two pages of hand 3 the test by sides does not see at all. For hand 1 the power after the correction has not been recomputed. The bound from the place in the line (at most 6% of the text for `al` / `am`) holds only for pairs with `am`. Missing is a per-page test (each page against the others), which would have power for a small key.
+- **A key after which the seam is only then written.** A planted key swaps the name of the ending and leaves the word where it stood, with the same neighbours. For pairs without `am` (`al` / `ar`, `ol` / `or`) the whole power of the test is made by the first sign of the next word. But we read the seam as a habit of writing: the next word follows what is written. If the scribe wrote `ar` instead of `al` on some pages, the next word would follow the written `r` and the test would see nothing. What is excluded is thus a key that renames finished text, not a key after which the seam is only then written.
+- **A key that also changes the place in the line.** The test rests on the renamed ending staying where it was in the line. Whether `am` at the line end is a different word or a differently written `al` or `ar`, this test does not settle and does not need to know: it takes the tie of `am` to the line end only as the company of the ending, by which it is recognised that nothing was swapped between sheets.
+- **The planted preference holds only the counts of four kinds of words on a page** (bare and longer X and Y). A difference between sides in how firmly one ending holds its place (hand 2, `am` inside a line) shifts it in the same direction as a weak key. Telling them apart was possible only by looking at stems, not by a measure.
+- **For hand 2 after the free cut** the planted preference of pieces does not produce the old gain whole (0.045 ± 0.019 against 0.105). That the rest is the difference between the baths and the herbal is an estimate.
+- **Hand 1** has few words in `am` for everything (158) and many small sheets; a negative result is there "weak", not "excluded".
+- The null of the old test (lines dealt among sides) overstates: +11.2 against it is +2.1 against whole pages and +0.4 against the planted preference.
 
-## Kde se to liší od dřívějších zápisů
+## Where this differs from earlier write-ups
 
-- `docs/pozorovani/vylouceni_po_rezu.md`, oddíl 4: „Nejspíš se mezi stránkami liší, jak často který kus stojí sám.“ Směr je správně (obliba), podrobnost ne: holé `al` je na obou stranách stejně časté (30,7 a 29,1 na tisíc slov), liší se `al` v delších slovech (64,6 a 25,5).
-- Tamtéž a v `SIFRA.md`, `TODO.md`, `EXPERIMENTY.md`: „u volného řezu nad náhodou u rukou 2 a 3 (+4,7 a +7,9), na stránkách bez kreseb +10,7“. To je proti rozdaným řádkům. Proti zasazené oblibě je ruka 3 na +0,4 až +1,2, ruka 2 po volném řezu na +3,2.
-- Čísla tady jsou z korpusů `scripts/corpus.py` (očištěný text a pak řez), přeměření četlo jen řez. Proto se o málo liší: stránky bez kreseb +11,2 a +11,7 místo +10,7 a +8,5; ruka 3 volně +4,9 místo +7,9; ruka 2 volně +3,6 místo +4,7 a přesunuto 6 místo 5 (přibylo `ain`).
-- `docs/FAKTA.md` A30 a zápis „Přidává se na konci řádku znak, nebo tam stojí jiná slova?“: čtení „`m` stojí místo `r` nebo `l`“ neplatí tak, jak je psáno; podrobně v [dokumentu o konci řádku](konec_radku_m.md), tady jen souhlasná tabulka výš.
-- `HYPOTEZY.md`, „Klíč, který se přepíná“: věta „Párování koncovek a jader mezi stránkami a archy (H17) se po řezu nepřeměřilo“ už neplatí; a „slabý klíč u malé části slov testy nevidí“ teď má číslo (viz „Co data neřeknou“).
+- `docs/pozorovani/vylouceni_po_rezu.md`, section 4: "Probably what differs between pages is how often which piece stands alone." The direction is right (preference), the detail not: bare `al` is equally frequent on both sides (30.7 and 29.1 per thousand words), what differs is `al` in longer words (64.6 and 25.5).
+- Ibid. and in `SIFRA.md`, `TODO.md`, `EXPERIMENTY.md`: "with the free cut above chance for hands 2 and 3 (+4.7 and +7.9), on pages without drawings +10.7". That is against dealt lines. Against the planted preference hand 3 is at +0.4 to +1.2, hand 2 after the free cut at +3.2.
+- The numbers here are from the corpora of `scripts/corpus.py` (cleaned text and then the cut), the re-measurement read only the cut. Hence they differ slightly: pages without drawings +11.2 and +11.7 instead of +10.7 and +8.5; hand 3 free +4.9 instead of +7.9; hand 2 free +3.6 instead of +4.7 and moved 6 instead of 5 (`ain` was added).
+- `docs/FAKTA.md` A30 and the write-up "Is a sign added at the line end, or do other words stand there?": the reading "`m` stands in place of `r` or `l`" does not hold as written; in detail in the [document on the line end](konec_radku_m.md), here only the agreeing table above.
+- `HYPOTEZY.md`, "A key that switches": the sentence "The pairing of endings and cores between pages and sheets (H17) was not re-measured after the cut" no longer holds; and "a weak key on a small part of words the tests do not see" now has a number (see "What the data do not say").
 
-## Jak se to pouští
+## How to run it
 
 ```
 cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/ending_swap.py > ending_swap_run.txt
 ```
 
-Čtyři části, každá jde pustit zvlášť (`pieces`, `old`, `company`, `lineend`); celý běh trvá asi čtyři minuty na jednom jádru. Text: řádky odstavců aspoň o třech slovech, ruce 1 až 3, čtyři korpusy (jak je psán, očištěný, opatrně a volně rozdělený). Slučuje se `t`→`k`, `f`→`p`, `sh`→`ch`, `cth`→`ckh`, `cfh`→`cph` jako v `scripts/archive/analysis/group_keys.py`; `ii` s `i` se **neslučuje**, aby `ain` a `aiin` zůstaly zvlášť.
+Four parts, each can be run separately (`pieces`, `old`, `company`, `lineend`); the whole run takes about four minutes on one core. Text: lines of paragraphs of at least three words, hands 1 to 3, four corpora (as written, cleaned, carefully and freely split). `t`→`k`, `f`→`p`, `sh`→`ch`, `cth`→`ckh`, `cfh`→`cph` are merged as in `scripts/archive/analysis/group_keys.py`; `ii` with `i` is **not** merged, so that `ain` and `aiin` stay separate.

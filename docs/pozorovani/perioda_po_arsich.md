@@ -1,362 +1,362 @@
-# Otočná mřížka měněná po arších: test periody skládaný od začátku archu
+# A rotating grille changed by sheets: a period test assembled from the beginning of a sheet
 
-*5. a 6. 10. 2026. Test, který si vyžádala [třetí recenze](recenze_2026-10-06.md) (nález 1): na rukopisu dosud neběžel. Skript `scripts/archive/analysis/sheet_period.py`, výpisy `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt` (síla), `data/results/2026-10-06_sheet_period/sheet_period_run.txt` (rukopis), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt` (druhý pohled na to, co vyčnívalo), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt` (příklad). Uložené řádky běhů jsou v `data/sheet_period/`. Společné kapitoly (`EXPERIMENTY.md`, `docs/FAKTA.md`, `ZMENY.md`, `SIFRA.md`, `HYPOTEZY.md`, `docs/archiv/KARTA_2026-10-29.md`) jsem neměnila; návrhy řádků a vět jsou na konci.*
+*5 and 6 Oct 2026. A test requested by the [third review](recenze_2026-10-06.md) (finding 1): it had not yet been run on the manuscript. Script `scripts/archive/analysis/sheet_period.py`, outputs `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt` (power), `data/results/2026-10-06_sheet_period/sheet_period_run.txt` (manuscript), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt` (a second look at what stood out), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt` (example). The stored lines of the runs are in `data/sheet_period/`. The shared chapters (`EXPERIMENTY.md`, `docs/FAKTA.md`, `ZMENY.md`, `SIFRA.md`, `HYPOTEZY.md`, `docs/archiv/KARTA_2026-10-29.md`) I did not change; proposals of lines and sentences are at the end.*
 
-## Krátce
+## In brief
 
-- **Verdikt: tímhle testem a s tolika archy se to rozhodnout nedá.** Mřížku měněnou po arších test v podmínkách rukopisu nevidí, ani když ji tam sama zasadím a počet slov nechám přesný. Záporný výsledek na rukopisu proto mřížku nevylučuje.
-- **Proč.** Recenze viděla mřížku stroje S1 proto, že věděla, který arch má kterou velikost, a sečetla archy stejné velikosti. V rukopisu to nikdo neví. Když si test musí velikost archu najít sám, trefí ji u textu psaného přes seznam S1 u 4 až 8 % archů (náhoda 2,7 %) a proti zamíchanému textu vyjde stejně často kladně jako tentýž text bez mřížky.
-- **Jedna úzká věc vyloučit jde, slabě:** u ruky 3 (osm velkých archů) mřížka nad textem, kde psané slovo je slovo jazyka jedna ku jedné a při opisu se neztratilo ani jedno slovo. Tu test našel u všech šesti textů (4,4 až 21 odchylek), rukopis má nejvýš 2,0. Stačí jedno ztracené slovo na arch a jistota je pryč (1,7 až 11,5).
-- **Rukopis sám:** v hlavních testech (jednotka arch, 36 kombinací ruky, podoby textu a pohledu na slovo) nic, co by přežilo: ze 108 hodnot jsou tři na 3,4 a výš (4,1; 3,4; 3,6) a při druhém pohledu se 150 zamícháními z nich zbylo 2,2 až 2,4 proti přísnější nule a 0,4 až 1,7 proti přeházeným řádkům. Velikosti 9, 16, 25 a 36 nevyčnívají nikde (nejvýš 2,8).
-- **Co vyšlo navíc:** první nula nedržela první řádek odstavce a test od začátku odstavce na to u ruky 3 naletěl (9,0 odchylky, po opravě 2,3 a 0,7). Je to známá past (první řádek odstavce má `p` a `f` místo `k` a `t`).
-- **Co by bylo potřeba,** aby šla mřížka po arších vyloučit: vědět odjinud, které archy patří k sobě, mít na jednu velikost několik tisíc slov a počítat slova s chybou nejvýš asi jedno na 300. Slitá slova (17,9 % psaných slov) dávají po řezu kolem deseti chyb na 300 slov.
+- **Verdict: with this test and with so many sheets it cannot be decided.** A grille changed by sheets the test does not see under the conditions of the manuscript, even when I plant it there myself and leave the word count exact. A negative result on the manuscript therefore does not exclude the grille.
+- **Why.** The review saw the grille of machine S1 because it knew which sheet has which size and summed sheets of the same size. In the manuscript nobody knows that. When the test has to find the size of a sheet itself, it hits it for text written over the list S1 on 4 to 8% of sheets (chance 2.7%) and against a shuffled text it comes out positive as often as the same text without a grille.
+- **One narrow thing can be excluded, weakly:** for hand 3 (eight large sheets) a grille over text where the written word is a word of a language one to one and not a single word was lost in copying. The test found it for all six texts (4.4 to 21 deviations), the manuscript has at most 2.0. One lost word per sheet is enough and the certainty is gone (1.7 to 11.5).
+- **The manuscript itself:** in the main tests (unit sheet, 36 combinations of hand, form of text and view of the word) nothing that would survive: of 108 values three are at 3.4 and above (4.1; 3.4; 3.6) and at the second look with 150 shufflings of them 2.2 to 2.4 remained against the stricter null and 0.4 to 1.7 against shuffled lines. Sizes 9, 16, 25 and 36 stand out nowhere (at most 2.8).
+- **What came out in addition:** the first null did not hold the first line of a paragraph and the test from the beginning of a paragraph fell for that for hand 3 (9.0 deviations, after the correction 2.3 and 0.7). It is a known trap (the first line of a paragraph has `p` and `f` instead of `k` and `t`).
+- **What would be needed** for a grille by sheets to be excluded: to know from elsewhere which sheets belong together, to have several thousand words per size and to count words with an error of at most about one in 300. Fused words (17.9% of written words) give after the cut about ten errors per 300 words.
 
-## Co mřížka dělá
+## What the grille does
 
-Otočná mřížka je čtverec s vyříznutými okénky. Položí se na list, do okének se po řádcích napíšou první slova textu, mřížka se otočí o čtvrt otáčky, píše se dál, a po čtyřech polohách je čtverec plný. Pak se čtverec opíše po řádcích do knihy. Slova zůstanou stejná, změní se jen jejich pořadí, a to v každém čtverci stejně.
+A rotating grille is a square with cut-out windows. It is laid on a sheet, the first words of the text are written into the windows line by line, the grille is turned by a quarter turn, writing continues, and after four positions the square is full. Then the square is copied line by line into the book. The words stay the same, only their order changes, and in each square in the same way.
 
-Příklad na latinské větě *aqua vitae bis in die recipe radicem et folia (salviae)* a mřížce 3 × 3 (devět políček, desáté slovo už patří do dalšího čtverce). Okénka jsou vyříznutá v prvním řádku uprostřed, ve druhém uprostřed a ve třetím vlevo (`data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt`):
+An example on the Latin sentence *aqua vitae bis in die recipe radicem et folia (salviae)* and a grille of 3 × 3 (nine cells, the tenth word already belongs to the next square). The windows are cut out in the first line in the middle, in the second in the middle and in the third on the left (`data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt`):
 
-| poloha | první řádek | druhý řádek | třetí řádek |
+| position | first line | second line | third line |
 |---|---|---|---|
 | 1 | · *aqua* · | · *vitae* · | *bis* · · |
 | 2 | *in* aqua · | · vitae *die* | bis · · |
 | 3 | in aqua *recipe* | · vitae die | bis *radicem* · |
 | 4 | in aqua recipe | *et* vitae die | bis radicem *folia* |
 
-Do knihy se opíše: **in aqua recipe et vitae die bis radicem folia**. Slova *aqua* a *vitae*, která v řeči stojí vedle sebe, jsou teď tři místa od sebe, *radicem et folia* je rozházené na osmé, čtvrté a deváté místo. Kdo čte řádek za řádkem, nevidí, že slova na sebe navazují. Přesně tohle rukopis dělá: sousední slova v něm na sebe nenavazují (`docs/FAKTA.md` C12 až C14, P46).
+Into the book is copied: **in aqua recipe et vitae die bis radicem folia**. The words *aqua* and *vitae*, which in speech stand side by side, are now three places apart, *radicem et folia* is scattered over the eighth, fourth and ninth place. Whoever reads line after line does not see that the words link up. Exactly this is what the manuscript does: neighbouring words in it do not link up (`docs/FAKTA.md` C12 to C14, P46).
 
-Mřížka ale nechá stopu. V každém čtverci leží první slovo textu na druhém místě a druhé slovo na pátém. Slova, která k sobě v řeči patří, tedy stojí v psaném textu vždycky na stejných místech čtverce a ve stejné vzdálenosti. Test periody hledá právě tohle.
+But the grille leaves a trace. In each square the first word of the text lies on the second place and the second word on the fifth. Words that belong together in speech thus always stand in the written text at the same places of the square and at the same distance. The period test looks for exactly this.
 
-## Co test měří
+## What the test measures
 
-Míru jsem nevymýšlela, je to ta z `scripts/archive/analysis/grille_test.py` a její funkce skript volá:
+I did not invent the measure, it is the one from `scripts/archive/analysis/grille_test.py` and the script calls its functions:
 
-1. Pro každou dvojici slov se spočítá, o kolik častěji stojí druhé slovo jedno až 24 míst za prvním, než by odpovídalo jejich četnostem.
-2. Text se rozdělí na bloky po N slovech. Pro každé místo v bloku se sečte, jak moc k sobě patří slovo na tom místě a slova za ním.
-3. Když N odpovídá velikosti mřížky, některá místa bloku vyčnívají (tam, kde mřížka pokládá vedle sebe slova, která k sobě patří). Když N nesedí, všechno se rozmaže. Míra říká, jak moc je ten profil hrbolatý, tedy kolik místo slova v bloku vypovídá o tom, jaká slova stojí kolem něj.
+1. For each pair of words it is computed how much more often the second word stands one to 24 places after the first than their frequencies would give.
+2. The text is split into blocks of N words. For each place in a block it is summed how much the word at that place and the words after it belong together.
+3. When N corresponds to the size of the grille, some places of the block stand out (where the grille places side by side words that belong together). When N does not fit, everything is blurred. The measure says how bumpy that profile is, that is, how much the place of a word in the block says about which words stand around it.
 
-Zkouší se každé N od 4 do 40. Číslo se čte proti zamíchaným podobám téhož textu a uvádí se v jejich směrodatných odchylkách. Protože se vybírá nejlepší N z 37, prochází stejným výběrem i každé zamíchání; tím je výběr započtený.
+Every N from 4 to 40 is tried. The number is read against shuffled forms of the same text and given in their standard deviations. Because the best N of 37 is chosen, every shuffling goes through the same selection; the selection is thereby accounted for.
 
-Tři podoby testu:
+Three forms of the test:
 
-- **společná velikost:** všechny archy ruky se složí stejným N. Mřížka na čtvrtině archů se projeví slaběji.
-- **po arších:** každý arch zvlášť, u každého se vezme jeho nejlepší N a hodnoty se zprůměrují. To je „velikost archu neznáme“.
-- **sdílená velikost:** pro každé N se sečte čtvrtina archů, které ho mají nejvýš. Odpovídá představě, že archů je několik skupin a každá má svou velikost.
+- **common size:** all sheets of a hand are assembled with the same N. A grille on a quarter of the sheets shows more weakly.
+- **by sheets:** each sheet separately, for each its best N is taken and the values are averaged. That is "the size of the sheet is unknown".
+- **shared size:** for each N a quarter of the sheets that have it highest is summed. It corresponds to the idea that there are several groups of sheets and each has its size.
 
-Každá ještě jednou jen s velikostmi čtvercové mřížky (9, 16, 25, 36).
+Each once more only with the sizes of a square grille (9, 16, 25, 36).
 
-## Proč byl starý test slepý
+## Why the old test was blind
 
-Starý test skládal celou ruku jedním N od prvního slova do posledního. Arch stroje S1 má 300 slov a 300 není násobek 9, 16 ani 36, takže čtverce každého dalšího archu začínaly jinde a stopa se sama rušila. Zkoušel jen N = 8, 12, 16 a dál po čtyřech, takže 9 a 25 vůbec ne. A neměl kontrolu, která by držela místo slova v řádku.
+The old test assembled a whole hand with one N from the first word to the last. A sheet of machine S1 has 300 words and 300 is not a multiple of 9, 16 or 36, so the squares of each next sheet began elsewhere and the trace cancelled itself. It tried only N = 8, 12, 16 and further by fours, so not 9 and 25 at all. And it had no check that would hold the place of a word in a line.
 
-Tady se počítá od začátku každé jednotky znovu, zkouší se každé N a kontrola místo v řádku drží.
+Here it is counted from the beginning of each unit anew, every N is tried and the check on the place in a line holds.
 
-## Co je jednotka
+## What a unit is
 
-Písař, který píše přes mřížku, ji někde začne plnit znovu od prvního okénka. Kde, to nevíme. Zkouším šest možností:
+A scribe who writes through a grille begins filling it anew somewhere from the first window. Where, we do not know. I try six possibilities:
 
-| jednotka | co to je | co předpokládá |
+| unit | what it is | what it assumes |
 |---|---|---|
-| arch | velký list přeložený napůl; složka a arch podle přepisu, stránky v pořadí knihy | písař psal arch po archu; **hlavní test** |
-| strana archu | dvě stránky, které leží vedle sebe na rozloženém archu, levá první | psal na rozložený arch, jednu stranu po druhé |
-| stránka | | mřížka začíná s každou stránkou |
-| odstavec | | začíná s každým odstavcem |
-| blok od začátku řádku | další blok začne na prvním začátku řádku za předchozím blokem | čtverec se vždy dopíše a nový začne s řádkem |
-| stránka po sloupcích | první slova všech řádků, pak druhá slova… | text se četl shora dolů |
+| sheet | a large piece of parchment folded in half; quire and sheet by the transcription, pages in the order of the book | the scribe wrote sheet by sheet; **the main test** |
+| side of a sheet | two pages that lie side by side on an unfolded sheet, the left first | he wrote on the unfolded sheet, one side after the other |
+| page | | the grille begins with each page |
+| paragraph | | it begins with each paragraph |
+| block from the beginning of a line | the next block begins at the first beginning of a line after the preceding block | a square is always finished and a new one begins with a line |
+| page by columns | the first words of all lines, then the second words… | the text was read from top to bottom |
 
-Každá jednotka se počítá i od konce („pozpátku“). Velikost N je buď jedna pro ruku, nebo volná pro každý arch. Čtverec opsaný po sloupcích místo po řádcích test vidí stejně (míře je jedno, jak jsou slova uvnitř bloku přeházená); ověřeno zasazením.
+Each unit is also counted from the end ("backwards"). The size N is either one per hand, or free for each sheet. A square copied by columns instead of by lines the test sees the same (the measure does not care how the words inside a block are shuffled); verified by planting.
 
-Archů je u ruky 1 celkem 27 (146 až 913 slov, medián 344), u ruky 2 jedenáct (396 až 1 665, medián 1 048), u ruky 3 osm (535 až 2 267, medián 1 576).
+Sheets for hand 1 number 27 (146 to 913 words, median 344), for hand 2 eleven (396 to 1,665, median 1,048), for hand 3 eight (535 to 2,267, median 1,576).
 
-## Podoby textu a co která předpokládá
+## Forms of the text and what each assumes
 
-Test potřebuje vědět, kolikáté slovo od začátku jednotky které je. To je jeho slabé místo: rukopis má slitá slova a nejisté mezery. Proto běží na šesti podobách textu (řádek f34v.6, `|` je hranice políčka):
+The test needs to know which word from the beginning of a unit is which. That is its weak point: the manuscript has fused words and uncertain spaces. That is why it runs on six forms of the text (line f34v.6, `|` is a cell boundary):
 
-| podoba | slov (ruce 1 / 2 / 3) | co předpokládá | příklad |
+| form | words (hands 1 / 2 / 3) | what it assumes | example |
 |---|---|---|---|
-| jak je psán | 10 584 / 10 847 / 11 765 | políčko je slovo, jak ho písař napsal; počítá se každá mezera přepisu, i nejistá | `pchedar \| chear \| … \| lr \| ar \| chedain` |
-| jen jisté mezery | 9 837 / 10 109 / 10 895 | nejistá mezera přepisu není mezera | `… \| chedy \| lrar \| chedain` |
-| očištěný | 10 584 / 10 847 / 11 765 | jako psaný, jen bez znaku navíc před prvním slovem řádku | `chedar \| chear \| …` |
-| opatrně rozdělený | 11 968 / 12 829 / 14 334 | políčko je slovo vzorce; slité slovo jsou dvě políčka | `ched \| ar \| chear \| … \| l \| r \| ar \| ched \| ain` |
-| volně rozdělený | 12 491 / 13 262 / 14 948 | totéž, horní mez řezu | `che \| dar \| chear \| …` |
-| na samostatná slova | 11 835 / 11 985 / 13 410 | políčko je slovo, které rukopis píše i samo | `chedar \| chear \| …` |
+| as written | 10,584 / 10,847 / 11,765 | a cell is a word as the scribe wrote it; every space of the transcription is counted, even an uncertain one | `pchedar \| chear \| … \| lr \| ar \| chedain` |
+| certain spaces only | 9,837 / 10,109 / 10,895 | an uncertain space of the transcription is not a space | `… \| chedy \| lrar \| chedain` |
+| cleaned | 10,584 / 10,847 / 11,765 | as written, only without the extra sign before the first word of a line | `chedar \| chear \| …` |
+| carefully split | 11,968 / 12,829 / 14,334 | a cell is a word of the pattern; a fused word is two cells | `ched \| ar \| chear \| … \| l \| r \| ar \| ched \| ain` |
+| freely split | 12,491 / 13,262 / 14,948 | the same, the upper limit of the cut | `che \| dar \| chear \| …` |
+| into standalone words | 11,835 / 11,985 / 13,410 | a cell is a word that the manuscript also writes alone | `chedar \| chear \| …` |
 
-Ve všech jsou sloučené volné varianty znaků (`t`→`k`, `f`→`p`, `sh`→`ch`, `ii`→`i`). Nečitelné slovo a slovo vyřazené jako šum zůstává v počtu jako prázdné políčko; kdyby vypadlo, posunulo by počítání. Podobu „jen jisté mezery“ systém korpusů nemá, postavila jsem ji ve skriptu ze sloupce mezer.
+In all of them the free variants of signs are merged (`t`→`k`, `f`→`p`, `sh`→`ch`, `ii`→`i`). An unreadable word and a word excluded as noise stay in the count as an empty cell; if it dropped out, it would shift the counting. The form "certain spaces only" the corpus system does not have, I built it in the script from the column of spaces.
 
-Slovo se bere dvojím pohledem: celé, a bez začátku (`qo`, `o`, `d`, `y`, `s`). Stroj S1 totiž začátek přidává až při opisu podle předchozího slova, takže do okénka patří jen zbytek.
+A word is taken in two views: whole, and without the beginning (`qo`, `o`, `d`, `y`, `s`). Machine S1 namely adds the beginning only at copying according to the preceding word, so only the remainder belongs in a window.
 
-## Kontroly
+## Checks
 
-**Nula, která drží místo v řádku** (hlavní). Slova se zamíchají uvnitř stránky, ale jen mezi místy stejné třídy: kolikáté je slovo od začátku kusu psaní (řádek, nebo část řádku vedle kresby), jestli je v kusu poslední, a jestli je to první slovo odstavce. Drží tedy to, čím jsou zvláštní okraje řádku (`docs/FAKTA.md` A21, A26, A35, E23), a taky oblibu stránky. Přesune 75 až 97 % slov.
+**A null that holds the place in a line** (main). Words are shuffled inside a page, but only between places of the same class: which word from the beginning of a piece of writing (a line, or part of a line beside a drawing) it is, whether it is last in the piece, and whether it is the first word of a paragraph. It thus holds what makes the line margins special (`docs/FAKTA.md` A21, A26, A35, E23), and the preference of the page too. It moves 75 to 97% of words.
 
-**Nula, která drží jen arch.** Slova se zamíchají volně uvnitř archu. Ukazuje, kolik z výsledku dělá samo místo v řádku.
+**A null that holds only the sheet.** Words are shuffled freely inside a sheet. It shows how much of the result is made by the place in a line itself.
 
-Obou po třiceti.
+Both thirty times.
 
-**Dvě přísnější nuly pro druhý pohled** (150 zamíchání, jen pro hodnoty, které vyčnívaly): první nula doplněná o to, že slova prvního řádku odstavce zůstávají v prvních řádcích; a celé řádky přeházené mezi řádky stejné délky na stránce, což drží i to, co mají slova jednoho řádku společného.
+**Two stricter nulls for the second look** (150 shufflings, only for values that stood out): the first null supplemented by the first-paragraph-line words staying in the first lines; and whole lines shuffled among lines of the same length on the page, which also holds what the words of one line have in common.
 
-## Předpověď před měřením rukopisu
+## Prediction before measuring the manuscript
 
-Zapsáno 5. 10. 2026 večer, po napsání skriptu a po zkušebním běhu se třemi zamícháními na jedné ruce a jedné podobě (ruka 3, opatrně rozdělený text; tři zamíchání nestačí na žádné číslo, jen ověřila, že skript doběhne). Běh síly v tu chvíli teprve počítal, běh na rukopisu nezačal.
+Written down on the evening of 5 Oct 2026, after writing the script and after a trial run with three shufflings on one hand and one form (hand 3, carefully split text; three shufflings are not enough for any number, they only verified that the script finishes). The power run was at that moment still computing, the run on the manuscript had not begun.
 
-**Co čekám.**
+**What I expect.**
 
-1. Proti nule, která drží místo slova v řádku, nevyjde v hlavních testech (jednotka arch, čtení dopředu, celá ruka; 3 ruce × 6 podob textu × 2 pohledy na slovo, tedy 36 testů společné velikosti a 36 testů po arších) nic: odchylky mezi −2 a +2, hodnot s p do 0,05 asi tolik, kolik dá náhoda (kolem dvou z 36), žádná nad 3,4. Nejlepší velikosti budou rozházené mezi 4 a 40 a nebudou se scházet na 9, 16, 25 a 36.
-2. Proti volnější nule (slova zamíchaná volně uvnitř archu) vyjde kladný signál tam, kde se bloky počítají od začátku řádku, kde se stránka čte po sloupcích a kde se jednotka počítá od konce (poslední slova řádků a odstavců jsou zvláštní). Nejvíc u rukou 2 a 3 a u rozdělených podob textu, při malých velikostech. Je to místo slova v řádku (FAKTA E23) a proti první nule zmizí.
-3. Síla: zasazenou mřížku test uvidí nejlíp u ruky 3 (osm velkých archů, 500 až 2 300 slov), nejhůř u ruky 1 (27 archů kolem 340 slov). Tři ztracená slova na arch ji u ruky 1 schovají. Slepení šestiny mezer ji schová u všech rukou, i po řezu, protože řez vrátí jen 85 až 90 % hranic a po desítkách slov se počítání rozejde.
+1. Against the null that holds the place of a word in a line, nothing comes out in the main tests (unit sheet, reading forward, whole hand; 3 hands × 6 forms of text × 2 views of the word, that is, 36 tests of common size and 36 tests by sheets): deviations between −2 and +2, values with p up to 0.05 about as many as chance gives (around two of 36), none above 3.4. The best sizes will be scattered between 4 and 40 and will not converge on 9, 16, 25 and 36.
+2. Against the looser null (words shuffled freely inside a sheet) a positive signal comes out where blocks are counted from the beginning of a line, where a page is read by columns and where a unit is counted from the end (the last words of lines and paragraphs are special). Most for hands 2 and 3 and for the split forms of text, at small sizes. It is the place of a word in a line (FAKTA E23) and against the first null it disappears.
+3. Power: a planted grille the test will see best for hand 3 (eight large sheets, 500 to 2,300 words), worst for hand 1 (27 sheets of about 340 words). Three lost words per sheet will hide it for hand 1. Gluing a sixth of the spaces will hide it for all hands, even after the cut, because the cut returns only 85 to 90% of boundaries and over tens of words the counting drifts apart.
 
-**Co z toho plyne předem.** Verdikt bude nejspíš dvojí: pro čtení „okénko = slovo, jak je psáno“ půjde mřížka po arších vyloučit aspoň u ruky 3, pro čtení „okénko = slovo vzorce a písař slova při opisu sléval“ to tímhle testem rozhodnout nepůjde.
+**What follows in advance.** The verdict will most likely be twofold: for the reading "window = word as written" a grille by sheets can be excluded at least for hand 3, for the reading "window = word of the pattern and the scribe fused words when copying" this test cannot decide it.
 
-**Co by mě překvapilo.**
+**What would surprise me.**
 
-- Odchylka nad 3,4 v některém hlavním testu proti nule držící místo v řádku.
-- Test po arších kladný u ruky 3 a nejlepší velikosti archů na dvou až čtyřech číslech (u zasazené mřížky se to stane).
-- Signál, který je v textu, jak je psán, a po řezu zmizí (to by mluvilo pro okénko = psané slovo), nebo obráceně, a který drží v obou pohledech na slovo.
-- Kladný test po arších bez oblíbené velikosti: to by neznamenalo mřížku, ale nějaké pořadí slov, které rukopis podle dosavadních měření nemá.
+- A deviation above 3.4 in some main test against the null holding the place in a line.
+- A test by sheets positive for hand 3 and the best sizes of sheets on two to four numbers (for a planted grille this happens).
+- A signal that is in the text as written and disappears after the cut (that would speak for window = written word), or the other way round, and that holds in both views of the word.
+- A positive test by sheets without a favourite size: that would not mean a grille, but some order of words that the manuscript by the measurements so far does not have.
 
-**Co se po zapsání předpovědi změnilo, ještě před během rukopisu.** První řádky běhu síly ukázaly, že u ruky 1 test nevidí ani čistou mřížku. Přidala jsem proto dvě podoby testu (sdílená velikost; jen velikosti 9, 16, 25, 36) a běh síly pustila znovu od začátku. Předpověď jsem neměnila.
+**What changed after the prediction was written, before the run on the manuscript.** The first lines of the power run showed that for hand 1 the test does not see even a clean grille. I therefore added two forms of the test (shared size; only sizes 9, 16, 25, 36) and ran the power again from the start. I did not change the prediction.
 
-**Jak předpověď dopadla.**
+**How the prediction turned out.**
 
-- Bod 1 vyšel zhruba: mediány +0,1 (společná velikost), +0,5 (po arších) a 0,0 (sdílená); p do 0,05 mají 2, 3 a 1 test z 36. Nevyšlo „žádná nad 3,4“: dvě jsou nad (4,1 a 3,6) a jedna přesně na hraně (3,40); druhý pohled je srazil na 2,2 až 2,4.
-- Bod 2 vyšel u bloků od začátku řádku (počítáno od konce: 17 testů z 36 s p do 0,05 proti volnější nule, 4 proti hlavní) a u odstavce. Nevyšel u stránky čtené po sloupcích (0 a 3 z 36).
-- Bod 3 jsem přestřelila. Čekala jsem, že čistou mřížku test uvidí u všech rukou a že ji schovají až chyby. U ruky 1 ji nevidí vůbec a u textu psaného přes seznam S1 u žádné ruky.
-- „Co z toho plyne“ vyšlo jen z malé části: vyloučit jde u ruky 3 jen mřížka nad slovy jazyka jedna ku jedné, ne mřížka stroje S1.
-- Čtvrté překvapení zčásti nastalo: testy po arších jsou proti hlavní nule mírně kladné častěji, než dá náhoda (34 ze 432 místo 14), a oblíbenou velikost nemají. Viz níž.
+- Point 1 came out roughly: medians +0.1 (common size), +0.5 (by sheets) and 0.0 (shared); p up to 0.05 are had by 2, 3 and 1 tests of 36. "None above 3.4" did not come out: two are above (4.1 and 3.6) and one exactly on the edge (3.40); the second look knocked them down to 2.2 to 2.4.
+- Point 2 came out for blocks from the beginning of a line (counted from the end: 17 tests of 36 with p up to 0.05 against the looser null, 4 against the main) and for a paragraph. It did not come out for a page read by columns (0 and 3 of 36).
+- Point 3 I overshot. I expected the test to see a clean grille for all hands and that only errors would hide it. For hand 1 it does not see it at all and for text written over the list S1 for no hand.
+- "What follows" came out only in a small part: for hand 3 only a grille over words of a language one to one can be excluded, not a grille of machine S1.
+- The fourth surprise partly happened: tests by sheets are mildly positive against the main null more often than chance gives (34 of 432 instead of 14), and they do not have a favourite size. See below.
 
-## Síla: vidí test zasazenou mřížku v podmínkách rukopisu?
+## Power: does the test see a planted grille under the conditions of the manuscript?
 
-Zasadila jsem mřížku do textu, kde odpověď znám, a text rozložila do skutečných archů, stránek a řádků každé ruky (stejný počet slov na arch, stejné délky řádků). Velikost mřížky se střídá po arších: 9, 16, 25, 36. Poslední čtverec archu zůstane nedopsaný jako u S1.
+I planted a grille into text where I know the answer, and laid the text out into the real sheets, pages and lines of each hand (the same number of words per sheet, the same line lengths). The size of the grille alternates by sheets: 9, 16, 25, 36. The last square of a sheet stays unfinished as for S1.
 
-- **Text L:** slova skutečného textu, jak jsou (šest textů: latinský herbář, tagalog, albánština, italština, stará čeština, raná nová horní němčina). Nejlepší možný případ: psané slovo je slovo jazyka.
-- **Text S:** tentýž text psaný přes seznam stroje S1 (častá slova na políčkách tabulky, ostatní zkrácená), se začátky slov a pravidly opisu S1. To je stroj, kvůli kterému test vznikl. Čte se pohledem „bez začátku“.
-- **Text M:** slova ruky sama, zamíchaná uvnitř archu a protažená mřížkou. Tady test nesmí ukázat nic.
+- **Text L:** words of a real text as they are (six texts: a Latin herbal, Tagalog, Albanian, Italian, Old Czech, Early New High German). The best possible case: the written word is a word of the language.
+- **Text S:** the same text written over the list of machine S1 (frequent words on the cells of the table, the others shortened), with the word beginnings and copying rules of S1. That is the machine for whose sake the test arose. It is read in the view "without the beginning".
+- **Text M:** the words of the hand itself, shuffled inside a sheet and pulled through a grille. Here the test must show nothing.
 
-Každý pokus se měří proti 20 zamícháním, která drží místo v řádku. „Bije všechna zamíchání“ se náhodou stane v jednom pokusu z 21. Náhoda, že arch trefí svou velikost, je 1 ze 37, tedy 2,7 %.
+Each trial is measured against 20 shufflings that hold the place in a line. "Beats all shufflings" happens by chance in one trial of 21. The chance that a sheet hits its size is 1 in 37, that is 2.7%.
 
-### Ruka 3 (8 archů, medián 1 576 slov)
+### Hand 3 (8 sheets, median 1,576 words)
 
-| text a podmínka | po arších: bije všechna zamíchání | po arších: odchylka (medián) | archů, které trefily svou velikost | sdílená velikost: bije všechna | velikosti známé: hodnota při správné velikosti, medián (rozsah) |
+| text and condition | by sheets: beats all shufflings | by sheets: deviation (median) | sheets that hit their size | shared size: beats all | sizes known: value at the correct size, median (range) |
 |---|---|---|---|---|---|
-| L, mřížka, počet přesný | **6 z 6** | +6,8 (4,4 až 21,0) | 31 % | 5 z 6 | +7,8 (+2,2 až +36,7) |
-| L, 1 slovo na arch ztracené nebo přidané | 5 z 6 | +4,9 (1,7 až 11,5) | 21 % | 4 z 6 | +4,0 |
-| L, 2 slova | 6 z 6 | +4,6 (2,5 až 11,1) | 27 % | 5 z 6 | +3,9 |
-| L, 3 slova | 3 z 6 | +3,1 (0,6 až 26,0) | 15 % | 2 z 6 | +3,7 |
-| L, **bez mřížky**, v pořadí řeči | 3 z 6 | +2,5 (0,2 až 7,5) | 0 % | 3 z 6 | |
-| S, mřížka, počet přesný | 3 z 6 | +2,1 (−0,9 až 5,9) | 8 % | 3 z 6 | +2,0 (−1,0 až +13,2) |
-| S, 1 slovo | 1 z 6 | +1,3 | 2 % | 2 z 6 | +1,6 |
-| S, 2 slova | 2 z 6 | +1,9 | 6 % | 2 z 6 | +1,2 |
-| S, 3 slova | 1 z 6 | +1,9 | 12 % | 1 z 6 | +1,4 |
-| S, **bez mřížky** | 3 z 6 | +2,3 (−0,9 až 4,2) | 0 % | 3 z 6 | |
-| S, slepeno, jak je psáno | 1 z 6 | +1,5 | 6 % | 1 z 6 | +0,8 |
-| S, slepeno a rozděleno jako opatrný řez | 2 z 6 | +0,7 | 4 % | 1 z 6 | +0,3 |
-| S, slepeno a rozděleno jako volný řez | 1 z 6 | +0,7 | 0 % | 0 z 6 | +0,1 |
-| M (zamíchaná slova ruky) | 0 ze 4 | +0,2 | 12 % | 0 ze 4 | +0,9 |
+| L, grille, count exact | **6 of 6** | +6.8 (4.4 to 21.0) | 31% | 5 of 6 | +7.8 (+2.2 to +36.7) |
+| L, 1 word per sheet lost or added | 5 of 6 | +4.9 (1.7 to 11.5) | 21% | 4 of 6 | +4.0 |
+| L, 2 words | 6 of 6 | +4.6 (2.5 to 11.1) | 27% | 5 of 6 | +3.9 |
+| L, 3 words | 3 of 6 | +3.1 (0.6 to 26.0) | 15% | 2 of 6 | +3.7 |
+| L, **without a grille**, in speech order | 3 of 6 | +2.5 (0.2 to 7.5) | 0% | 3 of 6 | |
+| S, grille, count exact | 3 of 6 | +2.1 (−0.9 to 5.9) | 8% | 3 of 6 | +2.0 (−1.0 to +13.2) |
+| S, 1 word | 1 of 6 | +1.3 | 2% | 2 of 6 | +1.6 |
+| S, 2 words | 2 of 6 | +1.9 | 6% | 2 of 6 | +1.2 |
+| S, 3 words | 1 of 6 | +1.9 | 12% | 1 of 6 | +1.4 |
+| S, **without a grille** | 3 of 6 | +2.3 (−0.9 to 4.2) | 0% | 3 of 6 | |
+| S, glued, as written | 1 of 6 | +1.5 | 6% | 1 of 6 | +0.8 |
+| S, glued and split as the careful cut | 2 of 6 | +0.7 | 4% | 1 of 6 | +0.3 |
+| S, glued and split as the free cut | 1 of 6 | +0.7 | 0% | 0 of 6 | +0.1 |
+| M (shuffled words of the hand) | 0 of 4 | +0.2 | 12% | 0 of 4 | +0.9 |
 
-### Ruka 2 (11 archů, medián 1 048 slov)
+### Hand 2 (11 sheets, median 1,048 words)
 
-| text a podmínka | po arších: bije všechna zamíchání | po arších: odchylka (medián) | archů, které trefily svou velikost | sdílená velikost: bije všechna | velikosti známé |
+| text and condition | by sheets: beats all shufflings | by sheets: deviation (median) | sheets that hit their size | shared size: beats all | sizes known |
 |---|---|---|---|---|---|
-| L, mřížka, počet přesný | 4 z 6 | +3,9 (−1,0 až 35,4) | 27 % | 3 z 6 | +8,6 (+2,0 až +40,1) |
-| L, 1 slovo | 2 z 6 | +1,3 | 17 % | 1 z 6 | +4,5 |
-| L, 2 slova | 3 z 6 | +2,0 | 18 % | 1 z 6 | +3,4 |
-| L, 3 slova | 3 z 6 | +2,4 | 18 % | 3 z 6 | +3,5 |
-| L, bez mřížky | 2 z 6 | +1,5 | 0 % | 3 z 6 | |
-| S, mřížka, počet přesný | 2 z 6 | +1,7 (0,1 až 8,5) | 5 % | 2 z 6 | +3,3 (0,0 až +12,0) |
-| S, 1 slovo | 3 z 6 | +2,4 | 5 % | 3 z 6 | +1,9 |
-| S, 2 slova | 3 z 6 | +1,9 | 9 % | 2 z 6 | +1,6 |
-| S, 3 slova | 1 z 6 | +0,2 | 3 % | 1 z 6 | +0,7 |
-| S, bez mřížky | 4 z 6 | +3,0 | 0 % | 0 z 6 | |
-| S, slepeno, jak je psáno | 2 z 6 | +0,8 | 3 % | 1 z 6 | +0,4 |
-| S, slepeno, opatrný řez | 2 z 6 | +1,7 | 2 % | 2 z 6 | +0,6 |
-| S, slepeno, volný řez | 1 z 6 | +0,6 | 0 % | 2 z 6 | +0,4 |
-| M | 0 ze 4 | −1,0 | 7 % | 0 ze 4 | +1,2 |
+| L, grille, count exact | 4 of 6 | +3.9 (−1.0 to 35.4) | 27% | 3 of 6 | +8.6 (+2.0 to +40.1) |
+| L, 1 word | 2 of 6 | +1.3 | 17% | 1 of 6 | +4.5 |
+| L, 2 words | 3 of 6 | +2.0 | 18% | 1 of 6 | +3.4 |
+| L, 3 words | 3 of 6 | +2.4 | 18% | 3 of 6 | +3.5 |
+| L, without a grille | 2 of 6 | +1.5 | 0% | 3 of 6 | |
+| S, grille, count exact | 2 of 6 | +1.7 (0.1 to 8.5) | 5% | 2 of 6 | +3.3 (0.0 to +12.0) |
+| S, 1 word | 3 of 6 | +2.4 | 5% | 3 of 6 | +1.9 |
+| S, 2 words | 3 of 6 | +1.9 | 9% | 2 of 6 | +1.6 |
+| S, 3 words | 1 of 6 | +0.2 | 3% | 1 of 6 | +0.7 |
+| S, without a grille | 4 of 6 | +3.0 | 0% | 0 of 6 | |
+| S, glued, as written | 2 of 6 | +0.8 | 3% | 1 of 6 | +0.4 |
+| S, glued, careful cut | 2 of 6 | +1.7 | 2% | 2 of 6 | +0.6 |
+| S, glued, free cut | 1 of 6 | +0.6 | 0% | 2 of 6 | +0.4 |
+| M | 0 of 4 | −1.0 | 7% | 0 of 4 | +1.2 |
 
-### Ruka 1 (27 archů, medián 344 slov)
+### Hand 1 (27 sheets, median 344 words)
 
-| text a podmínka | po arších: bije všechna zamíchání | po arších: odchylka (medián) | archů, které trefily svou velikost | sdílená velikost: bije všechna | velikosti známé |
+| text and condition | by sheets: beats all shufflings | by sheets: deviation (median) | sheets that hit their size | shared size: beats all | sizes known |
 |---|---|---|---|---|---|
-| L, mřížka, počet přesný | 1 z 6 | +0,5 (−1,5 až 9,8) | 13 % | 1 z 6 | +6,1 (+1,6 až +35,0) |
-| L, 1 slovo | 1 z 6 | +0,2 | 7 % | 1 z 6 | +2,7 |
-| L, 2 slova | 2 z 6 | +1,0 | 9 % | 2 z 6 | +1,8 |
-| L, 3 slova | 1 z 6 | +0,1 | 9 % | 2 z 6 | +2,4 |
-| L, bez mřížky | 1 z 6 | +0,6 | 0 % | 1 z 6 | |
-| S, mřížka, počet přesný | 2 z 6 | +0,9 (0,0 až 3,8) | 4 % | 1 z 6 | +2,3 (−0,5 až +9,8) |
-| S, 1 slovo | 3 z 6 | +1,6 | 4 % | 1 z 6 | +2,6 |
-| S, 2 slova | 2 z 6 | +0,9 | 6 % | 1 z 6 | +1,2 |
-| S, 3 slova | 1 z 6 | +0,4 | 1 % | 1 z 6 | +1,4 |
-| S, bez mřížky | 2 z 6 | +1,3 | 0 % | 3 z 6 | |
-| S, slepeno, jak je psáno | 0 z 6 | +0,5 | 3 % | 1 z 6 | +0,4 |
-| S, slepeno, opatrný řez | 0 z 6 | +0,6 | 2 % | 1 z 6 | +0,9 |
-| S, slepeno, volný řez | 0 z 6 | +0,5 | 2 % | 1 z 6 | +1,1 |
-| M | 0 ze 4 | −0,4 | 4 % | 0 ze 4 | +0,4 |
+| L, grille, count exact | 1 of 6 | +0.5 (−1.5 to 9.8) | 13% | 1 of 6 | +6.1 (+1.6 to +35.0) |
+| L, 1 word | 1 of 6 | +0.2 | 7% | 1 of 6 | +2.7 |
+| L, 2 words | 2 of 6 | +1.0 | 9% | 2 of 6 | +1.8 |
+| L, 3 words | 1 of 6 | +0.1 | 9% | 2 of 6 | +2.4 |
+| L, without a grille | 1 of 6 | +0.6 | 0% | 1 of 6 | |
+| S, grille, count exact | 2 of 6 | +0.9 (0.0 to 3.8) | 4% | 1 of 6 | +2.3 (−0.5 to +9.8) |
+| S, 1 word | 3 of 6 | +1.6 | 4% | 1 of 6 | +2.6 |
+| S, 2 words | 2 of 6 | +0.9 | 6% | 1 of 6 | +1.2 |
+| S, 3 words | 1 of 6 | +0.4 | 1% | 1 of 6 | +1.4 |
+| S, without a grille | 2 of 6 | +1.3 | 0% | 3 of 6 | |
+| S, glued, as written | 0 of 6 | +0.5 | 3% | 1 of 6 | +0.4 |
+| S, glued, careful cut | 0 of 6 | +0.6 | 2% | 1 of 6 | +0.9 |
+| S, glued, free cut | 0 of 6 | +0.5 | 2% | 1 of 6 | +1.1 |
+| M | 0 of 4 | −0.4 | 4% | 0 of 4 | +0.4 |
 
-Test společné velikosti (jedno N pro všechny archy) je ještě slabší: nejlepší N je správná velikost u textu L v 1, 2 a 4 pokusech ze 6 (ruce 1, 2, 3) a u textu S v 0, 1 a 2. Jiné velikosti (12, 15, 20, 28), nový výřez mřížky na každém archu a čtverec opsaný po sloupcích dopadly u textu S stejně jako základní mřížka; jen pár archů (4, 8, 16) hůř. Všechno je ve výpisu.
+The test of common size (one N for all sheets) is weaker still: the best N is the correct size for text L in 1, 2 and 4 trials of 6 (hands 1, 2, 3) and for text S in 0, 1 and 2. Other sizes (12, 15, 20, 28), a new cut-out of the grille on each sheet and a square copied by columns turned out for text S the same as the basic grille; only a few sheets (4, 8, 16) worse. Everything is in the output.
 
-### Co tabulky říkají
+### What the tables say
 
-1. **Když velikosti archů znám, mřížka vidět je** (poslední sloupec): u slov jazyka +6 až +9 mediánem, u seznamu S1 +2 až +3. To je číslo recenze, v podmínkách rukopisu nižší.
-2. **Když je neznám, vidím ji jen u ruky 3 a jen u slov jazyka.** Tam ji test našel ve všech šesti textech a třetina archů trefila svou velikost. U ruky 2 ve čtyřech textech ze šesti, u ruky 1 v jednom.
-3. **U seznamu S1 ji nevidím u žádné ruky.** Test vyjde kladně u 2 až 3 textů ze 6, ale stejně často vyjde kladně i **tentýž text bez mřížky** (2, 4 a 3 ze 6). Test po arších totiž reaguje na jakékoli pořadí slov, ne jen na mřížku; mřížku od pouhého pořadí odliší až to, že arch trefí svou velikost, a to se u S1 děje u 4 až 8 % archů. Seznam S1 slévá vzácná slova do pár set políček a začátky slov losuje, takže z vazeb mezi slovy zbyde málo.
-4. **Slepení a řez mřížku schovají úplně.** Když se vynechá 13,6 % mezer, je počítání mimo na 41 místech z 300 slov; po řezu s chybami opatrného pravidla na 9,5 místa, po volném na 27. Už tři chyby na arch test nepřežije.
-5. **Zamíchaná slova rukopisu neukázala nic** (0 ze 4 u všech rukou), takže test si mřížku nevymýšlí.
+1. **When I know the sizes of the sheets, the grille is visible** (the last column): for words of a language +6 to +9 by the median, for the list S1 +2 to +3. That is the number of the review, lower under the conditions of the manuscript.
+2. **When I do not know them, I see it only for hand 3 and only for words of a language.** There the test found it in all six texts and a third of the sheets hit their size. For hand 2 in four texts of six, for hand 1 in one.
+3. **For the list S1 I do not see it for any hand.** The test comes out positive for 2 to 3 texts of 6, but just as often it comes out positive also for **the same text without a grille** (2, 4 and 3 of 6). The test by sheets namely reacts to any order of words, not only to a grille; a grille is told from a mere order only by the sheet hitting its size, and for S1 this happens on 4 to 8% of sheets. The list S1 fuses rare words into a few hundred cells and draws word beginnings by lot, so little of the ties between words remains.
+4. **Gluing and the cut hide the grille completely.** When 13.6% of spaces are omitted, the counting is off at 41 places of 300 words; after the cut with the errors of the careful rule at 9.5 places, after the free one at 27. Already three errors per sheet the test does not survive.
+5. **Shuffled words of the manuscript showed nothing** (0 of 4 for all hands), so the test does not invent a grille.
 
-**Závěr o síle, dřív než přijde řada na rukopis:** nulový výsledek na rukopisu nebude znamenat, že mřížka po arších není. Bude znamenat jen to, co je v bodě 2.
+**Conclusion on power, before it is the manuscript's turn:** a null result on the manuscript will not mean that there is no grille by sheets. It will mean only what is in point 2.
 
-Dvě poznámky k tomu, jak byla síla měřena:
+Two notes on how the power was measured:
 
-- Řez jsem na zasazeném textu nepouštěla skutečný, ale napodobila jsem jeho změřené chyby (opatrný: vrátí 87,5 % slepených míst a 1,8 % celých slov rozřízne vedle; volný 88,5 % a 8,9 %). Skutečná pravidla řezu jsou odečtená z rukopisu a na cizím textu řežou něco jiného: u S1 rozříznou jeho zkrácená slova s předponou. Zkusila jsem to na jednom textu a počítání bylo mimo na 17 až 47 místech na arch.
-- Test jsem postavila znovu podle popisu recenze (její pomocné skripty se nedochovaly). Na 64 stejných arších po 300 slovech dává můj test při správné velikosti 2,1 až 17,0 (tagalog 2,1 / 5,5 / 17,0 / 7,8; albánština 6,6 / 12,1 / 12,9 / 13,7; latinský herbář 5,8 / 8,8 / 8,9 / 7,0), recenze uvádí 10,5 až 33. Řád sedí, čísla jsou asi o třetinu až polovinu nižší a proč, jsem nedohledala (jiné rozložení do řádků, sloučené varianty znaků, jiný řez začátku slova, jiný výřez mřížky). Tohle srovnání je jen zkouška na okraji, ve výpisech není.
+- On the planted text I did not run the real cut, but imitated its measured errors (careful: returns 87.5% of glued places and cuts 1.8% of whole words wrongly; free 88.5% and 8.9%). The real rules of the cut are read off the manuscript and on a foreign text they cut something else: for S1 they cut its shortened words with a prefix. I tried it on one text and the counting was off at 17 to 47 places per sheet.
+- I built the test again according to the description of the review (its auxiliary scripts have not survived). On the same 64 sheets of 300 words my test gives at the correct size 2.1 to 17.0 (Tagalog 2.1 / 5.5 / 17.0 / 7.8; Albanian 6.6 / 12.1 / 12.9 / 13.7; Latin herbal 5.8 / 8.8 / 8.9 / 7.0), the review states 10.5 to 33. The order of magnitude fits, the numbers are about a third to a half lower and why I did not trace (a different layout into lines, merged variants of signs, a different cut of the word beginning, a different cut-out of the grille). This comparison is only a marginal trial, it is not in the outputs.
 
-## Rukopis
+## The manuscript
 
-### Hlavní testy: jednotka arch, čtení dopředu, celá ruka, nula držící místo v řádku
+### Main tests: unit sheet, reading forward, whole hand, null holding the place in a line
 
-Odchylky od zamíchání. V každém políčku „celá slova / bez začátku“.
+Deviations from shuffling. In each cell "whole words / without the beginning".
 
-| ruka | podoba textu | společná velikost | po arších | sdílená velikost |
+| hand | form of text | common size | by sheets | shared size |
 |---|---|---|---|---|
-| 1 | jak je psán | +0,8 / −1,3 | −0,9 / +2,4 | −0,1 / +1,4 |
-| 1 | jen jisté mezery | 0,0 / +2,7 | 0,0 / +1,1 | −1,5 / +0,1 |
-| 1 | očištěný | +0,3 / +0,2 | +0,9 / **+3,4** | +0,7 / **+3,6** |
-| 1 | opatrně rozdělený | −1,1 / +0,4 | −1,5 / +0,5 | −1,4 / −0,8 |
-| 1 | volně rozdělený | +2,1 / +2,3 | −0,9 / +1,0 | −0,4 / +2,3 |
-| 1 | na samostatná slova | +0,2 / +0,3 | +0,9 / +0,5 | −1,1 / +1,7 |
-| 2 | jak je psán | −0,1 / +0,6 | +0,9 / +1,4 | +0,7 / +0,9 |
-| 2 | jen jisté mezery | +1,5 / +0,9 | 0,0 / +1,2 | +1,0 / +0,7 |
-| 2 | očištěný | −0,8 / −0,1 | 0,0 / +1,4 | −0,8 / 0,0 |
-| 2 | opatrně rozdělený | −0,4 / −0,5 | +0,1 / +0,6 | −0,2 / +0,1 |
-| 2 | volně rozdělený | +1,5 / −0,9 | +1,9 / +1,9 | +0,6 / −0,3 |
-| 2 | na samostatná slova | −1,6 / +0,1 | +0,5 / +0,1 | −1,4 / −0,7 |
-| 3 | jak je psán | +0,5 / −0,5 | +2,0 / +1,5 | −0,1 / −0,9 |
-| 3 | jen jisté mezery | **+4,1** / +0,7 | +0,2 / −0,1 | +1,2 / −0,6 |
-| 3 | očištěný | −0,5 / −0,6 | +1,0 / −0,1 | +1,5 / −1,1 |
-| 3 | opatrně rozdělený | −1,8 / −0,9 | −0,2 / −0,1 | +0,3 / −0,1 |
-| 3 | volně rozdělený | −0,7 / −0,3 | −0,1 / −0,5 | +0,7 / +0,5 |
-| 3 | na samostatná slova | +1,5 / +0,1 | −1,3 / −0,2 | −0,3 / +1,2 |
+| 1 | as written | +0.8 / −1.3 | −0.9 / +2.4 | −0.1 / +1.4 |
+| 1 | certain spaces only | 0.0 / +2.7 | 0.0 / +1.1 | −1.5 / +0.1 |
+| 1 | cleaned | +0.3 / +0.2 | +0.9 / **+3.4** | +0.7 / **+3.6** |
+| 1 | carefully split | −1.1 / +0.4 | −1.5 / +0.5 | −1.4 / −0.8 |
+| 1 | freely split | +2.1 / +2.3 | −0.9 / +1.0 | −0.4 / +2.3 |
+| 1 | into standalone words | +0.2 / +0.3 | +0.9 / +0.5 | −1.1 / +1.7 |
+| 2 | as written | −0.1 / +0.6 | +0.9 / +1.4 | +0.7 / +0.9 |
+| 2 | certain spaces only | +1.5 / +0.9 | 0.0 / +1.2 | +1.0 / +0.7 |
+| 2 | cleaned | −0.8 / −0.1 | 0.0 / +1.4 | −0.8 / 0.0 |
+| 2 | carefully split | −0.4 / −0.5 | +0.1 / +0.6 | −0.2 / +0.1 |
+| 2 | freely split | +1.5 / −0.9 | +1.9 / +1.9 | +0.6 / −0.3 |
+| 2 | into standalone words | −1.6 / +0.1 | +0.5 / +0.1 | −1.4 / −0.7 |
+| 3 | as written | +0.5 / −0.5 | +2.0 / +1.5 | −0.1 / −0.9 |
+| 3 | certain spaces only | **+4.1** / +0.7 | +0.2 / −0.1 | +1.2 / −0.6 |
+| 3 | cleaned | −0.5 / −0.6 | +1.0 / −0.1 | +1.5 / −1.1 |
+| 3 | carefully split | −1.8 / −0.9 | −0.2 / −0.1 | +0.3 / −0.1 |
+| 3 | freely split | −0.7 / −0.3 | −0.1 / −0.5 | +0.7 / +0.5 |
+| 3 | into standalone words | +1.5 / +0.1 | −1.3 / −0.2 | −0.3 / +1.2 |
 
-- Mediány 36 testů: +0,1, +0,5 a 0,0. Se třiceti zamícháními je nejmenší možné p 1/31; náhoda ho dá u 1,2 testu z 36, vyšlo u 2, 3 a 1.
-- Jen velikosti 9, 16, 25 a 36: nejvýš +2,8 (společná), +1,2 (po arších), +1,7 (sdílená); p do 0,05 u 2, 0 a 0 testů.
-- Nejlepší N společného testu: 5 a 26 čtyřikrát, 30 třikrát, ostatní rozházená. Velikost 16 dvakrát, 9, 25 a 36 nejvýš jednou.
-- Tři tučné hodnoty jsem přeměřila se 150 zamícháními a přísnějšími nulami:
-  - ruka 3, jen jisté mezery, celá slova: +4,1 při N = 15 → +2,2 (p 0,040), tentokrát při N = 5, a +0,7 proti přeházeným řádkům. Velikost se mezi běhy změnila, je to šum.
-  - ruka 1, očištěný, bez začátku: po arších +3,4 → +2,4 (p 0,020) a +1,7; sdílená velikost 7 má +3,6 → +2,2 (p 0,033) a +0,4. Sedm slov je u ruky 1 obvyklá délka řádku, takže to čtu jako řádek, ne jako mřížku; ověřené to není.
+- Medians of 36 tests: +0.1, +0.5 and 0.0. With thirty shufflings the smallest possible p is 1/31; chance gives it for 1.2 tests of 36, it came out for 2, 3 and 1.
+- Only sizes 9, 16, 25 and 36: at most +2.8 (common), +1.2 (by sheets), +1.7 (shared); p up to 0.05 for 2, 0 and 0 tests.
+- The best N of the common test: 5 and 26 four times, 30 three times, the others scattered. Size 16 twice, 9, 25 and 36 at most once.
+- Three bold values I re-measured with 150 shufflings and stricter nulls:
+  - hand 3, certain spaces only, whole words: +4.1 at N = 15 → +2.2 (p 0.040), this time at N = 5, and +0.7 against shuffled lines. The size changed between runs, it is noise.
+  - hand 1, cleaned, without the beginning: by sheets +3.4 → +2.4 (p 0.020) and +1.7; shared size 7 has +3.6 → +2.2 (p 0.033) and +0.4. Seven words is for hand 1 an ordinary line length, so I read it as a line, not a grille; it is not verified.
 
-### Ostatní jednotky
+### Other units
 
-Každý řádek je 36 testů (3 ruce × 6 podob × 2 pohledy), nula držící místo v řádku. Odchylka: medián (nejnižší až nejvyšší); za ní počet testů s p do 0,05 (náhoda 1,2).
+Each row is 36 tests (3 hands × 6 forms × 2 views), the null holding the place in a line. Deviation: median (lowest to highest); after it the number of tests with p up to 0.05 (chance 1.2).
 
-| jednotka | společná velikost | po arších | sdílená velikost |
+| unit | common size | by sheets | shared size |
 |---|---|---|---|
-| arch | +0,1 (−1,8 až +4,1); 2 | +0,5 (−1,5 až +3,4); 3 | 0,0 (−1,5 až +3,6); 1 |
-| arch pozpátku | −0,1 (−2,5 až +2,9); 2 | +0,5 (−1,4 až +3,8); 2 | +0,2 (−1,3 až +4,6); 1 |
-| strana archu | +0,4 (−1,8 až +4,6); 5 | +0,3 (−2,1 až +4,1); 3 | +0,2 (−1,3 až +4,3); 1 |
-| strana archu pozpátku | +0,4 (−2,6 až +4,1); 1 | +0,4 (−1,8 až +4,0); 4 | −0,1 (−1,7 až +3,8); 2 |
-| stránka | +0,2 (−2,2 až +3,7); 4 | +0,4 (−1,2 až +2,9); 3 | +0,1 (−1,2 až +1,9); 0 |
-| stránka pozpátku | +0,2 (−1,7 až +5,6); 1 | +0,4 (−1,8 až +3,3); 2 | +0,1 (−1,3 až +1,8); 1 |
-| odstavec | +0,3 (−1,2 až **+9,0**); 6 | +0,4 (−1,4 až +5,2); 4 | +0,1 (−1,4 až +3,2); 1 |
-| odstavec pozpátku | +0,1 (−2,2 až +3,1); 1 | +0,4 (−1,6 až +4,4); 3 | +0,4 (−1,9 až +2,8); 1 |
-| blok od začátku řádku | +0,2 (−2,1 až +2,7); 0 | +0,6 (−1,4 až +2,8); 4 | +0,4 (−2,1 až +3,3); 3 |
-| blok od konce řádku | +0,1 (−2,7 až +4,6); 4 | +0,7 (−3,5 až +3,9); 4 | +0,3 (−2,2 až +4,3); 4 |
-| stránka po sloupcích | −0,3 (−1,5 až +2,5); 1 | +0,1 (−2,0 až +1,6); 0 | 0,0 (−1,9 až +2,7); 2 |
-| stránka po sloupcích pozpátku | 0,0 (−2,0 až +2,0); 0 | −0,5 (−2,3 až +2,8); 2 | −0,4 (−2,1 až +3,5); 1 |
+| sheet | +0.1 (−1.8 to +4.1); 2 | +0.5 (−1.5 to +3.4); 3 | 0.0 (−1.5 to +3.6); 1 |
+| sheet backwards | −0.1 (−2.5 to +2.9); 2 | +0.5 (−1.4 to +3.8); 2 | +0.2 (−1.3 to +4.6); 1 |
+| side of a sheet | +0.4 (−1.8 to +4.6); 5 | +0.3 (−2.1 to +4.1); 3 | +0.2 (−1.3 to +4.3); 1 |
+| side of a sheet backwards | +0.4 (−2.6 to +4.1); 1 | +0.4 (−1.8 to +4.0); 4 | −0.1 (−1.7 to +3.8); 2 |
+| page | +0.2 (−2.2 to +3.7); 4 | +0.4 (−1.2 to +2.9); 3 | +0.1 (−1.2 to +1.9); 0 |
+| page backwards | +0.2 (−1.7 to +5.6); 1 | +0.4 (−1.8 to +3.3); 2 | +0.1 (−1.3 to +1.8); 1 |
+| paragraph | +0.3 (−1.2 to **+9.0**); 6 | +0.4 (−1.4 to +5.2); 4 | +0.1 (−1.4 to +3.2); 1 |
+| paragraph backwards | +0.1 (−2.2 to +3.1); 1 | +0.4 (−1.6 to +4.4); 3 | +0.4 (−1.9 to +2.8); 1 |
+| block from the beginning of a line | +0.2 (−2.1 to +2.7); 0 | +0.6 (−1.4 to +2.8); 4 | +0.4 (−2.1 to +3.3); 3 |
+| block from the end of a line | +0.1 (−2.7 to +4.6); 4 | +0.7 (−3.5 to +3.9); 4 | +0.3 (−2.2 to +4.3); 4 |
+| page by columns | −0.3 (−1.5 to +2.5); 1 | +0.1 (−2.0 to +1.6); 0 | 0.0 (−1.9 to +2.7); 2 |
+| page by columns backwards | 0.0 (−2.0 to +2.0); 0 | −0.5 (−2.3 to +2.8); 2 | −0.4 (−2.1 to +3.5); 1 |
 
-Dohromady proti téhle nule: společná velikost má p do 0,05 u 66 testů z 1 152 (5,7 %, náhoda 3,2 %; počítám i oddíly), po arších u 34 ze 432 (7,9 %), sdílená velikost u 18 ze 432 (4,2 %). Testy po arších jsou tedy kladné asi dvakrát častěji, než dá náhoda. Oblíbenou velikost přitom nemají: nejlepší N archů jsou rozházená od 4 do 40.
+Altogether against this null: common size has p up to 0.05 for 66 tests of 1,152 (5.7%, chance 3.2%; I count sections too), by sheets for 34 of 432 (7.9%), shared size for 18 of 432 (4.2%). Tests by sheets are thus positive about twice as often as chance gives. They do not have a favourite size, however: the best N of the sheets are scattered from 4 to 40.
 
-Proti volnější nule (jen arch) je to podle předpovědi: bloky od konce řádku 17 testů z 36 s p do 0,05 a nejvyšší odchylka 16,4, odstavec 9 z 36 a 11,3. To je místo slova v řádku a první řádek odstavce.
+Against the looser null (sheet only) it is as predicted: blocks from the end of a line 17 tests of 36 with p up to 0.05 and the highest deviation 16.4, paragraph 9 of 36 and 11.3. That is the place of a word in a line and the first line of a paragraph.
 
-### Druhý pohled na to, co vyčnívalo
+### A second look at what stood out
 
-Jedenáct hodnot z několika tisíc, které byly nejvýš, znovu se 150 zamícháními proti dvěma přísnějším nulám (`data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt`). První číslo je původní, druhé proti nule s prvním řádkem odstavce, třetí proti přeházeným celým řádkům.
+Eleven values of several thousand that were highest, again with 150 shufflings against two stricter nulls (`data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt`). The first number is the original, the second against the null with the first line of the paragraph, the third against shuffled whole lines.
 
-| co | původně | první řádek držen | celé řádky přeházené |
+| what | originally | first line held | whole lines shuffled |
 |---|---|---|---|
-| ruka 3, volně rozdělený, bez začátku, od odstavce, společná velikost | +9,0 (N 38) | +2,3 (N 19) | +0,7 |
-| ruka 3, opatrně rozdělený, bez začátku, od odstavce | +5,1 | +0,6 | −0,6 |
-| ruka 2, opatrně rozdělený, celá slova, lázně, od odstavce | +5,6 (N 15) | +3,3 (p 0,013) | +2,7 (p 0,020) |
-| ruka 2, volně rozdělený, celá slova, byliny, strana archu | +7,8 (N 4) | +3,9 (p 0,007) | +2,0 (N 14) |
-| ruka 1, volně rozdělený, bez začátku, farmacie, arch | +6,6 (N 5) | +3,2 (p 0,020) | +1,3 |
-| ruka 3, jen jisté mezery, celá slova, blok od konce řádku | +5,7 (N 12) | +4,0 (p 0,007) | +2,1 (p 0,040) |
-| totéž, po arších | +3,8 | +4,0 (p 0,007) | +3,7 (p 0,007) |
-| ruka 2, volně rozdělený, bez začátku, stránka pozpátku | +5,6 (N 36) | +3,4 (p 0,007) | +2,0 (p 0,053) |
-| ruka 1, jak je psán, celá slova, strana archu, po arších | +4,1 | +1,6 | +1,2 |
-| ruka 1, jen jisté mezery, farmacie, stránka | +5,1 (N 16) | +2,0 (p 0,020) | +3,1 (p 0,013) |
+| hand 3, freely split, without the beginning, from a paragraph, common size | +9.0 (N 38) | +2.3 (N 19) | +0.7 |
+| hand 3, carefully split, without the beginning, from a paragraph | +5.1 | +0.6 | −0.6 |
+| hand 2, carefully split, whole words, baths, from a paragraph | +5.6 (N 15) | +3.3 (p 0.013) | +2.7 (p 0.020) |
+| hand 2, freely split, whole words, herbs, side of a sheet | +7.8 (N 4) | +3.9 (p 0.007) | +2.0 (N 14) |
+| hand 1, freely split, without the beginning, pharmacy, sheet | +6.6 (N 5) | +3.2 (p 0.020) | +1.3 |
+| hand 3, certain spaces only, whole words, block from the end of a line | +5.7 (N 12) | +4.0 (p 0.007) | +2.1 (p 0.040) |
+| the same, by sheets | +3.8 | +4.0 (p 0.007) | +3.7 (p 0.007) |
+| hand 2, freely split, without the beginning, page backwards | +5.6 (N 36) | +3.4 (p 0.007) | +2.0 (p 0.053) |
+| hand 1, as written, whole words, side of a sheet, by sheets | +4.1 | +1.6 | +1.2 |
+| hand 1, certain spaces only, pharmacy, page | +5.1 (N 16) | +2.0 (p 0.020) | +3.1 (p 0.013) |
 
-- **Odstavec u ruky 3 byla chyba nuly.** První řádek odstavce má jiná slova (s `p` a `f`) a moje první nula je rozházela po stránce. Když zůstanou v prvních řádcích, z 9,0 je 2,3.
-- **Nic nedrží nad 4 proti oběma přísnějším nulám.** Nejblíž je ruka 3, jen jisté mezery, bloky od konce řádku: po arších +4,0 a +3,7 (p 0,007, tedy pod všemi 150 zamícháními), společná velikost 12 má +4,0 a +2,1. Dvanáct slov je u ruky 3 délka řádku, takže blok počítaný od konce řádku je řádek sám a test měří místo slova od konce řádku. To moje nuly nedrží celé (drží místo od začátku a to, jestli je slovo poslední). Nejlepší N archů jsou rozházená (6, 12, 21, 22, 24, 26, 37, 38) a sdílená velikost nevyčnívá (+1,6 a +1,4).
-- Tyhle hodnoty jsou vybrané jako nejvyšší z několika tisíc testů. S 150 zamícháními je nejmenší možné p 0,007 a na opravu za tolik pokusů to nestačí; čtu je jako „nevyvráceno, ale nic, co by ukazovalo na jednu velikost“.
+- **The paragraph for hand 3 was an error of the null.** The first line of a paragraph has different words (with `p` and `f`) and my first null scattered them over the page. When they stay in the first lines, 9.0 becomes 2.3.
+- **Nothing holds above 4 against both stricter nulls.** Closest is hand 3, certain spaces only, blocks from the end of a line: by sheets +4.0 and +3.7 (p 0.007, that is, below all 150 shufflings), common size 12 has +4.0 and +2.1. Twelve words is for hand 3 the line length, so a block counted from the end of a line is the line itself and the test measures the place of a word from the end of a line. My nulls do not hold that entirely (they hold the place from the beginning and whether the word is last). The best N of the sheets are scattered (6, 12, 21, 22, 24, 26, 37, 38) and the shared size does not stand out (+1.6 and +1.4).
+- These values are chosen as the highest of several thousand tests. With 150 shufflings the smallest possible p is 0.007 and that is not enough for a correction for so many trials; I read them as "not refuted, but nothing that would point to one size".
 
-### Proč jsou testy po arších mírně kladné
+### Why tests by sheets are mildly positive
 
-Tohle je moje čtení, ne měření. Test po arších reaguje na jakékoli pořadí slov, ne jen na mřížku: text bez mřížky v pořadí řeči ho zvedne na +0,6 až +3,0 (mediány šesti řádků „bez mřížky“ v tabulkách síly). Rukopis má mediánem kolem +0,4 a nejvýš kolem +4 až +5. Nula, která míchá slova po stránce, ruší i věci, o kterých se ví, že v rukopisu jsou a s mřížkou nesouvisí: slova jednoho řádku sdílejí koncovku, stejné jádro se vrací do tří čtyř slov, častá slova chodí ve shlucích. Proti nule, která drží celé řádky, kladných hodnot ubude, ale ne u všech. Co z toho je řádek a co odstavec, jsem neměřila.
+This is my reading, not a measurement. The test by sheets reacts to any order of words, not only to a grille: text without a grille in speech order raises it to +0.6 to +3.0 (medians of the six rows "without a grille" in the power tables). The manuscript has by the median around +0.4 and at most around +4 to +5. A null that shuffles words by page also removes things that are known to be in the manuscript and unrelated to a grille: words of one line share an ending, the same core returns within three or four words, frequent words come in clusters. Against a null that holds whole lines, positive values decrease, but not for all. What of this is a line and what a paragraph I did not measure.
 
-## Co to vylučuje a co ne
+## What this excludes and what not
 
-**Vylučuje, slabě** (šest textů, jedna ruka, dvacet zamíchání na pokus):
+**Excludes, weakly** (six texts, one hand, twenty shufflings per trial):
 
-- U ruky 3 mřížku měněnou po arších nad textem, ve kterém psané slovo odpovídá slovu jazyka jedna ku jedné a mezi začátkem archu a slovem se nezměnil počet slov. Zasazená dala 4,4 až 21,0 odchylky u všech šesti textů; rukopis má ve dvanácti kombinacích podoby a pohledu −1,3 až +2,0.
+- For hand 3 a grille changed by sheets over text in which the written word corresponds to a word of a language one to one and the number of words between the beginning of a sheet and the word has not changed. The planted one gave 4.4 to 21.0 deviations for all six texts; the manuscript has in twelve combinations of form and view −1.3 to +2.0.
 
-**Nevylučuje:**
+**Does not exclude:**
 
-- Mřížku nad textem psaným přes seznam (stroj S1) u žádné ruky. Test ji nevidí ani zasazenou, ani bez jediné chyby.
-- Mřížku u rukou 1 a 2 vůbec (u ruky 2 nalezena ve 4 textech ze 6 i v nejlepším případě, u ruky 1 v jednom).
-- Mřížku, při jejímž opisu se ztratilo nebo přidalo slovo na arch nebo víc, a tedy žádnou mřížku, pokud písař slova sléval a řez je vrací s dnešní chybou (kolem deseti míst na 300 slov).
-- Mřížku větší než 40 políček a mřížku, kde slova, která k sobě patří, leží dál než 24 míst od sebe.
-- Mřížku položenou na stránku tak, že čtverec zabírá několik řádků pod sebou a v řádku jen pár slov (políčka jednoho čtverce pak v přepisu nejdou za sebou). Tu test nehledal vůbec. Čtení stránky po sloupcích je jen hrubá náhrada.
+- A grille over text written over a list (machine S1) for no hand. The test does not see it even planted, even without a single error.
+- A grille for hands 1 and 2 at all (for hand 2 found in 4 texts of 6 even in the best case, for hand 1 in one).
+- A grille at whose copying a word per sheet or more was lost or added, and thus no grille if the scribe fused words and the cut returns them with today's error (about ten places per 300 words).
+- A grille larger than 40 cells and a grille where words that belong together lie farther than 24 places apart.
+- A grille laid on a page so that a square takes several lines one below another and only a few words in a line (the cells of one square then do not follow one another in the transcription). The test did not look for that at all. Reading a page by columns is only a coarse substitute.
 
-**Co by bylo potřeba:**
+**What would be needed:**
 
-1. Vědět odjinud, které archy mají stejnou velikost (značka na archu, pořadí ve složce). S tou znalostí je i mřížka S1 vidět, pokud je na jednu velikost dost textu: recenze měla 4 800 slov na velikost, ruce mají 2 600 až 3 400.
-2. Počítat slova s chybou nejvýš asi jedno na 300. To řez slitých slov neumí.
-3. Nebo míru, která počítání nepotřebuje: jestli k sobě patří slova do vzdálenosti N, ať stojí kdekoli. Ta by ale mřížku nerozlišila od volného pořadí slov.
+1. To know from elsewhere which sheets have the same size (a mark on the sheet, the order in a quire). With that knowledge even the grille of S1 is visible, if there is enough text per size: the review had 4,800 words per size, the hands have 2,600 to 3,400.
+2. To count words with an error of at most about one in 300. The cut of fused words cannot do that.
+3. Or a measure that does not need counting: whether words belong together up to distance N, wherever they stand. That, however, would not tell a grille from a free order of words.
 
-## Meze
+## Limits
 
-- Síla je ze šesti textů a 20 zamíchání na pokus; „bije všechna zamíchání“ má sama 4,8 % planých nálezů a zlomky po šestinách jsou hrubé.
-- Rukopis má 30 zamíchání na nulu, takže p neklesne pod 0,032 a odchylka nejvyšší hodnoty z 37 velikostí není z normálního rozdělení. Proto druhý pohled se 150.
-- Hlavní běh má první nulu bez prvního řádku odstavce. Opravená je jen u jedenácti hodnot druhého pohledu; řádky „odstavec“ v hlavní tabulce jsou tím nadsazené.
-- Pořadí stránek v archu beru podle knihy, stranu archu podle toho, jestli je list v první nebo druhé půlce složky a jestli je to líc nebo rub. U skládaných listů (f85 až f90, f95, f102) je to odhad.
-- Oddíl archu je druh stránky, na které má arch nejvíc slov.
-- Podobu „jen jisté mezery“ a napodobený řez jsem zavedla tady; kontrolu jako vrstvy korpusu nemají.
-- Text S používá tabulky stroje S1 odečtené z rukopisu, stejně jako S1 sám.
+- The power is from six texts and 20 shufflings per trial; "beats all shufflings" has itself 4.8% false findings and fractions by sixths are coarse.
+- The manuscript has 30 shufflings for the null, so p does not fall below 0.032 and the deviation of the highest value of 37 sizes is not from a normal distribution. That is why the second look with 150.
+- The main run has the first null without the first line of a paragraph. It is corrected only for the eleven values of the second look; the rows "paragraph" in the main table are thereby overstated.
+- The order of pages in a sheet I take from the book, the side of a sheet by whether the folio is in the first or second half of the quire and whether it is recto or verso. For foldouts (f85 to f90, f95, f102) it is an estimate.
+- The section of a sheet is the kind of page on which the sheet has the most words.
+- The form "certain spaces only" and the imitated cut I introduced here; they do not have a check as layers of the corpus.
+- Text S uses the tables of machine S1 read off the manuscript, as S1 itself.
 
-## Návrhy pro společné kapitoly
+## Proposals for the shared chapters
 
-### Řádky do `docs/FAKTA.md` (kódy přidělí hlavní session)
+### Lines for `docs/FAKTA.md` (codes will be assigned by the main session)
 
-| stav | fakt | čísla | kontrola / skript |
+| status | fact | numbers | check / script |
 |---|---|---|---|
-| ⚠ | Test periody skládaný od začátku archu mřížku měněnou po arších v podmínkách rukopisu nevidí, když velikost archu nezná | zasazená mřížka 9/16/25/36 po arších, 6 textů, rozložení ruky 1 / 2 / 3: nad slovy jazyka nalezena (po arších, bije 20 zamíchání) 1 / 4 / 6 ze 6, arch trefí svou velikost 13 / 27 / 31 %; nad seznamem S1 2 / 2 / 3 ze 6 a 4 / 5 / 8 %, tentýž text bez mřížky 2 / 4 / 3 ze 6; při známých velikostech hodnota při správné velikosti mediánem +6,1 / +8,6 / +7,8 (slova) a +2,3 / +3,3 / +2,0 (S1) | `sheet_period.py power`, `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt`; zamíchaná slova ruky 0 ze 4; náhoda trefy 2,7 % |
-| ⚠ | Ztracené slovo a slepení mřížku po arších před testem schovají | ruka 3, slova jazyka, po arších odchylka mediánem: přesně +6,8 (4,4 až 21,0), 1 / 2 / 3 slova na arch +4,9 / +4,6 / +3,1; slepeno 13,6 % mezer: počítání mimo na 41 místech z 300 slov, po řezu s chybami opatrného pravidla 9,5, volného 27; nalezeno 0 až 2 ze 6 | `sheet_period.py power`; řez napodoben změřenými chybami (87,5 % a 1,8 %; 88,5 % a 8,9 %), ne puštěn |
-| ✔ | Rukopis v testu periody po arších nemá nic, co by ukazovalo na jednu nebo několik velikostí | jednotka arch, 36 kombinací ruky, podoby a pohledu, nula držící místo v řádku: mediány +0,1 (společná velikost) / +0,5 (po arších) / 0,0 (sdílená), p do 0,05 u 2 / 3 / 1 (náhoda 1,2); jen 9, 16, 25, 36 nejvýš +2,8; tři nejvyšší hodnoty (4,1; 3,4; 3,6) po 150 zamícháních 2,2 až 2,4 a proti přeházeným řádkům 0,4 až 1,7 | `sheet_period.py manuscript`, `look`; `data/results/2026-10-06_sheet_period/sheet_period_run.txt`, `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt`; síla viz řádek výš: nulový výsledek nevylučuje |
-| ⚠ | U ruky 3 je vyloučena (slabě) mřížka po arších nad textem slovo za slovo s přesným počtem slov | zasazená 4,4 až 21,0 odchylky u 6 textů ze 6; rukopis ruky 3 ve 12 kombinacích −1,3 až +2,0 | `sheet_period.py`; 6 textů, 20 zamíchání; s jedním ztraceným slovem na arch 1,7 až 11,5 |
-| ✔ | Test periody od začátku odstavce ukáže signál, který je první řádek odstavce | ruka 3, volně rozdělený, bez začátku: 9,0 odchylky proti nule držící místo v řádku; když slova prvního řádku zůstanou v prvních řádcích 2,3, proti přeházeným celým řádkům 0,7 | `sheet_period.py look`, 150 zamíchání |
-| ⚠ | Testy po arších jsou proti nule držící místo v řádku kladné asi dvakrát častěji, než dá náhoda, bez oblíbené velikosti | p do 0,05 u 34 testů ze 432 (náhoda 14); nejvýš ruka 3, jen jisté mezery, bloky od konce řádku: +4,0 a +3,7 proti přísnějším nulám (p 0,007); text v pořadí řeči bez mřížky dá mediánem +0,6 až +3,0 | `sheet_period.py manuscript`, `look`; čím to je (řádek, odstavec), neměřeno |
+| ⚠ | The period test assembled from the beginning of a sheet does not see a grille changed by sheets under the conditions of the manuscript when it does not know the size of the sheet | planted grille 9/16/25/36 by sheets, 6 texts, layout of hand 1 / 2 / 3: over words of a language found (by sheets, beats 20 shufflings) 1 / 4 / 6 of 6, a sheet hits its size 13 / 27 / 31%; over the list S1 2 / 2 / 3 of 6 and 4 / 5 / 8%, the same text without a grille 2 / 4 / 3 of 6; with known sizes the value at the correct size by the median +6.1 / +8.6 / +7.8 (words) and +2.3 / +3.3 / +2.0 (S1) | `sheet_period.py power`, `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt`; shuffled words of a hand 0 of 4; chance of a hit 2.7% |
+| ⚠ | A lost word and gluing hide a grille by sheets from the test | hand 3, words of a language, by sheets deviation by the median: exact +6.8 (4.4 to 21.0), 1 / 2 / 3 words per sheet +4.9 / +4.6 / +3.1; glued 13.6% of spaces: counting off at 41 places of 300 words, after the cut with errors of the careful rule 9.5, the free 27; found 0 to 2 of 6 | `sheet_period.py power`; the cut imitated with measured errors (87.5% and 1.8%; 88.5% and 8.9%), not run |
+| ✔ | The manuscript has in the period test by sheets nothing that would point to one or several sizes | unit sheet, 36 combinations of hand, form and view, null holding the place in a line: medians +0.1 (common size) / +0.5 (by sheets) / 0.0 (shared), p up to 0.05 for 2 / 3 / 1 (chance 1.2); only 9, 16, 25, 36 at most +2.8; the three highest values (4.1; 3.4; 3.6) after 150 shufflings 2.2 to 2.4 and against shuffled lines 0.4 to 1.7 | `sheet_period.py manuscript`, `look`; `data/results/2026-10-06_sheet_period/sheet_period_run.txt`, `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt`; power see the line above: a null result does not exclude |
+| ⚠ | For hand 3 a grille by sheets over text word for word with an exact number of words is excluded (weakly) | planted 4.4 to 21.0 deviations for 6 texts of 6; the manuscript of hand 3 in 12 combinations −1.3 to +2.0 | `sheet_period.py`; 6 texts, 20 shufflings; with one lost word per sheet 1.7 to 11.5 |
+| ✔ | The period test from the beginning of a paragraph shows a signal that is the first line of a paragraph | hand 3, freely split, without the beginning: 9.0 deviations against the null holding the place in a line; when the words of the first line stay in the first lines 2.3, against shuffled whole lines 0.7 | `sheet_period.py look`, 150 shufflings |
+| ⚠ | Tests by sheets are positive against the null holding the place in a line about twice as often as chance gives, without a favourite size | p up to 0.05 for 34 tests of 432 (chance 14); highest hand 3, certain spaces only, blocks from the end of a line: +4.0 and +3.7 against the stricter nulls (p 0.007); text in speech order without a grille gives by the median +0.6 to +3.0 | `sheet_period.py manuscript`, `look`; what causes it (line, paragraph) not measured |
 
 ### `SIFRA.md`
 
-- **Shrnutí nahoře („Klíč není“):** „… a mřížku, jejíž velikost se mění po arších, test tak, jak běžel, vidět nemohl.“
-  → „… a mřížku, jejíž velikost se mění po arších, test nerozhodne: skládaný od začátku archu na rukopisu nic nenašel, ale zasazenou mřížku v rozložení rukopisu taky nevidí, pokud neví, který arch má kterou velikost (`docs/pozorovani/perioda_po_arsich.md`).“
-- **Tabulka klíčů, řádek „mřížka měněná po arších“:** celý nahradit:
-  → „| mřížka měněná po arších | otevřené, tímhle testem nerozhodnutelné. Test skládaný od začátku archu (každé N od 4 do 40, velikost volná pro každý arch, nula držící místo v řádku) na rukopisu nenašel nic: mediány 36 hlavních testů +0,1 / +0,5 / 0,0, velikosti 9, 16, 25, 36 nejvýš +2,8. Sílu ale nemá: mřížku zasazenou do rozložení rukopisu přes seznam S1 najde u 2 až 3 textů ze 6, stejně často jako tentýž text bez mřížky, a arch trefí svou velikost u 4 až 8 % archů. Slabě vyloučena je jen u ruky 3 mřížka nad textem slovo za slovo s přesným počtem slov (zasazená 4,4 až 21 odchylek, rukopis nejvýš 2,0) ([zápis](docs/pozorovani/perioda_po_arsich.md)) |“
-- **„Kde testy nevidí“, odrážka „Mřížka měněná po arších“:**
-  → „**Mřížka měněná po arších:** test periody skládaný od začátku archu na rukopisu běžel a nic nenašel, ale v podmínkách rukopisu nevidí ani zasazenou mřížku, pokud nezná velikost archu; jedno ztracené slovo na arch nebo slitá slova ji schovají úplně. Chybí znalost, které archy patří k sobě, a počítání slov s chybou do jednoho na 300.“
+- **Summary at the top ("There is no key"):** "… and a grille whose size changes by sheets, the test as it ran could not see."
+  → "… and a grille whose size changes by sheets, the test does not decide: assembled from the beginning of a sheet it found nothing on the manuscript, but it does not see a planted grille in the layout of the manuscript either unless it knows which sheet has which size (`docs/pozorovani/perioda_po_arsich.md`)."
+- **The table of keys, the row "grille changed by sheets":** replace entirely:
+  → "| grille changed by sheets | open, undecidable by this test. The test assembled from the beginning of a sheet (every N from 4 to 40, size free for each sheet, null holding the place in a line) found nothing on the manuscript: medians of the 36 main tests +0.1 / +0.5 / 0.0, sizes 9, 16, 25, 36 at most +2.8. But it has no power: a grille planted into the layout of the manuscript over the list S1 it finds for 2 to 3 texts of 6, as often as the same text without a grille, and a sheet hits its size for 4 to 8% of sheets. Weakly excluded is only for hand 3 a grille over text word for word with an exact number of words (planted 4.4 to 21 deviations, manuscript at most 2.0) ([write-up](docs/pozorovani/perioda_po_arsich.md)) |"
+- **"Where the tests do not see", the bullet "A grille changed by sheets":**
+  → "**A grille changed by sheets:** the period test assembled from the beginning of a sheet ran on the manuscript and found nothing, but under the conditions of the manuscript it does not see even a planted grille if it does not know the size of the sheet; one lost word per sheet or fused words hide it completely. Missing is knowledge of which sheets belong together, and counting words with an error up to one in 300."
 
 ### `HYPOTEZY.md`
 
-- **Odstavec za „Otočná mřížka pevné velikosti je vyloučená jen slabě…“:** „… mřížku, jejíž velikost se mění po arších (test periody ji tak, jak běžel, vidět nemohl) …“
-  → „… mřížku, jejíž velikost se mění po arších (test periody skládaný od začátku archu na rukopisu nic nenašel, ale zasazenou mřížku v rozložení rukopisu taky nevidí) …“
-- **Příloha, řádek „mřížka, jejíž velikost se mění po arších; kolo krokované jen po arších“:**
-  → „| mřížka, jejíž velikost se mění po arších; kolo krokované jen po arších | ○ | [test periody skládaný od začátku archu](docs/pozorovani/perioda_po_arsich.md) na rukopisu nenašel nic (36 hlavních testů: mediány +0,1 / +0,5 / 0,0), ale sílu nemá: mřížku S1 zasazenou do archů rukopisu najde stejně často jako tentýž text bez mřížky (2 až 3 ze 6 proti 2 až 4 ze 6). Slabě vyloučena jen u ruky 3 mřížka nad textem slovo za slovo s přesným počtem slov. Rozhodlo by to až vědět, které archy patří k sobě, a spolehlivý počet slov. Kolo krokované jen po arších test nerozhodne |“
-- **„Co k tomu přibylo 3. 10.“ a zmínka u třetí recenze („mřížku měněnou po arších test periody tak, jak běžel, vidět nemohl“):** doplnit větu „Test v opravené podobě běžel 5. 10.: rukopis v něm nemá nic, ale test nemá sílu (`docs/pozorovani/perioda_po_arsich.md`).“
+- **The paragraph after "A rotating grille of fixed size is excluded only weakly…":** "… a grille whose size changes by sheets (the period test could not see it as it ran) …"
+  → "… a grille whose size changes by sheets (the period test assembled from the beginning of a sheet found nothing on the manuscript, but it does not see a planted grille in the layout of the manuscript either) …"
+- **Appendix, the row "grille whose size changes by sheets; wheel stepped only by sheets":**
+  → "| grille whose size changes by sheets; wheel stepped only by sheets | ○ | the [period test assembled from the beginning of a sheet](docs/pozorovani/perioda_po_arsich.md) found nothing on the manuscript (36 main tests: medians +0.1 / +0.5 / 0.0), but has no power: the grille S1 planted into the sheets of the manuscript it finds as often as the same text without a grille (2 to 3 of 6 against 2 to 4 of 6). Weakly excluded only for hand 3 a grille over text word for word with an exact number of words. It would be decided only by knowing which sheets belong together and a reliable number of words. A wheel stepped only by sheets the test does not decide |"
+- **"What was added to this on 3 Oct" and the mention at the third review ("a grille changed by sheets the period test as it ran could not see"):** add the sentence "The test in its corrected form ran on 5 Oct: the manuscript has nothing in it, but the test has no power (`docs/pozorovani/perioda_po_arsich.md`)."
 
 ### `docs/archiv/KARTA_2026-10-29.md`
 
-- **Věta o testu otočné mřížky po řezu** („Signál, který test otočné mřížky ukazoval po řezu u rukou 2 a 3, je místo slova v řádku, ne mřížka … Síla testu proti takové nule je ale malá, takže mřížka pevné velikosti …“): připsat za ni „Mřížku, jejíž velikost se mění po arších, test nerozhodne: na rukopisu nic nenašel, ale nevidí ji ani zasazenou.“
-- Obraz se jinak nemění: „co zůstává ve hře“ zůstává, jak je.
+- **The sentence about the test of the rotating grille after the cut** ("The signal that the test of the rotating grille showed after the cut for hands 2 and 3 is the place of a word in a line, not a grille … The power of the test against such a null is small, however, so a grille of fixed size …"): add after it "A grille whose size changes by sheets the test does not decide: it found nothing on the manuscript, but does not see it even planted."
+- The picture otherwise does not change: "what stays in play" stays as it is.
 
 ### `EXPERIMENTY.md`, `ZMENY.md`, `TODO.md`
 
-- Zápis do oddílu o otočné mřížce: „Je v rukopisu mřížka, jejíž velikost se mění po arších?“ s výsledkem **otevřené (test nemá sílu)**.
-- Do `TODO.md`: (1) test po arších s nulou, která drží i místo slova od konce řádku; (2) čím je mírný přebytek kladných testů po arších (řádek, odstavec); (3) mřížka položená na stránku přes několik řádků (čtverec ve dvou rozměrech), kterou tenhle test nehledá.
+- An entry in the section on the rotating grille: "Is there in the manuscript a grille whose size changes by sheets?" with the result **open (the test has no power)**.
+- To `TODO.md`: (1) a test by sheets with a null that also holds the place of a word from the end of a line; (2) what causes the mild surplus of positive tests by sheets (line, paragraph); (3) a grille laid on a page across several lines (a square in two dimensions), which this test does not look for.

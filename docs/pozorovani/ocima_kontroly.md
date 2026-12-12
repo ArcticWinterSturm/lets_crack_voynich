@@ -1,27 +1,27 @@
-# Tři kontroly očima na skenech
+# Three checks by eye on the scans
 
-Psáno 2. 10. 2026. Tři věci, které se nedají spočítat z přepisu a musí se prohlédnout na skenech. Obrázky jsou v `images/ocima/`.
+Written 2 Oct 2026. Three things that cannot be computed from the transcription and must be inspected on the scans. The images are in `images/ocima/`.
 
-Krátce:
+In brief:
 
-1. **Kusy rostlin se stejným popiskem si podobné nejsou.** Ze 19 dvojic se stejným slovem jsou podobné 3, z 19 náhodných dvojic 4.
-2. **[Znaky ve sloupci na f66r](rada_znacek.md#f66r-stejne-znaky-poradi-neprukazne) stojí u řádků textu, skoro jeden na řádek, ale s řádkem nemají nic společného.** Nejsou to první písmena řádků ani písmena z řádků.
-3. **Z deseti nejsilnějších [paralelních míst](../gramatika/PARALELY.md) nevypadá jako opis žádné.** Tři jsou „možná“, sedm nic.
+1. **Plant pieces with the same label are not similar.** Of 19 pairs with the same word 3 are similar, of 19 random pairs 4.
+2. **[The signs in the column on f66r](rada_znacek.md#f66r-stejne-znaky-poradi-neprukazne) stand by lines of text, almost one per line, but have nothing to do with the line.** They are neither the first letters of lines nor letters from the lines.
+3. **Of the ten strongest [parallel places](../gramatika/PARALELY.md) none looks like a copy.** Three are "maybe", seven nothing.
 
-## 1. Jsou si kusy rostlin se stejným popiskem podobné?
+## 1. Are plant pieces with the same label similar?
 
-### Co jsem brala
+### What I took
 
-Farmaceutický oddíl (f88r–f89v2, f99r–f102v2) má v `docs/popisky/` [225 popisků](../archiv/SIFRA_2026-10-13.md#popisky): 189 u kusu rostliny, 36 u nádoby. Pět z nich nemá v `data/labels/` obdélník a vypadlo (žádný není opakované slovo).
+The pharmaceutical section (f88r–f89v2, f99r–f102v2) has in `docs/popisky/` [225 labels](../archiv/SIFRA_2026-10-13.md#popisky): 189 by a plant piece, 36 by a vessel. Five of them have no rectangle in `data/labels/` and dropped out (none is a repeated word).
 
-Slov, která tu stojí aspoň dvakrát, je dvanáct. Počítám i slovo uvnitř víceslovného popisku, stejně jako `docs/popisky/SLOVA.md`:
+Words that stand here at least twice number twelve. I count also a word inside a multi-word label, as `docs/popisky/SLOVA.md` does:
 
-| slovo | kolikrát | kde |
+| word | how many times | where |
 |---|---|---|
 | `okol` | 4 | f88r 10, f89r2 7 (`okol shol dy`), f101v 10, f102v2 7 |
 | `otoldy` | 3 | f89r1 4, f99r 14, f99v 2 |
-| `otaldy` | 2 | f101v 2, f88r 7 (u nádoby) |
-| `otory` | 2 | f102v2 8, f89v2 7 (u nádoby) |
+| `otaldy` | 2 | f101v 2, f88r 7 (by a vessel) |
+| `otory` | 2 | f102v2 8, f89v2 7 (by a vessel) |
 | `okeody` | 2 | f102v1 2, f102v1 3 |
 | `oky` | 2 | f99r 4, f99r 19 |
 | `otaly` | 2 | f88r 6, f99v 6 |
@@ -31,202 +31,202 @@ Slov, která tu stojí aspoň dvakrát, je dvanáct. Počítám i slovo uvnitř 
 | `dar` | 2 | f99r 26, f99v 5 (`dar ary`) |
 | `otor` | 2 | f88r 14 (`otor am`), f99v 3 (`otor chy`) |
 
-To dává 19 dvojic (`okol` 6, `otoldy` 3, ostatní po jedné).
+That gives 19 pairs (`okol` 6, `otoldy` 3, the others one each).
 
-### Jak jsem posuzovala
+### How I judged
 
-Skript vyřízl okolí každého popisku (popisek zakrytý šedým obdélníkem), ke každé dvojici se stejným slovem vylosoval jednu náhodnou dvojici z týchž dvou stránek a téhož druhu (kus rostliny / nádoba), všech 38 dvojic zamíchal a očísloval. Posoudila jsem všech 38 naslepo: stejné / podobné / různé podle tvaru kořene, barvy a listů. Klíč jsem otevřela až potom.
+The script cut out the surroundings of each label (the label covered by a grey rectangle), for each pair with the same word it drew one random pair from the same two pages and the same kind (plant piece / vessel), shuffled all 38 pairs and numbered them. I judged all 38 blind: same / similar / different by the shape of the root, colour and leaves. I opened the key only afterwards.
 
-Slepota není úplná: seznam slov jsem před posuzováním viděla. Při posuzování jsem ale nevěděla, která dvojice je která, a popisek byl zakrytý.
+The blindness is not complete: I had seen the list of words before judging. During judging, however, I did not know which pair was which, and the label was covered.
 
-### Výsledek
+### Result
 
-| | dvojic | stejné | podobné | různé | stejné nebo podobné |
+| | pairs | same | similar | different | same or similar |
 |---|---|---|---|---|---|
-| stejný popisek | 19 | 1 | 2 | 16 | 3 (16 %) |
-| náhodné dvojice | 19 | 0 | 4 | 15 | 4 (21 %) |
+| same label | 19 | 1 | 2 | 16 | 3 (16%) |
+| random pairs | 19 | 0 | 4 | 15 | 4 (21%) |
 
-Dvojice se stejným popiskem nejsou podobnější než náhodné. Kořeny v tomhle oddílu jsou si podobné často samy od sebe (hnědý nebo oranžový kořen s prsty), takže „podobné“ vyjde u každé páté dvojice bez ohledu na slovo.
+Pairs with the same label are not more similar than random ones. The roots in this section are often similar by themselves (a brown or orange root with fingers), so "similar" comes out for every fifth pair regardless of the word.
 
-Jediná dvojice, kterou jsem označila „stejné“, je `dar` (f99r 26) a `dar ary` (f99v 5): na obou tmavě červený klobouk se stékajícími prsty. Jsou to rub a líc téhož listu.
+The only pair I marked "same" is `dar` (f99r 26) and `dar ary` (f99v 5): on both a dark red cap with trickling fingers. They are the recto and verso of the same folio.
 
-![dar na f99r a dar ary na f99v: dvakrát tmavě červený kořen se stékajícími prsty](../../images/ocima/dvojice_dar.jpg)
+![dar on f99r and dar ary on f99v: twice a dark red root with trickling fingers](../../images/ocima/dvojice_dar.jpg)
 
-Dvě „podobné“:
+Two "similar":
 
-![otoldy na f99r a f89r1: dva nazelenalé kořeny prohnuté do oblouku](../../images/ocima/dvojice_otoldy.jpg)
+![otoldy on f99r and f89r1: two greenish roots bent into an arch](../../images/ocima/dvojice_otoldy.jpg)
 
-![otaly na f88r a f99v: dva světlé kořeny s dlouhými prsty](../../images/ocima/dvojice_otaly.jpg)
+![otaly on f88r and f99v: two pale roots with long fingers](../../images/ocima/dvojice_otaly.jpg)
 
-Tři „různé“. Dvě z nich jsou stejné slovo dvakrát na téže stránce, a přesto u něj stojí jiná věc:
+Three "different". Two of them are the same word twice on the same page, and yet a different thing stands by it:
 
-![okol na f88r a f101v: pařez s oranžovými kořínky a malá hlízka s listem](../../images/ocima/dvojice_okol.jpg)
+![okol on f88r and f101v: a stump with orange rootlets and a small tuber with a leaf](../../images/ocima/dvojice_okol.jpg)
 
-![oky dvakrát na f99r: hřebínek světlých kořínků a tmavě hnědý kořen](../../images/ocima/dvojice_oky.jpg)
+![oky twice on f99r: a comb of pale rootlets and a dark brown root](../../images/ocima/dvojice_oky.jpg)
 
-![okeody dvakrát na f102v1: vějíř s růžovou cibulí a oranžově pruhované kořeny](../../images/ocima/dvojice_okeody.jpg)
+![okeody twice on f102v1: a fan with a pink bulb and orange-striped roots](../../images/ocima/dvojice_okeody.jpg)
 
-Pro srovnání dvě náhodné dvojice (různá slova), které vyšly jako podobné:
+For comparison two random pairs (different words) that came out as similar:
 
-![náhodná dvojice cheody a orald: dva oranžovohnědé kořeny](../../images/ocima/nahodna_podobna_1.jpg)
+![random pair cheody and orald: two orange-brown roots](../../images/ocima/nahodna_podobna_1.jpg)
 
-![náhodná dvojice osain a cheody: dva oranžovočervené kořeny](../../images/ocima/nahodna_podobna_2.jpg)
+![random pair osain and cheody: two orange-red roots](../../images/ocima/nahodna_podobna_2.jpg)
 
-`okol` stojí čtyřikrát a všech šest dvojic je různých: pařez s oranžovými kořínky (f88r), ležatý olivový kořen (f89r2), malá oranžová hlízka s listem (f101v), zelené listy (f102v2). `otoldy` stojí třikrát: dvě dvojice různé, jedna podobná.
+`okol` stands four times and all six pairs are different: a stump with orange rootlets (f88r), a lying olive root (f89r2), a small orange tuber with a leaf (f101v), green leaves (f102v2). `otoldy` stands three times: two pairs different, one similar.
 
-### Dvojice se stejným popiskem
+### Pairs with the same label
 
-Číslo je pořadí v zamíchané sadě. „č.“ je číslo popisku na stránce (nadpis `## N.` v `docs/popisky/<stránka>.md`).
+The number is the order in the shuffled set. "No." is the number of the label on the page (heading `## N.` in `docs/popisky/<page>.md`).
 
-| # | slovo | první kus | druhý kus | verdikt | co je vidět |
+| # | word | first piece | second piece | verdict | what is seen |
 |---|---|---|---|---|---|
-| 22 | `chor` | f99v č. 20 `chor olekor` | f102v2 č. 4 `chor` | **různé** | okrový třásnitý kořen proti tmavému lístku a chlupatému kořenu |
-| 28 | `dar` | f99r č. 26 `dar` | f99v č. 5 `dar ary` | **stejné** | oba tmavě červený klobouk se stékajícími prsty |
-| 1 | `okaiin` | f89r1 č. 9 `okaiin dan` | f88v č. 9 `okaiin` | **různé** | oba světlé dlouhé kořeny, jeden stočený do smyčky, druhý uzlovitý s listem |
-| 14 | `okeody` | f102v1 č. 3 `okeody` | f102v1 č. 2 `okeody` | **různé** | vějířovitý bílý kořen s růžovou cibulí proti oranžově pruhovaným kořenům |
-| 3 | `okol` | f89r2 č. 7 `okol shol dy` | f88r č. 10 `okol` | **různé** | ležatý olivový kořen proti pařezu s oranžovými kořínky |
-| 12 | `okol` | f88r č. 10 `okol` | f101v č. 10 `okol` | **různé** | pařez s oranžovými kořínky proti malé oranžové hlízce s velkým listem |
-| 20 | `okol` | f102v2 č. 7 `okol` | f101v č. 10 `okol` | **různé** | listy různých tvarů; vpravo navíc oranžová hlízka |
-| 21 | `okol` | f89r2 č. 7 `okol shol dy` | f102v2 č. 7 `okol` | **různé** | ležatý olivový kořen proti zeleným listům |
-| 25 | `okol` | f88r č. 10 `okol` | f102v2 č. 7 `okol` | **různé** | pařez s kořínky proti zeleným listům |
-| 29 | `okol` | f89r2 č. 7 `okol shol dy` | f101v č. 10 `okol` | **různé** | ležatý olivový kořen proti oranžové hlízce s listem |
-| 7 | `oky` | f99r č. 19 `oky` | f99r č. 4 `oky` | **různé** | hřebínek světlých kořínků proti tmavě hnědému kořenu |
-| 33 | `otaldy` | f101v č. 2 `otaldy` | f88r č. 7 `otaldy` | **různé** | velké zelené listy proti oranžovým propleteným kořenům (jeden u nádoby) |
-| 19 | `otaly` | f88r č. 6 `otaly` | f99v č. 6 `otaly` | **podobné** | oba světlé až olivové kořeny s mnoha dlouhými prsty |
-| 4 | `otoky` | f99v č. 9 `otoky` | f88r č. 5 `otoky` | **různé** | červeně pruhovaný kužel proti hnědému vřetenu |
-| 2 | `otoldy` | f99r č. 14 `otoldy` | f89r1 č. 4 `otoldy` | **podobné** | oba nazelenalé, prohnuté do oblouku |
-| 6 | `otoldy` | f99r č. 14 `otoldy` | f99v č. 2 `otoldy` | **různé** | světle zelená hlíza proti červenému kůlu |
-| 37 | `otoldy` | f99v č. 2 `otoldy` | f89r1 č. 4 `otoldy` | **různé** | červený kůl s vlásky proti zelenohnědému oblouku |
-| 5 | `otor` | f88r č. 14 `otor am` | f99v č. 3 `otor chy` | **různé** | pařez s oranžovými kořínky proti červenému kůlu s vlásky |
-| 26 | `otory` | f89v2 č. 7 `otory` | f102v2 č. 8 `otory` | **různé** | oranžový smyčkovitý kořen proti zeleným listům (jeden u nádoby) |
+| 22 | `chor` | f99v no. 20 `chor olekor` | f102v2 no. 4 `chor` | **different** | an ochre fringed root against a dark little leaf and a hairy root |
+| 28 | `dar` | f99r no. 26 `dar` | f99v no. 5 `dar ary` | **same** | both a dark red cap with trickling fingers |
+| 1 | `okaiin` | f89r1 no. 9 `okaiin dan` | f88v no. 9 `okaiin` | **different** | both pale long roots, one coiled into a loop, the other knotty with a leaf |
+| 14 | `okeody` | f102v1 no. 3 `okeody` | f102v1 no. 2 `okeody` | **different** | a fan-like white root with a pink bulb against orange-striped roots |
+| 3 | `okol` | f89r2 no. 7 `okol shol dy` | f88r no. 10 `okol` | **different** | a lying olive root against a stump with orange rootlets |
+| 12 | `okol` | f88r no. 10 `okol` | f101v no. 10 `okol` | **different** | a stump with orange rootlets against a small orange tuber with a large leaf |
+| 20 | `okol` | f102v2 no. 7 `okol` | f101v no. 10 `okol` | **different** | leaves of different shapes; on the right in addition an orange tuber |
+| 21 | `okol` | f89r2 no. 7 `okol shol dy` | f102v2 no. 7 `okol` | **different** | a lying olive root against green leaves |
+| 25 | `okol` | f88r no. 10 `okol` | f102v2 no. 7 `okol` | **different** | a stump with rootlets against green leaves |
+| 29 | `okol` | f89r2 no. 7 `okol shol dy` | f101v no. 10 `okol` | **different** | a lying olive root against an orange tuber with a leaf |
+| 7 | `oky` | f99r no. 19 `oky` | f99r no. 4 `oky` | **different** | a comb of pale rootlets against a dark brown root |
+| 33 | `otaldy` | f101v no. 2 `otaldy` | f88r no. 7 `otaldy` | **different** | large green leaves against orange tangled roots (one by a vessel) |
+| 19 | `otaly` | f88r no. 6 `otaly` | f99v no. 6 `otaly` | **similar** | both pale to olive roots with many long fingers |
+| 4 | `otoky` | f99v no. 9 `otoky` | f88r no. 5 `otoky` | **different** | a red-striped cone against a brown spindle |
+| 2 | `otoldy` | f99r no. 14 `otoldy` | f89r1 no. 4 `otoldy` | **similar** | both greenish, bent into an arch |
+| 6 | `otoldy` | f99r no. 14 `otoldy` | f99v no. 2 `otoldy` | **different** | a light green tuber against a red stake |
+| 37 | `otoldy` | f99v no. 2 `otoldy` | f89r1 no. 4 `otoldy` | **different** | a red stake with hairs against a green-brown arch |
+| 5 | `otor` | f88r no. 14 `otor am` | f99v no. 3 `otor chy` | **different** | a stump with orange rootlets against a red stake with hairs |
+| 26 | `otory` | f89v2 no. 7 `otory` | f102v2 no. 8 `otory` | **different** | an orange looped root against green leaves (one by a vessel) |
 
-### Náhodné dvojice
+### Random pairs
 
-| # | první kus | druhý kus | verdikt | co je vidět |
+| # | first piece | second piece | verdict | what is seen |
 |---|---|---|---|---|
-| 8 | f99v č. 18 `okechy` | f99r č. 22 `cheotchy` | **různé** | růžový pařez proti světlému trsu dlouhých vláken |
-| 9 | f101v č. 18 `olaran` | f102v2 č. 13 `sarol` | **různé** | dlouhé úzké listy proti laločnatému listu |
-| 10 | f88r č. 6 `otaly` | f102v2 č. 9 `okody` | **různé** | světlý propletený kořen proti hnědému chomáči a zubatému listu |
-| 11 | f99r č. 31 `dam` | f99v č. 21 `okeodor` | **podobné** | oba světle hnědé, dvoudílné, s třásněmi |
-| 13 | f99v č. 6 `otaly` | f102v2 č. 8 `otory` | **různé** | olivový pavoukovitý kořen proti zeleným listům |
-| 15 | f99r č. 5 `salo` | f99r č. 24 `okos` | **různé** | žebrovaný kořen proti tečkovanému propletenému |
-| 16 | f89r2 č. 12 `cheody` | f88r č. 3 `orald` | **podobné** | oba oranžovohnědé kořeny s několika silnými prsty |
-| 17 | f102v1 č. 3 `okeody` | f102v1 č. 7 `ypcholdy` | **různé** | vějíř a růžová cibule proti okrovému kořenu mezi dvěma listy |
-| 18 | f88r č. 1 `otorchety` | f101v č. 1 `sairaly` | **různé** | světlý svazek kořínků proti červeným květům na stonku (jeden u nádoby) |
-| 23 | f99v č. 13 `sary` | f88r č. 4 `oldar` | **různé** | tmavě hnědá hvězdice proti hnědému kořenu se světlými kořínky |
-| 24 | f88r č. 9 `dary` | f99v č. 11 `oeeesary` | **různé** | hnědý kořen s dlouhými vlákny proti světlému žebrovanému |
-| 27 | f89r1 č. 3 `oldam` | f99r č. 26 `dar` | **různé** | světle oranžový chlupatý kořen proti tmavě červenému |
-| 30 | f88v č. 8 `cheosdy` | f89r1 č. 9 `okaiin dan` | **různé** | zelený list a červený kořen proti světlému stočenému kořenu |
-| 31 | f102v2 č. 16 `osain` | f89r2 č. 12 `cheody` | **podobné** | oba oranžovočervené kořeny s tlustým tělem a prsty |
-| 32 | f88r č. 2 `osal` | f101v č. 10 `okol` | **různé** | světlý svazek proti oranžové hlízce s listem |
-| 34 | f99v č. 6 `otaly` | f89r1 č. 2 `qkol` | **různé** | olivový pavoukovitý kořen proti tlusté růžové mrkvi |
-| 35 | f89r2 č. 17 `ofakal` | f101v č. 17 `odor` | **podobné** | u obou zelený list se zoubkovaným okrajem |
-| 36 | f99v č. 5 `dar ary` | f88r č. 14 `otor am` | **různé** | malý tmavě červený kořen proti pařezu s oranžovými kořínky |
-| 38 | f102v2 č. 13 `sarol` | f89v2 č. 7 `otory` | **různé** | laločnatý list proti oranžovému smyčkovitému kořenu (jeden u nádoby) |
+| 8 | f99v no. 18 `okechy` | f99r no. 22 `cheotchy` | **different** | a pink stump against a pale tuft of long fibres |
+| 9 | f101v no. 18 `olaran` | f102v2 no. 13 `sarol` | **different** | long narrow leaves against a lobed leaf |
+| 10 | f88r no. 6 `otaly` | f102v2 no. 9 `okody` | **different** | a pale tangled root against a brown tuft and a toothed leaf |
+| 11 | f99r no. 31 `dam` | f99v no. 21 `okeodor` | **similar** | both light brown, two-part, with fringes |
+| 13 | f99v no. 6 `otaly` | f102v2 no. 8 `otory` | **different** | an olive spider-like root against green leaves |
+| 15 | f99r no. 5 `salo` | f99r no. 24 `okos` | **different** | a ribbed root against a dotted tangled one |
+| 16 | f89r2 no. 12 `cheody` | f88r no. 3 `orald` | **similar** | both orange-brown roots with several thick fingers |
+| 17 | f102v1 no. 3 `okeody` | f102v1 no. 7 `ypcholdy` | **different** | a fan and a pink bulb against an ochre root between two leaves |
+| 18 | f88r no. 1 `otorchety` | f101v no. 1 `sairaly` | **different** | a pale bundle of rootlets against red flowers on a stem (one by a vessel) |
+| 23 | f99v no. 13 `sary` | f88r no. 4 `oldar` | **different** | a dark brown starfish against a brown root with pale rootlets |
+| 24 | f88r no. 9 `dary` | f99v no. 11 `oeeesary` | **different** | a brown root with long fibres against a pale ribbed one |
+| 27 | f89r1 no. 3 `oldam` | f99r no. 26 `dar` | **different** | a light orange hairy root against a dark red one |
+| 30 | f88v no. 8 `cheosdy` | f89r1 no. 9 `okaiin dan` | **different** | a green leaf and a red root against a pale coiled root |
+| 31 | f102v2 no. 16 `osain` | f89r2 no. 12 `cheody` | **similar** | both orange-red roots with a thick body and fingers |
+| 32 | f88r no. 2 `osal` | f101v no. 10 `okol` | **different** | a pale bundle against an orange tuber with a leaf |
+| 34 | f99v no. 6 `otaly` | f89r1 no. 2 `qkol` | **different** | an olive spider-like root against a thick pink carrot |
+| 35 | f89r2 no. 17 `ofakal` | f101v no. 17 `odor` | **similar** | both have a green leaf with a toothed edge |
+| 36 | f99v no. 5 `dar ary` | f88r no. 14 `otor am` | **different** | a small dark red root against a stump with orange rootlets |
+| 38 | f102v2 no. 13 `sarol` | f89v2 no. 7 `otory` | **different** | a lobed leaf against an orange looped root (one by a vessel) |
 
-### Slova, která stojí u kusu rostliny a zároveň jinde
+### Words that stand by a plant piece and elsewhere at the same time
 
-Tady není co prohlížet, stačí výčet. 44 slov stojí u kusu rostliny nebo nádoby a zároveň jako popisek mimo farmaceutický oddíl. Z dvanácti opakovaných slov výše je to devět:
+There is nothing to inspect here, a list is enough. 44 words stand by a plant piece or a vessel and at the same time as a label outside the pharmaceutical section. Of the twelve repeated words above it is nine:
 
-| slovo | u rostliny / nádoby | jinde |
+| word | by a plant / vessel | elsewhere |
 |---|---|---|
-| `otaly` | 2 | 7: šest postav v zodiaku (f70v1, f70v2, f72v3 dvakrát, f73r dvakrát), jedna trubka (f84r) |
-| `oky` | 2 | 6: hvězda (f68r3), čtyři postavy v zodiaku, růžice |
-| `okol` | 4 | 3: f67v1, postava v zodiaku (f73v), postava v lázni (f82v) |
-| `okeody` | 2 | 3: postavy v zodiaku (f72v2, f73r, f73v) |
-| `dar` | 2 | 3: f67v1, f69r, trubka (f78r) |
-| `okaiin` | 2 | 3: dvě postavy v zodiaku, trubka (f83v) |
-| `otaldy` | 2 | 1: postava v zodiaku (f70v2) |
-| `otoldy` | 3 | 1: růžice |
-| `otor` | 2 | 1: hvězda (f68r1) |
+| `otaly` | 2 | 7: six figures in the zodiac (f70v1, f70v2, f72v3 twice, f73r twice), one pipe (f84r) |
+| `oky` | 2 | 6: a star (f68r3), four figures in the zodiac, a rosette |
+| `okol` | 4 | 3: f67v1, a figure in the zodiac (f73v), a figure in a bath (f82v) |
+| `okeody` | 2 | 3: figures in the zodiac (f72v2, f73r, f73v) |
+| `dar` | 2 | 3: f67v1, f69r, a pipe (f78r) |
+| `okaiin` | 2 | 3: two figures in the zodiac, a pipe (f83v) |
+| `otaldy` | 2 | 1: a figure in the zodiac (f70v2) |
+| `otoldy` | 3 | 1: a rosette |
+| `otor` | 2 | 1: a star (f68r1) |
 
-Z těch, co stojí u rostliny jen jednou: `otar` je ještě u hvězdy a čtyř postav v zodiaku, `otal` u pěti postav a trubky, `okary` u tří postav a v růžici, `otol` u hvězdy, dvou trubek a v růžici.
+Of those that stand by a plant only once: `otar` is also by a star and four figures in the zodiac, `otal` by five figures and a pipe, `okary` by three figures and in a rosette, `otol` by a star, two pipes and in a rosette.
 
-Stejné slovo tedy stojí u kořene, u hvězdy, u ženy v zodiaku i u trubky. Skoro všechna tato slova začínají `ok-` nebo `ot-` (výjimka je `dar`), tedy patří k nejběžnějšímu typu popisku v celé knize.
+The same word thus stands by a root, by a star, by a woman in the zodiac and by a pipe. Almost all these words begin with `ok-` or `ot-` (the exception is `dar`), so they belong to the most common type of label in the whole book.
 
-### Co z toho plyne
+### What follows
 
-Slovo u kusu rostliny se nechová jako jméno rostliny ani jako jméno tvaru („kořen“, „list“): stejné slovo stojí u věcí, které si nejsou podobné, a to i na téže stránce. Vzorek je malý (19 dvojic) a opakují se skoro jen slova typu `ok-`/`ot-`; o vzácných slovech, která stojí jen jednou, tahle kontrola neříká nic.
+A word by a plant piece does not behave like a name of the plant or a name of a shape ("root", "leaf"): the same word stands by things that are not similar to each other, even on the same page. The sample is small (19 pairs) and almost only words of the type `ok-`/`ot-` repeat; about rare words that stand only once this check says nothing.
 
-## 2. Sloupec znaků na f66r
+## 2. The column of signs on f66r
 
-![f66r, levá část stránky: vlevo sloupec slov, vedle sloupec znaků, vpravo text; červená čísla jsou řádky textu](../../images/ocima/f66r_sloupec_radky.jpg)
+![f66r, the left part of the page: on the left a column of words, beside it a column of signs, on the right the text; the red numbers are lines of text](../../images/ocima/f66r_sloupec_radky.jpg)
 
-Text má 32 řádků v pěti odstavcích (lokusy f66r.50–81; odstavce začínají na řádcích 1, 8, 14, 18, 21). Sloupec znaků má v přepisu 34 znaků (f66r.16–49), sloupec slov 15 slov (f66r.1–15).
+The text has 32 lines in five paragraphs (loci f66r.50–81; paragraphs begin at lines 1, 8, 14, 18, 21). The column of signs has in the transcription 34 signs (f66r.16–49), the column of words 15 words (f66r.1–15).
 
-### Stojí znaky u řádků?
+### Do the signs stand by lines?
 
-Ano. **U prvních sedmnácti řádků stojí přesně jeden znak ve výšce každého řádku.** Mezi odstavci (za řádkem 13) je ve sloupci stejná mezera jako v textu. Sloupec byl tedy psán podle řádků, ne jako samostatný seznam.
+Yes. **By the first seventeen lines exactly one sign stands at the height of each line.** Between paragraphs (after line 13) the column has the same gap as the text. The column was thus written by lines, not as a separate list.
 
-Ve spodní polovině (řádky 18–32) je znaků 17 na 15 řádků, tedy o dva víc:
+In the lower half (lines 18–32) there are 17 signs for 15 lines, that is, two more:
 
-- u řádku 18 stojí dva: `o` nahoře ve výšce velkého počátečního znaku odstavce a `d` pod ním u základny řádku;
-- mezi řádky 23 a 26 jsou čtyři znaky (`x`, `t`, `o`, `@195;`) na tři řádky. `@195;` je malý slabý háček těsně pod `o`; přiřadila jsem oba k řádku 25.
+- by line 18 two stand: `o` at the top at the height of the large initial sign of the paragraph and `d` under it at the base of the line;
+- between lines 23 and 26 there are four signs (`x`, `t`, `o`, `@195;`) for three lines. `@195;` is a small faint hook right under `o`; I assigned both to line 25.
 
-Od řádku 23 dolů znaky stojí o něco výš než řádek a přiřazení může být o jeden řádek posunuté.
+From line 23 down the signs stand somewhat higher than the line and the assignment may be shifted by one line.
 
-[Slova v levém sloupci](rada_znacek.md#sloupec-slov-na-f66r) mají vlastní krok, zhruba jedno na dva řádky (rozestupy 130–180 bodů skenu, řádky 60–80). Řádků se nedrží přesně: pět z patnácti stojí mezi dvěma řádky. Na mezery mezi odstavci neberou ohled.
+[The words in the left column](rada_znacek.md#sloupec-slov-na-f66r) have a step of their own, roughly one per two lines (spacing 130–180 points of the scan, lines 60–80). They do not keep to the lines exactly: five of fifteen stand between two lines. They pay no regard to the gaps between paragraphs.
 
-### Tabulka
+### Table
 
-„Slovo“ je slovo z levého sloupce, pokud stojí v té výšce (kurzívou poznámka, když stojí mezi dvěma řádky).
+"Word" is the word from the left column, if it stands at that height (in italics a note when it stands between two lines).
 
-| řádek | lokus | znak | slovo | první slovo řádku | první znak | znak = první znak? | znak je v řádku? | poslední slovo |
+| line | locus | sign | word | first word of the line | first sign | sign = first sign? | is the sign in the line? | last word |
 |---|---|---|---|---|---|---|---|---|
-| 1 ¶ | f66r.50 | `y` | `rary` | `pdaiin` | `p` | ne | ano | `okedals` |
-| 2 | f66r.51 | `o` | | `sair` | `s` | ne | ano | `qokshd` |
-| 3 | f66r.52 | `s` | `rals` | `ykshedy` | `y` | ne | ano | `chckhy` |
-| 4 | f66r.53 | `sh` | | `shdy` | `sh` | **ano** | ano | `ar` |
-| 5 | f66r.54 | `y` | `qor` | `qokeeody` | `q` | ne | ano | `kodary` |
-| 6 | f66r.55 | `d` | | `ykeeody` | `y` | ne | ano | `rotaiin` |
-| 7 | f66r.56 | `o` | | `dsheol` | `d` | ne | ano | `sheodaiin` |
-| 8 ¶ | f66r.57 | `f` | `dary` | `tocpheey` | `t` | ne | ne | `okyd` |
-| 9 | f66r.58 | `@169;` | | `dsholdaiir` | `d` | ne | ne | `ykol` |
-| 10 | f66r.59 | `x` | `ykeol` | `qo` | `q` | ne | ne | `dard` |
-| 11 | f66r.60 | `air` | | `shor` | `sh` | ne | ne | `kardy` |
-| 12 | f66r.61 | `d` | | `qokchey` | `q` | ne | ano | `okedy` |
-| 13 | f66r.62 | `sh` | `saly` *(mezi 12 a 13)* | `ol` | `o` | ne | ne | `daiin` |
-| 14 ¶ | f66r.63 | `y` | | `pchof` | `p` | ne | ano | `ofaram` |
-| 15 | f66r.64 | `f` | `salf` *(mezi 14 a 15)* | `dalcheeeky` | `d` | ne | ne | `cheal` |
-| 16 | f66r.65 | `f` | | `dor` | `d` | ne | ano | `ry` |
-| 17 | f66r.66 | `y` | `fary` | `shor` | `sh` | ne | ano | `shes` |
-| 18 ¶ | f66r.67 | `o`, `d` | | `psheody` | `p` | ne | ano | `dair` |
-| 19 | f66r.68 | `s` | `qotesy` *(mezi 18 a 19)* | `sair` | `s` | **ano** | ano | `dor` |
-| 20 | f66r.69 | `f` | | `tosheo` | `t` | ne | ne | `oly` |
-| 21 ¶ | f66r.70 | `c` | `ykaly` | `todeeey` | `t` | ne | ano | `daly` |
-| 22 | f66r.71 | `@172;` | | `saiir` | `s` | ne | ne | `kechody` |
-| 23 | f66r.72 | `x` | `doly` | `sshedy` | `s` | ne | ne | `chey` |
-| 24 | f66r.73 | `t` | | `ysheeod` | `y` | ne | ano | `dor` |
-| 25 | f66r.74 | `o`, `@195;` | `saiin` | `ydaiin` | `y` | ne | ano | `otam` |
-| 26 | f66r.75 | `l` | | `tcheo` | `t` | ne | ano | `ol` |
-| 27 | f66r.76 | `r` | `qokal` *(mezi 26 a 27)* | `daiin` | `d` | ne | ne | `otchdy` |
-| 28 | f66r.77 | `t` | | `qokey` | `q` | ne | ne | `ldy` |
-| 29 | f66r.78 | `o` | `qolsa` | `dor` | `d` | ne | ano | `lodaiin` |
-| 30 | f66r.79 | `x` | | `sheol` | `sh` | ne | ne | `cphedy` |
-| 31 | f66r.80 | `p` | | `daiin` | `d` | ne | ne | `dkar` |
-| 32 | f66r.81 | `d` | `raral` *(mezi 31 a 32)* | `lchey` | `l` | ne | ano | `shckhar` |
+| 1 ¶ | f66r.50 | `y` | `rary` | `pdaiin` | `p` | no | yes | `okedals` |
+| 2 | f66r.51 | `o` | | `sair` | `s` | no | yes | `qokshd` |
+| 3 | f66r.52 | `s` | `rals` | `ykshedy` | `y` | no | yes | `chckhy` |
+| 4 | f66r.53 | `sh` | | `shdy` | `sh` | **yes** | yes | `ar` |
+| 5 | f66r.54 | `y` | `qor` | `qokeeody` | `q` | no | yes | `kodary` |
+| 6 | f66r.55 | `d` | | `ykeeody` | `y` | no | yes | `rotaiin` |
+| 7 | f66r.56 | `o` | | `dsheol` | `d` | no | yes | `sheodaiin` |
+| 8 ¶ | f66r.57 | `f` | `dary` | `tocpheey` | `t` | no | no | `okyd` |
+| 9 | f66r.58 | `@169;` | | `dsholdaiir` | `d` | no | no | `ykol` |
+| 10 | f66r.59 | `x` | `ykeol` | `qo` | `q` | no | no | `dard` |
+| 11 | f66r.60 | `air` | | `shor` | `sh` | no | no | `kardy` |
+| 12 | f66r.61 | `d` | | `qokchey` | `q` | no | yes | `okedy` |
+| 13 | f66r.62 | `sh` | `saly` *(between 12 and 13)* | `ol` | `o` | no | no | `daiin` |
+| 14 ¶ | f66r.63 | `y` | | `pchof` | `p` | no | yes | `ofaram` |
+| 15 | f66r.64 | `f` | `salf` *(between 14 and 15)* | `dalcheeeky` | `d` | no | no | `cheal` |
+| 16 | f66r.65 | `f` | | `dor` | `d` | no | yes | `ry` |
+| 17 | f66r.66 | `y` | `fary` | `shor` | `sh` | no | yes | `shes` |
+| 18 ¶ | f66r.67 | `o`, `d` | | `psheody` | `p` | no | yes | `dair` |
+| 19 | f66r.68 | `s` | `qotesy` *(between 18 and 19)* | `sair` | `s` | **yes** | yes | `dor` |
+| 20 | f66r.69 | `f` | | `tosheo` | `t` | no | no | `oly` |
+| 21 ¶ | f66r.70 | `c` | `ykaly` | `todeeey` | `t` | no | yes | `daly` |
+| 22 | f66r.71 | `@172;` | | `saiir` | `s` | no | no | `kechody` |
+| 23 | f66r.72 | `x` | `doly` | `sshedy` | `s` | no | no | `chey` |
+| 24 | f66r.73 | `t` | | `ysheeod` | `y` | no | yes | `dor` |
+| 25 | f66r.74 | `o`, `@195;` | `saiin` | `ydaiin` | `y` | no | yes | `otam` |
+| 26 | f66r.75 | `l` | | `tcheo` | `t` | no | yes | `ol` |
+| 27 | f66r.76 | `r` | `qokal` *(between 26 and 27)* | `daiin` | `d` | no | no | `otchdy` |
+| 28 | f66r.77 | `t` | | `qokey` | `q` | no | no | `ldy` |
+| 29 | f66r.78 | `o` | `qolsa` | `dor` | `d` | no | yes | `lodaiin` |
+| 30 | f66r.79 | `x` | | `sheol` | `sh` | no | no | `cphedy` |
+| 31 | f66r.80 | `p` | | `daiin` | `d` | no | no | `dkar` |
+| 32 | f66r.81 | `d` | `raral` *(between 31 and 32)* | `lchey` | `l` | no | yes | `shckhar` |
 
-¶ = začátek odstavce.
+¶ = beginning of a paragraph.
 
-### Je znak totožný s prvním znakem řádku?
+### Is the sign identical to the first sign of the line?
 
-Ne. Shoduje se u 2 řádků z 32 (řádek 4 `sh`, řádek 19 `s`). Když znaky sloupce zamíchám, vyjde průměrně 2,2 shody. Je to přesně náhoda. Posun o jeden nebo dva řádky nahoru či dolů nepomůže (2 až 3 shody, při zamíchání 2,1).
+No. It agrees for 2 lines of 32 (line 4 `sh`, line 19 `s`). When I shuffle the signs of the column, on average 2.2 agreements come out. It is exactly chance. A shift by one or two lines up or down does not help (2 to 3 agreements, with shuffling 2.1).
 
-### Je znak aspoň někde v řádku?
+### Is the sign anywhere in the line at least?
 
-U běžných znaků (`o`, `y`, `d`, `s`) to nic neříká, jsou skoro v každém řádku. Rozhodují vzácné:
+For common signs (`o`, `y`, `d`, `s`) this says nothing, they are in almost every line. The rare ones decide:
 
-- `f` stojí u čtyř řádků (8, 15, 16, 20). V řádku samém je jen u jednoho (16). V textu je `f` na 5 řádcích z 32.
-- `x` stojí u tří řádků (10, 23, 30). Není ani v jednom. V textu je `x` na dvou řádcích (15 a 13), u nichž ve sloupci nestojí.
-- `p` stojí u řádku 31, který žádné `p` nemá. Řádky, které `p` začínají (1, 14, 18), mají ve sloupci `y`, `y`, `o`.
+- `f` stands by four lines (8, 15, 16, 20). In the line itself it is only in one (16). In the text `f` is on 5 lines of 32.
+- `x` stands by three lines (10, 23, 30). It is in none. In the text `x` is on two lines (15 and 13), by which it does not stand in the column.
+- `p` stands by line 31, which has no `p`. The lines that begin with `p` (1, 14, 18) have in the column `y`, `y`, `o`.
 
-Znak ve sloupci tedy není vytažený z řádku.
+A sign in the column is thus not pulled out of the line.
 
-### Mají řádky se stejným znakem něco společného?
+### Do lines with the same sign have anything in common?
 
-Nenašla jsem nic.
+I found nothing.
 
-| znak | řádky | první slova | poslední slova |
+| sign | lines | first words | last words |
 |---|---|---|---|
 | `y` | 1, 5, 14, 17 | `pdaiin`, `qokeeody`, `pchof`, `shor` | `okedals`, `kodary`, `ofaram`, `shes` |
 | `o` | 2, 7, 18, 25, 29 | `sair`, `dsheol`, `psheody`, `ydaiin`, `dor` | `qokshd`, `sheodaiin`, `dair`, `otam`, `lodaiin` |
@@ -237,124 +237,124 @@ Nenašla jsem nic.
 | `sh` | 4, 13 | `shdy`, `ol` | `ar`, `daiin` |
 | `t` | 24, 28 | `ysheeod`, `qokey` | `dor`, `ldy` |
 
-Žádná skupina nemá stejné první slovo ani stejnou koncovku posledního slova. Nejblíž je `o`: dva z pěti řádků končí na `-daiin`. Ale `-aiin` končí i řádky 6 a 13, které mají jiný znak.
+No group has the same first word or the same ending of the last word. Closest is `o`: two of five lines end in `-daiin`. But `-aiin` also ends lines 6 and 13, which have a different sign.
 
-Dva řádky začínají `dor` (16 a 29): ve sloupci `f` a `o`. Dva začínají `daiin` (27 a 31): `r` a `p`. Dva začínají `shor` (11 a 17): `air` a `y`. Dva `sair` (2 a 19): `o` a `s`. Stejný začátek řádku tedy znak neurčuje.
+Two lines begin with `dor` (16 and 29): in the column `f` and `o`. Two begin with `daiin` (27 and 31): `r` and `p`. Two begin with `shor` (11 and 17): `air` and `y`. Two `sair` (2 and 19): `o` and `s`. The same line beginning thus does not determine the sign.
 
-Začátky odstavců mají `y`, `f`, `y`, `o` + `d`, `c`. Dvakrát `y`, jinak nic. Dvojitý znak u řádku 18 je jediné místo, kde sloupec na začátek odstavce nějak reaguje.
+The beginnings of paragraphs have `y`, `f`, `y`, `o` + `d`, `c`. Twice `y`, otherwise nothing. The double sign by line 18 is the only place where the column reacts in some way to the beginning of a paragraph.
 
-### Shrnutí
+### Summary
 
-Sloupec znaků je značení řádků: jeden znak na řádek, ve výšce řádku, s mezerou tam, kde je mezera v textu. Hodnota znaku ale s obsahem řádku nesouvisí žádným způsobem, který jsem zkoušela (první znak, znak v řádku, první slovo, konec řádku, začátek odstavce). Sloupec slov vlevo má vlastní krok a k řádkům přiléhá jen volně.
+The column of signs is a marking of lines: one sign per line, at the height of the line, with a gap where there is a gap in the text. The value of the sign, however, is unrelated to the content of the line in any way I tried (first sign, sign in the line, first word, end of the line, beginning of a paragraph). The column of words on the left has a step of its own and adjoins the lines only loosely.
 
-## 3. Deset nejsilnějších paralelních míst
+## 3. The ten strongest parallel places
 
-U každé dvojice jsem na skenu našla oba řádky a prohlédla okolí (tři řádky nad a pod, celou stránku zmenšenou). Hledala jsem tři věci: stejné místo na stránce, podobná kresba, stejné rozložení na řádku.
+For each pair I found both lines on the scan and inspected the surroundings (three lines above and below, the whole page reduced). I looked for three things: the same place on the page, a similar drawing, the same layout on the line.
 
-**Výsledek: opis 0, možná 3, nic 7.**
+**Result: copy 0, maybe 3, nothing 7.**
 
-| # | dvojice | váha | verdikt |
+| # | pair | weight | verdict |
 |---|---|---|---|
-| 1 | f82r.6 ↔ f83v.4 | 35 | nic |
-| 2 | f76v.8 ↔ f78r.23 | 33 | nic |
-| 3 | f106r.19 ↔ f113v.49 | 33 | nic |
-| 4 | f79r.2 ↔ f81r.12 | 33 | možná |
-| 5 | f76v.18 ↔ f79r.24 | 32 | nic |
-| 6 | f46v.6 ↔ f76r.23 | 31 | nic |
-| 7 | f82r.1 ↔ f102v2.35 | 31 | možná |
-| 8 | f108v.4 ↔ f111r.40 | 30 | nic |
-| 9 | f76r.17 ↔ f83r.24 | 30 | možná |
-| 10 | f75r.42 ↔ f108r.9 | 30 | nic |
+| 1 | f82r.6 ↔ f83v.4 | 35 | nothing |
+| 2 | f76v.8 ↔ f78r.23 | 33 | nothing |
+| 3 | f106r.19 ↔ f113v.49 | 33 | nothing |
+| 4 | f79r.2 ↔ f81r.12 | 33 | maybe |
+| 5 | f76v.18 ↔ f79r.24 | 32 | nothing |
+| 6 | f46v.6 ↔ f76r.23 | 31 | nothing |
+| 7 | f82r.1 ↔ f102v2.35 | 31 | maybe |
+| 8 | f108v.4 ↔ f111r.40 | 30 | nothing |
+| 9 | f76r.17 ↔ f83r.24 | 30 | maybe |
+| 10 | f75r.42 ↔ f108r.9 | 30 | nothing |
 
-### 1. f82r.6 ↔ f83v.4: nic
+### 1. f82r.6 ↔ f83v.4: nothing
 
-Obě místa jsou uprostřed prvního odstavce stránky (f82r řádky 6–7 z 9, f83v řádky 4–5 z 8) a obě stránky mají vlevo nahoře ženu s trubkou. To ale platí pro většinu stránek lázní. Rozložení se neshoduje: na f82r je řádek rozdělený svislou trubkou uprostřed a řada začíná v levé půlce řádku 6; na f83v začíná až na konci řádku 4 dvěma slovy a pokračuje přes celý řádek 5. Zalomení padne jinam (za `chedol` proti za `qol oly`). Ze čtrnácti zarovnaných míst jsou doslova stejná čtyři (`qol`, `chedol`, `shedy`, a podobné `qokal`), všechno běžná slova lázní.
+Both places are in the middle of the first paragraph of the page (f82r lines 6–7 of 9, f83v lines 4–5 of 8) and both pages have at the top left a woman with a pipe. But that holds for most pages of the baths. The layout does not agree: on f82r the line is divided by a vertical pipe in the middle and the series begins in the left half of line 6; on f83v it begins only at the end of line 4 with two words and continues across the whole line 5. The break falls elsewhere (after `chedol` against after `qol oly`). Of fourteen aligned places four are literally the same (`qol`, `chedol`, `shedy`, and the similar `qokal`), all ordinary words of the baths.
 
-![řádek f82r.6](../../images/paralely/f82r.6.jpg)
+![line f82r.6](../../images/paralely/f82r.6.jpg)
 
-![řádek f83v.4](../../images/paralely/f83v.4.jpg)
+![line f83v.4](../../images/paralely/f83v.4.jpg)
 
-### 2. f76v.8 ↔ f78r.23: nic
+### 2. f76v.8 ↔ f78r.23: nothing
 
-Na f76v je řada uvnitř jednoho dlouhého řádku (předposlední řádek prvního odstavce). Na f78r je v úzkém sloupci vlevo od kresby bazénu a láme se přes dva krátké řádky (`roiin okeedy` | `qokeedy kedy qokeey qokedy olol`). Kresba vedle je jiná (žena u okraje proti bazénu se ženami). Společné je vzácné `roiin` a po něm slova na `-keedy`, kterých je tu plná stránka.
+On f76v the series is inside one long line (the second to last line of the first paragraph). On f78r it is in a narrow column to the left of the drawing of the pool and breaks across two short lines (`roiin okeedy` | `qokeedy kedy qokeey qokedy olol`). The drawing beside is different (a woman at the edge against a pool with women). Common is the rare `roiin` and after it words in `-keedy`, of which there is a full page here.
 
-![řádek f76v.8 s řadou slov](../../images/paralely/f76v.8.jpg)
+![line f76v.8 with a series of words](../../images/paralely/f76v.8.jpg)
 
-![řádek f78r.23 s řadou slov](../../images/paralely/f78r.23.jpg)
+![line f78r.23 with a series of words](../../images/paralely/f78r.23.jpg)
 
-### 3. f106r.19 ↔ f113v.49: nic
+### 3. f106r.19 ↔ f113v.49: nothing
 
-Obě stránky jsou recepty s hvězdičkami na okraji a nic jiného na nich není, takže kresba nerozliší. f106r.19 je druhý řádek odstavce a řada na něm stojí od začátku řádku. f113v.49 je třetí řádek posledního odstavce a zároveň poslední řádek stránky; řada začíná až třetím slovem. Společné je vzácné `ltal` na konci a `qokeey` na začátku, mezi nimi tři slova na `-aiin`/`-ain`, každé jiné.
+Both pages are recipes with stars at the margin and nothing else is on them, so the drawing does not distinguish. f106r.19 is the second line of a paragraph and the series stands there from the beginning of the line. f113v.49 is the third line of the last paragraph and at the same time the last line of the page; the series begins only with the third word. Common is the rare `ltal` at the end and `qokeey` at the beginning, between them three words in `-aiin`/`-ain`, each different.
 
-### 4. f79r.2 ↔ f81r.12: možná
+### 4. f79r.2 ↔ f81r.12: maybe
 
-![f79r, řádky 1–3, a f81r, řádky 11–13](../../images/ocima/paralela_f79r2_f81r12.jpg)
+![f79r, lines 1–3, and f81r, lines 11–13](../../images/ocima/paralela_f79r2_f81r12.jpg)
 
-Jediná dvojice, kde se shoduje zalomení: **na obou stránkách je `loly` poslední slovo řádku a řada pokračuje na začátku dalšího.** Na f79r `… qol sheey qoteey loly` | `yshealdy rshedy qoteedy …`, na f81r `… ol sheedy qokeey loly` | `dchol shedy qotedy …`. `loly` je vzácné slovo a na konci řádku stojí oba dva případy.
+The only pair where the line break agrees: **on both pages `loly` is the last word of a line and the series continues at the beginning of the next.** On f79r `… qol sheey qoteey loly` | `yshealdy rshedy qoteedy …`, on f81r `… ol sheedy qokeey loly` | `dchol shedy qotedy …`. `loly` is a rare word and stands at the line end in both cases.
 
-Proti: řádky jsou jinak dlouhé (f79r devět slov, f81r šest, protože text obtéká trubku), takže stejné zalomení nevzniklo opsáním řádku slovo od slova. Na f79r je místo na druhém řádku stránky, na f81r uprostřed prvního odstavce. Tři slova před `loly` jsou si jen podobná, ne stejná. Obě stránky mají vlevo svislou řadu žen a trubek, ale jinou.
+Against: the lines are of different length (f79r nine words, f81r six, because the text flows around a pipe), so the same break did not arise by copying the line word for word. On f79r the place is on the second line of the page, on f81r in the middle of the first paragraph. The three words before `loly` are only similar, not the same. Both pages have on the left a vertical row of women and pipes, but a different one.
 
-### 5. f76v.18 ↔ f79r.24: nic
+### 5. f76v.18 ↔ f79r.24: nothing
 
-Čtyři slova na `qo-` za sebou (`qockhedy qodeey qolkeedy qokedy` proti `qokshedy qolkeey qolkeedy qokedy`). Na f76v stojí od druhého slova třetího řádku odstavce, na f79r na začátku předposledního řádku odstavce. U obou je na okraji žena, jako skoro všude. Řada slov na `qo-` je v lázních běžná věc; váhu dělá vzácné `qolkeedy`.
+Four words in `qo-` in a row (`qockhedy qodeey qolkeedy qokedy` against `qokshedy qolkeey qolkeedy qokedy`). On f76v it stands from the second word of the third line of the paragraph, on f79r at the beginning of the second to last line of the paragraph. By both there is a woman at the margin, as almost everywhere. A series of words in `qo-` is an ordinary thing in the baths; the weight is made by the rare `qolkeedy`.
 
-![řádek f76v.18 se čtyřmi slovy na qo-](../../images/paralely/f76v.18.jpg)
+![line f76v.18 with four words in qo-](../../images/paralely/f76v.18.jpg)
 
-![řádek f79r.24 se čtyřmi slovy na qo-](../../images/paralely/f79r.24.jpg)
+![line f79r.24 with four words in qo-](../../images/paralely/f79r.24.jpg)
 
-### 6. f46v.6 ↔ f76r.23: nic
+### 6. f46v.6 ↔ f76r.23: nothing
 
-Jiný druh stránky: f46v je herbář s velkou rostlinou, f76r je stránka samého textu se sloupcem znaků na okraji. Na f46v je řada uvnitř šestého řádku (poslední plný řádek, než se text rozdělí kolem květů). Na f76r se láme přes konec řádku 23 na řádek 24. Stejná slova jsou `shedy olaiin` a `sheedy qokaldy`, mezi nimi na f76r tři slova navíc.
+A different kind of page: f46v is a herbal with a large plant, f76r is a page of text alone with a column of signs at the margin. On f46v the series is inside the sixth line (the last full line before the text is divided around the flowers). On f76r it breaks across the end of line 23 onto line 24. The same words are `shedy olaiin` and `sheedy qokaldy`, between them on f76r three extra words.
 
-![řádek f46v.6](../../images/paralely/f46v.6.jpg)
+![line f46v.6](../../images/paralely/f46v.6.jpg)
 
-![řádek f76r.23](../../images/paralely/f76r.23.jpg)
+![line f76r.23](../../images/paralely/f76r.23.jpg)
 
-### 7. f82r.1 ↔ f102v2.35: možná
+### 7. f82r.1 ↔ f102v2.35: maybe
 
-![f82r, první řádek stránky, a f102v2, řádky 35–36](../../images/ocima/paralela_f82r1_f102v2_35.jpg)
+![f82r, the first line of the page, and f102v2, lines 35–36](../../images/ocima/paralela_f82r1_f102v2_35.jpg)
 
-Nejdoslovnější z deseti: `qokeol daiin` … `okeeor cheey`, čtyři slova stejná písmeno od písmene, jen na f82r je mezi nimi navíc `shckhy`. **Na obou místech je řada rozdělená na dvě a dvě ve stejném bodě:** na f82r trubkou, která prochází řádkem, na f102v2 koncem řádku (`… qokeol daiin` | `okeeor cheey …`).
+The most literal of the ten: `qokeol daiin` … `okeeor cheey`, four words the same letter by letter, only on f82r there is an extra `shckhy` between them. **In both places the series is divided into two and two at the same point:** on f82r by a pipe that passes through the line, on f102v2 by the end of a line (`… qokeol daiin` | `okeeor cheey …`).
 
-Proti: jsou to dva různé oddíly a dvě různé [ruce](../../PISARI.md) (lázně, ruka 2; farmacie, ruka 1). f82r.1 je úplně první řádek stránky pod kresbou žen, f102v2.35 je šestý řádek spodního odstavce pod kusy rostlin. Kresby nemají nic společného. `daiin` a `cheey` jsou běžná slova; vzácná jsou `qokeol` a `okeeor`. Jestli jedno místo opisuje druhé, pak přes hranici oddílů a písařů, a to by bylo jediné takové.
+Against: these are two different sections and two different [hands](../../PISARI.md) (baths, hand 2; pharmacy, hand 1). f82r.1 is the very first line of the page under the drawing of women, f102v2.35 is the sixth line of the lower paragraph under the plant pieces. The drawings have nothing in common. `daiin` and `cheey` are ordinary words; rare are `qokeol` and `okeeor`. If one place copies the other, then across the boundary of sections and scribes, and that would be the only such case.
 
-### 8. f108v.4 ↔ f111r.40: nic
+### 8. f108v.4 ↔ f111r.40: nothing
 
-Na f108v řada přechází přes hranici odstavců: `al keedy` jsou poslední dvě slova prvního odstavce a `polaiin okedain okal otchedy qokeedy` je začátek druhého (s hvězdičkou a velkým počátečním znakem). Na f111r stojí celá řada na začátku jednoho řádku uvnitř odstavce (`saiin al keey okedain otedy qokeokedy`). Co je na jedné stránce konec a začátek, je na druhé souvislý kus. Jako opis to nevypadá.
+On f108v the series passes across the boundary of paragraphs: `al keedy` are the last two words of the first paragraph and `polaiin okedain okal otchedy qokeedy` is the beginning of the second (with an asterisk and a large initial sign). On f111r the whole series stands at the beginning of one line inside a paragraph (`saiin al keey okedain otedy qokeokedy`). What is an end and a beginning on one page is a continuous piece on the other. It does not look like a copy.
 
-### 9. f76r.17 ↔ f83r.24: možná
+### 9. f76r.17 ↔ f83r.24: maybe
 
-![f76r, řádky 17 a 19, a f83r, konec odstavce a začátek pravého sloupce](../../images/ocima/paralela_f76r17_f83r24.jpg)
+![f76r, lines 17 and 19, and f83r, the end of a paragraph and the beginning of the right column](../../images/ocima/paralela_f76r17_f83r24.jpg)
 
-Zarovnání ze skriptu tohle místo ukazuje hůř, než na skenu vypadá. **Na obou stránkách stojí pět slov na začátku řádku:**
+The alignment from the script shows this place worse than it looks on the scan. **On both pages five words stand at the beginning of a line:**
 
-- f76r: `dcheedy qolchey qokeey qokeey chedy` (začátek řádku pod řádkem 17)
-- f83r: `qokeedy qolchey qokeey qokedy chedy` (první řádek pravého sloupce, f83r.25)
+- f76r: `dcheedy qolchey qokeey qokeey chedy` (the beginning of the line under line 17)
+- f83r: `qokeedy qolchey qokeey qokedy chedy` (the first line of the right column, f83r.25)
 
-Druhé, třetí a páté slovo jsou stejná, první a čtvrté se liší o jeden až dva znaky. Stejné místo na řádku, stejné pořadí. Tohle je z deseti dvojic nejblíž opisu.
+The second, third and fifth words are the same, the first and fourth differ by one to two signs. The same place on the line, the same order. Of the ten pairs this is closest to a copy.
 
-Proti: na f83r tím začíná nový blok textu (sloupec vpravo od kresby se ženami a obloukem), na f76r je to řádek uprostřed dlouhého odstavce na stránce bez kreseb. `qokeey` a `chedy` patří k nejběžnějším slovům lázní; vzácné je jen `qolchey`. Pět běžných slov ve stejném pořadí na začátku řádku může být zvyk písaře, jak řádek začínat, stejně dobře jako opis.
+Against: on f83r a new block of text begins with it (the column to the right of the drawing of women and the arch), on f76r it is a line in the middle of a long paragraph on a page without drawings. `qokeey` and `chedy` belong to the most common words of the baths; only `qolchey` is rare. Five ordinary words in the same order at the beginning of a line may be a scribe's habit of how to begin a line just as well as a copy.
 
-### 10. f75r.42 ↔ f108r.9: nic
+### 10. f75r.42 ↔ f108r.9: nothing
 
-Různé oddíly a ruce (lázně, ruka 2; recepty, ruka 3). Na f75r je řada v krátkých řádcích vlevo od kresby bazénu a láme se za `dar` (`dshedy qokedy qokeedy qoteey qoteedy dar` | `yshedy chekar …`). Na f108r začíná posledním slovem řádku 9 a pokračuje řádkem 10. Stejná jsou dvě slova (`qoteey`, `chekar`), ostatní jen podobná. Zalomení ani místo na stránce se neshodují.
+Different sections and hands (baths, hand 2; recipes, hand 3). On f75r the series is in short lines to the left of the drawing of the pool and breaks after `dar` (`dshedy qokedy qokeedy qoteey qoteedy dar` | `yshedy chekar …`). On f108r it begins with the last word of line 9 and continues with line 10. Two words are the same (`qoteey`, `chekar`), the others only similar. Neither the break nor the place on the page agree.
 
-![řádek f75r.42](../../images/paralely/f75r.42.jpg)
+![line f75r.42](../../images/paralely/f75r.42.jpg)
 
-![řádek f108r.9](../../images/paralely/f108r.9.jpg)
+![line f108r.9](../../images/paralely/f108r.9.jpg)
 
-### Co z toho plyne
+### What follows
 
-Výpočet v `docs/gramatika/PARALELY.md` říká, že okopírovaných řad je v knize nejvýš kolem deseti. Prohlídka ten strop snižuje: **žádná z deseti nevypadá jako řádek opsaný i s rozložením.** Tři stojí za pozornost (4, 7, 9) a u všech tří je to stejná věc: krátká řada čtyř až pěti slov, která stojí stejně vůči konci nebo začátku řádku. To se dá číst dvojím způsobem. Buď je to krátký opis, nebo zvyk, která slova stojí na kraji řádku. Druhé čtení sedí s tím, [co se o řádcích ví odjinud](../../VLASTNOSTI.md#radek-a-odstavec) (řádek se chová jako jednotka a jeho kraje mají vlastní slova).
+The computation in `docs/gramatika/PARALELY.md` says that copied series number in the book at most about ten. The inspection lowers that ceiling: **none of the ten looks like a line copied together with its layout.** Three deserve attention (4, 7, 9) and in all three it is the same thing: a short series of four to five words that stands the same way relative to the end or beginning of a line. This can be read in two ways. Either it is a short copy, or a habit of which words stand at the edge of a line. The second reading fits with [what is known about lines from elsewhere](../../VLASTNOSTI.md#line-and-paragraph) (a line behaves as a unit and its edges have words of their own).
 
-Podobná kresba kolem obou míst není ani u jedné dvojice nad rámec toho, že stránky téhož oddílu vypadají podobně.
+A similar drawing around both places is for no pair beyond the fact that pages of the same section look alike.
 
-## Čím si nejsem jistá
+## What I am not sure about
 
-- **Část 1: slepota.** Seznam opakovaných slov jsem znala předem. Posuzovala jsem podle čísel dvojic se zakrytým popiskem, ale úplně slepé to není. Hranice mezi „podobné“ a „různé“ je můj odhad; jiný posuzovatel by pár dvojic přehodil. Na závěru by to nic nezměnilo, dokud by nepřehodil většinu.
-- **Část 1: který kus k popisku patří.** Brala jsem kus nejblíž popisku ve výřezu. U několika popisků stojí blízko dva kusy (kořen a list, nebo nádoba a kořen) a mohla jsem vzít nesprávný.
-- **Část 1: velikost.** 19 dvojic, z toho šest od jediného slova `okol`. Rozdíl 3 proti 4 nic neznamená ani jedním směrem.
-- **Část 2: řádky 23–31.** Znaky tu stojí mezi řádky a přiřazení může být o jeden řádek vedle. Řádky 1–17 jsou jisté. Na závěru (žádný vztah k obsahu) to nic nemění, zkoušela jsem i posun o řádek.
-- **Část 2: čtení znaků.** Znaky sloupce beru z přepisu, ne z vlastního čtení. Na skenu jsou některé slabé (řádky 9, 10, 11, 25).
-- **Část 3: f76r.17 ↔ f83r.24.** Řadu jsem přečetla na skenu jinak zarovnanou, než ji dává skript (pět slov na začátku řádku místo osmi slov přes zlom). Opírám se o přepis řádků f76r.19 a f83r.25; stálo by za to ověřit, že skript obě místa spojuje správně.
-- **Část 3: „možná“.** Nemám srovnání, jak často se čtyři až pět stejných slov sejde na kraji řádku náhodou. Bez toho neumím říct, jestli tři „možná“ z deseti je hodně nebo málo.
+- **Part 1: blindness.** I knew the list of repeated words in advance. I judged by the numbers of pairs with the label covered, but it is not entirely blind. The boundary between "similar" and "different" is my estimate; another judge would swap a few pairs. It would change nothing in the conclusion until he swapped most of them.
+- **Part 1: which piece belongs to the label.** I took the piece nearest to the label in the crop. By several labels two pieces stand close (a root and a leaf, or a vessel and a root) and I may have taken the wrong one.
+- **Part 1: size.** 19 pairs, of them six from the single word `okol`. A difference of 3 against 4 means nothing in either direction.
+- **Part 2: lines 23–31.** The signs here stand between lines and the assignment may be off by one line. Lines 1–17 are certain. This changes nothing in the conclusion (no relation to the content), I tried a shift by a line too.
+- **Part 2: reading of the signs.** I take the signs of the column from the transcription, not from my own reading. On the scan some are faint (lines 9, 10, 11, 25).
+- **Part 3: f76r.17 ↔ f83r.24.** I read the series on the scan aligned differently from what the script gives (five words at the beginning of a line instead of eight words across a break). I rely on the transcription of lines f76r.19 and f83r.25; it would be worth verifying that the script joins both places correctly.
+- **Part 3: "maybe".** I have no comparison of how often four to five identical words meet at the edge of a line by chance. Without it I cannot say whether three "maybe" of ten is a lot or a little.

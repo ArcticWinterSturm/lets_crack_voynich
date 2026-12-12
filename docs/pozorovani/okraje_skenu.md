@@ -1,127 +1,127 @@
-# Okraje skenů: značky mimo text a kresbu
+# Scan margins: marks outside the text and the drawing
 
-*Pozorování, 2. 10. 2026. Zadání RemoteFox: najít na okrajích a mimo text značky, které by mohly být zapsané nastavení pomůcky ([řada značek](rada_znacek.md), počítadlo, klíč u řádků), nebo získat jistotu, že tam nejsou. Skeny `data/scans/`, výřezy `images/znacky/`. Je to popis toho, co je vidět, ne výklad.*
+*Observation, 2 Oct 2026. RemoteFox's assignment: find at the margins and outside the text marks that could be a written-down setting of an aid ([row of marks](rada_znacek.md), counter, key by lines), or get certainty that there are none. Scans `data/scans/`, crops `images/znacky/`. It is a description of what is visible, not an interpretation.*
 
-> !! **Kandidát.** Nový sloupec značek u řádků na okraji běžné textové stránky se nenašel. Mimo známá místa (f49v, f57v, f66r, f76r) jsou značky s povahou řady nebo stupnice jen uvnitř kreseb: prstenec s dílky na f67r2, prstenec s rámečky po čtyřech znacích na f67v, malý kruh s dílky na rozetách, řady kroužků na f70r1 a na rozetách, a malé rámečky nebo žebříčky na začátku textových prstenců (f68v, f72r3, f85r2, f86v4, rozety).
+> !! **Candidate.** A new column of marks by lines at the margin of an ordinary text page was not found. Outside the known places (f49v, f57v, f66r, f76r) marks with the nature of a row or scale are only inside drawings: a ring with divisions on f67r2, a ring with boxes of four signs on f67v, a small circle with divisions on the rosettes, rows of small rings on f70r1 and on the rosettes, and small boxes or ladders at the beginning of text rings (f68v, f72r3, f85r2, f86v4, rosettes).
 
-## Co se prohlíželo a jak
+## What was inspected and how
 
-Ve složce je 213 skenů. Prohlédl jsem 207 z nich: 187 jednoduchých stránek celých, zmenšených na šířku 1500 px (písmo má pak výšku asi 15 až 25 px, jednotlivý znak je čitelný), a 18 skládaných listů rozřezaných na 59 dlaždic o výšce 2000 px (rozety 4000 px). K tomu vnitřní stranu předních desek a zadní předsádku. Šest skenů vazby (desky zvenku, hřbet, ořízky) jsem neprohlížel.
+There are 213 scans in the folder. I inspected 207 of them: 187 single pages whole, reduced to a width of 1500 px (the script then has a height of about 15 to 25 px, a single sign is legible), and 18 foldouts cut into 59 tiles of height 2000 px (rosettes 4000 px). In addition the inside of the front boards and the back flyleaf. Six scans of the binding (boards from outside, spine, edges) I did not inspect.
 
-Původní plán byl skládat jen okrajové pruhy. Ukázalo se, že celá stránka v šířce 1500 px se dá číst najednou, takže jsem viděl i vnitřek stránek, ne jen okraje. To je důležité pro bod o [pomůckách v kresbách](skeny_dluhy.md#c-stupnice-v-kresbach).
+The original plan was to compose only the marginal strips. It turned out that a whole page at a width of 1500 px can be read at once, so I saw also the interior of the pages, not only the margins. This matters for the point on [aids in drawings](skeny_dluhy.md#c-stupnice-v-kresbach).
 
-Postup: první průchod po celých stránkách, zápis všeho, co není běžný text ani kresba. Druhý průchod: 70 výřezů z původních skenů v plném rozlišení na místech, která v prvním průchodu vypadala jako značka. Většina z nich se ve zvětšení ukázala jako skvrna, červotoč, prosvítající text nebo písmo sousedního listu.
+Procedure: a first pass over whole pages, noting everything that is neither ordinary text nor a drawing. A second pass: 70 crops from the original scans in full resolution at the places that looked like a mark in the first pass. Most of them turned out under magnification to be a stain, woodworm, show-through text or the script of the neighbouring folio.
 
-Čísla listů vpravo nahoře jsou na všech rektech, kde roh není překrytý. Značky složek jsem viděl na f8v, f16v, f24v, f32v, f40v, f48v, f56v, f66v, f67r1, f70v (díl s beranem), f72v (díl s váhami), f84v, f86v, f90v, f96v, f102v a f103r (tam vlevo dole). Dál je neřeším.
+Folio numbers at the top right are on all rectos where the corner is not covered. Quire marks I saw on f8v, f16v, f24v, f32v, f40v, f48v, f56v, f66v, f67r1, f70v (the panel with the ram), f72v (the panel with the scales), f84v, f86v, f90v, f96v, f102v and f103r (there at the bottom left). I do not deal with them further.
 
-## Nálezy
+## Findings
 
-Jistota znamená, jak jistě tam ta věc je a jak jistě ji čtu, ne co znamená.
+Certainty means how certain it is that the thing is there and how certainly I read it, not what it means.
 
-| stránka | kde | co tam je | písmo | jak jisté | výřez |
+| page | where | what is there | script | how certain | crop |
 |---|---|---|---|---|---|
-| f49v | levý okraj, před každým řádkem | sloupec jednotlivých znaků po celé výšce textu, asi 26 kusů; vlevo od prvních pěti číslice 1 až 5 bledším inkoustem | znaky rukopisu; číslice cizí nebo jiný inkoust | jisté (známé) | `f49v_sloupec_a_cislice.jpg`, `f49v_sloupec_dolni_cast.jpg` |
-| f66r | levý okraj | sloupec asi 33 jednotlivých znaků před řádky a vlevo od něj sloupec asi 15 slov; dole řádek textu, figurka, tři slova latinkou | znaky rukopisu; latinka cizí | jisté (známé) | `f66r_sloupec_horni_cast.jpg`, `f66r_sloupec_dolni_cast.jpg` |
-| f76r | levý okraj | 9 jednotlivých znaků před řádky, nepravidelně po 2 až 4 řádcích | rukopis | jisté (známé) | `f76r_sloupec_pred_radky.jpg` |
-| f75v | za konci řádků pravého sloupce, nahoře | 5 až 6 jednotlivých znaků pod sebou v pěti řádcích; poslední je tmavším inkoustem | rukopis | jisté, že tam jsou; že jsou oddělené od textu, méně | `f75v_znaky_za_radky.jpg` |
-| f57v | celá stránka | čtyři prstence, druhý a čtvrtý z jednotlivých znaků | rukopis | jisté (známé) | `../f57v.jpg` (už v projektu) |
-| f1r | pravý okraj | nahoře červené znaky, pod nimi bledý sloupec jednotlivých písmen, čitelných asi 8, dál jen stopy; díry po červotoči | červené rukopisné, bledé spíš cizí | že tam je, jisté; čtení slabé | `f1r_pravy_okraj.jpg` |
-| f67r2 | vnější prstenec kruhu | po obvodu skupiny svislých čárek přeškrtnutých vodorovnou, mezi nimi tečky a kroužky; skupiny se střídají s 12 červenými slovy | čárky perem rukopisu | jisté; počty čárek ve skupinách nespočítané | `f67r2_prstenec_dilky.jpg`, `f67r2_dilky_detail.jpg` |
-| f67v (díl s tváří slunce) | vnější prstenec | obdélníkové rámečky, v každém 3 až 5 jednotlivých malých znaků ve dvou řadách; rámečky se střídají se slovy | rukopis | jisté; znaky v rámečcích nepřečtené | `f67v_prstenec_ramecky.jpg`, `f67v_ramecky_detail.jpg` |
-| rozety, levá dolní čtvrtina | mezi rozetami, u okraje | malý kruh s dvojitým obvodem, na obvodu asi 8 skupin po třech čárkách, uvnitř trojúhelníková značka s kroužkem, okolo krátká slova | rukopis | jisté; počet skupin přibližný | `fRos_kruh_s_dilky.jpg` |
-| rozety, pravý horní roh | u okraje | řada 6 kroužků po oblouku, každý na stopce, a druhá řada bez kroužků | kresba perem rukopisu | jisté | `fRos_rada_krouzku.jpg` |
-| f70r1 | začátek vnějšího prstence | řada teček, pak 9 kroužků těsně za sebou, pak slovo a zase tečky | rukopis | jisté | `f70r_rada_krouzku.jpg` |
-| f69r | střed kruhu, mezi cípy hvězdy | 6 jednotlivých znaků, v každém poli jeden | rukopis | jisté | `f69r_stred_znaky.jpg` |
-| f68v (levý kruh) | ve vnějším prstenci | malý čtvereček se značkou uvnitř, mezi dvěma slovy | rukopis | jisté | `f68v_ctverecek_v_prstenci.jpg` |
-| rozety, pravá dolní čtvrtina | v prstenci | rámeček rozdělený na 4 pole, v polích kroužky | rukopis | jisté | `fRos_ramecek_v_prstenci.jpg` |
-| f72r3 (rak) | vlevo od kruhu | rámeček s drobnými znaky ve dvou sloupcích a kroužkem uprostřed | rukopis | jisté, čtení slabé | `f72r3_ramecek_se_znaky.jpg` |
-| f85r2 | levý obvod kruhu | žebříček: tři vodorovné čáry s příčkami | rukopis | jisté | `f85r2_zebricek.jpg` |
-| f86v4 | levý obvod kruhu | stejný žebříček | rukopis | jisté | `f86v4_zebricek.jpg` |
-| f86v3 | prázdná plocha pod textem | bledý náčrt: půlkruh, přímka přes průměr a kolmice, pod tím klikatá čára a nečitelné tahy | olůvko nebo velmi bledý inkoust; čí ruka, nepoznám | jisté, že tam je | `f86v3_nacrt_kruznice.jpg` |
-| f107r | levý okraj před hvězdou | tři tečky vedle sebe | rukopis | jisté | `f107r_tri_tecky.jpg` |
-| f107v | vlevo nahoře | dvě tečky před první hvězdou a dvě čárky mezi hvězdou a textem | rukopis | jisté | `f107v_tecky_a_carky.jpg` |
-| f105r | nad prvním řádkem | vodorovná čára se smyčkami na koncích a asi 8 zoubky pod ní, napojená na první hvězdu | rukopis | jisté; nejspíš ozdobný první znak | `f105r_hreben.jpg` |
-| f68r1, f70r1, f70r2 | horní okraj každého dílu | jedno malé písmeno tužkou (a, b a podobně) | moderní ruka | jisté | `f68r_tuzka_a.jpg` |
-| f77r, f78r, f79r | pravý horní roh | bledé slovo a náčrt hlavy na horním okraji listu, vidět ve třech skenech za sebou | slovo rukopisné | že tam je, jisté; na kterém listu, nejisté | bez výřezu |
-| f17r | horní okraj | bledý řádek latinkou | cizí | jisté (známé) | bez výřezu |
-| f116v | nahoře | čtyři řádky latinkou s křížky a dvěma slovy rukopisu, vlevo kresby | cizí | jisté (známé) | bez výřezu |
-| f66v | vlevo dole | bledý náčrt tahů bez tvaru znaků | olůvko | jisté, že tam je | bez výřezu |
-| f42v, f56r | nad prvním řádkem | smyčky a kroužky nad prvním znakem | rukopis | jisté; ozdoba prvního znaku | bez výřezu |
-| f104v | levý okraj u hvězdy | bledý křížek | nejasné | slabé | bez výřezu |
-| f101v (díl) | pravý okraj | jeden malý znak u přehybu | rukopis | slabé | bez výřezu |
+| f49v | left margin, before each line | a column of single signs along the whole height of the text, about 26 pieces; to the left of the first five the digits 1 to 5 in paler ink | signs of the manuscript; digits foreign or a different ink | certain (known) | `f49v_sloupec_a_cislice.jpg`, `f49v_sloupec_dolni_cast.jpg` |
+| f66r | left margin | a column of about 33 single signs before the lines and to the left of it a column of about 15 words; at the bottom a line of text, a small figure, three words in Latin script | signs of the manuscript; Latin script foreign | certain (known) | `f66r_sloupec_horni_cast.jpg`, `f66r_sloupec_dolni_cast.jpg` |
+| f76r | left margin | 9 single signs before the lines, irregularly every 2 to 4 lines | manuscript | certain (known) | `f76r_sloupec_pred_radky.jpg` |
+| f75v | after the ends of lines of the right column, at the top | 5 to 6 single signs one below another in five lines; the last in darker ink | manuscript | certain that they are there; that they are separate from the text, less so | `f75v_znaky_za_radky.jpg` |
+| f57v | the whole page | four rings, the second and fourth of single signs | manuscript | certain (known) | `../f57v.jpg` (already in the project) |
+| f1r | right margin | at the top red signs, under them a pale column of single letters, about 8 legible, further only traces; woodworm holes | red manuscript, the pale rather foreign | that it is there, certain; reading weak | `f1r_pravy_okraj.jpg` |
+| f67r2 | outer ring of the circle | around the circumference groups of vertical strokes crossed by a horizontal one, between them dots and little circles; the groups alternate with 12 red words | strokes with the pen of the manuscript | certain; the numbers of strokes in the groups not counted | `f67r2_prstenec_dilky.jpg`, `f67r2_dilky_detail.jpg` |
+| f67v (panel with the face of the sun) | outer ring | rectangular boxes, in each 3 to 5 single small signs in two rows; the boxes alternate with words | manuscript | certain; the signs in the boxes unread | `f67v_prstenec_ramecky.jpg`, `f67v_ramecky_detail.jpg` |
+| rosettes, bottom left quadrant | between the rosettes, at the edge | a small circle with a double circumference, on the circumference about 8 groups of three strokes, inside a triangular mark with a little ring, around short words | manuscript | certain; the number of groups approximate | `fRos_kruh_s_dilky.jpg` |
+| rosettes, top right corner | at the edge | a row of 6 little rings along an arc, each on a stalk, and a second row without rings | pen drawing of the manuscript | certain | `fRos_rada_krouzku.jpg` |
+| f70r1 | beginning of the outer ring | a row of dots, then 9 little rings close together, then a word and dots again | manuscript | certain | `f70r_rada_krouzku.jpg` |
+| f69r | centre of the circle, between the points of the star | 6 single signs, one in each field | manuscript | certain | `f69r_stred_znaky.jpg` |
+| f68v (left circle) | in the outer ring | a small square with a mark inside, between two words | manuscript | certain | `f68v_ctverecek_v_prstenci.jpg` |
+| rosettes, bottom right quadrant | in the ring | a box divided into 4 fields, in the fields little rings | manuscript | certain | `fRos_ramecek_v_prstenci.jpg` |
+| f72r3 (cancer) | left of the circle | a box with tiny signs in two columns and a little ring in the middle | manuscript | certain, reading weak | `f72r3_ramecek_se_znaky.jpg` |
+| f85r2 | left circumference of the circle | a ladder: three horizontal lines with rungs | manuscript | certain | `f85r2_zebricek.jpg` |
+| f86v4 | left circumference of the circle | the same ladder | manuscript | certain | `f86v4_zebricek.jpg` |
+| f86v3 | empty area under the text | a pale sketch: a semicircle, a straight line across the diameter and a perpendicular, under it a zigzag line and illegible strokes | lead point or very pale ink; whose hand, I cannot tell | certain that it is there | `f86v3_nacrt_kruznice.jpg` |
+| f107r | left margin before a star | three dots side by side | manuscript | certain | `f107r_tri_tecky.jpg` |
+| f107v | top left | two dots before the first star and two strokes between the star and the text | manuscript | certain | `f107v_tecky_a_carky.jpg` |
+| f105r | above the first line | a horizontal line with loops at the ends and about 8 teeth under it, joined to the first star | manuscript | certain; probably a decorated first sign | `f105r_hreben.jpg` |
+| f68r1, f70r1, f70r2 | top margin of each panel | one small letter in pencil (a, b and the like) | modern hand | certain | `f68r_tuzka_a.jpg` |
+| f77r, f78r, f79r | top right corner | a pale word and a sketch of a head on the top edge of the folio, visible in three scans in a row | the word of the manuscript | that it is there, certain; on which folio, uncertain | no crop |
+| f17r | top margin | a pale line in Latin script | foreign | certain (known) | no crop |
+| f116v | at the top | four lines in Latin script with little crosses and two words of the manuscript, drawings on the left | foreign | certain (known) | no crop |
+| f66v | bottom left | a pale sketch of strokes without the shape of signs | lead point | certain that it is there | no crop |
+| f42v, f56r | above the first line | loops and little rings above the first sign | manuscript | certain; a decoration of the first sign | no crop |
+| f104v | left margin by a star | a pale little cross | unclear | weak | no crop |
+| f101v (panel) | right margin | one small sign at the fold | manuscript | weak | no crop |
 
-### Výřezy
+### Crops
 
-![f49v, sloupec znaků a číslice 1 až 5](../../images/znacky/f49v_sloupec_a_cislice.jpg)
+![f49v, the column of signs and digits 1 to 5](../../images/znacky/f49v_sloupec_a_cislice.jpg)
 
-![f49v, dolní část sloupce](../../images/znacky/f49v_sloupec_dolni_cast.jpg)
+![f49v, the lower part of the column](../../images/znacky/f49v_sloupec_dolni_cast.jpg)
 
-![f76r, znaky před řádky](../../images/znacky/f76r_sloupec_pred_radky.jpg)
+![f76r, signs before the lines](../../images/znacky/f76r_sloupec_pred_radky.jpg)
 
-![f75v, znaky za konci řádků](../../images/znacky/f75v_znaky_za_radky.jpg)
+![f75v, signs after the ends of lines](../../images/znacky/f75v_znaky_za_radky.jpg)
 
-![f67r2, prstenec s dílky](../../images/znacky/f67r2_prstenec_dilky.jpg)
+![f67r2, the ring with divisions](../../images/znacky/f67r2_prstenec_dilky.jpg)
 
-![f67r2, detail dílků](../../images/znacky/f67r2_dilky_detail.jpg)
+![f67r2, detail of the divisions](../../images/znacky/f67r2_dilky_detail.jpg)
 
-![f67v, prstenec s rámečky](../../images/znacky/f67v_prstenec_ramecky.jpg)
+![f67v, the ring with boxes](../../images/znacky/f67v_prstenec_ramecky.jpg)
 
-![f67v, detail rámečků](../../images/znacky/f67v_ramecky_detail.jpg)
+![f67v, detail of the boxes](../../images/znacky/f67v_ramecky_detail.jpg)
 
-![rozety, malý kruh s dílky](../../images/znacky/fRos_kruh_s_dilky.jpg)
+![rosettes, a small circle with divisions](../../images/znacky/fRos_kruh_s_dilky.jpg)
 
-![rozety, řada kroužků](../../images/znacky/fRos_rada_krouzku.jpg)
+![rosettes, a row of little rings](../../images/znacky/fRos_rada_krouzku.jpg)
 
-![f70r1, řada kroužků v prstenci](../../images/znacky/f70r_rada_krouzku.jpg)
+![f70r1, a row of little rings in the ring](../../images/znacky/f70r_rada_krouzku.jpg)
 
-![f69r, znaky ve středu](../../images/znacky/f69r_stred_znaky.jpg)
+![f69r, signs in the centre](../../images/znacky/f69r_stred_znaky.jpg)
 
-![f68v, čtvereček v prstenci](../../images/znacky/f68v_ctverecek_v_prstenci.jpg)
+![f68v, a small square in the ring](../../images/znacky/f68v_ctverecek_v_prstenci.jpg)
 
-![rozety, rámeček v prstenci](../../images/znacky/fRos_ramecek_v_prstenci.jpg)
+![rosettes, a box in the ring](../../images/znacky/fRos_ramecek_v_prstenci.jpg)
 
-![f72r3, rámeček se znaky](../../images/znacky/f72r3_ramecek_se_znaky.jpg)
+![f72r3, a box with signs](../../images/znacky/f72r3_ramecek_se_znaky.jpg)
 
-![f85r2, žebříček](../../images/znacky/f85r2_zebricek.jpg)
+![f85r2, a ladder](../../images/znacky/f85r2_zebricek.jpg)
 
-![f86v4, žebříček](../../images/znacky/f86v4_zebricek.jpg)
+![f86v4, a ladder](../../images/znacky/f86v4_zebricek.jpg)
 
-![f86v3, náčrt kružnice](../../images/znacky/f86v3_nacrt_kruznice.jpg)
+![f86v3, a sketch of a circle](../../images/znacky/f86v3_nacrt_kruznice.jpg)
 
-![f107r, tři tečky](../../images/znacky/f107r_tri_tecky.jpg)
+![f107r, three dots](../../images/znacky/f107r_tri_tecky.jpg)
 
-![f107v, tečky a čárky](../../images/znacky/f107v_tecky_a_carky.jpg)
+![f107v, dots and strokes](../../images/znacky/f107v_tecky_a_carky.jpg)
 
-![f105r, hřeben](../../images/znacky/f105r_hreben.jpg)
+![f105r, a comb](../../images/znacky/f105r_hreben.jpg)
 
-![f1r, pravý okraj](../../images/znacky/f1r_pravy_okraj.jpg)
+![f1r, right margin](../../images/znacky/f1r_pravy_okraj.jpg)
 
-## Co se opakuje napříč stránkami
+## What repeats across pages
 
-**Značka začátku v textovém prstenci.** Malý rámeček, čtvereček nebo žebříček stojí na obvodu kruhu tam, kde text prstence začíná a končí: f68v, f72r3, f85r2, f86v4 a nejméně dvakrát na rozetách. Je to stejný druh věci na pěti listech. Na f70r1 má stejné místo řadu 9 kroužků.
+**A beginning mark in a text ring.** A small box, small square or ladder stands on the circumference of a circle where the text of the ring begins and ends: f68v, f72r3, f85r2, f86v4 and at least twice on the rosettes. It is the same kind of thing on five folios. On f70r1 the same place has a row of 9 little rings.
 
-**Dílky po obvodu.** Tři místa mají obvod rozdělený na úseky se značkami místo slov: f67r2 (čárky ve skupinách, 12 úseků), f67v (rámečky se znaky) a malý kruh na rozetách (skupiny po třech čárkách). Spolu s f57v jsou to čtyři kruhy, kde po obvodu stojí jednotlivé značky.
+**Divisions around the circumference.** Three places have the circumference divided into stretches with marks instead of words: f67r2 (strokes in groups, 12 stretches), f67v (boxes with signs) and the small circle on the rosettes (groups of three strokes). Together with f57v these are four circles where single marks stand around the circumference.
 
-![f57v, čtyři prstence značek a slov kolem středu](../../images/cisla/f57v_kruhy.jpg)
+![f57v, four rings of marks and words around the centre](../../images/cisla/f57v_kruhy.jpg)
 
-**Jednotlivé znaky u řádků.** Jen f49v, f66r, f76r a slaběji f75v. Na žádné další stránce jsem sloupec znaků před řádky ani za nimi neviděl.
+**Single signs by lines.** Only f49v, f66r, f76r and more weakly f75v. On no other page did I see a column of signs before the lines or after them.
 
-**Hvězdy před odstavci (f103r až f116r).** Jsou na každé stránce receptů, 10 až 19 na stránku, střídavě s červeným středem a bez něj. Je to kresba, ne znak. Tečky a čárky vedle nich jsou jen na f107r a f107v.
+**Stars before paragraphs (f103r to f116r).** They are on every page of recipes, 10 to 19 per page, alternately with a red centre and without. It is a drawing, not a sign. Dots and strokes beside them are only on f107r and f107v.
 
-**Tečky v prázdných okrajích.** Jednotlivé černé nebo hnědé tečky jsou asi na 40 stránkách, bez řady a bez vztahu k řádkům. Ve zvětšení jsou to kaňky, vpichy nebo červotoč.
+**Dots in empty margins.** Single black or brown dots are on about 40 pages, without a row and without relation to the lines. Under magnification they are blots, pricks or woodworm.
 
-**Písmo sousedních listů.** U skládaných listů (f78v až f95v) je na levém okraji často vidět svislý text. Je to okraj jiného, složeného listu, ne poznámka na okraji.
+**The script of neighbouring folios.** For foldouts (f78v to f95v) vertical text is often visible on the left margin. It is the edge of another, folded folio, not a note at the margin.
 
-## Stránky bez čehokoli
+## Pages without anything
 
-Z 207 prohlédnutých skenů je asi 135 bez čehokoli kromě čísla listu nebo značky složky a dalších asi 40 má jen ojedinělé tečky, skvrny nebo otisky barev. To je celý herbář f1v až f57r mimo f1r, f17r, f42v, f49v a f56r, lázně f75r až f84v mimo f75v a f76r, farmacie f88r až f102v a rostliny f87r až f96v. Okraje textových stránek jsou tedy prázdné skoro všude.
+Of the 207 inspected scans about 135 are without anything but the folio number or a quire mark and a further about 40 have only isolated dots, stains or impressions of colours. That is the whole herbal f1v to f57r except f1r, f17r, f42v, f49v and f56r, the baths f75r to f84v except f75v and f76r, the pharmacy f88r to f102v and the plants f87r to f96v. The margins of text pages are thus empty almost everywhere.
 
-## Čím si nejsem jistý
+## What I am not sure about
 
-- Počty čárek ve skupinách na f67r2 a přesný počet rámečků na f67v jsem nespočítal. Chce to výřezy v plném rozlišení po celém obvodu, kus po kusu.
-- Znaky v rámečcích na f67v a v rámečku na f72r3 nečtu spolehlivě, jsou vysoké asi 10 px.
-- Bledý sloupec na pravém okraji f1r je na hranici viditelnosti. Spodní polovinu okraje nečtu vůbec.
-- Slabé stopy olůvkem nebo setřená místa v šířce 1500 px snadno uniknou. Stránky ve složce jen v nízkém rozlišení (většina herbáře) jsem v plném rozlišení neviděl, protože víc není. Tvrzení „na okrajích nic není“ platí pro značky inkoustem velikosti písma, ne pro vpichy a rydlo.
-- Slovo a náčrt hlavy u f77r až f79r: nevím, kterému listu horní okraj patří.
-- Šest skenů vazby jsem neprohlížel.
-- Kdo a kdy dělal náčrt na f86v3, ze skenu nepoznám.
+- The numbers of strokes in the groups on f67r2 and the exact number of boxes on f67v I did not count. It needs crops in full resolution along the whole circumference, piece by piece.
+- The signs in the boxes on f67v and in the box on f72r3 I do not read reliably, they are about 10 px high.
+- The pale column on the right margin of f1r is on the edge of visibility. The lower half of the margin I do not read at all.
+- Faint traces of lead point or erased places at a width of 1500 px easily escape. Pages in the folder only in low resolution (most of the herbal) I did not see in full resolution, because there is no more. The claim "there is nothing at the margins" holds for marks in ink of the size of the script, not for pricks and the stylus.
+- The word and the sketch of a head at f77r to f79r: I do not know which folio the top edge belongs to.
+- Six scans of the binding I did not inspect.
+- Who made the sketch on f86v3 and when, I cannot tell from the scan.
