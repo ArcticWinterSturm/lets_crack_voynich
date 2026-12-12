@@ -3,44 +3,44 @@
 ```toml
 jmeno = "autokey_probes"
 datum = 2026-11-23
-co = "Sondy díry „autoklíč na otevřené písmeno s neznámým pořadím abecedy“: jde najít pořadí i tabulku naráz, jde najít tabulka při daném pořadí, a čte rukopis řez přes mezeru"
-otazka = "Míra pravdu u autoklíče na otevřené písmeno pozná, pět hledání z 20. 11. ji nenašlo. Kde se hledání láme: na pořadí abecedy, na tabulce symbol → místo, nebo na řezu slova? A čte rukopis řez, kde koncovka slova a přední kus dalšího slova jsou jeden symbol (`across`)?"
-mira = "Zasazená latina ve tvaru rukopisu (osm stránek, 3 815 symbolů, 17 tříd na řadě v tajném pořadí, skrytý násobek 5): věrohodnost nalezeného proti pravdivé tabulce, podíl písmen vrácených zpátky, podíl symbolů na správném řádku. U `across`: `move_reader` se schématem `across`, skóre trojicemi písmen, odstup od nuly, baterie (`box.battery`)."
-nula = "Slova řádku v jiném pořadí, týmž kódem (2 až 4 starty)."
-kontrola = "Všechny sondy jsou samy kontrola se zasazeným textem (tvar rukopisu, bez výplně, bez chyb písaře). U `across` zasazená latina bez kroku 1,00 písmen zpátky při 68 druzích symbolů a skóre trojicemi (při 113 druzích a při skóre dvojicemi ne); s krokem po stránce 16 ze 16, s krokem po řádku 10 ze 16."
-skript = "sondy v této složce (`given_order.py`, `soft_em.py`, `window_climb.py`, `pair_rows.py`, `across_pieces.py`; nejsou komponenty, pouštěly se z `workbench/b0/2026-11-23_autokey/` větve vlákna); schéma `across` je v `scripts/analysis/slovo/move_reader.py` a `state_sweep.py`; z `given_order.py` vznikl `scripts/analysis/slovo/autokey_reader.py`"
+co = "Probes of the hole \"autokey onto the plaintext letter with an unknown alphabet order\": can the order and the table be found at once, can the table be found with a given order, and does a cut across the space read the manuscript"
+otazka = "The measure recognises the truth for an autokey onto the plaintext letter; the five searches from 20 Nov did not find it. Where does the search break: on the alphabet order, on the table symbol → place, or on the word cut? And does the manuscript read with a cut where the word ending and the front piece of the next word are one symbol (`across`)?"
+mira = "Planted Latin in the shape of the manuscript (eight pages, 3,815 symbols, 17 classes on the row in a secret order, hidden multiple 5): likelihood of the found one against the true table, share of letters returned back, share of symbols on the correct row. For `across`: `move_reader` with the scheme `across`, score by letter triples, margin from the null, battery (`box.battery`)."
+nula = "Words of a line in a different order, by the same code (2 to 4 starts)."
+kontrola = "All the probes are themselves a check with planted text (manuscript shape, without filler, without scribe errors). For `across` planted Latin without a step 1.00 letters back at 68 kinds of symbols and score by triples (at 113 kinds and with score by pairs not); with a step per page 16 of 16, with a step per line 10 of 16."
+skript = "probes in this folder (`given_order.py`, `soft_em.py`, `window_climb.py`, `pair_rows.py`, `across_pieces.py`; they are not components, they were run from `workbench/b0/2026-11-23_autokey/` of the thread's branch); the scheme `across` is in `scripts/analysis/slovo/move_reader.py` and `state_sweep.py`; `scripts/analysis/slovo/autokey_reader.py` arose from `given_order.py`"
 commit = "viz git log"
 verdikt = "pořadí abecedy a tabulku naráz z náhodného startu najít nejde (šest hledání, 0 úspěchů); s daným pořadím tabulku EM najde (0,97 až 0,99 písmen); řez `across` rukopis nečte, ne"
-vysledek = "bez pořadí: 0 úspěšných startů z více než 50, nalezené 0,35 až 0,49 bitu na symbol pod pravdou, 0,06 až 0,10 písmen; pořadí s dvěma prohozenými místy 0 ze 6; s daným pořadím starty ve dvou hladinách (−4,89 a −5,37), úspěšných 9 z 28 na osmi stránkách a 2 z 18 na čtyřech; `across` bez kroku rukopis +0,074 nad nulami, slovník 0,54 proti 0,72 u zasazené latiny"
+vysledek = "without an order: 0 successful starts of more than 50, found 0.35 to 0.49 bit per symbol below the truth, 0.06 to 0.10 letters; order with two places swapped 0 of 6; with a given order starts in two levels (−4.89 and −5.37), successful 9 of 28 on eight pages and 2 of 18 on four; `across` without a step manuscript +0.074 above the nulls, dictionary 0.54 against 0.72 for planted Latin"
 fakta = ["I367", "I368"]
 soubory = ["given_order_*_run.txt", "soft_em_*_run.txt", "window_climb_*_run.txt", "pair_rows_*_run.txt", "across_*_run.txt", "*.py"]
 data_v_gitu = true
-vyplneno = "agentka kola, 24. 11. 2026"
+vyplneno = "wheel agent, 24 Nov 2026"
 ```
 
-**Otázka.** RemoteFox 10. 11. 2026: „nastavím disk na poslední písmeno předchozího slova, nebo tak něco“; 19. 11.: „pak bruteforce po autoklicich na X ruznych variant“. Autoklíč na otevřené písmeno s abecedou na řadě v neznámém pořadí zůstával od 20. 11. jako pojmenovaná díra: míra pravdu pozná, hledání ji nenajde. Sondy říkají, kde se to láme.
+**Question.** RemoteFox on 10 Nov 2026: "I set the disc to the last letter of the previous word, or something like that"; on 19 Nov: "then brute force over autokeys on X different variants". The autokey onto the plaintext letter with the alphabet on the row in an unknown order had remained since 20 Nov as a named hole: the measure recognises the truth, the search does not find it. The probes say where it breaks.
 
-**Pořadí i tabulka naráz: nejde.** Zasazená latina, osm stránek, řez `core`, skrytý násobek 5.
+**Order and table at once: not possible.** Planted Latin, eight pages, cut `core`, hidden multiple 5.
 
-| hledání | výpis | nalezené proti pravdě | písmen zpátky |
+| search | listing | found against the truth | letters back |
 |---|---|---|---|
-| měkké EM, pořadí z náhodného startu | `soft_em_order_restarts_random_run.txt`, `soft_em_order_learnt_random_run.txt` | −5,38 proti −4,92 | 0,08 až 0,10 |
-| měkké EM, pravdivé pořadí se dvěma prohozenými místy | `soft_em_order_two_swaps_run.txt` | −5,37 až −5,39 | 0,07 až 0,28 (0 ze 6) |
-| měkké EM, čtyři prohozená místa; pokažená tabulka; pokažené pořadí | `soft_em_order_four_swaps_run.txt`, `soft_em_table_spoilt_*_run.txt`, `soft_em_order_restarts_spoilt_run.txt` | pod pravdou | nízko |
-| okenní skóre, šplhání | `window_climb_starts_run.txt`, `window_climb_landscape_run.txt` | −5,68 až −5,72 proti −5,20 | 0,06 až 0,07 |
-| okenní skóre, žíhání | `window_climb_anneal_run.txt` | −5,62 proti −5,20 | 0,06 |
-| řádky dvojic (volné, latinský čtverec) | `pair_rows_free_run.txt`, `pair_rows_latin_square_run.txt` | −5,35 proti −4,91 | 0,07 až 0,09 |
+| soft EM, order from a random start | `soft_em_order_restarts_random_run.txt`, `soft_em_order_learnt_random_run.txt` | −5.38 against −4.92 | 0.08 to 0.10 |
+| soft EM, true order with two places swapped | `soft_em_order_two_swaps_run.txt` | −5.37 to −5.39 | 0.07 to 0.28 (0 of 6) |
+| soft EM, four places swapped; spoilt table; spoilt order | `soft_em_order_four_swaps_run.txt`, `soft_em_table_spoilt_*_run.txt`, `soft_em_order_restarts_spoilt_run.txt` | below the truth | low |
+| window score, climbing | `window_climb_starts_run.txt`, `window_climb_landscape_run.txt` | −5.68 to −5.72 against −5.20 | 0.06 to 0.07 |
+| window score, annealing | `window_climb_anneal_run.txt` | −5.62 against −5.20 | 0.06 |
+| rows of pairs (free, Latin square) | `pair_rows_free_run.txt`, `pair_rows_latin_square_run.txt` | −5.35 against −4.91 | 0.07 to 0.09 |
 
-Pravda stojí o 0,35 až 0,49 bitu na symbol nad vším nalezeným, takže informace v textu je a zamyká se hledání: pořadí musí sedět přesně. Start z pravdy drží (`window_climb_starts_run.txt`, poslední běh: 1,000). Hrubou silou přes pořadí je to mimo dosah (17! pořadí). Znovu nezkoušet.
+The truth stands 0.35 to 0.49 bit per symbol above everything found, so the information is in the text and the search locks up: the order must fit exactly. A start from the truth holds (`window_climb_starts_run.txt`, last run: 1.000). By brute force over the orders it is out of reach (17! orders). Do not try again.
 
-**S daným pořadím: jde** (`given_order_*_run.txt`). Starty EM padají do dvou hladin: osm stránek, `core`, k = 5: −4,89 (pravda) a −5,37; úspěšný start vrátí 0,97 až 0,99 písmen a všechny symboly na správný řádek. Úspěšných 9 z 28 startů na osmi stránkách, 2 z 18 na čtyřech (1 577 symbolů; tam dva ze tří semínek nenajdou nic). Nula ze slov v jiném pořadí pravdivé hladiny nedosáhne. Z toho rodina `autokey_orders` (`../2026-11-23_autokey_orders/`): pořadí se nehledá, bere se ze seznamu.
+**With a given order: possible** (`given_order_*_run.txt`). EM starts fall into two levels: eight pages, `core`, k = 5: −4.89 (the truth) and −5.37; a successful start returns 0.97 to 0.99 letters and all symbols on the correct row. 9 of 28 starts successful on eight pages, 2 of 18 on four (1,577 symbols; there two of three seeds find nothing). The null from words in a different order does not reach the true level. From this the family `autokey_orders` (`../2026-11-23_autokey_orders/`): the order is not searched for, it is taken from a list.
 
-**Řez přes mezeru (`across`)**: koncovka slova a přední kus dalšího slova jako jeden symbol; osm stránek, 6 000 symbolů.
+**Cut across the space (`across`)**: word ending and the front piece of the next word as one symbol; eight pages, 6,000 symbols.
 
-- Kontrola: zasazená latina se čte při 68 druzích symbolů a skóre trojicemi (`across_control_triples_run.txt`: 0,999 písmen); při 113 druzích nebo skóre dvojicemi ne (0,09 a 0,02).
-- Bez kroku (`across_none_triples_run.txt`): rukopis −4,561, čtyři nuly −4,635 až −4,663, odstup +0,074 (tolik dělá šev); slovník baterie 0,54 proti 0,72 u zasazené latiny (ta 1,00 písmen zpátky). Čtení jsou dvojice „te co ta fe re tu ta te“.
-- Pevný krok po stránce 1 až 16 (`across_page_*_run.txt`): zasazený text 16 ze 16; rukopis −0,06 až +0,23 nad nulami, baterie tam, kde běžela (kroky 6, 8, 16), slovník 0,41 až 0,46.
-- Pevný krok po řádku 1 až 16 (`across_line_*_run.txt`): zasazený text 10 ze 16 (kroky 1, 2, 6, 7, 9, 13 ne, ty jsou nesouzené); rukopis +0,02 až +0,34 nad nulami, slovník 0,43 až 0,50.
-- S každým krokem stojí rukopis o 0,95 až 1,4 bitu na symbol níž než bez kroku (−5,51 až −5,96 proti −4,56); zasazený text s pravým krokem má −5,08. Krok tedy strukturu rukopisu rozbíjí, nečte.
+- Check: planted Latin is read at 68 kinds of symbols and score by triples (`across_control_triples_run.txt`: 0.999 letters); at 113 kinds or score by pairs not (0.09 and 0.02).
+- Without a step (`across_none_triples_run.txt`): manuscript −4.561, four nulls −4.635 to −4.663, margin +0.074 (that much the seam does); battery dictionary 0.54 against 0.72 for planted Latin (which has 1.00 letters back). The readings are pairs "te co ta fe re tu ta te".
+- Fixed step per page 1 to 16 (`across_page_*_run.txt`): planted text 16 of 16; manuscript −0.06 to +0.23 above the nulls, battery where it ran (steps 6, 8, 16), dictionary 0.41 to 0.46.
+- Fixed step per line 1 to 16 (`across_line_*_run.txt`): planted text 10 of 16 (steps 1, 2, 6, 7, 9, 13 not, those are unjudged); manuscript +0.02 to +0.34 above the nulls, dictionary 0.43 to 0.50.
+- With every step the manuscript stands 0.95 to 1.4 bit per symbol lower than without a step (−5.51 to −5.96 against −4.56); planted text with the true step has −5.08. So a step breaks up the structure of the manuscript, it does not read it.
 
-**Meze.** Jedna délka zasazeného textu a jeden skrytý násobek u hledání bez pořadí; odstupy do 0,34 u kroku po řádku leží v šumu hledání (až 0,4 bitu na symbol mezi běhy, viz `../2026-11-22_untwist_tongues/`) a nikdo je neopakoval s jiným semínkem, rozhoduje slovník baterie a skóre proti řezu bez kroku. Past testu E u dvouznakových symbolů: baterie čte krátká slova i u nul.
+**Limits.** One length of planted text and one hidden multiple for the search without an order; margins up to 0.34 for the step per line lie within the search noise (up to 0.4 bit per symbol between runs, see `../2026-11-22_untwist_tongues/`) and nobody repeated them with a different seed, what decides is the battery dictionary and the score against the cut without a step. The trap of test E for two-sign symbols: the battery reads short words even for nulls.

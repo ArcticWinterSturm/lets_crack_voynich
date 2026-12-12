@@ -3,69 +3,69 @@
 ```toml
 jmeno = "joint_spaces"
 datum = 2026-11-24
-co = "Spoj (dvojice uvnitř slova, kterou žádná položka kola nemá; I344, I347, I348) proti mezeře: jsou to tytéž dvojice a tentýž přechod, jednou zapsaný s mezerou a jednou bez? A klade se mezera za dokončenou položkou kola, ne za samostatnou značkou (`l`, `r`, `s`)?"
-otazka = "Navazuje na `../2026-11-24_spaces_rule/`: místa, kde pravidlo mezery selhává (`l·ch`, `l·o`, `l·d`, `l·sh`, `y·k`), vypadají jako nejčastější spoje I344. Je spoj (hranice dvou kusů kola uvnitř slova) tatáž věc jako mezera, jen jednou zapsaná a jednou ne? Druhá hypotéza (čtecí agentka): `l`, `r`, `s` jsou na kole konce položek (`okal`, `qokar`, `soeos`) i samostatné značky; mezera je za koncem položky, ne za značkou."
-mira = "pairs: po dvojicích znaků kolikrát uvnitř slova, kolikrát přes mezeru, jestli leží uvnitř položky, chyby pravidla dvojic (falešná / vynechaná mezera, naučené na půlce stránek); tabulka „co následuje po znaku“ ve spoji proti ve švu (I90): vzdálenost (polovina součtu rozdílů podílů, váženo spoji levého znaku). ends: řádek slitý do proudu se rozseká na nejméně kusů kola (pravidlo `windows.fewest` přes celý proud); pravidla mezery z rozsekání (na každé hranici kusů; za kusem, který dokončí položku o dvou a více znacích; totéž i za značkou) proti pravidlu dvojic; za `l al r s ar` bity mezery na místo na odložených stránkách (sčítání 0,5) ze znaku, znaku a dalšího znaku, a s druhem kusu (konec delšího kusu / kus o jednom znaku / uvnitř kusu)."
-nula = "Nula 1: slova každého řádku v jiném pořadí (mění švy, ne spoje), 20. Nula 2: kolo se znaky každé položky v novém pořadí (mění, které dvojice položka má), 20 a 3. Nula 3: kolo s položkami o dvou a víc znacích nahrazenými slovy textu o stejném počtu znaků, losovanými podle četnosti (položky končí, jak končí slova: výhrada kacířky), 20 a 3. Kolo `matched` (`box.wheel.dealt_items`) tu nulou není: přesouvá celé položky na místa stejné délky, takže běhy uvnitř položek (a tedy spoje i rozsekání) zůstávají tytéž; ověřeno (`joints_matched_run.txt`: 305 běhů, týž sha)."
-kontrola = "Zasazený text psaný jako proud kusů (kusy rozsekaného rukopisu a jejich pořadí jako řetěz dvojic) s mezerou za každou dokončenou položkou: pravidlo dvojic na něm 0,915 / 0,914 (rukopis 0,845 / 0,867), latina vlastními písmeny 0,792 / 0,346 (týž kód). Míra rozliší „mezera za dokončenou položkou“ od „mezera je hranice jednotky otevřeného textu“; zasazený text je čistší než rukopis a tvar selhání má jen zčásti."
-skript = "`workbench/b0/2026-11-24_zdi/joint_spaces.py pairs | ends | show | plant | matched [--dealt]` (sonda, ne komponenta; bere `spaces_rule.py` vedle)"
+co = "Joint (a pair inside a word that no item of the wheel has; I344, I347, I348) against the space: are they the same pairs and the same transition, once written with a space and once without? And is a space placed after a completed item of the wheel, not after a stand-alone mark (`l`, `r`, `s`)?"
+otazka = "Follows `../2026-11-24_spaces_rule/`: the places where the space rule fails (`l·ch`, `l·o`, `l·d`, `l·sh`, `y·k`) look like the most frequent joints of I344. Is a joint (the boundary of two pieces of the wheel inside a word) the same thing as a space, once written and once not? The second hypothesis (the reader agent): `l`, `r`, `s` are on the wheel the ends of items (`okal`, `qokar`, `soeos`) and also stand-alone marks; the space is after the end of an item, not after a mark."
+mira = "pairs: by pairs of signs how many times inside a word, how many times across a space, whether it lies inside an item, errors of the pair rule (false / omitted space, learned on half of the pages); the table \"what follows a sign\" in a joint against in a seam (I90): distance (half the sum of differences of shares, weighted by the joints of the left sign). ends: a line fused into a stream is cut into the fewest pieces of the wheel (rule `windows.fewest` over the whole stream); space rules from the cutting (at each piece boundary; after a piece that completes an item of two or more signs; the same also after a mark) against the pair rule; after `l al r s ar` the bits of the space per place on held-out pages (summing 0.5) from the sign, the sign and the next sign, and with the kind of piece (end of a longer piece / piece of one sign / inside a piece)."
+nula = "Null 1: words of each line in a different order (changes the seams, not the joints), 20. Null 2: wheel with the signs of each item in a new order (changes which pairs an item has), 20 and 3. Null 3: wheel with items of two or more signs replaced by words of the text of the same number of signs, drawn by frequency (items end as words end: the heretic's reservation), 20 and 3. The wheel `matched` (`box.wheel.dealt_items`) is not a null here: it moves whole items to places of the same length, so the runs inside items (and thus the joints and the cutting) stay the same; verified (`joints_matched_run.txt`: 305 runs, the same sha)."
+kontrola = "Planted text written as a stream of pieces (pieces of the cut manuscript and their order as a chain of pairs) with a space after each completed item: the pair rule on it 0.915 / 0.914 (manuscript 0.845 / 0.867), Latin by its own letters 0.792 / 0.346 (the same code). The measure distinguishes \"a space after a completed item\" from \"a space is the boundary of a unit of the plaintext\"; the planted text is cleaner than the manuscript and has the shape of the failure only in part."
+skript = "`workbench/b0/2026-11-24_zdi/joint_spaces.py pairs | ends | show | plant | matched [--dealt]` (a probe, not a component; takes `spaces_rule.py` alongside)"
 commit = "viz git log"
 verdikt = "spoj je zčásti nezapsaná mezera: platí pro spoje za `l` (tabulka jako šev, vzdálenost 0,25), obecně slabé (0,548 proti 0,571 u švů s přeházenými slovy); mezera za dokončenou položkou ne: nakreslené kolo nedává nic navíc proti kolu složenému ze slov knihy"
-vysledek = "Dvojice spojů stojí jinde přes mezeru v 0,607 (dvojice uvnitř položky 0,053); falešné mezery pravidla dvojic jsou ze 70 % na spojích (míra 0,223 proti 0,014). Tabulka po znaku ve spoji proti švu 0,548; nula 1 0,571 (0,546 až 0,597, 1 z 20 tak blízko), nula 2 0,731 (0 z 20), nula 3 0,623 (0 z 20); po `l` 0,25, po `y` 0,64 (`k` 0,54 ve spoji, `q` 0,28 ve švu). Mezera za dokončenou položkou 0,739 / 0,879 bez učení; kola ze slov knihy 0,720 (0,630 až 0,813) / 0,859 (0,808 až 0,942), aspoň tak vysoko 5 a 8 z 20; kola se zamíchanými znaky 0,15 až 0,31 / 0,26 až 0,36; pravidlo dvojic 0,845 / 0,867. Za `l al r s ar` (16 926 míst): znak 0,905 bitu, se znakem za ním 0,798, s druhem kusu navíc 0,748; s druhem kusu z falešného kola 0,728 až 0,786."
+vysledek = "Pairs of joints stand elsewhere across a space in 0.607 (pairs inside an item 0.053); false spaces of the pair rule are 70 % on joints (measure 0.223 against 0.014). Table after a sign in a joint against a seam 0.548; null 1 0.571 (0.546 to 0.597, 1 of 20 that close), null 2 0.731 (0 of 20), null 3 0.623 (0 of 20); after `l` 0.25, after `y` 0.64 (`k` 0.54 in a joint, `q` 0.28 in a seam). Space after a completed item 0.739 / 0.879 without learning; wheels from words of the book 0.720 (0.630 to 0.813) / 0.859 (0.808 to 0.942), at least as high 5 and 8 of 20; wheels with shuffled signs 0.15 to 0.31 / 0.26 to 0.36; pair rule 0.845 / 0.867. After `l al r s ar` (16,926 places): the sign 0.905 bit, with the sign after it 0.798, with the kind of piece in addition 0.748; with the kind of piece from a false wheel 0.728 to 0.786."
 fakta = ["I374", "I375", "I376"]
 soubory = ["joints_pairs_run.txt", "joints_ends_run.txt", "joints_show_run.txt", "joints_plant_run.txt", "joints_matched_run.txt", "l_cut_run.txt", "l_apart_run.txt", "l_plant_run.txt", "y_rests_run.txt", "y_lines_run.txt", "y_plant_run.txt"]
 data_v_gitu = true
-vyplneno = "subagentka vlákna b0 (worktree `zdi_1124`), 24. 11. 2026; FAKTA zapíše agentka kola"
+vyplneno = "subagent of thread b0 (worktree `zdi_1124`), 24 Nov 2026; FAKTA is written by the wheel agent"
 ```
 
-**Text.** Znaky `joints.signs_of` (`ch`, `sh` jedna jednotka, rodina `a` po písmenech), lavice jako holý vysoký znak; jeho čtyři stránky a ZL jazyk A a B bez nich (34 500 slov); zlom kresbou dělí řádek. Kolo: prstence 1 až 4 (`box.wheel.windows.ring_items`), 66 dvojic uvnitř položek, 305 běhů.
+**Text.** Signs `joints.signs_of` (`ch`, `sh` one unit, family `a` by letters), a bench as a bare gallows; his four pages and ZL language A and B without them (34,500 words); a break by a drawing divides the line. Wheel: rings 1 to 4 (`box.wheel.windows.ring_items`), 66 pairs inside items, 305 runs.
 
-**1. Spoj proti mezeře** (`joints_pairs_run.txt`).
+**1. Joint against space** (`joints_pairs_run.txt`).
 
-| mezera uvnitř slova | mezer | podíl jejich dvojic jinde přes mezeru | falešná mezera pravidla dvojic |
+| space inside a word | spaces | share of their pairs elsewhere across a space | false space of the pair rule |
 |---|---|---|---|
-| dvojice uvnitř položky | 104 967 | 0,053 | 1 435 (0,014) |
-| spoj | 14 742 | 0,607 | 3 283 (0,223) |
+| pair inside an item | 104,967 | 0.053 | 1,435 (0.014) |
+| joint | 14,742 | 0.607 | 3,283 (0.223) |
 
-Vynechané mezery pravidla: na dvojici, která je uvnitř slova dvojicí položky, 2 253 (`o|k`, `o|l`, `o|d`, `o|r`, `l|k`: mezera za samostatným `o` nebo `l`), na spoji 1 654 (`y|k`), na dvojici, kterou slovo uvnitř nepíše, 36.
+Omitted spaces of the rule: on a pair that is inside a word a pair of an item, 2,253 (`o|k`, `o|l`, `o|d`, `o|r`, `l|k`: a space after a stand-alone `o` or `l`), on a joint 1,654 (`y|k`), on a pair that the word does not write inside, 36.
 
-Co následuje po znaku ve spoji a ve švu (poslední znak slova, první dalšího; I90):
+What follows a sign in a joint and in a seam (last sign of a word, first of the next; I90):
 
-| levý znak | spojů | švů | vzdálenost | po něm ve spoji | po něm ve švu |
+| left sign | joints | seams | distance | after it in a joint | after it in a seam |
 |---|---|---|---|---|---|
-| `l` | 2 508 | 4 803 | 0,25 | `ch` 0,28 `o` 0,20 `d` 0,16 `a` 0,12 `sh` 0,12 | `ch` 0,22 `o` 0,19 `sh` 0,12 `d` 0,12 `q` 0,08 |
-| `k` | 2 078 | 75 | 0,35 | `ch` 0,46 `o` 0,36 `sh` 0,10 | `ch` 0,29 `o` 0,21 `sh` 0,17 |
-| `ch` | 2 052 | 21 | 0,66 | `d` 0,36 `a` 0,22 `k` 0,19 | `o` 0,29 `y` 0,19 `k` 0,19 |
-| `sh` | 1 427 | 30 | 0,63 | `o` 0,65 `y` 0,18 | `o` 0,27 `k` 0,13 `d` 0,13 |
-| `y` | 1 164 | 12 145 | 0,64 | `k` 0,54 `ch` 0,19 `sh` 0,08 `p` 0,07 | `q` 0,28 `o` 0,18 `ch` 0,13 `d` 0,09 |
-| `r` | 463 | 4 713 | 0,56 | `y` 0,44 `ch` 0,25 | `o` 0,26 `ch` 0,21 `a` 0,18 |
+| `l` | 2,508 | 4,803 | 0.25 | `ch` 0.28 `o` 0.20 `d` 0.16 `a` 0.12 `sh` 0.12 | `ch` 0.22 `o` 0.19 `sh` 0.12 `d` 0.12 `q` 0.08 |
+| `k` | 2,078 | 75 | 0.35 | `ch` 0.46 `o` 0.36 `sh` 0.10 | `ch` 0.29 `o` 0.21 `sh` 0.17 |
+| `ch` | 2,052 | 21 | 0.66 | `d` 0.36 `a` 0.22 `k` 0.19 | `o` 0.29 `y` 0.19 `k` 0.19 |
+| `sh` | 1,427 | 30 | 0.63 | `o` 0.65 `y` 0.18 | `o` 0.27 `k` 0.13 `d` 0.13 |
+| `y` | 1,164 | 12,145 | 0.64 | `k` 0.54 `ch` 0.19 `sh` 0.08 `p` 0.07 | `q` 0.28 `o` 0.18 `ch` 0.13 `d` 0.09 |
+| `r` | 463 | 4,713 | 0.56 | `y` 0.44 `ch` 0.25 | `o` 0.26 `ch` 0.21 `a` 0.18 |
 
-Celkem 0,548 (dvojice uvnitř položek proti švu 0,671); nula 1 0,571 (1 z 20 tak blízko), nula 2 0,731 (0 z 20), nula 3 0,623 (0 z 20). Spoje nakresleného kola mají švu blíž než spoje falešných kol, ale celkově jsou od švu daleko; jako šev vypadá jen spoj po `l` (a po `k`, který ale skoro nekončí slovo). Po `y` je spoj opak švu: uvnitř slova vysoký znak (`ykeody`), přes mezeru `q` a `o` (I347).
+Overall 0.548 (pairs inside items against a seam 0.671); null 1 0.571 (1 of 20 that close), null 2 0.731 (0 of 20), null 3 0.623 (0 of 20). The joints of the drawn wheel are closer to a seam than the joints of false wheels, but overall they are far from a seam; only the joint after `l` looks like a seam (and after `k`, which hardly ends a word). After `y` a joint is the opposite of a seam: inside a word a gallows (`ykeody`), across a space `q` and `o` (I347).
 
-**2. Mezera za dokončenou položkou** (`joints_ends_run.txt`; přesnost / úplnost / slov celých):
+**2. Space after a completed item** (`joints_ends_run.txt`; precision / recall / whole words):
 
-| pravidlo | nakreslené kolo | nula 3 (20 kol ze slov), aspoň tak vysoko | nula 2 (3 kola) |
+| rule | drawn wheel | null 3 (20 wheels from words), at least as high | null 2 (3 wheels) |
 |---|---|---|---|
-| na každé hranici kusů | 0,402 / 0,907 / 0,180 | 0,444 / 0,911; 20 a 10 z 20 | 0,24 až 0,30 / 0,71 až 0,80 |
-| za dokončenou položkou | 0,739 / 0,879 / 0,617 | 0,720 (0,630 až 0,813) / 0,859 (0,808 až 0,942); 5 a 8 z 20 | 0,15 až 0,31 / 0,26 až 0,36 |
-| za dokončenou položkou i za značkou | 0,634 / 0,881 / 0,526 | – | 0,15 až 0,31 / 0,26 až 0,36 |
-| pravidlo dvojic (naučené, pro srovnání) | 0,845 / 0,867 / 0,683 | | |
+| at every piece boundary | 0.402 / 0.907 / 0.180 | 0.444 / 0.911; 20 and 10 of 20 | 0.24 to 0.30 / 0.71 to 0.80 |
+| after a completed item | 0.739 / 0.879 / 0.617 | 0.720 (0.630 to 0.813) / 0.859 (0.808 to 0.942); 5 and 8 of 20 | 0.15 to 0.31 / 0.26 to 0.36 |
+| after a completed item and after a mark | 0.634 / 0.881 / 0.526 | – | 0.15 to 0.31 / 0.26 to 0.36 |
+| pair rule (learned, for comparison) | 0.845 / 0.867 / 0.683 | | |
 
-Bez učení dá „mezera za dokončenou položkou“ skoro tolik co naučené pravidlo dvojic, ale stejně tolik dá kolo složené z náhodných slov knihy: výhrada kacířky platí, je to tím, že položky jsou slova, ne nakreslenou geometrií. Přidat mezeru i za značku přesnost zhorší (0,634).
+Without learning, "a space after a completed item" gives almost as much as the learned pair rule, but a wheel composed of random words of the book gives just as much: the heretic's reservation holds, it is because the items are words, not because of the drawn geometry. Adding a space also after a mark worsens the precision (0.634).
 
-Za `l al r s ar` (16 926 míst; podíl s mezerou za ním):
+After `l al r s ar` (16,926 places; share with a space after it):
 
-| znak | kus o jednom znaku | konec delšího kusu | uvnitř kusu |
+| sign | piece of one sign | end of a longer piece | inside a piece |
 |---|---|---|---|
-| `l` | 0,285 (1 452) | 0,652 (4 029) | 0,256 (1 043) |
-| `al` | 0,613 (160) | 0,701 (1 878) | 0,301 (272) |
-| `r` | 0,555 (668) | 0,827 (2 371) | 0,510 (418) |
-| `ar` | 0,842 (303) | 0,872 (1 563) | 0,727 (755) |
-| `s` | 0,304 (583) | 0,777 (570) | 0,333 (861) |
+| `l` | 0.285 (1,452) | 0.652 (4,029) | 0.256 (1,043) |
+| `al` | 0.613 (160) | 0.701 (1,878) | 0.301 (272) |
+| `r` | 0.555 (668) | 0.827 (2,371) | 0.510 (418) |
+| `ar` | 0.842 (303) | 0.872 (1,563) | 0.727 (755) |
+| `s` | 0.304 (583) | 0.777 (570) | 0.333 (861) |
 
-Směr sedí (za koncem delšího kusu je mezera častěji než za samotnou značkou), ale na odložených stránkách to nese málo: znak 0,905 bitu, se znakem za ním 0,798, s druhem kusu navíc 0,748; druh kusu z falešného kola dá 0,728 až 0,786 (nula 2) a 0,741 až 0,775 (nula 3). Zbytková nejistota za `l r s` po druhu kusu nepadá víc, než padne po libovolném rozsekání. Kacířčina čísla (1 576 míst, 0,995 a 0,700 bitu) jsem nenašla zapsaná; tady je to celý text a jiná čísla, směr stejný.
+The direction fits (after the end of a longer piece a space is more frequent than after a lone mark), but on held-out pages this carries little: the sign 0.905 bit, with the sign after it 0.798, with the kind of piece in addition 0.748; the kind of piece from a false wheel gives 0.728 to 0.786 (null 2) and 0.741 to 0.775 (null 3). The residual uncertainty after `l r s` does not fall by the kind of piece any more than it falls after an arbitrary cutting. I did not find the heretic's numbers (1,576 places, 0.995 and 0.700 bit) written down; here it is the whole text and other numbers, the direction the same.
 
-**3. Ukázka f66r ř. 5 až 7** (`joints_show_run.txt`; jeho čtení; `|` hranice kusů s mezerou, `.` bez mezery, `_` mezera uvnitř kusu; `+` pravidlo dvojic mezeru přidá, `-` vynechá; lavice `cth` jako `t`):
+**3. Sample f66r lines 5 to 7** (`joints_show_run.txt`; his reading; `|` piece boundary with a space, `.` without a space, `_` space inside a piece; `+` the pair rule adds a space, `-` omits it; bench `cth` as `t`):
 
 ```
 f66r.54  qok.eeody|qok.eody|qok.eody|qokar|sheky|qok.eeody|oke.dy|k.odar.y
@@ -75,63 +75,63 @@ f66r.55  y.k.eeody|ch.oe.keey|ok.eody|ch.ek.eody|q.okeey|dy.ky|ch.t.o_r.ot.aiin
 f66r.56  dsh.eol|ok.aiin|sh.eo.daiin
 ```
 
-Kusy a jejich položky: `qok` (`qokar`), `eeody` / `eody` (konec `oteeody`), `oke` (`okey`), `dy` (konec `dshdy`), `odar` (konec `teodar`), `keey` (konec `okeey`), `eol` (konec `lkeeol`). Každá mezera řádků 54 a 56 stojí na hranici kusů; spoje bez mezery jsou `qok.eeody` (začátek `qokar` + konec `oteeody`, I290), `oke.dy`, `k.odar.y`. Jediná mezera uvnitř kusu je `chcthor otaiin`: `or` je položka `tchor`, písař píše mezeru mezi `o` a `r`. Pravidlo dvojic chybuje u `okedy kodary` (vynechá, `y|k`), `kodar y` (přidá) a `chcthor otaiin`.
+Pieces and their items: `qok` (`qokar`), `eeody` / `eody` (end of `oteeody`), `oke` (`okey`), `dy` (end of `dshdy`), `odar` (end of `teodar`), `keey` (end of `okeey`), `eol` (end of `lkeeol`). Every space of lines 54 and 56 stands at a piece boundary; joints without a space are `qok.eeody` (start of `qokar` + end of `oteeody`, I290), `oke.dy`, `k.odar.y`. The only space inside a piece is `chcthor otaiin`: `or` is the item `tchor`, the scribe writes a space between `o` and `r`. The pair rule errs at `okedy kodary` (omits, `y|k`), `kodar y` (adds) and `chcthor otaiin`.
 
-**4. Kontrola** (`joints_plant_run.txt`): zasazený text z kusů s mezerou za dokončenou položkou dá pravidlem dvojic 0,915 / 0,914 / 0,805 slov celých (okno 0,944 / 0,935), rukopis 0,845 / 0,867 / 0,683, latina 0,792 / 0,346. Nejvíc chyb zasazeného textu: falešná `r|o`, `r|a`, `y|t`, `y|d`, vynechaná `l|k`, `o|l`, `o|t`, `o|r`, `o|k`; rukopis falešná `l|ch`, `r|a`, `l|o`, `l|d`, `r|o`, `y|t`, `l|sh`, vynechaná `y|k`, `l|k`, `s|a`. Společné `r|o`, `r|a`, `y|t`, `l|k`; zasazený text nemá rukopisné `l|ch`, `l|o`, `l|d`, `l|sh` (tam klade mezeru vždy, protože `…l` dokončí položku) ani `y|k`.
+**4. Check** (`joints_plant_run.txt`): planted text from pieces with a space after a completed item gives by the pair rule 0.915 / 0.914 / 0.805 whole words (window 0.944 / 0.935), manuscript 0.845 / 0.867 / 0.683, Latin 0.792 / 0.346. The most errors of the planted text: false `r|o`, `r|a`, `y|t`, `y|d`, omitted `l|k`, `o|l`, `o|t`, `o|r`, `o|k`; the manuscript false `l|ch`, `r|a`, `l|o`, `l|d`, `r|o`, `y|t`, `l|sh`, omitted `y|k`, `l|k`, `s|a`. Common are `r|o`, `r|a`, `y|t`, `l|k`; the planted text does not have the manuscript's `l|ch`, `l|o`, `l|d`, `l|sh` (there it always puts a space, because `…l` completes an item) or `y|k`.
 
-**Anomálie a nová hypotéza.** Model „mezera za dokončenou položkou“ vysvětlí rukopis až na dvě místa, a ta jsou opačná: (a) za `l`, které končí položku (`okal`, `ofol`, `dal`), rukopis mezeru v 35 až 40 % nenapíše, a co po něm následuje, má tabulku švu (vzdálenost 0,25): `olchedy`, `dalchedy`, `qokalchedy` jsou dvě slova napsaná bez mezery, spoj po `l` je nezapsaná mezera; (b) `y` před vysokým znakem (`ykeody`) je naopak spoj, který švem není (0,64; `k` místo `q`/`o`): `y` vpředu stojí na místě předpony `o`/`qo`, je to začátek slova, ne konec předchozího. Hypotéza k měření: rozříznout rukopis na spojích po `l` a ověřit, že obě půlky jsou slova knihy tak často jako slova sama (a po `y` ne); a zasazený text, který za `…l` mezeru vynechá s podílem rukopisu, musí dostat tvar selhání `l|ch`, `l|o`, `l|d`.
+**Anomaly and a new hypothesis.** The model "a space after a completed item" explains the manuscript except for two places, and those are opposite: (a) after `l` that ends an item (`okal`, `ofol`, `dal`), the manuscript does not write a space in 35 to 40 %, and what follows it has the table of a seam (distance 0.25): `olchedy`, `dalchedy`, `qokalchedy` are two words written without a space, a joint after `l` is an unwritten space; (b) `y` before a gallows (`ykeody`) is conversely a joint that is not a seam (0.64; `k` instead of `q`/`o`): `y` at the front stands at the place of the prefix `o`/`qo`, it is the start of a word, not the end of the previous one. A hypothesis to measure: cut the manuscript at the joints after `l` and verify that both halves are words of the book as often as words themselves (and after `y` not); and planted text that omits the space after `…l` with the share of the manuscript must get the shape of the failure `l|ch`, `l|o`, `l|d`.
 
-**5. Slovo s `l` uprostřed: dvě slova bez mezery?** (sonda `l_joints.py`; slovo knihy = typ psaný jako slovo aspoň dvakrát, 2 153 z 6 861 typů)
+**5. A word with `l` in the middle: two words without a space?** (probe `l_joints.py`; a word of the book = a type written as a word at least twice, 2,153 of 6,861 types)
 
-Řez na prvním spoji daného druhu (`l_cut_run.txt`; podíl řezů, kde jsou obě půlky slova knihy):
+A cut at the first joint of a given kind (`l_cut_run.txt`; share of cuts where both halves are a word of the book):
 
-| za | řezů | obě půlky slova | (a) totéž slovo řezané jinde | (c) dvě slova stránky slepená, řezaná stejně |
+| after | cuts | both halves a word | (a) the same word cut elsewhere | (c) two words of a page glued, cut the same way |
 |---|---|---|---|---|
-| `al` | 503 | 0,877 | 0,398 | 0,764 |
-| `ol` | 1 104 | 0,899 | 0,355 | 0,801 |
-| `l` (jiné) | 876 | 0,892 | 0,272 | 0,646 |
-| `ar` | 164 | 0,738 | 0,402 | 0,758 |
-| `r` | 295 | 0,807 | 0,235 | 0,741 |
-| `s` | 282 | 0,571 | 0,090 | 0,643 |
-| `y` | 1 155 | 0,840 | 0,224 | 0,745 |
+| `al` | 503 | 0.877 | 0.398 | 0.764 |
+| `ol` | 1,104 | 0.899 | 0.355 | 0.801 |
+| `l` (other) | 876 | 0.892 | 0.272 | 0.646 |
+| `ar` | 164 | 0.738 | 0.402 | 0.758 |
+| `r` | 295 | 0.807 | 0.235 | 0.741 |
+| `s` | 282 | 0.571 | 0.090 | 0.643 |
+| `y` | 1,155 | 0.840 | 0.224 | 0.745 |
 
-Po `l` se slovo na spoji rozpadne na dvě slova knihy v 0,88 až 0,90, víc než totéž slovo řezané jinde (0,27 až 0,40) a víc než opravdu slepená dvě slova téže stránky (0,65 až 0,80). Moje předpověď „po `y` ne“ padla: po `y` je to 0,84, takže samotný rozpad na dvě slova `l` od `y` neodliší (slova rukopisu jsou skladebná, spoj leží na hranici kusů obecně). Nejčastější: `lchedy` = `l` + `chedy` 116, `lchey` = `l` + `chey` 49, `olaiin` = `ol` + `aiin` 43, `lshedy` 40, `lor` 38, `lol` 37, `olchedy` = `ol` + `chedy` 36, `olor` 27, `oldy` 27, `olchey` 25, `ldy` 24, `olshedy` 22, `lo` 20, `lchdy` 18, `daldy` = `dal` + `dy` 17, `lshey` 16, `olol` 15, `olshey` 13, `laiin` 13, `lcheey` 13. Po `al`, `ol`, `l` se tak rozpadne 958 typů (2 214 slov): jako samostatné typy by zmizely, 6 861 → 5 903 typů (−14 %); slov by přibylo 2 214 (+6 %). Po `r` 144 typů, po `ar` 64, po `s` 86, po `y` 374.
+After `l` a word at the joint falls apart into two words of the book in 0.88 to 0.90, more than the same word cut elsewhere (0.27 to 0.40) and more than two truly glued words of the same page (0.65 to 0.80). My prediction "after `y` not" failed: after `y` it is 0.84, so the falling apart into two words by itself does not tell `l` from `y` (the words of the manuscript are composable, a joint lies at a piece boundary in general). The most frequent: `lchedy` = `l` + `chedy` 116, `lchey` = `l` + `chey` 49, `olaiin` = `ol` + `aiin` 43, `lshedy` 40, `lor` 38, `lol` 37, `olchedy` = `ol` + `chedy` 36, `olor` 27, `oldy` 27, `olchey` 25, `ldy` 24, `olshedy` 22, `lo` 20, `lchdy` 18, `daldy` = `dal` + `dy` 17, `lshey` 16, `olol` 15, `olshey` 13, `laiin` 13, `lcheey` 13. After `al`, `ol`, `l` 958 types (2,214 words) fall apart this way: as separate types they would vanish, 6,861 → 5,903 types (−14 %); there would be 2,214 more words (+6 %). After `r` 144 types, after `ar` 64, after `s` 86, after `y` 374.
 
-Slepeno proti vedle sebe (`l_apart_run.txt`; 957 párů slov knihy, jejichž slepený tvar po `l` kniha píše): slepeno 2 190, vedle sebe s mezerou 771 (0,740 slepeno). Podle místa v řádku: první slovo 0,760, uprostřed 0,701, poslední slovo 0,848. Podle ruky: 1 0,644, 2 0,715, 3 0,820, 5 0,831; jazyk A 0,691, B 0,755. Páry: `l chedy` 116 : 11, `ol chedy` 36 : 22, `ol shedy` 22 : 24, `qol chedy` 11 : 15, `ol cheey` 11 : 11, `chol daiin` 3 : 33. Každá mezera po znaku na dvojici, kterou text píše uvnitř slova i přes mezeru, podíl bez mezery po pětinách řádku (podle znaků):
+Glued against side by side (`l_apart_run.txt`; 957 pairs of words of the book whose glued form after `l` the book writes): glued 2,190, side by side with a space 771 (0.740 glued). By position in the line: first word 0.760, middle 0.701, last word 0.848. By hand: 1 0.644, 2 0.715, 3 0.820, 5 0.831; language A 0.691, B 0.755. Pairs: `l chedy` 116 : 11, `ol chedy` 36 : 22, `ol shedy` 22 : 24, `qol chedy` 11 : 15, `ol cheey` 11 : 11, `chol daiin` 3 : 33. Every space after a sign at a pair that the text writes both inside a word and across a space, share without a space by fifths of the line (by signs):
 
-| po | 1. | 2. | 3. | 4. | 5. pětina |
+| after | 1st | 2nd | 3rd | 4th | 5th fifth |
 |---|---|---|---|---|---|
-| `l` | 0,446 | 0,380 | 0,386 | 0,416 | 0,632 |
-| `r` | 0,185 | 0,134 | 0,177 | 0,188 | 0,424 |
-| `y` | 0,310 | 0,077 | 0,088 | 0,083 | 0,128 |
-| všechny | 0,806 | 0,742 | 0,744 | 0,745 | 0,792 |
+| `l` | 0.446 | 0.380 | 0.386 | 0.416 | 0.632 |
+| `r` | 0.185 | 0.134 | 0.177 | 0.188 | 0.424 |
+| `y` | 0.310 | 0.077 | 0.088 | 0.083 | 0.128 |
+| all | 0.806 | 0.742 | 0.744 | 0.745 | 0.792 |
 
-Slévání po `l` a `r` přibývá ke konci řádku (0,38 až 0,42 uprostřed, 0,63 v poslední pětině; po `r` 0,13 až 0,19 → 0,42) a liší se po rukách: to je písařovo místo a zvyk, ne postup. Uprostřed řádku ale `l` mezeru vynechá i tak ve 38 až 42 %. Po `y` je slepení na začátku řádku (0,31, `y` jako předpona prvního slova) a jinde nízké.
+Gluing after `l` and `r` increases towards the end of the line (0.38 to 0.42 in the middle, 0.63 in the last fifth; after `r` 0.13 to 0.19 → 0.42) and differs by hands: that is the scribe's place and habit, not the procedure. In the middle of a line, however, `l` omits the space even so in 38 to 42 %. After `y` the gluing is at the start of the line (0.31, `y` as a prefix of the first word) and low elsewhere.
 
-Zasazený text (`l_plant_run.txt`): kusy s mezerou za dokončenou položkou, za položkou končící na `l` mezera vynechaná v podílu rukopisu (0,348 z 4 029 míst za `l`, které končí delší kus): pravidlo dvojic 0,859 / 0,906 / 0,751 (bez vynechání 0,925 / 0,900 / 0,791; rukopis 0,845 / 0,867 / 0,683) a nejčastější chyby falešná `l|ch` 503, `l|o` 445, `l|d` 332, `l|sh` 266 jako v rukopisu (709, 496, 408, 292). Tvar selhání po `l` tím je vysvětlený; zůstává vynechaná mezera `y|k` (rukopis 568, zasazený text žádná), tj. `y` na konci slova před slovem začínajícím `k`.
+Planted text (`l_plant_run.txt`): pieces with a space after a completed item, after an item ending in `l` the space omitted in the share of the manuscript (0.348 of 4,029 places after `l` that ends a longer piece): pair rule 0.859 / 0.906 / 0.751 (without the omission 0.925 / 0.900 / 0.791; manuscript 0.845 / 0.867 / 0.683) and the most frequent errors false `l|ch` 503, `l|o` 445, `l|d` 332, `l|sh` 266 as in the manuscript (709, 496, 408, 292). The shape of the failure after `l` is thereby explained; what remains is the omitted space `y|k` (manuscript 568, planted text none), that is `y` at the end of a word before a word beginning with `k`.
 
-**Verdikt 5.** Slovo s `l` uprostřed jsou dvě slova bez mezery: platí (rozpad na dvě slova knihy 0,88 až 0,90, tabulka po `l` jako šev 0,25, týž pár psaný i s mezerou, slévání přibývá ke konci řádku a liší se rukou, zasazený text s vynecháním dá tvar selhání rukopisu). Rozpad na dvě slova sám `l` od `y` neodliší, rozhoduje šev a místo v řádku. Pro počet slov: o 2 214 slov víc a o 958 typů (14 %) míň; jednotka opisu je kus kola a mezera za `l` je písařova (nepovinná), ne krok postupu.
+**Verdict 5.** A word with `l` in the middle is two words without a space: platí (falling apart into two words of the book 0.88 to 0.90, the table after `l` like a seam 0.25, the same pair written also with a space, gluing increases towards the end of the line and differs by hand, planted text with the omission gives the shape of the manuscript's failure). The falling apart into two words by itself does not tell `l` from `y`, what decides is the seam and the place in the line. For the number of words: 2,214 more words and 958 fewer types (14 %); the unit of transcription is a piece of the wheel and the space after `l` is the scribe's (optional), not a step of the procedure.
 
-**6. `y` před vysokým znakem: koncové `y` předchozího slova přeskočené přes mezeru?** (sonda `y_joints.py`; vysoké znaky `k t p f ch sh`, lavice jako holý vysoký znak; vynechaná mezera `y|k` 568 míst, `okedy kodary` na f66r ř. 5)
+**6. `y` before a gallows: the final `y` of the previous word skipped across a space?** (probe `y_joints.py`; gallows `k t p f ch sh`, a bench as a bare gallows; omitted space `y|k` 568 places, `okedy kodary` at f66r line 5)
 
-(1) Slova na vysoký znak po slově na `-y` (`y_rests_run.txt`; 3 464) jsou hlavně `ch`/`sh` slova (`chedy` 0,040, `chol` 0,027, `shedy` 0,027, `chey` 0,022), zbytky slov na `y` + vysoký znak bez `y` (1 312) jsou slova na šibenici (`keey` 0,040, `kaiin` 0,035, `taiin` 0,030, `kar` 0,024, `keedy` 0,022, `teedy` 0,021). Vzdálenost obou rozdělení 0,607 (slova na vysoký znak po jiném konci proti zbytkům 0,691, po `-y` proti po jiném konci 0,383): slovo na `k…` po `-y` NENÍ totéž co `ykeody` bez `y`.
+(1) Words on a gallows after a word in `-y` (`y_rests_run.txt`; 3,464) are mainly `ch`/`sh` words (`chedy` 0.040, `chol` 0.027, `shedy` 0.027, `chey` 0.022), the remainders of words in `y` + gallows without `y` (1,312) are gallows words (`keey` 0.040, `kaiin` 0.035, `taiin` 0.030, `kar` 0.024, `keedy` 0.022, `teedy` 0.021). The distance of the two distributions 0.607 (words on a gallows after another ending against the remainders 0.691, after `-y` against after another ending 0.383): a word in `k…` after `-y` is NOT the same as `ykeody` without `y`.
 
-(2) Odříznutý první znak (`y_rests_run.txt`): zbytek je slovo knihy po `y` v 0,832, po `o` 0,834, `l` 0,897, `ch` 0,909, `d` 0,897; `y` tím zvláštní není. Zbytky po `y` jsou nejblíž zbytkům po `o` (vzdálenost 0,419; po `l` 0,593, `ch` 0,684, `d` 0,802, `t` 0,862): `ykeey`, `ykaiin`, `ytaiin`, `ykar` jsou `okeey`, `okaiin`, `otaiin`, `okar` s `y` místo `o`. Konec předchozího slova × začátek dalšího:
+(2) The cut-off first sign (`y_rests_run.txt`): the remainder is a word of the book after `y` in 0.832, after `o` 0.834, `l` 0.897, `ch` 0.909, `d` 0.897; `y` is not special in that. The remainders after `y` are nearest to the remainders after `o` (distance 0.419; after `l` 0.593, `ch` 0.684, `d` 0.802, `t` 0.862): `ykeey`, `ykaiin`, `ytaiin`, `ykar` are `okeey`, `okaiin`, `otaiin`, `okar` with `y` instead of `o`. End of the previous word × start of the next:
 
-| další slovo | slov | předchozí končí na `y` / `n` / `r` / `l` | předchozí + `y` je častější slovo |
+| next word | words | previous ends in `y` / `n` / `r` / `l` | previous + `y` is a more frequent word |
 |---|---|---|---|
-| `y` + vysoký znak | 757 | 0,357 / 0,229 / 0,185 / 0,106 | 0,034 |
-| holý vysoký znak | 10 699 | 0,324 / 0,203 / 0,168 / 0,209 | 0,017 |
-| jiné | 18 267 | 0,460 / 0,145 / 0,152 / 0,136 | 0,019 |
+| `y` + gallows | 757 | 0.357 / 0.229 / 0.185 / 0.106 | 0.034 |
+| bare gallows | 10,699 | 0.324 / 0.203 / 0.168 / 0.209 | 0.017 |
+| other | 18,267 | 0.460 / 0.145 / 0.152 / 0.136 | 0.019 |
 
-Před slovem na `y` + vysoký znak předchozí slovo `y` neztrácí (končí na `y` v 0,357, víc než před holým vysokým znakem) a „chybějící `y`“ je tam vzácné (0,034).
+Before a word in `y` + gallows the previous word does not lose `y` (it ends in `y` in 0.357, more than before a bare gallows) and a "missing `y`" is rare there (0.034).
 
-(3) Řádky (`y_lines_run.txt`; 4 035 řádků): první slovo řádku začíná `y` v 0,145 (na `y` + vysoký znak 0,116), slovo uvnitř řádku v 0,036, tedy čtyřikrát častěji na začátku. Poslední slovo řádku končí na `-y` v 0,391, slovo uvnitř 0,423. Před řádkem, který začíná `y`, končí předchozí řádek na `-y` v 0,361, před ostatními v 0,392: rozdíl 0,03, žádné přetečení `y` přes konec řádku.
+(3) Lines (`y_lines_run.txt`; 4,035 lines): the first word of a line begins with `y` in 0.145 (in `y` + gallows 0.116), a word inside a line in 0.036, so four times more often at the start. The last word of a line ends in `-y` in 0.391, a word inside 0.423. Before a line that begins with `y` the previous line ends in `-y` in 0.361, before the others in 0.392: a difference of 0.03, no overflow of `y` over the end of a line.
 
-(4) Kontrola (`y_plant_run.txt`): zasazený text z kusů (mezera za dokončenou položkou, za `…l` vynechaná v 0,348), v němž koncové `y` přeskočí na další slovo na vysoký znak s podílem rukopisu (0,179 = slova na `y` + vysoký znak mezi všemi setkáními `-y` · vysoký znak). Tabulka (2) se pak otočí: předchozí slovo před `y` + vysoký znak končí na `d` v 0,393 a `e` v 0,173, na `y` jen 0,072, a „předchozí + `y` je častější slovo“ 0,538 (bez přeskoku 0,032; rukopis 0,034). Míra přeskok pozná; rukopis ho nemá. Vynechanou mezeru `y|k` zasazený text nedá ani s přeskokem (0; `y|t` 419, rukopis `y|k` 568, `y|t` 244), tvar selhání `y|k` tím vysvětlený není.
+(4) Check (`y_plant_run.txt`): planted text from pieces (a space after a completed item, after `…l` omitted in 0.348) in which the final `y` skips to the next word on a gallows with the share of the manuscript (0.179 = words in `y` + gallows among all encounters `-y` · gallows). Table (2) then turns around: the previous word before `y` + gallows ends in `d` in 0.393 and `e` in 0.173, in `y` only 0.072, and "previous + `y` is a more frequent word" 0.538 (without the skip 0.032; manuscript 0.034). The measure recognises the skip; the manuscript does not have it. The omitted space `y|k` is not given by the planted text even with the skip (0; `y|t` 419, manuscript `y|k` 568, `y|t` 244), so the shape of the failure `y|k` is not explained by it.
 
-**Verdikt 6.** `y` před vysokým znakem není koncové `y` předchozího slova přeskočené přes mezeru ani přes konec řádku: ne (kontrola prošla: přeskok by tabulku konců otočil na 0,538 „chybějících `y`“, rukopis má 0,034 jako ostatní slova). `y` vpředu je začátek slova na místě `o` (zbytky po `y` nejblíž zbytkům po `o`, 0,419; I347); vynechaná mezera `y|k` je tedy hranice dvou slov `-y` · `k…`, kterou pravidlo dvojic splete s častým `yk` na začátku slova, ne nezapsaný spoj. Nová hypotéza: `y` a `o` (a `qo`) na začátku slova jsou jedna pozice s volbou, kterou určuje něco mimo slovo (místo v řádku: `y` na začátku řádku čtyřikrát častěji).
+**Verdict 6.** `y` before a gallows is not the final `y` of the previous word skipped across a space or across the end of a line: ne (the check passed: a skip would turn the table of endings to 0.538 of "missing `y`", the manuscript has 0.034 like the other words). `y` at the front is the start of a word at the place of `o` (remainders after `y` nearest to the remainders after `o`, 0.419; I347); the omitted space `y|k` is thus the boundary of two words `-y` · `k…`, which the pair rule confuses with the frequent `yk` at the start of a word, not an unwritten joint. A new hypothesis: `y` and `o` (and `qo`) at the start of a word are one position with a choice that is determined by something outside the word (place in the line: `y` at the start of a line four times more often).
 
-**Meze.** Jedno rozsekání (nejméně kusů, pak nejdelší, `windows.fewest` přes celý proud) ze všech možných; „dokončená položka“ = kus, který je koncem nějaké položky o dvou a víc znacích kdekoli na kole, ne nutně té, ze které ho písař vzal. Rodina `a` po písmenech, `al` / `ar` rozlišené podle `a` před `l` / `r`. Vzdálenost tabulek je popis; nula 1 dělí od skutečnosti jen 0,023. Zasazený text bere kusy a jejich pořadí z rukopisu (řetěz dvojic), takže dědí jeho tvar; je to kontrola míry, ne model písaře. Bez kanonu: znaky `joints.signs_of`, ne jednotky `box.sources`, aby se dalo měřit proti I344 a `windows`.
+**Limits.** One cutting (the fewest pieces, then the longest, `windows.fewest` over the whole stream) of all the possible ones; "completed item" = a piece that is the end of some item of two or more signs anywhere on the wheel, not necessarily the one from which the scribe took it. Family `a` by letters, `al` / `ar` distinguished by `a` before `l` / `r`. The distance of the tables is a description; null 1 separates from reality by only 0.023. The planted text takes the pieces and their order from the manuscript (a chain of pairs), so it inherits its shape; it is a check of the measure, not a model of the scribe. Without the canon: signs `joints.signs_of`, not the units of `box.sources`, so as to be able to measure against I344 and `windows`.
 
-**Soubory.** `joints_pairs_run.txt` (1), `joints_ends_run.txt` (2), `joints_show_run.txt` (3), `joints_plant_run.txt` (4), `joints_matched_run.txt` (kolo `matched`), `l_cut_run.txt`, `l_apart_run.txt`, `l_plant_run.txt` (5), `y_rests_run.txt`, `y_lines_run.txt`, `y_plant_run.txt` (6); sondy `workbench/b0/2026-11-24_zdi/joint_spaces.py`, `l_joints.py` a `y_joints.py`, pouštěné z `data/`.
+**Files.** `joints_pairs_run.txt` (1), `joints_ends_run.txt` (2), `joints_show_run.txt` (3), `joints_plant_run.txt` (4), `joints_matched_run.txt` (wheel `matched`), `l_cut_run.txt`, `l_apart_run.txt`, `l_plant_run.txt` (5), `y_rests_run.txt`, `y_lines_run.txt`, `y_plant_run.txt` (6); probes `workbench/b0/2026-11-24_zdi/joint_spaces.py`, `l_joints.py` and `y_joints.py`, run from `data/`.

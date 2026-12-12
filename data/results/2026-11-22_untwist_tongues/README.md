@@ -3,55 +3,55 @@
 ```toml
 jmeno = "untwist_tongues"
 datum = 2026-11-23
-co = "Pravidla otočného kola s viditelným pootočením a řezy slova čtené znovu silnějším hledáním (trojice písmen) a ve 27 středověkých jazycích baterie (rodina pro pool)"
-otazka = "untwist_sweep hodnotil čtení dvojicemi písmen latiny: třetina kusů se nesoudila a rozhodující krok byl jen latinský. Vypadne z rukopisu text, když hledání skóruje trojicemi a jazyk je kterýkoli z 27 jazyků baterie?"
-mira = "Jako untwist_sweep (místo řady = řádek symbolu − pootočení, hledá se řádek každého symbolu), skóre trojicemi písmen jazyka kusu + kanál homofonů, polovina startů šplhá napřed dvojicemi. Co stojí aspoň 0,15 bitu na symbol nad lepší ze dvou nul, a první kus každého dílu vždy, jde přes baterii testů (písmena jako místa v pořadí abecedy, aby test A mohl určit jazyk) a ukládá se, co hledání přečetlo."
-nula = "Slova každého řádku v jiném pořadí, dvakrát; v kontrole kandidátů šestkrát, a k tomu slova rozdaná jen mezi místa se stejným pootočením."
-kontrola = "Každý kus má vlastní text svého jazyka na řadě v tajném náhodném pořadí (latina a enhg text mimo modely, ostatní jazyky texty, které modely viděly); soudí se kusy s aspoň 0,9 písmen zpátky. První kus dílu jde i se zasazeným textem celou cestou. Ověřovací běh latiny a italštiny na všech strojích dal stejná čísla. tests/analysis/test_untwist.py, test_untwist_tongues.py"
+co = "Rules of the rotating wheel with a visible turn and word cuts read again with a stronger search (letter triples) and in the 27 medieval languages of the battery (a family for the pool)"
+otazka = "untwist_sweep evaluated the reading by pairs of Latin letters: a third of the pieces were not judged and the deciding step was Latin only. Does the text fall out of the manuscript when the search scores by triples and the language is any of the battery's 27 languages?"
+mira = "As untwist_sweep (place in the row = row of the symbol − turn, the row of each symbol is searched), score by letter triples of the piece's language + homophone channel, half of the starts climb first by pairs. What stands at least 0.15 bit per symbol above the better of the two nulls, and the first piece of each part always, goes through the battery of tests (letters as places in the alphabet order, so that test A can determine the language) and what the search read is stored."
+nula = "Words of each line in a different order, twice; in the candidate check six times, plus words dealt only among places with the same turn."
+kontrola = "Each piece has its own text of its language on the row in a secret random order (Latin and enhg text outside the models, the other languages texts that the models saw); pieces with at least 0.9 letters back are judged. The first piece of a part goes with planted text all the way through. A verification run of Latin and Italian on all machines gave the same numbers. tests/analysis/test_untwist.py, test_untwist_tongues.py"
 skript = "scripts/analysis/slovo/untwist_tongues.py"
 commit = "viz git log"
 verdikt = "ne: v žádném z 27 jazyků nedá žádné pravidlo ani řez z rukopisu text; kusy, které v poolu vyšly 0,25 až 0,35 bitu na symbol nad svými nulami, při opakování se šesti nulami nad nulami nestojí (skóre textu samo se mezi běhy hledání liší až o 0,4) a čtou směs písmen"
-vysledek = "73 276 kusů, 1 275 jádro-hodin; zasazený text zpátky u 21 760 z 33 652 latinských a u 433 až 1 099 z 1 524 v ostatních jazycích; nad prahem 0,15 v latině 83 kusů, jinde 0 až 15, nejvíc +0,353; kontrola čtyř nejvyšších: text uvnitř rozsahu nul u všech."
+vysledek = "73,276 pieces, 1,275 core-hours; planted text back for 21,760 of 33,652 Latin ones and for 433 to 1,099 of 1,524 in the other languages; above the 0.15 threshold in Latin 83 pieces, elsewhere 0 to 15, at most +0.353; check of the four highest: text inside the range of the nulls for all."
 fakta = ["I360"]
 soubory = ["untwist_tongues_run.txt", "candidates_run.txt", "probe_run.txt", "probe.json"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 23. 11. 2026)"
+vyplneno = "by hand (write-up, 23 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 22. 11. 2026 (chat agentky kola): „ok, pokud mas nejaky napady, tak se zkoordinuj s ostantima a do poolu s tim“. Dva nápady agentky: trojice písmen místo dvojic jako míra hledání a jiné jazyky než latina.
+**Question.** RemoteFox on 22 Nov 2026 (wheel agent's chat): "ok, if you have any ideas, coordinate with the others and put it into the pool". Two ideas of the agent: letter triples instead of pairs as the measure of the search, and languages other than Latin.
 
-**Verdikt: ne.** Osm stránek (čtyři jeho čtení, čtyři ZL), 1 451 dílů.
+**Verdict: ne.** Eight pages (four of his readings, four ZL), 1,451 parts.
 
-| jazyk | kusů | zasazený text zpátky | text nad lepší z nul: medián | nejvíc | kusů nad 0,15 |
+| language | pieces | planted text back | text above the better null: median | maximum | pieces above 0.15 |
 |---|---|---|---|---|---|
-| latina | 33 652 | 21 760 | +0,004 | +0,290 | 83 |
-| italština | 1 524 | 1 062 | +0,005 | +0,306 | 11 |
-| benátština | 1 524 | 1 068 | +0,005 | +0,288 | 10 |
-| sicilština | 1 524 | 1 056 | +0,002 | +0,327 | 9 |
-| okcitánština | 1 524 | 1 020 | −0,001 | +0,299 | 9 |
-| katalánština | 1 524 | 959 | −0,003 | +0,218 | 5 |
-| kastilština | 1 524 | 1 052 | +0,008 | +0,238 | 12 |
-| navarrština | 1 524 | 1 042 | +0,005 | +0,353 | 14 |
-| stará francouzština | 1 524 | 1 025 | +0,003 | +0,267 | 12 |
-| středohornoněmčina | 1 524 | 888 | −0,000 | +0,221 | 5 |
-| raně novohornoněmčina | 1 524 | 724 | −0,005 | +0,154 | 2 |
-| střední dolnoněmčina | 1 524 | 1 081 | +0,004 | +0,219 | 15 |
-| střední nizozemština | 1 524 | 1 099 | +0,001 | +0,230 | 10 |
+| Latin | 33,652 | 21,760 | +0.004 | +0.290 | 83 |
+| Italian | 1,524 | 1,062 | +0.005 | +0.306 | 11 |
+| Venetian | 1,524 | 1,068 | +0.005 | +0.288 | 10 |
+| Sicilian | 1,524 | 1,056 | +0.002 | +0.327 | 9 |
+| Occitan | 1,524 | 1,020 | −0.001 | +0.299 | 9 |
+| Catalan | 1,524 | 959 | −0.003 | +0.218 | 5 |
+| Castilian | 1,524 | 1,052 | +0.008 | +0.238 | 12 |
+| Navarrese | 1,524 | 1,042 | +0.005 | +0.353 | 14 |
+| Old French | 1,524 | 1,025 | +0.003 | +0.267 | 12 |
+| Middle High German | 1,524 | 888 | −0.000 | +0.221 | 5 |
+| Early New High German | 1,524 | 724 | −0.005 | +0.154 | 2 |
+| Middle Low German | 1,524 | 1,081 | +0.004 | +0.219 | 15 |
+| Middle Dutch | 1,524 | 1,099 | +0.001 | +0.230 | 10 |
 
-Ostatních 14 jazyků (italské dialekty, sardinština, furlanština, rétorománština, aragonština, leonština, portugalština, střední francouzština) je v `untwist_tongues_run.txt`; žádný se neliší.
+The other 14 languages (Italian dialects, Sardinian, Friulian, Romansh, Aragonese, Leonese, Portuguese, Middle French) are in `untwist_tongues_run.txt`; none differs.
 
-- **Text nevypadl v žádném jazyce.** Kusy nad prahem čtou směs písmen („bath mh hg cgff mggh dm hd gmod…“, „itet en im aetu enls ua li suth…“); zasazené texty se čtou a test A u nich určí jazyk (latina z +17).
-- **Nejvyšší kusy jsou šum hledání** (`candidates_run.txt`). Skoro všechny jsou téhož tvaru: řez `front,ending`, dva disky s krokem po slově, kroky se často doplňují do 17, a vycházejí ve všech jazycích. Při opakování se šesti nulami: `front,ending one.sum.page.11@a+one.sum.page.6@b` (navarrština; v poolu text −6,378 proti nulám −6,731 a −6,739) dá text −6,758, slova řádku v jiném pořadí −6,754 až −6,425, slova rozdaná jen mezi místa se stejným pootočením −6,644 až −6,430; zasazený text −5,624 (písmena 1,000). Totéž u latiny (text −6,362, nuly −6,639 až −6,359), benátštiny a u `high,end q.sum…`. Skóre textu se tedy mezi dvěma běhy téhož hledání liší až o 0,4 bitu na symbol: na rukopisu hledání u těchhle kusů nekonverguje, a nejvyšší z desítek tisíc kusů je jen nejšťastnější los. Hypotéza agentky „pravidlo zachytává polohu slova v řádku“ se nepotvrdila: nula, která polohu drží, vyjde stejně jako nula, která ji nedrží.
-- **Co trojice spravily:** řezy bez pravidla se vracejí (10 z 10 základních, 71 ze 106 schémat `reader_sweep`; v `untwist_sweep` 0 ze 106).
-- **Co nespravily:** pravidla, jejichž pootočení bere málo poloh (`*.last`: vysoký znak, poslední znak, konec na `y` slova před): zasazený text zpátky u pětiny (`core` 210 z 1 040); dvousymbolová pravidla s těmi vlastnostmi stejně. Proto se v latině soudí 21 760 kusů, skoro jako minule (21 466).
+- **The text did not fall out in any language.** The pieces above the threshold read a mix of letters ("bath mh hg cgff mggh dm hd gmod…", "itet en im aetu enls ua li suth…"); the planted texts are read and test A determines their language (Latin from +17).
+- **The highest pieces are search noise** (`candidates_run.txt`). Almost all have the same shape: cut `front,ending`, two discs with a step per word, the steps often complement each other to 17, and they come out in all languages. Repeated with six nulls: `front,ending one.sum.page.11@a+one.sum.page.6@b` (Navarrese; in the pool text −6.378 against nulls −6.731 and −6.739) gives text −6.758, line words in a different order −6.754 to −6.425, words dealt only among places with the same turn −6.644 to −6.430; planted text −5.624 (letters 1.000). The same for Latin (text −6.362, nulls −6.639 to −6.359), Venetian and for `high,end q.sum…`. So the score of the text differs by up to 0.4 bit per symbol between two runs of the same search: on the manuscript the search does not converge for these pieces, and the highest of tens of thousands of pieces is just the luckiest draw. The agent's hypothesis "the rule captures the position of the word in the line" was not confirmed: a null that keeps the position comes out the same as one that does not.
+- **What the triples fixed:** cuts without a rule come back (10 of 10 basic ones, 71 of 106 `reader_sweep` schemes; in `untwist_sweep` 0 of 106).
+- **What they did not fix:** rules whose turn takes few positions (`*.last`: gallows, last sign, ending on the `y` of the preceding word): planted text back for a fifth (`core` 210 of 1,040); two-symbol rules with those properties likewise. That is why 21,760 pieces are judged in Latin, almost as last time (21,466).
 
-**Meze.**
-- Práh 0,15 nad lepší ze dvou nul je vůči šumu hledání na rukopisu moc nízko; kandidát se smí brát vážně až po opakování s víc nulami a s jiným semínkem hledání.
-- Řešič a slovník baterie jsou latinské; u jiných jazyků rozhoduje skóre proti nulám, test A a přečtený text.
-- Ostatní jazyky dostaly jen řezy bez pravidla, pravidla `state_sweep` na `core` a dva disky s krokem na `front,ending`.
-- Autoklíč na otevřené písmeno pokrytý není; čtyři z osmi stránek jsou ZL; 17 tříd `latin17` pro každý jazyk.
+**Limits.**
+- The threshold of 0.15 above the better of the two nulls is too low against the search noise on the manuscript; a candidate may be taken seriously only after a repeat with more nulls and with a different search seed.
+- The solver and the dictionary of the battery are Latin; for other languages the score against the nulls, test A and the read text decide.
+- The other languages got only cuts without a rule, `state_sweep` rules on `core` and two discs with a step on `front,ending`.
+- Autokey on the plaintext letter is not covered; four of the eight pages are ZL; 17 classes `latin17` for every language.
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/untwist.py control --scheme front,ending --rule none --triples --language italian

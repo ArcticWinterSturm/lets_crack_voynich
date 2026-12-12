@@ -3,35 +3,35 @@
 ```toml
 jmeno = "column_ring_choice"
 datum = 2026-11-24
-co = "Znak sloupce f66r (a štítek řádku f49v) jako VOLBA prstence členstvím: nastavuje se prstenec, který ten znak má jako vlastní položku. Tabulka členství; rodina strojů (prstenec se znakem postavený na nulovou čáru, k zobáčku prstence 3 nebo 4, proti témuž znaku řady; řada se točí i proti prstenci 1; jednotka řádek po pořadí, řádek geometricky, blok s nápisem); zvlášť rodina, kde znak říká jen, ze kterého prstence se bere"
-otazka = "Skládají se slova řádku z položek, které jsou po ruce, když se prstenec vybraný znakem postaví podle znaku, líp se skutečným sloupcem a nakresleným kolem než se sloupcem přeházeným a kolem rozdaným?"
-mira = "Slovo jde, když se celé rozloží na kusy položek po ruce (obálka, kterákoli varianta). Vlastní stav minus ostatní: slova řádku ze stavu vlastního řádku minus průměr ze stavů ostatních řádků téhož člena, součet přes řádky; nejlepší člen rodiny."
-nula = "Nejlepší člen celé rodiny týmž kódem (1) na sloupci se znaky přeházenými přes jeho pozice, (2) na kole rozdaném `matched` (`box.wheel.dealt_items`; u rodiny ring napříč prstenci 1, 3, 4, protože uvnitř prstence si prstenec položky nechá). p max = větší z obou p."
-kontrola = "Zasazený text ve tvaru stránky (počty slov řádků a jejich délky, bez výplně, bez chyb): podíl 0,3 slov z kusů po ruce jednoho člena se skutečným sloupcem, zbytek z kusů kdekoli na prstencích 1, 3, 4; dva zasazení členové na rodinu. Registrováno: zasazený člen do 5. místa rodiny v ≥ 0,8 textů, p max ≤ 0,05 v ≥ 0,8, text zasazený z přeházeného sloupce p ≤ 0,05 v ≤ 0,2. f66r geo prošla (16 z 16, 14 z 16, 0 ze 4); f66r ring neprošla (15 z 20, 3 z 20); f49v geo neprošla (8 z 20, 16 z 20, 2 z 5); f49v ring neprošla (8 z 20, 1 z 20)."
-skript = "workbench/b0/2026-11-24_sloupec_volba/ring_choice.py (test), ring_choice_common.py (kolo jako hodnota, rodina, stavy), ring_choice_table.py (tabulky), ring_choice_word.py (nápis bloku, po prohlédnutí), ring_choice_word_test.py (nápis bloku s kontrolou); staví na workbench/b0/2026-11-24_sloupec/column_common.py a column_state.py"
+co = "The sign of the f66r column (and the label of a line of f49v) as a CHOICE of ring by membership: the ring that has that sign as its own item is set. Table of membership; a family of machines (the ring with the sign set to the zero line, to the beak of ring 3 or 4, against the same sign of the row; the row also turns against ring 1; unit line by order, line geometrically, block with an inscription); separately a family where the sign only says which ring is taken from"
+otazka = "Are the words of a line composed from items at hand better when the ring chosen by the sign is set according to the sign, with the real column and the drawn wheel than with a shuffled column and a dealt wheel?"
+mira = "A word goes when it decomposes entirely into pieces of items at hand (envelope, any variant). Own state minus others: words of the line from the state of its own line minus the mean from the states of the other lines of the same member, summed over lines; best member of the family."
+nula = "Best member of the whole family by the same code (1) on a column with the signs shuffled over its positions, (2) on a wheel dealt `matched` (`box.wheel.dealt_items`; for the family ring across rings 1, 3, 4, because inside a ring the ring keeps its items). p max = the larger of the two p."
+kontrola = "Planted text in the shape of a page (numbers of words of lines and their lengths, without filler, without errors): share 0.3 of the words from pieces at hand of one member with the real column, the rest from pieces anywhere on rings 1, 3, 4; two planted members per family. Registered: planted member within the 5th place of the family in ≥ 0.8 of texts, p max ≤ 0.05 in ≥ 0.8, text planted from a shuffled column p ≤ 0.05 in ≤ 0.2. f66r geo passed (16 of 16, 14 of 16, 0 of 4); f66r ring failed (15 of 20, 3 of 20); f49v geo failed (8 of 20, 16 of 20, 2 of 5); f49v ring failed (8 of 20, 1 of 20)."
+skript = "workbench/b0/2026-11-24_sloupec_volba/ring_choice.py (test), ring_choice_common.py (wheel as a value, family, states), ring_choice_table.py (tables), ring_choice_word.py (inscription of a block, after looking), ring_choice_word_test.py (inscription of a block with a check); builds on workbench/b0/2026-11-24_sloupec/column_common.py and column_state.py"
 commit = "viz git log"
 verdikt = "f66r, znak staví prstenec, který ho má, a řádek se píše z paprsku: ne (kontrola prošla, síla 1,00). f66r, znak říká jen prstenec, ze kterého se bere: nerozhodnuto (kontrola neprošla). f49v: nerozhodnuto pro obě rodiny (kontrola neprošla). Nápis bloku jako místo na prstenci 1 (hypotéza z lomu, test s kontrolou): ne (kontrola prošla, síla 1,00)."
-vysledek = "f66r geo (1408 členů): rukopis +16,7, přeházený sloupec 17,8 ± 3,0 (p 0,65), rozdané kolo 18,4 (p 0,69); zasazený text 27,8 až 43,5 proti nule 16 až 20. f66r ring (36 členů): rukopis +0,7 proti 3,6 ± 3,5, nesouzeno. f49v geo (384 členů): +6,4 proti 9,9 ± 3,7, nesouzeno. Členství: jen řada má 169 a `p`; žádný prstenec nemá `air` (f49v: 140, 192, 164); na všech čtyřech prstencích jsou `y o s d l` (16 ze 34 znaků sloupce). Dvojice znaků bloku jako sousedé nebo na jednom paprsku v nakreslené poloze: 8 z 15 bloků proti 8,3 (p 0,70) a 10,0 na rozdaném kole (p 0,98). Po prohlédnutí: znak řady pod nápisem bloku na prstenci 1: +16,7 proti nápisům rozdaným mezi bloky 8,0 ± 5,2 (p 0,051), proti přeházeným znakům p 0,21. Test s kontrolou (co místo přidá nad položku, která nápis nese): rukopis +12,9, nápisy rozdané mezi bloky 7,6 ± 4,7 (p 0,15), prstence 3 a 4 rozdané kolem stojícího prstence 1 10,2 (p 0,26); zasazená poloha 29 až 67, zasazená shoda písmen −4,6 až +7,0."
+vysledek = "f66r geo (1408 members): manuscript +16.7, shuffled column 17.8 ± 3.0 (p 0.65), dealt wheel 18.4 (p 0.69); planted text 27.8 to 43.5 against the null 16 to 20. f66r ring (36 members): manuscript +0.7 against 3.6 ± 3.5, not judged. f49v geo (384 members): +6.4 against 9.9 ± 3.7, not judged. Membership: only the row has 169 and `p`; no ring has `air` (f49v: 140, 192, 164); on all four rings are `y o s d l` (16 of the 34 signs of the column). Pairs of signs of a block as neighbours or on one ray in the drawn position: 8 of 15 blocks against 8.3 (p 0.70) and 10.0 on the dealt wheel (p 0.98). After looking: the row sign under the inscription of a block on ring 1: +16.7 against inscriptions dealt among blocks 8.0 ± 5.2 (p 0.051), against shuffled signs p 0.21. Test with a check (what the place adds over the item that carries the inscription): manuscript +12.9, inscriptions dealt among blocks 7.6 ± 4.7 (p 0.15), rings 3 and 4 dealt around a standing ring 1 10.2 (p 0.26); planted position 29 to 67, planted letter agreement −4.6 to +7.0."
 fakta = ["I399", "I400"]
 soubory = ["table_run.txt", "f66r_geo_run.txt", "f66r_ring_run.txt", "f49v_geo_run.txt", "f49v_ring_run.txt", "f66r_geo_show.txt", "f66r_ring_show.txt", "f49v_geo_show.txt", "block_word_run.txt", "block_word_test_run.txt", "block_word_test_show.txt"]
 data_v_gitu = true
-vyplneno = "subagentka agentky kola (worktree sloupec_1124b), 24. 11. 2026"
+vyplneno = "subagent of the wheel agent (worktree sloupec_1124b), 24 Nov 2026"
 ```
 
-**Otázka.** RemoteFox 24. 11. 2026 (chat agentky kola): „tohle bylo msleno tak ze na 66 je v ty rade pred textem pouzit znak x. tudiz vis ze se tim musi nastavovat kolo, ktery ma x, ne jiny kolo.“ Téhož dne dřív: „ty polozky sloupce 66 jsou docela zajimavy, ptze skoro urcite jsou nastaveni kola, takze ti rikaj neco co se nastavuje a kde se sifruje. specialni znaky jako x ti urcuji kola“. K zobáčkům: „počítal bych prostě obojí. nebo že se točí všechny disky že. idk. nebo to taky třeba nejsou zobáčky a kolo vůbec žádné zobáčky nemá.“ K blokům: „jo, jako pokud projdes ty znaky v f66 tak by ti melo byt jasny ktery kruhy to budou ne? a jsou tam pro kazdy napis nalevo dva znaky“. K řadě: „2 se taky může točit vůči 1“.
+**Question.** RemoteFox on 24 Nov 2026 (wheel agent's chat): "this was meant so that on 66 in that row before the text the sign x is used. so you know that it must set the wheel that has x, not some other wheel." Earlier the same day: "those items of column 66 are quite interesting, because they are almost certainly wheel settings, so they tell you something that is being set and where the encryption happens. special signs like x determine the wheels for you". On the beaks: "I would simply count both. or that all discs turn, right. idk. or maybe they are not beaks at all and the wheel has no beaks whatsoever." On the blocks: "yeah, like if you go through those signs in f66 it should be clear to you which circles they will be, right? and there are two signs for each inscription on the left". On the row: "2 can also turn relative to 1".
 
-Hypotéza je čtení agentky kola, ne jeho slova: znak před řádkem říká, KTERÝ prstenec se nastavuje, a to členstvím (nastavuje se prstenec, který znak má jako položku). Co znamená „nastavit“, navrhla subagentka jako osy rodiny.
+The hypothesis is the wheel agent's reading, not his words: the sign before a line says WHICH ring is set, and that by membership (the ring that has the sign as an item is set). What "set" means was proposed by the subagent as axes of the family.
 
-**Co bylo rozhodnuté dřív a co ne.**
-- `column_beak` (9. 11.): šest ukazatelů, každý zvlášť a u všech řádků tentýž (zobáček prstence 1, 3 nebo 4 na znak ŘADY, nit na řadě, zobáček prstence 3 nebo 4 na značku prstence 1), řada stojí, nastavení má vydržet celý řádek pod chamtivým čtenářem. Prstenec se tam nevybíral ničím. Rozhodnuté tím je jen „zobáček pevně daného prstence na kopii znaku v řadě, držený celý řádek“: ne.
-- `column_state` (I391): disk vybírá jen `x` (nebo i 169, 172, 195) jako „další disk“ nebo pevné zobrazení, obyčejný znak staví zobáček na znak řady, řada vždy stojí. Ne.
-- Nepokryté a postavené tady: výběr prstence členstvím; znak NA vybraném prstenci (ne kopie v řadě) jako to, co se staví; řada jako točný disk, i proti prstenci 1; obě `v` jako zobáček i varianta bez zobáčku; blok s nápisem jako jednotka.
+**What was decided before and what was not.**
+- `column_beak` (9 Nov): six pointers, each separately and the same for all lines (beak of ring 1, 3 or 4 onto the sign of the ROW, thread on the row, beak of ring 3 or 4 onto the mark of ring 1), the row stands, the setting must last the whole line under a greedy reader. The ring was not chosen by anything there. What is decided by it is only "a beak of a fixed ring onto a copy of the sign in the row, held for the whole line": ne.
+- `column_state` (I391): the disc is chosen only by `x` (or also 169, 172, 195) as the "next disc" or a fixed display, an ordinary sign sets the beak to the sign of the row, the row always stands. Ne.
+- Not covered and built here: choice of the ring by membership; the sign ON the chosen ring (not a copy in the row) as what is set; the row as a rotating disc, also against ring 1; both `v` as a beak and a variant without a beak; a block with an inscription as a unit.
 
-## 1. Které prstence mají který znak (`table_run.txt`)
+## 1. Which rings have which sign (`table_run.txt`)
 
-Položka = celá položka prstence je ten znak. Úhel je střed položky, místa od 0.
+Item = the whole item of the ring is that sign. The angle is the centre of the item, places from 0.
 
-| znak | ve sloupci f66r | prstenec 1 | řada (2) | prstenec 3 | prstenec 4 |
+| sign | in the f66r column | ring 1 | row (2) | ring 3 | ring 4 |
 |---|---|---|---|---|---|
 | `y` | 4× | 1× (101°) | 4× | 1× (98°) | 3× (32°, 113°, 153°) |
 | `o` | 5× | 4× (352°, 41°, 252°, 282°) | 4× | 2× (357°, 28°) | 2× (99°, 301°) |
@@ -45,25 +45,25 @@ Položka = celá položka prstence je ten znak. Úhel je střed položky, místa
 | `e` | 1× | – | 4× | – | 1× (10°) |
 | `t` | 2× | – | 4× | – | 1× (122°) |
 | 172 | 1× | – | 4× | 1× (235°) | – |
-| 195 (čteno jako 172) | 1× | – | 4× | 1× | – |
+| 195 (read as 172) | 1× | – | 4× | 1× | – |
 | 169 | 1× | – | 4× | – | – |
 | `p` | 1× | – | 2× | – | – |
 | `air` | 1× | – | – | – | – |
 
-- **Jen řada:** 169 a `p`. **Žádný prstenec:** `air`.
-- **Na všech čtyřech:** `y o s d l`, dohromady 16 ze 34 znaků sloupce. U nich členství nevybírá nic.
-- **Členství zužuje:** `sh` (1, 3), `x` (2, 3, 4), `e` a `t` (2, 4), 172 (2, 3), `f` a `r` (1, 2, 4).
-- **f49v** (26 štítků): `e` 4× (2, 4), `f` (1, 2, 4), `r` 2× (1, 2, 4), `p` 2× (jen řada); `o y k s d` na všech čtyřech; 140 (2×), 192 a 164 nemá žádný prstenec.
+- **Only the row:** 169 and `p`. **No ring:** `air`.
+- **On all four:** `y o s d l`, together 16 of the 34 signs of the column. For them membership chooses nothing.
+- **Membership narrows:** `sh` (1, 3), `x` (2, 3, 4), `e` and `t` (2, 4), 172 (2, 3), `f` and `r` (1, 2, 4).
+- **f49v** (26 labels): `e` 4× (2, 4), `f` (1, 2, 4), `r` 2× (1, 2, 4), `p` 2× (only the row); `o y k s d` on all four; 140 (2×), 192 and 164 are on no ring.
 
-**Bloky f66r** (nápis na okraji a jeho znaky; z papírového přepisu, ne okem):
+**Blocks of f66r** (an inscription on the margin and its signs; from the paper transcription, not by eye):
 
-| nápis | řádky | znaky a jejich prstence | společné | bez řady |
+| inscription | lines | signs and their rings | common | without the row |
 |---|---|---|---|---|
 | `rary` | `f66r.50`–`.51` | `y` 1234, `o` 1234 | 1234 | 134 |
 | `sals` | `.52`–`.53` | `s` 1234, `sh` 13 | 13 | 13 |
 | `qor` | `.54`–`.56` | `y` 1234, `d` 1234, `o` 1234 | 1234 | 134 |
 | `dary` | `.57`–`.58` | `f` 124, 169 2 | 2 | – |
-| `ykeol` | `.59`–`.60` | `x` 234, `air` žádný | 234 | 34 |
+| `ykeol` | `.59`–`.60` | `x` 234, `air` none | 234 | 34 |
 | `saly` | `.61`–`.62` | `d` 1234, `sh` 13 | 13 | 13 |
 | `salf` | `.63`–`.64` | `y` 1234, `f` 124 | 124 | 14 |
 | `fary` | `.65`–`.66` | `f` 124, `y` 1234, `o` 1234 | 124 | 14 |
@@ -75,158 +75,158 @@ Položka = celá položka prstence je ten znak. Úhel je střed položky, místa
 | `qolsa` | `.78`–`.79` | `o` 1234, `x` 234 | 234 | 34 |
 | `raral` | `.80`–`.81` | `p` 2, `d` 1234 | 2 | – |
 
-Průnik dává jediný prstenec mimo řadu u `doly` a `qokal` (4) a `saiin` (3); u `dary`, `ykaly`, `raral` zbývá jen řada.
+The intersection gives a single ring outside the row for `doly` and `qokal` (4) and `saiin` (3); for `dary`, `ykaly`, `raral` only the row remains.
 
-**Dvojice znaků bloku v nakreslené poloze** (samostatné číslo; řada se smí točit proti prstenci 1, takže se podle něj hypotéza nesoudí):
-- sousedé v řadě: `dary` (`f`, 169), `ykaly` (`e`, 172); sousedé na prstenci 1, 3 nebo 4: `qor`, `fary`, `qotesy`, `ykaly`; na jednom paprsku přes dva prstence: `rary`, `qor`, `saly` (`d` řady pod `sh` prstence 1), `fary`, `ykaly`, `saiin` (172 řady a `l` prstence 4).
-- Počty bloků (sousedé v řadě / sousedé jinde / jeden paprsek / cokoli): **2 / 4 / 6 / 8 z 15**.
-  - Znaky přeházené přes pozice sloupce (2000×): 1,5 / 4,3 / 6,9 / 8,3; p 0,47 / 0,72 / 0,80 / 0,70.
-  - Kolo rozdané `matched` (200×): – / 4,6 / 7,5 / 10,0; p 0,79 / 0,89 / 0,98.
-- **Nic nad nulou.** Sousedství `f`,169 a `e`,172 v řadě je vidět, ale dva bloky z patnácti dá i náhodné rozdání znaků.
+**Pairs of signs of a block in the drawn position** (a separate number; the row may turn against ring 1, so the hypothesis is not judged by it):
+- neighbours in the row: `dary` (`f`, 169), `ykaly` (`e`, 172); neighbours on ring 1, 3 or 4: `qor`, `fary`, `qotesy`, `ykaly`; on one ray across two rings: `rary`, `qor`, `saly` (`d` of the row under `sh` of ring 1), `fary`, `ykaly`, `saiin` (172 of the row and `l` of ring 4).
+- Numbers of blocks (neighbours in the row / neighbours elsewhere / one ray / any): **2 / 4 / 6 / 8 of 15**.
+  - Signs shuffled over the positions of the column (2000×): 1.5 / 4.3 / 6.9 / 8.3; p 0.47 / 0.72 / 0.80 / 0.70.
+  - Wheel dealt `matched` (200×): – / 4.6 / 7.5 / 10.0; p 0.79 / 0.89 / 0.98.
+- **Nothing above the null.** The neighbourhood of `f`,169 and `e`,172 in the row is visible, but two blocks of fifteen are also given by a random dealing of the signs.
 
-**Nápis bloku na kole a znaky bloku pod ním:**
-- celou položkou jsou jen `saly` (prstenec 1, místo 1; pod ním v řadě `l d`, znak bloku `d`) a `saiin` (prstenec 1, místo 50; pod ním 172 a `o`, znak bloku 195 = 172);
-- ostatní nápisy leží jen kusem (`qor`: `qo` v `qokar`; `qokal`: `qoka` v `qokar`, `okal` v `okal`; `dary`: `dar` v `daram`, `dkedar`, `kedar`, `daro`, `teodar`);
-- bloků, kde aspoň jeden jejich znak leží pod některým místem nápisu: **12 z 15** proti 9,6 při přeházených znacích (p 0,075); bloků se všemi znaky pod jedním místem: 0.
+**Inscription of a block on the wheel and the signs of the block under it:**
+- as a whole item there are only `saly` (ring 1, place 1; under it in the row `l d`, sign of the block `d`) and `saiin` (ring 1, place 50; under it 172 and `o`, sign of the block 195 = 172);
+- the other inscriptions lie only as a piece (`qor`: `qo` in `qokar`; `qokal`: `qoka` in `qokar`, `okal` in `okal`; `dary`: `dar` in `daram`, `dkedar`, `kedar`, `daro`, `teodar`);
+- blocks where at least one of their signs lies under some place of the inscription: **12 of 15** against 9.6 with shuffled signs (p 0.075); blocks with all signs under one place: 0.
 
-## 2. Ukázka na `f66r.50` až `.55` (`f66r_geo_show.txt`, `f66r_ring_show.txt`)
+## 2. Sample on `f66r.50` to `.55` (`f66r_geo_show.txt`, `f66r_ring_show.txt`)
 
-**Člen jmenovaný před během** (řádek po pořadí; nastavují se prstence, které znak mají, řada jen když ho má sama; znak k zobáčku prstence 3, prstenec 3 sám svým `v` na kopii znaku v řadě; po ruce paprsek a jedno místo řady na každou stranu; řada se nepíše):
+**Member named before the run** (line by order; the rings that have the sign are set, the row only when it has it itself; sign to the beak of ring 3, ring 3 itself by its `v` onto the copy of the sign in the row; at hand the ray and one place of the row on each side; the row is not written):
 
-| řádek | znak | prstence | jak kolo stojí | po ruce | jde | nejde |
+| line | sign | rings | how the wheel stands | at hand | goes | does not go |
 |---|---|---|---|---|---|---|
-| `.50` | `y` | 1, 3, 4 | r3 −3,0° (`v` na `y` řady, 290,9°), r1 −170,1°, r4 −100,8° (jejich `y` k zobáčku) | r1 `yty s y daiir`, r3 `daiin daro v`, r4 `s y l` | 0 z 9 | `pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals` |
-| `.51` | `o` | 1, 3, 4 | r3 +15,3°, r1 +27,0°, r4 +8,7°; paprsek 309,3° | r1 `dydas o k sher`, r3 `daiin daro v`, r4 `o v l` | 5 z 9: `sair shekey okal okedy okedy` | `qokeedar qokeedy qokal qokshd` |
-| `.52` | `s` | 1, 3, 4 | r3 −20,6°, r1 +175,8°, r4 −8,6°; paprsek 273,4° | r1 `yty s y daiir`, r3 `daiin daro v`, r4 `x s l` | 0 z 9 | všech devět |
-| `.53` | `sh` | 1, 3 | r1 −122,9° (`sh` k zobáčku na 294,0°); prstenec 3 stojí, `sh` v řadě není | r1 `rkedam sh ofol`, r3 `daiin daro v`, r4 `o l` | 2 z 10: `dar kolar` | `shdy qotedy chdy chedy qotedal chcpheor ykady qotey` |
-| `.54` | `y` | 1, 3, 4 | jako `.50` | jako `.50` | 0 z 8 | `qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` |
-| `.55` | `d` | 1, 3, 4 | r3 +25,2°, r1 −35,5°, r4 −35,6°; paprsek 319,2° | r1 `okees d soefchees`, r3 `daiin daro v`, r4 `aiin d 170` | 0 z 8 | všech osm |
+| `.50` | `y` | 1, 3, 4 | r3 −3.0° (`v` on `y` of the row, 290.9°), r1 −170.1°, r4 −100.8° (their `y` to the beak) | r1 `yty s y daiir`, r3 `daiin daro v`, r4 `s y l` | 0 of 9 | `pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals` |
+| `.51` | `o` | 1, 3, 4 | r3 +15.3°, r1 +27.0°, r4 +8.7°; ray 309.3° | r1 `dydas o k sher`, r3 `daiin daro v`, r4 `o v l` | 5 of 9: `sair shekey okal okedy okedy` | `qokeedar qokeedy qokal qokshd` |
+| `.52` | `s` | 1, 3, 4 | r3 −20.6°, r1 +175.8°, r4 −8.6°; ray 273.4° | r1 `yty s y daiir`, r3 `daiin daro v`, r4 `x s l` | 0 of 9 | all nine |
+| `.53` | `sh` | 1, 3 | r1 −122.9° (`sh` to the beak at 294.0°); ring 3 stands, `sh` is not in the row | r1 `rkedam sh ofol`, r3 `daiin daro v`, r4 `o l` | 2 of 10: `dar kolar` | `shdy qotedy chdy chedy qotedal chcpheor ykady qotey` |
+| `.54` | `y` | 1, 3, 4 | as `.50` | as `.50` | 0 of 8 | `qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` |
+| `.55` | `d` | 1, 3, 4 | r3 +25.2°, r1 −35.5°, r4 −35.6°; ray 319.2° | r1 `okees d soefchees`, r3 `daiin daro v`, r4 `aiin d 170` | 0 of 8 | all eight |
 
-Na všech 32 řádcích 71 slov z vlastního stavu, vlastní minus ostatní −1,1.
+On all 32 lines 71 words from the own state, own minus others −1.1.
 
-**Nejlepší člen rodiny** (blok; řada otočená tak, aby kopie prvního znaku bloku stála pod místem prstence 1, které nese nápis bloku nebo jeho nejdelší kus; stav nesený; po ruce paprsek ± jedno místo; řada se píše):
+**Best member of the family** (block; the row turned so that the copy of the first sign of the block stands under the place of ring 1 that carries the inscription of the block or its longest piece; state carried; at hand the ray ± one place; the row is written):
 
-| blok | řádek | jak kolo stojí | po ruce | jde | nejde |
+| block | line | how the wheel stands | at hand | goes | does not go |
 |---|---|---|---|---|---|
-| `rary` (`y`, `o`) | `.50` | řada +8,7°, paprsek 215,8° | r1 `okeey daram qokar`, řada `171 y e 172`, r3 `kedar dal`, r4 `otodal` | 1 z 9: `oteedy` | ostatních osm |
-| | `.51` | totéž | totéž | 6 z 9: `qokeedar okal okedy qokeedy qokal okedy` | `sair shekey qokshd` |
-| `sals` (`s`, `sh`) | `.52` | řada +37,5°, paprsek 137,6° | r1 `dshdy dkals oty`, řada `t s 170`, r3 `chety x`, r4 `l s d` | 6 z 9: `ykshedy chady cheeo okchody chekeey chedy` | `cthdy qokees chckhy` |
-| | `.53` | totéž | totéž | 4 z 10: `shdy chdy chedy ykady` | `qotedy qotedal chcpheor dar qotey kolar` |
-| `qor` (`y`, `d`, `o`) | `.54` | řada +19,8°, `y` řady pod `qokar`, paprsek 226,9° | r1 `daram qokar okal`, řada `171 y e 172`, r3 `kedar dal 172`, r4 `otodal sheky` | **8 z 8** | – |
-| | `.55` | totéž | totéž | 4 z 8: `ykeeody okeody qokeey dyky` | `choekeey chekeody chctho rotaiin` |
+| `rary` (`y`, `o`) | `.50` | row +8.7°, ray 215.8° | r1 `okeey daram qokar`, row `171 y e 172`, r3 `kedar dal`, r4 `otodal` | 1 of 9: `oteedy` | the other eight |
+| | `.51` | the same | the same | 6 of 9: `qokeedar okal okedy qokeedy qokal okedy` | `sair shekey qokshd` |
+| `sals` (`s`, `sh`) | `.52` | row +37.5°, ray 137.6° | r1 `dshdy dkals oty`, row `t s 170`, r3 `chety x`, r4 `l s d` | 6 of 9: `ykshedy chady cheeo okchody chekeey chedy` | `cthdy qokees chckhy` |
+| | `.53` | the same | the same | 4 of 10: `shdy chdy chedy ykady` | `qotedy qotedal chcpheor dar qotey kolar` |
+| `qor` (`y`, `d`, `o`) | `.54` | row +19.8°, `y` of the row under `qokar`, ray 226.9° | r1 `daram qokar okal`, row `171 y e 172`, r3 `kedar dal 172`, r4 `otodal sheky` | **8 of 8** | – |
+| | `.55` | the same | the same | 4 of 8: `ykeeody okeody qokeey dyky` | `choekeey chekeody chctho rotaiin` |
 
-Na všech 32 řádcích 135 slov, vlastní minus ostatní +16,7. **Nad nulou to není** (oddíl 3): na sloupci s přeházenými znaky dá nejlepší člen rodiny v průměru 17,8.
+On all 32 lines 135 words, own minus others +16.7. **It is not above the null** (section 3): on a column with shuffled signs the best member of the family gives 17.8 on average.
 
-**Rodina ring** (znak říká jen prstenec): `.53` se znakem `sh` bere z prstenců 1 a 3 a jde 9 z 10 slov (nejde `chcpheor`); ostatních pět řádků má znak na všech prstencích, po ruce je všech 118 položek a jde 7 až 9 slov z 8 až 9. Rozdíl mezi řádky tu dělají jen lavice mimo kolo.
+**Family ring** (the sign only says the ring): `.53` with the sign `sh` takes from rings 1 and 3 and 9 of 10 words go (`chcpheor` does not); the other five lines have the sign on all rings, all 118 items are at hand and 7 to 9 words of 8 to 9 go. The difference between lines is made here only by benches outside the wheel.
 
 ## 3. Test (`f66r_geo_run.txt`, `f66r_ring_run.txt`, `f49v_geo_run.txt`, `f49v_ring_run.txt`)
 
-**Rodina geo**, osy (žádná rozhodnutá předem):
-- jednotka: řádek po pořadí / řádek geometricky / blok;
-- znak na víc prstencích: nastaví se všechny (i řada) / řada jen když ho má sama / řada se netočí;
-- disky: čtyři volné prstence / prstence 3 a 4 jako jeden disk; řada je vždy vlastní disk, točí se i proti prstenci 1;
-- kam se znak vybraného prstence staví: nulová čára / zobáček prstence 3 / zobáček prstence 4 / proti témuž znaku řady;
-- který výskyt znaku: první od nulové čáry / s nejmenším otočením;
-- stav nesený mezi jednotkami / každá jednotka z nakreslené polohy;
-- po ruce: paprsek / paprsek a jedno místo řady na každou stranu;
-- řada se píše / nepíše;
-- u bloku navíc dvojice: první znak jmenuje prstenec a poslední říká, proti kterému znaku řady ho postavit (a obráceně); kopie prvního znaku v řadě pod položku prstence 1, která je posledním znakem (a obráceně); kopie prvního nebo posledního znaku v řadě pod nápis bloku na prstenci 1.
-- 195 se čte jako 172.
+**Family geo**, axes (none decided beforehand):
+- unit: line by order / line geometrically / block;
+- sign on more rings: all are set (also the row) / the row only when it has it itself / the row does not turn;
+- discs: four free rings / rings 3 and 4 as one disc; the row is always its own disc, it also turns against ring 1;
+- where the sign of the chosen ring is set: zero line / beak of ring 3 / beak of ring 4 / against the same sign of the row;
+- which occurrence of the sign: the first from the zero line / the one with the smallest turn;
+- state carried between units / each unit from the drawn position;
+- at hand: ray / ray and one place of the row on each side;
+- the row is written / not written;
+- for a block in addition pairs: the first sign names the ring and the last says against which sign of the row to set it (and vice versa); copy of the first sign in the row under the item of ring 1 that is the last sign (and vice versa); copy of the first or last sign in the row under the inscription of the block on ring 1.
+- 195 is read as 172.
 
-f66r má 1408 členů, f49v (bez bloků) 384. **Rodina ring** (po ruce všechny položky vybraných prstenců) má 36 a 12 členů.
+f66r has 1408 members, f49v (without blocks) 384. **Family ring** (at hand all items of the chosen rings) has 36 and 12 members.
 
-Registrace přes `box.control` před prvním řádkem každého běhu (sha v hlavičce výpisu).
+Registration through `box.control` before the first line of each run (sha in the header of the listing).
 
-| běh | kontrola: zasazený člen do 5. místa | nad oběma nulami | text z přeházeného sloupce | kontrola | rukopis | přeházený sloupec | rozdané kolo | verdikt |
+| run | check: planted member within the 5th place | above both nulls | text from a shuffled column | check | manuscript | shuffled column | dealt wheel | verdict |
 |---|---|---|---|---|---|---|---|---|
-| f66r geo | 16 z 16 | 14 z 16 | 0 ze 4 | **prošla** | +16,7 | 17,8 ± 3,0, p 0,65 | 18,4, p 0,69 | **ne** (síla 1,00) |
-| f66r ring | 15 z 20 | 3 z 20 | 0 z 5 | neprošla | +0,7 | 3,6 ± 3,5, p 0,78 | 1,2, p 0,59 | nerozhodnuto |
-| f49v geo | 8 z 20 | 16 z 20 | 2 z 5 | neprošla | +6,4 | 9,9 ± 3,7, p 0,81 | 7,5, p 0,63 | nerozhodnuto |
-| f49v ring | 8 z 20 | 1 z 20 | 0 z 5 | neprošla | +0,6 | 2,5 ± 4,3, p 0,67 | 2,9, p 0,88 | nerozhodnuto |
+| f66r geo | 16 of 16 | 14 of 16 | 0 of 4 | **prošla** | +16.7 | 17.8 ± 3.0, p 0.65 | 18.4, p 0.69 | **ne** (power 1.00) |
+| f66r ring | 15 of 20 | 3 of 20 | 0 of 5 | neprošla | +0.7 | 3.6 ± 3.5, p 0.78 | 1.2, p 0.59 | nerozhodnuto |
+| f49v geo | 8 of 20 | 16 of 20 | 2 of 5 | neprošla | +6.4 | 9.9 ± 3.7, p 0.81 | 7.5, p 0.63 | nerozhodnuto |
+| f49v ring | 8 of 20 | 1 of 20 | 0 of 5 | neprošla | +0.6 | 2.5 ± 4.3, p 0.67 | 2.9, p 0.88 | nerozhodnuto |
 
-- **f66r geo:** zasazený text dává 27,8 až 43,5 proti nule 16 až 20 (16 textů; p na dně dosažitelného, 0,012 a 0,038). Rukopis leží uprostřed nuly. Míra by zasazený signál podílu 0,3 viděla.
-- **f66r ring:** množiny po ruce jsou celé prstence a překrývají se; zasazený člen řádkový stojí nad přeházeným sloupcem (medián p 0,017), ale ne nad kolem rozdaným napříč prstenci (medián p 0,094), zasazený člen blokový není vidět vůbec (medián p 0,59). Stejná mez jako u širokých výsečí v `column_state`.
-- **f49v:** 26 řádků a jen 4 druhy znaků, u kterých členství zužuje. Zasazený člen se nenajde nahoře (8 z 20) a text ze sloupce přeházeného projde ve 2 z 5: sloupec f49v má 5× `y`, 4× `o`, 4× `e`, takže přeházený sloupec je skutečnému často blízko. Čísla rukopisu nesoudím.
+- **f66r geo:** the planted text gives 27.8 to 43.5 against the null 16 to 20 (16 texts; p at the floor of what is attainable, 0.012 and 0.038). The manuscript lies in the middle of the null. The measure would see a planted signal of share 0.3.
+- **f66r ring:** the sets at hand are whole rings and they overlap; the planted line member stands above the shuffled column (median p 0.017), but not above the wheel dealt across rings (median p 0.094), the planted block member is not visible at all (median p 0.59). The same limit as for the wide sectors in `column_state`.
+- **f49v:** 26 lines and only 4 kinds of signs for which membership narrows. The planted member is not found at the top (8 of 20) and the text from the shuffled column passes in 2 of 5: the f49v column has 5× `y`, 4× `o`, 4× `e`, so a shuffled column is often close to the real one. I do not judge the numbers of the manuscript.
 
-**Rozsahy.** „17,8 ± 3,0“ je průměr a směrodatná odchylka NEJLEPŠÍHO člena rodiny přes losy nuly, ne rozsah členů. U zasazených textů je rozsah přes texty.
+**Ranges.** "17.8 ± 3.0" is the mean and standard deviation of the BEST member of the family over the draws of the null, not a range of members. For planted texts the range is over texts.
 
-## 4. Kde se to láme
+## 4. Where it breaks
 
-1. **Půlka sloupce členstvím nevybírá.** `y o s d l` (16 ze 34 znaků) jsou na všech čtyřech prstencích; `x` je na třech. Jeden prstenec mimo řadu vyjde jen z průniku dvojice u tří bloků.
-2. **Znak na paprsku nabízí znak, řádek chce nápisy.** Postavím-li `y` prstenců 1 a 4 k zobáčku, jsou po ruce `y`, `s`, `l` a sousedé; `f66r.50` a `.54` potřebují `daiin`, `oteedy`, `qokar`, `oteeody`, `sheky`. Jednoznakové značky stojí na kole pohromadě (prstenec 4 skoro celý, prstenec 1 mezi nápisy), takže paprsek u značky bere zase značky.
-3. **Nejlepší člen znaky k místu nepotřebuje.** Místo na prstenci 1 mu dává nápis bloku (`qor` → `qokar`, `sals` → `dkals`), znak jen určí, o kolik se pootočí řada. Proto ho přeházení znaků nesrazí.
-4. **`f66r.54` jde 8 z 8, `.55` z téhož stavu 4 z 8.** Blok jako jednotka jednoho stavu nedrží ani uvnitř sebe.
+1. **Half of the column is not chosen by membership.** `y o s d l` (16 of 34 signs) are on all four rings; `x` is on three. A single ring outside the row comes out of the intersection of a pair only for three blocks.
+2. **A sign on a ray offers a sign, the line wants inscriptions.** If I set `y` of rings 1 and 4 to the beak, at hand are `y`, `s`, `l` and neighbours; `f66r.50` and `.54` need `daiin`, `oteedy`, `qokar`, `oteeody`, `sheky`. One-sign marks stand together on the wheel (ring 4 almost entirely, ring 1 between inscriptions), so the ray at a mark takes marks again.
+3. **The best member does not need the signs for the place.** The place on ring 1 is given to it by the inscription of the block (`qor` → `qokar`, `sals` → `dkals`), the sign only determines by how much the row is turned. That is why shuffling the signs does not knock it down.
+4. **`f66r.54` goes 8 of 8, `.55` from the same state 4 of 8.** A block as a unit of one state does not hold even inside itself.
 
-## 5. Z lomu: nápis bloku místo znaků (`block_word_run.txt`, po prohlédnutí)
+## 5. From the break: inscription of a block instead of signs (`block_word_run.txt`, after looking)
 
-Hypotéza subagentky, ne jeho: **místo, odkud blok bere, jmenuje nápis na okraji (jeho položka nebo kus na prstenci 1), ne znaky sloupce.** Znaky pak říkají něco jiného než místo.
+A hypothesis of the subagent, not his: **the place from which a block takes is named by the inscription on the margin (its item or a piece on ring 1), not by the signs of the column.** The signs then say something other than the place.
 
-Hned zkoušeno na 32 členech, kteří staví znak řady pod nápis bloku na prstenci 1:
-- skutečné nápisy +16,7;
-- nápisy rozdané mezi bloky (1000×): 8,0 ± 5,2, nejvýš 26,6, **p 0,051**;
-- znaky přeházené přes sloupec (1000×): 13,9 ± 3,3, p 0,21;
-- kolo rozdané `matched` (100×): 11,5 ± 5,6, p 0,19.
+Tried at once on 32 members who set the row sign under the inscription of a block on ring 1:
+- real inscriptions +16.7;
+- inscriptions dealt among blocks (1000×): 8.0 ± 5.2, at most 26.6, **p 0.051**;
+- signs shuffled over the column (1000×): 13.9 ± 3.3, p 0.21;
+- wheel dealt `matched` (100×): 11.5 ± 5.6, p 0.19.
 
-**Slabé, jen náznak.** Členové byli vybráni po pohledu na nejlepšího člena, zasazený text není. Rozdané kolo nápis nesrazí (p 0,19), takže část toho je prostá shoda písmen (blok `qor` má řádky plné `qok-`), ne poloha na kole.
+**Weak, only a hint.** The members were chosen after looking at the best member, the planted text was not. The dealt wheel does not knock the inscription down (p 0.19), so part of it is plain letter agreement (block `qor` has lines full of `qok-`), not a position on the wheel.
 
-Co by to rozhodlo: zasazený text, kde blok bere z okolí položky svého nápisu, a nula, která drží písmena (nápis na témže místě prstence 1, ale sousedé na ostatních prstencích rozdaní). f49v nápisy na okraji nemá, nezávislé svědectví odtud nebude.
+What would decide it: a planted text where a block takes from the surroundings of the item of its inscription, and a null that keeps the letters (the inscription at the same place of ring 1, but the neighbours on the other rings dealt). f49v has no inscriptions on the margin, an independent testimony will not come from there.
 
-Druhá hypotéza z lomu (nezkoušená): znaky, u kterých členství nezužuje (`y o s d l`), nejsou volba prstence, ale něco na řadě (kterou kopii, kterou čtvrtinu); volbu prstence nesou jen `sh x e t f r` a číselné znaky. Test jen na těch 17 znacích má 17 jednotek a na f66r samotném sílu mít nebude.
+A second hypothesis from the break (not tried): the signs for which membership does not narrow (`y o s d l`) are not a choice of ring but something on the row (which copy, which quadrant); the choice of ring is carried only by `sh x e t f r` and numeric signs. A test on those 17 signs alone has 17 units and on f66r alone it will not have power.
 
-## 6. Nápis bloku jako místo na prstenci 1, s kontrolou (`block_word_test_run.txt`, `block_word_test_show.txt`)
+## 6. Inscription of a block as a place on ring 1, with a check (`block_word_test_run.txt`, `block_word_test_show.txt`)
 
-Hypotéza z oddílu 5 (subagentky): nápis na okraji jmenuje místo prstence 1 (položku, která nápis nebo jeho nejdelší kus nese), řada se pootočí kopií znaku bloku pod to místo a řádky bloku se píšou z paprsku ± jedno místo řady.
+The hypothesis from section 5 (the subagent's): the inscription on the margin names a place of ring 1 (the item that carries the inscription or its longest piece), the row is turned by the copy of the sign of the block under that place and the lines of the block are written from the ray ± one place of the row.
 
-**Míra odděluje polohu od shody písmen.** Na řádek: slova, která jdou z položek po ruce v tom místě, minus slova, která jdou už ze samotné položky prstence 1 na paprsku (ta nese shodu písmen nápisu s řádky). Z rozdílu „vlastní stav minus ostatní“, nejlepší z 32 členů (první nebo poslední znak bloku; první nebo nejbližší výskyt; stav nesený nebo ne; paprsek nebo ± 1; řada se píše nebo ne).
+**The measure separates position from letter agreement.** Per line: the words that go from the items at hand at that place, minus the words that go already from the item of ring 1 alone on the ray (that one carries the letter agreement of the inscription with the lines). From the difference "own state minus others", the best of 32 members (first or last sign of the block; first or nearest occurrence; state carried or not; ray or ± 1; row written or not).
 
-**Nuly** (nejlepší člen týmž kódem): nápisy rozdané mezi 15 bloků (300×); kolo, kde prstenec 1 a řada stojí, jak jsou nakreslené, a prstence 3 a 4 jsou rozdané `matched` (100×): položka nápisu zůstane a dává stejná písmena, sousedé ne.
+**Nulls** (best member by the same code): inscriptions dealt among the 15 blocks (300×); a wheel where ring 1 and the row stand as drawn and rings 3 and 4 are dealt `matched` (100×): the item of the inscription stays and gives the same letters, the neighbours do not.
 
-**Kontrola, registrovaná před během, prošla celá:**
+**The check, registered before the run, passed entirely:**
 
-| zasazený text (podíl 0,3) | hodnota | nápisy rozdané | kolo s rozdanými 3, 4 | registrováno | vyšlo |
+| planted text (share 0.3) | value | inscriptions dealt | wheel with dealt 3, 4 | registered | came out |
 |---|---|---|---|---|---|
-| poloha, člen řádkový (10 textů) | 33,0 až 67,1 | 9,2 až 15,4; p 0,003 až 0,007 | 17,6 až 35,0; p 0,010 až 0,030 | do 3. místa a p max ≤ 0,05 v ≥ 0,8 | 20 z 20 a 19 z 20 (oba členové) |
-| poloha, člen nesený (10) | 29,0 až 57,4 | 8,3 až 12,7; p 0,003 až 0,007 | 13,8 až 29,0; p 0,010 až 0,089 | | |
-| jen shoda písmen (10): slova z kusů položek, které nápis nesou, bez sousedů | −4,6 až +7,0 | p 0,59 až 0,99 | p 0,089 až 0,85 | p max ≤ 0,05 v ≤ 0,2 | 0 z 10 |
-| poloha z nápisů rozdaných mezi bloky (5) | 9,4 až 21,8 | p 0,15 až 0,55 | p 0,010 až 0,72 | p max ≤ 0,05 v ≤ 0,2 | 0 z 5 |
+| position, line member (10 texts) | 33.0 to 67.1 | 9.2 to 15.4; p 0.003 to 0.007 | 17.6 to 35.0; p 0.010 to 0.030 | within the 3rd place and p max ≤ 0.05 in ≥ 0.8 | 20 of 20 and 19 of 20 (both members) |
+| position, carried member (10) | 29.0 to 57.4 | 8.3 to 12.7; p 0.003 to 0.007 | 13.8 to 29.0; p 0.010 to 0.089 | | |
+| letter agreement only (10): words from pieces of items that carry the inscription, without neighbours | −4.6 to +7.0 | p 0.59 to 0.99 | p 0.089 to 0.85 | p max ≤ 0.05 in ≤ 0.2 | 0 of 10 |
+| position from inscriptions dealt among blocks (5) | 9.4 to 21.8 | p 0.15 to 0.55 | p 0.010 to 0.72 | p max ≤ 0.05 in ≤ 0.2 | 0 of 5 |
 
-**Rukopis: +12,9** (týž člen jako v oddíle 2). Nápisy rozdané mezi bloky 7,6 ± 4,7, **p 0,15**; kolo s rozdanými prstenci 3 a 4 10,2, **p 0,26**. **Verdikt: ne**, při síle 1,00 (zasazená poloha podílu 0,3 dává 29 až 67).
+**Manuscript: +12.9** (the same member as in section 2). Inscriptions dealt among blocks 7.6 ± 4.7, **p 0.15**; wheel with dealt rings 3 and 4 10.2, **p 0.26**. **Verdict: ne**, at power 1.00 (a planted position of share 0.3 gives 29 to 67).
 
-**Ukázka** (nejlepší člen; „jen se sousedy“ = slovo nejde z položky nápisu, jde až s položkami kolem):
+**Sample** (best member; "only with neighbours" = the word does not go from the item of the inscription, it goes only with the items around):
 
-| řádek | blok | položka nápisu | řada, paprsek | jen se sousedy | nejde |
+| line | block | item of the inscription | row, ray | only with neighbours | does not go |
 |---|---|---|---|---|---|
-| `f66r.50` | `rary` | r1 `daram` | +8,7°, 215,8° | `oteedy` | ostatních osm |
+| `f66r.50` | `rary` | r1 `daram` | +8.7°, 215.8° | `oteedy` | the other eight |
 | `.51` | | | | `qokeedar okal okedy qokeedy qokal okedy` | `sair shekey qokshd` |
-| `.52` | `sals` | r1 `dkals` | +37,5°, 137,6° | `ykshedy chady cheeo okchody chekeey chedy` | `cthdy qokees chckhy` |
+| `.52` | `sals` | r1 `dkals` | +37.5°, 137.6° | `ykshedy chady cheeo okchody chekeey chedy` | `cthdy qokees chckhy` |
 | `.53` | | | | `shdy chdy chedy ykady` | `qotedy qotedal chcpheor dar qotey kolar` |
-| `.54` | `qor` | r1 `qokar` | +19,8°, 226,9° | sedm slov; `qokar` z položky samotné | – |
+| `.54` | `qor` | r1 `qokar` | +19.8°, 226.9° | seven words; `qokar` from the item itself | – |
 | `.55` | | | | `ykeeody okeody qokeey dyky` | `choekeey chekeody chctho rotaiin` |
 
-Dva bloky, kde to nejde:
-- **`doly`** (`f66r.72`–`.73`, znaky `x t o`; položka r1 `saly`, řada +156,0°, paprsek 316,3°; po ruce r1 `v saly soeos`, řada `v x k`, r3 `daiin otey`, r4 `v l r`): 5 z 20. `.72` jde `oteedy ykeeody ol ld`, nejde `sshedy sheocthy lshedy chokeey chekey chey`; `.73` jde jen `dor`, nejde `ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo`.
-- **`saiin`** (`.74`–`.75`, znaky 195 `l`; položka r1 `saiin`, řada +170,4°, paprsek 301,8°; po ruce r1 `v sher saiin`, řada `e 172 o`, r3 `daiin v`, r4 `o v l`): 5 z 20. `.74` jde jen `daiin`; `.75` jde `sheor ol ar rol`. Nápis `saiin` leží na kole celou položkou a jeho řádky z ní neberou nic.
+Two blocks where it does not go:
+- **`doly`** (`f66r.72`–`.73`, signs `x t o`; item r1 `saly`, row +156.0°, ray 316.3°; at hand r1 `v saly soeos`, row `v x k`, r3 `daiin otey`, r4 `v l r`): 5 of 20. In `.72` `oteedy ykeeody ol ld` go, `sshedy sheocthy lshedy chokeey chekey chey` do not; in `.73` only `dor` goes, `ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo` do not.
+- **`saiin`** (`.74`–`.75`, signs 195 `l`; item r1 `saiin`, row +170.4°, ray 301.8°; at hand r1 `v sher saiin`, row `e 172 o`, r3 `daiin v`, r4 `o v l`): 5 of 20. In `.74` only `daiin` goes; in `.75` `sheor ol ar rol` go. The inscription `saiin` lies on the wheel as a whole item and its lines take nothing from it.
 
-**Co z toho plyne:**
-- Shoda písmen mezi nápisem a řádky je sama malá: ze samotné položky nápisu jde 0 až 2 slova na blok (10 slov z 289). Náznak p 0,051 z oddílu 5 tedy nebyl ani poloha, ani písmena, a pod mírou s kontrolou zmizel.
-- Bloky se liší tím, kolik jejich slov vůbec jde z NĚJAKÉHO místa kola s nápisy (`qotesy` 16 z 21, `saiin` 5 z 20), ne tím, kam ukazuje jejich nápis.
+**What follows:**
+- The letter agreement between the inscription and the lines is itself small: from the item of the inscription alone 0 to 2 words per block go (10 words of 289). The hint p 0.051 from section 5 was thus neither position nor letters, and under the measure with a check it vanished.
+- Blocks differ in how many of their words go at all from SOME place of the wheel with inscriptions (`qotesy` 16 of 21, `saiin` 5 of 20), not in where their inscription points.
 
-## Meze
+## Limits
 
-- Verdikt „ne“ platí pro rodinu, jak je popsaná: po ruce je paprsek nebo paprsek ± jedno místo řady v místě, kam se znak postavil. Širší okna a čtení jinde než u postaveného znaku nejsou.
-- Míra bere slovo, které se rozloží CELÉ na kusy po ruce; lavice s vysokým znakem jsou mimo kolo.
-- Členství je „celá položka je ten znak“. Znak uvnitř delší položky se nepočítá.
-- 195 jen jako 172; 195 jako znak mimo kolo nepuštěno.
-- Rozdané kolo: značky `v`, `x`, 169 až 172 zůstávají na místě (`box.wheel.dealt_items`), řada se nerozdává.
-- Zamíchání: f66r geo 80 sloupců a 25 kol na řádek (nejmenší p 0,012 a 0,038), ring 300 a 100, f49v geo 200 a 40.
-- Kontrola „zasazený člen nahoře“ byla po sondě jen na zasazených textech povolena z „nejlepší hodnota“ na „do 5. místa“ (zasazený člen vycházel 1. až 3. z 1408); stojí to v registraci.
-- Oddíl 5 a body (b), (c) tabulky jsou po prohlédnutí a bez zasazeného textu. Oddíl 6 má kontrolu, ale hypotéza i 32 členů vzešly z pohledu na nejlepšího člena na téže stránce.
-- Oddíl 6: místo nápisu je položka prstence 1 s celým nápisem nebo jeho nejdelším kusem (aspoň dva znaky); nápis na prstencích 3 a 4 se nehledá. Druhá nula nechává stát i sousedy na prstenci 1.
-- Sondy jsou ve workbench; `Wheel` (kolo jako hodnota, nakreslené i rozdané, bez instalace do procesu) a dávkové skórování množin po ruce by patřily do `box.wheel`.
+- The verdict "ne" holds for the family as described: at hand is the ray or the ray ± one place of the row at the place where the sign was set. Wider windows and reading elsewhere than at the set sign are not there.
+- The measure takes a word that decomposes ENTIRELY into pieces at hand; bench gallows are outside the wheel.
+- Membership is "the whole item is that sign". A sign inside a longer item is not counted.
+- 195 only as 172; 195 as a sign outside the wheel not run.
+- Dealt wheel: the marks `v`, `x`, 169 to 172 stay in place (`box.wheel.dealt_items`), the row is not dealt.
+- Shuffles: f66r geo 80 columns and 25 wheels per line (smallest p 0.012 and 0.038), ring 300 and 100, f49v geo 200 and 40.
+- The check "planted member at the top" was after the probe, only on planted texts, relaxed from "best value" to "within the 5th place" (the planted member came out 1st to 3rd of 1408); it is in the registration.
+- Section 5 and points (b), (c) of the table are after looking and without planted text. Section 6 has a check, but the hypothesis and the 32 members arose from looking at the best member on the same page.
+- Section 6: the place of the inscription is the item of ring 1 with the whole inscription or its longest piece (at least two signs); an inscription on rings 3 and 4 is not searched for. The second null also leaves the neighbours on ring 1 standing.
+- The probes are in workbench; `Wheel` (the wheel as a value, drawn and dealt, without installing into the process) and batch scoring of the sets at hand would belong in `box.wheel`.
 
-## Příkazy
+## Commands
 
-Z `data/`, W = `../workbench/b0/2026-11-24_sloupec_volba`, P = `../scripts:../workbench/b0/2026-11-24_sloupec:$W`:
+From `data/`, W = `../workbench/b0/2026-11-24_sloupec_volba`, P = `../scripts:../workbench/b0/2026-11-24_sloupec:$W`:
 
 ```
 PYTHONPATH=$P ~/voynich_venv/bin/python3 $W/ring_choice_table.py > results/2026-11-24_column_ring_choice/table_run.txt
@@ -240,4 +240,4 @@ PYTHONPATH=$P ~/voynich_venv/bin/python3 $W/ring_choice_word_test.py --plants 10
 PYTHONPATH=$P ~/voynich_venv/bin/python3 $W/ring_choice_word_test.py --dealt 0 --show > results/2026-11-24_column_ring_choice/block_word_test_show.txt
 ```
 
-Časy na jednom jádře x86_64: f66r geo 14 min, nápis bloku s kontrolou 12 min, f49v geo 5 min, ostatní pod 3 min.
+Times on one x86_64 core: f66r geo 14 min, block inscription with a check 12 min, f49v geo 5 min, the others under 3 min.

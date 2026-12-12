@@ -3,51 +3,51 @@
 ```toml
 jmeno = "ring4_column"
 datum = 2026-11-24
-co = "Prstenec 4 kola f57v (36 položek) proti sloupci znaků f66r (34) a sloupci f49v (26): je prstenec 4 posloupnost zapsaná toutéž abecedou jako sloupce (klíč, pořadí nastavení), a je to tatáž posloupnost?"
-otazka = "Sdílí prstenec 4 se sloupcem f66r nebo f49v delší společnou podposloupnost, delší společný úsek nebo víc shodných poloh, než dá prstenec 4 se zamíchanými položkami? Chová se jako klíč v pořadí (i-tá položka ↔ i-tý řádek f66r)?"
-mira = "Nejdelší společná podposloupnost, nejdelší společný úsek, počet shodných poloh, vždy nejlepší přes každý začátek a oba směry kruhu; inventář a četnosti; post hoc nejvíc položek, které sdílí okno šesti položek prstence s oknem šesti znaků sloupce; klíč v pořadí: počet řádků f66r, jejichž některé slovo obsahuje i-tou položku."
-nula = "Týž kód s položkami prstence 4 zamíchanými (multimnožina zachovaná), 2000× (klíč v pořadí 500×); nejlepší přes začátky a směry i v nule."
-kontrola = "žádná: bez zasazeného textu; porovnání posloupností proti zamíchání"
-skript = "workbench/b0/2026-11-24_sloupec/ring4_column.py (průzkumná sonda, bez box.report)"
+co = "Ring 4 of the f57v wheel (36 items) against the column of signs of f66r (34) and the column of f49v (26): is ring 4 a sequence written in the same alphabet as the columns (a key, the order of settings), and is it the same sequence?"
+otazka = "Does ring 4 share with the f66r or f49v column a longer common subsequence, a longer common stretch or more agreeing positions than ring 4 with shuffled items gives? Does it behave as a key in order (the i-th item ↔ the i-th line of f66r)?"
+mira = "Longest common subsequence, longest common stretch, number of agreeing positions, always the best over every start and both directions of the circle; inventory and frequencies; post hoc the most items that a window of six items of the ring shares with a window of six signs of the column; key in order: number of lines of f66r one of whose words contains the i-th item."
+nula = "The same code with the items of ring 4 shuffled (multiset kept), 2000× (key in order 500×); best over starts and directions also in the null."
+kontrola = "none: without planted text; a comparison of sequences against shuffling"
+skript = "workbench/b0/2026-11-24_sloupec/ring4_column.py (an exploratory probe, without box.report)"
 commit = "viz git log"
 verdikt = "ne: prstenec 4 není táž posloupnost jako sloupec f66r ani f49v; klíč v pořadí nic neříká (nasycený jednopísmennými značkami)"
-vysledek = "f66r: podposloupnost 13 proti 12,3 (p 0,38), úsek 3 (p 0,19), shodných poloh 4 proti 5,2; f49v: podposloupnost 10 (p 0,66); post hoc nejlepší okno 5 ze 6 (`d 170 e f s y` / znaky 17–22 `y o d s f e`), zamíchaný prstenec ≥ 5 v 15 %; klíč 24 z 32 řádků proti 22,9 (p 0,15); sloupec f66r proti f49v podposloupnost 13 proti 11,2 (p 0,026, jedno z devíti čísel)"
+vysledek = "f66r: subsequence 13 against 12.3 (p 0.38), stretch 3 (p 0.19), agreeing positions 4 against 5.2; f49v: subsequence 10 (p 0.66); post hoc best window 5 of 6 (`d 170 e f s y` / signs 17–22 `y o d s f e`), a shuffled ring ≥ 5 in 15 %; key 24 of 32 lines against 22.9 (p 0.15); column f66r against f49v subsequence 13 against 11.2 (p 0.026, one of nine numbers)"
 fakta = ["I393"]
 soubory = ["ring4_column_run.txt"]
 data_v_gitu = true
-vyplneno = "subagentka agentky kola (worktree sloupec_1124), 24. 11. 2026"
+vyplneno = "subagent of the wheel agent (worktree sloupec_1124), 24 Nov 2026"
 ```
 
-**Otázka.** RemoteFox 24. 11. 2026 (chat agentky kola) na úvahu agentky „prstenec 2 je abeceda jako stupnice, prstenec 4 je tou abecedou zapsaná posloupnost (klíč, pořadí nastavení), stejně jako sloupec f66r“: „velmi zajimava uvaha. over urcite.“ Úvaha je agentky, ne jeho.
+**Question.** RemoteFox on 24 Nov 2026 (wheel agent's chat) on the agent's reasoning "ring 2 is the alphabet as a scale, ring 4 is a sequence written in that alphabet (key, order of settings), just like the f66r column": "very interesting thought. definitely verify it." The reasoning is the agent's, not his.
 
-**Výsledek.**
+**Result.**
 
-- **Prstenec 4 proti sloupci f66r** (kruh, každý začátek, oba směry; nula 2000 zamíchání prstence):
-  - nejdelší společná podposloupnost 13, nula průměr 12,33, max 16, p 0,38;
-  - nejdelší společný úsek 3, nula 2,19, p 0,19;
-  - shodných poloh 4, nula 5,23.
-- **Proti sloupci f49v:** podposloupnost 10, nula 9,77, p 0,66; úsek 2 (p 0,94); shodných poloh 4 (p 0,79).
-- **Inventář** (prstenec 4 / f66r / f49v):
+- **Ring 4 against the f66r column** (circle, every start, both directions; null 2000 shuffles of the ring):
+  - longest common subsequence 13, null mean 12.33, max 16, p 0.38;
+  - longest common stretch 3, null 2.19, p 0.19;
+  - agreeing positions 4, null 5.23.
+- **Against the f49v column:** subsequence 10, null 9.77, p 0.66; stretch 2 (p 0.94); agreeing positions 4 (p 0.79).
+- **Inventory** (ring 4 / f66r / f49v):
   - `l` 5 / 1 / 0, `o` 2 / 5 / 4, `f` 1 / 4 / 1, `s` 4 / 2 / 1, `e` 1 / 1 / 4;
-  - jen na prstenci jsou víceznakové položky `teodar`, `otodal`, `sheky`, `oteeody`, `aiin`, `ar`, `as` a dále `m`, `v`, 170, 171';
-  - jen ve sloupci f66r je `sh`, `air`, 169, 172, 195; jen ve sloupci f49v 140, 164, 192;
-  - jako multimnožiny sdílí prstenec 4 se sloupcem f66r 17 položek ze 34, s f49v 12.
-- **Post hoc** (viděno okem až po prohlédnutí, `d 170 e f s y` proti `d s f e 172 x`):
-  - nejvíc sdílí 5 ze 6 dvojice prstenec 4 `d 170 e f s y` / znaky 17–22 sloupce `y o d s f e` (`f66r.32` až `.37`), ne okem viděné `d s f e 172 x` (znaky 19–24, sdílí 4);
-  - zamíchaný prstenec dosáhne ≥ 5 v 15 % losů;
-  - za okem si všimnout ještě `x l r 171' ar o` proti konci sloupce `x t o 195 l r` (sdílí 4).
-- **Klíč v pořadí** (i-tá položka prstence ↔ některé slovo i-tého řádku f66r, `f66r.50` a dál): 24 z 32 řádků, nula 22,9, max 25, p 0,15. Jednopísmenné značky (`o`, `l`, `d`, `y`) najdou slovo skoro v každém řádku, takže tato míra nic neříká.
-- **Navíc sloupec f66r proti sloupci f49v** (f49v jako kruh): podposloupnost 13 proti 11,17, p 0,026. Je to jedno z devíti čísel této tabulky, slabé.
+  - only on the ring are the multi-sign items `teodar`, `otodal`, `sheky`, `oteeody`, `aiin`, `ar`, `as` and further `m`, `v`, 170, 171';
+  - only in the f66r column are `sh`, `air`, 169, 172, 195; only in the f49v column 140, 164, 192;
+  - as multisets ring 4 shares with the f66r column 17 items of 34, with f49v 12.
+- **Post hoc** (seen by eye only after looking, `d 170 e f s y` against `d s f e 172 x`):
+  - the most, 5 of 6, is shared by the pair ring 4 `d 170 e f s y` / signs 17–22 of the column `y o d s f e` (`f66r.32` to `.37`), not the eye-seen `d s f e 172 x` (signs 19–24, shares 4);
+  - a shuffled ring reaches ≥ 5 in 15 % of draws;
+  - by eye also noticed `x l r 171' ar o` against the end of the column `x t o 195 l r` (shares 4).
+- **Key in order** (the i-th item of the ring ↔ some word of the i-th line of f66r, `f66r.50` onwards): 24 of 32 lines, null 22.9, max 25, p 0.15. Single-letter marks (`o`, `l`, `d`, `y`) find a word in almost every line, so this measure says nothing.
+- **In addition the f66r column against the f49v column** (f49v as a circle): subsequence 13 against 11.17, p 0.026. It is one of nine numbers of this table, weak.
 
-**Meze:**
-- Položka nebo znak je jeden symbol, jak je zapsaný (`aiin`, `teodar`, `sh`, `@170;`). Rozklad na znaky ani čtení 170/172 jako jeden znak se nezkoušel.
-- Sloupce se čtou shora dolů. f49v je při porovnání se sloupcem f66r brán jako kruh, i když kruh není; nula to dělá stejně.
-- Klíč v pořadí jen proti řádkům f66r, ne proti slovům jiných stránek.
-- Bez zasazeného textu.
+**Limits:**
+- An item or sign is one symbol as written (`aiin`, `teodar`, `sh`, `@170;`). A decomposition into signs and reading 170/172 as one sign were not tried.
+- The columns are read from top to bottom. f49v is taken as a circle when compared with the f66r column, although it is not a circle; the null does the same.
+- Key in order only against the lines of f66r, not against the words of other pages.
+- Without planted text.
 
-**Soubory:** `ring4_column_run.txt`.
+**Files:** `ring4_column_run.txt`.
 
-**Příkaz** (z `data/`, W = `../workbench/b0/2026-11-24_sloupec`):
+**Command** (from `data/`, W = `../workbench/b0/2026-11-24_sloupec`):
 
 ```
 PYTHONPATH=../scripts:$W ~/voynich_venv/bin/python3 $W/ring4_column.py > results/2026-11-24_ring4_column/ring4_column_run.txt

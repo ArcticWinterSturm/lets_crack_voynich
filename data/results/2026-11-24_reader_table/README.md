@@ -3,103 +3,103 @@
 ```toml
 jmeno = "reader_table"
 datum = 2026-11-24
-co = "Čtenář: kus slova najde na prstencích 1, 3, 4 a po paprsku přečte znak řady pod ním (vstupní abeceda, kterou text nepíše); tabulka slovo → rozklady → místa kusu → znaky řady pro f66r a jeho tři další stránky, co by muselo říct nastavení řádku (čtvrtina, půlka, prstenec, otočení disku), proud znaků z jednoznačných kusů a baterie"
-otazka = "Má kus slova na kole jediné místo, nebo ho zjednoznační jedna informace na řádek (čtvrtina, půlka f/p, prstenec, otočení disku 34 nebo dvou disků), a souvisí ta informace se znakem sloupce f66r? Nese slovo jedno písmeno (jeden jednoznačný kus) a rám je pravopis?"
-mira = "Slova s jediným čtením na řadě a bity, které řádku chybí (součet log2 počtu posloupností znaků řady přes slova); u nastavení nejlepší hodnota na řádek; u otočení 68 zastávek (68 × 68 u dvou otočení); u H1 podmíněná entropie rámu a baterie na proudu znaků."
-nula = "Kolo rozdané `matched` (`box.wheel.dealt_items.dealt_rings`, položka na místo položky se stejným počtem znaků, značky stojí), týmž kódem a se stejnou volností (100 losů u A a C, 20 u otočení na f66r, 10 až 20 na ostatních stránkách); slova stránky rozdaná mezi řádky (20 losů); znak sloupce rozdaný mezi řádky (10 000 permutací); u rámu kus, předchozí konec a poloha rozdané mezi slova (200 losů); baterie s nulou `dealt`."
-kontrola = "zasazená latina: doslovný postup (položka nad znakem řady → kus) se zpět NEPŘEČTE ani pisateli (není prostý); pisatel `clean` (kus, který v čtvrtině čte jen svůj znak) se přečte celý (238/238, 263/265, 169/170 slov) a test sloupce zasazenou vazbu najde (p < 0,0001); otočení: kontrola nemá sílu (viz Výsledek); H1: zasazené písmeno = kus jednoho místa v náhodném rámu se čte zpět z 0,87 až 0,93 a baterie ho čte jako latinu (A z 4,6 až 6,1, C z 3,5 až 6,8)"
+co = "Reader: finds a piece of a word on rings 1, 3, 4 and reads along the ray the sign of the row under it (the input alphabet that the text does not write); table word → decompositions → places of the piece → signs of the row for f66r and his three other pages, what the setting of a line would have to say (quadrant, half, ring, turn of a disc), a stream of signs from unambiguous pieces and the battery"
+otazka = "Does a piece of a word have a single place on the wheel, or is it made unambiguous by one piece of information per line (quadrant, half f/p, ring, turn of disc 34 or of two discs), and is that information related to the sign of the f66r column? Does a word carry one letter (one unambiguous piece) and is the frame spelling?"
+mira = "Words with a single reading on the row and the bits that a line lacks (sum of log2 of the number of sequences of signs of the row over words); for a setting the best value per line; for a turn 68 stops (68 × 68 for two turns); for H1 the conditional entropy of the frame and the battery on a stream of signs."
+nula = "Wheel dealt `matched` (`box.wheel.dealt_items.dealt_rings`, an item to the place of an item with the same number of signs, marks stand), by the same code and with the same freedom (100 draws for A and C, 20 for the turn on f66r, 10 to 20 on the other pages); words of a page dealt among lines (20 draws); the sign of the column dealt among lines (10,000 permutations); for the frame the piece, the previous ending and the position dealt among words (200 draws); battery with the null `dealt`."
+kontrola = "planted Latin: the literal procedure (item above a sign of the row → piece) is NOT read back even by the writer (it is not injective); the writer `clean` (a piece that in a quadrant reads only its own sign) is read back entirely (238/238, 263/265, 169/170 words) and the test of the column finds the planted tie (p < 0.0001); turn: the check has no power (see Result); H1: a planted letter = a piece of one place in a random frame is read back from 0.87 to 0.93 and the battery reads it as Latin (A z 4.6 to 6.1, C z 3.5 to 6.8)"
 skript = "workbench/b0/2026-11-24_ctenar/reader_table.py (table, settings, read, control), reader_turns.py (lines, pages, control; H2), reader_frame.py (frame, stream; H1)"
 commit = "viz git log"
 verdikt = "ne: na f66r i jeho stránkách se čte jednoznačně 3 až 15 % slov; žádná jedna informace na řádek (čtvrtina, půlka, prstenec, prstenec + čtvrtina, otočení `12|34`, `12|3|4`, `1|2|34`) řádek nepřečte a nic není nad kolem `matched`; se sloupcem nic; jeden jednoznačný kus má jen 20 až 38 % slov, rám jím daný není a proud znaků baterie nečte. Doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele."
-vysledek = "f66r: jedno čtení 32 / 19 / 18 slov (čtenář mid / head / tail); kus s víc místy pod týmž znakem 0,00 (rozdané 0,002 až 0,005); řádku chybí medián 33,6 / 37,4 / 16,9 bitu; nejlepší otočení ubere ~1 bit na řádek, součet 992,7 proti rozdanému 965,2 až 1 022,9; H(rám | kus) 1,82 proti 1,92 až 2,24 s kusem rozdaným; baterie na rukopisu C z −2,5 až 0,8"
+vysledek = "f66r: one reading 32 / 19 / 18 words (reader mid / head / tail); a piece with more places under the same sign 0.00 (dealt 0.002 to 0.005); a line lacks a median of 33.6 / 37.4 / 16.9 bits; the best turn takes off ~1 bit per line, sum 992.7 against dealt 965.2 to 1,022.9; H(frame | piece) 1.82 against 1.92 to 2.24 with a dealt piece; battery on the manuscript C z −2.5 to 0.8"
 fakta = ["I377", "I378", "I379"]
 soubory = ["*_run.txt", "f66r_reader_table.tsv"]
 data_v_gitu = true
-vyplneno = "subagentka agentky kola (worktree ctenar_1124), 24. 11. 2026"
+vyplneno = "subagent of the wheel agent (worktree ctenar_1124), 24 Nov 2026"
 ```
 
-**Otázka.** RemoteFox 24. 11. 2026 (chat agentky kola, doslova): „pri desifrovani ctenar musi provadet reverzni operaci a _musi_ byt jasny co ma na kole kam vybrat / namapovat / udelat. a me to z toho textu proste jasny neni“; „vstupni pismeno musi vstoupit bud na 2 nebo 4. spis na 2. znaky co tam jsou a kniha je nepise jsou velmi zajimavy; vstupni abeceda, co je vymazana z textu knihy a nikdy se nebere.“
+**Question.** RemoteFox on 24 Nov 2026 (wheel agent's chat, verbatim): "when decrypting, the reader must perform the reverse operation and it _must_ be clear what to pick / map / do on the wheel and where. and it's simply not clear to me from that text"; "the input letter must enter either on 2 or 4. more likely on 2. the signs that are there and that the book does not write are very interesting; an input alphabet that is erased from the text of the book and is never taken."
 
-Úvaha agentky kola (ne jeho slova): čtenář má jen napsané slovo a znak sloupce. Kus najde na prstenci 1, 3 nebo 4 a po paprsku přečte znak řady (prstenec 2), tedy písmeno ve vstupní abecedě. Aby to šlo, musí mít kus jediné místo, nebo ho musí zjednoznačnit nastavení řádku (práce sloupce f66r). H1 a H2 jsou hypotézy subagentky z anomálií první části, zadané agentkou kola.
+The reasoning of the wheel agent (not his words): the reader has only the written word and the sign of the column. It finds a piece on ring 1, 3 or 4 and reads along the ray the sign of the row (ring 2), that is a letter in the input alphabet. For that to work, a piece must have a single place, or it must be made unambiguous by the setting of the line (the work of the f66r column). H1 and H2 are hypotheses of the subagent from the anomalies of the first part, assigned by the wheel agent.
 
-**Čísla řádků:** lokusy jeho čtení f66r, `f66r.50` = první řádek textu, `f66r.54` = ř. 5 (I290). Přiřazení znaků sloupce: po pořadí (`f66r.50` `y`, `.51` `o` … `.81` `d`) a geometricky (`box.sources.f66r.column`, nejbližší řádek na skenu); vedené obě.
+**Line numbers:** loci of his reading of f66r, `f66r.50` = the first line of text, `f66r.54` = line 5 (I290). Assignment of the signs of the column: by order (`f66r.50` `y`, `.51` `o` … `.81` `d`) and geometrically (`box.sources.f66r.column`, the nearest line on the scan); both carried.
 
-**Výsledek.**
+**Result.**
 
-- **Doslovný postup není prostý ani pro pisatele.** Pisatel „písmeno → znak řady → položka nad ním → kus“ dá na jednom prstenci a v jedné čtvrtině ze 17 písmen jen 6 až 12 různých kusů, když opisuje celou položku, 10 až 17, když opisuje hlavu, a 9 až 17, když opisuje konec. Kotva čtenáře na pisatelově vlastním místě vrátí pravé místo řady u 178 z 204 (hlava) a u 109 z 204 (celá položka). Zasazený text takového pisatele se zpět nepřečte ani s pravým prstencem a čtvrtinou: správně 59 / 94 / 58 slov z 271 / 271 / 173. Aby čtenář četl, musí pisatel brát kus, který je pod svým znakem jednoznačný (`clean`), a to je krok výběru navíc. Některá písmena takový kus v dané čtvrtině nemají (38 až 197 ztracených písmen) (`control_run.txt`).
-- **A. Tabulka** (`f66r_reader_table.tsv`, `table_run.txt`): f66r má 289 slov a 18 je mimo kolo, všechna s lavicí (`cthdy`, `chckhy`, `chcpheor`…).
-  - Jedno čtení: 32 / 19 / 18 slov (mid / head / tail).
-  - Kus s jediným místem (asi třetina výskytů):
+- **The literal procedure is not injective even for the writer.** The writer "letter → sign of the row → item above it → piece" gives on one ring and in one quadrant of 17 letters only 6 to 12 different pieces when copying the whole item, 10 to 17 when copying the head, and 9 to 17 when copying the end. The reader's anchor at the writer's own place returns the true place of the row for 178 of 204 (head) and for 109 of 204 (whole item). The planted text of such a writer is not read back even with the true ring and quadrant: correct 59 / 94 / 58 words of 271 / 271 / 173. For the reader to read, the writer must take a piece that is unambiguous under its sign (`clean`), and that is an extra step of selection. Some letters have no such piece in the given quadrant (38 to 197 lost letters) (`control_run.txt`).
+- **A. Table** (`f66r_reader_table.tsv`, `table_run.txt`): f66r has 289 words and 18 are outside the wheel, all with a bench (`cthdy`, `chckhy`, `chcpheor`…).
+  - One reading: 32 / 19 / 18 words (mid / head / tail).
+  - A piece with a single place (about a third of the occurrences):
     - `qok` / `qo` / `q` (r1 `qokar`) → `l` q4;
     - `eeody` / `eody` (r4 `oteeody`) → `169v` q4;
     - `ky` (r4 `sheky`) → `x` q4;
     - `or` (r3 `tchor`) → `170` q3;
     - `ched` (r3 `chedaiin`) → `170` q2;
-    - u čtenáře head `dy` (r1 `dydas`) → `s` q4, 74 výskytů.
-  - Kus s víc místy neleží NIKDY dvakrát pod stejným znakem řady (0,00). U rozdaného kola je to 0,002 až 0,005 (průměr přes 100 losů), takže jde o geometrii (51 / 31 / 36 položek proti 68 místům řady), ne o návrh kola.
-  - Nejednoznačné jsou hlavně krátké kusy. `o` má 23 míst pod 13 znaky, `d` 20 míst pod 14 znaky, `che` stojí pod `170` q2 (`chedaiin`) i pod `o` q3 (`chety`).
-  - Ostatní stránky: jedno čtení 3 až 15 % slov (f49v, f58r, f85r1).
-- **B. Nastavení jednou informací** (`settings_run.txt`): řádku chybí v mediánu 33,6 / 37,4 / 16,9 bitu. Bez ztráty slova je čtvrtina přípustná ve 14 / 1 / 0 řádcích z 32 a prstenec + čtvrtina v 7 / 0 / 0; celý řádek nepřečte žádná. Se znakem sloupce: p 0,25 až 0,99, po pořadí i geometricky. Řádky se stejným znakem sdílejí nejlepší půlku f/p méně než náhodně (0,48 proti 0,61 při znacích rozdaných mezi řádky).
-- **C. Co čtenář přečte** (`read_run.txt`): `f66r.54` (mid) je celý v q4.
+    - for the reader head `dy` (r1 `dydas`) → `s` q4, 74 occurrences.
+  - A piece with more places NEVER lies twice under the same sign of the row (0.00). For a dealt wheel it is 0.002 to 0.005 (mean over 100 draws), so it is geometry (51 / 31 / 36 items against 68 places of the row), not a design of the wheel.
+  - Mainly short pieces are ambiguous. `o` has 23 places under 13 signs, `d` 20 places under 14 signs, `che` stands under `170` q2 (`chedaiin`) and under `o` q3 (`chety`).
+  - Other pages: one reading 3 to 15 % of words (f49v, f58r, f85r1).
+- **B. A setting by one piece of information** (`settings_run.txt`): a line lacks in the median 33.6 / 37.4 / 16.9 bits. Without losing a word a quadrant is admissible in 14 / 1 / 0 lines of 32 and ring + quadrant in 7 / 0 / 0; no one reads a whole line. With the sign of the column: p 0.25 to 0.99, by order and geometrically. Lines with the same sign share the best half f/p less than at random (0.48 against 0.61 with signs dealt among lines).
+- **C. What the reader reads** (`read_run.txt`): `f66r.54` (mid) is entirely in q4.
   - `qokeeody` = `qok` → `l` + `eeody` → `169v`; `qokar` → `d`; `sheky` → `v`.
-  - Posloupnost je tedy `l 169v | l 169v | l 169v | d | v | l 169v`. Opakuje se, protože se opakuje slovo.
-  - `f66r.55` a `.56` jsou skoro celé nejednoznačné (`ykeeody` 432 posloupností), kromě `dsheol` = `dsh` → `e` q2 + `eol` → `172` q1.
-  - Druhy znaků, entropie, zvláštní znaky, opakování a kroky po řadě jsou proti rozdanému kolu všechny |z| ≤ 2,0 (18 čísel).
-- **H2: otočení disku jako nastavení řádku** (`turns_*_run.txt`). Výsledek je strukturní: kus s jediným místem čte při každém otočení jednoznačně, jen jiné písmeno. Míra nejednoznačnosti tak pozná otočení jen podle kusů, jejichž místa leží na dvou discích a při něm padnou pod jeden znak. V `12|34` je takových kusů 7 až 10 (mid: `fch`, `de`, `of`, `ol`, `otey`, `tey`, `dk`, `ody`, `as`), každý jen při 1 až 7 zastávkách, a rozdané kolo jich má stejně (6 až 14 ve dvou losech). Nejednoznačné kusy (`o`, `d`, `y`, `l`, `che`) mají víc míst na JEDNOM disku a ty otočení nesjednotí.
-  - Kontrola proto nemá sílu. Pisatel s tajným otočením najde kus s místy na dvou discích sjednocený právě při něm jen pro 3 až 22 slov z ~270. Tajné otočení je nejlepší samo v 0 až 1 ze 32 řádků. Bez té podmínky (kusy jednoho místa) je tajné otočení mezi nejlepšími v 26 až 32 řádcích, ale nikdy samo.
-  - Rukopis, `12|34`: nejlepší otočení ubere řádku ~1 bit. Součet nejlepších bitů je 992,7 (mid), u rozdaného kola průměr 1 002,3 a rozsah losů 965,2 až 1 022,9; slova přeházená mezi řádky 989,7 až 996,7. Totéž platí v `12|3|4` a `1|2|34` a na f49v, f58r, f85r1.
-  - „Nejlepší“ otočení je většinou jedno pro celou stránku (55 u mid, 12 u head, 29 u tail), takže je to vlastnost kola, ne řádku. Rozdíl k další zastávce je 0,0 až 2,2 bitu.
-  - Se sloupcem (absolutní poloha i změna od předchozího řádku, po pořadí i geometricky) je p 0,05 až 1,00. Jediné p 0,046 (head, `12|3|4`, změna, po pořadí) je mezi 36 testy.
-  - Řádky se zvláštním znakem (`f66r.58` 169, `.59` x, `.71` 172, `.72` x, `.74` 195, `.79` x) nemají skok ani jinou změnu.
-  - Jediný drobný vzor: slova svého řádku sdílejí nejlepší otočení trochu víc než slova přeházená. Slova s jedním čtením (mid, `12|34`) jsou 42 proti 38 až 41, součet bitů f58r mid 1 490,6 proti 1 490,7 až 1 503,0. Je to o 0,2 až 0,4 bitu na řádek a vysvětluje to podobnost slov v řádku, ne otočení.
-- **H1: jeden kus nese písmeno, rám je pravopis** (`frame_h1_run.txt`, `stream_*_run.txt`).
-  - (a) Jednoznačný kus s obsahem má jen 215 z 1 084 / 290 z 1 066 / 260 z 683 přečtených slov jeho čtyř stránek. Většina slov nemá žádný (mid 626) nebo jich má víc (mid 173).
-  - Rám má 4,59 / 6,34 / 4,88 bitu a kus ho vysvětlí jen o něco víc než kus rozdaný: H(rám | kus) 1,82 proti 1,92 až 2,24 (mid), 3,03 proti 3,33 až 3,56 (head), 2,18 proti 2,47 až 2,75 (tail). Konec předchozího slova a poloha v řádku jsou v rozsahu rozdaných nebo těsně pod ním.
-  - Rám tedy z okolí daný není: slovo nese víc než jedno písmeno, nebo rám určuje něco, co tu není (stav).
-  - Ukázka: `or` (r3 `tchor`) má rámy `_` 10, `che_` 4, `_aiin` 4, `sh_` 3, `dal_` 3.
-  - (b) Proud má 215 / 290 / 260 písmen. Druhy, entropie a sousedi stejní jsou v rozsahu rozdaného kola. U head je 122 z 290 `s`, a to jsou všechno `dy` z `dydas`.
-  - Baterie na rukopisu: C z 0,8 / −2,5 / −0,2, A nejlepší jazyk z 1,1 / 2,0 / 0,7, E pokrytí z 0,3 / 0,4 / −4,6. Zasazený text stejného tvaru (písmeno = kus jednoho místa v náhodném rámu rukopisu) se čte zpět z 0,87 / 0,91 / 0,93 a baterie ho čte: A z 4,6 / 6,1 / 5,3, C z 6,8 / 4,1 / 3,5.
-  - Ukázka `f66r.54` až `.56`: mid `d v s | x |`, head `r k s | s s |`, tail `l r s t | 169v x | 172 170`.
-- **Co stojí na pisateli `clean`** (přídavek subagentky, ne jeho):
-  - kontrola nástroje v A a B (že čtenář s pravým nastavením čte a test sloupce vazbu najde);
-  - kontrola H2;
-  - verdikty o rukopisu na něm nestojí.
+  - The sequence is thus `l 169v | l 169v | l 169v | d | v | l 169v`. It repeats because the word repeats.
+  - `f66r.55` and `.56` are almost entirely ambiguous (`ykeeody` 432 sequences), except `dsheol` = `dsh` → `e` q2 + `eol` → `172` q1.
+  - Kinds of signs, entropy, special signs, repetitions and steps along the row are against a dealt wheel all |z| ≤ 2.0 (18 numbers).
+- **H2: the turn of a disc as the setting of a line** (`turns_*_run.txt`). The result is structural: a piece with a single place reads unambiguously at every turn, only a different letter. So the measure of ambiguity recognises a turn only by the pieces whose places lie on two discs and fall under one sign at it. In `12|34` there are 7 to 10 such pieces (mid: `fch`, `de`, `of`, `ol`, `otey`, `tey`, `dk`, `ody`, `as`), each at only 1 to 7 stops, and a dealt wheel has as many (6 to 14 in two draws). The ambiguous pieces (`o`, `d`, `y`, `l`, `che`) have more places on ONE disc and a turn does not unify those.
+  - The check therefore has no power. A writer with a secret turn finds a piece with places on two discs unified exactly at it only for 3 to 22 words of ~270. The secret turn is the best itself in 0 to 1 of 32 lines. Without that condition (pieces of one place) the secret turn is among the best in 26 to 32 lines, but never alone.
+  - Manuscript, `12|34`: the best turn takes ~1 bit off a line. The sum of the best bits is 992.7 (mid), for a dealt wheel the mean 1,002.3 and a range of draws 965.2 to 1,022.9; words shuffled among lines 989.7 to 996.7. The same in `12|3|4` and `1|2|34` and on f49v, f58r, f85r1.
+  - The "best" turn is mostly one for the whole page (55 for mid, 12 for head, 29 for tail), so it is a property of the wheel, not of a line. The difference to the next stop is 0.0 to 2.2 bits.
+  - With the column (absolute position and change from the previous line, by order and geometrically) p is 0.05 to 1.00. The single p 0.046 (head, `12|3|4`, change, by order) is among 36 tests.
+  - Lines with a special sign (`f66r.58` 169, `.59` x, `.71` 172, `.72` x, `.74` 195, `.79` x) have neither a jump nor another change.
+  - The one small pattern: words of their own line share the best turn a little more than shuffled words. Words with one reading (mid, `12|34`) are 42 against 38 to 41, the sum of bits of f58r mid 1,490.6 against 1,490.7 to 1,503.0. It is 0.2 to 0.4 bit per line and it is explained by the similarity of words in a line, not by the turn.
+- **H1: one piece carries a letter, the frame is spelling** (`frame_h1_run.txt`, `stream_*_run.txt`).
+  - (a) An unambiguous piece with content is had only by 215 of 1,084 / 290 of 1,066 / 260 of 683 read words of his four pages. Most words have none (mid 626) or have more (mid 173).
+  - The frame has 4.59 / 6.34 / 4.88 bits and a piece explains it only slightly more than a dealt piece: H(frame | piece) 1.82 against 1.92 to 2.24 (mid), 3.03 against 3.33 to 3.56 (head), 2.18 against 2.47 to 2.75 (tail). The end of the previous word and the position in the line are within the range of dealt ones or just below it.
+  - So the frame is not given by the surroundings: a word carries more than one letter, or the frame is determined by something that is not here (a state).
+  - Sample: `or` (r3 `tchor`) has frames `_` 10, `che_` 4, `_aiin` 4, `sh_` 3, `dal_` 3.
+  - (b) The stream has 215 / 290 / 260 letters. Kinds, entropy and equal neighbours are within the range of the dealt wheel. For head 122 of 290 are `s`, and those are all `dy` from `dydas`.
+  - Battery on the manuscript: C z 0.8 / −2.5 / −0.2, A best language z 1.1 / 2.0 / 0.7, E coverage z 0.3 / 0.4 / −4.6. A planted text of the same shape (letter = a piece of one place in a random frame of the manuscript) is read back from 0.87 / 0.91 / 0.93 and the battery reads it: A z 4.6 / 6.1 / 5.3, C z 6.8 / 4.1 / 3.5.
+  - Sample `f66r.54` to `.56`: mid `d v s | x |`, head `r k s | s s |`, tail `l r s t | 169v x | 172 170`.
+- **What stands on the writer `clean`** (an addition of the subagent, not his):
+  - check of the tool in A and B (that a reader with the true setting reads and the test of the column finds the tie);
+  - check of H2;
+  - the verdicts on the manuscript do not stand on it.
 
-  Zasazený text H1 je jiný: písmeno = kus jednoho místa, rám náhodný.
+  The planted text of H1 is different: letter = a piece of one place, the frame random.
 
-**Hypotézy z anomálií** (nepostavené):
-- Nejednoznačné jsou krátké kusy rámu, jednoznačné delší kusy s vysokým znakem a `ee`. Slovo tedy možná nese písmeno ve skupině vysokého znaku a čtenář potřebuje vědět jen to, který prstenec ji dává. Test: čtenář, který bere jen kusy obsahující `k` / `t` / `p` / `f`.
-- Nastavení, které čtení zjednoznační, musí oddělit místa kusu na JEDNOM disku: číslo výskytu nebo směr čtení, ne otočení. Test: čtenář, který bere k-tý výskyt kusu po směru od zobáčku řádku.
-- `dy` pod `s` (hlava `dydas` nad `s` q4) je u čtenáře head 42 % proudu. Koncovka `-dy` je možná značka konce slova, ne písmeno.
+**Hypotheses from the anomalies** (not built):
+- The ambiguous ones are short pieces of the frame, the unambiguous ones longer pieces with a gallows and `ee`. So a word perhaps carries a letter in the group of the gallows and the reader needs to know only which ring gives it. Test: a reader that takes only pieces containing `k` / `t` / `p` / `f`.
+- A setting that makes the reading unambiguous must separate the places of a piece on ONE disc: the number of the occurrence or the direction of reading, not a turn. Test: a reader that takes the k-th occurrence of a piece in the direction from the beak of the line.
+- `dy` under `s` (the head of `dydas` above `s` q4) is for the reader head 42 % of the stream. The ending `-dy` is perhaps a mark of the end of a word, not a letter.
 
-**Osy, které rozhodla subagentka (ne on):**
-- prstence 1, 3, 4 (řada ven), mód `wheel`, kus = libovolný souvislý úsek položky;
-- tři čtenáři: mid (střed kusu), head (hlava položky, kotva poslední znak), tail (konec položky, kotva první znak);
-- znak řady pod kotvou = místo s nejbližším středem;
-- rozklad na nejméně kusů;
-- neškodná nejednoznačnost = stejný znak řady (místo mod 17);
-- nastavení je přípustné, když řádek neztratí slovo;
-- otočení po 68 zastávkách (střed místa 0 na střed místa k), rozvržení `12|34`, `12|3|4`, `1|2|34`;
-- jednoznačný kus s obsahem = týž jediný kus jednoho místa ve všech rozkladech;
-- baterie: oddíl = stránka, slovo = řádek proudu, nula `dealt`;
-- pisatel `clean`;
-- zasazený text H1 s rámem tahaným náhodně z rukopisu.
+**Axes decided by the subagent (not him):**
+- rings 1, 3, 4 (the row outside), mode `wheel`, piece = any continuous stretch of an item;
+- three readers: mid (middle of the piece), head (head of the item, anchor the last sign), tail (end of the item, anchor the first sign);
+- sign of the row under the anchor = the place with the nearest centre;
+- decomposition into the fewest pieces;
+- harmless ambiguity = the same sign of the row (place mod 17);
+- a setting is admissible when the line does not lose a word;
+- turn by 68 stops (centre of place 0 to the centre of place k), layouts `12|34`, `12|3|4`, `1|2|34`;
+- unambiguous piece with content = the same single piece of one place in all decompositions;
+- battery: section = page, word = a line of the stream, null `dealt`;
+- writer `clean`;
+- planted text H1 with the frame drawn at random from the manuscript.
 
-**Meze:**
-- Kolo bez otočení v A až C; otočení jen jako jediné nastavení řádku.
-- Rozklad na nejméně kusů (`--all` je napsané, ale nepuštěné).
-- Lavice s vysokým znakem je mimo kolo (18 slov f66r).
-- `quarters_run.txt` a `frame_run.txt` (čtvrtiny jednomístných kusů proti rozdanému kolu; poloha a délka jednoznačných kusů ve slově) jsou z jednorázových výpočtů nad funkcemi `reader_table.py`, ne z podpříkazu.
-- Losů je 10 až 100.
-- Proud pro baterii je krátký (215 až 290 písmen). Kontrola na stejné délce ale prošla.
+**Limits:**
+- The wheel without a turn in A to C; the turn only as the single setting of a line.
+- Decomposition into the fewest pieces (`--all` is written but not run).
+- A bench gallows is outside the wheel (18 words of f66r).
+- `quarters_run.txt` and `frame_run.txt` (quadrants of one-place pieces against the dealt wheel; position and length of unambiguous pieces in a word) are from one-off computations over the functions of `reader_table.py`, not from a subcommand.
+- There are 10 to 100 draws.
+- The stream for the battery is short (215 to 290 letters). The check on the same length, however, passed.
 
-**Soubory:**
-- `control_run.txt`, `table_run.txt`, `settings_run.txt`, `read_run.txt`, `f66r_reader_table.tsv`: A až D (TSV: čtenář, řádek, slovo, rozklad, kus, počet míst, místa `r<prstenec>:<položka>@<znak> q<čtvrtina>`, znaky řady);
-- `quarters_run.txt`, `frame_run.txt`: čtvrtiny a poloha jednoznačných kusů;
-- `turns_lines_*_run.txt` (f66r po řádcích), `turns_pages_*_run.txt` (jeho stránky), `turns_control_*_run.txt`: H2;
-- `frame_h1_run.txt`, `stream_<čtenář>_run.txt`: H1.
+**Files:**
+- `control_run.txt`, `table_run.txt`, `settings_run.txt`, `read_run.txt`, `f66r_reader_table.tsv`: A to D (TSV: reader, line, word, decomposition, piece, number of places, places `r<ring>:<item>@<sign> q<quadrant>`, signs of the row);
+- `quarters_run.txt`, `frame_run.txt`: quadrants and position of unambiguous pieces;
+- `turns_lines_*_run.txt` (f66r by lines), `turns_pages_*_run.txt` (his pages), `turns_control_*_run.txt`: H2;
+- `frame_h1_run.txt`, `stream_<reader>_run.txt`: H1.
 
-**Příkazy** (z `data/`, jedno vlákno: `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1`):
+**Commands** (from `data/`, one thread: `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_ctenar/reader_table.py control > results/2026-11-24_reader_table/control_run.txt

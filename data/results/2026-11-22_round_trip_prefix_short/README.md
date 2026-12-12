@@ -3,30 +3,30 @@
 ```toml
 jmeno = "round_trip_prefix_short"
 datum = 2026-11-22
-co = "Kontroly tří podob „krátké slovo jedním kusem“ pod zbytkem `pair` rodiny round_trip_prefix: `pairone`, `pairsecond`, `pairgap`"
-otazka = "`pair` (každé další písmeno dva kusy) nenapíše krátká slova `ol`, `or`, `al`, `chy`. Která podoba, kde krátké slovo stojí jedním kusem, vrátí zasazenou latinu, aby šla pustit na rukopis?"
-mira = "Kontrola rodiny: back ≥ 0,95, rozebraná slova tvaru jeho stránek ≥ 0,95, baterie C a E z ≥ 5 nad 10 losy nuly, přeházený text nestojí."
-nula = "V baterii slova řádku v jiném pořadí (`words`, 10 losů); tentýž zasazený text se slovy každé stránky přeházenými."
-kontrola = "Tohle jsou kontroly samy: `pairgap` (značka b v mezeře → písmeno je jen kus a) prošla, back 0,998, C z +21,2, E z +10,1; `pairone` (back 0,883, E z +4,8) a `pairsecond` (back 0,928) NEPROŠLY."
+co = "Checks of three forms of \"short word as one piece\" under the rest of the `pair` family of round_trip_prefix: `pairone`, `pairsecond`, `pairgap`"
+otazka = "`pair` (every other letter two pieces) does not write the short words `ol`, `or`, `al`, `chy`. Which form, where a short word stands as one piece, returns planted Latin, so it can be run on the manuscript?"
+mira = "Family check: back ≥ 0.95, resolved words of the shape of its pages ≥ 0.95, batteries C and E from ≥ 5 over 10 draws of the null, shuffled text does not stand."
+nula = "In the battery, line words in a different order (`words`, 10 draws); the same planted text with the words of each page shuffled."
+kontrola = "These are the checks themselves: `pairgap` (mark b in the gap → the letter is only piece a) passed, back 0.998, C from +21.2, E from +10.1; `pairone` (back 0.883, E from +4.8) and `pairsecond` (back 0.928) FAILED."
 skript = "scripts/bruteforcers/short_programs/round_trip_prefix.py"
 commit = "viz git log"
 verdikt = "kontrola: jen `pairgap` je použitelná; `pairone` a `pairsecond` mají díru (jednoznakový kus se čte jako začátek páru) a na rukopis nešly. `pairgap` na rukopisu: `2026-11-22_envelope_turns_dealt/` (ne, strop 0,344)"
-vysledek = "pairgap back 0,998, C z +21,2, E z +10,1 (prošla); pairone back 0,883, C z +14,2, E z +4,8; pairsecond back 0,928, C z +14,8, E z +6,7 (neprošly)."
+vysledek = "pairgap back 0.998, C from +21.2, E from +10.1 (passed); pairone back 0.883, C from +14.2, E from +4.8; pairsecond back 0.928, C from +14.8, E from +6.7 (failed)."
 fakta = ["I362"]
 soubory = ["control_pairgap_run.txt", "control_pairone_run.txt", "control_pairsecond_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 23. 11. 2026)"
+vyplneno = "by hand (write-up, 23 Nov 2026)"
 ```
 
-**Otázka.** Pokračování `pair` na jeho slovo z 22. 11. 2026 (chat agentky kola, ~04:05), na návrh jít po tvaru se dvěma kusy na písmeno: „okay, pokracuj, kod asi slej ne?“. Tři podoby krátkého slova jsou osy agentky.
+**Question.** Continuation of `pair` on his word from 22 Nov 2026 (wheel agent's chat, ~04:05), on the suggestion to go for the shape with two pieces per letter: "okay, go on, merge the code probably, no?". The three forms of the short word are the agent's axes.
 
-**Verdikt (kontrola).** Prošla jen `pairgap`: písmeno, u kterého značka b stojí v mezeře, je jen kus a, takže čtenář pozná, kde písmeno končí. U `pairone` a `pairsecond` se jednoznakový kus čte jako začátek páru a čtenář latinu nevrátí (back 0,883 a 0,928 proti prahu 0,95).
+**Verdict (check).** Only `pairgap` passed: a letter whose mark b stands in the gap is only piece a, so the reader can tell where the letter ends. In `pairone` and `pairsecond` a one-sign piece is read as the start of a pair and the reader does not return Latin (back 0.883 and 0.928 against the threshold 0.95).
 
-`pairgap` na rukopisu (90 bází, 18 900 členů, nejlíp 0,344 slov jeho stránek) a proti rozdanému kolu je v `2026-11-22_envelope_turns_dealt/` a `2026-11-22_pair_readable/`.
+`pairgap` on the manuscript (90 bases, 18,900 members, best 0.344 of the words of its pages) and against the dealt wheel is in `2026-11-22_envelope_turns_dealt/` and `2026-11-22_pair_readable/`.
 
-**Meze.** Jen kontroly se zasazeným textem; o rukopisu tahle složka nic neříká.
+**Limits.** Only checks with planted text; this folder says nothing about the manuscript.
 
-**Příkaz** (z `data/`):
+**Command** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip_prefix.py control --branch two.pairgap > results/2026-11-22_round_trip_prefix_short/control_pairgap_run.txt

@@ -3,92 +3,92 @@
 ```toml
 jmeno = "e_placeholder_repeat"
 datum = 2026-11-24
-co = "Opakování I380 (S8: běh `e` jako zástup za nepsané sousedy v řadě f57v) beze změny registrace na půlkách jazyka A po stránkách střídavě a po rukách; a nová registrace předem pro variantu z místa, kde se I380 láme: `ch` je zápis znaku místa 16 a jeho nepsaný pravý soused `172` dovolí jedno `e` za `ch`"
-otazka = "Drží řada f57v mezi nejlepšími přeskládanými řadami na obou půlkách A zvlášť a po rukách? Opraví pravidlo „za `ch` jedno `e`“, naladěné na lichých stránkách A, zlom v B a drží na sudých stránkách A, které nevidělo?"
-mira = "Jako I380: V = podíl běhů `e` delších než mez z nepsaných sousedů v řadě (16=e, orientace left, součet stran), p = pořadí řady f57v mezi přeskládanými řadami. Varianta `ch`: `ch` je znak místa 16 (psaný), holé `e` je jen běh, mez za `ch` = jeho praví nepsaní sousedé (v řadě f57v `172`, tedy 1), ostatní jako I380."
-nula = "přeskládání 17 míst řady na kruhu (stejný počet psaných a nepsaných), 5 000 losů (opakování), 2 000 (varianta `ch`); místo 16 se stěhuje i se svým pravidlem"
-kontrola = "opakování: táž registrace (sha c0867ff3…, týž skript e_placeholder.py, nová hlavička 05:15:00Z), plant 9 z 10, negativy 0 z 10 a 0 z 10; varianta `ch`: nová registrace e_placeholder_ch (sha 01bc4831…, 05:19:40Z) s předpovědí zapsanou po ladění na lichých stránkách A a před během, plant (každý běh oříznutý na mez tajné řady s týmž pravidlem) p <= 0,01 v 9 z 10, negativy (neplantovaný text, běhy přesunuté v rámci slova) 0 z 10; obě prošly"
-skript = "workbench/b0/2026-11-24_znak/e_placeholder.py (beze změny; nové sady textu jen v common.py), workbench/b0/2026-11-24_znak/e_placeholder_ch.py (explore, judge)"
+co = "Repeat of I380 (S8: a run of `e` as a placeholder for unwritten neighbours in the f57v row) without changing the registration on halves of language A by alternating pages and by hands; and a new registration beforehand for a variant from the place where I380 breaks: `ch` is the spelling of the sign of place 16 and its unwritten right neighbour `172` allows one `e` after `ch`"
+otazka = "Does the f57v row stay among the best rearranged rows on both halves of A separately and by hands? Does the rule \"one `e` after `ch`\", tuned on the odd pages of A, repair the break in B and does it hold on the even pages of A, which it has not seen?"
+mira = "As I380: V = share of runs of `e` longer than the limit from unwritten neighbours in the row (16=e, orientation left, sum of sides), p = rank of the f57v row among rearranged rows. Variant `ch`: `ch` is the sign of place 16 (written), a bare `e` is only a run, the limit after `ch` = its right unwritten neighbours (in the f57v row `172`, so 1), the rest as I380."
+nula = "rearrangement of the 17 places of the row on a circle (the same number of written and unwritten), 5,000 draws (repeat), 2,000 (variant `ch`); place 16 moves together with its rule"
+kontrola = "repeat: the same registration (sha c0867ff3…, the same script e_placeholder.py, new header 05:15:00Z), plant 9 of 10, negatives 0 of 10 and 0 of 10; variant `ch`: new registration e_placeholder_ch (sha 01bc4831…, 05:19:40Z) with the prediction recorded after tuning on the odd pages of A and before the run, plant (each run cut to the limit of a secret row with the same rule) p <= 0.01 in 9 of 10, negatives (unplanted text, runs moved within a word) 0 of 10; both passed"
+skript = "workbench/b0/2026-11-24_znak/e_placeholder.py (unchanged; new text sets only in common.py), workbench/b0/2026-11-24_znak/e_placeholder_ch.py (explore, judge)"
 commit = "viz git log"
 verdikt = "I380 drží na obou půlkách A i po rukách (p 0,0018 a 0,0008), ale naslepo to není: hypotéza vznikla na celém A; mimo A (B) dál slabé. Varianta `ch` drží na sudých stránkách A (p 0,001) a v B zlepší V z 0,35 na 0,18 a p z 0,10 na 0,019, pod 0,01 ale nejde: slabé. Po rukách: drží ruka 1 (i s lavicí čtenou jako holý vysoký znak), ruce 2 a 3 ne; uvnitř ruky 3 drží A stránky a B ne, takže vazba jde s jazykem jako chování lavice, ale čtení lavice ji nevysvětluje: dvě vlastnosti jazyka A, zda jeden mechanismus, otevřené"
-vysledek = "opakování, kanon 16=e left sum: liché stránky A V 0,110, p 0,0018 (9. z 5 000), opravené 0,006; sudé V 0,098, p 0,0008 (4. z 5 000), opravené 0,002; ruka 1 p 0,0018; ostatní ruce A (ruka 3, 2 stránky, 167 běhů) p 0,0006; 16=c: 0,0016 / 0,0006. Varianta `ch` (vybraná na lichých stránkách: V 0,094, p 0,0025 proti I380 0,110, 0,0020): sudé stránky A V 0,075, p 0,0010; B V 0,176, p 0,019 (I380 0,346, 0,099); jeho stránky V 0,175, p 0,010 (I380 0,288, 0,044)"
+vysledek = "repeat, canon 16=e left sum: odd pages of A V 0.110, p 0.0018 (9th of 5,000), corrected 0.006; even V 0.098, p 0.0008 (4th of 5,000), corrected 0.002; hand 1 p 0.0018; other hands of A (hand 3, 2 pages, 167 runs) p 0.0006; 16=c: 0.0016 / 0.0006. Variant `ch` (selected on odd pages: V 0.094, p 0.0025 against I380 0.110, 0.0020): even pages of A V 0.075, p 0.0010; B V 0.176, p 0.019 (I380 0.346, 0.099); his pages V 0.175, p 0.010 (I380 0.288, 0.044)"
 fakta = ["I380"]
 soubory = ["halves_run.txt", "ch_tune_run.txt", "ch_judge_run.txt", "hands_bench_run.txt", "hand3_b_run.txt", "hand_pages_run.txt"]
 data_v_gitu = true
-vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
+vyplneno = "subagent of the wheel agent (worktree znak_1124), 24 Nov 2026"
 ```
 
-**Otázka.** Agentka kola po zápisu I380 (24. 11. 2026): I380 je první kladná vazba pořadí řady na text, ale hypotéza vznikla na jazyce A a registrace se opravovala, když už byla čísla rukopisu vidět. Než se na ni něco postaví, má ji zopakovat tatáž registrace na datech, která neviděla.
+**Question.** The wheel agent after the write-up of I380 (24 Nov 2026): I380 is the first positive tie of the order of the row to the text, but the hypothesis arose on language A and the registration was corrected when the numbers of the manuscript were already visible. Before anything is built on it, the same registration is to repeat it on data that she has not seen.
 
-**Výsledek.**
+**Result.**
 
-- **Opakování beze změny** (`halves_run.txt`). Sha registrace je táž (c0867ff3). Řada f57v je mezi přeskládanými řadami:
+- **Repeat without change** (`halves_run.txt`). The sha of the registration is the same (c0867ff3). The f57v row is among the rearranged rows:
 
-  | sada | pořadí z 5 000 | p | opravené p |
+  | set | rank of 5,000 | p | corrected p |
   |---|---|---|---|
-  | liché stránky A (57 stránek, 1 374 běhů) | 9. | 0,0018 | 0,006 |
-  | sudé stránky A (57 stránek, 1 353 běhů) | 4. | 0,0008 | 0,002 |
-  | ruka 1 | | 0,0018 | |
-  | zbytek A (ruka 3, 2 stránky, 167 běhů) | | 0,0006 | |
+  | odd pages of A (57 pages, 1,374 runs) | 9th | 0.0018 | 0.006 |
+  | even pages of A (57 pages, 1,353 runs) | 4th | 0.0008 | 0.002 |
+  | hand 1 | | 0.0018 | |
+  | rest of A (hand 3, 2 pages, 167 runs) | | 0.0006 | |
 
-  V je na obou půlkách 0,10 až 0,11, tedy předpověď V = 0 neplatí ani tady. **Naslepo to není:** kacířka hypotézu (řadu, nepsané znaky, orientaci left) vymyslela na celém A. Půlky ukazují, že vazba nestojí na několika stránkách, ne že by předpověděla neviděná data. Neviděná data jsou B a tam I380 zůstává slabé (p 0,099).
-- **Varianta `ch` jako nová registrace** (`ch_tune_run.txt`, `ch_judge_run.txt`).
-  - *Ladění*, jen na lichých stránkách A:
+  V is on both halves 0.10 to 0.11, so the prediction V = 0 does not hold even here. **It is not blind:** the heretic devised the hypothesis (the row, the unwritten signs, the orientation left) on the whole of A. The halves show that the tie does not stand on a few pages, not that she predicted unseen data. The unseen data is B and there I380 stays weak (p 0.099).
+- **Variant `ch` as a new registration** (`ch_tune_run.txt`, `ch_judge_run.txt`).
+  - *Tuning*, only on the odd pages of A:
 
-    | varianta | V | p |
+    | variant | V | p |
     |---|---|---|
-    | I380 | 0,110 | 0,0020 |
-    | „`ch` = místo 16, za `ch` pravý soused“ | 0,094 | 0,0025 |
-    | „`ch` = místo 16, left“ | 0,138 | 0,0070 |
-    | „`ch` i `sh` = místo 16“ | 0,080 | 0,0030 |
+    | I380 | 0.110 | 0.0020 |
+    | "`ch` = place 16, right neighbour after `ch`" | 0.094 | 0.0025 |
+    | "`ch` = place 16, left" | 0.138 | 0.0070 |
+    | "`ch` and `sh` = place 16" | 0.080 | 0.0030 |
 
-    Vybrána předem vyslovená varianta jen s `ch`. V A pravidlo V sníží, ale nula s ním, takže pořadí řady se nezlepší.
-  - *Soud*: na sudých stránkách A (ladění je nevidělo) p 0,0010, V 0,075. V B V 0,176, p 0,019; předpověď byla V 0,20 až 0,25 a p 0,02 až 0,10, takže V vyšlo líp, než se čekalo, a p na spodní hraně. Jeho stránky p 0,010.
-  - B naslepo není: pravidlo vzniklo ze zlomu `ch_d` + `e` v B.
+    The variant stated beforehand with only `ch` was selected. In A the rule lowers V, but so does the null with it, so the rank of the row does not improve.
+  - *Judgement*: on the even pages of A (the tuning had not seen them) p 0.0010, V 0.075. In B V 0.176, p 0.019; the prediction was V 0.20 to 0.25 and p 0.02 to 0.10, so V came out better than expected and p at the lower edge. His pages p 0.010.
+  - It is not blind in B: the rule arose from the break `ch_d` + `e` in B.
 
-**Co s `ch`.** Čtení „`ch` je psaný znak místa 16 a za ním smí jedno `e` (soused `172`)“ odstraní nejčastější zlom v B a v A nic nezkazí. B se ale pod 0,01 nedostane: zbývá `sh_d` + `e` (748) a `t_d` + `ee` (258). Je to oprava jednoho zlomu, ne jazyk B.
+**What to do with `ch`.** The reading "`ch` is the written sign of place 16 and one `e` may stand after it (neighbour `172`)" removes the most frequent break in B and spoils nothing in A. B, however, does not get below 0.01: `sh_d` + `e` (748) and `t_d` + `ee` (258) remain. It is a repair of one break, not language B.
 
-**Proti výhradě v I380** (`2026-11-24_bench_choice`, `bench_row`: „`ch` jako zápis místa 16 nevyšlo, opravené p 0,27 až 0,39, drží v opačné orientaci než ostatní znaky“): nejde o rozpor, měří se jiná věc.
-- Tady je orientace pevná a smíšená (left pro všechny znaky, za `ch` pravý soused), vybraná předem na lichých stránkách A, a p je pořadí bez opravy.
-- S jednotnou orientací (`ch` = místo 16, left) vychází i tady hůř než I380 (liché stránky p 0,0070 proti 0,0020).
-- Pravidlo tedy drží jen jako výjimka v opačné orientaci, přesně jak říká výhrada. Opravené p pro takovou výjimku by muselo započítat i volbu strany pro jeden znak, a to tu není.
+**Against the reservation in I380** (`2026-11-24_bench_choice`, `bench_row`: "`ch` as the spelling of place 16 did not come out, corrected p 0.27 to 0.39, it holds in the opposite orientation to the other signs"): it is not a contradiction, a different thing is measured.
+- Here the orientation is fixed and mixed (left for all signs, after `ch` the right neighbour), selected beforehand on the odd pages of A, and p is a rank without correction.
+- With a uniform orientation (`ch` = place 16, left) it comes out worse here too than I380 (odd pages p 0.0070 against 0.0020).
+- So the rule holds only as an exception in the opposite orientation, exactly as the reservation says. The corrected p for such an exception would have to count also the choice of side for one sign, and that is not here.
 
-Dál zkusit `sh` se svým místem (v A na lichých stránkách dalo 0,080 / 0,0030; v B je to druhý zlom) jako novou registraci s laděním na jedné půlce B a soudem na druhé.
+Next to try `sh` with its own place (in A on odd pages it gave 0.080 / 0.0030; in B it is the second break) as a new registration with tuning on one half of B and judgement on the other.
 
-## Po rukách, s lavicí podle ruky (doplnění)
+## By hands, with the bench by hand (addendum)
 
-Táž registrace (sha c0867ff3, `e_placeholder.py` beze změny). Lavice je čtená, jak se v ruce chová (`2026-11-24_bench_choice`, Doplněk 2): ruka 1 `cXh` = holý vysoký znak `X` (osa `X e`, protože vpravo `e` pohltí všechny ruce), ruce 2 a 3 `cXh` = `e X e`. Kanonické řádky jsou z `../2026-11-24_e_placeholder/e_placeholder_run.txt` (táž registrace).
+The same registration (sha c0867ff3, `e_placeholder.py` unchanged). The bench is read as it behaves in the hand (`2026-11-24_bench_choice`, Addendum 2): hand 1 `cXh` = bare gallows `X` (axis `X e`, because on the right `e` is absorbed by all hands), hands 2 and 3 `cXh` = `e X e`. The canon rows are from `../2026-11-24_e_placeholder/e_placeholder_run.txt` (the same registration).
 
-| ruka | kanon: p (V) | lavice podle ruky: p (V) | pořadí z 5 000 (lavice) |
+| hand | canon: p (V) | bench by hand: p (V) | rank of 5,000 (bench) |
 |---|---|---|---|
-| 1 (jen A) | 0,0020 (0,103) | `X` 0,0014 (0,101); `Xe` 0,0010 (0,093) | 7.; 5. |
-| 2 (B) | 0,19 (0,374) | `eXe` 0,10 (0,325) | 507. |
-| 3 celá | 0,047 (0,320) | `eXe` 0,026 (0,291) | 132. |
-| 3, stránky A (2 stránky, 167 běhů) | 0,0006 (0,120) | – | 3. |
-| 3, stránky B | 0,053 (0,327) | `eXe` 0,023 (0,298) | 117. |
+| 1 (only A) | 0.0020 (0.103) | `X` 0.0014 (0.101); `Xe` 0.0010 (0.093) | 7th; 5th |
+| 2 (B) | 0.19 (0.374) | `eXe` 0.10 (0.325) | 507th |
+| 3 whole | 0.047 (0.320) | `eXe` 0.026 (0.291) | 132nd |
+| 3, pages of A (2 pages, 167 runs) | 0.0006 (0.120) | – | 3rd |
+| 3, pages of B | 0.053 (0.327) | `eXe` 0.023 (0.298) | 117th |
 
-Kontrola prošla ve všech třech bězích (plant 9 z 10, negativy 0 z 10).
+The check passed in all three runs (plant 9 of 10, negatives 0 of 10).
 
-**Ukázka** (`hand_pages_run.txt`). Stránky vybrané předem: v každé ruce stránka s nejvíc slovy textu odstavců (ZL); ruka 1 `f101r` (227 slov), ruka 2 `f76r` (561 slov). Mez podle řady f57v (16=e, left, součet stran).
-- `f101r`: 105 započtených běhů, 9 přes mez (0,086), s lavicí `X` taky 9. Zlomy: `ch`/`sh` + `ee` + `o` (`ycheeo`, `sheeol` f101r.4, `sheeor` f101r.6, `olcheeol` f101r.10; mez 1 od `172`), `oleeey` (`l` + `eee` + `y`, mez 2), `chees` (mez 0). Sedí `yteol` (`t` + `e` + `o`, mez 2), `qkeey` (mez 4), `cheey` (mez 2).
-- `f76r`: 247 započtených běhů, 106 přes mez (0,429), s lavicí `e X e` 115 z 312 (0,369). Zlomy skoro jen `ch`/`sh` + `e` + `d` (86 + 9): `dshedy`, `shedy` (f76r.2), `chedy` (f76r.3). Sedí `qokeey`, `qokeed`, `okedy`, `qotedy`, `otedy`.
-- Rozdíl dělá `-edy` za `ch`/`sh`. Ruka 1 ho skoro nepíše, ruka 2 ho píše pořád. Lavice na tom nic nemění, protože zlom je u `ch`/`sh`, ne u vysokého znaku.
+**Sample** (`hand_pages_run.txt`). Pages selected beforehand: in each hand the page with the most words of paragraph text (ZL); hand 1 `f101r` (227 words), hand 2 `f76r` (561 words). Limit by the f57v row (16=e, left, sum of sides).
+- `f101r`: 105 runs counted, 9 over the limit (0.086), with the bench `X` also 9. Breaks: `ch`/`sh` + `ee` + `o` (`ycheeo`, `sheeol` f101r.4, `sheeor` f101r.6, `olcheeol` f101r.10; limit 1 from `172`), `oleeey` (`l` + `eee` + `y`, limit 2), `chees` (limit 0). These fit: `yteol` (`t` + `e` + `o`, limit 2), `qkeey` (limit 4), `cheey` (limit 2).
+- `f76r`: 247 runs counted, 106 over the limit (0.429), with the bench `e X e` 115 of 312 (0.369). Breaks almost only `ch`/`sh` + `e` + `d` (86 + 9): `dshedy`, `shedy` (f76r.2), `chedy` (f76r.3). These fit: `qokeey`, `qokeed`, `okedy`, `qotedy`, `otedy`.
+- The difference is made by `-edy` after `ch`/`sh`. Hand 1 hardly writes it, hand 2 writes it all the time. The bench changes nothing in this, because the break is at `ch`/`sh`, not at the gallows.
 
-**Jedna věc, nebo dvě?** Obě vlastnosti jdou s jazykem, ne s rukou: i uvnitř ruky 3 drží I380 na stránkách A (p 0,0006) a na stránkách B ne (0,053), stejně jako se tam lavice chová podle jazyka. Jedna ale druhou nevysvětluje. Čtení lavice podle ruky vazbu v ruce 1 nevytvoří (kanon 0,0020, `X` 0,0014) a v rukách 2 a 3 ji nedoplní (0,10 a 0,026). Zlom v B leží na `ch`/`sh` + `e` + `d`, ne u lavice.
+**One thing, or two?** Both properties go with the language, not with the hand: even inside hand 3 I380 holds on the pages of A (p 0.0006) and not on the pages of B (0.053), just as the bench behaves there according to the language. But one does not explain the other. Reading the bench by hand does not create the tie in hand 1 (canon 0.0020, `X` 0.0014) and does not complete it in hands 2 and 3 (0.10 and 0.026). The break in B lies on `ch`/`sh` + `e` + `d`, not at the bench.
 
-**Verdikt:** dvě vlastnosti jazyka A, které jdou spolu (v A se `e` řídí sousedy v řadě a lavice stojí bez `e` vlevo; v B ani jedno). Jedna druhou nevysvětluje, takže zda jde o jeden mechanismus (jiný způsob psaní `e` v A), je otevřené. Mez: stránky A mimo ruku 1 jsou jen dvě (167 běhů, 25 lavic bez síly).
+**Verdict:** two properties of language A that go together (in A `e` is governed by neighbours in the row and the bench stands without `e` on the left; in B neither). One does not explain the other, so whether it is one mechanism (a different way of writing `e` in A) is otevřené. Limit: pages of A outside hand 1 are only two (167 runs, 25 benches without power).
 
-**Osy, které rozhodla subagentka (ne on):**
-- půlky po stránkách střídavě v pořadí ZL (liché = 1., 3., … stránka A);
-- „ostatní ruce A“ = ruka 3 (dvě stránky);
-- varianta `ch` jen s `ch` (bez `sh`), orientace left kromě strany za `ch`;
-- `e` v ní není znak řady;
-- 2 000 losů nuly u nové registrace.
+**Axes decided by the subagent (not him):**
+- halves by alternating pages in the ZL order (odd = the 1st, 3rd, … page of A);
+- "other hands of A" = hand 3 (two pages);
+- variant `ch` only with `ch` (without `sh`), orientation left except the side after `ch`;
+- `e` in it is not a sign of the row;
+- 2,000 draws of the null for the new registration.
 
-**Meze:**
-- Opakování na A nemůže být naslepo, protože hypotéza vznikla na celém A.
-- Varianta `ch` v B není naslepo, protože vznikla ze zlomů B. Naslepo je jen na sudých stránkách A, kde ale pravidlo skoro nic nemění.
-- Bez deklarované síly (pravidlo na pořadí), takže „slabé“ v B není „ne“.
-- `ch_tune_run.txt` vypsal skript před jedinou změnou textu výpisu (popisek „scored runs“ → „runs“; čísla jsou všechny běhy).
+**Limits:**
+- The repeat on A cannot be blind, because the hypothesis arose on the whole of A.
+- The variant `ch` in B is not blind, because it arose from the breaks of B. It is blind only on the even pages of A, where the rule changes almost nothing.
+- Without a declared power (rule on the rank), so "weak" in B is not "ne".
+- `ch_tune_run.txt` was printed by the script before a single change of the listing text (the label "scored runs" → "runs"; the numbers are all runs).
 
-**Soubory:** (v této složce; skripty ve `workbench/b0/2026-11-24_znak/`) `halves_run.txt` (opakování I380 na půlkách a rukách A), `ch_tune_run.txt` (ladění na lichých stránkách A), `ch_judge_run.txt` (nová registrace, soud na sudých stránkách A a v B), `hands_bench_run.txt` (ruce 1 až 3 s lavicí podle ruky), `hand3_b_run.txt` (B stránky ruky 3), `hand_pages_run.txt` (ukázka f101r a f76r).
+**Files:** (in this folder; scripts in `workbench/b0/2026-11-24_znak/`) `halves_run.txt` (repeat of I380 on halves and hands of A), `ch_tune_run.txt` (tuning on the odd pages of A), `ch_judge_run.txt` (new registration, judgement on the even pages of A and in B), `hands_bench_run.txt` (hands 1 to 3 with the bench by hand), `hand3_b_run.txt` (B pages of hand 3), `hand_pages_run.txt` (sample f101r and f76r).

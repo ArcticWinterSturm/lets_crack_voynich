@@ -3,55 +3,55 @@
 ```toml
 jmeno = "codebook_unit"
 datum = 2026-11-24
-co = "Jednotka (zeď P3): text, kde slovo rukopisu je kódová položka bez stavu pro slovo nebo slabiku otevřeného textu (kódovník rám × jádro × koncovka z rozdělení slov jeho čtyř stránek), změřený týmiž měrami jako rukopis"
-otazka = "Vyrobí „slovo = kódová položka bez stavu“ šev o síle knihy a zároveň její ostatní rysy (bity na slovo, návaznost slov, obnovu mezer)? remotefox/remotefox_teorie.md (Co z dat sedí) říká, že šev unese i jednotka slabiky či kódu bez stavu"
-mira = "šev word_order.seam_bits (I145), okraj link_bound na řádcích bez krajních slov (I208, seam_without_state), návaznost slov (MI sousedních typů bez krajních slov minus nula), H typu stream_bits (I119, I204), délka, počet typů, mezery nalezené znovu (P(mezera | jednotka před, za) na střídavých blocích 10 řádků: F1 a podíl slov nalezených celých)"
-nula = "slova řádku zamíchaná v řádku (seam_bits 20 losů, link_bound 20 losů), týž kód pro všechny texty"
-kontrola = "ruka 2 se slovy zamíchanými v řádku (šev −0,004, okraj −0,004, návaznost −0,007); latina po písmenech (každá záměna 17 písmen bez stavu)"
+co = "Unit (wall P3): a text where a manuscript word is a codebook item without a state for a word or syllable of the plaintext (codebook frame × core × ending from the distribution of words of his four pages), measured by the same measures as the manuscript"
+otazka = "Does \"word = codebook item without a state\" produce a seam of the strength of the book and at the same time its other features (bits per word, word linkage, recovery of spaces)? remotefox/remotefox_teorie.md (What fits the data) says that the seam is carried even by a unit of a syllable or a code without a state"
+mira = "seam word_order.seam_bits (I145), margin link_bound on lines without the edge words (I208, seam_without_state), word linkage (MI of neighbouring types without the edge words minus the null), H of type stream_bits (I119, I204), length, number of types, spaces found again (P(space | unit before, after) on alternating blocks of 10 lines: F1 and the share of words found whole)"
+nula = "words of a line shuffled within the line (seam_bits 20 draws, link_bound 20 draws), the same code for all texts"
+kontrola = "hand 2 with words shuffled within the line (seam −0.004, margin −0.004, linkage −0.007); Latin by letters (each substitution of 17 letters without a state)"
 skript = "workbench/b0/2026-11-24_meze/meze_codebook_unit.py"
 commit = "viz git log"
 verdikt = "ne: žádný kódovník bez stavu nedá šev a ostatní rysy knihy naráz; šev o síle rukou 2 a 3 dá jen slabičný kódovník, jehož rám a koncovka nesou okrajová písmena slabiky, a ten má návaznost slov 7× až 20× vyšší a o 2 bity méně na slovo"
-vysledek = "šev ruce 0,143 / 0,262 / 0,254; kódovník slov 0,015 až 0,051, slabik 0,045, slabik s okraji 0,316; návaznost ruce 0,044 / 0,125 / 0,074, kódovníky slov 0,137 až 0,144, slabik 0,962 a 0,965; H typu ruce 9,81 / 9,22 / 10,14, kódovníky slov 9,97 až 9,98, slabik 7,48; slova nalezená z mezer ruce 0,655 / 0,678 / 0,690, kódovníky slov 0,567 až 0,759, latina po písmenech 0,235"
+vysledek = "seam hands 0.143 / 0.262 / 0.254; word codebook 0.015 to 0.051, syllable 0.045, syllable with edges 0.316; linkage hands 0.044 / 0.125 / 0.074, word codebooks 0.137 to 0.144, syllable 0.962 and 0.965; H of type hands 9.81 / 9.22 / 10.14, word codebooks 9.97 to 9.98, syllable 7.48; words found from spaces hands 0.655 / 0.678 / 0.690, word codebooks 0.567 to 0.759, Latin by letters 0.235"
 fakta = ["I387"]
 soubory = ["codebook_unit_run.txt"]
 data_v_gitu = true
-vyplneno = "subagentka agentky kola (worktree meze_1124), 24. 11. 2026"
+vyplneno = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
 ```
 
-**Otázka.** I204: slovo rukopisu nese 9 až 10 bitů jako typ, skoro jako slovo latiny. `seam_without_state` ukázal, že šev rukou 2 a 3 nevyrobí žádná šifra bez stavu po písmenech; řádek „jednotka 3 písmen bez stavu 0,23“ (`latin ends 3`) stojí za větou z jeho stránky teorií, že šev unese i jednotka slabiky či kódu bez stavu. Tady je to kódovník, ne `latin ends 3`.
+**Question.** I204: a manuscript word carries 9 to 10 bits as a type, almost like a Latin word. `seam_without_state` showed that the seam of hands 2 and 3 is not produced by any cipher without a state by letters; the row "unit of 3 letters without a state 0.23" (`latin ends 3`) stands behind the sentence from his theory page that the seam is carried even by a unit of a syllable or a code without a state. Here it is a codebook, not `latin ends 3`.
 
-**Kódovníky** (typ otevřeného textu má všude totéž kódové slovo, kódová slova různá). Části jsou ze slov jeho čtyř stránek (1 137 slov): rám = první jednotka (23 druhů: `o` 229, `ch` 207, `d` 142, `sh` 128, `q` 127), jádro = jednotky mezi (358 druhů), koncovka = poslední jednotka (21 druhů: `y` 459, `ar` 105, `l` 101, `aiin` 90).
+**Codebooks** (a type of the plaintext has everywhere the same codeword, the codewords differ). The parts are from the words of his four pages (1,137 words): frame = first unit (23 kinds: `o` 229, `ch` 207, `d` 142, `sh` 128, `q` 127), core = units between (358 kinds), ending = last unit (21 kinds: `y` 459, `ar` 105, `l` 101, `aiin` 90).
 
-- `word grammar`: latinské slovo → rám + jádro + koncovka losované podle podílů, nejčastější slova nejpravděpodobnější kódy (Zipf). Ukázka: `mathematica dicitur doctrinalis uel` → `tchey ry foky oar`.
-- `word grammar rnd`: tatáž kódová slova rozdaná náhodně.
-- `word types`: latinský typ pořadí r → typ rukopisu pořadí r (ruce 1 až 3), za jejich počtem gramatika.
-- `stem + ending`: kmen → rám + jádro, latinská koncovka (`-ibus`, `-orum`, … `-m`) → koncovka rukopisu podle pořadí četnosti.
-- `syllable`: latinská slabika → kódové slovo gramatiky; slovo rukopisu je slabika.
-- `word edges`, `syllable edges`: rám je funkcí prvního písmene slova nebo slabiky, koncovka funkcí posledního (podle pořadí podílů), jádro losované.
+- `word grammar`: Latin word → frame + core + ending drawn by shares, the most frequent words the most probable codes (Zipf). Sample: `mathematica dicitur doctrinalis uel` → `tchey ry foky oar`.
+- `word grammar rnd`: the same codewords dealt at random.
+- `word types`: Latin type of rank r → manuscript type of rank r (hands 1 to 3), beyond their number the grammar.
+- `stem + ending`: stem → frame + core, Latin ending (`-ibus`, `-orum`, … `-m`) → manuscript ending by frequency rank.
+- `syllable`: Latin syllable → codeword of the grammar; a manuscript word is a syllable.
+- `word edges`, `syllable edges`: the frame is a function of the first letter of the word or syllable, the ending a function of the last (by the order of shares), the core drawn.
 
-**Výsledek** (10 000 slov na text, řádky ruky 2):
+**Result** (10,000 words per text, lines of hand 2):
 
-| text | šev | okraj | návaznost | H typu | délka | typy | mezery F1 | slova celá |
+| text | seam | margin | linkage | H of type | length | types | spaces F1 | whole words |
 |---|---|---|---|---|---|---|---|---|
-| ruka 1 | 0,143 | 0,135 | 0,044 | 9,81 | 3,53 | 2 742 | 0,848 | 0,655 |
-| ruka 2 | 0,262 | 0,248 | 0,125 | 9,22 | 3,88 | 2 191 | 0,870 | 0,678 |
-| ruka 3 | 0,254 | 0,255 | 0,074 | 10,14 | 3,94 | 2 893 | 0,869 | 0,690 |
-| ruka 2, slova zamíchaná v řádku | −0,004 | −0,004 | −0,007 | 9,19 | 3,88 | 2 191 | 0,894 | 0,751 |
-| latina po písmenech | 0,051 | 0,048 | 0,139 | 9,98 | 5,68 | 3 211 | 0,565 | 0,235 |
-| kód: word grammar | 0,015 | 0,017 | 0,139 | 9,98 | 3,26 | 3 211 | 0,892 | 0,759 |
-| kód: word grammar rnd | 0,028 | 0,024 | 0,143 | 9,98 | 4,66 | 3 211 | 0,826 | 0,616 |
-| kód: word types | 0,017 | 0,013 | 0,142 | 9,98 | 3,82 | 3 211 | 0,858 | 0,684 |
-| kód: stem + ending | 0,033 | 0,032 | 0,137 | 9,97 | 3,78 | 3 203 | 0,860 | 0,693 |
-| kód: syllable | 0,045 | 0,042 | 0,962 | 7,48 | 2,91 | 510 | 0,932 | 0,846 |
-| kód: word edges | 0,051 | 0,047 | 0,144 | 9,98 | 4,36 | 3 211 | 0,800 | 0,567 |
-| kód: syllable edges | 0,316 | 0,307 | 0,965 | 7,48 | 4,29 | 510 | 0,836 | 0,596 |
+| hand 1 | 0.143 | 0.135 | 0.044 | 9.81 | 3.53 | 2,742 | 0.848 | 0.655 |
+| hand 2 | 0.262 | 0.248 | 0.125 | 9.22 | 3.88 | 2,191 | 0.870 | 0.678 |
+| hand 3 | 0.254 | 0.255 | 0.074 | 10.14 | 3.94 | 2,893 | 0.869 | 0.690 |
+| hand 2, words shuffled within the line | −0.004 | −0.004 | −0.007 | 9.19 | 3.88 | 2,191 | 0.894 | 0.751 |
+| Latin by letters | 0.051 | 0.048 | 0.139 | 9.98 | 5.68 | 3,211 | 0.565 | 0.235 |
+| code: word grammar | 0.015 | 0.017 | 0.139 | 9.98 | 3.26 | 3,211 | 0.892 | 0.759 |
+| code: word grammar rnd | 0.028 | 0.024 | 0.143 | 9.98 | 4.66 | 3,211 | 0.826 | 0.616 |
+| code: word types | 0.017 | 0.013 | 0.142 | 9.98 | 3.82 | 3,211 | 0.858 | 0.684 |
+| code: stem + ending | 0.033 | 0.032 | 0.137 | 9.97 | 3.78 | 3,203 | 0.860 | 0.693 |
+| code: syllable | 0.045 | 0.042 | 0.962 | 7.48 | 2.91 | 510 | 0.932 | 0.846 |
+| code: word edges | 0.051 | 0.047 | 0.144 | 9.98 | 4.36 | 3,211 | 0.800 | 0.567 |
+| code: syllable edges | 0.316 | 0.307 | 0.965 | 7.48 | 4.29 | 510 | 0.836 | 0.596 |
 
-- Kódovník slov (kterýkoli z pěti) dá bity na slovo (9,97 až 9,98 proti 9,22 až 10,14), délku a obnovu mezer jako ruce. Latina po písmenech obnovu mezer nedá (0,235 proti 0,66 až 0,69). Šev ale dá jen 0,015 až 0,051, desetinu až třetinu ruky 1 a pětinu rukou 2 a 3.
-- Šev knihy dá jen `syllable edges` (0,316). Za cenu, kterou rukopis nemá: návaznost slov 0,965 (ruce 0,04 až 0,13), 7,48 bitu na slovo a 510 typů (ruce 2 191 až 2 893).
-- Věta z jeho stránky teorií tedy drží jen pro šev sám. Pro šev spolu s ostatními rysy neplatí.
+- A word codebook (any of the five) gives the bits per word (9.97 to 9.98 against 9.22 to 10.14), the length and the recovery of spaces like the hands. Latin by letters does not give the recovery of spaces (0.235 against 0.66 to 0.69). The seam, however, it gives only 0.015 to 0.051, a tenth to a third of hand 1 and a fifth of hands 2 and 3.
+- The seam of the book is given only by `syllable edges` (0.316). At a price that the manuscript does not have: word linkage 0.965 (hands 0.04 to 0.13), 7.48 bits per word and 510 types (hands 2,191 to 2,893).
+- So the sentence from his theory page holds only for the seam itself. For the seam together with the other features it does not hold.
 
-**Meze.** Jeden latinský text (zadržený text baterie), jedna gramatika (rám = první jednotka, koncovka = poslední, části nezávislé); kódovník slabik bez slabik delších slov; míra mezer je jednoduchý model sousedních jednotek, ne `found_spaces` (archiv); návaznost na řádcích bez krajních slov (pravidlo I208).
+**Limits.** One Latin text (the held-out text of the battery), one grammar (frame = first unit, ending = last, parts independent); the syllable codebook without syllables of longer words; the space measure is a simple model of neighbouring units, not `found_spaces` (archive); linkage on lines without the edge words (rule I208).
 
-**Nová hypotéza z anomálie.** Rukopis má silný šev (0,25) a slabou návaznost celých slov (0,04 až 0,13). Informace přes mezeru tedy sedí jen v okrajových jednotkách, ne v tom, které slovo stojí vedle kterého. Bez stavu to nejde: slabiky s okraji nesou šev, ale táhnou s sebou i slovo. Hypotéza: konec slova nastaví stav, ze kterého se píše začátek dalšího (jeho axiom švu), a obsah slova je na tom nezávislý. Rozhodne ji kódovník slov, jehož rám se vybere podle koncovky předchozího kódového slova (stav jedné jednotky). Ten by měl dát šev ~0,25 při návaznosti ~0,1 a 10 bitech na slovo.
+**New hypothesis from the anomaly.** The manuscript has a strong seam (0.25) and weak linkage of whole words (0.04 to 0.13). So the information across the space sits only in the edge units, not in which word stands next to which. Without a state it does not work: syllables with edges carry the seam, but they drag the word along as well. Hypothesis: the end of a word sets a state from which the beginning of the next one is written (his axiom of the seam), and the content of the word is independent of it. It will be decided by a word codebook whose frame is chosen according to the ending of the previous codeword (a state of one unit). That should give a seam ~0.25 at linkage ~0.1 and 10 bits per word.
 
-**Soubory.** `codebook_unit_run.txt`.
+**Files.** `codebook_unit_run.txt`.

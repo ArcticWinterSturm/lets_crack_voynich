@@ -3,58 +3,58 @@
 ```toml
 jmeno = "codebook_state"
 datum = 2026-11-24
-co = "Kódovník slov se stavem jedné jednotky přes mezeru (hypotéza b z I387): slovo = hlava + tělo, tělo je kódové slovo otevřeného textu (jádro × koncovka z jeho čtyř stránek), hlavu dalšího slova píše stav z konce předchozího slova podle tabulky naučené z rukou 1 až 3; generátor, ne čtenář"
-otazka = "Existuje člen, který dá všechny rysy knihy naráz (šev, návaznost celých slov, bity na slovo, délku, obnovu mezer pravidlem dvojic, pravidlo lavice I330 / I384), což kódovník bez stavu nedal? Když ano, který, a kolik bitů na slovo mu zbývá na obsah?"
-mira = "tentýž kód jako I387 (meze_codebook_unit.py, zopakovaný ve skriptu): šev word_order.seam_bits (I145), okraj link_bound (I208), návaznost celých slov na řádcích bez krajních slov, H typu stream_bits (I119), délka, typy, mezery pravidlem dvojic (I372, F1 a slova celá); navíc podíl lavic mezi `k`/`t` po konci `n r s`, po `y o` a v prvním slově řádku, a H(první jednotka | poslední jednotka slova před). Člen sedí, když je každá míra v rozpětí rukou rozšířeném o 5 % jeho středu a lavice po `n r s` > po `y o` > v prvním slově"
-nula = "slova řádku zamíchaná v řádku (20 losů), týž kód"
-kontrola = "ruka 2 se slovy zamíchanými v řádku: šev −0,003 (zmizí); generátor bez vazby s hlavou pevnou pro typ: šev 0,016, návaznost 0,140, 9,979 bitu, 3 211 typů = čísla I387 (0,015, 0,139, 9,98, 3 211); bez vazby s hlavou losovanou na výskyt: šev −0,001"
-skript = "workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, show), meze_neighbour_edit.py (slovo jako editace předchozího)"
+co = "Word codebook with the state of one unit across the space (hypothesis b from I387): word = head + body, the body is a codeword of the plaintext (core × ending from his four pages), the head of the next word is written by a state from the end of the previous word according to a table learned from hands 1 to 3; a generator, not a reader"
+otazka = "Is there a member that gives all the features of the book at once (seam, linkage of whole words, bits per word, length, recovery of spaces by the pair rule, the bench rule I330 / I384), which the codebook without a state did not give? If so, which, and how many bits per word does it leave for the content?"
+mira = "the same code as I387 (meze_codebook_unit.py, repeated in the script): seam word_order.seam_bits (I145), margin link_bound (I208), linkage of whole words on lines without the edge words, H of type stream_bits (I119), length, types, spaces by the pair rule (I372, F1 and whole words); in addition the share of benches among `k`/`t` after the end `n r s`, after `y o` and in the first word of a line, and H(first unit | last unit of the word before). A member fits when every measure is within the range of the hands widened by 5 % of its centre and benches after `n r s` > after `y o` > in the first word"
+nula = "words of a line shuffled within the line (20 draws), the same code"
+kontrola = "hand 2 with words shuffled within the line: seam −0.003 (vanishes); generator without linkage with the head fixed per type: seam 0.016, linkage 0.140, 9.979 bits, 3,211 types = the numbers of I387 (0.015, 0.139, 9.98, 3,211); without linkage with the head drawn per occurrence: seam −0.001"
+skript = "workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, show), meze_neighbour_edit.py (word as an edit of the previous one)"
 commit = "viz git log"
 verdikt = "ne v této rodině: žádný z 54 členů mřížky ani z 18 členů osy obsahu nedá všechny rysy naráz; nejblíž je stav z poslední jednotky, hlava = první jednotka + lavice podle stavu, vazba naučená z rukopisu, reset na řádku a obsah = latinská slabika (5 ze 7: šev, návaznost, délka, mezery F1, lavice), mimo jsou bity na slovo a slova nalezená z mezer; s obsahem = latinské slovo nesedí bity ani návaznost nikdy"
-vysledek = "ruce šev 0,144 / 0,261 / 0,253, návaznost 0,056 / 0,127 / 0,077, H typu 9,81 / 9,22 / 10,14, délka 3,53 / 3,88 / 3,94, H(hlava | stav) 3,25 / 2,99 / 3,08; vazba naučená: šev 0,15 až 0,22, s obsahem slova 12,1 bitu a návaznost ~0,00, s obsahem slabiky 10,7 až 10,9 bitu a návaznost 0,05 až 0,07; deterministická vazba šev 0,64 až 1,59 (6× knihy); nejbližší člen šev 0,181, návaznost 0,060, 10,91 bitu, délka 3,71, slova z mezer 0,769, lavice 0,243 / 0,105 / 0,040; obsah na slovo odhadem H typu − H(hlava | stav) = 6,6 / 6,2 / 7,1 bitu"
+vysledek = "hands seam 0.144 / 0.261 / 0.253, linkage 0.056 / 0.127 / 0.077, H of type 9.81 / 9.22 / 10.14, length 3.53 / 3.88 / 3.94, H(head | state) 3.25 / 2.99 / 3.08; learned linkage: seam 0.15 to 0.22, with word content 12.1 bits and linkage ~0.00, with syllable content 10.7 to 10.9 bits and linkage 0.05 to 0.07; deterministic linkage seam 0.64 to 1.59 (6× the book); nearest member seam 0.181, linkage 0.060, 10.91 bits, length 3.71, words from spaces 0.769, benches 0.243 / 0.105 / 0.040; content per word estimated H of type − H(head | state) = 6.6 / 6.2 / 7.1 bits"
 fakta = ["I389", "I390"]
 soubory = ["members_run.txt", "content_run.txt", "show_run.txt", "neighbour_edit_run.txt"]
 data_v_gitu = true
-vyplneno = "subagentka agentky kola (worktree meze_1124), 24. 11. 2026"
+vyplneno = "subagent of the wheel agent (worktree meze_1124), 24 Nov 2026"
 ```
 
-**Otázka.** I387: kódovník bez stavu dá bity na slovo, délku i mezery knihy, ale jen desetinu až pětinu jejího švu. Hypotéza subagentky z I387 (ne jeho slova), kterou původní agentka kola vidí i z I388 („klidně stav“): konec slova nastaví stav, ze kterého se píše začátek dalšího, a obsah slova je na tom nezávislý.
+**Question.** I387: the codebook without a state gives the bits per word, the length and the spaces of the book, but only a tenth to a fifth of its seam. The hypothesis of the subagent from I387 (not his words), which the original wheel agent also sees from I388 ("a state is fine by me"): the end of a word sets a state from which the beginning of the next one is written, and the content of the word is independent of it.
 
-**Generátor.** Otevřený text je zadržená latina baterie (`latin_bacon_secretum_secretorum`), 10 000 jednotek na řádcích ruky 2.
+**Generator.** The plaintext is the held-out Latin of the battery (`latin_bacon_secretum_secretorum`), 10,000 units on the lines of hand 2.
 
-- Tělo je kódové slovo typu: jádro a koncovka z rozdělení slov jeho čtyř stránek (nezávislé části), nejčastější typy nejpravděpodobnější těla.
-- Hlava dalšího slova se píše ze stavu podle P(hlava | stav) naučené na rukách 1 až 3 (30 000 slov). Stav, který je v rukopisu méně než 5×, couvne na třídu konce.
+- The body is a codeword of a type: core and ending from the distribution of words of his four pages (independent parts), the most frequent types the most probable body.
+- The head of the next word is written from the state according to P(head | state) learned on hands 1 to 3 (30,000 words). A state that occurs in the manuscript less than 5× backs off to the class of the ending.
 
-**Osy** (projité všechny, 3 × 3 × 3 × 2 = 54 členů, `members_run.txt`):
+**Axes** (all traversed, 3 × 3 × 3 × 2 = 54 members, `members_run.txt`):
 
-- **stav:** poslední jednotka / poslední dvě / třída konce (`y n r l s m o`, jiné);
-- **co stav určuje:** první jednotku / první jednotku a lavici každého `k`/`t` těla (`ckh`/`cth` s P(lavice | stav), I330 / I384) / celou předponu před vysokým znakem v prvních třech jednotkách (volba `o`/`y`/`qo`/nic, jinak první jednotka);
-- **vazba:** deterministická (nejčastější hlava stavu) / naučená (hlava losovaná z P(hlava | stav) rukopisu, tedy tabulka s jeho šumem) / napůl (polovina hlav z P(hlava) bez ohledu na stav);
-- **reset:** první slovo řádku ze stavu „začátek řádku“ / ze slova na konci předchozího řádku.
-- **Osa obsahu** je moje, mimo zadání (`content_run.txt`): latinské slovo / jeho kmen bez koncovky / latinská slabika. Prošla jen s vazbou naučenou a resetem (2 × 9 = 18 členů), protože jen tam šev sedí.
+- **state:** last unit / last two / class of the ending (`y n r l s m o`, other);
+- **what the state determines:** the first unit / the first unit and the bench of every `k`/`t` of the body (`ckh`/`cth` with P(bench | state), I330 / I384) / the whole prefix before the gallows in the first three units (choice `o`/`y`/`qo`/nothing, otherwise the first unit);
+- **linkage:** deterministic (the most frequent head of the state) / learned (head drawn from P(head | state) of the manuscript, so a table with its noise) / half (half of the heads from P(head) regardless of the state);
+- **reset:** the first word of a line from the state "start of line" / from the word at the end of the previous line.
+- **The content axis** is mine, outside the assignment (`content_run.txt`): Latin word / its stem without the ending / Latin syllable. It was run only with learned linkage and reset (2 × 9 = 18 members), because only there does the seam fit.
 
-**Výsledek** (vybrané řádky; celé ve výpisech):
+**Result** (selected rows; all in the listings):
 
-| text | šev | návaznost | H typu | délka | slova z mezer | lavice `nrs` / `yo` / první | sedí |
+| text | seam | linkage | H of type | length | words from spaces | benches `nrs` / `yo` / first | fits |
 |---|---|---|---|---|---|---|---|
-| ruka 1 | 0,144 | 0,056 | 9,81 | 3,53 | 0,655 | 0,298 / 0,168 / 0,059 | |
-| ruka 2 | 0,261 | 0,127 | 9,22 | 3,88 | 0,678 | 0,193 / 0,064 / 0,035 | |
-| ruka 3 | 0,253 | 0,077 | 10,14 | 3,94 | 0,690 | 0,099 / 0,037 / 0,032 | |
-| ruka 2 zamíchaná v řádku | −0,003 | −0,005 | 9,19 | 3,88 | 0,751 | 0,108 / 0,089 / 0,113 | |
-| bez vazby, hlava pevná pro typ (= I387) | 0,016 | 0,140 | 9,98 | 4,17 | 0,628 | 0,091 / 0,094 / 0,093 | |
-| `last,first,det,reset` | 1,586 | 0,158 | 11,26 | 4,18 | 0,889 | | 0/7 |
-| `last,first,learnt,reset` | 0,219 | 0,013 | 12,13 | 4,17 | 0,626 | 0,145 / 0,094 / 0,068 | 4/7 |
-| `last,bench,learnt,reset` | 0,219 | 0,004 | 12,19 | 4,20 | 0,612 | 0,243 / 0,104 / 0,037 | 3/7 |
-| `last,bench,learnt,reset,stem` | 0,206 | 0,006 | 11,76 | 3,98 | 0,683 | 0,244 / 0,112 / 0,026 | 5/7 |
-| **`last,bench,learnt,reset,syllable`** | 0,181 | 0,060 | 10,91 | 3,71 | 0,769 | 0,243 / 0,105 / 0,040 | 5/7 |
-| `class,first,learnt,reset,syllable` | 0,185 | 0,064 | 10,80 | 3,72 | 0,747 | 0,136 / 0,091 / 0,053 | 5/7 |
+| hand 1 | 0.144 | 0.056 | 9.81 | 3.53 | 0.655 | 0.298 / 0.168 / 0.059 | |
+| hand 2 | 0.261 | 0.127 | 9.22 | 3.88 | 0.678 | 0.193 / 0.064 / 0.035 | |
+| hand 3 | 0.253 | 0.077 | 10.14 | 3.94 | 0.690 | 0.099 / 0.037 / 0.032 | |
+| hand 2 shuffled within the line | −0.003 | −0.005 | 9.19 | 3.88 | 0.751 | 0.108 / 0.089 / 0.113 | |
+| without linkage, head fixed per type (= I387) | 0.016 | 0.140 | 9.98 | 4.17 | 0.628 | 0.091 / 0.094 / 0.093 | |
+| `last,first,det,reset` | 1.586 | 0.158 | 11.26 | 4.18 | 0.889 | | 0/7 |
+| `last,first,learnt,reset` | 0.219 | 0.013 | 12.13 | 4.17 | 0.626 | 0.145 / 0.094 / 0.068 | 4/7 |
+| `last,bench,learnt,reset` | 0.219 | 0.004 | 12.19 | 4.20 | 0.612 | 0.243 / 0.104 / 0.037 | 3/7 |
+| `last,bench,learnt,reset,stem` | 0.206 | 0.006 | 11.76 | 3.98 | 0.683 | 0.244 / 0.112 / 0.026 | 5/7 |
+| **`last,bench,learnt,reset,syllable`** | 0.181 | 0.060 | 10.91 | 3.71 | 0.769 | 0.243 / 0.105 / 0.040 | 5/7 |
+| `class,first,learnt,reset,syllable` | 0.185 | 0.064 | 10.80 | 3.72 | 0.747 | 0.136 / 0.091 / 0.053 | 5/7 |
 
-- **Deterministická vazba dá šev 6× silnější než kniha** (0,64 až 1,59) a hlava pak nenese žádný bit (H(hlava | stav) 0 až 1,8). **Napůl vazba šev ztratí** (0,04 až 0,06). **Šev knihy dá jen vazba naučená z rukopisu** (0,13 až 0,23 ve všech osách). Kniha tedy píše hlavu ze stavu jen napůl: stav vysvětlí asi 0,25 z ~3,3 bitu první jednotky (H(hlava | stav) na rukou 2,99 až 3,25).
-- **S obsahem = latinské slovo nesedí nikdy bity ani návaznost.** 12,1 bitu = 10 bitů slova + ~3,2 bitu hlavy, ruce 9,2 až 10,1. Návaznost ~0,00 proti 0,06 až 0,13: losované hlavy rozdrobí slova na 6 000 typů.
-- **S obsahem = slabika** se návaznost vrátí do rozpětí knihy (0,05 až 0,07; bez stavu měl slabičný kódovník 0,96) a délka sedí (3,67 až 3,75). Bity zůstanou o 0,6 až 0,8 nad nejvyšší rukou a slova se z mezer obnoví lépe než v knize (0,72 až 0,78 proti 0,66 až 0,69).
-- **Odhad obsahu.** Je-li hlava jen stav a šum, nese slovo rukopisu na obsah H typu − H(hlava | stav) = 6,6 / 6,2 / 7,1 bitu (ruce 1 / 2 / 3). To je méně než latinské slovo (10,0) a o něco méně než latinská slabika (7,5 v I387). Nese-li hlavu obsah, je to až 9,2 až 10,1 bitu, ale pak hlava není psaná stavem; stav vysvětlí jen ~0,25 bitu z ní.
+- **Deterministic linkage gives a seam 6× stronger than the book** (0.64 to 1.59) and the head then carries no bit (H(head | state) 0 to 1.8). **Half linkage loses the seam** (0.04 to 0.06). **The seam of the book is given only by linkage learned from the manuscript** (0.13 to 0.23 in all axes). So the book writes the head from the state only by half: the state explains about 0.25 of the ~3.3 bits of the first unit (H(head | state) on the hands 2.99 to 3.25).
+- **With content = Latin word, neither the bits nor the linkage ever fit.** 12.1 bits = 10 bits of the word + ~3.2 bits of the head, hands 9.2 to 10.1. Linkage ~0.00 against 0.06 to 0.13: the drawn heads crumble the words into 6,000 types.
+- **With content = syllable** the linkage returns to the range of the book (0.05 to 0.07; without a state the syllable codebook had 0.96) and the length fits (3.67 to 3.75). The bits stay 0.6 to 0.8 above the highest hand and the words are recovered from the spaces better than in the book (0.72 to 0.78 against 0.66 to 0.69).
+- **Estimate of content.** If the head is only state and noise, a word of the manuscript carries for content H of type − H(head | state) = 6.6 / 6.2 / 7.1 bits (hands 1 / 2 / 3). That is less than a Latin word (10.0) and somewhat less than a Latin syllable (7.5 in I387). If the content carries the head, it is as much as 9.2 to 10.1 bits, but then the head is not written by a state; the state explains only ~0.25 bit of it.
 
-**Ukázka** (`show_run.txt`, nejbližší člen, prvních 20 řádků; ř. 7 generátoru vedle `f66r.54` jeho čtení):
+**Sample** (`show_run.txt`, nearest member, first 20 lines; line 7 of the generator next to `f66r.54` of his reading):
 
 ```
 generátor 7   chokeey doeeedy ktar yypchey qtary ol leedy py oetshdy chokl ookeeody qar
@@ -64,50 +64,50 @@ f66r.55       ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
 f66r.56       dsheol okaiin sheodaiin
 ```
 
-**Kde se generátor viditelně liší** (co rukopis píše a generátor ne):
+**Where the generator visibly differs** (what the manuscript writes and the generator does not):
 
-- **Žvatlání.** `f66r.54` píše `qokeeody qokeody qokeody … qokeeody`, sousedy skoro stejné. Generátor sousedy nespojuje: obsah je slabika latiny a stav jedna jednotka.
-- **`q` mimo `qo`.** Generátor píše `qd`, `qtary`, `qkald`, `qal`, `qy`, `ql`. V rukopisu stojí `q` skoro jen před `o`: hlava a tělo se skládají bez vazby uvnitř slova.
-- **`aiin` uprostřed slova.** Generátor píše `aiinoky`, `aiinoldy`, `aiinotedy`, které rukopis nemá.
-- **Jednojednotková slova.** Generátor nikdy nenapíše `y`, `s`, `r`, `o`, `l` ani samotné `aiin`, `ar`, `al`, které ruka 2 píše často: hlava se vždy přilepí k tělu. Mezi častými slovy ruky 2 chybí generátoru `qokain qokeedy aiin qokaiin ar y s okaiin okeedy`.
-- **Generátor navíc píše** `ooy oar oal oy oey qky doy`.
-- **Podíly prvních jednotek** sedí: `o` 0,223 / 0,200, `q` 0,202 / 0,176, `ch` 0,130 / 0,149.
+- **Babble.** `f66r.54` writes `qokeeody qokeody qokeody … qokeeody`, neighbours almost the same. The generator does not link neighbours: the content is a Latin syllable and the state one unit.
+- **`q` outside `qo`.** The generator writes `qd`, `qtary`, `qkald`, `qal`, `qy`, `ql`. In the manuscript `q` stands almost only before `o`: head and body are composed without linkage inside the word.
+- **`aiin` in the middle of a word.** The generator writes `aiinoky`, `aiinoldy`, `aiinotedy`, which the manuscript does not have.
+- **One-unit words.** The generator never writes `y`, `s`, `r`, `o`, `l` or the bare `aiin`, `ar`, `al`, which hand 2 writes often: the head always sticks to the body. Among the frequent words of hand 2 the generator lacks `qokain qokeedy aiin qokaiin ar y s okaiin okeedy`.
+- **The generator additionally writes** `ooy oar oal oy oey qky doy`.
+- **Shares of first units** fit: `o` 0.223 / 0.200, `q` 0.202 / 0.176, `ch` 0.130 / 0.149.
 
-**Meze.**
+**Limits.**
 
-- Jeden latinský text a jedna gramatika těl (z jeho čtyř stránek).
-- Tabulky hlav jsou naučené na týchž rukou, se kterými se srovnává (vazbu „naučenou“ tak dostane šev rukopisu skoro zadarmo; zkouší se, co s ní udělají ostatní rysy).
-- Rozpětí „sedí“ je rozšířené o 5 % středu.
-- Osa obsahu jen s vazbou naučenou a resetem.
-- Rozpad slov s `l` (I374) neměřen.
+- One Latin text and one grammar of bodies (from his four pages).
+- The head tables are learned on the same hands with which it is compared (so the "learned" linkage gets the seam of the manuscript almost for free; what is tried is what the other features do with it).
+- The range "fits" is widened by 5 % of the centre.
+- The content axis only with learned linkage and reset.
+- Breakup of words with `l` (I374) not measured.
 
-**Nová hypotéza z anomálie.** Kniha má šev jen napůl ze stavu, žvatlání sousedních slov a slova, jejichž první jednotka nese ~3 bity, které konec předchozího slova nevysvětlí. Generátor nemá žvatlání a skládá hlavu a tělo bez vazby uvnitř slova (`qd`, `aiinoky`).
+**New hypothesis from the anomaly.** The book has the seam only half from the state, the babble of neighbouring words and words whose first unit carries ~3 bits that the end of the previous word does not explain. The generator has no babble and composes head and body without linkage inside the word (`qd`, `aiinoky`).
 
-Hypotéza: stav přes mezeru není jen konec předchozího slova, ale celé předchozí slovo jako výchozí bod. Další slovo se píše jako malá změna předchozího (žvatlání, I290 `qokeeody` → `qokeody`), změnou nese obsah ~6 bitů a jeho první jednotka plyne z té změny. Zkouška: generátor „slovo = předchozí slovo + editace kódovaná obsahem“ proti týmž sedmi rysům a podílu blízkých sousedních dvojic (17 až 21 %, `neighbour_wheel_steps`).
+Hypothesis: the state across the space is not just the end of the previous word, but the whole previous word as a starting point. The next word is written as a small change of the previous one (babble, I290 `qokeeody` → `qokeody`), by the change it carries content of ~6 bits and its first unit follows from that change. Test: a generator "word = previous word + an edit coded by the content" against the same seven features and the share of close neighbouring pairs (17 to 21 %, `neighbour_wheel_steps`).
 
-**Slovo jako editace předchozího** (hypotéza z lomu výš, levný zabiják napřed; `neighbour_edit_run.txt`). Vzdálenost = editace na jednotkách kanonu (vlož, vypusť, zaměň jednu); „blízko“ = vzdálenost ≤ 1. Nuly: slova zamíchaná v řádku, slova rozdaná ve stránce, řádky stránky v jiném pořadí (20 losů).
+**Word as an edit of the previous one** (hypothesis from the break above, cheap killer first; `neighbour_edit_run.txt`). Distance = edit on canon units (insert, delete, substitute one); "close" = distance ≤ 1. Nulls: words shuffled within the line, words dealt within the page, lines of a page in a different order (20 draws).
 
-| text | sousedé | týž řádek, nesousedé | další řádek | o 5 řádků | náhodná dvojice | sousedé: v řádku zamíchané (z) | ve stránce rozdané | bity nad řádek / nad stránku |
+| text | neighbours | same line, non-neighbours | next line | 5 lines away | random pair | neighbours: shuffled within the line (z) | dealt within the page | bits above line / above page |
 |---|---|---|---|---|---|---|---|---|
-| jeho 4 stránky | 5,65 % | 4,30 % | 2,78 % | 3,44 % | 2,61 % | 4,39 % (+2,9) | 3,04 % | 0,030 / 0,007 |
-| ZL ruka 1 | 7,86 % | 6,28 % | 6,09 % | 5,72 % | 4,35 % | 6,57 % (+6,6) | 5,58 % | 0,083 / 0,080 |
-| ZL ruka 2 | 6,79 % | 6,51 % | 7,04 % | 5,70 % | 4,31 % | 6,36 % (+1,8) | 5,43 % | 0,140 / 0,157 |
-| ZL ruka 3 | 6,21 % | 4,91 % | 5,20 % | 4,49 % | 3,29 % | 5,13 % (+5,5) | 3,97 % | 0,084 / 0,088 |
-| ZL celé | 6,87 % | 5,70 % | 6,02 % | 5,21 % | 3,30 % | 5,95 % (+10,6) | 4,80 % | 0,135 / 0,150 |
+| his 4 pages | 5.65 % | 4.30 % | 2.78 % | 3.44 % | 2.61 % | 4.39 % (+2.9) | 3.04 % | 0.030 / 0.007 |
+| ZL hand 1 | 7.86 % | 6.28 % | 6.09 % | 5.72 % | 4.35 % | 6.57 % (+6.6) | 5.58 % | 0.083 / 0.080 |
+| ZL hand 2 | 6.79 % | 6.51 % | 7.04 % | 5.70 % | 4.31 % | 6.36 % (+1.8) | 5.43 % | 0.140 / 0.157 |
+| ZL hand 3 | 6.21 % | 4.91 % | 5.20 % | 4.49 % | 3.29 % | 5.13 % (+5.5) | 3.97 % | 0.084 / 0.088 |
+| ZL whole | 6.87 % | 5.70 % | 6.02 % | 5.21 % | 3.30 % | 5.95 % (+10.6) | 4.80 % | 0.135 / 0.150 |
 
-- **Blízkost souseda je skoro celá slovník řádku a stránky.** ZL: náhodná dvojice 3,30 % → stránka 4,80 % → řádek 5,95 % → soused 6,87 %. Soused přidá nad řádek +0,9 bodu (ruka 2 +0,4, z +1,8). Bity, které předchozí slovo dá o slově nad to, co dá řádek: 0,03 až 0,14 bitu (návaznost celých typů bez krajních slov), tedy nejvýš 1,5 % z 9 až 10 bitů slova.
-- **Další řádek je blíž než jiné řádky téže stránky.** ZL 6,02 % proti řádkům v jiném pořadí 5,18 % (z +6,9; ruka 2 +6,5, ruka 3 +7,6; jeho stránky −0,4) a skoro tak blízko jako slova téhož řádku (5,70 %).
-- **Sada editací je velká a stejná jako mezi náhodnými slovy řádku.** 1 793 blízkých sousedních dvojic ZL má 303 druhů editace, dvanáct nejčastějších pokryje 0,28. Podíly jsou skoro stejné jako v zamíchaných řádcích (`-d` 0,031 / 0,035, `-e` 0,030 / 0,030, `+e` 0,029 / 0,031, `k>t` 0,020 / 0,016). Vyčnívá jen `s>aiin` (0,031 proti 0,005).
-- **`f66r.54` až `.56`:**
-  - Jedinou editací se spojí jen `qokeeody` → `qokeody` (vypuštěné `e` na 4. místě) a `qokeody` → `qokeody` (totéž).
-  - `okeody` → `chekeody` jsou dvě editace (`+ch`, `o>e`).
-  - `qokeody` → `qokar` jsou 4 editace, ostatní sousedé 3 až 6.
-  - Žvatlání `qokeeody qokeody qokeody … qokeeody` je opakování v řádku, ne řetěz malých editací (`qokeeody` se vrací po třech jiných slovech).
+- **The closeness of the neighbour is almost entirely the vocabulary of the line and the page.** ZL: random pair 3.30 % → page 4.80 % → line 5.95 % → neighbour 6.87 %. The neighbour adds above the line +0.9 point (hand 2 +0.4, z +1.8). The bits that the previous word gives about the word above what the line gives: 0.03 to 0.14 bit (linkage of whole types without the edge words), that is at most 1.5 % of the 9 to 10 bits of the word.
+- **The next line is closer than other lines of the same page.** ZL 6.02 % against lines in a different order 5.18 % (z +6.9; hand 2 +6.5, hand 3 +7.6; his pages −0.4) and almost as close as the words of the same line (5.70 %).
+- **The set of edits is large and the same as between random words of a line.** The 1,793 close neighbouring pairs of ZL have 303 kinds of edit, the twelve most frequent cover 0.28. The shares are almost the same as in shuffled lines (`-d` 0.031 / 0.035, `-e` 0.030 / 0.030, `+e` 0.029 / 0.031, `k>t` 0.020 / 0.016). Only `s>aiin` stands out (0.031 against 0.005).
+- **`f66r.54` to `.56`:**
+  - Only `qokeeody` → `qokeody` (the `e` at the 4th place omitted) and `qokeody` → `qokeody` (the same) are joined by a single edit.
+  - `okeody` → `chekeody` are two edits (`+ch`, `o>e`).
+  - `qokeody` → `qokar` are 4 edits, the other neighbours 3 to 6.
+  - The babble `qokeeody qokeody qokeody … qokeeody` is a repetition within the line, not a chain of small edits (`qokeeody` returns after three other words).
 
-**Rozříznuto po `l`** (I374: slovo s `l` uvnitř jsou dvě slova bez mezery; každé slovo rozříznuté za vnitřním `l` nebo `al`, ZL +4 073 slov). Přebytek souseda nad řádkem zmizí: ZL 8,39 % proti 8,44 % zamíchaným v řádku (z −0,5), ruka 1 +0,8 bodu (z +4,9), ruka 2 −1,0 bodu (z −5,4), ruka 3 +0,1 (z +0,5), jeho stránky +0,05 (z +0,1). Další řádek zůstane bližší než ostatní řádky stránky (ZL z +7,0, ruka 2 +6,0, ruka 3 +4,0). Bity nad řádek vzrostou na 0,10 až 0,26, protože půlky rozříznutého slova stojí vedle sebe ve stálých dvojicích (`l chedy`, I374). To je vazba dvojice, ne editace souseda.
+**Cut after `l`** (I374: a word with `l` inside is two words without a space; every word cut after the inner `l` or `al`, ZL +4,073 words). The excess of the neighbour over the line vanishes: ZL 8.39 % against 8.44 % shuffled within the line (z −0.5), hand 1 +0.8 point (z +4.9), hand 2 −1.0 point (z −5.4), hand 3 +0.1 (z +0.5), his pages +0.05 (z +0.1). The next line stays closer than the other lines of the page (ZL z +7.0, hand 2 +6.0, hand 3 +4.0). The bits above the line grow to 0.10 to 0.26, because the halves of a cut word stand side by side in stable pairs (`l chedy`, I374). That is the linkage of a pair, not an edit of the neighbour.
 
-**Čím se to liší od I213** (`scripts/analysis/lavice/neighbour_wheel_steps.py`, `2026-10-26_neighbour_wheel_steps`). I213 změřil blízké sousedy (vzdálenost 1 až 2) proti slovům zamíchaným ve stránce (ruce 0,207 / 0,193 / 0,184 proti 0,174 / 0,173 / 0,145) a jejich změny proti geometrii kola. Tady je nově nula slovníku řádku (slova zamíchaná v řádku), bity nad řádek, další řádek proti ostatním řádkům stránky, rozložení editací proti zamíchaným řádkům a text rozříznutý po `l`. Generátor (krok 2) jsem nestavěla, takže kontroly (a) až (c) nového generátoru (`q` jen před `o`, jednojednotková slova, rozpad po `l`) zatím nemají na čem stát.
+**How this differs from I213** (`scripts/analysis/lavice/neighbour_wheel_steps.py`, `2026-10-26_neighbour_wheel_steps`). I213 measured close neighbours (distance 1 to 2) against words shuffled within a page (hands 0.207 / 0.193 / 0.184 against 0.174 / 0.173 / 0.145) and their changes against the geometry of the wheel. Here new are the null of the line vocabulary (words shuffled within the line), the bits above the line, the next line against the other lines of the page, the distribution of edits against shuffled lines and the text cut after `l`. I did not build the generator (step 2), so the checks (a) to (c) of the new generator (`q` only before `o`, one-unit words, breakup after `l`) have nothing to stand on yet.
 
-**Verdikt k editaci.** Ne, jako hlavní mechanismus. Popis s nulami, bez zasazeného generátoru: krok 2 (generátor) jsem nestavěla, protože krok 1 nenechal prostor. Soused nese nad řádek jen ~0,9 bodu blízkosti (po rozříznutí po `l` nic) a ≤ 0,14 bitu, editací je mnoho druhů a rozložené jako mezi náhodnými slovy řádku. Zbývá **editace vůči něčemu, co drží řádek** (nastavení řádku): slova řádku jsou si blízká, protože stojí ve stejném řádku. To, že další řádek je blíž než ostatní řádky stránky, říká, že to „něco“ se mění po řádcích pomalu (drift nastavení z řádku na řádek, ne skok). Zkouška: najít pro každý řádek slovo nebo kostru, ke kterému jsou slova řádku nejblíž (střed řádku), a změřit, jak se ten střed mění od řádku k řádku a zda souvisí se znakem sloupce f66r tam, kde ho řádek má.
+**Verdict on the edit.** Ne, as the main mechanism. A description with nulls, without a planted generator: I did not build step 2 (the generator), because step 1 left no room. The neighbour carries above the line only ~0.9 point of closeness (after cutting after `l` nothing) and ≤ 0.14 bit, there are many kinds of edits and they are distributed as between random words of a line. What remains is **an edit relative to something that the line holds** (a setting of the line): the words of a line are close to each other because they stand in the same line. That the next line is closer than the other lines of the page says that this "something" changes slowly by lines (a drift of the setting from line to line, not a jump). Test: find for each line the word or skeleton to which the words of the line are closest (the centre of the line), and measure how that centre changes from line to line and whether it is related to the sign of the f66r column where the line has one.
 
-**Soubory.** `members_run.txt` (54 členů, kontroly), `content_run.txt` (osa obsahu), `show_run.txt` (ukázka a rozdíly), `neighbour_edit_run.txt` (slovo jako editace předchozího).
+**Files.** `members_run.txt` (54 members, checks), `content_run.txt` (content axis), `show_run.txt` (sample and differences), `neighbour_edit_run.txt` (word as an edit of the previous one).
