@@ -1,97 +1,97 @@
-# Míry: co se na každém textu počítá
+# Measures: what is computed on each text
 
-Třetí box [systému měření](../system.md). Jedna funkce (`measured` ve `scripts/metrics.py`) vezme text jako odstavce řádků slov a vrátí 38 čísel. Stejná funkce měří rukopis i výstup stroje. Hodnoty pro rukopis jsou v [tabulkách](tabulky.md).
+The third box of the [measurement system](../system.md). One function (`measured` in `scripts/metrics.py`) takes a text as paragraphs of lines of words and returns 38 numbers. The same function measures the manuscript and the output of a machine. The values for the manuscript are in the [tables](tabulky.md).
 
-Prvních 21 měr je síto faktů (`scripts/archive/facts.py`), zbylých 17 pochází ze souhrnu strojů (`scripts/archive/analysis/unglued_machines.py`). Kde míra odečítá náhodu, je řečeno jak.
+The first 21 measures are the sieve of facts (`scripts/archive/facts.py`), the remaining 17 come from the summary of machines (`scripts/archive/analysis/unglued_machines.py`). Where a measure subtracts chance, it says how.
 
-## Znaky a slovo
+## Signs and the word
 
-| míra | co říká | jak se počítá |
+| measure | what it says | how it is computed |
 |---|---|---|
-| bity na znak | kolik informace nese jeden znak | entropie znaku při znalosti předchozího |
-| pevnost pozic znaků | jak pevné místo ve slově má každý znak | podíl výskytů znaku na jeho nejčastějším místě |
-| délka slova | průměrná délka | ve znacích přepisu |
-| rozptyl délky slova | jak moc se délky liší | směrodatná odchylka, jednou na první části textu (síto), jednou na celém textu |
-| délka dvaceti nejčastějších slov | jsou častá slova kratší? | průměrná délka dvaceti nejčastějších proti průměru textu; v jazycích pod 1 |
-| mimo vzorec | kolik slov nejde zapsat jako přední kus + počet `e` + zadní kus | podíl slov |
-| čtyři nejčastější jádra | jak moc text stojí na pár jádrech | podíl slov, která mají jedno ze čtyř nejčastějších jader |
-| vazba předního a zadního kusu | jak moc zadní kus slova závisí na předním | bity nad textem zamíchaným po stránkách |
+| bits per sign | how much information one sign carries | entropy of the sign given the previous one |
+| firmness of sign positions | how firm a place in the word each sign has | share of the occurrences of a sign at its most frequent place |
+| word length | average length | in signs of the transcription |
+| spread of word length | how much the lengths differ | standard deviation, once on the first part of the text (sieve), once on the whole text |
+| length of the twenty most frequent words | are frequent words shorter? | average length of the twenty most frequent against the average of the text; in languages below 1 |
+| outside the pattern | how many words cannot be written as front piece + number of `e` + back piece | share of words |
+| four most frequent cores | how much the text stands on a few cores | share of words that have one of the four most frequent cores |
+| coupling of front and back piece | how much the back piece of a word depends on the front one | bits over a text shuffled by pages |
 
-## Slovník
+## Vocabulary
 
-| míra | co říká | jak se počítá |
+| measure | what it says | how it is computed |
 |---|---|---|
-| různých slov v prvních 9 000 | velikost slovníku | pevná délka, aby šla srovnat půlka s celkem |
-| z nich jednou | kolik různých slov se vyskytne jen jednou | podíl z různých slov |
-| jednou ze všech slov | jak často čtenář takové slovo potká | podíl ze všech slov textu |
-| podíl slov psaných jednou | totéž ze síta | na prvních 9 000 slovech |
-| různých slov na slovo | bohatost slovníku | na prvních 9 000 slovech |
-| entropie slov | jak rovnoměrně se slova střídají | na prvních 20 000 slovech |
-| pokrytí deseti nejčastějšími slovy | kolik textu dělá deset slov | na prvních 12 000 slovech |
-| slov známých z B | kolik slov textu se vyskytuje v jazyce B téhož korpusu | jen údaj, rozsah nemá |
+| distinct words in the first 9,000 | size of the vocabulary | fixed length so that a half can be compared with the whole |
+| of them once | how many distinct words occur only once | share of the distinct words |
+| once of all words | how often a reader meets such a word | share of all words of the text |
+| share of words written once | the same from the sieve | on the first 9,000 words |
+| distinct words per word | richness of the vocabulary | on the first 9,000 words |
+| entropy of words | how evenly the words alternate | on the first 20,000 words |
+| coverage by the ten most frequent words | how much of the text ten words make up | on the first 12,000 words |
+| words known from B | how many words of the text occur in language B of the same corpus | only an indication, it has no range |
 
-## Šev mezi slovy
+## The seam between words
 
-Konec slova a začátek dalšího na sobě v rukopisu závisí silněji než v jazycích.
+The end of a word and the beginning of the next depend on each other more strongly in the manuscript than in languages.
 
-| míra | co říká | jak se počítá |
+| measure | what it says | how it is computed |
 |---|---|---|
-| vazba přes mezeru | poslední znak slova → první znak dalšího | bity, ze síta |
-| šev | totéž, jak se měří u strojů | bity nad textem zamíchaným po stránkách |
-| vazba uvnitř řádku | šev jen mezi slovy téhož řádku | milibity nad zamíchanými dvojicemi |
-| vazba přes konec řádku | šev mezi posledním slovem řádku a prvním dalšího | milibity; v rukopisu kolem nuly |
-| poslední znak proti slovu | co předpoví začátek dalšího slova líp: poslední znak, nebo celé slovo? | poměr; nad 1 vede znak |
-| `qok` po `-y` | jakou podobu má jádro na `k` po slově na `-y` | podíl `qok` mezi `k`, `ok`, `qok` |
-| `ok` po `-n` | totéž po slově na `-n` | podíl `ok` |
-| `ch` s předponou | jak často má jádro na `ch` před sebou `o` nebo `qo` | podíl slov |
-| koncovka → další jádro | co koncovka slova říká o jádru dalšího | bity nad zamíchanými bloky |
+| coupling across the space | last sign of a word → first sign of the next | bits, from the sieve |
+| seam | the same, as it is measured for machines | bits over a text shuffled by pages |
+| coupling inside a line | the seam only between words of the same line | millibits over shuffled pairs |
+| coupling across the end of a line | the seam between the last word of a line and the first of the next | millibits; in the manuscript around zero |
+| last sign against the word | what predicts the beginning of the next word better: the last sign, or the whole word? | ratio; above 1 the sign leads |
+| `qok` after `-y` | what form the core in `k` has after a word in `-y` | share of `qok` among `k`, `ok`, `qok` |
+| `ok` after `-n` | the same after a word in `-n` | share of `ok` |
+| `ch` with a prefix | how often a core in `ch` has `o` or `qo` before it | share of words |
+| ending → next core | what the ending of a word says about the core of the next | bits over shuffled blocks |
 
-## Pořadí slov
+## Word order
 
-| míra | co říká | jak se počítá |
+| measure | what it says | how it is computed |
 |---|---|---|
-| návaznost slov | co předchozí slovo říká o dalším nad to, co řekne jeho první a poslední znak | bity na slovo na textu, který model neviděl |
-| návaznost jader | totéž pro jádra slov | bity |
-| opakované dvojice | kolik dvojic sousedních slov se v textu opakuje | poměr proti týmž slovům zamíchaným |
-| řetěz ABA | jak často se slovo vrátí ob jedno | poměr proti řetězu, který zná jen poslední znak předchozího slova |
-| shoda koncovek sousedů | mají sousední slova stejnou koncovku častěji než náhodou? | poměr proti stránce zamíchané; v jazycích se shodou 1,4 až 1,7 |
+| word linkage | what the previous word says about the next beyond what its first and last sign say | bits per word on a text the model has not seen |
+| core linkage | the same for the cores of words | bits |
+| repeated pairs | how many pairs of neighbouring words repeat in the text | ratio against the same words shuffled |
+| ABA chain | how often a word returns after one | ratio against a chain that knows only the last sign of the previous word |
+| agreement of neighbours' endings | do neighbouring words have the same ending more often than by chance? | ratio against a shuffled page; in languages with an agreement of 1.4 to 1.7 |
 
-## Stránka a arch
+## Page and sheet
 
-| míra | co říká | jak se počítá |
+| measure | what it says | how it is computed |
 |---|---|---|
-| shluky častých slov | drží se častá slova v sousedních blocích? | bloky 200 slov, dvacet nejčastějších slov; hod mincí dá 1 |
-| obliba koncovek | co blok sta slov říká o koncovce slova | milibity nad zamíchanými slovy |
-| arch → zadní kus | totéž pro zadní kus slova a blok 300 slov | bity nad zamíchanými bloky |
-| vlastní opakovaná slova | má úsek 90 slov slova, která se opakují jen v něm? | podíl úseků; měří téma |
-| slova vázaná na odstavec | drží se slova svého úseku víc než při rozdání náhodou? | poměr; 1 znamená žádné téma |
-| jednou: začátek řádku proti vnitřku | stojí slova psaná jednou častěji na začátku řádku? | poměr podílů u řádků s pěti a více slovy |
+| clusters of frequent words | do frequent words keep to neighbouring blocks? | blocks of 200 words, the twenty most frequent words; a coin toss gives 1 |
+| preference for endings | what a block of a hundred words says about the ending of a word | millibits over shuffled words |
+| sheet → back piece | the same for the back piece of a word and a block of 300 words | bits over shuffled blocks |
+| own repeated words | does a section of 90 words have words that repeat only in it? | share of sections; measures the topic |
+| words bound to a paragraph | do words keep to their section more than when dealt by chance? | ratio; 1 means no topic |
+| once: line beginning against the inside | do words written once stand more often at the beginning of a line? | ratio of shares on lines with five or more words |
 
-## Které míry platí ve které podobě
+## Which measures hold in which form
 
-Od 5. 10. 2026 musí každá míra v každé podobě textu projít kontrolou: pozná rukopis od vlastních znaků, ze kterých někdo odstranil slova? Čtyři takové texty z jazyka B (řádky a počty slov zůstávají): znaky zamíchané uvnitř každého slova; znaky rozdané přes celý text; slova losovaná znak po znaku podle jednoho a podle dvou předchozích znaků. Každý prošel vrstvami podoby jako stroj. Míra v podobě **platí**, když žádný z těch čtyř textů neleží v rozsahu B (`scripts/archive/analysis/extreme_corpora.py earn`, výpis `data/extreme/corpora_run.txt`).
+Since 5 Oct 2026 every measure in every form of the text has to pass a check: does it tell the manuscript from its own signs from which someone has removed the words? Four such texts from language B (lines and word counts stay): signs shuffled inside each word; signs dealt across the whole text; words drawn sign by sign by one and by two previous signs. Each went through the layers of the form like a machine. A measure in a form **holds** when none of those four texts lies in the range of B (`scripts/archive/analysis/extreme_corpora.py earn`, output `data/extreme/corpora_run.txt`).
 
-| podoba | měr z 36, které poznají rukopis od všech čtyř kontrol | jen od znaků zamíchaných ve slovech | jen od slov losovaných podle dvou znaků |
+| form | measures of 36 that tell the manuscript from all four controls | only from signs shuffled in words | only from words drawn by two signs |
 |---|---|---|---|
-| jak je psán | 11 | 24 | 17 |
-| očištěný | 11 | 25 | 14 |
-| opatrně rozdělený | 14 | 29 | 17 |
-| volně rozdělený | 16 | 32 | 17 |
-| na samostatná slova | 14 | 27 | 15 |
-| bucket korpus | 12 | 28 | 17 |
-| do konce (jen studie) | 10 | 22 | 13 |
+| as written | 11 | 24 | 17 |
+| cleaned | 11 | 25 | 14 |
+| carefully split | 14 | 29 | 17 |
+| loosely split | 16 | 32 | 17 |
+| standalone words | 14 | 27 | 15 |
+| bucket corpus | 12 | 28 | 17 |
+| to the end (study only) | 10 | 22 | 13 |
 
-- **Ve všech podobách platí:** šev (všechny tři míry švu uvnitř řádku), `qok` po `-y`, `ok` po `-n`, obliba koncovek a arch → zadní kus. To jsou vlastnosti textu, které neudělá ani tvar slova, ani mezery.
-- **Podíl slov psaných jednou** v textu, jak je psán, a v očištěném nepozná rukopis od slov losovaných podle dvou předchozích znaků (69 % proti 65 %). Po opatrném a volném řezu a po řezu na samostatná slova ho pozná. Po řezu do konce ho nepozná od žádné kontroly; proto ta podoba není korpusem měření.
-- **Nikde neplatí** (text beze slov je vždy v rozsahu): bity na znak a pevnost pozic (losovaná slova je mají stejné), šev přes konec řádku (rukopis ho nemá, kontroly taky ne), vlastní opakovaná slova, slova vázaná na úsek, délka slova. To nejsou špatné míry; jen říkají „stroj tohle nesmí pokazit“, ne „tohle má jen rukopis“.
-- **Návaznost slov** platí až po řezu: v psaném textu je u rukopisu skoro nula a u textů beze slov taky.
-- Po řezu do konce vyrábí šev zčásti řez sám: text se zamíchanými znaky má po něm 0,21 bitu švu (rukopis 0,41), protože sousední kusy jednoho slova k sobě pasují pravidlem řezu.
+- **In all forms hold:** the seam (all three seam measures inside a line), `qok` after `-y`, `ok` after `-n`, preference for endings and sheet → back piece. These are properties of the text that neither the shape of the word nor the spaces produce.
+- **The share of words written once** in the text as written and in the cleaned one does not tell the manuscript from words drawn by two previous signs (69 % against 65 %). After the careful and the loose cut and after the cut into standalone words it does. After the cut to the end it does not tell it from any control; that is why that form is not a measurement corpus.
+- **Nowhere hold** (a text without words is always in range): bits per sign and firmness of positions (drawn words have them the same), the seam across the end of a line (the manuscript does not have it, nor do the controls), own repeated words, words bound to a section, word length. These are not bad measures; they only say "the machine must not spoil this", not "only the manuscript has this".
+- **Word linkage** holds only after the cut: in the written text it is almost zero for the manuscript and for the texts without words too.
+- After the cut to the end the seam is partly produced by the cut itself: a text with shuffled signs has 0.21 bit of seam after it (the manuscript 0.41), because neighbouring pieces of one word fit each other by the rule of the cut.
 
-Počet „stroj má N měr v rozsahu“ se dál počítá ze všech 36. Kontrola říká, o které z nich se má opřít tvrzení, že stroj něco umí.
+The count "the machine has N measures in range" is still computed from all 36. The check says which of them a claim that the machine can do something should lean on.
 
-## Co o mírách vědět
+## What to know about the measures
 
-- **Bloky místo archů.** Stroj nemá archy, takže „arch“ je tady blok 300 slov a „odstavec“ úsek 90 slov. Skutečné archy rukopisu měří jednorázové pokusy.
-- **Délka textu.** Míry slovníku se berou na pevném počtu slov. Entropie a pokrytí berou první část textu, takže kratší vzorek (půlka A má 5 000 slov) vyjde jinak z důvodu délky, ne obsahu.
-- **Půlky nejsou stejně velké.** Dělí se podle počtu odstavců; první půlka B má 13 580 slov, druhá 9 504.
-- **Slučování variant.** Všechny míry čtou text se sloučenými volnými variantami znaků.
+- **Blocks instead of sheets.** A machine has no sheets, so here "sheet" is a block of 300 words and "paragraph" a section of 90 words. The real sheets of the manuscript are measured by one-off experiments.
+- **Length of the text.** The vocabulary measures are taken on a fixed number of words. Entropy and coverage take the first part of the text, so a shorter sample (a half of A has 5,000 words) comes out differently because of length, not content.
+- **The halves are not equally large.** They are divided by the number of paragraphs; the first half of B has 13,580 words, the second 9,504.
+- **Merging of variants.** All measures read the text with the free variants of signs merged.

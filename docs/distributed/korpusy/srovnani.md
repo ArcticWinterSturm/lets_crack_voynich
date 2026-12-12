@@ -1,66 +1,66 @@
-# Srovnání: dva zdroje textu, jedna otázka
+# Comparison: two text sources, one question
 
-Čtvrtý box [systému měření](../system.md). Do 5. 10. 2026 uměl systém jediné srovnání: stroj proti rozsahu jazyka B. Teď je srovnání funkce dvou textů: jeden dá rozsah, druhý se do něj má vejít. Kterýkoli zdroj může být na kterékoli straně.
+The fourth box of the [measurement system](../system.md). Until 5 Oct 2026 the system knew a single comparison: a machine against the range of language B. Now the comparison is a function of two texts: one gives the range, the other is supposed to fit into it. Any source can be on either side.
 
-## Co je zdroj
+## What a source is
 
-Text, který prošel vrstvami jedné [podoby](korpusy.md) a změřil se [sadou měr](miry.md), a to celý a ve dvou půlkách:
+A text that has gone through the layers of one [form](korpusy.md) and been measured by the [set of measures](miry.md), both as a whole and in two halves:
 
-- kus rukopisu (jazyk A nebo B, ruka, souvislý nebo přerušený text),
-- text stroje nebo šifry ([stroje](stroje.md)),
-- text jazyka, jak je ([jazyky](jazyky.md)),
-- text jazyka poškozený stejně jako rukopis: slepený, nebo slepený a znovu rozdělený.
+- a piece of the manuscript (language A or B, a hand, continuous or interrupted text),
+- the text of a machine or cipher ([machines](stroje.md)),
+- the text of a language as is ([languages](jazyky.md)),
+- the text of a language damaged the same way as the manuscript: glued, or glued and split again.
 
-V kódu je to `metrics.source_of(název, text, podoba)`, výsledek `Source` (celek a dvě půlky). Uložený běh stroje půlky nemá; dá se srovnat s rozsahem jiného zdroje, ale sám rozsah dát nemůže.
+In code it is `metrics.source_of(name, text, form)`, the result is `Source` (the whole and two halves). A stored machine run has no halves; it can be compared with the range of another source, but cannot give a range itself.
 
-## Jak se dělá rozsah
+## How a range is made
 
-Stejně, jako se odjakživa dělal rozsah B: u každé míry od nejnižší po nejvyšší hodnotu z celku a jeho dvou půlek, na obě strany rozšířeno o jejich rozpětí, nejméně o 5 % hodnoty. Rozsah tedy říká, jak moc se liší dva kusy téhož textu.
+The same way the range of B has always been made: for each measure from the lowest to the highest value of the whole and its two halves, widened on both sides by their spread, by at least 5 % of the value. The range thus says how much two pieces of the same text differ.
 
-Aby šel text rozpůlit a půlky něco říkaly, musí mít aspoň 10 000 slov. Kratší text funkce jako referenci odmítne chybou.
+For a text to be halved and the halves to say anything, it must have at least 10,000 words. A shorter text the function rejects as a reference with an error.
 
-## Jedna funkce
+## One function
 
-`metrics.similar(reference, text, podoba)` vrátí seznam měr, které má `text` v rozsahu `reference`, a seznam těch, které má mimo. Počet prvních je „kolik měr sedí“.
+`metrics.similar(reference, text, form)` returns a list of the measures that `text` has in the range of `reference`, and a list of those it has outside. The count of the first is "how many measures fit".
 
-Staré srovnání „stroj proti B“ je tatáž funkce s B jako referencí. Kontrola na 822 uložených bězích: u 814 vyjde do míry stejný seznam; osm běhů se liší, nejspíš proto, že tabulka rukopisu je uložená na čtyři platné číslice a hodnota stroje leží na hraně rozsahu; po jednom jsem je neprošla. Stránky s výsledky strojů se dál počítají z tabulky jako dřív.
+The old comparison "machine against B" is the same function with B as the reference. A check on 822 stored runs: for 814 the list comes out identical to the measure; eight runs differ, most likely because the table of the manuscript is stored to four significant digits and the machine's value lies on the edge of the range; I did not go through them one by one. The pages with the results of machines are still computed from the table as before.
 
-## Proč oběma směry
+## Why both directions
 
-Srovnání není souměrné. Pestrý text má široké rozsahy a jednotvárný se do nich vejde snáz než naopak. Proto se uvádí obojí: `text` v rozsahu `reference` i `reference` v rozsahu `textu`. Příklad (jak je psán): návod pro písaře má v rozsahu B 26 měr z 36, B v rozsahu návodu 20.
+The comparison is not symmetric. A varied text has wide ranges and a monotonous one fits into them more easily than the other way round. That is why both are given: `text` in the range of `reference` and `reference` in the range of `text`. Example (as written): the scribe's manual has 26 measures of 36 in the range of B, B in the range of the manual 20.
 
-## Tři reference škály
+## Three reference scales
 
-Počet měr se nedá číst bez toho, kolik jich má text, o kterém odpověď známe:
+The count of measures cannot be read without knowing how many a text has about which we know the answer:
 
-| co proti čemu | jak je psán | očištěný | opatrně | volně | na samostatná slova |
+| what against what | as written | cleaned | careful | loose | standalone words |
 |---|---|---|---|---|---|
-| každá druhá stránka B proti rozsahu B z tabulky | 36 | 36 | 36 | 36 | 34 |
-| liché stránky B proti rozsahu ze sudých a naopak | 35 a 35 | 34 a 32 | 34 a 33 | 30 a 34 | 33 a 34 |
-| půlka B proti rozsahu z druhé půlky (jiná ruka a oddíl) | 23 a 26 | 25 a 28 | 26 a 21 | 25 a 21 | 21 a 23 |
-| jazyk A proti rozsahu B | 24 | 23 | 18 | 17 | 20 |
+| every second page of B against the range of B from the table | 36 | 36 | 36 | 36 | 34 |
+| odd pages of B against the range from even ones and vice versa | 35 and 35 | 34 and 32 | 34 and 33 | 30 and 34 | 33 and 34 |
+| a half of B against the range from the other half (another hand and section) | 23 and 26 | 25 and 28 | 26 and 21 | 25 and 21 | 21 and 23 |
+| language A against the range of B | 24 | 23 | 18 | 17 | 20 |
 
-Stroj nebo jazyk s 25 měrami je tedy tak blízko jako jiná část rukopisu, ne jako vzorek téhož textu.
+A machine or language with 25 measures is thus as close as another part of the manuscript, not as a sample of the same text.
 
-## Pravítko mezi jazyky
+## A ruler between languages
 
-K číslu „jazyk A proti B má 17 až 24 měr“ chybělo, kolik mají dva skutečné texty. Šest dvojic textů z `data/period` (prvních 20 000 slov, jak jsou), oběma směry:
+For the number "language A against B has 17 to 24 measures" it was missing how many two real texts have. Six pairs of texts from `data/period` (the first 20,000 words, as they are), in both directions:
 
-| dvojice | měr z 36 v rozsahu druhého |
+| pair | measures of 36 in the range of the other |
 |---|---|
-| dva texty téhož jazyka: latina, dvě díla | 25 a 23 |
-| dva texty téhož jazyka: italština, dvě díla | 18 a 20 |
-| příbuzné jazyky: italština a kastilština | 13 a 14 |
-| příbuzné jazyky: raná nová a střední horní němčina | 21 a 20 |
-| nepříbuzné jazyky: latina a hebrejština | 11 a 10 |
-| nepříbuzné jazyky: stará čeština a arabština | 12 a 8 |
-| **rukopis: A v rozsahu B, B v rozsahu A (jak je psán)** | **24 a 25** |
+| two texts of the same language: Latin, two works | 25 and 23 |
+| two texts of the same language: Italian, two works | 18 and 20 |
+| related languages: Italian and Castilian | 13 and 14 |
+| related languages: Early New and Middle High German | 21 and 20 |
+| unrelated languages: Latin and Hebrew | 11 and 10 |
+| unrelated languages: Old Czech and Arabic | 12 and 8 |
+| **manuscript: A in the range of B, B in the range of A (as written)** | **24 and 25** |
 
-Jazyky A a B rukopisu jsou si tedy tak blízko jako dvě díla v téže řeči, na horním konci toho pásma, a dál než nepříbuzné jazyky od sebe nejsou ani zdaleka. Meze: šest dvojic je málo, 11 z 36 měr je šitých na znaky rukopisu a na latince říká málo, a „stejná řeč“ tu znamená jen „stejně podobné jako dvě díla v jedné řeči“; totéž by dal jeden postup psaný dvěma lidmi o dvou věcech.
+Languages A and B of the manuscript are thus as close as two works in the same speech, at the upper end of that band, and are not even remotely as far apart as unrelated languages. Limits: six pairs are few, 11 of the 36 measures are tailored to the signs of the manuscript and say little on Latin script, and "the same speech" here means only "as similar as two works in one speech"; a single procedure written by two people about two things would give the same.
 
-## Kde jsou výsledky
+## Where the results are
 
-- [Tabulky rukopisu](tabulky.md): každá míra na každém kusu rukopisu, s rozsahy.
-- [Stroje proti tabulkám](vysledky_stroju.md).
-- [Jazyky proti tabulkám](vysledky_jazyku.md).
-- Tabulka obou směrů (kusy rukopisu, stroje, tucet jazyků) a rozbor: [krajní korpusy](../../pozorovani/krajni_korpusy.md). Vyrábí ji `scripts/metrics.py compare`, výpis `data/metrics/compare_run.txt`.
+- [Tables of the manuscript](tabulky.md): every measure on every piece of the manuscript, with ranges.
+- [Machines against the tables](vysledky_stroju.md).
+- [Languages against the tables](vysledky_jazyku.md).
+- A table of both directions (pieces of the manuscript, machines, a dozen languages) and the analysis: [extreme corpora](../../pozorovani/krajni_korpusy.md). It is produced by `scripts/metrics.py compare`, output `data/metrics/compare_run.txt`.
