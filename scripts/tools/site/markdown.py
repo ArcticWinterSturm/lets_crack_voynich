@@ -116,12 +116,12 @@ def wrap_tables(body: str) -> str:
 def render_delimited_table(text: str, delimiter: str) -> str:
     rows = list(csv.reader(text.splitlines(), delimiter=delimiter, quoting=csv.QUOTE_NONE))
     if not rows:
-        return "<p>Prázdný soubor.</p>"
+        return "<p>Empty file.</p>"
 
     header = "".join(f"<th>{html.escape(cell)}</th>" for cell in rows[0])
     lines = "".join("<tr>" + "".join(f"<td>{html.escape(cell)}</td>" for cell in row) + "</tr>" for row in rows[1:])
     return (
-        f'<p class="meta">{len(rows) - 1} řádků</p><div class="tw"><table class="data">'
+        f'<p class="meta">{len(rows) - 1} lines</p><div class="tw"><table class="data">'
         f"<thead><tr>{header}</tr></thead><tbody>{lines}</tbody></table></div>"
     )
 

@@ -122,7 +122,7 @@ class Gallery:
         return [folder, f"{folder} {' '.join(scans)}"] if scans else [folder]
 
     def find_home_page(self, image: str) -> tuple[str, Document] | None:
-        labels = ["přehled složky", "stránka o listu"]
+        labels = ["folder overview", "page about the folio"]
         for label, group in zip(labels, self.groups_of(image)):
             if group in self.home_pages:
                 return label, self.home_pages[group]
@@ -131,7 +131,7 @@ class Gallery:
 
     def render_caption(self, document: Document, image: str, caption: str) -> str:
         parts = [html.escape(caption)] if caption else []
-        parts.append(f'<a href="{relative_href(document.out, self.targets[image])}">obrázek v galerii</a>')
+        parts.append(f'<a href="{relative_href(document.out, self.targets[image])}">image in the gallery</a>')
         parts += self.render_origin(document.out, image)
         for scan in self.scans_behind.get(image, []):
             name = posixpath.basename(scan).removesuffix(".jpg")
@@ -163,7 +163,7 @@ class Gallery:
                 f"{html.escape(heading.text)}</a>"
                 for heading in analyses
             )
-            parts.append(f"analýza: {links}")
+            parts.append(f"analysis: {links}")
 
         home = self.find_home_page(image)
         if home is not None and home[1].out != page_out:
@@ -200,15 +200,15 @@ class Gallery:
             self.write_image_pages(paths)
             figures = "".join(self.render_thumbnail(out, path) for path in paths)
             total = sum((config.ROOT / path).stat().st_size for path in paths)
-            summary = f"{len(paths)} obrázků · {format_size(total)}"
+            summary = f"{count_images(len(paths))} · {format_size(total)}"
             body = (
-                f'<p class="crumbs"><a href="{relative_href(out, index_out)}">Galerie</a></p>'
+                f'<p class="crumbs"><a href="{relative_href(out, index_out)}">Gallery</a></p>'
                 f"<h1>{html.escape(directory)}/</h1>"
                 f'<p class="meta">{summary}</p>'
                 f"{self.render_folder_origin(out, paths)}"
                 f'<div class="gallery">{figures}</div>'
             )
-            self.write_page(out, f"Galerie: {directory}", body, wide=True)
+            self.write_page(out, f"Gallery: {directory}", body, wide=True)
 
             previews = "".join(self.render_thumbnail(index_out, path, with_caption=False) for path in paths[:5])
             groups.append(
@@ -216,8 +216,8 @@ class Gallery:
                 f'<p class="meta">{summary}</p><div class="gallery preview">{previews}</div></section>'
             )
 
-        intro = f'<h1>Galerie</h1><p class="meta">{len(self.images)} obrázků, seskupeno po složkách.</p>'
-        self.write_page(index_out, "Galerie", intro + "".join(groups), wide=True)
+        intro = f'<h1>Gallery</h1><p class="meta">{len(self.images)} images, grouped by folders.</p>'
+        self.write_page(index_out, "Gallery", intro + "".join(groups), wide=True)
 
     def write_image_pages(self, paths: list[str]) -> None:
         for position, path in enumerate(paths):
@@ -240,18 +240,18 @@ class Gallery:
             steps += f'<a rel="next" href="{relative_href(out, self.targets[following])}">{html.escape(posixpath.basename(following))} ›</a>'
 
         body = (
-            f'<p class="crumbs"><a href="{relative_href(out, SITE_DIR + "/g/index.html")}">Galerie</a>'
+            f'<p class="crumbs"><a href="{relative_href(out, SITE_DIR + "/g/index.html")}">Gallery</a>'
             f' / <a href="{relative_href(out, gallery_out_path(directory))}">{html.escape(directory)}/</a></p>'
             f"<h1>{name}</h1>"
             f'<p class="meta">{html.escape(path)} · {self.describe_image(path)}'
-            f' · <a href="{relative_href(out, path)}">původní soubor</a></p>'
+            f' · <a href="{relative_href(out, path)}">original file</a></p>'
             f'<div class="about">{self.render_descriptions(out, path)}{self.render_origin_section(out, path)}</div>'
             f'<p class="steps">{steps}</p>'
             + self.render_shown_image(out, path, name)
             + self.render_transliteration(out, path)
             + '<div class="about">'
-            + self.render_backlinks(out, "Použit v", self.image_uses.get(path, []), "Žádný dokument obrázek nepoužívá.")
-            + self.render_backlinks(out, "Zmíněn v", self.scan_mentions.get(path, []), "")
+            + self.render_backlinks(out, "Used in", self.image_uses.get(path, []), "No document uses the image.")
+            + self.render_backlinks(out, "Mentioned in", self.scan_mentions.get(path, []), "")
             + "</div>"
             + self.render_derived_images(out, path)
         )
@@ -281,14 +281,14 @@ class Gallery:
             rows.append(f"<li>{html.escape(use.caption)} <small>({render_use_link(page_out, use)})</small></li>")
 
         if not rows:
-            return "<h2>Co to je</h2><p>Žádný dokument obrázek nepopisuje.</p>"
+            return "<h2>What it is</h2><p>No document describes the image.</p>"
 
-        return f'<h2>Co to je</h2><ul>{"".join(rows)}</ul>'
+        return f'<h2>What it is</h2><ul>{"".join(rows)}</ul>'
 
     def render_origin_section(self, page_out: str, image: str) -> str:
         parts = self.render_origin(page_out, image)
         if origin_of(image) == ("", []):
-            parts.insert(0, "původ není v projektu zapsán")
+            parts.insert(0, "the origin is not written down in the project")
 
         scans = self.scans_behind.get(image, [])
         if scans:
@@ -299,7 +299,7 @@ class Gallery:
             parts.append(f"{describe_relation_to_scans(image, len(scans))}: {links}")
 
         rows = "".join(f"<li>{part[0].upper()}{part[1:]}</li>" for part in parts)
-        return f"<h2>Čím vznikl</h2><ul>{rows}</ul>"
+        return f"<h2>How it was made</h2><ul>{rows}</ul>"
 
     def render_backlinks(self, page_out: str, title: str, uses: list[ImageUse], when_none: str) -> str:
         if not uses:
@@ -332,7 +332,7 @@ class Gallery:
             f'<div class="gallery">{"".join(self.render_thumbnail(page_out, path) for path in paths)}</div></details>'
             for directory, paths in by_dir.items()
         )
-        return f"<h2>Odvozené obrázky</h2>{groups}"
+        return f"<h2>Derived images</h2>{groups}"
 
     def render_folder_origin(self, page_out: str, paths: list[str]) -> str:
         scripts: list[str] = []
@@ -344,19 +344,19 @@ class Gallery:
 
         home = self.home_pages.get(parent_of(paths[0]))
         overview = (
-            f' Přehled složky: <a href="{relative_href(page_out, home.out)}">{html.escape(home.title)}</a>.'
+            f' Folder overview: <a href="{relative_href(page_out, home.out)}">{html.escape(home.title)}</a>.'
             if home is not None
             else ""
         )
         if not scripts:
-            return f'<p class="meta">Původ obrázků této složky není v projektu zapsán.{overview}</p>'
+            return f'<p class="meta">The origin of the images of this folder is not written down in the project.{overview}</p>'
 
         links = ", ".join(
             f'<a href="{relative_href(page_out, self.targets[script])}"><code>{posixpath.basename(script)}</code></a>'
             for script in scripts
         )
-        writers = f"Obrázky zapisuje skript {links}" if len(scripts) == 1 else f"Obrázky zapisují skripty {links}"
-        rest = f"; u {unknown} z {len(paths)} obrázků není původ v projektu zapsán" if unknown else ""
+        writers = f"The images are written by the script {links}" if len(scripts) == 1 else f"The images are written by the scripts {links}"
+        rest = f"; for {unknown} of {len(paths)} images the origin is not written down in the project" if unknown else ""
         return f'<p class="meta">{writers}{rest}.{overview}</p>'
 
     def render_thumbnail(self, page_out: str, path: str, with_caption: bool = True) -> str:
@@ -384,17 +384,17 @@ def origin_of(image: str) -> tuple[str, list[str]]:
 
 
 def describe_relation_to_scans(image: str, scan_count: int) -> str:
-    scans = "skenu" if scan_count == 1 else "skenů"
+    scans = "scan" if scan_count == 1 else "scans"
     if image.startswith(SCAN_DIRECTORY + "/"):
-        return f"jiná kopie {scans}"
+        return f"another copy of the {scans}"
     if suffix_of(image) == ".svg":
-        return f"nákres ke {scans}" if scan_count == 1 else f"nákres ke {scans}m"
+        return f"a drawing for the {scans}"
 
-    return f"výřez nebo úprava {scans}"
+    return f"a crop or an edit of the {scans}"
 
 
 def count_images(count: int) -> str:
-    noun = "obrázek" if count == 1 else "obrázky" if count in (2, 3, 4) else "obrázků"
+    noun = "image" if count == 1 else "images"
     return f"{count} {noun}"
 
 

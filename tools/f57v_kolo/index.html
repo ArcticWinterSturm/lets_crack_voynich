@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="cs">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>f57v: kolo k otáčení</title>
+<title>f57v: wheel to turn</title>
 <style>
   body { font-family: sans-serif; margin: 12px; background: #f4efe6; color: #222; }
   #bench { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; align-items: flex-start; }
@@ -53,44 +53,44 @@
 </style>
 </head>
 <body>
-<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky či formulářem: každý prstenec i střed zvlášť (nebo zapni „disky leží na sobě“, ať pootočení veze vnitřní s sebou). „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Značka „↕“ u kolečka na konci čáry ji protáhne přes střed na druhou stranu (a zase zkrátí). Čar může být víc, chytí se ta, jejíž konec je myši nejblíž; sbalená tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
-<p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> a <code>chety</code> ve třetím prstenci, <code>e</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
-<p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label> &nbsp; <label><input id="quartered" type="checkbox" checked> čtvrtiny řady (čárkovaně)</label></p>
-<p>myš: <select id="mouse"><option value="turn">točí prstenci a čarami</option><option value="sheet">kreslí, kresba stojí</option><option value="ring">kreslí na prstenec, kresba se točí s ním</option></select>
- barva: <input id="ink" type="color" value="#0a7a2f"> <button id="undo">poslední tah zpět</button> <button id="wipe">smazat kresbu</button>
- &nbsp; čáry: <button id="addRay">přidat</button> <button id="dropRay">ubrat</button></p>
+<p><b>f57v, wheel to turn.</b> Grab a ring with the mouse and turn it, or step it with the buttons or the form: every ring and the centre separately (or tick "discs lie on top of each other" so that a turn carries the inner ones along). "place" is one place of the row of seventeen (360/68&nbsp;°), "quadrant" is a quarter of the circle. The red line is a ray: grab it with the mouse anywhere outside the wheel and turn it like a ring. The mark "↕" at the small circle at the end of a line extends it through the centre to the other side (and shortens it again). There can be more lines, the one whose end is nearest to the mouse is grabbed; the collapsed table below the wheel says what stands on which line in which ring. Angles: zero at the top, clockwise.</p>
+<p>The wheel is shown here in our reading, not in the ordinary transcription: <code>saly</code>, <code>dydas</code> and <code>saiin</code> are one word each, <code>sh</code> and <code>chety</code> in the third ring, <code>e</code> at the sixteenth place of the row, <code>aralarar</code> in the centre (<a href="../../site/d/remotefox_analyza_kola.html#where-we-read-the-wheel-differently-from-the-transcription">where we read the wheel differently from the transcription</a>).</p>
+<p>on the wheel: <select id="view"><option value="labelled">scan with Latin script above the words</option><option value="scan">scan only</option><option value="text">transcription into Latin script</option></select> (marks in red, signs written as a number in purple) &nbsp; <label><input id="stacked" type="checkbox"> discs lie on top of each other: a turn of a ring carries all the inner ones</label> &nbsp; <label><input id="quartered" type="checkbox" checked> row quadrants (dashed)</label></p>
+<p>mouse: <select id="mouse"><option value="turn">turns rings and lines</option><option value="sheet">draws, the drawing stays</option><option value="ring">draws on a ring, the drawing turns with it</option></select>
+ colour: <input id="ink" type="color" value="#0a7a2f"> <button id="undo">undo the last stroke</button> <button id="wipe">erase the drawing</button>
+ &nbsp; lines: <button id="addRay">add</button> <button id="dropRay">remove</button></p>
 <div id="bench">
 <div id="left">
 <div id="stage"><div id="wheel" class="labelled"><div class="ring" id="stred"><img class="scan" src="stred.webp" alt=""><img class="drawn" src="stred.svg" alt=""></div><div class="ring" id="prstenec4"><img class="scan" src="prstenec4.webp" alt=""><img class="drawn" src="prstenec4.svg" alt=""></div><div class="ring" id="prstenec3"><img class="scan" src="prstenec3.webp" alt=""><img class="drawn" src="prstenec3.svg" alt=""></div><div class="ring" id="prstenec2"><img class="scan" src="prstenec2.webp" alt=""><img class="drawn" src="prstenec2.svg" alt=""></div><div class="ring" id="prstenec1"><img class="scan" src="prstenec1.webp" alt=""><img class="drawn" src="prstenec1.svg" alt=""></div><div class="ring labels" id="stred-labels"><img src="stred_popisky.svg" alt=""></div><div class="ring labels" id="prstenec4-labels"><img src="prstenec4_popisky.svg" alt=""></div><div class="ring labels" id="prstenec3-labels"><img src="prstenec3_popisky.svg" alt=""></div><div class="ring labels" id="prstenec2-labels"><img src="prstenec2_popisky.svg" alt=""></div><div class="ring labels" id="prstenec1-labels"><img src="prstenec1_popisky.svg" alt=""></div><svg id="sheet" viewBox="-1340 -1340 2680 2680"><g id="quarters"></g><g id="on-stred"></g><g id="on-prstenec4"></g><g id="on-prstenec3"></g><g id="on-prstenec2"></g><g id="on-prstenec1"></g><g id="on-sheet"></g></svg><div id="rays"></div></div></div>
-<details><summary>co stojí na čarách</summary><div id="under"><table id="controls"></table></div></details>
-<p>krok šipek: <input id="spinBy" type="number" min="0.001" step="0.001" value="0.5" title="o kolik stupňů otočí ← →"> °</p>
+<details><summary>what stands on the lines</summary><div id="under"><table id="controls"></table></div></details>
+<p>arrow step: <input id="spinBy" type="number" min="0.001" step="0.001" value="0.5" title="by how many degrees ← → turn"> °</p>
 <div id="spins"></div>
-<p><button id="reset">prstence zpět</button> červená čára: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"></p>
+<p><button id="reset">rings back</button> red line: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"></p>
 </div>
 <div id="side">
-<p><textarea id="notes" rows="3" placeholder="poznámky: co zrovna čtu"></textarea></p>
-<p><b>List f66r</b>, naproti kolu (<a href="../../site/g/i/images/teorie/f66r_sken_s_prepisem.jpg.html">v galerii</a>): slovo sloupce, znak sloupce, řádek textu. <label><input id="leafScan" type="checkbox"> ukázat i sken</label></p>
+<p><textarea id="notes" rows="3" placeholder="notes: what I am reading now"></textarea></p>
+<p><b>Folio f66r</b>, opposite the wheel (<a href="../../site/g/i/images/teorie/f66r_sken_s_prepisem.jpg.html">in the gallery</a>): the word of the column, the sign of the column, the line of text. <label><input id="leafScan" type="checkbox"> show the scan too</label></p>
 <table id="leaf"><tr><td class="word">rary</td><td class="sign">y</td><td>|p|daiin oteedy op(ch)edy (ch)ap (ch)ef(ch)y (sh)ddy yp(ch)es (ch)olp(ch)d okedals</td></tr><tr><td class="word"></td><td class="sign">o</td><td>sair (sh)ekey qokeedar okal okedy qokeedy qokal okedy qok(sh)d</td></tr><tr><td class="word">sals</td><td class="sign">s</td><td>yk(sh)edy (ch)ady (cth)dy qokees (ch)eeo ok(ch)ody (ch)ekeey (ch)edy (ch)(ckh)y</td></tr><tr><td class="word"></td><td class="sign">(sh)</td><td>(sh)dy qotedy (ch)dy (ch)edy qotedal (ch)(cph)eor ykady dar qotey k{o/a}lar</td></tr><tr><td class="word">qor</td><td class="sign">y</td><td>qokeeody qokeody qokeody qokar (sh)eky qokeeody okedy kodary</td></tr><tr><td class="word"></td><td class="sign">d</td><td>ykeeody (ch)oekeey okeody (ch)ekeody qokeey dyky (ch)(cth)o rotaiin</td></tr><tr><td class="word"></td><td class="sign">o</td><td>d(sh)eol okaiin (sh)eodaiin</td></tr><tr class="opens"><td class="word">dary</td><td class="sign">f</td><td>to(cph)eey dol k{a/(ch)}ody qokeody qok(sh)y qopaiin dair yko das okyd</td></tr><tr><td class="word"></td><td class="numbered">169</td><td>d(sh)oldaii{r/n} dalky (sh)ky qoky (sh)ekair (ch)oty dar ok{ee/(ch)}y (sh)dy ykol</td></tr><tr><td class="word">ykeol</td><td class="sign">x</td><td>qo(ch)eky (sh)(cth)y dalal (sh)edy (ch)eta{r/s} (sh)eod (sh)okaiir (ch)(ckh)ey dard</td></tr><tr><td class="word"></td><td class="sign">air</td><td>(sh)or (sh)eodal (sh)oldy qok(ch)edy qo{p/f}(ch)y qoty (ch)edaiir (ch)ees kardy</td></tr><tr><td class="word">saly</td><td class="sign">d</td><td>qok(ch)ey qokaiir (ch)eky daly daiin dal(sh)edy (ch)edy lkarol okedy</td></tr><tr><td class="word"></td><td class="sign">(sh)</td><td>ol (ch)eeky daiir (ch)ky axor akar,(sh),y daiin</td></tr><tr class="opens"><td class="word">salf</td><td class="sign">y</td><td>|p|(ch)of (sh)olfosdaiin qotar otalor f(ch)edys (ch)edy dar odair ofaram</td></tr><tr><td class="word"></td><td class="sign">f</td><td>dal(ch)eeeky (sh)eol dairody (ch)ek(ch)y (sh)ed yke(sh)o l lor (sh)eor (ch)e{a/y}l</td></tr><tr><td class="word">fary</td><td class="sign">f</td><td>dor(sh)edy okar (sh)edy k(ch)eody (ch)xar daly f(ch)dar (ch)eor,aly ry</td></tr><tr><td class="word"></td><td class="sign">y</td><td>(sh)or (sh)(ckh)eody dal,(sh)edy qokor al (sh)es</td></tr><tr><td class="word"></td><td class="sign">o</td><td></td></tr><tr class="opens"><td class="word">qotesy</td><td class="sign">d</td><td>|p|(sh)eody (cfh)ol (sh)ofol okeody qokaldy ytarody (sh)edy (sh)edy dai{r/s}</td></tr><tr><td class="word"></td><td class="sign">s</td><td>sair,ol daiin daiin dal dol (ch)eody dairaly dairal dolar(sh)ydor</td></tr><tr><td class="word">ykaly</td><td class="sign">f</td><td>to(sh)eo qokaldy oky ol k(ch)eeky qoky dary okees oly</td></tr><tr class="opens"><td class="word"></td><td class="sign">c</td><td>todeeey keody (ch)dy keody (sh)edy (sh)ekeefy (ch)dy (sh)eol (sh)ol kedy daly</td></tr><tr><td class="word"></td><td class="numbered">172</td><td>{r/s}aiir (ch)eol kal (sh)eody (ch)(cth)edy dal (sh)ol qokeody (ch)ody ke(ch)ody</td></tr><tr><td class="word">doly</td><td class="sign">x</td><td>s(sh)edy oteedy ykeeody (sh)eo(cth)y ol,ld l(sh)edy (ch)okeey (ch)ekey (ch)ey</td></tr><tr><td class="word"></td><td class="sign">t</td><td>y(sh)eeod qoteeod qotol,qoky (ch)(ckh)edy (sh)ey d(ch)eol (ch)eky (ch)eo dor</td></tr><tr><td class="word"></td><td class="sign">o</td><td></td></tr><tr><td class="word">saiin</td><td class="numbered">195</td><td>ydaiin (sh)edy ot(ch)edy oteo(ch)ey tol(ch)edy l(sh)eody qoky,daiin otam</td></tr><tr><td class="word"></td><td class="sign">l</td><td>t(ch)eo (sh)eor oteody lp(ch)ees,ol,ar alkey otey lt(sh)oly (sh)e(cth)y rol</td></tr><tr><td class="word">qokal</td><td class="sign">r</td><td>daiin (sh)eol qo(cth)edy qokedy l(ch)ey qokaly (sh)(cth)y qotal ot(ch)dy</td></tr><tr><td class="word"></td><td class="sign">t</td><td>qokey ar olkeol qokal (ch)eoky yk(ch)dy (ch)ody (sh)eody qoky ldy</td></tr><tr><td class="word">qolsa</td><td class="sign">o</td><td>dor aiin (sh)eeol l(sh)edy l(ch)edy (ch)eedy (sh)ekol dalol lodaiin</td></tr><tr><td class="word"></td><td class="sign">x</td><td>(sh)eol oteey ldaiin okal(ch)edy p(ch)edy kody qot(ch)edy (cph)edy</td></tr><tr><td class="word">raral</td><td class="sign">p</td><td>daiin (sh)ey qoteoly raiin (sh)eedy (sh)(cth)y lkeol qokol dkar</td></tr><tr><td class="word"></td><td class="sign">d</td><td>l(ch)ey lkeedy (ch)ety (sh)ekaly (sh)(ckh)ar</td></tr></table>
 <img id="leafPicture" alt="" hidden>
 </div>
 </div>
 
 <h2>Čti rukopis kolem</h2>
-<p>Vstup je text rukopisu (EVA), výstup to, co z nakresleného kola vypadne. Každý znak vstupu se najde na zvoleném prstenci (z jeho čtyř výskytů ten první od paprsku po směru hodin) a vypíše se, co na tom místě stojí v ostatních prstencích, tak jak jsou právě natočené. <b>Nastavení je otáčení:</b> toč prstenci nebo paprskem a výstup se mění. „·“ znamená mezeru mezi kusy, „–“ znak, který na prstenci není.</p>
+<p>The input is the text of the manuscript (EVA), the output is what falls out of the drawn wheel. Every sign of the input is found on the chosen ring (of its four occurrences the first one clockwise from the ray) and what stands at that place in the other rings, as they are currently turned, is listed. <b>The setting is the turning:</b> turn the rings or the ray and the output changes. "·" means a space between pieces, "–" a sign that is not on the ring.</p>
 <p><input id="voynich" value="fachys ykal ar ataiin shol shory cthres y kor sholdy" style="width: min(90vw, 50em); font-size: 1em; font-family: monospace"></p>
-<p>řádek rukopisu: <select id="sample"></select>
- hledat: <select id="mode"><option value="glyph">každý znak</option><option value="last">poslední znak slova</option><option value="word">celé slovo</option></select>
- na prstenci: <select id="from"><option value="prstenec2">2 (řada sedmnácti)</option><option value="prstenec1">1</option><option value="prstenec3">3</option><option value="prstenec4">4</option></select></p>
+<p>line of the manuscript: <select id="sample"></select>
+ search: <select id="mode"><option value="glyph">every sign</option><option value="last">the last sign of a word</option><option value="word">the whole word</option></select>
+ on ring: <select id="from"><option value="prstenec2">2 (row of seventeen)</option><option value="prstenec1">1</option><option value="prstenec3">3</option><option value="prstenec4">4</option></select></p>
 <table id="lines"></table>
-<details><summary>po znacích</summary><table id="readout"></table></details>
+<details><summary>by signs</summary><table id="readout"></table></details>
 
-<details><summary><b>Pomůcka z pokusu: napiš větu</b> (opačný směr, latina dovnitř)</summary>
-<p>Tohle <b>není</b> doslova nakreslené kolo, ale pomůcka, kterou jsme podle teorie kola postavily a měřily (FAKTA I39). Z listu si bere jen pořadí řady sedmnácti. Kolo slov nese nejčastější slova rukopisu bez začátku; slabika má na kole místo podle toho, jak je častá v Caesarovi. Vnější kolo je čtvrtina podle stránky, vnitřní se na začátku řádku nastaví na vymyšlený znak a po každém slově na jeho poslední znak (když v řadě je). Začátek slova se doplní podle konce slova před ním (krok 2). Řádek má devět jednotek. Klikni na řádek tabulky a druhý prstenec se natočí tak, aby znak nastavení stál na paprsku.</p>
+<details><summary><b>The aid from the experiment: type a sentence</b> (the opposite direction, Latin in)</summary>
+<p>This is <b>not</b> literally the drawn wheel, but an aid that we built and measured according to the wheel theory (FAKTA I39). From the folio it takes only the order of the row of seventeen. The wheel of words carries the most frequent words of the manuscript without the beginning; a syllable has its place on the wheel according to how frequent it is in Caesar. The outer wheel is a quarter by the page, the inner one is set at the beginning of a line to an invented sign and after every word to its last sign (when it is in the row). The beginning of a word is filled in by the end of the word before it (step 2). A line has nine units. Click a row of the table and the second ring turns so that the sign of the setting stands on the ray.</p>
 <p><input id="sentence" value="gallia est omnis divisa in partes tres quarum unam incolunt belgae"></p>
-<p>stránka (čtvrtina): <select id="quarter"><option value="0">1</option><option value="1">2</option><option value="2">3</option><option value="3">4</option></select>
- znak na začátku řádku: <select id="madeUp"></select>
- kola se točí: <select id="turning"><option value="full">naplno</option><option value="small">málo</option></select>
- krok 2: <select id="second"><option value="dealt">volně (jako písař)</option><option value="rule">pevné pravidlo</option><option value="none">vynechat</option></select></p>
+<p>page (quadrant): <select id="quarter"><option value="0">1</option><option value="1">2</option><option value="2">3</option><option value="3">4</option></select>
+ sign at the beginning of a line: <select id="madeUp"></select>
+ the wheels turn: <select id="turning"><option value="full">fully</option><option value="small">a little</option></select>
+ step 2: <select id="second"><option value="dealt">freely (like a scribe)</option><option value="rule">a fixed rule</option><option value="none">leave out</option></select></p>
 <p id="written"></p>
 <table id="out"></table>
 </details>
@@ -212,7 +212,7 @@ function encode(text, options) {
 }
 </script>
 <script>
-const names = {"prstenec1": "1. prstenec (vnější)", "prstenec2": "2. prstenec (řada sedmnácti)", "prstenec3": "3. prstenec", "prstenec4": "4. prstenec", "stred": "střed"};
+const names = {"prstenec1": "1st ring (outer)", "prstenec2": "2nd ring (row of seventeen)", "prstenec3": "3rd ring", "prstenec4": "4th ring", "stred": "centre"};
 const cuts = {"stred": [0, 505], "prstenec4": [505, 639], "prstenec3": [639, 827], "prstenec2": [827, 1020], "prstenec1": [1020, 1340]};
 const turn = Object.fromEntries(Object.keys(names).map(key => [key, 0]));
 const inks = ["#c80000", "#0a7a2f", "#d07a00", "#00808a", "#8a2be2", "#444444"];
@@ -241,17 +241,17 @@ quarters.innerHTML = bounds().map(bound => `<line x1="${spot(130, bound)[0]}" y1
 
 function layOut() {
   document.getElementById("rays").innerHTML = rays.map((angle, index) => `<div class="ray${across[index] ? " across" : ""}" id="ray-${index}" style="background: ${inks[index % inks.length]}">` +
-    `<span class="through" data-index="${index}" style="color: ${inks[index % inks.length]}" title="protáhnout čáru přes střed na druhou stranu">↕</span></div>`).join("");
-  controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th>" + rays.map((angle, index) => `<th style="color: ${inks[index % inks.length]}">čára ${index + 1}: <span id="at-${index}"></span></th>`).join("") + "</tr>" + Object.keys(names).map(key =>
+    `<span class="through" data-index="${index}" style="color: ${inks[index % inks.length]}" title="extend the line through the centre to the other side">↕</span></div>`).join("");
+  controls.innerHTML = "<tr><th>ring</th><th>turn</th>" + rays.map((angle, index) => `<th style="color: ${inks[index % inks.length]}">line ${index + 1}: <span id="at-${index}"></span></th>`).join("") + "</tr>" + Object.keys(names).map(key =>
     `<tr><td>${names[key]}</td><td id="angle-${key}"></td>` +
     rays.map((angle, index) => `<td class="read" id="read-${key}-${index}"></td>`).join("") + "</tr>").join("");
   spins.innerHTML = Object.keys(names).map(key =>
     `<form data-key="${key}">` +
     `<span class="spin-name">${names[key]}</span>` +
     `<span class="spin-buttons">` +
-    `<button type="button" data-act="left" title="otočit o − krok">←</button>` +
-    `<button type="button" data-act="right" title="otočit o + krok">→</button>` +
-    `<button type="button" data-act="reset" title="vrátit prstenec do výchozí polohy">reset</button>` +
+    `<button type="button" data-act="left" title="turn by − step">←</button>` +
+    `<button type="button" data-act="right" title="turn by + step">→</button>` +
+    `<button type="button" data-act="reset" title="return the ring to its initial position">reset</button>` +
     `</span>` +
     `<span class="spin-angle" id="spin-angle-${key}"></span>` +
     `</form>`).join("");
@@ -259,7 +259,7 @@ function layOut() {
 }
 
 document.getElementById("madeUp").innerHTML = data.madeUp.map(glyph => `<option>${glyph}</option>`).join("");
-document.getElementById("sample").innerHTML = "<option value=''>(vlastní)</option>" + Object.keys(data.samples).map(locus => `<option>${locus}</option>`).join("");
+document.getElementById("sample").innerHTML = "<option value=''>(own)</option>" + Object.keys(data.samples).map(locus => `<option>${locus}</option>`).join("");
 
 function carried(key) {
   const order = Object.keys(names);
@@ -279,7 +279,7 @@ function resetRing(key) {
 function draw() {
   for (const key of Object.keys(names)) {
     for (const id of [key, `${key}-labels`]) document.getElementById(id).style.transform = `rotate(${turn[key]}deg)`;
-    const shown = `${norm(turn[key]).toFixed(3)}° (${(turn[key] / step).toFixed(3)} místa)`;
+    const shown = `${norm(turn[key]).toFixed(3)}° (${(turn[key] / step).toFixed(3)} places)`;
     document.getElementById(`angle-${key}`).textContent = shown;
     document.getElementById(`spin-angle-${key}`).textContent = shown;
     rays.forEach((angle, index) => { document.getElementById(`read-${key}-${index}`).textContent = standing(key, angle, turn[key]) + (across[index] ? " ↔ " + standing(key, angle + 180, turn[key]) : ""); });
@@ -314,8 +314,8 @@ function readOut() {
   const line = key => read.map(row => (row.opens && row.index ? "&nbsp;| " : "") + cell(row, key)).join(" ");
   document.getElementById("lines").innerHTML = `<tr><td>vstup</td><td class="read">${read.map(row => (row.opens && row.index ? "&nbsp;| " : "") + row.token).join(" ")}</td></tr>` +
     others.map(key => `<tr><td>${names[key]}</td><td class="read">${line(key)}</td></tr>`).join("");
-  document.getElementById("readout").innerHTML = "<tr><th>slovo</th><th>znak</th><th>úhel</th>" + others.map(key => `<th>${names[key]}</th>`).join("") + "</tr>" +
-    read.map(row => `<tr><td>${row.opens ? row.word : ""}</td><td class="read">${row.token}</td><td>${row.angle === null ? "není" : row.angle.toFixed(0) + "°"}</td>` + others.map(key => `<td class="read">${cell(row, key)}</td>`).join("") + "</tr>").join("");
+  document.getElementById("readout").innerHTML = "<tr><th>word</th><th>sign</th><th>angle</th>" + others.map(key => `<th>${names[key]}</th>`).join("") + "</tr>" +
+    read.map(row => `<tr><td>${row.opens ? row.word : ""}</td><td class="read">${row.token}</td><td>${row.angle === null ? "none" : row.angle.toFixed(0) + "°"}</td>` + others.map(key => `<td class="read">${cell(row, key)}</td>`).join("") + "</tr>").join("");
 }
 
 function write() {
@@ -325,8 +325,8 @@ function write() {
   const lines = [];
   rows.forEach(row => { if (row.first) lines.push([]); lines[lines.length - 1].push(row.word); });
   document.getElementById("written").innerHTML = lines.map(line => line.join(" ")).join("<br>");
-  out.innerHTML = "<tr><th>jednotka</th><th>vnitřní kolo stojí na</th><th>pootočení kola slov</th><th>z kola</th><th>začátek</th><th>napsáno</th></tr>" + rows.map((row, index) =>
-    `<tr data-index="${index}" class="${row.first ? "first" : ""}"><td>${row.unit}</td><td>${row.state} (${row.place + 1}. místo řady)${row.first ? ", vymyšlený znak" : ""}</td><td>${row.turned}</td><td>${row.rest}</td><td>${row.start || "–"}</td><td><b>${row.word}</b></td></tr>`).join("");
+  out.innerHTML = "<tr><th>unit</th><th>inner wheel stands at</th><th>turn of the wheel of words</th><th>from the wheel</th><th>beginning</th><th>written</th></tr>" + rows.map((row, index) =>
+    `<tr data-index="${index}" class="${row.first ? "first" : ""}"><td>${row.unit}</td><td>${row.state} (place ${row.place + 1} of the row)${row.first ? ", invented sign" : ""}</td><td>${row.turned}</td><td>${row.rest}</td><td>${row.start || "–"}</td><td><b>${row.word}</b></td></tr>`).join("");
 }
 
 function place(event) {

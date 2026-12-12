@@ -56,27 +56,27 @@ GENERATED_PAGES = {"remotefox/loupani_obalky.md": "tools.loupani_obalky"}
 FOLDER_PAGE = "README.md"
 MENU_ROOTS = (".", "docs/distributed", "remotefox")
 FOLDER_TITLES = {
-    ".": "Čtení",
+    ".": "Reading",
     "docs/distributed": "Distributed analysis",
-    "docs/distributed/rodiny": "Rodiny",
-    "docs/distributed/korpusy": "Korpusy a míry",
+    "docs/distributed/rodiny": "Families",
+    "docs/distributed/korpusy": "Corpora and measures",
     "docs/distributed/vm": "VM",
     "docs/distributed/refaktor": "Refactoring",
-    "remotefox": "RemoteFox analýza",
-    "docs": "Podklady",
-    "docs/pozorovani": "Pozorování",
-    "docs/gramatika": "Gramatika",
-    "docs/hypotezy_agenti": "Hypotézy agentů",
-    "docs/reserse": "Rešerše",
-    "docs/popisky": "Popisky",
-    "docs/clanky": "Náměty na články",
-    "tools": "Nástroje",
-    "scripts": "Scripty",
+    "remotefox": "RemoteFox analysis",
+    "docs": "Background",
+    "docs/pozorovani": "Observations",
+    "docs/gramatika": "Grammar",
+    "docs/hypotezy_agenti": "Hypotheses of the agents",
+    "docs/reserse": "Research notes",
+    "docs/popisky": "Labels",
+    "docs/clanky": "Article ideas",
+    "tools": "Tools",
+    "scripts": "Scripts",
 }
 LAST_FOLDERS = ("docs/clanky",)
 # The README.md of these folders is also the first item of their menu, labelled OVERVIEW_LABEL.
 OVERVIEW_FOLDERS = {"docs/distributed/rodiny"}
-OVERVIEW_LABEL = "přehled"
+OVERVIEW_LABEL = "overview"
 # The documents of these folders go from the newest to the oldest: by the day git first saw the file, across moves
 # (a file not committed yet is new now).
 NEWEST_FIRST_FOLDERS = {"docs/distributed/rodiny"}
@@ -115,14 +115,14 @@ PINNED_DOCUMENTS = [
     "scripts/INDEX.md",
 ]
 HOME_CARDS = [
-    ("RUKOPIS.md", "Rukopis", "co to je, odkud se vzal, písmo a přepis"),
-    ("DIVNE.md", "Co je na rukopisu divné", "vypadá to jako jazyk, šifra i nesmysl, a není to nic z toho"),
-    ("VLASTNOSTI.md", "Vlastnosti", "co text dělá a nedělá, lidsky na jedné stránce"),
-    ("docs/FAKTA.md", "Fakta", "změřené výsledky s čísly a kontrolami"),
-    ("docs/HYPOTEZY.md", "Hypotézy", "co to není, co to může být a proč"),
-    ("remotefox/remotefox_teorie.md", "RemoteFoxova teorie", "co si myslí, co to podporuje a co ne"),
-    ("remotefox/remotefox_analyza_kola.md", "Analýza kola", "kolo na f57v znak po znaku"),
-    ("ZMENY.md", "Co je nového", "výsledky podle data, nejnovější nahoře"),
+    ("RUKOPIS.md", "The Manuscript", "what it is, where it came from, the script and the transcription"),
+    ("DIVNE.md", "What is odd about the manuscript", "it looks like a language, a cipher and nonsense, and it is none of them"),
+    ("VLASTNOSTI.md", "Properties", "what the text does and does not do, in human terms on one page"),
+    ("docs/FAKTA.md", "Facts", "measured results with numbers and checks"),
+    ("docs/HYPOTEZY.md", "Hypotheses", "what it is not, what it may be and why"),
+    ("remotefox/remotefox_teorie.md", "RemoteFox's theory", "what he thinks, what supports it and what does not"),
+    ("remotefox/remotefox_analyza_kola.md", "Analysis of the wheel", "the wheel on f57v sign by sign"),
+    ("ZMENY.md", "What's new", "results by date, the newest on top"),
 ]
 
 
@@ -187,11 +187,11 @@ DERIVED_FROM = {
 # counts), what the picture is when no script of ours drew it, and the scripts. Only patterns whose writing
 # code was found in the script are here; a picture that fits none has no origin written down in the project.
 IMAGE_ORIGINS = [
-    ("data/scans/hires/*", "sken stažený ve větším rozlišení", ["scripts/plants/hires.py"]),
-    ("data/scans/gothic/*", "stažený sken jiného rukopisu (Lipsko, UB, Ms 758)", ["scripts/glyphs/gothic.py"]),
+    ("data/scans/hires/*", "scan downloaded in a higher resolution", ["scripts/plants/hires.py"]),
+    ("data/scans/gothic/*", "downloaded scan of another manuscript (Leipzig, UB, Ms 758)", ["scripts/glyphs/gothic.py"]),
     (
         "data/scans/*",
-        "stažený sken rukopisu",
+        "downloaded scan of the manuscript",
         [
             "scripts/glyphs/fetch_all.py",
             "scripts/glyphs/fetch_scans.py",

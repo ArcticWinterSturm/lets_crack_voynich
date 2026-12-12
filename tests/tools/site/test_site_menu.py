@@ -96,10 +96,10 @@ def test_newest_first_folder_goes_by_creation_in_git_with_overview_first(dated_f
 
     navigation = navigation_of(dated_families, "site/d/docs/distributed/families/sieve.html")
     families = navigation[navigation.index('<summary><a href="README.html">Families</a></summary>') :]
-    labels = (">přehled<small>All families<", ">dial<", ">gear<", ">rack<", ">sieve<")
+    labels = (">overview<small>All families<", ">dial<", ">gear<", ">rack<", ">sieve<")
     order = [families.index(label) for label in labels]
     assert order == sorted(order)
-    assert navigation.count(">přehled<") == 1
+    assert navigation.count(">overview<") == 1
 
 
 def test_creation_times_are_kept_in_the_cache(dated_families: Path, monkeypatch: pytest.MonkeyPatch) -> None:

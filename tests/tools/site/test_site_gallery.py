@@ -14,7 +14,7 @@ def test_first_matching_origin_counts(monkeypatch: pytest.MonkeyPatch) -> None:
     assert origin_of("images/x.png") == ("", [])
 
 
-def test_czech_counts_and_relations() -> None:
-    assert [count_images(n) for n in (1, 3, 5)] == ["1 obrázek", "3 obrázky", "5 obrázků"]
-    assert describe_relation_to_scans("images/f1r_crop.svg", 2) == "nákres ke skenům"
-    assert describe_relation_to_scans("data/scans/hires/f1r.jpg", 1) == "jiná kopie skenu"
+def test_counts_and_relations() -> None:
+    assert [count_images(n) for n in (1, 3, 5)] == ["1 image", "3 images", "5 images"]
+    assert describe_relation_to_scans("images/f1r_crop.svg", 2) == "a drawing for the scans"
+    assert describe_relation_to_scans("data/scans/hires/f1r.jpg", 1) == "another copy of the scan"
