@@ -1,6 +1,6 @@
 """
-The wheel of f57v and the column of f66r for the opponent's recount of trial 7 (the chapter "Kolo je
-dešifrovací pomůcka" of remotefox_analyza_spojeni_dokumentu.md).
+The wheel of f57v and the column of f66r for the opponent's recount of trial 7 (the chapter "The wheel is a
+decipherment aid" of remotefox_analyza_spojeni_dokumentu.md).
 
 Everything is built from the positions of the items of the virtual wheel and from the blocks of the leaf;
 nothing of scripts/f66r_signs_under_numbers.py is called.

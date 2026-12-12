@@ -38,7 +38,7 @@ def main() -> None:
         draw.rectangle((left, 150, right, quarter.height), fill=colour + (60,), outline=colour + (255,), width=3)
         draw.text((middle - 90, quarter.height + 12), said, fill=colour + (255,), font=font)
         draw.text((middle - 110, quarter.height + 54), read, fill=colour + (255,), font=small)
-    draw.text((20, quarter.height + 100), "aqua ve slabikáři: 1. prstenec  vs l   |   3. prstenec  ofchey okeeod   |   4. prstenec  m c", fill=(0, 0, 0, 255), font=small)
+    draw.text((20, quarter.height + 100), "aqua in the syllabary: 1st ring  vs l   |   3rd ring  ofchey okeeod   |   4th ring  m c", fill=(0, 0, 0, 255), font=small)
     out = Image.alpha_composite(sheet.convert("RGBA"), veil).convert("RGB")
     out.save(HERE / "obr_aqua_slabikar.jpg", quality=88)
     print(out.size)

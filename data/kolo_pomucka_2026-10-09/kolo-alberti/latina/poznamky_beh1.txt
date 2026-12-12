@@ -1,221 +1,221 @@
-# Reálná slova: jak dostat `aqua` na kolo (směr „latina“, noc na 9. 10. 2026)
+# Real words: how to get `aqua` onto the wheel (direction "Latin", night of 9 Oct 2026)
 
-Směr: postavit úplné šifrovací postupy Albertiho druhu, které jako tabulku berou nakreslené kolo f57v, a prohnat jimi latinu. Hrála jsem s kolem v kódu (`f57v_virtual_wheel`), tabulky jsou čtené z kola a neladila jsem je. Proti náhodě se neměřilo nic; čísla jsou „sedí u k z n“ a u jedné hry stejný počet pro schválně špatné párování. Do repozitáře jsem nezapsala nic, všechno je v téhle složce.
+Direction: build complete encryption procedures of Alberti's kind that take the drawn wheel of f57v as a table, and run Latin through them. I played with the wheel in code (`f57v_virtual_wheel`), the tables are read from the wheel and I did not tune them. Nothing was measured against chance; the numbers are "fits at k of n" and, for one game, the same count for a deliberately wrong pairing. I wrote nothing into the repository, everything is in this folder.
 
-**Jednou větou:** žádný ze čtyř postupů neudělá z latiny text s vlastnostmi knihy a žádný nesedí na dvou věcech sady naráz; z kola jako tabulky vyjde buď hrstka slov kola (slabikář: 27 různých na celý odstavec), nebo polévka znaků čtvrtého prstence (Alberti doslova), zpět se přečte nejvýš třetina až polovina, a jediné, co výstup knize přiblíží, je brát těla slov z prstenců 1 a 3, což je dědictví kusů kola, ne postup.
+**In one sentence:** none of the four procedures makes from Latin a text with the properties of the book and none fits two things of the set at once; from the wheel as a table comes out either a handful of words of the wheel (syllabary: 27 different ones for a whole paragraph), or a soup of signs of the fourth ring (Alberti literally), back is read at most a third to a half, and the only thing that brings the output closer to the book is taking the bodies of words from rings 1 and 3, which is an inheritance of pieces of the wheel, not a procedure.
 
-## Co je všem variantám společné
+## What is common to all variants
 
-- **Latina:** `aqua`, devět slov (`aqua rosa herba radix folia vinum oleum calida sicca`) a odstavec z *Circa instans* (`data/period/latin_herbarium_egerton747.txt`, hesla APPIUM RANINUM a ALOEN, 64 slov, 325 písmen, 222 slabik).
-- **Jak latinu píšu:** `j` jako `i`, `v` jako `u`, `y` jako `i`; `u` po `q` se nepíše a `h` po souhlásce taky ne (obojí radí Alberti).
-- **Kolo jako tabulka:** buňka je místo řady v jedné čtvrtině (17 × 4 = 68). Pod buňkou stojí na každém prstenci položka, kterou paprsek znaku řady kříží; padne-li do mezery, nejbližší položka do půl místa. U otáčeného čtvrtého prstence patří položka mezi dvěma znaky řady jen tomu bližšímu.
-- **Co je moje rozhodnutí a ne kolo,** říkám u každé varianty zvlášť.
+- **Latin:** `aqua`, nine words (`aqua rosa herba radix folia vinum oleum calida sicca`) and a paragraph from *Circa instans* (`data/period/latin_herbarium_egerton747.txt`, entries APPIUM RANINUM and ALOEN, 64 words, 325 letters, 222 syllables).
+- **How I write Latin:** `j` as `i`, `v` as `u`, `y` as `i`; `u` after `q` is not written and `h` after a consonant neither (both are advised by Alberti).
+- **The wheel as a table:** a cell is a place of the row in one quadrant (17 × 4 = 68). Under a cell there stands on each ring the item that the ray of the sign of the row crosses; if it falls into a gap, the nearest item within half a place. On the turned fourth ring an item between two signs of the row belongs only to the nearer one.
+- **What is my decision and not the wheel,** I say for each variant separately.
 
-Obrázek k prvnímu příkladu: `obr_aqua_slabikar.jpg` (dvě buňky `aqua` na narovnané první čtvrtině).
+Figure for the first example: `obr_aqua_slabikar.jpg` (two cells of `aqua` on the straightened first quadrant).
 
-## Varianta 1: slabikář
+## Variant 1: syllabary
 
-**Kroky.**
+**Steps.**
 
-1. Rozděl slovo na slabiky souhláska + samohláska.
-2. Souhlásku najdi v řadě: 17 souhlásek po pořádku na 17 místech (`o`=b, `l`=c, `d`=d, `r`=f, `v`=g, `x`=h, `k`=k, `m`=l, `f`/`p`=m, 169=n, `t`=p, `r?`=q, 170=r, 171=s, `y`=t, `c`=x, 172=z).
-3. Samohláska říká čtvrtinu: `a` první, `e` druhá, `i` třetí, `o` čtvrtá.
-4. Napiš, co pod tou buňkou stojí na prstenci 3 (nebo 1, nebo 4).
+1. Divide the word into syllables consonant + vowel.
+2. Find the consonant in the row: 17 consonants in order on 17 places (`o`=b, `l`=c, `d`=d, `r`=f, `v`=g, `x`=h, `k`=k, `m`=l, `f`/`p`=m, 169=n, `t`=p, `r?`=q, 170=r, 171=s, `y`=t, `c`=x, 172=z).
+3. The vowel names the quadrant: `a` first, `e` second, `i` third, `o` fourth.
+4. Write what stands under that cell on ring 3 (or 1, or 4).
 
-**Moje rozhodnutí:** `u` jde s `o` do čtvrté čtvrtiny (pět samohlásek na čtyři čtvrtiny jinak nejde); holá samohláska se píše s `h`, které se nevyslovuje (místo 6); souhláska bez samohlásky si půjčí další samohlásku slova, na konci slova tu před sebou.
+**My decision:** `u` goes with `o` into the fourth quadrant (five vowels on four quadrants does not work otherwise); a bare vowel is written with `h`, which is not pronounced (place 6); a consonant without a vowel borrows the next vowel of the word, at the end of a word the one before it.
 
-**`aqua` krok za krokem.**
+**`aqua` step by step.**
 
-- `a` je holá samohláska: `h` + `a`, místo 6 (znak `x`), první čtvrtina. Pod ní: 1. prstenec `vs`, 3. prstenec `ofchey`, 4. prstenec `m` (o kousek vedle).
-- `qua` je `q` + `a` (`u` po `q` se nepíše): místo 12 (znak `r?`), první čtvrtina. Pod ní: `l`, `okeeod`, `c`.
-- `aqua` je tedy `ofchey okeeod` (3. prstenec), `vs l` (1.), `m c` (4.).
+- `a` is a bare vowel: `h` + `a`, place 6 (sign `x`), first quadrant. Under it: 1st ring `vs`, 3rd ring `ofchey`, 4th ring `m` (a bit aside).
+- `qua` is `q` + `a` (`u` after `q` is not written): place 12 (sign `r?`), first quadrant. Under it: `l`, `okeeod`, `c`.
+- `aqua` is thus `ofchey okeeod` (3rd ring), `vs l` (1st), `m c` (4th).
 
-**Deset slov výstupu** (`aqua rosa herba radix`, 3. prstenec): `ofchey okeeod otal l yf okeeod daiin okeeod x kedar`. Z 1. prstence: `vs l dydas okey sar sos v sos oty daram`.
+**Ten words of output** (`aqua rosa herba radix`, 3rd ring): `ofchey okeeod otal l yf okeeod daiin okeeod x kedar`. From the 1st ring: `vs l dydas okey sar sos v sos oty daram`.
 
-**Co padá samo.**
+**What fails by itself.**
 
-- **Nic z toho, co se hledá.** Výstup jsou položky kola, jak stojí: na 222 slabik odstavce 27 různých ve třetím prstenci, mezi nimi značky a číslované znaky (`172` 14krát, `yf` 17krát).
-- **Stavba slova, počet `e`:** zděděné, jsou to slova kola.
-- **Stejné slovo u různých věcí:** ano, a hned moc. Jedno slovo leží pod dvěma až pěti místy řady, takže `ofchey` je `ga`, `ha` i `ka`.
-- **Šev, znak na začátku řádku, `p`/`f` v prvním řádku, konce řádků:** nic. Žádná z pěti cílových dvojic švu není ve výstupu nejčastější.
-- **Vedlejší:** latinské `-um` a `-nu-` padne na `aiin`, takže `aiin` je spolu s `ofchey` (holé `a`) nejčastější slovo výstupu, 22 z 222. Je to důsledek mého přiřazení samohlásek, nic víc.
+- **None of what is sought.** The output are items of the wheel as they stand: for 222 syllables of the paragraph 27 different ones in the third ring, among them marks and numbered signs (`172` 14 times, `yf` 17 times).
+- **Word construction, number of `e`:** inherited, they are words of the wheel.
+- **The same word for different things:** yes, and right away too much. One word lies under two to five places of the row, so `ofchey` is `ga`, `ha` and `ka`.
+- **Seam, sign at the beginning of a line, `p`/`f` in the first line, line endings:** nothing. None of the five target pairs of the seam is the most common in the output.
+- **Incidental:** Latin `-um` and `-nu-` fall on `aiin`, so `aiin` is together with `ofchey` (bare `a`) the most common word of the output, 22 of 222. It is a consequence of my assignment of vowels, nothing more.
 
-**Čtení zpět: ne.** Třetí prstenec dá 30 různých výstupů na 68 buněk a jen 8 buněk se přečte jednoznačně; první a třetí prstenec dohromady 40 z 68, všechny tři 47 z 68, a to už jsou tři slova za slabiku. Čtvrtina se přitom pozná sama (v každé čtvrtině stojí jiná slova), neurčité je místo uvnitř čtvrtiny.
+**Reading back: no.** The third ring gives 30 different outputs for 68 cells and only 8 cells are read unambiguously; first and third ring together 40 of 68, all three 47 of 68, and that is already three words per syllable. The quadrant is recognised by itself (in every quadrant different words stand), what is indefinite is the place within the quadrant.
 
-**Na sadě.** T6 a T2 z konstrukce. T3: čtení prstence od začátku je v každém tabulkovém čtení abeceda od začátku, takže to nic nedokládá. T1: položkou kola jsou 2 slova sloupce z 15 (`saly`, `saiin`); ze 294 slov řádků f66r je položkou kola 32.
+**On the set.** T6 and T2 by construction. T3: reading a ring from the beginning is in every table reading the alphabet from the beginning, so it proves nothing. T1: an item of the wheel is 2 words of the column of 15 (`saly`, `saiin`); of 294 words of lines of f66r an item of the wheel is 32.
 
-**Co by ji zabilo:** už je. **Síla:** nic.
+**What would kill it:** it is already dead. **Strength:** nothing.
 
-## Varianta 2: Albertiho druhá metoda doslova
+## Variant 2: Alberti's second method literally
 
-**Kroky.**
+**Steps.**
 
-1. Na začátku řádku si zvol znak čtvrtého prstence, napiš ho a otoč pod index, první `o` řady u čáry začátku.
-2. Písmeno najdi v řadě: sedmnáct písmen `a b c d e f g i l m n o p r s t u` po pořádku na sedmnácti místech.
-3. Místo stojí na kole čtyřikrát. Jdi od indexu po směru hodin a napiš první znak čtvrtého prstence, který pod některou z těch čtyř kopií stojí a který kniha píše.
-4. Po každém slově otoč poslední napsaný znak pod index; kde je na prstenci víckrát, ten nejbližší po směru hodin od indexu.
+1. At the beginning of a line choose a sign of the fourth ring, write it and turn it under the index, the first `o` of the row at the start line.
+2. Find the letter in the row: seventeen letters `a b c d e f g i l m n o p r s t u` in order on the seventeen places.
+3. The place stands on the wheel four times. Go from the index clockwise and write the first sign of the fourth ring that stands under one of those four copies and that the book writes.
+4. After every word turn the last written sign under the index; where there are several on the ring, the nearest one clockwise from the index.
 
-**Moje rozhodnutí:** abeceda je Albertiho dvacítka bez `q`, `x`, `z` (`q` a `k` jako `c`, `x` jako `cs`, `z` jako `s`), stejná jako u směru „ram“; pravidlo „první psatelná kopie“ v kroku 3 (zkusila jsem i „kopie dokola“, viz níž).
+**My decision:** the alphabet is Alberti's twenty without `q`, `x`, `z` (`q` and `k` as `c`, `x` as `cs`, `z` as `s`), the same as in the direction "ram"; the rule "first writable copy" in step 3 (I tried also "copies cyclically", see below).
 
-**`aqua` krok za krokem** (znak řádku `y`; čtvrtý prstenec o −82,4°).
+**`aqua` step by step** (sign of the line `y`; fourth ring at −82.4°).
 
-- `a`, místo 1: pod čtyřmi kopiemi stojí `y`, `l`, `otodal`, nic. Píšu `y`.
-- `c`, místo 3: nic, `s`, nic, nic. Píšu `s`.
-- `u`, místo 17: `t`, `otodal`, `o`, nic. Píšu `t`.
-- `a`: zase `y`.
-- `aqua` je `ysty`; pak `y` pod index (stojí tam už).
+- `a`, place 1: under the four copies stand `y`, `l`, `otodal`, nothing. I write `y`.
+- `c`, place 3: nothing, `s`, nothing, nothing. I write `s`.
+- `u`, place 17: `t`, `otodal`, `o`, nothing. I write `t`.
+- `a`: `y` again.
+- `aqua` is `ysty`; then `y` under the index (it stands there already).
 
-**Deset slov výstupu** (znak `y`): `ysty raryy drly rykrsy yardarry trartoteeody otodalosdarl ylmrol oryyl`; první slovo odstavce `yoortoteeody`.
+**Ten words of output** (sign `y`): `ysty raryy drly rykrsy yardarry trartoteeody otodalosdarl ylmrol oryyl`; the first word of the paragraph `yoortoteeody`.
 
-**Co padá samo.**
+**What fails by itself.**
 
-- **Znak na začátku řádku:** ano, jako věc (řádek začíná zvoleným znakem), ne jako pravidlo, který znak před které slovo.
-- **Totéž slovo pokaždé jinak:** ano; `aqua` je `ysty`, `d teodar ar d` nebo `syts` podle znaku řádku.
-- **Stavba slova:** ne. Výstup je jen ze zásoby čtvrtého prstence (`l r m d f s y k o t`, `aiin`, `ar`, `dar` a čtyři slova); `ch`, `sh`, `e`, `q` v něm nejsou. Žádné pravidlo neporuší 16 slov ze 64, kniha zná 3 z 62 různých slov.
-- **Čtyři kopie jako čtyři možnosti:** v praxi jedna až tři, protože půlka prstence jsou slova a mezery, a nejsou to dvojčata (`k`/`t`, `ch`/`sh`), ale nesouvisející znaky. Jediné dvojče, které kolo kopiemi rozlišuje, je `f` a `p` na devátém místě.
-- **Šev:** jiný než v knize. Po otočení posledního znaku pod index začne slovo na `a` tímtéž znakem, kterým předchozí skončilo.
+- **Sign at the beginning of a line:** yes, as a thing (the line begins with the chosen sign), not as a rule which sign before which word.
+- **The same word differently every time:** yes; `aqua` is `ysty`, `d teodar ar d` or `syts` depending on the sign of the line.
+- **Word construction:** no. The output is only from the stock of the fourth ring (`l r m d f s y k o t`, `aiin`, `ar`, `dar` and four words); `ch`, `sh`, `e`, `q` are not in it. No rule is broken by 16 words of 64, the book knows 3 of 62 different words.
+- **Four copies as four possibilities:** in practice one to three, because half of the ring are words and gaps, and they are not twins (`k`/`t`, `ch`/`sh`) but unrelated signs. The only twin that the wheel distinguishes by copies is `f` and `p` at the ninth place.
+- **Seam:** different than in the book. After turning the last sign under the index a word on `a` begins with the same sign with which the previous one ended.
 
-**Čtení zpět: ze třetiny.** Čtenář má stejné nastavení a stejnou tabulku; jednoznačně a správně přečte 115 písmen z 325, zbytek je jedno z několika (`aqua` čte jako `(a f s) c (t u) (a f s)`). Pravidlo „kopie dokola“ dá 116 z 325. Důvod je v prstenci: 35 položek na 68 míst, `teodar` leží pod pěti místy a `l` stojí pětkrát.
+**Reading back: a third.** The reader has the same setting and the same table; unambiguously and correctly he reads 115 letters of 325, the rest is one of several (`aqua` he reads as `(a f s) c (t u) (a f s)`). The rule "copies cyclically" gives 116 of 325. The reason is in the ring: 35 items on 68 places, `teodar` lies under five places and `l` stands five times.
 
-**Na sadě.** Ze zásoby čtvrtého prstence jde napsat 5 slov sloupce z 15 (`rary`, `dary`, `fary`, `doly`, `saiin`), 4 slova za značkami z 20, 59 slov řádků f66r z 294. T3 ne.
+**On the set.** From the stock of the fourth ring 5 words of the column of 15 can be written (`rary`, `dary`, `fary`, `doly`, `saiin`), 4 words behind marks of 20, 59 words of lines of f66r of 294. T3 no.
 
-**Co by ji zabilo:** už je. **Síla:** nic.
+**What would kill it:** it is already dead. **Strength:** nothing.
 
-## Varianta 3: rám a výplň
+## Variant 3: frame and filler
 
-**Kroky.**
+**Steps.**
 
-1. Kotouč jako ve variantě 2, kopie se berou dokola (první, druhá, třetí, čtvrtá čtvrtina).
-2. Dvě písmena dělají jedno slovo: znak prvního dopředu.
-3. Za něj výplň podle čtvrtiny, ve které se první znak četl.
-4. Na konec `o` a znak druhého písmene (`y`, `o`, `aiin`, `ar`, `dar` a slova prstence bez `o`).
-5. Poslední znak pod index.
+1. Disc as in variant 2, copies are taken cyclically (first, second, third, fourth quadrant).
+2. Two letters make one word: the sign of the first forward.
+3. After it a filler by the quadrant in which the first sign was read.
+4. At the end `o` and the sign of the second letter (`y`, `o`, `aiin`, `ar`, `dar` and the words of the ring without `o`).
+5. The last sign under the index.
 
-**Moje rozhodnutí:** výplň čtu z kola tam, kde ji má druhý příklad: co nese třetí prstenec na konci čtvrtiny, tedy `kee` (`lkeeol`), `keee` (`k` `eeety`), `ke` (`kedar`) a nic (`v`). Vedle toho výplň směru „ram“, která značí čtvrtinu obou písmen (vysoký znak nic, `k`, `t`, `p` a počet `e`).
+**My decision:** I read the filler from the wheel where the second example has it: what the third ring carries at the end of the quadrant, thus `kee` (`lkeeol`), `keee` (`k` `eeety`), `ke` (`kedar`) and nothing (`v`). Besides that the filler of the direction "ram", which marks the quadrant of both letters (gallows nothing, `k`, `t`, `p` and the number of `e`).
 
-**`aqua` krok za krokem** (znak řádku `y`).
+**`aqua` step by step** (sign of the line `y`).
 
-- `ac`: `a` v první čtvrtině dá `y`, `c` ve druhé `s`. Rám `y` + `kee` + `o` + `s` = `ykeeos`. Pak `s` pod index.
-- `ua`: `u` ve třetí čtvrtině dá `k`, `a` ve čtvrté `k`. `k` + `ke` + `o` + `k` = `kkeok`.
-- S výplní pro obě čtvrtiny: `yeos kteeeok`.
+- `ac`: `a` in the first quadrant gives `y`, `c` in the second `s`. Frame `y` + `kee` + `o` + `s` = `ykeeos`. Then `s` under the index.
+- `ua`: `u` in the third quadrant gives `k`, `a` in the fourth `k`. `k` + `ke` + `o` + `k` = `kkeok`.
+- With the filler for both quadrants: `yeos kteeeok`.
 
-**Deset slov výstupu:** `ykeeos kkeok tkeeteodar daro rkeeor ykesheky lkeom darkeo otodalkeeeod dkeotodal`.
+**Ten words of output:** `ykeeos kkeok tkeeteodar daro rkeeor ykesheky lkeeom darkeo otodalkeeeod dkeotodal`.
 
-**Co padá samo.**
+**What fails by itself.**
 
-- **Tvar jednoho druhu slov:** mezi výstupem jsou `ykedar`, `okeeol`, `okedar`, `ykey`, `dkeey`, `okeear`, ale vedle nich `otodalkeeeoteeody`.
-- **Jeden vysoký znak ve slově:** ne, dva má 108 slov ze 178 (výplň s `k` a k tomu `t` ze slov prstence).
-- **Počet `e`:** obráceně než kniha, tři `e` jsou nejčastější.
-- **`p` a `f` před `e`:** výplň pro obě čtvrtiny to poruší 16krát.
-- **Čtyři jádra:** jen `k`. **Šev, konce řádků, `p`/`f` v prvním řádku:** nic.
-- Kniha zná 22 ze 158 různých slov výstupu (ze slov o třech a více znacích 17 ze 152).
+- **The shape of one kind of words:** among the output are `ykedar`, `okeeol`, `okedar`, `ykey`, `dkeey`, `okeear`, but next to them `otodalkeeeoteeody`.
+- **One gallows in a word:** no, 108 words of 178 have two (a filler with `k` and in addition `t` from the words of the ring).
+- **Number of `e`:** the reverse of the book, three `e` are the most common.
+- **`p` and `f` before `e`:** the filler for both quadrants breaks it 16 times.
+- **Four cores:** only `k`. **Seam, line endings, `p`/`f` in the first line:** nothing.
+- The book knows 22 of 158 different words of the output (of words of three or more signs 17 of 152).
 
-**Čtení zpět: hůř než bez rámu, a ani značka čtvrtiny to nespraví.** S výplní pro jednu čtvrtinu 80 písmen z 325, s výplní pro obě 127 z 325. Čtvrtina tedy nebyla hlavní potíž; potíž jsou položky, které leží pod několika místy, a znaky, které stojí dvakrát v jedné čtvrtině.
+**Reading back: worse than without the frame, and a quadrant mark does not fix it.** With a filler for one quadrant 80 letters of 325, with a filler for both 127 of 325. The quadrant was thus not the main trouble; the trouble are items that lie under several places, and signs that stand twice in one quadrant.
 
-**Na sadě.** T2: 2 z 20, a to ty dva příklady, ze kterých je pravidlo opsané. T1: jako rám s výplní z třetí čtvrtiny se dá číst jen `ykeol` (`y` + `ke` + `ol`), 1 z 15. Řádky f66r: tvar rámu má 35 slov z 294.
+**On the set.** T2: 2 of 20, and those are the two examples from which the rule was copied. T1: as a frame with a filler from the third quadrant only `ykeol` can be read (`y` + `ke` + `ol`), 1 of 15. Lines of f66r: the shape of the frame has 35 words of 294.
 
-**Co by ji zabilo:** osmnáct položek „značky a slovo“, které rám nemají, už ji zabilo jako pravidlo; zbývá jako popis dvou položek. **Síla:** jedno místo.
+**What would kill it:** eighteen items "marks and a word" that do not have the frame already killed it as a rule; it remains as a description of two items. **Strength:** one place.
 
-## Varianta 4 (vlastní, svévolná): tělo ze třetího prstence, konec ze čtvrtého
+## Variant 4 (own, arbitrary): body from the third ring, ending from the fourth
 
-**Kroky.**
+**Steps.**
 
-1. Slabika je buňka jako ve variantě 1 (souhláska místo, samohláska čtvrtina).
-2. Pod buňkou přečti slovo třetího prstence (stojí-li tam jen značka, slovo prvního) a sejmi mu koncovku: zbyde tělo.
-3. Pod touž buňkou přečti položku čtvrtého prstence, jak právě stojí: to je konec (ze slova prstence jeho koncovka: `teodar` dá `ar`, `otodal` `al`, `sheky` `y`, `oteeody` `dy`).
-4. Napiš tělo a konec. Nestojí-li tam nic psatelného, napiš slovo, jak je nakreslené.
-5. Poslední znak otoč na čtvrtém prstenci pod index (nejbližší položku po směru hodin, která jím je nebo jím končí).
+1. A syllable is a cell as in variant 1 (consonant place, vowel quadrant).
+2. Under the cell read the word of the third ring (if only a mark stands there, the word of the first) and take off its ending: the body remains.
+3. Under the same cell read the item of the fourth ring as it stands: that is the ending (from a word of the ring its ending: `teodar` gives `ar`, `otodal` `al`, `sheky` `y`, `oteeody` `dy`).
+4. Write the body and the ending. If nothing writable stands there, write the word as drawn.
+5. Turn the last sign on the fourth ring under the index (the nearest item clockwise that is it or ends in it).
 
-**Moje rozhodnutí:** všechno ve variantě 1 a k tomu řez těla a koncovky. Ten je jediná věc, která není čtená z kola: beru řez projektu (`word_parts`, 16 koncovek) a pro slova kola bez koncovky přidávám `od`, `os`, `s`, `m`, `d`, `o`.
+**My decision:** everything in variant 1 and in addition the cut of body and ending. That is the only thing not read from the wheel: I take the cut of the project (`word_parts`, 16 endings) and for words of the wheel without an ending I add `od`, `os`, `s`, `m`, `d`, `o`.
 
-**`aqua` krok za krokem** (znak řádku `y`).
+**`aqua` step by step** (sign of the line `y`).
 
-- `a` = `h` + `a`: místo 6, první čtvrtina. Slovo pod buňkou `ofchey`, tělo `ofch`. Na čtvrtém prstenci tam teď nic psatelného nestojí, píšu `ofchey`. Poslední znak `y` pod index (stojí tam).
-- `qua` = `q` + `a`: místo 12, první čtvrtina. Slovo `okeeod`, tělo `okee`. Na čtvrtém prstenci tam teď stojí `ar`. Píšu `okeear`. Pak položku na `r` pod index (−37,8°).
-- `aqua` je `ofchey okeear`.
+- `a` = `h` + `a`: place 6, first quadrant. The word under the cell `ofchey`, body `ofch`. On the fourth ring nothing writable stands there now, I write `ofchey`. The last sign `y` under the index (it stands there).
+- `qua` = `q` + `a`: place 12, first quadrant. The word `okeeod`, body `okee`. On the fourth ring `ar` stands there now. I write `okeear`. Then the item at `r` under the index (−37.8°).
+- `aqua` is `ofchey okeear`.
 
-**Deset slov výstupu:** `ofchey okeear otl okal sdy okeeal dal okees ott keds`. Z odstavce: `ofchey tchdy tchdy okr f okeeod tchf m aiin soefcheey … sar chedy deeodr tchl ofchy okeeod`.
+**Ten words of output:** `ofchey okeear otl okal sdy okeeal dal okees ott keds`. From the paragraph: `ofchey tchdy tchdy okr f okeeod tchf m aiin soefcheey … sar chedy deeodr tchl ofchy okeeod`.
 
-**Co padá samo, a proč to nic nedokládá.**
+**What fails by itself, and why it proves nothing.**
 
-- **Výstup vypadá jako kniha:** 208 slov z 222 neporuší žádné pravidlo stavby, kniha zná 72 ze 110 různých slov (ze slov o třech a více znacích 58 z 94: `chedy`, `daiin`, `okal`, `okeey`, `kedar`, `otal`, `chedar`, `shey`, `dkedy`).
-- **Čtyři jádra dělají půlku slov:** 109 z 222 (prázdné 55, `k` 33, `kch` 12, `ch` 9). **Počet `e`:** 143 bez, 52 s jedním, 21 se dvěma, 6 se třemi.
-- **Je to zděděné.** Těla jsou těla slov, která na kole napsal písař knihy, a konce jsou konce, které na kole napsal taky. Stejně „knižní“ výstup dá tenhle postup z jakéhokoli vstupu; o latině neříká nic.
-- **Co nezdědí, nemá:** `q` (na kole jediné slovo), konce `-edy` a `-eedy`, šev (po `-y` začíná další slovo na `o` 18krát, na `d` 11krát, na `q` nikdy; žádná z pěti cílových dvojic), konce řádků, `p`/`f` v prvním řádku.
-- **Čtvrtý prstenec není jen prstenec konců:** jeho `k`, `t`, `f` dají na konci slova druhý vysoký znak (11 slov z 222: `otk`, `tchf`, `kedf`).
-- **Pořadí řeči by zůstalo vidět:** stejná slabika dává stejné tělo.
+- **The output looks like the book:** 208 words of 222 break no rule of construction, the book knows 72 of 110 different words (of words of three or more signs 58 of 94: `chedy`, `daiin`, `okal`, `okeey`, `kedar`, `otal`, `chedar`, `shey`, `dkedy`).
+- **Four cores make half of the words:** 109 of 222 (empty 55, `k` 33, `kch` 12, `ch` 9). **Number of `e`:** 143 without, 52 with one, 21 with two, 6 with three.
+- **It is inherited.** The bodies are bodies of words that the scribe of the book wrote on the wheel, and the endings are endings that he wrote on it too. This procedure gives equally "bookish" output from any input; it says nothing about Latin.
+- **What it does not inherit, it does not have:** `q` (a single word on the wheel), endings `-edy` and `-eedy`, the seam (after `-y` the next word begins with `o` 18 times, with `d` 11 times, with `q` never; none of the five target pairs), line endings, `p`/`f` in the first line.
+- **The fourth ring is not only a ring of endings:** its `k`, `t`, `f` give at the end of a word a second gallows (11 words of 222: `otk`, `tchf`, `kedf`).
+- **The order of speech would remain visible:** the same syllable gives the same body.
 
-**Čtení zpět: z půlky.** Tělo řekne slovo prstence, tedy čtvrtinu a běh dvou až pěti míst; konec řekne, které z nich. Jednoznačně a správně se přečte 114 slabik z 222. U 72 slabik z 222 pod buňkou na kotouči nic nestálo a slovo se psalo, jak je nakreslené.
+**Reading back: half.** The body names the word of the ring, thus the quadrant and a run of two to five places; the ending says which of them. Unambiguously and correctly 114 syllables of 222 are read. For 72 syllables of 222 nothing stood on the disc under the cell and the word was written as drawn.
 
-**Na sadě.** T2 z konstrukce. T1: jako tělo slova kola a konec z kotouče se dá číst 6 slov sloupce z 15 (`sals`, `saly`, `salf` z těla `sal`; `dary` z `dar`; `saiin`; `qokal` z `qok`), a konec je mezi znaky vedle slova jen u trojice `sal-`. T3: 1 ze 3 (`pdaiin`); `oteedy` a `opchedy` kolo složit neumí, konec `-edy` na něm není. Řádky f66r: 63 slov z 294.
+**On the set.** T2 by construction. T1: as a body of a word of the wheel and an ending from the disc 6 words of the column of 15 can be read (`sals`, `saly`, `salf` from the body `sal`; `dary` from `dar`; `saiin`; `qokal` from `qok`), and the ending is among the signs next to the word only for the triple `sal-`. T3: 1 of 3 (`pdaiin`); `oteedy` and `opchedy` the wheel cannot compose, the ending `-edy` is not on it. Lines of f66r: 63 words of 294.
 
-**Co by ji zabilo:** kdyby to byl postup, musela by se slova listu dát rozložit na tělo z kola a konec z kotouče; jde to u pětiny. A ukázal by to jakýkoli nelatinský vstup, který dá stejně knižní výstup. **Síla:** nic (jako postup); trojice `sal-` je jedno místo a má ji směr „list“ jako okno čtvrtého prstence.
+**What would kill it:** if it were a procedure, the words of the folio would have to be decomposable into a body from the wheel and an ending from the disc; that works for a fifth. And it would be shown by any non-Latin input that gives equally bookish output. **Strength:** nothing (as a procedure); the triple `sal-` is one place and the direction "folio" has it as a window of the fourth ring.
 
-## Co z variant padá samo
+## What fails by itself in the variants
 
-| vlastnost textu | 1 slabikář | 2 Alberti doslova | 3 rám a výplň | 4 tělo a konec |
+| property of the text | 1 syllabary | 2 Alberti literally | 3 frame and filler | 4 body and ending |
 |---|---|---|---|---|
-| stavba slova | zděděná (slova kola) | ne | zčásti, dva vysoké znaky | zděděná |
-| čtyři jádra | ne | ne | jen `k` | zděděná, půlka slov |
-| počet `e` 0 až 3, víc vzácněji | zděděný | ne | obráceně | zděděný |
-| šev (5 cílových dvojic) | 0 z 5 | 0 z 5 | 1 z 5 na čtyřech případech | 0 z 5 |
-| znak na začátku řádku | ne | ano, jako věc | ano, jako věc | ano, jako věc |
-| `p`/`f` v prvním řádku | ne | ne | ne | ne |
-| konce řádků | ne | ne | ne | ne |
-| totéž slovo pokaždé jinak | ne | ano | ano | jen konec |
-| stejné slovo u různých věcí | ano | ne | ne | ano |
-| čtení zpět | 8 z 68 buněk | 115 z 325 písmen | 80 až 127 z 325 | 114 z 222 slabik |
+| word construction | inherited (words of the wheel) | no | partly, two gallows | inherited |
+| four cores | no | no | only `k` | inherited, half of the words |
+| number of `e` 0 to 3, more rarely | inherited | no | reversed | inherited |
+| seam (5 target pairs) | 0 of 5 | 0 of 5 | 1 of 5 on four cases | 0 of 5 |
+| sign at the beginning of a line | no | yes, as a thing | yes, as a thing | yes, as a thing |
+| `p`/`f` in the first line | no | no | no | no |
+| line endings | no | no | no | no |
+| the same word differently every time | no | yes | yes | only the ending |
+| the same word for different things | yes | no | no | yes |
+| reading back | 8 of 68 cells | 115 of 325 letters | 80 to 127 of 325 | 114 of 222 syllables |
 
-## Obrácená zkouška: dá se skutečný materiál sady napsat jazykem varianty?
+## Reverse test: can the actual material of the set be written in the language of the variant?
 
-Neptám se, co slovo znamená, jen jestli by ho varianta vůbec uměla napsat (`pokryti_run.txt`).
+I do not ask what the word means, only whether the variant would be able to write it at all (`pokryti_run.txt`).
 
-| materiál | 1 položka kola | 2 ze zásoby 4. prstence | 3 rám | 4 tělo a konec |
+| material | 1 item of the wheel | 2 from the stock of the 4th ring | 3 frame | 4 body and ending |
 |---|---|---|---|---|
-| T1, 15 slov sloupce | 2 | 5 | 3 | 6 |
-| T2, 20 slov za značkami | 20 | 4 | 6 | 20 |
-| T3, tři slova prvního řádku | 1 | 1 | 1 | 1 |
-| 294 slov řádků f66r | 32 | 59 | 35 | 63 |
+| T1, 15 words of the column | 2 | 5 | 3 | 6 |
+| T2, 20 words behind marks | 20 | 4 | 6 | 20 |
+| T3, three words of the first line | 1 | 1 | 1 | 1 |
+| 294 words of lines of f66r | 32 | 59 | 35 | 63 |
 
-U T3 je to pokaždé jen `pdaiin`. Řádky listu, který má být návodem ke kolu, žádná varianta nenapíše ani z pětiny.
+For T3 it is each time only `pdaiin`. The lines of the folio, which is to be a guide to the wheel, no variant writes even a fifth of.
 
-## K třem otázkám zadání
+## On the three questions of the assignment
 
-- **Vnitřek slova.** Jediný zdroj `ch`, `sh`, `e` na kole jsou slova prstenců 1 a 3. Tabulkou se z nich dá dostat 34 těl; skutečný text jich potřebuje řádově víc (viz 63 z 294). Vnitřek tedy musí dělat pravidlo, které nakreslené není, nebo kolo není celá tabulka. Rám z dvou příkladů takové pravidlo není (varianta 3).
-- **Čtyři kopie.** Jako čtyři možnosti pro písmeno dají jednu až tři nesouvisející položky a čtenáři nepomůže ani značka čtvrtiny (80 → 127 z 325). Jako volba samohlásky fungují mechanicky a značku nepotřebují, protože v každé čtvrtině stojí jiná slova; pak ale chybí pátá samohláska a slova leží pod několika místy.
-- **Kudy vstupuje text.** Jinak než pořadím abecedy na řadu to rukou nejde, a sedmnáct míst unese buď sedmnáct písmen bez `q`, `x`, `z`, nebo sedmnáct souhlásek. Ani jedno na sadě nic nepodpírá.
+- **The interior of the word.** The only source of `ch`, `sh`, `e` on the wheel are the words of rings 1 and 3. By the table 34 bodies can be got from them; the real text needs an order of magnitude more (see 63 of 294). The interior must thus be done by a rule that is not drawn, or the wheel is not the whole table. A frame from two examples is not such a rule (variant 3).
+- **Four copies.** As four possibilities for a letter they give one to three unrelated items and not even a quadrant mark helps the reader (80 → 127 of 325). As a choice of vowel they work mechanically and do not need a mark, because in every quadrant different words stand; but then the fifth vowel is missing and words lie under several places.
+- **How the text enters.** Other than by the order of the alphabet onto the row it cannot be done by hand, and seventeen places carry either seventeen letters without `q`, `x`, `z`, or seventeen consonants. Neither is supported by anything in the set.
 
-## Slepé uličky
+## Dead ends
 
-- **Slabikář čtený z jednoho prstence:** 27 různých slov na odstavec, zpět 8 buněk z 68.
-- **Slabikář čtený ze tří prstenců naráz:** čte se zpět u 47 buněk z 68, ale jsou to tři slova za slabiku.
-- **Albertiho druhá metoda doslova se sedmnácti písmeny:** polévka znaků čtvrtého prstence, zpět 115 z 325.
-- **Kopie brané dokola místo první psatelné:** 116 z 325, nic se nezmění.
-- **Rám s výplní z konce čtvrtiny třetího prstence:** dva vysoké znaky ve 108 slovech ze 178, zpět 80 z 325.
-- **Rám s výplní pro obě čtvrtiny** (výplň směru „ram“): zpět 127 z 325.
-- **Značky před slovem jako nastavení kotouče** (značka pod index, pod slovem pak na čtvrtém prstenci stojí jeho konec): 5 z 20; se značkami posunutými o jednu, dvě a tři položky 7, 2 a 3 z 20 (`znacky_nastaveni_run.txt`).
-- **Tělo a konec na první řádek f66r:** `oteedy` a `opchedy` složit nejde.
-- **Sloupec f49v jako pět znaků řádku pod index:** `e` a `ɔ` na čtvrtém prstenci nejsou; na výřezu jsou to drobné `c` a zrcadlové `c` (`f49v_okraj.jpg`).
+- **Syllabary read from one ring:** 27 different words per paragraph, back 8 cells of 68.
+- **Syllabary read from three rings at once:** it is read back at 47 cells of 68, but that is three words per syllable.
+- **Alberti's second method literally with seventeen letters:** a soup of signs of the fourth ring, back 115 of 325.
+- **Copies taken cyclically instead of the first writable:** 116 of 325, nothing changes.
+- **Frame with a filler from the end of the quadrant of the third ring:** two gallows in 108 words of 178, back 80 of 325.
+- **Frame with a filler for both quadrants** (the filler of the direction "ram"): back 127 of 325.
+- **Marks before a word as a setting of the disc** (the mark under the index, then under the word on the fourth ring there stands its ending): 5 of 20; with marks shifted by one, two and three items 7, 2 and 3 of 20 (`znacky_nastaveni_run.txt`).
+- **Body and ending on the first line of f66r:** `oteedy` and `opchedy` cannot be composed.
+- **Column f49v as five signs of a line under the index:** `e` and `ɔ` are not on the fourth ring; on the cut they are small `c` and a mirrored `c` (`f49v_okraj.jpg`).
 
-## Viděno cestou
+## Seen on the way
 
-- **Čtvrtiny mají barvu.** Slova prstenců 1 a 3: v první čtvrtině má `a` 2 slova ze 13, `e` 10 a `o` 10; ve čtvrté má `a` 11 slov z 12 a `e` 2. Druhá a třetí jsou smíšené (`a` 7 z 11 a 7 z 12). Kdyby samohláska vybírala čtvrtinu a prosakovala do slova, byla by první čtvrtina `e` nebo `o` a čtvrtá `a`, ne po pořádku. Je to laciné a měření čtvrtin (I73) nenašlo nic; uvádím to jen jako pohled.
-- **Značky z prvních tří míst řady.** Ze 12 skupin o dvou a více značkách jsou čtyři složené jen z `o`, `l`, `d` (`o d` dvakrát, `l o`, `d o l`); pořadím abecedy by to bylo „a c“, „b a“, „c a b“. `o` je v šesti skupinách z dvanácti.
-- **Trojice `sals`, `saly`, `salf`:** tělo `sal` je první slovo prvního prstence (`saly`) bez koncovky, a `f`, `s`, `y` stojí ve čtvrtém prstenci hned vedle sebe pod 170, 171 a `y` první čtvrtiny. Znaky vedle těch slov na listu jsem si vyřízla (`f66r_sloupce_horni.jpg`, `f66r_sloupce_stredni.jpg`): háček, `sh`, `y`, `f`. Je to totéž, co má směr „list“ jako K1.
-- **Proč se nakreslený čtvrtý prstenec nedá číst zpět:** 35 položek na 68 míst, slova pod čtyřmi až pěti místy, `l` pětkrát. Kotouč, který by se zpět četl, by měl jednu položku na místo.
+- **Quadrants have a colour.** Words of rings 1 and 3: in the first quadrant `a` has 2 words of 13, `e` 10 and `o` 10; in the fourth `a` has 11 words of 12 and `e` 2. The second and third are mixed (`a` 7 of 11 and 7 of 12). If a vowel selected the quadrant and leaked into the word, the first quadrant would be `e` or `o` and the fourth `a`, not in order. It is cheap and the measurement of quadrants (I73) found nothing; I give it only as a view.
+- **Marks from the first three places of the row.** Of 12 groups of two or more marks four are composed only of `o`, `l`, `d` (`o d` twice, `l o`, `d o l`); by the order of the alphabet it would be "a c", "b a", "c a b". `o` is in six groups of twelve.
+- **The triple `sals`, `saly`, `salf`:** the body `sal` is the first word of the first ring (`saly`) without the ending, and `f`, `s`, `y` stand in the fourth ring right next to each other under 170, 171 and `y` of the first quadrant. I cut out the signs next to those words on the folio (`f66r_sloupce_horni.jpg`, `f66r_sloupce_stredni.jpg`): a hook, `sh`, `y`, `f`. It is the same that the direction "folio" has as K1.
+- **Why the drawn fourth ring cannot be read back:** 35 items on 68 places, words under four to five places, `l` five times. A disc that could be read back would have one item per place.
 
-## Soubory
+## Files
 
-Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+The scripts are run from `data/` with `PYTHONPATH=../scripts:<this folder>`.
 
-- `latlib.py`: kolo jako tabulka buněk, čtvrtý prstenec položený na místa řady, latina po písmenech a slabikách, odstavec herbáře.
-- `dump.py`, `dump_run.txt`: všechny položky kola s úhly a tabulka 17 × 4.
-- `v1_slabikar.py`, `v1_slabikar_run.txt`: varianta 1.
-- `v2_alberti.py`, `v2_alberti_run.txt`: varianta 2, obě pravidla pro kopie, čtení zpět.
-- `v3_ram.py`, `v3_ram_run.txt`: varianta 3, obě výplně, čtení zpět.
-- `v4_telo_konec.py`, `v4_telo_konec_run.txt`: varianta 4.
-- `vlastnosti.py`, `vlastnosti_run.txt`: výstup všech variant proti vlastnostem textu.
-- `pokryti.py`, `pokryti_run.txt`: obrácená zkouška a dvě věci viděné cestou.
-- `znacky_nastaveni.py`, `znacky_nastaveni_run.txt`: značky jako nastavení kotouče, i s posunutými značkami.
-- `obr_aqua.py`, `obr_aqua_slabikar.jpg`: `aqua` ve slabikáři na narovnané první čtvrtině.
-- `vyrez_f66r.py`, `f66r_sloupce_horni.jpg`, `f66r_sloupce_stredni.jpg`, `f66r_sloupce_dolni.jpg`; `vyrez_f49v.py`, `f49v_okraj.jpg`, `f49v_nahled.jpg`: výřezy ze skenů.
+- `latlib.py`: the wheel as a table of cells, the fourth ring laid onto the places of the row, Latin by letters and syllables, the herbal paragraph.
+- `dump.py`, `dump_run.txt`: all items of the wheel with angles and the 17 × 4 table.
+- `v1_slabikar.py`, `v1_slabikar_run.txt`: variant 1.
+- `v2_alberti.py`, `v2_alberti_run.txt`: variant 2, both rules for copies, reading back.
+- `v3_ram.py`, `v3_ram_run.txt`: variant 3, both fillers, reading back.
+- `v4_telo_konec.py`, `v4_telo_konec_run.txt`: variant 4.
+- `vlastnosti.py`, `vlastnosti_run.txt`: the output of all variants against the properties of the text.
+- `pokryti.py`, `pokryti_run.txt`: the reverse test and two things seen on the way.
+- `znacky_nastaveni.py`, `znacky_nastaveni_run.txt`: marks as a setting of the disc, also with shifted marks.
+- `obr_aqua.py`, `obr_aqua_slabikar.jpg`: `aqua` in the syllabary on the straightened first quadrant.
+- `vyrez_f66r.py`, `f66r_sloupce_horni.jpg`, `f66r_sloupce_stredni.jpg`, `f66r_sloupce_dolni.jpg`; `vyrez_f49v.py`, `f49v_okraj.jpg`, `f49v_nahled.jpg`: cuts from the scans.

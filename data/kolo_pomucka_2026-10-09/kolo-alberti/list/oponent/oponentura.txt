@@ -1,123 +1,123 @@
-# Oponentura směru „list f66r jako ukázka“ (9. 10. 2026)
+# Opponent review of the direction "folio f66r as a demonstration" (9 Oct 2026)
 
-Sedm kandidátů hledajícího agenta (`../poznamky.md`) přepočítaných vlastním kódem, projetých přes všechny položky sady, zkoušených proti přeházenému kolu a znovu rozdaným znakům a prohlédnutých na výřezech ze skenů `f57v`, `f66r`, `f49v` a `f76r`. Do repozitáře ani do složky hledajícího jsem nezapsala nic.
+Seven candidates of the searching agent (`../poznamky.md`) recounted with my own code, run through all items of the set, tested against the shuffled wheel and against signs dealt anew, and inspected on cuts from the scans of `f57v`, `f66r`, `f49v` and `f76r`. I wrote nothing into the repository or into the folder of the searching agent.
 
-**Jednou větou:** nepřežil žádný. Počty hledajícího sedí, ale K1 dělá zásoba písmen a čtení jednoho znaku, K3 je známá věc o druhých řádcích odstavců a jeden řádek k tomu, K4 a K5 jsou každý jedno místo, a K2 padl na listu, o kterém hledající psal, že v knize není: `f76r` má před řádky devět znaků a u `r` tam stojí dvě `k` a žádné `cth`.
+**In one sentence:** none survived. The counts of the searching agent fit, but K1 is made by the stock of letters and the reading of one sign, K3 is a known thing about the second lines of paragraphs plus one line, K4 and K5 are one place each, and K2 failed on a folio about which the searching agent wrote that it is not in the book: `f76r` has nine signs before its lines and at `r` there stand two `k` and no `cth`.
 
-Žádný z kandidátů není postup: nikam nevstupuje písmeno otevřeného textu a nevzniká slovo. To hledající říká sám; tady jde o to, co z pravidelností drží.
+None of the candidates is a procedure: no letter of the plaintext enters anywhere and no word arises. The searching agent says so herself; here the question is what of the regularities holds.
 
-## K1. Slovo sloupce je běh sousedních znaků čtvrtého prstence
+## K1. A word of the column is a run of neighbouring signs of the fourth ring
 
-**Verdikt: nepřežil.**
+**Verdict: did not survive.**
 
-- **Počet sedí:** těsné okno má 9 slov z 15 (`rary`, `sals`, `qor`, `dary`, `saly`, `salf`, `ykaly`, `qolsa`, `raral`), ze slov o třech kusech 6 z 8.
-- **Přeházený prstenec to dává zřídka:** 300 náhodných pořadí, obvykle 4 slova, rozpětí 0 až 9; devět a víc nejvýš třikrát ze 300, ať se hýbe všechno, nebo jen položky, které slovo sloupce může použít. Šest schválně špatných pořadí hledajícího (3 až 7) rozpětí podcenilo, ale směr měl správně.
-- **Znovu rozdaná písmena to dávají často, a to rozhoduje.** Prstenec nechám, jak je nakreslený, a kusy všech patnácti slov rozdám mezi slova znovu: těsné okno má obvykle 7 slov, devět a víc 34krát ze 300 (41krát, když si každé slovo nechá své `l`, `ar`, `dar`, `aiin`). Slova složená náhodně z týchž písmen sedí skoro stejně dobře jako slova sloupce.
-- **Proč to tak je:** prstenec je k téhle šabloně vstřícný sám. Z 81 dvojic souhlásek s `l` nebo `ar` mezi nimi jich má těsné okno 24 (přeházený prstenec obvykle 12 až 13, čtyřiadvacet nejvýš dvakrát ze 300). Pět `l` a pět háčků prstence stojí po dvojicích (viz „Co zbylo“), takže `s` + `l` + cokoli sedí u 7 souhlásek z 8. Vzácné je pořadí prstence, ne to, která slova si sloupec vybral.
-- **Stojí na čtení jednoho znaku.** `rary` (`ar` `o` `r?` `y`) a `qor` (`o` `r?`) berou za `r` znak na 104° až 108°. Na výřezu (`kolo_p4_084_118.jpg`) je to krátká vodorovná čárka s nožkou a nad ní odtržená kapka; `r` v `ar` hned vedle vypadá jinak. Bez něj sedí 7 slov z 15 a znovu rozdaná písmena dají sedm a víc 96krát ze 300.
-- **Pět háčků prstence je jeden tvar** (323°, 24°, 70°, 137°, 282°; `kolo_p4_012_050.jpg`, `kolo_p4_058_076.jpg`, `kolo_p4_124_150.jpg`, `kolo_p4_268_304.jpg`, `kolo_p4_310_330.jpg`), přepis z nich dva čte `r` a tři `s`. K1 potřebuje obojí: `s` pro `sals`, `saly`, `salf`, `qolsa` a `r` pro `raral`. Čteno jednotně jako `s` sedí 7 z 15 (rozdaná písmena obvykle 6), jednotně jako `r` 4 z 15 (obvykle 4).
-- **Čtvrtý krok (znaky vedle slova jsou zbytek místa) nedrží.** Ze 13 znaků „v okně“ je 9 písmenem slova, takže v okně stojí z definice. Zbylé čtyři a tři „nad oknem“ je 7 znaků; skupiny znaků rozdané mezi slova znovu dají obvykle taky 7. V těsných oknech jsou takové znaky 2, rozdané obvykle 2.
-- **Na dalším materiálu nic:** slova prstenců 1 a 3 ze stejné zásoby mají těsné okno u 4 ze 17 (o třech kusech; přeházený prstenec obvykle 2, čtyři a víc 73krát ze 300), slova textu listu u 8 ze 46.
-- **Je to stará věc.** Jádro je běh `f` `s` `y` `l` `k` na konci první čtvrtiny proti `salf`, `saly`, `ykaly`: totéž místo neslo zarovnání sloupce slov se čtvrtým prstencem (teorie 3 na stránce), které padlo na stejných háčcích. A je to hledání, kde na kole leží slovo, jen s volným pořadím písmen.
-- **Prstem a zpět:** nejde. Nic nevstupuje, pořadí kusů je volné, a z místa `f` `s` `y` `l` jde stejným pravidlem složit `saly`, `salf`, `sals` i jiná slova.
+- **The count fits:** the tight window has 9 words of 15 (`rary`, `sals`, `qor`, `dary`, `saly`, `salf`, `ykaly`, `qolsa`, `raral`), of words of three pieces 6 of 8.
+- **A shuffled ring gives it rarely:** 300 random orders, usually 4 words, range 0 to 9; nine or more at most three times of 300, whether everything moves or only the items that a word of the column can use. Six deliberately wrong orders of the searching agent (3 to 7) underestimated the range, but the direction she had right.
+- **Letters dealt anew give it often, and that decides.** I leave the ring as drawn and deal the pieces of all fifteen words among the words anew: the tight window usually has 7 words, nine or more 34 times of 300 (41 times when each word keeps its own `l`, `ar`, `dar`, `aiin`). Words composed at random from the same letters fit almost as well as the words of the column.
+- **Why it is so:** the ring itself is receptive to this template. Of 81 pairs of consonants with `l` or `ar` between them the tight window has 24 (a shuffled ring usually 12 to 13, twenty-four at most twice of 300). Five `l` and five hooks of the ring stand in pairs (see "What remained"), so `s` + `l` + anything fits at 7 consonants of 8. What is rare is the order of the ring, not which words the column chose.
+- **It rests on the reading of one sign.** `rary` (`ar` `o` `r?` `y`) and `qor` (`o` `r?`) take for `r` the sign at 104° to 108°. On the cut (`kolo_p4_084_118.jpg`) it is a short horizontal dash with a little leg and above it a detached drop; the `r` in `ar` right next to it looks different. Without it 7 words of 15 fit and letters dealt anew give seven or more 96 times of 300.
+- **The five hooks of the ring are one shape** (323°, 24°, 70°, 137°, 282°; `kolo_p4_012_050.jpg`, `kolo_p4_058_076.jpg`, `kolo_p4_124_150.jpg`, `kolo_p4_268_304.jpg`, `kolo_p4_310_330.jpg`), the transcription reads two of them `r` and three `s`. K1 needs both: `s` for `sals`, `saly`, `salf`, `qolsa` and `r` for `raral`. Read uniformly as `s` 7 of 15 fit (dealt letters usually 6), uniformly as `r` 4 of 15 (usually 4).
+- **The fourth step (the signs next to the word are the rest of the place) does not hold.** Of 13 signs "in the window" 9 are a letter of the word, so they stand in the window by definition. The remaining four and three "above the window" make 7 signs; groups of signs dealt anew among the words give usually 7 too. In the tight windows there are 2 such signs, dealt usually 2.
+- **Nothing on other material:** words of rings 1 and 3 from the same stock have a tight window at 4 of 17 (of three pieces; a shuffled ring usually 2, four or more 73 times of 300), words of the text of the folio at 8 of 46.
+- **It is an old thing.** The core is the run `f` `s` `y` `l` `k` at the end of the first quadrant against `salf`, `saly`, `ykaly`: the same place carried the alignment of the column of words with the fourth ring (theory 3 on the page), which failed on the same hooks. And it is a search for where on the wheel the word lies, only with a free order of letters.
+- **By finger and back:** not possible. Nothing enters, the order of pieces is free, and from the place `f` `s` `y` can `saly`, `salf`, `sals` and other words be composed by the same rule.
 
-**Co zbylo:**
+**What remained:**
 
-- **Pět `l` a pět háčků čtvrtého prstence stojí po dvojicích.** Třikrát `l` háček (314° a 321°, 60° a 67°, 127° a 135°), jednou háček `l` (280° a 284°), jednou háček `y` `l` (22° a 35°). Mezi dvojicemi stojí zbytek prstence v pěti kusech: `m aiin d 170 c f`, `k x`, `171 ar o ? y t`, `d y dar teodar otodal sheky oteeody x`, `o v`. Při přeházeném pořadí stojí hned vedle `l` obvykle jeden háček z pěti, čtyři a víc 4krát ze 300 (`k1_hacky_u_l_run.txt`). Na čtení háčku jako `r` nebo `s` to nestojí, jen na tvaru. Tohle dělalo K1 vzácným.
-- **Slova sloupce jsou psaná jen souhláskami, které čtvrtý prstenec nese jako samostatné znaky** (`r`, `s`, `y`, `l`, `d`, `k`, `f`, `t`), k tomu `a`, `o`, `e`, `i`, `n`, `q`; bez `ch`, `sh`, `p`.
-- Dvě místa, která už na stránce jsou: `y` `l` `k` pod `y` `c` 172 u `ykaly`; `ar` `o` u slov na `-ary`.
+- **Five `l` and five hooks of the fourth ring stand in pairs.** Three times `l` hook (314° and 321°, 60° and 67°, 127° and 135°), once hook `l` (280° and 284°), once hook `y` `l` (22° and 35°). Between the pairs stands the rest of the ring in five pieces: `m aiin d 170 c f`, `k x`, `171 ar o ? y t`, `d y dar teodar otodal sheky oteeody x`, `o v`. With a shuffled order right next to `l` usually one hook of five stands, four or more 4 times of 300 (`k1_hacky_u_l_run.txt`). It does not rest on reading the hook as `r` or `s`, only on the shape. This made K1 rare.
+- **The words of the column are written only with the consonants that the fourth ring carries as single signs** (`r`, `s`, `y`, `l`, `d`, `k`, `f`, `t`), in addition `a`, `o`, `e`, `i`, `n`, `q`; without `ch`, `sh`, `p`.
+- Two places that are already on the page: `y` `l` `k` under `y` `c` 172 at `ykaly`; `ar` `o` at words in `-ary`.
 
-## K2. Znak `r` (a jeho dvojka) jde s `t` a `cth`, znak `o` s `k` a `ckh`
+## K2. The sign `r` (and its "two") goes with `t` and `cth`, the sign `o` with `k` and `ckh`
 
-**Verdikt: nepřežil.** Na sadě drží jen polovina o `cth` a jen na f49v; na listu mimo sadu pravidlo selhalo.
+**Verdict: did not survive.** On the set only the half about `cth` holds and only on f49v; on a folio outside the set the rule failed.
 
-- **f49v sedí a počet je správně:** řádky třetího místa šestice (3, 11, 18) mají `cth` ve 3 ze 3 a nesou 4 z 5 `cth` stránky; `cth` má na stránce jen ještě řádek 23. Řádky druhého místa (2, 10, 17) mají `ckh` ve 2 ze 3.
-- **Kontrola:** řádky rozdané mezi znaky znovu, 2000 rozdání: některé místo šestice má `cth` ve všech třech řádcích 21krát, `ckh` 6krát. Na f49v to tedy samo nevychází.
-- **„Jde s `t`“ neplatí, jde jen `cth`.** Ze 7 „`t` z 9“ jsou čtyři ta `cth` sama; holé `t` má třetí místo ve 3 z 5 holých vysokých znaků, stránka ve 20 z 58.
-- **Polovina o znaku `o` neplatí.** Na f66r hledající počítá `o` u řádků 2, 7 a 29 (`k` v 10 z 10) a řádek 24, který stránka dává znaku `o`, přesunul k dvojici `t` `o`. S ním je to `k` ve 13 z 15, což je obyčejná převaha `k` na listu (102 ze 142), a `ckh` má 1 řádek ze 4.
-- **f66r je jeden řádek.** Znak u řádku 27 je háček s uzavřeným obloukem, šikmým tahem a patkou (`f66r_znak_r27.jpg`), jak ho čte přepis; znaky u řádků 3 a 19 čtené `s` mají delší náběh a otevřenější oblouk (`f66r_znak_r19.jpg`, `f66r_znaky_r2_r4.jpg`), na listu se tedy od `r` rozeznat dají. Jen `r`: `cth` v 1 řádku z 1; `cth` má na listu 8 řádků z 32. Háčky dohromady: ve 2 ze 3, `t` v 5 z 12.
-- **Ten jeden řádek si bere i K5.** Řádek 27 leží uvnitř úseku 24 až 27, který K5 vysvětluje dvěma znaky `t`. Obojí naráz počítat nejde.
-- **f76r: tady pravidlo selhalo.** Hledající píše, že jiný list se znaky před řádky v knize není. Je: f76r má v levém okraji prvního odstavce devět znaků, `s` `d` `q` `s` `o` `l` `k` `r` `s`, přepis je vede jako lokusy `L0` a na skenu stojí každý u svého řádku (`f76r_okraj_a.jpg`, `_b`, `_c`). Řádek se znakem `r` (`cheo,r ain okaiin dain chey dalshedy qokaiin…`) má dva vysoké znaky, oba `k`, a žádné `cth`. Všechny čtyři řádky s háčkem (`s`, `s`, `r`, `s`): `cth` v 0 ze 4, `t` ve 2 z 15. Řádek se znakem `o`: `k` ve 3 ze 4, bez `ckh`. V odstavci má `cth` 8 řádků z 29.
-- **Na kole (T2) taky ne:** za značkami s `r` stojí `opaiin` (`a` `r`) a `okeey` (`v` `r`), tedy `p` a `k`.
-- **Čtení `cth` na f49v jsem nevyvrátila.** U řádků 11, 18 a 23 jsou na výřezech vidět obě kličky (`f49v_r10_r12.jpg`, `f49v_r18_cth.jpg`, `f49v_r23_cth.jpg`), `ckh` řádků 2, 10 a 12 má jednu. Dvě slova třetího řádku jsou na skenu o 1 500 bodech příliš bledá (`f49v_r3_kontrast.jpg`); druhé z nich kličky nejspíš má.
-- **Kolo v tom nehraje.** Pravidlo se neptá, kde co na kole stojí, a prst nepotřebuje. Je to „znak vybírá podobu“, ne krok šifry.
+- **f49v fits and the count is right:** lines of the third place of the group of six (3, 11, 18) have `cth` in 3 of 3 and carry 4 of the 5 `cth` of the page; `cth` has on the page besides only line 23. Lines of the second place (2, 10, 17) have `ckh` in 2 of 3.
+- **Check:** lines dealt among the signs anew, 2000 dealings: some place of the group of six has `cth` in all three lines 21 times, `ckh` 6 times. On f49v it thus does not come out by itself.
+- **"Goes with `t`" does not hold, only `cth` goes.** Of the 7 "`t` of 9" four are the `cth` itself; a bare `t` has the third place in 3 of 5 bare gallows, the page in 20 of 58.
+- **The half about the sign `o` does not hold.** On f66r the searching agent counts `o` at lines 2, 7 and 29 (`k` in 10 of 10) and moved line 24, which the page gives to the sign `o`, to the pair `t` `o`. With it it is `k` in 13 of 15, which is the ordinary predominance of `k` on the folio (102 of 142), and `ckh` has 1 line of 4.
+- **f66r is one line.** The sign at line 27 is a hook with a closed arc, an oblique stroke and a foot (`f66r_znak_r27.jpg`), as the transcription reads it; the signs at lines 3 and 19 read `s` have a longer run-in and a more open arc (`f66r_znak_r19.jpg`, `f66r_znaky_r2_r4.jpg`), so they can be told from `r` on the folio. `r` alone: `cth` in 1 line of 1; `cth` has on the folio 8 lines of 32. Hooks together: in 2 of 3, `t` in 5 of 12.
+- **That one line is taken by K5 too.** Line 27 lies inside the section 24 to 27, which K5 explains by two signs `t`. Both cannot be counted at once.
+- **f76r: here the rule failed.** The searching agent writes that another folio with signs before lines is not in the book. It is: f76r has in the left margin of the first paragraph nine signs, `s` `d` `q` `s` `o` `l` `k` `r` `s`, the transcription leads them as loci `L0` and on the scan each stands at its line (`f76r_okraj_a.jpg`, `_b`, `_c`). The line with the sign `r` (`cheo,r ain okaiin dain chey dalshedy qokaiin…`) has two gallows, both `k`, and no `cth`. All four lines with a hook (`s`, `s`, `r`, `s`): `cth` in 0 of 4, `t` in 2 of 15. The line with the sign `o`: `k` in 3 of 4, without `ckh`. In the paragraph `cth` has 8 lines of 29.
+- **On the wheel (T2) not either:** behind the marks with `r` stand `opaiin` (`a` `r`) and `okeey` (`v` `r`), thus `p` and `k`.
+- **I did not refute the reading of `cth` on f49v.** At lines 11, 18 and 23 both little loops are visible on the cuts (`f49v_r10_r12.jpg`, `f49v_r18_cth.jpg`, `f49v_r23_cth.jpg`), `ckh` of lines 2, 10 and 12 has one. Two words of the third line are too pale on a scan of 1,500 points (`f49v_r3_kontrast.jpg`); the second of them probably has the loops.
+- **The wheel does not play a role in it.** The rule does not ask where what stands on the wheel and does not need a finger. It is "the sign selects the form", not a step of a cipher.
 
-**Co zbylo:** jedna věc na jednom listu, a je to nejpevnější zbytek z celého směru. Na f49v jdou vysoké znaky v lavici s místem v šestici: `ckh` u druhého místa (2 ze 3), `cth` u třetího (3 ze 3). Řádky 2 a 3 a řádky 10 a 11 vypadají jako tatáž dvojice řádků napsaná dvakrát (`qokchy qokchod sho ckhy` / `chotchy chcthy cthey koddy` proti `qoksho daiin shckhy dar` / `dchol cthol daiin choky`). Jako pravidlo o znaku `r` to na f66r a f76r neplatí.
+**What remained:** one thing on one folio, and it is the firmest remainder of the whole direction. On f49v the gallows in a bench go with the place in the group of six: `ckh` at the second place (2 of 3), `cth` at the third (3 of 3). Lines 2 and 3 and lines 10 and 11 look like the same pair of lines written twice (`qokchy qokchod sho ckhy` / `chotchy chcthy cthey koddy` against `qoksho daiin shckhy dar` / `dchol cthol daiin choky`). As a rule about the sign `r` it does not hold on f66r and f76r.
 
-## K3. Číslovaný znak, řádek začne slovem na `-aiin` nebo `-aiir`
+## K3. A numbered sign, the line begins with a word in `-aiin` or `-aiir`
 
-**Verdikt: nepřežil.**
+**Verdict: did not survive.**
 
-- **Počet sedí:** řádky 9 (169, `dsholdaiir`), 22 (172, `saiir`) a 25 (195, `ydaiin`), 3 ze 3. Slovem na `-aiin` nebo `-aiir` začíná 6 řádků z 32; hledající píše 8, protože počítá i `sair`, které pravidlo, jak je napsané, nezahrnuje.
-- **Dva ze tří jsou známá věc.** Řádky 9 a 22 jsou druhé řádky odstavců. Že číslované znaky stojí u druhých řádků a že druhé řádky začínají na `sair`/`saiir`, je na stránce jako teorie 9 a 10. Nový je jen řádek 25, a mezi 22 řádky, které nejsou první ani druhé v odstavci, začínají takhle tři (25, 27, 31).
-- **Stojí na řezu jednoho slova.** Korpus v podobách s řezem slitých slov dělí `dsholdaiir` na `dshol` a `daiir`; pak sedí 2 ze 3. Na výřezu (`f66r_r9_zacatek.jpg`) je `dshol` bledé a `daiir` tmavší, mezera vidět není.
-- **Jinde v sadě nesedí:** f49v, znak 164, řádek `dcho d chol…`, 0 z 1. Na kole 172 → `daiin` ano, 169 ve značce `vo` → `tchor` ne; ve čtvrtém prstenci 170 → `c` a 171 → `ar`.
-- **Třetí krok (čtenář první slovo přeskočí)** se nedá zkusit ničím.
+- **The count fits:** lines 9 (169, `dsholdaiir`), 22 (172, `saiir`) and 25 (195, `ydaiin`), 3 of 3. A word in `-aiin` or `-aiir` begins 6 lines of 32; the searching agent writes 8, because she counts also `sair`, which the rule as written does not include.
+- **Two of the three are a known thing.** Lines 9 and 22 are second lines of paragraphs. That numbered signs stand at second lines and that second lines begin with `sair`/`saiir` is on the page as theories 9 and 10. New is only line 25, and among the 22 lines that are neither first nor second in a paragraph three begin like this (25, 27, 31).
+- **It rests on the cut of one word.** The corpus in forms with a cut of merged words divides `dsholdaiir` into `dshol` and `daiir`; then 2 of 3 fit. On the cut (`f66r_r9_zacatek.jpg`) `dshol` is pale and `daiir` darker, a gap is not visible.
+- **Elsewhere in the set it does not fit:** f49v, sign 164, line `dcho d chol…`, 0 of 1. On the wheel 172 → `daiin` yes, 169 in the mark `vo` → `tchor` no; in the fourth ring 170 → `c` and 171 → `ar`.
+- **The third step (the reader skips the first word)** cannot be tried by anything.
 
-**Co zbylo:** drobnost k druhým řádkům odstavců. Z pěti druhých řádků listu mají dva číslovaný znak a začínají slovem na `-aiir` (`dsholdaiir`, `saiir`), dva mají obyčejný znak (`o`, `s`) a začínají `sair`, pátý má `f` a `dalcheeeky`. A na třetím prstenci stojí `172` `daiin`.
+**What remained:** a detail on the second lines of paragraphs. Of the five second lines of the folio two have a numbered sign and begin with a word in `-aiir` (`dsholdaiir`, `saiir`), two have an ordinary sign (`o`, `s`) and begin with `sair`, the fifth has `f` and `dalcheeeky`. And on the third ring stand `172` `daiin`.
 
-## K4. Dva znaky u jednoho řádku jsou značková dvojice
+## K4. Two signs at one line are a pair of marks
 
-**Verdikt: nepřežil, jedno místo** (tak ho hodnotí i hledající).
+**Verdict: did not survive, one place** (so the searching agent rates it too).
 
-- **Počet sedí:** slovo tvaru `o…od(y)` má 7 řádků z 32 a oba řádky s dvojicí ho mají (18 `okeody`, 24 `qoteeod`). Dva řádky vybrané jakkoli ho mají oba ve 21 dvojicích ze 496.
-- **Stojí na přiřazení dvou znaků.** Ve čtvrtém odstavci jsou 4 znaky na 3 řádky, v pátém 13 na 12 (`f66r_odst3_4.jpg`, `f66r_odst5_horni.jpg`). `o` stojí nad `d` vlevo od iniciály řádku 18; `t` stojí patou na účaří řádku 24 a `o` mezi řádky 24 a 25. Čtení „dvojice u jednoho řádku“ je možné, stejně jako „znak navíc“ ze stránky nebo `o` u řádku 25. Rozhodnout to nejde.
-- **Pravidlo se mezi dvěma případy ohýbá.** Na kole dává dvojice kraje slova (`o` `d` → `o`…`od`, `l` `o` → `l`…`ol`) a vysoký znak je pokaždé `k`. U řádku 24 bere hledající z dvojice `t` `o` vysoký znak a `d` na konci nemá odkud.
+- **The count fits:** a word of the shape `o…od(y)` has 7 lines of 32 and both lines with a pair have it (18 `okeody`, 24 `qoteeod`). Two lines chosen in any way have it both in 21 pairs of 496.
+- **It rests on the assignment of two signs.** In the fourth paragraph there are 4 signs for 3 lines, in the fifth 13 for 12 (`f66r_odst3_4.jpg`, `f66r_odst5_horni.jpg`). `o` stands above `d` to the left of the initial of line 18; `t` stands with its foot on the baseline of line 24 and `o` between lines 24 and 25. The reading "a pair at one line" is possible, as is "an extra sign" from the page or `o` at line 25. It cannot be decided.
+- **The rule bends between the two cases.** On the wheel a pair gives the edges of a word (`o` `d` → `o`…`od`, `l` `o` → `l`…`ol`) and the gallows is each time `k`. For line 24 the searching agent takes the gallows from the pair `t` `o` and `d` at the end has nowhere to come from.
 
-**Co zbylo:** řádek 24 nese obě slova listu na `-eeod` (`ysheeod`, `qoteeod`) hned za sebou; kolo má `-eeod` jen v `okeeod` za značkami `o` `d`.
+**What remained:** line 24 carries both words of the folio in `-eeod` (`ysheeod`, `qoteeod`) right after each other; the wheel has `-eeod` only in `okeeod` behind the marks `o` `d`.
 
-## K5. `t` před řádkem přepíná mezi `k` a `t`
+## K5. `t` before a line switches between `k` and `t`
 
-**Verdikt: nepřežil, jedno místo** (tak ho hodnotí i hledající).
+**Verdict: did not survive, one place** (so the searching agent rates it too).
 
-- **Počet sedí:** mezi oběma `t` (řádky 24 až 27) je `t` v 15 z 22 vysokých znaků, na zbytku listu ve 25 ze 120. Řádek 28 u druhého `t` má šest `k` ze šesti.
-- **Na skenu obě `t` stojí, kde říká:** patou na účaří řádků 24 a 28 (`f66r_odst5_horni.jpg`).
-- **Kontrola:** každá dvojice míst sloupce jako „zapni“ a „vypni“, 559 dvojic; úsek aspoň tak bohatší na `t` (s deseti a více vysokými znaky) dá 5 z nich, všechny kolem řádků 25 až 27. Samo to tedy nevychází.
-- **Je to jeden úsek a dva znaky, pravidlo se neopakuje.** Stejný přepínač zkoušený s ostatními opakovanými znaky listu nedá nic. Na f49v mezi oběma znaky `k` (řádky 7 a 25) je `t` v 19 ze 45 a mimo ně v 6 z 21, tedy obráceně. Na f76r znak `t` není.
-- **Pátý odstavec je na `t` bohatší celý** (24 z 56, ostatní odstavce 16 z 86); úsek 25 až 27 je jeho vrchol.
+- **The count fits:** between both `t` (lines 24 to 27) `t` is in 15 of 22 gallows, in the rest of the folio in 25 of 120. Line 28 at the second `t` has six `k` of six.
+- **On the scan both `t` stand where she says:** with their feet on the baseline of lines 24 and 28 (`f66r_odst5_horni.jpg`).
+- **Check:** each pair of places of the column as "switch on" and "switch off", 559 pairs; a section at least as rich in `t` (with ten or more gallows) gives 5 of them, all around lines 25 to 27. By itself it thus does not come out.
+- **It is one section and two signs, the rule does not repeat.** The same switch tried with the other repeated signs of the folio gives nothing. On f49v between both signs `k` (lines 7 and 25) `t` is in 19 of 45 and outside them in 6 of 21, thus the reverse. On f76r the sign `t` is not there.
+- **The fifth paragraph is richer in `t` as a whole** (24 of 56, the other paragraphs 16 of 86); the section 25 to 27 is its peak.
 
-**Co zbylo:** na listu je jediný úsek, kde převažuje `t` (řádky 25 až 27, 13 ze 17), začíná řádek po prvním znaku `t` a končí přesně u druhého. Materiál pro stav, který drží přes několik řádků; jedno místo.
+**What remained:** on the folio there is a single section where `t` predominates (lines 25 to 27, 13 of 17), it begins a line after the first sign `t` and ends exactly at the second. Material for a state that holds over several lines; one place.
 
-## K6. Albertiho první a druhá metoda doslova
+## K6. Alberti's first and second method literally
 
-**Verdikt: mrtvý, potvrzeno.** První znak řádku padne pod číslovaný znak u 8 z 18 řádků; s prstencem otočeným podle znaku jiného řádku vyjde 9,3 z 18. Skript hledajícího má v popisu „všechna čtyři místa znaku v řadě“, ale bere jen první; zbylá tři dají 12, 7 a 7 z 18 proti 9,0, 6,9 a 6,3.
+**Verdict: dead, confirmed.** The first sign of a line falls under a numbered sign at 8 of 18 lines; with the ring turned by the sign of another line 9.3 of 18 come out. The script of the searching agent has in its description "all four places of the sign in the row", but takes only the first; the remaining three give 12, 7 and 7 of 18 against 9.0, 6.9 and 6.3.
 
-## K7. Znak řádku jako adresa na řadě
+## K7. The sign of the line as an address on the row
 
-**Verdikt: mrtvý, potvrzeno.** Vlastním kódem 14 řádků z 27, bez vlivu znaku asi 14,8. I `q` před `o` po slově na `-y` sedí: 17 z 24 proti 5 ze 14.
+**Verdict: dead, confirmed.** With my own code 14 lines of 27, without the influence of the sign about 14.8. Even `q` before `o` after a word in `-y` fits: 17 of 24 against 5 of 14.
 
-## Chyby v práci hledajícího
+## Errors in the work of the searching agent
 
-- **„Jiný list se znaky před řádky v knize není.“** Je, f76r (`s` `d` `q` `s` `o` `l` `k` `r` `s`); stránka ho mezi listy se samostatným `r` a `s` jmenuje. K2 na něm selhal.
-- **K1, „13 znaků z 34 v okně slova“:** 9 z nich je písmeno slova a v okně stojí z definice.
-- **K1, příklad `qolsa`:** text bere `x` za zbylý kus běhu, vlastní výpis hledajícího má okno `s` `l` `o` a `x` vede jako „ani jedno“.
-- **K1, čtení:** položka na 104° až 108° vstupuje do počtu jako `r`, i když na všech obrázcích nese otazník a na skenu je to jiný znak než háčky.
-- **K2, znak `o` na f66r:** „`k` v 10 z 10“ vynechává řádek 24.
-- **K2, „`t` v 7 z 9“ na f49v:** čtyři ze sedmi jsou ta `cth`, o která jde.
-- **K3, základ „8 řádků z 32“:** počítá i `sair`; podle pravidla je to 6 z 32.
-- **`hra1_index_v.py`:** popis říká čtyři místa znaku, kód bere první.
-- **`hra8`:** šest pevných pořadí je málo; rozpětí náhodných je 0 až 9, ne 3 až 7.
+- **"Another folio with signs before lines is not in the book."** It is, f76r (`s` `d` `q` `s` `o` `l` `k` `r` `s`); the page names it among the folios with a single `r` and `s`. K2 failed on it.
+- **K1, "13 signs of 34 in the window of the word":** 9 of them are a letter of the word and stand in the window by definition.
+- **K1, example `qolsa`:** the text takes `x` for the remaining piece of the run, the searching agent's own listing has the window `s` `l` `o` and leads `x` as "neither".
+- **K1, reading:** the item at 104° to 108° enters the count as `r`, although in all figures it carries a question mark and on the scan it is a different sign than the hooks.
+- **K2, sign `o` on f66r:** "`k` in 10 of 10" leaves out line 24.
+- **K2, "`t` in 7 of 9" on f49v:** four of the seven are the `cth` in question.
+- **K3, basis "8 lines of 32":** counts also `sair`; by the rule it is 6 of 32.
+- **`hra1_index_v.py`:** the description says four places of the sign, the code takes the first.
+- **`hra8`:** six fixed orders are few; the range of random ones is 0 to 9, not 3 to 7.
 
-Moje vlastní dva přehmaty v kódu (porovnání seznamu s číslem; prstenec míchaný pro každou trojici zvlášť) jsem opravila dřív, než vznikla čísla výš.
+My own two slips in the code (comparison of a list with a number; the ring shuffled separately for each triple) I fixed before the numbers above arose.
 
-## Co zbylo jako materiál
+## What remained as material
 
-1. **f76r je třetí list se znaky před řádky** a nikdo ho zatím nepoužil. Devět znaků u řádků 4, 6, 8, 11, 14, 17, 21, 24 a 29 prvního odstavce; je mezi nimi `q`, které v řadě kola není, a žádný číslovaný. Každé pravidlo „znak → řádek“ se na něm dá zkusit.
-2. **f49v:** `cth` u třetího místa šestice (3 ze 3), `ckh` u druhého (2 ze 3); řádky 2 a 3 se opakují v řádcích 10 a 11.
-3. **f66r:** úsek s `t` (řádky 25 až 27) mezi dvěma znaky `t`; druhé řádky odstavců s `-aiir` u čísla a `sair` u obyčejného znaku; obě `-eeod` v řádku 24.
-4. **Čtvrtý prstenec:** pět háčků je jeden znak, znak u 106° jiný; pět `l` a pět háčků stojí po dvojicích a dělí prstenec na pět kusů.
+1. **f76r is a third folio with signs before lines** and nobody has used it yet. Nine signs at lines 4, 6, 8, 11, 14, 17, 21, 24 and 29 of the first paragraph; among them `q`, which is not in the row of the wheel, and no numbered one. Every rule "sign → line" can be tried on it.
+2. **f49v:** `cth` at the third place of the group of six (3 of 3), `ckh` at the second (2 of 3); lines 2 and 3 repeat in lines 10 and 11.
+3. **f66r:** the section with `t` (lines 25 to 27) between two signs `t`; second lines of paragraphs with `-aiir` at a number and `sair` at an ordinary sign; both `-eeod` in line 24.
+4. **Fourth ring:** five hooks are one sign, the sign at 106° another; five `l` and five hooks stand in pairs and divide the ring into five pieces.
 
-## Soubory
+## Files
 
-Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+The scripts are run from `data/` with `PYTHONPATH=../scripts:<this folder>`.
 
-- `oplib.py`: kolo, listy f66r a f49v ze syrového přepisu, znaky u řádků.
-- `k0_co_mam.py`, `k0_co_mam_run.txt`: prstence s úhly a oba listy po řádcích.
-- `k1_okna.py`, `k1_okna_run.txt`: okna, čtení háčků, přeházený prstenec, znaky vedle slov.
-- `k1_nuly.py`, `k1_nuly_run.txt`: tři způsoby přeházení, jiná slova, šablona.
-- `k1_pismena.py`, `k1_pismena_run.txt`: písmena slov rozdaná znovu.
-- `k1_hacky_u_l.py`, `k1_hacky_u_l_run.txt`: háčky čtvrtého prstence vedle `l`.
-- `k2_k5_znaky.py`, `k2_k5_znaky_run.txt`: K2 až K5 s kontrolami.
-- `k2_f76r.py`, `k2_f76r_run.txt`: K2 na f76r.
-- `k6_k7_alberti.py`, `k6_k7_alberti_run.txt`: K6, K7 a `q` před `o`.
-- `vyrez.py`, `vyrez_kolo.py` a výřezy `kolo_p4_*.jpg`, `f66r_*.jpg`, `f49v_*.jpg`, `f76r_*.jpg`.
+- `oplib.py`: the wheel, folios f66r and f49v from the raw transcription, signs at lines.
+- `k0_co_mam.py`, `k0_co_mam_run.txt`: rings with angles and both folios by lines.
+- `k1_okna.py`, `k1_okna_run.txt`: windows, reading of hooks, shuffled ring, signs next to words.
+- `k1_nuly.py`, `k1_nuly_run.txt`: three ways of shuffling, other words, the template.
+- `k1_pismena.py`, `k1_pismena_run.txt`: letters of words dealt anew.
+- `k1_hacky_u_l.py`, `k1_hacky_u_l_run.txt`: hooks of the fourth ring next to `l`.
+- `k2_k5_znaky.py`, `k2_k5_znaky_run.txt`: K2 to K5 with checks.
+- `k2_f76r.py`, `k2_f76r_run.txt`: K2 on f76r.
+- `k6_k7_alberti.py`, `k6_k7_alberti_run.txt`: K6, K7 and `q` before `o`.
+- `vyrez.py`, `vyrez_kolo.py` and cuts `kolo_p4_*.jpg`, `f66r_*.jpg`, `f49v_*.jpg`, `f76r_*.jpg`.

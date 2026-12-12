@@ -1,6 +1,6 @@
 """
 The wheel of f57v and the column of f66r as plain data, for the opponent's checks of trial 7 (the chapter
-"Kolo je dešifrovací pomůcka" of remotefox_analyza_spojeni_dokumentu.md).
+"The wheel is a decipherment aid" of remotefox_analyza_spojeni_dokumentu.md).
 
 The measure is that of scripts/f66r_signs_under_numbers.py: a single sign of rings 1, 3 and 4 stands under a
 sign of the row when one covers the middle of the other; a word of the column counts at a place of the row

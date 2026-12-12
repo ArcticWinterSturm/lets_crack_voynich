@@ -1,118 +1,118 @@
-# Oponent (kód): pokus 7, znak 171 jako index
+# Opponent (code): trial 7, sign 171 as an index
 
-Noc na 9. 10. 2026. Do repozitáře jsem nezapsala nic; všechno leží v téhle složce. Počítala jsem z poloh položek virtuálního kola (`kolo.py`), funkce ze `scripts/f66r_signs_under_numbers.py` nevolám.
+Night of 9 Oct 2026. I wrote nothing into the repository; everything is in this folder. I counted from the positions of the items of the virtual wheel (`kolo.py`), I do not call the functions from `scripts/f66r_signs_under_numbers.py`.
 
-## Verdikt: přežil oslabený
+## Verdict: survived, weakened
 
-- **Pozorování drží.** Šest slov, stejné čtvrtiny, na skenu stojí pod 171 právě ty znaky, za které je čteme. Žádné jiné místo řady ani jiný úhel na kole to nedá.
-- **Váha je menší, než říká „28krát z 2000“.** Co je na 171 zvláštní, je vlastnost kola samotného: pod čtyřmi 171 stojí devět samostatných značek, jinde na kole obvykle čtyři a devět nikde. Když se těch devět míst nechá a dají se do nich jiné značky kola, vyjde obvykle 4 slova a šest i víc v jednom případě z osmi. List k tomu přidává málo.
-- **Tři ze šesti slov jsou jedna dvojice** (`y` a `o` u `rary`, `qor`, `fary`). Po dvojicích znaků je to 4 proti obvyklým 3.
-- **Hypotéza „znak říká čtvrtinu“ sedí u 12 z 34 znaků sloupce** (u dalších 3 je čtvrtina dvojí, 19 pod 171 nestojí vůbec) a u jediného řádku, jehož místo na kole známe, říká čtvrtinu špatně. Pět z těch dvanácti je `o`, a `o` stojí v prvním prstenci nad 171 ve všech čtyřech čtvrtinách (`okey`, `otey`, `okeey`, `o k`); pak zbývá 7 z 34.
+- **The observation holds.** Six words, the same quadrants, on the scan exactly the signs we read them as stand under 171. No other place of the row and no other angle on the wheel gives this.
+- **The weight is smaller than "28 times in 2000" says.** What is special about 171 is a property of the wheel itself: under the four 171 there stand nine single marks, elsewhere on the wheel typically four and nowhere nine. When those nine places are kept and other marks of the wheel are put into them, typically 4 words come out, and six or more in one case of eight. The folio adds little to that.
+- **Three of the six words are one pair** (`y` and `o` at `rary`, `qor`, `fary`). Counted by pairs of signs it is 4 against the usual 3.
+- **The hypothesis "the sign names the quadrant" fits at 12 of 34 signs of the column** (for another 3 the quadrant is double, 19 do not stand under 171 at all) and for the only line whose place on the wheel we know it names the quadrant wrongly. Five of those twelve are `o`, and `o` stands in the first ring above 171 in all four quadrants (`okey`, `otey`, `okeey`, `o k`); then 7 of 34 remain.
 
-## 1. Přepočet vlastním kódem
+## 1. Recount with my own code
 
-Vyšlo totéž: `rary` (`y` 2. čtvrtina, `o` 4.), `sals` (`s` 1. a 4., `sh` 3.), `qor` (`y`, `o`), `saly` (`sh` 3., `y` 2.), `fary` (`y`, `o`), `saiin` (`o` 4., `l` 1. a 4.). Naproti čtyři: `rary`, `sals`, `qor`, `fary`. Rozdané znaky: skutečné 6, přeházené obvykle 3 (šest a víc 21krát z 2000; jeho 28). Uvnitř odstavců obvykle 3 (23krát z 2000). Čtyři naproti: skutečné 4, přeházené obvykle 2.
+The same came out: `rary` (`y` 2nd quadrant, `o` 4th), `sals` (`s` 1st and 4th, `sh` 3rd), `qor` (`y`, `o`), `saly` (`sh` 3rd, `y` 2nd), `fary` (`y`, `o`), `saiin` (`o` 4th, `l` 1st and 4th). Opposite four: `rary`, `sals`, `qor`, `fary`. Dealt signs: actual 6, shuffled typically 3 (six or more 21 times of 2000; his 28). Within paragraphs typically 3 (23 times of 2000). Four opposite: actual 4, shuffled typically 2.
 
-Výpis: `recount_run.txt`, `script_checks_run.txt`.
+Listing: `recount_run.txt`, `script_checks_run.txt`.
 
-## 2. Na čem to stojí
+## 2. What it rests on
 
-| volba | skutečný list | rozdané znaky obvykle |
+| choice | actual folio | dealt signs typically |
 |---|---|---|
-| jak to má pokus 7 (střed znaku leží v inkoustu 171) | 6 | 3 |
-| totéž, nejbližší znak řady | 6 | 3 |
-| přísně: paprsek středem 171 protne inkoust znaku | 2 (`sals`, `saly`) | 1 |
-| středy do 2° | 2 | 1 |
-| středy do 3° nebo do 5° | 6 | 3 |
-| inkousty se dotýkají | 7 (přibude `qokal`) | 4 |
-| inkousty do 2° nebo 3° | 8 | 6 |
-| inkousty do 5° | 10 | 8 |
-| jen 4. prstenec | 0 | 0 |
-| jen 1. a 3. prstenec | 1 (`saiin`) | 1 |
-| 1. a 4. prstenec | 3 (`rary`, `qor`, `fary`) | 2 |
-| 3. a 4. prstenec (to, co leží opravdu pod řadou) | 2 (`sals`, `saly`) | 1 |
-| všechny tři | 6 | 3 |
-| počítáno po dvojicích znaků (`y` s `o` jednou) | 4 | 3 |
-| bez dvou znaků, které nemají řádek | 5 (`fary` vypadne) | 3 |
-| `o` u `saiin` přidané k `doly` (o znak jinak říznutý blok) | 5 | 3 |
-| `o` u `qolsa` přidané ke `qokal` | 7 | 3 |
-| háčky 4. prstence čtené `r` (přepis `[s:r]`) | 5 | 2 |
-| znak 4. prstence čtený `a` (přepis `[a:?]`) | 2 | 2 |
-| znak 3. prstence nečtený `sh` (přepis `{ch'}`) | 4 | 2 |
+| as trial 7 has it (the centre of the sign lies in the ink of 171) | 6 | 3 |
+| the same, nearest sign of the row | 6 | 3 |
+| strictly: the ray through the middle of 171 crosses the ink of the sign | 2 (`sals`, `saly`) | 1 |
+| centres within 2° | 2 | 1 |
+| centres within 3° or within 5° | 6 | 3 |
+| inks touch | 7 (`qokal` is added) | 4 |
+| inks within 2° or 3° | 8 | 6 |
+| inks within 5° | 10 | 8 |
+| 4th ring only | 0 | 0 |
+| 1st and 3rd ring only | 1 (`saiin`) | 1 |
+| 1st and 4th ring | 3 (`rary`, `qor`, `fary`) | 2 |
+| 3rd and 4th ring (what really lies under the row) | 2 (`sals`, `saly`) | 1 |
+| all three | 6 | 3 |
+| counted by pairs of signs (`y` with `o` once) | 4 | 3 |
+| without the two signs that have no line | 5 (`fary` drops out) | 3 |
+| `o` at `saiin` added to `doly` (a block otherwise cut by a sign) | 5 | 3 |
+| `o` at `qolsa` added to `qokal` | 7 | 3 |
+| hooks of the 4th ring read as `r` (transcription `[s:r]`) | 5 | 2 |
+| sign of the 4th ring read as `a` (transcription `[a:?]`) | 2 | 2 |
+| sign of the 3rd ring not read as `sh` (transcription `{ch'}`) | 4 | 2 |
 
-- **Každé ze šesti slov bere své dva znaky ze dvou různých prstenců.** `y` je ze čtvrtého (nejvnitřnějšího), `o` z prvního, který leží vně řady, tedy na skenu nad 171, ne pod ním. S jedním prstencem nesedí žádné slovo, se dvěma nejvýš tři.
-- **`o`, které nese čtyři ze šesti slov, stojí pod levým okrajem 171** čtvrté čtvrtiny, vedle `k`. Paprsek středem 171 jde mezi nimi.
-- **Počítáno po dvojicích není nic vidět.** Dvojice jsou čtyři: `y o`, `s sh`, `sh y`, `o l`. Rozdaný list jich dá obvykle tři.
+- **Each of the six words takes its two signs from two different rings.** `y` is from the fourth (the innermost), `o` from the first, which lies outside the row, thus on the scan above 171, not under it. With one ring no word fits, with two at most three.
+- **`o`, which carries four of the six words, stands under the left edge of 171** of the fourth quadrant, next to `k`. The ray through the middle of 171 goes between them.
+- **Counted by pairs nothing is visible.** There are four pairs: `y o`, `s sh`, `sh y`, `o l`. A dealt folio gives typically three.
 
-Výpis: `choices_run.txt`, `ring_sets_run.txt`.
+Listing: `choices_run.txt`, `ring_sets_run.txt`.
 
-## 3. Sken kola
+## 3. Scan of the wheel
 
-![Čtyři paprsky 171 přes všechny prstence](vyrezy/pod_171_ctyri_ctvrtiny.jpg)
+![Four rays of 171 across all rings](vyrezy/pod_171_ctyri_ctvrtiny.jpg)
 
-- **171 je ve všech čtyřech čtvrtinách tentýž znak:** nožka s háčkem vlevo, osmička, ocásek s očkem. V první a druhé čtvrtině je spodní smyčka zalitá, ve třetí a čtvrté otevřená (`vyrezy/tvary_171.png`). Je to nejširší znak řady.
-- **1. čtvrtina:** `l` třetího a `s` čtvrtého prstence stojí přímo pod středem 171. Obojí je, zač to čteme.
-- **2. čtvrtina:** znak čtvrtého prstence je devítka s bledým ocasem, tedy `y`; `a` z prvního prstence se nepodobá (`vyrezy/tvary_y_a.png`). Stojí pod levou půlkou 171.
-- **3. čtvrtina:** `sh` třetího prstence je lavice s oddělenou kaňkou nad pravou půlkou, pod středem 171. Obě `sh` listu jsou lavice s kaňkou na stopce, takže čtení drží (`vyrezy/list_a_kolo_sh.png`). `r` prvního prstence je `r` a stojí nad levým okrajem 171.
-- **4. čtvrtina:** `o` a `k` prvního prstence a `s` a `l` čtvrtého leží všechny v šířce inkoustu 171, po dvou vedle sebe: `o` a `s` vlevo, `k` a `l` vpravo. Všechna čtyři čtení drží.
-- **Háčky:** `s` pod 171 (24° a 282°) mají hladký esovitý tah s patkou doleva, stejně jako `s` listu u `sals` a `qotesy`. `r` listu u `qokal` a háčky čtvrtého prstence na 323° a 70° mají ostrý zlom a krátký tah dolů doprava (`vyrezy/hacky_zblizka.png`).
+- **171 is the same sign in all four quadrants:** a leg with a hook on the left, an eight, a tail with an eyelet. In the first and second quadrant the lower loop is filled in, in the third and fourth open (`vyrezy/tvary_171.png`). It is the widest sign of the row.
+- **1st quadrant:** `l` of the third and `s` of the fourth ring stand directly under the middle of 171. Both are what we read them as.
+- **2nd quadrant:** the sign of the fourth ring is a nine with a pale tail, thus `y`; the `a` from the first ring does not resemble it (`vyrezy/tvary_y_a.png`). It stands under the left half of 171.
+- **3rd quadrant:** `sh` of the third ring is a bench with a detached blot above the right half, under the middle of 171. Both `sh` of the folio are benches with a blot on the stem, so the reading holds (`vyrezy/list_a_kolo_sh.png`). `r` of the first ring is `r` and stands above the left edge of 171.
+- **4th quadrant:** `o` and `k` of the first ring and `s` and `l` of the fourth all lie within the width of the ink of 171, two side by side: `o` and `s` on the left, `k` and `l` on the right. All four readings hold.
+- **Hooks:** the `s` under 171 (24° and 282°) have a smooth S-shaped stroke with a foot to the left, like the `s` of the folio at `sals` and `qotesy`. The `r` of the folio at `qokal` and the hooks of the fourth ring at 323° and 70° have a sharp break and a short stroke down to the right (`vyrezy/hacky_zblizka.png`).
 
-## 4. Sken listu
+## 4. Scan of the folio
 
-- `y` (znaky 1, 5, 14, 17) jsou devítky, `o` (2, 7, 18, 26, 31) kroužky, `sh` (4, 13) lavice s kaňkou na stopce, `s` (3, 20) háček s patkou doleva, `l` (28) má smyčku nahoře otevřenou, ale je to `l`. Jsou to tytéž znaky jako na kole (`vyrezy/list_znaky.png`, `vyrezy/list_a_kolo_*.png`).
-- **Druhý znak `fary` nemá řádek.** `o` stojí v mezeře mezi třetím a čtvrtým odstavcem, ve výšce velkého počátečního `p` čtvrtého odstavce (`vyrezy/list_okraj_2.png`).
-- **`saly` bere své dva znaky přes hranici odstavců:** `sh` je poslední řádek druhého odstavce, `y` první řádek třetího.
-- Slova sloupce stojí po okraji rovnoměrně, asi každý druhý řádek; která dvě nebo tři znamení k slovu patří, je dáno jen výškou.
+- `y` (signs 1, 5, 14, 17) are nines, `o` (2, 7, 18, 26, 31) little circles, `sh` (4, 13) benches with a blot on the stem, `s` (3, 20) a hook with a foot to the left, `l` (28) has the loop open at the top, but it is `l`. They are the same signs as on the wheel (`vyrezy/list_znaky.png`, `vyrezy/list_a_kolo_*.png`).
+- **The second sign of `fary` has no line.** `o` stands in the gap between the third and fourth paragraph, at the height of the large initial `p` of the fourth paragraph (`vyrezy/list_okraj_2.png`).
+- **`saly` takes its two signs across the paragraph boundary:** `sh` is the last line of the second paragraph, `y` the first line of the third.
+- The words of the column stand along the edge evenly, about every second line; which two or three marks belong to a word is given only by the height.
 
-## 5. Je to jen šířka políčka a počet znaků?
+## 5. Is it only the width of the cell and the number of signs?
 
-- **Jiné místo řady to nedá.** Každý jiný druh znaku řady, i rozšířený na šířku 171, dá nejvýš 2 slova. Dvanácté místo řady rozšířené na šířku 171 má pod sebou osm značek sedmi druhů a dá 2.
-- **Jiný úhel na kole to nedá.** Čtyři políčka 171 nesená společně po kole dají pět a víc slov jen do tří stupňů od skutečného místa, jinde nejvýš 4.
-- **Šířka rozhoduje.** S políčkem čtvrté čtvrtiny úzkým jako běžný znak řady vypadne `o` a zbudou 2 slova.
-- **Počet značek je vlastnost kola.** Pod čtyřmi 171 jich stojí devět. Táž políčka jinde na kole: obvykle 4, devět nikde. Prstence pootočené náhodně: obvykle 4, devět a víc 998krát z 60 000. Jen pod 171 stojí značka ve všech čtyřech čtvrtinách.
-- **Při devíti značkách je šest slov běžnější.** Značky posunuté po svých místech v každém prstenci (všech 4939 možností): skutečné 6, přeházené obvykle 4, šest a víc 653krát. Prstence pootočené náhodně, jen ta nastavení s devíti a víc značkami pod 171: obvykle 3, šest a víc 72krát z 998.
-- **Znaků sloupce stojí pod 171 patnáct z 31,** a devět náhodných značek kola jich pokryje obvykle taky patnáct.
-- Kontrola pokusu 7 s pootočeným čtvrtým prstencem vychází pro 171 samo líp, než je napsáno: šest a víc dá jedna z 67 poloh, ne osm.
+- **Another place of the row does not give it.** Every other kind of sign of the row, even widened to the width of 171, gives at most 2 words. The twelfth place of the row widened to the width of 171 has under it eight marks of seven kinds and gives 2.
+- **Another angle on the wheel does not give it.** The four cells of 171 carried together around the wheel give five or more words only within three degrees of the actual place, elsewhere at most 4.
+- **The width decides.** With the cell of the fourth quadrant as narrow as an ordinary sign of the row, `o` drops out and 2 words remain.
+- **The number of marks is a property of the wheel.** Under the four 171 there stand nine. The same cells elsewhere on the wheel: typically 4, nine nowhere. Rings turned at random: typically 4, nine or more 998 times of 60,000. Only under 171 a mark stands in all four quadrants.
+- **With nine marks six words are more common.** Marks slid along their places in every ring (all 4939 possibilities): actual 6, shuffled typically 4, six or more 653 times. Rings turned at random, only those settings with nine or more marks under 171: typically 3, six or more 72 times of 998.
+- **Signs of the column standing under 171 are fifteen of 31,** and nine random marks of the wheel cover typically also fifteen of them.
+- The check of trial 7 with a turned fourth ring comes out for 171 alone better than it is written: six or more is given by one of 67 positions, not eight.
 
-Výpis: `places_run.txt`, `slid_where_run.txt`, `wheel_alone_run.txt`, `given_places_run.txt`, `crowd_run.txt`.
+Listing: `places_run.txt`, `slid_where_run.txt`, `wheel_alone_run.txt`, `given_places_run.txt`, `crowd_run.txt`.
 
-## Navíc
+## In addition
 
-![První prstenec nad čtyřmi 171](vyrezy/prstenec1_nad_171.png)
+![First ring above the four 171](vyrezy/prstenec1_nad_171.png)
 
-- **`o` stojí v prvním prstenci nad 171 ve všech čtyřech čtvrtinách.** První prstenec tam píše `okey`, `otey`, `okeey` a ve čtvrté čtvrtině značky `o k` (totéž si všiml pokus 11 hlavního vlákna). Pravidlo vidí `o` jen ve čtvrté čtvrtině, protože jen tam je psané jako samostatná značka. `o` je nejčastější znak sloupce (pětkrát) a nese čtyři ze šesti slov; čtvrtinu ale říct nemůže. Totéž `k` (první, třetí a čtvrtá).
-- **„Naproti“ není čára přes střed.** 171 první a třetí čtvrtiny leží skoro proti sobě, 171 druhé a čtvrté ne: čára od `y` druhé čtvrtiny přes střed končí o dvě místa řady vedle 171, na `sher` prvního prstence a `v` třetího. Čára přes střed tak platí jen u `sals`.
-- **Čára od `o` přes střed končí na jiném `y`:** na značce `y` prvního prstence z páru `s y`, která pod 171 nestojí.
-- **Pozorování RemoteFox vzaté doslova** (čára od jednoho znaku slova přes střed končí na druhém nebo do stupně od něj): skutečné 4 (`rary`, `sals`, `qor`, `fary`), rozdané znaky obvykle 3, značky posunuté po prstencích obvykle 5.
-- **První řádek listu.** Začíná prvními třemi slovy třetího prstence, která stojí na začátku první čtvrtiny. Jeho znak je `y`, a to přes 171 říká čtvrtinu druhou. Sedí u 0 z 1.
-- **`f` a `p`.** Jestli znak říká čtvrtinu, říká i půlku kola. Zkusit to jde jen u 4 řádků; sedí u 3, z toho u jednoho jen proto, že `l` stojí v obou půlkách. První řádek nesedí.
-- **f49v** nemá sloupec slov, pravidlo se tam zkusit nedá. Z jeho 26 znaků stojí pod 171 dvanáct (`y` pětkrát, `o` třikrát, `k` dvakrát, `r`, `s`); čtyři jsou `e`, které kolo nemá vůbec. Počítáno z přepisu, na skenu f49v jsem to neověřovala.
+- **`o` stands in the first ring above 171 in all four quadrants.** The first ring writes there `okey`, `otey`, `okeey` and in the fourth quadrant the marks `o k` (the same was noticed by trial 11 of the main thread). The rule sees `o` only in the fourth quadrant, because only there it is written as a single mark. `o` is the most common sign of the column (five times) and carries four of the six words; but it cannot name a quadrant. The same for `k` (first, third and fourth).
+- **"Opposite" is not a line across the middle.** 171 of the first and third quadrant lie almost opposite each other, 171 of the second and fourth do not: the line from `y` of the second quadrant across the middle ends two places of the row beside 171, at `sher` of the first ring and `v` of the third. The line across the middle thus holds only at `sals`.
+- **The line from `o` across the middle ends at another `y`:** at the mark `y` of the first ring from the pair `s y`, which does not stand under 171.
+- **RemoteFox's observation taken literally** (the line from one sign of the word across the middle ends at the other or within a degree of it): actual 4 (`rary`, `sals`, `qor`, `fary`), dealt signs typically 3, marks slid along the rings typically 5.
+- **The first line of the folio.** It begins with the first three words of the third ring, which stand at the beginning of the first quadrant. Its sign is `y`, and that names the second quadrant via 171. It fits at 0 of 1.
+- **`f` and `p`.** If the sign names the quadrant, it also names the half of the wheel. This can be tried on only 4 lines; it fits at 3, of which at one only because `l` stands in both halves. The first line does not fit.
+- **f49v** has no column of words, the rule cannot be tried there. Of its 26 signs twelve stand under 171 (`y` five times, `o` three times, `k` twice, `r`, `s`); four are `e`, which the wheel does not have at all. Counted from the transcription, I did not verify it on the scan of f49v.
 
-Výpis: `straight_across_run.txt`, `halves_run.txt`.
+Listing: `straight_across_run.txt`, `halves_run.txt`.
 
-## Chyby
+## Errors
 
-**Skript `scripts/f66r_signs_under_numbers.py`**
+**Script `scripts/f66r_signs_under_numbers.py`**
 
-- Kontrola „Turned“ počítá přes všechny čtyři číslované znaky řady naráz, takže pootočený prstenec může bodovat přes 169, 170 nebo 172, zatímco na kole, jak je nakreslené, jde všech šest slov přes 171. Pro 171 samo: šest a víc 1 z 67 (ne 8), čtyři naproti 1 z 67 (ne 3).
-- `paragraphs_of_signs`: docstring říká, že znak bez řádku jde s řádkem před sebou, kód dá `o` u `fary` do odstavce za ním. Rozdíl je malý (23 proti 34 z 2000).
-- Rozdávání počítá slova, a tři ze šesti slov jsou táž dvojice. Měří tedy hlavně to, že list píše `y` a `o` třikrát k jednomu slovu.
+- The "Turned" check counts across all four numbered signs of the row at once, so a turned ring can score through 169, 170 or 172, while on the wheel as drawn all six words go through 171. For 171 alone: six or more 1 of 67 (not 8), four opposite 1 of 67 (not 3).
+- `paragraphs_of_signs`: the docstring says a sign without a line goes with the line before it, the code puts `o` at `fary` into the paragraph after it. The difference is small (23 against 34 of 2000).
+- The dealing counts words, and three of the six words are the same pair. It thus measures mainly that the folio writes `y` and `o` three times to one word.
 
-**Čtení kola**
+**Reading of the wheel**
 
-- Text stránky: „Čára přes střed je totéž místo řady naproti.“ Platí pro první a třetí čtvrtinu, pro druhou a čtvrtou ne.
-- Rámeček hypotézy vybírá z každé čtvrtiny jeden znak (`s`, `y`, `sh`, `l` nebo `o`). Pod 171 stojí i `l` v první, `r` ve třetí, `k` a `s` ve čtvrté. `s` a `l` stojí v první i čtvrté, takže čtvrtinu neříkají. `saiin` se mezi šest slov počítá přes `l` první čtvrtiny; se čtením rámečku (`l` čtvrtá) má `o` i `l` v téže čtvrtině.
-- „Pod 171“ u `r`, `o`, `k` znamená první prstenec, který leží vně řady.
-- `remotefox_analyza_kola.md`: „Pět háčků čtvrtého prstence je jeden tvar.“ Na mých výřezech jsou to dva tvary (24°, 137°, 282° proti 323° a 70°; 323° je bledý). Na pokus 7 to nemá vliv.
-- „`okeely` míří přesně na druhé `s` čtvrtého prstence“: míří těsně před jeho inkoust. U `aralarar` a `sh` prvního prstence to přesné je.
+- Text of the page: "The line across the middle is the same place of the row opposite." It holds for the first and third quadrant, not for the second and fourth.
+- The box of the hypothesis picks one sign from each quadrant (`s`, `y`, `sh`, `l` or `o`). Under 171 there also stand `l` in the first, `r` in the third, `k` and `s` in the fourth. `s` and `l` stand in both the first and the fourth, so they do not name a quadrant. `saiin` is counted among the six words via the `l` of the first quadrant; with the box's reading (`l` fourth) both `o` and `l` are in the same quadrant.
+- "Under 171" for `r`, `o`, `k` means the first ring, which lies outside the row.
+- `remotefox_analyza_kola.md`: "The five hooks of the fourth ring are one shape." On my cuts they are two shapes (24°, 137°, 282° against 323° and 70°; 323° is pale). It has no effect on trial 7.
+- "`okeely` points exactly at the second `s` of the fourth ring": it points just before its ink. With `aralarar` and `sh` of the first ring it is exact.
 
-**Čtení listu**
+**Reading of the folio**
 
-- `o` u `fary` nemá řádek a pravidlo ho počítá.
+- `o` at `fary` has no line and the rule counts it.
 
-## Soubory
+## Files
 
-- Kód: `kolo.py` (kolo, list, definice „stojí pod“, pravidlo, rozdávání), `recount.py`, `choices.py`, `ring_sets.py`, `places.py`, `slid_where.py`, `wheel_alone.py`, `given_places.py`, `crowd.py`, `script_checks.py`, `straight_across.py`, `halves.py`, `cuts.py`, `leaf_cuts.py`, `hooks.py`, `ring1_over_171.py`, `composite.py`, `dump_wheel.py`, `dump_leaf.py`.
-- Výpisy: stejná jména s `_run.txt`.
-- Výřezy: složka `vyrezy/`.
-- Pouští se z `data/`: `PYTHONPATH=../scripts:SLOZKA uv run --project .. --with quickjs --with cairosvg python SLOZKA/skript.py`
+- Code: `kolo.py` (wheel, folio, definition of "stands under", the rule, dealing), `recount.py`, `choices.py`, `ring_sets.py`, `places.py`, `slid_where.py`, `wheel_alone.py`, `given_places.py`, `crowd.py`, `script_checks.py`, `straight_across.py`, `halves.py`, `cuts.py`, `leaf_cuts.py`, `hooks.py`, `ring1_over_171.py`, `composite.py`, `dump_wheel.py`, `dump_leaf.py`.
+- Listings: the same names with `_run.txt`.
+- Cuts: folder `vyrezy/`.
+- Run from `data/`: `PYTHONPATH=../scripts:SLOZKA uv run --project .. --with quickjs --with cairosvg python SLOZKA/skript.py`

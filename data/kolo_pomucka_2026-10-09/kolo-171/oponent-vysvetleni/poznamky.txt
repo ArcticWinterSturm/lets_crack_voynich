@@ -1,95 +1,95 @@
-# Oponent: jednodušší vysvětlení nálezu o 171 (pokus 7)
+# Opponent: a simpler explanation of the finding about 171 (trial 7)
 
-Pracovní poznámky, 9. 10. 2026, noc. Do repozitáře se nic nezapsalo; skripty, výpisy a výřezy leží v téhle složce.
+Working notes, 9 Oct 2026, night. Nothing was written into the repository; the scripts, listings and cuts are in this folder.
 
-**Verdikt: přežil oslabený.** Pozorování drží (pod `171` se scházejí dvojice znaků obou listů se sloupcem znaků, a na přeházeném kole je to vzácné). Hypotéza „`171` je index a znak před řádkem říká čtvrtinu“ z něj oporu nemá.
+**Verdict: survived, weakened.** The observation holds (under `171` there meet pairs of signs of both folios with a column of signs, and on a shuffled wheel that is rare). The hypothesis "`171` is an index and the sign before the line names the quadrant" gets no support from it.
 
-## Předpovědi zapsané před měřením a jak dopadly
+## Predictions written down before the measurement and how they turned out
 
-1. **Přeházené kolo:** čekala jsem šest a víc slov pod některým místem 40 až 120krát ze 4000 při pootočení o úhel a 120 až 320krát při pootočení o celá místa i při rozdání znaků mezi místa. Vyšlo 48, 38 a 533krát ze 4000. První sedí, druhé je níž, třetí výš, než jsem čekala.
-2. **Podmínka „v různých čtvrtinách“ nic nedělá:** zčásti. Stejných šest slov vyjde i bez ní a splní ji 19 z 21 dvojic; čtvrtiny rozdané znovu ale dají šest slov jen v polovině případů, ne „skoro vždy“. A bez podmínky přestane být `171` jediné místo (dvanácté má pět slov).
-3. **f49v sedí pod `171` taky:** ano, všech pět skupin. Nečekala jsem, že to bude na přeházeném kole tak vzácné.
-4. **Počet stojí na znacích čtených proti přepisu:** ano (`y`, `sh`, háčky `s`), ale na skenu čtení `y` a `sh` drží.
+1. **Shuffled wheel:** I expected six or more words under some place 40 to 120 times of 4000 when turning by an angle, and 120 to 320 times when turning by whole places and when dealing signs among the places. It came out 48, 38 and 533 times of 4000. The first fits, the second is lower, the third higher than I expected.
+2. **The condition "in different quadrants" does nothing:** partly. The same six words come out even without it and 19 of 21 pairs meet it; but quadrants dealt anew give six words in only half the cases, not "almost always". And without the condition `171` stops being the only place (the twelfth has five words).
+3. **f49v fits under `171` too:** yes, all five groups. I did not expect it to be so rare on a shuffled wheel.
+4. **The count rests on signs read against the transcription:** yes (`y`, `sh`, hooks `s`), but on the scan the readings of `y` and `sh` hold.
 
-## 1. Přeházené kolo (hlavní zkouška)
+## 1. Shuffled wheel (the main test)
 
-Skutečné kolo: 6 slov pod `171`, pod žádným jiným místem řady víc než 2. Řada zůstává, prstence 1, 3 a 4 se rozmístí znovu a bere se největší počet přes všech sedmnáct míst (`shuffled_wheel.py`, `shuffled_wheel_run.txt`).
+Actual wheel: 6 words under `171`, under no other place of the row more than 2. The row stays, rings 1, 3 and 4 are laid out anew and the largest count over all seventeen places is taken (`shuffled_wheel.py`, `shuffled_wheel_run.txt`).
 
-| jak se kolo přeháže | obvykle | šest a víc slov pod některým místem |
+| how the wheel is shuffled | typically | six or more words under some place |
 |---|---|---|
-| každý prstenec o vlastní úhel | 3 | 48krát ze 4000 |
-| každý prstenec o celý počet míst řady | 3 | 38krát ze 4000 |
-| položky prstence v jiném pořadí (šířky a mezery zůstávají) | 3 | 59krát ze 4000 |
-| jen čtvrtý prstenec do ostatních 67 poloh | 3 | jednou z 67 |
-| znaky zůstanou na místech, rozdá se jen, který je který (v prstenci) | 4 | 533krát ze 4000 |
-| totéž přes všechny tři prstence | 4 | 513krát ze 4000 |
+| each ring by its own angle | 3 | 48 times of 4000 |
+| each ring by a whole number of places of the row | 3 | 38 times of 4000 |
+| items of a ring in another order (widths and gaps stay) | 3 | 59 times of 4000 |
+| fourth ring only into the other 67 positions | 3 | once of 67 |
+| signs stay at the places, only which one is which is dealt (within a ring) | 4 | 533 times of 4000 |
+| the same across all three rings | 4 | 513 times of 4000 |
 
-„Hledalo se mezi sedmnácti místy“ tedy nález nevysvětlí. Vysvětlí ho z větší části něco jiného:
+"It was searched among seventeen places" thus does not explain the finding. Something else explains it for the most part:
 
-- **Pod `171` stojí devět samostatných znaků, sedm různých.** Pod dalším nejplnějším místem pět, obvykle jeden až tři. `171` je nejširší znak řady (čtyři kopie dohromady 25,6°, další 20,7°). Na přeházeném kole má nejplnější místo obvykle pět znaků; devět a víc 47, 54 a 24krát ze 4000 (`crowd.py`, `crowd_run.txt`).
-- **Když těch devět míst nechám a jen na ně rozdám znaky kola znovu, vyjde šest a víc slov 534krát ze 4000.** Vzácný je hlouček, ne to, které znaky v něm jsou.
-- **Stojí to na dvou znacích kola:** `y` čtvrtého prstence na 113° a `o` prvního na 282°; každý nese čtyři ze šesti slov. `sh` třetího prstence nese dvě, `l` třetího jedno, `s` žádné (`readings_run.txt`).
-- **„Naproti“ nic nepřidává:** čtyři slova naproti vyjdou na přeházeném kole 176, 198 a 194krát ze 4000; při devíti místech pod `171` a čtvrtinách rozdaných znovu 620krát ze 4000. Tři ze čtyř jsou táž dvojice `y` a `o`.
+- **Under `171` there stand nine single signs, seven different.** Under the next fullest place five, usually one to three. `171` is the widest sign of the row (four copies together 25.6°, the next 20.7°). On a shuffled wheel the fullest place usually has five signs; nine or more 47, 54 and 24 times of 4000 (`crowd.py`, `crowd_run.txt`).
+- **When I keep those nine places and only deal the signs of the wheel onto them anew, six or more words come out 534 times of 4000.** What is rare is the cluster, not which signs are in it.
+- **It rests on two signs of the wheel:** `y` of the fourth ring at 113° and `o` of the first at 282°; each carries four of the six words. `sh` of the third ring carries two, `l` of the third one, `s` none (`readings_run.txt`).
+- **"Opposite" adds nothing:** four words opposite come out on a shuffled wheel 176, 198 and 194 times of 4000; with nine places under `171` and quadrants dealt anew 620 times of 4000. Three of the four are the same pair `y` and `o`.
 
-Obrázek: `hloucek_pod_171.jpg` (růžově znaky pod `171`, modře pod dvanáctým místem, šedě ostatní; vpravo kolik jich je pod kterým místem).
+Figure: `hloucek_pod_171.jpg` (pink the signs under `171`, blue under the twelfth place, grey the others; on the right how many there are under which place).
 
-## 2. Stačí pořadí čtvrtého prstence nebo prosakování?
+## 2. Is the order of the fourth ring enough, or leakage?
 
 `leak.py`, `leak_run.txt`; `quarters.py`, `quarters_run.txt`; `clause.py`, `clause_run.txt`.
 
-- **Pravidlo splní kterýkoli sloupec běžných samostatných znaků kola.** Sloupec přečtený ze čtvrtého prstence po řadě (34 znaků od kteréhokoli začátku, oběma směry, rozdělených jako na listu) dá pod `171` obvykle 8 slov; šest a víc v 51 z 52 procházek. Znaky nahrazené písmeny vlastního slova dají obvykle 6. Znaků těch druhů, které pod `171` stojí, je mezi samostatnými znaky kola 36 z 55, na čtvrtém prstenci 17 z 26, ve sloupci listu 15 z 31.
-- **List sám z toho ale neplyne.** Prosáklých znaků je 9 z 34 (jak je počítá stránka 12). Když je nechám stát a zbytek rozdám, vyjde šest a víc 23krát ze 4000 (podle stránky 105krát); když rozdám všechno, 38krát.
-- **Podmínka čtvrtin:** z 21 dvojic sedmi znaků pod `171` ji splní 19 (ne `k` s `o` a `r` s `sh`). Bez podmínky vyjde stejných šest slov. Devět míst se stejnými znaky a čtvrtinami rozdanými znovu dá šest slov 2214krát ze 4000.
-- **Bez podmínky není `171` jediné místo.** Pod dvanáctým místem řady (pochybné `r`) stojí `y` i `o` na jednom paprsku a dva různé znaky tam má pět slov: `rary`, `qor`, `fary` (jeden paprsek), `saiin`, `qolsa`. Je to výsek, který stránka už má v bodu 2 oddílu „Kde něco sedí“. S podmínkou „na jednom paprsku“ má dvanácté místo tři slova a `171` jedno.
-- **Dvojčata:** `rary` a `fary` mají stejné dva znaky. Bez jednoho z nich je to pět slov ze čtrnácti a rozdání dá tolik 418krát z 20 000 (se všemi patnácti 179krát).
-- **Co je „pod“:** `o` prvního prstence stojí 2,2° od středu `171`. S dosahem do 2° od středu, nebo když má střed `171` ležet nad znakem, zbudou dvě slova (`sals`, `saly`). S dosahem 2,5° a 3° je to zase šest, a přeházené kolo dá šest a víc 35 až 53krát a 91 až 117krát z 2000 (`tolerance_run.txt`).
-- **Které znaky patří ke kterému slovu:** podle stránky 6; každý znak k nejbližšímu slovu 3; dvojice po řadě 4; bloky začaté o znak dřív 4.
+- **Any column of ordinary single signs of the wheel meets the rule.** A column read from the fourth ring in sequence (34 signs from any start, in both directions, divided as on the folio) gives under `171` usually 8 words; six or more in 51 of 52 walks. Signs replaced by letters of the word itself give usually 6. Signs of those kinds that stand under `171` are 36 of 55 among the single signs of the wheel, 17 of 26 on the fourth ring, 15 of 31 in the column of the folio.
+- **The folio itself does not follow from that, though.** Leaked signs are 9 of 34 (as page 12 counts them). When I let them stand and deal the rest, six or more comes out 23 times of 4000 (by the page 105 times); when I deal everything, 38 times.
+- **The quadrant condition:** of 21 pairs of seven signs under `171` it is met by 19 (not `k` with `o` and `r` with `sh`). Without the condition the same six words come out. Nine places with the same signs and quadrants dealt anew give six words 2214 times of 4000.
+- **Without the condition `171` is not the only place.** Under the twelfth place of the row (the doubtful `r`) stand `y` and `o` on one ray and five words have two different signs there: `rary`, `qor`, `fary` (one ray), `saiin`, `qolsa`. It is a sector that the page already has in point 2 of the section "Where something fits". With the condition "on one ray" the twelfth place has three words and `171` one.
+- **Twins:** `rary` and `fary` have the same two signs. Without one of them it is five words of fourteen and the dealing gives that many 418 times of 20,000 (with all fifteen 179 times).
+- **What "under" is:** `o` of the first ring stands 2.2° from the centre of `171`. With a reach of 2° from the centre, or when the centre of `171` is to lie over the sign, two words remain (`sals`, `saly`). With a reach of 2.5° and 3° it is six again, and a shuffled wheel gives six or more 35 to 53 times and 91 to 117 times of 2000 (`tolerance_run.txt`).
+- **Which signs belong to which word:** by the page 6; each sign to the nearest word 3; pairs in sequence 4; blocks started one sign earlier 4.
 
 ## 3. f49v
 
 `f49v.py`, `f49v_run.txt`; `both_leaves.py`, `both_leaves_run.txt`; `joint_run.txt`.
 
-- **Ano, a je to totéž místo.** Pod `171` stojí `o`, `r`, `y`, `k` a `s`. Sedí všech pět skupin sloupce, které mají aspoň dva znaky (cyklus třikrát, `k s`, `d y e k y`); pod žádným jiným místem víc než jedna. Z 26 znaků sloupce je 12 těch druhů, které pod `171` stojí.
-- **Přeházené kolo:** obvykle 3 skupiny; všech pět 112, 55 a 48krát ze 4000.
-- **Oba listy na jednom místě:** na přeházeném kole 16, 4 a 10krát z 20 000. S „pod“ jako pevným dosahem 3° 53 a 40krát z 10 000. Při devíti místech pod `171` a znacích rozdaných znovu 64krát ze 4000 (f66r sám 534krát, f49v sám 253krát).
-- **Hlouček to vysvětlí jen zčásti:** jádro (`y` a `o` pod jedním místem v různých čtvrtinách) má 11 791 z 20 000 přeházených kol; navíc musí pod týmž místem stát `sh`, `s`, `l` a `k`.
-- Sloupec f49v nahrazený procházkou po čtvrtém prstenci dá obvykle 4 skupiny z 5.
+- **Yes, and it is the same place.** Under `171` stand `o`, `r`, `y`, `k` and `s`. All five groups of the column that have at least two signs fit (cycle three times, `k s`, `d y e k y`); under no other place more than one. Of the 26 signs of the column 12 are of those kinds that stand under `171`.
+- **Shuffled wheel:** usually 3 groups; all five 112, 55 and 48 times of 4000.
+- **Both folios at one place:** on a shuffled wheel 16, 4 and 10 times of 20,000. With "under" as a fixed reach of 3° 53 and 40 times of 10,000. With nine places under `171` and signs dealt anew 64 times of 4000 (f66r alone 534 times, f49v alone 253 times).
+- **The cluster explains it only partly:** the core (`y` and `o` under one place in different quadrants) is in 11,791 of 20,000 shuffled wheels; in addition `sh`, `s`, `l` and `k` must stand under the same place.
+- A column of f49v replaced by a walk along the fourth ring gives usually 4 groups of 5.
 
-## 4. Znak navíc na začátku řádku v knize
+## 4. The extra sign at the beginning of a line in the book
 
-Předpověď: kdyby říkal čtvrtinu, byl by to jeden ze znaků pod `171` (`s`, `y`, `sh`, `l`, `o`, `r`, `k`) a nezáležel by na slově za ním.
+Prediction: if it named the quadrant, it would be one of the signs under `171` (`s`, `y`, `sh`, `l`, `o`, `r`, `k`) and would not depend on the word after it.
 
-Pohled do `VLASTNOSTI.md`: znaky navíc jsou `y`, `d`, `s`, `o`. `d` pod `171` nestojí vůbec; `l` a `r` jako znak navíc nestojí nikdy, `sh` taky ne. Třetí čtvrtinu by kniha nikdy nejmenovala. A znak se volí podle slova (před `t` je to `y`, před `l` `o`, před `a` `s`).
+A look into `VLASTNOSTI.md`: the extra signs are `y`, `d`, `s`, `o`. `d` does not stand under `171` at all; `l` and `r` never stand as an extra sign, nor does `sh`. The third quadrant would never be named by the book. And the sign is chosen by the word (before `t` it is `y`, before `l` `o`, before `a` `s`).
 
-Na listu (`quarter_play_run.txt`):
+On the folio (`quarter_play_run.txt`):
 
-- Pod `171` má první čtvrtina jen `l` a `s`, a oba stojí i ve čtvrté. První čtvrtinu znak říct neumí.
-- Z 34 znaků sloupce říká jednu čtvrtinu 12, dvě 3, žádnou 19.
-- Jmenovaná čtvrtina dá nejvíc podobných slov u 3 z 11 řádků.
-- `f` nebo `p` kolem řádku sedí s půlkou kola u 7 z 12; `y` stojí před řádkem s `p` (první) i s `f` (čtrnáctý).
-- Řádek má pod `171` znak sloupce i první písmeno (`y`, `d`, `s` nebo `o`) pětkrát; společnou čtvrtinu říkají u 2.
+- Under `171` the first quadrant has only `l` and `s`, and both stand in the fourth as well. The sign cannot name the first quadrant.
+- Of the 34 signs of the column 12 name one quadrant, 3 two, 19 none.
+- The named quadrant gives the most similar words at 3 of 11 lines.
+- `f` or `p` around a line fits with the half of the wheel at 7 of 12; `y` stands before a line with `p` (the first) and with `f` (the fourteenth).
+- A line has a sign of the column under `171` and also the first letter (`y`, `d`, `s` or `o`) five times; they name a common quadrant at 2.
 
 ## 5. Alberti
 
-- **Nesedí.** V druhém způsobu je index písmeno pevného kotouče, pod které se otáčí zvolené malé písmeno. Čísla jsou jiná políčka: písmeno pod číslem je znamení změny nastavení (otočí se pod index), prázdné písmeno, nebo číslice řádku tabulky. `171` je podle stránky samé jedno ze čtyř čísel, ne index.
-- **Kolo, které se netočí, nic nenastavuje:** pod „indexem“ stojí v každé čtvrtině pořád totéž, takže znak jen vybírá jeden ze čtyř sloupců tabulky 17 × 4.
-- **Co by plynulo a je vidět:** řádky téhož znaku by byly psané stejným sloupcem. Společné slovo má 1 z 29 dvojic řádků se stejným znakem a 60 ze 467 s různým.
-- Pod `171` nestojí v žádném prstenci samostatný znak ve všech čtyřech čtvrtinách: čtvrtý má `s`, `y`, nic, `s l`; třetí `l`, slovo, `sh`, slovo; první slovo, slovo, `r`, `o k`. Jména čtvrtin jsou poskládaná ze tří prstenců.
+- **It does not hold.** In the second way the index is a letter of the fixed disc under which the chosen small letter is turned. The numbers are different cells: the letter under a number is a sign of a change of setting (it is turned under the index), a blank letter, or the digit of a row of the table. `171` is by the page itself one of the four numbers, not an index.
+- **A wheel that does not turn sets nothing:** under the "index" there stands in each quadrant always the same, so the sign only selects one of four columns of the table 17 × 4.
+- **What would follow and is visible:** lines of the same sign would be written with the same column. A common word is had by 1 of 29 pairs of lines with the same sign and 60 of 467 with a different one.
+- Under `171` in no ring does a single sign stand in all four quadrants: the fourth has `s`, `y`, nothing, `s l`; the third `l`, a word, `sh`, a word; the first a word, a word, `r`, `o k`. The names of the quadrants are put together from three rings.
 
-## Chyby v kódu, ve čtení kola a listu
+## Errors in the code, in the reading of the wheel and the folio
 
-1. `scripts/f66r_signs_under_numbers.py`, `paragraphs_of_signs`: docstring říká, že znak bez řádku patří k řádku nad sebou; kód dá `o` u `fary` do čtvrtého odstavce. Po opravě: šest a víc uvnitř odstavců 10krát z 2000 (stránka 38), čtyři naproti 93krát (67), jedna čtvrtina 397krát (256). `page_fix_run.txt`.
-2. „Čtvrtý prstenec pootočený do ostatních 67 poloh: šest a víc osmkrát“ sčítá slova přes všechny čtyři číslované znaky. Šest slov pod jedním místem vyjde jednou z 67.
-3. Rámeček hypotézy: `s` nestojí jen v první čtvrtině (i ve čtvrté), `l` nejen ve čtvrté (i v první); chybí `r` (třetí) a `k` (čtvrtá). „`sals` spojuje první se třetí“ může být stejně čtvrtá se třetí.
-4. „Je `171` jediné takové místo? Je.“ platí jen s podmínkou různých čtvrtin.
-5. „Stojí pod“ dává širokému znaku víc místa; `o`, které nese čtyři slova, je na kraji `171`.
-6. Čtení: `y` čtvrtého prstence (přepis `[a:?]`) má na skenu ocásek, drží. `sh` třetího (přepis `{ch'}`) je lavice s krátkým tahem, drží. Oba `s` čtvrtého prstence pod `171` jsou háčky `[s:r]` stejného tvaru jako háčky čtené `r`; znak `s` na listu má týž tvar. Kdyby háčky kola byly `r` a znak listu `s`, je to pět slov.
+1. `scripts/f66r_signs_under_numbers.py`, `paragraphs_of_signs`: the docstring says a sign without a line belongs to the line above it; the code puts `o` at `fary` into the fourth paragraph. After the fix: six or more within paragraphs 10 times of 2000 (page 38), four opposite 93 times (67), one quadrant 397 times (256). `page_fix_run.txt`.
+2. "Fourth ring turned into the other 67 positions: six or more eight times" adds up words across all four numbered signs. Six words under one place come out once of 67.
+3. Box of the hypothesis: `s` does not stand only in the first quadrant (also in the fourth), `l` not only in the fourth (also in the first); `r` (third) and `k` (fourth) are missing. "`sals` joins the first with the third" may just as well be the fourth with the third.
+4. "Is `171` the only such place? It is." holds only with the condition of different quadrants.
+5. "Stands under" gives a wide sign more room; `o`, which carries four words, is at the edge of `171`.
+6. Reading: `y` of the fourth ring (transcription `[a:?]`) has a little tail on the scan, it holds. `sh` of the third (transcription `{ch'}`) is a bench with a short stroke, it holds. Both `s` of the fourth ring under `171` are hooks `[s:r]` of the same shape as the hooks read as `r`; the sign `s` on the folio has the same shape. If the hooks of the wheel were `r` and the sign of the folio `s`, it is five words.
 
-Výřezy: `pod_171_ctvrtina_1.png` až `4.png`, `znak_y_nebo_a.png`, `znak_sh_nebo_ch.png`, `hacky_s_nebo_r.png`, `pod_171_ostatni.png`.
+Cuts: `pod_171_ctvrtina_1.png` to `4.png`, `znak_y_nebo_a.png`, `znak_sh_nebo_ch.png`, `hacky_s_nebo_r.png`, `pod_171_ostatni.png`.
 
-## Meze
+## Limits
 
-- Všechna přeházení drží řadu a ptají se jen na samostatné znaky prstenců 1, 3 a 4, jak to dělá stránka.
-- Míra byla zvolená po pohledu na list. Zkoušela jsem tři podoby podmínky; šest a víc slov pod některým místem aspoň v jedné z nich dá přeházené kolo 90 a 114krát ze 4000.
-- f49v má skupiny po pěti a šesti znacích, takže „dva různé znaky ve skupině“ je tam snadné; rozhoduje o něm `k`.
-- Co se s řádkem v jeho čtvrtině dělá, nezkoušel žádný z těch testů.
+- All the shufflings keep the row and ask only about the single signs of rings 1, 3 and 4, as the page does.
+- The measure was chosen after looking at the folio. I tried three forms of the condition; six or more words under some place in at least one of them is given by a shuffled wheel 90 and 114 times of 4000.
+- f49v has groups of five and six signs, so "two different signs in a group" is easy there; `k` decides it.
+- What is done with a line in its quadrant, none of those tests tried.

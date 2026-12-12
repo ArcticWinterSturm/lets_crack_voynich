@@ -1,207 +1,207 @@
-# List f66r jako zadání s řešením: poznámky (noc na 9. 10. 2026)
+# Folio f66r as an assignment with a solution: notes (night of 9 Oct 2026)
 
-Směr: co je list naproti kolu v Albertiho rámci. Hrála jsem s kolem v kódu a tvary si vyřezávala ze skenů `data/scans/f66r.jpg`, `f57v.jpg` a `f49v.jpg`. Proti náhodě se neměřilo nic; čísla jsou „sedí u k z n“ a u čtyř her stojí vedle nich, kolik dá totéž pravidlo, když na znaku nezáleží, nebo na obyčejných slovech listu. Do repozitáře jsem nezapsala nic, všechno je v téhle složce.
+Direction: what the folio is, opposite the wheel, within Alberti's framework. I played with the wheel in code and cut shapes out of the scans `data/scans/f66r.jpg`, `f57v.jpg` and `f49v.jpg`. Nothing was measured against chance; the numbers are "fits at k of n" and in four games next to them stands how much the same rule gives when the sign does not matter, or on the ordinary words of the folio. I wrote nothing into the repository, everything is in this folder.
 
-**Jednou větou:** list jako Albertiho cvičení doslova nevyšel (znak řádku není nastavení kotouče ani adresa na řadě); zbyly malé pravidelnosti viděné na skenu, žádná z nich nedělá slovo: slova sloupce jsou běhy sousedních znaků čtvrtého prstence, číslovaný znak jde s prvním slovem na `-aiin`/`-aiir`, znak `r` jde na obou listech s `t` a `cth`, a oba znaky `t` ohraničují jediný úsek listu, kde převažuje `t`.
+**In one sentence:** the folio as an Alberti exercise literally did not work out (the sign of the line is neither a setting of the disc nor an address on the row); what remained are small regularities seen on the scan, none of which makes a word: the words of the column are runs of neighbouring signs of the fourth ring, a numbered sign goes with a first word in `-aiin`/`-aiir`, the sign `r` goes on both folios with `t` and `cth`, and both signs `t` delimit the only section of the folio where `t` predominates.
 
-## Co je na skenech jinak, než jak s tím počítá stránka
+## What is different on the scans from what the page counts on
 
-- **Dva „osamělé“ znaky sloupce nejsou osamělé, stojí po dvou u jednoho řádku.** `o` stojí nad účařím prvního řádku čtvrtého odstavce (řádek 18) a `d` těsně pod ním; `t` stojí patou na účaří řádku 24 a `o` je vmáčknuté mezi řádky 24 a 25 (`pravitko_3.jpg`, `pravitko_4.jpg`). Řádek 18 má tedy dvojici `o` `d`, řádek 24 dvojici `t` `o`. V pátém odstavci je znaků 13 na 12 řádků a od řádku 26 dolů stojí znaky o 25 až 45 bodů skenu výš než řádek, ke kterému je stránka počítá.
-- **Sloupec má 34 znaků, tedy dvakrát 17, a půlí se přesně na konci třetího odstavce:** prvních 17 znaků patří odstavcům 1 až 3 (7 + 6 + 4), druhých 17 začíná tím `o` nad čtvrtým odstavcem. Řádků bez slova v levém sloupci je taky 17 (32 − 15). Co s tím, nevím; když se znak na i-tém místě půlky položí proti i-tému místu řady, nevyjde nic.
-- **`s` sloupce na výřezech není dvanácté místo řady.** Znak u řádků 3 a 19 je háček s esovitým ocasem, jako samostatné `s` třetího a čtvrtého prstence; dvanácté místo řady má pod háčkem rovný šikmý tah doleva (`arch_s_air.jpg`, `pravitko_1.jpg`). `sh` je osamělé `sh` prvního a třetího prstence, `air` je na kole jen v nápisu středu `oparairdly` a jako dvojice `a` `r` v prvním prstenci. Pět znaků sloupce z 34 tedy v řadě není (`s` 2×, `sh` 2×, `air`) a všech pět stojí na kole mezi značkami prstenců nebo ve středu. Pro Albertiho první metodu (znak řádku je písmeno pevného kotouče) je to pět znaků, které do ní nepatří.
-- **V textu řádku 13 stojí zvláštní `sh`:** přepis má `akar,{i'h},y.daiin`. Na skenu je to hranatá lavice s odtrženým háčkem nad ní, stejná vada jako u osamělého `{ch'}` třetího prstence (`f66r_r13_glyf.jpg`, `arch_s_y_daiin.jpg`). Řádek končí volně psaným `akar` `sh` `y` `daiin`; na kole stojí na jednom paprsku dvakrát `s` `y` a za ním `daiir` (první prstenec) a `chedaiin` (třetí). Ve sloupci stojí u téhož řádku `sh` a hned pod ním `y`. Může to být i jedno slovo `akarshy` (řádek 19 má `dolarshy`); mezery jsou na hraně.
-- **`x` v textu listu stojí tam, kde jinde `k`:** `axor` hned vedle `akar` (řádek 13) a `chxar` (řádek 16; `chkar` je běžné slovo). V řadě je `x` šesté místo, `k` sedmé.
-- **List začíná i končí slovy začátku kola.** První řádek má první tři slova třetího prstence (T3); popisek dole `otcheo,daiin chty ykees,cheg` má `daiin`, `otcheo` (kolo `ofchey`) a `ykees` (kolo `okees`). To druhé je volná podoba, ne shoda.
+- **Two "lonely" signs of the column are not lonely, they stand two at one line.** `o` stands above the baseline of the first line of the fourth paragraph (line 18) and `d` right under it; `t` stands with its foot on the baseline of line 24 and `o` is squeezed in between lines 24 and 25 (`pravitko_3.jpg`, `pravitko_4.jpg`). Line 18 thus has the pair `o` `d`, line 24 the pair `t` `o`. In the fifth paragraph there are 13 signs for 12 lines and from line 26 down the signs stand 25 to 45 points of the scan higher than the line to which the page counts them.
+- **The column has 34 signs, thus twice 17, and it halves exactly at the end of the third paragraph:** the first 17 signs belong to paragraphs 1 to 3 (7 + 6 + 4), the second 17 begins with that `o` above the fourth paragraph. Lines without a word in the left column are also 17 (32 − 15). What to do with it I do not know; when the sign at the i-th place of a half is put against the i-th place of the row, nothing comes out.
+- **The `s` of the column on the cuts is not the twelfth place of the row.** The sign at lines 3 and 19 is a hook with an S-shaped tail, like the single `s` of the third and fourth ring; the twelfth place of the row has under the hook a straight oblique stroke to the left (`arch_s_air.jpg`, `pravitko_1.jpg`). `sh` is the lonely `sh` of the first and third ring, `air` is on the wheel only in the inscription of the middle `oparairdly` and as the pair `a` `r` in the first ring. Five signs of the column of 34 are thus not in the row (`s` 2×, `sh` 2×, `air`) and all five stand on the wheel among the marks of the rings or in the middle. For Alberti's first method (the sign of the line is a letter of the fixed disc) these are five signs that do not belong in it.
+- **In the text of line 13 stands a peculiar `sh`:** the transcription has `akar,{i'h},y.daiin`. On the scan it is an angular bench with a detached hook above it, the same flaw as with the lonely `{ch'}` of the third ring (`f66r_r13_glyf.jpg`, `arch_s_y_daiin.jpg`). The line ends with freely written `akar` `sh` `y` `daiin`; on the wheel `s` `y` stands twice on one ray and after it `daiir` (first ring) and `chedaiin` (third). In the column at the same line stands `sh` and right under it `y`. It can also be a single word `akarshy` (line 19 has `dolarshy`); the spaces are borderline.
+- **`x` in the text of the folio stands where `k` stands elsewhere:** `axor` right next to `akar` (line 13) and `chxar` (line 16; `chkar` is a common word). In the row `x` is the sixth place, `k` the seventh.
+- **The folio begins and ends with words of the beginning of the wheel.** The first line has the first three words of the third ring (T3); the label at the bottom `otcheo,daiin chty ykees,cheg` has `daiin`, `otcheo` (wheel `ofchey`) and `ykees` (wheel `okees`). The second is a loose form, not a match.
 
-## Kandidáti
+## Candidates
 
-### K1. Slovo sloupce je běh sousedních znaků čtvrtého prstence, přepsaný pravidlem o `l` a `r`
+### K1. A word of the column is a run of neighbouring signs of the fourth ring, rewritten by a rule about `l` and `r`
 
-**Kroky.**
+**Steps.**
 
-1. Polož prst na čtvrtý prstenec tam, kde stojí dva až čtyři samostatné znaky vedle sebe.
-2. Vezmi je, v pořadí, jaké chceš; `ar`, `dar`, `aiin` ber celé.
-3. Před `l` nebo `r` uvnitř slova napiš `a` (někdy `o`), před `o` na začátku `q`.
-4. Vedle slova poznamenej, co z toho místa zbylo, nebo znak řady nad ním.
+1. Put a finger on the fourth ring where two to four single signs stand next to each other.
+2. Take them, in the order you want; take `ar`, `dar`, `aiin` whole.
+3. Before `l` or `r` inside the word write `a` (sometimes `o`), before `o` at the beginning `q`.
+4. Next to the word note what remained of that place, or the sign of the row above it.
 
-**Příklad.** Na 86° až 115° stojí ve čtvrtém prstenci za sebou `ar` `o` `r?` `y`. `r` + `ar` + `y` je `rary`; vedle slova stojí `y` a `o`, tedy oba zbylé kusy toho běhu. Na 30° až 49° stojí `y` `l` `k`: `y` + `k` + `a`·`l` + `y` je `ykaly`; vedle stojí `c` a 172 a to jsou znaky řady přesně nad tím `l` (33° až 43°). Na 13° až 41° stojí `f` `s` `y` `l`: `saly` a `salf`. Na 272° až 302° stojí `x` `s` `l` `o`: pozpátku `o` `l` `s`, `qolsa`, a vedle slova stojí `o` a `x`.
+**Example.** At 86° to 115° stand in the fourth ring in sequence `ar` `o` `r?` `y`. `r` + `ar` + `y` is `rary`; next to the word stand `y` and `o`, thus both remaining pieces of that run. At 30° to 49° stand `y` `l` `k`: `y` + `k` + `a`·`l` + `y` is `ykaly`; next to it stand `c` and 172 and those are the signs of the row exactly above that `l` (33° to 43°). At 13° to 41° stand `f` `s` `y` `l`: `saly` and `salf`. At 272° to 302° stand `x` `s` `l` `o`: backwards `o` `l` `s`, `qolsa`, and next to the word stand `o` and `x`.
 
-**Kde sedí.**
+**Where it fits.**
 
-- **T1:** slovo se dá složit z okna nejvýš o položku delšího, než kolik má kusů, u 9 slov z 15; u slov o třech kusech 6 z 8 (`rary`, `saly`, `salf`, `qolsa`, `raral`, `ykaly`). Stejně stavěná slova z textu listu (jen znaky čtvrtého prstence, `a`, `o`, `q`, `y`): 16 z 54, o třech kusech 4 z 29 (`hra5_okna_prstence4_run.txt`, `hra7_pocty_run.txt`).
-- **Znaky vedle slova:** 13 z 34 stojí v okně slova, další 3 jsou znak řady nad oknem.
-- **Slova sloupce nemají `ch` ani `sh` ani jednou** a kromě `a`, `q`, dvou `e` a `aiin` jsou celá ze znaků, které čtvrtý prstenec nese samostatně.
+- **T1:** the word can be composed from a window at most one item longer than it has pieces, at 9 words of 15; for words of three pieces 6 of 8 (`rary`, `saly`, `salf`, `qolsa`, `raral`, `ykaly`). Words of the text of the folio built the same way (only signs of the fourth ring, `a`, `o`, `q`, `y`): 16 of 54, of three pieces 4 of 29 (`hra5_okna_prstence4_run.txt`, `hra7_pocty_run.txt`).
+- **Signs next to the word:** 13 of 34 stand in the window of the word, a further 3 are a sign of the row above the window.
+- **The words of the column have neither `ch` nor `sh` even once** and apart from `a`, `q`, two `e` and `aiin` they are entirely of signs that the fourth ring carries singly.
 
-**Kde nesedí.** `fary` (okno 10), `qokal` (7), `ykeol` (9), `qotesy` (6), `doly` (7), `saiin` (6); 18 znaků z 34 není v okně ani nad ním; pořadí kusů v běhu je volné, takže zpátky se to číst nedá. T2 až T6 nic: slova kola a textu mají `ch`, `sh` a `e`, která na prstenci nejsou.
+**Where it does not fit.** `fary` (window 10), `qokal` (7), `ykeol` (9), `qotesy` (6), `doly` (7), `saiin` (6); 18 signs of 34 are neither in the window nor above it; the order of pieces in the run is free, so it cannot be read back. T2 to T6 nothing: words of the wheel and of the text have `ch`, `sh` and `e`, which are not on the ring.
 
-**Kolik z toho nese jen zásoba písmen.** Čtvrtý prstenec opakuje právě ta písmena, ze kterých slova sloupce jsou (`l` 5×, `r`, `s`, `y` 3×), takže krátké okno je laciné. Položky prstence jsem šestkrát schválně přerovnala (liché a pak sudé, půlky prokládané, krok po pěti, sedmi, jedenácti a třinácti položkách; zásoba stejná, sousedství jiné): těsné okno má pak 3 až 7 slov z 15 a u slov o třech kusech 1 až 4 z 8, proti 9 a 6 na prstenci, jak je nakreslený (`hra8_okna_spatne_poradi_run.txt`). Pořadí na prstenci tedy něco přidává, ale zhruba polovinu shody dá zásoba sama.
+**How much of it is carried only by the stock of letters.** The fourth ring repeats exactly those letters of which the words of the column are made (`l` 5×, `r`, `s`, `y` 3×), so a short window is cheap. I deliberately rearranged the items of the ring six times (odd and then even, halves interleaved, steps of five, seven, eleven and thirteen items; the stock the same, the neighbourhood different): the tight window then has 3 to 7 words of 15 and for words of three pieces 1 to 4 of 8, against 9 and 6 on the ring as drawn (`hra8_okna_spatne_poradi_run.txt`). The order on the ring thus adds something, but roughly half of the match is given by the stock itself.
 
-**Co by ho zabilo.** Stačilo by, aby dvě tři další přerovnání daly 9 z 15; zkoušela jsem jich šest. A že se to nedá číst zpátky: z jednoho místa prstence jde složit víc slov a nic neříká, které.
+**What would kill it.** It would be enough if two or three further rearrangements gave 9 of 15; I tried six. And that it cannot be read back: from one place of the ring more words can be composed and nothing says which.
 
-**Síla:** opakuje se, na jednom listu.
+**Strength:** it repeats, on one folio.
 
-### K2. Znak `r` (a jeho „dvojka“) před řádkem jde s `t` a `cth`, znak `o` s `k` a `ckh`
+### K2. The sign `r` (and its "two") before a line goes with `t` and `cth`, the sign `o` with `k` and `ckh`
 
-**Kroky.**
+**Steps.**
 
-1. Podívej se na znak před řádkem.
-2. Je-li to `r` nebo dvojka, piš v řádku vysoký znak jako `t` a lavici s ním jako `cth`.
-3. Je-li to `o`, piš `k` a `ckh`.
-4. U ostatních znaků nevím.
+1. Look at the sign before the line.
+2. If it is `r` or the two, write in the line the gallows as `t` and the bench with it as `cth`.
+3. If it is `o`, write `k` and `ckh`.
+4. For the other signs I do not know.
 
-**Příklad.** f49v, řádek 3 (znak `r`): `chotchy chcthy cthey koddy`, `t` ve 3 ze 4. Řádek 2 (znak `o`): `qokchy qokchod sho ckhy`, `t` v 0 ze 3. f66r, řádek 27 (znak `r`): `daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy`, `t` ve 4 ze 6 a dvě `cth`, nejvíc na listu.
+**Example.** f49v, line 3 (sign `r`): `chotchy chcthy cthey koddy`, `t` in 3 of 4. Line 2 (sign `o`): `qokchy qokchod sho ckhy`, `t` in 0 of 3. f66r, line 27 (sign `r`): `daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy`, `t` in 4 of 6 and two `cth`, the most on the folio.
 
-**Kde sedí.**
+**Where it fits.**
 
-- **T5:** všechny tři řádky se třetím znakem šestice (`r`, pak dvakrát dvojka) mají `cth`, 3 ze 3, a nesou 4 z 5 `cth` celé stránky; `t` v 7 z 9 vysokých znaků. Řádky se znakem `o`: `ckh` ve 2 ze 3, `k` v 5 ze 6.
-- **T1:** `r` 1 z 1 (řádek 27). `o` u řádků 2, 7 a 29: `k` v 10 z 10.
+- **T5:** all three lines with the third sign of the group of six (`r`, then twice the two) have `cth`, 3 of 3, and carry 4 of the 5 `cth` of the whole page; `t` in 7 of 9 gallows. Lines with the sign `o`: `ckh` in 2 of 3, `k` in 5 of 6.
+- **T1:** `r` 1 of 1 (line 27). `o` at lines 2, 7 and 29: `k` in 10 of 10.
 
-**Kde nesedí.** Ostatní znaky nic: `y` má na f66r řádek samých `k` (5) i řádek bez `k` (14); 172 má řádek 22 s `k` a řádek 25 s `t`; `s` u řádku 3 má `t` v 1 ze 6. `k` je na obou listech častější (f66r 102 ze 142, f49v 41 ze 66), takže `o` s `k` skoro nic neříká; nese to jen `r`, čtyři řádky. Slovo z toho nevznikne.
+**Where it does not fit.** The other signs nothing: `y` has on f66r a line of all `k` (5) and a line without `k` (14); 172 has line 22 with `k` and line 25 with `t`; `s` at line 3 has `t` in 1 of 6. `k` is more common on both folios (f66r 102 of 142, f49v 41 of 66), so `o` with `k` says almost nothing; what carries it is only `r`, four lines. No word comes out of it.
 
-**Co by ho zabilo.** Na f49v je pět `cth`; stačí jedno jiné čtení. Jestli je znak u řádku 27 f66r `r` čtvrtého místa, nebo dvojka dvanáctého, jsem z výřezu nerozhodla. Jiný list se znaky před řádky v knize není, takže další zkouška chybí.
+**What would kill it.** On f49v there are five `cth`; one different reading is enough. Whether the sign at line 27 of f66r is `r` of the fourth place or the two of the twelfth, I did not decide from the cut. Another folio with signs before lines is not in the book, so a further test is missing.
 
-**Síla:** opakuje se (dva listy, čtyři řádky, vybráno po prohlédnutí).
+**Strength:** it repeats (two folios, four lines, chosen after looking).
 
-### K3. Číslovaný znak před řádkem: řádek začne slovem na `-aiin` nebo `-aiir`
+### K3. A numbered sign before a line: the line begins with a word in `-aiin` or `-aiir`
 
-**Kroky.**
+**Steps.**
 
-1. Je-li znakem řádku číslo (169, 172), napiš jako první slovo `…aiin` nebo `…aiir`.
-2. Teprve pak piš dál.
-3. Čtenář první slovo po čísle přeskočí (u Albertiho písmena pod čísly sama nic neznamenají).
+1. If the sign of the line is a number (169, 172), write as the first word `…aiin` or `…aiir`.
+2. Only then write on.
+3. The reader skips the first word after the number (with Alberti the letters under the numbers mean nothing by themselves).
 
-**Příklad.** Třetí prstenec: `dal` `172` `daiin` `aiin`. List: řádek 22 (172) začíná `saiir`, řádek 25 (195, čteno 172) `ydaiin`, řádek 9 (169) `dsholdaiir`.
+**Example.** Third ring: `dal` `172` `daiin` `aiin`. Folio: line 22 (172) begins with `saiir`, line 25 (195, read 172) `ydaiin`, line 9 (169) `dsholdaiir`.
 
-**Kde sedí.** T1: 3 ze 3 řádků s číslovaným znakem; takhle začíná 8 řádků z 32. T2: jediná číslovaná značka `172` má za sebou `daiin`. K tomu slovo sloupce `saiin` má vedle sebe 172 a v prvním prstenci stojí `saiin` nad 172 řady.
+**Where it fits.** T1: 3 of 3 lines with a numbered sign; 8 lines of 32 begin like this. T2: the only numbered mark `172` has `daiin` after it. In addition the word of the column `saiin` has 172 next to it and in the first ring `saiin` stands above 172 of the row.
 
-**Kde nesedí.** T5: znak 164 na f49v má řádek `dcho d chol…`, 0 z 1. Na kole stojí slova s `aii` pod číslovaným znakem řady nebo nad ním 4krát z 8, tolik dá i rozložení bez pravidla. `vo` třetího prstence, které stránka čte jako `v` a smyčku 169, má za sebou `tchor`. Řádky 1, 2, 19, 27 a 31 začínají stejně a číslo u sebe nemají. Znak u řádku 9 je tvarem bližší 170 (směr „ram“).
+**Where it does not fit.** T5: the sign 164 on f49v has the line `dcho d chol…`, 0 of 1. On the wheel words with `aii` stand under a numbered sign of the row or above it 4 times of 8, as many as a layout without the rule gives. `vo` of the third ring, which the page reads as `v` and the loop 169, has `tchor` after it. Lines 1, 2, 19, 27 and 31 begin the same and do not have a number at them. The sign at line 9 is by shape closer to 170 (direction "ram").
 
-**Co by ho zabilo.** `daiin` je nejčastější slovo knihy; tři řádky se trefit dají. Čtvrtý řádek s číslem bez takového slova už na f49v je.
+**What would kill it.** `daiin` is the most common word of the book; three lines can be hit. A fourth line with a number without such a word already exists on f49v.
 
-**Síla:** opakuje se (list a jedna položka kola).
+**Strength:** it repeats (the folio and one item of the wheel).
 
-### K4. Dva znaky u jednoho řádku jsou značková dvojice jako na kole
+### K4. Two signs at one line are a pair of marks as on the wheel
 
-**Kroky.**
+**Steps.**
 
-1. Stojí-li před řádkem dva znaky, ber je jako dvojici z prstenců.
-2. Slovo: `o` dopředu, vysoký znak (`k`, nebo ten ze dvojice), `e` nebo `ee`, na konec `o` a souhláska.
+1. If two signs stand before a line, take them as a pair from the rings.
+2. Word: `o` forward, gallows (`k`, or the one from the pair), `e` or `ee`, at the end `o` and a consonant.
 
-**Příklad.** Kolo: `o` `d` → `o` + `kee` + `od`. List, řádek 24 se znaky `t` `o`: `ysheeod qoteeod qotol`, tedy `o` + `tee` + `od` a `o` + `t` + `ol`. Řádek 18 se znaky `o` `d`: `okeody`.
+**Example.** Wheel: `o` `d` → `o` + `kee` + `od`. Folio, line 24 with signs `t` `o`: `ysheeod qoteeod qotol`, thus `o` + `tee` + `od` and `o` + `t` + `ol`. Line 18 with signs `o` `d`: `okeody`.
 
-**Kde sedí.** T1: oba řádky se dvěma znaky nesou slovo tvaru `o…od`, 2 ze 2; takové slovo má 7 řádků z 32. Slova na `-eeod` bez `y` jsou na listu jen dvě a obě stojí v řádku 24. T2: 2 z 20.
+**Where it fits.** T1: both lines with two signs carry a word of the shape `o…od`, 2 of 2; such a word is had by 7 lines of 32. Words in `-eeod` without `y` are on the folio only two and both stand in line 24. T2: 2 of 20.
 
-**Kde nesedí.** Že znaky patří po dvou k řádkům 18 a 24, je moje čtení skenu. Slova na `-od` nebo `-ody` stojí v 17 řádcích z 32. Slova sloupce takhle nevzniknou (0 z 15).
+**Where it does not fit.** That the signs belong two each to lines 18 and 24 is my reading of the scan. Words in `-od` or `-ody` stand in 17 lines of 32. Words of the column do not arise this way (0 of 15).
 
-**Co by ho zabilo.** Jiné přiřazení znaků k řádkům; nebo první další `o…od` v řádku, kde dvojice nestojí, a těch je pět.
+**What would kill it.** A different assignment of signs to lines; or the first further `o…od` in a line where there is no pair, and there are five of those.
 
-**Síla:** jedno místo.
+**Strength:** one place.
 
-### K5. `t` před řádkem přepíná mezi `k` a `t`
+### K5. `t` before a line switches between `k` and `t`
 
-**Kroky.**
+**Steps.**
 
-1. Píšu `k`.
-2. Když před řádek napíšu `t`, píšu od toho řádku `t` (a `cth`) místo `k`.
-3. Dalším `t` se vracím ke `k`.
+1. I write `k`.
+2. When I write `t` before a line, I write from that line on `t` (and `cth`) instead of `k`.
+3. With the next `t` I return to `k`.
 
-**Příklad.** Pátý odstavec listu: řádky 21 až 23 mají `t` ve 4 ze 14 vysokých znaků, řádky 24 až 27 v 15 z 22 (25 až 27 ve 13 ze 17), řádek 28 v 0 ze 6 a řádky 28 až 32 v 5 z 20. První `t` sloupce stojí patou na účaří řádku 24, druhé na účaří řádku 28.
+**Example.** Fifth paragraph of the folio: lines 21 to 23 have `t` in 4 of 14 gallows, lines 24 to 27 in 15 of 22 (25 to 27 in 13 of 17), line 28 in 0 of 6 and lines 28 to 32 in 5 of 20. The first `t` of the column stands with its foot on the baseline of line 24, the second on the baseline of line 28.
 
-**Kde sedí.** T1: oba znaky `t`, 2 ze 2, jeden úsek.
+**Where it fits.** T1: both signs `t`, 2 of 2, one section.
 
-**Kde nesedí.** Řádek 24 sám má `t` ve 2 z 5, stejně jako řádek 23. `f` a `p` takhle nefungují: znak `f` stojí u řádků 8, 15, 16 a 20 a úsek s `f` (řádky 14 až 21, směr „čtvrtina“) jimi ohraničený není; `p` u řádku 31 nic. Na f49v znak `k` (řádky 7 a 25) nic neohraničuje. Řádky 4 a 14 jsou řádky s `t` bez znaku.
+**Where it does not fit.** Line 24 itself has `t` in 2 of 5, as does line 23. `f` and `p` do not work like this: the sign `f` stands at lines 8, 15, 16 and 20 and the section with `f` (lines 14 to 21, direction "quadrant") is not delimited by them; `p` at line 31 nothing. On f49v the sign `k` (lines 7 and 25) delimits nothing. Lines 4 and 14 are lines with `t` without a sign.
 
-**Co by ho zabilo.** Je to jeden úsek a dva znaky; druhý takový na listu není.
+**What would kill it.** It is one section and two signs; a second such on the folio is not there.
 
-**Síla:** jedno místo.
+**Strength:** one place.
 
-### K6. Albertiho první a druhá metoda doslova
+### K6. Alberti's first and second method literally
 
-**Kroky.** První metoda: index je značka `v` čtvrtého prstence, znak řádku je znak řady, pod který se otočí. Druhá: index je `o` řady, znak řádku se najde na čtvrtém prstenci a otočí pod něj. Pak se čte, co stojí pod čím.
+**Steps.** First method: the index is the mark `v` of the fourth ring, the sign of the line is a sign of the row, under which it is turned. Second: the index is `o` of the row, the sign of the line is found on the fourth ring and turned under it. Then one reads what stands under what.
 
-**Příklad.** Řádek 9, znak 169: `v` pod 169 je otočení o 49,6°; první znak řádku `d` pak stojí pod 172 a pod 170.
+**Example.** Line 9, sign 169: `v` under 169 is a turn by 49.6°; the first sign of the line `d` then stands under 172 and under 170.
 
-**Kde sedí.** Nikde, co by šlo říct jako pravidlo. První znak řádku padne pod číslovaný znak u 8 z 18 řádků, jejichž první znak na prstenci je; při dvou až pěti místech každého znaku a čtyřech číslech ze sedmnácti je to tolik, kolik vyjde samo.
+**Where it fits.** Nowhere that could be said as a rule. The first sign of a line falls under a numbered sign at 8 of 18 lines whose first sign is on the ring; with two to five places of each sign and four numbers of seventeen that is as much as comes out by itself.
 
-**Kde nesedí.** Čtvrtý prstenec má 35 položek na 68 míst řady a `l` pětkrát, `y`, `s`, `r` třikrát; otočení o 2° změní, co stojí pod čím (`hra1_index_v_run.txt`). U druhé metody má znak řádku jedno až pět míst a každé dá jiné nastavení.
+**Where it does not fit.** The fourth ring has 35 items on 68 places of the row and `l` five times, `y`, `s`, `r` three times; a turn by 2° changes what stands under what (`hra1_index_v_run.txt`). In the second method the sign of the line has one to five places and each gives a different setting.
 
-**Síla:** nic.
+**Strength:** nothing.
 
-### K7. Znak řádku je adresa: řádek vychází z místa řady pod svým znakem
+### K7. The sign of the line is an address: the line starts from the place of the row under its sign
 
-**Kroky.** Najdi znak řádku v řadě; první slovo řádku je položka prstence 1, 3 nebo 4 pod ním.
+**Steps.** Find the sign of the line in the row; the first word of the line is an item of ring 1, 3 or 4 under it.
 
-**Příklad.** Řádek 10, znak `x`: první slovo `qo,cheky`, a `sheky` stojí ve čtvrtém prstenci pod `r` `v` `x` čtvrté čtvrtiny.
+**Example.** Line 10, sign `x`: first word `qo,cheky`, and `sheky` stands in the fourth ring under `r` `v` `x` of the fourth quadrant.
 
-**Kde sedí.** T1: první slovo, které má položku na kole (přísně: po sloučení volných tvarů nejvýš o glyf vedle), stojí pod znakem svého řádku nebo vedle u 14 řádků z 27. Kdyby na znaku nezáleželo, vyšlo by to asi 14,8krát (`hra2_kde_lezi_radek_run.txt`).
+**Where it fits.** T1: the first word that has an item on the wheel (strictly: after merging loose forms at most a glyph aside) stands under the sign of its line or next to it at 14 lines of 27. If the sign did not matter, it would come out about 14.8 times (`hra2_kde_lezi_radek_run.txt`).
 
-**Síla:** nic. Je to pokus 7 hlavní relace zopakovaný s přísnější shodou, se stejným koncem.
+**Strength:** nothing. It is trial 7 of the main session repeated with a stricter match, with the same end.
 
-## Tvar na kole → tvar na listu (bod c)
+## Shape on the wheel → shape on the folio (point c)
 
-Slovo listu beru za slovo kola jen přísně (sloučené volné tvary, pak shoda). Takových slov je na listu přes sto, protože `okey`, `otey` a `okeey` kola jsou po sloučení jedno slovo s `okedy`, `qokeedy`, `oteedy` listu (`hra6_prepis_kolo_list_run.txt`).
+I take a word of the folio for a word of the wheel only strictly (loose forms merged, then a match). There are over a hundred such words on the folio, because `okey`, `otey` and `okeey` of the wheel are after merging one word with `okedy`, `qokeedy`, `oteedy` of the folio (`hra6_prepis_kolo_list_run.txt`).
 
-| co se mění | příklad kolo → list | čím se to řídí |
+| what changes | example wheel → folio | what governs it |
 |---|---|---|
-| `q` před `o` | `oteeody` → `qokeeody`, `okal` → `qokal`, `opaiin` → `qopaiin`, `otal` → `qotal` | slovem před ním: po slově na `-y` má `q` 17 z 24, po jiném 5 ze 14 |
-| `ey` → `edy`, `eedy` | `otey` → `oteedy`, `ofchey` → `opchedy` | ničím, co vidím; `otey` stojí beze změny v řádku 26 a `okeey` v řádku 9 |
-| `f` → `p` | `ofchey` → `opchedy` | úsekem listu (směr „čtvrtina“), ne znakem |
-| `k` ↔ `t` | `oteeody` → `qokeeody`, `okeeod` → `qoteeod`, `karody` → `ytarody` | oběma směry; úsekem řádků (K5), ne znakem |
-| `n` → `r` | `chedaiin` → `chedaiir`, `saiin` → `saiir`, `sair` | `sair` a `saiir` začínají druhé řádky odstavců 1, 4 a 5 |
-| značka a slovo srostou | `sh` `ofol` → `shofol` | – |
-| vysoký znak nebo `y`, `d`, `s` vpředu | `daiin` → `pdaiin`, `ydaiin` | začátkem řádku a odstavce |
+| `q` before `o` | `oteeody` → `qokeeody`, `okal` → `qokal`, `opaiin` → `qopaiin`, `otal` → `qotal` | the word before it: after a word in `-y` `q` has 17 of 24, after another 5 of 14 |
+| `ey` → `edy`, `eedy` | `otey` → `oteedy`, `ofchey` → `opchedy` | nothing I can see; `otey` stands unchanged in line 26 and `okeey` in line 9 |
+| `f` → `p` | `ofchey` → `opchedy` | the section of the folio (direction "quadrant"), not the sign |
+| `k` ↔ `t` | `oteeody` → `qokeeody`, `okeeod` → `qoteeod`, `karody` → `ytarody` | both directions; the section of lines (K5), not the sign |
+| `n` → `r` | `chedaiin` → `chedaiir`, `saiin` → `saiir`, `sair` | `sair` and `saiir` begin the second lines of paragraphs 1, 4 and 5 |
+| mark and word fuse | `sh` `ofol` → `shofol` | – |
+| gallows or `y`, `d`, `s` in front | `daiin` → `pdaiin`, `ydaiin` | the beginning of a line and paragraph |
 
-**Znak řádku ani slovo sloupce ty změny neřídí.** Totéž slovo kola má v jednom řádku dvě podoby (`okal` a `qokal` v řádku 2, `qokeeody` a `qokeody` v řádku 5) a pod jedním znakem různé (`oteedy` i `oteey` pod `x`, `ydaiin` i `daiin` pod 172). Řídí je sousední slovo (šev) a místo v řádku. Stejné úpravy by dělal i písař, který slova z kola opisuje a obměňuje; ze samotných dvojic se to od šifry rozeznat nedá.
+**Neither the sign of the line nor the word of the column governs those changes.** The same word of the wheel has in one line two forms (`okal` and `qokal` in line 2, `qokeeody` and `qokeody` in line 5) and under one sign different ones (`oteedy` and `oteey` under `x`, `ydaiin` and `daiin` under 172). They are governed by the neighbouring word (the seam) and the place in the line. The same modifications would be made by a scribe who copies and varies words from the wheel; from the pairs alone it cannot be told from a cipher.
 
-## Kudy pokračuje první řádek (bod b)
+## Where the first line continues (point b)
 
-- **Po třetím slově po třetím prstenci nejde.** Když se dvojice značek počítají za jednu jednotku, má první čtvrtina třetího prstence s prvním slovem druhé devět jednotek a první řádek devět slov: `daiin` `otey` `ofchey` `shes` (`o d`) `okeeod` (`l o`) `lkeeol` `dkedar` proti `pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals`. Sedí 1 až 3; na devátém místě mají obě slova `keda`; na pátém stojí na paprsku značek `o d` v prvním prstenci `soefchees` a list tam má `chefchy` (obě `efch`); na osmém mají obě `l`, vysoký znak a lavici nebo `ee`. Čtvrté, šesté a sedmé nic. Tři pevná a tři volná z devíti; `keda` a `efch` jsou v knize běžné kusy (směr „ram“).
-- **První řádek zůstává v první čtvrtině:** dvě z osmi slov listu na `-s` jsou v něm (`ypches`, `okedals`) a první čtvrtina kola má pět z osmi slov na `-s`.
-- **Ostatní řádky prvního odstavce nejdou po jedné cestě.** Řádek 5 má za sebou `qokar sheky qokeeody`, což je začátek čtvrté čtvrtiny (`qokar` v prvním prstenci nad `sheky` čtvrtého, za ním `oteeody`); řádek 2 má odtamtud `okal`, `qokal`, `shekey`; řádek 4 `qotedal` a `dar` (`otodal`, `dar` čtvrtého prstence, konec třetí čtvrtiny); řádek 3 `qokees` (první čtvrtina); řádek 7 `sheodaiin` (druhá).
-- **Další místa, kde list drží pořadí kola tři položky po sobě:** řádek 9 končí `dar okeey shdy ykol` a první prstenec má za 169 druhé čtvrtiny `yty`, značky `s` `y` a pak `daiir otey dshdy dkals` (znak řádku je 169); řádek 12 má `cheky daly daiin dal` a pod `d` až `m` čtvrté čtvrtiny stojí `sheky` ve čtvrtém a `dal` `172` `daiin` ve třetím prstenci (znak řádku je `d`). Že to není víc, než dá list sám, ukazuje K7.
+- **After the third word it does not go along the third ring.** When pairs of marks are counted as one unit, the first quadrant of the third ring with the first word of the second has nine units and the first line nine words: `daiin` `otey` `ofchey` `shes` (`o d`) `okeeod` (`l o`) `lkeeol` `dkedar` against `pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals`. 1 to 3 fit; at the ninth place both words have `keda`; at the fifth place stands on the ray of the marks `o d` in the first ring `soefchees` and the folio has there `chefchy` (both `efch`); at the eighth both have `l`, a gallows and a bench or `ee`. The fourth, sixth and seventh nothing. Three firm and three loose of nine; `keda` and `efch` are common pieces in the book (direction "ram").
+- **The first line stays in the first quadrant:** two of the eight words of the folio in `-s` are in it (`ypches`, `okedals`) and the first quadrant of the wheel has five of eight words in `-s`.
+- **The other lines of the first paragraph do not go along one path.** Line 5 has after it `qokar sheky qokeeody`, which is the beginning of the fourth quadrant (`qokar` in the first ring above `sheky` of the fourth, after it `oteeody`); line 2 has from there `okal`, `qokal`, `shekey`; line 4 `qotedal` and `dar` (`otodal`, `dar` of the fourth ring, the end of the third quadrant); line 3 `qokees` (first quadrant); line 7 `sheodaiin` (second).
+- **Further places where the folio keeps the order of the wheel for three items in succession:** line 9 ends `dar okeey shdy ykol` and the first ring has after 169 of the second quadrant `yty`, marks `s` `y` and then `daiir otey dshdy dkals` (the sign of the line is 169); line 12 has `cheky daly daiin dal` and under `d` to `m` of the fourth quadrant stand `sheky` in the fourth and `dal` `172` `daiin` in the third ring (the sign of the line is `d`). That it is not more than the folio itself gives is shown by K7.
 
-## f49v (bod d)
+## f49v (point d)
 
-- **Sloupec je běžící šestice, která nehledí na odstavce:** `f o r y e ɔ`, pak `k s`, `p o 2 y e ɔ`, 164, `p o 2 y e ɔ`, `d y e k y`. Druhá šestice končí na prvním řádku druhého odstavce, třetí začíná ve druhém a končí ve třetím. Je to tedy rozvrh nebo klíč jdoucí řádek po řádku, ne nadpisy odstavců.
-- **Číslice 1 až 5 stojí u druhého až šestého znaku první šestice,** bledším inkoustem a jinou rukou (`f49v_sloupec_a.jpg`). Kdo je psal, počítal pět znaků za vysokým znakem; vysoký znak je hlava.
-- **Dvě místa šestice mají dvě podoby:** první `f`, pak dvakrát `p`; třetí `r`, pak dvakrát dvojka. Řada kola má stejné dvě dvojice: deváté místo `f` nebo `p` podle půlky, a `r` čtvrtého místa proti dvojce dvanáctého.
-- **`e` a `ɔ` v řadě nejsou;** na skenu f49v jsou to drobné `c` a zrcadlové `c`, rozlišení skenu (1 500 bodů) víc nedá.
-- **Co jde se šesticí v textu:** řádky třetího místa píšou `cth` a `t`, řádky druhého místa (`o`) `ckh` a `k` (K2). Víc nic.
+- **The column is a running group of six that does not heed paragraphs:** `f o r y e ɔ`, then `k s`, `p o 2 y e ɔ`, 164, `p o 2 y e ɔ`, `d y e k y`. The second group of six ends at the first line of the second paragraph, the third begins in the second and ends in the third. It is thus a schedule or key going line by line, not headings of paragraphs.
+- **The digits 1 to 5 stand at the second to sixth sign of the first group of six,** in paler ink and by another hand (`f49v_sloupec_a.jpg`). Whoever wrote them counted five signs after the gallows; the gallows is the head.
+- **Two places of the group of six have two forms:** the first `f`, then twice `p`; the third `r`, then twice the two. The row of the wheel has the same two pairs: the ninth place `f` or `p` by the half, and `r` of the fourth place against the two of the twelfth.
+- **`e` and `ɔ` are not in the row;** on the scan of f49v they are small `c` and a mirrored `c`, the resolution of the scan (1,500 points) does not give more.
+- **What goes with the group of six in the text:** lines of the third place write `cth` and `t`, lines of the second place (`o`) `ckh` and `k` (K2). Nothing more.
 
-## Poznámka obyčejným písmem (bod e)
+## Note in ordinary script (point e)
 
-- **Jsou to tři slova latinkou a nad nimi samostatný znak:** `den`, `mus` (nebo `mvs`), `del`, s velkým oblým `d` (`f66r_poznamka.jpg`). Stojí vlevo od ležící postavy u tří nakreslených předmětů (dva kruhy a nádoba), ne pod popiskem.
-- **Jako dvojice otevřený text a šifra nepoužitelná.** Popisek `otcheo,daiin chty ykees,cheg` má na skenu tři skupiny o 9, 3 a 8 glyfech, poznámka tři slova po třech písmenech; stejný začátek `de` prvního a třetího slova nemá v popisku protějšek v žádném pořadí.
-- **Znak nad poznámkou je vidlička s kapkou na pravém rameni** (`arch_vidlicka.jpg`). Stejně jsou psané 172 u řádku 22 a bledší znak u řádku 25; má ale delší nožku a oblé levé rameno a stejně dobře je to latinské `y`. Nerozhodnuto.
-- Z literatury a z hlavy, neověřeno: bývá to čteno německy jako „der Mussteil“.
+- **They are three words in Latin letters and above them a single sign:** `den`, `mus` (or `mvs`), `del`, with a large rounded `d` (`f66r_poznamka.jpg`). They stand to the left of the reclining figure at three drawn objects (two circles and a vessel), not under a label.
+- **As a pair plaintext and cipher unusable.** The label `otcheo,daiin chty ykees,cheg` has on the scan three groups of 9, 3 and 8 glyphs, the note three words of three letters; the same beginning `de` of the first and third word has no counterpart in the label in any order.
+- **The sign above the note is a fork with a drop on the right shoulder** (`arch_vidlicka.jpg`). 172 at line 22 and the paler sign at line 25 are written the same; but it has a longer little leg and a rounded left shoulder and it is just as well a Latin `y`. Undecided.
+- From the literature and from memory, unverified: it is often read in German as "der Mussteil".
 
-## Slepé uličky
+## Dead ends
 
-- **Albertiho první metoda s indexem `v`, druhá s indexem `o` řady** (K6).
-- **Znak řádku jako adresa na řadě** (K7): 14 z 27 proti 14,8.
-- **První znak řádku jako znak čtvrtého prstence pod znakem řádku:** 5 až 6 z 27; samo by vyšlo víc.
-- **Znak řádku a první znak řádku jako konec a začátek na švu** (znak v roli posledního znaku předchozího slova): po `y` jednou `q`, po `s` jednou `a`, jinak nic.
-- **Znak řádku a první znak řádku jako sousedé po směru hodin na čtvrtém prstenci:** 3 z asi 24 (`s` → `y`, `d` → `y`, `x` → `s`).
-- **Sloupec jako chůze po řadě:** třináct znaků sloupce jde v pořadí řady od `y` první čtvrtiny po `p` třetí, tedy po pravé půlce kola. Je to laciné: celý sloupec jde po řadě dopředu ve 14 krocích z 28 a 13krát se vrací.
-- **Sloupec jako vodorovný průmět pravé půlky kola na okraj listu** (oba listy jsou jedna strana archu): výšky znaků nesedí ani přímo, ani úměrně úhlu.
-- **Dvakrát 17 jako tabulka** (i-tý znak půlky proti i-tému místu řady, co pod ním stojí ve čtvrtém a třetím prstenci): nic.
-- **Znak řádku jako tvar vysokého znaku v řádku** (`t` → `t`, `f` → `f`): řádek 28 se znakem `t` má šest `k`; řádky se znakem `f` mají `f` v jednom ze čtyř.
-- **Dvojice `o d` před řádkem a slova na `-od`:** 8 slov v 8 řádcích se znakem `o` nebo `d`, na listu 36 ve 32.
-- **Poznámka obyčejným písmem jako tahák** (bod e).
-- **`aqua` dopředu neumím.** Žádný z kandidátů neříká, kudy písmeno vstupuje, a žádný nedělá slovo.
+- **Alberti's first method with the index `v`, the second with the index `o` of the row** (K6).
+- **The sign of the line as an address on the row** (K7): 14 of 27 against 14.8.
+- **The first sign of the line as a sign of the fourth ring under the sign of the line:** 5 to 6 of 27; by itself more would come out.
+- **The sign of the line and the first sign of the line as the end and beginning at a seam** (the sign in the role of the last sign of the previous word): after `y` once `q`, after `s` once `a`, otherwise nothing.
+- **The sign of the line and the first sign of the line as neighbours clockwise on the fourth ring:** 3 of about 24 (`s` → `y`, `d` → `y`, `x` → `s`).
+- **The column as a walk along the row:** thirteen signs of the column go in the order of the row from `y` of the first quadrant to `p` of the third, thus along the right half of the wheel. It is cheap: the whole column goes along the row forward in 14 steps of 28 and returns 13 times.
+- **The column as a horizontal projection of the right half of the wheel onto the edge of the folio** (both folios are one side of a sheet): the heights of signs do not fit either directly or proportionally to the angle.
+- **Twice 17 as a table** (the i-th sign of a half against the i-th place of the row, what stands under it in the fourth and third ring): nothing.
+- **The sign of the line as the shape of the gallows in the line** (`t` → `t`, `f` → `f`): line 28 with the sign `t` has six `k`; lines with the sign `f` have `f` in one of four.
+- **The pair `o d` before a line and words in `-od`:** 8 words in 8 lines with the sign `o` or `d`, on the folio 36 in 32.
+- **The note in ordinary script as a crib** (point e).
+- **`aqua` forward I cannot do.** None of the candidates says how a letter enters, and none makes a word.
 
-## Soubory
+## Files
 
-Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+The scripts are run from `data/` with `PYTHONPATH=../scripts:<this folder>`.
 
-- `listlib.py`: kolo, buňky řady, list f66r po řádcích se znaky a slovy sloupce, výřezy ze skenů.
-- `hra1_index_v.py`, `hra1_index_v_run.txt`: Albertiho první a druhá metoda doslova.
-- `hra2_kde_lezi_radek.py`, `hra2_kde_lezi_radek_run.txt`: kde na kole leží slova každého řádku; znak jako adresa.
-- `hra4_vysoke_znaky.py`, `hra4_vysoke_znaky_run.txt`: vysoké znaky po řádcích vedle znaků sloupce, f66r a f49v.
-- `hra5_okna_prstence4.py`, `hra5_okna_prstence4_run.txt`: okna čtvrtého prstence pro slova sloupce a pro slova textu.
-- `hra6_prepis_kolo_list.py`, `hra6_prepis_kolo_list_run.txt`: podoby slov kola na listu, `q` a slovo před ním, první slova řádků.
-- `hra7_pocty.py`, `hra7_pocty_run.txt`: drobné počty citované výš.
-- `hra8_okna_spatne_poradi.py`, `hra8_okna_spatne_poradi_run.txt`: okna z hry 5 při šesti schválně špatných pořadích čtvrtého prstence.
-- `hra3_vysky.py`, `hra3_vysky_run.txt`: pokus změřit výšky znaků a řádků strojem; slévá sousedy, nepoužito. Výšky jsou odečtené okem z `pravitko_1.jpg` až `pravitko_5.jpg` (`pravitko.py`).
-- Výřezy: `arch_vidlicka.jpg`, `arch_s_air.jpg`, `arch_sh.jpg`, `arch_s_y_daiin.jpg`, `arch_rada.jpg` (řada po místech s položkou čtvrtého prstence pod ní), `arch_f49v_sloupec.jpg` (spodní půlka má špatně odhadnuté souřadnice), `f66r_poznamka.jpg`, `f66r_popisek_dole.jpg`, `f66r_r13_glyf.jpg`, `f66r_r1_a.jpg`, `f66r_r1_b.jpg`, `f66r_odst1_levy.jpg`, `f66r_odst1_pravy.jpg`, `f66r_znaky_dole_a.jpg`, `f66r_znaky_dole_b.jpg`, `f49v_sloupec_a.jpg`, `f49v_sloupec_b.jpg`.
-- `main_along_rings_run.txt`, `main_sign_address_run.txt`: výpisy dvou rozdělaných skriptů hlavní relace (`scripts/f66r_along_rings.py`, `scripts/f66r_sign_address.py`), puštěné sem, protože jejich výpis v `data/` byl prázdný.
+- `listlib.py`: the wheel, cells of the row, folio f66r by lines with signs and words of the column, cuts from scans.
+- `hra1_index_v.py`, `hra1_index_v_run.txt`: Alberti's first and second method literally.
+- `hra2_kde_lezi_radek.py`, `hra2_kde_lezi_radek_run.txt`: where on the wheel the words of each line lie; the sign as an address.
+- `hra4_vysoke_znaky.py`, `hra4_vysoke_znaky_run.txt`: gallows by lines next to the signs of the column, f66r and f49v.
+- `hra5_okna_prstence4.py`, `hra5_okna_prstence4_run.txt`: windows of the fourth ring for the words of the column and for the words of the text.
+- `hra6_prepis_kolo_list.py`, `hra6_prepis_kolo_list_run.txt`: forms of the words of the wheel on the folio, `q` and the word before it, first words of lines.
+- `hra7_pocty.py`, `hra7_pocty_run.txt`: small counts cited above.
+- `hra8_okna_spatne_poradi.py`, `hra8_okna_spatne_poradi_run.txt`: the windows from game 5 with six deliberately wrong orders of the fourth ring.
+- `hra3_vysky.py`, `hra3_vysky_run.txt`: an attempt to measure the heights of signs and lines by machine; it merges neighbours, not used. The heights are read off by eye from `pravitko_1.jpg` to `pravitko_5.jpg` (`pravitko.py`).
+- Cuts: `arch_vidlicka.jpg`, `arch_s_air.jpg`, `arch_sh.jpg`, `arch_s_y_daiin.jpg`, `arch_rada.jpg` (the row by places with the item of the fourth ring under it), `arch_f49v_sloupec.jpg` (the lower half has wrongly estimated coordinates), `f66r_poznamka.jpg`, `f66r_popisek_dole.jpg`, `f66r_r13_glyf.jpg`, `f66r_r1_a.jpg`, `f66r_r1_b.jpg`, `f66r_odst1_levy.jpg`, `f66r_odst1_pravy.jpg`, `f66r_znaky_dole_a.jpg`, `f66r_znaky_dole_b.jpg`, `f49v_sloupec_a.jpg`, `f49v_sloupec_b.jpg`.
+- `main_along_rings_run.txt`, `main_sign_address_run.txt`: listings of two unfinished scripts of the main session (`scripts/f66r_along_rings.py`, `scripts/f66r_sign_address.py`), run here because their listing in `data/` was empty.

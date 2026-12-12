@@ -89,7 +89,7 @@ def point(angle: float, radius: float) -> tuple[float, float]:
 def written(pen: ImageDraw.ImageDraw, left: int, row: core.Ring, cells: list[core.Cells], column: core.Groups, pairs: list[list[tuple[str, str]]]) -> None:
     title, letters = ImageFont.truetype(figures.MONO, 32), ImageFont.truetype(figures.MONO, 27)
     top = 50
-    pen.text((left, top), "Samostatné znaky pod místem řady", font=title, fill="black")
+    pen.text((left, top), "Single signs under a place of the row", font=title, fill="black")
     top += 62
     for place, of_place in enumerate(cells):
         ink = INDEX_INK if place == INDEX else TWELFTH_INK if place == TWELFTH else "black"
@@ -99,14 +99,14 @@ def written(pen: ImageDraw.ImageDraw, left: int, row: core.Ring, cells: list[cor
         top += 42
 
     top += 46
-    for place, ink, said in ((INDEX, INDEX_INK, "Pod 171"), (TWELFTH, TWELFTH_INK, "Pod 12. místem")):
+    for place, ink, said in ((INDEX, INDEX_INK, "Under 171"), (TWELFTH, TWELFTH_INK, "Under the 12th place")):
         different = [word for (word, _), of_word in zip(column, pairs) if clause.fits(of_word, cells[place], "different quarters")]
         same = [word for (word, _), of_word in zip(column, pairs) if clause.fits(of_word, cells[place], "same quarter") and word not in different]
-        pen.text((left, top), f"{said}: slova f66r se dvěma", font=title, fill=ink)
-        pen.text((left, top + 42), "různými znaky", font=title, fill=ink)
-        pen.text((left, top + 96), f"v různých čtvrtinách: {len(different)}", font=letters, fill="black")
+        pen.text((left, top), f"{said}: words of f66r with two", font=title, fill=ink)
+        pen.text((left, top + 42), "different signs", font=title, fill=ink)
+        pen.text((left, top + 96), f"in different quadrants: {len(different)}", font=letters, fill="black")
         pen.text((left, top + 134), "  " + " ".join(different), font=letters, fill="black")
-        pen.text((left, top + 178), f"jen na jednom paprsku: {len(same)}", font=letters, fill="black")
+        pen.text((left, top + 178), f"on one ray only: {len(same)}", font=letters, fill="black")
         pen.text((left, top + 216), "  " + " ".join(same), font=letters, fill="black")
         top += 300
 

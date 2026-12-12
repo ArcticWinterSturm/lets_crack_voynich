@@ -41,7 +41,7 @@ def main() -> None:
             cut = scan.crop((LEFT, row.top - ABOVE, RIGHT, row.bottom + BELOW))
             tile = Image.new("RGB", (cut.width, cut.height + HEAD), "white")
             tile.paste(cut, (0, HEAD))
-            said = f"ř. {line.number}  znak {line.sign}  čtvrtina {line.quarters[0] if line.quarters else '?'}   {line.text}"
+            said = f"line {line.number}  sign {line.sign}  quadrant {line.quarters[0] if line.quarters else '?'}   {line.text}"
             ImageDraw.Draw(tile).text((8, 6), said, font=letters, fill="black")
             tiles.append(tile)
         sheet = Image.new("RGB", (max(tile.width for tile in tiles), sum(tile.height for tile in tiles)), "white")

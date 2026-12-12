@@ -18,10 +18,10 @@ SCALE = 0.62
 HEAD = 150
 BETWEEN = 14
 SAID = (
-    ("1. čtvrtina", "3. prstenec: l", "4. prstenec: s", "obojí na paprsku středem 171"),
-    ("2. čtvrtina", "4. prstenec: y", "(v přepisu [a:?])", "pod levou půlkou 171"),
-    ("3. čtvrtina", "1. prstenec: r (vně řady)", "3. prstenec: sh (v přepisu {ch'})", "r pod levým okrajem, sh pod středem"),
-    ("4. čtvrtina", "1. prstenec: o k (vně řady)", "4. prstenec: s l", "o a s vlevo, k a l vpravo; paprsek mezi nimi"),
+    ("1st quadrant", "3rd ring: l", "4th ring: s", "both on the ray through the middle of 171"),
+    ("2nd quadrant", "4th ring: y", "(in the transcription [a:?])", "under the left half of 171"),
+    ("3rd quadrant", "1st ring: r (outside the row)", "3rd ring: sh (in the transcription {ch'})", "r under the left edge, sh under the middle"),
+    ("4th quadrant", "1st ring: o k (outside the row)", "4th ring: s l", "o and s on the left, k and l on the right; ray between them"),
 )
 
 

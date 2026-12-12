@@ -32,10 +32,10 @@ def main() -> None:
     rows = leaf.read_rows()["radek"]
     wheel = np.asarray(Image.open(turntable.SCAN).convert("RGB"))
     tiles = [
-        ("list: o, 195, l (slovo saiin, řádky 24 až 26)", enlarged(page.crop((215, rows[23].top - 40, 420, rows[25].bottom + 30)), 3)),
-        ("list: c, 172 (slovo ykaly, řádky 21 a 22)", enlarged(page.crop((215, rows[20].top - 30, 420, rows[21].bottom + 30)), 3)),
-        ("kolo: řada, 3. a 4. prstenec u čáry začátku (288° až 322°)", unrolled(wheel, ("prstenec2", "prstenec3", "prstenec4"), 305, 17, 2)),
-        ("kolo: 172 třetího prstence (235°)", unrolled(wheel, ("prstenec3",), 235, 7, 3)),
+        ("folio: o, 195, l (word saiin, lines 24 to 26)", enlarged(page.crop((215, rows[23].top - 40, 420, rows[25].bottom + 30)), 3)),
+        ("folio: c, 172 (word ykaly, lines 21 and 22)", enlarged(page.crop((215, rows[20].top - 30, 420, rows[21].bottom + 30)), 3)),
+        ("wheel: row, 3rd and 4th ring at the start line (288° to 322°)", unrolled(wheel, ("prstenec2", "prstenec3", "prstenec4"), 305, 17, 2)),
+        ("wheel: 172 of the 3rd ring (235°)", unrolled(wheel, ("prstenec3",), 235, 7, 3)),
     ]
     letters = ImageFont.truetype(figures.MONO, 24)
     sheet = Image.new("RGB", (sum(tile.width for _, tile in tiles) + 20 * len(tiles), max(tile.height for _, tile in tiles) + HEAD), "white")

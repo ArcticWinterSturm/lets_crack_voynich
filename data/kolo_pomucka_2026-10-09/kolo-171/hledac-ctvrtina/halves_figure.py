@@ -45,7 +45,7 @@ def main() -> None:
     rows = leaf.read_rows()["radek"]
     given = common.QUARTER_OF_SIGN | proc_e.OTHERWISE
 
-    pen.text((base.width + 70, 40), "znak  čtvrtina  půlka   řádek píše   odstavec píše", font=letters, fill="black")
+    pen.text((base.width + 70, 40), "sign  quadrant  half   line writes   paragraph writes", font=letters, fill="black")
     lines = [line for line in common.lines_of_leaf() if line.number]
     for line in lines:
         row = rows[line.number - 1]
@@ -64,13 +64,13 @@ def main() -> None:
         pen.text((base.width + 340, middle - 18), side or "?", font=letters, fill=INK.get(side, GREY))
         pen.text((base.width + 500, middle - 18), of_line or "-", font=letters, fill=INK.get(of_line, GREY))
         if side and of_line:
-            pen.text((base.width + 560, middle - 18), "sedí" if side == of_line else "NE", font=letters, fill="black")
+            pen.text((base.width + 560, middle - 18), "fits" if side == of_line else "NO", font=letters, fill="black")
         pen.text((base.width + 760, middle - 18), of_paragraph, font=letters, fill=INK[of_paragraph])
         if side:
-            pen.text((base.width + 820, middle - 18), "sedí" if side == of_paragraph else "NE", font=letters, fill="black")
+            pen.text((base.width + 820, middle - 18), "fits" if side == of_paragraph else "NO", font=letters, fill="black")
 
     foot = sheet.height - 215
-    for step, (said, ink) in enumerate((("oranžově: půlka kola s f (čtvrtiny 1 a 2)", INK["f"]), ("modře: půlka kola s p (čtvrtiny 3 a 4)", INK["p"]), ("* čtvrtina daná jinak než přes 171 (c, 172, r, t)", GREY), ("pruh u okraje: co píše odstavec (pokus 9)", GREY))):
+    for step, (said, ink) in enumerate((("orange: half of the wheel with f (quadrants 1 and 2)", INK["f"]), ("blue: half of the wheel with p (quadrants 3 and 4)", INK["p"]), ("* quadrant given otherwise than via 171 (c, 172, r, t)", GREY), ("strip at the edge: what the paragraph writes (trial 9)", GREY))):
         pen.text((base.width + 70, foot + step * 46), said, font=letters, fill=ink)
     sheet.save(PICTURE, quality=88)
     print(PICTURE, sheet.size)

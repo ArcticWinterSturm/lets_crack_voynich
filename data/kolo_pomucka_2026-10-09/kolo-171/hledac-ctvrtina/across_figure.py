@@ -110,12 +110,12 @@ def panel(sheet: Image.Image, left: int, scan: np.ndarray, y: common.Item, beak:
     pen = ImageDraw.Draw(sheet)
     title, letters = ImageFont.truetype(figures.MONO, 32), ImageFont.truetype(figures.MONO, 26)
     top = 40
-    for said, ink in (("Šedě: čára RemoteFox,", S_INK), ("s pod 171 (1. čtvrtina) -> sh", S_INK), ("", "black"), ("Modře: totéž od y pod 171", Y_INK), ("(2. čtvrtina): končí na v,", Y_INK), ("kterým končí 3. prstenec.", Y_INK), ("Za ním stojí daiin otey ofchey.", WORD_INK)):
+    for said, ink in (("Grey: RemoteFox's line,", S_INK), ("s under 171 (1st quadrant) -> sh", S_INK), ("", "black"), ("Blue: the same from y under 171", Y_INK), ("(2nd quadrant): ends at v,", Y_INK), ("which ends the 3rd ring.", Y_INK), ("After it stand daiin otey ofchey.", WORD_INK)):
         pen.text((left, top), said, font=title, fill=ink)
         top += 44
 
     top += 30
-    pen.text((left, top), "1. řádek f66r, znak y:", font=title, fill="black")
+    pen.text((left, top), "Line 1 of f66r, sign y:", font=title, fill="black")
     top += 50
     row = leaf.read_rows()["radek"][0]
     cut = Image.open(leaf.SCAN).convert("RGB").crop((215, row.top - 100, 1010, row.bottom + 30))
@@ -125,7 +125,7 @@ def panel(sheet: Image.Image, left: int, scan: np.ndarray, y: common.Item, beak:
     pen.text((left, top), "y   pdaiin   oteedy   opchedy", font=letters, fill="black")
     top += 70
 
-    for said, names, middle, span, high in (("řada (171 uprostřed) a pod ní y čtvrtého prstence:", ("prstenec2", "prstenec3", "prstenec4"), y.middle, 20, 620), ("naproti: 3. prstenec, v a za ním daiin otey:", ("prstenec3",), beak.middle + 11, 19, 380)):
+    for said, names, middle, span, high in (("row (171 in the middle) and under it y of the 4th ring:", ("prstenec2", "prstenec3", "prstenec4"), y.middle, 20, 620), ("opposite: 3rd ring, v and after it daiin otey:", ("prstenec3",), beak.middle + 11, 19, 380)):
         pen.text((left, top), said, font=letters, fill="black")
         top += 38
         tile = unrolled(scan, names, middle, span)

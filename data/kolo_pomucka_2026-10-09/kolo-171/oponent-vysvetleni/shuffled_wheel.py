@@ -1,7 +1,7 @@
 """
 Does a wheel laid out anew have SOME place of the row under which two different signs of six or more words
 of the column of f66r stand in different quarters? (the opponent's main check of trial 7 of the chapter
-"Kolo je dešifrovací pomůcka"; the place 171 was found after looking, so the question is put for any place)
+"The wheel is a decipherment aid"; the place 171 was found after looking, so the question is put for any place)
 
 Drawn     The wheel as drawn, place by place of the row: the single signs of rings 1, 3 and 4 under it with
           their quarters, the words that count there and those with opposite quarters.

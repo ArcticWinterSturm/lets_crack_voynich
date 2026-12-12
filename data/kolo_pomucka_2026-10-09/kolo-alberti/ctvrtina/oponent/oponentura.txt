@@ -1,161 +1,161 @@
-# Oponentura směru „značka čtvrtiny“ (9. 10. 2026)
+# Opponent review of the direction "quadrant mark" (9 Oct 2026)
 
-Přepočítala jsem všechny čtyři kandidáty vlastním kódem na virtuálním kole, tvary, na kterých stojí, jsem si vyřízla ze skenu, a každé pravidlo jsem pustila přes celou sadu, ne jen přes příklady z poznámek. Do repozitáře jsem nezapsala nic; skripty, výpisy a výřezy jsou v téhle složce.
+I recounted all four candidates with my own code on the virtual wheel, I cut out of the scan the shapes they stand on, and I ran every rule over the whole set, not just over the examples from the notes. I wrote nothing into the repository; the scripts, listings and cuts are in this folder.
 
-**Žádný ze čtyř kandidátů nepřežil, ani jako postup, ani jako značka čtvrtiny.** Počty hledajícího agenta až na drobnosti sedí. Padá výklad: pravidla, která na kole sedí, chytají to, že podobné tvary stojí na kole ve stejném výseku, a hranice čtvrtin řady k tomu nepotřebují.
+**None of the four candidates survived, neither as a procedure nor as a quadrant mark.** The counts of the searching agent fit, apart from details. What fails is the interpretation: rules that fit on the wheel catch the fact that similar shapes stand in the same sector of the wheel, and they do not need the quadrant boundaries of the row for that.
 
-## Verdikty
+## Verdicts
 
-1. **`f` a `p` jako značka půlky: nepřežil.** Pozorování samo drží (na kole 9 z 9, na listu f66r 25 z 27), ale je to pokus 9 ze stránky spojení dokumentů. To, co z něj dělá značku, neplatí: jediné místo, kde známe půlku kola i tvar na listu, jde proti (první řádek f66r).
-2. **`e` jako krok od vysokého znaku k ose: nepřežil.** Krok sám stojí na jediném slově (`lkeeol`); mimo kolo pravidlo nesedí nikde.
-3. **První znak slova jako značka čtvrtiny: nepřežil.** Se čtvrtinami posunutými jinam sedí stejně dobře při 159 z 719 registrací; 38 slov kola z 55 neříká nic.
-4. **Počet `e` jako čtvrtina: nepřežil.** 18 z 55, kolo s položkami rozdanými znovu obvykle 19.
+1. **`f` and `p` as a mark of the half: did not survive.** The observation itself holds (on the wheel 9 of 9, on folio f66r 25 of 27), but it is trial 9 from the page on the linkage of documents. What makes a mark of it does not hold: the only place where we know both the half of the wheel and the shape on the folio goes against it (the first line of f66r).
+2. **`e` as a step from the gallows to the axis: did not survive.** The step itself rests on a single word (`lkeeol`); outside the wheel the rule fits nowhere.
+3. **The first sign of a word as a quadrant mark: did not survive.** With the quadrants shifted elsewhere it fits equally well at 159 of 719 registrations; 38 words of the wheel of 55 say nothing.
+4. **The number of `e` as a quadrant: did not survive.** 18 of 55, a wheel with items dealt anew usually 19.
 
-Šev, znak navíc na začátku řádku (T4) a `aqua` (T6) nepokrývá žádný z nich.
+The seam, the extra sign at the beginning of a line (T4) and `aqua` (T6) are not covered by any of them.
 
-## Tři kontroly a co která vidí
+## Three checks and what each one sees
 
-- **Rozdané kolo:** texty každého prstence rozdané znovu mezi místa téhož prstence, 300krát. Zruší sousedy.
-- **Prstence otočené zvlášť:** každý o vlastní úhel, 300krát. Sousedé v prstenci zůstanou, zruší se to, co stojí nad sebou.
-- **Prstence otočené společně:** prstence 1, 3 a 4 naráz o stejný úhel proti řadě, po půl stupni dokola, 719 jiných registrací. Zůstane všechno, co je na prstencích vedle sebe i nad sebou. Změní se jen to, kam padnou čtvrtiny a místa řady.
+- **Dealt wheel:** the texts of each ring dealt anew among the places of the same ring, 300 times. It cancels neighbours.
+- **Rings turned separately:** each by its own angle, 300 times. Neighbours in a ring stay, what stands one above another is cancelled.
+- **Rings turned together:** rings 1, 3 and 4 at once by the same angle against the row, in half-degree steps all the way round, 719 other registrations. Everything that is next to each other and above each other on the rings stays. Only where the quadrants and the places of the row fall changes.
 
-**Kontrolu ze zadání (rozdané kolo) první tři kandidáti porazí.** Ta ale zkouší jen, jestli podobné tvary stojí na kole u sebe. Jestli záleží na čtvrtině řady, zkouší až třetí kontrola: pravidlo, které říká „čtvrtina řady“, „půlka řady“ nebo „místo řady“, má sedět líp tak, jak je kolo nakreslené, než při jiných registracích. Hledající agent ji nedělal; u druhého kandidáta posouval místo o 1 až 8, u prvního a třetího nedělal na kole žádnou.
+**The check from the assignment (the dealt wheel) is beaten by the first three candidates.** But it only tests whether similar shapes stand next to each other on the wheel. Whether the quadrant of the row matters is tested only by the third check: a rule that says "quadrant of the row", "half of the row" or "place of the row" is to fit better as the wheel is drawn than at other registrations. The searching agent did not do it; for the second candidate she shifted the place by 1 to 8, for the first and third she did none on the wheel.
 
-Druhý kandidát třetí kontrolu porazí taky (19 z 719). Po noci, kdy se zkoušel tucet pravidel, se jedno takové čeká; shazuje ho to, že mimo kolo nesedí nikde a že krok `e` potřebuje jediné slovo.
+The second candidate beats the third check too (19 of 719). After a night in which a dozen rules were tried, one such is to be expected; what shoots it down is that it fits nowhere outside the wheel and that the `e` step needs a single word.
 
-**Jeden příklad.** Otočím prstence 1, 3 a 4 společně o 30° po směru hodin. `ofchey` teď stojí na 359° až 12°, `ofol` na 92° až 97°, `opaiin` na 196° až 205°. Všech sedm položek s `f` je pořád v první nebo druhé čtvrtině řady a obě s `p` ve třetí: pravidlo prvního kandidáta sedí 9 z 9 jako předtím. Vyjde to tak pro každé otočení od −18° do +62°.
+**One example.** I turn rings 1, 3 and 4 together by 30° clockwise. `ofchey` now stands at 359° to 12°, `ofol` at 92° to 97°, `opaiin` at 196° to 205°. All seven items with `f` are still in the first or second quadrant of the row and both with `p` in the third: the rule of the first candidate fits 9 of 9 as before. It comes out so for every turn from −18° to +62°.
 
-## 1. `f` a `p` jako značka půlky kola
+## 1. `f` and `p` as a mark of the half of the wheel
 
-**Přepočet.** Kolo: 9 z 9 položek prstenců 1, 3 a 4 (sedí). Se středem 9 z 11. List f66r: 25 z 27 pro blok řádků 14 až 21 (sedí; se dvěma `p`, která uvnitř bloku otvírají odstavec, 26 z 30). Sloupec f49v: tvary čtu stejně, ale není to počet pravidla (níž).
+**Recount.** Wheel: 9 of 9 items of rings 1, 3 and 4 (fits). With the middle 9 of 11. Folio f66r: 25 of 27 for the block of lines 14 to 21 (fits; with two `p` that open a paragraph inside the block, 26 of 30). Column f49v: I read the shapes the same way, but it is not a count of the rule (below).
 
-**Vybral si případy?**
+**Did she pick the cases?**
 
-- **První řádek f66r je počítaný jako shoda a je to neshoda.** Krok za krokem: třetí prstenec začíná `daiin` (306° až 315°), `otey`, `ofchey` (329° až 342°). To je první čtvrtina, kde má řada na devátém místě `f` (348° až 352°). Krok 1 kandidáta: prst je v první půlce. Krok 2: deváté místo té půlky je `f`. Krok 3: napíšu `ofchey` s `f`. List má `opchedy`, a v témže řádku `chap`, `ypches`, `cholpchd` s `p` a `chefchy` s `f`. Je to jediné místo, kde víme, odkud z kola řádek je, a jde proti pravidlu.
-- **Vysoký znak, který otvírá odstavec, je vynechaný.** Uvnitř bloku `f` jsou to dvě `p` (`pchof`, `psheody`). Kroky kandidáta výjimku pro ně nemají.
-- **Sloupec f49v pravidlo nezkouší.** Na f49v žádné půlky nejsou. Že první skupina má `f` a `r` a další dvě `p` a „dvojku“, je jedna změna dvou tvarů naráz; `r` i „dvojka“ stojí v řadě v každé čtvrtině. „3 ze 3“ je počet skupin, ne počet shod.
+- **The first line of f66r is counted as a match and it is a mismatch.** Step by step: the third ring begins with `daiin` (306° to 315°), `otey`, `ofchey` (329° to 342°). That is the first quadrant, where the row has `f` at the ninth place (348° to 352°). Step 1 of the candidate: the finger is in the first half. Step 2: the ninth place of that half is `f`. Step 3: I write `ofchey` with `f`. The folio has `opchedy`, and in the same line `chap`, `ypches`, `cholpchd` with `p` and `chefchy` with `f`. It is the only place where we know where on the wheel the line comes from, and it goes against the rule.
+- **The gallows that opens a paragraph is left out.** Inside the `f` block these are two `p` (`pchof`, `psheody`). The candidate's steps have no exception for them.
+- **Column f49v does not test the rule.** There are no halves on f49v. That the first group has `f` and `r` and the next two `p` and a "two" is one change of two shapes at once; `r` and the "two" both stand in the row in every quadrant. "3 of 3" is a count of groups, not a count of matches.
 
-**Přeházené.**
+**Shuffled.**
 
-- Kolo: skutečné 9 z 9; rozdané obvykle 5 (9 z 9 třikrát z 300); prstence otočené zvlášť obvykle 5 (9 z 9 devětkrát z 300). `f` a `p` tedy na kole opravdu stojí každé zvlášť.
-- **Prstence otočené společně proti řadě: 9 z 9 při 161 z 719 registrací.** Že hranice leží zrovna tam, kde řada mění `f` za `p`, tedy nedokládá nic; prstence samy neříkají, kde hranice je. Žádná položka s `f` nebo `p` nestojí ve čtvrté čtvrtině ani ve druhé půlce druhé.
-- Obyčejný výsek sedí líp než půlky řady: „`f` od 329° přes vršek do 88°, jinde `p`“ dá 14 z 15 (řada, prstence, střed dohromady), půlky řady 13 z 15.
-- List: skutečný 25 z 27; `f` a `p` rozdané znovu mezi svá místa obvykle 18, nejvýš 22. S řádkem jako jednotkou (čtyři `f` jednoho řádku nejsou čtyři věci) sedí 10 řádků z 10 a stejně dobře vyjde 7 z 210 rozdání.
-- Jiné listy: z 26 dalších listů s aspoň 15 znaky `f` a `p` v textu porazí devět z deseti vlastních rozdání 3, tolik dá náhoda; f66r porazí všech 300. Jinde v knize se `f` a `p` po úsecích nedrží. To je zkouška (a), kterou si kandidát sám napsal jako smrtící.
+- Wheel: actual 9 of 9; dealt usually 5 (9 of 9 three times of 300); rings turned separately usually 5 (9 of 9 nine times of 300). `f` and `p` thus really do stand each on its own on the wheel.
+- **Rings turned together against the row: 9 of 9 at 161 of 719 registrations.** That the boundary lies exactly where the row changes `f` for `p` therefore proves nothing; the rings themselves do not say where the boundary is. No item with `f` or `p` stands in the fourth quadrant or in the second half of the second.
+- A plain sector fits better than the halves of the row: "`f` from 329° over the top to 88°, `p` elsewhere" gives 14 of 15 (row, rings, middle together), halves of the row 13 of 15.
+- Folio: actual 25 of 27; `f` and `p` dealt anew among their places usually 18, at most 22. With the line as a unit (four `f` of one line are not four things) 10 lines of 10 fit and just as well 7 of 210 dealings come out.
+- Other folios: of 26 further folios with at least 15 signs `f` and `p` in the text nine of ten beat their own dealings 3 times, which is what chance gives; f66r beats all 300. Elsewhere in the book `f` and `p` do not hold by sections. That is test (a), which the candidate wrote itself as a lethal one.
 
-**Stojí to na čtení jednoho znaku?** Zčásti ano (`arch_pchchy.jpg`, `vyrez_rada_9.jpg`, `vyrez_stred.jpg`).
+**Does it rest on the reading of a single sign?** Partly yes (`arch_pchchy.jpg`, `vyrez_rada_9.jpg`, `vyrez_stred.jpg`).
 
-- **`pchchy` je psané bledě a druhou smyčku má jen jako stopu.** Pravá smyčka je jasná, vlevo je příčka a nad ní bledý kroužek viditelný až na modrém kanálu. Tvarem se řadí k `f` prvního prstence (`soefchees`, `ofol`), ne k `opaiin`. Přepis tam čte `p`. Strana `p` na prstencích tedy stojí na jednom jasném slově (`opaiin`) a jednom bledém, a ta stojí vedle sebe.
-- **Deváté místo řady má čtyři různé tvary, ne dva.** V první čtvrtině kříž s praporkem a bez smyčky vlevo, ve druhé smyčka vpravo a tah s háčkem dolů doleva, ve třetí k tomu malá smyčka vlevo, ve čtvrté velká. `f f p p` je dvojí čtení tvaru, který se mění postupně.
-- **Střed jde proti a čtení je tam jisté.** `p` v `oparairdly` má dvě velké smyčky a stojí na 124° až 131°, ve druhé čtvrtině. `cfh` v `ocfhor` má jednu a míří do čtvrté.
+- **`pchchy` is written pale and has the second loop only as a trace.** The right loop is clear, on the left there is a bar and above it a pale little circle visible only in the blue channel. By shape it belongs with the `f` of the first ring (`soefchees`, `ofol`), not with `opaiin`. The transcription reads `p` there. The `p` side on the rings thus rests on one clear word (`opaiin`) and one pale one, and those stand next to each other.
+- **The ninth place of the row has four different shapes, not two.** In the first quadrant a cross with a pennant and without a loop on the left, in the second a loop on the right and a stroke with a hook down to the left, in the third a small loop on the left in addition, in the fourth a large one. `f f p p` is a double reading of a shape that changes gradually.
+- **The middle goes against it and the reading is certain there.** `p` in `oparairdly` has two large loops and stands at 124° to 131°, in the second quadrant. `cfh` in `ocfhor` has one and points into the fourth.
 
-**Je to už zkoušené?** Ano, je to pokus 9 stránky: půlky na kole, odstavce na listu i to, že v knize pravidlo není. Nové je čtení sloupce f49v a slovo „značka“.
+**Has it been tried already?** Yes, it is trial 9 of the page: halves on the wheel, paragraphs on the folio and also that the rule is not in the book. New is the reading of column f49v and the word "mark".
 
-**Dá se to udělat prstem a přečíst zpět?** Postup na slovo to není. Jako značka nese jeden bit a jen tam, kde slovo má `p` nebo `f`: v textu listu je takových znaků 20 na 10 řádcích z 32.
+**Can it be done with a finger and read back?** It is not a procedure per word. As a mark it carries one bit and only where the word has `p` or `f`: in the text of the folio there are 20 such signs on 10 lines of 32.
 
-**Co zbylo.**
+**What remained.**
 
-- **Na kole stojí jednosmyčkový tvar od 329° přes vršek do 88° a dvousmyčkový od 124° do 258°,** v řadě, v prstencích i ve středu; jediná výjimka je `cfh` ve středu.
-- **Na listu f66r píšou řádky 14 až 21 `f` a ostatní `p`.** Ze 20 znaků textu jich 14 stojí v prvních řádcích odstavců a ty jdou `p`, `p`, `f`, `f`, `f`.
-- Obojí už na stránce je; teď k tomu jsou kontroly a výhrada ke čtení `pchchy`.
+- **On the wheel a one-loop shape stands from 329° over the top to 88° and a two-loop shape from 124° to 258°,** in the row, in the rings and in the middle; the only exception is `cfh` in the middle.
+- **On folio f66r lines 14 to 21 write `f` and the others `p`.** Of the 20 signs of the text 14 stand in the first lines of paragraphs and those go `p`, `p`, `f`, `f`, `f`.
+- Both are already on the page; now there are checks and a caveat about the reading of `pchchy`.
 
-## 2. `e` jako krok po řadě od vysokého znaku k ose
+## 2. `e` as a step along the row from the gallows to the axis
 
-**Přepočet.** 6 z 31 slov kola s vysokým znakem (`ofol`, `lkeeol`, `qokar`, `karody`, `dkedar`, `kedar`), stejně jako u hledajícího. Přesně podle jeho kroku 4 („zbytek slova je položka“) je to 5 z 31: u `karody` je zbytek `arody` a `ar` je jen jeho začátek.
+**Recount.** 6 of 31 words of the wheel with a gallows (`ofol`, `lkeeol`, `qokar`, `karody`, `dkedar`, `kedar`), as with the searching agent. Exactly by her step 4 ("the rest of the word is an item") it is 5 of 31: for `karody` the rest is `arody` and `ar` is only its beginning.
 
-**Všechny položky sady.**
+**All items of the set.**
 
-- Sloupec f66r: 0 ze 6 slov s vysokým znakem. Hledající počítal 4, vynechal `fary` a `salf`.
-- První řádek f66r: 0 z 8.
-- Nápisy středu (neprojel je): 0 z 8.
-- Čtyřicet nejčastějších slov knihy s vysokým znakem: 7 ze 40, a to jen `qokaiin`, `okaiin`, `kaiin`, `qokar`, `okar` a jedním znakem `oty`, `qoty`. Ze 13 slov mezi nimi, kde za vysokým znakem stojí `e` (`qokeedy`, `qokeey`, `qokedy`…), nesedí žádné. To je zkouška, kterou si kandidát sám napsal jako smrtící: `y` ani `dy` pod osmým a devátým místem nestojí v žádné čtvrtině.
+- Column f66r: 0 of 6 words with a gallows. The searching agent counted 4, she left out `fary` and `salf`.
+- First line of f66r: 0 of 8.
+- Inscriptions of the middle (she did not run them): 0 of 8.
+- The forty most common words of the book with a gallows: 7 of 40, and those are only `qokaiin`, `okaiin`, `kaiin`, `qokar`, `okar` and by one sign `oty`, `qoty`. Of the 13 words among them where `e` stands after the gallows (`qokeedy`, `qokeey`, `qokedy`…), none fits. That is a test the candidate wrote itself as a lethal one: `y` and `dy` do not stand under the eighth and ninth place in any quadrant.
 
-**Přeházené.** Skutečné kolo 6; rozdané obvykle žádné, nejvýš 4; prstence otočené zvlášť obvykle žádné, 6 a víc třikrát z 300; prstence otočené společně: 6 a víc při 19 z 719 registrací, z toho 10 je nakreslená poloha posunutá o půl až pět stupňů. Na kole to tedy laciné není.
+**Shuffled.** Actual wheel 6; dealt usually none, at most 4; rings turned separately usually none, 6 or more three times of 300; rings turned together: 6 or more at 19 of 719 registrations, of which 10 are the drawn position shifted by half a degree to five degrees. On the wheel it is thus not cheap.
 
-**Krok `e` ale stojí na jednom slově.**
+**But the `e` step rests on one word.**
 
-- **Bez kroků sedí 5 z 31.** `dar` čtvrtého prstence stojí pod `k` i pod `m` třetí čtvrtiny, takže `kedar` a `dkedar` sedí i bez kroku. Krok potřebuje jen `lkeeol`.
-- Ze 13 slov kola, kde za vysokým znakem stojí `e`, krok pomůže jednomu. Druhý příklad téhož pravidla, `okeeod`, nesedí: `o` stojí na devátém místě, `d` až na desátém.
-- Ve středu jde `okear` proti kroku: `ar` stojí nad `k`, ne nad osmým místem.
-- Šest shod jsou tři buňky, každá dvakrát; `kedar` a `dkedar` je totéž slovo.
+- **Without steps 5 of 31 fit.** `dar` of the fourth ring stands under `k` and under `m` of the third quadrant, so `kedar` and `dkedar` fit even without a step. Only `lkeeol` needs the step.
+- Of the 13 words of the wheel where `e` stands after the gallows, the step helps one. A second example of the same rule, `okeeod`, does not fit: `o` stands at the ninth place, `d` only at the tenth.
+- In the middle `okear` goes against the step: `ar` stands above `k`, not above the eighth place.
+- Six matches are three cells, each twice; `kedar` and `dkedar` are the same word.
 
-**„Tři vlastnosti textu“ z něj nepadají.** Kniha má 206 slov, kde za `k` nebo `t` stojí tři `e` nebo víc (`qokeeey`, `okeeey`); krok by tam osu přešel. A víc `e` knihy stojí za lavicí (`chedy`) než za vysokým znakem, a těm kandidát význam nedává.
+**The "three properties of the text" do not fall out of it.** The book has 206 words where three `e` or more stand after `k` or `t` (`qokeeey`, `okeeey`); the step would pass over the axis there. And more `e` of the book stand after a bench (`chedy`) than after a gallows, and the candidate gives those no meaning.
 
-**Stojí to na čtení jednoho znaku?** Ne. Tři buňky jsem na skenu prošla (`vyrez_bunky_kandidat2.jpg`, `vyrez_dar.jpg`): `o` `l` nad `p`, `ar` nad `k`, `dar` pod `k` a `m`. První znak `dar` je otevřené `d`, stejné jako samostatné `d` téhož prstence na 353°.
+**Does it rest on the reading of a single sign?** No. I went through the three cells on the scan (`vyrez_bunky_kandidat2.jpg`, `vyrez_dar.jpg`): `o` `l` above `p`, `ar` above `k`, `dar` under `k` and `m`. The first sign of `dar` is an open `d`, the same as the single `d` of the same ring at 353°.
 
-**Je to už zkoušené?** Je to kolo jako tabulka 17 × 4 čtená po paprsku, jen se do ní vstupuje vysokým znakem slova místo značkou; a hledá se, kde na kole leží zbytek slova.
+**Has it been tried already?** It is the wheel as a 17 × 4 table read along a ray, only that it is entered by the gallows of the word instead of by a mark; and it looks for where on the wheel the rest of the word lies.
 
-**Dá se to udělat prstem a přečíst zpět?** Kroky 1 a 2 ano. Krok 3 a 4 je prohlédnout dvanáct buněk a poznat mezi nimi zbytek slova; zpět vyjde buňka kola, ne písmeno. Krok 5 (dopředu) nemá vstup.
+**Can it be done with a finger and read back?** Steps 1 and 2 yes. Steps 3 and 4 mean looking over twelve cells and recognising the rest of the word among them; what comes back is a cell of the wheel, not a letter. Step 5 (forward) has no input.
 
-**Co zbylo.** Tři buňky, kde nad nebo pod vysokým znakem řady stojí to, čím slova kola s tím znakem pokračují:
+**What remained.** Three cells where above or under the gallows of the row there stands what the words of the wheel with that sign continue with:
 
-- nad `k` první čtvrtiny `ar` (`qokar`, `karody`, ve středu `okear`), pod ním `aiin`;
-- pod `k` třetí čtvrtiny `dar` (`kedar`, `dkedar`);
-- nad `p` čtvrté čtvrtiny `o` `l` (`ofol`; se dvěma kroky `lkeeol`).
+- above `k` of the first quadrant `ar` (`qokar`, `karody`, in the middle `okear`), under it `aiin`;
+- under `k` of the third quadrant `dar` (`kedar`, `dkedar`);
+- above `p` of the fourth quadrant `o` `l` (`ofol`; with two steps `lkeeol`).
 
-## 3. První znak slova jako značka čtvrtiny
+## 3. The first sign of a word as a quadrant mark
 
-**Přepočet.** 14 ze 17 (sedí): `s` 4 ze 6, `sh` 3 ze 4, vysoký znak vpředu 5 z 5, `r` 1 z 1, `q` 1 z 1.
+**Recount.** 14 of 17 (fits): `s` 4 of 6, `sh` 3 of 4, gallows at the front 5 of 5, `r` 1 of 1, `q` 1 of 1.
 
-**Vybral si případy?**
+**Did she pick the cases?**
 
-- `r` a `q` jsou třídy o jednom slově; sedí vždy, když se přiřazení vybírá po prohlédnutí. Vážit se dá 12 z 15.
-- Nic neříká 38 slov kola z 55, ne 30: kromě `o` a `d` ještě slova na `a`, `y`, `l`, `ch` a `e`.
-- **Sloupec f66r: „4 z 15 pevně“ má u každého slova jiné měřítko** (celé slovo, nápis středu, znak vedle slova, značky nad `p`). Jedním měřítkem (zbytek slova stojí ve jmenované čtvrtině jako položka, uvnitř položky nebo přes dvě sousední) je to 4 z 11, a z těch `aiin` stojí ve všech čtyřech čtvrtinách a `ary` jen přes hranu dvou položek (`dkedar` `yf`). Pevné jsou `saly` (celé slovo) a `qokal` (`okal` dvakrát hned za `qokar`), a obojí na stránce už je.
+- `r` and `q` are classes of one word; they always fit when the assignment is chosen after looking. Weighable are 12 of 15.
+- 38 words of the wheel of 55 say nothing, not 30: besides `o` and `d` also words in `a`, `y`, `l`, `ch` and `e`.
+- **Column f66r: "4 of 15 firmly" has a different scale for each word** (the whole word, an inscription of the middle, a sign next to the word, marks above `p`). With one scale (the rest of the word stands in the named quadrant as an item, inside an item or across two neighbouring ones) it is 4 of 11, and of those `aiin` stands in all four quadrants and `ary` only across the edge of two items (`dkedar` `yf`). Firm are `saly` (the whole word) and `qokal` (`okal` twice right after `qokar`), and both are already on the page.
 
-**Přeházené.** Skutečné kolo 14 ze 17. Rozdané, s přiřazením hledaným pokaždé znovu: obvykle 9, nejvýš 13; slova se stejným začátkem tedy na kole u sebe opravdu stojí. **Prstence otočené společně, přiřazení hledané znovu: obvykle 12, 14 a víc při 159 z 719 registrací.** Čtvrtina řady k té shodě není potřeba.
+**Shuffled.** Actual wheel 14 of 17. Dealt, with the assignment searched anew each time: usually 9, at most 13; words with the same beginning thus really do stand next to each other on the wheel. **Rings turned together, assignment searched anew: usually 12, 14 or more at 159 of 719 registrations.** The quadrant of the row is not needed for that match.
 
-**Stojí to na čtení jednoho znaku?** Ne.
+**Does it rest on the reading of a single sign?** No.
 
-**Je to už zkoušené?** Je to „rodiny slov bydlí ve výsecích“ ze stránky, a krok 3 („zbytek slova hledám v té čtvrtině“) je hledání, kde na kole leží slovo.
+**Has it been tried already?** It is "word families live in sectors" from the page, and step 3 ("I look for the rest of the word in that quadrant") is a search for where on the wheel the word lies.
 
-**Dá se to udělat prstem a přečíst zpět?** Prstem ano; zpět neříká nic u 38 slov kola z 55.
+**Can it be done with a finger and read back?** With a finger yes; back it says nothing for 38 words of the wheel of 55.
 
-**Co zbylo.**
+**What remained.**
 
-- **Tři slova, která začínají rovnou vysokým znakem, stojí na jednom paprsku ve třech prstencích,** 183° až 192°, pod `t` třetí čtvrtiny: `karody`, `tchor`, `teodar`. Prstence otočené zvlášť takový paprsek dají 43krát z 2000. Zbylá dvě taková slova kola jsou `kedar` a `pchchy`.
-- Slova na `s` stojí v běhu na začátku prvního prstence (`saly`, `soeos`, `soefchees`, `sos`), slova na `sh` mezi 229° a 296°.
+- **Three words that begin straight with a gallows stand on one ray in three rings,** 183° to 192°, under `t` of the third quadrant: `karody`, `tchor`, `teodar`. Rings turned separately give such a ray 43 times of 2000. The remaining two such words of the wheel are `kedar` and `pchchy`.
+- Words in `s` stand in a run at the beginning of the first ring (`saly`, `soeos`, `soefchees`, `sos`), words in `sh` between 229° and 296°.
 
-## 4. Počet `e` jako čtvrtina
+## 4. The number of `e` as a quadrant
 
-Mrtvý, jak hledající sám píše. Nejlepší z 24 přiřazení dá 18 z 55 (on 20: dvě slova přes hranici čtvrtin počítá do obou); rozdané kolo obvykle 19. Zbylo jediné místo: čtvrtá čtvrtina třetího prstence nemá `e` v žádném z pěti slov.
+Dead, as the searching agent writes herself. The best of 24 assignments gives 18 of 55 (she 20: she counts two words across a quadrant boundary into both); the dealt wheel usually 19. One place remained: the fourth quadrant of the third ring has no `e` in any of its five words.
 
-## Chyby v kódu, ve čtení kola a v počítání
+## Errors in the code, in the reading of the wheel and in the counting
 
-1. **První řádek f66r je vedený jako „v souladu“ a ve hře 9 jako správná půlka.** Hra 9 bere půlku podle místa znaku `y` (291°, čtvrtá čtvrtina); slova, která se od něj čtou, stojí v první čtvrtině (306° až 342°), kde má řada `f`, a list je píše s `p`.
-2. **„3 ze 3“ na f49v není počet shod pravidla.** Půlky tam nejsou a obě místa řady, se kterými `f` a `p` jdou, stojí v každé čtvrtině.
-3. **„Obě `p` mají dvě smyčky“ neplatí pro `pchchy`:** levá smyčka je jen bledá stopa.
-4. **Hra 2 počítá jako pevnou shodu i začátek zbytku** (`karody` na `ar`), kdežto krok 4 říká „zbytek je položka“.
-5. **Sloupec f66r u druhého kandidáta má 6 slov s vysokým znakem, ne 4** (`fary`, `salf`); výsledek se nemění.
-6. **Kontrola druhého kandidáta posouvá místo jen o 1 až 8** a nesděluje, že krok `e` je potřeba u jediného slova. U prvního a třetího kandidáta kontrola na kole chybí.
-7. **U třetího kandidáta dvě ze 14 shod sedí z definice** (třídy o jednom slově) a slov bez značky je 38, ne 30.
-8. **„20 z 55“ u čtvrtého** počítá dvě slova přes hranici do obou čtvrtin; podle středu slova 18.
+1. **The first line of f66r is led as "in agreement" and in game 9 as the right half.** Game 9 takes the half by the place of the sign `y` (291°, fourth quadrant); the words that are read from it stand in the first quadrant (306° to 342°), where the row has `f`, and the folio writes them with `p`.
+2. **"3 of 3" on f49v is not a count of matches of the rule.** There are no halves there and both places of the row that `f` and `p` go with stand in every quadrant.
+3. **"Both `p` have two loops" does not hold for `pchchy`:** the left loop is only a pale trace.
+4. **Game 2 counts the beginning of the rest as a firm match too** (`karody` on `ar`), while step 4 says "the rest is an item".
+5. **Column f66r for the second candidate has 6 words with a gallows, not 4** (`fary`, `salf`); the result does not change.
+6. **The check of the second candidate shifts the place by only 1 to 8** and does not say that the `e` step is needed for a single word. For the first and third candidate the check on the wheel is missing.
+7. **For the third candidate two of the 14 matches fit by definition** (classes of one word) and there are 38 words without a mark, not 30.
+8. **"20 of 55" for the fourth** counts two words across a boundary into both quadrants; by the middle of the word 18.
 
-Chybu ve virtuálním kole ani v úhlech jsem nenašla; výpis `dump_run.txt` souhlasí s mým.
+I found no error in the virtual wheel or in the angles; the listing `dump_run.txt` agrees with mine.
 
-## Co zbylo jako materiál
+## What remained as material
 
-- **Podobné tvary stojí na kole ve stejném výseku napříč prstenci:** `f` nahoře a `p` dole, tři slova s vysokým znakem vpředu na paprsku `t`, slova na `s` u začátku. Je to jedna věc viděná třikrát, ne tři nálezy.
-- **Laciná příčina k vyzkoušení: písař psal prstence 1, 3 a 4 po výsecích, ne jeden po druhém.** Jeden pohled tomu nahrává: prstence 1 a 3 mají ve stejném výseku inkoust naráz silnější nebo slabší v 17 výsecích z 24, 3 a 4 v 15 z 22, 1 a 4 ve 14 z 22; řada s nimi nejde (12, 11 a 10). Je to pohled, ne zkouška (`o8_inkoust_run.txt`).
-- **Pod `k` řady stojí `ar`, `aiin`, `dar` a nad `p` čtvrté čtvrtiny `o` `l`.** To je řádek tabulky 17 × 4, ne postup.
-- **Značka čtvrtiny uvnitř slova na kole není.** Slova kola svou čtvrtinu nenesou žádným z rysů, které hledající zkoušel.
+- **Similar shapes stand on the wheel in the same sector across rings:** `f` at the top and `p` at the bottom, three words with a gallows at the front on the ray of `t`, words in `s` at the beginning. It is one thing seen three times, not three findings.
+- **A cheap cause to try: the scribe wrote rings 1, 3 and 4 by sectors, not one after another.** One view favours it: rings 1 and 3 have in the same sector ink at once stronger or weaker in 17 sectors of 24, 3 and 4 in 15 of 22, 1 and 4 in 14 of 22; the row does not go with them (12, 11 and 10). It is a view, not a test (`o8_inkoust_run.txt`).
+- **Under `k` of the row stand `ar`, `aiin`, `dar` and above `p` of the fourth quadrant `o` `l`.** That is a row of the 17 × 4 table, not a procedure.
+- **A quadrant mark inside a word is not on the wheel.** The words of the wheel do not carry their quadrant by any of the features the searching agent tried.
 
-## Meze
+## Limits
 
-- Kontrola registrací neodliší pravou značku čtvrtiny, jejíž slova by náhodou stála uprostřed čtvrtin, od shluku podobných slov. Říká jen, že hranice řady ke shodě nejsou potřeba. Verdikty proto nestojí jen na ní: u prvního kandidáta na prvním řádku listu a na středu kola, u třetího na 38 slovech bez značky a na sloupci.
-- Čtení `pchchy` je můj pohled na bledý znak; rozhodl by lepší sken.
-- Sken f49v je hrubý (1500 bodů na šířku).
-- Jiné listy jsem u prvního kandidáta brala jen ty s aspoň 15 znaky `f` a `p` v textu.
+- The registration check does not distinguish a true quadrant mark whose words happened to stand in the middle of the quadrants from a cluster of similar words. It says only that the boundaries of the row are not needed for the match. The verdicts therefore do not rest on it alone: for the first candidate on the first line of the folio and on the middle of the wheel, for the third on 38 words without a mark and on the column.
+- The reading of `pchchy` is my look at a pale sign; a better scan would decide.
+- The scan of f49v is rough (1500 points in width).
+- Other folios I took for the first candidate only those with at least 15 signs `f` and `p` in the text.
 
-## Soubory
+## Files
 
-Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+The scripts are run from `data/` with `PYTHONPATH=../scripts:<this folder>`.
 
-- `o1_f_p_kolo.py`, `o1_f_p_kolo_run.txt`: první kandidát na kole, rozdané a zvlášť otočené prstence, obyčejný výsek.
-- `o3_f66r_f_p.py`, `o3_f66r_f_p_run.txt`: `f` a `p` na f66r, rozdané znovu, jiné listy, první řádek proti kolu. `o3b_f66r_radky.py`, `o3b_f66r_radky_run.txt`: totéž po řádcích.
-- `o4_kroky_e.py`, `o4_kroky_e_run.txt`: druhý kandidát přes kolo, sloupec, první řádek a nejčastější slova. `o4b_stred.py`, `o4b_stred_run.txt`: nápisy středu. `o4c_tri_e.py`, `o4c_tri_e_run.txt`: kolik `e` stojí za vysokým znakem.
-- `o5_prvni_znak_a_e.py`, `o5_prvni_znak_a_e_run.txt`: třetí a čtvrtý kandidát.
-- `o6_registrace.py`, `o6_registrace_run.txt`: prstence otočené společně proti řadě, všichni tři kandidáti.
-- `o7_paprsek_vysokych.py`, `o7_paprsek_vysokych_run.txt`: paprsek se třemi slovy s vysokým znakem vpředu.
-- `o8_inkoust.py`, `o8_inkoust_run.txt`: síla inkoustu po výsecích.
-- Výřezy: `arch_pchchy.jpg` (jedna a dvě smyčky vedle sebe), `vyrez_rada_9.jpg` (deváté místo řady), `vyrez_f_p_prstence.jpg`, `vyrez_stred.jpg`, `vyrez_bunky_kandidat2.jpg`, `vyrez_dar.jpg`, `kanaly_pchchy_opaiin.jpg`, `f49v_sloupec_1.jpg` až `4`, `f66r_cely.jpg`. Dělají je `o2_vyrezy.py` a skripty `o2b` až `o2g`, `o3_f49v_vyrez.py`, `o3c_f66r_pohled.py`.
+- `o1_f_p_kolo.py`, `o1_f_p_kolo_run.txt`: the first candidate on the wheel, dealt and separately turned rings, a plain sector.
+- `o3_f66r_f_p.py`, `o3_f66r_f_p_run.txt`: `f` and `p` on f66r, dealt anew, other folios, first line against the wheel. `o3b_f66r_radky.py`, `o3b_f66r_radky_run.txt`: the same by lines.
+- `o4_kroky_e.py`, `o4_kroky_e_run.txt`: the second candidate over the wheel, the column, the first line and the most common words. `o4b_stred.py`, `o4b_stred_run.txt`: inscriptions of the middle. `o4c_tri_e.py`, `o4c_tri_e_run.txt`: how many `e` stand after a gallows.
+- `o5_prvni_znak_a_e.py`, `o5_prvni_znak_a_e_run.txt`: the third and fourth candidate.
+- `o6_registrace.py`, `o6_registrace_run.txt`: rings turned together against the row, all three candidates.
+- `o7_paprsek_vysokych.py`, `o7_paprsek_vysokych_run.txt`: a ray with three words with a gallows at the front.
+- `o8_inkoust.py`, `o8_inkoust_run.txt`: strength of the ink by sectors.
+- Cuts: `arch_pchchy.jpg` (one and two loops side by side), `vyrez_rada_9.jpg` (ninth place of the row), `vyrez_f_p_prstence.jpg`, `vyrez_stred.jpg`, `vyrez_bunky_kandidat2.jpg`, `vyrez_dar.jpg`, `kanaly_pchchy_opaiin.jpg`, `f49v_sloupec_1.jpg` to `4`, `f66r_cely.jpg`. They are made by `o2_vyrezy.py` and the scripts `o2b` to `o2g`, `o3_f49v_vyrez.py`, `o3c_f66r_pohled.py`.

@@ -1,187 +1,187 @@
-# Hledač: co se s řádkem v jeho čtvrtině dělá
+# Finder: what is done with a line in its quadrant
 
-Noc na 9. 10. 2026. Do repozitáře jsem nezapsala nic; skripty, výpisy a obrázky leží v téhle složce. Hypotézu z pokusu 7 beru jako danou: 171 je index, znak před řádkem říká čtvrtinu (`s` první, `y` druhou, `sh` třetí, `l` a `o` čtvrtou; `d` a `f` první, stojí tam pod 169 a 170).
+Night of 9 Oct 2026. I wrote nothing into the repository; the scripts, listings and images are in this folder. I take the hypothesis from trial 7 as given: 171 is an index, the sign before the line names the quadrant (`s` first, `y` second, `sh` third, `l` and `o` fourth; `d` and `f` first, they stand there under 169 and 170).
 
-## Jednou větou
+## In one sentence
 
-Postup, který by seděl na dvou nezávislých věcech naráz, jsem nenašla. Zkusila jsem jich třináct a žádný neříká, co se s řádkem v jeho čtvrtině dělá. Zůstaly tři stopy, které stojí za pohled na kole, a jedna z nich obrací námitku oponenta proti hypotéze.
+I did not find a procedure that would fit two independent things at once. I tried thirteen and none says what is done with a line in its quadrant. Three leads remain that are worth a look on the wheel, and one of them turns the opponent's objection against the hypothesis.
 
-## Řádky, u kterých je čtvrtina určená
+## Lines whose quadrant is determined
 
-Je jich 21 z 32 (výpis s textem: `lines_by_quarter_run.txt`).
+There are 21 of 32 (listing with text: `lines_by_quarter_run.txt`).
 
-- **1. čtvrtina, 10 řádků:** 3 a 19 (`s`), 6, 12, 18 a 32 (`d`), 8, 15, 16 a 20 (`f`).
-- **2. čtvrtina, 4 řádky:** 1, 5, 14 a 17 (`y`).
-- **3. čtvrtina, 2 řádky:** 4 a 13 (`sh`).
-- **4. čtvrtina, 5 řádků:** 2, 7, 24 a 29 (`o`), 26 (`l`).
+- **1st quadrant, 10 lines:** 3 and 19 (`s`), 6, 12, 18 and 32 (`d`), 8, 15, 16 and 20 (`f`).
+- **2nd quadrant, 4 lines:** 1, 5, 14 and 17 (`y`).
+- **3rd quadrant, 2 lines:** 4 and 13 (`sh`).
+- **4th quadrant, 5 lines:** 2, 7, 24 and 29 (`o`), 26 (`l`).
 
-Stranou zůstalo 11 řádků (9 se znakem 169, 10, 23 a 30 s `x`, 11 s `air`, 21 s `c`, 22 se 172, 25 se 195, 27 s `r`, 28 s `t`, 31 s `p`) a dva znaky bez řádku (`o` u `fary`, `t` u `doly`). Co s nimi, je u postupu (e).
+11 lines were left aside (9 with sign 169, 10, 23 and 30 with `x`, 11 with `air`, 21 with `c`, 22 with 172, 25 with 195, 27 with `r`, 28 with `t`, 31 with `p`) and two signs without a line (`o` at `fary`, `t` at `doly`). What to do with them is under procedure (e).
 
-Čtvrtiny jsou nevyvážené (deset řádků v první, dva ve třetí). Proto u každého postupu stojí vedle „sedí u k z n“ totéž se čtvrtinami rozdanými mezi tytéž řádky znovu.
+The quadrants are unbalanced (ten lines in the first, two in the third). That is why for every procedure, next to "fits at k of n", there stands the same with the quadrants dealt anew among the same lines.
 
-## Postupy
+## Procedures
 
-### (a) Slova řádku proti slovům jeho čtvrtiny
+### (a) Words of the line against words of its quadrant
 
-Slova čtvrtiny jsou položky prstenců 1, 3 a 4 o třech a více znacích. Řádek sedí, když jeho vlastní čtvrtina dá víc shod než kterákoli jiná.
+The words of a quadrant are the items of rings 1, 3 and 4 of three or more signs. A line fits when its own quadrant gives more matches than any other.
 
-Příklad, řádek 2 (znak `o`, čtvrtá čtvrtina). Čtvrtina má `qokar okal okal shkeal dydas sher saiin`, `dal daiin aiin otal daro`, `sheky oteeody`. Řádek píše `sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd`. Do slova stejné je `okal`; blízko jsou `sair` (`saiin`), `shekey` (`sheky`) a `qokal` (`qokar`). To jsou čtyři slova z devíti, jenže druhá čtvrtina dá taky čtyři a první a třetí po třech.
+Example, line 2 (sign `o`, fourth quadrant). The quadrant has `qokar okal okal shkeal dydas sher saiin`, `dal daiin aiin otal daro`, `sheky oteeody`. The line writes `sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd`. The same word is `okal`; close are `sair` (`saiin`), `shekey` (`sheky`) and `qokal` (`qokar`). That is four words of nine, but the second quadrant also gives four and the first and third three each.
 
-| jak se shoda bere | sedí u | přeházené obvykle |
+| how the match is taken | fits at | shuffled typically |
 |---|---|---|
-| stejné slovo | 5 z 21 | 4 |
-| stejné po sloučení `k`/`t`, `p`/`f`, `ch`/`sh` | 6 | 7 |
-| blízké slovo | 5 | 6 |
-| podobné slovo (míra pokusu 10) | 6 | 7 |
-| stejný začátek (tři znaky) | 8 | 9 |
-| stejný konec (tři znaky) | 5 | 8 |
-| stejné jádro | 8 | 4 |
-| jedno slovo drží druhé | 5 | 7 |
+| same word | 5 of 21 | 4 |
+| same after merging `k`/`t`, `p`/`f`, `ch`/`sh` | 6 | 7 |
+| close word | 5 | 6 |
+| similar word (the measure of trial 10) | 6 | 7 |
+| same beginning (three signs) | 8 | 9 |
+| same ending (three signs) | 5 | 8 |
+| same core | 8 | 4 |
+| one word holds the other | 5 | 7 |
 
-Nesedí: vlastní čtvrtina není lepší než jiná. Vyčnívá jen stejné jádro, a to stojí na třech jádrech: `she` a `shek` ve čtyřech řádcích čtvrté čtvrtiny (jako `sher` a `sheky`), `kees` ve dvou řádcích první (jako `okees`) a `al` ve dvou řádcích první (jako `saly`). U ostatních měr vychází čtvrtina o jednu, dvě a tři dál stejně jako vlastní.
+Does not hold: the own quadrant is no better than another. Only the same core stands out, and that rests on three cores: `she` and `shek` in four lines of the fourth quadrant (like `sher` and `sheky`), `kees` in two lines of the first (like `okees`) and `al` in two lines of the first (like `saly`). With the other measures the quadrant one, two and three further on comes out the same as the own one.
 
-Soubory: `proc_a.py`, `proc_a_run.txt`.
+Files: `proc_a.py`, `proc_a_run.txt`.
 
-### (b) Co má čtvrtina vlastního
+### (b) What the quadrant has of its own
 
-Zkoušela jsem, jestli je to v řádcích té čtvrtiny častější.
+I tried whether it is more frequent in the lines of that quadrant.
 
-Příklad, `ch` nebo `sh`. Čtvrtá čtvrtina píše `sh` třikrát (`shkeal`, `sher`, `sheky`) a `ch` ani jednou. Řádek 7 (znak `o`) píše `dsheol okaiin sheodaiin`: `sh` dvakrát, `ch` ani jednou, sedí. Řádek 24 (taky `o`) má `ch` čtyřikrát a `sh` dvakrát, nesedí.
+Example, `ch` or `sh`. The fourth quadrant writes `sh` three times (`shkeal`, `sher`, `sheky`) and `ch` not once. Line 7 (sign `o`) writes `dsheol okaiin sheodaiin`: `sh` twice, `ch` not once, it fits. Line 24 (also `o`) has `ch` four times and `sh` twice, it does not fit.
 
-| co | sedí u | přeházené obvykle |
+| what | fits at | shuffled typically |
 |---|---|---|
-| `ch` nebo `sh`, jak to píše čtvrtina | 12 z 16 řádků, které se k jednomu kloní | 8 |
-| `k` nebo `t` | 15 z 18 | 13 |
-| jedno `e` nebo víc | 17 z 19 | 15 |
-| `f` nebo `p` podle devátého místa řady, po řádcích | 5 ze 7 řádků, které `f` nebo `p` píšou | 3 |
-| totéž podle toho, co píše odstavec | 15 z 22 | 11 |
-| profil jednotlivých znaků čtvrtiny | 5 z 21 | 3 |
-| profil dvojic znaků | 8 z 21 | 6 |
-| slova čtvrtého prstence (`teodar`, `otodal`; `sheky`, `oteeody`; `dar`, `aiin`, `ar`) | 4 z 21 | 3 |
-| páry značek prstenců 1 a 3 uvnitř slov | 12 z 21 | 8 |
-| páry značek přes mezeru mezi slovy | 2 z 21 | 3 |
-| sousedé na čtvrtém prstenci proti švům řádku | 7 z 21 | 5 |
-| znak a první písmeno řádku jako sousedé na prstenci | 3 z 21 | 2 |
+| `ch` or `sh`, as the quadrant writes it | 12 of 16 lines that lean one way | 8 |
+| `k` or `t` | 15 of 18 | 13 |
+| one `e` or more | 17 of 19 | 15 |
+| `f` or `p` by the ninth place of the row, by lines | 5 of 7 lines that write `f` or `p` | 3 |
+| the same by what the paragraph writes | 15 of 22 | 11 |
+| profile of single signs of the quadrant | 5 of 21 | 3 |
+| profile of pairs of signs | 8 of 21 | 6 |
+| words of the fourth ring (`teodar`, `otodal`; `sheky`, `oteeody`; `dar`, `aiin`, `ar`) | 4 of 21 | 3 |
+| pairs of marks of rings 1 and 3 inside words | 12 of 21 | 8 |
+| pairs of marks across the gap between words | 2 of 21 | 3 |
+| neighbours on the fourth ring against the seams of the line | 7 of 21 | 5 |
+| sign and first letter of the line as neighbours on the ring | 3 of 21 | 2 |
 
-Nesedí: nic z toho není pravidlo. Nad obvyklým jsou tři řádky tabulky a každý má vadu:
+Does not hold: none of it is a rule. Three rows of the table are above the usual and each has a flaw:
 
-- **`ch`/`sh`.** Na čtyřech řádcích, kterým jde čtvrtina přiřadit jinak (`c`, 172, `r`, `t`), sedí u 0 ze 3. Na druhém listu se sloupcem znaků (f49v) u 4 z 9, přeházené obvykle 3.
-- **Páry značek.** Táhnou je `ok`, `ol` a `do` v řádcích se znakem `o`; druhá čtvrtina (`s y`, `yf`) sedět nemůže nikdy.
-- **`f`/`p`.** Je to věc odstavců, ne řádků; uvnitř odstavců se rozdáním nic nezmění. Podrobně níž.
+- **`ch`/`sh`.** On the four lines whose quadrant can be assigned otherwise (`c`, 172, `r`, `t`) it fits at 0 of 3. On the second folio with a column of signs (f49v) at 4 of 9, shuffled typically 3.
+- **Pairs of marks.** They are pulled by `ok`, `ol` and `do` in the lines with sign `o`; the second quadrant (`s y`, `yf`) can never fit.
+- **`f`/`p`.** It is a matter of paragraphs, not lines; within paragraphs nothing changes by dealing anew. In detail below.
 
-Soubory: `proc_b.py`, `proc_b_run.txt`, `f49v_check.py`, `f49v_check_run.txt`.
+Files: `proc_b.py`, `proc_b_run.txt`, `f49v_check.py`, `f49v_check_run.txt`.
 
-### (c) První a poslední slovo řádku proti začátku a konci čtvrtiny
+### (c) First and last word of the line against the beginning and end of the quadrant
 
-Příklad, řádek 2 (znak `o`, čtvrtá čtvrtina). První prstenec ve čtvrté čtvrtině začíná `qokar` a končí `saiin`. Řádek začíná `sair` a končí `qokshd`. Čtený proti směru hodin tedy sedí: začátek řádku na konci čtvrtiny, konec na jejím začátku. Je to jediný takový řádek.
+Example, line 2 (sign `o`, fourth quadrant). The first ring in the fourth quadrant begins with `qokar` and ends with `saiin`. The line begins with `sair` and ends with `qokshd`. Read counterclockwise it thus fits: the beginning of the line at the end of the quadrant, the end at its beginning. It is the only such line.
 
-| co | sedí u | přeházené obvykle |
+| what | fits at | shuffled typically |
 |---|---|---|
-| první slovo proti začátku čtvrtiny | 0 z 21 | 1 |
-| poslední slovo proti konci čtvrtiny | 0 | 2 |
-| první slovo proti konci čtvrtiny | 1 | 2 |
-| poslední slovo proti začátku čtvrtiny | 2 | 2 |
-| řádek položený podél prstence své čtvrtiny, šest způsobů (prstence 1, 3 a 4, po směru a proti) | 0 až 4 | 1 až 4 |
+| first word against the beginning of the quadrant | 0 of 21 | 1 |
+| last word against the end of the quadrant | 0 | 2 |
+| first word against the end of the quadrant | 1 | 2 |
+| last word against the beginning of the quadrant | 2 | 2 |
+| line laid along the ring of its quadrant, six ways (rings 1, 3 and 4, clockwise and counterclockwise) | 0 to 4 | 1 to 4 |
 
-Nesedí: řádky nezačínají ani nekončí tam, kde jejich čtvrtina.
+Does not hold: lines neither begin nor end where their quadrant does.
 
-Soubory: `proc_c.py`, `proc_c_run.txt`.
+Files: `proc_c.py`, `proc_c_run.txt`.
 
-### (d) Slovo sloupce a nápis středu na cestě mezi čtvrtinami
+### (d) Word of the column and inscription of the middle on the way between quadrants
 
-Příklad, `saly` (znaky `sh` a `y`, třetí a druhá čtvrtina). Mezi nimi leží oblouk `oparairdly` a paprsek `okeely`. Se `saly` mají společné jen `ly`. Nejvíc se `saly` podobá `otardaly` (`aly`), a to leží mezi čtvrtou a první.
+Example, `saly` (signs `sh` and `y`, third and second quadrant). Between them lie the arc `oparairdly` and the ray `okeely`. They have only `ly` in common with `saly`. `saly` is most similar to `otardaly` (`aly`), and that lies between the fourth and the first.
 
-Slov, jejichž znaky jmenují dvě různé čtvrtiny, je pět (`rary`, `sals`, `qor`, `saly`, `fary`). Sedí u 0 z 5; přeházené znaky obvykle 0.
+There are five words whose signs name two different quadrants (`rary`, `sals`, `qor`, `saly`, `fary`). It fits at 0 of 5; shuffled signs typically 0.
 
-Která slova sloupce se některému nápisu podobají (tři znaky za sebou, nebo stejné znaky až na jeden): `raral` a `aralarar` pozpátku, `ykeol` a `okeely`, `ykaly` a `arkaldy`, `qokal` a `arkaldy`, `saly` a `otardaly`, `dary` a `otodaram`, `rary` a `aralarar` (`raral` má tři znaky společné i s `otodaram` a `oparairdly`). Ani jeden z těch nápisů neleží tam, kam ukazují znaky slova. `raral` má `d`, to je podle hypotézy první čtvrtina; `aralarar` míří do druhé, na `d` řady.
+Which words of the column resemble some inscription (three signs in a row, or the same signs except one): `raral` and `aralarar` backwards, `ykeol` and `okeely`, `ykaly` and `arkaldy`, `qokal` and `arkaldy`, `saly` and `otardaly`, `dary` and `otodaram`, `rary` and `aralarar` (`raral` has three signs in common also with `otodaram` and `oparairdly`). Not one of those inscriptions lies where the signs of the word point. `raral` has `d`, which by the hypothesis is the first quadrant; `aralarar` points into the second, at the `d` of the row.
 
-Soubory: `proc_d.py`, `proc_d_run.txt`.
+Files: `proc_d.py`, `proc_d_run.txt`.
 
-### (e) Znaky, které pod 171 nestojí, a pořadí čtvrtin
+### (e) Signs that do not stand under 171, and the order of quadrants
 
-**Kde stojí.** `x`, `c`, `t`, `p`, 169 a 172 jsou místa řady sama (šesté, šestnácté, jedenácté, deváté, desáté a sedmnácté). Řada se opakuje, takže čtvrtinu neříkají; `p` říká půlku (deváté místo je `f` v první a druhé čtvrtině, `p` ve třetí a čtvrté). Samostatně na prstencích stojí `c` jen v první čtvrtině, `t` jen ve druhé (obojí čtvrtý prstenec), 172 jen ve čtvrté (třetí prstenec), `x` ve třech čtvrtinách, `r` pod 171 jen ve třetí (první prstenec). `air` samostatně nestojí nikde, jen uvnitř `oparairdly`. 195 na kole není; na skenu je to stopka s praporkem, bližší vidličce 172 než stříšce `v` (`znak_195.jpg`).
+**Where they stand.** `x`, `c`, `t`, `p`, 169 and 172 are places of the row itself (the sixth, sixteenth, eleventh, ninth, tenth and seventeenth). The row repeats, so they do not name a quadrant; `p` names a half (the ninth place is `f` in the first and second quadrant, `p` in the third and fourth). On the rings on their own, `c` stands only in the first quadrant, `t` only in the second (both fourth ring), 172 only in the fourth (third ring), `x` in three quadrants, `r` under 171 only in the third (first ring). `air` does not stand on its own anywhere, only inside `oparairdly`. 195 is not on the wheel; on the scan it is a stem with a pennant, closer to the fork of 172 than to the little roof of `v` (`znak_195.jpg`).
 
-**Sousedé v řadě.** Slova sloupce, jejichž dva znaky jsou sousedé v řadě: `dary` (`f` 169), `ykaly` (`c` 172), `qokal` (`r` `t`) a `saiin` (`o` a `l`, mezi nimi 195). Sedí u 4 z 15 slov; přeházené znaky obvykle u 1. Dvojice `f` 169 a `c` 172 stránka už zná. Dohromady s nálezem jsou to dva druhy slov: dva znaky pod stejným místem řady v různých čtvrtinách (šest slov), nebo dva znaky sousedních míst řady (čtyři slova).
+**Neighbours in the row.** Words of the column whose two signs are neighbours in the row: `dary` (`f` 169), `ykaly` (`c` 172), `qokal` (`r` `t`) and `saiin` (`o` and `l`, with 195 between them). It fits at 4 of 15 words; shuffled signs typically at 1. The pair `f` 169 and `c` 172 is already known to the page. Together with the finding there are two kinds of words: two signs under the same place of the row in different quadrants (six words), or two signs of neighbouring places of the row (four words).
 
-**Kroky mezi čtvrtinami uvnitř slova.** Zpět proti směru hodin 3 (`qor` dvakrát, `saly`), naproti 3 (`rary`, `sals`, `fary`), vpřed 0; přeházené obvykle 2, 1 a 2. Když dostanou čtvrtinu i `c`, `t`, 172 a `r`, je zpět 5 (`ykaly` a `qokal` navíc) a vpřed pořád 0; přeházené obvykle 3 a 3. Po řádcích listu za sebou žádný řád není.
+**Steps between quadrants inside a word.** Back counterclockwise 3 (`qor` twice, `saly`), opposite 3 (`rary`, `sals`, `fary`), forward 0; shuffled typically 2, 1 and 2. When `c`, `t`, 172 and `r` get a quadrant too, back is 5 (`ykaly` and `qokal` in addition) and forward still 0; shuffled typically 3 and 3. Along the lines of the folio in succession there is no order.
 
-**Půlka kola a `f`/`p`.**
+**Half of the wheel and `f`/`p`.**
 
-![List f66r: půlka kola podle znaku a co řádek a odstavec píše](f66r_pulky_f_p.jpg)
+![Folio f66r: half of the wheel by sign and what the line and paragraph write](f66r_pulky_f_p.jpg)
 
-Kde text píše `f` (třetí a čtvrtý odstavec a první řádek pátého), stojí před řádky jen znaky první půlky kola: `y`, `f`, `f`, `y`, `d`, `s`, `f`, `c`. Kde píše `p` (zbytek pátého odstavce), stojí znaky druhé půlky: 172, `o`, `l`, `r`, `o`, `p`; výjimky jsou `t` a poslední `d`. V prvních dvou odstavcích to neplatí (4 z 10).
+Where the text writes `f` (third and fourth paragraph and the first line of the fifth), only signs of the first half of the wheel stand before the lines: `y`, `f`, `f`, `y`, `d`, `s`, `f`, `c`. Where it writes `p` (the rest of the fifth paragraph), signs of the second half stand: 172, `o`, `l`, `r`, `o`, `p`; the exceptions are `t` and the last `d`. In the first two paragraphs this does not hold (4 of 10).
 
-Příklad, řádek 26 (znak `l`, čtvrtá čtvrtina, půlka s `p`): `lpcheesolar` má `p`. Řádek 14 (znak `y`, druhá čtvrtina, půlka s `f`): `sholfordaiin`, `fchedyr`, `ofaram` mají `f`.
+Example, line 26 (sign `l`, fourth quadrant, half with `p`): `lpcheesolar` has `p`. Line 14 (sign `y`, second quadrant, half with `f`): `sholfordaiin`, `fchedyr`, `ofaram` have `f`.
 
-- Po řádcích sedí u 5 ze 7; přeházené obvykle 3.
-- Podle odstavce sedí u 15 z 22; přeházené obvykle 11.
-- Se znaky `c`, 172, `r`, `t` u 18 z 26; přeházené obvykle 12.
-- Bez `d` podle odstavce u 14 z 18; přeházené obvykle 8. Jen znaky pod 171 (`s`, `y`, `sh`, `o`, `l`) u 10 z 13; přeházené obvykle 6.
-- Samotné `d` sedí u 1 ze 4. Do půlky s `f` nepatří; na čtvrtém prstenci stojí i ve třetí čtvrtině, pod `d` řady.
+- By lines it fits at 5 of 7; shuffled typically 3.
+- By paragraph it fits at 15 of 22; shuffled typically 11.
+- With the signs `c`, 172, `r`, `t` at 18 of 26; shuffled typically 12.
+- Without `d`, by paragraph, at 14 of 18; shuffled typically 8. Only the signs under 171 (`s`, `y`, `sh`, `o`, `l`) at 10 of 13; shuffled typically 6.
+- `d` alone fits at 1 of 4. It does not belong in the half with `f`; on the fourth ring it stands also in the third quadrant, under the `d` of the row.
 
-Nesedí: první řádek listu (`y`, čtyřikrát `p`) a osmý (`f`, dvakrát `p`). Je to pět odstavců, ne dvaadvacet nezávislých řádků, takže to váží míň, než čísla vypadají. Všech deset řádků, které `f` nebo `p` píšou, jsem si vyřízla ze skenu; přepis je čte správně (`list_radky_f_p_1.jpg` až `3.jpg`).
+Does not hold: the first line of the folio (`y`, four times `p`) and the eighth (`f`, twice `p`). It is five paragraphs, not twenty-two independent lines, so it weighs less than the numbers look. All ten lines that write `f` or `p` I cut out of the scan; the transcription reads them correctly (`list_radky_f_p_1.jpg` to `3.jpg`).
 
-Soubory: `proc_e.py`, `proc_e_run.txt`, `halves_figure.py`, `cut_leaf_lines.py`, `cut_195.py`.
+Files: `proc_e.py`, `proc_e_run.txt`, `halves_figure.py`, `cut_leaf_lines.py`, `cut_195.py`.
 
-### (f) Vlastní nápady
+### (f) Own ideas
 
-**Čára od znaku přes střed a čtení dál.**
+**A line from the sign across the middle and reading on.**
 
-![Čára od y pod 171 přes střed končí na v, kterým končí třetí prstenec](f57v_y_pres_stred.jpg)
+![A line from y under 171 across the middle ends at v, which ends the third ring](f57v_y_pres_stred.jpg)
 
-Je to krok RemoteFox (`s` → `sh`) vzatý jako postup. Příklad, řádek 1 (znak `y`):
+It is RemoteFox's step (`s` → `sh`) taken as a procedure. Example, line 1 (sign `y`):
 
-1. `y` stojí ve čtvrtém prstenci pod 171 druhé čtvrtiny.
-2. Čára od něj přes střed končí ve třetím prstenci na `v`, kterým ten prstenec končí.
-3. Hned za tím `v` je nakreslená čára začátku a za ní `daiin otey ofchey`.
-4. Řádek začíná `pdaiin oteedy opchedy`.
+1. `y` stands in the fourth ring under 171 of the second quadrant.
+2. The line from it across the middle ends in the third ring at `v`, which that ring ends with.
+3. Right after that `v` the start line is drawn and after it `daiin otey ofchey`.
+4. The line begins with `pdaiin oteedy opchedy`.
 
-Na skenu se inkousty `y` a `v` přes střed překrývají líp než `s` a `sh`. Sedí u 1 z 21 (u jednoho ze čtyř řádků se znakem `y`); přeházené znaky obvykle 1. Totéž bez přechodu přes střed: 0 z 21.
+On the scan the inks of `y` and `v` across the middle overlap better than `s` and `sh`. It fits at 1 of 21 (at one of the four lines with sign `y`); shuffled signs typically 1. The same without the crossing of the middle: 0 of 21.
 
-Co to mění: oponent namítá, že jediný řádek, jehož místo na kole známe, má podle hypotézy špatnou čtvrtinu (druhou místo první). S čárou přes střed sedí. Je to ale jedno místo.
+What it changes: the opponent objects that the only line whose place on the wheel we know has, by the hypothesis, the wrong quadrant (second instead of first). With the line across the middle it fits. But it is one place.
 
-Vedle toho: z 26 samostatných značek čtvrtého prstence jich má naproti zobáček pět. Tři z nich jsou písmena pod čísly první a druhé čtvrtiny: `d` pod 169 (naproti `vo` třetího prstence), `f` pod 170 (naproti `v` prvního) a `y` pod 171.
+Besides that: of 26 single marks of the fourth ring, five have a beak opposite. Three of them are letters under the numbers of the first and second quadrant: `d` under 169 (opposite `vo` of the third ring), `f` under 170 (opposite `v` of the first) and `y` under 171.
 
-**První slovo řádku na paprsku jeho znaku.** Všechna místa znaku v řadě a na prstencích. Příklad: řádek 22 (znak 172) začíná `saiir`, a nad 172 čtvrté čtvrtiny stojí v prvním prstenci `saiin`. Sedí u 8 z 32; přeházené obvykle 7.
+**First word of the line on the ray of its sign.** All places of the sign in the row and on the rings. Example: line 22 (sign 172) begins with `saiir`, and above 172 of the fourth quadrant stands `saiin` in the first ring. It fits at 8 of 32; shuffled typically 7.
 
-**Dvě slova řádku vedle sebe jako dvě položky jednoho paprsku.** Příklad: řádek 5 má `qokar sheky`; na kole stojí `qokar` (první prstenec) a `sheky` (čtvrtý) na jednom paprsku na začátku čtvrté čtvrtiny. Řádek má ale `y`, tedy druhou čtvrtinu. Ve vlastní čtvrtině sedí u 2 z 21; přeházené obvykle 3.
+**Two words of a line side by side as two items of one ray.** Example: line 5 has `qokar sheky`; on the wheel `qokar` (first ring) and `sheky` (fourth) stand on one ray at the beginning of the fourth quadrant. But the line has `y`, thus the second quadrant. In its own quadrant it fits at 2 of 21; shuffled typically 3.
 
-**Šat čtvrtiny** (`f`/`p` podle půlky a `ch`/`sh` podle čtvrtiny dohromady): 17 shod; přeházené obvykle 11, uvnitř odstavců 14. Jsou to dva řádky tabulky z (b) sečtené, nic nového.
+**The garb of the quadrant** (`f`/`p` by half and `ch`/`sh` by quadrant together): 17 matches; shuffled typically 11, within paragraphs 14. These are two rows of the table from (b) added up, nothing new.
 
-**Jeden znak slova říká čtvrtinu, ostatní místo řady.** Příklad, `qotesy` (`d` `s` `f`): `s` říká první čtvrtinu, `f` je deváté místo; pod `f` první čtvrtiny stojí `okees` a `shes`, a řádek 20 píše `okees`. Stejně `qolsa` (`o` `x` `p`): pod `x` čtvrté čtvrtiny `okal` (řádek 30 má `okalchedy`), pod `p` `daiin` a `aiin` (řádek 31 má `daiin` a `raiin`). Zkusit to jde jen na 4 řádcích: sedí u 3; se čtvrtinou o jednu dál u 2, o dvě a o tři u žádného. Čtyři řádky nerozhodnou, a `daiin` je nejběžnější slovo knihy.
+**One sign of the word names the quadrant, the others the place of the row.** Example, `qotesy` (`d` `s` `f`): `s` names the first quadrant, `f` is the ninth place; under the `f` of the first quadrant stand `okees` and `shes`, and line 20 writes `okees`. Likewise `qolsa` (`o` `x` `p`): under the `x` of the fourth quadrant `okal` (line 30 has `okalchedy`), under `p` `daiin` and `aiin` (line 31 has `daiin` and `raiin`). It can be tried on only 4 lines: it fits at 3; with the quadrant one further at 2, two and three further at none. Four lines do not decide, and `daiin` is the most common word of the book.
 
-**Řádek jako průchod čtvrtinou přes všechny tři prstence.** Sedí u 3 z 21; přeházené obvykle 3.
+**A line as a pass through the quadrant across all three rings.** It fits at 3 of 21; shuffled typically 3.
 
-**Pravítko:** slova u obou konců čáry přes střed. Sedí u 4 až 5 z 21 podle šířky okna; přeházené stejně.
+**Ruler:** words at both ends of the line across the middle. It fits at 4 to 5 of 21 depending on the width of the window; shuffled the same.
 
-**Trojice slov prstence nesená řádkem.** Na celém listu nesou tři sousední slova některého prstence v pořadí jen tři řádky:
+**A triple of ring words carried by a line.** On the whole folio only three lines carry three neighbouring words of some ring in order:
 
-- řádek 1 (`y`): `pdaiin oteedy opchedy`, začátek třetího prstence;
-- řádek 25 (195): `ydaiin … otchedy … tolchedy`, tentýž začátek;
-- řádek 9 (169): `dar okeey shdy`, tedy `daiir otey dshdy` z prvního prstence nad 170, 171 a `c` druhé čtvrtiny.
+- line 1 (`y`): `pdaiin oteedy opchedy`, the beginning of the third ring;
+- line 25 (195): `ydaiin … otchedy … tolchedy`, the same beginning;
+- line 9 (169): `dar okeey shdy`, thus `daiir otey dshdy` of the first ring above 170, 171 and `c` of the second quadrant.
 
-Znak řádku stojí v řadě nad začátkem trojice u 1 ze 3 (195 brané jako 172); přeházené znaky obvykle u žádného. Pokus 10 tohle vidět nemohl: s jeho mírou sedí každému řádku pět až osm slov u kteréhokoli místa.
+The sign of the line stands in the row above the beginning of the triple at 1 of 3 (195 taken as 172); shuffled signs typically at none. Trial 10 could not see this: with its measure every line has five to eight words fitting at any place.
 
-Soubory: `proc_f.py`, `proc_g.py`, `proc_h.py`, `proc_i.py`, `proc_j.py`, `opening_triple.py`, `across_figure.py` a jejich výpisy `_run.txt`.
+Files: `proc_f.py`, `proc_g.py`, `proc_h.py`, `proc_i.py`, `proc_j.py`, `opening_triple.py`, `across_figure.py` and their listings `_run.txt`.
 
-## Stopy, které stojí za pohled
+## Leads worth a look
 
-1. **Čára od `y` přes střed končí na zobáčku, za kterým stojí text prvního řádku.** Jedno místo, ale stejný krok jako u `sals`.
-2. **Půlka kola podle znaku sedí s `f`/`p` textu od třetího odstavce dál,** v prvních dvou ne.
-3. **Slova sloupce dělají se znaky jeden ze dvou kroků:** stejné místo řady v jiné čtvrtině, nebo sousední místo řady. Krok do sousední čtvrtiny jde vždy zpět.
+1. **The line from `y` across the middle ends at a beak, behind which stands the text of the first line.** One place, but the same step as with `sals`.
+2. **The half of the wheel by sign fits with the `f`/`p` of the text from the third paragraph on,** in the first two it does not.
+3. **Words of the column make one of two steps with the signs:** the same place of the row in another quadrant, or a neighbouring place of the row. A step into the neighbouring quadrant always goes back.
 
-## Chyby a výhrady
+## Errors and caveats
 
-- **Hypotéza a první řádek.** Rámeček říká, že `y` jmenuje druhou čtvrtinu; první řádek se čte ze začátku třetího prstence v první. Sedí to až s čárou přes střed.
-- **Pokus 10.** Podobnost 0,6 na patnácti slovech dá každému řádku pět až osm shod u kteréhokoli místa. Závěr „první řádek zůstává jediný“ platí; přísnou mírou jsou takové řádky tři (1, 25 a 9).
-- **`d` jako první čtvrtina.** Proti `f`/`p` textu sedí u 1 ze 4 řádků; ostatní znaky hypotézy u 14 z 18.
-- **195.** Stránka ho hledá jako 172. Na skenu to není vidlička 172 ani stříška `v`, je to stopka s praporkem.
-- **`f` a `p` po odstavcích.** V prvním odstavci píšou `p` jen řádky 1 a 4, ve druhém 8 a 11; ostatní řádky těch odstavců nemají `f` ani `p` vůbec.
-- **Moje míry jsem volila po pohledu na list.** Zkusila jsem několik desítek počtů; pár z nich nad obvyklým je, kolik by se čekalo i bez pravidla.
-- Na čtvrté čtvrtině stojí skoro všechno, co vyšlo nad obvyklým v (a) a (b): pět řádků se znaky `o` a `l`.
+- **The hypothesis and the first line.** The box says that `y` names the second quadrant; the first line is read from the beginning of the third ring in the first. It fits only with the line across the middle.
+- **Trial 10.** A similarity of 0.6 on fifteen words gives every line five to eight matches at any place. The conclusion "the first line remains the only one" holds; with a strict measure there are three such lines (1, 25 and 9).
+- **`d` as the first quadrant.** Against the `f`/`p` of the text it fits at 1 of 4 lines; the other signs of the hypothesis at 14 of 18.
+- **195.** The page looks for it as 172. On the scan it is neither the fork of 172 nor the little roof of `v`, it is a stem with a pennant.
+- **`f` and `p` by paragraphs.** In the first paragraph only lines 1 and 4 write `p`, in the second 8 and 11; the other lines of those paragraphs have no `f` or `p` at all.
+- **I chose my measures after looking at the folio.** I tried several dozen counts; a few of them being above the usual is as many as would be expected even without a rule.
+- On the fourth quadrant stands almost everything that came out above the usual in (a) and (b): five lines with signs `o` and `l`.
 
-## Jak se to pouští
+## How to run it
 
-Z adresáře `data` repozitáře: `PYTHONPATH=../scripts:SLOZKA uv run --project .. --with quickjs --with cairosvg python SLOZKA/proc_a.py`
+From the repository's `data` directory: `PYTHONPATH=../scripts:SLOZKA uv run --project .. --with quickjs --with cairosvg python SLOZKA/proc_a.py`
 
-Společné kusy (kolo po čtvrtinách, řádky se čtvrtinou, rozdávání znovu) jsou v `common.py`.
+The shared pieces (the wheel by quadrants, lines with a quadrant, dealing anew) are in `common.py`.
