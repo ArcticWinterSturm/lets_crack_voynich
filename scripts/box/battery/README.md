@@ -95,3 +95,16 @@ Slovo → kmen N4 a úprava (předpona, počet `e`, konec bez `e`), úprava → 
 ## Kotva kmene na řadě a běhy sousedů (`stem_runs.py`, od 7. 12. 2026)
 
 Kmen slova jako místo na řadě sedmnácti prstence 2 (čtení „písař nechá prst ležet na nosném kmeni a na slovech za sebou jen nakliká úpravy“). `row_places()` dá místo každého znaku řady z `box.sources.wheel.row` (`p` na místě `f`), `anchor(stem, rule)` místo kotvy kmene podle pravidla zapsaného předem (`tall` první vysoký znak kmene, jinak první znak, který na řadě je; `first`; `last`), `BARE` pro kmen bez znaku řady (`ch`, `sh`, rodina `a`, lavice). Jsou to pravidla čtečky kotva a posun ze 7. 12. (I422), přenesená ze sondy, aby je směla importovat úloha v poolu. `runs(anchors, longest)` rozřeže slova jednoho úseku na běhy sousedů se stejnou kotvou (slovo bez kotvy je vždy samo, delší běh se řeže po `longest`), `same_share(segments)` je podíl sousedů se stejnou kotvou a `length_shares(segments, longest)` podíl slov v bězích délky 1, 2, …. Testy `tests/box/battery/test_stem_runs.py`.
+
+## Klíč, který čte slabiku na symbol (`syllable_key.py`, od 9. 12. 2026)
+
+Symbol (slovo rukopisu, kód ze dvou znaků) nese jednu slabiku otevřeného textu. Hypotéza je vnější čtenářky z 9. 12. 2026, komponenta je jen nástroj.
+
+- **Řez na slabiky** `cut(text)` nad sedmnácti písmeny `box.plaintext.folded17`: každá samohláska je jádro, ze souhlásek mezi jádry jde k další slabice nejdelší přípustný začátek (jedna souhláska, nebo němá s likvidou), zbytek zavírá slabiku před; slabiky složené zpět dají text na písmeno. `across` = přes hranice slov jazyka (text bez mezer, jak ho baterie bere) / po slovech. `parts(slabika)` = začátek a rým.
+- **Model** `trained(jazyk, across, share)`: slabiky, které pokryjí `share` učicího textu, jeden symbol pro ostatní, unigram a bigram slabik (absolutní slevování s couvnutím na unigram). `lettered(model, písmenný model)` dá tytéž slabiky s bigramem odvozeným z písmenného trigramu přes hranici dvou slabik a normovaným přes inventář (žádné učené přechody slabik). Bez normování je krátká slabika levnější než dlouhá a klíč se zhroutí k jednopísmenným.
+- **Klíč** `catalogue(model)` (jedna mapa symbol → slabika, homofony) nebo `structured(model)` (dvě mapy: kmen → začátek včetně prázdného, úprava → rým; slabika, kterou jazyk nemá, je „ostatní“).
+- **Skóre** = log₂ P(slabiky) bigramem po řetězech + kanál homofonů na mapu (jako `many_to_one`).
+- **Hledání** `search`: žíhané Gibbsovo vzorkování (symbol po symbolu, přesný zisk každé hodnoty naráz), pak stoupání; dva stupně (`top` nejčastějších symbolů napřed). Strukturovaný klíč jde přes katalog nejčastějších dvojic (`through_catalogue`): slabiky katalogu hlasují pro začátek kmene a rým úpravy. Zvlášť se mapy najít nedají: pořadí samotných rýmů nese 0,08 bitu na slabiku, samotných začátků 0,10, obojí dohromady 0,81.
+- `apply(key, chain, model, layout)` přečte jiný úsek (−1 symbol bez hodnoty), `letters_of` rozepíše slabiky na písmena pro `decrypt.Reading`, `order_gain` je bigram minus unigram na slabiku: co stojí na pořadí slabik přes jejich hranice. **C a E baterie na rozepsaném proudu to samy nevidí**: dvě třetiny písmenných trigramů textu ze slabik leží uvnitř slabiky a zamíchání slov je nerozbije.
+
+Testy `tests/box/battery/test_syllable_key.py`. Používá sonda `workbench/b0/2026-12-09_slabiky/`.

@@ -126,11 +126,32 @@ def test_a_planted_catalogue_comes_back():
     model = syllable_key.trained("latin", True, 0.9, most=100)
     stream, truth = planted(model, 5000, 2, np.random.default_rng(7))
     layout = syllable_key.catalogue(model)
-    budget = syllable_key.Budget(restarts=2, heats=120)
+    budget = syllable_key.Budget(restarts=2, heats=60)
     found = syllable_key.search(stream, model, layout, budget, np.random.default_rng(8))
     symbols = stream.tokens[:, 0]
     assert (found.key[0][symbols] == truth[symbols]).mean() > 0.9
     assert syllable_key.order_gain(stream, found.key, model, layout) > 0.3
+
+
+def test_a_structured_key_goes_through_a_catalogue_of_its_commonest_pairs():
+    model = syllable_key.trained("latin", True, 0.9, most=100)
+    layout = syllable_key.structured(model)
+    rng = np.random.default_rng(9)
+    plain = model.ids(syllable_key.plain("latin", True, 3000))
+    plain = plain[plain != model.other]
+    onsets, rhymes = np.nonzero(layout.table[..., None] == plain)[:2]
+    order = np.argsort(np.nonzero(layout.table[..., None] == plain)[2])
+    tokens = np.stack([onsets[order] * 2 + rng.integers(0, 2, len(plain)), rhymes[order]], axis=1)
+    stream = syllable_key.Stream((tokens,), (layout.values[0] * 2, layout.values[1]))
+    truth = [np.repeat(np.arange(layout.values[0]), 2), np.arange(layout.values[1])]
+    assert syllable_key.read(tokens, truth, layout).tolist() == plain.tolist()
+
+    budget = syllable_key.Budget(heats=40, warm_heats=20, top=80)
+    found = syllable_key.search(stream, model, layout, budget, rng)
+    random_key = [rng.integers(0, values, size) for values, size in zip(layout.values, stream.sizes)]
+    assert found.score > syllable_key.score(stream, random_key, model, layout) + 1000
+    assert all((key[counts > 0] >= 0).all() for key, counts in zip(found.key, stream.counts))
+    assert all((key[counts == 0] == -1).all() for key, counts in zip(found.key, stream.counts))
 
 
 def test_a_read_chain_gives_no_letters_where_a_symbol_has_no_value():
