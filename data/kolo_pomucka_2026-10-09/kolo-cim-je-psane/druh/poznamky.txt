@@ -1,402 +1,402 @@
-DRUH TEXTU: jako co se chovají slova kola f57v
-==============================================
+KIND OF TEXT: what the words of the wheel f57v behave like
+===========================================================
 
-Otázka RemoteFox (9. 10. 2026 večer): „pokud je celý text šifrovaný; čím je šifrovaná šifrovací
-pomůcka? možná ty slova na ní nejsou šifrované? nebo jsou šifrované stejně jako popisky? zjisti“
+Question of RemoteFox (9 Oct 2026, evening): "if the whole text is encrypted; what is the cipher
+aid encrypted with? maybe the words on it are not encrypted? or are they encrypted the same as the labels? find out"
 
-Moje část: chovají se slova kola (celek 65 slov; prstenec 1 30 slov; prstenec 3 18 slov; prstenec 4
-7 slov; nápisy středu 9 slov; vně kruhu 1 slovo) jako
-  (a) běžný text odstavců, zvlášť text ruky 1, která kolo psala,
-  (b) popisky u kreseb,
-  (c) text psaný do kruhu a po paprscích jinde v knize,
-  (d) nic z toho (slova, která slovy rukopisu nejsou)?
+My part: do the words of the wheel (whole 65 words; ring 1 30 words; ring 3 18 words; ring 4
+7 words; inscriptions of the middle 9 words; outside the circle 1 word) behave like
+  (a) ordinary text of paragraphs, in particular the text of hand 1, which wrote the wheel,
+  (b) labels at drawings,
+  (c) text written in a circle and along rays elsewhere in the book,
+  (d) none of these (words that are not words of the manuscript)?
 
-Co jsem přečetla, než jsem měřila (9. 10. 2026, 21:35 až 21:45)
-----------------------------------------------------------------
-remotefox_analyza_kola.md celé; SYSTEM.md; docs/system/korpusy.md; VLASTNOSTI.md (Znaky až Popisky a
-obrázky); EXPERIMENTY.md „Pasti při měření“ a zápisy D9, D16, D17, P10, I1, I2, I5, I34;
-remotefox_analyza_spojeni_dokumentu.md od začátku po „Kde to stojí“; moduly f57v_reading, f57v_words,
-corpus, unglued (Cutter, fits, manuscript_cutter). V logu grep „slova kola“: druh textu kola proti
-stejně velkým kusům knihy nikdo neměřil; změřeno je jen, kde slova kola stojí jinde (I64 až I66).
+What I read before measuring (9 Oct 2026, 21:35 to 21:45)
+----------------------------------------------------------
+remotefox_analyza_kola.md in full; SYSTEM.md; docs/system/korpusy.md; VLASTNOSTI.md (Signs to Labels and
+pictures); EXPERIMENTY.md "Traps in measuring" and the write-ups D9, D16, D17, P10, I1, I2, I5, I34;
+remotefox_analyza_spojeni_dokumentu.md from the beginning to "Where it stands"; modules f57v_reading, f57v_words,
+corpus, unglued (Cutter, fits, manuscript_cutter). In the log grep "words of the wheel": the kind of text of the wheel against
+equally large pieces of the book nobody measured; what is measured is only where the words of the wheel stand elsewhere (I64 to I66).
 
-Co z přečteného beru jako hotové rysy druhu (neměřím znovu, jen je používám jako míry):
-- popisek: jádro na k má začátek ok v 92 %, qok ve 2 % (D9); koncovka -y 19,6 %, -ey 0,4 % (uprostřed
-  řádku 9,5 % a 6,2 %; D16); 47 % popisků se v textu nevyskytuje (I2); popisky jsou delší (P10);
-- první slovo řádku: znak navíc d, y, s (A21); poslední slovo řádku: -m, -ry, -ly (A28);
-- ruka 1 = podoba A (chol, daiin, málo -edy), ruce 2 a 3 = podoba B.
+What of what I read I take as finished features of a kind (I do not measure again, I only use them as measures):
+- label: a core in k has the beginning ok in 92%, qok in 2% (D9); ending -y 19.6%, -ey 0.4% (in the middle of
+  a line 9.5% and 6.2%; D16); 47% of labels do not occur in the text (I2); labels are longer (P10);
+- first word of a line: extra sign d, y, s (A21); last word of a line: -m, -ry, -ly (A28);
+- hand 1 = form A (chol, daiin, little -edy), hands 2 and 3 = form B.
 
-Past, na kterou si dávám pozor: kruhový text jinde v knize psala ruka 4 (2 020 slov) a ruka 2 (190),
-popisky ruka 4 (715), ruka 1 (283), ruka 2 (136). Kolo psala podle hlavičky přepisu ruka 1, která jiný
-kruhový text nemá. „Druh“ a „ruka“ se tedy pletou. Proto: (1) třídy jsou druh × ruka (P1, P2, P3, L1,
-L4, C4, R4), (2) tři malé kusy nechám úplně mimo učení a zeptám se, jestli je test zařadí podle druhu,
-nebo podle ruky: popisky ruky 2 (L2), odstavce ruky 4 (P4), kruhový text ruky 2 (C2). To je přesně
-situace kola (ruka píše druh, který od ní jinde není).
+A trap that I watch out for: circular text elsewhere in the book was written by hand 4 (2,020 words) and hand 2 (190),
+labels by hand 4 (715), hand 1 (283), hand 2 (136). The wheel was written by hand 1 according to the header of the transcription, and it has no other
+circular text. "Kind" and "hand" are thus confused. Therefore: (1) the classes are kind × hand (P1, P2, P3, L1,
+L4, C4, R4), (2) I leave three small pieces completely outside the learning and ask whether the test classifies them by kind
+or by hand: labels of hand 2 (L2), paragraphs of hand 4 (P4), circular text of hand 2 (C2). That is exactly
+the situation of the wheel (a hand writes a kind that it does not have elsewhere).
 
-Plán měření (zapsaný před měřením)
-----------------------------------
-Všechno v pěti podobách: jak je psán (), opatrný řez, volný řez, samostatná slova, bucket. Slova kola
-beru z našeho čtení (f57v_reading.joined, značky pryč) a řežu pravidly naučenými na rukopisu bez f57v.
-Kus knihy = tolik řádků tabulky jedné třídy jdoucích za sebou, kolik má kolo nebo jeho část psaných
-slov, přečtených v téže podobě. Všechny počty „stojí slovo jinde“ jsou bez vlastní stránky a bez f57v.
+Measuring plan (written before measuring)
+-----------------------------------------
+Everything in five forms: as written (), careful cut, loose cut, separate words, bucket. The words of the wheel
+I take from our reading (f57v_reading.joined, marks gone) and cut with rules learned on the manuscript without f57v.
+A piece of the book = as many rows of the table of one class going one after another as the wheel or its part has written
+words, read in the same form. All counts "does the word stand elsewhere" are without its own page and without f57v.
 
-1. Stupnice „slovo knihy – neslovo“ (pro odpověď „nešifrované“):
-   míry: podíl slov ve vzorci (unglued.fits), průměrná věrohodnost znaku podle dvojic znaků knihy
-   (bez vlastní stránky), podíl slov, která stojí i jinde.
-   neslova: (i) slova knihy se znaky zamíchanými uvnitř slova, (ii) slova jiných jazyků (latina,
-   italština, němčina, čeština, kastilština…) přepsaná do znaků rukopisu podle pořadí četnosti,
-   (iii) slova losovaná znak po znaku podle jednoho a dvou předchozích znaků (řetěz) jako mezistupeň.
-   kontrola se známou odpovědí: kus knihy, kde je 10 / 25 / 50 / 100 % slov nahrazeno neslovy; jak
-   často to míra pozná při 65, 30, 18, 9, 7 slovech.
-   nula: skutečné kusy knihy; poplach smí být nejvýš ve 2,5 %.
-2. Druh: naivní Bayes nad rysy slova (první znak, koncovka, vysoký znak, lavice, počet e, délka, ve
-   vzorci, kolikrát jinde, jestli jinde stojí jako popisek / v kruhu / v odstavci), učený bez stránek
-   zkoušeného kusu. Vedle něj: jen tvar, jen slovník, a nezávislý model dvojic znaků pro každou třídu.
-   kontrola se známou odpovědí: kusy knihy známé třídy (jak často je pozná, po velikostech), a kusy
-   mimo učení (L2, P4, C2).
-   nula: třída rozdělená napůl po stránkách (přesnost musí být 50 %); kus namíchaný ze všech tříd (kam
-   ho test dá a s jakým odstupem: pásmo „nelze rozhodnout“); kus se zamíchanými znaky.
-3. Tvar podle místa v kusu psaní: slovo uvnitř / první / poslední.
-4. Kolo a jeho části.
+1. Scale "word of the book – non-word" (for the answer "not encrypted"):
+   measures: share of words in the pattern (unglued.fits), mean likelihood of a sign by sign pairs of the book
+   (without its own page), share of words that stand elsewhere too.
+   non-words: (i) words of the book with signs shuffled inside the word, (ii) words of other languages (Latin,
+   Italian, German, Czech, Castilian…) transcribed into the signs of the manuscript by frequency order,
+   (iii) words drawn sign by sign by one and two preceding signs (a chain) as an intermediate step.
+   control with a known answer: a piece of the book where 10 / 25 / 50 / 100% of words are replaced by non-words; how
+   often the measure recognizes it at 65, 30, 18, 9, 7 words.
+   null: real pieces of the book; the alarm may be at most in 2.5%.
+2. Kind: naive Bayes over features of the word (first sign, ending, gallows, bench, number of e, length, in the
+   pattern, how many times elsewhere, whether it stands elsewhere as a label / in a circle / in a paragraph), learned without the pages
+   of the tested piece. Beside it: only shape, only dictionary, and an independent model of sign pairs for every class.
+   control with a known answer: pieces of the book of a known class (how often it recognizes them, by sizes), and pieces
+   outside the learning (L2, P4, C2).
+   null: a class divided in half by pages (the accuracy must be 50%); a piece mixed from all classes (where
+   the test puts it and with what distance: the band "cannot be decided"); a piece with shuffled signs.
+3. Shape by place in a piece of writing: word inside / first / last.
+4. The wheel and its parts.
 
-PŘEDPOVĚĎ (zapsaná 9. 10. 2026 ve 21:50, před prvním měřením)
---------------------------------------------------------------
-P1. Neslova. Kolo jako celek leží na všech třech mírách uvnitř rozsahu slov knihy a daleko od
-    zamíchaných i cizích slov. Čekám ve vzorci 60 až 70 % slov kola (odstavce ruky 1 kolem 75 až 80 %,
-    popisky a kruhy 60 až 70 %, zamíchaná slova pod 25 %, cizí pod 15 %). Stojí jinde: kolo 63 % slov
-    (41 z 65, to je známé), odstavce ruky 1 kolem 80 až 85 %, popisky 55 až 65 %, kruhy 70 až 75 %,
-    zamíchaná 10 až 20 %, cizí pod 5 %. Tedy „nešifrované“ pro celek a pro prstence 1 a 3 padne.
-    U středu (9 slov) a čtvrtého prstence (7 slov) test nepozná ani kus, kde je polovina slov neslov;
-    tam čekám „slabé“.
-P2. Druh, celek. Nejblíž kruhovému textu ruky 4 (C4) nebo jejím popiskům (L4), ne odstavcům ruky 1:
-    kolo má ok-/ot- s koncovkami ar, al, y, ey a jen deset slov s lavicí ze 65, kdežto ruka 1 píše
-    chol, chor, shol. Na úrovni druhu (odstavec / popisek / kruh) čekám u M = 65 správně aspoň 85 %
-    kusů; rozlišení popisek proti kruhu téže ruky čekám slabé (65 až 75 %).
-P3. Proti „jako popisky“ mluví koncovka: kolo má -ey/-eey u 5 slov ze 65 (okey, otey 2×, okeey,
-    ofchey), popisky skoro nikdy (0,4 %). Čekám proto kruh spíš než popisek.
-P4. Části. Prstenec 1 (30 slov): kruh nebo první slovo řádku (hodně slov na d- a s-: soeos, sos, sar,
-    saly, saiin, dkals, ddal, dshdy, daiir, dydas, defo, daram). Prstenec 3 (18): nerozhodne mezi
-    kruhem a odstavcem. Prstenec 4 (7; aiin, ar, dar, teodar, otodal, sheky, oteeody): běžná slova,
-    odstavec nebo kruh, bez jistoty. Střed (9; 7 z 9 jen tady, dlouhá slepená slova): popisek, pokud
-    vůbec něco.
-P5. Tři kusy mimo učení: čekám, že vyhraje druh u L2 (popisky ruky 2 půjdou k popiskům), a že u P4
-    a C2 to bude půl na půl. Jestli u nich vyhraje ruka, je verdikt o kole „druh nelze oddělit od ruky“.
-P6. Odpověď RemoteFox, jak ji čekám: „nešifrované“ ne (pro celek a prstence 1 a 3 spolehlivě, pro
-    střed a čtvrtý prstenec slabě); mezi „jako text“ a „jako popisky“ vyjde třetí možnost, „jako
-    kruhový text“, tedy tvary, jakými ruka 4 píše do kruhů a k nim.
+PREDICTION (written on 9 Oct 2026 at 21:50, before the first measuring)
+-----------------------------------------------------------------------
+P1. Non-words. The wheel as a whole lies on all three measures inside the range of the words of the book and far from
+    the shuffled and foreign words. I expect in the pattern 60 to 70% of the words of the wheel (paragraphs of hand 1 about 75 to 80%,
+    labels and circles 60 to 70%, shuffled words under 25%, foreign under 15%). Standing elsewhere: wheel 63% of words
+    (41 of 65, that is known), paragraphs of hand 1 about 80 to 85%, labels 55 to 65%, circles 70 to 75%,
+    shuffled 10 to 20%, foreign under 5%. So "not encrypted" falls for the whole and for rings 1 and 3.
+    For the middle (9 words) and the fourth ring (7 words) the test does not recognize even a piece where half the words are non-words;
+    there I expect "weak".
+P2. Kind, the whole. Nearest to the circular text of hand 4 (C4) or its labels (L4), not to the paragraphs of hand 1:
+    the wheel has ok-/ot- with the endings ar, al, y, ey and only ten words with a bench of 65, whereas hand 1 writes
+    chol, chor, shol. At the level of kind (paragraph / label / circle) I expect at M = 65 at least 85% of pieces
+    correct; the distinction label against circle of the same hand I expect weak (65 to 75%).
+P3. Against "like labels" speaks the ending: the wheel has -ey/-eey in 5 words of 65 (okey, otey 2×, okeey,
+    ofchey), labels almost never (0.4%). So I expect a circle rather than a label.
+P4. Parts. Ring 1 (30 words): circle or the first word of a line (many words in d- and s-: soeos, sos, sar,
+    saly, saiin, dkals, ddal, dshdy, daiir, dydas, defo, daram). Ring 3 (18): does not decide between
+    circle and paragraph. Ring 4 (7; aiin, ar, dar, teodar, otodal, sheky, oteeody): ordinary words,
+    paragraph or circle, without certainty. Middle (9; 7 of 9 only here, long glued words): label, if
+    anything at all.
+P5. Three pieces outside the learning: I expect the kind to win for L2 (labels of hand 2 will go to labels), and that for P4
+    and C2 it will be fifty-fifty. If the hand wins for them, the verdict about the wheel is "kind cannot be separated from hand".
+P6. The answer to RemoteFox as I expect it: "not encrypted" no (for the whole and rings 1 and 3 reliably, for the
+    middle and the fourth ring weakly); between "as text" and "as labels" a third possibility comes out, "as
+    circular text", that is, the shapes with which hand 4 writes into circles and to them.
 
 
-CO JSEM ZMĚŘILA (9. 10. 2026, 21:50 až 22:45)
-=============================================
-Skripty a výpisy jsou v téhle složce (seznam na konci). Čísla níž jsou opsaná z výpisů; kde neříkám
-jinak, jde o podobu „jak je psán“ a o čtenáře nad všemi rysy slova („all“).
+WHAT I MEASURED (9 Oct 2026, 21:50 to 22:45)
+============================================
+The scripts and outputs are in this folder (list at the end). The numbers below are copied from the outputs; where I do not say
+otherwise, it is the form "as written" and the reader over all features of the word ("all").
 
-Slovník pro čtení čísel:
-- třída = druh lokusu a ruka: P1, P2, P3 odstavce rukou 1, 2, 3; L1, L4 popisky rukou 1 a 4; C4 kruhy
-  ruky 4; R4 paprsky ruky 4. Mimo učení: L2, P4, C2, P5, L5.
-- kus = tolik řádků tabulky jedné třídy za sebou, kolik má část kola psaných slov; čte se vždy bez
-  svých stránek (ty jsou vynechané ze všech tříd i z počtů knihy).
-- „vyloučeno“ = tak daleko směrem k nejbližší třídě jako kolo leží méně než 2,5 % pravých kusů té třídy.
-- kusů, které se nepřekrývají, je u 65 slov: P1 162, P2 166, P3 181, L1 4, L4 11, C4 31, R4 5, L2 2,
-  P4 8, C2 2. Vyloučení malé třídy (L1, R4, L2, C2) je proto vždycky jen slabé.
+Glossary for reading the numbers:
+- class = kind of locus and hand: P1, P2, P3 paragraphs of hands 1, 2, 3; L1, L4 labels of hands 1 and 4; C4 circles
+  of hand 4; R4 rays of hand 4. Outside the learning: L2, P4, C2, P5, L5.
+- piece = as many rows of the table of one class in a row as the part of the wheel has written words; it is always read without
+  its own pages (those are left out of all classes and out of the counts of the book).
+- "shut out" = so far in the direction of the nearest class that fewer than 2.5% of the true pieces of that class lie as far as the wheel.
+- pieces that do not overlap, at 65 words: P1 162, P2 166, P3 181, L1 4, L4 11, C4 31, R4 5, L2 2,
+  P4 8, C2 2. The shutting out of a small class (L1, R4, L2, C2) is therefore always only weak.
 
-0. Slova kola v pěti podobách a kontrola pravidel řezu (a_forms.py)
--------------------------------------------------------------------
-- Kolo v našem čtení: 65 psaných slov, 60 různých; prstenec 1 30 slov v 11 bězích mezi značkami,
-  prstenec 3 18 v 10, prstenec 4 7 ve 3, střed 9 v 8 nápisech, vně kruhu 1.
-- Jednotek po řezu pravidly rukopisu: jak je psán 65 (ve vzorci 37), opatrný řez 81 (64), volný 86
-  (79), samostatná slova 88 (73), bucket 80 (60).
-- Různých slov 60: jen na kole 24, jinde 1 až 5× 11, častěji 25 (sedí s I64). Psaných slov 65: jinde
-  stojí 41, ve vzorci 37.
-- Kontrola pravidel: tatáž pravidla (naučená bez f57v) na 38 540 čitelných řádcích tabulky mimo f57v
-  dají volný řez i řez na samostatná slova stejně jako uložené sloupce (0 rozdílů), buckety stejně
-  (0 z 6 052 kusů psaní). Opatrný řez se liší u 119 řádků.
-- Nula: slova kola vyjdou ve všech pěti podobách stejně, ať se pravidla učí s f57v, nebo bez něj.
-- VEDLEJŠÍ NÁLEZ: kus „d“ opatrného řezu (odříznuté d na konci slova) existuje jen díky značkám kola.
-  S f57v se s ním slovo potká slitě 89× a zvlášť 9× (9 % ≥ práh 5 %), bez f57v zvlášť jen 4× (4,3 %,
-  pod prahem). Kvůli samostatným „d“ z prstenců kola je tedy 119 řádků knihy v opatrně rozděleném
-  korpusu řezáno jinak (oydar → oy d ar, chald → chal d, shydal → shy d al …). Na moje srovnání to
-  nemá vliv (0,3 % řádků), ale je to závislost korpusu na listu, který se čte jako značky.
+0. Words of the wheel in five forms and a check of the cut rules (a_forms.py)
+-----------------------------------------------------------------------------
+- The wheel in our reading: 65 written words, 60 different; ring 1 30 words in 11 runs between marks,
+  ring 3 18 in 10, ring 4 7 in 3, middle 9 in 8 inscriptions, outside the circle 1.
+- Units after the cut by the rules of the manuscript: as written 65 (in the pattern 37), careful cut 81 (64), loose 86
+  (79), separate words 88 (73), bucket 80 (60).
+- Different words 60: only on the wheel 24, elsewhere 1 to 5× 11, more often 25 (fits I64). Written words 65: elsewhere
+  they stand 41, in the pattern 37.
+- Check of the rules: the same rules (learned without f57v) on the 38,540 readable rows of the table outside f57v
+  give the loose cut and the cut into separate words the same as the stored columns (0 differences), buckets the same
+  (0 of 6,052 pieces of writing). The careful cut differs in 119 rows.
+- Null: the words of the wheel come out in all five forms the same, whether the rules are learned with f57v or without it.
+- SIDE FINDING: the piece "d" of the careful cut (a cut-off d at the end of a word) exists only thanks to the marks of the wheel.
+  With f57v a word meets it merged 89× and separately 9× (9% ≥ threshold 5%), without f57v separately only 4× (4.3%,
+  under the threshold). Because of the separate "d" from the rings of the wheel, 119 rows of the book in the carefully divided
+  corpus are cut differently (oydar → oy d ar, chald → chal d, shydal → shy d al …). On my comparison it
+  has no effect (0.3% of rows), but it is a dependence of the corpus on a folio that is read as marks.
 
-1. Slovo knihy, nebo neslovo? (b_not_words.py)
------------------------------------------------
-Míry (kus 65 slov, jak je psán; 2,5 % / medián / 97,5 % kusů):
-                 ve vzorci              dvojice znaků (bity)        stojí jinde
-  P1          0,615 0,785 0,908     −2,823 −2,514 −2,240      0,703 0,860 0,938
-  P2          0,615 0,750 0,875     −2,394 −2,120 −1,862      0,800 0,908 0,969
-  P3          0,554 0,708 0,807     −2,535 −2,190 −1,905      0,723 0,875 0,954
-  L1          0,242 0,333 0,552     −3,170 −2,943 −2,775      0,413 0,523 0,672
-  L4          0,354 0,477 0,758     −2,958 −2,743 −2,475      0,524 0,623 0,805
-  C4          0,484 0,656 0,772     −2,637 −2,443 −2,210      0,667 0,785 0,883
-  R4          0,484 0,635 0,768     −2,823 −2,566 −2,422      0,656 0,781 0,862
-  zamíchaná   0,015 0,092 0,275     −6,630 −5,829 −5,230      0,015 0,092 0,231
-  cizí jazyk  0,092 0,215 0,446     −7,635 −6,835 −6,254      0,000 0,123 0,377
-  řetěz 1     0,569 0,692 0,785     −2,378 −2,246 −2,083      0,650 0,769 0,862
-  řetěz 2     0,634 0,762 0,858     −2,465 −2,266 −2,088      0,757 0,846 0,923
-  KOLO        0,569                 −2,636                    0,631
-- Poplach „neslova“ = míra pod nejnižšími 2,5 % každé třídy: ve vzorci pod 0,242, dvojice pod −3,170,
-  jinde pod 0,413. Kolo: žádný.
-- Nula: pravé kusy kterékoli třídy nazvané neslovy nejvýš ve 2,8 % (práh je z konstrukce 2,5 %), ve
-  všech podobách a velikostech; odstavce nikdy víc než v 1,7 %.
-- Známá odpověď, celé kusy neslov: zamíchaná 95 / 100 / 100 % (vzorec / dvojice / jinde), cizí 59 / 100 /
-  99 %. Mírou dvojic znaků ve všech pěti podobách a všech velikostech 85 až 100 % zamíchaných a 99 až
-  100 % cizích (nejslabší místo: samostatná slova, 9 slov, 85 %; 7 slov 87 %).
-- Známá odpověď, zasazený podíl neslov do kusu 65 slov (míra dvojic): 10 % pozná v 64 až 92 %, 25 %
-  ve 100 %, u L4, C4 i P1. U 30 slov: 10 % ve 44 až 85 %, 25 % v 97 až 100 %. U 18 slov: 25 % v 77 až
-  98 %, 50 % ve 100 %. U 9 slov (střed): 25 % ve 34 až 79 %, 50 % v 92 až 99 %. U 7 slov (prstenec 4):
-  25 % v 53 až 93 %, 50 % v 92 až 100 %.
-- Kolo a jeho části (ve vzorci / dvojice / jinde): celek 0,569 / −2,636 / 0,631; prstenec 1 0,667 /
-  −2,821 / 0,633; prstenec 3 0,556 / −2,375 / 0,667; prstenec 4 0,571 / −2,172 / 1,000; střed 0,333 /
-  −2,863 / 0,222. Žádný poplach.
-- Kolik neslov by kolo uneslo: kus L4 s 10 % zamíchaných slov dosáhne hodnoty dvojic celého kola v 0 %,
-  kus C4 s 10 % ve 22 % (cizí 13 %), s 25 % v 0 %; P1 s 10 % v 7 % (3 %), s 25 % v 0 %. Celé kolo tedy
-  neunese čtvrtinu neslov, ať je zbytek čímkoli; desetinu (6 slov) nevylučuji, je-li zbytek jako kruhy.
-  Prstenec 1: 25 % dosáhne v 0 až 1 %, 10 % ve 14 až 73 %. Prstenec 3: už 10 % v 0 až 4 %. Prstenec 4:
-  10 % v 0 až 3 %. Střed: 25 % v 5 až 21 %, 50 % v 0 až 1 %. (Rozsahy jsou přes tři základy L4, C4, P1
-  a oba druhy neslov.)
-- Ostatní podoby: kolo jako celek bez poplachu ve všech; hodnota dvojic −2,537 (opatrný), −2,607
-  (volný), −2,490 (samostatná slova), −2,548 (bucket), zamíchaná slova mají medián −5,376 až −5,829.
-  JEDINÝ poplach z 5 × 5 × 3: střed ve volném řezu, míra „ve vzorci“ 0,500 (práh 0,539). Volný řez
-  dělí slovo nejvýš ve dví a nápisy středu jsou řetízky tří a čtyř kusů (bod 6).
-- Kde kolo leží mezi třídami (pravých kusů na úrovni kola nebo pod ní): ve vzorci P1 0,0 %, P2 0,3 %,
-  P3 7,0 %, L1 98,6 %, L4 77,7 %, C4 12,3 %, R4 32,6 %; dvojice P1 21,3 %, P2 0,0 %, P3 0,3 %, L1
-  100 %, L4 82,7 %, C4 3,0 %, R4 33,0 %; jinde P1 0,7 %, P2 0,0 %, P3 0,0 %, L1 94,1 %, L4 56,0 %,
-  C4 0,0 %, R4 0,0 %. Tedy uprostřed popisků ruky 4, pod kruhy v tom, kolik slov stojí jinde.
-- Řetěz (slova losovaná po znacích) projde všemi třemi mírami: poplach 0 až 3 %. A stojí jinde
-  častěji než slova kola (0,846 a 0,769 proti 0,631).
+1. Word of the book, or non-word? (b_not_words.py)
+--------------------------------------------------
+Measures (a piece of 65 words, as written; 2.5% / median / 97.5% of pieces):
+                 in the pattern         sign pairs (bits)          stands elsewhere
+  P1          0.615 0.785 0.908     −2.823 −2.514 −2.240      0.703 0.860 0.938
+  P2          0.615 0.750 0.875     −2.394 −2.120 −1.862      0.800 0.908 0.969
+  P3          0.554 0.708 0.807     −2.535 −2.190 −1.905      0.723 0.875 0.954
+  L1          0.242 0.333 0.552     −3.170 −2.943 −2.775      0.413 0.523 0.672
+  L4          0.354 0.477 0.758     −2.958 −2.743 −2.475      0.524 0.623 0.805
+  C4          0.484 0.656 0.772     −2.637 −2.443 −2.210      0.667 0.785 0.883
+  R4          0.484 0.635 0.768     −2.823 −2.566 −2.422      0.656 0.781 0.862
+  shuffled    0.015 0.092 0.275     −6.630 −5.829 −5.230      0.015 0.092 0.231
+  foreign     0.092 0.215 0.446     −7.635 −6.835 −6.254      0.000 0.123 0.377
+  chain 1     0.569 0.692 0.785     −2.378 −2.246 −2.083      0.650 0.769 0.862
+  chain 2     0.634 0.762 0.858     −2.465 −2.266 −2.088      0.757 0.846 0.923
+  WHEEL       0.569                 −2.636                    0.631
+- Alarm "non-words" = a measure below the lowest 2.5% of every class: in the pattern below 0.242, pairs below −3.170,
+  elsewhere below 0.413. Wheel: none.
+- Null: true pieces of any class called non-words at most in 2.8% (the threshold is 2.5% by construction), in
+  all forms and sizes; paragraphs never more than in 1.7%.
+- Known answer, whole pieces of non-words: shuffled 95 / 100 / 100% (pattern / pairs / elsewhere), foreign 59 / 100 /
+  99%. By the measure of sign pairs in all five forms and all sizes 85 to 100% of the shuffled and 99 to
+  100% of the foreign (weakest place: separate words, 9 words, 85%; 7 words 87%).
+- Known answer, planted share of non-words in a piece of 65 words (measure of pairs): 10% is recognized in 64 to 92%, 25%
+  in 100%, for L4, C4 and P1. For 30 words: 10% in 44 to 85%, 25% in 97 to 100%. For 18 words: 25% in 77 to
+  98%, 50% in 100%. For 9 words (middle): 25% in 34 to 79%, 50% in 92 to 99%. For 7 words (ring 4):
+  25% in 53 to 93%, 50% in 92 to 100%.
+- The wheel and its parts (in the pattern / pairs / elsewhere): whole 0.569 / −2.636 / 0.631; ring 1 0.667 /
+  −2.821 / 0.633; ring 3 0.556 / −2.375 / 0.667; ring 4 0.571 / −2.172 / 1.000; middle 0.333 /
+  −2.863 / 0.222. No alarm.
+- How many non-words the wheel would bear: a piece of L4 with 10% shuffled words reaches the pair value of the whole wheel in 0%,
+  a piece of C4 with 10% in 22% (foreign 13%), with 25% in 0%; P1 with 10% in 7% (3%), with 25% in 0%. So the whole wheel
+  does not bear a quarter of non-words, whatever the rest is; I do not rule out a tenth (6 words) if the rest is like circles.
+  Ring 1: 25% reaches it in 0 to 1%, 10% in 14 to 73%. Ring 3: already 10% in 0 to 4%. Ring 4:
+  10% in 0 to 3%. Middle: 25% in 5 to 21%, 50% in 0 to 1%. (The ranges are over the three bases L4, C4, P1
+  and both kinds of non-words.)
+- Other forms: the wheel as a whole without alarm in all; pair value −2.537 (careful), −2.607
+  (loose), −2.490 (separate words), −2.548 (bucket), shuffled words have a median of −5.376 to −5.829.
+  THE ONLY alarm of 5 × 5 × 3: the middle in the loose cut, measure "in the pattern" 0.500 (threshold 0.539). The loose cut
+  divides a word into two at most and the inscriptions of the middle are chains of three and four pieces (point 6).
+- Where the wheel lies among the classes (true pieces at the level of the wheel or below it): in the pattern P1 0.0%, P2 0.3%,
+  P3 7.0%, L1 98.6%, L4 77.7%, C4 12.3%, R4 32.6%; pairs P1 21.3%, P2 0.0%, P3 0.3%, L1
+  100%, L4 82.7%, C4 3.0%, R4 33.0%; elsewhere P1 0.7%, P2 0.0%, P3 0.0%, L1 94.1%, L4 56.0%,
+  C4 0.0%, R4 0.0%. So in the middle of the labels of hand 4, below circles in how many words stand elsewhere.
+- The chain (words drawn by signs) passes all three measures: alarm 0 to 3%. And it stands elsewhere
+  more often than the words of the wheel (0.846 and 0.769 against 0.631).
 
-2. Druh mezi sedmi třídami (c_kind.py)
+2. Kind among seven classes (c_kind.py)
 ---------------------------------------
-- Známá odpověď, druh (odstavec / popisek / kruh) poznán správně, průměr tříd, čtenář „all“:
-                   65 slov   30     18     7      9
-  jak je psán       95 %    91 %   88 %   78 %   80 %
-  opatrný řez       90 %    88 %   84 %   75 %   77 %
-  volný řez         93 %    90 %   85 %   75 %   78 %
-  samostatná slova  91 %    88 %   84 %   73 %   76 %
-  bucket            93 %    89 %   85 %   75 %   78 %
-  (náhoda kolem 35 %). U 65 slov, jak je psán, po třídách: P1 99 %, P2 100 %, P3 97 %, L1 100 %, L4
-  83 %, C4 95 %, R4 91 %. Třída sama: 76 %, ruka 93 %. Ostatní čtenáři u 65 slov (třída / druh /
-  ruka): tvar 77 / 94 / 94 %, slovník 49 / 84 / 72 %, dvojice znaků 76 / 95 / 91 %.
-- Známá odpověď, třídy mimo učení (65 slov, čtenář „all“, pět podob): popisky ruky 2 (L2) řečeny
-  jako popisky v 71 / 57 / 64 / 86 / 100 %, jako své ruce v 0 až 3 %: vyhrává druh. Odstavce ruky 4
-  (P4) řečeny jako odstavce jen ve 37 / 22 / 32 / 29 / 41 %, jako ruka 4 v 63 / 65 / 57 / 57 / 48 %:
-  vyhrává ruka (jdou hlavně ke kruhům C4, 39 až 52 %). Kruhy ruky 2 (C2) řečeny jako kruhy v 63 / 92 /
-  96 / 60 / 91 %. Odstavce ruky 5 jako odstavce v 94 / 74 / 91 / 92 / 93 %.
-- Nula 1, třída rozdělená napůl po stránkách: čtenář pozná polovinu v 34 až 62 % (náhoda 50 %).
-- Nula 2, kus namíchaný ze všech sedmi tříd: jde hlavně ke kruhům (C4 43 až 59 %), k L4 jen ve 3 až
-  8 %; náskok první třídy medián 0,09 až 0,12, 95. percentil 0,28 až 0,40 bitu na slovo.
-- Nula 3, kus se zamíchanými znaky: jde k popiskům ruky 1 (L1 89 až 100 %; v podobě samostatných slov
-  L1 49 %, L4 36 %). L1 je tedy místo, kam padá, co slovem není.
-- KOLO JAKO CELEK: ve všech pěti podobách řečeno L4 (popisky ruky 4), náskok 0,075 / 0,260 / 0,308 /
-  0,250 / 0,209 bitu na slovo; namíchaný kus takový náskok má v 67 / 12 / 3 / 12 / 15 %.
-  Odstup od odstavců 1,06 až 1,72 bitu na slovo; tak daleko jako kolo neleží ŽÁDNÝ z 300 kusů P1, P2
-  ani P3 v žádné z pěti podob (0,0 %). L1: 0,0 / 0,0 / 0,0 / 3,2 / 0,0 % (slabé, 4 kusy). C4: 2,7 / 5,7 /
-  0,0 / 12,3 / 11,7 %; R4: 0,7 / 14,7 / 0,0 / 5,6 / 3,5 %. Kruhy a paprsky ruky 4 tedy vyloučené nejsou
-  (jen ve volném řezu).
-  Ostatní čtenáři: tvar C4 (jak je psán), jinak L4; slovník L4 nebo L1; dvojice znaků L4 (jak je psán,
-  opatrný, volný), C4 (samostatná slova, bucket). Odstavce jsou vyloučené u všech.
-- Co dělá odstup L4 od P1 (bity na slovo): koncovka +0,328, lavice +0,226, „stojí v odstavci“ +0,216,
-  vysoký znak +0,211, kolikrát jinde +0,174, vzorec +0,145, první znak +0,101, počet e +0,074, délka
-  +0,072. L4 proti C4: vysoký znak +0,147, koncovka −0,093, první znak −0,084: různá znaménka.
-- ČÁSTI (jak je psán; čtenář „all“; v závorce nevyloučené třídy):
-  prstenec 1: R4 (R4, L4, L1), náskok 0,554, namíchaný kus ho má ve 2 %; vyloučeno C4 0,7 %, P1 0,7 %,
-              P2 0,0 %, P3 0,0 %. Rozhoduje první znak (R4 před L4 +0,632, před C4 +0,584).
-  prstenec 3: C4 (C4, R4, L4, L1), náskok 0,474 (namíchaný 12 %); P3 2,3 %, P1 0,3 %, P2 0,3 %.
-  prstenec 4: C4 (C4, P3, P2, R4, L4, L1), náskok 0,721 (namíchaný 14 %); vyloučeno jen P1 0,7 %.
-  střed:      L1 (L1, L4), L4 je 0,311 za ním; C4 0,0 %, R4 0,3 %, P1, P2, P3 0,0 %.
-  V ostatních podobách totéž: prstenec 1 R4 (volný řez L4), prstenec 3 C4, prstenec 4 C4, střed L4
-  nebo L1 (souhrn na konci c_kind_run.txt).
-- Tři prstence dohromady bez středu (55 slov, j_rings.py): řečeno C4 / L4 / L4 / L4 / C4 s náskokem
-  0,042 / 0,095 / 0,063 / 0,111 / 0,007 (namíchaný kus ho má ve 47 až 97 %); P1 a P2 0,0 % ve všech
-  podobách, P3 0,0 až 0,7 %. „Popisky“ u celku tedy dělá střed; prstence leží mezi kruhy, popisky a
-  paprsky ruky 4 a odstavce jsou vyloučené i bez středu.
-- Slova kola dělená podle přepisu, ne podle nás (69 slov, i_transliteration.py): totéž. L4, odstavce
-  0,0 %, C4 5,7 %; ve vzorci 0,594, dvojice −2,725, jinde 0,638.
+- Known answer, kind (paragraph / label / circle) recognized correctly, mean of the classes, reader "all":
+                   65 words 30     18     7      9
+  as written        95%     91%    88%    78%    80%
+  careful cut       90%     88%    84%    75%    77%
+  loose cut         93%     90%    85%    75%    78%
+  separate words    91%     88%    84%    73%    76%
+  bucket            93%     89%    85%    75%    78%
+  (chance about 35%). At 65 words, as written, by class: P1 99%, P2 100%, P3 97%, L1 100%, L4
+  83%, C4 95%, R4 91%. Class itself: 76%, hand 93%. Other readers at 65 words (class / kind /
+  hand): shape 77 / 94 / 94%, dictionary 49 / 84 / 72%, sign pairs 76 / 95 / 91%.
+- Known answer, classes outside the learning (65 words, reader "all", five forms): labels of hand 2 (L2) told
+  as labels in 71 / 57 / 64 / 86 / 100%, as their own hand in 0 to 3%: the kind wins. Paragraphs of hand 4
+  (P4) told as paragraphs only in 37 / 22 / 32 / 29 / 41%, as hand 4 in 63 / 65 / 57 / 57 / 48%:
+  the hand wins (they go mainly to the circles C4, 39 to 52%). Circles of hand 2 (C2) told as circles in 63 / 92 /
+  96 / 60 / 91%. Paragraphs of hand 5 as paragraphs in 94 / 74 / 91 / 92 / 93%.
+- Null 1, a class divided in half by pages: the reader recognizes the half in 34 to 62% (chance 50%).
+- Null 2, a piece mixed from all seven classes: it goes mainly to circles (C4 43 to 59%), to L4 only in 3 to
+  8%; lead of the first class median 0.09 to 0.12, 95th percentile 0.28 to 0.40 bit per word.
+- Null 3, a piece with shuffled signs: it goes to the labels of hand 1 (L1 89 to 100%; in the form of separate words
+  L1 49%, L4 36%). L1 is thus the place where what is not a word falls.
+- THE WHEEL AS A WHOLE: in all five forms told L4 (labels of hand 4), lead 0.075 / 0.260 / 0.308 /
+  0.250 / 0.209 bit per word; a mixed piece has such a lead in 67 / 12 / 3 / 12 / 15%.
+  Distance from paragraphs 1.06 to 1.72 bits per word; as far as the wheel lies NONE of 300 pieces of P1, P2
+  or P3 in any of the five forms (0.0%). L1: 0.0 / 0.0 / 0.0 / 3.2 / 0.0% (weak, 4 pieces). C4: 2.7 / 5.7 /
+  0.0 / 12.3 / 11.7%; R4: 0.7 / 14.7 / 0.0 / 5.6 / 3.5%. So circles and rays of hand 4 are not shut out
+  (only in the loose cut).
+  Other readers: shape C4 (as written), otherwise L4; dictionary L4 or L1; sign pairs L4 (as written,
+  careful, loose), C4 (separate words, bucket). Paragraphs are shut out for all.
+- What makes the distance of L4 from P1 (bits per word): ending +0.328, bench +0.226, "stands in a paragraph" +0.216,
+  gallows +0.211, how many times elsewhere +0.174, pattern +0.145, first sign +0.101, number of e +0.074, length
+  +0.072. L4 against C4: gallows +0.147, ending −0.093, first sign −0.084: different signs.
+- PARTS (as written; reader "all"; in brackets the classes not shut out):
+  ring 1: R4 (R4, L4, L1), lead 0.554, a mixed piece has it in 2%; shut out C4 0.7%, P1 0.7%,
+              P2 0.0%, P3 0.0%. Decided by the first sign (R4 before L4 +0.632, before C4 +0.584).
+  ring 3: C4 (C4, R4, L4, L1), lead 0.474 (mixed 12%); P3 2.3%, P1 0.3%, P2 0.3%.
+  ring 4: C4 (C4, P3, P2, R4, L4, L1), lead 0.721 (mixed 14%); shut out only P1 0.7%.
+  middle:      L1 (L1, L4), L4 is 0.311 behind it; C4 0.0%, R4 0.3%, P1, P2, P3 0.0%.
+  In the other forms the same: ring 1 R4 (loose cut L4), ring 3 C4, ring 4 C4, middle L4
+  or L1 (summary at the end of c_kind_run.txt).
+- Three rings together without the middle (55 words, j_rings.py): told C4 / L4 / L4 / L4 / C4 with lead
+  0.042 / 0.095 / 0.063 / 0.111 / 0.007 (a mixed piece has it in 47 to 97%); P1 and P2 0.0% in all
+  forms, P3 0.0 to 0.7%. So "labels" for the whole is made by the middle; the rings lie between circles, labels and
+  rays of hand 4 and paragraphs are shut out even without the middle.
+- Words of the wheel divided by the transcription, not by us (69 words, i_transliteration.py): the same. L4, paragraphs
+  0.0%, C4 5.7%; in the pattern 0.594, pairs −2.725, elsewhere 0.638.
 
-3. Druh proti druhu uvnitř jedné ruky, ruka proti ruce uvnitř druhu (d_contrasts.py)
-------------------------------------------------------------------------------------
-- Popisek × odstavec se PŘENÁŠÍ mezi rukama (65 slov, jak je psán, čtenář „all“; strana správně na
-  kusech ruky 1 / 2 / 4): naučeno na ruce 1 100 / 96 / 97 %, na ruce 2 100 / 91 / 97 %, na ruce 4 100 /
-  94 / 96 %. Je to tedy vlastnost druhu, ne zvyk ruky. Drží i u menších kusů (30 slov 82 až 100 %,
-  18 slov 82 až 98 %, 9 slov 80 až 97 %) a v řezaných podobách (65 slov: samostatná slova 72 až
-  100 %, bucket 86 až 100 %).
-- Ruka × ruka se mezi druhy NEPŘENÁŠÍ: naučeno na popiscích (L1 | L4) pozná ruku na odstavcích (P1 |
-  P4) v 54 %; naučeno na odstavcích pozná ruku na popiscích v 50 %. „Vypadá jako ruka 4“ tedy není
-  podpis písaře; říká jen „jako texty kruhových stránek“.
-- Kruh × odstavec uvnitř ruky 4 (C4 R4 | P4) se pozná jen v 63 %: odstavce ruky 4 jsou skoro jako
-  její kruhy. Popisek × kruh uvnitř ruky 4 v 86 %.
-- KOLO JAKO CELEK, popisek × odstavec (v závorce: kolik pravých kusů druhé strany leží tak daleko /
-  kolik pravých kusů řečené strany leží tak blízko druhé), pět podob:
-    naučeno na ruce 1: popisek [0,0 %, 2 %] [0,0 %, 52 %] [0,0 %, 65 %] [0,0 %, 69 %] [0,0 %, 42 %]
-    naučeno na ruce 2: popisek [0,0 %, 61 %] [0,0 %, 8 %] [0,0 %, 28 %] [0,0 %, 0 %] [0,0 %, 28 %]
-    naučeno na ruce 4: popisek [0,0 %, 9 %] [8,5 %, 9 %] [0,0 %, 16 %] [12,5 %, 13 %] [14,0 %, 6 %]
-  Odstavce rukou 1 a 2 jsou vyloučené ve všech pěti podobách; odstavce ruky 4 ve dvou z pěti.
-  Zamíchané znaky jdou na stranu popisku (100 %): „strana popisku“ je i strana neobvyklého, a že kolo
-  neobvyklé neslovo není, stojí na měření 1.
-- Kruh × odstavec: uvnitř ruky 4 nerozhodnuto (kruh [45,0 %, 25 %], v ostatních podobách 33,5 až
-  44,5 %).
-- Popisek × kruh: uvnitř ruky 4 popisek [3,8 %, 23 %], v ostatních podobách 0,2 až 12 %: nerozhodnuto
-  (vyloučeno jen ve volném řezu).
-- Ruka 1 × ruka 4: na popiscích ruka 4 [0,0 %, 74 %] (slabé, L1 má 4 kusy), na odstavcích ruka 4
-  [0,0 %, 100 %], tedy dál než všechny pravé kusy P4. Ruka 1 × ruce 2 a 3 na odstavcích: [0,5 %, 4 %],
-  mezi oběma.
-- ČÁSTI, jak je psán, čtenář „all“:
-  střed: popisek u všech tří rukou [0,0 %, 100 %], [0,0 %, 96 %], [0,0 %, 100 %]; kruh × odstavec kruh
-         [0,0 %, 100 %]; popisek × kruh (ruka 4) popisek [0,0 %, 98 %]. V bucket podobě popisek [0,0 %,
-         92 %], [0,0 %, 42 %], [5,0 %, 76 %]; popisek × kruh [6,5 %, 72 %].
-  prstenec 1: ruka 1 odstavec [7,5 %, 0 %] (mezi), ruka 2 popisek [0,0 %, 36 %], ruka 4 odstavec
-         [8,0 %, 27 %]; kruh × odstavec (ruka 4): odstavec [1,8 %, 74 %], kruh vyloučen. V bucket
-         podobě: popisek [0,0 %, 36 %], popisek [0,0 %, 38 %], odstavec [0,0 %, 34 %]; kruh × odstavec
-         odstavec [1,0 %, 88 %]. Prstenec 1 je tedy blíž odstavcům RUKY 4 než jejím kruhům.
-  prstenec 3: popisek × odstavec odstavec [8,5 %, 1 %], [18,5 %, 2 %], [6,0 %, 24 %]; kruh × odstavec
-         kruh [40,5 %, 30 %]; popisek × kruh kruh [11,0 %, 39 %]: nic vyloučeno.
-  prstenec 4: všude nerozhodnuto (4,6 až 18,5 %).
+3. Kind against kind inside one hand, hand against hand inside a kind (d_contrasts.py)
+-------------------------------------------------------------------------------------
+- Label × paragraph TRANSFERS between hands (65 words, as written, reader "all"; side correct on
+  pieces of hand 1 / 2 / 4): learned on hand 1 100 / 96 / 97%, on hand 2 100 / 91 / 97%, on hand 4 100 /
+  94 / 96%. So it is a property of the kind, not a habit of the hand. It holds also for smaller pieces (30 words 82 to 100%,
+  18 words 82 to 98%, 9 words 80 to 97%) and in the cut forms (65 words: separate words 72 to
+  100%, bucket 86 to 100%).
+- Hand × hand does NOT TRANSFER between kinds: learned on labels (L1 | L4) it recognizes the hand on paragraphs (P1 |
+  P4) in 54%; learned on paragraphs it recognizes the hand on labels in 50%. "Looks like hand 4" is thus not
+  the signature of a scribe; it says only "like the texts of circular pages".
+- Circle × paragraph inside hand 4 (C4 R4 | P4) is recognized only in 63%: the paragraphs of hand 4 are almost like
+  its circles. Label × circle inside hand 4 in 86%.
+- THE WHEEL AS A WHOLE, label × paragraph (in brackets: how many true pieces of the other side lie this far /
+  how many true pieces of the told side lie this close to the other), five forms:
+    learned on hand 1: label [0.0%, 2%] [0.0%, 52%] [0.0%, 65%] [0.0%, 69%] [0.0%, 42%]
+    learned on hand 2: label [0.0%, 61%] [0.0%, 8%] [0.0%, 28%] [0.0%, 0%] [0.0%, 28%]
+    learned on hand 4: label [0.0%, 9%] [8.5%, 9%] [0.0%, 16%] [12.5%, 13%] [14.0%, 6%]
+  Paragraphs of hands 1 and 2 are shut out in all five forms; paragraphs of hand 4 in two of five.
+  Shuffled signs go to the label side (100%): the "label side" is also the side of the unusual, and that the wheel
+  is not an unusual non-word stands on measurement 1.
+- Circle × paragraph: inside hand 4 undecided (circle [45.0%, 25%], in the other forms 33.5 to
+  44.5%).
+- Label × circle: inside hand 4 label [3.8%, 23%], in the other forms 0.2 to 12%: undecided
+  (shut out only in the loose cut).
+- Hand 1 × hand 4: on labels hand 4 [0.0%, 74%] (weak, L1 has 4 pieces), on paragraphs hand 4
+  [0.0%, 100%], that is, further than all true pieces of P4. Hand 1 × hands 2 and 3 on paragraphs: [0.5%, 4%],
+  in between.
+- PARTS, as written, reader "all":
+  middle: label for all three hands [0.0%, 100%], [0.0%, 96%], [0.0%, 100%]; circle × paragraph circle
+         [0.0%, 100%]; label × circle (hand 4) label [0.0%, 98%]. In the bucket form label [0.0%,
+         92%], [0.0%, 42%], [5.0%, 76%]; label × circle [6.5%, 72%].
+  ring 1: hand 1 paragraph [7.5%, 0%] (in between), hand 2 label [0.0%, 36%], hand 4 paragraph
+         [8.0%, 27%]; circle × paragraph (hand 4): paragraph [1.8%, 74%], circle shut out. In the bucket
+         form: label [0.0%, 36%], label [0.0%, 38%], paragraph [0.0%, 34%]; circle × paragraph
+         paragraph [1.0%, 88%]. Ring 1 is thus closer to the paragraphs of HAND 4 than to its circles.
+  ring 3: label × paragraph paragraph [8.5%, 1%], [18.5%, 2%], [6.0%, 24%]; circle × paragraph
+         circle [40.5%, 30%]; label × circle circle [11.0%, 39%]: nothing shut out.
+  ring 4: undecided everywhere (4.6 to 18.5%).
 
-4. Obyčejné podíly (e_rates.py), kolo 65 slov proti kusům 65 slov (medián a rozsah 2,5 až 97,5 %)
---------------------------------------------------------------------------------------------------
-                            kolo    P1               L1               L4               C4
-  začíná na o               0,34   0,15 (0,04-0,33)* 0,48 (0,39-0,55)* 0,65 (0,31-0,74) 0,40 (0,22-0,62)
-  začíná na d, s, y         0,35   0,26 (0,12-0,41)  0,26 (0,19-0,39)  0,16 (0,05-0,43) 0,17 (0,04-0,35)
-  začíná lavicí             0,08   0,29 (0,12-0,50)* 0,12 (0,05-0,19)  0,08 (0,00-0,20) 0,25 (0,05-0,36)
-  má lavici                 0,15   0,45 (0,23-0,69)* 0,27 (0,11-0,37)  0,23 (0,12-0,48) 0,33 (0,14-0,44)
-  má e                      0,40   0,22 (0,03-0,58)  0,19 (0,14-0,23)* 0,26 (0,09-0,68) 0,46 (0,24-0,66)
-  končí -edy, -eedy         0,00   0,00 (0,00-0,02)  0,00 (0,00-0,00)  0,02 (0,00-0,12) 0,03 (0,00-0,11)
-  končí -ey, -eey           0,08   0,08 (0,00-0,24)  0,02 (0,00-0,03)* 0,05 (0,02-0,11) 0,13 (0,00-0,23)
-  končí -y, -dy             0,20   0,20 (0,08-0,48)  0,35 (0,26-0,48)* 0,34 (0,25-0,45)* 0,19 (0,05-0,40)
-  končí -ar, -or, -al, -ol  0,37   0,30 (0,16-0,49)  0,25 (0,18-0,38)  0,25 (0,13-0,38) 0,28 (0,10-0,45)
-  ve vzorci                 0,57   0,78 (0,63-0,90)* 0,33 (0,24-0,55)* 0,49 (0,36-0,77) 0,66 (0,48-0,78)
-  stojí jinde               0,63   0,85 (0,70-0,94)* 0,52 (0,41-0,67)  0,62 (0,52-0,80) 0,79 (0,66-0,89)*
-  různých jednotek v kusu   0,92   0,85 (0,73-0,95)  0,98 (0,81-1,00)  0,94 (0,85-0,98) 0,89 (0,78-0,95)
-  (* = kolo mimo rozsah třídy)
-- Podílů kola v rozsahu třídy, z 24: P1 18, P2 13, P3 18, L1 17, L4 22, C4 22, R4 19, L2 11, P4 21,
-  C2 11. Reference: pravý kus má v rozsahu vlastní třídy 23,0 až 23,5; kus L4 v rozsahu C4 16,3, kus
-  C4 v rozsahu L4 18,6, kus P1 v rozsahu L4 13,3. Kolo leží v průniku L4 a C4.
-- U malých částí tenhle počet nerozliší nic (prstenec 4: 23 až 24 u všech tříd).
-- CO Z TOHO: tvarem je kolo jako kruhový text (začátek na o 34 % a koncovka -y 20 % leží v rozsahu
-  C4; u popisků je kolo na spodním okraji nebo pod rozsahem: L4 65 % a 34 %, L1 48 % a 35 %). Slovníkem
-  je jako popisky (jinde stojí 63 %: v rozsahu L1 a L4, pod rozsahem C4, R4, P4 i všech odstavců).
-  Žádné -edy je u ruky 1 i u ruky 4 obvyklé (medián 0,00 až 0,03), nic to neříká.
+4. Plain shares (e_rates.py), the wheel of 65 words against pieces of 65 words (median and range 2.5 to 97.5%)
+--------------------------------------------------------------------------------------------------------------
+                            wheel   P1               L1               L4               C4
+  begins with o             0.34   0.15 (0.04-0.33)* 0.48 (0.39-0.55)* 0.65 (0.31-0.74) 0.40 (0.22-0.62)
+  begins with d, s, y       0.35   0.26 (0.12-0.41)  0.26 (0.19-0.39)  0.16 (0.05-0.43) 0.17 (0.04-0.35)
+  begins with a bench       0.08   0.29 (0.12-0.50)* 0.12 (0.05-0.19)  0.08 (0.00-0.20) 0.25 (0.05-0.36)
+  has a bench               0.15   0.45 (0.23-0.69)* 0.27 (0.11-0.37)  0.23 (0.12-0.48) 0.33 (0.14-0.44)
+  has e                     0.40   0.22 (0.03-0.58)  0.19 (0.14-0.23)* 0.26 (0.09-0.68) 0.46 (0.24-0.66)
+  ends -edy, -eedy          0.00   0.00 (0.00-0.02)  0.00 (0.00-0.00)  0.02 (0.00-0.12) 0.03 (0.00-0.11)
+  ends -ey, -eey            0.08   0.08 (0.00-0.24)  0.02 (0.00-0.03)* 0.05 (0.02-0.11) 0.13 (0.00-0.23)
+  ends -y, -dy              0.20   0.20 (0.08-0.48)  0.35 (0.26-0.48)* 0.34 (0.25-0.45)* 0.19 (0.05-0.40)
+  ends -ar, -or, -al, -ol   0.37   0.30 (0.16-0.49)  0.25 (0.18-0.38)  0.25 (0.13-0.38) 0.28 (0.10-0.45)
+  in the pattern            0.57   0.78 (0.63-0.90)* 0.33 (0.24-0.55)* 0.49 (0.36-0.77) 0.66 (0.48-0.78)
+  stands elsewhere          0.63   0.85 (0.70-0.94)* 0.52 (0.41-0.67)  0.62 (0.52-0.80) 0.79 (0.66-0.89)*
+  different units in a piece 0.92  0.85 (0.73-0.95)  0.98 (0.81-1.00)  0.94 (0.85-0.98) 0.89 (0.78-0.95)
+  (* = wheel outside the range of the class)
+- Shares of the wheel within the range of a class, of 24: P1 18, P2 13, P3 18, L1 17, L4 22, C4 22, R4 19, L2 11, P4 21,
+  C2 11. Reference: a true piece has within the range of its own class 23.0 to 23.5; a piece of L4 within the range of C4 16.3, a piece of
+  C4 within the range of L4 18.6, a piece of P1 within the range of L4 13.3. The wheel lies in the intersection of L4 and C4.
+- For small parts this count distinguishes nothing (ring 4: 23 to 24 for all classes).
+- WHAT FOLLOWS: by shape the wheel is like a circular text (beginning in o 34% and ending -y 20% lie within the range of
+  C4; for labels the wheel is at the lower edge or below the range: L4 65% and 34%, L1 48% and 35%). By vocabulary
+  it is like labels (63% stand elsewhere: within the range of L1 and L4, below the range of C4, R4, P4 and of all paragraphs).
+  No -edy is usual for hand 1 and for hand 4 (median 0.00 to 0.03), it says nothing.
 
-5. Tvar podle místa v kusu psaní (f_position.py)
--------------------------------------------------
-- Známá odpověď (65 slov): místo (uvnitř / první / poslední) poznáno ve 100 / 94 / 100 % na ruce 1 a
-  přenáší se na ruce 2 a 3 (96 / 98 / 98 %); naučeno na rukou 2 a 3: 99 / 98 / 98 % a na ruce 1 84 / 96 /
-  100 %.
-- Kam padnou druhy: popisky L1 poslední 64 % (první 36 %), L4 poslední 74 %; kruhy C4 uvnitř 65 %,
-  poslední 30 %; paprsky R4 první 44 %, poslední 40 %. (Čtenář rukou 2 a 3: L1 poslední 100 %, L4 94 %,
-  C4 uvnitř 70 %.)
-- Kolo: „poslední“, náskok 0,561 bitu na slovo (namíchaný kus ho má ve 4 %); tak daleko od „uvnitř“
-  neleží žádný pravý kus slov zevnitř řádků (0,0 %) a kolo je tam, kde medián pravých posledních slov
-  (49 %); od „první“ 0,561 (pravých prvních tak daleko 0,0 %), ale blíž k „první“ než všechny pravé
-  kusy posledních slov (0,0 %). Čtenář dvojic znaků: poslední, 0,666. Čtenář naučený na ruce 1 říká
-  „poslední“ ve všech pěti podobách, u celku, prstence 1 i středu; čtenář naučený na rukou 2 a 3 ve
-  čtyřech podobách (v opatrném řezu čte celek a prstenec 1 jako „první“). Prstence 3 a 4 nerozhodnuté.
-- NULA, která závěr oslabuje: i kusy se zamíchanými znaky čte čtenář „all“ jako „poslední“ v 90 až
-  97 %, čtenář tvaru v 93 až 100 %. „Poslední“ je třída nejbohatší na slova psaná jednou, takže tam
-  padá i neobvyklé. Čtenář dvojic znaků je posílá napůl (poslední 52 %, první 46 %).
-- Opačným směrem: sedm tříd čte kus 65 posledních slov řádků ruky 1 jako P1 v 84 % (R4 14 %, L1 2 %),
-  prvních slov jako P1 ve 100 %; u rukou 2 a 3 poslední jako odstavce v 78 %, jako L4 v 16 %. Že kolo
-  není odstavec, tedy nevysvětlí to, že jeho slova stojí sama: i slova z okraje řádku jsou odstavec.
+5. Shape by place in a piece of writing (f_position.py)
+-------------------------------------------------------
+- Known answer (65 words): place (inside / first / last) recognized in 100 / 94 / 100% on hand 1 and
+  it transfers to hands 2 and 3 (96 / 98 / 98%); learned on hands 2 and 3: 99 / 98 / 98% and on hand 1 84 / 96 /
+  100%.
+- Where the kinds fall: labels L1 last 64% (first 36%), L4 last 74%; circles C4 inside 65%,
+  last 30%; rays R4 first 44%, last 40%. (Reader of hands 2 and 3: L1 last 100%, L4 94%,
+  C4 inside 70%.)
+- Wheel: "last", lead 0.561 bit per word (a mixed piece has it in 4%); as far from "inside" as
+  no true piece of words from inside lines lies (0.0%) and the wheel is where the median of true last words is
+  (49%); from "first" 0.561 (true first ones this far 0.0%), but closer to "first" than all true
+  pieces of last words (0.0%). Reader of sign pairs: last, 0.666. The reader learned on hand 1 says
+  "last" in all five forms, for the whole, ring 1 and the middle; the reader learned on hands 2 and 3 in
+  four forms (in the careful cut it reads the whole and ring 1 as "first"). Rings 3 and 4 undecided.
+- NULL that weakens the conclusion: even pieces with shuffled signs are read by the reader "all" as "last" in 90 to
+  97%, by the shape reader in 93 to 100%. "Last" is the class richest in words written once, so the unusual
+  falls there too. The reader of sign pairs sends them half and half (last 52%, first 46%).
+- In the opposite direction: the seven classes read a piece of 65 last words of lines of hand 1 as P1 in 84% (R4 14%, L1 2%),
+  first words as P1 in 100%; for hands 2 and 3 last as paragraphs in 78%, as L4 in 16%. That the wheel
+  is not a paragraph is therefore not explained by its words standing alone: even words from the edge of a line are a paragraph.
 
-6. Pojistky (h_check.py)
--------------------------
-- „Stojí jinde“ počítané přísně (bez všech stránek kusu): beze změny (L4 medián 0,615 místo 0,623;
-  kusů L4 na úrovni kola nebo pod ní 57,3 % místo 54,3 %).
-- Pravidlo korpusu pro znak navíc před prvním slovem řádku (znaky d p s t y): zabere u 24,1 % prvních
-  slov řádků (v kusech 65 slov 13,8 až 40,8 %), u 2,1 % druhých slov, 2,5 % slov uvnitř, 2,3 %
-  posledních, 2,7 % popisků, 1,9 % slov kruhů, 5,3 % slov paprsků. Kolo: takovým znakem začíná 26 slov
-  z 65 (40 %; první slova řádků 56,3 %, paprsky 32,6 %, popisky 24,0 %, slova uvnitř 15,8 %), pravidlo
-  zabere u 4 (6,2 %): sos → os, ddal → dal, dshdy → shdy, tchor → chor. Prstenec 1: znakem začíná 16
-  z 30 (53 %), pravidlo zabere u 3. Slova kola na d- a s- tedy NEJSOU běžná slova se znakem navíc, jako
-  jsou první slova řádků; zbytek po sejmutí znaku většinou nikde nestojí (soeos, soefchees, defo,
+6. Safeguards (h_check.py)
+--------------------------
+- "Stands elsewhere" counted strictly (without all pages of the piece): unchanged (L4 median 0.615 instead of 0.623;
+  pieces of L4 at the level of the wheel or below 57.3% instead of 54.3%).
+- The rule of the corpus for an extra sign before the first word of a line (signs d p s t y): takes at 24.1% of first
+  words of lines (in pieces of 65 words 13.8 to 40.8%), at 2.1% of second words, 2.5% of words inside, 2.3% of
+  last words, 2.7% of labels, 1.9% of words of circles, 5.3% of words of rays. Wheel: such a sign begins 26 words
+  of 65 (40%; first words of lines 56.3%, rays 32.6%, labels 24.0%, words inside 15.8%), the rule
+  takes at 4 (6.2%): sos → os, ddal → dal, dshdy → shdy, tchor → chor. Ring 1: a sign begins 16
+  of 30 (53%), the rule takes at 3. Words of the wheel in d- and s- are thus NOT ordinary words with an extra sign, as
+  the first words of lines are; the remainder after taking off the sign mostly stands nowhere (soeos, soefchees, defo,
   dkals, dydas, daro, deeodal: 0).
-- Řetízky (psané slovo, které řez rozdělí na tři a víc samostatných slov): v knize P1 1,8 %, P2 1,2 %,
-  P3 1,7 %, C4 2,7 %, R4 4,2 %, popisky L1 10,8 %, L2 6,7 %, L4 7,8 %. Kolo 6 z 65 (9,2 %): d kal s,
-  dy d as, ot odar am, opar air dl y, aral ar ar, ar kal dy. Tolik nebo víc má 0,0 % kusů odstavců,
-  0,7 % kusů C4, 6,3 % R4, 34 % L4, 71 % L1. Čtyři z těch šesti jsou ve středu: střed 4 z 9; tolik má
-  2,7 % devític L1, 3,0 % devític L4 a žádná devítice odstavců, kruhů ani paprsků.
+- Chains (a written word that the cut divides into three or more separate words): in the book P1 1.8%, P2 1.2%,
+  P3 1.7%, C4 2.7%, R4 4.2%, labels L1 10.8%, L2 6.7%, L4 7.8%. Wheel 6 of 65 (9.2%): d kal s,
+  dy d as, ot odar am, opar air dl y, aral ar ar, ar kal dy. As many or more are had by 0.0% of pieces of paragraphs,
+  0.7% of pieces of C4, 6.3% R4, 34% L4, 71% L1. Four of those six are in the middle: middle 4 of 9; that many are had by
+  2.7% of nines of L1, 3.0% of nines of L4 and no nine of paragraphs, circles or rays.
 
 
-PŘEDPOVĚĎ: CO VYŠLO
-===================
-P1 vyšla v hlavní věci, v číslech zčásti a v jedné věci ne. Kolo leží na všech třech mírách v rozsahu
-   slov knihy a daleko od neslov (vyšlo). Ve vzorci 57 % (čekala jsem 60 až 70), odstavce ruky 1 78 %
-   (vyšlo), kruhy 66 % (vyšlo), popisky jen 33 a 48 % (čekala jsem 60 až 70), zamíchaná 9 % (vyšlo),
-   cizí 22 % (čekala jsem pod 15). Stojí jinde: P1 86 %, popisky 52 a 62 %, kruhy 79 % (o něco víc,
-   než jsem čekala), zamíchaná 9 %, cizí 12 % (čekala jsem pod 5). NEVYŠLO: že u 7 a 9 slov test
-   nepozná kus z poloviny z neslov. Míra dvojic ho pozná v 92 až 100 %.
-P2 vyšla: nejblíž L4 (C4 hned za ním), odstavce ruky 1 vyloučené; druh u 65 slov správně v 95 %.
-   Popisek proti kruhu téže ruky jde poznat líp, než jsem čekala (L4 83 %, C4 95 %; uvnitř ruky 4 86 %).
-P3 nevyšla tak, jak byla řečená: -ey má kolo v 8 %, a to leží v rozsahu popisků ruky 4 (2 až 11 %);
-   vylučuje to jen popisky ruky 1 (0 až 3 %). Proti popiskům mluví jiné dvě věci: málo začátků na o
-   a málo koncovek -y.
-P4: prstenec 1 jako „první slovo řádku“ NEVYŠEL (tvar je „poslední“, pravidlo znaku navíc zabere u 3
-   slov z 30; nejbližší třída jsou paprsky). Prstenec 3 vyšel (kruh nejblíž, odstavec P3 na hraně
-   2,3 %), prstenec 4 vyšel (kruh nebo odstavec, bez jistoty), střed vyšel (popisek).
-P5 vyšla: L2 jde za druhem (71 až 100 %), P4 za rukou (odstavec jen ve 22 až 41 %), C2 spíš za druhem
-   (60 až 96 %). Proto přibylo měření 3 (druh uvnitř ruky).
-P6 vyšla, s opravou: „třetí možnost“ není jen kruhový text, ale texty kruhových stránek vůbec;
-   prstence jako její kruhy a paprsky, střed jako popisky.
+PREDICTION: WHAT CAME OUT
+=========================
+P1 came out in the main thing, in the numbers partly and in one thing not. The wheel lies on all three measures in the range of the
+   words of the book and far from non-words (came out). In the pattern 57% (I expected 60 to 70), paragraphs of hand 1 78%
+   (came out), circles 66% (came out), labels only 33 and 48% (I expected 60 to 70), shuffled 9% (came out),
+   foreign 22% (I expected under 15). Standing elsewhere: P1 86%, labels 52 and 62%, circles 79% (a little more
+   than I expected), shuffled 9%, foreign 12% (I expected under 5). DID NOT COME OUT: that at 7 and 9 words the test
+   does not recognize a piece that is half non-words. The measure of pairs recognizes it in 92 to 100%.
+P2 came out: nearest L4 (C4 right behind it), paragraphs of hand 1 shut out; kind at 65 words correct in 95%.
+   Label against circle of the same hand can be told better than I expected (L4 83%, C4 95%; inside hand 4 86%).
+P3 did not come out as it was stated: the wheel has -ey in 8%, and that lies within the range of labels of hand 4 (2 to 11%);
+   it shuts out only the labels of hand 1 (0 to 3%). Against labels speak two other things: few beginnings in o
+   and few endings -y.
+P4: ring 1 as "first word of a line" DID NOT COME OUT (the shape is "last", the extra-sign rule takes at 3
+   words of 30; the nearest class is rays). Ring 3 came out (circle nearest, paragraph P3 on the edge
+   2.3%), ring 4 came out (circle or paragraph, without certainty), the middle came out (label).
+P5 came out: L2 goes by kind (71 to 100%), P4 by hand (paragraph only in 22 to 41%), C2 rather by kind
+   (60 to 96%). That is why measurement 3 was added (kind inside a hand).
+P6 came out, with a correction: the "third possibility" is not only circular text, but the texts of circular pages in general;
+   rings as its circles and rays, the middle as labels.
 
 
-MEZE A CO TEST NEVIDÍ
-=====================
-1. „Nešifrované“ tu znamená „psané bez pravidel stavby slova knihy“ (zamíchané znaky, cizí jazyk
-   přepsaný znak za znak). Slova losovaná po znacích podle dvojic projdou všemi mírami: test nerozliší
-   skutečné slovo knihy od čehokoli, co se staví týmiž pravidly. Otevřený text psaný soustavou, která
-   ta pravidla dodržuje, by prošel taky.
-2. Test vidí tvar, ne úlohu. Jestli jsou slova kola zašifrovaná zpráva, nebo výstupní zásoba pomůcky
-   (tabulka, příklady), z toho neplyne. Že je text knihy šifra, je axiom stránky, ne můj výsledek.
-3. Druh a ruka jdou oddělit jen pro popisek × odstavec. Kruhy a paprsky psala skoro jen ruka 4 a její
-   odstavce (P4, 544 slov) se od jejích kruhů poznají jen v 63 %; že kolo není „odstavec ruky 4“,
-   neplatí ve třech podobách z pěti. Co je „ruka 4“ a co „kruhová stránka“, oddělit nejde.
-4. Malé třídy: L1 má u 65 slov 4 kusy, které se nepřekrývají, R4 5, L4 11. „0,0 %“ u nich znamená
-   málo. Vyloučení odstavců stojí na 160 a více kusech v každé třídě a na dvou obyčejných podílech
-   (lavice, stojí jinde), kde kolo leží mimo rozsah všech tří.
-5. Čtyři čtenáři a pět podob nejsou dvacet nezávislých potvrzení; čtou tatáž slova.
-6. „Strana popisku“ i „poslední slovo“ jsou zároveň místa, kam padá neobvyklé (zamíchané znaky 100 %
-   a 90 až 97 %). Samy o sobě by nic neřekly; drží je až měření 1 a řetízky.
-7. Části o 7 a 9 slovech: druh se pozná v 73 až 80 %, tedy každý čtvrtý až pátý kus špatně. U
-   prstence 4 není vyloučeno skoro nic.
-8. Slova kola jsou naše čtení (značky nejsou slova). Kdyby značky patřily ke slovům (jak to čte bucket
-   vrstva korpusu: odsoefchees, lsos, sydaiir), bylo by to jiné měření; nedělala jsem ho. S dělením
-   podle přepisu vyšlo totéž.
-9. Hlavička přepisu dává kolo ruce 1; neověřovala jsem ji. Měření říká jen, že slova kola nejsou jako
-   odstavce ani popisky, které ruka 1 píše jinde.
-10. Šev mezi sousedy na kole jsem neměřila (podle I69 slabé a u 65 slov bez síly).
-11. Bez nezávislé recenze; kód jsem prošla sama, ruff nenašel nic a opakovaný běh dal stejné výpisy.
-    To říká, že čísla jdou zopakovat, ne že je míra dobře zvolená.
+LIMITS AND WHAT THE TEST DOES NOT SEE
+=====================================
+1. "Not encrypted" here means "written without the rules of construction of the words of the book" (shuffled signs, foreign language
+   transcribed sign for sign). Words drawn by signs by pairs pass all measures: the test does not distinguish
+   a real word of the book from anything that is built by the same rules. Plaintext written by a system that keeps
+   those rules would pass too.
+2. The test sees shape, not task. Whether the words of the wheel are an encrypted message or the output stock of an aid
+   (table, examples) does not follow from it. That the text of the book is a cipher is an axiom of the page, not my result.
+3. Kind and hand can be separated only for label × paragraph. Circles and rays were written almost only by hand 4 and its
+   paragraphs (P4, 544 words) are recognized from its circles only in 63%; that the wheel is not a "paragraph of hand 4"
+   does not hold in three forms of five. What is "hand 4" and what is "circular page" cannot be separated.
+4. Small classes: L1 has at 65 words 4 pieces that do not overlap, R4 5, L4 11. "0.0%" for them means
+   little. The shutting out of paragraphs stands on 160 or more pieces in every class and on two plain shares
+   (bench, stands elsewhere), where the wheel lies outside the range of all three.
+5. Four readers and five forms are not twenty independent confirmations; they read the same words.
+6. The "label side" and the "last word" are at the same time places where the unusual falls (shuffled signs 100%
+   and 90 to 97%). By themselves they would say nothing; they are held only by measurement 1 and the chains.
+7. Parts of 7 and 9 words: the kind is recognized in 73 to 80%, that is, every fourth to fifth piece wrongly. For
+   ring 4 almost nothing is shut out.
+8. The words of the wheel are our reading (marks are not words). If the marks belonged to the words (as the bucket
+   layer of the corpus reads it: odsoefchees, lsos, sydaiir), it would be a different measurement; I did not do it. With the division
+   by the transcription the same came out.
+9. The header of the transcription gives the wheel to hand 1; I did not verify it. The measurement says only that the words of the wheel are not like
+   the paragraphs or labels that hand 1 writes elsewhere.
+10. I did not measure the seam between neighbours on the wheel (by I69 weak and at 65 words without power).
+11. Without an independent review; I went through the code myself, ruff found nothing and a repeated run gave the same outputs.
+    That says the numbers can be repeated, not that the measure is well chosen.
 
 
-ODPOVĚĎ NA OTÁZKU REMOTEFOX
-===========================
-- „Slova na pomůcce nejsou šifrovaná“: NE, v tom smyslu, že jsou postavená stejně jako slova knihy.
-  Celek ani prstenec 1 neunesou čtvrtinu neslov, prstenec 3 a 4 skoro žádné (už desetina se ukáže
-  v 96 až 100 %); u středu test nevyloučí dvě neslova z devíti, polovinu ano. Výhrada 1 a 2.
-- „Šifrovaná jako text“: jako běžný odstavcový text NE. Odstavce rukou 1, 2 a 3 jsou vyloučené pro
-  celek i pro tři prstence dohromady, ve všech podobách.
-- „Šifrovaná jako popisky“: nejblíž, ale přesně to není. Celek vychází jako popisky ruky 4, jenže to
-  dělá střed. Prstence leží mezi kruhy, paprsky a popisky kruhových stránek a rozhodnout mezi nimi
-  nejde: tvarem (začátky, koncovky) jsou jako kruhový text, slovníkem (kolik slov stojí jinde) jako
-  popisky. Střed se chová jako popisky, a to jako jejich krajní případ: 7 z 9 slov jen tady a 4 z 9
-  jsou řetízky tří a čtyř běžných kusů.
-- Jednou větou: kolo je psané tím, čím se v knize píše na kruhové stránky, ne tím, čím se píšou
-  odstavce; text kola se chová tak, jak je rozvržený (prstence jako prstence, nápisy u postav jako
-  popisky).
+ANSWER TO THE QUESTION OF REMOTEFOX
+===================================
+- "The words on the aid are not encrypted": NO, in the sense that they are built like the words of the book.
+  The whole and ring 1 do not bear a quarter of non-words, rings 3 and 4 almost none (already a tenth shows
+  in 96 to 100%); for the middle the test does not rule out two non-words of nine, half it does. Caveats 1 and 2.
+- "Encrypted as text": as ordinary paragraph text NO. Paragraphs of hands 1, 2 and 3 are shut out for
+  the whole and for the three rings together, in all forms.
+- "Encrypted as labels": nearest, but that is not exactly it. The whole comes out as labels of hand 4, but that is
+  made by the middle. The rings lie between circles, rays and labels of circular pages and it cannot be decided between them:
+  by shape (beginnings, endings) they are like circular text, by vocabulary (how many words stand elsewhere) like
+  labels. The middle behaves like labels, and as their extreme case: 7 of 9 words only here and 4 of 9
+  are chains of three and four ordinary pieces.
+- In one sentence: the wheel is written with what the book is written with on circular pages, not with what paragraphs are written with;
+  the text of the wheel behaves as it is laid out (rings as rings, inscriptions at the figures as
+  labels).
 
 
-SOUBORY (všechny v /tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack4/druh/)
-=======
-wheel_kind.py                  sdílený modul: slova kola, pravidla řezu bez f57v, třídy, rysy, čtenáři
-a_forms.py, a_forms_run.txt    slova kola v pěti podobách, kontrola pravidel, kus „d“
-b_not_words.py, …_run.txt      slovo knihy nebo neslovo (měření 1)
-c_kind.py, …_run.txt           sedm tříd (měření 2); souhrn na konci výpisu
-d_contrasts.py, …_run.txt      druh uvnitř ruky, ruka uvnitř druhu (měření 3); souhrn na konci
-e_rates.py, …_run.txt          obyčejné podíly (měření 4)
-f_position.py, …_run.txt       místo v kusu psaní (měření 5)
-h_check.py, …_run.txt          pojistky: přísné „jinde“, pravidlo znaku navíc, řetízky
-i_transliteration.py, …_run.txt  totéž se slovy kola podle přepisu
-j_rings.py, …_run.txt          tři prstence dohromady bez středu
-g_figure.py, g_figure_run.txt  obrázky kolo_slovo_neslovo.png a kolo_druh.png
-again/run_all.py, again/run_all_run.txt  všech devět měřicích skriptů puštěných znovu z konečné podoby
-                               kódu: každý výpis vyšel do znaku stejně jako uložený (22:31 až 22:41)
-Do repozitáře jsem nic nezapsala a nic jsem necommitovala.
+FILES (all in /tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack4/druh/)
+=====
+wheel_kind.py                  shared module: words of the wheel, cut rules without f57v, classes, features, readers
+a_forms.py, a_forms_run.txt    words of the wheel in five forms, check of the rules, piece "d"
+b_not_words.py, …_run.txt      word of the book or non-word (measurement 1)
+c_kind.py, …_run.txt           seven classes (measurement 2); summary at the end of the output
+d_contrasts.py, …_run.txt      kind inside a hand, hand inside a kind (measurement 3); summary at the end
+e_rates.py, …_run.txt          plain shares (measurement 4)
+f_position.py, …_run.txt       place in a piece of writing (measurement 5)
+h_check.py, …_run.txt          safeguards: strict "elsewhere", extra-sign rule, chains
+i_transliteration.py, …_run.txt  the same with the words of the wheel by the transcription
+j_rings.py, …_run.txt          three rings together without the middle
+g_figure.py, g_figure_run.txt  pictures kolo_slovo_neslovo.png and kolo_druh.png
+again/run_all.py, again/run_all_run.txt  all nine measuring scripts run again from the final form of the
+                               code: every output came out to the sign the same as the stored one (22:31 to 22:41)
+I wrote nothing to the repository and committed nothing.

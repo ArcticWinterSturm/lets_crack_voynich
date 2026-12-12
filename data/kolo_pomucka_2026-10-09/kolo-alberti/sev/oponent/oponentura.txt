@@ -1,119 +1,119 @@
-# Oponentura směru „šev z kotouče“ (9. 10. 2026 ráno)
+# Opponent review of the direction "seam from the disc" (9 Oct 2026, morning)
 
-Oponovala jsem pět kandidátů z `../poznamky.md`. Počty jsem přepočítala vlastním čtenářem přepisu a vlastní tabulkou švu (`op_lib.py`), kolo beru z virtuálního kola, tvary jsem si vyřízla ze skenů. Do repozitáře ani do souborů hledající jsem nezapsala nic.
+I opposed the five candidates from `../poznamky.md`. I recomputed the counts with my own transcription reader and my own seam table (`op_lib.py`), I take the wheel from the virtual wheel, I cut out the shapes from the scans myself. I wrote nothing to the repository or to the finder's files.
 
-**Jednou větou:** postup čtený z kola nepřežil žádný; drží jediná věc, a to jako pozorování na listu, ne jako postup: znak napsaný před řádkem se k prvnímu glyfu řádku má jako konec slova k začátku dalšího (f66r 11 z 16, se znaky rozdanými znovu obvykle 6; na f76r 3 ze 7, rozdané obvykle 1; na f49v ne).
+**In one sentence:** no procedure read from the wheel survived; one thing holds, and as an observation on the folio, not as a procedure: a sign written before a line stands to the first glyph of the line as the end of a word to the beginning of the next (f66r 11 of 16, with the signs dealt anew usually 6; on f76r 3 of 7, dealt usually 1; on f49v not).
 
-| kandidát | verdikt | proč jednou větou |
+| candidate | verdict | why in one sentence |
 |---|---|---|
-| K1 klíč před slovem | **přežil zúžený:** pozorování ano, postup v krocích ne | 11 z 16 drží proti přeházení i na třetím listu; kroky kandidáta doslova dají 4 z 8 a z kola čtené nejsou |
-| K2 dvakrát tentýž běh | nepřežil | sporný znak není 170; shoda stojí na druzích střižených podle té dvojice (bez nich 5 z 9, to dá každé desáté přeházení) |
-| K3 zrcadlo řady | nepřežil | jedna shoda na jedné řadě; sloupce znaků před řádky nesou `o`, `l`, `r`, které pravidlo zakazuje |
-| K4 ob jedno po prstenci | nepřežil | 6 z 15 po směru i proti; přeházený prstenec dá aspoň tolik ve 44 případech z 200 |
-| K5 stálý kus K | nepřežil | nic nevyčnívá a „nejlepší K“ se mění podle toho, jak se místo měří |
+| K1 key before the word | **survived narrowed:** observation yes, procedure in steps no | 11 of 16 holds against shuffling also on the third folio; the candidate's steps taken literally give 4 of 8 and are not read from the wheel |
+| K2 the same run twice | did not survive | the disputed sign is not 170; the match stands on kinds cut to fit that pair (without them 5 of 9, which every tenth shuffle gives) |
+| K3 mirror of the row | did not survive | one match on one row; the columns of signs before the lines carry `o`, `l`, `r`, which the rule forbids |
+| K4 every other one along the ring | did not survive | 6 of 15 both forwards and backwards; a shuffled ring gives at least as many in 44 cases of 200 |
+| K5 fixed piece K | did not survive | nothing stands out and the "best K" changes with how the place is measured |
 
-## K1. Klíč před slovem: znak sloupce dělá totéž co poslední znak předchozího slova
+## K1. Key before the word: the sign of the column does the same as the last sign of the previous word
 
-**Co jsem čekala, že ho shodí, a neshodilo.**
+**What I expected to bring it down, and did not.**
 
-- **Přepočet sedí.** Dvojici (znak sloupce, první glyf prvního slova řádku) má šev textu podoby B rád u 11 řádků, vyhýbá se jí u 3, u 2 neříká nic. Řádků se znakem, kterým slova končí, je 17, ne 16; sedmnáctý (`d` před `psheody`) se posoudit nedá.
-- **Všechny položky.** Prošla jsem všech 32 řádků; u 15 znak slova nekončí (`f`, `x`, `sh`, 169, 172, 195, `c`, `t`, `p`) a míra o nich mlčí.
-- **Přeházení.** Skutečný list 11; znaky rozdané mezi řádky znovu obvykle 6 (2 až 11), aspoň 11 dá asi jedno rozdání ze sta. Rozdané jen uvnitř odstavců: aspoň 11 nedalo žádné ze 400. Bez prvních řádků odstavců (jejich `p` a `t` je věc odstavce, ne švu): 9 ze 14, rozdané obvykle 5.
-- **Práh.** Od 1,2 do 1,5násobku náhody totéž (při 1,5 je to 9 a žádné rozdání ze 400 nedá 9). Při prahu 1,1 už to dá 28 rozdání ze 400.
-- **Jiný text pro tabulku švu.** Ruka 2 sama 9, ruka 3 sama 9 (rozdané obvykle 4). Ruka 1 a podoba A 6 (to dá 32 rozdání ze 400); list je psán podobou B.
-- **Šest podob korpusu.** Jak je psán 11, očištěný 11, samostatná slova 9, bucket 9 (rozdané obvykle 4 až 7, aspoň tolik 2 až 5 ze 400). Slabší po řezech: volný 7 (8 ze 400), opatrný 7 rád a 7 vyhýbaných (24 ze 400).
-- **Rozvržení znaků proti řádkům.** Na skenu leží odstavce 1 až 3 znak proti řádku. Dole je znaků víc než řádků a dá se to položit čtyřmi způsoby (sám stojí `o` před čtvrtým odstavcem, nebo `d` pod ním; sám stojí `t` pod `doly`, nebo `o` pod ním, nebo 195): všechny čtyři dají 11. Háček u řádku 27 je `r` nebo `s`; obojí je před `daiin` vyhýbaná dvojice.
-- **Znak jako první glyf téhož slova psaný zvlášť** (zabiják, kterého jmenovala hledající): nesedí líp. Jako šev přes mezeru 11 rád a 3 vyhýbané, jako dva glyfy na začátku jednoho slova 6 rád a 5 vyhýbaných (`yq`, `dq` slovo nezačínají, `lt` a `dl` skoro ne).
-- **Třetí list se znaky před řádky,** který v sadě není: f76r (ruka 2, devět znaků na okraji, na skenu stojí u řádků tak, jak je vede přepis). `d` před `qoaiin`, `o` před `dcheedy`, `l` před `sheedy` má šev rád; 3 ze 7, rozdané obvykle 1 (aspoň 3 dá 8 až 19 rozdání ze 400). Jiné takové listy přepis nemá (na f11v jeden znak).
+- **The recount fits.** The pair (sign of the column, first glyph of the first word of the line) is liked by the seam of the text of form B in 11 lines, avoided in 3, in 2 it says nothing. There are 17 lines with a sign that words end in, not 16; the seventeenth (`d` before `psheody`) cannot be judged.
+- **All items.** I went through all 32 lines; in 15 the sign does not end a word (`f`, `x`, `sh`, 169, 172, 195, `c`, `t`, `p`) and the measure is silent about them.
+- **Shuffling.** The real folio 11; signs dealt anew between lines usually 6 (2 to 11), at least 11 is given by about one deal in a hundred. Dealt only inside paragraphs: at least 11 was given by none of 400. Without the first lines of paragraphs (their `p` and `t` are a matter of the paragraph, not of the seam): 9 of 14, dealt usually 5.
+- **Threshold.** From 1.2 to 1.5 times chance the same (at 1.5 it is 9 and no deal of 400 gives 9). At threshold 1.1 it already gives 28 deals of 400.
+- **Another text for the seam table.** Hand 2 alone 9, hand 3 alone 9 (dealt usually 4). Hand 1 and form A 6 (that is given by 32 deals of 400); the folio is written in form B.
+- **Six forms of the corpus.** As written 11, cleaned 11, separate words 9, bucket 9 (dealt usually 4 to 7, at least as many 2 to 5 of 400). Weaker by cuts: loose 7 (8 of 400), careful 7 liked and 7 avoided (24 of 400).
+- **Layout of the signs against the lines.** On the scan paragraphs 1 to 3 lie sign against line. Below there are more signs than lines and it can be laid out in four ways (either `o` stands alone before the fourth paragraph, or `d` under it; either `t` stands alone under `doly`, or `o` under it, or 195): all four give 11. The hook at line 27 is `r` or `s`; both are an avoided pair before `daiin`.
+- **The sign as the first glyph of the same word, written separately** (the killer named by the finder): does not fit better. As a seam across a space 11 liked and 3 avoided, as two glyphs at the beginning of one word 6 liked and 5 avoided (`yq`, `dq` do not begin a word, `lt` and `dl` almost not).
+- **A third folio with signs before lines,** which is not in the set: f76r (hand 2, nine signs in the margin, on the scan they stand at the lines as the transcription leads them). `d` before `qoaiin`, `o` before `dcheedy`, `l` before `sheedy` is liked by the seam; 3 of 7, dealt usually 1 (at least 3 is given by 8 to 19 deals of 400). The transcription has no other such folios (on f11v one sign).
 
-**Co z kandidáta nedrží.**
+**What of the candidate does not hold.**
 
-- **Kroky, jak jsou napsané, na listu nesedí.** Kroky 2 až 4 vzaté doslova (znak sloupce jako klíč, co se má napsat před kmen): tam, kde na klíči záleží, 4 z 8 (`pdaiin`, `qokeeody`, `qokchey`, `lchey` ano; `ykshedy`, `ykeeody`, `sair,ol`, `daiin` ne). Uvnitř řádků téhož listu tytéž kroky sedí u 87 ze 130. Se znaky rozdanými znovu vyjdou obvykle 2 ze 7 a aspoň 4 dá každé sedmé rozdání. Příklad v poznámkách (řádek 6, znak `d`, slovo `ykeeody`) jde proti kroku 3, který po `d` před vysokým znakem chce `qo`. Číslo „11 z 16“ je tedy měřené volnější mírou (dvojice, kterou šev má rád), ne kroky kandidáta.
-- **Kroky 2 až 4 nejsou nové.** Je to tabulka „začátek slova podle posledního znaku předchozího slova a prvního znaku jádra“ z `docs/gramatika/navod_pisare.md` řečená slovy. V textu podoby B sedí u 7 605 dvojic z 11 865 tam, kde na klíči záleží; „před `ch` a `sh` nic“ u 5 179 z 5 298.
-- **T2 (značky a slovo na kole): ne.** Poslední značka proti prvnímu glyfu slova: 5 z 11, značky rozdané znovu obvykle 3, aspoň 5 dá 91 rozdání ze 400. Sedí jen značka `o` (7 ze 7), a `od`, `ok`, `ol`, `or` jsou zároveň běžné dvojice uvnitř slov. Je to FAKTA I38 ze 6. 10.; s dnešním čtením `saiin` jako jednoho slova o jednu položku slabší.
-- **T5 (f49v): ne, spíš naopak.** 0 ze 13, rozdané obvykle 3. (Hledající má 2 z 15, protože počítá i `k` jako konec slova.)
-- **T4 je kruh** (pravidlo je ze švu opsané), **T6 nemá kudy** (postup nebere otevřený text) a **z kola čtené není nic.**
-- **Znak sloupce nenahrazuje znak navíc.** První slova řádků f66r mají vlastní znak navíc stejně často jako jinde v knize (7 z 32; v podobě B 714 z 2 478) a žádné nezačíná holým `ch` (uvnitř řádků listu jím začíná 17 % slov). U tří z jedenácti „rád“ je první glyf řádku znak navíc podle korpusu (`y` před `p`·`daiin`, `o` před `d`·`sheol`, `l` před `t`·`cheo`); u `pchof` a `ykeeody` je to nejspíš totéž, korpus tam ale znak navíc nevede. Řetěz je tedy znak sloupce, pak znak navíc, pak slovo; znak sloupce je třetí věc, ne znak navíc přestěhovaný do sloupce.
-- **`s` nesedí nikdy:** pět řádků se znakem `s` na obou listech začíná `y`, `s`, `q`, `ch`, `o`. Nejsilnější šev textu je přitom `s` → `a`; řádek ale na `a` skoro nezačíná (v podobě B 9 z 2 459).
+- **The steps as written do not fit the folio.** Steps 2 to 4 taken literally (the sign of the column as the key, what is to be written before the stem): where the key matters, 4 of 8 (`pdaiin`, `qokeeody`, `qokchey`, `lchey` yes; `ykshedy`, `ykeeody`, `sair,ol`, `daiin` no). Inside lines of the same folio the same steps fit in 87 of 130. With the signs dealt anew 2 of 7 usually come out and at least 4 is given by every seventh deal. The example in the notes (line 6, sign `d`, word `ykeeody`) goes against step 3, which after `d` before a gallows wants `qo`. The number "11 of 16" is thus measured by the looser measure (a pair that the seam likes), not by the steps of the candidate.
+- **Steps 2 to 4 are not new.** It is the table "beginning of the word by the last sign of the previous word and the first sign of the core" from `docs/gramatika/navod_pisare.md`, put into words. In the text of form B it fits 7,605 pairs of 11,865 where the key matters; "before `ch` and `sh` nothing" in 5,179 of 5,298.
+- **T2 (marks and word on the wheel): no.** The last mark against the first glyph of the word: 5 of 11, marks dealt anew usually 3, at least 5 is given by 91 deals of 400. Only the mark `o` fits (7 of 7), and `od`, `ok`, `ol`, `or` are at the same time common pairs inside words. It is FAKTA I38 of 6 Oct; with today's reading of `saiin` as one word weaker by one item.
+- **T5 (f49v): no, rather the opposite.** 0 of 13, dealt usually 3. (The finder has 2 of 15, because she counts `k` as a word ending too.)
+- **T4 is a circle** (the rule is copied from the seam), **T6 has no way in** (the procedure does not take plaintext) and **nothing is read from the wheel.**
+- **The sign of the column does not replace the extra sign.** The first words of the lines of f66r have their own extra sign as often as elsewhere in the book (7 of 32; in form B 714 of 2,478) and none begins with a bare `ch` (inside the lines of the folio 17% of words begin with it). In three of the eleven "liked" the first glyph of the line is an extra sign according to the corpus (`y` before `p`·`daiin`, `o` before `d`·`sheol`, `l` before `t`·`cheo`); for `pchof` and `ykeeody` it is probably the same, but the corpus does not list an extra sign there. The chain is thus sign of the column, then extra sign, then word; the sign of the column is a third thing, not the extra sign moved into the column.
+- **`s` never fits:** the five lines with the sign `s` on both folios begin with `y`, `s`, `q`, `ch`, `o`. The strongest seam of the text is `s` → `a`; but the line hardly begins with `a` (in form B 9 of 2,459).
 
-**Táž věc jako něco známého?** V seznamu „co už nevyšlo“ není. Je to I38 (poslední značka skupiny na kole a první znak slova za ní k sobě patří) na listu místo na kole. I38 nerozlišilo, jestli jde o šev, nebo o první glyf psaný zvlášť; na listu vychází šev. I72 (147 měr znaku před řádkem) se na tuhle dvojici bez tabulky švu dívalo a nevidělo nic.
+**The same thing as something known?** It is not on the list "what has already failed". It is I38 (the last mark of a group on the wheel and the first sign of the word after it belong together) on the folio instead of on the wheel. I38 did not distinguish whether it is a seam or a first glyph written separately; on the folio it comes out as a seam. I72 (147 measures of the sign before a line) looked at this pair without the seam table and saw nothing.
 
-**Prstem a zpět?** Postup je tabulka z hlavy, na kole se při něm neukazuje. Zpět číst jde jen zhruba (výplň sejmout), protože pravidlo platí ve dvou případech ze tří.
+**By finger and back?** The procedure is a table from the head, nothing is pointed at on the wheel in it. Reading back is only roughly possible (taking off the filler), because the rule holds in two cases of three.
 
-**Na čem to visí.** Přebytek nad rozdáním je asi pět řádků a nesou ho znaky `d` (tři ze čtyř řádků), `o`, `l` a `air` čtené jako `r`. Je to jedna z mnoha věcí, které se té noci na témže listu zkoušely.
+**What it hangs on.** The excess over dealing is about five lines and it is carried by the signs `d` (three of four lines), `o`, `l` and `air` read as `r`. It is one of many things that were tried that night on the same folio.
 
-**Co by to zabilo teď.** Jiné čtení dvou tří znaků `d` a `o` ve sloupci (na výřezech jsou to čistá `8` a `o`, takže to nečekám). Zkusit to znovu není na čem: další list se znaky před řádky přepis nemá.
+**What would kill it now.** A different reading of two or three signs `d` and `o` in the column (on the crops they are a clean `8` and `o`, so I do not expect it). There is nothing to try it again on: the transcription has no further folio with signs before lines.
 
-**Co zbylo.** Na dvou listech podoby B (ruka 5 a ruka 2) se písař ke znaku před řádkem chová, jako by to bylo právě napsané slovo: co napíše hned potom, se řídí jeho posledním znakem. Materiál „znak → čím řádek začne“:
+**What is left.** On two folios of form B (hand 5 and hand 2) the scribe treats the sign before a line as if it were a word just written: what she writes right after is governed by its last sign. Material "sign → what the line begins with":
 
-| znak | f66r | f76r |
+| sign | f66r | f76r |
 |---|---|---|
 | `y` | `p` (`pdaiin`), `q` (`qokeeody`), `p` (`pchof`), `sh` (`shor`) | |
 | `o` | `s` (`sair`), `d` (`dsheol`), `y` (`ysheeod`), `d` (`dor`) | `d` (`dcheedy`) |
 | `d` | `y` (`ykeeody`), `q` (`qokchey`), `p` (`psheody`), `l` (`lchey`) | `q` (`qoaiin`) |
 | `l` | `t` (`tcheo`) | `sh` (`sheedy`) |
-| `r` | `sh` (`shor`, znak `air`), `d` (`daiin`) | `ch` (`cheo,r`) |
+| `r` | `sh` (`shor`, sign `air`), `d` (`daiin`) | `ch` (`cheo,r`) |
 | `s` | `y` (`ykshedy`), `s` (`sair,ol`) | `q` (`qokedy`), `ch` (`chorshedy`), `o` (`oteey`) |
 
-## K2. Kotouč nakreslený ve dvou nastaveních: běh devíti míst dvakrát
+## K2. Disc drawn in two settings: a run of nine places twice
 
-- **Přepočet.** `v l r m aiin d 170 c f` proti `x l r 171 ar o` sporný znak `y t`: stejný znak na 2 místech z 9 (`l`, `r`); stejný druh podle druhů hledající na 6; podle druhů, které se o tu dvojici neopírají (písmeno je písmeno, žádné „kulaté“), na 5.
-- **Sporný znak není 170.** Na mém výřezu (`op_sporny_znak_velky.jpg`) má stavbu dvanáctého místa řady: hlavička vpravo nahoře, od ní slabá čára šikmo doleva dolů do rohu a z rohu patka doprava dolů. U sporného znaku je hlavička zalitá, u dvanáctého místa je to očko nebo oblouček. Znak 170 je klikatá čára klesající zleva doprava a nad jejím pravým koncem samostatná tečka; tak vypadá v řadě ve všech čtyřech čtvrtinách i ve čtvrtém prstenci. „7 z 9“ a „170 pod 170 řady“ tím padá. Stojí pod 170 řady, tedy o jedno místo za svým místem v řadě.
-- **Přeházení.** Položky čtvrtého prstence rozdané znovu, nejlepší dvojice běhů devíti položek kdekoli na prstenci: podle druhů hledající skutečný 6, přeházené obvykle 4, aspoň 6 dají 4 ze 400. Podle druhů bez třídy „kulaté“ skutečný 5, přeházené obvykle 3 až 4, aspoň 5 dá 42 ze 400. Jen stejné znaky: nejlepší dvojice běhů má 3 a leží jinde; tolik dá 80 přeházení ze 400. Druhy byly řečené až po prohlédnutí té dvojice, takže i první číslo je k ní přikloněné.
-- **`l r` dvakrát za sebou** dá 103 přeházení z 2 000.
-- **Všechny položky.** Sady se netýká žádná (jen kolo).
-- **Prstem?** Krok 4 („šifra písmene je znak pod jeho znakem v řadě“) je převod písmeno po písmenu přes čtvrtý prstenec, který je v seznamu „co už nevyšlo“; `ch`, `sh`, `e`, `a`, `i`, `n`, `q` z něj nevyjdou.
-- **Co zbylo.** (a) Za značkou stojí dvakrát `l r` (`v l r`, `x l r`) a na stejném kroku dál `aiin` proti `ar` a `f` proti `t`. (b) Znak čtvrtého prstence za `ar o` je znak dvanáctého místa řady („otočená dvojka“), ne `r` a ne 170; čtvrtý prstenec tím nese jako samostatné znaky všechna místa řady kromě 169 a 172 (a `p`), tedy kromě těch dvou číslovaných, které má sloupec f66r. (c) Nakreslená čára začátku protíná čtvrtý prstenec asi na 292° až 297°, před jeho `o`; prstenec začíná `o v l r`.
+- **Recount.** `v l r m aiin d 170 c f` against `x l r 171 ar o` disputed sign `y t`: the same sign at 2 places of 9 (`l`, `r`); the same kind by the kinds of the finder at 6; by kinds that do not lean on that pair (a letter is a letter, no "round"), at 5.
+- **The disputed sign is not 170.** On my crop (`op_sporny_znak_velky.jpg`) it has the construction of the twelfth place of the row: a head at the upper right, from it a faint line slanting left down to the corner and from the corner a foot to the right down. In the disputed sign the head is filled in, in the twelfth place it is a little eye or a little arc. The sign 170 is a zigzag line descending from left to right and above its right end a separate dot; that is how it looks in the row in all four quadrants and in the fourth ring. "7 of 9" and "170 under 170 of the row" thereby fall. It stands under 170 of the row, that is, one place after its place in the row.
+- **Shuffling.** Items of the fourth ring dealt anew, the best pair of runs of nine items anywhere on the ring: by the kinds of the finder real 6, shuffled usually 4, at least 6 is given by 4 of 400. By kinds without the class "round" real 5, shuffled usually 3 to 4, at least 5 is given by 42 of 400. Only identical signs: the best pair of runs has 3 and lies elsewhere; that much is given by 80 shuffles of 400. The kinds were stated only after that pair had been looked at, so even the first number is biased towards it.
+- **`l r` twice in a row** is given by 103 shuffles of 2,000.
+- **All items.** No item of the set is concerned (only the wheel).
+- **By finger?** Step 4 ("the cipher of a letter is the sign under its sign in the row") is a letter-by-letter conversion through the fourth ring, which is on the list "what has already failed"; `ch`, `sh`, `e`, `a`, `i`, `n`, `q` do not come out of it.
+- **What is left.** (a) After the mark `l r` stands twice (`v l r`, `x l r`) and at the same step further `aiin` against `ar` and `f` against `t`. (b) The sign of the fourth ring after `ar o` is the sign of the twelfth place of the row ("turned two"), not `r` and not 170; the fourth ring thereby carries as separate signs all places of the row except 169 and 172 (and `p`), that is, except those two numbered ones which the column of f66r has. (c) The drawn line of the beginning crosses the fourth ring at about 292° to 297°, before its `o`; the ring begins `o v l r`.
 
-## K3. Zrcadlo řady: kdo smí před řádek
+## K3. Mirror of the row: who may stand before a line
 
-- **Přepočet.** Zrcadlo sedí: `d`↔`y`, `k`↔`t`, `o`↔172, `l`↔`c`, `r`↔171, `m`↔169. Znaky, které korpus snímá ze začátku řádku, jsou `y` 237, `d` 214, `t` 157, `s` 156, `p` 37, ze začátku odstavce `p` 182, `t` 94, `k` 34, `f` 14; `o`, `l`, `r`, `m` ani jednou. 9 z 9 tedy platí, s tímhle vymezením znaku navíc.
-- **U ruky, která kolo psala, to tak čisté není.** Prostým počtem (podíl znaku mezi prvními glyfy řádků proti podílu uvnitř řádku) je u ruky 1 na začátku řádku `o` častější 1,3krát a `d` 1,2krát.
-- **Všechny položky.** Pravidlo puštěné přes to, co v sadě opravdu stojí před řádky: sloupec f66r 15 znaků z 34 dovolených, 7 zakázaných (`o` pětkrát, `l`, `r`), 12 mimo pravidlo; sloupec f49v 11 z 26 dovolených, 4 zakázané (`o` třikrát, `r`). f49v psala ruka 1. To je zabiják, kterého jmenovala hledající sama.
-- **Krok 3** (další řádky znakem `d` nebo `y`): z 801 znaků před řádkem je `d` nebo `y` 451; `s` (156) v řadě není a `t` (157) patří podle pravidla k odstavci.
-- **Krok 4** (`qo` po `d` a `y`): v podobě B ano (po `y` 1,7krát, po `d` 1,4krát častěji než náhodou, po ostatních koncích nejvýš 0,5krát). U ruky 1 jen po `y` (po `d` 0,9krát).
-- **Přeházení.** Osm písmen řady rozdaných znovu mezi jejich osm míst dá totéž rozdělení (naproti písmenu právě `d`, `y`, `k`, `t`) jednou ze 71, mezi všech šestnáct míst vedle osy jednou ze 117. Vlastnost byla vybraná po prohlédnutí a řada je jedna.
-- **Čtení jednoho znaku.** Je-li dvanácté místo řady `s`, má naproti `x` a pravidlo padá. Na výřezu to `s` není.
-- **Prstem?** Není to postup: neříká, který znak před které slovo, nebere otevřený text a nedá se číst zpět.
-- **Táž věc jako něco známého?** Zčásti: protějšky přes deváté místo i „z osy místo protějšku“ jsou na stránce v oddílu Geometrie kola. Nové je jen, že dělení na písmena s písmenem naproti a bez něj je totéž jako dělení na snímaná a nesnímaná.
-- **Co zbylo.** Ta jedna shoda (9 z 9 podle sloupce korpusu, jednou ze 70 až 120) a to, že `qo` jde v podobě B po obou členech páru `d`, `y`.
+- **Recount.** The mirror fits: `d`↔`y`, `k`↔`t`, `o`↔172, `l`↔`c`, `r`↔171, `m`↔169. The signs that the corpus takes from the beginning of a line are `y` 237, `d` 214, `t` 157, `s` 156, `p` 37, from the beginning of a paragraph `p` 182, `t` 94, `k` 34, `f` 14; `o`, `l`, `r`, `m` not once. 9 of 9 thus holds, with this delimitation of the extra sign.
+- **For the hand that wrote the wheel it is not so clean.** By a plain count (the share of a sign among the first glyphs of lines against the share inside a line) `o` is 1.3 times more frequent at the beginning of a line in hand 1 and `d` 1.2 times.
+- **All items.** The rule run over what actually stands before lines in the set: the column of f66r 15 signs of 34 allowed, 7 forbidden (`o` five times, `l`, `r`), 12 outside the rule; the column of f49v 11 of 26 allowed, 4 forbidden (`o` three times, `r`). f49v was written by hand 1. That is a killer which the finder herself named.
+- **Step 3** (further lines by the sign `d` or `y`): of 801 signs before a line `d` or `y` is 451; `s` (156) is not in the row and `t` (157) belongs by the rule to the paragraph.
+- **Step 4** (`qo` after `d` and `y`): in form B yes (after `y` 1.7 times, after `d` 1.4 times more often than by chance, after the other endings at most 0.5 times). In hand 1 only after `y` (after `d` 0.9 times).
+- **Shuffling.** Eight letters of the row dealt anew among their eight places give the same division (opposite a letter exactly `d`, `y`, `k`, `t`) once in 71, among all sixteen places beside the axis once in 117. The property was chosen after looking, and there is one row.
+- **Reading of one sign.** If the twelfth place of the row is `s`, it has `x` opposite and the rule falls. On the crop it is not `s`.
+- **By finger?** It is not a procedure: it does not say which sign before which word, does not take plaintext and cannot be read back.
+- **The same thing as something known?** Partly: the counterparts across the ninth place and also "from the axis a place instead of a counterpart" are on the page in the section Geometry of the wheel. New is only that the division into letters with a letter opposite and without is the same as the division into taken and not taken.
+- **What is left.** That one match (9 of 9 by the column of the corpus, once in 70 to 120) and that `qo` goes in form B after both members of the pair `d`, `y`.
 
-## K4. Prst po čtvrtém prstenci, ob jedno
+## K4. Finger along the fourth ring, every other one
 
-- **Přepočet sedí:** druhý psaný znak dál dá 6 cílových dvojic z 15 po směru i proti směru hodin, vyhýbaných 9 a 9. První psaný znak 7 a 6.
-- **Přeházení.** Položky rozdané znovu dají obvykle 4 (2 až 8); aspoň 6 dá 44 přeházení z 200. U prvního psaného znaku aspoň 7 dá 11 z 200.
-- **Táž věc** jako „šev jako krok po prstenci“ ze seznamu a stopa I81.
-- **Co zbylo.** Sousedé na čtvrtém prstenci jsou znaky, které k sobě v písmu jdou oběma směry (`o`, `l`, `r`); směr čtení z toho neplyne.
+- **The recount fits:** the second written sign further gives 6 target pairs of 15 both forwards and against the clockwise direction, avoided 9 and 9. The first written sign 7 and 6.
+- **Shuffling.** Items dealt anew give usually 4 (2 to 8); at least 6 is given by 44 shuffles of 200. For the first written sign at least 7 is given by 11 of 200.
+- **The same thing** as "seam as a step along the ring" from the list and the trace I81.
+- **What is left.** The neighbours on the fourth ring are signs that go together in the script in both directions (`o`, `l`, `r`); the reading direction does not follow from that.
 
-## K5. Albertiho druhá metoda doslova, stálý kus K
+## K5. Alberti's second method literally, fixed piece K
 
-- **Přepočet:** nic nevyčnívá ani u mě (16 kusů, 1 až 7 dvojic, které text má rád, 2 až 9 vyhýbaných).
-- **„Nejlepší K“ je věc měření.** U hledající K = 4 (8 a 5), s místem interpolovaným mezi znaky řady. U mě, s místem 360/68°, dá K = 4 jen 3 a 4 a nejlíp vyjde K = 13 (7 a 3).
-- **Táž věc** jako pokus 4 stránky („Albertiho druhá metoda krok za krokem na nakresleném čtvrtém prstenci“).
-- **Co zbylo.** Důvod, proč to nejde, ať je kotouč jakýkoli: po pěti různých koncích začíná další slovo stejně (`o`), a stálý kus dá po každém konci něco jiného.
+- **Recount:** nothing stands out in mine either (16 pieces, 1 to 7 pairs that the text likes, 2 to 9 avoided).
+- **The "best K" is a matter of measurement.** For the finder K = 4 (8 and 5), with the place interpolated between the signs of the row. For me, with the place 360/68°, K = 4 gives only 3 and 4 and best comes out K = 13 (7 and 3).
+- **The same thing** as experiment 4 of the page ("Alberti's second method step by step on the drawn fourth ring").
+- **What is left.** The reason why it does not go, whatever the disc: after five different endings the next word begins the same (`o`), and a fixed piece gives something different after every ending.
 
-## Chyby v kódu, ve čtení kola a v počítání
+## Errors in the code, in the reading of the wheel and in the counting
 
-1. **Sporný znak čtvrtého prstence (104° až 108,5°) není 170.** Má stavbu dvanáctého místa řady. Padá „7 z 9“ a „170 pod 170 řady“ u K2 i věta o něm v souhrnu.
-2. **„11 z 16“ u K1 není měřené kroky kandidáta.** Je to počet dvojic, které šev má rád; kroky 2 až 4 doslova dají 4 z 8. Příklad s řádkem 6 jde proti kroku 3.
-3. **U K1 je řádků se znakem, kterým slova končí, 17,** ne 16 (jeden se nedá posoudit).
-4. **Druhy u K2 jsou střižené podle dvojice běhů** (třída „kulaté“ pro `d` a `o`); bez ní 5 z 9 a každé desáté přeházení.
-5. **„9 z 9“ u K3 platí pro znaky, které snímá korpus;** u ruky 1 je prostým počtem `o` na začátku řádku častější než `d`. „`qo` po `y` a `d`, 2 ze 2“ platí pro podobu B, u ruky 1 jen po `y`.
-6. **K3 má svého zabijáka v sadě:** sloupce znaků před řádky na f49v (ruka 1) i f66r nesou `o`, `l`, `r`.
-7. **„Nejlepší kus K = 4“ u K5** závisí na tom, jak se měří místo.
+1. **The disputed sign of the fourth ring (104° to 108.5°) is not 170.** It has the construction of the twelfth place of the row. "7 of 9" and "170 under 170 of the row" fall in K2, and so does the sentence about it in the summary.
+2. **"11 of 16" in K1 is not measured by the steps of the candidate.** It is the number of pairs that the seam likes; steps 2 to 4 literally give 4 of 8. The example with line 6 goes against step 3.
+3. **In K1 the lines with a sign that words end in number 17,** not 16 (one cannot be judged).
+4. **The kinds in K2 are cut to fit the pair of runs** (the class "round" for `d` and `o`); without it 5 of 9 and every tenth shuffle.
+5. **"9 of 9" in K3 holds for the signs that the corpus takes;** in hand 1 by a plain count `o` at the beginning of a line is more frequent than `d`. "`qo` after `y` and `d`, 2 of 2" holds for form B, in hand 1 only after `y`.
+6. **K3 has its killer in the set:** the columns of signs before lines on f49v (hand 1) and f66r carry `o`, `l`, `r`.
+7. **The "best piece K = 4" in K5** depends on how the place is measured.
 
-Chybu v kódu hledající jsem nenašla; její čísla u K1, K4 a u posunutých znaků mi vyšla stejně.
+I did not find an error in the finder's code; her numbers for K1, K4 and for the shifted signs came out the same for me.
 
-## Soubory
+## Files
 
-Všechno v téhle složce; skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+Everything in this folder; the scripts are run from `data/` with `PYTHONPATH=../scripts:<this folder>`.
 
-- `op_lib.py`: vlastní čtenář přepisu a tabulka švu.
-- `op_kolo.py`, `op_kolo_run.txt`: všechny položky kola s úhly a znakem řady nad nimi.
-- `op_k1.py`, `op_k1_run.txt`: K1 znovu, prahy, těla textu, šest podob, přeházení, rozvržení znaků, kroky doslova, f49v.
-- `op_k1b.py`, `op_k1b_run.txt`: dvě čtení dvojice, T2, zlom řádku, znak navíc na prvních slovech.
-- `op_k1c.py`, `op_k1c_run.txt`: f76r a znak `s`.
-- `op_k2.py`, `op_k2_run.txt`: běhy devíti míst, přeházený prstenec, otočení o 15°.
-- `op_k3.py`, `op_k3_run.txt`: zrcadlo řady, znaky před řádkem, sloupce obou listů.
-- `op_k45.py`, `op_k45_run.txt`: K4 a K5.
-- `op_vyrezy.py`; výřezy `op_sporny_znak_velky.jpg` (sporný znak vedle 170 a dvanáctého místa řady), `op_sporny_znak.jpg` (arch osmnácti znaků), `op_zacatek.jpg` (začátek prstenců s nakreslenou čárou), `f66r_sken_levy_0.jpg` až `4`, `f66r_znaky_dole_a.jpg`, `f66r_znaky_dole_b.jpg` (sloupec znaků proti řádkům), `f76r_sken_levy_0.jpg` (znaky na okraji f76r).
+- `op_lib.py`: own transcription reader and the seam table.
+- `op_kolo.py`, `op_kolo_run.txt`: all items of the wheel with angles and the sign of the row above them.
+- `op_k1.py`, `op_k1_run.txt`: K1 again, thresholds, bodies of the text, six forms, shuffling, layout of the signs, steps literally, f49v.
+- `op_k1b.py`, `op_k1b_run.txt`: two readings of the pair, T2, line break, extra sign on the first words.
+- `op_k1c.py`, `op_k1c_run.txt`: f76r and the sign `s`.
+- `op_k2.py`, `op_k2_run.txt`: runs of nine places, shuffled ring, turn by 15°.
+- `op_k3.py`, `op_k3_run.txt`: mirror of the row, signs before a line, columns of both folios.
+- `op_k45.py`, `op_k45_run.txt`: K4 and K5.
+- `op_vyrezy.py`; crops `op_sporny_znak_velky.jpg` (the disputed sign beside 170 and the twelfth place of the row), `op_sporny_znak.jpg` (sheet of eighteen signs), `op_zacatek.jpg` (beginning of the rings with the drawn line), `f66r_sken_levy_0.jpg` to `4`, `f66r_znaky_dole_a.jpg`, `f66r_znaky_dole_b.jpg` (column of signs against lines), `f76r_sken_levy_0.jpg` (signs in the margin of f76r).

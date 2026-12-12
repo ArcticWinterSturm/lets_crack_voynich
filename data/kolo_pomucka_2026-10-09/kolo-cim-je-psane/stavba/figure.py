@@ -29,9 +29,9 @@ BEFORE_MARKS = "#111111"
 NAMES = {"1": "prstenec1", "3": "prstenec3", "4": "prstenec4"}
 EDGE = 14
 LEGEND = (
-    (OWN, "slovo, které kniha jinde nemá"),
-    (RARE, "jinde nejvýš pětkrát"),
-    (BEFORE_MARKS, "oblouk: slovo stojí hned před skupinou značek"),
+    (OWN, "word that the book has nowhere else"),
+    (RARE, "elsewhere five times at most"),
+    (BEFORE_MARKS, "arc: the word stands right before a group of marks"),
 )
 STRIP = 70
 FACE = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"

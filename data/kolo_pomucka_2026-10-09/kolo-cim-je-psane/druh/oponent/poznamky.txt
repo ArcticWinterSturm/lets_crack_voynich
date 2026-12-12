@@ -1,316 +1,316 @@
-OPONENTURA ČÁSTI „DRUH“: jako co se chovají slova kola f57v
-==========================================================
+OPPONENT REVIEW OF THE PART "KIND": what the words of the wheel f57v behave like
+================================================================================
 
-Otázka RemoteFox (9. 10. 2026 večer): „pokud je celý text šifrovaný; čím je šifrovaná šifrovací
-pomůcka? možná ty slova na ní nejsou šifrované? nebo jsou šifrované stejně jako popisky? zjisti“
+Question of RemoteFox (9 Oct 2026, evening): "if the whole text is encrypted; what is the cipher
+aid encrypted with? maybe the words on it are not encrypted? or are they encrypted the same as the labels? find out"
 
-Moje úloha: devět tvrzení hledačky vyvrátit, ne potvrdit. Kde si nejsem jistá, beru tvrzení jako
-oslabené.
+My task: to refute nine claims of the finder, not to confirm them. Where I am not sure, I take the claim
+as weakened.
 
-Co jsem přečetla, než jsem měřila (9. 10. 2026, 22:50 až 23:00)
----------------------------------------------------------------
-remotefox_analyza_kola.md (úvod, „Kde čteme kolo jinak než přepis“, „Prstence 1 a 3“, „Pět znaků“,
-„Slova kola“, „Střed“, „Sémantické teorie“ včetně „Čím je psané kolo samo“, „Dvě hypotézy o znacích
-textu“); SYSTEM.md; docs/system/korpusy.md; VLASTNOSTI.md (Slovník až Popisky a obrázky);
-EXPERIMENTY.md „Pasti při měření“; remotefox_analyza_spojeni_dokumentu.md kapitola „Kolo je
-dešifrovací pomůcka“ po „Pokusy“. Od hledačky: poznamky.txt, wheel_kind.py, všech devět měřicích
-skriptů a výpisy a_forms, h_check, i_transliteration, j_rings a tabulku podílů e_rates celé.
-Ze scripts/: unglued.py (Cutter, fits, read_source), corpus.py (build, letter_of, PatternCut,
+What I read before measuring (9 Oct 2026, 22:50 to 23:00)
+---------------------------------------------------------
+remotefox_analyza_kola.md (introduction, "Where we read the wheel differently from the transcription", "Rings 1 and 3", "Five signs",
+"Words of the wheel", "Middle", "Semantic theories" including "What the written wheel itself is", "Two hypotheses about the signs
+of the text"); SYSTEM.md; docs/system/korpusy.md; VLASTNOSTI.md (Vocabulary to Labels and pictures);
+EXPERIMENTY.md "Traps in measuring"; remotefox_analyza_spojeni_dokumentu.md chapter "The wheel is a
+decryption aid" up to "Experiments". From the finder: poznamky.txt, wheel_kind.py, all nine measuring
+scripts and the outputs a_forms, h_check, i_transliteration, j_rings and the table of shares e_rates in full.
+From scripts/: unglued.py (Cutter, fits, read_source), corpus.py (build, letter_of, PatternCut,
 standing_alone, words_of, Token).
 
-Co ve zprávě napadám (zapsáno před vlastním měřením)
-----------------------------------------------------
-N1. NULA NEDRŽÍ ČETNOST SLOV. Všechny kusy knihy jsou řady slov jdoucích za sebou. Kolo má 24 slov
-    z 65, která nikde jinde nestojí (známo předem, I64). Čtenář „all“ má mezi rysy „kolikrát stojí
-    jinde“ a „stojí jinde v odstavci“; souvislý odstavec má slov psaných jednou kolem 14 %, takže ho
-    od kola odliší už jen tohle. Že kolo „není odstavcový text“ (tvrzení 2), „padá na stranu popisku“
-    (3), „je nejblíž popiskům“ (4), „střed se chová jako popisky“ (5) a „má tvar posledního slova“ (7)
-    může říkat jedinou věc, která se věděla: kolo má hodně vzácných slov. Správná nula: kus téže
-    třídy se stejným rozdělením vzácnosti, jaké má kolo (24 slov nikde jinde, 11 jinde 1 až 5×, 11
-    jinde 6 až 50×, 19 jinde 51× a víc), vzatý z jednoho místa knihy.
-N2. TVRZENÍ 1 JE Z DVOU TŘETIN TAUTOLOGIE. 41 slov kola z 65 jsou slova knihy, takže jsou „postavená
-    jako slova knihy“ z definice. O stavbě vypovídá jen 24 slov, která jinde nestojí; ta se mají
-    srovnat se slovy knihy psanými jednou, ne s kusy běžného textu.
-N3. PRÁH POPLACHU „NESLOVA“ JE NEJNIŽŠÍ Z TŘÍD, a nejnižší třída jsou popisky ruky 1 (283 slov, 4 kusy,
-    které se nepřekrývají), o kterých hledačka sama píše, že tam padá, co slovem není.
-N4. ŘETÍZKY STŘEDU (6): kontrola jsou devítice slov jdoucích za sebou, tedy slova všech délek. Nápisy
-    středu jsou dlouhé (známo: průměr 7,1 znaku). Dlouhé slovo mimo vzorec se na tři kusy rozpadne
-    snáz samo od sebe. A „po řezu jinde stojí 0,895 jednotek“ je z konstrukce: řez řeže jen na slova,
-    která stojí samostatně aspoň desetkrát.
-N5. ZNAČKY: z kola jsou vyhozené položky o jednom znaku (a vs, ar, yf, vo), z kusů knihy slova o jednom
-    znaku vyhozená nejsou. Srovnávají se tedy kusy, které nejsou stejně čtené.
-N6. VEDLEJŠÍ NÁLEZ (9): řezač opatrného řezu závisí na f57v i přes počty slov (práh „zbytek stojí
-    aspoň dvakrát“), ne jen přes kus „d“. Výpis sám ukazuje „vor: stored 'v o r'“, což kus „d“ není.
-N7. MÍRY VYBRANÉ PO PROHLÉDNUTÍ: kontrasty uvnitř ruky (d_contrasts) a tři prstence bez středu
-    (j_rings) přibyly po prvním běhu, řetízky po poplachu ve volném řezu; hledačka to píše. Ve tvrzení 4
-    stojí dva podíly z 24 (začátek na o, koncovka -y), vybrané po prohlédnutí tabulky.
+What I attack in the report (written down before my own measuring)
+------------------------------------------------------------------
+N1. THE NULL DOES NOT HOLD WORD FREQUENCY. All pieces of the book are runs of words going one after another. The wheel has 24 words
+    out of 65 that stand nowhere else (known in advance, I64). The reader "all" has among its features "how many times it stands
+    elsewhere" and "stands elsewhere in the paragraph"; a continuous paragraph has about 14% words written once, so
+    this alone separates it from the wheel. That the wheel "is not paragraph text" (claim 2), "falls on the label side"
+    (3), "is nearest to labels" (4), "the middle behaves like labels" (5) and "has the shape of a last word" (7)
+    may say a single thing that was known: the wheel has many rare words. The right null: a piece of the same
+    class with the same distribution of rarity as the wheel has (24 words nowhere else, 11
+    elsewhere 1 to 5×, 11 elsewhere 6 to 50×, 19 elsewhere 51× and more), taken from one place in the book.
+N2. CLAIM 1 IS TWO THIRDS TAUTOLOGY. 41 words of the wheel out of 65 are words of the book, so they are "built
+    like words of the book" by definition. Only the 24 words that stand nowhere else say anything about construction; those are to be
+    compared with the words of the book written once, not with pieces of ordinary text.
+N3. THE ALARM THRESHOLD OF "NON-WORD" IS THE LOWEST OF THE CLASSES, and the lowest class are the labels of hand 1 (283 words, 4 pieces
+    that do not overlap), about which the finder herself writes that what is not a word falls there.
+N4. CHAINS OF THE MIDDLE (6): the control is nines of words going one after another, that is, words of all lengths. The inscriptions of the
+    middle are long (known: mean 7.1 signs). A long word outside the pattern falls apart into three pieces
+    more easily by itself. And "after the cut it stands elsewhere 0.895 units" is from the construction: the cut cuts only into words
+    that stand alone at least ten times.
+N5. MARKS: items of one sign (a vs, ar, yf, vo) are thrown out of the wheel, words of one
+    sign are not thrown out of the pieces of the book. So pieces are compared that are not read the same.
+N6. SIDE FINDING (9): the cutter of the careful cut depends on f57v even through the word counts (threshold "the rest stands
+    at least twice"), not only through the piece "d". The output itself shows "vor: stored 'v o r'", which the piece "d" is not.
+N7. MEASURES CHOSEN AFTER LOOKING: the contrasts inside a hand (d_contrasts) and the three rings without the middle
+    (j_rings) were added after the first run, the chains after the alarm in the loose cut; the finder writes so. In claim 4
+    there are two shares of 24 (beginning in o, ending -y), chosen after looking at the table.
 
-PŘEDPOVĚDI OPONENTKY (zapsané 9. 10. 2026 ve 23:00, před prvním vlastním měřením)
----------------------------------------------------------------------------------
-O1. Kusy odstavců se vzácností kola (N1) přečte čtenář „all“ jako popisky (L1 nebo L4) ve víc než
-    70 % případů u všech tří rukou. „Jako popisky“ je tedy u čtenáře „all“ vzácnost.
-O2. Proti takovým kusům odstavců už kolo vyloučené nebude u rukou 2 a 3 (tak daleko jako kolo bude
-    ležet aspoň 2,5 % kusů); u ruky 1 vyloučené zůstane, kvůli lavici (ruka 1 píše ch i ve vzácných
-    slovech; kolo má lavici v 15 % slov).
-O3. V kontrastu popisek × odstavec (tvrzení 3) padnou kusy odstavců se vzácností kola na stranu
-    popisku ve víc než 90 % u všech tří rukou.
-O4. Slova zevnitř řádků se vzácností kola přečte čtenář místa (tvrzení 7) jako „poslední“ ve většině
-    případů (přes 50 %).
-O5. Devítice slov se vzácností středu (7 nikde, 1 jednou až pětkrát, 1 šestkrát až padesátkrát)
-    z odstavců a kruhů přečte čtenář „all“ jako popisky ve víc než 80 %; čtenář tvaru mezi takovými
-    devíticemi druh nepozná líp než v 60 % (náhoda 33 až 50 %).
-O6. 24 slov kola, která jinde nestojí, bude mít věrohodnost dvojic znaků pod mediánem slov knihy
-    psaných jednou (kolo má rkedam, defo, ddal, eeety, soefchees), ale daleko nad zamíchanými: čekám
-    5. až 30. percentil stejně velkých sad popisků psaných jednou a pod 5. percentilem sad
-    z odstavců. Jednotlivých slov pod prahem 2,5 % slov knihy psaných jednou čekám 3 až 6 (z náhody
-    by bylo 0,6).
-O7. Slova knihy stejně dlouhá jako čtyři řetízky středu (8 až 10 znaků), která nejsou ve vzorci, se
-    na tři a víc samostatných slov rozpadnou ve 30 až 50 %; táž slova se zamíchanými znaky v méně
-    než 10 %. Čtyři z devíti u středu pak nebudou víc, než dá délka (aspoň 5 % sad stejně dlouhých
-    slov knihy jich bude mít tolik).
-O8. Pravidlo znaku navíc (tvrzení 8) zabere u prvních slov řádků se vzácností kola ČASTĚJI než
-    u všech prvních slov (pravidlo chce zbytek desetkrát častější než celé slovo, to splní hlavně
-    vzácná slova): čekám 25 až 40 %. Tvrzení 8 tedy vzácností nepadne; čekám, že drží.
-O9. Ze 119 řádků, které opatrný řez dělí jinak, jich 5 až 20 nebude kvůli kusu „d“.
-O10. Bez slov o jednom znaku v kusech knihy se zařazení kola nezmění (L4 nebo C4, odstup od odstavců
-    přes 1 bit na slovo); slov o jednom znaku čekám v kruzích a paprscích 3 až 6 %, v odstavcích
-    pod 2 %.
+PREDICTIONS OF THE OPPONENT (written on 9 Oct 2026 at 23:00, before the first own measuring)
+---------------------------------------------------------------------------------------------
+O1. Pieces of paragraphs with the rarity of the wheel (N1) are read by the reader "all" as labels (L1 or L4) in more than
+    70% of cases for all three hands. "As labels" is thus for the reader "all" rarity.
+O2. Against such pieces of paragraphs the wheel will no longer be shut out for hands 2 and 3 (at least 2.5% of pieces will lie
+    as far as the wheel); for hand 1 it will stay shut out, because of the bench (hand 1 writes ch even in rare
+    words; the wheel has a bench in 15% of words).
+O3. In the contrast label × paragraph (claim 3) pieces of paragraphs with the rarity of the wheel fall on the label side
+    in more than 90% for all three hands.
+O4. Words from inside lines with the rarity of the wheel are read by the place reader (claim 7) as "last" in most
+    cases (over 50%).
+O5. Nines of words with the rarity of the middle (7 nowhere, 1 once to five times, 1 six to fifty times)
+    from paragraphs and circles are read by the reader "all" as labels in more than 80%; the shape reader does not recognize the kind
+    between such nines better than in 60% (chance 33 to 50%).
+O6. The 24 words of the wheel that stand nowhere else will have a likelihood of sign pairs below the median of the words of the book
+    written once (the wheel has rkedam, defo, ddal, eeety, soefchees), but far above the shuffled: I expect
+    the 5th to 30th percentile of equally large sets of labels written once and below the 5th percentile of sets
+    from paragraphs. Single words below the threshold of 2.5% of words of the book written once I expect 3 to 6 (by chance
+    it would be 0.6).
+O7. Words of the book as long as the four chains of the middle (8 to 10 signs) that are not in the pattern fall apart
+    into three or more separate words in 30 to 50%; the same words with shuffled signs in less
+    than 10%. Four of nine at the middle will then not be more than length gives (at least 5% of sets of equally long
+    words of the book will have that many).
+O8. The extra-sign rule (claim 8) takes at the first words of lines with the rarity of the wheel MORE often
+    than at all first words (the rule wants the rest ten times more frequent than the whole word, which is met mainly by
+    rare words): I expect 25 to 40%. So claim 8 does not fall by rarity; I expect it to hold.
+O9. Of the 119 lines that the careful cut divides differently, 5 to 20 will not be because of the piece "d".
+O10. Without words of one sign in the pieces of the book the classification of the wheel does not change (L4 or C4, distance from paragraphs
+    over 1 bit per word); words of one sign I expect in circles and rays 3 to 6%, in paragraphs
+    under 2%.
 
 
-CO JSEM ZMĚŘILA (9. 10. 2026, 22:55 až 23:45)
-=============================================
-Čísla jsou opsaná z výpisů v téhle složce. Kde neříkám jinak, jde o podobu „jak je psán“ a čtenáře
-„all“; pět čísel za sebou jsou podoby jak je psán / opatrný řez / volný řez / samostatná slova /
-bucket. „Kus se stejnou vzácností“ = kus jedné třídy, který má v každé přihrádce vzácnosti tolik
-slov jako část kola (celé kolo 24 / 11 / 11 / 19: nikde jinde / 1 až 5× / 6 až 50× / 51× a víc),
-vzatý z jednoho místa třídy a čtený bez svých stránek (opp.py). Kontrola párování: podíl slov, která
-jinde nestojí, má každý takový kus 0,37 jako kolo.
+WHAT I MEASURED (9 Oct 2026, 22:55 to 23:45)
+============================================
+The numbers are copied from the outputs in this folder. Where I do not say otherwise, it is the form "as written" and the reader
+"all"; five numbers in a row are the forms as written / careful cut / loose cut / separate words /
+bucket. "A piece with the same rarity" = a piece of one class that has in every rarity bin as many
+words as the part of the wheel (whole wheel 24 / 11 / 11 / 19: nowhere else / 1 to 5× / 6 to 50× / 51× and more),
+taken from one place of the class and read without its own pages (opp.py). Pairing check: the share of words that
+stand nowhere else is 0.37 in every such piece, as in the wheel.
 
-0. Opakování jejích skriptů (rerun_finder.py)
----------------------------------------------
-Všech devět měřicích skriptů vyšlo do znaku stejně jako její uložené výpisy (a_forms 5 s, h_check
+0. Repeating her scripts (rerun_finder.py)
+------------------------------------------
+All nine measuring scripts came out to the sign the same as her stored outputs (a_forms 5 s, h_check
 2 s, i_transliteration 2 s, j_rings 16 s, b_not_words 187 s, c_kind 87 s, d_contrasts 108 s, e_rates
-9 s, f_position 81 s). Čísla ve zprávě jsem namátkou porovnala s výpisy: sedí, až na dvě místa.
-(a) „odstavce samy v 97 až 100 %“: v podobě samostatných slov je P2 93 %. (b) „naučená na
-popiscích pozná ruku na odstavcích v 54 %“ je jedno číslo z dvaceti, viz bod 5.
+9 s, f_position 81 s). I compared the numbers in the report with the outputs at random: they fit, except for two places.
+(a) "paragraphs themselves in 97 to 100%": in the form of separate words P2 is 93%. (b) "learned on
+labels it recognizes the hand on paragraphs in 54%" is one number of twenty, see point 5.
 
-1. Drží „není odstavcový text“ i proti kusům se stejnou vzácností? (o1_rarity.py)
----------------------------------------------------------------------------------
-PŘEDPOVĚĎ O1 a O2 NEVYŠLA. Kusy odstavců se vzácností kola čte čtenář „all“ dál jako odstavce
-(druh správně P1 86 %, P2 86 %, P3 89 %; čtenář tvaru 95 / 96 / 95 %). Čtenář slovníku u nich
-nepozná nic (0 %), jak má být.
-- Celé kolo: kusů odstavců se stejnou vzácností leží tak daleko jako kolo 0,0 % u P1, P2 i P3 ve
-  všech pěti podobách (čtenáři all, tvar; dvojice znaků nejvýš 1,0 %). Tři prstence bez středu
-  (55 slov): nejvýš 1,0 %.
-- Co se pohnulo: popisky ruky 1 už vyloučené nejsou (0,0 % → 17,7 % / 11,0 / 0,0 / 2,1 / 5,7),
-  kruhy 4,3 → 19,7 %, paprsky 0,7 → 24,7 %. Na „nejde rozhodnout“ to nic nemění.
-- Prosté podíly proti kusům se stejnou vzácností: lavici má 15 % slov kola, odstavce 25 až 72 %
-  (P1), 28 až 58 % (P2), 26 až 62 % (P3), kruhy 16 až 46 %, paprsky 22 až 49 %, popisky ruky 4
-  13 až 45 %. Z 11 podílů leží kolo v rozsahu P1 u 10, L4 10, C4 9, P3 8, P2 7, R4 7, L1 6:
-  odstavce ruky 1 vylučuje z prostých podílů jen lavice.
-ZÁVĚR: tvrzení 2 pro ruce 1, 2 a 3 drží i proti tvrdší nule. Můj hlavní útok nevyšel.
-
-2. Odstavce, které se neučila: ruka 4 a ruka 5 (o7, o8, o9, o12)
-----------------------------------------------------------------
-Bez předpovědi; přidáno po bodu 1. P4 = 544 slov na 10 stránkách s kruhy (f67r1 41, f67r2 126,
-f67v2 34, f68r1 31, f68r2 37, f68v3 55, f68v2 44, f69r 36, f70r2 101, fRos 39). P5 = 874 slov na 7
-stránkách, z toho 495 na f57r, f66r a f66v, tedy na zbylých třech stranách archu s kolem.
-- Mezi devíti třídami (jejích sedm, P4, P5) jsou tři prstence bez středu řečeny (all / tvar /
-  dvojice znaků): P4 P4 P4 / L4 P4 P4 / L4 L4 P4 / P4 P4 P4 / P4 P4 P4. Celé kolo zůstává L4
-  (tvar v psané podobě P4); od P4 ho ale odlišit nejde: kusů P4 se stejnou vzácností leží tak daleko
-  22,3 / 12,0 / 0,0 / 20,0 / 21,3 %.
-- Prstenec 1 (30 slov): P4 P4 P4 / R4 R4 P4 / L4 L4 P4 / R4 R4 P4 / P4 P4 P4. Prstenec 3: C4 ve
-  všech podobách (jednou P5 u dvojic znaků), P4 nevyloučené (13 až 41 %). Střed: L1 nebo L4, P4
-  0,0 až 2,7 %.
-- P5: 0,0 % ve všech podobách u celku i prstenců, i se stejnou vzácností; druh P5 se pozná v 95 až
-  100 %. Kolo tedy není psané jako text zbytku svého archu.
-- Jak spolehlivé je „řečeno P4“ (o8, kusy 55 slov, třídy váží stejně): z kusů knihy řečených P4 je
-  odstavci ruky 4 jen 29 až 43 % (all), odstavci jakékoli ruky 51 až 69 %, rukou 4 v jakémkoli druhu
-  66 až 81 %; tvar 37 až 44 / 63 až 73 / 65 až 78 %; dvojice znaků 23 až 51 / 37 až 65 / 82 až 89 %.
-  Čte se tedy hlavně ruka 4, druh z toho jistý není.
-- Druhá cesta bez čtenáře (o8): z 11 prostých podílů prstenců leží v rozsahu P4 všech 11 (proti
-  kusům jdoucím za sebou i se stejnou vzácností), C4 10 / 10, P1 9 / 10, L4 8 / 9, R4 9 / 8, P5 7 / 6.
-  Přes podoby P4 11/11, 9/9, 11/11, 10/11, 9/10; L4 8/9, 10/11, 9/9, 8/9, 8/9.
-- Není to tím, že je P4 malá třída (o12): se všemi třídami zmenšenými na 283 slov (30 výběrů) jsou
-  prstence řečeny P4 v 30 / 6 / 8 / 17 / 21 výběrech ze 30 (all; jinak L4 18, 15 a 11), tvar 30 / 15 /
-  6 / 19 / 22, dvojice znaků 25 / 22 / 22 / 20 / 22. Kusy se zamíchanými znaky jdou k L1 (54 až
-  100 %), k P4 nejvýš v 16 %. Pravé kusy P4 jsou ale řečeny P4 jen v 16 až 35 %.
-ZÁVĚR: „jako odstavcový text ne“ platí pro ruce 1, 2, 3 a 5. Od souvislého textu ruky 4 kolo odlišit
-nejde a prstence se čtou nejčastěji jako on. Rozdíl nese ruka nebo oddíl, ne druh místa.
-
-3. Strana popisku (tvrzení 3): o1_rarity.py, o11_label_side_p4.py a její d_contrasts_run.txt
+1. Does "is not paragraph text" hold even against pieces with the same rarity? (o1_rarity.py)
 --------------------------------------------------------------------------------------------
-PŘEDPOVĚĎ O3 NEVYŠLA: kusy odstavců se vzácností kola padají na stranu odstavce v 98 až 100 % (ruka
-1 a 2), v 64 až 90 % (ruka 4).
-- Celé kolo proti odstavcům se stejnou vzácností: ruka 1 a ruka 2 0,0 % ve všech podobách; ruka 4
-  24,3 / 12,7 / 0,0 / 21,0 / 20,7 % (ona 0,0 / 8,5 / 0,0 / 12,5 / 14,0 proti kusům jdoucím za sebou).
-- Stranu popisku dělá střed. V kontrastu ruky 1 je náskok celku 0,821 bitu × 65 slov = 53 bitů,
-  střed sám 8,149 × 9 = 73 bitů. Tři prstence bez středu (55 slov) padají v psané podobě na stranu
-  ODSTAVCE v kontrastu ruky 1 (all i tvar) a ruky 4 (všichni tři čtenáři); v kontrastu ruky 4 taky
-  v podobě samostatných slov a v bucket podobě, v kontrastu ruky 2 v podobě samostatných slov.
-- Kontrast naučený na ruce 1 řekne „popisek“ o kruzích ruky 4 se vzácností kola v 86 / 71 / 67 / 56 /
-  62 %, o jejích paprscích v 84 / 75 / 65 / 58 / 63 % a o jejích odstavcích ve 40 / 51 / 50 / 39 /
-  49 % (kusy jdoucí za sebou: 15 %, 18 % a 0 % v psané podobě). „Strana popisku“ tedy u textu ruky 4
-  s takovou vzácností neznamená popisek.
-- Kde prstence na straně popisku jsou (řezané podoby, kontrast ruky 1), leží tak daleko 11,0 / 6,7 /
-  13,3 / 13,0 % kusů odstavců ruky 4.
-- „Ruka se mezi druhy nepřenáší“: její výpis říká opak. Ruka 1 × ruka 4 naučená na popiscích pozná
-  ruku na odstavcích v 54 / 80 / 75 / 77 / 81 % (all) a v 72 / 81 / 75 / 78 / 81 % (tvar). Jen
-  opačným směrem (naučeno na odstavcích, čteno na popiscích) je to náhoda: 50 / 49 / 47 / 46 / 46 %.
-  Ve zprávě stojí jediné z těch čísel, 54 %.
+PREDICTION O1 AND O2 DID NOT COME OUT. Pieces of paragraphs with the rarity of the wheel are still read by the reader "all" as paragraphs
+(kind correctly P1 86%, P2 86%, P3 89%; shape reader 95 / 96 / 95%). The dictionary reader
+recognizes nothing in them (0%), as it should.
+- Whole wheel: pieces of paragraphs with the same rarity lie as far as the wheel 0.0% for P1, P2 and P3 in
+  all five forms (readers all, shape; sign pairs at most 1.0%). Three rings without the middle
+  (55 words): at most 1.0%.
+- What moved: labels of hand 1 are no longer shut out (0.0% → 17.7% / 11.0 / 0.0 / 2.1 / 5.7),
+  circles 4.3 → 19.7%, rays 0.7 → 24.7%. That changes nothing about "cannot be decided".
+- Plain shares against pieces with the same rarity: the bench is in 15% of the words of the wheel, paragraphs 25 to 72%
+  (P1), 28 to 58% (P2), 26 to 62% (P3), circles 16 to 46%, rays 22 to 49%, labels of hand 4
+  13 to 45%. Of 11 shares the wheel lies in the range of P1 at 10, L4 10, C4 9, P3 8, P2 7, R4 7, L1 6:
+  the paragraphs of hand 1 are shut out by the plain shares only by the bench.
+CONCLUSION: claim 2 holds for hands 1, 2 and 3 even against a harder null. My main attack did not work.
 
-4. Místo v kusu psaní (tvrzení 7): o1_rarity.py, o10_place_p4.py
-----------------------------------------------------------------
-PŘEDPOVĚĎ O4 NEVYŠLA tak, jak byla řečená: slova zevnitř řádků ruky 1 se vzácností kola čte čtenář
-„all“ jako první 48 %, uvnitř 32 %, poslední 21 %; čtenář tvaru jako uvnitř v 88 %. Kolo leží dál
-než ony (0,0 %; ruce 2 a 3 nejvýš 2,0 %).
-- Co tvrzení bere: čtenář místa je naučený na rukou 1 až 3. Běžný souvislý text ruky 4 (kusy 65
-  slov odstavců, většina slov uvnitř řádků) čte jako „poslední“ ve 47 / 47 / 49 / 45 / 43 % kusů
-  (naučeno na ruce 1) a v 54 / 37 / 45 / 50 / 47 % (naučeno na rukou 2 a 3). Tak daleko od „uvnitř“
-  jako kolo leží 3,7 / 18,0 / 1,7 / 14,7 / 1,7 % těch kusů (ruka 1) a 12,7 / 23,7 / 14,7 / 25,3 /
-  13,3 % (ruce 2 a 3); pro prstence bez středu 13 až 31 %.
-- Přenos mezi rukama, o který se opírá, platí jen pro kusy složené ze slov jednoho místa. Běžný text
-  ruky 1 čte čtenář naučený na rukou 2 a 3 jako „první“ v 75 / 86 / 68 / 57 % kusů (čtyři řezané
-  podoby).
-ZÁVĚR: „poslední“ říká, že slova kola nejsou jako slova zevnitř řádků rukou 1 až 3; totéž vyjde pro
-běžný text ruky 4. O místě slova to neříká nic.
+2. Paragraphs that she did not learn: hand 4 and hand 5 (o7, o8, o9, o12)
+-------------------------------------------------------------------------
+Without a prediction; added after point 1. P4 = 544 words on 10 pages with circles (f67r1 41, f67r2 126,
+f67v2 34, f68r1 31, f68r2 37, f68v3 55, f68v2 44, f69r 36, f70r2 101, fRos 39). P5 = 874 words on 7
+pages, of which 495 on f57r, f66r and f66v, that is, on the remaining three sides of the sheet with the wheel.
+- Among nine classes (her seven, P4, P5) the three rings without the middle are told (all / shape /
+  sign pairs): P4 P4 P4 / L4 P4 P4 / L4 L4 P4 / P4 P4 P4 / P4 P4 P4. The whole wheel stays L4
+  (shape in the written form P4); but it cannot be told apart from P4: pieces of P4 with the same rarity lie as far
+  22.3 / 12.0 / 0.0 / 20.0 / 21.3%.
+- Ring 1 (30 words): P4 P4 P4 / R4 R4 P4 / L4 L4 P4 / R4 R4 P4 / P4 P4 P4. Ring 3: C4 in
+  all forms (once P5 for sign pairs), P4 not shut out (13 to 41%). Middle: L1 or L4, P4
+  0.0 to 2.7%.
+- P5: 0.0% in all forms for the whole and the rings, even with the same rarity; the kind P5 is recognized in 95 to
+  100%. So the wheel is not written like the text of the rest of its sheet.
+- How reliable "told P4" is (o8, pieces of 55 words, classes weigh the same): of the pieces of the book told P4 only 29 to 43% are
+  paragraphs of hand 4 (all), 51 to 69% paragraphs of any hand, 66 to 81% hand 4 in any
+  kind; shape 37 to 44 / 63 to 73 / 65 to 78%; sign pairs 23 to 51 / 37 to 65 / 82 to 89%.
+  So it is mainly the hand 4 that is read, the kind is not certain from it.
+- The second way without the reader (o8): of 11 plain shares of the rings all 11 lie in the range of P4 (against
+  pieces going one after another and also with the same rarity), C4 10 / 10, P1 9 / 10, L4 8 / 9, R4 9 / 8, P5 7 / 6.
+  Over the forms of P4 11/11, 9/9, 11/11, 10/11, 9/10; L4 8/9, 10/11, 9/9, 8/9, 8/9.
+- It is not because P4 is a small class (o12): with all classes reduced to 283 words (30 draws) the
+  rings are told P4 in 30 / 6 / 8 / 17 / 21 draws of 30 (all; otherwise L4 18, 15 and 11), shape 30 / 15 /
+  6 / 19 / 22, sign pairs 25 / 22 / 22 / 20 / 22. Pieces with shuffled signs go to L1 (54 to
+  100%), to P4 at most in 16%. But the true pieces of P4 are told P4 only in 16 to 35%.
+CONCLUSION: "not as paragraph text" holds for hands 1, 2, 3 and 5. The wheel cannot be told apart from the continuous text of hand 4
+and the rings are read most often as it. The difference is carried by the hand or the section, not by the kind of place.
 
-5. Střed (tvrzení 5 a 6): o1_rarity.py, o3_chains.py
-----------------------------------------------------
-PŘEDPOVĚĎ O5 VYŠLA v první půlce: devítice se vzácností středu (7 / 1 / 1 / 0) čte čtenář „all“ jako
-popisky, ať jsou odkud chtějí: z P1 v 94 %, P2 93 %, P3 94 %, C4 94 %, R4 100 %. „Střed se chová
-jako popisky“ je u něj vzácnost. Druhá půlka zčásti: čtenář tvaru u takových devític pozná druh ve
-40 / 64 / 59 % (odstavce), 53 % (kruhy), 44 % (paprsky), 94 až 98 % (popisky); čtenář dvojic znaků
-v 78 až 87 % u odstavců, to jsem nečekala.
-- Odstavce proti středu zůstávají vyloučené i se stejnou vzácností (0,0 až 0,3 % v psané podobě;
-  přes podoby ruka 1 nejvýš 0,3 %, ruka 2 nejvýš 3,7 % (bucket), ruka 4 nejvýš 3,7 % (opatrný řez)).
-- Kruh vyloučený není: kruhů se stejnou vzácností leží tak daleko 5,0 / 8,0 / 0,0 / 4,3 / 9,7 %
-  (all); čtenář tvaru je vylučuje (1,7 / 1,3 / 0,0 / 1,0 / 2,0 %). V kontrastu popisek × kruh ruky 4:
-  kruhy 1,7 / 2,0 / 0,0 / 2,3 / 5,7 %, paprsky 4,0 / 12,7 / 0,0 / 9,3 / 15,7 %.
-- Co ze středu zbývá jako tvar: 7 slov z 9 začíná na `o` (devítice odstavců se stejnou vzácností
-  0 až 56 %, popisků 11 až 89 %) a žádné nemá lavici.
-PŘEDPOVĚĎ O7 VYŠLA zčásti. Řetízek (slovo rozřezané na tři a víc samostatných slov) podle délky
-slova, všechna slova knihy / jen ta, která jinde nestojí / slova losovaná znak po znaku / táž slova se
-zamíchanými znaky: 8 znaků 16,7 / 22,2 / 20,2 / 3,5 %; 9 znaků 26,3 / 26,7 / 28,3 / 1,2 %; 10 znaků
-36,4 / 38,5 / 36,3 / 1,8 %.
-- Slovo losované znak po znaku, ve kterém žádná slova nejsou, je řetízkem stejně často jako
-  skutečné slovo téže délky. Řez tedy „několik slov psaných dohromady“ nedokládá.
-- Devítice slov knihy stejně dlouhých jako slova středu (8 10 8 8 8 6 4 5 7 znaků): čtyři a víc
-  řetízků má 30,8 % devític z L1, 17,2 % z L4, 4,0 % z P1, 3,5 % z C4, 0,9 % z P2, 0,1 % z P3, 1,6 %
-  z celé knihy; se stejnou vzácností 16,5 / 20,2 / 5,5 / 4,2 / 2,6 / 0,8 / 2,4 %; losovaná slova
-  1,8 %. Její kontrola (devítice jdoucí za sebou): 2,7 % L1, 3,0 % L4, žádná jinde.
-- Celé kolo, 6 řetízků z 65: se stejnými délkami a vzácností jich tolik má 42,9 % sad z L4, 10,5 %
-  z P1, 6,8 % z C4, 6,5 % z celé knihy (ona: 34 % L4, 0,7 % C4, 0 % odstavce).
-- „Po řezu jinde stojí 0,895 jednotek“ je z konstrukce. Kusy řetízků středu stojí v odstavcích
-  samostatně: `ot` 12×, `odar` 20×, `am` 73×, `opar` 7×, `air` 64×, `dl` 18×, `y` 258×, `aral` 16×,
-  `ar` 331×, `kal` 25×, `dy` 245×; práh řezu je 10 (se sloučenými volnými tvary). Polovina z nich
-  je těsně nad prahem, „běžné kusy“ to nejsou.
+3. Label side (claim 3): o1_rarity.py, o11_label_side_p4.py and her d_contrasts_run.txt
+---------------------------------------------------------------------------------------
+PREDICTION O3 DID NOT COME OUT: pieces of paragraphs with the rarity of the wheel fall on the side of paragraphs in 98 to 100% (hand
+1 and 2), in 64 to 90% (hand 4).
+- Whole wheel against paragraphs with the same rarity: hand 1 and hand 2 0.0% in all forms; hand 4
+  24.3 / 12.7 / 0.0 / 21.0 / 20.7% (she 0.0 / 8.5 / 0.0 / 12.5 / 14.0 against pieces going one after another).
+- The label side is made by the middle. In the contrast of hand 1 the lead of the whole is 0.821 bit × 65 words = 53 bits,
+  the middle alone 8.149 × 9 = 73 bits. The three rings without the middle (55 words) fall in the written form on the side of
+  PARAGRAPHS in the contrast of hand 1 (all and shape) and of hand 4 (all three readers); in the contrast of hand 4 also
+  in the form of separate words and in the bucket form, in the contrast of hand 2 in the form of separate words.
+- The contrast learned on hand 1 says "label" about the circles of hand 4 with the rarity of the wheel in 86 / 71 / 67 / 56 /
+  62%, about her rays in 84 / 75 / 65 / 58 / 63% and about her paragraphs in 40 / 51 / 50 / 39 /
+  49% (pieces going one after another: 15%, 18% and 0% in the written form). So "label side" for the text of hand 4
+  with such rarity does not mean a label.
+- Where the rings are on the label side (cut forms, contrast of hand 1), 11.0 / 6.7 /
+  13.3 / 13.0% of pieces of paragraphs of hand 4 lie as far.
+- "The hand does not transfer between kinds": her output says the opposite. Hand 1 × hand 4 learned on labels recognizes
+  the hand on paragraphs in 54 / 80 / 75 / 77 / 81% (all) and in 72 / 81 / 75 / 78 / 81% (shape). Only in the
+  opposite direction (learned on paragraphs, read on labels) it is chance: 50 / 49 / 47 / 46 / 46%.
+  In the report stands only one of those numbers, 54%.
 
-6. Slova, která jinde nestojí (tvrzení 1): o2_only_here.py
-----------------------------------------------------------
-PŘEDPOVĚĎ O6 NEVYŠLA. 24 slov kola, která jinde nestojí, má věrohodnost dvojic znaků −3,322; sady 24
-slov knihy psaných jednou: P1 −3,286 (−3,693 až −2,869), L1 −3,337, L4 −3,191, C4 −3,016, R4 −3,284,
-P2 −3,001, P3 −2,943. Na úrovni kola nebo pod ní leží 43,3 % sad P1, 57,1 % L1, 24,0 % L4, 40,3 %
-R4, 10,0 % C4, 3,7 % P3, 0,3 % P2. Táž slova se zamíchanými znaky −5,7 až −6,3, cizí −7,125.
-- Žádné z 24 slov není zvláštní (pod 2,5 % slov knihy téže délky psaných jednou): 0 z 24; nejníž
-  leží `defo` (5,9 %) a `soefchees` (8,4 %).
-- Kontrola: 6 zamíchaných slov z 24 test pozná v 61 až 100 % a taková sada dosáhne hodnoty kola
-  v 0,0 až 4,7 %; 2 zamíchaná z 24 v 5,7 až 68 %. Mezi 24 slovy tedy nejde vyloučit dvě až pět
-  neslov, šest skoro ano.
-- Po částech: prstence 17 slov −3,466 (P1 23,7 %, L4 16,2 %, P2 0,0 %); prstenec 1 11 slov −3,718
-  (P1 8,7 %, L4 11,0 %, R4 2,7 %, P2 0,0 %, P3 0,7 %; 3 zamíchaná z 11 dosáhnou v 11 až 39 %, 6 z 11
-  v 0 až 1 %); prstenec 3 6 slov −3,042 (36 až 81 %); střed 7 slov −3,069 (31 až 82 %; 2 zamíchaná
-  ze 7 dosáhnou v 0 až 4 %).
-ZÁVĚR: tvrzení 1 drží i druhou cestou. Vzácná slova kola jsou jako vzácná slova ruky 1 a popisků,
-ne jako vzácná slova rukou 2 a 3.
+4. Place in a piece of writing (claim 7): o1_rarity.py, o10_place_p4.py
+-----------------------------------------------------------------------
+PREDICTION O4 DID NOT COME OUT as it was stated: words from inside lines of hand 1 with the rarity of the wheel are read by the reader
+"all" as first 48%, inside 32%, last 21%; by the shape reader as inside in 88%. The wheel lies further
+than they do (0.0%; hands 2 and 3 at most 2.0%).
+- What the claim takes: the place reader is learned on hands 1 to 3. Ordinary continuous text of hand 4 (pieces of 65
+  words of paragraphs, most words inside lines) it reads as "last" in 47 / 47 / 49 / 45 / 43% of pieces
+  (learned on hand 1) and in 54 / 37 / 45 / 50 / 47% (learned on hands 2 and 3). As far from "inside"
+  as the wheel does lie 3.7 / 18.0 / 1.7 / 14.7 / 1.7% of those pieces (hand 1) and 12.7 / 23.7 / 14.7 / 25.3 /
+  13.3% (hands 2 and 3); for rings without the middle 13 to 31%.
+- The transfer between hands on which it leans holds only for pieces composed of words of one place. Ordinary text
+  of hand 1 is read by the reader learned on hands 2 and 3 as "first" in 75 / 86 / 68 / 57% of pieces (four cut
+  forms).
+CONCLUSION: "last" says that the words of the wheel are not like words from inside lines of hands 1 to 3; the same comes out for
+ordinary text of hand 4. It says nothing about the place of the word.
 
-7. Znak navíc (tvrzení 8): o4_letters.py
-----------------------------------------
-PŘEDPOVĚĎ O8 NEVYŠLA ve směru. Pravidlo podle vzácnosti slova, jen slova začínající na `d p s t y`:
-první slova řádků 29,3 / 70,0 / 67,2 / 6,3 % (nikde jinde / 1 až 5× / 6 až 50× / 51× a víc), slova
-uvnitř řádků 18,9 / 36,7 / 30,4 / 1,3 %, popisky 7,5 / 24,5 / 19,2 / 0,0 %.
-- Sady prvních slov řádků se vzácností kola a se stejným podílem takových začátků (26 z 65): pravidlo
-  zabere u 13,8 % (6,2 až 21,5 %), ne u 24,1 %; tak málo jako kolo (4 z 65) má 3,3 % sad. Slova
-  uvnitř řádků 7,7 % (1,5 až 16,9 %), kolo je u nich obyčejné (35 %). Tři prstence 4 z 55: 4,0 %
-  sad prvních slov. Prstenec 1, 3 z 30: 8,7 %.
-ZÁVĚR: kolo je blíž slovům zevnitř řádků, ale sbírku začátků řádků test na 65 slovech nevylučuje.
+5. Middle (claims 5 and 6): o1_rarity.py, o3_chains.py
+------------------------------------------------------
+PREDICTION O5 CAME OUT in the first half: nines with the rarity of the middle (7 / 1 / 1 / 0) are read by the reader "all" as
+labels, wherever they are from: from P1 in 94%, P2 93%, P3 94%, C4 94%, R4 100%. "The middle behaves
+like labels" is for it rarity. The second half partly: the shape reader recognizes the kind in such nines in
+40 / 64 / 59% (paragraphs), 53% (circles), 44% (rays), 94 to 98% (labels); the reader of sign pairs
+in 78 to 87% for paragraphs, which I did not expect.
+- Paragraphs against the middle stay shut out even with the same rarity (0.0 to 0.3% in the written form;
+  over the forms hand 1 at most 0.3%, hand 2 at most 3.7% (bucket), hand 4 at most 3.7% (careful cut)).
+- The circle is not shut out: circles with the same rarity lie as far as 5.0 / 8.0 / 0.0 / 4.3 / 9.7%
+  (all); the shape reader shuts them out (1.7 / 1.3 / 0.0 / 1.0 / 2.0%). In the contrast label × circle of hand 4:
+  circles 1.7 / 2.0 / 0.0 / 2.3 / 5.7%, rays 4.0 / 12.7 / 0.0 / 9.3 / 15.7%.
+- What of the middle is left as a shape: 7 words of 9 begin with `o` (nines of paragraphs with the same rarity
+  0 to 56%, of labels 11 to 89%) and none has a bench.
+PREDICTION O7 CAME OUT partly. A chain (a word cut into three or more separate words) by the length of the
+word, all words of the book / only those that stand nowhere else / words drawn sign by sign / the same words with
+shuffled signs: 8 signs 16.7 / 22.2 / 20.2 / 3.5%; 9 signs 26.3 / 26.7 / 28.3 / 1.2%; 10 signs
+36.4 / 38.5 / 36.3 / 1.8%.
+- A word drawn sign by sign, in which there are no words, is a chain as often as a
+  real word of the same length. So the cut does not prove "several words written together".
+- Nines of words of the book as long as the words of the middle (8 10 8 8 8 6 4 5 7 signs): four or more
+  chains are had by 30.8% of nines from L1, 17.2% from L4, 4.0% from P1, 3.5% from C4, 0.9% from P2, 0.1% from P3, 1.6%
+  from the whole book; with the same rarity 16.5 / 20.2 / 5.5 / 4.2 / 2.6 / 0.8 / 2.4%; drawn words
+  1.8%. Her control (nines going one after another): 2.7% L1, 3.0% L4, none elsewhere.
+- Whole wheel, 6 chains of 65: with the same lengths and rarity that many are had by 42.9% of sets from L4, 10.5%
+  from P1, 6.8% from C4, 6.5% from the whole book (she: 34% L4, 0.7% C4, 0% paragraphs).
+- "After the cut it stands elsewhere 0.895 units" is from the construction. The pieces of chains of the middle stand in paragraphs
+  alone: `ot` 12×, `odar` 20×, `am` 73×, `opar` 7×, `air` 64×, `dl` 18×, `y` 258×, `aral` 16×,
+  `ar` 331×, `kal` 25×, `dy` 245×; the threshold of the cut is 10 (with merged free forms). Half of them
+  are just above the threshold, they are not "ordinary pieces".
 
-8. Kus `d` (tvrzení 9): o5_careful.py
--------------------------------------
-PŘEDPOVĚĎ O9 NEVYŠLA: ze 119 řádků je 118 kvůli kusu `d` a jeden (f3r.9 `vor` → `v o r`) kvůli tomu,
-že slovo `v` má počet jen z kola. Řezač s f57v dává uložený sloupec bez rozdílu (0 z 38 540).
-- Pět setkání „zvlášť“, která kus `d` přenesou přes práh (89 / 9 = 9,2 %; bez nich 89 / 4 = 4,3 %):
-  čtyřikrát `l d` v řadě sedmnácti (druhý prstenec, abeceda `o l d r …`), protože kniha píše slovo
-  `ld` čtyřikrát; jednou `okal d` v prvním prstenci. Značky `o d` to nejsou.
+6. Words that stand nowhere else (claim 1): o2_only_here.py
+-----------------------------------------------------------
+PREDICTION O6 DID NOT COME OUT. The 24 words of the wheel that stand nowhere else have a likelihood of sign pairs −3.322; sets of 24
+words of the book written once: P1 −3.286 (−3.693 to −2.869), L1 −3.337, L4 −3.191, C4 −3.016, R4 −3.284,
+P2 −3.001, P3 −2.943. At the level of the wheel or below it lie 43.3% of sets P1, 57.1% L1, 24.0% L4, 40.3%
+R4, 10.0% C4, 3.7% P3, 0.3% P2. The same words with shuffled signs −5.7 to −6.3, foreign −7.125.
+- None of the 24 words is special (below 2.5% of words of the book of the same length written once): 0 of 24; lowest
+  lie `defo` (5.9%) and `soefchees` (8.4%).
+- Control: 6 shuffled words of 24 are recognized by the test in 61 to 100% and such a set reaches the value of the wheel
+  in 0.0 to 4.7%; 2 shuffled of 24 in 5.7 to 68%. So among the 24 words two to five
+  non-words cannot be ruled out, six almost can.
+- By parts: rings 17 words −3.466 (P1 23.7%, L4 16.2%, P2 0.0%); ring 1 11 words −3.718
+  (P1 8.7%, L4 11.0%, R4 2.7%, P2 0.0%, P3 0.7%; 3 shuffled of 11 reach it in 11 to 39%, 6 of 11
+  in 0 to 1%); ring 3 6 words −3.042 (36 to 81%); middle 7 words −3.069 (31 to 82%; 2 shuffled
+  of 7 reach it in 0 to 4%).
+CONCLUSION: claim 1 holds by the second way too. The rare words of the wheel are like the rare words of hand 1 and of labels,
+not like the rare words of hands 2 and 3.
 
-9. Slova o jednom znaku (N5): o6_single.py
-------------------------------------------
-PŘEDPOVĚĎ O10 VYŠLA v hlavní věci. Slov o jednom znaku je P1 4,7 %, P2 2,5 %, P3 2,7 %, L1 7,8 %,
-L4 2,4 %, C4 4,6 %, R4 2,0 % (čekala jsem v odstavcích pod 2 %). Bez nich se zařazení kola nemění
-(L4; odstavce 0,0 %; C4 3,3 → 4,7 %).
+7. Extra sign (claim 8): o4_letters.py
+--------------------------------------
+PREDICTION O8 DID NOT COME OUT in direction. The rule by the rarity of the word, only words beginning with `d p s t y`:
+first words of lines 29.3 / 70.0 / 67.2 / 6.3% (nowhere else / 1 to 5× / 6 to 50× / 51× and more), words
+inside lines 18.9 / 36.7 / 30.4 / 1.3%, labels 7.5 / 24.5 / 19.2 / 0.0%.
+- Sets of first words of lines with the rarity of the wheel and with the same share of such beginnings (26 of 65): the rule
+  takes at 13.8% (6.2 to 21.5%), not at 24.1%; as little as the wheel (4 of 65) is had by 3.3% of sets. Words
+  inside lines 7.7% (1.5 to 16.9%), the wheel is ordinary at them (35%). Three rings 4 of 55: 4.0%
+  of sets of first words. Ring 1, 3 of 30: 8.7%.
+CONCLUSION: the wheel is closer to words from inside lines, but the collection of beginnings of lines is not ruled out by the test on 65 words.
 
-10. Chyba v jejím kódu (o13_first_page.py)
-------------------------------------------
-wheel_kind.Shelf.units_read vynechává z počtů jednu stránku; kontroly složené z řádků knihy (kusy se
-zasazenými neslovy a tytéž kusy bez zásahu v b_not_words.py) běží přes dvě až pět stránek a čtou se
-jen bez první. Slovo na další stránce pak počítá samo sebe. Míra „stojí jinde“ u takového kusu bez
-zásahu: L4 0,891 místo 0,631 (+0,219), L1 0,936 místo 0,520 (+0,410), C4 +0,062, P1 +0,031. Míra
-dvojic znaků se hne o +0,002 až +0,013 bitu, vzorec vůbec. Sloupec „elsewhere“ u zasazených kusů
-v b_not_words_run.txt je tedy špatně; tvrzení 1 stojí na dvojicích znaků a nemění se.
+8. Piece `d` (claim 9): o5_careful.py
+-----------------------------------
+PREDICTION O9 DID NOT COME OUT: of 119 lines 118 are because of the piece `d` and one (f3r.9 `vor` → `v o r`) because
+the word `v` has a count only from the wheel. The cutter with f57v gives the stored column without difference (0 of 38,540).
+- Five encounters "separately" that carry the piece `d` over the threshold (89 / 9 = 9.2%; without them 89 / 4 = 4.3%):
+  four times `l d` in the row of seventeen (second ring, alphabet `o l d r …`), because the book writes the word
+  `ld` four times; once `okal d` in the first ring. The marks `o d` are not it.
+
+9. Words of one sign (N5): o6_single.py
+---------------------------------------
+PREDICTION O10 CAME OUT in the main thing. Words of one sign are P1 4.7%, P2 2.5%, P3 2.7%, L1 7.8%,
+L4 2.4%, C4 4.6%, R4 2.0% (I expected in paragraphs under 2%). Without them the classification of the wheel does not change
+(L4; paragraphs 0.0%; C4 3.3 → 4.7%).
+
+10. Error in her code (o13_first_page.py)
+-----------------------------------------
+wheel_kind.Shelf.units_read leaves out one page from the counts; controls composed of lines of the book (pieces with planted
+non-words and the same pieces without intervention in b_not_words.py) run over two to five pages and are read
+only without the first. A word on the next page then counts itself. The measure "stands elsewhere" in such a piece without
+intervention: L4 0.891 instead of 0.631 (+0.219), L1 0.936 instead of 0.520 (+0.410), C4 +0.062, P1 +0.031. The measure
+of sign pairs moves by +0.002 to +0.013 bit, the pattern not at all. The column "elsewhere" for planted pieces
+in b_not_words_run.txt is thus wrong; claim 1 stands on sign pairs and does not change.
 
 
-PŘEDPOVĚDI: CO VYŠLO
-====================
-O1 ne, O2 ne, O3 ne, O4 ne (jen zčásti), O5 ano v první půlce, O6 ne, O7 zčásti, O8 ne, O9 ne,
-O10 ano. Šest z deseti nevyšlo, a to ty, které mířily na hlavní věc: že „není odstavec“ je jen
-vzácnost slov. Není. Co hledaččina tvrzení zeslabilo, nebyla nula se vzácností, ale třída, kterou
-neučila (odstavce ruky 4), a kontrola, která nedržela délku slova.
+PREDICTIONS: WHAT CAME OUT
+==========================
+O1 no, O2 no, O3 no, O4 no (only partly), O5 yes in the first half, O6 no, O7 partly, O8 no, O9 no,
+O10 yes. Six of ten did not come out, and those that aimed at the main thing: that "is not a paragraph" is only
+the rarity of words. It is not. What weakened the finder's claims was not the null with rarity, but a class that she
+did not learn (paragraphs of hand 4), and a control that did not hold the word length.
 
 
-VERDIKTY
+VERDICTS
 ========
-1 drží. 2 oslabené (ruce 1, 2, 3 a 5 ano; odstavce ruky 4 jsou u prstenců nejbližší třída).
-3 vyvrácené (stranu popisku dělá střed; ruka se podle jejího výpisu přenáší). 4 oslabené (v nabídce
-chyběly odstavce ruky 4; řetízky jsou délka a vzácnost). 5 oslabené (prstenec 1 mezi odstavci
-a paprsky ruky 4; kruh u středu vyloučený není). 6 oslabené (počet sedí, „řetízek“ a „běžné kusy“ ne).
-7 vyvrácené (čte se ruka, ne místo). 8 oslabené (3,3 % sad prvních slov). 9 drží (118 + 1).
+1 holds. 2 weakened (hands 1, 2, 3 and 5 yes; paragraphs of hand 4 are the nearest class for the rings).
+3 refuted (the label side is made by the middle; the hand transfers by her output). 4 weakened (the offer
+lacked paragraphs of hand 4; chains are length and rarity). 5 weakened (ring 1 between paragraphs
+and rays of hand 4; the circle at the middle is not shut out). 6 weakened (the count fits, "chain" and "ordinary pieces" do not).
+7 refuted (the hand is read, not the place). 8 weakened (3.3% of sets of first words). 9 holds (118 + 1).
 
 
-MEZE OPONENTURY A CO NEVIDÍ
-===========================
-1. Čtenáři jsou její (tytéž rysy, totéž vyhlazení). Nezávislou druhou cestou jsou jen prosté podíly
-   (11 podílů) a u tvrzení 1 slova psaná jednou. Vlastní klasifikátor jsem nestavěla.
-2. P4 má 544 slov na 10 stránkách; „řečeno P4“ je spolehlivé jako „ruka 4“ (66 až 89 %), ne jako
-   „odstavec“ (37 až 73 %). Nález zní „nejde vyloučit a čte se tak nejčastěji“, ne „prstence jsou
-   odstavce“.
-3. Kus se stejnou vzácností jde přes 100 až 250 slov třídy; u malých tříd (L1 283, R4 349, P4 544)
-   pokryje třetinu třídy a kusy se hodně překrývají. Vzácnost držím ve čtyřech přihrádkách, délku
-   slova jen u řetízků.
-4. Měření 2 a body o ruce 4 v měřeních 3 a 4 (o7 až o12) přibyla po prvním běhu, bez předpovědi
-   zapsané předem.
-5. Všechno stojí na našem čtení kola (značky nejsou slova) a na rukou z hlavičky přepisu; sken jsem
-   neprocházela. Že kolo psala ruka 1, jsem neověřovala; měření říká jen, že jeho slova nejsou jako
-   odstavce ruky 1 ani ruky 5.
-6. Jestli slova kola něco znamenají, jestli jsou to příklady, tabulka výstupů nebo zpráva, z tvaru
-   slov neplyne. Šev mezi sousedy na kole jsem neměřila.
-7. Tahle oponentura nezávislou recenzí neprošla.
+LIMITS OF THE OPPONENT REVIEW AND WHAT IT DOES NOT SEE
+======================================================
+1. The readers are hers (the same features, the same smoothing). An independent second way are only the plain shares
+   (11 shares) and for claim 1 words written once. I did not build my own classifier.
+2. P4 has 544 words on 10 pages; "told P4" is reliable as "hand 4" (66 to 89%), not as
+   "paragraph" (37 to 73%). The finding is "cannot be ruled out and is read so most often", not "the rings are
+   paragraphs".
+3. A piece with the same rarity goes over 100 to 250 words of the class; for small classes (L1 283, R4 349, P4 544)
+   it covers a third of the class and the pieces overlap a lot. I hold rarity in four bins, word length
+   only for chains.
+4. Measurement 2 and the points about hand 4 in measurements 3 and 4 (o7 to o12) were added after the first run, with no prediction
+   written in advance.
+5. Everything stands on our reading of the wheel (marks are not words) and on the hands from the header of the transcription; I did not
+   go through the scan. That the wheel was written by hand 1 I did not verify; the measurement says only that its words are not like
+   paragraphs of hand 1 or hand 5.
+6. Whether the words of the wheel mean anything, whether they are examples, a table of outputs or a message, does not follow from the shape of
+   the words. I did not measure the seam between neighbours on the wheel.
+7. This opponent review has not passed an independent review.
 
 
-SOUBORY (všechny v téhle složce)
-================================
-rerun_finder.py, rerun_finder_run.txt, rerun/   její skripty znovu, výpisy do znaku stejné
-opp.py                                          sdílené: vzácnost, kus se stejnou vzácností
-o1_rarity.py, …_run.txt                         sedm tříd, kontrasty, místo, podíly proti stejné vzácnosti
-o2_only_here.py, …_run.txt                      24 slov, která jinde nestojí
-o3_chains.py, …_run.txt                         řetízky podle délky slova
-o4_letters.py, …_run.txt                        znak navíc při stejné vzácnosti a začátcích
-o5_careful.py, …_run.txt                        kus `d` opatrného řezu
-o6_single.py, …_run.txt                         slova o jednom znaku
-o7_other_paragraphs.py, …_run.txt               devět tříd: s odstavci rukou 4 a 5 (celek, prstence)
-o8_p4.py, …_run.txt                             spolehlivost „řečeno P4“ a prosté podíly
-o9_parts_nine.py, …_run.txt                     devět tříd pro prstenec 1, prstenec 3 a střed
-o10_place_p4.py, …_run.txt                      čtenář místa nad textem ruky 4
-o11_label_side_p4.py, …_run.txt                 strana popisku nad textem ruky 4
-o12_equal_size.py, …_run.txt                    třídy zmenšené na stejný počet slov
-o13_first_page.py, …_run.txt                    chyba: kontroly bez první stránky kusu
-Do repozitáře jsem nic nezapsala a nic jsem necommitovala.
+FILES (all in this folder)
+==========================
+rerun_finder.py, rerun_finder_run.txt, rerun/   her scripts again, outputs the same to the sign
+opp.py                                          shared: rarity, a piece with the same rarity
+o1_rarity.py, …_run.txt                         seven classes, contrasts, place, shares against the same rarity
+o2_only_here.py, …_run.txt                      the 24 words that stand nowhere else
+o3_chains.py, …_run.txt                         chains by word length
+o4_letters.py, …_run.txt                        extra sign at the same rarity and beginnings
+o5_careful.py, …_run.txt                        piece `d` of the careful cut
+o6_single.py, …_run.txt                         words of one sign
+o7_other_paragraphs.py, …_run.txt               nine classes: with paragraphs of hands 4 and 5 (whole, rings)
+o8_p4.py, …_run.txt                             reliability of "told P4" and plain shares
+o9_parts_nine.py, …_run.txt                     nine classes for ring 1, ring 3 and the middle
+o10_place_p4.py, …_run.txt                      place reader over the text of hand 4
+o11_label_side_p4.py, …_run.txt                 label side over the text of hand 4
+o12_equal_size.py, …_run.txt                    classes reduced to the same number of words
+o13_first_page.py, …_run.txt                    error: controls without the first page of a piece
+I wrote nothing to the repository and committed nothing.

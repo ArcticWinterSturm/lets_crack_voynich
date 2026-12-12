@@ -1,5 +1,5 @@
 """
-Two pictures of where the words of the wheel of f57v lie, for the page of RemoteFox (labels in Czech).
+Two pictures of where the words of the wheel of f57v lie, for the page of RemoteFox (labels in English).
 
 Question  The pictures of b_not_words.py and c_kind.py: (1) where every part of the wheel lies between the
           words of the book and what is no word of the book, (2) how far every class of the book lies behind
@@ -35,20 +35,20 @@ SEED = 9102031
 PIECES = 200
 CONTROLS = 20
 LOW = 0.025
-PART_NAMES = {"wheel": "celé kolo", "ring 1": "prstenec 1", "ring 3": "prstenec 3", "ring 4": "prstenec 4", "centre": "střed"}
+PART_NAMES = {"wheel": "whole wheel", "ring 1": "ring 1", "ring 3": "ring 3", "ring 4": "ring 4", "centre": "centre"}
 CLASS_NAMES = {
-    "P1": "odstavce, ruka 1",
-    "P2": "odstavce, ruka 2",
-    "P3": "odstavce, ruka 3",
-    "L1": "popisky, ruka 1",
-    "L4": "popisky, ruka 4",
-    "C4": "kruhy, ruka 4",
-    "R4": "paprsky, ruka 4",
+    "P1": "paragraphs, hand 1",
+    "P2": "paragraphs, hand 2",
+    "P3": "paragraphs, hand 3",
+    "L1": "labels, hand 1",
+    "L4": "labels, hand 4",
+    "C4": "circles, hand 4",
+    "R4": "rays, hand 4",
 }
 COLOURS = {"P1": "#1f4e9c", "P2": "#5b8fd6", "P3": "#9cc3ee", "L1": "#e08a1e", "L4": "#c0392b", "C4": "#2e8b57", "R4": "#8aa52b"}
-CONTROL_NAMES = {"shuffled": "znaky zamíchané ve slově", "foreign": "slova jiných jazyků", "chain 2": "slova losovaná po znacích"}
+CONTROL_NAMES = {"shuffled": "signs shuffled inside the word", "foreign": "words of other languages", "chain 2": "words drawn sign by sign"}
 CONTROL_COLOURS = {"shuffled": "#888888", "foreign": "#222222", "chain 2": "#8e44ad"}
-FORM_NAMES = {"written": "text, jak je psán", "bucket": "bucket korpus"}
+FORM_NAMES = {"written": "text as written", "bucket": "bucket corpus"}
 
 
 def main() -> None:
@@ -77,17 +77,17 @@ def words_or_not() -> None:
         for name, found in controls.items():
             axis.scatter([piece["pairs"] for piece in found], [piece["elsewhere"] for piece in found], s=9, alpha=0.5, color=CONTROL_COLOURS[name], marker="x" if name != "chain 2" else "+", label=CONTROL_NAMES[name], linewidths=0.8)
         wheel = nw.measured(shelf.units_read(part, wk.in_form(runs[part], "written"), wk.SEVEN))
-        axis.scatter([wheel["pairs"]], [wheel["elsewhere"]], s=330, marker="*", color="#ffd400", edgecolors="black", linewidths=1.4, zorder=5, label="kolo")
+        axis.scatter([wheel["pairs"]], [wheel["elsewhere"]], s=330, marker="*", color="#ffd400", edgecolors="black", linewidths=1.4, zorder=5, label="wheel")
         axis.set_title(f"{PART_NAMES[part]} ({size} slov)", fontsize=13)
-        axis.set_xlabel("jak čekaný je znak po znaku před ním\n(bity; víc vpravo = stavba slov knihy)", fontsize=10)
+        axis.set_xlabel("how expected a sign is after the sign before it\n(bits; further right = construction of the words of the book)", fontsize=10)
         axis.grid(alpha=0.25)
         print(f"{part}: pairs {wheel['pairs']:.3f}, elsewhere {wheel['elsewhere']:.3f}")
-    axes[0].set_ylabel("podíl slov, která stojí i jinde v knize", fontsize=11)
+    axes[0].set_ylabel("share of words that stand elsewhere in the book too", fontsize=11)
     handles = [plt.Line2D([], [], marker="o", linestyle="", markersize=8, color=COLOURS[name], label=CLASS_NAMES[name]) for name in wk.TRAINED]
     handles += [plt.Line2D([], [], marker="+" if name == "chain 2" else "x", linestyle="", markersize=8, color=CONTROL_COLOURS[name], label=label) for name, label in CONTROL_NAMES.items()]
-    handles.append(plt.Line2D([], [], marker="*", linestyle="", markersize=17, markerfacecolor="#ffd400", markeredgecolor="black", label="kolo nebo jeho část"))
+    handles.append(plt.Line2D([], [], marker="*", linestyle="", markersize=17, markerfacecolor="#ffd400", markeredgecolor="black", label="wheel or its part"))
     figure.legend(handles=handles, loc="lower center", ncol=6, fontsize=10, frameon=False)
-    figure.suptitle("Slova kola f57v mezi slovy knihy a tím, co slovy knihy není (text, jak je psán; tečka = kus knihy o stejném počtu slov)", fontsize=14)
+    figure.suptitle("Words of the wheel f57v among the words of the book and what is not words of the book (text as written; dot = a piece of the book with the same number of words)", fontsize=14)
     figure.tight_layout(rect=(0, 0.11, 1, 0.95))
     figure.savefig(HERE / "kolo_slovo_neslovo.png", dpi=130)
     print(f"written {HERE / 'kolo_slovo_neslovo.png'}")
@@ -113,15 +113,15 @@ def kinds() -> None:
         axis.set_xscale("symlog", linthresh=0.5)
         axis.set_xlim(-10, 0.25)
         axis.set_xticks([-8, -4, -2, -1, -0.5, -0.25, 0])
-        axis.set_xticklabels(["−8", "−4", "−2", "−1", "−0,5", "−0,25", "0"])
-        axis.set_xlabel("o kolik bitů na slovo je třída za nejbližší třídou (0 = nejbližší)", fontsize=11)
+        axis.set_xticklabels(["−8", "−4", "−2", "−1", "−0.5", "−0.25", "0"])
+        axis.set_xlabel("by how many bits per word the class lies behind the nearest class (0 = nearest)", fontsize=11)
         axis.set_title(FORM_NAMES[form], fontsize=13)
         axis.grid(axis="x", alpha=0.25)
     handles = [plt.Line2D([], [], marker="o", linestyle="", markersize=11, markerfacecolor=COLOURS[name], markeredgecolor=COLOURS[name], label=f"{name} = {CLASS_NAMES[name]}") for name in wk.TRAINED]
-    handles.append(plt.Line2D([], [], marker="o", linestyle="", markersize=11, markerfacecolor="white", markeredgecolor="#555555", markeredgewidth=2, label="prázdné kolečko = vyloučeno (tak daleko je méně než 2,5 % pravých kusů té třídy)"))
+    handles.append(plt.Line2D([], [], marker="o", linestyle="", markersize=11, markerfacecolor="white", markeredgecolor="#555555", markeredgewidth=2, label="empty circle = shut out (less than 2.5% of the true pieces of that class lie this far)"))
     figure.legend(handles=handles, loc="lower center", ncol=4, fontsize=10, frameon=False, bbox_to_anchor=(0.5, 0.035))
-    figure.text(0.5, 0.012, "Popisky ruky 1 a paprsky ruky 4 mají u 65 slov jen 4 a 5 kusů, které se nepřekrývají: jejich vyloučení je slabé. Vyloučení odstavců stojí na 160 a více kusech.", ha="center", fontsize=9.5, color="#444444")
-    figure.suptitle("Kterému druhu textu knihy jsou slova kola f57v nejblíž (čtenář nad všemi rysy slova)", fontsize=14)
+    figure.text(0.5, 0.012, "Labels of hand 1 and rays of hand 4 have at 65 words only 4 and 5 pieces that do not overlap: their shutting out is weak. The shutting out of paragraphs stands on 160 or more pieces.", ha="center", fontsize=9.5, color="#444444")
+    figure.suptitle("Which kind of text of the book the words of the wheel f57v are nearest to (reader over all features of the word)", fontsize=14)
     figure.tight_layout(rect=(0, 0.17, 1, 0.94))
     figure.savefig(HERE / "kolo_druh.png", dpi=130)
     print(f"written {HERE / 'kolo_druh.png'}")

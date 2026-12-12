@@ -1,87 +1,87 @@
-# Rám a výplň: poznámky
+# Frame and filler: notes
 
-Směr: je psané slovo pár písmen z kotouče zabalený do výplně? Noc na 9. 10. 2026. Nic tu není měřené proti náhodě; čísla jsou jen „sedí u k z n“ na sadě příkladů.
+Direction: is the written word a few letters from the disc wrapped in filler? Night of 9 Oct 2026. Nothing here is measured against chance; the numbers are only "fits at k z n" on a set of examples.
 
-**Jednou větou:** rám ze značek drží jen u dvou příkladů třetího prstence a nikde jinde; když se z textu sundá výplň, zbyde míň než slovo, takže rám zprávu nést nemůže. Vedle toho jedna věc z geometrie: pod číslovanými znaky řady stojí ve čtvrtém prstenci právě ta písmena, kterými začínají slova sloupce f66r.
+**In one sentence:** the frame made of marks holds only for two examples of the third ring and nowhere else; when the filler is taken off the text, less than a word is left, so the frame cannot carry a message. Besides that, one thing from the geometry: under the numbered signs of the row, the fourth ring carries exactly the letters that the words of the f66r column begin with.
 
-## 1. Která písmena slova jsou písmena značek
+## 1. Which letters of the word are the letters of the marks
 
-Výpis: `ram1_table_run.txt` (i s tím, co stojí na paprsku značek a slova v ostatních prstencích).
+Output: `ram1_table_run.txt` (including what stands on the ray of the marks and of the word in the other rings).
 
-**T2, dvacet položek prstenců 3 a 1**
+**T2, twenty items of rings 3 and 1**
 
-| prstenec, čtvrtina | značky | slovo | písmena značek ve slově (místo) | co zbyde |
+| ring, quadrant | marks | word | letters of the marks in the word (place) | what is left |
 |---|---|---|---|---|
-| 3, 1. | `o d` | `okeeod` | `o` 1. a 5., `d` 6. ze 6 | `kee` |
-| 3, 1. | `l o` | `lkeeol` | `l` 1. a 6., `o` 5. ze 6 | `kee` |
-| 3, 2. | `yf` | `aros` | nic | `aros` |
-| 3, 2. | `s y` | `chedaiin` | nic | `chedaiin` |
-| 3, 3. | `k` | `eeety` | nic (`t` místo `k`) | `eeety` |
-| 3, 3. | `x` | `deeodal` | nic | `deeodal` |
-| 3, 3. | `vo` | `tchor` | `o` 3. ze 4 | `tch·r` |
-| 3, 3. | `sh` | `kedar` | nic | `kedar` |
-| 3, 4. | `172` | `daiin` | nic | `daiin` |
-| 1, 1. | `v` | `saly` | nic | `saly` |
-| 1, 1. | `vs ar` | `okees` | `s` 5. z 5 | `okee` |
-| 1, 1. | `o d` | `soefchees` | `o` 2. z 8 | `s·efchees` |
-| 1, 1. | `l g` | `sos` | nic | `sos` |
-| 1, 2. | `f o` | `rkedam` | nic | `rkedam` |
-| 1, 2. | `sh` | `ofol` | nic | `ofol` |
-| 1, 2. | `s y` | `daiir` | nic | `daiir` |
-| 1, 3. | `a r` | `opaiin` | `a` 3. z 5 | `op·iin` |
-| 1, 3. | `v r` | `okeey` | nic | `okeey` |
-| 1, 4. | `d o l` | `shkeal` | `l` 5. z 5 | `shkea` |
-| 1, 4. | `o k` | `sher` | nic | `sher` |
+| 3, 1st | `o d` | `okeeod` | `o` 1st and 5th, `d` 6th of 6 | `kee` |
+| 3, 1st | `l o` | `lkeeol` | `l` 1st and 6th, `o` 5th of 6 | `kee` |
+| 3, 2nd | `yf` | `aros` | nothing | `aros` |
+| 3, 2nd | `s y` | `chedaiin` | nothing | `chedaiin` |
+| 3, 3rd | `k` | `eeety` | nothing (`t` in place of `k`) | `eeety` |
+| 3, 3rd | `x` | `deeodal` | nothing | `deeodal` |
+| 3, 3rd | `vo` | `tchor` | `o` 3rd of 4 | `tch·r` |
+| 3, 3rd | `sh` | `kedar` | nothing | `kedar` |
+| 3, 4th | `172` | `daiin` | nothing | `daiin` |
+| 1, 1st | `v` | `saly` | nothing | `saly` |
+| 1, 1st | `vs ar` | `okees` | `s` 5th of 5 | `okee` |
+| 1, 1st | `o d` | `soefchees` | `o` 2nd of 8 | `s·efchees` |
+| 1, 1st | `l g` | `sos` | nothing | `sos` |
+| 1, 2nd | `f o` | `rkedam` | nothing | `rkedam` |
+| 1, 2nd | `sh` | `ofol` | nothing | `ofol` |
+| 1, 2nd | `s y` | `daiir` | nothing | `daiir` |
+| 1, 3rd | `a r` | `opaiin` | `a` 3rd of 5 | `op·iin` |
+| 1, 3rd | `v r` | `okeey` | nothing | `okeey` |
+| 1, 4th | `d o l` | `shkeal` | `l` 5th of 5 | `shkea` |
+| 1, 4th | `o k` | `sher` | nothing | `sher` |
 
-**T1, patnáct dvojic f66r**
+**T1, fifteen pairs of f66r**
 
-| slovo | znaky | písmena znaků ve slově (místo) | co zbyde |
+| word | signs | letters of the signs in the word (place) | what is left |
 |---|---|---|---|
-| `rary` | `y o` | `y` 4. ze 4 | `rar` |
-| `sals` | `s sh` | `s` 1. a 4. | `al` |
-| `qor` | `y d o` | `o` 2. ze 3 | `q·r` |
-| `dary` | `f 169` | nic | `dary` |
-| `ykeol` | `x air d` | nic | `ykeol` |
-| `saly` | `sh`, `y` | `y` 4.; `sh` jako `s` 1. | `al` |
-| `salf` | `f f` | `f` 4. | `sal` |
-| `fary` | `y`, `o` | `y` 4. | `far` |
-| `qotesy` | `d s f` | `s` 5. ze 6 | `qote·y` |
-| `ykaly` | `c 172` | nic | `ykaly` |
-| `doly` | `x t` | nic | `doly` |
-| `saiin` | `o 172 l` | nic | `saiin` |
-| `qokal` | `r t` | nic (`t` jako `k` 3.) | `qokal` |
-| `qolsa` | `o x p` | `o` 2. z 5 | `q·lsa` |
-| `raral` | `d` | nic | `raral` |
+| `rary` | `y o` | `y` 4th of 4 | `rar` |
+| `sals` | `s sh` | `s` 1st and 4th | `al` |
+| `qor` | `y d o` | `o` 2nd of 3 | `q·r` |
+| `dary` | `f 169` | nothing | `dary` |
+| `ykeol` | `x air d` | nothing | `ykeol` |
+| `saly` | `sh`, `y` | `y` 4th; `sh` as `s` 1st | `al` |
+| `salf` | `f f` | `f` 4th | `sal` |
+| `fary` | `y`, `o` | `y` 4th | `far` |
+| `qotesy` | `d s f` | `s` 5th of 6 | `qote·y` |
+| `ykaly` | `c 172` | nothing | `ykaly` |
+| `doly` | `x t` | nothing | `doly` |
+| `saiin` | `o 172 l` | nothing | `saiin` |
+| `qokal` | `r t` | nothing (`t` as `k` 3rd) | `qokal` |
+| `qolsa` | `o x p` | `o` 2nd of 5 | `q·lsa` |
+| `raral` | `d` | nothing | `raral` |
 
-**Proč `o d` popředu a `l o` pozpátku.** Obě slova jsou jedno pravidlo: první značka na začátek, výplň, a na konec `o` + souhláska z dvojice. Pořadí značek rozhoduje jen o prvním písmenu; konec je vždy `od`, `ol`, protože slovo na `lo` končit neumí. `o d` → `o` + `kee` + `od`, `l o` → `l` + `kee` + `ol`.
+**Why `o d` forwards and `l o` backwards.** Both words are one rule: the first mark at the beginning, the filler, and at the end `o` + the consonant of the pair. The order of the marks decides only the first letter; the ending is always `od`, `ol`, because a word cannot end in `lo`. `o d` → `o` + `kee` + `od`, `l o` → `l` + `kee` + `ol`.
 
-**Pravidla „rám je ze značek“, napsaná předem** (`ram2_rules_run.txt`):
+**Rules "the frame is made of marks", written in advance** (`ram2_rules_run.txt`):
 
-| pravidlo | T2 | T1 |
+| rule | T2 | T1 |
 |---|---|---|
-| první písmeno slova je první značka | 2 z 20 (`okeeod`, `lkeeol`) | 2 z 15 (`sals`, `qolsa`) |
-| poslední písmeno je poslední značka | 2 z 20 (`okeeod`, `shkeal`) | 2 z 15 (`saly`, `salf`) |
-| poslední písmeno je některá značka | 4 z 20 | 5 z 15 |
-| první značka vpředu, `o` + druhá na konci | 2 z 20 | 0 z 15 |
-| oba kraje přes kotouč, kolo jak je nakreslené (značka = znak řady, čte se čtvrtý prstenec pod ním) | 2 z 20 (`lkeeol`, `okeey`) | 1 z 15 (`dary`) |
-| totéž opačně (značka = znak čtvrtého prstence, čte se řada nad ním) | 0 z 20 | 2 z 15 (`rary`, `doly`) |
-| oba kraje přes kotouč, čtvrtý prstenec otočený kamkoli (po půl stupni) | nejvýš 4 z 20 | nejvýš 6 z 15 |
+| the first letter of the word is the first mark | 2 of 20 (`okeeod`, `lkeeol`) | 2 of 15 (`sals`, `qolsa`) |
+| the last letter is the last mark | 2 of 20 (`okeeod`, `shkeal`) | 2 of 15 (`saly`, `salf`) |
+| the last letter is some mark | 4 of 20 | 5 of 15 |
+| the first mark in front, `o` + the second at the end | 2 of 20 | 0 of 15 |
+| both edges across the disc, wheel as drawn (mark = sign of the row, the fourth ring under it is read) | 2 of 20 (`lkeeol`, `okeey`) | 1 of 15 (`dary`) |
+| the same the other way round (mark = sign of the fourth ring, the row above it is read) | 0 of 20 | 2 of 15 (`rary`, `doly`) |
+| both edges across the disc, fourth ring turned to any position (in half degrees) | at most 4 of 20 | at most 6 of 15 |
 
-Poslední řádek neříká nic: když slova posunu proti značkám o jedno (pár, který nic neznamená), najde hledání 3 z 20 a 6 z 15.
+The last line says nothing: when I shift the words against the marks by one (a pair that means nothing), the search finds 3 of 20 and 6 of 15.
 
-**Čím se řídí výplň.** Ze dvou příkladů se stejnou výplní to poznat nejde. Zkusila jsem:
+**What governs the filler.** From two examples with the same filler this cannot be told. I tried:
 
-- **Čtvrtina:** `kee` stojí třikrát v první čtvrtině (`okeeod`, `lkeeol`, `okees`) a jednou ve třetí (`okeey`), `ked` dvakrát ve druhé (`rkedam`, `dkedar`) a jednou ve třetí (`kedar`). Pravidlo z toho není.
-- **Paprsek:** na paprsku `okeeod` stojí v prvním prstenci `l g sos`, ve čtvrtém `c f`; na paprsku `lkeeol` `defo f o` a `y l`. Výplň tam není. Střed na ty dva paprsky nemíří.
-- **Značka `o` přes kotouč:** pod `o` řady stojí ve druhé čtvrtině `k` (v první `v`, které kniha nepíše). Obě dvojice mají `o`, obě slova `k`. Dál v kandidátovi K3.
+- **Quadrant:** `kee` stands three times in the first quadrant (`okeeod`, `lkeeol`, `okees`) and once in the third (`okeey`), `ked` twice in the second (`rkedam`, `dkedar`) and once in the third (`kedar`). No rule comes out of that.
+- **Ray:** on the ray of `okeeod` stand `l g sos` in the first ring and `c f` in the fourth; on the ray of `lkeeol` `defo f o` and `y l`. No filler there. The middle does not point at these two rays.
+- **Mark `o` across the disc:** under the `o` of the row stands `k` in the second quadrant (in the first `v`, which the book does not write). Both pairs have `o`, both words `k`. More in candidate K3.
 
-## 2. Výplň sundaná
+## 2. Filler taken off
 
-Výpis: `ram3_strip_run.txt`. Výplň = co na čtvrtém prstenci jako samostatný znak nestojí (`q`, `ch`, `sh`, `e`, a `a`, `i`, `n` mimo `aiin`, `ar`, `dar`); v užším řezu i `d` před koncovým `y` po `e` (list píše `oteedy`, kde kolo má `otey`).
+Output: `ram3_strip_run.txt`. Filler = what does not stand on the fourth ring as a separate sign (`q`, `ch`, `sh`, `e`, and `a`, `i`, `n` outside `aiin`, `ar`, `dar`); in the narrower cut also `d` before a final `y` after `e` (the folio writes `oteedy` where the wheel has `otey`).
 
-**Dvacet nejčastějších slov podoby B:**
+**The twenty most frequent words of form B:**
 
-| slovo | zbyde | slovo | zbyde |
+| word | left | word | left |
 |---|---|---|---|
 | `chedy` | `y` | `or` | `o r` |
 | `ol` | `o l` | `chey` | `y` |
@@ -94,9 +94,9 @@ Výpis: `ram3_strip_run.txt`. Výplň = co na čtvrtém prstenci jako samostatn�
 | `ar` | `ar` | `y` | `y` |
 | `qokeey` | `o k y` | `qokar` | `o k ar` |
 
-Dvacet slov dá dvanáct různých zbytků; pět slov nese jen `y`, tři `o k y`, tři `o k aiin`.
+Twenty words give twelve different remainders; five words carry only `y`, three `o k y`, three `o k aiin`.
 
-**První tři řádky f66r, jen písmena z kotouče:**
+**The first three lines of f66r, only the letters from the disc:**
 
 ```
 1 (znak y)  p d aiin | o t y | o p y | p | f y | d d y | y p s | o l p d | o k d l s
@@ -104,13 +104,13 @@ Dvacet slov dá dvanáct různých zbytků; pět slov nese jen `y`, tři `o k y`
 3 (znak s)  y k y | d y | t d y | o k s | o | o k o | d y | k y | y | k y
 ```
 
-Druhý řádek je sedmkrát `o k` a jedna položka (`dar`, `l`, `y`, `d`). **Rám sám nese míň než slovo:** rozdíly mezi slovy (`e` proti `ee`, `ch` proti `sh`, `q` nebo nic) jsou ve výplni. Kdyby zprávu nesla písmena z kotouče a výplň byl obal, byla by zpráva chudší než text.
+The second line is seven times `o k` and one item (`dar`, `l`, `y`, `d`). **The frame by itself carries less than a word:** the differences between words (`e` against `ee`, `ch` against `sh`, `q` or nothing) are in the filler. If the message were carried by the letters from the disc and the filler were a wrapper, the message would be poorer than the text.
 
-**T3 říká totéž z druhé strany:** kolo `daiin otey ofchey`, list `pdaiin oteedy opchedy`. Rám je stejný (`d…aiin`, `o…y`, `o…y`), mění se výplň, a jen o volné tvary (`f` → `p`, `e` → `ee`, `d` před `y`). Dál za třetí slovo to nejde: `okedals` proti `dkedar` a `chefchy` proti `soefchees` vypadaly jako pokračování, ale `keda` má v knize 77 slov a `efch`/`epch` 52.
+**T3 says the same from the other side:** the wheel `daiin otey ofchey`, the folio `pdaiin oteedy opchedy`. The frame is the same (`d…aiin`, `o…y`, `o…y`), the filler changes, and only by free forms (`f` → `p`, `e` → `ee`, `d` before `y`). It does not go beyond the third word: `okedals` against `dkedar` and `chefchy` against `soefchees` looked like a continuation, but `keda` has 77 words in the book and `efch`/`epch` 52.
 
-## 3. `aqua` přes kotouč a do obalu
+## 3. `aqua` across the disc and into the wrapper
 
-Výpis: `ram4_encrypt_run.txt`, každý krok vypsaný. Z kola je: řada je pevný kotouč, čtvrtý prstenec pohyblivý, po slově jde jeho poslední znak pod index. **Hádání:** (G1) vstup: sedmnáct latinských písmen `a b c d e f g i l m n o p r s t u` na sedmnáct míst řady po řadě; (G2) index je první místo řady u nakresleného začátku; (G3) ze čtyř míst písmene se bere první po směru hodin, pod kterým čtvrtý prstenec nese znak, který kniha píše; (G4) dvě písmena dělají jedno slovo; (G5) výplň: A vždy `kee`, B vysoký znak říká čtvrtinu prvního písmene (nic, `k`, `t`, `p`) a počet `e` čtvrtinu druhého.
+Output: `ram4_encrypt_run.txt`, every step printed. From the wheel: the row is a fixed disc, the fourth ring is movable, after a word its last sign goes under the index. **Guess:** (G1) input: seventeen Latin letters `a b c d e f g i l m n o p r s t u` onto seventeen places of the row in order; (G2) the index is the first place of the row at the drawn beginning; (G3) of the four places of the letter, the first clockwise is taken under which the fourth ring carries a sign that the book writes; (G4) two letters make one word; (G5) filler: A always `kee`, B the gallows says the quadrant of the first letter (nothing, `k`, `t`, `p`) and the number of `e` the quadrant of the second.
 
 ```
 aqua, kolo jak je nakreslené
@@ -122,35 +122,35 @@ aqua rosacea et in vino, znak y:  ykeeos kkeeos okeeol okeeol ykeeo? lkee ?keeor
                              B:   yeos ktos okeol okol yko? l ?eor mteeaiin darkof redar
 ```
 
-Co z vlastností textu padá samo a co ne:
+What of the properties of the text falls out by itself and what does not:
 
-- **Tvar slova:** začátek + jádro + koncovka ano, ale začátky jsou `k`, `m`, `l`, `t`, `aiin`, `dar` (zásoba čtvrtého prstence) a nikdy `ch`, `sh`, `q`; konce `-od`, `-os`, `-ot`, `-ok`, `-of`. Kniha začíná polovinu slov na `ch`, `sh`, `qo`.
-- **Šev:** žádný. Naopak: po otočení posledního znaku pod index dá písmeno na prvním místě řady tentýž znak znovu (`…d` a další slovo `d…`), což kniha nedělá.
-- **Otazníky ve výpisu:** při některých nastaveních nestojí pod žádným ze čtyř míst písmene znak, který kniha píše. Čtvrtý prstenec má 35 položek na 68 míst řady.
-- Začátek řádku, konec řádku, volné dvojice: nic.
+- **Shape of the word:** beginning + core + ending yes, but the beginnings are `k`, `m`, `l`, `t`, `aiin`, `dar` (the stock of the fourth ring) and never `ch`, `sh`, `q`; endings `-od`, `-os`, `-ot`, `-ok`, `-of`. The book begins half of its words with `ch`, `sh`, `qo`.
+- **Seam:** none. On the contrary: after the last sign is turned under the index, the letter on the first place of the row gives the same sign again (`…d` and the next word `d…`), which the book does not do.
+- **Question marks in the output:** with some settings, no sign that the book writes stands under any of the four places of the letter. The fourth ring has 35 items on 68 places of the row.
+- Beginning of a line, end of a line, free pairs: nothing.
 
-Postup doslova je tedy mrtvý. K otázce „proč čtyřikrát“ z něj zbyde jedna věc: ze čtyř míst téhož znaku řady má znak, který se dá napsat, jen část (v první čtvrtině 10 míst ze 17, ve druhé 10), takže písař, který hledá pod písmenem něco psatelného, musí chodit po čtvrtinách.
+So the procedure taken literally is dead. For the question "why four times" one thing is left from it: of the four places of the same sign of the row, only a part carries a sign that can be written (in the first quadrant 10 places of 17, in the second 10), so a scribe who looks under the letter for something writable has to walk through the quadrants.
 
-## Kandidáti
+## Candidates
 
-### K1: Oblékání dvojice (jedno místo)
+### K1: Dressing a pair (one place)
 
-1. Vezmi dvě značky, jak stojí za sebou (`o d`, `l o`).
-2. První napiš na začátek slova.
-3. Vlož výplň; v obou příkladech `kee`.
-4. Na konec napiš `o` a souhlásku z dvojice.
+1. Take two marks as they stand one after the other (`o d`, `l o`).
+2. Write the first at the beginning of the word.
+3. Insert the filler; in both examples `kee`.
+4. At the end write `o` and the consonant of the pair.
 
-**Příklad:** `l o` → `l`, `kee`, `o` + `l` = `lkeeol`; `o d` → `o` + `kee` + `od` = `okeeod`.
+**Example:** `l o` → `l`, `kee`, `o` + `l` = `lkeeol`; `o d` → `o` + `kee` + `od` = `okeeod`.
 
-**Sedí:** T2 2 z 20 (ze šesti skupin, které mají `o` a souhlásku, 2). T1 doslova 0 z 15; volněji (první znak dopředu, poslední na konec, mezi ně `al`) 2 z 15: `sals`, `saly`. V knize mají oba tvary dvojčata se stejnou výplní (`okod`/`lkol`, `okeod`/`lkeol`, …; známé jako I68).
+**Fits:** T2 2 of 20 (of the six groups that have `o` and a consonant, 2). T1 literally 0 of 15; more loosely (first sign forward, last at the end, `al` between them) 2 of 15: `sals`, `saly`. In the book both shapes have twins with the same filler (`okod`/`lkol`, `okeod`/`lkeol`, …; known as I68).
 
-**Nesedí:** osmnáct položek T2, třináct T1; `d…od` v knize není ani jednou; `o…od` jsou v knize hlavně popisky, `l…ol` odstavce podoby B.
+**Does not fit:** eighteen items of T2, thirteen of T1; `d…od` is not in the book even once; `o…od` are mostly labels in the book, `l…ol` paragraphs of form B.
 
-**Zabilo ho:** krok 2 a krok 3 výš. Zůstává jako popis dvou položek, ne jako šifra.
+**Killed it:** step 2 and step 3 above. It stays as a description of two items, not as a cipher.
 
-### K2: Na listu jde znak s prostředkem a kraje jsou písmena pod čísly (opakuje se, na jednom listu)
+### K2: On the folio the sign goes with the middle and the edges are the letters under the numbers (repeats, on one folio)
 
-Jak je kolo nakreslené, stojí ve čtvrtém prstenci pod číslovanými znaky řady (`ram5_numbered_run.txt`; na narovnaných čtvrtinách je to vidět okem):
+As the wheel is drawn, the fourth ring stands under the numbered signs of the row (`ram5_numbered_run.txt`; on the straightened quadrants it can be seen by eye):
 
 ```
         1. čtvrtina   2. čtvrtina   4. čtvrtina
@@ -159,64 +159,64 @@ Jak je kolo nakreslené, stojí ve čtvrtém prstenci pod číslovanými znaky �
 171     s             y             l
 ```
 
-1. Slovo sloupce má tvar kraj + `a` nebo `o` + `r` nebo `l` + kraj.
-2. Prostředek jde se znakem vedle slova: `x` s `ol`, `sh` s `al`, `y` a `o` spolu s `ar` (`x` a `sh` jsou známé jako P2 a P6).
-3. Kraje se čtou pod jedním číslovaným znakem přes čtvrtiny: první čtvrtina dá začátek, druhá a čtvrtá konec.
+1. The word of the column has the shape edge + `a` or `o` + `r` or `l` + edge.
+2. The middle goes with the sign beside the word: `x` with `ol`, `sh` with `al`, `y` and `o` together with `ar` (`x` and `sh` are known as P2 and P6).
+3. The edges are read under one numbered sign across the quadrants: the first quadrant gives the beginning, the second and fourth the end.
 
-**Příklad:** pod 169 stojí `d` a `ar`: `d` + `ar` + `y` = `dary`, a přepis má vedle `dary` na listu právě 169 (tvar toho znaku viz níž). Pod 171 stojí `s`, `l`, `y`: `s` + `a` + `l` + `y` = `saly`. Pod 170 stojí `f` a `r?`: `f` + `a` + `r` + `y` = `fary`. `rary` je druhá čtvrtina všech tří čísel: `r?` + `ar` + `y`.
+**Example:** under 169 stand `d` and `ar`: `d` + `ar` + `y` = `dary`, and the transcription has beside `dary` on the folio exactly 169 (for the shape of that sign see below). Under 171 stand `s`, `l`, `y`: `s` + `a` + `l` + `y` = `saly`. Under 170 stand `f` and `r?`: `f` + `a` + `r` + `y` = `fary`. `rary` is the second quadrant of all three numbers: `r?` + `ar` + `y`.
 
-**Sedí:** T1: první písmeno je jedno z `d f s r y` u 11 z 11 slov, která nezačínají `q`; celé slovo z jednoho čísla 3 z 15 (`dary`, `fary`, `saly`); prostředek se znakem `x` 3 ze 3, `sh` 2 ze 2, `y` s `o` 2 ze 3 (`qor` má `or`). T4: znaky navíc na začátku řádku `y`, `d`, `s` jsou tři z těch šesti písmen (3 ze 3), `f` stojí na začátku odstavců.
+**Fits:** T1: the first letter is one of `d f s r y` in 11 of 11 words that do not begin with `q`; the whole word from one number 3 of 15 (`dary`, `fary`, `saly`); the middle with the sign `x` 3 of 3, `sh` 2 of 2, `y` with `o` 2 of 3 (`qor` has `or`). T4: the extra signs at the beginning of a line `y`, `d`, `s` are three of those six letters (3 of 3), `f` stands at the beginning of paragraphs.
 
-**Nesedí:** vedle `fary` a `saly` 170 ani 171 nestojí (sloupec je nemá vůbec); `f` jde jednou s `ar` (`dary`) a jednou s `al` (`salf`); `d`, `s`, `y` jsou běžná písmena a ve čtvrtém prstenci stojí i jinde, takže přesah na T4 váží málo; T2 nic (0 z 20); slova na `qo-` nic.
+**Does not fit:** beside `fary` and `saly` neither 170 nor 171 stands (the column does not have them at all); `f` goes once with `ar` (`dary`) and once with `al` (`salf`); `d`, `s`, `y` are common letters and stand elsewhere in the fourth ring too, so the overlap with T4 weighs little; T2 nothing (0 of 20); words in `qo-` nothing.
 
-**Na čem stojí hlavní příklad:** znak vedle `dary` vede přepis jako 169. Na výřezu ze skenu (`f66r_sign_169.png`) je to malý oblouček s tečkou vpravo nahoře, bez patky, smyčky a stříšky, které má 169 v řadě; tvarem je blíž 170. `c` a 172 níž ve sloupci (`f66r_signs_c_172.png`) jsou jasné. Je-li to 170, stojí vedle `dary` číslo, pod kterým je `f` a `r?`, a nad ním na listu stojí právě `f`: dvojice `f` a 170 by pak byl jeden paprsek první čtvrtiny, ne klíč k `dary`.
+**What the main example stands on:** the sign beside `dary` leads the transcription as 169. On the crop from the scan (`f66r_sign_169.png`) it is a small arc with a dot at the upper right, without the foot, loop and little roof that 169 has in the row; in shape it is closer to 170. `c` and 172 lower in the column (`f66r_signs_c_172.png`) are clear. If it is 170, there stands beside `dary` a number under which are `f` and `r?`, and above it on the folio stands exactly `f`: the pair `f` and 170 would then be one ray of the first quadrant, not a key to `dary`.
 
-**Co by ho zabilo:** `fary` a `rary` stojí na sporném znaku pod 170 (`r?`); když to není `r`, padají. A slova sloupce vypadají jako slova z okraje řádku i bez kola (známé), takže stačí, aby `d s y f r` byla prostě písmena začátku řádku, a z kola zbyde jen `dary` u 169, které samo stojí na tvaru jednoho znaku.
+**What would kill it:** `fary` and `rary` stand on the disputed sign under 170 (`r?`); if it is not `r`, they fall. And the words of the column look like words from the edge of a line even without the wheel (known), so it is enough that `d s y f r` are simply letters of a line beginning, and of the wheel only `dary` at 169 is left, which itself stands on the shape of one sign.
 
-K rámci s Albertim (hádání, ne zkouška): písmena pod čísly by řekla, **kterou** kopii opakovaného znaku otáčet pod index. `y` je na čtvrtém prstenci třikrát, `s` třikrát, `d` dvakrát, ale přesně pod číslem stojí každé jednou.
+On the frame with Alberti (a guess, not a test): the letters under the numbers would say **which** copy of a repeated sign to turn under the index. `y` is on the fourth ring three times, `s` three times, `d` twice, but exactly under a number each stands once.
 
-### K3: Značka `o` dá vysoký znak (jedno místo)
+### K3: Mark `o` gives a gallows (one place)
 
-1. Značku ber jako znak řady.
-2. Od začátku po směru hodin najdi první její místo, pod kterým čtvrtý prstenec nese znak, který kniha píše: pod `o` je to `k` (druhá čtvrtina), pod `l` `l` (první), pod `d` `d` (třetí).
-3. Ta písmena jsou ve slově.
+1. Take the mark as a sign of the row.
+2. From the beginning clockwise find its first place under which the fourth ring carries a sign that the book writes: under `o` it is `k` (second quadrant), under `l` `l` (first), under `d` `d` (third).
+3. Those letters are in the word.
 
-**Příklad:** `o d`: `o` → `k`, `d` → `d`; `okeeod` má `k` i `d`. `l o`: `l` → `l`, `o` → `k`; `lkeeol` má `l` i `k`.
+**Example:** `o d`: `o` → `k`, `d` → `d`; `okeeod` has both `k` and `d`. `l o`: `l` → `l`, `o` → `k`; `lkeeol` has both `l` and `k`.
 
-**Sedí:** T2: obě písmena ve slově 2 z 20 (zase jen ty dva příklady); slovo za skupinou se značkou `o` má vysoký znak v 6 ze 7 a `k` ve 4 ze 7, bez `o` v 6 ze 13 a `k` ve 3 ze 13.
+**Fits:** T2: both letters in the word 2 of 20 (again only those two examples); the word after a group with the mark `o` has a gallows in 6 of 7 and `k` in 4 of 7, without `o` in 6 of 13 and `k` in 3 of 13.
 
-**Nesedí:** T1: znak `o` má pět slov, `k` nemá žádné (0 z 5) a vysoký znak jen `fary`. `k` je nejčastější vysoký znak vůbec.
+**Does not fit:** T1: the sign `o` has five words, `k` has none (0 of 5) and a gallows only `fary`. `k` is the most frequent gallows of all.
 
-**Zabilo ho:** T1.
+**Killed it:** T1.
 
-### K4: `f` nebo `p` podle půlky kola (opakuje se, jen na kole)
+### K4: `f` or `p` by the half of the wheel (repeats, only on the wheel)
 
-1. Když má slovo vysoký znak z devátého místa řady, podívej se, ve které půlce kola stojíš.
-2. V první a druhé čtvrtině napiš `f`, ve třetí a čtvrté `p`.
+1. When the word has a gallows from the ninth place of the row, look at which half of the wheel you stand in.
+2. In the first and second quadrant write `f`, in the third and fourth `p`.
 
-**Příklad:** `ofchey` stojí ve třetím prstenci v první čtvrtině a má `f`; `opaiin` v prvním prstenci ve třetí čtvrtině má `p`; řada má na devátém místě `f f p p`.
+**Example:** `ofchey` stands in the third ring in the first quadrant and has `f`; `opaiin` in the first ring in the third quadrant has `p`; the row has at the ninth place `f f p p`.
 
-**Sedí:** 9 z 9 položek prstenců 1, 3 a 4, které mají `f` nebo `p`: `soefchees`, `defo`, značka `f`, `ofol`, `ofchey`, `yf`, `f` čtvrtého prstence (první a druhá čtvrtina), `pchchy`, `opaiin` (třetí). Tvary jsem prošla na výřezech (`pf_*.png`); `pchchy` je vybledlé.
+**Fits:** 9 of 9 items of rings 1, 3 and 4 that have `f` or `p`: `soefchees`, `defo`, mark `f`, `ofol`, `ofchey`, `yf`, `f` of the fourth ring (first and second quadrant), `pchchy`, `opaiin` (third). I went through the shapes on the crops (`pf_*.png`); `pchchy` is faded.
 
-**Nesedí:** střed má `ocfhor` ve čtvrté čtvrtině; první řádek f66r má `p` i `f` (`opchedy`, `chefchy`), takže by se půlka musela měnit slovo od slova. Devátý znak řady se mění postupně, písař mohl tvar změnit cestou kolem kruhu. Směr „čtvrtina“ má k tomu vlastní arch (`../ctvrtina/arch_f_p.jpg`).
+**Does not fit:** the middle has `ocfhor` in the fourth quadrant; the first line of f66r has both `p` and `f` (`opchedy`, `chefchy`), so the half would have to change word by word. The ninth sign of the row changes gradually, the scribe could have changed the shape on the way round the circle. The quadrant direction has its own sheet for that (`../ctvrtina/arch_f_p.jpg`).
 
-**Co by ho zabilo:** slovo s `p` v první půlce kola, nebo jiný kruhový text téže ruky, kde `f` a `p` po půlkách nestojí.
+**What would kill it:** a word with `p` in the first half of the wheel, or another circular text of the same hand where `f` and `p` do not stand by halves.
 
-## Slepé uličky
+## Dead ends
 
-- **Rám přes kotouč v jednom nastavení** (značky jako znaky řady i jako znaky čtvrtého prstence, všechna natočení po půl stupni): nejvýš 6 z 15 a 4 z 20, a tolik najde hledání i na párech posunutých o jedno.
-- **Co stojí pod značkou na jejím vlastním paprsku:** písmeno slova dá u 4 z 20 (`d` u `okeeod`, `r` u `aros`, `d` u `deeodal`, `r` u `tchor`), nic se neopakuje.
-- **Výplň podle čtvrtiny, paprsku nebo nápisu středu:** nic, co by šlo říct jako pravidlo.
-- **Prodloužení T3 za třetí slovo:** sdílené kusy (`keda`, `efch`) jsou v knize běžné.
-- **Dvojčata `o…od` a `l…ol` v knize jako stopa nastavení:** `o…od` jsou popisky a kruhové texty, `l…ol` odstavce B; okolí neříká nic.
-- **Sundat výplň a číst jen rám:** z dvaceti nejčastějších slov B zbyde dvanáct zbytků, z druhého řádku f66r sedmkrát `o k` + jedna položka.
-- **Zašifrovat doslova:** `aqua` → `kkeeod mkeeod`; začátky a konce, které kniha nepíše, a písmena, která při daném nastavení napsat nejdou.
+- **Frame across the disc in one setting** (marks as signs of the row and as signs of the fourth ring, all turns in half degrees): at most 6 of 15 and 4 of 20, and that much is found by the search also on pairs shifted by one.
+- **What stands under the mark on its own ray:** the letter of the word gives for 4 of 20 (`d` for `okeeod`, `r` for `aros`, `d` for `deeodal`, `r` for `tchor`), nothing repeats.
+- **Filler by quadrant, ray or inscription of the middle:** nothing that could be stated as a rule.
+- **Extension of T3 beyond the third word:** the shared pieces (`keda`, `efch`) are common in the book.
+- **The twins `o…od` and `l…ol` in the book as a trace of the setting:** `o…od` are labels and circular texts, `l…ol` paragraphs of B; the surroundings say nothing.
+- **Take off the filler and read only the frame:** of the twenty most frequent words of B twelve remainders are left, of the second line of f66r seven times `o k` + one item.
+- **Encrypt literally:** `aqua` → `kkeeod mkeeod`; beginnings and endings that the book does not write, and letters that cannot be written at the given setting.
 
-## Co jsem viděla cestou a nepatří do mého směru
+## What I saw on the way and does not belong to my direction
 
-- **Znak řady, který kniha nepíše, nestojí nikdy nad znakem čtvrtého prstence, který kniha nepíše.** Pod `v`, `x`, 169, 170, 171, `c`, 172 stojí jen psatelné položky (všude, kde pod nimi něco stojí: `m`, `r`, `d`, `ar`, `f`, `r?`, `s`, `y`, `l`, `l` a slova), a `v`, `x`, `c`, 170, 171 čtvrtého prstence stojí jen pod písmeny řady (6 ze 6, počítám-li `r?` za písmeno).
-- **Sloupec f49v má `o 2 y` a čtvrtý prstenec má ve druhé čtvrtině za sebou `o r? y`** (po opravě čtení z 8. 10. večer). Na výřezech (`q2_ring4_ar_o_r_y_t.png`, `f49v_column_top.png`) je sporný znak čtvrtého prstence menší a hranatější než dvojka z f49v; jestli je to týž tvar, jsem nerozhodla.
+- **A sign of the row that the book does not write never stands above a sign of the fourth ring that the book does not write.** Under `v`, `x`, 169, 170, 171, `c`, 172 stand only writable items (everywhere where something stands under them: `m`, `r`, `d`, `ar`, `f`, `r?`, `s`, `y`, `l`, `l` and words), and `v`, `x`, `c`, 170, 171 of the fourth ring stand only under letters of the row (6 of 6, if I count `r?` as a letter).
+- **The column of f49v has `o 2 y` and the fourth ring has in the second quadrant one after another `o r? y`** (after the correction of the reading on the evening of 8 Oct). On the crops (`q2_ring4_ar_o_r_y_t.png`, `f49v_column_top.png`) the disputed sign of the fourth ring is smaller and more angular than the two of f49v; whether it is the same shape I have not decided.
 
-## Soubory
+## Files
 
-Všechno v téhle složce: `ramlib.py` (kolo, čtvrtiny, příklady), `ram1_table.py`, `ram2_rules.py`, `ram3_strip.py`, `ram4_encrypt.py`, `ram5_numbered.py` a jejich výpisy `*_run.txt`; `ram_twins.py`, `ram_t3_look.py` (pohledy do knihy); `ram_crops.py` a výřezy `pf_*.png`, `q2_*.png`, `f49v_*.png`, `f66r_sign_169.png`, `f66r_signs_c_172.png`.
+Everything in this folder: `ramlib.py` (wheel, quadrants, examples), `ram1_table.py`, `ram2_rules.py`, `ram3_strip.py`, `ram4_encrypt.py`, `ram5_numbered.py` and their outputs `*_run.txt`; `ram_twins.py`, `ram_t3_look.py` (looks into the book); `ram_crops.py` and the crops `pf_*.png`, `q2_*.png`, `f49v_*.png`, `f66r_sign_169.png`, `f66r_signs_c_172.png`.

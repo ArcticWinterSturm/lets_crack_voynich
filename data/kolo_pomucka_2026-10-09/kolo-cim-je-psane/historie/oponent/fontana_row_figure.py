@@ -44,7 +44,7 @@ def main() -> None:
     for letter, place in zip(LETTERS, PLACES):
         pen.text((place, row.height + 34), letter, font=letters, fill=DARK if letter in CHECKED else GREY, anchor="mm")
 
-    pen.text((20, row.height + 92), "tmavě: ověřeno na f. 70r nebo tvarem znaku; šedě: jen podle pořadí. BSB Cod. icon. 242, f. 1r.", font=notes, fill=DARK, anchor="lm")
+    pen.text((20, row.height + 92), "dark: checked on f. 70r or by the shape of the sign; grey: by the order only. BSB Cod. icon. 242, f. 1r.", font=notes, fill=DARK, anchor="lm")
     picture.save(sys.argv[2])
     print(f"{sys.argv[2]}  {picture.width} x {picture.height}")
 
