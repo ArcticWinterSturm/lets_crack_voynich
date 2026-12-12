@@ -40,7 +40,7 @@ def main() -> None:
     scan = op_scan.read_scan()
     wheel = virtual.Wheel(reading.joined(turntable.ring_items()))
     beak = wheel.copy().align(wheel.place("4:v"), wheel.place("2:v"))
-    turns = (("jak je nakresleno", 0.0), (f"o čtyři místa (+{4 * PLACE:.1f}°)", 4 * PLACE), (f"zobáček přesně pod zobáčkem (+{beak:.1f}°)", beak))
+    turns = (("as drawn", 0.0), (f"by four places (+{4 * PLACE:.1f}°)", 4 * PLACE), (f"beak exactly under beak (+{beak:.1f}°)", beak))
     for name, (start, end) in SECTORS.items():
         sheet = drawn_sector(scan, wheel, start, end, turns)
         sheet.save(folder / f"otoceni_{name}.jpg", quality=92)
@@ -58,7 +58,7 @@ def drawn_sector(scan, wheel: virtual.Wheel, start: float, end: float, turns: tu
     sheet = Image.new("RGB", (width, height), "white")
     draw = ImageDraw.Draw(sheet)
 
-    draw.text((8, 2), "řada (2. prstenec)", font=bold, fill=ROW_INK)
+    draw.text((8, 2), "row (ring 2)", font=bold, fill=ROW_INK)
     sheet.paste(row_band, (0, LABEL))
     row = [item for item in wheel.standing(ROW) if (item.middle - start) % 360 <= end - start]
     for item in row:
@@ -67,7 +67,7 @@ def drawn_sector(scan, wheel: virtual.Wheel, start: float, end: float, turns: tu
 
     top = LABEL * 2 + row_band.height
     for title, by, band in bands:
-        draw.text((8, top + 2), f"4. prstenec, {title}", font=bold, fill=INNER_INK)
+        draw.text((8, top + 2), f"ring 4, {title}", font=bold, fill=INNER_INK)
         sheet.paste(band, (0, top + LABEL))
         for item in wheel.standing(INNER):
             middle = (item.middle + by) % 360

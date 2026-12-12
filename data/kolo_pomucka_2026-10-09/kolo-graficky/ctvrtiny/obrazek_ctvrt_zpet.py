@@ -18,7 +18,7 @@ import kvlib
 
 MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 BANDS = [("prstenec1", 1065, 1195), ("prstenec2", 865, 990), ("prstenec3", 655, 795), ("prstenec4", 500, 615)]
-SAID = {"prstenec1": "1. prstenec", "prstenec2": "řada", "prstenec3": "3. prstenec, otočený", "prstenec4": "4. prstenec"}
+SAID = {"prstenec1": "ring 1", "prstenec2": "row", "prstenec3": "ring 3, turned", "prstenec4": "ring 4"}
 PER_DEGREE = 15
 LABEL = 30
 LEFT = 10
@@ -97,7 +97,7 @@ if __name__ == "__main__":
         ("prstenec4", 248.85, 269.0, "#00838f"),
     ]
     rays = [
-        (251.85, 257.95, "#ff8c00", "paprsek p (9. místo): d o l / ofchey / oteeody  = slova řádku se znakem f: tocpheey dol kchody qokeody"),
-        (297.3, 302.2, "#7b1fa2", "paprsek 172: saiin / 172 / l o / o  = slovo sloupce saiin se znaky o 172 l"),
+        (251.85, 257.95, "#ff8c00", "ray p (place 9): d o l / ofchey / oteeody  = words of the line with the sign f: tocpheey dol kchody qokeody"),
+        (297.3, 302.2, "#7b1fa2", "ray 172: saiin / 172 / l o / o  = the word of the column saiin with the signs o 172 l"),
     ]
-    figure(198.0, 124.0, turn, frames, rays, "f57v: třetí prstenec o čtvrt kola zpět (zobáček pod y třetí čtvrtiny); výsek nad čtvrtou čtvrtinou řady", "obr_ctvrt_zpet.jpg")
+    figure(198.0, 124.0, turn, frames, rays, "f57v: third ring a quarter of the wheel back (beak under the y of the third quadrant); sector over the fourth quadrant of the row", "obr_ctvrt_zpet.jpg")

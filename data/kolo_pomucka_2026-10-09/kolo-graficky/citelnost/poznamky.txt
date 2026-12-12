@@ -1,290 +1,290 @@
-# Čitelnost: dá některé rozbalení čitelný text? (druhé kolo, směr „citelnost“, noc na 9. 10. 2026)
+# Readability: does any unwrapping give readable text? (second round, direction "citelnost", night into 9 Oct 2026)
 
-Pracovní hypotéza říká, že psané slovo je zabalené: nese jedno nebo pár písmen z kotouče a zbytek je obal podle čtvrtiny a přepsaný spoj se sousedem. Postavila jsem dvaadvacet konkrétních rozbalení slova na „písmena z kotouče“ (tři z nich jsou táž rozbalení čtená jako dvě abecedy), každé vypsala na prvních deseti řádcích listu f66r a na dvou odstavcích lázní (f78r) a receptů (f103r), podívala se na ně a pustila nad nimi lamač záměny, který v projektu je. Navazuju na přerušený běh téhož směru z 3:21 až 3:28 (z něj je deset rozbalení v `cit.py`, `breaker.py`, kontrola `u0` a první výpis `u1`). Do repozitáře jsem nezapsala nic, všechno je v téhle složce.
+The working hypothesis says that the written word is wrapped: it carries one or a few letters from the disc and the rest is an envelope by quadrant and a rewritten junction with the neighbor. I built twenty-two concrete unwrappings of the word into "letters from the disc" (three of them are the same unwrappings read as two alphabets), wrote each out on the first ten lines of folio f66r and on two paragraphs of the baths (f78r) and the recipes (f103r), looked at them and ran over them the substitution cracker that exists in the project. I continue the interrupted run of the same direction from 3:21 to 3:28 (ten unwrappings in `cit.py`, `breaker.py`, the check `u0` and the first output `u1` are from it). I wrote nothing into the repository, everything is in this folder.
 
-**Jednou větou:** nečte se žádné z dvaadvaceti rozbalení, v žádném z devíti jazyků, nad žádnou ze tří podob textu ani u ruky 1; kde lamač dá skóre na hladině jazyka, dá totéž textu bez obsahu nebo proudu s pořadím slov zamíchaným, a proč to nejde, je vidět okem: každá část slova, která by měla být písmeno, má jednu hodnotu u pětiny až třetiny slov a ta jde v řadách za sebou.
+**In one sentence:** none of the twenty-two unwrappings reads, in none of nine languages, over none of the three forms of the text, not even for hand 1; where the cracker gives a score at the level of a language, it gives the same to a text without content or to a stream with the word order shuffled, and why it does not work is visible to the eye: every part of the word that should be a letter has one value in a fifth to a third of the words and that value runs in rows one after another.
 
-## Odpověď na otázku RemoteFox („vrací to teda fungující data?“)
+## Answer to RemoteFox's question ("so does it return working data?")
 
-Ne. Rozbalit slovo na konec, na rám, na vysoký znak s koncem, na konec s číslem čtvrtiny ani na rám přečtený kotoučem o čtyři místa nedá proud, který by se četl. Latina zabalená týmž pravidlem pozpátku se tímtéž postupem přečte celá (100 %, 100 % a 85 % jednotek), takže to není slepota nástroje.
+No. Unwrapping the word to the ending, to the frame, to the gallows with the ending, to the ending with the number of the quadrant, or to the frame read by the disc by four places does not give a stream that could be read. Latin wrapped backwards by the same rule is read in full by the same procedure (100 %, 100 % and 85 % of units), so it is not a blindness of the tool.
 
-## Co je vidět okem
+## What is visible to the eye
 
-Ukázka je 58 řádků, 451 slov: prvních deset řádků f66r, dva odstavce f78r, dva odstavce f103r (`u1_look_run.txt`, `u2_disk_and_set_run.txt`; počty `u8_look_counts_run.txt`). Bez znaku navíc před prvním slovem řádku.
+The sample is 58 lines, 451 words: the first ten lines of f66r, two paragraphs of f78r, two paragraphs of f103r (`u1_look_run.txt`, `u2_disk_and_set_run.txt`; counts `u8_look_counts_run.txt`). Without the extra sign before the first word of a line.
 
-| rozbalení | jednotek | různých | nejčastější jednotka | nejdelší řada stejných za sebou |
+| unwrapping | units | different | most frequent unit | longest row of equal ones in a row |
 |---|---|---|---|---|
-| (a) rám: první znak a konec | 866 | 22 | `dy` 160 | 3 |
-| (b) vysoký znak a konec | 712 | 18 | `k` 188 | 4 |
-| (c) jen konec | 451 | 17 | `dy` 160 | 7 |
-| (c2) koncovka, jak ji řeže projekt | 451 | 24 | `edy` 98 | 4 |
-| (c3) konec, slova na `-y` a `-dy` jako výplň | 210 | 15 | `l` 63 | 5 |
-| (c4) konec, `dy` čteno jako `y` | 451 | 16 | `y` 241 | 10 |
-| (d0) rám přes kotouč o čtyři místa, první kopie znaku | 652 | 10 | `l` řady 270 | 8 |
-| (d) rám přes kotouč o čtyři místa, čtvrtina podle počtu `e` | 652 | 14 | znak v té čtvrtině není: 161 | 6 |
-| (d) totéž, čtvrtina podle jádra | 652 | 15 | znak v té čtvrtině není: 196 | 7 |
-| (d) kolo, jak je nakreslené, čtvrtina podle počtu `e` | 658 | 13 | znak v té čtvrtině není: 148 | 7 |
-| (e) konec a počet `e` | 451 | 36 | `dy` s jedním `e` 101 | 4 |
-| (e2) konec a jádro | 451 | 46 | `dy` s vysokým znakem 78 | 3 |
-| (e3) vysoký znak a počet `e` za ním | 451 | 10 | žádný vysoký znak 184 | 10 |
-| (f) kroky k ose | 267 | 5 | `k` 96 | 6 |
-| (g) jen vnitřek | 451 | 131 | prázdný 81 | 3 |
-| (h) všechny znaky, které kotouč nese | 1273 | 13 | `y` 263 | 2 |
-| (i) kroky po řadě | 1197 | 11 | `y` 263 | 2 |
-| (k) kostra | 1606 | 20 | `y` 263 | 2 |
-| (k2) kostra se slitými volnými tvary | 1606 | 16 | `y` 263 | 2 |
-| latina, písmeno za slovo | 451 | 20 | `i` 63 | 2 |
-| latina, slabika za slovo | 451 | 64 | `he` 32 | 2 |
+| (a) frame: first sign and ending | 866 | 22 | `dy` 160 | 3 |
+| (b) gallows and ending | 712 | 18 | `k` 188 | 4 |
+| (c) ending only | 451 | 17 | `dy` 160 | 7 |
+| (c2) suffix as the project cuts it | 451 | 24 | `edy` 98 | 4 |
+| (c3) ending, words in `-y` and `-dy` as filler | 210 | 15 | `l` 63 | 5 |
+| (c4) ending, `dy` read as `y` | 451 | 16 | `y` 241 | 10 |
+| (d0) frame through the disc by four places, first copy of the sign | 652 | 10 | `l` of the row 270 | 8 |
+| (d) frame through the disc by four places, quadrant by the number of `e` | 652 | 14 | the sign is not in that quadrant: 161 | 6 |
+| (d) the same, quadrant by the core | 652 | 15 | the sign is not in that quadrant: 196 | 7 |
+| (d) wheel as drawn, quadrant by the number of `e` | 658 | 13 | the sign is not in that quadrant: 148 | 7 |
+| (e) ending and number of `e` | 451 | 36 | `dy` with one `e` 101 | 4 |
+| (e2) ending and core | 451 | 46 | `dy` with a gallows 78 | 3 |
+| (e3) gallows and the number of `e` after it | 451 | 10 | no gallows 184 | 10 |
+| (f) steps to the axis | 267 | 5 | `k` 96 | 6 |
+| (g) the inside only | 451 | 131 | empty 81 | 3 |
+| (h) all signs that the disc carries | 1273 | 13 | `y` 263 | 2 |
+| (i) steps along the row | 1197 | 11 | `y` 263 | 2 |
+| (k) skeleton | 1606 | 20 | `y` 263 | 2 |
+| (k2) skeleton with merged free forms | 1606 | 16 | `y` 263 | 2 |
+| Latin, a letter per word | 451 | 20 | `i` 63 | 2 |
+| Latin, a syllable per word | 451 | 64 | `he` 32 | 2 |
 
-Jak to vypadá na řádcích:
+How it looks on lines:
 
 ```
-(c) f78r, ř. 7 až 9     l dy dy dy l dy dy s | dy dy ar dy dy dy dy y | dy dy dy d aiin dy dy dy
-(a) f66r, 5. řádek      q·dy  q·dy  q·dy  q·ar  sh·y  q·dy  o·dy  k·y
-(b) f66r, 2. řádek      r  k·y  k·dar  k·l  k·dy  k·dy  k·l  k·dy  k·d
-(e) f78r, ř. 4          dy2 dy1 dy1 dy1 ar0 dy1 m0
-(h) f78r, ř. 4          o·k·d·y  o·k·d·y  d·y  t·d·y  o·t·ar  o·l·k·d·y  d·m
-(k) f78r, ř. 4          q·o·k·y  q·o·k·y  sh·y  t·ch·y  o·t·a·r  o·l·k·y  d·a·m
-(d) f78r, ř. 5          l  l  170·x  l  l  t  y·l
+(c) f78r, l. 7 to 9     l dy dy dy l dy dy s | dy dy ar dy dy dy dy y | dy dy dy d aiin dy dy dy
+(a) f66r, line 5        q·dy  q·dy  q·dy  q·ar  sh·y  q·dy  o·dy  k·y
+(b) f66r, line 2        r  k·y  k·dar  k·l  k·dy  k·dy  k·l  k·dy  k·d
+(e) f78r, l. 4          dy2 dy1 dy1 dy1 ar0 dy1 m0
+(h) f78r, l. 4          o·k·d·y  o·k·d·y  d·y  t·d·y  o·t·ar  o·l·k·d·y  d·m
+(k) f78r, l. 4          q·o·k·y  q·o·k·y  sh·y  t·ch·y  o·t·a·r  o·l·k·y  d·a·m
+(d) f78r, l. 5          l  l  170·x  l  l  t  y·l
 ```
 
-- **Opakují se skupiny?** Ano, a celé: tatáž jednotka nebo táž dvojice stojí třikrát až sedmkrát za sebou. V latině nejde stejné písmeno za sebou víc než dvakrát.
-- **Střídá se něco jako samohlásky a souhlásky?** U (h), (i) a (k) stojí `o` a `y` na krajích skoro každého slova (`o·k·d·y`), takže to tak vypadá; u (a), (b) a (e) se dvě abecedy střídají proto, že jsem slovo na dvě jednotky rozřízla já.
-- **Krátká častá slova?** Po (k) `ch·y`, `sh·y`, `d·y`, `o·l`, `o·r`, `a·r`. Jsou to krátká slova knihy, rozbalení k nim nic nepřidá.
-- **Rám přes kotouč (d):** čtvrtina, kterou říká vnitřek slova, na čtvrtém prstenci hledaný znak často nemá: 161 ze 652 rámových znaků ukázky (196 při čtvrtině podle jádra, 148 ze 658 na nakresleném kole). `aiin`, `ar`, `dar`, `m`, `k`, `t` a `f` stojí na čtvrtém prstenci každé jen jednou, a v textu stojí za každým vnitřkem.
+- **Do groups repeat?** Yes, and whole ones: the same unit or the same pair stands three to seven times in a row. In Latin the same letter does not run more than twice in a row.
+- **Does something like vowels and consonants alternate?** In (h), (i) and (k) `o` and `y` stand at the edges of almost every word (`o·k·d·y`), so it looks like that; in (a), (b) and (e) two alphabets alternate because I cut the word into two units myself.
+- **Short frequent words?** After (k) `ch·y`, `sh·y`, `d·y`, `o·l`, `o·r`, `a·r`. They are short words of the book, the unwrapping adds nothing to them.
+- **Frame through the disc (d):** the quadrant that the inside of the word names often lacks the sought sign on the fourth ring: 161 of the 652 frame signs of the sample (196 with the quadrant by the core, 148 of 658 on the drawn wheel). `aiin`, `ar`, `dar`, `m`, `k`, `t` and `f` each stand on the fourth ring only once, and in the text they stand after every inside.
 
-## Lamač: jak ho čtu a čemu z něj věřím
+## Cracker: how I read it and what of it I trust
 
-Je to hledání projektu (`scripts/substitution_solver.py`, beze změny), jen model jazyka je postavený z textu bez mezer, protože proud jednotek mezery slov nemá. Devět jazyků: latina (herbář Egerton 747), italština (Aldobrandino), stará čeština, raná nová horní němčina, kastilština, okcitánština, hebrejština, arabština, řečtina. Text rukou 2 a 3 (22 302 slov), u čtyř rozbalení i ruky 1 (10 246 slov).
+It is the project's search (`scripts/substitution_solver.py`, unchanged), only the language model is built from text without spaces, because the stream of units has no word spaces. Nine languages: Latin (herbal Egerton 747), Italian (Aldobrandino), Old Czech, Early New High German, Castilian, Occitan, Hebrew, Arabic, Greek. The text of hands 2 and 3 (22,302 words), for four unwrappings also hand 1 (10,246 words).
 
-Kontroly, bez kterých by čísla nic neříkala:
+Checks without which the numbers would say nothing:
 
-- **Přísný lamač čte latinu bez mezer** (`u0_breaker_check_run.txt`): 21 000 písmen, 3,01 bitu na písmeno, tolik co jazyk sám (3,01), 100 % písmen správně; tatáž písmena zamíchaná 5,56.
-- **Volný lamač (víc jednotek jedno písmeno) se v první podobě zhroutil:** všechno přiřadil jednomu písmenu (`xxxx…`, římské číslice ve vzoru; 1,79 bitu; `u4_test_run.txt`). Přidala jsem podmínku, že písmena musí vycházet tak často jako v jazyce. Pak čte latinu s jedním až čtyřmi znaky na písmeno (48 znaků) na 100 % a zamíchanou ne (5,60; `u0b_loose_check_run.txt`).
-- **Dvě abecedy, které se střídají, volný lamač nečte** (4 % správně). Pro ně beru písmena jazyka označená místem v páru; to je pak obyčejná záměna a přísný lamač ji přečte na 100 % (`u5_forward_run.txt`). To hledání má dva konce: buď klíč najde (3,0 až 3,8), nebo uvízne kolem 5,3 až 5,6.
-- **Proud o 11 až 24 znacích dostane hladinu jazyka, ať říká cokoli.** Slitá kostra má pod hebrejštinou 3,52 bitu, hebrejština sama 3,70. Text návodu pro písaře, který má stavbu slov knihy a žádný obsah (`scripts/gen_e.py`), dostane stejným postupem 3,63 (kniha ve stejné abecedě 3,66; `u6_no_content_1_run.txt`). To skóre je stavba slova.
-- **Dvě jednotky na slovo:** souhlásky a samohlásky se střídají i v jazyce, takže rozříznuté slovo vyjde blízko jazyku samo. Co text má a stavba slova ne, je vazba slova na další slovo. Proto proud čtu ještě jednou s pořadím slov zamíchaným a týmž klíčem: latina zabalená po dvou písmenech tím ztratí 2,05 bitu (3,04 → 5,09), po slabikách 0,86 (2,45 → 3,31; `u10_word_shuffle_stem_run.txt`).
-- **Zkouška „slovo je slabika jako celek“ nemá sílu:** na latině zabalené po slabikách trefil lamač 8 % jednotek a s devětkrát delším hledáním 18 % (`u7_syllables_stem_run_first.txt`, `u7_syllables_check_run.txt`). Nic z ní nevyvozuju.
+- **The strict cracker reads Latin without spaces** (`u0_breaker_check_run.txt`): 21,000 letters, 3.01 bits per letter, as much as the language itself (3.01), 100 % of letters correct; the same letters shuffled 5.56.
+- **The loose cracker (more units one letter) collapsed in its first form:** it assigned everything to a single letter (`xxxx…`, Roman numerals in the pattern; 1.79 bits; `u4_test_run.txt`). I added the condition that letters must come out as often as in the language. Then it reads Latin with one to four signs per letter (48 signs) at 100 % and the shuffled one not (5.60; `u0b_loose_check_run.txt`).
+- **Two alphabets that alternate, the loose cracker does not read** (4 % correct). For them I take the letters of the language marked by the place in the pair; that is then an ordinary substitution and the strict cracker reads it at 100 % (`u5_forward_run.txt`). That search has two ends: either it finds the key (3.0 to 3.8), or it gets stuck around 5.3 to 5.6.
+- **A stream of 11 to 24 signs gets the level of a language, whatever it says.** The merged skeleton has under Hebrew 3.52 bits, Hebrew itself 3.70. The text of the instructions for the scribe, which has the construction of the book's words and no content (`scripts/gen_e.py`), gets 3.63 by the same procedure (the book in the same alphabet 3.66; `u6_no_content_1_run.txt`). That score is the construction of the word.
+- **Two units per word:** consonants and vowels alternate in the language too, so a cut word comes out close to the language by itself. What the text has and the construction of the word does not is the tie of a word to the next word. So I read the stream once more with the word order shuffled and the same key: Latin wrapped by two letters loses 2.05 bits (3.04 → 5.09), by syllables 0.86 (2.45 → 3.31; `u10_word_shuffle_stem_run.txt`).
+- **The test "the word is a syllable as a whole" has no power:** on Latin wrapped by syllables the cracker hit 8 % of units and with a nine times longer search 18 % (`u7_syllables_stem_run_first.txt`, `u7_syllables_check_run.txt`). I infer nothing from it.
 
-„Čte se“ tedy znamená: skóre na hladině jazyka, ukázka je čitelná, a kontrola bez obsahu nebo se zamíchanými slovy dopadne výrazně hůř. To nesplnilo nic.
+"Reads" therefore means: a score at the level of a language, the sample is readable, and the check without content or with shuffled words comes out clearly worse. Nothing met that.
 
-## Lamač nad rozbaleními
+## Cracker over the unwrappings
 
-Text rukou 2 a 3, jak je psán bez znaku řádku (`u4_stem_B_*_run.txt`, tabulka `u12_table.py`). Bity na jednotku od nejlepšího jazyka po nejhorší; jazyky samy mají 2,93 až 3,70. Nejblíž jazyku vyjde pokaždé hebrejština, která má vlastní hladinu nejvýš (3,70). Kontrola je tentýž proud zamíchaný, není-li řečeno jinak.
+Text of hands 2 and 3, as written without the line sign (`u4_stem_B_*_run.txt`, table `u12_table.py`). Bits per unit from the best language to the worst; the languages themselves have 2.93 to 3.70. Closest to a language comes out every time Hebrew, which has the highest level of its own (3.70). The check is the same stream shuffled, unless said otherwise.
 
-| rozbalení | jednotek, různých | přísný lamač | nejblíž jazyku | kontrola | čte se |
+| unwrapping | units, different | strict cracker | closest to a language | check | readable |
 |---|---|---|---|---|---|
-| (a) rám | 42 906, 28 | 4,37 až 5,10 | o 0,67 nad | 4,71 | ne |
-| (b) vysoký znak a konec | 33 576, 25 | 4,13 až 4,85 | o 0,43 nad | 4,34 | ne |
-| (c) konec | 22 302, 25 | 4,25 až 5,23 | o 0,55 nad | 4,17 | ne |
-| (c2) koncovka | 22 302, 30 | 5,09 až 6,03 | o 1,52 nad | 5,15 | ne |
-| (c3) konec bez slov na `-y` | 12 408, 23 | 4,15 až 5,15 | o 0,45 nad | 4,08 | ne |
-| (c4) konec, `dy` jako `y` | 22 302, 24 | 4,05 až 4,89 | o 0,35 nad | 4,03 | ne |
-| (e) konec a počet `e` | 22 302, 30 | 5,37 až 6,57 | o 1,67 nad | 5,33 | ne |
-| (e2) konec a jádro | 22 302, 30 | 5,72 až 7,37 | o 2,44 nad | 6,17 | ne |
-| (e3) vysoký znak a počet `e` | 22 302, 16 | 4,13 až 4,85 | o 0,43 nad | 4,00 | ne |
-| (f) kroky k ose | 11 368, 5 | 4,30 až 5,09 | o 0,60 nad | 3,94 | ne; pět jednotek abecedu nedá |
-| (g) vnitřek | 22 302, 30 nejčastějších | 5,25 až 6,57 | o 1,77 nad | 5,42 | ne |
-| (h) všechny znaky kotouče | 59 514, 13 | 3,71 až 4,28 | hebrejština, o 0,01 nad | text bez obsahu 3,53, kniha 3,61 | ne |
-| (i) kroky po řadě | 54 686, 13 | 3,68 až 4,59 | hebrejština, o 0,02 pod | text bez obsahu 3,59, kniha 3,65 | ne |
-| (k) kostra | 82 122, 22 | 3,96 až 4,86 | o 0,26 nad | text bez obsahu 3,63, kniha 3,78 | ne |
-| (k2) kostra slitá | 82 122, 16 | 3,52 až 4,12 | hebrejština, o 0,18 pod | text bez obsahu 3,63, kniha 3,66 | ne |
-| (d0) rám přes kotouč, první kopie | 32 002, 10 | 3,91 až 4,81 | o 0,21 nad | 4,07 | ne |
-| (d) o čtyři místa, čtvrtina podle `e` | 32 002, 15 | 4,13 až 5,01 | o 0,43 nad | 4,28 | ne |
-| (d) o čtyři místa, čtvrtina podle jádra | 32 002, 15 | 4,22 až 4,93 | o 0,52 nad | 4,34 | ne |
-| (d) nakreslené kolo, čtvrtina podle `e` | 32 338, 14 | 4,09 až 4,82 | o 0,39 nad | 4,21 | ne |
+| (a) frame | 42,906, 28 | 4.37 to 5.10 | 0.67 above | 4.71 | no |
+| (b) gallows and ending | 33,576, 25 | 4.13 to 4.85 | 0.43 above | 4.34 | no |
+| (c) ending | 22,302, 25 | 4.25 to 5.23 | 0.55 above | 4.17 | no |
+| (c2) suffix | 22,302, 30 | 5.09 to 6.03 | 1.52 above | 5.15 | no |
+| (c3) ending without words in `-y` | 12,408, 23 | 4.15 to 5.15 | 0.45 above | 4.08 | no |
+| (c4) ending, `dy` as `y` | 22,302, 24 | 4.05 to 4.89 | 0.35 above | 4.03 | no |
+| (e) ending and number of `e` | 22,302, 30 | 5.37 to 6.57 | 1.67 above | 5.33 | no |
+| (e2) ending and core | 22,302, 30 | 5.72 to 7.37 | 2.44 above | 6.17 | no |
+| (e3) gallows and number of `e` | 22,302, 16 | 4.13 to 4.85 | 0.43 above | 4.00 | no |
+| (f) steps to the axis | 11,368, 5 | 4.30 to 5.09 | 0.60 above | 3.94 | no; five units do not give an alphabet |
+| (g) inside | 22,302, 30 most frequent | 5.25 to 6.57 | 1.77 above | 5.42 | no |
+| (h) all signs of the disc | 59,514, 13 | 3.71 to 4.28 | Hebrew, 0.01 above | text without content 3.53, book 3.61 | no |
+| (i) steps along the row | 54,686, 13 | 3.68 to 4.59 | Hebrew, 0.02 below | text without content 3.59, book 3.65 | no |
+| (k) skeleton | 82,122, 22 | 3.96 to 4.86 | 0.26 above | text without content 3.63, book 3.78 | no |
+| (k2) skeleton merged | 82,122, 16 | 3.52 to 4.12 | Hebrew, 0.18 below | text without content 3.63, book 3.66 | no |
+| (d0) frame through the disc, first copy | 32,002, 10 | 3.91 to 4.81 | 0.21 above | 4.07 | no |
+| (d) by four places, quadrant by `e` | 32,002, 15 | 4.13 to 5.01 | 0.43 above | 4.28 | no |
+| (d) by four places, quadrant by the core | 32,002, 15 | 4.22 to 4.93 | 0.52 above | 4.34 | no |
+| (d) drawn wheel, quadrant by `e` | 32,338, 14 | 4.09 to 4.82 | 0.39 above | 4.21 | no |
 
-Ukázky čtení pod latinou jsou všude téhož druhu: `iareauiiitainnniiienseateeiaenndiuseneteiniiiiinutameeetinnee…` ((d) o čtyři místa), `ietseoadlcesepieoispisspisadmiepeisaoeosstusisstsosiusnreadmi…` ((k2)).
+Samples of the reading under Latin are everywhere of the same kind: `iareauiiitainnniiienseateeiaenndiuseneteiniiiiinutameeetinnee…` ((d) by four places), `ietseoadlcesepieoispisspisadmiepeisaoeosstusisstsosiusnreadmi…` ((k2)).
 
-Rozbalení o dvou jednotkách na slovo jako dvě abecedy (`u4_stem_B_6_run.txt`, `u10_word_shuffle_stem_run.txt`, `u10_word_shuffle_stem_pairs_run_first.txt`); v závorce jazyk sám:
+Unwrappings with two units per word as two alphabets (`u4_stem_B_6_run.txt`, `u10_word_shuffle_stem_run.txt`, `u10_word_shuffle_stem_pairs_run_first.txt`); in the brackets the language itself:
 
-| rozbalení, čteno jako | jak je psáno | slova zamíchaná, týž klíč | jazyk sám | zabalená latina: psáno, zamícháno |
+| unwrapping, read as | as written | words shuffled, same key | language itself | wrapped Latin: written, shuffled |
 |---|---|---|---|---|
-| (a) rám, dvě písmena (písmena v páru) | 4,67 | 4,86 | 3,03 | 3,04 a 5,09 |
-| (a) rám, souhláska a samohláska | 5,37 | 5,52 | 2,41 | 2,45 a 3,31 |
-| (b) vysoký znak a konec, písmena v páru | 3,48 | 3,47 | 3,03 | 3,04 a 5,09 |
-| (b) vysoký znak a konec, souhláska a samohláska | 2,90 | 2,98 | 2,41 | 2,45 a 3,31 |
-| (e) konec a počet `e`, souhláska a samohláska | 2,83 | 2,88 | 2,41 | 2,45 a 3,31 |
+| (a) frame, two letters (letters in a pair) | 4.67 | 4.86 | 3.03 | 3.04 and 5.09 |
+| (a) frame, consonant and vowel | 5.37 | 5.52 | 2.41 | 2.45 and 3.31 |
+| (b) gallows and ending, letters in a pair | 3.48 | 3.47 | 3.03 | 3.04 and 5.09 |
+| (b) gallows and ending, consonant and vowel | 2.90 | 2.98 | 2.41 | 2.45 and 3.31 |
+| (e) ending and number of `e`, consonant and vowel | 2.83 | 2.88 | 2.41 | 2.45 and 3.31 |
 
-- **(a)** se nečte ani jedním způsobem.
-- **(b) a (e)** vyjdou blízko jazyku (o 0,4 až 0,5 bitu nad ním), ale se slovy zamíchanými vyjdou stejně (rozdíl do 0,08; skutečný text ztratí 0,86 až 2,05). Blízkost dělá to, že první abeceda má pět znaků (žádný, `k`, `t`, `p`, `f`) nebo čtyři (počet `e`) a lamač je položí na samohlásky. Ukázka (b) pod latinou po slabikách: `atinitolutuhicomitihatihehihehificetehitahihisititificifahifehahehahicidifi…`; (e): `hinehebehisitepehisahasisisesacetehesihesasirehehacetecesicisisisisatele…`. Nečte se.
-- Pět znaků vysokého znaku a čtyři počty `e` navíc nejsou rozdané jako samohlásky: žádný vysoký znak má v ukázce 190 slov ze 451, `k` 188 a `t`, `p` a `f` dohromady 73; žádné `e` má 240 slov ze 451.
+- **(a)** does not read in either way.
+- **(b) and (e)** come out close to the language (0.4 to 0.5 bits above it), but with the words shuffled they come out the same (difference up to 0.08; a real text loses 0.86 to 2.05). The closeness is made by the first alphabet having five signs (none, `k`, `t`, `p`, `f`) or four (the number of `e`) and the cracker laying them on vowels. Sample (b) under Latin by syllables: `atinitolutuhicomitihatihehihehificetehitahihisititificifahifehahehahicidifi…`; (e): `hinehebehisitepehisahasisisesacetehesihesasirehehacetecesicisisisisatele…`. It does not read.
+- The five signs of the gallows and the four counts of `e` are moreover not dealt as vowels: no gallows is in 190 words of the 451 of the sample, `k` 188 and `t`, `p` and `f` together 73; no `e` is in 240 words of 451.
 
-Další podoby textu a ruka 1 (přísný lamač, od nejlepšího jazyka po nejhorší):
+Other forms of the text and hand 1 (strict cracker, from the best language to the worst):
 
-| rozbalení | slova rozdělená na samostatná (25 085 slov) | kusy bez jádra přilepené k dalšímu slovu (22 489) | ruka 1 (10 246) |
+| unwrapping | words split into standalone ones (25,085 words) | pieces without a core glued to the next word (22,489) | hand 1 (10,246) |
 |---|---|---|---|
-| (a) rám | 4,40 až 5,05 | 4,44 až 5,13 | 4,49 až 5,17 |
-| (b) vysoký znak a konec | 4,19 až 4,91 | 4,13 až 4,88 | nepuštěno |
-| (c) konec | 4,29 až 5,28 | 4,30 až 5,33 | 4,30 až 5,27 |
-| (c3) konec bez slov na `-y` | 4,17 až 5,21 | 4,23 až 5,18 | nepuštěno |
-| (e) konec a počet `e` | 5,36 až 6,51 | 5,41 až 6,61 | nepuštěno |
-| (h) všechny znaky kotouče | 3,71 až 4,28 | 3,71 až 4,28 | 3,69 až 4,25 |
-| (k2) kostra slitá | 3,52 až 4,12 | 3,52 až 4,12 | 3,67 až 4,08 |
+| (a) frame | 4.40 to 5.05 | 4.44 to 5.13 | 4.49 to 5.17 |
+| (b) gallows and ending | 4.19 to 4.91 | 4.13 to 4.88 | not run |
+| (c) ending | 4.29 to 5.28 | 4.30 to 5.33 | 4.30 to 5.27 |
+| (c3) ending without words in `-y` | 4.17 to 5.21 | 4.23 to 5.18 | not run |
+| (e) ending and number of `e` | 5.36 to 6.51 | 5.41 to 6.61 | not run |
+| (h) all signs of the disc | 3.71 to 4.28 | 3.71 to 4.28 | 3.69 to 4.25 |
+| (k2) skeleton merged | 3.52 to 4.12 | 3.52 to 4.12 | 3.67 to 4.08 |
 
-Nikde se nic nečte. U (h) a (k2) je proud ve všech třech podobách skoro týž, řez slov jejich znaky nemění. Ostatní rozbalení běžela jen nad první podobou; opatrný a volný řez korpusu jsem nepouštěla vůbec.
+Nothing reads anywhere. For (h) and (k2) the stream is almost the same in all three forms, the cut of the words does not change their signs. The other unwrappings ran only over the first form; I did not run the careful and the free cut of the corpus at all.
 
-Konec proti jednomu textu z každé jazykové skupiny (`u9_all_groups_c_run.txt`): 79 skupin. Nejblíž zůstal proud 0,31 bitu nad jazykem (amharština, slabičné písmo, kde třicet znaků modelu pokryje jen část písma), pak hebrejština (0,49), judeoarabština (0,57) a furlanština (0,72). Ukázky jsou řady jednoho znaku (`slscsiedsisiiiiresisiiassreririiiieorie…`). Nečte se v žádné.
+The ending against one text from each language group (`u9_all_groups_c_run.txt`): 79 groups. Closest remained a stream 0.31 bits above the language (Amharic, a syllabic script, where thirty signs of the model cover only part of the script), then Hebrew (0.49), Judeo-Arabic (0.57) and Friulian (0.72). The samples are rows of one sign (`slscsiedsisiiiiresisiiassreririiiieorie…`). It does not read in any.
 
-Konec proti jazykům, ve kterých jsou všechny samohlásky jeden znak (`u11_vowels_merged_run.txt`; kontrola na latině 100 %, jazyk sám 2,41): konec 4,47 až 5,47 bitu proti 2,32 až 2,77 u šesti jazyků psaných latinkou, zamíchaný 4,45 až 5,32; koncovka 5,12 až 6,83; konec bez slov na `-y` 4,45 až 4,77. Nečte se.
+The ending against languages in which all vowels are one sign (`u11_vowels_merged_run.txt`; check on Latin 100 %, the language itself 2.41): ending 4.47 to 5.47 bits against 2.32 to 2.77 for six languages written in the Latin script, shuffled 4.45 to 5.32; suffix 5.12 to 6.83; ending without words in `-y` 4.45 to 4.77. It does not read.
 
-## Proč to nejde číst
+## Why it cannot be read
 
-1. **Jedna hodnota má třetinu slov.** V ukázce nese konec `dy` 160 slov ze 451 a jde až sedmkrát za sebou; nejčastější písmeno stejně dlouhého kusu latiny stojí 63krát a za sebou nejvýš dvakrát. Čtvrtina na tom nic nezmění: ať se střídá jakkoli, pokud ji nevybírá samo písmeno a v jedné čtvrtině znamená jedno písmeno vždy tentýž znak, nemůže být žádný znak častější než nejčastější písmeno jazyka. Totéž platí pro konec s číslem čtvrtiny (`dy` s jedním `e` 101 ze 451; nejčastější slabika latiny 32 ze 451). A když se `dy` čte jako `y`, jak říká první řádek listu, má `y` 241 slov ze 451 a jde až desetkrát za sebou.
-2. **Ani když jsou slova na `-y` výplň.** Bez nich zbude 210 jednotek, `l` z nich má 63 a jde pětkrát za sebou. Lamač nečte.
-3. **Ani když konec nerozlišuje samohlásky.** Všechny samohlásky latiny dohromady by tu třetinu daly, ale lamač proti takové latině nečte a pořadí konců je mu stejně dobré jako zamíchané.
-4. **Slovo má málo dílů a jdou spolu.** Vysoký znak je `k` u 188 slov ze 451 a žádný u 190; první znak je skoro vždy jeden ze šesti (`o`, `q`, `ch`, `sh`, `d`, `y`). Dvojice dílů vyjde blízko jazyku jen proto, že se dvě malé abecedy střídají; se slovy zamíchanými vyjde stejně.
+1. **One value has a third of the words.** In the sample the ending `dy` is carried by 160 words of 451 and runs up to seven times in a row; the most frequent letter of an equally long piece of Latin stands 63 times and in a row at most twice. The quadrant changes nothing about it: however it alternates, unless the letter itself selects it and in one quadrant one letter always means the same sign, no sign can be more frequent than the most frequent letter of the language. The same holds for the ending with the number of the quadrant (`dy` with one `e` 101 of 451; the most frequent syllable of Latin 32 of 451). And when `dy` is read as `y`, as the first line of the folio says, `y` has 241 words of 451 and runs up to ten times in a row.
+2. **Not even when the words in `-y` are filler.** Without them 210 units remain, `l` has 63 of them and runs five times in a row. The cracker does not read.
+3. **Not even when the ending does not distinguish vowels.** All vowels of Latin together would give that third, but the cracker does not read against such Latin and the order of endings is as good to it as shuffled.
+4. **The word has few parts and they go together.** The gallows is `k` in 188 words of 451 and none in 190; the first sign is almost always one of six (`o`, `q`, `ch`, `sh`, `d`, `y`). A pair of parts comes out close to the language only because two small alphabets alternate; with the words shuffled it comes out the same.
 
-## Jediné místo, kde je totéž napsáno dvakrát (T3), říká, co je obal
+## The only place where the same is written twice (T3) says what the envelope is
 
-![Začátek třetího prstence nad prvním řádkem listu](obr_t3_kolo_a_list.jpg)
+![Start of the third ring above the first line of the folio](obr_t3_kolo_a_list.jpg)
 
-Kolo má `daiin otey ofchey`, list `pdaiin oteedy opchedy`. Na listu je navíc znak před prvním slovem, druhé `e` a `d` před koncovým `y`; `f` je `p`. Stejný zůstává první znak, vysoký znak, lavice a konec. Počet `e` jsem si ověřila na zvětšeném výřezu (`t3_otey_oteedy_zoom.jpg`): kolo má v `otey` jedno, list v `oteedy` dvě a za nimi `d`.
+The wheel has `daiin otey ofchey`, the folio `pdaiin oteedy opchedy`. On the folio there is an extra sign before the first word, a second `e` and `d` before the final `y`; `f` is `p`. Unchanged remain the first sign, the gallows, the bench and the ending. I verified the number of `e` on an enlarged cut (`t3_otey_oteedy_zoom.jpg`): the wheel has one in `otey`, the folio two in `oteedy` and a `d` after them.
 
-Co rozbalení dá pro tři slova kola a tři slova listu (`u2_disk_and_set_run.txt`):
+What the unwrapping gives for three words of the wheel and three words of the folio (`u2_disk_and_set_run.txt`):
 
-| rozbalení | `otey` proti `oteedy` | `ofchey` proti `opchedy` | stejně |
+| unwrapping | `otey` against `oteedy` | `ofchey` against `opchedy` | the same |
 |---|---|---|---|
-| (a) rám | `o·y`, `o·dy` | `o·y`, `o·dy` | 1 ze 3; 3 ze 3, když se `dy` čte jako `y` |
-| (b) vysoký znak a konec | `t·y`, `t·dy` | `f·y`, `p·dy` | 1 ze 3; 3 ze 3 s `dy` jako `y` a `p` jako `f` |
-| (c) konec | `y`, `dy` | `y`, `dy` | 1 ze 3; 3 ze 3 s `dy` jako `y` |
-| (e) konec a počet `e` | `y1`, `dy2` | `y1`, `dy1` | 1 ze 3; 2 ze 3 s `dy` jako `y` |
-| (g) vnitřek | `te`, `tee` | `fche`, `pche` | 1 ze 3 |
-| (h) znaky kotouče | `o·t·y`, `o·t·d·y` | `o·f·y`, `o·p·d·y` | 1 ze 3 |
-| (i) kroky po řadě | `o·169·y`, `o·f·d·y` | `o·f·y`, `o·f·d·y` | 1 ze 3 |
-| (d) o čtyři místa, čtvrtina podle `e` | `y·l`, `∅·o` | `y·l`, `y·l` | 2 ze 3 |
-| (k) kostra | `o·t·y`, `o·t·y` | `o·f·ch·y`, `o·f·ch·y` | 3 ze 3 (pravidlo je z těch tří slov opsané) |
+| (a) frame | `o·y`, `o·dy` | `o·y`, `o·dy` | 1 of 3; 3 of 3 when `dy` is read as `y` |
+| (b) gallows and ending | `t·y`, `t·dy` | `f·y`, `p·dy` | 1 of 3; 3 of 3 with `dy` as `y` and `p` as `f` |
+| (c) ending | `y`, `dy` | `y`, `dy` | 1 of 3; 3 of 3 with `dy` as `y` |
+| (e) ending and number of `e` | `y1`, `dy2` | `y1`, `dy1` | 1 of 3; 2 of 3 with `dy` as `y` |
+| (g) inside | `te`, `tee` | `fche`, `pche` | 1 of 3 |
+| (h) signs of the disc | `o·t·y`, `o·t·d·y` | `o·f·y`, `o·p·d·y` | 1 of 3 |
+| (i) steps along the row | `o·169·y`, `o·f·d·y` | `o·f·y`, `o·f·d·y` | 1 of 3 |
+| (d) by four places, quadrant by `e` | `y·l`, `∅·o` | `y·l`, `y·l` | 2 of 3 |
+| (k) skeleton | `o·t·y`, `o·t·y` | `o·f·ch·y`, `o·f·ch·y` | 3 of 3 (the rule is copied from those three words) |
 
-Počet `e` se mezi kolem a listem mění u jednoho slova ze tří a u dvou ne. Jako značka čtvrtiny celého řádku tedy nesedí; jako značka čtvrtiny slova by musel list psát druhé slovo v jiné čtvrtině než kolo.
+The number of `e` changes between the wheel and the folio in one word of three and in two it does not. As a quadrant mark of the whole line it therefore does not fit; as a quadrant mark of the word the folio would have to write the second word in a different quadrant than the wheel.
 
-Značky před slovem (T2) a znaky vedle slova sloupce (T1) z žádného rozbalení nepadají. „Všechny značky jsou mezi jednotkami slova“: (a) 1 z 20 (`o d` a `okeeod`) a 1 z 15 (`f f` a `salf`), (c) 0 z 20 a 1 z 15, (h) 2 z 20 a 1 z 15, (k) 2 z 20 a 1 z 15, (k2) 3 z 20 a 1 z 15, rozbalení přes kotouč 0 až 1 z 20 a 0 z 15. „Aspoň jedna“: nejvýš 8 z 20 a 8 z 15, a jsou to známé prosakující znaky (`y`, `s`, `f`, `o`).
+The marks before the word (T2) and the signs next to the word of the column (T1) do not fall out of any unwrapping. "All marks are between the units of the word": (a) 1 of 20 (`o d` and `okeeod`) and 1 of 15 (`f f` and `salf`), (c) 0 of 20 and 1 of 15, (h) 2 of 20 and 1 of 15, (k) 2 of 20 and 1 of 15, (k2) 3 of 20 and 1 of 15, unwrappings through the disc 0 to 1 of 20 and 0 of 15. "At least one": at most 8 of 20 and 8 of 15, and they are the known leaking signs (`y`, `s`, `f`, `o`).
 
-## Dopředu: `aqua` a latinská věta
+## Forward: `aqua` and a Latin sentence
 
-Tři rozbalení puštěná pozpátku (`u5_forward_run.txt`). **Tabulky písmeno → buňka jsou vymyšlené** (nejčastější písmeno latiny dostane nejčastější buňku knihy a tak dál); z nakresleného kola je četly směry „latina“ a „ram“ prvního kola a text z toho nevyšel. Slova jsou slova knihy, která tu buňku mají, vybraná tak, aby držel šev (po slově se stejným posledním znakem). Jde jen o tvar a o to, jestli to lamač přečte zpět.
+Three unwrappings run backwards (`u5_forward_run.txt`). **The tables letter → cell are made up** (the most frequent letter of Latin gets the most frequent cell of the book and so on); from the drawn wheel they were read by the directions "Latin" and "frame" of the first round and no text came out of it. The words are words of the book that have that cell, chosen so that the seam holds (after a word with the same last sign). It is only about shape and about whether the cracker reads it back.
 
-- **W1, konec nese písmeno** (písmeno na slovo). `aqua` (píše se `aqa`, `u` po `q` ne) → `olaiin shed aiin`. Věta `aloen calide et sicce complexionis est in secundo gradu aloen ex suco herbe fit` → `oldaiin ol olshdy shckhy okeey chol chodaiin ol lchedy or chckhy oky kar shedain shedy lol cheol oty lol chdy qokeedy olor ol shckhy qokan chedy qody qokeey lchedy …` (66 slov za 66 písmen). Lamač čte zpět 100 % (3,02 bitu, jazyk 3,01): `uinumuelaqadecoctionisseminiseiuscitosanabitur…`.
-- **W2, rám nese dvě písmena.** `aqua` → `chsh* chdaiin` (hvězdička: takové slovo kniha nepíše). Věta → `chan yteey ashyteed charan olk qokchy shor otchod sokcheey saino kchee tchy cphedy ykeeos or …` (33 slov). Slov, která kniha nepíše, je 540 z 10 500. Zpět 100 % lamačem pro písmena v páru (3,04).
-- **W3, konec je souhláska a počet `e` samohláska** (slabika na slovo). `aqua` → `ykeeedy eee`. Věta → `dcheeokeody okeees ody qotar lkeeedam ches aiiiro pchdy lky qokedain am chokam …`. Slov, která kniha nepíše, je 66 z 21 000. Zpět 85 % (`o` a `u` sdílejí jeden počet `e`): `huhinumuhuhelehaqadecacitihanisiseminisihehihusucitasanabituru…`.
+- **W1, the ending carries a letter** (a letter per word). `aqua` (written `aqa`, `u` after `q` not) → `olaiin shed aiin`. The sentence `aloen calide et sicce complexionis est in secundo gradu aloen ex suco herbe fit` → `oldaiin ol olshdy shckhy okeey chol chodaiin ol lchedy or chckhy oky kar shedain shedy lol cheol oty lol chdy qokeedy olor ol shckhy qokan chedy qody qokeey lchedy …` (66 words for 66 letters). The cracker reads back 100 % (3.02 bits, language 3.01): `uinumuelaqadecoctionisseminiseiuscitosanabitur…`.
+- **W2, the frame carries two letters.** `aqua` → `chsh* chdaiin` (asterisk: the book does not write such a word). The sentence → `chan yteey ashyteed charan olk qokchy shor otchod sokcheey saino kchee tchy cphedy ykeeos or …` (33 words). Words that the book does not write are 540 of 10,500. Back 100 % by the cracker for letters in a pair (3.04).
+- **W3, the ending is a consonant and the number of `e` a vowel** (a syllable per word). `aqua` → `ykeeedy eee`. The sentence → `dcheeokeody okeees ody qotar lkeeedam ches aiiiro pchdy lky qokedain am chokam …`. Words that the book does not write are 66 of 21,000. Back 85 % (`o` and `u` share one number of `e`): `huhinumuhuhelehaqadecacitihanisiseminisihehihusucitasanabituru…`.
 
-Zabalená latina vedle knihy, jen buňky (W1 a tři řádky f78r):
+Wrapped Latin next to the book, cells only (W1 and three lines of f78r):
 
 ```
-latina    al edy eey al eedy al y l aiin | d aiin r y ol dy ol ar edy | dy eey edy ain ain y eedy edy eey
-kniha     edy eedy eedy edy al edy ey n | y eedy y eedy ey edy ol r | or edy ol dy edy l edy edy
+Latin     al edy eey al eedy al y l aiin | d aiin r y ol dy ol ar edy | dy eey edy ain ain y eedy edy eey
+book      edy eedy eedy edy al edy ey n | y eedy y eedy ey edy ol r | or edy ol dy edy l edy edy
 ```
 
-Slova i šev jsou v zabalené latině zděděné z knihy, takže řádek vypadá jako kniha. Liší se jedním: v knize nese polovinu řádku jedna buňka.
+The words and the seam in wrapped Latin are inherited from the book, so the line looks like the book. It differs in one thing: in the book one cell carries half of a line.
 
-## Kandidáti
+## Candidates
 
-Každý je postup čtení. „Sedí“ je počet na sadě; lamač říká jen čte, nebo nečte.
+Each is a reading procedure. "Fits" is a count on the set; the cracker says only reads, or does not read.
 
-### K1. Kostra: co kolo a list píšou stejně (jedno místo)
+### K1. Skeleton: what the wheel and the folio write the same (one place)
 
-1. Ze slova škrtni všechna `e`.
-2. Škrtni `d`, které stojí mezi `e` a koncovým `y`.
-3. `p` čti jako `f`; znak před prvním slovem řádku nech stranou.
-4. Co zbylo (první znak, vysoký znak, lavice, konec), ber jako písmena slova.
+1. Strike out all `e` from the word.
+2. Strike out the `d` that stands between `e` and the final `y`.
+3. Read `p` as `f`; leave the sign before the first word of the line aside.
+4. What remains (first sign, gallows, bench, ending), take as the letters of the word.
 
-**Příklad:** kolo `otey` → `o t y`; list `oteedy` → pryč `ee` a `d` → `o t y`. Kolo `ofchey` → `o f ch y`; list `opchedy` → `o f ch y`. Řádek f78r `qokeedy qokedy shedy tchedy otar olkedy dam` → `qoky qoky shy tchy otar olky dam`.
+**Example:** wheel `otey` → `o t y`; folio `oteedy` → `ee` and `d` gone → `o t y`. Wheel `ofchey` → `o f ch y`; folio `opchedy` → `o f ch y`. Line of f78r `qokeedy qokedy shedy tchedy otar olkedy dam` → `qoky qoky shy tchy otar olky dam`.
 
-**Sedí:** T3 3 ze 3, ale pravidlo je z těch tří slov opsané. T2 2 z 20 celé značky (`okeeod`, `lkeeol`), T1 1 z 15 (`salf`).
+**Fits:** T3 3 of 3, but the rule is copied from those three words. T2 2 of 20 whole marks (`okeeod`, `lkeeol`), T1 1 of 15 (`salf`).
 
-**Nesedí:** lamač nečte (latina 3,96 až 4,11 proti 3,01; hebrejština 3,52 až 3,96 proti 3,70, a text bez obsahu dostane 3,63). Po škrtnutí je text ještě chudší: `qoky qoky`.
+**Does not fit:** the cracker does not read (Latin 3.96 to 4.11 against 3.01; Hebrew 3.52 to 3.96 against 3.70, and a text without content gets 3.63). After striking out the text is even poorer: `qoky qoky`.
 
-**Co by ho zabilo:** druhé místo, kde kolo a list (nebo dvě čtvrtiny kola) píšou totéž, a po škrtnutí nevyjde totéž. Jako pravidlo o obalu by ho zabila dvě slova, která se liší jen počtem `e` a prokazatelně znamenají různé věci.
+**What would kill it:** a second place where the wheel and the folio (or two quadrants of the wheel) write the same thing and after the striking out the same does not come out. As a rule about the envelope it would be killed by two words that differ only in the number of `e` and demonstrably mean different things.
 
-**K čemu je:** ne jako čtení, ale jako mez pro ostatní směry: postup, který bere počet `e`, `d` před `y` nebo `f` proti `p` jako to, co nese zprávu, musí vysvětlit první řádek listu.
+**What it is for:** not as a reading, but as a bound for other directions: a procedure that takes the number of `e`, `d` before `y` or `f` against `p` as what carries the message must explain the first line of the folio.
 
-### K2. Konec nese písmeno (nic)
+### K2. The ending carries a letter (nothing)
 
-1. Najdi konec slova tak, jak ho čtvrtý prstenec nese vcelku: `aiin`, `ar`, `dar`, `y`, `l`, `r`, `m`, `s`, `o`, `d`; `dy` ber zvlášť, nebo jako `y` (zkoušela jsem obojí).
-2. Začátek (šev) a jádro (čtvrtinu) zahoď.
-3. Konce čti za sebou přes mezery, řádek po řádku.
+1. Find the ending of the word as the fourth ring carries it as a whole: `aiin`, `ar`, `dar`, `y`, `l`, `r`, `m`, `s`, `o`, `d`; take `dy` separately, or as `y` (I tried both).
+2. Discard the beginning (seam) and the core (quadrant).
+3. Read the endings one after another across the spaces, line by line.
 
-**Příklad:** f66r, 2. řádek `sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd` → `r y dar l dy dy l dy d`.
+**Example:** f66r, line 2 `sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd` → `r y dar l dy dy l dy d`.
 
-**Sedí:** T3 3 ze 3 s `dy` jako `y`. T1 1 z 15, T2 0 z 20.
+**Fits:** T3 3 of 3 with `dy` as `y`. T1 1 of 15, T2 0 of 20.
 
-**Nesedí:** lamač nečte v žádném z devíti jazyků ani v žádné ze 79 jazykových skupin, nad žádnou podobou textu, ani s `dy` jako `y`, ani bez slov na `-y`, ani se slitými samohláskami; pořadí konců je lamači stejně dobré jako zamíchané. `dy` u 160 slov ze 451, až sedmkrát za sebou.
+**Does not fit:** the cracker does not read in any of nine languages nor in any of the 79 language groups, over no form of the text, neither with `dy` as `y`, nor without words in `-y`, nor with merged vowels; the order of endings is to the cracker as good as shuffled. `dy` in 160 words of 451, up to seven times in a row.
 
-**Zabilo ho:** bod 1 oddílu „Proč to nejde číst“.
+**Killed by:** point 1 of the section "Why it cannot be read".
 
-### K3. Rám nese dvě písmena (nic)
+### K3. The frame carries two letters (nothing)
 
-1. Vezmi první znak slova a jeho konec.
-2. Vnitřek zahoď.
-3. Dvojice čti za sebou.
+1. Take the first sign of the word and its ending.
+2. Discard the inside.
+3. Read the pairs one after another.
 
-**Příklad:** značky `o d` → `okeeod` → `o·d`. f66r, 5. řádek `qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` → `q·dy q·dy q·dy q·ar sh·y q·dy o·dy k·y`.
+**Example:** marks `o d` → `okeeod` → `o·d`. f66r, line 5 `qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` → `q·dy q·dy q·dy q·ar sh·y q·dy o·dy k·y`.
 
-**Sedí:** T2 1 z 20 (`o d`), T1 1 z 15 (`salf`), T3 3 ze 3 s `dy` jako `y`.
+**Fits:** T2 1 of 20 (`o d`), T1 1 of 15 (`salf`), T3 3 of 3 with `dy` as `y`.
 
-**Nesedí:** lamač nečte ani jako jedna abeceda, ani jako dvě; tatáž dvojice třikrát za sebou.
+**Does not fit:** the cracker does not read, neither as one alphabet nor as two; the same pair three times in a row.
 
-### K4. Rám přečtený kotoučem o čtyři místa, čtvrtinu říká vnitřek (nic)
+### K4. The frame read by the disc by four places, the quadrant is told by the inside (nothing)
 
-1. Čtvrtý prstenec otoč o čtyři místa po směru hodin (jeho `v` pod `v` řady).
-2. Spočítej `e` ve slově: žádné je první čtvrtina, jedno druhá, dvě třetí, tři čtvrtá.
-3. První znak a konec slova najdi na čtvrtém prstenci v té čtvrtině.
-4. Přečti znak řady nad ním.
+1. Turn the fourth ring by four places clockwise (its `v` under the `v` of the row).
+2. Count the `e` in the word: none is the first quadrant, one the second, two the third, three the fourth.
+3. Find the first sign and the ending of the word on the fourth ring in that quadrant.
+4. Read the sign of the row above it.
 
-**Příklad:** `otey` (jedno `e`, druhá čtvrtina): `o` tam stojí pod `y` řady, `y` pod `l` → `y l`. `oteedy` (dvě `e`, třetí čtvrtina): `o` ve třetí čtvrtině na prstenci není, `y` stojí pod `o` → nic a `o`.
+**Example:** `otey` (one `e`, second quadrant): `o` stands there under the `y` of the row, `y` under `l` → `y l`. `oteedy` (two `e`, third quadrant): `o` is not on the ring in the third quadrant, `y` stands under `o` → nothing and `o`.
 
-**Sedí:** T3 2 ze 3, T2 0 z 20, T1 0 z 15.
+**Fits:** T3 2 of 3, T2 0 of 20, T1 0 of 15.
 
-**Nesedí:** 161 ze 652 rámových znaků ukázky v udané čtvrtině na prstenci není; lamač nečte.
+**Does not fit:** 161 of the 652 frame signs of the sample are not on the ring in the given quadrant; the cracker does not read.
 
-**Zabilo ho:** `aiin`, `ar`, `dar`, `m`, `k`, `t`, `f` jsou na čtvrtém prstenci jednou, v textu za každým vnitřkem.
+**Killed by:** `aiin`, `ar`, `dar`, `m`, `k`, `t`, `f` are on the fourth ring once, in the text after every inside.
 
-### K5. Konec a počet `e` jako slabika (nic)
+### K5. The ending and the number of `e` as a syllable (nothing)
 
-1. Konec slova je souhláska (znak kotouče).
-2. Počet `e` je samohláska (čtvrtina).
-3. Slovo je slabika; čti je za sebou.
+1. The ending of the word is a consonant (a sign of the disc).
+2. The number of `e` is a vowel (the quadrant).
+3. The word is a syllable; read them one after another.
 
-**Příklad:** f78r, ř. 4 `qokeedy qokedy shedy tchedy otar olkedy dam` → `dy2 dy1 dy1 dy1 ar0 dy1 m0`.
+**Example:** f78r, l. 4 `qokeedy qokedy shedy tchedy otar olkedy dam` → `dy2 dy1 dy1 dy1 ar0 dy1 m0`.
 
-**Sedí:** T3 2 ze 3 (`otey` má jedno `e`, `oteedy` dvě).
+**Fits:** T3 2 of 3 (`otey` has one `e`, `oteedy` two).
 
-**Nesedí:** lamač nečte jako písmena, jako souhláska se samohláskou ani po zamíchání slov; `dy` s jedním `e` u 101 slov ze 451.
+**Does not fit:** the cracker does not read, neither as letters, nor as consonant with vowel, nor after the words are shuffled; `dy` with one `e` in 101 words of 451.
 
-## Slepé uličky
+## Dead ends
 
-- **Vysoký znak a konec:** vysoký znak je `k` u 188 slov ze 451; jako dvě abecedy vyjde blízko jazyku, se slovy zamíchanými stejně.
-- **Vnitřek slova jako jednotka:** 131 různých na 451 slov, lamač nečte.
-- **Všechny znaky kotouče za sebou** a **kroky po řadě** (každé `e` krok k ose): 13 jednotek, hladina hebrejštiny, kterou dostane i text bez obsahu.
-- **Kroky k ose od vysokého znaku:** pět různých jednotek.
-- **Konec a jádro jako jednotka:** lamač nejdál od jazyka ze všech.
-- **Rám přes kotouč první kopií znaku:** deset jednotek, `l` řady u 270 z 652.
-- **Slova na `-y` jako výplň:** `l` pak nese 63 z 210 a jde pětkrát za sebou.
-- **Konec v písmu, které nerozlišuje samohlásky:** nečte, zamíchané pořadí stejně.
-- **Slovo jako slabika vcelku:** zkouška nemá sílu, kontrola neprošla.
-- **Volný lamač bez podmínky na četnost písmen:** zhroutí se na jedno písmeno.
+- **Gallows and ending:** the gallows is `k` in 188 words of 451; as two alphabets it comes out close to the language, with the words shuffled the same.
+- **The inside of the word as a unit:** 131 different in 451 words, the cracker does not read.
+- **All signs of the disc in a row** and **steps along the row** (every `e` a step to the axis): 13 units, the level of Hebrew, which a text without content gets too.
+- **Steps to the axis from the gallows:** five different units.
+- **Ending and core as a unit:** the cracker farthest from the language of all.
+- **Frame through the disc by the first copy of a sign:** ten units, `l` of the row in 270 of 652.
+- **Words in `-y` as filler:** `l` then carries 63 of 210 and runs five times in a row.
+- **Ending in a script that does not distinguish vowels:** does not read, shuffled order the same.
+- **The word as a syllable as a whole:** the test has no power, the check failed.
+- **Loose cracker without a condition on letter frequency:** collapses to one letter.
 
-## Co jsem viděla cestou
+## What I saw along the way
 
-- **Hladina jazyka u lamače nic neznamená, když má proud málo znaků nebo dvě střídající se abecedy.** Kdo v dalším kole pustí lamač nad čímkoli, co má pod 25 různých jednotek, potřebuje vedle text bez obsahu (`gen_e`) nebo proud se zamíchanými slovy.
-- **V poloze o čtyři místa** čte kód z virtuálního kola to, co stojí v zadání: `o` pod `d`, `l` pod `o`, `v` pod `v`, `y` pod `f`/`p`, `o` pod `y` a `y` pod `o` (`u2_disk_and_set_run.txt`, první dva odstavce).
-- **T5 (sloupec f49v) jsem nezkoušela.**
+- **The language level of the cracker means nothing when the stream has few signs or two alternating alphabets.** Whoever runs the cracker in the next round over anything that has under 25 different units needs next to it a text without content (`gen_e`) or a stream with shuffled words.
+- **In the position by four places** the code of the virtual wheel reads what stands in the assignment: `o` under `d`, `l` under `o`, `v` under `v`, `y` under `f`/`p`, `o` under `y` and `y` under `o` (`u2_disk_and_set_run.txt`, the first two paragraphs).
+- **T5 (column f49v) I did not try.**
 
-## Soubory
+## Files
 
-Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>` a `--with quickjs --with cairosvg`.
+The scripts are run from `data/` with `PYTHONPATH=../scripts:<this folder>` and `--with quickjs --with cairosvg`.
 
-- `cit.py`, `cit2.py`: rozbalení jako funkce slovo → jednotky, text ve třech podobách korpusu, kotouč jako tabulka, sada T1 až T3.
-- `breaker.py`: lamač projektu nad proudem bez mezer, volný lamač s podmínkou četnosti, písmena v páru, čtení daným klíčem.
-- `wrap.py`: latina po písmenech a vynucených slabikách, balení dopředu.
-- `u0_breaker_check.py`, `u0b_loose_check.py`: kontroly lamače.
-- `u1_look.py`, `u2_disk_and_set.py`: rozbalení na ukázkových řádcích, tabulka kotouče, sada.
-- `u4_breaker.py` a `u4_*_run.txt`: lamač nad rozbaleními (podoba, ruce, dávka); `u12_table.py` z nich skládá tabulku.
-- `u5_forward.py`: `aqua` a latinská věta dopředu a zpět.
-- `u6_no_content.py`: kontrola textem bez obsahu.
-- `u7_syllables.py`: slovo jako slabika vcelku (bez síly).
-- `u8_look_counts.py`: počty na ukázce.
-- `u4_test_run.txt`: první běh se zhrouceným volným lamačem, nechávám ho jako doklad.
-- `u9_all_groups.py`: konec proti každé jazykové skupině.
-- `u10_word_shuffle.py`: dvě jednotky na slovo, pořadí slov zamíchané.
-- `u11_vowels_merged.py`: konec proti jazykům se slitými samohláskami.
-- `obr_t3.py`, `obr_t3_kolo_a_list.jpg`, `t3_otey_oteedy_zoom.jpg`, `t3_kolo_vyrez.jpg`, `t3_list_vyrez.jpg`: obrázek k T3 a výřezy.
+- `cit.py`, `cit2.py`: unwrappings as a function word → units, the text in three forms of the corpus, the disc as a table, the set T1 to T3.
+- `breaker.py`: the project's cracker over a stream without spaces, the loose cracker with the frequency condition, letters in a pair, reading by a given key.
+- `wrap.py`: Latin by letters and forced syllables, wrapping forward.
+- `u0_breaker_check.py`, `u0b_loose_check.py`: checks of the cracker.
+- `u1_look.py`, `u2_disk_and_set.py`: unwrappings on sample lines, the table of the disc, the set.
+- `u4_breaker.py` and `u4_*_run.txt`: the cracker over the unwrappings (form, hands, batch); `u12_table.py` assembles the table from them.
+- `u5_forward.py`: `aqua` and a Latin sentence forward and back.
+- `u6_no_content.py`: check with a text without content.
+- `u7_syllables.py`: the word as a syllable as a whole (without power).
+- `u8_look_counts.py`: counts on the sample.
+- `u4_test_run.txt`: the first run with the collapsed loose cracker, I keep it as evidence.
+- `u9_all_groups.py`: the ending against each language group.
+- `u10_word_shuffle.py`: two units per word, word order shuffled.
+- `u11_vowels_merged.py`: the ending against languages with merged vowels.
+- `obr_t3.py`, `obr_t3_kolo_a_list.jpg`, `t3_otey_oteedy_zoom.jpg`, `t3_kolo_vyrez.jpg`, `t3_list_vyrez.jpg`: the picture for T3 and cuts.

@@ -26,8 +26,8 @@ def main() -> None:
     pixels = oplib.scan_pixels()
     for turn, said in ((exact, "presne"), (-86.0, "m86_0"), (0.0, "nakreslene")):
         turns = {"prstenec3": turn} if turn else {}
-        oplib.sector(pixels, 270, 52, turns, f"f57v, 3. prstenec o {turn:+.2f}°: o k nad okeeod, o pod o, zobáčky u lkeeol", oplib.HERE / f"k1_ok_okeeod_{said}.jpg", per_degree=34)
-        oplib.sector(pixels, 150, 62, turns, f"f57v, 3. prstenec o {turn:+.2f}°: a nad daiin, r nad daro, zobáček pod y", oplib.HERE / f"k1_a_r_{said}.jpg", per_degree=30)
+        oplib.sector(pixels, 270, 52, turns, f"f57v, ring 3 by {turn:+.2f}°: o k above okeeod, o under o, beaks at lkeeol", oplib.HERE / f"k1_ok_okeeod_{said}.jpg", per_degree=34)
+        oplib.sector(pixels, 150, 62, turns, f"f57v, ring 3 by {turn:+.2f}°: a above daiin, r above daro, beak under y", oplib.HERE / f"k1_a_r_{said}.jpg", per_degree=30)
 
 
 if __name__ == "__main__":

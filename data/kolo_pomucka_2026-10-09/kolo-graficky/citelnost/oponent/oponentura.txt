@@ -1,140 +1,140 @@
-# Oponentura směru „zkouška čitelnosti“
+# Opponent review of the direction "readability test"
 
-Noc na 9. 10. 2026. Šest kandidátů z `../poznamky.md`. Každého jsem přepočítala vlastním kódem (`op_set.py`; z `cit.py` a `cit2.py` hledající se nic neimportuje), projela přes T1 až T3, pustila na něj kontrolu s přeházením a místa, kde závěr stojí na tvaru znaku, jsem si vyřízla přímo ze skenů (`op_scan.py`), ne z narovnaných obrázků. Lamač jsem znovu nepouštěla; četla jsem jeho kód a výpisy. Čísla jsou jen „sedí u k z n“ a „skutečné kolo tolik, přeházené obvykle tolik“.
+Night into 9 Oct 2026. Six candidates from `../poznamky.md`. I recomputed each with my own code (`op_set.py`; it imports nothing from `cit.py` and `cit2.py`, the finder's files), ran it through T1 to T3, ran the shuffling check on it, and where a conclusion stands on the shape of a sign I cut it straight from the scans (`op_scan.py`), not from the straightened pictures. I did not run the cracker again; I read its code and outputs. The numbers are just "fits in k of n" and "the real wheel so many, shuffled usually so many".
 
-**Jednou větou:** nepřežil žádný. Pět ze šesti kandidátů jsou řezy slova, při kterých se na kolo nesáhne; jediný, který kolo používá (K4), je nejednoznačný a jeho shodu na T3 dá každé kolo. Odpověď směru „nečte se“ držím pro pevnou tabulku a podobu B: stojí na tom, co je vidět okem, a to sedí; u ruky 1, která psala kolo, to okem vidět není a stojí to jen na lamači. Zbyly dvě věci, obě jako materiál, ne jako postup: T3 ověřené na skenu s tím, že kolo nepíše `-edy` ani jednou a list u každého sedmého slova; a poloha čtvrtého prstence o čtyři místa, která drží na tom, podle čeho byla vybrána, ne na dvojicích značek.
+**In one sentence:** none survived. Five of the six candidates are cuts of the word that never touch the wheel; the only one that uses the wheel (K4) is ambiguous and its match on T3 is given by any wheel. The answer of the direction "it cannot be read" I hold for the fixed table and form B: it stands on what is visible to the eye, and that fits; for hand 1, which wrote the wheel, it is not visible to the eye and stands only on the cracker. Two things remain, both as material, not as a procedure: T3 verified on the scan, with the wheel never writing `-edy` and the folio writing it in every seventh word; and the position of the fourth ring by four places, which holds on what it was selected by, not on pairs of marks.
 
-## Verdikty
+## Verdicts
 
-| kandidát | přežil | na čem padl | co zbylo |
+| candidate | survived | what it fell on | what remained |
 |---|---|---|---|
-| K1 kostra | ne | jedno místo (T3) a pravidlo je z něj opsané; druhé takové místo na listu není; na T2 a T1 tolik co přeházené značky; na kolo se nesahá | T3 drží na skenu; ze tří změn mezi kolem a listem se opakuje jen `d` před koncovým `y` (2 ze 2), a to kolo nemá nikde |
-| K2 konec nese písmeno | ne | zabil ho hledající sám a právem; je to pokus 3 ze stránky | `dy` u 160 slov ze 451 a sedmkrát za sebou sedí; platí pro pevnou tabulku |
-| K3 rám nese dvě písmena | ne | T2 1 z 20, T1 1 z 15; druhý příklad z kola (`l o` `lkeeol`) do jeho rámu ani nepatří | nic nad `o d` `okeeod` |
-| K4 rám přes kotouč o čtyři místa | ne | „T3 2 ze 3“ dá každé kolo; jednoznačně se přečte 366 z 866 znaků rámu; je to pokus 2 a značka čtvrtiny, která padla v prvním kole | poloha: `v` pod `v` a zároveň `o` pod `y` a `y` pod `o` dá přeházený prstenec ve 2 rozdáních z 200; dvojice značek v ní ne |
-| K5 konec a počet `e` | ne | značka čtvrtiny uvnitř slova, padla v prvním kole; „T3 2 ze 3“ je jen počet `e` | list při psaní dvou slov kola počet `e` jednou změní a jednou ne |
-| K6 vysoký znak a konec | ne | totéž co K2 s jedním dílem navíc; T3 jen se dvěma pravidly přidanými z T3 | nic |
+| K1 skeleton | no | one place (T3) and the rule is copied from it; there is no second such place on the folio; on T2 and T1 as much as shuffled marks; the wheel is not touched | T3 holds on the scan; of the three changes between the wheel and the folio only `d` before the final `y` repeats (2 of 2), and the wheel has that nowhere |
+| K2 the ending carries a letter | no | killed by the finder herself and rightly; it is experiment 3 from the page | `dy` in 160 words of 451 and seven times in a row it fits; holds for the fixed table |
+| K3 the frame carries two letters | no | T2 1 of 20, T1 1 of 15; the second example from the wheel (`l o` `lkeeol`) does not even belong in its frame | nothing above `o d` `okeeod` |
+| K4 the frame through the disc by four places | no | "T3 2 of 3" is given by any wheel; unambiguously readable are 366 of the 866 signs of the frame; it is experiment 2 and the quadrant mark that fell in the first round | position: `v` under `v` and at the same time `o` under `y` and `y` under `o` is given by a shuffled ring in 2 deals of 200; pairs of marks in it not |
+| K5 the ending and the number of `e` | no | a quadrant mark inside the word, fell in the first round; "T3 2 of 3" is only the number of `e` | the folio, when writing two words of the wheel, changes the number of `e` once and once not |
+| K6 gallows and ending | no | the same as K2 with one part more; T3 only with two rules added from T3 | nothing |
 
-## K1: kostra
+## K1: skeleton
 
-1. **Přepočet a sken.** Kolo `daiin`, `otey`, `ofchey`; list `pdaiin`, `oteedy`, `opchedy`. Na výřezech přímo ze skenů (`obr_t3_oponent.jpg`) to čtu stejně: `otey` má jedno `e`, `oteedy` dvě a za nimi `d`; `opchedy` má `d` před `y`. Vysoký znak třetího slova má na kole levý tah bez smyčky (`f`), na listu zavřenou smyčku (`p`); stejně se liší deváté místo řady mezi půlkami kola (`rada_devate_misto.jpg`). Kostra dá 3 ze 3.
-2. **Všechny položky.** T2 2 z 20 (`o d` `okeeod`, `l o` `lkeeol`), T1 1 z 15 (`salf`), jak odevzdal. T5 nezkoušel; ve sloupci f49v stojí `e` čtyřikrát jako samostatný znak, a K1 všechna `e` škrtá.
-3. **Kontrola.** Značky rozdané mezi slova znovu: T2 skutečné 2, rozdané obvykle 1 nebo 2 (2 a víc v 91 rozdáních z 200); T1 skutečné 1, rozdané obvykle 0 nebo 1. Na T2 a T1 tedy K1 nesedí víc než náhoda. Druhé místo jsem hledala sama (`op_second_place.py`): každý běh dvou nebo tří slov jdoucích za sebou na prstenci 1, 3 nebo 4 proti všem 32 řádkům listu, slova čtená kostrou. Najde se jediné místo, T3. Přeházený prstenec dá tři slova za sebou ve 2 rozdáních z 200, takže T3 samo náhoda není; pravidlo se ale nikde neopakuje.
-4. **Čtení znaku.** Třetí slovo prstence má přepis jako `of[che:eee]y`. Na výřezu (`t3_kolo_ofchey_lavice.jpg`) má první oblouček dlouhý vodorovný tah, čtu `ch`; se čtením `ofeeey` dá kostra 2 ze 3. Hledající zvětšoval jen `otey` a `oteedy`.
-5. **Totéž co dřív?** Ano: T3 je pokus 1 ze stránky a „počet `e`, `k` nebo `t`, slovo celé nebo jen kostra“ je hypotéza pokusu 11. Nové je jen jméno.
-6. **Prstem a zpět.** Na kolo se nesahá. Škrtání je jednoznačné, ale čtenář dostane kratší slovo téhož písma (`qoky qoky shy`). Zpět jednoznačné není: `oty` může být `otey`, `oteey`, `otedy` i `oteedy`, a list sám píše `otey` jednou, `oteey` jednou a `oteedy` dvakrát.
-7. **Chyby.** Zkoušku, kterou si sám napsal jako „co by ho zabilo“, neudělal, i když materiál je na stránce (pokus 13): 25. řádek listu proti začátku třetího prstence dá kostrou 1 ze 3, 9. řádek proti konci druhé čtvrtiny prvního prstence 0 ze 3. Tři slova prvního prstence nad 171 (`okey`, `otey`, `okeey`) dá kostra stejně jen s pravidlem `k` = `t`, které v krocích K1 není; bez něj sedí jedna dvojice ze tří.
+1. **Recomputation and scan.** Wheel `daiin`, `otey`, `ofchey`; folio `pdaiin`, `oteedy`, `opchedy`. On cuts straight from the scans (`obr_t3_oponent.jpg`) I read it the same: `otey` has one `e`, `oteedy` two and a `d` after them; `opchedy` has `d` before `y`. The gallows of the third word has on the wheel a left stroke without a loop (`f`), on the folio a closed loop (`p`); the ninth place of the row differs the same way between the halves of the wheel (`rada_devate_misto.jpg`). The skeleton gives 3 of 3.
+2. **All items.** T2 2 of 20 (`o d` `okeeod`, `l o` `lkeeol`), T1 1 of 15 (`salf`), as he handed it in. He did not try T5; in the column f49v `e` stands four times as a separate sign, and K1 strikes out all `e`.
+3. **Check.** Marks dealt among the words anew: T2 real 2, dealt usually 1 or 2 (2 and more in 91 deals of 200); T1 real 1, dealt usually 0 or 1. On T2 and T1 K1 therefore does not fit more than chance. I looked for the second place myself (`op_second_place.py`): every run of two or three words in a row on ring 1, 3 or 4 against all 32 lines of the folio, words read by the skeleton. A single place is found, T3. A shuffled ring gives three words in a row in 2 deals of 200, so T3 is not chance by itself; but the rule is not repeated anywhere.
+4. **Reading of the sign.** The third word of the ring has the transcription `of[che:eee]y`. On the cut (`t3_kolo_ofchey_lavice.jpg`) the first little arc has a long horizontal stroke, I read `ch`; with the reading `ofeeey` the skeleton gives 2 of 3. The finder enlarged only `otey` and `oteedy`.
+5. **The same as before?** Yes: T3 is experiment 1 from the page and "the number of `e`, `k` or `t`, the whole word or just the skeleton" is the hypothesis of experiment 11. Only the name is new.
+6. **By finger and back.** The wheel is not touched. Striking out is unambiguous, but the reader gets a shorter word of the same script (`qoky qoky shy`). Back it is not unambiguous: `oty` may be `otey`, `oteey`, `otedy` and `oteedy`, and the folio itself writes `otey` once, `oteey` once and `oteedy` twice.
+7. **Errors.** He did not do the test that he himself wrote down as "what would kill it", even though the material is on the page (experiment 13): line 25 of the folio against the start of the third ring gives by the skeleton 1 of 3, line 9 against the end of the second quadrant of the first ring 0 of 3. The three words of the first ring above 171 (`okey`, `otey`, `okeey`) are matched equally by the skeleton only with the rule `k` = `t`, which is not in the steps of K1; without it one pair of three fits.
 
-**Nepřežil:** jedno místo, tři slova, a pravidlo o třech úpravách je z nich opsané.
+**Did not survive:** one place, three words, and the rule about three edits is copied from them.
 
-**Zbylo:**
+**What remained:**
 
-- **T3 drží na skenu,** nezávisle na obrázku hledajícího (`obr_t3_oponent.jpg`).
-- **Ze tří změn mezi kolem a listem se opakuje jen jedna:** před koncové `y` přišlo `d` (2 ze 2; druhé `e` 1 ze 2, `p` za `f` 1 z 1). A je to změna, kterou kolo nemá nikde: z 65 slov kola nekončí na `-edy` žádné (na `-ey` pět: `okey`, `otey`, `okeey`, `otey`, `ofchey`), sloupec slov listu taky žádné (0 z 15), text listu 42 z 294 (a na `-ey` 21). Kolo psala podle přepisu ruka 1, list ruka 5 v podobě B, pro kterou je `-edy` příznačné. T3 je tedy jediné místo, kde je vidět, jak ruka listu píše slovo kola: `otey` jako `oteedy`. Pevný zvyk ruky to není, `otey` napíše list jednou i sám (26. řádek).
-- **„Mez pro ostatní směry“ z toho neplyne.** Hledající čte ty tři změny jako obal, který nenese zprávu. Z jednoho místa stejně dobře plyne opak: že `d` před `y` je právě to, co postup se slovem kola udělá. T3 to nerozhodne.
+- **T3 holds on the scan,** independently of the finder's picture (`obr_t3_oponent.jpg`).
+- **Of the three changes between the wheel and the folio only one repeats:** `d` came before the final `y` (2 of 2; the second `e` 1 of 2, `p` for `f` 1 of 1). And it is a change that the wheel has nowhere: of the 65 words of the wheel none ends in `-edy` (five end in `-ey`: `okey`, `otey`, `okeey`, `otey`, `ofchey`), the column of folio words also none (0 of 15), the text of the folio 42 of 294 (and 21 in `-ey`). The wheel was written by hand 1 by the transcription, the folio by hand 5 in form B, for which `-edy` is characteristic. T3 is thus the only place where one can see how the hand of the folio writes a word of the wheel: `otey` as `oteedy`. It is not a firm habit of the hand, the folio writes `otey` once itself too (line 26).
+- **"A bound for other directions" does not follow from it.** The finder reads those three changes as an envelope that carries no message. From one place the opposite follows just as well: that `d` before `y` is exactly what the procedure with a word of the wheel does. T3 does not decide it.
 
-## K2: konec nese písmeno
+## K2: the ending carries a letter
 
-1. **Přepočet.** 2. řádek listu dá `r y dar l dy dy l dy d`, řádky 7 až 9 listu f78r `l dy dy dy l dy dy s | dy dy ar dy dy dy dy y | dy dy dy d aiin dy dy dy`. Ukázka má 58 řádků a 451 slov, `dy` 160. Sedí. Sedm `dy` za sebou jde přes konec řádku (konec 9. a začátek 10. řádku f78r); uvnitř jednoho řádku jsou nejvýš čtyři.
-2. **Všechny položky.** T3 1 ze 3; 3 ze 3 jen s pravidlem „`dy` čti jako `y`“, a to je T3 samo. T2 0 z 20, T1 1 z 15 (`salf`).
-3. **Kontrola.** Není co kontrolovat; `salf` s `f f` je znak, který je posledním písmenem slova.
-4. **Čtení znaku.** Ne.
-5. **Totéž co dřív?** Ano, pokus 3 ze stránky („jen konce slov přes čtvrtý prstenec; to text neunese“), teď s lamačem.
-6. **Prstem a zpět.** Na kolo se nesahá, čtvrtý prstenec slouží jen jako seznam konců. Čtenář dostane jeden znak za slovo.
-7. **Chyby.** Kontrola „latina zabalená týmž pravidlem pozpátku“ (W1 v `u5_forward.py`) nebalí podle konců K2, ale podle šestnácti koncovek projektu (`cit.ending_alone`; tabulka `i=edy e=y a=aiin r=ey n=eey m=eedy`). Těch 100 % patří jinému řezu konce. Verdikt to nemění.
+1. **Recomputation.** Line 2 of the folio gives `r y dar l dy dy l dy d`, lines 7 to 9 of folio f78r `l dy dy dy l dy dy s | dy dy ar dy dy dy dy y | dy dy dy d aiin dy dy dy`. The sample has 58 lines and 451 words, `dy` 160. It fits. Seven `dy` in a row run across a line end (the end of line 9 and the start of line 10 of f78r); inside one line there are at most four.
+2. **All items.** T3 1 of 3; 3 of 3 only with the rule "read `dy` as `y`", and that is T3 itself. T2 0 of 20, T1 1 of 15 (`salf`).
+3. **Check.** There is nothing to check; `salf` with `f f` is a sign that is the last letter of a word.
+4. **Reading of the sign.** No.
+5. **The same as before?** Yes, experiment 3 from the page ("only the word endings across the fourth ring; the text does not bear that"), now with the cracker.
+6. **By finger and back.** The wheel is not touched, the fourth ring serves only as a list of endings. The reader gets one sign per word.
+7. **Errors.** The check "Latin wrapped by the same rule backwards" (W1 in `u5_forward.py`) does not wrap by the endings of K2, but by the sixteen suffixes of the project (`cit.ending_alone`; table `i=edy e=y a=aiin r=ey n=eey m=eedy`). Those 100 % belong to another cut of the ending. The verdict does not change.
 
-**Nepřežil.** Souhlasím s hledajícím.
+**Did not survive.** I agree with the finder.
 
-**Zbylo:** co je vidět okem, sedí, ale jen v podobě B: jeden konec má třetinu slov a jde v řadách. To tam vylučuje pevnou tabulku konec → písmeno a tabulku, která se střídá nezávisle na textu. U ruky 1 takový konec není (meze níž). Čte-li se `dy` jako `y`, jak říká T3, je to horší (241 ze 451, desetkrát za sebou).
+**What remained:** what is visible to the eye fits, but only in form B: one ending has a third of the words and runs in rows. That excludes there a fixed table ending → letter and a table that alternates independently of the text. For hand 1 there is no such ending (bounds below). If `dy` is read as `y`, as T3 says, it is worse (241 of 451, ten times in a row).
 
-## K3: rám nese dvě písmena
+## K3: the frame carries two letters
 
-1. **Přepočet.** `okeeod` dá `o·d`, 5. řádek listu `q·dy q·dy q·dy q·ar sh·y q·dy o·dy k·y`. Sedí.
-2. **Všechny položky.** T2 1 z 20. Dvojice `o d` stojí na kole dvakrát a rám sedí u jedné (`okeeod`; v prvním prstenci za ní stojí `soefchees`). Druhý příklad třetího prstence, `l o` `lkeeol`, dá jeho rámem `l·l`: konec bere jako poslední znak, takže rám z K3 není rám těch dvou příkladů. T1 1 z 15.
-3. **Kontrola.** Značky rozdané znovu: T2 skutečné 1, rozdané obvykle 0 nebo 1; T1 stejně.
-4. **Čtení znaku.** Ne.
-5. **Totéž co dřív?** Ano, „rám ze značek a výplň“ z prvního kola.
-6. **Prstem a zpět.** Na kolo se nesahá.
-7. **Chyby.** Žádné.
+1. **Recomputation.** `okeeod` gives `o·d`, line 5 of the folio `q·dy q·dy q·dy q·ar sh·y q·dy o·dy k·y`. It fits.
+2. **All items.** T2 1 of 20. The pair `o d` stands twice on the wheel and the frame fits at one (`okeeod`; in the first ring `soefchees` stands after it). The second example of the third ring, `l o` `lkeeol`, gives by its frame `l·l`: it takes the ending as the last sign, so the frame from K3 is not the frame of those two examples. T1 1 of 15.
+3. **Check.** Marks dealt anew: T2 real 1, dealt usually 0 or 1; T1 the same.
+4. **Reading of the sign.** No.
+5. **The same as before?** Yes, "a frame made of marks and filler" from the first round.
+6. **By finger and back.** The wheel is not touched.
+7. **Errors.** None.
 
-**Nepřežil. Zbylo:** nic nad `o d` `okeeod`.
+**Did not survive. What remained:** nothing above `o d` `okeeod`.
 
-## K4: rám přečtený kotoučem o čtyři místa, čtvrtinu říká vnitřek
+## K4: the frame read by the disc by four places, the quadrant is told by the inside
 
-1. **Přepočet a sken.** Polohu jsem přečetla vlastním kódem (`op_wheel.py`) a nakreslila ze skenu (`otoceni_*.jpg`: řada nahoře, čtvrtý prstenec pod ní posunutý). O čtyři místa stojí `o` pod `y`, `y` pod `o`, `y` pod `p`, `v` pod `v` a `l` pod `o`. **`o` pod `d` nestojí:** stojí v mezeře mezi `d` a `r` řady (`otoceni_zacatek_l_o_v.jpg`). Přesně o čtyři místa (+21,2°) je od středu `d` 2,6° a půl místa je 2,65°; v nastavení hlavní relace (`o` přesně pod `y`, +21,6°) je už blíž k `r`, a se zobáčkem přesně pod zobáčkem (+22,6°) stojí pod `r`. Příklad `otey` → `y·l` a `oteedy` → nic a `o` vyjde tak, jak ho počítá jeho kód.
-2. **Všechny položky.** T2 0 z 20, T1 0 z 15, jak odevzdal.
-3. **Kontrola.** „T3 2 ze 3“: čtvrtý prstenec s položkami rozdanými mezi svá místa znovu dá 2 ze 3 ve 197 rozdáních z 200 a 3 ze 3 ve zbylých třech. Ta dvě slova mají stejný rám i stejný počet `e`, takže vyjdou stejně na jakémkoli kole. Shoda to není. K větě „poloha sama sedí na zadání“ (`op_pairs_position.py`):
-   - dvojice značek jako (znak čtvrtého prstence, znak řady nad ním): skutečné kolo 3 ze 13 (`o d` na hraně, `l o`, `y f`), rozdané obvykle 1 nebo 2, tři a víc v 54 rozdáních z 200. Skutečný prstenec má tři a víc dvojic v osmi polohách z 68, z toho v jedné čtyři (o 38 míst: `s y`, `f o`, `v r`, `o l`);
-   - to, podle čeho se poloha vybrala: se zobáčkem pod zobáčkem stojí zároveň `o` pod `y` a `y` pod `o`. Rozdaný prstenec to dá ve 2 rozdáních z 200 (jedno z obou ve 43).
-4. **Čtení znaku.** Tabulka kotouče bere `s` a `r` čtvrtého prstence jako dva znaky; stránka o kole říká, že pět háčků čtvrtého prstence je jeden tvar. Dědí to ze čtení kola.
-5. **Totéž co dřív?** Ano: pokus 2 (kolo srovnané na `o` a `y`, zbytek přes čtvrtý prstenec) a značka čtvrtiny uvnitř slova, která padla v prvním kole.
-6. **Prstem a zpět.** Nejde jednoznačně. Z 866 znaků rámu ukázky čtvrtý prstenec 214 vůbec nenese; ze zbylých 652 jich 161 v udané čtvrtině není, 125 tam má dvě a víc kopií a jen 366 jednu. Kterou kopii vzít, kroky neříkají; kód bere první v pořadí prstence. `l` první čtvrtiny tak čte jako `x`, ne jako `o`, tedy ne tu dvojici, kvůli které se poloha vybrala; `y` třetí čtvrtiny čte jako `o` a druhou kopii (pod `p`) pomine.
-7. **Chyby.** Viz body 1, 3 a 6.
+1. **Recomputation and scan.** I read the position with my own code (`op_wheel.py`) and drew it from the scan (`otoceni_*.jpg`: the row on top, the fourth ring under it shifted). By four places stand `o` under `y`, `y` under `o`, `y` under `p`, `v` under `v` and `l` under `o`. **`o` does not stand under `d`:** it stands in the gap between `d` and `r` of the row (`otoceni_zacatek_l_o_v.jpg`). Exactly four places (+21.2°) is 2.6° from the middle of `d` and half a place is 2.65°; in the setting of the main thread (`o` exactly under `y`, +21.6°) it is already closer to `r`, and with the beak exactly under the beak (+22.6°) it stands under `r`. The example `otey` → `y·l` and `oteedy` → nothing and `o` come out as his code counts them.
+2. **All items.** T2 0 of 20, T1 0 of 15, as he handed it in.
+3. **Check.** "T3 2 of 3": the fourth ring with its items dealt anew among its places gives 2 of 3 in 197 deals of 200 and 3 of 3 in the remaining three. Those two words have the same frame and the same number of `e`, so they come out the same on any wheel. It is not a match. On the sentence "the position itself fits the assignment" (`op_pairs_position.py`):
+   - pairs of marks such as (sign of the fourth ring, sign of the row above it): real wheel 3 of 13 (`o d` on the edge, `l o`, `y f`), dealt usually 1 or 2, three and more in 54 deals of 200. The real ring has three and more pairs in eight positions of 68, of which in one four (by 38 places: `s y`, `f o`, `v r`, `o l`);
+   - what the position was selected by: with the beak under the beak stand at the same time `o` under `y` and `y` under `o`. A dealt ring gives that in 2 deals of 200 (one of the two in 43).
+4. **Reading of the sign.** The table of the disc takes `s` and `r` of the fourth ring as two signs; the page about the wheel says that the five hooks of the fourth ring are one form. It inherits this from the reading of the wheel.
+5. **The same as before?** Yes: experiment 2 (the wheel aligned on `o` and `y`, the rest through the fourth ring) and the quadrant mark inside the word, which fell in the first round.
+6. **By finger and back.** Not unambiguous. Of the 866 signs of the frame of the sample the fourth ring does not carry 214 at all; of the remaining 652, 161 are not in the given quadrant, 125 have two or more copies there and only 366 one. Which copy to take, the steps do not say; the code takes the first in the order of the ring. So it reads the `l` of the first quadrant as `x`, not as `o`, that is, not the pair for whose sake the position was selected; the `y` of the third quadrant it reads as `o` and passes over the second copy (under `p`).
+7. **Errors.** See points 1, 3 and 6.
 
-**Nepřežil.** Souhlasím s hledajícím; jeho „T3 2 ze 3“ a „poloha sedí“ ale nejsou shody.
+**Did not survive.** I agree with the finder; but his "T3 2 of 3" and "the position fits" are not matches.
 
-**Zbylo** (k bodu 2 pracovní hypotézy, ne ke K4): poloha o čtyři místa drží na dvojici znaků listu a na zobáčku, ne na značkách prstenců. `v` pod `v` a zároveň `o` pod `y` a `y` pod `o` je vzácné (2 z 200); tři dvojice značek naráz dá každý čtvrtý rozdaný prstenec a `o` pod `d` v té poloze okem nestojí. Výhrady: dvojici `y o` ke srovnání vybral RemoteFox z patnácti skupin znaků listu, a čtvrtý prstenec má tři zvláštní znaky (`v`, 170, 171), podle kterých se dal zarovnat; kontrolovala jsem jen tu jednu kombinaci, která vyšla.
+**What remained** (to point 2 of the working hypothesis, not to K4): the position by four places holds on a pair of signs of the folio and on the beak, not on the marks of the rings. `v` under `v` and at the same time `o` under `y` and `y` under `o` is rare (2 of 200); three pairs of marks at once are given by every fourth dealt ring and `o` under `d` in that position does not stand to the eye. Caveats: the pair `y o` for the comparison was chosen by RemoteFox from fifteen groups of signs of the folio, and the fourth ring has three special signs (`v`, 170, 171) by which it could be aligned; I checked only the one combination that came out.
 
-## K5: konec a počet `e` jako slabika
+## K5: the ending and the number of `e` as a syllable
 
-1. **Přepočet.** 4. řádek f78r dá `dy2 dy1 dy1 dy1 ar0 dy1 m0`; `dy` s jedním `e` 101 ze 451, žádné `e` 240 ze 451. Sedí.
-2. **Všechny položky.** T3 1 ze 3 (2 ze 3 s `dy` čteným `y`). To je jen počet `e`: `otey` a `oteedy` 1 a 2, `ofchey` a `opchedy` 1 a 1.
-3. **Kontrola.** Není co kontrolovat.
-4. **Čtení znaku.** Počet `e` v `otey` a `oteedy`; na skenu sedí.
-5. **Totéž co dřív?** Ano: značka čtvrtiny uvnitř slova (počet `e`) padla v prvním kole a slabikář taky.
-6. **Prstem a zpět.** Na kolo se nesahá.
-7. **Chyby.** Žádné.
+1. **Recomputation.** Line 4 of f78r gives `dy2 dy1 dy1 dy1 ar0 dy1 m0`; `dy` with one `e` 101 of 451, no `e` 240 of 451. It fits.
+2. **All items.** T3 1 of 3 (2 of 3 with `dy` read `y`). That is only the number of `e`: `otey` and `oteedy` 1 and 2, `ofchey` and `opchedy` 1 and 1.
+3. **Check.** There is nothing to check.
+4. **Reading of the sign.** The number of `e` in `otey` and `oteedy`; on the scan it fits.
+5. **The same as before?** Yes: a quadrant mark inside the word (the number of `e`) fell in the first round and so did the syllabary.
+6. **By finger and back.** The wheel is not touched.
+7. **Errors.** None.
 
-**Nepřežil. Zbylo:** na jediném místě, kde jsou tatáž slova psaná dvakrát, se počet `e` změní u jednoho ze dvou. Jako značka čtvrtiny celého řádku tedy nesedí; to hledající říká sám.
+**Did not survive. What remained:** at the only place where the same words are written twice, the number of `e` changes at one of the two. As a quadrant mark of the whole line it therefore does not fit; the finder says so herself.
 
-## K6: vysoký znak a konec
+## K6: gallows and ending
 
-1. **Přepočet.** 2. řádek listu dá `r k·y k·dar k·l k·dy k·dy k·l k·dy k·d`. Sedí.
-2. **Všechny položky.** T3 1 ze 3; 3 ze 3 až se dvěma pravidly přidanými z T3 (`dy` jako `y`, `p` jako `f`). T2 0 z 20, T1 1 z 15.
-3. **Kontrola.** Není co kontrolovat.
-4. **Čtení znaku.** Ne.
-5. **Totéž co dřív?** K2 s jedním dílem navíc; že je 2. řádek listu bez začátků sedmkrát týž kořen `k`, stojí u pokusu 2.
-6. **Prstem a zpět.** Na kolo se nesahá.
-7. **Chyby.** „Žádný vysoký znak u 190 slov“ a v tabulce „184“: jsou to dvě definice (šest slov má vysoký znak až jako poslední znak); na `t`, `p` a `f` pak zbývá 73, nebo 79.
+1. **Recomputation.** Line 2 of the folio gives `r k·y k·dar k·l k·dy k·dy k·l k·dy k·d`. It fits.
+2. **All items.** T3 1 of 3; 3 of 3 only with two rules added from T3 (`dy` as `y`, `p` as `f`). T2 0 of 20, T1 1 of 15.
+3. **Check.** There is nothing to check.
+4. **Reading of the sign.** No.
+5. **The same as before?** K2 with one part more; that line 2 of the folio without beginnings is seven times the same root `k` stands at experiment 2.
+6. **By finger and back.** The wheel is not touched.
+7. **Errors.** "No gallows in 190 words" and in the table "184": these are two definitions (six words have a gallows only as the last sign); on `t`, `p` and `f` there are then 73 or 79 left.
 
-**Nepřežil. Zbylo:** nic.
+**Did not survive. What remained:** nothing.
 
-## Odpověď směru „nečte se“: co drží a kde končí
+## The answer of the direction "it cannot be read": what holds and where it ends
 
-Drží: žádný z dvaadvaceti řezů slova nedal s pevnou tabulkou čitelný proud, a v podobě B je to vidět i bez lamače. Kde končí:
+What holds: none of the twenty-two cuts of the word gave a readable stream with a fixed table, and in form B this is visible even without the cracker. Where it ends:
 
-- **„Je to vidět okem“ je ukázáno jen na podobě B.** Ukázka je z rukou 5, 2 a 3. U ruky 1, která podle přepisu psala kolo, to tak není: na 67 řádcích (f49v, f3r, f2r, f2v; 406 slov) má nejčastější konec `y` 85 slov, další `l` 76, `aiin` 63, `r` 56, a nejdelší řada stejných je 4. Tam „nečte se“ stojí jen na lamači (čtyři řezy, jedna podoba textu).
-- **Tabulka přepínaná tím, co už je napsáno** (koncem předchozího slova), do toho nepatří. Úvaha o četnosti počítá se střídáním nezávislým na textu a lamač s jednou tabulkou. Je to formulace RemoteFox a tenhle směr se jí nedotkl; měřená je jinde (FAKTA I36: u rukou 2 a 3 není, u ruky 1 nerozhodnuto).
-- **Věta „žádné z dvaadvaceti nad žádnou ze tří podob textu ani u ruky 1“ je širší než běhy.** Nad všemi třemi podobami běželo 7 řezů, nad rukou 1 čtyři, ostatní jen nad jednou podobou rukou 2 a 3. Ruka listu (5) pod lamačem nebyla.
-- **Kontrola je zasazená čistě:** latina bez chyb, tabulka jedna ku jedné podle četnosti. Projekt chce signál v realistické síle a s chybami.
-- **Rozdíly do půl bitu v tabulkách lamače nic neznamenají.** V kontrole „text bez obsahu“ (`u6`) jsou kostra a slitá kostra nad sloučeným textem tentýž proud (85 678 jednotek, ověřeno) a lamač mu dal pod hebrejštinou 3,78 a 3,66 a pod latinou 4,39 a 4,03. „Čte se“ na takových rozdílech u hledajícího nestojí, takže verdikty se nemění.
-- **`aqua` a latinská věta (T6) jsou jen tvar:** tabulka písmeno → buňka je vymyšlená podle četnosti, z kola v ní není nic. Říká to sám.
+- **"It is visible to the eye" is shown only on form B.** The sample is from hands 5, 2 and 3. For hand 1, which by the transcription wrote the wheel, it is not so: on 67 lines (f49v, f3r, f2r, f2v; 406 words) the most frequent ending `y` has 85 words, next `l` 76, `aiin` 63, `r` 56, and the longest row of equal ones is 4. There "it cannot be read" stands only on the cracker (four cuts, one form of the text).
+- **A table switched by what is already written** (by the ending of the previous word) does not belong in it. The consideration about frequency counts on alternation independent of the text and a cracker with one table. It is a formulation of RemoteFox and this direction did not touch it; it is measured elsewhere (FAKTA I36: for hands 2 and 3 it is not there, for hand 1 undecided).
+- **The sentence "none of the twenty-two above any of the three forms of the text, even for hand 1" is wider than the runs.** Over all three forms ran 7 cuts, over hand 1 four, the others only over one form of hands 2 and 3. The hand of the folio (5) was not under the cracker.
+- **The check is planted cleanly:** Latin without errors, a table one to one by frequency. The project wants a signal at realistic strength and with errors.
+- **Differences of up to half a bit in the cracker's tables mean nothing.** In the check "text without content" (`u6`) the skeleton and the merged skeleton over the merged text are the same stream (85,678 units, verified) and the cracker gave it under Hebrew 3.78 and 3.66 and under Latin 4.39 and 4.03. "It can be read" does not stand on such differences at the finder's, so the verdicts do not change.
+- **`aqua` and the Latin sentence (T6) are only shape:** the table letter → cell is made up by frequency, nothing from the wheel is in it. She says so herself.
 
-## Chyby
+## Errors
 
-Ve čtení a počítání hledajícího:
+In the finder's reading and counting:
 
-- **K4:** `o` pod `d` v poloze o čtyři místa stojí v mezeře mezi `d` a `r`; „T3 2 ze 3“ dá každé kolo; výběr kopie znaku v čtvrtině (první v pořadí prstence) je v kódu a v krocích není.
-- **K2:** dopředná kontrola W1 balí podle koncovek projektu, ne podle konců K2.
-- **K1:** vlastní zkouška „co by ho zabilo“ neudělaná (1 ze 3 a 0 ze 3 na trojicích z pokusu 13); nejisté čtení `of[che:eee]y` neuvedeno; T2 „2 z 20“ a T1 „1 z 15“ jsou na úrovni rozdaných značek.
-- **K6:** 184 proti 190 slovům bez vysokého znaku.
-- **Shrnutí:** rozsah běhů lamače (7 řezů ze 22 nad třemi podobami); důvod „vidět okem“ je doložen jen ukázkou z podoby B, u ruky 1 (ruka kola) má nejčastější konec 85 slov ze 406 a řada nejvýš 4.
-- **Úvaha o četnosti:** podmínka „jedno písmeno vždy tentýž znak“ nestačí, musí platit i „různá písmena různé znaky“; čtvrtý prstenec má `l` pětkrát a o čtyři místa stojí ve třetí čtvrtině `y` dvakrát. Závěr o `dy` to nemění: dvě písmena pod jedním znakem v jedné čtvrtině ze čtyř třetinu slov nedají.
-- **T1 v `cit2.py`:** `saly` má znaky `sh`, `y` a `fary` `y`, `o` bez výhrady zadání (`y` stojí o řádek níž, `o` samo). Bez vlivu, T1 je všude 1 z 15.
+- **K4:** `o` under `d` in the position by four places stands in the gap between `d` and `r`; "T3 2 of 3" is given by any wheel; the choice of the copy of a sign in a quadrant (the first in the order of the ring) is in the code and not in the steps.
+- **K2:** the forward check W1 wraps by the endings of the project, not by the endings of K2.
+- **K1:** her own test "what would kill it" not done (1 of 3 and 0 of 3 on triples from experiment 13); the uncertain reading `of[che:eee]y` not mentioned; T2 "2 of 20" and T1 "1 of 15" are at the level of dealt marks.
+- **K6:** 184 against 190 words without a gallows.
+- **Summary:** the scope of the cracker's runs (7 cuts of 22 over three forms); the reason "visible to the eye" is documented only by a sample from form B, for hand 1 (the hand of the wheel) the most frequent ending has 85 words of 406 and the row at most 4.
+- **Consideration about frequency:** the condition "one letter always the same sign" is not enough, "different letters different signs" must hold too; the fourth ring has `l` five times and by four places stands in the third quadrant `y` twice. This does not change the conclusion about `dy`: two letters under one sign in one quadrant of four do not give a third of the words.
+- **T1 in `cit2.py`:** `saly` has signs `sh`, `y` and `fary` `y`, `o` without the caveat of the assignment (`y` stands a line lower, `o` alone). No effect, T1 is 1 of 15 everywhere.
 
-V kódu rozbalení jsem chybu nenašla; jeho počty na sadě a na ukázce sedí s mými.
+In the code of the unwrapping I found no error; its counts on the set and on the sample fit mine.
 
-Moje vlastní: první běh `op_pairs_position.py` dal při rozdání jednotlivému znaku šířku místa, na které padl, takže mu „pod“ vycházelo snáz (tři a víc dvojic v 73 rozdáních z 200). Čísla výš jsou po opravě, kdy si každá položka nese vlastní šířku (54 z 200).
+My own: the first run of `op_pairs_position.py`, when dealing, gave a single sign the width of the place it fell on, so "under" came out more easily for it (three and more pairs in 73 deals of 200). The numbers above are after the fix, where every item carries its own width (54 of 200).
 
-## Soubory
+## Files
 
-Všechno v téhle složce; skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+All in this folder; the scripts are run from `data/` with `PYTHONPATH=../scripts:<this folder>`.
 
-- `op_scan.py`: narovnání pásu prstence a rovný výřez přímo ze skenu f57v.
-- `op_wheel.py`, `op_wheel_run.txt`: čtvrtý prstenec, jak je nakreslen, o čtyři místa a se zobáčkem pod zobáčkem; co stojí pod čím.
-- `op_set.py`, `op_set_run.txt`: kandidáti znovu na T1 až T3, rozdané značky, K4 s rozdaným čtvrtým prstencem, kostra na dalších místech, příklady a počty na ukázce.
-- `op_second_place.py`, `op_second_place_run.txt`: hledání druhého místa, kde list nese slova prstence za sebou.
-- `op_pairs_position.py`, `op_pairs_position_run.txt`: dvojice značek a dvojice znaků listu v poloze o čtyři místa proti rozdanému prstenci.
-- `op_hand1_look.py`, `op_hand1_look_run.txt`: konce slov a nejdelší řada na čtyřech stránkách ruky 1.
-- `op_t3_cuts.py`, `op_t3_picture.py`, `obr_t3_oponent.jpg`: T3 z vlastních výřezů; jednotlivé výřezy `t3_kolo_*.jpg`, `t3_list_*.jpg`, `t3_prstenec3_zacatek.jpg`, `rada_devate_misto.jpg`.
-- `op_turned_picture.py`, `otoceni_zacatek_l_o_v.jpg`, `otoceni_o_pod_y_a_y_pod_o.jpg`, `otoceni_y_pod_p.jpg`, `otoceni_y_pod_l.jpg`: řada a čtvrtý prstenec ve třech polohách, ze skenu.
+- `op_scan.py`: straightening of the band of a ring and a straight cut directly from the scan of f57v.
+- `op_wheel.py`, `op_wheel_run.txt`: the fourth ring as drawn, by four places and with the beak under the beak; what stands under what.
+- `op_set.py`, `op_set_run.txt`: the candidates again on T1 to T3, dealt marks, K4 with a dealt fourth ring, the skeleton at other places, examples and counts on the sample.
+- `op_second_place.py`, `op_second_place_run.txt`: the search for a second place where the folio carries the words of a ring in a row.
+- `op_pairs_position.py`, `op_pairs_position_run.txt`: pairs of marks and pairs of signs of the folio in the position by four places against a dealt ring.
+- `op_hand1_look.py`, `op_hand1_look_run.txt`: word endings and the longest row on four pages of hand 1.
+- `op_t3_cuts.py`, `op_t3_picture.py`, `obr_t3_oponent.jpg`: T3 from my own cuts; the individual cuts `t3_kolo_*.jpg`, `t3_list_*.jpg`, `t3_prstenec3_zacatek.jpg`, `rada_devate_misto.jpg`.
+- `op_turned_picture.py`, `otoceni_zacatek_l_o_v.jpg`, `otoceni_o_pod_y_a_y_pod_o.jpg`, `otoceni_y_pod_p.jpg`, `otoceni_y_pod_l.jpg`: the row and the fourth ring in three positions, from the scan.

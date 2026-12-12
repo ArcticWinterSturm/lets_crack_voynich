@@ -36,12 +36,12 @@ def main() -> None:
 
     tall_wheel = fitted(Image.open(folder / "t3_kolo_ofchey_vysoky_znak.jpg").crop((150, 380, 900, 1000)))
     tall_leaf = fitted(Image.open(folder / "t3_list_opchedy_vysoky_znak.jpg").crop((0, 80, 900, 700)))
-    columns.append((tall_wheel, tall_leaf, "vysoký znak: vlevo bez smyčky, f", "vysoký znak: vlevo smyčka, p"))
+    columns.append((tall_wheel, tall_leaf, "gallows: no loop on the left, f", "gallows: loop on the left, p"))
 
     width = sum(max(wheel.width, leaf.width) for wheel, leaf, _, _ in columns) + GAP * (len(columns) + 1)
     sheet = Image.new("RGB", (width, 44 + 2 * (HEIGHT + 36) + 80), "white")
     draw = ImageDraw.Draw(sheet)
-    draw.text((GAP, 8), "Kolo f57v, začátek třetího prstence (nahoře) a list f66r, první řádek (dole); výřezy přímo ze skenů", font=bold, fill=INK)
+    draw.text((GAP, 8), "Wheel f57v, start of the third ring (top) and folio f66r, first line (bottom); cuts straight from the scans", font=bold, fill=INK)
     left = GAP
     for wheel, leaf, wheel_said, leaf_said in columns:
         sheet.paste(wheel, (left, 44))
@@ -51,8 +51,8 @@ def main() -> None:
         left += max(wheel.width, leaf.width) + GAP
 
     low = 44 + 2 * (HEIGHT + 36) + 8
-    draw.text((GAP, low), "Na listu navíc: p před prvním slovem, druhé e ve druhém slově, d před koncovým y ve druhém a třetím.", font=text, fill=INK)
-    draw.text((GAP, low + 30), "Kolo nepíše -edy ani jednou (0 z 65 slov, -ey má 5); list má -edy u 42 slov z 294 a -ey u 21.", font=text, fill=INK)
+    draw.text((GAP, low), "Extra on the folio: p before the first word, the second e in the second word, d before the final y in the second and third.", font=text, fill=INK)
+    draw.text((GAP, low + 30), "The wheel never writes -edy (0 of 65 words, -ey has 5); the folio has -edy in 42 words of 294 and -ey in 21.", font=text, fill=INK)
     sheet.save(folder / "obr_t3_oponent.jpg", quality=92)
     print(f"wrote {folder / 'obr_t3_oponent.jpg'}, {sheet.size}")
 

@@ -1,286 +1,286 @@
-POZNÁMKY: STAVBA SLOV KOLA A JEJICH MÍSTO NA KOLE
-(část odpovědi na otázku RemoteFox z 9. 10. 2026 večer; psáno 9. 10. 2026)
+NOTES: CONSTRUCTION OF THE WHEEL'S WORDS AND THEIR PLACE ON THE WHEEL
+(part of the answer to RemoteFox's question of the evening of 9 Oct 2026; written 9 Oct 2026)
 
-OTÁZKA RemoteFox, doslova
-„pokud je celý text šifrovaný; čím je šifrovaná šifrovací pomůcka? možná ty slova na ní nejsou šifrované?
-nebo jsou šifrované stejně jako popisky? zjisti“
+QUESTION from RemoteFox, verbatim
+"if the whole text is encrypted; what is the encryption aid encrypted with? maybe the words on it are not encrypted?
+or are they encrypted the same way as the labels? find out"
 
-MOJE ČÁST
-(1) Z čeho jsou slova kola, která jinde nestojí nebo jsou vzácná: řetězy běžných slov a kusů bez mezery,
-    nebo tvary, které vzorec slova nezná? Jsou dál od vzorce než slova psaná v knize jednou (běžný text,
-    popisky, kruhy)?
-(2) Kde na kole stojí běžná slova a kde zvláštní: střídají se, shlukují se po prstencích nebo čtvrtinách,
-    stojí zvláštní slovo vedle skupiny značek?
-(3) Čtení „kolo nese dvojice otevřený tvar → zašifrovaný tvar“: co předpovídá a jestli to na kole je.
+MY PART
+(1) What are the wheel's words that stand nowhere else or are rare made of: chains of common words and pieces without a space,
+    or shapes that the word pattern does not know? Are they farther from the pattern than words written once in the book (ordinary text,
+    labels, circles)?
+(2) Where on the wheel do the common words stand and where the special ones: do they alternate, cluster by rings or quadrants,
+    does a special word stand next to a group of marks?
+(3) The reading "the wheel carries pairs plain form → encrypted form": what it predicts and whether the wheel has it.
 
-CO JSEM PŘED MĚŘENÍM PŘEČETLA
-remotefox_analyza_kola.md (celé), SYSTEM.md, docs/system/korpusy.md, VLASTNOSTI.md (celé), EXPERIMENTY.md
-„Pasti při měření“, remotefox_analyza_spojeni_dokumentu.md kapitola „Kolo je dešifrovací pomůcka“ i s pokusy
-1 až 17, ZNACKY.md zápisy I67, I68, I69, I73 a oddíl o skupinách značek. Skripty: f57v_reading, f57v_words,
+WHAT I READ BEFORE MEASURING
+remotefox_analyza_kola.md (all of it), SYSTEM.md, docs/system/korpusy.md, VLASTNOSTI.md (all of it), EXPERIMENTY.md
+"Traps in measuring", remotefox_analyza_spojeni_dokumentu.md the chapter "The wheel is a decryption aid" with experiments
+1 to 17, ZNACKY.md entries I67, I68, I69, I73 and the section on groups of marks. Scripts: f57v_reading, f57v_words,
 f57v_virtual_wheel, f57v_ring_order, f57v_rewrite_rule, f57v_quarter_words, corpus, unglued, slot_rings.
 
-CO UŽ JE ZNÁMO A NEPOČÍTÁM ZNOVU (jen ověřím, že moje čtení dává totéž)
-60 různých slov kola: 24 jen na kole, 11 jinde nejvýš pětkrát, 25 běžných. Vzácná slova kola se scházejí na
-stránkách s kruhy. Ze 48 slov prstenců 1 a 3 má platný tvar 31. Dvojice značek „obléká“ slovo jen u
-o d okeeod a l o lkeeol (I68). Čtvrtiny se v sedmi rysech neliší (I73).
+WHAT IS ALREADY KNOWN AND I DO NOT COUNT AGAIN (I only check that my reading gives the same)
+60 different words of the wheel: 24 only on the wheel, 11 elsewhere at most five times, 25 common. The rare words of the wheel meet on
+pages with circles. Of the 48 words of rings 1 and 3, 31 have a valid form. A pair of marks "dresses" a word only at
+o d okeeod and l o lkeeol (I68). The quadrants do not differ in seven features (I73).
 
-JAK MĚŘÍM
-Kolo čtu naším čtením (f57v_reading.joined, f57v_words.words_of_wheel). Knihu z tabulky korpusu, list f57v
-ven. Pravidla řezu učím na rukopisu bez f57v: opatrný řez má v unglued.manuscript_cutter() i slova kola
-z přepisu, proto stavím Cutter znovu bez lokusů f57v; volný řez na počtech nestojí; řez na samostatná slova,
-do konce a bucket se učí jen z odstavců (kolo žádný odstavec nemá). Vzorec slova: unglued.fits na glyfech se
-sloučenými volnými tvary, jak to dělá corpus.build(). Podoby: jak je psán, očištěný, opatrný řez, volný řez,
-samostatná slova, bucket; každá jednou s tvary, jak jsou, a jednou se sloučenými volnými tvary.
+HOW I MEASURE
+I read the wheel by our reading (f57v_reading.joined, f57v_words.words_of_wheel). The book from the corpus table, folio f57v
+out. I learn the cut rules on the manuscript without f57v: the careful cut in unglued.manuscript_cutter() also has the wheel's words
+from the transcription, so I build the Cutter anew without the f57v loci; the free cut does not stand on counts; the cut to standalone words,
+to the end and bucket are learned only from paragraphs (the wheel has no paragraph). Word pattern: unglued.fits on glyphs with
+merged free forms, as corpus.build() does it. Forms: as written, cleaned, careful cut, free cut,
+standalone words, bucket; each once with the forms as they are and once with merged free forms.
 
-Míry vzdálenosti od vzorce pro jedno slovo (jednotku):
-  a) sedí do vzorce jako jedno slovo (ano / ne);
-  b) žebřík: A sedí; B nesedí, ale je celé řetízek slov stojících samostatně aspoň desetkrát; C není B, ale
-     jsou to dvě slova vzorce; D tři a víc slov vzorce; E obsahuje kus, který vzorec nezná;
-  c) překvapení modelu sousedních glyfů (bity na glyf), model učený na knize bez f57v a bez slova samého
-     (slovo psané jednou jinak hodnotí samo sebe; slovo kola v modelu není, proto se z modelu vyjme i hapax).
-Srovnávací vzorky: slova (jednotky) psaná v knize jednou, zvlášť z odstavců, z popisků a z kruhů a paprsků,
-a zvlášť z odstavců ruky 1; losovaná po stejném počtu a se stejnými délkami v glyfech, jako mají slova kola.
+Measures of distance from the pattern for one word (unit):
+  a) fits the pattern as one word (yes / no);
+  b) ladder: A fits; B does not fit, but is entirely a chain of words standing alone at least ten times; C is not B, but
+     is two pattern words; D three or more pattern words; E contains a piece that the pattern does not know;
+  c) surprise of the neighbor-glyph model (bits per glyph), the model learned on the book without f57v and without the word itself
+     (a word written once otherwise rates itself; the wheel's word is not in the model, so the hapax is also taken out of the model).
+Comparison samples: words (units) written once in the book, separately from paragraphs, from labels and from circles and rays,
+and separately from paragraphs of hand 1; drawn in the same number and with the same lengths in glyphs as the wheel's words have.
 
-Tři kroky u každé míry: (1) zasazený signál: do vzorku hapaxů knihy dám podíl slov, která stavbu nemají
-(glyfy slova v náhodném pořadí = silný signál; dva sousední glyfy prohozené = slabý), a dívám se, jak často
-to test pozná; (2) nula: čerstvé vzorky hapaxů knihy, kde test nesmí hlásit víc než asi 5 %; (3) kolo.
+Three steps for each measure: (1) planted signal: into a sample of the book's hapaxes I put a share of words that lack the construction
+(glyphs of the word in random order = strong signal; two neighboring glyphs swapped = weak), and I look at how often
+the test detects it; (2) null: fresh samples of the book's hapaxes, where the test must not report more than about 5 %; (3) the wheel.
 
-PŘEDPOVĚDI, ZAPSANÉ PŘED PRVNÍM BĚHEM
-Přiznání: položky kola a řádky tabulky pro f57v jsem viděla (look_run.txt) a ručně jsem si proti regulárnímu
-výrazu vzorce prošla 24 slov, která jsou jen na kole: vyšlo mi 6 sedících (ofol, shkeal, sher, okeeod, okeely,
-ocfhor). Z tabulek na pracovní stránce jsem si taky spočítala, že hned za skupinou značek stojí zvláštní
-slovo 9krát z 21. Předpovědi v bodech 1a a 2d tedy nejsou slepé.
+PREDICTIONS, WRITTEN BEFORE THE FIRST RUN
+Confession: I have seen the items of the wheel and the rows of the table for f57v (look_run.txt) and I went through the 24 words that are only
+on the wheel by hand against the regular expression of the pattern: I got 6 that fit (ofol, shkeal, sher, okeeod, okeely,
+ocfhor). From the tables on the working page I also counted that right after a group of marks stands a special
+word 9 times of 21. The predictions in points 1a and 2d are therefore not blind.
 
-Část 1
- 1a. Slova, která jsou jen na kole, nejsou dál od vzorce než hapaxy knihy: podíl sedících do vzorce (čekám
-     6 z 24, 25 %) padne dovnitř 95% rozsahu stejně dlouhých hapaxů knihy u všech tří druhů textu. U hapaxů
-     odstavců čekám kolem 17 % (VLASTNOSTI: 83 % nesedí), u popisků víc.
- 1b. Nápisy středu (7 slov jen tady) jsou řetězy běžných kusů (oto+dar+am, otar+daly, ar+kal+dy); slova
-     prstenců 1 a 3 jen tady (17) jsou krátké tvary, z nich asi třetina sedí, třetina jsou dvě slova vzorce
-     a třetina je divná (soeos, soefchees, defo, rkedam, pchchy, eeety). Čekám, že řez na samostatná slova
-     jich rozdělí míň než u hapaxů odstavců (tam dělí asi 43 % slov mimo vzorec).
- 1c. Překvapení modelu glyfů: slova prstenců nahoře v rozsahu knihy, možná nad 90. percentilem; střed uvnitř.
- 1d. Síla: 24 slov pozná vzorek ze samých slov bez stavby vždy, poloviční příměs ve víc než 80 % případů,
-     čtvrtinovou asi ve 40 %; slabý signál (prohozené sousední glyfy) při poloviční příměsi pod 50 %.
- 1e. Slova kola jsou psaná písmem textu, ne abecedou řady: znaky řady v nich dělají zhruba tolik co v knize
-     (55 až 60 % glyfů) a znaky v, x, c a číslované uvnitř slov nestojí ani jednou.
- 1f. Kontext: podíl slov, která jsou jen na své stránce, má kolo (24 z 60) vyšší než úsek odstavců a
-     podobný jako stránka popisků nebo kruhů.
+Part 1
+ 1a. The words that are only on the wheel are not farther from the pattern than the book's hapaxes: the share fitting the pattern (I expect
+     6 of 24, 25 %) falls inside the 95% range of equally long hapaxes of the book for all three kinds of text. For hapaxes of
+     paragraphs I expect around 17 % (VLASTNOSTI: 83 % do not fit), for labels more.
+ 1b. The inscriptions of the center (7 words only here) are chains of common pieces (oto+dar+am, otar+daly, ar+kal+dy); the words of
+     rings 1 and 3 only here (17) are short forms, of which about a third fit, a third are two pattern words
+     and a third are strange (soeos, soefchees, defo, rkedam, pchchy, eeety). I expect that the cut to standalone words
+     splits fewer of them than for hapaxes of paragraphs (there it splits about 43 % of words outside the pattern).
+ 1c. Surprise of the glyph model: the words of the rings at the top of the book's range, perhaps above the 90th percentile; the center inside.
+ 1d. Power: 24 words detect a sample of pure words without construction always, a half admixture in more than 80 % of cases,
+     a quarter admixture in about 40 %; a weak signal (swapped neighboring glyphs) at a half admixture under 50 %.
+ 1e. The wheel's words are written in the script of the text, not in the alphabet of the row: row signs make up about as much in them as in the book
+     (55 to 60 % of glyphs) and the signs v, x, c and numbered ones do not stand inside words even once.
+ 1f. Context: the share of words that are only on their page is higher for the wheel (24 of 60) than for a section of paragraphs and
+     similar to a page of labels or circles.
 
-Část 2
- 2a. Po místech: nerovné (střed 7 z 9 jen tady, čtvrtý prstenec 0 ze 7); čekám pod 1 % proti rozdání.
- 2b. Po čtvrtinách uvnitř prstenců: nic nad náhodu.
- 2c. Střídání podél prstence: počet úseků (runs) uvnitř rozsahu nuly; ani střídání, ani shluky.
- 2d. Hned za skupinou značek: zvláštních slov o něco víc (9 z 21 proti 8 z 27 jinde), nad náhodu ne
-     (čekám 20 až 40 %).
- 2e. Síla: 48 slov pozná přísné střídání a silnou vazbu na značky (80 % proti 20 %), mírnou ne.
+Part 2
+ 2a. By places: unequal (center 7 of 9 only here, fourth ring 0 of 7); I expect under 1 % against dealing.
+ 2b. By quadrants inside the rings: nothing above chance.
+ 2c. Alternation along the ring: the number of runs inside the range of the null; neither alternation nor clusters.
+ 2d. Right after a group of marks: slightly more special words (9 of 21 against 8 of 27 elsewhere), above chance not
+     (I expect 20 to 40 %).
+ 2e. Power: 48 words detect strict alternation and a strong tie to marks (80 % against 20 %), a mild one not.
 
-Část 3
- Co čtení „otevřený tvar → zašifrovaný tvar“ předpovídá, kdyby kolo neslo příklady převodu:
-   - sousední slova tvoří dvojice běžné slovo knihy + slovo, které kniha nemá, častěji, než když se třídy
-     slov rozdají po prstenci znovu (víc smíšených dvojic, tedy víc úseků);
-   - obě slova takové dvojice jsou stejně dlouhá a mají stejné pořadí tříd znaků častěji než slova rozdaná;
-   - kostry ze znaků řady sedmnácti se v dvojici liší stálým posunem po řadě;
-   - skupina značek mezi dvěma slovy je klíč: slovo za ní je slovo před ní po záměně první značky za
-     druhou, nebo po posunu o vzdálenost obou značek v řadě.
- 3a. Moje předpověď: nic z toho nad nulu nevyjde. Jediná dvojice se zjevným vztahem, okeeod a lkeeol, není
-     dvojice běžné + vzácné: okeeod je jen tady a lkeeol jinde dvakrát.
- 3b. Značky jako klíč mezi slovem před a slovem za: nad nulu ne.
- 3c. Síla: příklady převodu zasazené do poloviny dvojic test pozná ve většině běhů, do čtvrtiny zřídka.
+Part 3
+ What the reading "plain form → encrypted form" predicts if the wheel carried examples of conversion:
+   - neighboring words form pairs common word of the book + a word that the book does not have, more often than when the classes of
+     words are dealt anew along the ring (more mixed pairs, that is, more runs);
+   - both words of such a pair are equally long and have the same order of sign classes more often than dealt words;
+   - skeletons from the row signs of the seventeen differ in a pair by a constant shift along the row;
+   - a group of marks between two words is a key: the word after it is the word before it after swapping the first mark for the
+     second, or after a shift by the distance of the two marks in the row.
+ 3a. My prediction: none of this comes out above the null. The only pair with an obvious relation, okeeod and lkeeol, is not
+     a pair of common + rare: okeeod is only here and lkeeol is elsewhere twice.
+ 3b. Marks as a key between the word before and the word after: above the null no.
+ 3c. Power: examples of conversion planted into half of the pairs the test detects in most runs, into a quarter rarely.
 
-DOPLNĚK K ČÁSTI 2, ZAPSÁNO PO PRVNÍM BĚHU places.py A PŘED BĚHEM line_edges.py
-Nečekané: slovo hned PŘED skupinou značek je zvláštní 12krát z 21 (rozdání dá tolik nebo víc v 0,6 %), slovo
-hned ZA skupinou 9krát z 21 (25 %). Tuhle míru jsem měla mezi devíti předem, ale nic jsem od ní nečekala;
-je to tedy nález po prohlédnutí, jedna míra z devíti a dva konce.
-Čtení, které mě k tomu napadlo (moje, ne měření): úsek slov mezi dvěma skupinami značek se chová jako řádek
-knihy. V knize je poslední slovo řádku psané jednou dvakrát až třikrát častěji než slovo uvnitř a slité
-dvakrát častěji (VLASTNOSTI, A26, A27), a před prvním slovem řádku stojí znak navíc; značky by pak byly ten
-znak navíc, psaný zvlášť, protože kruh nemá levý okraj (čtení (b) ze spisu ZNACKY.md).
-Předpověď pro line_edges.py: v knize (ruka 1, odstavce, očištěný text) nesedí poslední slovo kusu psaní do
-vzorce o 10 až 15 procentních bodů častěji než ostatní slova a jednou je psané asi dvakrát častěji. Vzorek
-o velikosti kola (21 posledních slov a 27 ostatních) losovaný z knihy dá okraj v průměru kolem +0,10 až
-+0,15; kolo má +0,43 (vzorec) a +0,39 (jen tady), takže čekám, že kolo vyjde v horních 5 % vzorků knihy:
-okraj na kole je silnější než okraj řádku v knize. Test sám okraj knihy při téhle velikosti pozná zřídka
-(čekám pod 30 % vzorků).
+ADDENDUM TO PART 2, WRITTEN AFTER THE FIRST RUN OF places.py AND BEFORE THE RUN OF line_edges.py
+Unexpected: the word right BEFORE a group of marks is special 12 times of 21 (dealing gives that many or more in 0.6 %), the word
+right AFTER the group 9 times of 21 (25 %). I had this measure among the nine in advance, but expected nothing from it;
+so it is a finding after looking, one measure of nine and two ends.
+The reading that occurred to me for it (mine, not a measurement): the stretch of words between two groups of marks behaves like a line
+of the book. In the book the last word of a line written once is two to three times more frequent than a word inside, and a merged one
+twice as frequent (VLASTNOSTI, A26, A27), and before the first word of a line stands an extra sign; the marks would then be that
+extra sign, written separately, because a circle has no left margin (reading (b) from the file ZNACKY.md).
+Prediction for line_edges.py: in the book (hand 1, paragraphs, cleaned text) the last word of a piece of writing does not fit the
+pattern 10 to 15 percentage points more often than other words and is written once about twice as often. A sample
+of the size of the wheel (21 last words and 27 others) drawn from the book gives an edge of about +0.10 to
++0.15 on average; the wheel has +0.43 (pattern) and +0.39 (only here), so I expect the wheel to come out in the top 5 % of the book's samples:
+the edge on the wheel is stronger than the edge of a line in the book. The test itself detects the book's edge at this size rarely
+(I expect under 30 % of samples).
 
-PŘEDPOVĚĎ PRO endings_at_edges.py, ZAPSÁNO PŘED BĚHEM
-Všimla jsem si ve výpisu line_edges.py: slova hned před značkami končí šestkrát z 21 na -s (soeos, okees,
-soefchees, dydas, shes, aros), ostatní slova prstenců 1 a 3 dvakrát z 27 (sos, dkals). Jestli je úsek mezi
-značkami řádek knihy, má být koncové -s v odstavcích ruky 1 na konci kusu psaní častější než uvnitř. Čekám
-asi dvojnásobek; jistá si nejsem, o -s na konci řádku v dokumentech nic nestojí (stojí tam -m, -ly, -ry).
-Když v knize -s na konci řádku častější není, čtení „úsek je řádek“ tím ztrácí oporu, kterou by mít mělo.
+PREDICTION FOR endings_at_edges.py, WRITTEN BEFORE THE RUN
+I noticed in the output of line_edges.py: words right before the marks end six times of 21 in -s (soeos, okees,
+soefchees, dydas, shes, aros), other words of rings 1 and 3 twice of 27 (sos, dkals). If the stretch between
+marks is a line of the book, the ending -s in paragraphs of hand 1 should be more frequent at the end of a piece of writing than inside. I expect
+about double; I am not sure, nothing about -s at the end of a line stands in the documents (-m, -ly, -ry stand there).
+If in the book -s at the end of a line is not more frequent, the reading "the stretch is a line" loses the support it should have.
 
 ==========================================================================================================
-VÝSLEDKY (čísla opsaná z výpisů; u každého bodu stojí, ze kterého)
+RESULTS (numbers copied from the outputs; each point says which one)
 ==========================================================================================================
 
-KONTROLA MATERIÁLU (material_check_run.txt)
-- Moje čtení dává známých 24 / 11 / 25 (jen na kole / jinde nejvýš pětkrát / běžná), 65 slov: 30 v prvním
-  prstenci, 18 ve třetím, 7 ve čtvrtém, 9 ve středu, 1 vně.
-- Pravidla postavená znovu z tabulky řežou knihu na samostatná slova i do konce přesně jako sloupce tabulky
-  (0 rozdílů z 38 828 řádků); slov stojících samostatně 408, kusů bucket vrstvy 12.
-- Opatrný řez bez f57v ztratí jeden kus (koncové d) a 115 řádků knihy z 37 975 řeže jinak. Jednotlivé znaky
-  kola tedy opatrný řez celé knihy opravdu trochu ohýbaly; pro kolo samo se nemění nic (poslední sloupec
-  výpisu je stejný jako první).
+CHECK OF THE MATERIAL (material_check_run.txt)
+- My reading gives the known 24 / 11 / 25 (only on the wheel / elsewhere at most five times / common), 65 words: 30 in the first
+  ring, 18 in the third, 7 in the fourth, 9 in the center, 1 outside.
+- Rules built anew from the table cut the book to standalone words and to the end exactly like the columns of the table
+  (0 differences of 38,828 lines); words standing alone 408, pieces of the bucket layer 12.
+- The careful cut without f57v loses one piece (the ending d) and cuts 115 lines of the book of 37,975 differently. The single signs
+  of the wheel thus really bent the careful cut of the whole book a little; for the wheel itself nothing changes (the last column
+  of the output is the same as the first).
 
-ČÁST 1: Z ČEHO JSOU SLOVA, KTERÁ JSOU JEN NA KOLE (structure_run.txt; první běh se 2 000 losy je
-structure_run_first.txt, čísla níž jsou z běhu se 4 000 losy)
+PART 1: WHAT THE WORDS THAT ARE ONLY ON THE WHEEL ARE MADE OF (structure_run.txt; the first run with 2,000 draws is
+structure_run_first.txt, the numbers below are from the run with 4,000 draws)
 
-Slovo po slově, kniha jak je psána (oddíl 1 výpisu):
-- 24 slov jen na kole: 6 sedí do vzorce jako jedno slovo (ofol, shkeal, sher, okeeod, okeely, ocfhor), 10 je
-  řetízek slov stojících samostatně (ddal = d dal, dkals = d kal s, dydas = dy d as, aros = ar os, daro =
+Word by word, the book as written (section 1 of the output):
+- 24 words only on the wheel: 6 fit the pattern as one word (ofol, shkeal, sher, okeeod, okeely, ocfhor), 10 are
+  a chain of words standing alone (ddal = d dal, dkals = d kal s, dydas = dy d as, aros = ar os, daro =
   dar o, otodaram = ot odar am, oparairdly = opar air dl y, otardaly = otar daly, aralarar = aral ar ar,
-  arkaldy = ar kal dy), 1 je řetízek dvou jednotek knihy (dkedar = d kedar) a 7 není nic z toho: soeos,
+  arkaldy = ar kal dy), 1 is a chain of two units of the book (dkedar = d kedar) and 7 are none of these: soeos,
   soefchees, defo, rkedam, pchchy, eeety, deeodal.
-- Po místech: prstence 17 slov (4 sedí, 5 řetízek, 1 jednotky knihy, 7 nic; průměrně 5,0 glyfu), střed 7
-  slov (2 sedí, 5 řetízek, 0 nic; 7,3 glyfu). Předpověď 1b vyšla: střed jsou řetězy běžných kusů, prstence
-  krátké tvary.
-- 11 slov jinde nejvýš pětkrát: 4 sedí, 5 řetízek, 1 jednotky knihy, 1 nic (kedar). 25 běžných: 22 sedí.
+- By places: rings 17 words (4 fit, 5 chain, 1 book units, 7 nothing; 5.0 glyphs on average), center 7
+  words (2 fit, 5 chain, 0 nothing; 7.3 glyphs). Prediction 1b came true: the center is chains of common pieces, the rings
+  short forms.
+- 11 words elsewhere at most five times: 4 fit, 5 chain, 1 book units, 1 nothing (kedar). 25 common: 22 fit.
 
-Znaky řady ve slovech (oddíl 2): slova kola mají 58,9 % glyfů z řady sedmnácti, slova jen na kole 61,0 %;
-odstavce knihy 55,3 %, popisky 66,6 %, kruhy 57,7 %. Znak, který kniha nepíše (v, x, c, číslované), není
-uvnitř žádného slova kola. Předpověď 1e vyšla: slova kola jsou psaná písmem textu, ne abecedou řady.
+Row signs in words (section 2): the wheel's words have 58.9 % of glyphs from the row of seventeen, words only on the wheel 61.0 %;
+paragraphs of the book 55.3 %, labels 66.6 %, circles 57.7 %. A sign that the book does not write (v, x, c, numbered) is
+not inside any word of the wheel. Prediction 1e came true: the wheel's words are written in the script of the text, not in the alphabet of the row.
 
-Proti slovům psaným v knize jednou (oddíl 3 a souhrn 3b; vzorky stejného počtu a stejných délek):
-- Kolik sedí do vzorce: 6 z 24 (0,250). Hapaxy odstavců stejných délek mají medián 0,250 (2,5 % až 97,5 %:
-  0,125 až 0,417), popisky 0,167, kruhy 0,292, odstavce ruky 1 0,292. Kolo leží uprostřed. Předpověď 1a
-  vyšla. Tahle míra je ale slabá: poloviční příměs slov bez stavby pozná v 9 až 49 % případů.
-- Překvapení modelu sousedních glyfů (nejsilnější míra): kolo 3,390 bitu na krok; hapaxy odstavců 3,238
-  (3,005 až 3,507), popisků 3,454, kruhů 3,331, odstavců ruky 1 3,356. Stejně vysoko nebo výš leží 12,8 %
-  vzorků odstavců, 67,8 % popisků, 34,0 % kruhů, 39,6 % ruky 1. Ve všech dvanácti verzích (šest podob,
-  tvary jak jsou a sloučené) a proti všem čtyřem vzorkům je to 5 až 78 %; nejníž 5 % (samostatná slova,
-  sloučené, jen prstence, proti odstavcům). Kontrola: čtvrtinovou příměs slov s glyfy v náhodném pořadí ta
-  míra pozná v 91 až 95 % případů (text jak je psán), čtvrtinovou příměs slov se dvěma prohozenými sousedy
-  v 66 až 77 %, poloviční v 97 až 100 %; čerstvé vzorky hlásí ve 4 až 6 %. V řezaných podobách je jednotek
-  míň (9 až 18) a síla klesá na 61 až 92 % (náhodné pořadí, čtvrtina).
-  Předpověď 1c („prstence možná nad 90. percentilem“) nevyšla: prstence mají 3,507 a výš leží 26,6 %
-  vzorků odstavců. Předpověď 1d o síle nevyšla přesně ani jedním směrem: podíl sedících do vzorce je
-  slabší míra, než jsem čekala (poloviční příměs 9 až 49 % místo přes 80 %), model glyfů silnější
-  (čtvrtinová příměs 91 až 95 % místo asi 40 %).
-- Tvary, které nejsou ani slovo vzorce, ani řetízek (příčka D): celé kolo 7 z 24; stejně nebo víc má 7,9 %
-  vzorků odstavců, 10,9 % popisků, 19,0 % kruhů, 6,0 % ruky 1. Jen prstence 7 ze 17: 0,8 % / 2,8 % / 3,8 % /
-  0,3 %. V dalších podobách u prstenců: očištěný 1 / 2 / 3 / 0 %, opatrný řez 3 / 8 / 6 / 1 %, samostatná
-  slova 4 / 8 / 9 / 1 %, bucket 2 / 4 / 8 / 0 %; se sloučenými tvary v týchž podobách 2 až 12 %;
-  volný řez 20 / 42 / 26 / 30 % (volný řez rozdělí skoro cokoli). Síla téhle míry: poloviční příměs pozná
-  v 85 až 91 %, čtvrtinovou v 35 až 50 %.
-  Čtu to takhle: vzácná slova prstenců mají asi dvakrát víc tvarů, které se z knihy složit nedají, než
-  stejně dlouhé hapaxy knihy (41 % proti mediánu 18 %). Je to sedm slov, míru jsem zavedla sama, dělení na
-  prstence a střed jsem měla v předpovědi, strana je jedna. Slabé.
-- Střed: všech 7 slov je slovo vzorce nebo řetízek; tolik má 5,5 % vzorků odstavců, 5,2 % popisků, 3,2 %
-  kruhů. Na hraně.
-- „O jeden glyf od slova knihy“: kolo 15 z 24; tolik nebo míň má 6,9 % vzorků odstavců, 41,4 % popisků.
-  Nic; dlouhé nápisy středu sousedy nemají (2 ze 7).
+Against words written once in the book (section 3 and summary 3b; samples of the same number and the same lengths):
+- How many fit the pattern: 6 of 24 (0.250). Hapaxes of paragraphs of the same lengths have a median of 0.250 (2.5 % to 97.5 %:
+  0.125 to 0.417), labels 0.167, circles 0.292, paragraphs of hand 1 0.292. The wheel lies in the middle. Prediction 1a
+  came true. This measure is weak, though: a half admixture of words without construction it detects in 9 to 49 % of cases.
+- Surprise of the neighbor-glyph model (the strongest measure): wheel 3.390 bits per step; hapaxes of paragraphs 3.238
+  (3.005 to 3.507), labels 3.454, circles 3.331, paragraphs of hand 1 3.356. As high or higher lie 12.8 %
+  of paragraph samples, 67.8 % of labels, 34.0 % of circles, 39.6 % of hand 1. In all twelve versions (six forms,
+  forms as they are and merged) and against all four samples it is 5 to 78 %; lowest 5 % (standalone words,
+  merged, only rings, against paragraphs). Check: a quarter admixture of words with glyphs in random order that
+  measure detects in 91 to 95 % of cases (text as written), a quarter admixture of words with two swapped neighbors
+  in 66 to 77 %, a half in 97 to 100 %; fresh samples report in 4 to 6 %. In the cut forms there are fewer units
+  (9 to 18) and the power falls to 61 to 92 % (random order, a quarter).
+  Prediction 1c ("rings perhaps above the 90th percentile") did not come true: the rings have 3.507 and higher lie 26.6 %
+  of paragraph samples. Prediction 1d about power did not come true exactly in either direction: the share fitting the pattern is a
+  weaker measure than I expected (half admixture 9 to 49 % instead of over 80 %), the glyph model stronger
+  (a quarter admixture 91 to 95 % instead of about 40 %).
+- Forms that are neither a pattern word nor a chain (rung D): the whole wheel 7 of 24; equal or more have 7.9 %
+  of paragraph samples, 10.9 % of labels, 19.0 % of circles, 6.0 % of hand 1. Only rings 7 of 17: 0.8 % / 2.8 % / 3.8 % /
+  0.3 %. In other forms at the rings: cleaned 1 / 2 / 3 / 0 %, careful cut 3 / 8 / 6 / 1 %, standalone
+  words 4 / 8 / 9 / 1 %, bucket 2 / 4 / 8 / 0 %; with merged forms in the same forms 2 to 12 %;
+  free cut 20 / 42 / 26 / 30 % (the free cut splits almost anything). Power of this measure: a half admixture is detected
+  in 85 to 91 %, a quarter in 35 to 50 %.
+  I read it like this: the rare words of the rings have about twice as many forms that cannot be assembled from the book as
+  equally long hapaxes of the book (41 % against a median of 18 %). It is seven words, I introduced the measure myself, the split into
+  rings and center I had in the prediction, the side is one. Weak.
+- Center: all 7 words are a pattern word or a chain; that many have 5.5 % of paragraph samples, 5.2 % of labels, 3.2 %
+  of circles. At the border.
+- "One glyph from a word of the book": wheel 15 of 24; that many or fewer have 6.9 % of paragraph samples, 41.4 % of labels.
+  Nothing; the long inscriptions of the center have no neighbors (2 of 7).
 
-Kontext (oddíl 4): kolik různých slov nestojí nikde jinde, proti úsekům knihy o stejném počtu slov
-- Celé kolo 24 z 60 (40,0 %). Úseky odstavců: medián 14,8 %, stejně nebo víc 0,2 % z 536 úseků. Kruhy a
-  paprsky jiných stránek: medián 23,5 %, stejně nebo víc žádný z 38. Popisky: medián 40,0 %, stejně nebo
-  víc 52,9 % ze 17 úseků. Ve všech dvanácti verzích leží kolo uvnitř popisků (17,6 až 58,8 %), nad odstavci
-  (nejvýš 2,8 %) a nad kruhy nebo na jejich horním okraji (0 až 15,6 %).
-- Jen prstence (55 slov): 17 z 50 (34,0 %); odstavce 0,6 %, kruhy 8,9 %, popisky 66,7 %.
-- Jen střed a dairal (10 slov): 7 z 10; odstavce 0,1 %, kruhy 0,0 %, popisky 5,2 %. Po řezu na samostatná
-  slova a v bucket podobě zbydou středu 2 vlastní jednotky z 19 a ze 17 a je obyčejný (54,1 % a 71,8 %
-  proti popiskům): jeho slova jsou řetězy.
-  Předpověď 1f vyšla: kolo má vlastních slov jako popisky, víc než odstavce; proti kruhům jsem čekala
-  „podobně“, a kolo je nad nimi.
-  Meze: úseků popisků je jen 16 až 23, jdou za sebou přes stránky a jsou z několika málo oddílů.
+Context (section 4): how many different words stand nowhere else, against sections of the book with the same number of words
+- The whole wheel 24 of 60 (40.0 %). Sections of paragraphs: median 14.8 %, equal or more 0.2 % of 536 sections. Circles and
+  rays of other pages: median 23.5 %, equal or more none of 38. Labels: median 40.0 %, equal or
+  more 52.9 % of 17 sections. In all twelve versions the wheel lies inside the labels (17.6 to 58.8 %), above paragraphs
+  (at most 2.8 %) and above circles or at their upper edge (0 to 15.6 %).
+- Only rings (55 words): 17 of 50 (34.0 %); paragraphs 0.6 %, circles 8.9 %, labels 66.7 %.
+- Only center and dairal (10 words): 7 of 10; paragraphs 0.1 %, circles 0.0 %, labels 5.2 %. After the cut to standalone
+  words and in the bucket form the center is left with 2 own units of 19 and of 17 and is ordinary (54.1 % and 71.8 %
+  against labels): its words are chains.
+  Prediction 1f came true: the wheel has as many own words as labels, more than paragraphs; against circles I expected
+  "similar", and the wheel is above them.
+  Limits: there are only 16 to 23 sections of labels, they follow each other across pages and come from a few quires.
 
-ČÁST 2: KDE NA KOLE ZVLÁŠTNÍ SLOVA STOJÍ (places_run.txt; obrázek kolo_vlastni_slova.jpg)
-Značení „kniha to slovo nemá“, text jak je psán: první prstenec 11 z 30, třetí 6 z 18, čtvrtý 0 ze 7,
-střed 7 z 9, vně 0 z 1.
-- Po místech nerovné: nerovnost tabulky 13,73, rozdání přes celé kolo dá průměrně 4,63, stejně nebo víc
-  0,9 %. Dělá to střed (7 z 9) a čtvrtý prstenec (0 ze 7). V podobě samostatných slov a bucket nerovnost
-  mizí (45,8 % a 26,7 %), protože slova středu jsou řetězy. Předpověď 2a vyšla.
-- Po čtvrtinách nic: 4 ze 14, 5 z 12, 4 z 15, 4 ze 14; nerovnost 0,82 proti 3,25, stejně nebo víc 88,7 %.
-  Předpověď 2b vyšla.
-- Střídání ani shluky: sousedních dvojic s různou třídou je 22, rozdání dá 22,88 (stejně nebo míň 51,2 %,
-  stejně nebo víc 72,8 %). Předpověď 2c vyšla.
-- Hned ZA skupinou značek: 9 z 21, jinde 8 z 27; rozdání dá 7,38, stejně nebo víc 25,0 %. Předpověď 2d
-  vyšla (čekala jsem 20 až 40 %).
-- Hned PŘED skupinou značek: 12 z 21, jinde 5 z 27; rozdání dá 7,40, stejně nebo víc 0,6 %. Nečekala jsem
-  to. Drží v obou prstencích (první 6 z 11 proti 5 z 19, třetí 6 z 10 proti 0 z 8; spočítáno z mapy ve
-  výpisu) a ve značeních: sloučené tvary 0,5 %, očištěný 0,5 %, samostatná slova 1,1 % a 1,0 %, bucket 2,3 %
-  a 2,9 %, opatrný řez 4,4 % a 4,6 %; volný řez nic (46,7 %; v něm zbývá v prstencích 6 vlastních slov).
-  Se značením „není jedno slovo vzorce“: 13 z 21 proti 5 z 27, rozdání dá 8,10, stejně nebo víc 0,3 %.
-  Se značením „příčka D“: 7 z 8 takových slov stojí před značkami (rozdání 3,50; 0,7 %).
-- Nad sebou ve dvou prstencích: 2, rozdání 1,11, 30,4 %. Nic, a test tu skoro nevidí (viz síla).
-- Síla (48 slov ve dvou prstencích): přísné střídání nebo jeden blok pozná vždy; když se 30 % zvláštních
-  slov přesune náhodně, střídání ve 24,9 % a blok v 52,7 % případů. Tah ke značkám s poměrem šancí 6
-  v 95,3 %, s poměrem 3 v 65,1 %. Tah do jedné čtvrtiny 83,2 % a 37,3 %. Nad sebou nejvýš 44,6 %.
-  Čerstvá rozdání hlásí ve 2,4 až 6,3 %. Předpověď 2e vyšla.
+PART 2: WHERE THE SPECIAL WORDS STAND ON THE WHEEL (places_run.txt; picture kolo_vlastni_slova.jpg)
+Labeling "the book does not have that word", text as written: first ring 11 of 30, third 6 of 18, fourth 0 of 7,
+center 7 of 9, outside 0 of 1.
+- Unequal by places: inequality of the table 13.73, dealing across the whole wheel gives 4.63 on average, equal or more
+  0.9 %. It is made by the center (7 of 9) and the fourth ring (0 of 7). In the form of standalone words and bucket the inequality
+  vanishes (45.8 % and 26.7 %), because the words of the center are chains. Prediction 2a came true.
+- By quadrants nothing: 4 of 14, 5 of 12, 4 of 15, 4 of 14; inequality 0.82 against 3.25, equal or more 88.7 %.
+  Prediction 2b came true.
+- Alternation or clusters no: neighboring pairs with different class number 22, dealing gives 22.88 (equal or fewer 51.2 %,
+  equal or more 72.8 %). Prediction 2c came true.
+- Right AFTER a group of marks: 9 of 21, elsewhere 8 of 27; dealing gives 7.38, equal or more 25.0 %. Prediction 2d
+  came true (I expected 20 to 40 %).
+- Right BEFORE a group of marks: 12 of 21, elsewhere 5 of 27; dealing gives 7.40, equal or more 0.6 %. I did not expect
+  it. It holds in both rings (first 6 of 11 against 5 of 19, third 6 of 10 against 0 of 8; counted from the map in
+  the output) and in the labelings: merged forms 0.5 %, cleaned 0.5 %, standalone words 1.1 % and 1.0 %, bucket 2.3 %
+  and 2.9 %, careful cut 4.4 % and 4.6 %; free cut nothing (46.7 %; 6 own words remain in it in the rings).
+  With the labeling "not one pattern word": 13 of 21 against 5 of 27, dealing gives 8.10, equal or more 0.3 %.
+  With the labeling "rung D": 7 of 8 such words stand before marks (dealing 3.50; 0.7 %).
+- Above each other in two rings: 2, dealing 1.11, 30.4 %. Nothing, and the test hardly sees here (see power).
+- Power (48 words in two rings): strict alternation or one block it detects always; when 30 % of the special
+  words are moved randomly, alternation in 24.9 % and a block in 52.7 % of cases. A pull toward marks with an odds ratio of 6
+  in 95.3 %, with an odds ratio of 3 in 65.1 %. A pull into one quadrant 83.2 % and 37.3 %. Above each other at most 44.6 %.
+  Fresh dealings report in 2.4 to 6.3 %. Prediction 2e came true.
 
-DOPLNĚK: JE ÚSEK MEZI ZNAČKAMI ŘÁDEK KNIHY? (line_edges_run.txt, endings_at_edges_run.txt)
-- Kniha okraj řádku má (známá odpověď): poslední slovo kusu psaní nesedí do vzorce u ruky 1 ve 26,8 %,
-  slovo uvnitř v 17,1 % (všechny ruce 36,9 % proti 22,8 %); jednou je psané v 18,8 % proti 10,6 %.
-- Kolo: před značkami nesedí 13 z 21, první slovo úseku 2 z 12, uvnitř 3 z 15; okraj +0,434. Vzorky knihy
-  o velikosti kola mají okraj v mediánu +0,063 (ruka 1) a +0,111 (všechny ruce), 97,5 % vzorků pod +0,307
-  a +0,386; okraj jako kolo nebo větší má 0,2 % a 1,1 % vzorků. Pro „kniha to slovo nemá“: kolo +0,386,
-  kniha +0,042, stejně nebo víc 0,1 až 0,2 %. Předpověď vyšla: okraj kola je silnější než okraj řádku
-  knihy, a to víc, než jsem čekala (čekala jsem horních 5 %).
-- Test sám pozná okraj knihy při téhle velikosti v 15,0 až 28,1 % vzorků (čekala jsem pod 30 %); čerstvé
-  vzorky bez okraje hlásí ve 3,5 až 6,6 %.
-- Není to jen délka: slova před značkami mají 4,86 glyfu, ostatní 4,15 (rozdání 3,2 %). Uvnitř délek ale
-  okraj drží: do čtyř glyfů nesedí 4 z 10 před značkami a 1 z 18 jinde, od pěti glyfů 9 z 11 a 4 z 9;
-  rozdání jen mezi stejně dlouhými slovy dá 9,07 a 13 nebo víc v 0,9 % (pro „kniha nemá“ 7,89 a 1,0 %).
-- Koncovky čtení „úsek je řádek“ nepodpořily. Před značkami končí na -s 6 slov z 21, jinde 2 z 27 (rozdání
-  3,9 %, míra vybraná po prohlédnutí). V knize je u ruky 1 koncové -s na konci kusu psaní v 6,4 %, uvnitř
-  ve 4,7 % (1,36krát; čekala jsem dvojnásobek, nevyšlo). Známá odpověď -m vyšla: 8,5 % proti 1,7 % (5,15krát),
-  u rukou 2 a 3 17,7 % proti 0,6 %. Kolo má před značkami -m jednou z 21. Koncové -o se v knize konci řádku
-  vyhýbá (0,27krát), kolo ho má před značkami dvakrát (defo, daro) a jinde nikdy.
-  Závěr: slovo před značkami je zvláštní, ale jako konec řádku knihy se nechová; je to třikrát až čtyřikrát
-  silnější a nese to jiná koncovka.
+ADDENDUM: IS THE STRETCH BETWEEN MARKS A LINE OF THE BOOK? (line_edges_run.txt, endings_at_edges_run.txt)
+- The book has a line edge (known answer): the last word of a piece of writing does not fit the pattern for hand 1 in 26.8 %,
+  a word inside in 17.1 % (all hands 36.9 % against 22.8 %); written once in 18.8 % against 10.6 %.
+- Wheel: before marks 13 of 21 do not fit, the first word of a stretch 2 of 12, inside 3 of 15; edge +0.434. Samples of the book
+  of the size of the wheel have an edge at a median of +0.063 (hand 1) and +0.111 (all hands), 97.5 % of samples under +0.307
+  and +0.386; an edge like the wheel's or larger is had by 0.2 % and 1.1 % of samples. For "the book does not have that word": wheel +0.386,
+  book +0.042, equal or more 0.1 to 0.2 %. The prediction came true: the edge of the wheel is stronger than the edge of a line
+  of the book, and more than I expected (I expected the top 5 %).
+- The test itself detects the book's edge at this size in 15.0 to 28.1 % of samples (I expected under 30 %); fresh
+  samples without an edge report in 3.5 to 6.6 %.
+- It is not just length: words before marks have 4.86 glyphs, others 4.15 (dealing 3.2 %). Within lengths, though, the
+  edge holds: up to four glyphs 4 of 10 do not fit before marks and 1 of 18 elsewhere, from five glyphs 9 of 11 and 4 of 9;
+  dealing only among words of the same length gives 9.07 and 13 or more in 0.9 % (for "the book does not have" 7.89 and 1.0 %).
+- Endings did not support the reading "the stretch is a line". Before marks 6 words of 21 end in -s, elsewhere 2 of 27 (dealing
+  3.9 %, a measure chosen after looking). In the book for hand 1 the ending -s at the end of a piece of writing is 6.4 %, inside
+  4.7 % (1.36 times; I expected double, it did not come true). The known answer -m came true: 8.5 % against 1.7 % (5.15 times),
+  for hands 2 and 3 17.7 % against 0.6 %. The wheel has -m once of 21 before marks. The ending -o avoids the end of a line in the book
+  (0.27 times), the wheel has it twice before marks (defo, daro) and never elsewhere.
+  Conclusion: the word before marks is special, but it does not behave like the end of a line of the book; it is three to four times
+  stronger and carries a different ending.
 
-ČÁST 3: DVOJICE „OTEVŘENÝ TVAR → ZAŠIFROVANÝ TVAR“ (pairs_run.txt; pairs_run_first.txt je běh před tím,
-než jsem přidala směr přes značky, nulu uvnitř čtvrtiny a dvě míry „po prohlédnutí“)
-Dvojice: 31 slov vedle sebe (prstence 1, 3 a 4), 21 slov přes skupinu značek, 9 nad sebou (prstenec 1 nad 3).
-- Smíšených dvojic (jedno slovo kniha nemá, druhé má) není víc než po rozdání: vedle sebe 11 z 31 (rozdání
-  12,9; stejně nebo víc 83,2 %), přes značky 11 z 21 (10,0; 41,2 %), nad sebou 2 z 9 (4,1; 96,0 %). Stejně
-  ve všech značeních kromě volného řezu přes značky (8 z 21 proti 4,3; 1,5 %), kde zbylých pár vlastních
-  slov stojí u značek; to je nález z části 2, ne střídání.
-- Stálý vztah uvnitř dvojic není. Stejné pořadí tříd znaků má jediná dvojice, okal okal; u smíšených
-  žádná. Stejný počet glyfů vedle sebe 11 z 31 (rozdání 7,29; 8,1 %), u smíšených 3 ze 16 (3,49; 70,6 %).
-  Znaky řady ve stálém posunu: 0 dvojic ve všech třech druzích (rozdání 0,02 až 0,04). Nejčastější posun
-  mezi prvními znaky řady 5 (rozdání 6,78; 93,9 %).
-- Značky jako klíč mezi slovem před a slovem za (14 skupin o dvou a více glyfech): záměna první značky za
-  poslední slovo před značkami slovu za nimi nepřiblíží (součet −1, rozdání −0,39, 85,6 %), obráceně −2
-  (−0,56; 95,5 %), posun po řadě o vzdálenost značek −5 (−4,00; 74,0 %).
-- Síla: příklady zasazené do čtvrtiny dvojic vedle sebe (asi 7 dvojic) pozná míra „stejné třídy“ ve 100 %,
-  „o jeden glyf vedle“ v 92 %, stálý posun po řadě ve 100 % (4,6 dvojice). Klíč zasazený do čtvrtiny
-  skupin (3,4 skupiny) pozná záměna v 82 % a posun v 79 %, do poloviny ve 100 % a 98 %. Čerstvá rozdání
-  hlásí ve 2,8 až 6,2 %. Předpověď 3c („čtvrtinu zřídka“) nevyšla: test je silnější, než jsem čekala.
-- Co nad nulu vyšlo, a předpověď 3a tím neplatí celá: slova přes skupinu značek jsou si v glyfech
-  podobnější než slova rozdaná. Součet podob 5,54 proti 3,84 (2,9 %); proti slovům rozdaným jen uvnitř
-  čtvrtiny 4,10 (4,5 %). U dvanácti smíšených dvojic 3,54 proti 1,71 (0,5 %; uvnitř čtvrtiny 1,88 a 0,9 %).
-  Nesou to: okeeod | lkeeol 0,67, okal | shkeal 0,60, saiin | saly, okees | soefchees, dal | daiin, daro |
-  daiin po 0,50, soeos | okees 0,40, soefchees | sos 0,38. U slov hned vedle sebe to proti čtvrtinám není
-  (7,09 proti 6,74; 35,1 %). Je to jedna míra z osmi ve třech druzích dvojic a dvou výběrech; slabé.
-- Směr přes značky (přidáno po části 2): slovo mimo vzorec před značkami a slovo vzorce za nimi 8krát z 21,
-  obráceně 3krát; rozdání dá 5,2 a 8 nebo víc v 7,6 %. „Kniha nemá“ před a „má“ za: 7 proti 4 (17,6 %).
-  Stejným směrem, nad nulu ne.
-- Po prohlédnutí výpisu, proto bez váhy testu: osamělý znak, který kniha nepíše, stojí třikrát ze čtyř
-  mezi dvěma slovy se stejnými prvními dvěma glyfy: saiin v saly (spoj prvního prstence), daro v daiin
-  (spoj třetího), dal 172 daiin; čtvrtý je eeety x deeodal. Rozdání dá 0,18 a tři nebo víc ani jednou
-  z 5 000. Přes všech 21 skupin začínají stejně 4 dvojice (ještě soefchees | sos), rozdání 0,97 (0,8 %).
-  Míru jsem zvolila až podle toho, co jsem viděla, takže ta čísla říkají jen, že to není běžné.
+PART 3: PAIRS "PLAIN FORM → ENCRYPTED FORM" (pairs_run.txt; pairs_run_first.txt is the run before
+I added the direction across marks, the null inside a quadrant and two measures "after looking")
+Pairs: 31 words next to each other (rings 1, 3 and 4), 21 words across a group of marks, 9 above each other (ring 1 above 3).
+- Mixed pairs (one word the book does not have, the other has) are no more than after dealing: next to each other 11 of 31 (dealing
+  12.9; equal or more 83.2 %), across marks 11 of 21 (10.0; 41.2 %), above each other 2 of 9 (4.1; 96.0 %). The same
+  in all labelings except the free cut across marks (8 of 21 against 4.3; 1.5 %), where the few remaining own
+  words stand at the marks; that is the finding from part 2, not alternation.
+- A constant relation inside pairs is not there. The same order of sign classes is had by a single pair, okal okal; among mixed ones
+  none. The same number of glyphs next to each other 11 of 31 (dealing 7.29; 8.1 %), among mixed 3 of 16 (3.49; 70.6 %).
+  Row signs in a constant shift: 0 pairs in all three kinds (dealing 0.02 to 0.04). The most frequent shift
+  between first row signs 5 (dealing 6.78; 93.9 %).
+- Marks as a key between the word before and the word after (14 groups of two or more glyphs): swapping the first mark for the
+  last does not bring the word before marks closer to the word after them (sum −1, dealing −0.39, 85.6 %), the other way round −2
+  (−0.56; 95.5 %), a shift along the row by the distance of the marks −5 (−4.00; 74.0 %).
+- Power: examples planted into a quarter of the pairs next to each other (about 7 pairs) are detected by the measure "same classes" in 100 %,
+  "one glyph apart" in 92 %, a constant shift along the row in 100 % (4.6 pairs). A key planted into a quarter of
+  groups (3.4 groups) is detected by swapping in 82 % and by shifting in 79 %, into a half in 100 % and 98 %. Fresh dealings
+  report in 2.8 to 6.2 %. Prediction 3c ("a quarter rarely") did not come true: the test is stronger than I expected.
+- What came out above the null, and prediction 3a therefore does not hold in full: words across a group of marks are more
+  similar in glyphs than dealt words. Sum of similarities 5.54 against 3.84 (2.9 %); against words dealt only inside
+  a quadrant 4.10 (4.5 %). For twelve mixed pairs 3.54 against 1.71 (0.5 %; inside a quadrant 1.88 and 0.9 %).
+  It is carried by: okeeod | lkeeol 0.67, okal | shkeal 0.60, saiin | saly, okees | soefchees, dal | daiin, daro |
+  daiin 0.50 each, soeos | okees 0.40, soefchees | sos 0.38. For words directly next to each other against quadrants it is not there
+  (7.09 against 6.74; 35.1 %). It is one measure of eight in three kinds of pairs and two selections; weak.
+- Direction across marks (added after part 2): a word outside the pattern before the marks and a pattern word after them 8 times of 21,
+  the other way round 3 times; dealing gives 5.2 and 8 or more in 7.6 %. "The book does not have" before and "has" after: 7 against 4 (17.6 %).
+  In the same direction, above the null no.
+- After looking at the output, hence without the weight of a test: a lone sign that the book does not write stands three times of four
+  between two words with the same first two glyphs: saiin v saly (junction of the first ring), daro v daiin
+  (junction of the third), dal 172 daiin; the fourth is eeety x deeodal. Dealing gives 0.18 and three or more not once
+  in 5,000. Across all 21 groups, 4 pairs begin the same (also soefchees | sos), dealing 0.97 (0.8 %).
+  I chose the measure only after what I saw, so those numbers say only that it is not common.
 
-CO TESTY NEVIDÍ A NA ČEM TO CELÉ STOJÍ
-- Jeden list, 65 slov, 24 vlastních. Každé číslo výš je z desítek položek.
-- Kolo čtu naším čtením. Co je slovo a co značka, je čtení (vs, ar, yf, vo jako značky; saly, dydas, saiin
-  jako jedno slovo); s jiným dělením by se čísla o „před značkami“ pohnula.
-- „Slovo bez stavby“ v kontrole je slovo knihy s glyfy v jiném pořadí. Otevřený text psaný týmž písmem,
-  který by dodržoval tatáž pravidla sousedních glyfů, by test od šifrovaného nerozeznal. Test říká jen, že
-  vlastní slova kola nejsou z jiného písma ani z jiného pořadí znaků než vzácná slova knihy.
-- Vzorec slova je model projektu; „dál od vzorce“ je vždy vzhledem k němu.
-- Převod, který slovo změní k nepoznání (jiná délka, jiné třídy, žádný společný glyf), míry části 3 nevidí.
-- U nálezu „před značkami“ a u podobnosti přes značky jsem měla míru předem, ale ne předpověď; jsou to
-  nejmenší čísla z devíti a ze čtyřiceti osmi měr. Bez nezávislé recenze.
-- Do repozitáře jsem nic nepsala. Všechno je v téhle složce.
+WHAT THE TESTS DO NOT SEE AND WHAT THE WHOLE THING STANDS ON
+- One folio, 65 words, 24 own. Every number above comes from tens of items.
+- I read the wheel by our reading. What is a word and what a mark is a reading (vs, ar, yf, vo as marks; saly, dydas, saiin
+  as one word); with a different split the numbers about "before marks" would move.
+- A "word without construction" in the check is a word of the book with glyphs in a different order. A plaintext written in the same script,
+  which kept the same rules of neighboring glyphs, the test could not tell from an encrypted one. The test says only that
+  the wheel's own words are not from another script or from another order of signs than the rare words of the book.
+- The word pattern is a model of the project; "farther from the pattern" is always relative to it.
+- A conversion that changes the word beyond recognition (another length, other classes, no common glyph) is not seen by the measures of part 3.
+- For the finding "before marks" and for the similarity across marks I had the measure in advance, but not a prediction; they are
+  the smallest numbers of nine and of forty-eight measures. Without an independent review.
+- I wrote nothing into the repository. Everything is in this folder.
 
-SOUBORY
-material.py (sdílený materiál), material_check.py + material_check_run.txt, look.py + look_run.txt,
+FILES
+material.py (shared material), material_check.py + material_check_run.txt, look.py + look_run.txt,
 structure.py + structure_run.txt (+ structure_run_first.txt), places.py + places_run.txt (+
-places_run_first.txt, stejný), line_edges.py + line_edges_run.txt (+ line_edges_run_first.txt, bez oddílu
-o délce), endings_at_edges.py + endings_at_edges_run.txt, pairs.py + pairs_run.txt (+ pairs_run_first.txt),
+places_run_first.txt, same), line_edges.py + line_edges_run.txt (+ line_edges_run_first.txt, without the section
+on length), endings_at_edges.py + endings_at_edges_run.txt, pairs.py + pairs_run.txt (+ pairs_run_first.txt),
 figure.py + figure_run.txt + kolo_vlastni_slova.jpg.
-line_edges_check.txt je druhý běh line_edges.py po úklidu importů; je do znaku stejný jako line_edges_run.txt.
-Soubory *_err.txt jsou chybové výstupy běhů (prázdné, nebo jen s návratovým kódem), *_time.txt časy běhů:
-structure 46 s, places 37 s, pairs 21 až 25 s, line_edges 4 s; vše jedním procesem.
+line_edges_check.txt is the second run of line_edges.py after the cleanup of imports; it is identical to line_edges_run.txt to the sign.
+Files *_err.txt are error outputs of the runs (empty, or only with a return code), *_time.txt times of the runs:
+structure 46 s, places 37 s, pairs 21 to 25 s, line_edges 4 s; all in one process.

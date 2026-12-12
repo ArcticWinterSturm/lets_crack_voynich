@@ -34,8 +34,8 @@ FRAMES = {
     ],
 }
 SAID = {
-    "prstenec1": "1. prstenec: zeleně nad 171 okey / otey / okeey / o k; oranžově nad x a k vs ar / sar / a r; modře, fialově a tyrkysově protější čtvrtiny (okees a opaiin, ofol a okal, ddal a d o l)",
-    "prstenec3": "3. prstenec: zeleně pod c a 172 lkeeol / k eeety / kedar (ve čtvrté čtvrtině zobáček); oranžově pod 169 dvojice o d / s y / vo",
+    "prstenec1": "ring 1: green above 171 okey / otey / okeey / o k; orange above x and k vs ar / sar / a r; blue, violet and turquoise the opposite quadrants (okees and opaiin, ofol and okal, ddal and d o l)",
+    "prstenec3": "ring 3: green below c and 172 lkeeol / k eeety / kedar (in the fourth quadrant the beak); orange below 169 the pairs o d / s y / vo",
 }
 
 

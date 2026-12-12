@@ -52,18 +52,18 @@ def main() -> None:
         ("prstenec1", 297.55, 306.1, VIOLET),
     )
     notes = (
-        f"růžově: zobáček 3. prstence pod y třetí čtvrtiny, otočení {back:+.2f}°".replace(".", ","),
-        "zeleně, sedí: o k (1. prstenec) nad ok slova okeeod; o 4. prstence pod o z páru l o",
-        "červená čára, nesedí: pod zobáčkem 1. prstence stojí levá noha k slova lkeeol; značka o je o 7° dřív, o slova lkeeol o 5° dál",
-        "oranžově, nesedí: f slova ofchey stojí pod mezerou mezi k a m, o místo před p řady",
-        "fialově: 172 | o l jsou tři sousední znaky řady přes čáru začátku a saiin stojí nad prvním z nich; k tomu se točit nemusí",
+        f"pink: beak of ring 3 under the y of the third quadrant, turn {back:+.2f}°",
+        "green, fits: o k (ring 1) above ok of the word okeeod; o of ring 4 under the o of the pair l o",
+        "red line, does not fit: under the beak of ring 1 stands the left leg of the k of the word lkeeol; the mark o is 7° earlier, the o of the word lkeeol 5° further",
+        "orange, does not fit: the f of the word ofchey stands under the gap between k and m, one place before the p of the row",
+        "violet: 172 | o l are three neighboring signs of the row across the start line and saiin stands above the first of them; no turning is needed for that",
     )
     oplib.sector(
         pixels,
         203,
         119,
         {"prstenec3": back},
-        "f57v, kandidát K1: třetí prstenec zobáčkem pod y třetí čtvrtiny, výsek nad čtvrtou čtvrtinou řady",
+        "f57v, candidate K1: third ring with the beak under the y of the third quadrant, sector over the fourth quadrant of the row",
         oplib.HERE / "obr_k1_presne.jpg",
         rays=((309.15, RED),),
         frames=frames,
@@ -82,7 +82,7 @@ def lengths(pixels, made) -> None:
     span = 100
     sheet = Image.new("RGB", (oplib.LEFT * 2 + 130 + span * PER_DEGREE, 46 + 4 * (tall + 30) + 50), "#ffffff")
     pen = ImageDraw.Draw(sheet)
-    pen.text((oplib.LEFT, 8), "f57v: čtyři opakování řady v jednom měřítku, každé od svého prvního znaku", fill="#000000", font=font)
+    pen.text((oplib.LEFT, 8), "f57v: the four repetitions of the row at one scale, each from its first sign", fill="#000000", font=font)
     left = oplib.LEFT + 130
     ends = []
     for quarter in range(4):
@@ -91,8 +91,8 @@ def lengths(pixels, made) -> None:
         length = (last - first) % 360
         top = 46 + quarter * (tall + 30) + 24
         sheet.paste(oplib.straightened(pixels, first, span, inner, outer, 0.0, PER_DEGREE), (left, top))
-        pen.text((oplib.LEFT, top + tall // 2 - 20), f"{quarter + 1}. čtvrtina", fill="#000000", font=font)
-        pen.text((oplib.LEFT, top + tall // 2 + 2), f"{length:.1f}°".replace(".", ","), fill=RED, font=font)
+        pen.text((oplib.LEFT, top + tall // 2 - 20), f"quadrant {quarter + 1}", fill="#000000", font=font)
+        pen.text((oplib.LEFT, top + tall // 2 + 2), f"{length:.1f}°", fill=RED, font=font)
         for sign in signs:
             across = left + ((sign.middle - first) % 360) * PER_DEGREE
             numbered = sign.text.rstrip("v?").isdigit()
@@ -103,8 +103,8 @@ def lengths(pixels, made) -> None:
     bottom = 46 + 4 * (tall + 30)
     pen.line((ends[0], 46, ends[0], bottom), fill="#999999", width=1)
     pen.line((ends[3], 46, ends[3], bottom), fill="#999999", width=1)
-    pen.text((oplib.LEFT, bottom + 6), "červená čára: konec sedmnáctého znaku. První čtvrtina je o 14,4° (tři místa čtvrté čtvrtiny) delší než čtvrtá.", fill="#000000", font=small)
-    pen.text((oplib.LEFT, bottom + 26), "Tuhá čtvrt otočka proto místa řady nezachová: nejvýš 21 ze 68 znaků padne do 1,5° na týž znak.", fill="#000000", font=small)
+    pen.text((oplib.LEFT, bottom + 6), "red line: end of the seventeenth sign. The first quadrant is 14.4° (three places of the fourth quadrant) longer than the fourth.", fill="#000000", font=small)
+    pen.text((oplib.LEFT, bottom + 26), "A stiff quarter turn therefore does not keep the places of the row: at most 21 of 68 signs fall within 1.5° onto the same sign.", fill="#000000", font=small)
     sheet.save(oplib.HERE / "obr_ctvrtiny_delka.jpg", quality=92)
     print("obr_ctvrtiny_delka.jpg", sheet.size)
 
