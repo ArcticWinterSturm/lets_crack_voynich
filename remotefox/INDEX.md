@@ -1,33 +1,33 @@
-# RemoteFox výzkum
+# RemoteFox research
 
-> !! **Osobní namespace RemoteFox.** Složka `remotefox/` je jeho pracovní prostor: jeho teorie, jeho čtení kola, jeho abeceda. Kdo s ním repozitář sdílí, do souborů v téhle složce **nezapisuje, nepřejmenovává je a nepřesouvá**, ani přes agenta. Číst, odkazovat a citovat se smí. Vlastní nápady a měření patří do `docs/` nebo do vlastní složky; návrh na změnu tady jde přes RemoteFox.
+> !! **RemoteFox's personal namespace.** The `remotefox/` folder is his workspace: his theories, his reading of the wheel, his alphabet. Anyone who shares the repository with him **does not write to, rename or move** the files in this folder, not even through an agent. Reading, linking and quoting are fine. Your own ideas and measurements belong in `docs/` or in your own folder; a proposal for a change here goes through RemoteFox.
 
-Agenti: do těchhle souborů píše jen relace, kterou vede RemoteFox, a jen na jeho pokyn. `remotefox_analyza_kola.md` je živý dokument, ze kterého bude článek: nezkracovat, nepřepisovat.
+Agents: only a session led by RemoteFox writes to these files, and only on his instruction. `remotefox_analyza_kola.md` is a living document that an article will be made from: do not shorten it, do not rewrite it.
 
-## Co tu je
+## What is here
 
-| soubor | co to je |
+| file | what it is |
 |---|---|
-| [`remotefox_teorie.md`](remotefox/remotefox_teorie.md) | teorie krátce: co si myslí, co ji podporuje a co ne |
-| [`remotefox_sifra_zjisteni.md`](remotefox/remotefox_sifra_zjisteni.md) | pracovní obraz stroje a slovníček |
-| [`remotefox_abeceda.md`](remotefox/remotefox_abeceda.md) | **kanon abecedy**, znak po znaku |
-| [`remotefox_analyza_kola.md`](remotefox/remotefox_analyza_kola.md) | popis stroje: kolo f57v a list f66r, s obrázky (živý dokument) |
-| [`remotefox_analyza_kola_pokusy.md`](remotefox/remotefox_analyza_kola_pokusy.md) | zápisy pokusů o kole, sloupcích značek a teorii kola (do 25. 10.) |
-| [`remotefox_analyza_kola_pokusy_v2.md`](remotefox/remotefox_analyza_kola_pokusy_v2.md) | pokusy s kolem a f66r od 26. 10. 2026 |
-| [`remotefox_analyza_obalka.md`](remotefox/remotefox_analyza_obalka.md) | obálka: token jako vnější vrstva z kusů kola, dešifrování obráceně (od 1. 11. 2026) |
-| [`loupani_obalky.md`](remotefox/loupani_obalky.md) | loupání obálky: teorie posledního layeru, kde stojíme, co dál, s obrázky kola na konkrétních slovech (8. 11. 2026; vygenerovaná z `loupani_obalky_teorie.toml` a `loupani_obalky_todo.toml`) |
-| [`remotefox_loupani_obalky_skrtani.md`](remotefox/remotefox_loupani_obalky_skrtani.md) | loupání obálky, způsoby a škrtání: kolo o třech discích bez programu, každé slovo všechny způsoby a co zbyde mezi sousedy; ř. 5 f66r jako pevný bod, lavice jako pokyn, okraj f66r (10. 11. 2026) |
-| [`remotefox_loupani_obalky_2.md`](remotefox/remotefox_loupani_obalky_2.md) | loupání obálky 2, zápis diskuse: žvatlání jako obecný mechanismus (malé kroky mezi sousedními slovy položené na kolo), znaky v lavici a jejich místa v řadě, kvadranty, lavice jako kvadrant nebo otočení (14. 11. 2026) |
-| [`remotefox_loupani_obalky_spoje.md`](remotefox/remotefox_loupani_obalky_spoje.md) | loupání obálky: spoje, kusy, značky; co text píše uvnitř slova a kolo nemá (spoje a zákazy), slovo rozsekané na kusy kola, hypotézy po kusech na úhlech, v položkách a jako počet znaků, značky `q`, `ch`, `dy` a čtyři začátky `ok`, `ot`, `ch`, `sh` (19. a 20. 11. 2026) |
-| [`remotefox_odstup.md`](remotefox/remotefox_odstup.md) | odstup: chybějící krok a šestnáct směrů; zadání jeho slovy, naivní čtení bez kánonu, inventura nosných předpokladů, návrhy, které jmenují bouranou zeď, a u každého směru úvaha, pokus, výsledek na slovech kola a verdikt; co drží, co je otevřené a co ještě běží (24. 11. 2026) |
-| [`remotefox_otoceni_a_uprava.md`](remotefox/remotefox_otoceni_a_uprava.md) | otočení disku, úprava kmene a místní přepnutí režimu `-eody` / `-edy`: lidský souhrn prosincových čtecích strojů (`I419`, `I420` a pracovní sondy), dva oddělené knoflíky mezi A a B a kde přesně v knize leží místní režim s vloženým `o` (`f57r.1–5`, `f88v.15–20`, `f105r.14–16`, `f66r`, ruka 5 proti lázním; `I416–I418`), proč žvatlání vylučuje Enigmu na celých slovech a jak funguje 1 písmeno rozložené do úpravy 2 až 3 sousedních slov, ke kterému byla neseskupená baterie v `I413` slepá (7. 12. 2026) |
-| [`remotefox_analyza_spojeni_dokumentu.md`](remotefox/remotefox_analyza_spojeni_dokumentu.md) | zápisy pokusů o spojení kola a listu f66r |
-| [`remotefox_f66r_alt_prepis.md`](remotefox/remotefox_f66r_alt_prepis.md) | list f66r, jak ho RemoteFox přečetl z papíru |
-| [`docs/distributed/bruteforcer.md`](docs/distributed/bruteforcer.md) | lamač: co měří (síto, lamač kola, jádra), kontroly a co vyšlo |
-| [`docs/distributed/system.md`](docs/distributed/system.md) | lamač: jak běží (stroje, fronta a úložiště, runner, řídicí rovina, přehled, připojení stroje) |
+| [`remotefox_teorie.md`](remotefox/remotefox_teorie.md) | the theory in short: what he thinks, what supports it and what does not |
+| [`remotefox_sifra_zjisteni.md`](remotefox/remotefox_sifra_zjisteni.md) | working picture of the machine and a glossary |
+| [`remotefox_abeceda.md`](remotefox/remotefox_abeceda.md) | **the canon of the alphabet**, sign by sign |
+| [`remotefox_analyza_kola.md`](remotefox/remotefox_analyza_kola.md) | description of the machine: the wheel f57v and folio f66r, with pictures (living document) |
+| [`remotefox_analyza_kola_pokusy.md`](remotefox/remotefox_analyza_kola_pokusy.md) | write-ups of experiments on the wheel, the columns of marks and the theory of the wheel (until 25 Oct) |
+| [`remotefox_analyza_kola_pokusy_v2.md`](remotefox/remotefox_analyza_kola_pokusy_v2.md) | experiments with the wheel and f66r from 26 Oct 2026 |
+| [`remotefox_analyza_obalka.md`](remotefox/remotefox_analyza_obalka.md) | the envelope: the token as the outer layer made of pieces of the wheel, deciphering in reverse (from 1 Nov 2026) |
+| [`loupani_obalky.md`](remotefox/loupani_obalky.md) | peeling the envelope: the theory of the last layer, where we stand, what next, with pictures of the wheel on concrete words (8 Nov 2026; generated from `loupani_obalky_teorie.toml` and `loupani_obalky_todo.toml`) |
+| [`remotefox_loupani_obalky_skrtani.md`](remotefox/remotefox_loupani_obalky_skrtani.md) | peeling the envelope, ways and crossing out: a wheel of three discs without a program, every word in all ways and what is left between neighbours; line 5 of f66r as a fixed point, the bench as an instruction, the margin of f66r (10 Nov 2026) |
+| [`remotefox_loupani_obalky_2.md`](remotefox/remotefox_loupani_obalky_2.md) | peeling the envelope 2, a record of the discussion: babble as a general mechanism (small steps between neighbouring words laid on the wheel), signs in the bench and their places in the row, quadrants, the bench as a quadrant or a turn (14 Nov 2026) |
+| [`remotefox_loupani_obalky_spoje.md`](remotefox/remotefox_loupani_obalky_spoje.md) | peeling the envelope: joints, pieces, marks; what the text writes inside a word and the wheel does not have (joints and prohibitions), a word cut into pieces of the wheel, hypotheses by pieces on angles, in items and as a number of signs, the marks `q`, `ch`, `dy` and the four beginnings `ok`, `ot`, `ch`, `sh` (19 and 20 Nov 2026) |
+| [`remotefox_odstup.md`](remotefox/remotefox_odstup.md) | distance: the missing step and sixteen directions; the assignment in his words, a naive reading without the canon, an inventory of the load-bearing assumptions, proposals that name the wall being demolished, and for each direction a consideration, an experiment, the result on words of the wheel and a verdict; what holds, what is open and what is still running (24 Nov 2026) |
+| [`remotefox_otoceni_a_uprava.md`](remotefox/remotefox_otoceni_a_uprava.md) | turn of the disc, edit of the stem and the local switch of the `-eody` / `-edy` mode: a human summary of the December reading machines (`I419`, `I420` and working probes), two separate knobs between A and B and where exactly in the book the local mode with an inserted `o` lies (`f57r.1–5`, `f88v.15–20`, `f105r.14–16`, `f66r`, hand 5 against the baths; `I416–I418`), why babble rules out Enigma on whole words and how 1 letter spread into an edit of 2 to 3 neighbouring words works, to which the ungrouped battery in `I413` was blind (7 Dec 2026) |
+| [`remotefox_analyza_spojeni_dokumentu.md`](remotefox/remotefox_analyza_spojeni_dokumentu.md) | write-ups of experiments on joining the wheel and folio f66r |
+| [`remotefox_f66r_alt_prepis.md`](remotefox/remotefox_f66r_alt_prepis.md) | folio f66r as RemoteFox read it from paper |
+| [`docs/distributed/bruteforcer.md`](docs/distributed/bruteforcer.md) | the cracker: what it measures (sieve, wheel cracker, cores), checks and what came out |
+| [`docs/distributed/system.md`](docs/distributed/system.md) | the cracker: how it runs (machines, queue and storage, runner, control plane, overview, connecting a machine) |
 
-## Axiomy
+## Axioms
 
-- Kolo na f57v je šifrovací pomůcka. Text nese obsah. Není to generátor.
-- Slova na sebe nenavazují, protože to šifra smazala. Neměří se to znovu.
-- Otázka je jen „jak se tím šifruje“ a kde obsah sedí.
+- The wheel on f57v is a cipher aid. The text carries content. It is not a generator.
+- Words do not link to one another because the cipher erased it. It is not measured again.
+- The only question is "how does one encipher with it" and where the content sits.

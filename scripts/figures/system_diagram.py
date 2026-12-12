@@ -31,7 +31,7 @@ LONGEST = 26
 COLUMNS = {"sources": (12, 214), "corpora": (270, 226), "measures": (540, 184), "comparison": (768, 220)}
 TITLES = {"sources": "1. Zdroje textu", "corpora": "2. Podoby textu", "measures": "3. Míry", "comparison": "4. Srovnání"}
 SOURCES = (
-    ("kusy rukopisu: A, B, ruce", f"{PAGES}/tabulky.md#jak-tabulky-cist"),
+    ("kusy rukopisu: A, B, ruce", f"{PAGES}/tabulky.md#how-to-read-the-tables"),
     ("souvislý a přerušený text", f"{PAGES}/korpusy.md#radky-prerusene-kresbou"),
     ("stroje a šifry", f"{PAGES}/stroje.md"),
     ("texty jazyků", f"{PAGES}/jazyky.md"),
