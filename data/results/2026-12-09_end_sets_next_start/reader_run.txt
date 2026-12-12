@@ -1,0 +1,27 @@
+an outside reader's forecast, reproduced: the seams without `-y` > `q-` on the cleaned text
+the share of them kept, drawn wheel against 50 draws of a null of wheels: above how many draws the drawn wheel stands
+under = the turns that lay the form's point of oteeody under qokar on the wheel itself; 61-65 = those turns on the drawn wheel against `under` of the null
+
+== hand 2 | 3928 neighbours inside lines, with an end and a start 3183, of them rest 2433
+   after -n: ch- 164 sh- 132 | after -l: ch- 284 sh- 214
+  form start | drawn under turns 64 65 66: 0.280 | turns 61-65: 0.262 | all turns: 0.259
+    slip        under +0.033 (43 of 50) | 61-65 +0.014 (37 of 50) | all turns +0.003 (30 of 50)
+    inner slip  under +0.034 (45 of 50) | 61-65 +0.016 (38 of 50) | all turns +0.003 (39 of 50)
+  form middle | drawn under turns 62 63: 0.209 | turns 61-65: 0.258 | all turns: 0.257
+    slip        under -0.042 (3 of 50) | 61-65 +0.007 (34 of 50) | all turns +0.001 (24 of 50)
+    inner slip  under -0.034 (2 of 50) | 61-65 +0.015 (36 of 50) | all turns +0.002 (38 of 50)
+  form end | drawn under turns 60 61 62: 0.217 | turns 61-65: 0.267 | all turns: 0.253
+    slip        under -0.028 (9 of 50) | 61-65 +0.022 (36 of 50) | all turns -0.002 (16 of 50)
+    inner slip  under -0.018 (13 of 50) | 61-65 +0.032 (46 of 50) | all turns +0.000 (25 of 50)
+
+== hand 3 | 3775 neighbours inside lines, with an end and a start 2912, of them rest 2443
+   after -n: ch- 225 sh- 93 | after -l: ch- 218 sh- 81
+  form start | drawn under turns 64 65 66: 0.293 | turns 61-65: 0.262 | all turns: 0.245
+    slip        under +0.058 (50 of 50) | 61-65 +0.027 (41 of 50) | all turns +0.003 (34 of 50)
+    inner slip  under +0.059 (49 of 50) | 61-65 +0.028 (41 of 50) | all turns +0.006 (48 of 50)
+  form middle | drawn under turns 62 63: 0.217 | turns 61-65: 0.253 | all turns: 0.242
+    slip        under -0.021 (11 of 50) | 61-65 +0.015 (38 of 50) | all turns +0.000 (25 of 50)
+    inner slip  under -0.013 (12 of 50) | 61-65 +0.023 (42 of 50) | all turns +0.004 (44 of 50)
+  form end | drawn under turns 60 61 62: 0.236 | turns 61-65: 0.252 | all turns: 0.236
+    slip        under +0.000 (26 of 50) | 61-65 +0.016 (38 of 50) | all turns -0.004 (10 of 50)
+    inner slip  under +0.010 (32 of 50) | 61-65 +0.026 (41 of 50) | all turns +0.001 (33 of 50)

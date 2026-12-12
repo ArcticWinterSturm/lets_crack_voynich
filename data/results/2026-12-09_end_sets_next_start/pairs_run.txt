@@ -1,0 +1,451 @@
+the four pairs of fact I441 on the drawn wheel: what lies above the items of the end, and whether an item of the wanted stem is among it
+core on `k` = an item of ring 1 that begins with k, ok or qok; ring 1 has no item that begins with ch: none
+
+turn 60 | form start
+    -y    r3 otey      under shkeal dydas
+    -y    r3 ofchey    under dydas o
+    -y    r3 y         under rkedam
+    -y    r3 chety     under ddal
+    -y    r4 y         under ar okees
+    -y    r4 y         under ofol
+    -y    r4 y         under y daiir
+    -y    r4 sheky     under dal karody
+    -y    r4 oteeody   under r okeey
+    -ain  r3 daiin     under l shkeal
+    -ain  r3 chedaiin  under rkedam sh
+    -ain  r3 daiin     under karody v
+    -ain  r3 aiin      under okeey
+    -ain  r4 aiin      under k sher
+    -al   r3 deeodal   under daiir
+    -al   r3 dal       under opaiin dal
+    -al   r3 otal      under daram
+    -al   r4 otodal    under pchchy
+  foretold: -y > k yes (karody okees okeey); -y > q no; -ain > ch no; -al > d yes (daiir dal daram)
+
+turn 60 | form middle
+    -y    r3 otey      under dydas
+    -y    r3 ofchey    under k sher
+    -y    r3 y         under rkedam
+    -y    r3 chety     under ddal yty
+    -y    r4 y         under ar okees
+    -y    r4 y         under ofol
+    -y    r4 y         under y daiir
+    -y    r4 sheky     under karody
+    -y    r4 oteeody   under okeey daram
+    -ain  r3 daiin     under shkeal
+    -ain  r3 chedaiin  under ofol
+    -ain  r3 daiin     under v r
+    -ain  r3 aiin      under okeey daram
+    -ain  r4 aiin      under sher
+    -al   r3 deeodal   under daiir otey
+    -al   r3 dal       under dal
+    -al   r3 otal      under qokar
+    -al   r4 otodal    under r opaiin
+  foretold: -y > k yes (k karody okees okeey); -y > q no; -ain > ch no; -al > d yes (daiir dal)
+
+turn 60 | form end
+    -y    r3 otey      under dydas
+    -y    r3 ofchey    under sher
+    -y    r3 y         under rkedam
+    -y    r3 chety     under yty
+    -y    r4 y         under okees
+    -y    r4 y         under ofol
+    -y    r4 y         under daiir
+    -y    r4 sheky     under v
+    -y    r4 oteeody   under daram qokar
+    -ain  r3 daiin     under shkeal
+    -ain  r3 chedaiin  under sar
+    -ain  r3 daiin     under okeey
+    -ain  r3 aiin      under daram
+    -ain  r4 aiin      under saiin
+    -al   r3 deeodal   under otey dshdy
+    -al   r3 dal       under dal karody
+    -al   r3 otal      under qokar
+    -al   r4 otodal    under opaiin dal
+  foretold: -y > k yes (okees qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (dal dshdy)
+
+turn 61 | form start
+    -y    r3 otey      under dydas
+    -y    r3 ofchey    under k sher
+    -y    r3 y         under rkedam sh
+    -y    r3 chety     under yty
+    -y    r4 y         under okees
+    -y    r4 y         under ofol sar
+    -y    r4 y         under daiir
+    -y    r4 sheky     under karody
+    -y    r4 oteeody   under okeey
+    -ain  r3 daiin     under shkeal
+    -ain  r3 chedaiin  under sh ofol
+    -ain  r3 daiin     under v r okeey
+    -ain  r3 aiin      under daram
+    -ain  r4 aiin      under sher
+    -al   r3 deeodal   under daiir otey
+    -al   r3 dal       under dal karody
+    -al   r3 otal      under qokar
+    -al   r4 otodal    under a r
+  foretold: -y > k yes (k karody okees okeey); -y > q no; -ain > ch no; -al > d yes (daiir dal)
+
+turn 61 | form middle
+    -y    r3 otey      under dydas
+    -y    r3 ofchey    under sher
+    -y    r3 y         under sh
+    -y    r3 chety     under yty s
+    -y    r4 y         under okees o
+    -y    r4 y         under sar
+    -y    r4 y         under daiir
+    -y    r4 sheky     under karody v
+    -y    r4 oteeody   under daram
+    -ain  r3 daiin     under shkeal dydas
+    -ain  r3 chedaiin  under ofol sar
+    -ain  r3 daiin     under okeey
+    -ain  r3 aiin      under daram
+    -ain  r4 aiin      under saiin
+    -al   r3 deeodal   under otey
+    -al   r3 dal       under karody
+    -al   r3 otal      under qokar
+    -al   r4 otodal    under opaiin
+  foretold: -y > k yes (karody okees); -y > q no; -ain > ch no; -al > d no
+
+turn 61 | form end
+    -y    r3 otey      under o k
+    -y    r3 ofchey    under saiin
+    -y    r3 y         under sh
+    -y    r3 chety     under s y
+    -y    r4 y         under okees o
+    -y    r4 y         under sar
+    -y    r4 y         under daiir otey
+    -y    r4 sheky     under r okeey
+    -y    r4 oteeody   under qokar
+    -ain  r3 daiin     under dydas
+    -ain  r3 chedaiin  under ddal
+    -ain  r3 daiin     under okeey daram
+    -ain  r3 aiin      under daram qokar
+    -ain  r4 aiin      under v saiin
+    -al   r3 deeodal   under dshdy
+    -al   r3 dal       under karody
+    -al   r3 otal      under okal
+    -al   r4 otodal    under dal karody
+  foretold: -y > k yes (k okees okeey qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (dal dshdy)
+
+turn 62 | form start
+    -y    r3 otey      under dydas o
+    -y    r3 ofchey    under sher
+    -y    r3 y         under sh ofol
+    -y    r3 chety     under yty s
+    -y    r4 y         under o d
+    -y    r4 y         under sar
+    -y    r4 y         under otey
+    -y    r4 sheky     under karody v
+    -y    r4 oteeody   under daram
+    -ain  r3 daiin     under shkeal dydas
+    -ain  r3 chedaiin  under ofol
+    -ain  r3 daiin     under okeey
+    -ain  r3 aiin      under daram qokar
+    -ain  r4 aiin      under saiin
+    -al   r3 deeodal   under otey
+    -al   r3 dal       under karody
+    -al   r3 otal      under qokar okal
+    -al   r4 otodal    under r opaiin
+  foretold: -y > k yes (karody); -y > q no; -ain > ch no; -al > d no
+
+turn 62 | form middle
+    -y    r3 otey      under o k
+    -y    r3 ofchey    under saiin
+    -y    r3 y         under ofol
+    -y    r3 chety     under s y
+    -y    r4 y         under d soefchees
+    -y    r4 y         under sar ddal
+    -y    r4 y         under otey
+    -y    r4 sheky     under r okeey
+    -y    r4 oteeody   under qokar
+    -ain  r3 daiin     under dydas
+    -ain  r3 chedaiin  under sar
+    -ain  r3 daiin     under okeey daram
+    -ain  r3 aiin      under qokar
+    -ain  r4 aiin      under v saiin
+    -al   r3 deeodal   under dshdy
+    -al   r3 dal       under karody
+    -al   r3 otal      under okal
+    -al   r4 otodal    under dal
+  foretold: -y > k yes (k okeey qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (dal dshdy)
+
+turn 62 | form end
+    -y    r3 otey      under k sher
+    -y    r3 ofchey    under v saiin
+    -y    r3 y         under ofol
+    -y    r3 chety     under daiir
+    -y    r4 y         under d soefchees
+    -y    r4 y         under ddal
+    -y    r4 y         under otey
+    -y    r4 sheky     under okeey
+    -y    r4 oteeody   under qokar okal
+    -ain  r3 daiin     under dydas
+    -ain  r3 chedaiin  under ddal
+    -ain  r3 daiin     under daram
+    -ain  r3 aiin      under qokar
+    -ain  r4 aiin      under v saly
+    -al   r3 deeodal   under dkals
+    -al   r3 dal       under karody v
+    -al   r3 otal      under okal
+    -al   r4 otodal    under karody
+  foretold: -y > k yes (k okal okeey qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (dkals)
+
+turn 63 | form start
+    -y    r3 otey      under k
+    -y    r3 ofchey    under saiin
+    -y    r3 y         under ofol
+    -y    r3 chety     under s y
+    -y    r4 y         under soefchees
+    -y    r4 y         under ddal
+    -y    r4 y         under otey dshdy
+    -y    r4 sheky     under v r
+    -y    r4 oteeody   under daram
+    -ain  r3 daiin     under dydas
+    -ain  r3 chedaiin  under sar
+    -ain  r3 daiin     under okeey daram
+    -ain  r3 aiin      under qokar
+    -ain  r4 aiin      under v saiin
+    -al   r3 deeodal   under dshdy
+    -al   r3 dal       under karody
+    -al   r3 otal      under okal
+    -al   r4 otodal    under opaiin
+  foretold: -y > k yes (k); -y > q no; -ain > ch no; -al > d yes (dshdy)
+
+turn 63 | form middle
+    -y    r3 otey      under sher
+    -y    r3 ofchey    under saiin
+    -y    r3 y         under ofol
+    -y    r3 chety     under daiir
+    -y    r4 y         under soefchees
+    -y    r4 y         under ddal
+    -y    r4 y         under otey dshdy
+    -y    r4 sheky     under okeey
+    -y    r4 oteeody   under qokar
+    -ain  r3 daiin     under dydas o
+    -ain  r3 chedaiin  under ddal
+    -ain  r3 daiin     under daram
+    -ain  r3 aiin      under qokar
+    -ain  r4 aiin      under v saly
+    -al   r3 deeodal   under dshdy dkals
+    -al   r3 dal       under v r
+    -al   r3 otal      under okal
+    -al   r4 otodal    under dal karody
+  foretold: -y > k yes (okeey qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (dal dkals dshdy)
+
+turn 63 | form end
+    -y    r3 otey      under sher saiin
+    -y    r3 ofchey    under v saly
+    -y    r3 y         under ofol sar
+    -y    r3 chety     under daiir
+    -y    r4 y         under soefchees
+    -y    r4 y         under ddal
+    -y    r4 y         under dshdy
+    -y    r4 sheky     under daram
+    -y    r4 oteeody   under okal okal
+    -ain  r3 daiin     under o k
+    -ain  r3 chedaiin  under yty
+    -ain  r3 daiin     under daram qokar
+    -ain  r3 aiin      under qokar okal
+    -ain  r4 aiin      under saly
+    -al   r3 deeodal   under dkals
+    -al   r3 dal       under r okeey
+    -al   r3 otal      under okal d
+    -al   r4 otodal    under karody v
+  foretold: -y > k yes (okal); -y > q no; -ain > ch no; -al > d yes (d dkals)
+
+turn 64 | form start
+    -y    r3 otey      under sher
+    -y    r3 ofchey    under saiin
+    -y    r3 y         under sar
+    -y    r3 chety     under daiir
+    -y    r4 y         under soefchees
+    -y    r4 y         under ddal
+    -y    r4 y         under dshdy
+    -y    r4 sheky     under okeey
+    -y    r4 oteeody   under qokar
+    -ain  r3 daiin     under dydas o
+    -ain  r3 chedaiin  under ddal
+    -ain  r3 daiin     under daram
+    -ain  r3 aiin      under qokar okal
+    -ain  r4 aiin      under v saly
+    -al   r3 deeodal   under dshdy
+    -al   r3 dal       under v r
+    -al   r3 otal      under okal
+    -al   r4 otodal    under dal
+  foretold: -y > k yes (okeey qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (dal dshdy)
+
+turn 64 | form middle
+    -y    r3 otey      under sher saiin
+    -y    r3 ofchey    under v saly
+    -y    r3 y         under sar
+    -y    r3 chety     under daiir otey
+    -y    r4 y         under soefchees l
+    -y    r4 y         under yty
+    -y    r4 y         under dshdy
+    -y    r4 sheky     under okeey daram
+    -y    r4 oteeody   under okal
+    -ain  r3 daiin     under o k
+    -ain  r3 chedaiin  under ddal
+    -ain  r3 daiin     under qokar
+    -ain  r3 aiin      under okal
+    -ain  r4 aiin      under saly
+    -al   r3 deeodal   under dkals
+    -al   r3 dal       under r okeey
+    -al   r3 otal      under okal d
+    -al   r4 otodal    under karody
+  foretold: -y > k yes (okal okeey); -y > q no; -ain > ch no; -al > d yes (d dkals)
+
+turn 64 | form end
+    -y    r3 otey      under saiin
+    -y    r3 ofchey    under saly
+    -y    r3 y         under sar
+    -y    r3 chety     under otey
+    -y    r4 y         under soefchees l
+    -y    r4 y         under yty
+    -y    r4 y         under dshdy
+    -y    r4 sheky     under daram
+    -y    r4 oteeody   under okal
+    -ain  r3 daiin     under k sher
+    -ain  r3 chedaiin  under yty s
+    -ain  r3 daiin     under qokar
+    -ain  r3 aiin      under okal okal
+    -ain  r4 aiin      under saly soeos
+    -al   r3 deeodal   under dkals oty
+    -al   r3 dal       under okeey
+    -al   r3 otal      under o l
+    -al   r4 otodal    under v r
+  foretold: -y > k yes (okal); -y > q no; -ain > ch no; -al > d yes (dkals)
+
+turn 65 | form start
+    -y    r3 otey      under sher saiin
+    -y    r3 ofchey    under v saly
+    -y    r3 y         under ddal
+    -y    r3 chety     under daiir otey
+    -y    r4 y         under l m
+    -y    r4 y         under yty
+    -y    r4 y         under dkals
+    -y    r4 sheky     under okeey daram
+    -y    r4 oteeody   under qokar
+    -ain  r3 daiin     under k sher
+    -ain  r3 chedaiin  under ddal
+    -ain  r3 daiin     under qokar
+    -ain  r3 aiin      under okal
+    -ain  r4 aiin      under saly
+    -al   r3 deeodal   under dkals
+    -al   r3 dal       under okeey
+    -al   r3 otal      under okal d o
+    -al   r4 otodal    under karody
+  foretold: -y > k yes (okeey qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (d dkals)
+
+turn 65 | form middle
+    -y    r3 otey      under saiin
+    -y    r3 ofchey    under saly
+    -y    r3 y         under ddal
+    -y    r3 chety     under otey
+    -y    r4 y         under l m
+    -y    r4 y         under yty s
+    -y    r4 y         under dkals
+    -y    r4 sheky     under daram
+    -y    r4 oteeody   under okal okal
+    -ain  r3 daiin     under sher
+    -ain  r3 chedaiin  under yty
+    -ain  r3 daiin     under qokar
+    -ain  r3 aiin      under okal
+    -ain  r4 aiin      under soeos
+    -al   r3 deeodal   under dkals oty
+    -al   r3 dal       under okeey
+    -al   r3 otal      under o l
+    -al   r4 otodal    under v
+  foretold: -y > k yes (okal); -y > q no; -ain > ch no; -al > d yes (dkals)
+
+turn 65 | form end
+    -y    r3 otey      under v saiin
+    -y    r3 ofchey    under saly soeos
+    -y    r3 y         under ddal
+    -y    r3 chety     under dshdy
+    -y    r4 y         under m sos
+    -y    r4 y         under yty s
+    -y    r4 y         under dkals
+    -y    r4 sheky     under qokar
+    -y    r4 oteeody   under d o
+    -ain  r3 daiin     under sher saiin
+    -ain  r3 chedaiin  under y
+    -ain  r3 daiin     under okal
+    -ain  r3 aiin      under okal d
+    -ain  r4 aiin      under soeos vs
+    -al   r3 deeodal   under pchchy
+    -al   r3 dal       under daram
+    -al   r3 otal      under shkeal
+    -al   r4 otodal    under okeey
+  foretold: -y > k yes (qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (daram)
+
+turn 66 | form start
+    -y    r3 otey      under saiin
+    -y    r3 ofchey    under saly
+    -y    r3 y         under ddal
+    -y    r3 chety     under otey
+    -y    r4 y         under m sos
+    -y    r4 y         under yty s
+    -y    r4 y         under dkals
+    -y    r4 sheky     under daram
+    -y    r4 oteeody   under qokar okal
+    -ain  r3 daiin     under sher
+    -ain  r3 chedaiin  under ddal yty
+    -ain  r3 daiin     under qokar
+    -ain  r3 aiin      under okal okal
+    -ain  r4 aiin      under saly soeos
+    -al   r3 deeodal   under dkals
+    -al   r3 dal       under okeey
+    -al   r3 otal      under o l
+    -al   r4 otodal    under karody
+  foretold: -y > k yes (okal qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (dkals)
+
+turn 66 | form middle
+    -y    r3 otey      under v saiin
+    -y    r3 ofchey    under saly
+    -y    r3 y         under ddal
+    -y    r3 chety     under otey dshdy
+    -y    r4 y         under sos
+    -y    r4 y         under s y
+    -y    r4 y         under dkals
+    -y    r4 sheky     under daram qokar
+    -y    r4 oteeody   under okal
+    -ain  r3 daiin     under sher saiin
+    -ain  r3 chedaiin  under yty s
+    -ain  r3 daiin     under qokar okal
+    -ain  r3 aiin      under okal d
+    -ain  r4 aiin      under soeos
+    -al   r3 deeodal   under oty pchchy
+    -al   r3 dal       under daram
+    -al   r3 otal      under l shkeal
+    -al   r4 otodal    under v r
+  foretold: -y > k yes (okal qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (daram)
+
+turn 66 | form end
+    -y    r3 otey      under v saly
+    -y    r3 ofchey    under soeos
+    -y    r3 y         under ddal
+    -y    r3 chety     under dshdy
+    -y    r4 y         under sos
+    -y    r4 y         under s y
+    -y    r4 y         under dkals
+    -y    r4 sheky     under qokar
+    -y    r4 oteeody   under o l
+    -ain  r3 daiin     under saiin
+    -ain  r3 chedaiin  under daiir
+    -ain  r3 daiin     under okal okal
+    -ain  r3 aiin      under d o
+    -ain  r4 aiin      under vs
+    -al   r3 deeodal   under pchchy
+    -al   r3 dal       under daram
+    -al   r3 otal      under shkeal
+    -al   r4 otodal    under okeey daram
+  foretold: -y > k yes (qokar); -y > q yes (qokar); -ain > ch no; -al > d yes (daram)
+
+over all 68 turns: at how many a pair is foretold, and with `-y > q` at the same turn
+  form start: -y > k 65 (with -y > q 26); -y > q 26 (with -y > q 26); -ain > ch 0 (with -y > q 0); -al > d 53 (with -y > q 21)
+    -y > q at turns 0 1 13 14 16 17 18 20 21 22 23 24 25 35 36 37 47 48 49 50 51 52 53 64 65 66
+  form middle: -y > k 65 (with -y > q 24); -y > q 24 (with -y > q 24); -ain > ch 0 (with -y > q 0); -al > d 52 (with -y > q 20)
+    -y > q at turns 12 13 14 15 16 19 20 21 23 24 25 35 36 37 46 47 48 49 50 51 62 63 66 67
+  form end: -y > k 66 (with -y > q 26); -y > q 26 (with -y > q 26); -ain > ch 0 (with -y > q 0); -al > d 49 (with -y > q 22)
+    -y > q at turns 12 13 14 15 16 19 20 21 22 23 24 34 35 36 45 46 47 48 49 50 60 61 62 65 66 67

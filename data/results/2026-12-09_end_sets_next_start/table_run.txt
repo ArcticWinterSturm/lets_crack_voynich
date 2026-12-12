@@ -1,0 +1,198 @@
+what lies above an inner item with an end the book writes, and the start of a word that foretells
+tolerance 0.5 of a place of the row (2.65 degrees) | - = a gap of ring 1
+ends: the keys of the ends of words (hand 2 / hand 3, 12 pages each, cleaned text) whose items this one is among
+
+turn 63 (dial on @170; q4, 329.22 degrees)
+  ring item      above start        above middle       above end          ends
+  r3 daiin       dydas              dydas o            o k                aiin 177/412 daiin 41/101 iin 11/14 in 372/258 n 9/13
+  r3 otey        k                  sher               sher saiin         ey 366/452 otey 15/10 tey 5/7 y 299/207
+  r3 ofchey      saiin              saiin              v saly             chey 117/117 ey 366/452 ofchey 1/0 y 299/207
+  r3 shes        saly               saly               saly soeos         es 28/21 s 24/26 shes 0/2
+  r3 o           soeos              soeos              soeos              o 42/105
+  r3 d           soeos vs           soeos vs           soeos vs           d 8/12
+  r3 okeeod      vs ar              ar okees           okees o            d 8/12 ed 18/18 eed 6/7 eeod 0/1 eod 0/7 keed 5/9 keeod 0/0 od 1/7
+  r3 l           okees o            okees o d          o d                l 236/208
+  r3 o           d soefchees        d soefchees        soefchees          o 42/105
+  r3 lkeeol      soefchees          soefchees l        m sos              eel 0/1 eeol 8/7 el 0/1 eol 63/81 keel 1/0 keeol 1/6 l 236/208 lkeeol 0/2 ol 553/239
+  r3 dkedar      sos                okey               defo               ar 146/228 dar 36/24 edar 5/20 kedar 3/3 r 42/114
+  r3 yf          defo f             f o                o rkedam           f 1/0
+  r3 aros        rkedam             rkedam             sh                 os 2/19 s 24/26
+  r3 s           sh ofol            ofol               ofol               s 24/26
+  r3 y           ofol               ofol               ofol sar           y 299/207
+  r3 chedaiin    sar                ddal               yty                aiin 177/412 chedaiin 5/11 daiin 41/101 edaiin 1/10 iin 11/14 in 372/258 n 9/13
+  r3 k           yty                yty s              s y                k 4/7
+  r3 chety       s y                daiir              daiir              chety 2/1 ety 15/4 ty 37/23 y 299/207
+  r3 x           otey               otey               otey               x 0/2
+  r3 deeodal     dshdy              dshdy dkals        dkals              al 168/221 dal 48/25 edal 7/14 eedal 3/8 eeodal 0/1 eodal 0/3 l 236/208 odal 0/4
+  r3 vo          dkals oty          oty                oty pchchy         o 42/105
+  r3 tchor       pchchy             pchchy a           r opaiin           chor 4/8 chr 2/0 or 143/120 r 42/114 tchor 1/1
+  r3 sh          opaiin             opaiin             opaiin             sh 2/0
+  r3 kedar       opaiin dal         dal karody         karody             ar 146/228 dar 36/24 edar 5/20 kedar 3/3 r 42/114
+  r3 dal         karody             v r                r okeey            al 168/221 dal 48/25 l 236/208
+  r3 daiin       okeey daram        daram              daram qokar        aiin 177/412 daiin 41/101 iin 11/14 in 372/258 n 9/13
+  r3 aiin        qokar              qokar              qokar okal         aiin 177/412 iin 11/14 in 372/258 n 9/13
+  r3 otal        okal               okal               okal d             al 168/221 l 236/208 otal 29/37 tal 15/3
+  r3 daro        okal d o           o l                l shkeal           ar 146/228 aro 0/1 dar 36/24 o 42/105 r 42/114 ro 1/2
+  r4 o           shkeal dydas       shkeal dydas       dydas              o 42/105
+  r4 l           o k                o k                k                  l 236/208
+  r4 r           sher               sher               sher               r 42/114
+  r4 m           sher saiin         saiin              saiin              m 44/104
+  r4 aiin        v saiin            v saly             saly               aiin 177/412 iin 11/14 in 372/258 n 9/13
+  r4 d           saly soeos         soeos              soeos              d 8/12
+  r4 e           vs ar              ar                 ar okees           e 3/6
+  r4 f           ar okees           okees              okees o            f 1/0
+  r4 s           okees o d          o d                d soefchees        s 24/26
+  r4 y           soefchees          soefchees          soefchees          y 299/207
+  r4 l           soefchees          soefchees l        soefchees l m      l 236/208
+  r4 k           l m                m sos              sos                k 4/7
+  r4 x           sos okey           okey               okey               x 0/2
+  r4 l           defo               defo               defo               l 236/208
+  r4 r           defo f             f o                f o                r 42/114
+  r4 ar          sh                 sh                 ofol               ar 146/228 r 42/114
+  r4 o           ofol               ofol sar           sar                o 42/105
+  r4 s           sar                sar                ddal               s 24/26
+  r4 y           ddal               ddal               ddal               y 299/207
+  r4 t           ddal               yty                yty s              t 2/6
+  r4 l           yty s              s y                s y                l 236/208
+  r4 s           y daiir            daiir              daiir              s 24/26
+  r4 d           daiir otey         otey               otey               d 8/12
+  r4 y           otey dshdy         otey dshdy         dshdy              y 299/207
+  r4 d           dshdy              dshdy dkals        dkals              d 8/12
+  r4 as          dkals              dkals              dkals oty          as 8/4 s 24/26
+  r4 teodar      dkals oty          pchchy             opaiin             ar 146/228 dar 36/24 edar 5/20 eodar 0/4 odar 2/12 r 42/114 tedar 0/1 teodar 0/1
+  r4 otodal      opaiin             dal karody         karody v           al 168/221 dal 48/25 l 236/208 odal 0/4
+  r4 sheky       v r                okeey              daram              eky 17/7 ky 65/33 sheky 10/1 y 299/207
+  r4 oteeody     daram              qokar              okal okal          dy 135/88 edy 647/325 eedy 232/165 eeody 0/19 eody 0/40 ody 3/31 oteeody 0/2 teedy 55/42 teeody 0/2 y 299/207
+  r4 x           okal okal          okal               okal d             x 0/2
+  r4 s           okal d o           d o                o l                s 24/26
+  r4 l           o l                o l                l shkeal           l 236/208
+
+turn 64 (dial on @171; q4, 335.22 degrees)
+  ring item      above start        above middle       above end          ends
+  r3 daiin       dydas o            o k                k sher             aiin 177/412 daiin 41/101 iin 11/14 in 372/258 n 9/13
+  r3 otey        sher               sher saiin         saiin              ey 366/452 otey 15/10 tey 5/7 y 299/207
+  r3 ofchey      saiin              v saly             saly               chey 117/117 ey 366/452 ofchey 1/0 y 299/207
+  r3 shes        saly               soeos              soeos              es 28/21 s 24/26 shes 0/2
+  r3 o           soeos vs           soeos vs           soeos vs           o 42/105
+  r3 d           vs ar              vs ar              ar                 d 8/12
+  r3 okeeod      ar okees           okees o            d soefchees        d 8/12 ed 18/18 eed 6/7 eeod 0/1 eod 0/7 keed 5/9 keeod 0/0 od 1/7
+  r3 l           d soefchees        soefchees          soefchees          l 236/208
+  r3 o           soefchees          soefchees          soefchees          o 42/105
+  r3 lkeeol      soefchees l        m sos              sos okey           eel 0/1 eeol 8/7 el 0/1 eol 63/81 keel 1/0 keeol 1/6 l 236/208 lkeeol 0/2 ol 553/239
+  r3 dkedar      okey               defo               f o                ar 146/228 dar 36/24 edar 5/20 kedar 3/3 r 42/114
+  r3 yf          f o rkedam         rkedam             rkedam             f 1/0
+  r3 aros        rkedam             sh                 ofol               os 2/19 s 24/26
+  r3 s           ofol               ofol sar           ofol sar           s 24/26
+  r3 y           sar                sar                sar                y 299/207
+  r3 chedaiin    ddal               ddal               yty s              aiin 177/412 chedaiin 5/11 daiin 41/101 edaiin 1/10 iin 11/14 in 372/258 n 9/13
+  r3 k           s y                y                  y daiir            k 4/7
+  r3 chety       daiir              daiir otey         otey               chety 2/1 ety 15/4 ty 37/23 y 299/207
+  r3 x           otey dshdy         dshdy              dshdy              x 0/2
+  r3 deeodal     dshdy              dkals              dkals oty          al 168/221 dal 48/25 edal 7/14 eedal 3/8 eeodal 0/1 eodal 0/3 l 236/208 odal 0/4
+  r3 vo          oty pchchy         pchchy             pchchy             o 42/105
+  r3 tchor       pchchy a           r opaiin           opaiin             chor 4/8 chr 2/0 or 143/120 r 42/114 tchor 1/1
+  r3 sh          opaiin dal         opaiin dal         dal                sh 2/0
+  r3 kedar       dal karody         karody             v                  ar 146/228 dar 36/24 edar 5/20 kedar 3/3 r 42/114
+  r3 dal         v r                r okeey            okeey              al 168/221 dal 48/25 l 236/208
+  r3 daiin       daram              qokar              qokar              aiin 177/412 daiin 41/101 iin 11/14 in 372/258 n 9/13
+  r3 aiin        qokar okal         okal               okal okal          aiin 177/412 iin 11/14 in 372/258 n 9/13
+  r3 otal        okal               okal d             o l                al 168/221 l 236/208 otal 29/37 tal 15/3
+  r3 daro        o l                shkeal             shkeal             ar 146/228 aro 0/1 dar 36/24 o 42/105 r 42/114 ro 1/2
+  r4 o           dydas              dydas              dydas              o 42/105
+  r4 l           k sher             sher               sher               l 236/208
+  r4 r           sher saiin         sher saiin         saiin              r 42/114
+  r4 m           saiin              saiin              v saly             m 44/104
+  r4 aiin        v saly             saly               saly soeos         aiin 177/412 iin 11/14 in 372/258 n 9/13
+  r4 d           soeos              soeos vs           soeos vs           d 8/12
+  r4 e           ar okees           okees              okees              e 3/6
+  r4 f           okees o            okees o d          d soefchees        f 1/0
+  r4 s           d soefchees        soefchees          soefchees          s 24/26
+  r4 y           soefchees          soefchees l        soefchees l        y 299/207
+  r4 l           soefchees l m      l m sos            m sos              l 236/208
+  r4 k           sos okey           sos okey           okey               k 4/7
+  r4 x           okey defo          defo               defo               x 0/2
+  r4 l           defo f             defo f             f o                l 236/208
+  r4 r           f o rkedam         rkedam             rkedam             r 42/114
+  r4 ar          ofol               ofol               ofol sar           ar 146/228 r 42/114
+  r4 o           sar                sar                sar ddal           o 42/105
+  r4 s           ddal               ddal               ddal               s 24/26
+  r4 y           ddal               yty                yty                y 299/207
+  r4 t           yty                yty s              s y                t 2/6
+  r4 l           y daiir            y daiir            daiir              l 236/208
+  r4 s           daiir              daiir otey         otey               s 24/26
+  r4 d           otey               otey dshdy         dshdy              d 8/12
+  r4 y           dshdy              dshdy              dshdy              y 299/207
+  r4 d           dkals              dkals              dkals              d 8/12
+  r4 as          dkals              dkals oty          oty pchchy         as 8/4 s 24/26
+  r4 teodar      pchchy             a r                opaiin             ar 146/228 dar 36/24 edar 5/20 eodar 0/4 odar 2/12 r 42/114 tedar 0/1 teodar 0/1
+  r4 otodal      dal                karody             v r                al 168/221 dal 48/25 l 236/208 odal 0/4
+  r4 sheky       okeey              okeey daram        daram              eky 17/7 ky 65/33 sheky 10/1 y 299/207
+  r4 oteeody     qokar              okal               okal               dy 135/88 edy 647/325 eedy 232/165 eeody 0/19 eody 0/40 ody 3/31 oteeody 0/2 teedy 55/42 teeody 0/2 y 299/207
+  r4 x           okal d             d o                o l                x 0/2
+  r4 s           o l                l shkeal           l shkeal           s 24/26
+  r4 l           shkeal             shkeal             shkeal             l 236/208
+
+turn 65 (dial on y q4, 341.62 degrees)
+  ring item      above start        above middle       above end          ends
+  r3 daiin       k sher             sher               sher saiin         aiin 177/412 daiin 41/101 iin 11/14 in 372/258 n 9/13
+  r3 otey        sher saiin         saiin              v saiin            ey 366/452 otey 15/10 tey 5/7 y 299/207
+  r3 ofchey      v saly             saly               saly soeos         chey 117/117 ey 366/452 ofchey 1/0 y 299/207
+  r3 shes        soeos              soeos vs           vs                 es 28/21 s 24/26 shes 0/2
+  r3 o           vs ar              vs ar              ar                 o 42/105
+  r3 d           ar okees           okees              okees              d 8/12
+  r3 okeeod      okees o            d soefchees        soefchees          d 8/12 ed 18/18 eed 6/7 eeod 0/1 eod 0/7 keed 5/9 keeod 0/0 od 1/7
+  r3 l           soefchees          soefchees          soefchees l        l 236/208
+  r3 o           soefchees l        soefchees l m      soefchees l m      o 42/105
+  r3 lkeeol      l m sos            sos okey           okey               eel 0/1 eeol 8/7 el 0/1 eol 63/81 keel 1/0 keeol 1/6 l 236/208 lkeeol 0/2 ol 553/239
+  r3 dkedar      defo               f o                rkedam             ar 146/228 dar 36/24 edar 5/20 kedar 3/3 r 42/114
+  r3 yf          rkedam             rkedam             sh                 f 1/0
+  r3 aros        sh                 ofol               ofol sar           os 2/19 s 24/26
+  r3 s           sar                sar                sar ddal           s 24/26
+  r3 y           ddal               ddal               ddal               y 299/207
+  r3 chedaiin    ddal               yty                y                  aiin 177/412 chedaiin 5/11 daiin 41/101 edaiin 1/10 iin 11/14 in 372/258 n 9/13
+  r3 k           daiir              daiir              daiir              k 4/7
+  r3 chety       daiir otey         otey               dshdy              chety 2/1 ety 15/4 ty 37/23 y 299/207
+  r3 x           dshdy              dshdy              dshdy dkals        x 0/2
+  r3 deeodal     dkals              dkals oty          pchchy             al 168/221 dal 48/25 edal 7/14 eedal 3/8 eeodal 0/1 eodal 0/3 l 236/208 odal 0/4
+  r3 vo          pchchy             pchchy a           a r                o 42/105
+  r3 tchor       r opaiin           opaiin             dal                chor 4/8 chr 2/0 or 143/120 r 42/114 tchor 1/1
+  r3 sh          dal karody         dal karody         karody             sh 2/0
+  r3 kedar       karody             v                  r okeey            ar 146/228 dar 36/24 edar 5/20 kedar 3/3 r 42/114
+  r3 dal         okeey              okeey              daram              al 168/221 dal 48/25 l 236/208
+  r3 daiin       qokar              qokar              okal               aiin 177/412 daiin 41/101 iin 11/14 in 372/258 n 9/13
+  r3 aiin        okal               okal               okal d             aiin 177/412 iin 11/14 in 372/258 n 9/13
+  r3 otal        okal d o           o l                shkeal             al 168/221 l 236/208 otal 29/37 tal 15/3
+  r3 daro        shkeal             shkeal             shkeal dydas       ar 146/228 aro 0/1 dar 36/24 o 42/105 r 42/114 ro 1/2
+  r4 o           dydas o            o k                o k                o 42/105
+  r4 l           sher saiin         sher saiin         sher saiin         l 236/208
+  r4 r           saiin              saiin              v saiin            r 42/114
+  r4 m           v saiin            v saly             saly               m 44/104
+  r4 aiin        saly               soeos              soeos vs           aiin 177/412 iin 11/14 in 372/258 n 9/13
+  r4 d           vs                 vs ar              vs ar              d 8/12
+  r4 e           okees o            okees o d          o d                e 3/6
+  r4 f           o d soefchees      soefchees          soefchees          f 1/0
+  r4 s           soefchees          soefchees          soefchees l        s 24/26
+  r4 y           l m                l m                m sos              y 299/207
+  r4 l           sos                sos okey           sos okey           l 236/208
+  r4 k           okey               okey defo          defo               k 4/7
+  r4 x           defo               defo f             f o                x 0/2
+  r4 l           f o rkedam         o rkedam           rkedam             l 236/208
+  r4 r           rkedam             rkedam             rkedam sh          r 42/114
+  r4 ar          ofol sar           sar                sar                ar 146/228 r 42/114
+  r4 o           ddal               ddal               ddal               o 42/105
+  r4 s           ddal               yty                yty                s 24/26
+  r4 y           yty                yty s              yty s              y 299/207
+  r4 t           s y                y daiir            daiir              t 2/6
+  r4 l           daiir              daiir              daiir otey         l 236/208
+  r4 s           otey               otey               otey dshdy         s 24/26
+  r4 d           dshdy              dshdy              dshdy              d 8/12
+  r4 y           dkals              dkals              dkals              y 299/207
+  r4 d           dkals oty          dkals oty          oty                d 8/12
+  r4 as          oty pchchy         pchchy             pchchy             as 8/4 s 24/26
+  r4 teodar      pchchy a           opaiin             dal                ar 146/228 dar 36/24 edar 5/20 eodar 0/4 odar 2/12 r 42/114 tedar 0/1 teodar 0/1
+  r4 otodal      karody             v                  okeey              al 168/221 dal 48/25 l 236/208 odal 0/4
+  r4 sheky       okeey daram        daram              qokar              eky 17/7 ky 65/33 sheky 10/1 y 299/207
+  r4 oteeody     qokar              okal okal          d o                dy 135/88 edy 647/325 eedy 232/165 eeody 0/19 eody 0/40 ody 3/31 oteeody 0/2 teedy 55/42 teeody 0/2 y 299/207
+  r4 x           o l                l shkeal           shkeal             x 0/2
+  r4 s           shkeal             shkeal             shkeal             s 24/26
+  r4 l           shkeal             shkeal dydas       shkeal dydas       l 236/208

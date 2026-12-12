@@ -1,0 +1,434 @@
+the kept seams of the held-out pages by (end -> start), each wheel at its own turn of the hand
+drawn count / mean count of the null over 20 draws; the 12 largest differences either way
+
+== hand 2 | raw | form start | drawn turn 65 | against matched: 593 kept against 596.6 of 1583
+  more on the drawn wheel: -in > she- 27 / 2.7; -aiin > she- 15 / 1.5; -or > o- 14 / 7.0; -ey > she- 6 / 0.6; -r > a- 8 / 2.8; -y > l- 15 / 10.5; -daiin > she- 4 / 0.0; -y > she- 4 / 1.2; -in > qoka- 4 / 1.2; -iin > she- 3 / 0.3; -in > sh- 5 / 2.5; -aiin > sh- 5 / 2.5
+  less: -ey > o- 0 / 14.4; -ey > qok- 0 / 7.8; -ey > qo- 0 / 7.5; -ol > o- 0 / 7.0; -ey > qoka- 0 / 5.5; -ey > l- 0 / 5.2; -dar > o- 0 / 5.1; -daiin > o- 0 / 4.5; -edy > l- 0 / 4.2; -ol > she- 0 / 4.2; -y > r- 0 / 3.6; -es > o- 0 / 3.5
+
+== hand 2 | raw | form start | drawn turn 65 | against inner matched: 593 kept against 635.1 of 1583
+  more on the drawn wheel: -in > she- 27 / 18.9; -or > o- 14 / 7.7; -y > l- 15 / 9.0; -ey > she- 6 / 0.3; -aiin > she- 15 / 10.5; -in > o- 40 / 36.0; -y > she- 4 / 0.4; -dal > o- 6 / 2.4; -in > okal- 4 / 0.6; -in > oka- 4 / 0.6; -in > qoka- 4 / 1.2; -y > daii- 3 / 0.5
+  less: -edy > o- 0 / 24.0; -ey > o- 0 / 21.6; -ol > o- 0 / 11.2; -eedy > o- 0 / 8.8; -ey > qok- 0 / 6.2; -ey > qo- 0 / 6.0; -ey > l- 0 / 5.2; -dar > o- 0 / 5.1; -ey > qoka- 0 / 4.4; -dy > o- 0 / 4.0; -es > o- 0 / 3.1; -y > r- 0 / 2.8
+
+== hand 2 | raw | form start | drawn turn 65 | against inner slip: 593 kept against 594.5 of 1583
+  more on the drawn wheel: -in > she- 27 / 8.1; -or > o- 14 / 3.5; -aiin > she- 15 / 4.5; -y > l- 15 / 5.2; -ey > she- 6 / 0.0; -in > qoka- 4 / 0.4; -r > a- 8 / 4.4; -y > she- 4 / 0.6; -in > okal- 4 / 0.8; -in > oka- 4 / 0.8; -daiin > she- 4 / 1.2; -in > sh- 5 / 2.2
+  less: -ey > o- 0 / 15.6; -edy > o- 0 / 13.5; -ol > o- 0 / 9.8; -y > r- 0 / 5.2; -eedy > o- 0 / 5.0; -dar > o- 0 / 4.8; -ol > she- 0 / 4.2; -daiin > o- 0 / 3.2; -ey > qok- 0 / 3.1; -ey > qo- 0 / 3.0; -dy > o- 0 / 2.2; -ey > qoka- 0 / 2.2
+
+== hand 2 | raw | form middle | drawn turn 63 | against matched: 498 kept against 585.8 of 1583
+  more on the drawn wheel: -or > a- 6 / 0.6; -ey > she- 6 / 0.6; -r > a- 8 / 3.6; -al > dal- 4 / 0.6; -ar > o- 22 / 18.7; -y > she- 4 / 0.8; -r > she- 4 / 1.0; -in > qoka- 4 / 1.0; -y > ot- 3 / 0.9; -ar > sh- 3 / 0.9; -o > l- 2 / 0.2; -eol > l- 2 / 0.2
+  less: -ol > o- 0 / 12.6; -ey > o- 0 / 12.0; -y > l- 0 / 7.5; -or > o- 0 / 6.3; -ey > qok- 0 / 6.2; -ey > qo- 0 / 6.0; -ey > l- 0 / 5.2; -dal > o- 0 / 4.5; -edy > o- 0 / 4.5; -ey > qoka- 0 / 4.4; -ol > she- 0 / 4.2; -es > o- 0 / 3.1
+
+== hand 2 | raw | form middle | drawn turn 63 | against inner matched: 498 kept against 555.1 of 1583
+  more on the drawn wheel: -or > a- 6 / 0.3; -ey > she- 6 / 0.3; -al > o- 7 / 1.8; -ar > o- 22 / 17.6; -edy > qok- 69 / 65.5; -in > qoka- 4 / 0.6; -edy > qo- 52 / 49.4; -y > she- 4 / 1.4; -r > a- 8 / 5.6; -y > ot- 3 / 0.8; -r > she- 4 / 2.0; -daiin > o- 5 / 3.0
+  less: -ol > o- 0 / 23.8; -ey > o- 0 / 10.8; -ey > qok- 0 / 7.8; -ey > qo- 0 / 7.5; -ey > qoka- 0 / 5.5; -y > l- 0 / 5.2; -or > o- 0 / 3.5; -eol > o- 0 / 3.4; -or > she- 0 / 3.4; -in > she- 0 / 2.7; -in > dal- 0 / 2.5; -aiin > okee- 0 / 2.1
+
+== hand 2 | raw | form middle | drawn turn 63 | against inner slip: 498 kept against 585.2 of 1583
+  more on the drawn wheel: -or > a- 6 / 0.3; -ey > she- 6 / 0.3; -r > a- 8 / 3.6; -y > she- 4 / 0.8; -in > qoka- 4 / 0.8; -r > she- 4 / 1.2; -al > dal- 4 / 1.6; -y > ot- 3 / 0.9; -eol > l- 2 / 0.0; -y > daii- 3 / 1.1; -ar > sh- 3 / 1.4; -y > ote- 2 / 0.4
+  less: -ey > o- 0 / 13.2; -edy > o- 0 / 12.0; -ol > o- 0 / 9.8; -y > l- 0 / 6.0; -eedy > o- 0 / 4.4; -ol > she- 0 / 4.2; -in > she- 0 / 4.0; -y > r- 0 / 4.0; -dal > o- 0 / 3.6; -ey > qok- 0 / 3.1; -ey > qo- 0 / 3.0; -or > o- 0 / 2.8
+
+== hand 2 | raw | form end | drawn turn 60 | against matched: 538 kept against 589.2 of 1583
+  more on the drawn wheel: -or > o- 14 / 4.9; -ey > she- 6 / 0.3; -y > r- 8 / 2.4; -edy > d- 5 / 0.5; -edy > dar- 4 / 0.2; -s > a- 4 / 0.8; -al > dal- 4 / 1.0; -y > she- 4 / 1.2; -in > sh- 5 / 2.5; -aiin > sh- 5 / 2.5; -aiin > okee- 3 / 0.9; -in > o- 40 / 38.0
+  less: -ey > o- 0 / 12.0; -ol > o- 0 / 9.8; -ey > qok- 0 / 9.3; -ey > qo- 0 / 9.0; -y > l- 0 / 7.5; -ey > qoka- 0 / 6.6; -ol > she- 0 / 6.3; -in > she- 0 / 4.0; -es > o- 0 / 3.1; -ey > l- 0 / 3.1; -edy > o- 0 / 3.0; -al > she- 0 / 2.8
+
+== hand 2 | raw | form end | drawn turn 60 | against inner matched: 538 kept against 605.6 of 1583
+  more on the drawn wheel: -or > o- 14 / 6.3; -y > r- 8 / 2.0; -ar > o- 22 / 16.5; -ey > she- 6 / 0.9; -dal > o- 6 / 2.4; -daiin > o- 5 / 1.8; -al > o- 7 / 3.9; -s > a- 4 / 1.0; -edy > d- 5 / 2.0; -y > she- 4 / 1.2; -in > sh- 5 / 2.2; -aiin > sh- 5 / 2.2
+  less: -edy > o- 0 / 18.0; -ol > o- 0 / 14.0; -ey > qok- 0 / 13.9; -ey > qo- 0 / 13.5; -ey > qoka- 0 / 9.9; -ey > o- 0 / 8.4; -in > she- 0 / 6.8; -eedy > o- 0 / 6.6; -r > a- 0 / 4.4; -aiin > she- 0 / 3.8; -dy > o- 0 / 3.0; -y > l- 0 / 3.0
+
+== hand 2 | raw | form end | drawn turn 60 | against inner slip: 538 kept against 578.2 of 1583
+  more on the drawn wheel: -or > o- 14 / 4.9; -ey > she- 6 / 0.3; -edy > d- 5 / 0.2; -edy > dar- 4 / 0.2; -dal > o- 6 / 2.4; -y > r- 8 / 4.4; -in > sh- 5 / 1.8; -aiin > sh- 5 / 1.8; -y > she- 4 / 1.0; -s > a- 4 / 1.2; -al > o- 7 / 4.2; -al > dal- 4 / 1.4
+  less: -edy > o- 0 / 13.5; -ey > o- 0 / 12.0; -ol > o- 0 / 7.0; -y > l- 0 / 5.2; -r > a- 0 / 5.2; -eedy > o- 0 / 5.0; -ol > she- 0 / 4.2; -in > she- 0 / 4.0; -ey > qok- 0 / 3.1; -ey > qo- 0 / 3.0; -es > o- 0 / 2.5; -aiin > she- 0 / 2.2
+
+== hand 2 | clean | form start | drawn turn 65 | against matched: 551 kept against 547.3 of 1426
+  more on the drawn wheel: -in > she- 26 / 2.6; -aiin > she- 14 / 1.4; -l > she- 20 / 11.0; -or > o- 11 / 5.0; -ey > she- 6 / 0.6; -r > a- 8 / 2.8; -y > l- 12 / 7.8; -daiin > she- 4 / 0.0; -in > qoka- 4 / 1.0; -iin > she- 3 / 0.3; -aiin > sh- 5 / 2.5; -ar > a- 3 / 0.8
+  less: -ey > o- 0 / 13.8; -ol > o- 0 / 9.6; -ey > qok- 0 / 6.5; -ol > she- 0 / 6.5; -ey > qo- 0 / 6.2; -ey > l- 0 / 4.8; -daiin > o- 0 / 4.5; -ey > qoka- 0 / 4.5; -edy > l- 0 / 3.3; -es > o- 0 / 3.0; -edy > o- 0 / 2.7; -eol > o- 0 / 1.8
+
+== hand 2 | clean | form start | drawn turn 65 | against inner matched: 551 kept against 571.9 of 1426
+  more on the drawn wheel: -l > she- 20 / 3.0; -in > she- 26 / 18.2; -ey > she- 6 / 0.3; -or > o- 11 / 5.5; -y > l- 12 / 7.2; -aiin > she- 14 / 9.8; -in > o- 36 / 32.4; -in > qoka- 4 / 1.0; -y > she- 3 / 0.3; -r > a- 8 / 5.6; -in > okal- 3 / 0.6; -in > oka- 3 / 0.6
+  less: -ey > o- 0 / 20.7; -edy > o- 0 / 18.9; -ol > o- 0 / 12.8; -eedy > o- 0 / 6.3; -ey > l- 0 / 5.7; -ey > qok- 0 / 5.2; -ey > qo- 0 / 5.0; -ey > qoka- 0 / 3.6; -eol > o- 0 / 2.4; -es > o- 0 / 2.4; -dy > o- 0 / 2.1; -dar > o- 0 / 1.8
+
+== hand 2 | clean | form start | drawn turn 65 | against inner slip: 551 kept against 546.0 of 1426
+  more on the drawn wheel: -in > she- 26 / 7.8; -l > she- 20 / 8.0; -aiin > she- 14 / 4.2; -y > l- 12 / 3.6; -or > o- 11 / 3.9; -ey > she- 6 / 0.0; -in > qoka- 4 / 0.2; -r > a- 8 / 4.4; -edy > qok- 57 / 54.1; -daiin > she- 4 / 1.2; -aiin > sh- 5 / 2.2; -y > she- 3 / 0.6
+  less: -ey > o- 0 / 14.9; -ol > o- 0 / 14.4; -edy > o- 0 / 13.5; -ol > she- 0 / 6.5; -eedy > o- 0 / 4.5; -ey > qok- 0 / 3.9; -ey > qo- 0 / 3.8; -daiin > o- 0 / 3.5; -eol > o- 0 / 2.7; -ey > qoka- 0 / 2.7; -y > r- 0 / 2.4; -ey > l- 0 / 1.9
+
+== hand 2 | clean | form middle | drawn turn 63 | against matched: 446 kept against 536.7 of 1426
+  more on the drawn wheel: -or > a- 6 / 0.6; -ey > she- 6 / 0.6; -r > a- 8 / 3.6; -ar > o- 18 / 14.4; -r > she- 4 / 1.0; -in > qoka- 4 / 1.0; -y > she- 3 / 0.6; -y > ot- 3 / 0.9; -ar > sh- 3 / 0.9; -o > l- 2 / 0.2; -y > ote- 2 / 0.3; -dal > dal- 2 / 0.3
+  less: -ol > o- 0 / 14.4; -ey > o- 0 / 10.3; -l > she- 0 / 8.0; -y > l- 0 / 6.6; -ol > she- 0 / 6.5; -edy > o- 0 / 5.4; -ey > qok- 0 / 5.2; -ey > qo- 0 / 5.0; -or > o- 0 / 5.0; -ey > l- 0 / 4.8; -ey > qoka- 0 / 3.6; -l > sh- 0 / 3.2
+
+== hand 2 | clean | form middle | drawn turn 63 | against inner matched: 446 kept against 509.3 of 1426
+  more on the drawn wheel: -al > o- 8 / 2.0; -or > a- 6 / 0.3; -ey > she- 6 / 0.3; -ar > o- 18 / 14.4; -in > qoka- 4 / 0.6; -edy > qok- 57 / 54.1; -r > a- 8 / 5.6; -y > ot- 3 / 0.8; -daiin > o- 5 / 2.8; -r > she- 4 / 2.0; -y > she- 3 / 1.1; -edy > qo- 36 / 34.2
+  less: -ol > o- 0 / 27.2; -ey > o- 0 / 10.3; -ey > qok- 0 / 6.5; -ey > qo- 0 / 6.2; -l > she- 0 / 6.0; -eol > o- 0 / 5.1; -ey > qoka- 0 / 4.5; -y > l- 0 / 4.2; -or > she- 0 / 2.8; -or > o- 0 / 2.8; -in > she- 0 / 2.6; -l > sh- 0 / 2.6
+
+== hand 2 | clean | form middle | drawn turn 63 | against inner slip: 446 kept against 536.6 of 1426
+  more on the drawn wheel: -or > a- 6 / 0.3; -ey > she- 6 / 0.3; -r > a- 8 / 4.0; -in > qoka- 4 / 0.8; -r > she- 4 / 1.2; -y > she- 3 / 0.6; -y > ot- 3 / 0.9; -al > o- 8 / 6.0; -ar > sh- 3 / 1.4; -y > ote- 2 / 0.4; -o > l- 2 / 0.5; -ky > o- 2 / 0.5
+  less: -ey > o- 0 / 11.5; -ol > o- 0 / 11.2; -l > she- 0 / 11.0; -edy > o- 0 / 10.8; -ol > she- 0 / 6.5; -y > l- 0 / 4.8; -in > she- 0 / 3.9; -eedy > o- 0 / 3.6; -l > sh- 0 / 2.8; -ey > qok- 0 / 2.6; -ey > qo- 0 / 2.5; -al > she- 0 / 2.2
+
+== hand 2 | clean | form end | drawn turn 60 | against matched: 469 kept against 544.1 of 1426
+  more on the drawn wheel: -or > o- 11 / 3.9; -ey > she- 6 / 0.3; -s > a- 4 / 0.8; -y > r- 4 / 1.2; -edy > d- 3 / 0.3; -y > she- 3 / 0.8; -aiin > sh- 5 / 2.8; -l > dy- 3 / 1.1; -l > a- 3 / 1.1; -eedy > dar- 2 / 0.1; -edy > dar- 2 / 0.1; -dy > da- 2 / 0.2
+  less: -ol > o- 0 / 12.8; -ey > o- 0 / 12.7; -l > she- 0 / 10.0; -ol > she- 0 / 9.8; -ey > qok- 0 / 7.8; -ey > qo- 0 / 7.5; -y > l- 0 / 6.0; -ey > qoka- 0 / 5.4; -in > she- 0 / 3.9; -al > she- 0 / 2.8; -edy > o- 0 / 2.7; -es > o- 0 / 2.7
+
+== hand 2 | clean | form end | drawn turn 60 | against inner matched: 469 kept against 542.0 of 1426
+  more on the drawn wheel: -or > o- 11 / 5.0; -ey > she- 6 / 1.2; -ar > o- 18 / 13.5; -al > o- 8 / 4.8; -y > r- 4 / 1.0; -s > a- 4 / 1.0; -daiin > o- 5 / 2.0; -aiin > sh- 5 / 2.5; -ar > ot- 3 / 0.8; -l > sh- 4 / 1.8; -l > dy- 3 / 0.9; -in > sh- 4 / 2.0
+  less: -ol > o- 0 / 16.0; -edy > o- 0 / 14.8; -ey > qok- 0 / 13.0; -ey > qo- 0 / 12.5; -ey > qoka- 0 / 9.0; -ey > o- 0 / 6.9; -in > she- 0 / 6.5; -eedy > o- 0 / 5.0; -r > a- 0 / 4.0; -aiin > she- 0 / 3.5; -eol > o- 0 / 3.0; -l > she- 0 / 3.0
+
+== hand 2 | clean | form end | drawn turn 60 | against inner slip: 469 kept against 528.1 of 1426
+  more on the drawn wheel: -or > o- 11 / 3.9; -ey > she- 6 / 0.3; -aiin > sh- 5 / 1.8; -edy > d- 3 / 0.1; -s > a- 4 / 1.2; -al > o- 8 / 5.2; -in > sh- 4 / 1.4; -y > she- 3 / 0.8; -eedy > dar- 2 / 0.1; -edy > dar- 2 / 0.1; -dy > da- 2 / 0.1; -ar > o- 18 / 16.2
+  less: -ey > o- 0 / 11.5; -edy > o- 0 / 10.8; -ol > o- 0 / 9.6; -ol > she- 0 / 6.5; -l > she- 0 / 6.0; -r > a- 0 / 5.2; -y > l- 0 / 4.2; -in > she- 0 / 3.9; -eedy > o- 0 / 3.6; -ey > qok- 0 / 2.6; -ey > qo- 0 / 2.5; -aiin > she- 0 / 2.1
+
+== hand 3 | raw | form start | drawn turn 65 | against matched: 759 kept against 686.0 of 2066
+  more on the drawn wheel: -ar > a- 43 / 17.2; -o > l- 28 / 8.4; -ey > she- 15 / 2.2; -r > a- 23 / 11.5; -in > she- 12 / 1.2; -daiin > she- 10 / 0.0; -aiin > she- 11 / 1.1; -ol > l- 9 / 0.5; -y > l- 17 / 10.2; -aiin > oka- 10 / 4.0; -aiin > sh- 10 / 5.0; -or > o- 9 / 4.0
+  less: -ey > qok- 0 / 15.0; -ey > l- 0 / 13.0; -ey > o- 0 / 11.0; -aiin > ot- 0 / 8.7; -ey > qo- 0 / 8.1; -ey > qoka- 0 / 5.7; -ar > ot- 0 / 4.5; -daiin > o- 0 / 4.5; -aiin > a- 0 / 4.2; -s > a- 0 / 4.2; -ar > ar- 0 / 3.8; -o > r- 0 / 3.5
+
+== hand 3 | raw | form start | drawn turn 65 | against inner matched: 759 kept against 697.5 of 2066
+  more on the drawn wheel: -ar > a- 43 / 27.9; -ey > she- 15 / 1.5; -o > l- 28 / 15.4; -ol > l- 9 / 0.0; -aiin > oka- 10 / 2.0; -aiin > o- 31 / 23.2; -in > oka- 8 / 1.6; -y > l- 17 / 11.1; -r > a- 23 / 17.2; -in > o- 23 / 17.2; -y > she- 6 / 0.9; -eol > l- 4 / 0.0
+  less: -ey > o- 0 / 18.0; -ey > l- 0 / 15.6; -ar > ot- 0 / 9.1; -edy > o- 0 / 8.6; -r > ot- 0 / 4.2; -aiin > y- 0 / 3.3; -s > a- 0 / 3.0; -eedy > o- 0 / 2.9; -eody > o- 0 / 2.9; -y > oka- 0 / 2.9; -ey > ote- 0 / 2.8; -ey > qok- 0 / 2.5
+
+== hand 3 | raw | form start | drawn turn 65 | against inner slip: 759 kept against 661.5 of 2066
+  more on the drawn wheel: -o > l- 28 / 8.4; -ar > a- 43 / 25.8; -ey > she- 15 / 1.5; -y > l- 17 / 6.0; -r > a- 23 / 13.8; -ol > l- 9 / 0.5; -in > she- 12 / 3.6; -aiin > she- 11 / 3.3; -aiin > oka- 10 / 2.5; -daiin > she- 10 / 3.0; -or > o- 9 / 2.2; -in > oka- 8 / 2.0
+  less: -ey > o- 0 / 13.0; -ar > ot- 0 / 7.8; -aiin > ot- 0 / 7.2; -ey > l- 0 / 5.2; -ey > qok- 0 / 5.0; -edy > o- 0 / 5.0; -s > a- 0 / 4.2; -daiin > o- 0 / 4.0; -r > ot- 0 / 4.0; -aiin > a- 0 / 3.1; -ey > qo- 0 / 2.7; -in > ot- 0 / 2.5
+
+== hand 3 | raw | form middle | drawn turn 63 | against matched: 627 kept against 668.2 of 2066
+  more on the drawn wheel: -or > a- 25 / 2.5; -o > l- 28 / 8.4; -ey > she- 15 / 2.2; -ol > l- 9 / 0.5; -r > a- 23 / 14.9; -edy > qo- 40 / 32.0; -edy > qok- 33 / 26.4; -eedy > qok- 31 / 24.8; -y > ot- 9 / 4.0; -al > k- 7 / 2.1; -r > she- 6 / 1.5; -y > she- 6 / 1.8
+  less: -ar > a- 0 / 21.5; -ey > qok- 0 / 20.0; -aiin > ot- 0 / 11.6; -ey > qo- 0 / 10.8; -ey > l- 0 / 10.4; -ey > o- 0 / 10.0; -ey > qoka- 0 / 7.6; -y > l- 0 / 6.0; -ar > ar- 0 / 5.2; -aiin > sh- 0 / 5.0; -aiin > a- 0 / 4.2; -in > ot- 0 / 4.0
+
+== hand 3 | raw | form middle | drawn turn 63 | against inner matched: 627 kept against 629.4 of 2066
+  more on the drawn wheel: -or > a- 25 / 2.5; -ey > she- 15 / 0.8; -o > l- 28 / 14.0; -edy > qo- 40 / 26.0; -edy > qok- 33 / 21.4; -eedy > qok- 31 / 20.1; -ol > l- 9 / 0.9; -y > ot- 9 / 3.1; -r > a- 23 / 17.2; -eedy > qo- 16 / 10.4; -edy > qoka- 15 / 9.8; -ar > o- 22 / 17.6
+  less: -ar > a- 0 / 27.9; -ey > qok- 0 / 20.0; -ey > qo- 0 / 10.8; -aiin > ot- 0 / 10.2; -ey > o- 0 / 10.0; -ey > qoka- 0 / 7.6; -ar > ar- 0 / 5.2; -ey > l- 0 / 5.2; -y > l- 0 / 5.1; -s > a- 0 / 4.8; -chey > qok- 0 / 4.5; -aiin > oka- 0 / 3.5
+
+== hand 3 | raw | form middle | drawn turn 63 | against inner slip: 627 kept against 658.1 of 2066
+  more on the drawn wheel: -or > a- 25 / 1.2; -o > l- 28 / 9.8; -ey > she- 15 / 0.0; -r > a- 23 / 13.8; -ol > l- 9 / 0.0; -y > ot- 9 / 2.7; -y > she- 6 / 0.6; -y > ote- 5 / 0.8; -in > qok- 5 / 1.0; -eol > l- 4 / 0.0; -edy > qo- 40 / 36.0; -aiin > qo- 5 / 1.0
+  less: -ar > a- 0 / 25.8; -ey > o- 0 / 15.0; -ey > qok- 0 / 10.0; -ar > ot- 0 / 7.8; -s > a- 0 / 7.2; -aiin > ot- 0 / 5.8; -ey > qo- 0 / 5.4; -edy > o- 0 / 4.5; -aiin > a- 0 / 4.2; -ey > qoka- 0 / 3.8; -r > ot- 0 / 3.8; -aiin > ok- 0 / 3.6
+
+== hand 3 | raw | form end | drawn turn 62 | against matched: 643 kept against 668.1 of 2066
+  more on the drawn wheel: -ar > a- 43 / 10.8; -or > a- 25 / 3.8; -o > l- 28 / 8.4; -ey > she- 15 / 0.0; -r > a- 23 / 9.2; -ol > l- 9 / 0.5; -edy > o- 9 / 1.4; -y > ot- 9 / 3.6; -y > she- 6 / 1.2; -r > she- 6 / 1.5; -al > k- 7 / 3.1; -eol > l- 4 / 0.2
+  less: -aiin > o- 0 / 27.9; -in > o- 0 / 20.7; -ey > qok- 0 / 15.0; -ey > o- 0 / 12.0; -ey > l- 0 / 10.4; -y > l- 0 / 10.2; -aiin > ot- 0 / 10.2; -ey > qo- 0 / 8.1; -ar > ot- 0 / 6.5; -ey > qoka- 0 / 5.7; -aiin > oka- 0 / 5.0; -daiin > o- 0 / 4.5
+
+== hand 3 | raw | form end | drawn turn 62 | against inner matched: 643 kept against 665.0 of 2066
+  more on the drawn wheel: -or > a- 25 / 1.2; -o > l- 28 / 7.0; -ar > a- 43 / 23.6; -ey > she- 15 / 3.0; -r > a- 23 / 13.8; -ol > l- 9 / 1.4; -y > ot- 9 / 2.2; -ar > o- 22 / 16.5; -in > qok- 5 / 0.5; -aiin > qo- 5 / 0.5; -al > o- 9 / 5.0; -y > ote- 5 / 1.0
+  less: -aiin > o- 0 / 31.0; -in > o- 0 / 23.0; -ey > qok- 0 / 20.0; -ey > qo- 0 / 10.8; -aiin > ot- 0 / 10.2; -ey > qoka- 0 / 7.6; -ey > o- 0 / 6.0; -s > a- 0 / 3.6; -aiin > sh- 0 / 3.5; -in > ot- 0 / 3.5; -aiin > ok- 0 / 3.2; -in > ok- 0 / 3.2
+
+== hand 3 | raw | form end | drawn turn 62 | against inner slip: 643 kept against 662.6 of 2066
+  more on the drawn wheel: -or > a- 25 / 3.8; -o > l- 28 / 9.8; -ar > a- 43 / 27.9; -ey > she- 15 / 0.8; -ol > l- 9 / 0.0; -y > ot- 9 / 1.8; -edy > qo- 40 / 34.0; -r > a- 23 / 17.2; -edy > qok- 33 / 28.1; -y > she- 6 / 1.2; -eedy > qok- 31 / 26.4; -edy > o- 9 / 4.5
+  less: -aiin > o- 0 / 31.0; -in > o- 0 / 23.0; -ey > o- 0 / 11.0; -ey > qok- 0 / 10.0; -aiin > ot- 0 / 7.2; -ar > ot- 0 / 7.2; -ey > qo- 0 / 5.4; -aiin > sh- 0 / 4.5; -y > l- 0 / 4.2; -s > a- 0 / 4.2; -ey > qoka- 0 / 3.8; -aiin > ok- 0 / 3.6
+
+== hand 3 | clean | form start | drawn turn 66 | against matched: 516 kept against 514.0 of 1533
+  more on the drawn wheel: -o > l- 21 / 6.3; -ar > a- 25 / 11.2; -in > she- 12 / 1.2; -daiin > she- 10 / 0.0; -aiin > she- 9 / 0.9; -r > a- 15 / 8.2; -aiin > y- 6 / 0.3; -al > l- 7 / 1.4; -aiin > oka- 9 / 3.6; -in > oka- 7 / 2.8; -eedy > qok- 26 / 22.1; -or > o- 6 / 2.4
+  less: -ey > qok- 0 / 15.8; -ar > o- 0 / 11.9; -ey > o- 0 / 10.8; -ey > l- 0 / 10.2; -ey > qo- 0 / 7.7; -l > she- 0 / 7.2; -y > l- 0 / 5.5; -ey > qoka- 0 / 5.2; -daiin > o- 0 / 4.2; -aiin > ot- 0 / 4.2; -ar > ar- 0 / 3.9; -aiin > a- 0 / 3.8
+
+== hand 3 | clean | form start | drawn turn 66 | against inner matched: 516 kept against 504.4 of 1533
+  more on the drawn wheel: -o > l- 21 / 11.6; -ar > a- 25 / 16.2; -aiin > oka- 9 / 1.8; -al > l- 7 / 0.3; -aiin > o- 23 / 17.2; -in > oka- 7 / 1.4; -in > o- 22 / 16.5; -aiin > okal- 5 / 1.0; -r > a- 15 / 11.2; -in > she- 12 / 8.4; -in > ok- 4 / 0.8; -l > dy- 4 / 1.0
+  less: -ey > o- 0 / 16.2; -ar > o- 0 / 14.0; -ey > l- 0 / 12.3; -y > l- 0 / 6.5; -ar > ot- 0 / 6.3; -l > a- 0 / 3.5; -ol > o- 0 / 3.5; -r > ot- 0 / 3.4; -ey > qok- 0 / 2.2; -ar > qo- 0 / 2.2; -ey > ote- 0 / 1.8; -es > o- 0 / 1.6
+
+== hand 3 | clean | form start | drawn turn 66 | against inner slip: 516 kept against 487.9 of 1533
+  more on the drawn wheel: -o > l- 21 / 4.2; -ar > a- 25 / 13.8; -in > she- 12 / 3.6; -daiin > she- 10 / 3.0; -r > a- 15 / 8.2; -aiin > oka- 9 / 2.2; -al > l- 7 / 0.3; -aiin > she- 9 / 2.7; -in > oka- 7 / 1.8; -in > qok- 5 / 0.5; -aiin > y- 6 / 1.8; -or > o- 6 / 2.1
+  less: -ar > o- 0 / 14.0; -ey > o- 0 / 12.6; -ey > qok- 0 / 6.8; -aiin > ot- 0 / 6.3; -ar > ot- 0 / 5.4; -l > she- 0 / 5.0; -ey > l- 0 / 4.1; -y > l- 0 / 4.0; -daiin > o- 0 / 3.5; -ey > qo- 0 / 3.3; -aiin > a- 0 / 3.0; -r > ot- 0 / 3.0
+
+== hand 3 | clean | form middle | drawn turn 48 | against matched: 548 kept against 504.8 of 1533
+  more on the drawn wheel: -ey > qok- 45 / 20.2; -o > l- 21 / 6.3; -aiin > ot- 21 / 7.3; -ey > qo- 22 / 9.9; -chey > qok- 15 / 3.0; -aiin > a- 15 / 3.8; -ol > she- 12 / 1.2; -in > a- 13 / 3.2; -ey > qoka- 15 / 6.8; -ey > o- 18 / 9.9; -chey > qo- 10 / 2.0; -y > l- 10 / 3.0
+  less: -eedy > qok- 0 / 19.5; -edy > qok- 0 / 16.5; -edy > qo- 0 / 13.5; -ar > a- 0 / 12.5; -r > a- 0 / 9.8; -edy > qoka- 0 / 7.5; -eedy > qo- 0 / 6.8; -ey > l- 0 / 6.2; -ol > o- 0 / 5.0; -ar > ar- 0 / 4.5; -eedy > qoka- 0 / 4.5; -dy > qok- 0 / 3.8
+
+== hand 3 | clean | form middle | drawn turn 48 | against inner matched: 548 kept against 485.2 of 1533
+  more on the drawn wheel: -ey > qok- 45 / 22.5; -aiin > a- 15 / 3.0; -o > l- 21 / 9.4; -aiin > ot- 21 / 9.4; -ol > she- 12 / 0.6; -ey > qo- 22 / 11.0; -in > a- 13 / 2.6; -chey > qok- 15 / 5.2; -ey > qoka- 15 / 7.5; -ar > ot- 9 / 1.8; -ey > o- 18 / 10.8; -l > she- 11 / 3.9
+  less: -ar > a- 0 / 15.0; -eedy > qok- 0 / 13.0; -edy > qok- 0 / 11.0; -r > a- 0 / 10.5; -edy > qo- 0 / 9.0; -ey > l- 0 / 6.2; -ol > o- 0 / 6.0; -ar > ar- 0 / 5.8; -edy > qoka- 0 / 5.0; -eedy > qo- 0 / 4.5; -eedy > qoka- 0 / 3.0; -l > a- 0 / 2.8
+
+== hand 3 | clean | form middle | drawn turn 48 | against inner slip: 548 kept against 488.6 of 1533
+  more on the drawn wheel: -ey > qok- 45 / 9.0; -ey > qo- 22 / 4.4; -aiin > ot- 21 / 5.2; -o > l- 21 / 7.3; -chey > qok- 15 / 1.5; -ey > qoka- 15 / 3.0; -aiin > a- 15 / 3.0; -ol > she- 12 / 1.2; -in > a- 13 / 2.6; -chey > qo- 10 / 1.0; -y > l- 10 / 1.5; -aiin > oka- 9 / 2.7
+  less: -eedy > qok- 0 / 23.4; -edy > qok- 0 / 19.8; -edy > qo- 0 / 16.2; -ar > a- 0 / 13.8; -edy > qoka- 0 / 9.0; -r > a- 0 / 9.0; -eedy > qo- 0 / 8.1; -eedy > qoka- 0 / 5.4; -dy > qok- 0 / 4.5; -eody > qoka- 0 / 3.6; -teedy > qo- 0 / 3.6; -l > a- 0 / 2.8
+
+== hand 3 | clean | form end | drawn turn 62 | against matched: 447 kept against 500.1 of 1533
+  more on the drawn wheel: -or > a- 19 / 2.9; -o > l- 21 / 5.2; -ar > a- 25 / 10.0; -ey > she- 13 / 0.0; -ol > l- 8 / 0.4; -r > a- 15 / 7.5; -y > she- 6 / 0.6; -eedy > qok- 26 / 20.8; -edy > qok- 22 / 17.6; -edy > qo- 18 / 14.4; -in > qok- 5 / 1.8; -l > l- 4 / 1.0
+  less: -aiin > o- 0 / 21.9; -in > o- 0 / 20.9; -ey > qok- 0 / 13.5; -ey > o- 0 / 10.8; -ey > l- 0 / 8.2; -ey > qo- 0 / 6.6; -y > l- 0 / 6.0; -aiin > oka- 0 / 5.8; -aiin > ot- 0 / 5.2; -daiin > o- 0 / 4.8; -in > oka- 0 / 4.5; -aiin > a- 0 / 4.5
+
+== hand 3 | clean | form end | drawn turn 62 | against inner matched: 447 kept against 489.2 of 1533
+  more on the drawn wheel: -or > a- 19 / 1.9; -o > l- 21 / 4.2; -ey > she- 13 / 1.3; -ar > a- 25 / 15.0; -al > o- 15 / 7.5; -ol > l- 8 / 1.2; -r > a- 15 / 9.8; -in > qok- 5 / 0.5; -y > she- 6 / 1.8; -aiin > qok- 4 / 0.4; -y > ot- 5 / 1.5; -y > ote- 4 / 0.8
+  less: -aiin > o- 0 / 23.0; -in > o- 0 / 22.0; -ey > qok- 0 / 20.2; -ey > qo- 0 / 9.9; -aiin > ot- 0 / 7.3; -ey > o- 0 / 7.2; -ey > qoka- 0 / 6.8; -ol > o- 0 / 5.5; -in > ok- 0 / 3.4; -aiin > oka- 0 / 3.1; -in > ot- 0 / 2.8; -l > she- 0 / 2.8
+
+== hand 3 | clean | form end | drawn turn 62 | against inner slip: 447 kept against 488.2 of 1533
+  more on the drawn wheel: -or > a- 19 / 1.9; -ey > she- 13 / 0.0; -o > l- 21 / 8.4; -ol > l- 8 / 0.0; -ar > a- 25 / 17.5; -eedy > qok- 26 / 20.8; -y > she- 6 / 0.9; -al > o- 15 / 10.5; -edy > qok- 22 / 17.6; -in > qok- 5 / 0.8; -r > a- 15 / 11.2; -edy > qo- 18 / 14.4
+  less: -aiin > o- 0 / 23.0; -in > o- 0 / 22.0; -ey > o- 0 / 10.8; -ey > qok- 0 / 9.0; -aiin > ot- 0 / 5.2; -ar > ot- 0 / 4.5; -ey > qo- 0 / 4.4; -l > she- 0 / 4.4; -l > a- 0 / 3.9; -daiin > o- 0 / 3.8; -in > ok- 0 / 3.6; -aiin > oka- 0 / 3.1
+
+== f57r+f88v>f66r | raw | form start | drawn turn 66 | against matched: 47 kept against 51.4 of 209
+  more on the drawn wheel: -daiin > she- 3 / 0.1; -aiin > she- 3 / 0.5; -ar > sh- 2 / 0.4; -al > oke- 2 / 0.6; -ky > dar- 1 / 0.0; -edy > oka- 1 / 0.1; -dy > ok- 1 / 0.1; -daiin > qo- 1 / 0.3; -d > oke- 1 / 0.3; -o > l- 1 / 0.3; -l > l- 1 / 0.5; -ar > a- 1 / 0.5
+  less: -y > sh- 0 / 1.8; -ey > d- 0 / 1.4; -y > r- 0 / 1.4; -es > o- 0 / 1.0; -y > daii- 0 / 0.9; -ar > o- 0 / 0.8; -dar > o- 0 / 0.8; -o > ok- 0 / 0.6; -o > da- 0 / 0.5; -y > l- 0 / 0.5; -y > she- 0 / 0.5; -y > dai- 0 / 0.5
+
+== f57r+f88v>f66r | raw | form start | drawn turn 66 | against inner matched: 47 kept against 55.1 of 209
+  more on the drawn wheel: -ar > sh- 2 / 0.8; -al > oke- 2 / 0.8; -daiin > she- 3 / 1.9; -aiin > she- 3 / 2.1; -o > l- 1 / 0.3; -ky > dar- 1 / 0.3; -d > oke- 1 / 0.3; -daiin > qo- 1 / 0.3; -l > l- 1 / 0.5; -edy > oka- 1 / 0.5; -dy > ok- 1 / 0.5; -ar > a- 1 / 0.7
+  less: -y > sh- 0 / 1.5; -y > r- 0 / 1.4; -ar > o- 0 / 1.0; -ar > she- 0 / 0.9; -es > o- 0 / 0.9; -dar > o- 0 / 0.8; -ey > d- 0 / 0.7; -ar > ot- 0 / 0.6; -y > daii- 0 / 0.6; -o > da- 0 / 0.6; -r > she- 0 / 0.6; -o > ok- 0 / 0.5
+
+== f57r+f88v>f66r | raw | form start | drawn turn 66 | against inner slip: 47 kept against 49.2 of 209
+  more on the drawn wheel: -daiin > she- 3 / 1.1; -aiin > she- 3 / 1.1; -al > oke- 2 / 0.3; -ar > sh- 2 / 0.6; -ky > dar- 1 / 0.1; -daiin > qo- 1 / 0.1; -o > l- 1 / 0.2; -eody > qok- 5 / 4.2; -l > l- 1 / 0.3; -edy > qok- 4 / 3.4; -edy > oka- 1 / 0.4; -dy > ok- 1 / 0.5
+  less: -y > r- 0 / 1.9; -y > sh- 0 / 1.5; -ey > d- 0 / 1.2; -ar > o- 0 / 0.9; -dar > o- 0 / 0.8; -ar > ot- 0 / 0.7; -es > o- 0 / 0.6; -o > da- 0 / 0.6; -ar > she- 0 / 0.5; -o > ok- 0 / 0.5; -y > l- 0 / 0.5; -daiin > dal- 0 / 0.4
+
+== f57r+f88v>f66r | raw | form middle | drawn turn 62 | against matched: 43 kept against 50.0 of 209
+  more on the drawn wheel: -y > r- 3 / 0.9; -ar > sh- 2 / 0.6; -otey > k- 1 / 0.0; -ey > k- 1 / 0.1; -ar > dal- 1 / 0.1; -r > dal- 1 / 0.2; -r > she- 1 / 0.2; -eody > qok- 5 / 4.2; -ky > o- 1 / 0.3; -edy > qok- 4 / 3.4; -y > qo- 3 / 2.5; -o > ok- 1 / 0.7
+  less: -y > sh- 0 / 1.5; -ey > d- 0 / 1.2; -es > o- 0 / 1.1; -al > oke- 0 / 0.7; -y > daii- 0 / 0.7; -y > she- 0 / 0.6; -ol > oke- 0 / 0.5; -al > she- 0 / 0.5; -o > da- 0 / 0.5; -o > r- 0 / 0.5; -ar > a- 0 / 0.4; -d > oke- 0 / 0.4
+
+== f57r+f88v>f66r | raw | form middle | drawn turn 62 | against inner matched: 43 kept against 46.5 of 209
+  more on the drawn wheel: -y > r- 3 / 0.9; -eody > qok- 5 / 3.5; -edy > qok- 4 / 2.8; -otey > k- 1 / 0.0; -ky > o- 1 / 0.3; -ar > dal- 1 / 0.3; -r > dal- 1 / 0.3; -edy > qo- 2 / 1.4; -dy > qok- 2 / 1.4; -ar > sh- 2 / 1.4; -o > ok- 1 / 0.4; -ey > k- 1 / 0.4
+  less: -ey > d- 0 / 1.3; -y > sh- 0 / 1.1; -ol > oke- 0 / 1.0; -y > daii- 0 / 1.0; -ar > she- 0 / 0.9; -ar > a- 0 / 0.8; -daiin > dal- 0 / 0.7; -or > she- 0 / 0.7; -d > oke- 0 / 0.6; -y > dai- 0 / 0.5; -y > dal- 0 / 0.5; -d > l- 0 / 0.5
+
+== f57r+f88v>f66r | raw | form middle | drawn turn 62 | against inner slip: 43 kept against 48.9 of 209
+  more on the drawn wheel: -y > r- 3 / 1.5; -otey > k- 1 / 0.0; -eody > qok- 5 / 4.0; -ey > k- 1 / 0.1; -ar > sh- 2 / 1.1; -edy > qok- 4 / 3.2; -ky > o- 1 / 0.2; -ar > dal- 1 / 0.2; -r > dal- 1 / 0.3; -r > she- 1 / 0.5; -dal > d- 1 / 0.6; -edy > qo- 2 / 1.6
+  less: -y > sh- 0 / 1.2; -ey > d- 0 / 1.1; -y > daii- 0 / 0.8; -ar > a- 0 / 0.7; -al > she- 0 / 0.6; -ar > she- 0 / 0.6; -l > l- 0 / 0.6; -ar > ot- 0 / 0.6; -dy > ok- 0 / 0.6; -aiin > she- 0 / 0.5; -daiin > she- 0 / 0.5; -o > r- 0 / 0.5
+
+== f57r+f88v>f66r | raw | form end | drawn turn 62 | against matched: 59 kept against 45.9 of 209
+  more on the drawn wheel: -or > a- 4 / 0.6; -eody > qok- 5 / 2.5; -ol > l- 2 / 0.0; -edy > qok- 4 / 2.0; -y > she- 2 / 0.5; -y > qo- 3 / 1.6; -ar > sh- 2 / 0.8; -y > sh- 3 / 1.9; -eeol > l- 1 / 0.0; -edy > qo- 2 / 1.0; -dy > qok- 2 / 1.0; -otey > k- 1 / 0.1
+  less: -y > r- 0 / 1.6; -es > o- 0 / 1.1; -ey > d- 0 / 1.0; -o > ok- 0 / 0.7; -al > she- 0 / 0.6; -ar > she- 0 / 0.6; -y > l- 0 / 0.6; -al > oke- 0 / 0.5; -aiin > she- 0 / 0.5; -daiin > she- 0 / 0.5; -o > da- 0 / 0.5; -daiin > okal- 0 / 0.4
+
+== f57r+f88v>f66r | raw | form end | drawn turn 62 | against inner matched: 59 kept against 51.1 of 209
+  more on the drawn wheel: -or > a- 4 / 0.4; -y > sh- 3 / 1.4; -ol > l- 2 / 0.4; -y > she- 2 / 0.7; -ar > sh- 2 / 1.0; -ey > sh- 1 / 0.1; -otey > k- 1 / 0.1; -y > daii- 2 / 1.1; -eeol > l- 1 / 0.2; -o > l- 1 / 0.2; -ky > o- 1 / 0.2; -ey > k- 1 / 0.5
+  less: -ol > oke- 0 / 1.4; -y > r- 0 / 0.9; -ey > d- 0 / 0.8; -ar > she- 0 / 0.6; -o > ok- 0 / 0.6; -d > l- 0 / 0.5; -es > kar- 0 / 0.5; -o > da- 0 / 0.5; -or > she- 0 / 0.4; -y > l- 0 / 0.3; -y > okees- 0 / 0.3; -aiin > she- 0 / 0.3
+
+== f57r+f88v>f66r | raw | form end | drawn turn 62 | against inner slip: 59 kept against 47.1 of 209
+  more on the drawn wheel: -or > a- 4 / 0.0; -ol > l- 2 / 0.1; -eody > qok- 5 / 3.2; -y > she- 2 / 0.5; -edy > qok- 4 / 2.6; -y > sh- 3 / 1.6; -y > daii- 2 / 1.0; -ar > sh- 2 / 1.0; -otey > k- 1 / 0.1; -ey > k- 1 / 0.1; -eeol > l- 1 / 0.1; -y > qo- 3 / 2.1
+  less: -y > r- 0 / 1.4; -ey > d- 0 / 1.2; -es > o- 0 / 0.8; -ar > she- 0 / 0.8; -o > ok- 0 / 0.7; -ol > oke- 0 / 0.5; -aiin > she- 0 / 0.5; -ar > ot- 0 / 0.5; -ey > oke- 0 / 0.5; -y > l- 0 / 0.5; -y > okees- 0 / 0.5; -o > da- 0 / 0.4
+
+== f57r+f88v>f66r | clean | form start | drawn turn 66 | against matched: 47 kept against 49.0 of 190
+  more on the drawn wheel: -daiin > she- 3 / 0.5; -aiin > she- 3 / 0.8; -ar > sh- 2 / 0.5; -al > oke- 2 / 0.7; -ky > dar- 1 / 0.0; -edy > oka- 1 / 0.0; -dy > ok- 1 / 0.1; -ar > a- 1 / 0.3; -o > l- 1 / 0.3; -l > dy- 1 / 0.3; -eody > qok- 4 / 3.4; -edy > qok- 4 / 3.4
+  less: -y > r- 0 / 1.4; -y > sh- 0 / 1.3; -l > she- 0 / 1.1; -es > o- 0 / 1.0; -y > daii- 0 / 1.0; -ar > o- 0 / 0.8; -ey > d- 0 / 0.6; -o > ok- 0 / 0.5; -y > dai- 0 / 0.5; -y > l- 0 / 0.5; -y > she- 0 / 0.5; -ky > o- 0 / 0.5
+
+== f57r+f88v>f66r | clean | form start | drawn turn 66 | against inner matched: 47 kept against 51.8 of 190
+  more on the drawn wheel: -ar > sh- 2 / 0.8; -al > oke- 2 / 0.8; -daiin > she- 3 / 2.1; -aiin > she- 3 / 2.1; -ky > dar- 1 / 0.3; -l > dy- 1 / 0.3; -o > l- 1 / 0.4; -dal > o- 1 / 0.4; -l > l- 1 / 0.5; -l > daii- 1 / 0.5; -edy > oka- 1 / 0.5; -dy > ok- 1 / 0.5
+  less: -y > r- 0 / 1.5; -y > sh- 0 / 1.1; -ar > o- 0 / 1.0; -es > o- 0 / 1.0; -ar > she- 0 / 0.9; -y > daii- 0 / 0.6; -r > she- 0 / 0.6; -dar > qo- 0 / 0.5; -o > ok- 0 / 0.5; -or > sh- 0 / 0.5; -l > she- 0 / 0.5; -or > she- 0 / 0.4
+
+== f57r+f88v>f66r | clean | form start | drawn turn 66 | against inner slip: 47 kept against 49.5 of 190
+  more on the drawn wheel: -daiin > she- 3 / 1.1; -aiin > she- 3 / 1.1; -al > oke- 2 / 0.4; -ar > sh- 2 / 0.7; -ky > dar- 1 / 0.1; -l > l- 1 / 0.2; -o > l- 1 / 0.4; -edy > oka- 1 / 0.4; -ar > a- 1 / 0.4; -l > dy- 1 / 0.5; -l > daii- 1 / 0.5; -dy > ok- 1 / 0.5
+  less: -y > r- 0 / 1.6; -l > she- 0 / 1.2; -y > sh- 0 / 1.0; -ar > o- 0 / 0.9; -daiin > dal- 0 / 0.6; -es > o- 0 / 0.6; -ey > d- 0 / 0.6; -o > ok- 0 / 0.5; -y > daii- 0 / 0.5; -al > she- 0 / 0.5; -ar > she- 0 / 0.5; -l > pch- 0 / 0.5
+
+== f57r+f88v>f66r | clean | form middle | drawn turn 63 | against matched: 52 kept against 48.1 of 190
+  more on the drawn wheel: -or > a- 4 / 0.4; -ol > l- 2 / 0.0; -y > she- 2 / 0.4; -y > sh- 2 / 0.8; -y > daii- 2 / 0.9; -ar > sh- 2 / 0.9; -eeol > l- 1 / 0.0; -r > dal- 1 / 0.1; -ar > dal- 1 / 0.1; -l > l- 1 / 0.2; -ey > sh- 1 / 0.2; -eody > qok- 4 / 3.2
+  less: -y > r- 0 / 1.2; -l > she- 0 / 1.1; -es > o- 0 / 0.8; -ar > she- 0 / 0.8; -al > oke- 0 / 0.7; -dal > o- 0 / 0.7; -ey > d- 0 / 0.7; -o > ok- 0 / 0.7; -l > dy- 0 / 0.6; -aiin > she- 0 / 0.5; -al > dy- 0 / 0.5; -y > l- 0 / 0.5
+
+== f57r+f88v>f66r | clean | form middle | drawn turn 63 | against inner matched: 52 kept against 46.8 of 190
+  more on the drawn wheel: -or > a- 4 / 0.4; -ol > l- 2 / 0.3; -y > she- 2 / 0.5; -y > sh- 2 / 0.7; -y > daii- 2 / 1.0; -ey > sh- 1 / 0.0; -ar > sh- 2 / 1.1; -eeol > l- 1 / 0.1; -o > l- 1 / 0.2; -ky > o- 1 / 0.3; -r > dal- 1 / 0.4; -ar > dal- 1 / 0.4
+  less: -daiin > dal- 0 / 1.0; -ol > ar- 0 / 0.9; -ol > oke- 0 / 0.8; -ar > a- 0 / 0.7; -ey > d- 0 / 0.6; -l > she- 0 / 0.6; -d > l- 0 / 0.6; -aiin > she- 0 / 0.5; -ar > she- 0 / 0.5; -l > pch- 0 / 0.5; -y > r- 0 / 0.5; -l > dy- 0 / 0.4
+
+== f57r+f88v>f66r | clean | form middle | drawn turn 63 | against inner slip: 52 kept against 49.0 of 190
+  more on the drawn wheel: -or > a- 4 / 0.2; -ol > l- 2 / 0.0; -y > she- 2 / 0.1; -y > daii- 2 / 0.9; -ar > sh- 2 / 0.9; -y > sh- 2 / 1.0; -eeol > l- 1 / 0.0; -ar > dal- 1 / 0.1; -r > dal- 1 / 0.2; -ey > sh- 1 / 0.2; -ky > o- 1 / 0.2; -r > she- 1 / 0.3
+  less: -l > she- 0 / 1.6; -y > r- 0 / 1.6; -aiin > she- 0 / 0.8; -daiin > she- 0 / 0.8; -dy > ok- 0 / 0.6; -ey > d- 0 / 0.6; -o > ok- 0 / 0.6; -ar > a- 0 / 0.6; -dal > o- 0 / 0.6; -l > dy- 0 / 0.6; -al > oke- 0 / 0.5; -ar > she- 0 / 0.5
+
+== f57r+f88v>f66r | clean | form end | drawn turn 62 | against matched: 55 kept against 48.0 of 190
+  more on the drawn wheel: -or > a- 4 / 0.2; -ol > l- 2 / 0.0; -y > she- 2 / 0.6; -ar > sh- 2 / 0.8; -y > daii- 2 / 0.9; -eeol > l- 1 / 0.0; -otey > k- 1 / 0.1; -edy > oka- 1 / 0.1; -y > sh- 2 / 1.1; -ey > sh- 1 / 0.2; -dy > ok- 1 / 0.2; -eody > qok- 4 / 3.2
+  less: -es > o- 0 / 1.2; -y > r- 0 / 1.2; -l > she- 0 / 1.1; -al > she- 0 / 0.8; -o > ok- 0 / 0.8; -dal > o- 0 / 0.7; -ey > d- 0 / 0.6; -al > oke- 0 / 0.5; -aiin > she- 0 / 0.5; -ar > she- 0 / 0.5; -l > pch- 0 / 0.5; -y > l- 0 / 0.5
+
+== f57r+f88v>f66r | clean | form end | drawn turn 62 | against inner matched: 55 kept against 47.9 of 190
+  more on the drawn wheel: -or > a- 4 / 0.4; -ol > l- 2 / 0.4; -y > she- 2 / 0.7; -y > sh- 2 / 0.9; -ar > sh- 2 / 1.0; -otey > k- 1 / 0.1; -ey > sh- 1 / 0.1; -y > daii- 2 / 1.1; -eeol > l- 1 / 0.2; -l > dy- 1 / 0.2; -o > l- 1 / 0.3; -ky > o- 1 / 0.3
+  less: -ol > oke- 0 / 0.8; -l > she- 0 / 0.8; -y > r- 0 / 0.8; -o > ok- 0 / 0.6; -d > l- 0 / 0.6; -es > kar- 0 / 0.6; -ar > she- 0 / 0.5; -l > daii- 0 / 0.5; -or > she- 0 / 0.4; -y > l- 0 / 0.4; -y > okees- 0 / 0.4; -dal > a- 0 / 0.3
+
+== f57r+f88v>f66r | clean | form end | drawn turn 62 | against inner slip: 55 kept against 49.0 of 190
+  more on the drawn wheel: -or > a- 4 / 0.2; -ol > l- 2 / 0.0; -y > she- 2 / 0.5; -y > daii- 2 / 0.8; -eeol > l- 1 / 0.0; -ar > sh- 2 / 1.0; -otey > k- 1 / 0.1; -ey > sh- 1 / 0.2; -ky > o- 1 / 0.3; -eody > qok- 4 / 3.4; -edy > qok- 4 / 3.4; -y > dai- 1 / 0.4
+  less: -y > r- 0 / 1.9; -l > she- 0 / 1.1; -aiin > she- 0 / 0.8; -es > o- 0 / 0.7; -ar > she- 0 / 0.6; -daiin > she- 0 / 0.6; -o > ok- 0 / 0.6; -ey > d- 0 / 0.6; -l > daii- 0 / 0.5; -ol > ar- 0 / 0.5; -al > oke- 0 / 0.4; -y > l- 0 / 0.4
+
+== book hand 1 | raw | form start | drawn turn 14 | against matched: 958 kept against 919.1 of 2912
+  more on the drawn wheel: -ol > daii- 60 / 6.0; -ol > o- 43 / 21.5; -or > sh- 21 / 1.1; -o > l- 28 / 11.2; -y > k- 46 / 29.9; -ol > d- 26 / 10.4; -ol > ot- 14 / 3.5; -eol > daii- 11 / 1.1; -s > a- 16 / 6.4; -ol > dai- 9 / 0.9; -y > qo- 39 / 31.2; -chor > sh- 8 / 0.4
+  less: -or > o- 0 / 26.4; -o > k- 0 / 21.6; -y > sh- 0 / 19.5; -o > r- 0 / 15.0; -ey > k- 0 / 10.2; -ey > o- 0 / 9.6; -ey > daii- 0 / 8.4; -daiin > sh- 0 / 7.7; -o > sh- 0 / 7.5; -y > ot- 0 / 7.3; -chor > o- 0 / 7.2; -ol > sh- 0 / 6.0
+
+== book hand 1 | raw | form start | drawn turn 14 | against inner matched: 958 kept against 930.6 of 2912
+  more on the drawn wheel: -ol > daii- 60 / 6.0; -ol > o- 43 / 19.4; -o > l- 28 / 11.2; -y > daii- 34 / 20.4; -or > sh- 21 / 8.4; -ol > ot- 14 / 1.4; -s > a- 16 / 5.6; -eol > daii- 11 / 1.1; -ol > d- 26 / 16.9; -ol > dai- 9 / 0.9; -o > daii- 10 / 2.5; -daiin > ok- 7 / 0.7
+  less: -y > sh- 0 / 22.5; -ey > k- 0 / 20.4; -or > o- 0 / 14.4; -ey > o- 0 / 12.8; -ol > sh- 0 / 10.5; -o > r- 0 / 9.0; -o > sh- 0 / 8.2; -ey > qok- 0 / 8.1; -y > ot- 0 / 7.3; -daiin > sh- 0 / 6.8; -ey > qo- 0 / 6.0; -or > she- 0 / 5.7
+
+== book hand 1 | raw | form start | drawn turn 14 | against inner slip: 958 kept against 942.9 of 2912
+  more on the drawn wheel: -ol > daii- 60 / 3.0; -ol > o- 43 / 21.5; -o > l- 28 / 8.4; -ol > d- 26 / 7.8; -or > sh- 21 / 4.2; -ol > ot- 14 / 0.7; -y > daii- 34 / 22.1; -eol > daii- 11 / 0.6; -y > k- 46 / 36.8; -ol > dai- 9 / 0.5; -o > daii- 10 / 2.5; -s > a- 16 / 8.8
+  less: -y > sh- 0 / 24.0; -ey > k- 0 / 20.4; -o > k- 0 / 19.8; -or > o- 0 / 16.8; -o > r- 0 / 15.0; -ey > o- 0 / 12.8; -ey > qok- 0 / 12.2; -y > ot- 0 / 10.5; -ey > qo- 0 / 9.0; -daiin > sh- 0 / 7.7; -ol > sh- 0 / 7.5; -o > sh- 0 / 6.0
+
+== book hand 1 | raw | form middle | drawn turn 43 | against matched: 880 kept against 932.8 of 2912
+  more on the drawn wheel: -ol > sh- 30 / 4.5; -ey > k- 34 / 8.5; -or > o- 48 / 24.0; -ol > d- 26 / 10.4; -or > sh- 21 / 6.3; -o > r- 30 / 18.0; -y > k- 46 / 34.5; -s > a- 16 / 6.4; -ey > o- 16 / 7.2; -ol > dy- 9 / 0.5; -o > qo- 10 / 1.5; -y > daii- 34 / 27.2
+  less: -y > qo- 0 / 33.1; -y > qok- 0 / 22.1; -ol > o- 0 / 19.4; -o > k- 0 / 18.0; -o > l- 0 / 11.2; -y > ot- 0 / 10.5; -ar > o- 0 / 10.2; -o > d- 0 / 9.9; -ey > qok- 0 / 8.1; -ey > d- 0 / 7.8; -in > sh- 0 / 7.8; -daiin > sh- 0 / 7.7
+
+== book hand 1 | raw | form middle | drawn turn 43 | against inner matched: 880 kept against 903.9 of 2912
+  more on the drawn wheel: -or > o- 48 / 16.8; -ol > sh- 30 / 7.5; -ol > d- 26 / 6.5; -or > sh- 21 / 5.2; -ey > k- 34 / 20.4; -o > r- 30 / 18.0; -o > sh- 15 / 3.8; -y > daii- 34 / 23.8; -y > sh- 30 / 21.0; -ol > dy- 9 / 0.0; -y > s- 22 / 13.2; -chor > o- 13 / 4.5
+  less: -y > qo- 0 / 33.1; -y > qok- 0 / 22.1; -ol > o- 0 / 21.5; -y > ot- 0 / 13.7; -daiin > sh- 0 / 11.1; -ar > o- 0 / 10.8; -o > k- 0 / 10.8; -in > sh- 0 / 10.4; -aiin > sh- 0 / 9.6; -ey > qok- 0 / 9.4; -o > d- 0 / 8.8; -ey > d- 0 / 8.4
+
+== book hand 1 | raw | form middle | drawn turn 43 | against inner slip: 880 kept against 925.7 of 2912
+  more on the drawn wheel: -or > o- 48 / 19.2; -ol > sh- 30 / 6.0; -ol > d- 26 / 7.8; -or > sh- 21 / 5.2; -ey > k- 34 / 18.7; -o > r- 30 / 15.0; -y > daii- 34 / 20.4; -y > k- 46 / 34.5; -y > sh- 30 / 19.5; -o > sh- 15 / 6.0; -ol > dy- 9 / 0.5; -s > a- 16 / 8.0
+  less: -y > qo- 0 / 33.1; -y > qok- 0 / 22.1; -ol > o- 0 / 19.4; -o > k- 0 / 14.4; -y > ot- 0 / 13.7; -ar > o- 0 / 12.0; -ey > qok- 0 / 10.8; -o > l- 0 / 9.8; -ol > daii- 0 / 9.0; -daiin > sh- 0 / 8.5; -ey > d- 0 / 8.4; -ey > qo- 0 / 8.0
+
+== book hand 1 | raw | form end | drawn turn 60 | against matched: 889 kept against 921.5 of 2912
+  more on the drawn wheel: -o > l- 28 / 5.6; -ol > d- 26 / 5.2; -y > qo- 39 / 21.4; -or > o- 48 / 31.2; -o > r- 30 / 15.0; -y > qok- 26 / 14.3; -ey > sh- 11 / 1.1; -y > dy- 10 / 1.0; -eody > qo- 10 / 1.0; -y > daii- 34 / 25.5; -daiin > sh- 17 / 8.5; -ody > qo- 9 / 0.9
+  less: -y > k- 0 / 29.9; -ol > o- 0 / 23.6; -y > s- 0 / 19.8; -o > k- 0 / 12.6; -y > ot- 0 / 12.6; -ey > o- 0 / 9.6; -or > sh- 0 / 9.4; -ey > k- 0 / 8.5; -ey > daii- 0 / 8.4; -or > she- 0 / 7.6; -o > sh- 0 / 6.8; -ol > sh- 0 / 6.0
+
+== book hand 1 | raw | form end | drawn turn 60 | against inner matched: 889 kept against 914.0 of 2912
+  more on the drawn wheel: -or > o- 48 / 24.0; -o > l- 28 / 8.4; -o > r- 30 / 13.5; -y > daii- 34 / 18.7; -s > a- 16 / 4.0; -ol > d- 26 / 14.3; -eody > qo- 10 / 0.0; -ey > sh- 11 / 1.1; -ody > qo- 9 / 0.0; -daiin > sh- 17 / 8.5; -y > yt- 11 / 2.8; -chor > ot- 8 / 0.0
+  less: -y > k- 0 / 39.1; -ol > o- 0 / 23.6; -ey > k- 0 / 17.0; -y > s- 0 / 16.5; -y > ot- 0 / 13.7; -ol > daii- 0 / 12.0; -ey > o- 0 / 11.2; -o > k- 0 / 10.8; -ey > qok- 0 / 8.1; -ey > qo- 0 / 6.0; -o > sh- 0 / 6.0; -ol > sh- 0 / 4.5
+
+== book hand 1 | raw | form end | drawn turn 60 | against inner slip: 889 kept against 936.8 of 2912
+  more on the drawn wheel: -or > o- 48 / 24.0; -o > l- 28 / 7.0; -o > r- 30 / 10.5; -y > daii- 34 / 17.0; -daiin > sh- 17 / 6.0; -ol > d- 26 / 15.6; -y > yt- 11 / 1.1; -s > a- 16 / 6.4; -eody > qo- 10 / 0.5; -ey > sh- 11 / 1.6; -ody > qo- 9 / 0.5; -chor > ot- 8 / 0.4
+  less: -y > k- 0 / 36.8; -ol > o- 0 / 30.1; -y > s- 0 / 19.8; -ey > k- 0 / 17.0; -ol > daii- 0 / 15.0; -o > k- 0 / 12.6; -ey > o- 0 / 9.6; -ey > qok- 0 / 9.4; -y > ot- 0 / 9.4; -o > sh- 0 / 9.0; -ey > qo- 0 / 7.0; -eol > o- 0 / 5.6
+
+== book hand 1 | clean | form start | drawn turn 14 | against matched: 858 kept against 799.1 of 2488
+  more on the drawn wheel: -ol > daii- 60 / 6.0; -ol > o- 62 / 34.1; -ol > d- 32 / 11.2; -o > l- 24 / 8.4; -y > k- 41 / 26.6; -or > sh- 10 / 0.5; -eol > daii- 9 / 0.9; -ol > da- 10 / 2.0; -s > a- 13 / 5.2; -y > daii- 29 / 21.8; -ol > dai- 8 / 0.8; -o > daii- 8 / 2.0
+  less: -or > o- 0 / 21.4; -o > k- 0 / 20.8; -o > r- 0 / 15.0; -y > sh- 0 / 10.8; -ey > k- 0 / 10.2; -ey > daii- 0 / 7.5; -ey > o- 0 / 6.6; -ey > qok- 0 / 6.2; -chor > o- 0 / 6.0; -o > sh- 0 / 6.0; -daiin > sh- 0 / 5.8; -y > ot- 0 / 5.6
+
+== book hand 1 | clean | form start | drawn turn 14 | against inner matched: 858 kept against 803.7 of 2488
+  more on the drawn wheel: -ol > daii- 60 / 6.0; -ol > o- 62 / 27.9; -o > l- 24 / 9.6; -y > daii- 29 / 17.4; -s > a- 13 / 3.2; -ol > d- 32 / 22.4; -ol > da- 10 / 1.0; -eol > daii- 9 / 0.9; -or > sh- 10 / 2.5; -ol > ot- 8 / 0.8; -ol > dai- 8 / 0.8; -o > daii- 8 / 1.6
+  less: -ey > k- 0 / 18.7; -or > o- 0 / 13.7; -y > sh- 0 / 13.5; -ol > sh- 0 / 12.2; -o > r- 0 / 10.0; -ol > dy- 0 / 9.9; -ey > o- 0 / 9.3; -ey > qok- 0 / 8.8; -o > k- 0 / 6.4; -o > sh- 0 / 6.0; -y > ot- 0 / 4.8; -ey > qo- 0 / 4.5
+
+== book hand 1 | clean | form start | drawn turn 14 | against inner slip: 858 kept against 822.1 of 2488
+  more on the drawn wheel: -ol > daii- 60 / 6.0; -ol > o- 62 / 34.1; -o > l- 24 / 6.0; -ol > d- 32 / 14.4; -ol > da- 10 / 1.0; -eol > daii- 9 / 0.9; -or > sh- 10 / 2.0; -y > daii- 29 / 21.8; -ol > ot- 8 / 0.8; -ol > dai- 8 / 0.8; -s > a- 13 / 6.5; -y > k- 41 / 34.9
+  less: -ey > k- 0 / 20.4; -o > k- 0 / 17.6; -o > r- 0 / 13.8; -y > sh- 0 / 12.6; -or > o- 0 / 11.7; -ey > qok- 0 / 10.0; -y > ot- 0 / 8.0; -ey > o- 0 / 7.7; -aiin > qo- 0 / 5.6; -ol > dy- 0 / 5.5; -ol > sh- 0 / 5.4; -daiin > sh- 0 / 5.2
+
+== book hand 1 | clean | form middle | drawn turn 43 | against matched: 772 kept against 806.9 of 2488
+  more on the drawn wheel: -ey > k- 34 / 8.5; -ol > sh- 27 / 4.0; -or > o- 39 / 17.6; -ol > dy- 22 / 2.2; -ol > d- 32 / 17.6; -y > daii- 29 / 17.4; -y > k- 41 / 30.8; -s > a- 13 / 3.9; -eol > dy- 10 / 1.0; -y > sh- 18 / 10.8; -ky > daii- 7 / 0.3; -o > sh- 12 / 5.4
+  less: -ol > o- 0 / 40.3; -y > qo- 0 / 20.3; -o > k- 0 / 19.2; -y > qok- 0 / 17.5; -y > ot- 0 / 8.8; -ar > o- 0 / 8.2; -o > d- 0 / 7.7; -ey > d- 0 / 5.5; -aiin > sh- 0 / 5.4; -daiin > sh- 0 / 5.2; -eol > o- 0 / 5.2; -ey > daii- 0 / 5.0
+
+== book hand 1 | clean | form middle | drawn turn 43 | against inner matched: 772 kept against 788.9 of 2488
+  more on the drawn wheel: -ol > sh- 27 / 4.0; -ol > dy- 22 / 0.0; -or > o- 39 / 19.5; -ol > d- 32 / 12.8; -o > r- 25 / 11.2; -ey > k- 34 / 22.1; -y > daii- 29 / 18.9; -eol > dy- 10 / 0.0; -o > sh- 12 / 3.0; -or > sh- 10 / 2.0; -s > a- 13 / 5.8; -y > sh- 18 / 11.7
+  less: -ol > o- 0 / 37.2; -y > qo- 0 / 21.8; -y > qok- 0 / 18.8; -o > k- 0 / 9.6; -y > ot- 0 / 9.6; -ol > daii- 0 / 9.0; -ar > o- 0 / 8.2; -o > d- 0 / 7.2; -daiin > sh- 0 / 7.2; -ey > d- 0 / 6.5; -o > l- 0 / 6.0; -aiin > sh- 0 / 5.8
+
+== book hand 1 | clean | form middle | drawn turn 43 | against inner slip: 772 kept against 809.8 of 2488
+  more on the drawn wheel: -or > o- 39 / 13.7; -ol > sh- 27 / 5.4; -ol > dy- 22 / 1.1; -ol > d- 32 / 12.8; -ey > k- 34 / 18.7; -y > daii- 29 / 15.9; -o > r- 25 / 12.5; -eol > dy- 10 / 0.5; -s > a- 13 / 5.2; -or > sh- 10 / 2.5; -y > sh- 18 / 10.8; -chor > o- 11 / 3.9
+  less: -ol > o- 0 / 40.3; -y > qo- 0 / 23.2; -y > qok- 0 / 20.0; -ol > daii- 0 / 15.0; -o > k- 0 / 12.8; -ar > o- 0 / 9.9; -y > ot- 0 / 8.8; -o > l- 0 / 7.2; -o > d- 0 / 6.8; -ey > d- 0 / 6.5; -y > qoka- 0 / 5.6; -eol > o- 0 / 5.2
+
+== book hand 1 | clean | form end | drawn turn 12 | against matched: 762 kept against 786.5 of 2488
+  more on the drawn wheel: -ol > daii- 60 / 0.0; -ol > o- 62 / 37.2; -ol > d- 32 / 11.2; -o > l- 24 / 4.8; -y > qo- 29 / 15.9; -y > qok- 25 / 13.8; -eol > daii- 9 / 0.0; -ol > da- 10 / 1.5; -ol > dai- 8 / 0.0; -s > a- 13 / 5.2; -ol > ot- 8 / 1.2; -or > sh- 10 / 3.5
+  less: -y > daii- 0 / 21.8; -or > o- 0 / 17.6; -o > r- 0 / 17.5; -aiin > d- 0 / 12.3; -ey > k- 0 / 10.2; -o > k- 0 / 9.6; -ar > o- 0 / 9.3; -y > sh- 0 / 9.0; -y > dai- 0 / 7.5; -y > ot- 0 / 7.2; -daiin > sh- 0 / 7.2; -in > d- 0 / 6.7
+
+== book hand 1 | clean | form end | drawn turn 12 | against inner matched: 762 kept against 800.1 of 2488
+  more on the drawn wheel: -ol > daii- 60 / 18.0; -o > l- 24 / 7.2; -ol > o- 62 / 46.5; -s > a- 13 / 4.5; -y > k- 41 / 32.8; -or > sh- 10 / 3.0; -ol > d- 32 / 25.6; -eol > daii- 9 / 2.7; -ol > da- 10 / 4.0; -ol > dai- 8 / 2.4; -ol > ot- 8 / 2.8; -y > y- 7 / 2.1
+  less: -ey > k- 0 / 17.0; -or > o- 0 / 15.6; -o > r- 0 / 12.5; -y > ot- 0 / 12.0; -y > daii- 0 / 11.6; -o > k- 0 / 11.2; -aiin > d- 0 / 10.4; -ar > o- 0 / 9.3; -y > sh- 0 / 9.0; -ey > o- 0 / 6.0; -in > d- 0 / 5.6; -o > sh- 0 / 5.4
+
+== book hand 1 | clean | form end | drawn turn 12 | against inner slip: 762 kept against 820.1 of 2488
+  more on the drawn wheel: -ol > daii- 60 / 15.0; -ol > o- 62 / 40.3; -o > l- 24 / 7.2; -ol > d- 32 / 22.4; -s > a- 13 / 4.5; -or > sh- 10 / 2.0; -eol > daii- 9 / 2.2; -ol > da- 10 / 3.5; -ol > ot- 8 / 1.6; -y > k- 41 / 34.9; -ol > dai- 8 / 2.0; -y > qo- 29 / 23.2
+  less: -or > o- 0 / 19.5; -ey > k- 0 / 18.7; -y > daii- 0 / 15.9; -o > k- 0 / 12.8; -ar > o- 0 / 11.0; -aiin > d- 0 / 10.4; -o > r- 0 / 10.0; -y > sh- 0 / 9.9; -ey > o- 0 / 7.7; -o > sh- 0 / 7.2; -y > ot- 0 / 7.2; -ey > qok- 0 / 6.2
+
+== book hand 2 | raw | form start | drawn turn 65 | against matched: 1335 kept against 1316.0 of 3867
+  more on the drawn wheel: -in > she- 44 / 4.4; -ar > a- 41 / 10.2; -aiin > she- 25 / 2.5; -or > o- 38 / 17.1; -aiin > oka- 25 / 10.0; -r > a- 16 / 5.6; -o > l- 11 / 2.2; -ey > she- 9 / 0.5; -daiin > she- 8 / 0.0; -y > l- 21 / 13.7; -in > oka- 10 / 4.0; -dar > a- 8 / 2.0
+  less: -ey > o- 0 / 27.0; -daiin > o- 0 / 18.0; -ey > qo- 0 / 13.2; -ol > o- 0 / 13.0; -dar > o- 0 / 12.8; -ey > qok- 0 / 12.8; -ey > qoka- 0 / 8.0; -es > o- 0 / 7.7; -edy > o- 0 / 7.3; -edy > l- 0 / 7.0; -s > a- 0 / 6.3; -ol > she- 0 / 6.1
+
+== book hand 2 | raw | form start | drawn turn 65 | against inner matched: 1335 kept against 1393.0 of 3867
+  more on the drawn wheel: -aiin > oka- 25 / 3.8; -ar > a- 41 / 26.6; -in > o- 67 / 53.6; -or > o- 38 / 24.7; -in > she- 44 / 30.8; -aiin > o- 58 / 46.4; -in > oka- 10 / 1.5; -dal > o- 15 / 6.8; -ey > she- 9 / 0.9; -aiin > she- 25 / 17.5; -y > l- 21 / 13.7; -y > she- 8 / 0.8
+  less: -edy > o- 0 / 46.5; -ey > o- 0 / 40.5; -eedy > o- 0 / 19.0; -ol > o- 0 / 18.2; -dy > o- 0 / 13.3; -dar > o- 0 / 12.8; -edy > oka- 0 / 9.5; -es > o- 0 / 7.7; -ey > l- 0 / 7.5; -ar > she- 0 / 6.8; -edy > ok- 0 / 6.7; -aiin > y- 0 / 6.0
+
+== book hand 2 | raw | form start | drawn turn 65 | against inner slip: 1335 kept against 1310.5 of 3867
+  more on the drawn wheel: -in > she- 44 / 13.2; -or > o- 38 / 11.4; -aiin > oka- 25 / 5.0; -ar > a- 41 / 22.6; -aiin > she- 25 / 7.5; -y > l- 21 / 7.3; -ey > she- 9 / 0.5; -o > l- 11 / 2.8; -in > oka- 10 / 2.0; -r > a- 16 / 8.8; -ar > sh- 10 / 3.5; -y > she- 8 / 1.6
+  less: -ey > o- 0 / 27.0; -edy > o- 0 / 24.5; -ol > o- 0 / 18.2; -daiin > o- 0 / 14.0; -dar > o- 0 / 11.2; -eedy > o- 0 / 10.0; -y > r- 0 / 7.7; -s > a- 0 / 7.2; -dy > o- 0 / 7.0; -ol > she- 0 / 6.1; -edy > oka- 0 / 5.0; -ey > d- 0 / 4.5
+
+== book hand 2 | raw | form middle | drawn turn 63 | against matched: 1141 kept against 1292.8 of 3867
+  more on the drawn wheel: -or > a- 42 / 4.2; -o > l- 11 / 1.6; -r > a- 16 / 7.2; -r > she- 12 / 3.6; -ey > she- 9 / 0.9; -ar > sh- 10 / 3.5; -y > she- 8 / 2.0; -al > o- 21 / 15.8; -aiin > qo- 7 / 1.8; -al > dal- 6 / 1.2; -y > ot- 7 / 2.5; -ol > l- 5 / 0.5
+  less: -ey > o- 0 / 20.2; -or > o- 0 / 19.0; -ol > o- 0 / 18.2; -ar > a- 0 / 12.3; -ey > qo- 0 / 10.6; -dal > o- 0 / 10.5; -y > l- 0 / 10.5; -ey > qok- 0 / 10.2; -edy > o- 0 / 9.8; -ey > l- 0 / 7.5; -ey > qoka- 0 / 6.4; -es > o- 0 / 6.3
+
+== book hand 2 | raw | form middle | drawn turn 63 | against inner matched: 1141 kept against 1221.0 of 3867
+  more on the drawn wheel: -or > a- 42 / 2.1; -al > o- 21 / 5.2; -ar > o- 53 / 42.4; -ey > she- 9 / 0.5; -o > l- 11 / 3.3; -daiin > o- 20 / 13.0; -edy > qok- 122 / 115.9; -r > she- 12 / 6.0; -aiin > qo- 7 / 1.1; -y > she- 8 / 2.4; -y > ot- 7 / 1.8; -y > daii- 8 / 2.8
+  less: -ol > o- 0 / 41.6; -ar > a- 0 / 24.6; -ey > o- 0 / 20.2; -ey > qo- 0 / 13.2; -ey > qok- 0 / 12.8; -or > o- 0 / 9.5; -y > l- 0 / 8.4; -eol > o- 0 / 8.0; -ey > qoka- 0 / 8.0; -aiin > oka- 0 / 7.5; -s > a- 0 / 6.3; -ar > ar- 0 / 6.0
+
+== book hand 2 | raw | form middle | drawn turn 63 | against inner slip: 1141 kept against 1304.1 of 3867
+  more on the drawn wheel: -or > a- 42 / 2.1; -r > she- 12 / 3.0; -ey > she- 9 / 0.5; -o > l- 11 / 2.8; -r > a- 16 / 8.0; -y > she- 8 / 0.8; -ar > sh- 10 / 4.0; -aiin > qo- 7 / 1.4; -y > ot- 7 / 1.8; -al > o- 21 / 15.8; -y > daii- 8 / 2.8; -ol > l- 5 / 0.0
+  less: -ey > o- 0 / 27.0; -edy > o- 0 / 24.5; -ar > a- 0 / 18.4; -ol > o- 0 / 18.2; -s > a- 0 / 10.8; -eedy > o- 0 / 10.0; -dal > o- 0 / 8.2; -dy > o- 0 / 7.0; -ar > ot- 0 / 6.4; -y > l- 0 / 6.3; -aiin > oka- 0 / 6.2; -ol > she- 0 / 6.1
+
+== book hand 2 | raw | form end | drawn turn 60 | against matched: 1221 kept against 1289.8 of 3867
+  more on the drawn wheel: -or > o- 38 / 13.3; -s > a- 18 / 4.5; -edy > d- 14 / 1.4; -edy > dar- 13 / 0.7; -ey > she- 9 / 0.5; -o > l- 11 / 2.8; -dy > dar- 8 / 0.4; -y > r- 11 / 3.9; -y > she- 8 / 2.0; -aiin > sh- 10 / 4.5; -ey > d- 9 / 4.0; -y > daii- 8 / 3.2
+  less: -ey > o- 0 / 24.8; -ol > o- 0 / 18.2; -aiin > oka- 0 / 12.5; -ar > a- 0 / 12.3; -ey > qo- 0 / 10.6; -y > l- 0 / 10.5; -ey > qok- 0 / 10.2; -ol > she- 0 / 9.2; -ey > qoka- 0 / 6.4; -r > a- 0 / 6.4; -es > o- 0 / 6.3; -or > a- 0 / 6.3
+
+== book hand 2 | raw | form end | drawn turn 60 | against inner matched: 1221 kept against 1322.9 of 3867
+  more on the drawn wheel: -or > o- 38 / 15.2; -daiin > o- 20 / 9.0; -s > a- 18 / 8.1; -o > l- 11 / 1.6; -y > r- 11 / 2.2; -al > o- 21 / 12.6; -ar > o- 53 / 45.0; -ey > she- 9 / 1.4; -dal > o- 15 / 7.5; -ey > d- 9 / 1.8; -edy > d- 14 / 7.0; -edy > dar- 13 / 6.5
+  less: -edy > o- 0 / 24.5; -ey > o- 0 / 22.5; -ol > o- 0 / 20.8; -ey > qo- 0 / 18.6; -ey > qok- 0 / 17.9; -ar > a- 0 / 16.4; -in > she- 0 / 13.2; -ey > qoka- 0 / 11.2; -eedy > o- 0 / 10.0; -aiin > she- 0 / 7.5; -r > a- 0 / 7.2; -dy > o- 0 / 7.0
+
+== book hand 2 | raw | form end | drawn turn 60 | against inner slip: 1221 kept against 1284.0 of 3867
+  more on the drawn wheel: -or > o- 38 / 15.2; -edy > d- 14 / 2.1; -edy > dar- 13 / 1.9; -s > a- 18 / 7.2; -dal > o- 15 / 6.0; -ey > she- 9 / 0.5; -al > o- 21 / 12.6; -o > l- 11 / 3.3; -daiin > o- 20 / 13.0; -dy > dar- 8 / 1.2; -y > she- 8 / 2.0; -aiin > sh- 10 / 4.0
+  less: -ey > o- 0 / 22.5; -edy > o- 0 / 22.1; -ar > a- 0 / 20.5; -ol > o- 0 / 13.0; -eedy > o- 0 / 9.0; -r > a- 0 / 8.8; -in > she- 0 / 6.6; -dy > o- 0 / 6.3; -y > l- 0 / 6.3; -ol > she- 0 / 6.1; -ey > qo- 0 / 5.3; -ey > qok- 0 / 5.1
+
+== book hand 2 | clean | form start | drawn turn 65 | against matched: 1259 kept against 1225.8 of 3529
+  more on the drawn wheel: -in > she- 41 / 4.1; -ar > a- 36 / 10.8; -or > o- 34 / 11.9; -aiin > she- 23 / 2.3; -aiin > oka- 23 / 10.3; -l > she- 29 / 17.4; -r > a- 15 / 6.0; -y > l- 18 / 9.9; -ey > she- 9 / 0.9; -o > l- 10 / 2.0; -daiin > she- 8 / 0.0; -ar > sh- 10 / 3.5
+  less: -ey > o- 0 / 24.6; -ol > o- 0 / 23.8; -daiin > o- 0 / 16.2; -ey > qo- 0 / 11.8; -ey > qok- 0 / 11.2; -ol > she- 0 / 8.8; -dar > o- 0 / 7.7; -ey > l- 0 / 7.0; -ey > qoka- 0 / 6.8; -es > o- 0 / 6.6; -s > a- 0 / 6.0; -ey > d- 0 / 4.8
+
+== book hand 2 | clean | form start | drawn turn 65 | against inner matched: 1259 kept against 1279.0 of 3529
+  more on the drawn wheel: -l > she- 29 / 1.4; -aiin > oka- 23 / 3.5; -or > o- 34 / 17.0; -ar > a- 36 / 21.6; -in > she- 41 / 28.7; -dal > o- 16 / 7.2; -ey > she- 9 / 0.9; -in > oka- 9 / 1.4; -y > l- 18 / 10.8; -ol > l- 7 / 0.0; -ar > sh- 10 / 3.0; -aiin > she- 23 / 16.1
+  less: -ey > o- 0 / 39.0; -edy > o- 0 / 34.4; -ol > o- 0 / 27.2; -eedy > o- 0 / 13.6; -ey > l- 0 / 8.4; -dar > o- 0 / 7.7; -dy > o- 0 / 7.2; -edy > oka- 0 / 7.2; -ey > qo- 0 / 7.0; -ey > qok- 0 / 6.8; -s > a- 0 / 6.0; -aiin > yt- 0 / 5.0
+
+== book hand 2 | clean | form start | drawn turn 65 | against inner slip: 1259 kept against 1219.3 of 3529
+  more on the drawn wheel: -in > she- 41 / 10.2; -or > o- 34 / 10.2; -aiin > oka- 23 / 4.6; -l > she- 29 / 11.6; -aiin > she- 23 / 5.8; -ar > a- 36 / 19.8; -y > l- 18 / 6.3; -ey > she- 9 / 0.5; -o > l- 10 / 2.5; -in > oka- 9 / 1.8; -ol > l- 7 / 0.0; -r > a- 15 / 8.2
+  less: -ol > o- 0 / 27.2; -ey > o- 0 / 24.6; -edy > o- 0 / 23.6; -daiin > o- 0 / 12.6; -eedy > o- 0 / 9.3; -ol > she- 0 / 8.8; -dar > o- 0 / 6.3; -s > a- 0 / 6.0; -dy > o- 0 / 5.0; -edy > oka- 0 / 5.0; -ar > ot- 0 / 4.4; -eol > o- 0 / 4.0
+
+== book hand 2 | clean | form middle | drawn turn 63 | against matched: 1038 kept against 1203.8 of 3529
+  more on the drawn wheel: -or > a- 36 / 3.6; -o > l- 10 / 1.0; -r > a- 15 / 6.8; -ey > she- 9 / 0.9; -ar > o- 48 / 40.8; -ar > sh- 10 / 3.0; -ol > l- 7 / 0.7; -r > she- 8 / 2.0; -aiin > qo- 7 / 1.8; -y > she- 6 / 1.2; -in > qo- 6 / 1.5; -al > o- 27 / 22.9
+  less: -ol > o- 0 / 30.6; -ey > o- 0 / 20.5; -or > o- 0 / 15.3; -dal > o- 0 / 12.0; -l > she- 0 / 11.6; -ey > qo- 0 / 9.4; -ar > a- 0 / 9.0; -ey > qok- 0 / 9.0; -y > l- 0 / 9.0; -ol > she- 0 / 8.8; -ey > l- 0 / 7.0; -aiin > oka- 0 / 6.9
+
+== book hand 2 | clean | form middle | drawn turn 63 | against inner matched: 1038 kept against 1136.0 of 3529
+  more on the drawn wheel: -or > a- 36 / 1.8; -al > o- 27 / 6.8; -ar > o- 48 / 38.4; -ey > she- 9 / 0.5; -daiin > o- 18 / 9.9; -o > l- 10 / 3.0; -ol > l- 7 / 1.1; -aiin > qo- 7 / 1.1; -in > qo- 6 / 0.9; -edy > qok- 101 / 96.0; -r > a- 15 / 10.5; -ar > sh- 10 / 5.5
+  less: -ol > o- 0 / 57.8; -ar > a- 0 / 21.6; -ey > o- 0 / 18.4; -ey > qo- 0 / 11.8; -ey > qok- 0 / 11.2; -l > she- 0 / 8.7; -eol > o- 0 / 8.5; -or > o- 0 / 8.5; -ol > a- 0 / 7.7; -aiin > oka- 0 / 6.9; -ey > qoka- 0 / 6.8; -y > l- 0 / 6.3
+
+== book hand 2 | clean | form middle | drawn turn 63 | against inner slip: 1038 kept against 1213.0 of 3529
+  more on the drawn wheel: -or > a- 36 / 1.8; -ey > she- 9 / 0.5; -r > a- 15 / 7.5; -o > l- 10 / 2.5; -ol > l- 7 / 0.0; -al > o- 27 / 20.2; -r > she- 8 / 2.0; -ar > sh- 10 / 4.0; -aiin > qo- 7 / 1.4; -y > she- 6 / 0.6; -in > qo- 6 / 1.2; -daiin > o- 18 / 13.5
+  less: -ey > o- 0 / 24.6; -ol > o- 0 / 23.8; -edy > o- 0 / 21.5; -ar > a- 0 / 16.2; -l > she- 0 / 14.5; -s > a- 0 / 10.2; -dal > o- 0 / 8.8; -ol > she- 0 / 8.8; -eedy > o- 0 / 8.5; -ar > ot- 0 / 6.4; -l > sh- 0 / 6.0; -aiin > oka- 0 / 5.8
+
+== book hand 2 | clean | form end | drawn turn 60 | against matched: 1108 kept against 1203.8 of 3529
+  more on the drawn wheel: -or > o- 34 / 11.9; -s > a- 17 / 4.2; -edy > d- 12 / 1.2; -edy > dar- 11 / 0.6; -ey > she- 9 / 0.5; -o > l- 10 / 2.5; -aiin > sh- 10 / 4.5; -dy > dar- 5 / 0.2; -y > she- 6 / 1.5; -ey > d- 8 / 3.6; -ar > ot- 8 / 3.6; -in > sh- 7 / 3.1
+  less: -ol > o- 0 / 23.8; -ey > o- 0 / 22.6; -ol > she- 0 / 13.2; -l > she- 0 / 13.1; -ey > qo- 0 / 11.8; -aiin > oka- 0 / 11.5; -ey > qok- 0 / 11.2; -y > l- 0 / 9.9; -ar > a- 0 / 9.0; -ey > qoka- 0 / 6.8; -ey > l- 0 / 5.6; -es > o- 0 / 5.4
+
+== book hand 2 | clean | form end | drawn turn 60 | against inner matched: 1108 kept against 1215.4 of 3529
+  more on the drawn wheel: -or > o- 34 / 15.3; -daiin > o- 18 / 6.3; -s > a- 17 / 6.0; -al > o- 27 / 16.2; -ar > o- 48 / 38.4; -dal > o- 16 / 6.4; -o > l- 10 / 2.0; -ey > she- 9 / 1.4; -edy > d- 12 / 4.8; -edy > dar- 11 / 4.4; -ar > ot- 8 / 1.6; -ey > d- 8 / 2.0
+  less: -ol > o- 0 / 34.0; -edy > o- 0 / 25.8; -ar > a- 0 / 18.0; -ey > qo- 0 / 16.4; -ey > o- 0 / 16.4; -ey > qok- 0 / 15.8; -in > she- 0 / 10.2; -eedy > o- 0 / 10.2; -ey > qoka- 0 / 9.4; -r > a- 0 / 8.2; -aiin > oka- 0 / 5.8; -aiin > she- 0 / 5.8
+
+== book hand 2 | clean | form end | drawn turn 60 | against inner slip: 1108 kept against 1191.8 of 3529
+  more on the drawn wheel: -or > o- 34 / 11.9; -s > a- 17 / 6.0; -edy > d- 12 / 1.2; -dal > o- 16 / 5.6; -edy > dar- 11 / 1.1; -al > o- 27 / 17.6; -ey > she- 9 / 0.5; -o > l- 10 / 3.5; -aiin > sh- 10 / 4.0; -daiin > o- 18 / 12.6; -ar > o- 48 / 43.2; -y > she- 6 / 1.5
+  less: -ol > o- 0 / 23.8; -ey > o- 0 / 20.5; -ar > a- 0 / 19.8; -edy > o- 0 / 17.2; -r > a- 0 / 9.0; -ol > she- 0 / 8.8; -l > she- 0 / 8.7; -eedy > o- 0 / 6.8; -in > she- 0 / 6.2; -y > l- 0 / 5.4; -ey > qo- 0 / 4.7; -aiin > oka- 0 / 4.6
+
+== book hand 3 | raw | form start | drawn turn 65 | against matched: 1483 kept against 1296.7 of 4160
+  more on the drawn wheel: -o > l- 61 / 18.3; -ar > a- 75 / 37.5; -aiin > she- 31 / 3.1; -in > she- 24 / 2.4; -ey > she- 24 / 2.4; -edy > qok- 88 / 70.4; -r > a- 38 / 24.7; -edy > qo- 66 / 52.8; -in > oka- 19 / 6.7; -or > o- 20 / 8.0; -ol > l- 13 / 1.3; -aiin > oka- 18 / 6.3
+  less: -ey > qok- 0 / 33.3; -ey > qo- 0 / 22.1; -ey > l- 0 / 17.8; -ey > o- 0 / 16.9; -aiin > ot- 0 / 14.0; -ey > qoka- 0 / 8.1; -o > r- 0 / 8.1; -s > a- 0 / 7.6; -daiin > o- 0 / 7.2; -o > k- 0 / 5.8; -ar > ot- 0 / 5.2; -r > ot- 0 / 5.2
+
+== book hand 3 | raw | form start | drawn turn 65 | against inner matched: 1483 kept against 1392.6 of 4160
+  more on the drawn wheel: -o > l- 61 / 24.4; -ar > a- 75 / 52.5; -ey > she- 24 / 2.4; -in > oka- 19 / 5.7; -aiin > oka- 18 / 5.4; -ol > l- 13 / 0.7; -y > l- 22 / 9.9; -y > she- 16 / 4.8; -or > o- 20 / 9.0; -l > she- 10 / 1.0; -ey > sh- 10 / 2.0; -in > qok- 13 / 5.2
+  less: -ey > o- 0 / 22.1; -ey > l- 0 / 17.8; -ey > qok- 0 / 11.1; -ar > ot- 0 / 9.8; -r > ot- 0 / 9.8; -edy > oka- 0 / 9.6; -edy > o- 0 / 9.1; -aiin > y- 0 / 7.7; -ey > qo- 0 / 7.3; -s > a- 0 / 6.7; -ar > qo- 0 / 6.3; -y > oka- 0 / 6.0
+
+== book hand 3 | raw | form start | drawn turn 65 | against inner slip: 1483 kept against 1279.0 of 4160
+  more on the drawn wheel: -o > l- 61 / 15.2; -ar > a- 75 / 48.8; -aiin > she- 31 / 7.8; -ey > she- 24 / 3.6; -in > she- 24 / 6.0; -edy > qok- 88 / 70.4; -in > oka- 19 / 3.8; -aiin > oka- 18 / 3.6; -r > a- 38 / 24.7; -edy > qo- 66 / 52.8; -y > l- 22 / 9.9; -or > o- 20 / 8.0
+  less: -ey > o- 0 / 16.9; -ey > qok- 0 / 14.8; -aiin > ot- 0 / 14.0; -ey > qo- 0 / 9.8; -r > ot- 0 / 9.1; -ar > ot- 0 / 8.2; -edy > o- 0 / 7.7; -edy > oka- 0 / 7.2; -ey > l- 0 / 7.1; -s > a- 0 / 6.7; -aiin > y- 0 / 6.6; -daiin > o- 0 / 6.4
+
+== book hand 3 | raw | form middle | drawn turn 46 | against matched: 1133 kept against 1270.5 of 4160
+  more on the drawn wheel: -ey > qok- 74 / 33.3; -ey > qo- 49 / 22.1; -ar > a- 75 / 48.8; -aiin > ot- 40 / 16.0; -edy > ot- 21 / 1.1; -ol > k- 18 / 0.0; -s > a- 19 / 5.7; -ey > o- 26 / 14.3; -ey > qoka- 18 / 8.1; -al > ot- 13 / 3.2; -chey > qok- 12 / 2.4; -chey > qo- 12 / 2.4
+  less: -edy > qok- 0 / 52.8; -edy > qo- 0 / 39.6; -eedy > qok- 0 / 23.4; -ey > l- 0 / 21.3; -edy > qoka- 0 / 19.2; -eedy > qo- 0 / 15.0; -o > l- 0 / 12.2; -y > l- 0 / 12.1; -dy > qo- 0 / 10.8; -in > oka- 0 / 9.5; -aiin > oka- 0 / 9.0; -or > o- 0 / 8.0
+
+== book hand 3 | raw | form middle | drawn turn 46 | against inner matched: 1133 kept against 1186.5 of 4160
+  more on the drawn wheel: -ey > qok- 74 / 40.7; -ar > a- 75 / 48.8; -ey > qo- 49 / 26.9; -aiin > ot- 40 / 20.0; -edy > ot- 21 / 2.1; -ol > k- 18 / 0.0; -s > a- 19 / 5.7; -al > ot- 13 / 0.7; -ey > okee- 12 / 0.6; -r > a- 38 / 26.6; -edy > o- 14 / 2.8; -in > qok- 13 / 1.9
+  less: -edy > qok- 0 / 39.6; -o > l- 0 / 30.5; -edy > qo- 0 / 29.7; -eedy > qok- 0 / 17.6; -edy > qoka- 0 / 14.4; -eedy > qo- 0 / 11.2; -al > k- 0 / 8.1; -dy > qo- 0 / 8.1; -al > l- 0 / 6.9; -aiin > ote- 0 / 6.8; -l > l- 0 / 6.5; -in > a- 0 / 6.0
+
+== book hand 3 | raw | form middle | drawn turn 46 | against inner slip: 1133 kept against 1262.5 of 4160
+  more on the drawn wheel: -ey > qok- 74 / 14.8; -ey > qo- 49 / 9.8; -ar > a- 75 / 48.8; -aiin > ot- 40 / 18.0; -edy > ot- 21 / 2.1; -ol > k- 18 / 1.8; -ey > qoka- 18 / 3.6; -ar > ar- 16 / 3.2; -r > a- 38 / 26.6; -chey > qok- 12 / 1.2; -chey > qo- 12 / 1.2; -in > qok- 13 / 2.6
+  less: -edy > qok- 0 / 61.6; -edy > qo- 0 / 46.2; -eedy > qok- 0 / 27.3; -edy > qoka- 0 / 22.4; -eedy > qo- 0 / 17.5; -o > l- 0 / 15.2; -al > k- 0 / 13.5; -dy > qo- 0 / 12.6; -r > ot- 0 / 11.7; -ar > ot- 0 / 11.2; -dy > qok- 0 / 8.4; -teedy > qo- 0 / 8.4
+
+== book hand 3 | raw | form end | drawn turn 62 | against matched: 1341 kept against 1278.8 of 4160
+  more on the drawn wheel: -o > l- 61 / 12.2; -ar > a- 75 / 30.0; -or > a- 45 / 6.8; -ey > she- 24 / 0.0; -edy > qok- 88 / 66.0; -r > a- 38 / 20.9; -edy > qo- 66 / 49.5; -edy > oka- 16 / 0.8; -y > she- 16 / 2.4; -ol > l- 13 / 0.7; -ey > k- 13 / 0.7; -edy > o- 14 / 2.1
+  less: -aiin > o- 0 / 45.0; -ey > qok- 0 / 29.6; -in > o- 0 / 22.0; -ey > qo- 0 / 19.6; -aiin > ot- 0 / 16.0; -ey > o- 0 / 14.3; -y > l- 0 / 11.0; -ey > l- 0 / 10.7; -in > oka- 0 / 10.4; -aiin > oka- 0 / 9.9; -ar > ot- 0 / 9.0; -o > r- 0 / 9.0
+
+== book hand 3 | raw | form end | drawn turn 62 | against inner matched: 1341 kept against 1300.6 of 4160
+  more on the drawn wheel: -o > l- 61 / 12.2; -or > a- 45 / 4.5; -ar > a- 75 / 48.8; -ey > she- 24 / 2.4; -edy > qok- 88 / 74.8; -y > she- 16 / 3.2; -ol > l- 13 / 1.3; -r > a- 38 / 26.6; -in > qok- 13 / 1.9; -aiin > qok- 13 / 1.9; -edy > qo- 66 / 56.1; -ey > k- 13 / 3.2
+  less: -aiin > o- 0 / 45.0; -ey > qok- 0 / 37.0; -ey > qo- 0 / 24.5; -in > o- 0 / 22.0; -aiin > ot- 0 / 14.0; -ey > o- 0 / 13.0; -ey > qoka- 0 / 9.0; -aiin > she- 0 / 7.8; -ol > o- 0 / 7.7; -or > o- 0 / 7.0; -aiin > okee- 0 / 6.5; -o > r- 0 / 6.3
+
+== book hand 3 | raw | form end | drawn turn 62 | against inner slip: 1341 kept against 1259.7 of 4160
+  more on the drawn wheel: -o > l- 61 / 18.3; -or > a- 45 / 9.0; -edy > qok- 88 / 61.6; -ey > she- 24 / 0.0; -ar > a- 75 / 52.5; -edy > qo- 66 / 46.2; -ol > l- 13 / 0.0; -ey > k- 13 / 0.0; -y > she- 16 / 4.0; -eedy > qok- 39 / 27.3; -edy > oka- 16 / 5.6; -in > qok- 13 / 3.2
+  less: -aiin > o- 0 / 45.0; -ey > qok- 0 / 22.2; -in > o- 0 / 22.0; -aiin > ot- 0 / 20.0; -ey > o- 0 / 18.2; -ey > qo- 0 / 14.7; -aiin > okee- 0 / 7.5; -r > ot- 0 / 7.2; -or > o- 0 / 7.0; -ar > ot- 0 / 6.8; -y > l- 0 / 6.6; -daiin > o- 0 / 6.4
+
+== book hand 3 | clean | form start | drawn turn 65 | against matched: 1110 kept against 989.9 of 3107
+  more on the drawn wheel: -o > l- 45 / 15.8; -ar > a- 59 / 32.5; -edy > qok- 61 / 39.6; -ey > she- 20 / 1.0; -aiin > she- 21 / 2.1; -in > she- 19 / 1.9; -in > oka- 18 / 6.3; -edy > qo- 31 / 20.1; -eedy > qok- 30 / 19.5; -aiin > oka- 15 / 5.2; -daiin > she- 9 / 0.0; -r > a- 29 / 20.3
+  less: -ey > qok- 0 / 30.0; -ey > o- 0 / 18.8; -ey > qo- 0 / 17.0; -ey > l- 0 / 13.8; -aiin > ot- 0 / 9.4; -ey > qoka- 0 / 7.0; -daiin > o- 0 / 6.8; -s > a- 0 / 6.8; -o > r- 0 / 6.8; -or > a- 0 / 5.8; -l > a- 0 / 5.2; -ol > o- 0 / 4.8
+
+== book hand 3 | clean | form start | drawn turn 65 | against inner matched: 1110 kept against 1060.1 of 3107
+  more on the drawn wheel: -o > l- 45 / 20.2; -ey > she- 20 / 2.0; -ar > a- 59 / 41.3; -l > she- 15 / 1.5; -in > oka- 18 / 5.4; -aiin > oka- 15 / 4.5; -ol > l- 10 / 0.5; -y > l- 15 / 7.5; -or > o- 12 / 5.4; -l > l- 12 / 5.4; -aiin > she- 21 / 14.7; -in > qok- 9 / 2.7
+  less: -ey > o- 0 / 21.2; -ey > l- 0 / 16.5; -ey > qok- 0 / 15.0; -ey > qo- 0 / 8.5; -edy > oka- 0 / 7.8; -r > ot- 0 / 7.2; -aiin > y- 0 / 6.7; -ol > o- 0 / 6.7; -edy > o- 0 / 6.5; -l > a- 0 / 6.5; -s > a- 0 / 6.0; -ar > ot- 0 / 5.5
+
+== book hand 3 | clean | form start | drawn turn 65 | against inner slip: 1110 kept against 955.1 of 3107
+  more on the drawn wheel: -ar > a- 59 / 26.6; -o > l- 45 / 13.5; -edy > qok- 61 / 33.5; -ey > she- 20 / 2.0; -in > oka- 18 / 1.8; -r > a- 29 / 14.5; -edy > qo- 31 / 17.1; -aiin > she- 21 / 7.3; -eedy > qok- 30 / 16.5; -aiin > oka- 15 / 1.5; -in > she- 19 / 6.7; -y > l- 15 / 4.5
+  less: -ey > qok- 0 / 30.0; -ey > o- 0 / 17.5; -ey > qo- 0 / 17.0; -aiin > ot- 0 / 14.8; -ol > o- 0 / 7.6; -ey > qoka- 0 / 7.0; -daiin > o- 0 / 6.0; -aiin > y- 0 / 5.7; -in > ot- 0 / 5.5; -r > ot- 0 / 5.5; -aiin > ote- 0 / 4.9; -aiin > okee- 0 / 4.8
+
+== book hand 3 | clean | form middle | drawn turn 48 | against matched: 967 kept against 974.0 of 3107
+  more on the drawn wheel: -o > l- 45 / 11.2; -ey > qok- 60 / 39.0; -aiin > ot- 27 / 9.4; -ol > she- 17 / 0.0; -os > a- 16 / 0.8; -ey > o- 25 / 12.5; -in > a- 19 / 6.7; -aiin > a- 19 / 6.7; -ey > qo- 34 / 22.1; -s > a- 17 / 6.0; -o > r- 15 / 5.2; -in > oka- 18 / 9.0
+  less: -ar > a- 0 / 35.4; -edy > qok- 0 / 27.4; -r > a- 0 / 21.8; -edy > qo- 0 / 13.9; -ey > l- 0 / 13.8; -eedy > qok- 0 / 13.5; -edy > qoka- 0 / 9.0; -eedy > qo- 0 / 7.7; -ol > o- 0 / 7.6; -l > a- 0 / 6.5; -l > r- 0 / 6.3; -or > o- 0 / 5.4
+
+== book hand 3 | clean | form middle | drawn turn 48 | against inner matched: 967 kept against 918.8 of 3107
+  more on the drawn wheel: -o > l- 45 / 22.5; -ol > she- 17 / 1.7; -ey > qok- 60 / 45.0; -os > a- 16 / 1.6; -in > a- 19 / 4.8; -aiin > a- 19 / 4.8; -o > r- 15 / 3.0; -in > oka- 18 / 6.3; -y > l- 15 / 3.8; -s > a- 17 / 6.0; -l > she- 15 / 5.2; -aiin > oka- 15 / 5.2
+  less: -ar > a- 0 / 29.5; -r > a- 0 / 17.4; -edy > qok- 0 / 15.2; -l > l- 0 / 7.8; -edy > qo- 0 / 7.8; -ol > o- 0 / 7.6; -eedy > qok- 0 / 7.5; -aiin > ote- 0 / 7.0; -l > r- 0 / 6.8; -l > a- 0 / 6.5; -ey > l- 0 / 5.5; -edy > qoka- 0 / 5.0
+
+== book hand 3 | clean | form middle | drawn turn 48 | against inner slip: 967 kept against 944.1 of 3107
+  more on the drawn wheel: -ey > qok- 60 / 33.0; -o > l- 45 / 20.2; -ol > she- 17 / 1.7; -ey > qo- 34 / 18.7; -os > a- 16 / 0.8; -in > oka- 18 / 5.4; -aiin > ot- 27 / 14.8; -in > a- 19 / 7.6; -aiin > a- 19 / 7.6; -s > a- 17 / 6.0; -o > r- 15 / 4.5; -aiin > oka- 15 / 4.5
+  less: -edy > qok- 0 / 27.4; -ar > a- 0 / 17.7; -edy > qo- 0 / 13.9; -eedy > qok- 0 / 13.5; -r > a- 0 / 13.1; -edy > qoka- 0 / 9.0; -ol > o- 0 / 8.6; -eedy > qo- 0 / 7.7; -aiin > she- 0 / 6.3; -or > a- 0 / 5.8; -in > she- 0 / 5.7; -al > k- 0 / 5.0
+
+== book hand 3 | clean | form end | drawn turn 47 | against matched: 890 kept against 977.5 of 3107
+  more on the drawn wheel: -ey > qok- 60 / 24.0; -ey > qo- 34 / 13.6; -ol > she- 17 / 1.7; -aiin > ot- 27 / 12.2; -os > a- 16 / 1.6; -s > a- 17 / 4.2; -in > a- 19 / 6.7; -aiin > a- 19 / 6.7; -ey > o- 25 / 13.8; -chey > qok- 10 / 1.0; -ey > qoka- 14 / 5.6; -al > ot- 12 / 4.2
+  less: -edy > qok- 0 / 39.6; -ar > a- 0 / 23.6; -edy > qo- 0 / 20.1; -eedy > qok- 0 / 19.5; -r > a- 0 / 15.9; -edy > qoka- 0 / 13.0; -o > l- 0 / 11.2; -eedy > qo- 0 / 11.1; -ey > l- 0 / 8.2; -ol > o- 0 / 7.6; -y > l- 0 / 7.5; -o > r- 0 / 6.8
+
+== book hand 3 | clean | form end | drawn turn 47 | against inner matched: 890 kept against 950.8 of 3107
+  more on the drawn wheel: -ol > she- 17 / 2.5; -os > a- 16 / 1.6; -s > a- 17 / 4.2; -in > a- 19 / 6.7; -aiin > a- 19 / 6.7; -ey > qok- 60 / 48.0; -in > oka- 18 / 7.2; -aiin > oka- 15 / 6.0; -o > k- 9 / 0.9; -l > she- 15 / 7.5; -ey > o- 25 / 17.5; -ar > ote- 9 / 1.8
+  less: -edy > qok- 0 / 24.4; -ar > a- 0 / 20.6; -o > l- 0 / 13.5; -r > a- 0 / 13.1; -edy > qo- 0 / 12.4; -eedy > qok- 0 / 12.0; -aiin > ote- 0 / 8.4; -edy > qoka- 0 / 8.0; -eedy > qo- 0 / 6.8; -ol > o- 0 / 6.7; -in > ote- 0 / 6.0; -or > a- 0 / 5.8
+
+== book hand 3 | clean | form end | drawn turn 47 | against inner slip: 890 kept against 958.5 of 3107
+  more on the drawn wheel: -ey > qok- 60 / 39.0; -ol > she- 17 / 2.5; -os > a- 16 / 2.4; -in > oka- 18 / 4.5; -s > a- 17 / 4.2; -in > a- 19 / 6.7; -aiin > a- 19 / 6.7; -ey > qo- 34 / 22.1; -aiin > oka- 15 / 3.8; -aiin > ot- 27 / 16.2; -ar > ote- 9 / 0.9; -al > ot- 12 / 4.2
+  less: -ar > a- 0 / 26.6; -edy > qok- 0 / 21.4; -o > l- 0 / 20.2; -r > a- 0 / 15.9; -edy > qo- 0 / 10.8; -eedy > qok- 0 / 10.5; -or > a- 0 / 7.8; -aiin > ote- 0 / 7.0; -edy > qoka- 0 / 7.0; -al > a- 0 / 6.0; -eedy > qo- 0 / 6.0; -l > a- 0 / 5.8

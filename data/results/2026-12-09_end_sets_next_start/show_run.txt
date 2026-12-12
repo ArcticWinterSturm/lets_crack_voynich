@@ -1,0 +1,389 @@
+lines word by word (raw text): the end of the word before and its inner items, what lies above them, what stands
+per line the turn that keeps most seams of its paragraph; `under` = the same among the turns that lay oteeody under qokar
+
+f66r.50 | form start | paragraph: best turn 65 keeps 15 of 34, under turn 65 keeps 15
+    pdaiin       -daiin  > oteedy       ote   - | best  65 | no   | end of chedaiin daiin | above: ddal qokar k sher
+    oteedy       -teedy  > opchedy      op    - | best  65 | no   | end of oteeody | above: qokar
+    opchedy      -edy    > chap         ?     - | no start on ring 1
+    chap         -?      > chefchy      ?     - | no end on the inner disc
+    chefchy      -y      > shddy        sh    - | best  65 | KEPT | end of chety ofchey oteeody otey sheky y | above: v saly l m ddal yty daiir otey dkals okeey daram qokar sher saiin
+    shddy        -dy     > ypches       y     - | best  65 | no   | end of oteeody | above: qokar
+    ypches       -es     > cholpchd     ?     - | no start on ring 1
+    cholpchd     -d      > okedals      oke   - | best  65 | KEPT | end of d okeeod | above: vs ar okees o dshdy dkals oty
+
+f66r.51 | form start | paragraph: best turn 65 keeps 15 of 34, under turn 65 keeps 15
+    sair         -r      > shekey       she   - | best  65 | no   | end of ar daro dkedar kedar r tchor teodar | above: defo rkedam ofol sar pchchy a r opaiin karody shkeal saiin
+    shekey       -ey     > qokeedar     qok   - | best  65 | no   | end of ofchey otey | above: v saly sher saiin
+    qokeedar     -edar   > okal         okal  - | best  65 | no   | end of dkedar kedar teodar | above: defo pchchy a karody
+    okal         -al     > okedy        oke   - | best  65 | KEPT | end of dal deeodal otal otodal | above: dkals karody okeey okal d o
+    okedy        -edy    > qokeedy      qok   - | best  65 | KEPT | end of oteeody | above: qokar
+    qokeedy      -eedy   > qokal        qoka  - | best  65 | KEPT | end of oteeody | above: qokar
+    qokal        -al     > okedy        oke   - | best  65 | KEPT | end of dal deeodal otal otodal | above: dkals karody okeey okal d o
+    okedy        -edy    > qokshd       qok   - | best  65 | KEPT | end of oteeody | above: qokar
+
+f66r.52 | form start | paragraph: best turn 65 keeps 15 of 34, under turn 65 keeps 15
+    ykshedy      -edy    > chady        ?     - | no start on ring 1
+    chady        -dy     > cthdy        ?     - | no start on ring 1
+    cthdy        -dy     > qokees       qok   - | best  65 | KEPT | end of oteeody | above: qokar
+    qokees       -es     > cheeo        ?     - | no start on ring 1
+    cheeo        -o      > okchody      ok    - | best  65 | no   | end of daro o vo | above: vs ar soefchees l ddal pchchy shkeal dydas o
+    okchody      -ody    > chekeey      ?     - | no start on ring 1
+    chekeey      -ey     > chedy        ?     - | no start on ring 1
+    chedy        -edy    > chckhy       ?     - | no start on ring 1
+
+f66r.53 | form start | paragraph: best turn 65 keeps 15 of 34, under turn 65 keeps 15
+    shdy         -dy     > qotedy       qo    - | best  65 | KEPT | end of oteeody | above: qokar
+    qotedy       -edy    > chdy         ?     - | no start on ring 1
+    chdy         -dy     > chedy        ?     - | no start on ring 1
+    chedy        -edy    > qotedal      qo    - | best  65 | KEPT | end of oteeody | above: qokar
+    qotedal      -edal   > chcpheor     ?     - | no start on ring 1
+    chcpheor     -or     > ykady        y     - | best  65 | no   | end of tchor | above: r opaiin
+    ykady        -dy     > dar          dar   - | best  65 | no   | end of oteeody | above: qokar
+    dar          -dar    > qotey        qo    - | best  65 | no   | end of daro dkedar kedar teodar | above: defo pchchy a karody shkeal
+    qotey        -otey   > kolar        k     - | best  65 | no   | end of otey | above: sher saiin
+
+f66r.54 | form start | paragraph: best turn 65 keeps 15 of 34, under turn 65 keeps 15
+    qokeeody     -eeody  > qokeody      qok   - | best  65 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > qokeody      qok   - | best  65 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > qokar        qokar - | best  65 | KEPT | end of oteeody | above: qokar
+    qokar        -ar     > sheky        she   - | best  65 | no   | end of ar daro dkedar kedar teodar | above: defo ofol sar pchchy a karody shkeal
+    sheky        -sheky  > qokeeody     qok   - | best  65 | no   | end of sheky | above: okeey daram
+    qokeeody     -eeody  > okedy        oke   - | best  65 | no   | end of oteeody | above: qokar
+    okedy        -edy    > kodary       k     - | best  65 | no   | end of oteeody | above: qokar
+
+f66r.55 | form start | paragraph: best turn 65 keeps 15 of 34, under turn 65 keeps 15
+    ykeeody      -eeody  > choekeey     ?     - | no start on ring 1
+    choekeey     -ey     > okeody       oke   - | best  65 | no   | end of ofchey otey | above: v saly sher saiin
+    okeody       -eody   > chekeody     ?     - | no start on ring 1
+    chekeody     -eody   > qokeey       qok   - | best  65 | KEPT | end of oteeody | above: qokar
+    qokeey       -ey     > dyky         dy    - | best  65 | no   | end of ofchey otey | above: v saly sher saiin
+    dyky         -ky     > chctho       ?     - | no start on ring 1
+    chctho       -o      > rotaiin      r     - | best  65 | no   | end of daro o vo | above: vs ar soefchees l ddal pchchy shkeal dydas o
+
+f66r.56 | form start | paragraph: best turn 65 keeps 15 of 34, under turn 65 keeps 15
+    dsheol       -eol    > okaiin       oka   - | best  65 | no   | end of lkeeol | above: l m sos
+    okaiin       -aiin   > sheodaiin    she   - | best  65 | KEPT | end of aiin chedaiin daiin | above: saly ddal qokar okal k sher
+
+f57r.3 | form start | paragraph: best turn 9 keeps 7 of 18, under turn 65 keeps 7
+    qokeeody     -eeody  > cheooky      ?     - | no start on ring 1
+    cheooky      -ky     > qokeody      qok   - | best   9 | no   | end of sheky | above: dydas
+    cheooky      -ky     > qokeody      qok   - | under 65 | no   | end of sheky | above: okeey daram
+    qokeody      -eody   > sheey        she   - | best   9 | KEPT | end of oteeody | above: sher saiin
+    qokeody      -eody   > sheey        she   - | under 65 | no   | end of oteeody | above: qokar
+    sheey        -ey     > okeody       oke   - | best   9 | no   | end of ofchey otey | above: soefchees sos
+    sheey        -ey     > okeody       oke   - | under 65 | no   | end of ofchey otey | above: v saly sher saiin
+    okeody       -eody   > cheody       ?     - | no start on ring 1
+    cheody       -eody   > cheeody      ?     - | no start on ring 1
+    cheeody      -eeody  > cheekeody    ?     - | no start on ring 1
+
+f57r.4 | form start | paragraph: best turn 9 keeps 7 of 18, under turn 65 keeps 7
+    dchos        -os     > cheocthy     ?     - | no start on ring 1
+    cheocthy     -y      > cheody       ?     - | no start on ring 1
+    cheody       -eody   > qoteeody     qo    - | best   9 | no   | end of oteeody | above: sher saiin
+    cheody       -eody   > qoteeody     qo    - | under 65 | KEPT | end of oteeody | above: qokar
+    qoteeody     -oteeody > octhody      o     - | best   9 | no   | end of oteeody | above: sher saiin
+    qoteeody     -oteeody > octhody      o     - | under 65 | no   | end of oteeody | above: qokar
+    octhody      -ody    > okeeody      okee  - | best   9 | no   | end of oteeody | above: sher saiin
+    octhody      -ody    > okeeody      okee  - | under 65 | no   | end of oteeody | above: qokar
+    okeeody      -eeody  > chteody      ?     - | no start on ring 1
+    chteody      -eody   > cheody       ?     - | no start on ring 1
+    cheody       -eody   > s            s     - | best   9 | KEPT | end of oteeody | above: sher saiin
+    cheody       -eody   > s            s     - | under 65 | no   | end of oteeody | above: qokar
+
+f57r.5 | form start | paragraph: best turn 9 keeps 7 of 18, under turn 65 keeps 7
+    qokcho       -o      > daiin        daii  - | best   9 | no   | end of daro o vo | above: soeos okees o rkedam sar oty daram qokar
+    qokcho       -o      > daiin        daii  - | under 65 | no   | end of daro o vo | above: vs ar soefchees l ddal pchchy shkeal dydas o
+    daiin        -daiin  > cheeodam     ?     - | no start on ring 1
+
+f57r.6 | form start | paragraph: best turn 0 keeps 7 of 28, under turn 66 keeps 5
+    tcheodal     -eodal  > okam         oka   - | best   0 | no   | end of deeodal | above: pchchy
+    tcheodal     -eodal  > okam         oka   - | under 66 | no   | end of deeodal | above: dkals
+    okam         -m      > chckhey      ?     - | no start on ring 1
+    chckhey      -ey     > okchdy       ok    - | best   0 | no   | end of ofchey otey | above: saly soeos
+    chckhey      -ey     > okchdy       ok    - | under 66 | no   | end of ofchey otey | above: saly saiin
+    okchdy       -dy     > doctho       d     - | best   0 | KEPT | end of oteeody | above: okal d o
+    okchdy       -dy     > doctho       d     - | under 66 | no   | end of oteeody | above: qokar okal
+    doctho       -o      > opchey       op    - | best   0 | KEPT | end of daro o vo | above: d soefchees okey s opaiin dydas o saiin
+    doctho       -o      > opchey       op    - | under 66 | no   | end of daro o vo | above: ar l m ddal pchchy a shkeal o k
+    opchey       -chey   > dy           dy    - | best   0 | no   | end of ofchey | above: soeos
+    opchey       -chey   > dy           dy    - | under 66 | no   | end of ofchey | above: saly
+    dy           -dy     > kedaiin      k     - | best   0 | no   | end of oteeody | above: okal d o
+    dy           -dy     > kedaiin      k     - | under 66 | no   | end of oteeody | above: qokar okal
+    kedaiin      -edaiin > oforam       ofo   - | best   0 | no   | end of chedaiin | above: y daiir
+    kedaiin      -edaiin > oforam       ofo   - | under 66 | no   | end of chedaiin | above: ddal yty
+
+f88v.15 | form start | paragraph: best turn 65 keeps 12 of 27, under turn 65 keeps 12
+    kosholdy     -dy     > qotody       qo    - | best  65 | KEPT | end of oteeody | above: qokar
+    qotody       -ody    > opykey       op    - | best  65 | no   | end of oteeody | above: qokar
+    opykey       -ey     > oldaiin      o     - | best  65 | no   | end of ofchey otey | above: v saly sher saiin
+    oldaiin      -daiin  > qoteody      qo    - | best  65 | KEPT | end of chedaiin daiin | above: ddal qokar k sher
+    qoteody      -eody   > yfolaiin     y     - | best  65 | no   | end of oteeody | above: qokar
+    yfolaiin     -aiin   > oraiin       o     - | best  65 | KEPT | end of aiin chedaiin daiin | above: saly ddal qokar okal k sher
+
+f88v.16 | form start | paragraph: best turn 65 keeps 12 of 27, under turn 65 keeps 12
+    ysheod       -eod    > sheo         she   - | best  65 | no   | end of okeeod | above: okees o
+    sheo         -o      > sheody       she   - | best  65 | no   | end of daro o vo | above: vs ar soefchees l ddal pchchy shkeal dydas o
+    sheody       -eody   > qokeody      qok   - | best  65 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > qoky         qok   - | best  65 | KEPT | end of oteeody | above: qokar
+    qoky         -ky     > chees        ?     - | no start on ring 1
+    chees        -es     > cheody       ?     - | no start on ring 1
+    cheody       -eody   > qokeody      qok   - | best  65 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > dal          dal   - | best  65 | no   | end of oteeody | above: qokar
+
+f66r.50 | form middle | paragraph: best turn 62 keeps 13 of 34, under turn 62 keeps 13
+    pdaiin       -daiin  > oteedy       ote   - | best  62 | no   | end of chedaiin daiin | above: sar okeey daram dydas
+    oteedy       -teedy  > opchedy      op    - | best  62 | no   | end of oteeody | above: qokar
+    opchedy      -edy    > chap         ?     - | no start on ring 1
+    chap         -?      > chefchy      ?     - | no end on the inner disc
+    chefchy      -y      > shddy        sh    - | best  62 | no   | end of chety ofchey oteeody otey sheky y | above: d soefchees ofol sar ddal s y otey r okeey qokar o k saiin
+    shddy        -dy     > ypches       y     - | best  62 | no   | end of oteeody | above: qokar
+    ypches       -es     > cholpchd     ?     - | no start on ring 1
+    cholpchd     -d      > okedals      oke   - | best  62 | no   | end of d okeeod | above: saly soeos vs ar daiir dshdy
+
+f66r.51 | form middle | paragraph: best turn 62 keeps 13 of 34, under turn 62 keeps 13
+    sair         -r      > shekey       she   - | best  62 | KEPT | end of ar daro dkedar kedar r tchor teodar | above: sos okey defo rkedam sh pchchy dal okal d o k sher
+    shekey       -ey     > qokeedar     qok   - | best  62 | no   | end of ofchey otey | above: o k saiin
+    qokeedar     -edar   > okal         okal  - | best  62 | no   | end of dkedar kedar teodar | above: sos okey pchchy dal
+    okal         -al     > okedy        oke   - | best  62 | no   | end of dal deeodal otal otodal | above: dshdy dal karody okal
+    okedy        -edy    > qokeedy      qok   - | best  62 | KEPT | end of oteeody | above: qokar
+    qokeedy      -eedy   > qokal        qoka  - | best  62 | KEPT | end of oteeody | above: qokar
+    qokal        -al     > okedy        oke   - | best  62 | no   | end of dal deeodal otal otodal | above: dshdy dal karody okal
+    okedy        -edy    > qokshd       qok   - | best  62 | KEPT | end of oteeody | above: qokar
+
+f66r.52 | form middle | paragraph: best turn 62 keeps 13 of 34, under turn 62 keeps 13
+    ykshedy      -edy    > chady        ?     - | no start on ring 1
+    chady        -dy     > cthdy        ?     - | no start on ring 1
+    cthdy        -dy     > qokees       qok   - | best  62 | KEPT | end of oteeody | above: qokar
+    qokees       -es     > cheeo        ?     - | no start on ring 1
+    cheeo        -o      > okchody      ok    - | best  62 | KEPT | end of daro o vo | above: saly soeos okees o d ofol dkals okal d o shkeal
+    okchody      -ody    > chekeey      ?     - | no start on ring 1
+    chekeey      -ey     > chedy        ?     - | no start on ring 1
+    chedy        -edy    > chckhy       ?     - | no start on ring 1
+
+f66r.53 | form middle | paragraph: best turn 62 keeps 13 of 34, under turn 62 keeps 13
+    shdy         -dy     > qotedy       qo    - | best  62 | KEPT | end of oteeody | above: qokar
+    qotedy       -edy    > chdy         ?     - | no start on ring 1
+    chdy         -dy     > chedy        ?     - | no start on ring 1
+    chedy        -edy    > qotedal      qo    - | best  62 | KEPT | end of oteeody | above: qokar
+    qotedal      -edal   > chcpheor     ?     - | no start on ring 1
+    chcpheor     -or     > ykady        y     - | best  62 | no   | end of tchor | above: pchchy
+    ykady        -dy     > dar          dar   - | best  62 | no   | end of oteeody | above: qokar
+    dar          -dar    > qotey        qo    - | best  62 | no   | end of daro dkedar kedar teodar | above: sos okey pchchy dal okal d o
+    qotey        -otey   > kolar        k     - | best  62 | KEPT | end of otey | above: o k
+
+f66r.54 | form middle | paragraph: best turn 62 keeps 13 of 34, under turn 62 keeps 13
+    qokeeody     -eeody  > qokeody      qok   - | best  62 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > qokeody      qok   - | best  62 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > qokar        qokar - | best  62 | KEPT | end of oteeody | above: qokar
+    qokar        -ar     > sheky        she   - | best  62 | no   | end of ar daro dkedar kedar teodar | above: sos okey rkedam sh pchchy dal okal d o
+    sheky        -sheky  > qokeeody     qok   - | best  62 | no   | end of sheky | above: r okeey
+    qokeeody     -eeody  > okedy        oke   - | best  62 | no   | end of oteeody | above: qokar
+    okedy        -edy    > kodary       k     - | best  62 | no   | end of oteeody | above: qokar
+
+f66r.55 | form middle | paragraph: best turn 62 keeps 13 of 34, under turn 62 keeps 13
+    ykeeody      -eeody  > choekeey     ?     - | no start on ring 1
+    choekeey     -ey     > okeody       oke   - | best  62 | no   | end of ofchey otey | above: o k saiin
+    okeody       -eody   > chekeody     ?     - | no start on ring 1
+    chekeody     -eody   > qokeey       qok   - | best  62 | KEPT | end of oteeody | above: qokar
+    qokeey       -ey     > dyky         dy    - | best  62 | no   | end of ofchey otey | above: o k saiin
+    dyky         -ky     > chctho       ?     - | no start on ring 1
+    chctho       -o      > rotaiin      r     - | best  62 | no   | end of daro o vo | above: saly soeos okees o d ofol dkals okal d o shkeal
+
+f66r.56 | form middle | paragraph: best turn 62 keeps 13 of 34, under turn 62 keeps 13
+    dsheol       -eol    > okaiin       oka   - | best  62 | no   | end of lkeeol | above: soefchees
+    okaiin       -aiin   > sheodaiin    she   - | best  62 | no   | end of aiin chedaiin daiin | above: v sar okeey daram qokar dydas saiin
+
+f57r.3 | form middle | paragraph: best turn 6 keeps 7 of 18, under turn 63 keeps 5
+    qokeeody     -eeody  > cheooky      ?     - | no start on ring 1
+    cheooky      -ky     > qokeody      qok   - | best   6 | no   | end of sheky | above: shkeal dydas
+    cheooky      -ky     > qokeody      qok   - | under 63 | no   | end of sheky | above: okeey
+    qokeody      -eody   > sheey        she   - | best   6 | KEPT | end of oteeody | above: sher
+    qokeody      -eody   > sheey        she   - | under 63 | no   | end of oteeody | above: qokar
+    sheey        -ey     > okeody       oke   - | best   6 | KEPT | end of ofchey otey | above: okees o d soefchees l
+    sheey        -ey     > okeody       oke   - | under 63 | no   | end of ofchey otey | above: sher saiin
+    okeody       -eody   > cheody       ?     - | no start on ring 1
+    cheody       -eody   > cheeody      ?     - | no start on ring 1
+    cheeody      -eeody  > cheekeody    ?     - | no start on ring 1
+
+f57r.4 | form middle | paragraph: best turn 6 keeps 7 of 18, under turn 63 keeps 5
+    dchos        -os     > cheocthy     ?     - | no start on ring 1
+    cheocthy     -y      > cheody       ?     - | no start on ring 1
+    cheody       -eody   > qoteeody     qo    - | best   6 | no   | end of oteeody | above: sher
+    cheody       -eody   > qoteeody     qo    - | under 63 | KEPT | end of oteeody | above: qokar
+    qoteeody     -oteeody > octhody      o     - | best   6 | no   | end of oteeody | above: sher
+    qoteeody     -oteeody > octhody      o     - | under 63 | no   | end of oteeody | above: qokar
+    octhody      -ody    > okeeody      okee  - | best   6 | no   | end of oteeody | above: sher
+    octhody      -ody    > okeeody      okee  - | under 63 | no   | end of oteeody | above: qokar
+    okeeody      -eeody  > chteody      ?     - | no start on ring 1
+    chteody      -eody   > cheody       ?     - | no start on ring 1
+    cheody       -eody   > s            s     - | best   6 | no   | end of oteeody | above: sher
+    cheody       -eody   > s            s     - | under 63 | no   | end of oteeody | above: qokar
+
+f57r.5 | form middle | paragraph: best turn 6 keeps 7 of 18, under turn 63 keeps 5
+    qokcho       -o      > daiin        daii  - | best   6 | no   | end of daro o vo | above: saly soeos vs okey defo sh dshdy okeey
+    qokcho       -o      > daiin        daii  - | under 63 | no   | end of daro o vo | above: soeos d soefchees ofol sar oty o l shkeal dydas
+    daiin        -daiin  > cheeodam     ?     - | no start on ring 1
+
+f57r.6 | form middle | paragraph: best turn 2 keeps 8 of 28, under turn 62 keeps 5
+    tcheodal     -eodal  > okam         oka   - | best   2 | no   | end of deeodal | above: opaiin
+    tcheodal     -eodal  > okam         oka   - | under 62 | no   | end of deeodal | above: dshdy
+    okam         -m      > chckhey      ?     - | no start on ring 1
+    chckhey      -ey     > okchdy       ok    - | best   2 | KEPT | end of ofchey otey | above: soeos vs okees
+    chckhey      -ey     > okchdy       ok    - | under 62 | no   | end of ofchey otey | above: o k saiin
+    okchdy       -dy     > doctho       d     - | best   2 | KEPT | end of oteeody | above: shkeal dydas
+    okchdy       -dy     > doctho       d     - | under 62 | no   | end of oteeody | above: qokar
+    doctho       -o      > opchey       op    - | best   2 | no   | end of daro o vo | above: v saly soefchees defo f daiir karody sher
+    doctho       -o      > opchey       op    - | under 62 | no   | end of daro o vo | above: saly soeos okees o d ofol dkals okal d o shkeal
+    opchey       -chey   > dy           dy    - | best   2 | no   | end of ofchey | above: okees
+    opchey       -chey   > dy           dy    - | under 62 | no   | end of ofchey | above: saiin
+    dy           -dy     > kedaiin      k     - | best   2 | no   | end of oteeody | above: shkeal dydas
+    dy           -dy     > kedaiin      k     - | under 62 | no   | end of oteeody | above: qokar
+    kedaiin      -edaiin > oforam       ofo   - | best   2 | no   | end of chedaiin | above: otey dshdy
+    kedaiin      -edaiin > oforam       ofo   - | under 62 | no   | end of chedaiin | above: sar
+
+f88v.15 | form middle | paragraph: best turn 62 keeps 12 of 27, under turn 62 keeps 12
+    kosholdy     -dy     > qotody       qo    - | best  62 | KEPT | end of oteeody | above: qokar
+    qotody       -ody    > opykey       op    - | best  62 | no   | end of oteeody | above: qokar
+    opykey       -ey     > oldaiin      o     - | best  62 | KEPT | end of ofchey otey | above: o k saiin
+    oldaiin      -daiin  > qoteody      qo    - | best  62 | no   | end of chedaiin daiin | above: sar okeey daram dydas
+    qoteody      -eody   > yfolaiin     y     - | best  62 | no   | end of oteeody | above: qokar
+    yfolaiin     -aiin   > oraiin       o     - | best  62 | KEPT | end of aiin chedaiin daiin | above: v sar okeey daram qokar dydas saiin
+
+f88v.16 | form middle | paragraph: best turn 62 keeps 12 of 27, under turn 62 keeps 12
+    ysheod       -eod    > sheo         she   - | best  62 | no   | end of okeeod | above: vs ar
+    sheo         -o      > sheody       she   - | best  62 | no   | end of daro o vo | above: saly soeos okees o d ofol dkals okal d o shkeal
+    sheody       -eody   > qokeody      qok   - | best  62 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > qoky         qok   - | best  62 | KEPT | end of oteeody | above: qokar
+    qoky         -ky     > chees        ?     - | no start on ring 1
+    chees        -es     > cheody       ?     - | no start on ring 1
+    cheody       -eody   > qokeody      qok   - | best  62 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > dal          dal   - | best  62 | no   | end of oteeody | above: qokar
+
+f66r.50 | form end | paragraph: best turn 60 keeps 15 of 34, under turn 60 keeps 15
+    pdaiin       -daiin  > oteedy       ote   - | best  60 | no   | end of chedaiin daiin | above: sar okeey shkeal
+    oteedy       -teedy  > opchedy      op    - | best  60 | no   | end of oteeody | above: daram qokar
+    opchedy      -edy    > chap         ?     - | no start on ring 1
+    chap         -?      > chefchy      ?     - | no end on the inner disc
+    chefchy      -y      > shddy        sh    - | best  60 | KEPT | end of chety ofchey oteeody otey sheky y | above: okees rkedam ofol yty daiir v daram qokar dydas sher
+    shddy        -dy     > ypches       y     - | best  60 | no   | end of oteeody | above: daram qokar
+    ypches       -es     > cholpchd     ?     - | no start on ring 1
+    cholpchd     -d      > okedals      oke   - | best  60 | no   | end of d okeeod | above: v saly soeos vs s y otey saiin
+
+f66r.51 | form end | paragraph: best turn 60 keeps 15 of 34, under turn 60 keeps 15
+    sair         -r      > shekey       she   - | best  60 | no   | end of ar daro dkedar kedar r tchor teodar | above: m sos okey rkedam oty pchchy opaiin okal okal dydas
+    shekey       -ey     > qokeedar     qok   - | best  60 | no   | end of ofchey otey | above: dydas sher
+    qokeedar     -edar   > okal         okal  - | best  60 | no   | end of dkedar kedar teodar | above: m sos oty pchchy opaiin
+    okal         -al     > okedy        oke   - | best  60 | no   | end of dal deeodal otal otodal | above: otey dshdy opaiin dal karody qokar
+    okedy        -edy    > qokeedy      qok   - | best  60 | KEPT | end of oteeody | above: daram qokar
+    qokeedy      -eedy   > qokal        qoka  - | best  60 | KEPT | end of oteeody | above: daram qokar
+    qokal        -al     > okedy        oke   - | best  60 | no   | end of dal deeodal otal otodal | above: otey dshdy opaiin dal karody qokar
+    okedy        -edy    > qokshd       qok   - | best  60 | KEPT | end of oteeody | above: daram qokar
+
+f66r.52 | form end | paragraph: best turn 60 keeps 15 of 34, under turn 60 keeps 15
+    ykshedy      -edy    > chady        ?     - | no start on ring 1
+    chady        -dy     > cthdy        ?     - | no start on ring 1
+    cthdy        -dy     > qokees       qok   - | best  60 | KEPT | end of oteeody | above: daram qokar
+    qokees       -es     > cheeo        ?     - | no start on ring 1
+    cheeo        -o      > okchody      ok    - | best  60 | KEPT | end of daro o vo | above: v saly ar rkedam dshdy dkals okal okal o l
+    okchody      -ody    > chekeey      ?     - | no start on ring 1
+    chekeey      -ey     > chedy        ?     - | no start on ring 1
+    chedy        -edy    > chckhy       ?     - | no start on ring 1
+
+f66r.53 | form end | paragraph: best turn 60 keeps 15 of 34, under turn 60 keeps 15
+    shdy         -dy     > qotedy       qo    - | best  60 | KEPT | end of oteeody | above: daram qokar
+    qotedy       -edy    > chdy         ?     - | no start on ring 1
+    chdy         -dy     > chedy        ?     - | no start on ring 1
+    chedy        -edy    > qotedal      qo    - | best  60 | KEPT | end of oteeody | above: daram qokar
+    qotedal      -edal   > chcpheor     ?     - | no start on ring 1
+    chcpheor     -or     > ykady        y     - | best  60 | no   | end of tchor | above: oty pchchy
+    ykady        -dy     > dar          dar   - | best  60 | KEPT | end of oteeody | above: daram qokar
+    dar          -dar    > qotey        qo    - | best  60 | no   | end of daro dkedar kedar teodar | above: m sos oty pchchy opaiin okal okal
+    qotey        -otey   > kolar        k     - | best  60 | no   | end of otey | above: dydas
+
+f66r.54 | form end | paragraph: best turn 60 keeps 15 of 34, under turn 60 keeps 15
+    qokeeody     -eeody  > qokeody      qok   - | best  60 | KEPT | end of oteeody | above: daram qokar
+    qokeody      -eody   > qokeody      qok   - | best  60 | KEPT | end of oteeody | above: daram qokar
+    qokeody      -eody   > qokar        qokar - | best  60 | KEPT | end of oteeody | above: daram qokar
+    qokar        -ar     > sheky        she   - | best  60 | no   | end of ar daro dkedar kedar teodar | above: m sos rkedam oty pchchy opaiin okal okal
+    sheky        -sheky  > qokeeody     qok   - | best  60 | no   | end of sheky | above: v
+    qokeeody     -eeody  > okedy        oke   - | best  60 | no   | end of oteeody | above: daram qokar
+    okedy        -edy    > kodary       k     - | best  60 | no   | end of oteeody | above: daram qokar
+
+f66r.55 | form end | paragraph: best turn 60 keeps 15 of 34, under turn 60 keeps 15
+    ykeeody      -eeody  > choekeey     ?     - | no start on ring 1
+    choekeey     -ey     > okeody       oke   - | best  60 | no   | end of ofchey otey | above: dydas sher
+    okeody       -eody   > chekeody     ?     - | no start on ring 1
+    chekeody     -eody   > qokeey       qok   - | best  60 | KEPT | end of oteeody | above: daram qokar
+    qokeey       -ey     > dyky         dy    - | best  60 | KEPT | end of ofchey otey | above: dydas sher
+    dyky         -ky     > chctho       ?     - | no start on ring 1
+    chctho       -o      > rotaiin      r     - | best  60 | KEPT | end of daro o vo | above: v saly ar rkedam dshdy dkals okal okal o l
+
+f66r.56 | form end | paragraph: best turn 60 keeps 15 of 34, under turn 60 keeps 15
+    dsheol       -eol    > okaiin       oka   - | best  60 | no   | end of lkeeol | above: d soefchees
+    okaiin       -aiin   > sheodaiin    she   - | best  60 | no   | end of aiin chedaiin daiin | above: sar okeey daram shkeal saiin
+
+f57r.3 | form end | paragraph: best turn 5 keeps 8 of 18, under turn 62 keeps 6
+    qokeeody     -eeody  > cheooky      ?     - | no start on ring 1
+    cheooky      -ky     > qokeody      qok   - | best   5 | no   | end of sheky | above: shkeal dydas
+    cheooky      -ky     > qokeody      qok   - | under 62 | no   | end of sheky | above: okeey
+    qokeody      -eody   > sheey        she   - | best   5 | KEPT | end of oteeody | above: sher saiin
+    qokeody      -eody   > sheey        she   - | under 62 | no   | end of oteeody | above: qokar okal
+    sheey        -ey     > okeody       oke   - | best   5 | KEPT | end of ofchey otey | above: okees o d soefchees l
+    sheey        -ey     > okeody       oke   - | under 62 | no   | end of ofchey otey | above: v k sher saiin
+    okeody       -eody   > cheody       ?     - | no start on ring 1
+    cheody       -eody   > cheeody      ?     - | no start on ring 1
+    cheeody      -eeody  > cheekeody    ?     - | no start on ring 1
+
+f57r.4 | form end | paragraph: best turn 5 keeps 8 of 18, under turn 62 keeps 6
+    dchos        -os     > cheocthy     ?     - | no start on ring 1
+    cheocthy     -y      > cheody       ?     - | no start on ring 1
+    cheody       -eody   > qoteeody     qo    - | best   5 | no   | end of oteeody | above: sher saiin
+    cheody       -eody   > qoteeody     qo    - | under 62 | KEPT | end of oteeody | above: qokar okal
+    qoteeody     -oteeody > octhody      o     - | best   5 | no   | end of oteeody | above: sher saiin
+    qoteeody     -oteeody > octhody      o     - | under 62 | KEPT | end of oteeody | above: qokar okal
+    octhody      -ody    > okeeody      okee  - | best   5 | no   | end of oteeody | above: sher saiin
+    octhody      -ody    > okeeody      okee  - | under 62 | no   | end of oteeody | above: qokar okal
+    okeeody      -eeody  > chteody      ?     - | no start on ring 1
+    chteody      -eody   > cheody       ?     - | no start on ring 1
+    cheody       -eody   > s            s     - | best   5 | KEPT | end of oteeody | above: sher saiin
+    cheody       -eody   > s            s     - | under 62 | no   | end of oteeody | above: qokar okal
+
+f57r.5 | form end | paragraph: best turn 5 keeps 8 of 18, under turn 62 keeps 6
+    qokcho       -o      > daiin        daii  - | best   5 | no   | end of daro o vo | above: saly soeos okey sh dshdy okeey
+    qokcho       -o      > daiin        daii  - | under 62 | no   | end of daro o vo | above: saly soeos o d ofol dkals oty o l shkeal
+    daiin        -daiin  > cheeodam     ?     - | no start on ring 1
+
+f57r.6 | form end | paragraph: best turn 1 keeps 8 of 28, under turn 62 keeps 7
+    tcheodal     -eodal  > okam         oka   - | best   1 | no   | end of deeodal | above: opaiin
+    tcheodal     -eodal  > okam         oka   - | under 62 | no   | end of deeodal | above: dkals
+    okam         -m      > chckhey      ?     - | no start on ring 1
+    chckhey      -ey     > okchdy       ok    - | best   1 | KEPT | end of ofchey otey | above: soeos vs okees
+    chckhey      -ey     > okchdy       ok    - | under 62 | no   | end of ofchey otey | above: v k sher saiin
+    okchdy       -dy     > doctho       d     - | best   1 | KEPT | end of oteeody | above: dydas
+    okchdy       -dy     > doctho       d     - | under 62 | no   | end of oteeody | above: qokar okal
+    doctho       -o      > opchey       op    - | best   1 | no   | end of daro o vo | above: v soefchees defo daiir karody sher saiin
+    doctho       -o      > opchey       op    - | under 62 | no   | end of daro o vo | above: saly soeos o d ofol dkals oty o l shkeal
+    opchey       -chey   > dy           dy    - | best   1 | no   | end of ofchey | above: okees
+    opchey       -chey   > dy           dy    - | under 62 | no   | end of ofchey | above: v saiin
+    dy           -dy     > kedaiin      k     - | best   1 | no   | end of oteeody | above: dydas
+    dy           -dy     > kedaiin      k     - | under 62 | no   | end of oteeody | above: qokar okal
+    kedaiin      -edaiin > oforam       ofo   - | best   1 | no   | end of chedaiin | above: dshdy
+    kedaiin      -edaiin > oforam       ofo   - | under 62 | no   | end of chedaiin | above: ddal
+
+f88v.15 | form end | paragraph: best turn 61 keeps 12 of 27, under turn 61 keeps 12
+    kosholdy     -dy     > qotody       qo    - | best  61 | KEPT | end of oteeody | above: qokar
+    qotody       -ody    > opykey       op    - | best  61 | no   | end of oteeody | above: qokar
+    opykey       -ey     > oldaiin      o     - | best  61 | KEPT | end of ofchey otey | above: o k saiin
+    oldaiin      -daiin  > qoteody      qo    - | best  61 | no   | end of chedaiin daiin | above: ddal okeey daram dydas
+    qoteody      -eody   > yfolaiin     y     - | best  61 | no   | end of oteeody | above: qokar
+    yfolaiin     -aiin   > oraiin       o     - | best  61 | KEPT | end of aiin chedaiin daiin | above: v ddal okeey daram qokar dydas saiin
+
+f88v.16 | form end | paragraph: best turn 61 keeps 12 of 27, under turn 61 keeps 12
+    ysheod       -eod    > sheo         she   - | best  61 | no   | end of okeeod | above: vs ar
+    sheo         -o      > sheody       she   - | best  61 | no   | end of daro o vo | above: saly okees sh dkals okal d shkeal
+    sheody       -eody   > qokeody      qok   - | best  61 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > qoky         qok   - | best  61 | KEPT | end of oteeody | above: qokar
+    qoky         -ky     > chees        ?     - | no start on ring 1
+    chees        -es     > cheody       ?     - | no start on ring 1
+    cheody       -eody   > qokeody      qok   - | best  61 | KEPT | end of oteeody | above: qokar
+    qokeody      -eody   > dal          dal   - | best  61 | no   | end of oteeody | above: qokar

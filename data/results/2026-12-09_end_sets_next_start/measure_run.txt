@@ -1,0 +1,362 @@
+measures of above_common (module, Measure) | nulls of wheels 20 draws, of the text 50
+per null: the drawn wheel minus the mean of the null (above how many of its draws)
+
+== hand 2 | raw | 4481 words, 3980 neighbours, with an end and a start 3368, yq 855 | positive excess of the book's table 1037 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 65 | excess on kept 0.404, neighbours kept 0.331
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.375     -0.002 (8 of 20)    +0.003 (12 of 20)     -0.027 (3 of 20)    -0.001 (10 of 20)    +0.054 (50 of 50)    +0.081 (49 of 50)
+    stretch         +0.428    +0.024 (16 of 20)    +0.027 (18 of 20)    +0.004 (12 of 20)    +0.021 (18 of 20)    +0.048 (50 of 50)    +0.100 (50 of 50)
+    hand rest       +0.262    +0.017 (12 of 20)    +0.007 (13 of 20)     -0.020 (7 of 20)    +0.007 (12 of 20)    +0.021 (49 of 50)    +0.031 (36 of 50)
+    stretch rest    +0.351    +0.043 (18 of 20)    +0.037 (19 of 20)    +0.023 (18 of 20)    +0.031 (19 of 20)    +0.023 (50 of 50)    +0.064 (49 of 50)
+    bound hand      -0.002    +0.011 (14 of 20)    +0.007 (11 of 20)     -0.011 (8 of 20)    +0.009 (13 of 20)     -0.016 (1 of 50)    -0.005 (21 of 50)
+    bound stretch   +0.020    +0.030 (18 of 20)    +0.028 (18 of 20)    +0.007 (11 of 20)    +0.030 (18 of 20)    -0.004 (14 of 50)    +0.020 (45 of 50)
+    seam            +0.072    +0.014 (15 of 20)    +0.017 (15 of 20)    +0.024 (19 of 20)    +0.021 (16 of 20)                    -    +0.064 (50 of 50)
+  form middle | turn of the hand 63 | excess on kept 0.318, neighbours kept 0.275
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.315     -0.055 (0 of 20)     -0.057 (1 of 20)     -0.036 (1 of 20)     -0.055 (0 of 20)    +0.036 (50 of 50)    +0.027 (36 of 50)
+    stretch         +0.386     -0.015 (4 of 20)     -0.018 (4 of 20)    +0.000 (12 of 20)     -0.017 (3 of 20)    +0.026 (50 of 50)    +0.062 (48 of 50)
+    hand rest       +0.181     -0.059 (1 of 20)     -0.068 (1 of 20)     -0.039 (1 of 20)     -0.066 (0 of 20)     -0.011 (6 of 50)     -0.049 (7 of 50)
+    stretch rest    +0.303    -0.005 (10 of 20)     -0.015 (4 of 20)    +0.004 (12 of 20)     -0.012 (4 of 20)     -0.017 (1 of 50)    +0.018 (35 of 50)
+    bound hand      -0.051     -0.034 (3 of 20)     -0.044 (1 of 20)     -0.013 (4 of 20)     -0.030 (2 of 20)     -0.029 (0 of 50)     -0.042 (5 of 50)
+    bound stretch   -0.025     -0.011 (6 of 20)     -0.019 (5 of 20)    +0.005 (13 of 20)     -0.008 (7 of 20)     -0.018 (0 of 50)    -0.016 (10 of 50)
+    seam            +0.044     -0.009 (7 of 20)     -0.002 (9 of 20)     -0.004 (7 of 20)     -0.009 (8 of 20)                    -    +0.037 (49 of 50)
+  form end | turn of the hand 60 | excess on kept 0.340, neighbours kept 0.289
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.340     -0.032 (2 of 20)     -0.034 (1 of 20)     -0.043 (1 of 20)     -0.025 (5 of 20)    +0.037 (50 of 50)    +0.047 (40 of 50)
+    stretch         +0.395     -0.007 (7 of 20)     -0.007 (8 of 20)     -0.018 (2 of 20)    -0.005 (10 of 20)    +0.029 (50 of 50)    +0.069 (48 of 50)
+    hand rest       +0.215     -0.021 (5 of 20)     -0.038 (3 of 20)     -0.023 (4 of 20)     -0.027 (5 of 20)    -0.004 (14 of 50)    -0.014 (19 of 50)
+    stretch rest    +0.313    +0.008 (15 of 20)    -0.001 (10 of 20)    +0.008 (16 of 20)    -0.000 (12 of 20)    -0.005 (11 of 50)    +0.030 (39 of 50)
+    bound hand      -0.043     -0.023 (5 of 20)     -0.030 (3 of 20)     -0.024 (2 of 20)     -0.022 (5 of 20)     -0.031 (0 of 50)     -0.039 (7 of 50)
+    bound stretch   -0.015     -0.001 (8 of 20)    -0.005 (10 of 20)    -0.000 (12 of 20)    +0.002 (11 of 20)     -0.014 (0 of 50)    -0.008 (18 of 50)
+    seam            +0.050     -0.007 (9 of 20)    -0.003 (11 of 20)    +0.004 (10 of 20)     -0.006 (7 of 20)                    -    +0.041 (49 of 50)
+
+== hand 2 | clean | 4367 words, 3928 neighbours, with an end and a start 3183, yq 750 | positive excess of the book's table 1072 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 65 | excess on kept 0.388, neighbours kept 0.326
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.386    +0.003 (12 of 20)    +0.014 (12 of 20)     -0.015 (5 of 20)    +0.004 (12 of 20)    +0.075 (50 of 50)    +0.102 (49 of 50)
+    stretch         +0.445    +0.028 (17 of 20)    +0.034 (18 of 20)    +0.014 (16 of 20)    +0.026 (18 of 20)    +0.062 (50 of 50)    +0.115 (49 of 50)
+    hand rest       +0.286    +0.022 (14 of 20)    +0.026 (14 of 20)     -0.005 (9 of 20)    +0.007 (11 of 20)    +0.036 (50 of 50)    +0.044 (42 of 50)
+    stretch rest    +0.377    +0.041 (19 of 20)    +0.040 (20 of 20)    +0.028 (20 of 20)    +0.033 (19 of 20)    +0.027 (50 of 50)    +0.076 (48 of 50)
+    bound hand      +0.006    +0.014 (16 of 20)    +0.014 (14 of 20)     -0.005 (8 of 20)    +0.012 (13 of 20)    -0.005 (13 of 50)    +0.010 (30 of 50)
+    bound stretch   +0.031    +0.038 (17 of 20)    +0.038 (18 of 20)    +0.018 (17 of 20)    +0.038 (20 of 20)    +0.011 (50 of 50)    +0.035 (49 of 50)
+    seam            +0.062    +0.011 (13 of 20)    +0.019 (16 of 20)    +0.019 (18 of 20)    +0.026 (17 of 20)                    -    +0.064 (50 of 50)
+  form middle | turn of the hand 63 | excess on kept 0.298, neighbours kept 0.263
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.313     -0.064 (0 of 20)     -0.061 (1 of 20)     -0.044 (0 of 20)     -0.064 (0 of 20)    +0.027 (48 of 50)    +0.040 (44 of 50)
+    stretch         +0.396     -0.015 (4 of 20)     -0.017 (3 of 20)     -0.001 (9 of 20)     -0.019 (2 of 20)    +0.031 (50 of 50)    +0.072 (49 of 50)
+    hand rest       +0.189     -0.070 (1 of 20)     -0.073 (1 of 20)     -0.050 (0 of 20)     -0.076 (0 of 20)     -0.069 (5 of 50)     -0.046 (8 of 50)
+    stretch rest    +0.337    +0.002 (12 of 20)     -0.003 (6 of 20)    +0.011 (16 of 20)     -0.005 (7 of 20)     -0.017 (4 of 50)    +0.037 (40 of 50)
+    bound hand      -0.057     -0.044 (1 of 20)     -0.050 (2 of 20)     -0.024 (2 of 20)     -0.042 (1 of 20)     -0.023 (0 of 50)     -0.039 (5 of 50)
+    bound stretch   -0.026     -0.014 (5 of 20)     -0.020 (6 of 20)    -0.000 (10 of 20)     -0.013 (4 of 20)     -0.011 (0 of 50)    -0.015 (10 of 50)
+    seam            +0.036     -0.007 (6 of 20)     -0.001 (9 of 20)     -0.003 (9 of 20)     -0.009 (8 of 20)                    -    +0.035 (48 of 50)
+  form end | turn of the hand 60 | excess on kept 0.315, neighbours kept 0.274
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.329     -0.053 (2 of 20)     -0.043 (1 of 20)     -0.051 (0 of 20)     -0.041 (0 of 20)    +0.041 (50 of 50)    +0.049 (45 of 50)
+    stretch         +0.402     -0.012 (5 of 20)     -0.009 (5 of 20)     -0.016 (0 of 20)     -0.010 (6 of 20)    +0.033 (50 of 50)    +0.074 (48 of 50)
+    hand rest       +0.210     -0.049 (4 of 20)     -0.050 (2 of 20)     -0.033 (3 of 20)     -0.048 (0 of 20)     -0.013 (5 of 50)    -0.020 (16 of 50)
+    stretch rest    +0.333    +0.003 (11 of 20)     -0.005 (6 of 20)    +0.007 (13 of 20)     -0.007 (7 of 20)     -0.011 (2 of 50)    +0.034 (42 of 50)
+    bound hand      -0.052     -0.036 (4 of 20)     -0.037 (2 of 20)     -0.024 (1 of 20)     -0.031 (2 of 20)     -0.035 (0 of 50)     -0.044 (2 of 50)
+    bound stretch   -0.017     -0.005 (8 of 20)     -0.005 (9 of 20)    +0.002 (12 of 20)     -0.001 (9 of 20)     -0.012 (0 of 50)    -0.011 (12 of 50)
+    seam            +0.042    -0.004 (10 of 20)    -0.000 (10 of 20)    +0.002 (10 of 20)     -0.006 (8 of 20)                    -    +0.042 (49 of 50)
+
+== hand 3 | raw | 5589 words, 5028 neighbours, with an end and a start 4082, yq 717 | positive excess of the book's table 1232 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 65 | excess on kept 0.388, neighbours kept 0.295
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.367    +0.035 (17 of 20)    +0.057 (19 of 20)    +0.030 (16 of 20)    +0.047 (18 of 20)    +0.070 (50 of 50)    +0.177 (50 of 50)
+    stretch         +0.437    +0.025 (19 of 20)    +0.031 (20 of 20)    +0.014 (18 of 20)    +0.028 (20 of 20)    +0.039 (50 of 50)    +0.142 (50 of 50)
+    hand rest       +0.313    +0.051 (19 of 20)    +0.066 (19 of 20)    +0.040 (17 of 20)    +0.058 (18 of 20)    +0.052 (50 of 50)    +0.153 (50 of 50)
+    stretch rest    +0.412    +0.025 (19 of 20)    +0.026 (20 of 20)    +0.017 (20 of 20)    +0.024 (20 of 20)    +0.021 (50 of 50)    +0.126 (50 of 50)
+    bound hand      +0.046    +0.039 (17 of 20)    +0.049 (19 of 20)    +0.032 (16 of 20)    +0.055 (20 of 20)    +0.020 (50 of 50)    +0.053 (49 of 50)
+    bound stretch   +0.045    +0.047 (18 of 20)    +0.051 (20 of 20)    +0.033 (19 of 20)    +0.053 (20 of 20)    +0.029 (50 of 50)    +0.047 (50 of 50)
+    seam            +0.092    +0.023 (15 of 20)    +0.033 (19 of 20)    +0.028 (15 of 20)    +0.021 (16 of 20)                    -    +0.079 (50 of 50)
+  form middle | turn of the hand 63 | excess on kept 0.321, neighbours kept 0.247
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.303     -0.020 (7 of 20)     -0.016 (7 of 20)     -0.001 (8 of 20)     -0.015 (6 of 20)    +0.021 (50 of 50)    +0.115 (50 of 50)
+    stretch         +0.413    +0.005 (16 of 20)    +0.004 (13 of 20)    +0.014 (20 of 20)    +0.004 (13 of 20)    +0.022 (50 of 50)    +0.121 (50 of 50)
+    hand rest       +0.235     -0.022 (8 of 20)     -0.022 (7 of 20)     -0.015 (6 of 20)     -0.017 (7 of 20)     -0.026 (3 of 50)    +0.079 (47 of 50)
+    stretch rest    +0.404    +0.017 (18 of 20)    +0.016 (17 of 20)    +0.013 (19 of 20)    +0.014 (18 of 20)    +0.013 (50 of 50)    +0.120 (50 of 50)
+    bound hand      -0.018    -0.008 (11 of 20)     -0.021 (3 of 20)    +0.011 (12 of 20)     -0.003 (6 of 20)    -0.001 (23 of 50)    -0.012 (16 of 50)
+    bound stretch   +0.002    +0.011 (14 of 20)    +0.002 (11 of 20)    +0.025 (18 of 20)    +0.012 (16 of 20)    +0.006 (47 of 50)    +0.007 (38 of 50)
+    seam            +0.073    +0.008 (11 of 20)    +0.016 (14 of 20)     +0.000 (7 of 20)     -0.002 (7 of 20)                    -    +0.057 (49 of 50)
+  form end | turn of the hand 62 | excess on kept 0.343, neighbours kept 0.262
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.311     -0.012 (8 of 20)     -0.009 (8 of 20)     -0.011 (7 of 20)     -0.010 (7 of 20)    +0.043 (50 of 50)    +0.122 (50 of 50)
+    stretch         +0.415    +0.006 (14 of 20)    +0.007 (15 of 20)    +0.004 (12 of 20)    +0.006 (14 of 20)    +0.025 (50 of 50)    +0.121 (50 of 50)
+    hand rest       +0.244     -0.003 (8 of 20)     -0.005 (9 of 20)    +0.011 (13 of 20)     -0.016 (6 of 20)    +0.016 (48 of 50)    +0.085 (50 of 50)
+    stretch rest    +0.394    +0.008 (13 of 20)    +0.006 (14 of 20)    +0.012 (17 of 20)    +0.008 (13 of 20)    +0.007 (47 of 50)    +0.107 (50 of 50)
+    bound hand      -0.000    +0.006 (10 of 20)     +0.000 (9 of 20)    +0.011 (14 of 20)    +0.009 (12 of 20)    +0.005 (42 of 50)    +0.008 (33 of 50)
+    bound stretch   +0.008    +0.014 (12 of 20)    +0.011 (14 of 20)    +0.018 (17 of 20)    +0.015 (15 of 20)    +0.008 (50 of 50)    +0.013 (46 of 50)
+    seam            +0.082    +0.015 (14 of 20)    +0.021 (13 of 20)    +0.006 (13 of 20)    +0.003 (12 of 20)                    -    +0.066 (50 of 50)
+
+== hand 3 | clean | 4179 words, 3775 neighbours, with an end and a start 2912, yq 469 | positive excess of the book's table 943 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 66 | excess on kept 0.346, neighbours kept 0.272
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.337    +0.001 (13 of 20)    +0.018 (13 of 20)    +0.008 (11 of 20)    +0.018 (15 of 20)    +0.039 (50 of 50)    +0.121 (50 of 50)
+    stretch         +0.471    +0.023 (19 of 20)    +0.029 (20 of 20)    +0.019 (20 of 20)    +0.026 (20 of 20)    +0.032 (50 of 50)    +0.133 (50 of 50)
+    hand rest       +0.295    +0.014 (14 of 20)    +0.021 (12 of 20)    +0.013 (12 of 20)    +0.023 (14 of 20)    +0.016 (39 of 50)    +0.103 (50 of 50)
+    stretch rest    +0.457    +0.020 (18 of 20)    +0.022 (19 of 20)    +0.018 (20 of 20)    +0.021 (19 of 20)    +0.016 (50 of 50)    +0.123 (50 of 50)
+    bound hand      +0.045    +0.038 (16 of 20)    +0.045 (19 of 20)    +0.033 (18 of 20)    +0.052 (20 of 20)    +0.021 (50 of 50)    +0.045 (46 of 50)
+    bound stretch   +0.048    +0.049 (19 of 20)    +0.052 (20 of 20)    +0.038 (20 of 20)    +0.054 (20 of 20)    +0.032 (50 of 50)    +0.047 (50 of 50)
+    seam            +0.075    +0.019 (14 of 20)    +0.027 (17 of 20)    +0.019 (15 of 20)    +0.025 (18 of 20)                    -    +0.068 (49 of 50)
+  form middle | turn of the hand 48 | excess on kept 0.306, neighbours kept 0.262
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.357    +0.028 (16 of 20)    +0.032 (18 of 20)    +0.041 (20 of 20)    +0.039 (20 of 20)    +0.054 (50 of 50)    +0.154 (50 of 50)
+    stretch         +0.450    +0.006 (16 of 20)    +0.006 (16 of 20)    +0.016 (20 of 20)    +0.005 (13 of 20)    +0.017 (50 of 50)    +0.118 (50 of 50)
+    hand rest       +0.332    +0.056 (19 of 20)    +0.051 (18 of 20)    +0.052 (18 of 20)    +0.065 (20 of 20)    +0.050 (50 of 50)    +0.148 (50 of 50)
+    stretch rest    +0.451    +0.013 (17 of 20)    +0.014 (18 of 20)    +0.013 (20 of 20)    +0.015 (19 of 20)    +0.012 (50 of 50)    +0.120 (50 of 50)
+    bound hand      -0.025     -0.015 (8 of 20)     -0.030 (2 of 20)    +0.004 (11 of 20)     -0.011 (6 of 20)    -0.002 (17 of 50)    -0.017 (11 of 50)
+    bound stretch   +0.006    +0.014 (15 of 20)    +0.004 (13 of 20)    +0.029 (20 of 20)    +0.014 (16 of 20)    +0.010 (48 of 50)    +0.013 (46 of 50)
+    seam            +0.044    -0.009 (10 of 20)    -0.001 (10 of 20)     -0.005 (7 of 20)     -0.013 (6 of 20)                    -    +0.035 (44 of 50)
+  form end | turn of the hand 62 | excess on kept 0.308, neighbours kept 0.238
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.292     -0.035 (4 of 20)     -0.029 (3 of 20)     -0.028 (3 of 20)     -0.027 (2 of 20)    +0.001 (22 of 50)    +0.081 (49 of 50)
+    stretch         +0.447    -0.001 (10 of 20)    +0.003 (11 of 20)    +0.001 (11 of 20)     +0.001 (9 of 20)    +0.015 (50 of 50)    +0.111 (50 of 50)
+    hand rest       +0.241     -0.041 (2 of 20)     -0.028 (4 of 20)     -0.011 (6 of 20)     -0.037 (3 of 20)     -0.031 (8 of 50)    +0.051 (47 of 50)
+    stretch rest    +0.442    +0.005 (11 of 20)    +0.008 (17 of 20)    +0.010 (19 of 20)    +0.006 (13 of 20)    +0.009 (48 of 50)    +0.109 (50 of 50)
+    bound hand      -0.007     -0.001 (8 of 20)     -0.007 (7 of 20)    +0.009 (11 of 20)    +0.004 (11 of 20)    +0.000 (25 of 50)    -0.002 (27 of 50)
+    bound stretch   +0.011    +0.015 (14 of 20)    +0.013 (15 of 20)    +0.024 (19 of 20)    +0.017 (17 of 20)    +0.011 (50 of 50)    +0.016 (48 of 50)
+    seam            +0.070    +0.020 (15 of 20)    +0.025 (15 of 20)    +0.013 (14 of 20)    +0.012 (13 of 20)                    -    +0.065 (48 of 50)
+
+== f57r+f88v>f66r | raw | 507 words, 447 neighbours, with an end and a start 335, yq 47 | positive excess of the book's table 106 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 66 | excess on kept 0.266, neighbours kept 0.204
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.225     -0.021 (4 of 20)     -0.000 (8 of 20)     -0.039 (0 of 20)     -0.011 (6 of 20)    +0.008 (30 of 50)    +0.058 (44 of 50)
+    stretch         +0.358    +0.014 (17 of 20)    +0.020 (17 of 20)     -0.001 (9 of 20)    +0.015 (17 of 20)    +0.024 (48 of 50)    +0.074 (49 of 50)
+    hand rest       +0.134     -0.037 (2 of 20)     -0.042 (0 of 20)     -0.044 (0 of 20)     -0.029 (3 of 20)    -0.037 (11 of 50)    -0.015 (14 of 50)
+    stretch rest    +0.337    +0.030 (18 of 20)    +0.031 (19 of 20)    +0.007 (13 of 20)    +0.019 (18 of 20)    +0.014 (37 of 50)    +0.057 (48 of 50)
+    bound hand      +0.001    +0.003 (10 of 20)    +0.003 (10 of 20)     +0.000 (9 of 20)    +0.016 (16 of 20)    -0.004 (20 of 50)    -0.001 (26 of 50)
+    bound stretch   +0.011    +0.017 (19 of 20)    +0.019 (18 of 20)     -0.004 (8 of 20)    +0.022 (19 of 20)    +0.009 (33 of 50)    +0.009 (37 of 50)
+    seam            +0.062    +0.042 (20 of 20)    +0.045 (19 of 20)    +0.014 (13 of 20)    +0.035 (18 of 20)                    -    +0.058 (50 of 50)
+  form middle | turn of the hand 62 | excess on kept 0.162, neighbours kept 0.172
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.206     -0.033 (4 of 20)     -0.028 (5 of 20)     -0.017 (6 of 20)     -0.028 (4 of 20)    +0.032 (41 of 50)    +0.047 (44 of 50)
+    stretch         +0.331     -0.006 (3 of 20)     -0.011 (4 of 20)     -0.000 (9 of 20)     -0.013 (1 of 20)    +0.011 (43 of 50)    +0.051 (48 of 50)
+    hand rest       +0.112     -0.056 (2 of 20)     -0.062 (0 of 20)     -0.055 (1 of 20)     -0.056 (0 of 20)     -0.069 (2 of 50)     -0.037 (7 of 50)
+    stretch rest    +0.319    +0.018 (16 of 20)    +0.011 (14 of 20)    +0.018 (18 of 20)    +0.002 (10 of 20)    +0.002 (29 of 50)    +0.041 (47 of 50)
+    bound hand      -0.026     -0.016 (3 of 20)     -0.024 (4 of 20)    +0.005 (14 of 20)     -0.011 (7 of 20)    -0.010 (14 of 50)     -0.025 (9 of 50)
+    bound stretch   -0.021     -0.008 (6 of 20)     -0.013 (6 of 20)    +0.007 (15 of 20)     -0.007 (7 of 20)    -0.001 (21 of 50)     -0.016 (5 of 50)
+    seam            -0.010     -0.020 (4 of 20)     -0.026 (4 of 20)     -0.041 (2 of 20)     -0.037 (3 of 20)                    -    -0.011 (14 of 50)
+  form end | turn of the hand 62 | excess on kept 0.261, neighbours kept 0.224
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.282    +0.063 (18 of 20)    +0.039 (17 of 20)    +0.038 (20 of 20)    +0.057 (17 of 20)    +0.082 (50 of 50)    +0.121 (50 of 50)
+    stretch         +0.340    +0.001 (10 of 20)    -0.001 (11 of 20)     -0.006 (4 of 20)     -0.004 (5 of 20)    +0.012 (45 of 50)    +0.059 (48 of 50)
+    hand rest       +0.201    +0.011 (12 of 20)    +0.018 (13 of 20)    +0.040 (19 of 20)    +0.023 (14 of 20)    +0.028 (43 of 50)    +0.055 (45 of 50)
+    stretch rest    +0.316    +0.008 (15 of 20)    +0.004 (10 of 20)     -0.001 (8 of 20)     -0.001 (9 of 20)    -0.003 (24 of 50)    +0.040 (46 of 50)
+    bound hand      -0.002    +0.004 (11 of 20)    +0.007 (12 of 20)    +0.022 (19 of 20)    +0.012 (16 of 20)    +0.002 (28 of 50)    -0.000 (23 of 50)
+    bound stretch   -0.004    +0.011 (16 of 20)    +0.007 (12 of 20)    +0.015 (18 of 20)    +0.011 (13 of 20)    +0.004 (34 of 50)    -0.002 (20 of 50)
+    seam            +0.037    +0.020 (15 of 20)    +0.008 (12 of 20)    +0.019 (13 of 20)    +0.016 (15 of 20)                    -    +0.032 (46 of 50)
+
+== f57r+f88v>f66r | clean | 448 words, 398 neighbours, with an end and a start 293, yq 42 | positive excess of the book's table 95 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 66 | excess on kept 0.275, neighbours kept 0.219
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.247     -0.010 (7 of 20)     -0.001 (8 of 20)     -0.025 (2 of 20)     -0.013 (7 of 20)    +0.020 (35 of 50)    +0.082 (49 of 50)
+    stretch         +0.379    +0.020 (16 of 20)    +0.026 (19 of 20)    +0.011 (16 of 20)    +0.020 (17 of 20)    +0.033 (50 of 50)    +0.085 (50 of 50)
+    hand rest       +0.171     -0.028 (4 of 20)     -0.032 (3 of 20)     -0.028 (2 of 20)     -0.020 (6 of 20)     -0.038 (8 of 50)    +0.018 (32 of 50)
+    stretch rest    +0.331    +0.006 (13 of 20)    +0.004 (12 of 20)     -0.004 (8 of 20)    -0.001 (10 of 20)    -0.003 (21 of 50)    +0.046 (47 of 50)
+    bound hand      +0.019    +0.017 (17 of 20)    +0.019 (16 of 20)    +0.020 (17 of 20)    +0.029 (19 of 20)    +0.003 (30 of 50)    +0.017 (39 of 50)
+    bound stretch   +0.038    +0.044 (19 of 20)    +0.045 (19 of 20)    +0.026 (18 of 20)    +0.042 (20 of 20)    +0.030 (49 of 50)    +0.035 (49 of 50)
+    seam            +0.056    +0.053 (19 of 20)    +0.045 (18 of 20)    +0.014 (15 of 20)    +0.040 (19 of 20)                    -    +0.054 (47 of 50)
+  form middle | turn of the hand 63 | excess on kept 0.227, neighbours kept 0.206
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.274    +0.021 (11 of 20)    +0.028 (16 of 20)    +0.028 (16 of 20)    +0.016 (13 of 20)    +0.087 (50 of 50)    +0.111 (49 of 50)
+    stretch         +0.365    +0.011 (15 of 20)    +0.012 (14 of 20)    +0.016 (15 of 20)    +0.005 (13 of 20)    +0.029 (50 of 50)    +0.072 (50 of 50)
+    hand rest       +0.201    +0.003 (10 of 20)    +0.007 (13 of 20)    +0.025 (15 of 20)    +0.004 (10 of 20)    -0.006 (22 of 50)    +0.047 (43 of 50)
+    stretch rest    +0.335    +0.004 (13 of 20)    +0.008 (14 of 20)    +0.008 (13 of 20)     +0.001 (9 of 20)    +0.003 (31 of 50)    +0.047 (47 of 50)
+    bound hand      -0.027     -0.018 (3 of 20)     -0.022 (4 of 20)    +0.001 (11 of 20)     -0.018 (6 of 20)    -0.005 (21 of 50)     -0.025 (8 of 50)
+    bound stretch   -0.019     -0.005 (7 of 20)    -0.008 (10 of 20)    +0.011 (13 of 20)     -0.010 (8 of 20)    +0.004 (32 of 50)     -0.016 (6 of 50)
+    seam            +0.021    +0.011 (13 of 20)    +0.014 (13 of 20)    +0.010 (13 of 20)    +0.008 (13 of 20)                    -    +0.019 (42 of 50)
+  form end | turn of the hand 62 | excess on kept 0.255, neighbours kept 0.231
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.289    +0.037 (18 of 20)    +0.038 (17 of 20)    +0.037 (19 of 20)    +0.032 (16 of 20)    +0.081 (48 of 50)    +0.128 (50 of 50)
+    stretch         +0.365    +0.011 (15 of 20)    +0.014 (17 of 20)    +0.008 (17 of 20)    +0.005 (11 of 20)    +0.023 (45 of 50)    +0.070 (50 of 50)
+    hand rest       +0.220    +0.023 (16 of 20)    +0.023 (14 of 20)    +0.046 (19 of 20)    +0.021 (14 of 20)    +0.016 (29 of 50)    +0.075 (50 of 50)
+    stretch rest    +0.327     -0.006 (7 of 20)    +0.002 (11 of 20)     -0.003 (5 of 20)     -0.011 (5 of 20)    -0.005 (18 of 50)    +0.041 (47 of 50)
+    bound hand      -0.005     -0.002 (9 of 20)    +0.006 (11 of 20)    +0.025 (18 of 20)    +0.008 (12 of 20)    +0.000 (23 of 50)    -0.004 (22 of 50)
+    bound stretch   +0.002    +0.015 (17 of 20)    +0.015 (15 of 20)    +0.025 (18 of 20)    +0.015 (14 of 20)    +0.010 (40 of 50)    +0.002 (28 of 50)
+    seam            +0.024    +0.020 (15 of 20)    +0.001 (12 of 20)    +0.029 (16 of 20)    +0.010 (13 of 20)                    -    +0.025 (39 of 50)
+
+== book hand 1 | raw | 10573 words, 9096 neighbours, with an end and a start 6090, yq 408 | positive excess of the book's table 1485 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 14 | excess on kept 0.240, neighbours kept 0.217
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.329    +0.013 (18 of 20)    +0.013 (17 of 20)    +0.009 (13 of 20)    +0.005 (10 of 20)    +0.021 (50 of 50)    +0.105 (50 of 50)
+    stretch         +0.451    +0.014 (20 of 20)    +0.014 (19 of 20)    +0.010 (19 of 20)    +0.011 (20 of 20)    +0.014 (50 of 50)    +0.109 (50 of 50)
+    hand rest       +0.327    +0.018 (16 of 20)    +0.018 (17 of 20)    +0.024 (17 of 20)    +0.014 (14 of 20)    +0.021 (50 of 50)    +0.103 (50 of 50)
+    stretch rest    +0.448    +0.013 (19 of 20)    +0.011 (18 of 20)    +0.011 (19 of 20)    +0.011 (20 of 20)    +0.010 (50 of 50)    +0.103 (50 of 50)
+    bound hand      -0.002    +0.010 (14 of 20)    +0.014 (15 of 20)    +0.009 (11 of 20)    +0.007 (12 of 20)    +0.011 (50 of 50)    +0.001 (25 of 50)
+    bound stretch   -0.009     +0.000 (8 of 20)    +0.002 (10 of 20)     -0.004 (9 of 20)    +0.002 (11 of 20)    +0.002 (38 of 50)     -0.007 (9 of 50)
+    seam            +0.023    +0.025 (16 of 20)    +0.022 (14 of 20)    +0.021 (17 of 20)    +0.023 (16 of 20)                    -    +0.038 (48 of 50)
+  form middle | turn of the hand 43 | excess on kept 0.235, neighbours kept 0.203
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.302     -0.018 (4 of 20)     -0.021 (3 of 20)     -0.008 (6 of 20)     -0.016 (5 of 20)    +0.001 (20 of 50)    +0.077 (50 of 50)
+    stretch         +0.444    +0.007 (15 of 20)    +0.007 (16 of 20)    +0.007 (20 of 20)    +0.005 (19 of 20)    +0.014 (50 of 50)    +0.103 (50 of 50)
+    hand rest       +0.325    +0.016 (17 of 20)    +0.003 (12 of 20)    +0.022 (16 of 20)    +0.016 (14 of 20)    +0.025 (50 of 50)    +0.093 (50 of 50)
+    stretch rest    +0.446    +0.011 (16 of 20)    +0.011 (19 of 20)    +0.009 (20 of 20)    +0.008 (19 of 20)    +0.013 (50 of 50)    +0.100 (50 of 50)
+    bound hand      -0.013    -0.005 (10 of 20)    +0.003 (15 of 20)    -0.002 (11 of 20)    -0.003 (11 of 20)    +0.005 (45 of 50)    -0.004 (23 of 50)
+    bound stretch   -0.009     -0.001 (7 of 20)     -0.002 (7 of 20)    +0.004 (15 of 20)    +0.002 (11 of 20)    +0.002 (36 of 50)    -0.001 (23 of 50)
+    seam            +0.032    +0.033 (18 of 20)    +0.038 (18 of 20)    +0.028 (20 of 20)    +0.030 (18 of 20)                    -    +0.047 (48 of 50)
+  form end | turn of the hand 60 | excess on kept 0.217, neighbours kept 0.202
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.305     -0.011 (5 of 20)     -0.017 (4 of 20)     -0.009 (6 of 20)     -0.016 (5 of 20)    +0.010 (47 of 50)    +0.088 (50 of 50)
+    stretch         +0.436    -0.001 (10 of 20)     -0.004 (4 of 20)     -0.000 (9 of 20)     -0.003 (5 of 20)    +0.009 (50 of 50)    +0.096 (50 of 50)
+    hand rest       +0.281     -0.038 (1 of 20)     -0.041 (2 of 20)     -0.026 (3 of 20)     -0.033 (4 of 20)     -0.012 (3 of 50)    +0.060 (48 of 50)
+    stretch rest    +0.435     -0.002 (9 of 20)     -0.004 (5 of 20)     +0.000 (7 of 20)     -0.002 (6 of 20)    +0.006 (48 of 50)    +0.092 (50 of 50)
+    bound hand      -0.032     -0.021 (5 of 20)     -0.019 (4 of 20)     -0.008 (9 of 20)     -0.017 (3 of 20)    +0.003 (40 of 50)     -0.027 (4 of 50)
+    bound stretch   -0.010     +0.001 (9 of 20)     -0.001 (8 of 20)    +0.006 (15 of 20)    +0.003 (12 of 20)    +0.000 (30 of 50)    -0.005 (13 of 50)
+    seam            +0.015    +0.033 (17 of 20)    +0.029 (17 of 20)    +0.020 (15 of 20)    +0.022 (15 of 20)                    -    +0.030 (43 of 50)
+
+== book hand 1 | clean | 9017 words, 7767 neighbours, with an end and a start 5126, yq 321 | positive excess of the book's table 1319 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 14 | excess on kept 0.244, neighbours kept 0.224
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.345    +0.024 (19 of 20)    +0.021 (19 of 20)    +0.022 (17 of 20)    +0.014 (17 of 20)    +0.034 (50 of 50)    +0.109 (50 of 50)
+    stretch         +0.469    +0.015 (20 of 20)    +0.015 (20 of 20)    +0.011 (20 of 20)    +0.012 (20 of 20)    +0.019 (50 of 50)    +0.101 (50 of 50)
+    hand rest       +0.342    +0.029 (18 of 20)    +0.025 (18 of 20)    +0.034 (18 of 20)    +0.021 (15 of 20)    +0.034 (50 of 50)    +0.105 (50 of 50)
+    stretch rest    +0.467    +0.014 (20 of 20)    +0.013 (19 of 20)    +0.012 (20 of 20)    +0.012 (20 of 20)    +0.015 (50 of 50)    +0.096 (50 of 50)
+    bound hand      -0.002    +0.011 (14 of 20)    +0.014 (14 of 20)    +0.009 (12 of 20)    +0.006 (12 of 20)    +0.008 (48 of 50)    +0.003 (30 of 50)
+    bound stretch   -0.008    +0.001 (10 of 20)    +0.002 (11 of 20)     -0.004 (8 of 20)    +0.002 (16 of 20)    +0.001 (33 of 50)    -0.005 (19 of 50)
+    seam            +0.020    +0.029 (17 of 20)    +0.019 (11 of 20)    +0.023 (16 of 20)    +0.025 (16 of 20)                    -    +0.032 (47 of 50)
+  form middle | turn of the hand 43 | excess on kept 0.233, neighbours kept 0.207
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.310     -0.014 (3 of 20)     -0.021 (2 of 20)     -0.007 (9 of 20)     -0.015 (5 of 20)    +0.010 (40 of 50)    +0.072 (48 of 50)
+    stretch         +0.463    +0.010 (18 of 20)    +0.008 (16 of 20)    +0.008 (20 of 20)    +0.007 (19 of 20)    +0.019 (50 of 50)    +0.097 (50 of 50)
+    hand rest       +0.332    +0.013 (15 of 20)    +0.005 (12 of 20)    +0.019 (15 of 20)    +0.011 (13 of 20)    +0.031 (50 of 50)    +0.088 (49 of 50)
+    stretch rest    +0.463    +0.010 (16 of 20)    +0.009 (18 of 20)    +0.008 (20 of 20)    +0.008 (18 of 20)    +0.017 (50 of 50)    +0.093 (50 of 50)
+    bound hand      -0.011    -0.001 (10 of 20)    +0.005 (13 of 20)    +0.002 (11 of 20)    +0.000 (11 of 20)    +0.004 (43 of 50)    +0.001 (26 of 50)
+    bound stretch   -0.007    +0.001 (11 of 20)     -0.000 (9 of 20)    +0.006 (15 of 20)    +0.004 (12 of 20)    +0.004 (42 of 50)    +0.002 (26 of 50)
+    seam            +0.026    +0.031 (18 of 20)    +0.036 (16 of 20)    +0.035 (20 of 20)    +0.036 (17 of 20)                    -    +0.042 (46 of 50)
+  form end | turn of the hand 12 | excess on kept 0.236, neighbours kept 0.201
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.306     -0.010 (4 of 20)     -0.020 (3 of 20)     -0.015 (6 of 20)     -0.023 (4 of 20)    +0.003 (29 of 50)    +0.074 (50 of 50)
+    stretch         +0.455    +0.000 (10 of 20)     -0.003 (5 of 20)    +0.000 (10 of 20)     -0.003 (6 of 20)    +0.013 (50 of 50)    +0.089 (50 of 50)
+    hand rest       +0.301     -0.017 (7 of 20)     -0.024 (4 of 20)     -0.016 (6 of 20)     -0.024 (3 of 20)    -0.000 (19 of 50)    +0.066 (50 of 50)
+    stretch rest    +0.454    -0.000 (10 of 20)     -0.002 (8 of 20)     +0.000 (9 of 20)     -0.002 (7 of 20)    +0.011 (50 of 50)    +0.085 (50 of 50)
+    bound hand      -0.032     -0.019 (6 of 20)     -0.018 (6 of 20)    -0.004 (10 of 20)     -0.016 (5 of 20)    -0.000 (26 of 50)     -0.024 (5 of 50)
+    bound stretch   -0.010     -0.001 (9 of 20)     -0.003 (8 of 20)    +0.006 (14 of 20)    +0.002 (11 of 20)    +0.001 (32 of 50)    -0.004 (16 of 50)
+    seam            +0.035    +0.058 (19 of 20)    +0.064 (19 of 20)    +0.031 (18 of 20)    +0.044 (18 of 20)                    -    +0.051 (47 of 50)
+
+== book hand 2 | raw | 10843 words, 9615 neighbours, with an end and a start 7968, yq 1563 | positive excess of the book's table 2173 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 65 | excess on kept 0.375, neighbours kept 0.299
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.345    +0.005 (10 of 20)    +0.012 (12 of 20)     -0.015 (4 of 20)    +0.006 (12 of 20)    +0.033 (50 of 50)    +0.098 (50 of 50)
+    stretch         +0.409    +0.014 (17 of 20)    +0.016 (16 of 20)    +0.001 (12 of 20)    +0.012 (18 of 20)    +0.036 (50 of 50)    +0.101 (50 of 50)
+    hand rest       +0.260    +0.019 (13 of 20)    +0.016 (13 of 20)     -0.016 (5 of 20)    +0.011 (12 of 20)    +0.006 (34 of 50)    +0.058 (45 of 50)
+    stretch rest    +0.355    +0.014 (17 of 20)    +0.011 (17 of 20)    +0.008 (17 of 20)    +0.009 (16 of 20)    +0.009 (49 of 50)    +0.070 (48 of 50)
+    bound hand      +0.009    +0.019 (16 of 20)    +0.022 (16 of 20)    +0.003 (11 of 20)    +0.024 (16 of 20)    -0.001 (18 of 50)    +0.015 (35 of 50)
+    bound stretch   +0.016    +0.028 (19 of 20)    +0.028 (18 of 20)    +0.008 (14 of 20)    +0.029 (19 of 20)    +0.005 (49 of 50)    +0.021 (46 of 50)
+    seam            +0.077    +0.015 (13 of 20)    +0.021 (17 of 20)    +0.035 (20 of 20)    +0.020 (17 of 20)                    -    +0.072 (50 of 50)
+  form middle | turn of the hand 63 | excess on kept 0.318, neighbours kept 0.253
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.295     -0.039 (1 of 20)     -0.043 (1 of 20)     -0.021 (2 of 20)     -0.042 (1 of 20)    +0.028 (50 of 50)    +0.051 (45 of 50)
+    stretch         +0.379     -0.014 (3 of 20)     -0.018 (2 of 20)    -0.002 (10 of 20)     -0.015 (1 of 20)    +0.019 (50 of 50)    +0.073 (49 of 50)
+    hand rest       +0.198     -0.039 (1 of 20)     -0.048 (2 of 20)     -0.020 (4 of 20)     -0.047 (1 of 20)    -0.032 (25 of 50)    -0.002 (24 of 50)
+    stretch rest    +0.339     -0.001 (9 of 20)     -0.008 (4 of 20)    +0.003 (12 of 20)     -0.005 (5 of 20)     -0.006 (5 of 50)    +0.056 (47 of 50)
+    bound hand      -0.041     -0.025 (3 of 20)     -0.032 (2 of 20)     -0.005 (6 of 20)     -0.020 (3 of 20)     -0.014 (0 of 50)     -0.032 (7 of 50)
+    bound stretch   -0.026     -0.011 (6 of 20)     -0.017 (5 of 20)    +0.007 (14 of 20)     -0.007 (7 of 20)     -0.009 (0 of 50)     -0.016 (9 of 50)
+    seam            +0.065    +0.009 (13 of 20)    +0.009 (13 of 20)    +0.001 (10 of 20)    +0.007 (13 of 20)                    -    +0.055 (47 of 50)
+  form end | turn of the hand 60 | excess on kept 0.330, neighbours kept 0.269
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.316     -0.018 (4 of 20)     -0.023 (1 of 20)     -0.026 (1 of 20)     -0.016 (5 of 20)    +0.028 (50 of 50)    +0.074 (48 of 50)
+    stretch         +0.388     -0.005 (8 of 20)     -0.005 (7 of 20)     -0.011 (5 of 20)     -0.005 (8 of 20)    +0.023 (50 of 50)    +0.080 (49 of 50)
+    hand rest       +0.223     -0.012 (7 of 20)     -0.023 (3 of 20)     -0.016 (4 of 20)     -0.015 (6 of 20)    -0.002 (18 of 50)    +0.032 (39 of 50)
+    stretch rest    +0.337     -0.002 (9 of 20)     -0.006 (6 of 20)    +0.002 (14 of 20)     -0.006 (6 of 20)    -0.003 (12 of 50)    +0.054 (46 of 50)
+    bound hand      -0.025     -0.005 (7 of 20)     -0.013 (6 of 20)     -0.008 (6 of 20)     -0.005 (9 of 20)     -0.015 (0 of 50)    -0.017 (12 of 50)
+    bound stretch   -0.011    +0.005 (11 of 20)    +0.002 (11 of 20)    +0.006 (13 of 20)    +0.007 (12 of 20)     -0.005 (0 of 50)    -0.004 (21 of 50)
+    seam            +0.061    -0.005 (10 of 20)    +0.005 (12 of 20)     -0.000 (8 of 20)     -0.001 (9 of 20)                    -    +0.052 (48 of 50)
+
+== book hand 2 | clean | 10162 words, 9103 neighbours, with an end and a start 7273, yq 1344 | positive excess of the book's table 2150 neighbours
+   box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 65 | excess on kept 0.367, neighbours kept 0.296
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.357    +0.009 (11 of 20)    +0.018 (13 of 20)     -0.006 (4 of 20)    +0.011 (13 of 20)    +0.060 (50 of 50)    +0.103 (50 of 50)
+    stretch         +0.425    +0.016 (17 of 20)    +0.019 (17 of 20)    +0.007 (15 of 20)    +0.015 (18 of 20)    +0.041 (50 of 50)    +0.105 (50 of 50)
+    hand rest       +0.281    +0.024 (14 of 20)    +0.023 (14 of 20)     +0.001 (7 of 20)    +0.017 (13 of 20)    +0.032 (50 of 50)    +0.064 (46 of 50)
+    stretch rest    +0.379    +0.014 (17 of 20)    +0.013 (16 of 20)    +0.013 (20 of 20)    +0.010 (16 of 20)    +0.010 (49 of 50)    +0.078 (50 of 50)
+    bound hand      +0.013    +0.021 (16 of 20)    +0.025 (17 of 20)    +0.009 (12 of 20)    +0.026 (18 of 20)    +0.007 (49 of 50)    +0.014 (34 of 50)
+    bound stretch   +0.021    +0.030 (18 of 20)    +0.032 (18 of 20)    +0.015 (18 of 20)    +0.033 (20 of 20)    +0.012 (50 of 50)    +0.022 (48 of 50)
+    seam            +0.071    +0.013 (13 of 20)    +0.021 (17 of 20)    +0.026 (17 of 20)    +0.025 (18 of 20)                    -    +0.074 (50 of 50)
+  form middle | turn of the hand 63 | excess on kept 0.297, neighbours kept 0.244
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.294     -0.047 (1 of 20)     -0.049 (1 of 20)     -0.028 (0 of 20)     -0.050 (0 of 20)    +0.005 (38 of 50)    +0.045 (40 of 50)
+    stretch         +0.392     -0.014 (2 of 20)     -0.017 (2 of 20)     -0.002 (8 of 20)     -0.015 (1 of 20)    +0.021 (50 of 50)    +0.076 (50 of 50)
+    hand rest       +0.204     -0.048 (1 of 20)     -0.055 (1 of 20)     -0.029 (2 of 20)     -0.056 (0 of 20)     -0.084 (0 of 50)    -0.007 (22 of 50)
+    stretch rest    +0.369    +0.004 (12 of 20)    -0.001 (10 of 20)    +0.009 (14 of 20)    +0.001 (11 of 20)     -0.005 (7 of 50)    +0.071 (50 of 50)
+    bound hand      -0.047     -0.034 (2 of 20)     -0.041 (1 of 20)     -0.013 (5 of 20)     -0.030 (2 of 20)     -0.014 (0 of 50)     -0.044 (2 of 50)
+    bound stretch   -0.027     -0.015 (4 of 20)     -0.021 (5 of 20)    +0.003 (11 of 20)     -0.012 (4 of 20)     -0.006 (1 of 50)     -0.020 (6 of 50)
+    seam            +0.054    +0.004 (11 of 20)    +0.009 (13 of 20)    +0.002 (10 of 20)    +0.004 (14 of 20)                    -    +0.055 (48 of 50)
+  form end | turn of the hand 60 | excess on kept 0.309, neighbours kept 0.260
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.314     -0.027 (2 of 20)     -0.027 (1 of 20)     -0.030 (0 of 20)     -0.024 (5 of 20)    +0.033 (50 of 50)    +0.063 (48 of 50)
+    stretch         +0.399     -0.009 (6 of 20)     -0.007 (6 of 20)     -0.010 (2 of 20)     -0.007 (6 of 20)    +0.024 (50 of 50)    +0.080 (50 of 50)
+    hand rest       +0.229     -0.022 (4 of 20)     -0.029 (3 of 20)     -0.021 (3 of 20)     -0.025 (6 of 20)    -0.002 (15 of 50)    +0.018 (34 of 50)
+    stretch rest    +0.360     -0.005 (9 of 20)     -0.007 (5 of 20)    +0.005 (15 of 20)     -0.007 (4 of 20)    -0.003 (10 of 50)    +0.061 (49 of 50)
+    bound hand      -0.032     -0.015 (5 of 20)     -0.020 (5 of 20)     -0.010 (6 of 20)     -0.012 (7 of 20)     -0.020 (0 of 50)     -0.025 (4 of 50)
+    bound stretch   -0.013     +0.000 (8 of 20)    +0.000 (11 of 20)    +0.007 (13 of 20)    +0.005 (10 of 20)     -0.005 (1 of 50)    -0.008 (16 of 50)
+    seam            +0.049     -0.010 (7 of 20)    +0.001 (13 of 20)    +0.001 (10 of 20)     -0.006 (8 of 20)                    -    +0.049 (49 of 50)
+
+== book hand 3 | raw | 11760 words, 10574 neighbours, with an end and a start 8404, yq 1343 | positive excess of the book's table 2424 neighbours
+   box.sources: remotefox/cteni/f58r.txt bee3d4660041 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 65 | excess on kept 0.397, neighbours kept 0.286
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.356    +0.045 (17 of 20)    +0.056 (19 of 20)    +0.022 (15 of 20)    +0.049 (18 of 20)    +0.067 (50 of 50)    +0.164 (50 of 50)
+    stretch         +0.428    +0.025 (19 of 20)    +0.031 (20 of 20)    +0.015 (18 of 20)    +0.027 (20 of 20)    +0.038 (50 of 50)    +0.134 (50 of 50)
+    hand rest       +0.292    +0.052 (19 of 20)    +0.055 (19 of 20)    +0.027 (16 of 20)    +0.046 (16 of 20)    +0.045 (50 of 50)    +0.118 (50 of 50)
+    stretch rest    +0.405    +0.023 (19 of 20)    +0.023 (20 of 20)    +0.016 (20 of 20)    +0.020 (19 of 20)    +0.021 (50 of 50)    +0.120 (50 of 50)
+    bound hand      +0.051    +0.051 (19 of 20)    +0.057 (20 of 20)    +0.039 (18 of 20)    +0.063 (20 of 20)    +0.029 (50 of 50)    +0.055 (50 of 50)
+    bound stretch   +0.042    +0.044 (18 of 20)    +0.049 (20 of 20)    +0.030 (19 of 20)    +0.052 (20 of 20)    +0.028 (50 of 50)    +0.044 (50 of 50)
+    seam            +0.111    +0.029 (15 of 20)    +0.042 (19 of 20)    +0.028 (16 of 20)    +0.034 (17 of 20)                    -    +0.086 (50 of 50)
+  form middle | turn of the hand 46 | excess on kept 0.287, neighbours kept 0.233
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.272     -0.033 (2 of 20)     -0.037 (2 of 20)     -0.013 (7 of 20)     -0.031 (2 of 20)    +0.003 (34 of 50)    +0.086 (50 of 50)
+    stretch         +0.402    +0.003 (14 of 20)    +0.001 (12 of 20)    +0.010 (18 of 20)    +0.002 (10 of 20)    +0.018 (50 of 50)    +0.111 (50 of 50)
+    hand rest       +0.252     -0.006 (8 of 20)    +0.006 (12 of 20)    +0.010 (15 of 20)     -0.003 (7 of 20)    -0.000 (22 of 50)    +0.086 (50 of 50)
+    stretch rest    +0.395    +0.013 (16 of 20)    +0.010 (15 of 20)    +0.010 (17 of 20)    +0.009 (16 of 20)    +0.009 (50 of 50)    +0.114 (50 of 50)
+    bound hand      -0.018    -0.005 (10 of 20)     -0.019 (4 of 20)    +0.013 (12 of 20)     -0.004 (9 of 20)    -0.001 (17 of 50)    -0.011 (13 of 50)
+    bound stretch   -0.004    +0.006 (13 of 20)    -0.004 (11 of 20)    +0.019 (16 of 20)    +0.008 (12 of 20)    +0.001 (31 of 50)    +0.001 (25 of 50)
+    seam            +0.054     -0.019 (7 of 20)     -0.016 (4 of 20)     -0.023 (7 of 20)     -0.024 (6 of 20)                    -    +0.036 (44 of 50)
+  form end | turn of the hand 62 | excess on kept 0.343, neighbours kept 0.249
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.322    +0.015 (14 of 20)    +0.015 (15 of 20)    +0.010 (13 of 20)    +0.020 (14 of 20)    +0.065 (50 of 50)    +0.131 (50 of 50)
+    stretch         +0.401    +0.002 (10 of 20)    +0.001 (11 of 20)    -0.001 (10 of 20)    +0.000 (10 of 20)    +0.019 (50 of 50)    +0.107 (50 of 50)
+    hand rest       +0.252    +0.007 (14 of 20)    +0.016 (15 of 20)    +0.018 (15 of 20)    +0.003 (10 of 20)    +0.009 (44 of 50)    +0.085 (50 of 50)
+    stretch rest    +0.383    +0.002 (12 of 20)     -0.000 (7 of 20)    +0.006 (14 of 20)     -0.001 (8 of 20)    +0.003 (43 of 50)    +0.101 (50 of 50)
+    bound hand      +0.007    +0.018 (14 of 20)    +0.010 (13 of 20)    +0.019 (16 of 20)    +0.018 (14 of 20)    +0.008 (50 of 50)    +0.011 (37 of 50)
+    bound stretch   +0.005    +0.011 (11 of 20)    +0.008 (12 of 20)    +0.015 (15 of 20)    +0.013 (14 of 20)    +0.006 (50 of 50)    +0.008 (41 of 50)
+    seam            +0.094    +0.016 (14 of 20)    +0.015 (13 of 20)    +0.003 (11 of 20)    +0.006 (10 of 20)                    -    +0.065 (49 of 50)
+
+== book hand 3 | clean | 9343 words, 8451 neighbours, with an end and a start 6438, yq 922 | positive excess of the book's table 1926 neighbours
+   box.sources: remotefox/cteni/f58r.txt bee3d4660041 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+  form start | turn of the hand 65 | excess on kept 0.359, neighbours kept 0.275
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.357    +0.039 (17 of 20)    +0.043 (18 of 20)    +0.016 (15 of 20)    +0.050 (18 of 20)    +0.066 (50 of 50)    +0.159 (50 of 50)
+    stretch         +0.458    +0.027 (20 of 20)    +0.031 (20 of 20)    +0.020 (20 of 20)    +0.028 (20 of 20)    +0.033 (50 of 50)    +0.144 (50 of 50)
+    hand rest       +0.306    +0.034 (18 of 20)    +0.022 (14 of 20)    +0.021 (16 of 20)    +0.039 (15 of 20)    +0.044 (50 of 50)    +0.126 (50 of 50)
+    stretch rest    +0.446    +0.024 (19 of 20)    +0.023 (20 of 20)    +0.023 (20 of 20)    +0.024 (20 of 20)    +0.019 (50 of 50)    +0.135 (50 of 50)
+    bound hand      +0.045    +0.045 (18 of 20)    +0.048 (20 of 20)    +0.031 (18 of 20)    +0.053 (20 of 20)    +0.036 (50 of 50)    +0.045 (49 of 50)
+    bound stretch   +0.043    +0.044 (19 of 20)    +0.048 (20 of 20)    +0.032 (19 of 20)    +0.049 (20 of 20)    +0.031 (50 of 50)    +0.042 (50 of 50)
+    seam            +0.084    +0.023 (14 of 20)    +0.041 (18 of 20)    +0.015 (13 of 20)    +0.038 (18 of 20)                    -    +0.069 (49 of 50)
+  form middle | turn of the hand 48 | excess on kept 0.306, neighbours kept 0.248
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.311    -0.002 (11 of 20)     -0.008 (7 of 20)    +0.016 (17 of 20)    +0.007 (14 of 20)    +0.030 (50 of 50)    +0.120 (50 of 50)
+    stretch         +0.432    +0.004 (15 of 20)    +0.002 (13 of 20)    +0.011 (20 of 20)    +0.002 (10 of 20)    +0.014 (50 of 50)    +0.124 (50 of 50)
+    hand rest       +0.298    +0.020 (14 of 20)    +0.022 (17 of 20)    +0.027 (18 of 20)    +0.028 (18 of 20)    +0.032 (50 of 50)    +0.125 (50 of 50)
+    stretch rest    +0.431    +0.007 (14 of 20)    +0.007 (15 of 20)    +0.009 (18 of 20)    +0.008 (16 of 20)    +0.006 (49 of 50)    +0.125 (50 of 50)
+    bound hand      -0.026     -0.013 (7 of 20)     -0.030 (2 of 20)    +0.004 (11 of 20)     -0.015 (5 of 20)    -0.015 (10 of 50)     -0.018 (8 of 50)
+    bound stretch   -0.003    +0.006 (13 of 20)    -0.004 (12 of 20)    +0.020 (17 of 20)    +0.006 (13 of 20)    +0.002 (38 of 50)    +0.002 (29 of 50)
+    seam            +0.058    +0.000 (10 of 20)    +0.007 (12 of 20)    +0.011 (12 of 20)    +0.010 (12 of 20)                    -    +0.039 (44 of 50)
+  form end | turn of the hand 47 | excess on kept 0.256, neighbours kept 0.232
+    measure          drawn              matched                 slip        inner matched           inner slip                order                table
+    hand            +0.286     -0.028 (5 of 20)     -0.029 (2 of 20)     -0.020 (6 of 20)     -0.022 (4 of 20)    +0.009 (43 of 50)    +0.089 (50 of 50)
+    stretch         +0.429     -0.002 (8 of 20)    -0.001 (10 of 20)     -0.002 (9 of 20)     -0.002 (8 of 20)    +0.014 (50 of 50)    +0.117 (50 of 50)
+    hand rest       +0.269    -0.004 (11 of 20)    +0.005 (11 of 20)    +0.003 (10 of 20)     -0.012 (6 of 20)    +0.006 (38 of 50)    +0.090 (50 of 50)
+    stretch rest    +0.420     -0.002 (8 of 20)     +0.000 (9 of 20)    +0.004 (14 of 20)     -0.002 (8 of 20)    +0.002 (34 of 50)    +0.114 (50 of 50)
+    bound hand      +0.004    +0.014 (14 of 20)    +0.004 (11 of 20)    +0.016 (16 of 20)    +0.012 (12 of 20)    +0.007 (49 of 50)    +0.010 (34 of 50)
+    bound stretch   +0.006    +0.011 (12 of 20)    +0.008 (12 of 20)    +0.017 (16 of 20)    +0.013 (14 of 20)    +0.008 (50 of 50)    +0.010 (42 of 50)
+    seam            +0.024     -0.029 (6 of 20)     -0.024 (5 of 20)     -0.026 (6 of 20)     -0.020 (8 of 20)                    -    +0.014 (37 of 50)
