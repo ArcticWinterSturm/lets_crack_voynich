@@ -1,4 +1,4 @@
-*Návrh pokusu od kralyka, 3. 10. 2026, doslova, jak ho poslal (anglicky). Rozbor proti měřením projektu je v `kralyk.md`.*
+*Experiment proposal from kralyk, 3 Oct 2026, verbatim, as he sent it (in English). The analysis against the project's measurements is in `kralyk.md`.*
 
 # Fixed-offset gapped word-pair test for a chained-signal cipher in the Voynich manuscript
 
