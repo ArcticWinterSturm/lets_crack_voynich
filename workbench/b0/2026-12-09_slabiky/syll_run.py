@@ -27,7 +27,9 @@ from __future__ import annotations
 import sys
 import json
 import time
+import hashlib
 import argparse
+import datetime
 import dataclasses
 from pathlib import Path
 from dataclasses import dataclass
@@ -40,6 +42,8 @@ import syll_i386
 import pair_common as pair
 import syll_common as syll
 import anchor_common as anchor
+from box import sources
+from box.control import rule
 from box.control import streams
 from box.plaintext import folded17
 
@@ -47,6 +51,34 @@ REPO = Path(__file__).resolve().parents[3]
 OUT = REPO / "data" / "results" / "2026-12-09_syllable_reader"
 CHUNK = 5
 BACK = 0.75
+REGISTRATION = OUT / "registration.json"
+FILES = (
+    "scripts/box/battery/syllable_key.py",
+    "workbench/b0/2026-12-09_slabiky/syll_text.py",
+    "workbench/b0/2026-12-09_slabiky/syll_common.py",
+    "workbench/b0/2026-12-09_slabiky/syll_run.py",
+    "workbench/b0/2026-12-08_jednotky/unit_common.py",
+    "workbench/b0/2026-12-08_dvojice/pair_common.py",
+    "workbench/b0/2026-12-08_stav/state_common.py",
+)
+READ_RULE = (
+    "a view READS a hand when, under both seeds, C, E3, E5 and G of the held-out pages stand above every one of "
+    "the 20 draws of every null of its form (line, seam, band) and G is above g_floor; cleaned and raw text are "
+    "views of their own"
+)
+G_DEFINITION = (
+    "G = (log2 P by the bigram of syllables - log2 P by their unigram) of the syllables read on the HELD-OUT pages "
+    "(the 2nd, 4th, ... page of the stretch), summed over the runs of neighbouring read words (a word the key does "
+    "not read and the end of a page break a run), divided by the number of read held-out words; the model is "
+    "box.battery.syllable_key.trained(language, across, share) of the view (period texts but the held-out one); "
+    "the key is the ONE of the eight starts with the highest score on the learning pages, no mean over starts"
+)
+G_FLOOR_RULE = (
+    "g_floor = the highest of: zero, G of any draw of any null of any plant of the gate, G of the text of any "
+    "plant of the probes of which the key gave back under 0.25 of the words it reads; fixed from plants and "
+    "their nulls alone, before the manuscript is read"
+)
+ORIGIN = "hypothesis of an outside reader, 9 Dec 2026; not a thesis of RemoteFox"
 SEEDS = (1, 2)
 STRETCHES = ("hand 2", "hand 3", "hand 2 all", "hand 3 all")
 LATIN_SLATE = "abcdefgilmnoprstu"
@@ -68,7 +100,7 @@ class Cell:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("what", choices=("run", "cells", "summary", "profiles"))
+    parser.add_argument("what", choices=("run", "cells", "summary", "profiles", "register", "verdict"))
     parser.add_argument("--stage", choices=("probe", "gate"), default="probe")
     parser.add_argument("--only", default="", help="only the cells whose name holds this text")
     parser.add_argument("--file", default="plant.jsonl")
@@ -80,6 +112,10 @@ def main() -> None:
         run([cell for cell in cells_of(OUT / args.file) if args.only in cell.name], OUT / args.file, args.stage)
     elif args.what == "profiles":
         profiles()
+    elif args.what == "register":
+        register()
+    elif args.what == "verdict":
+        verdict()
     else:
         summary(OUT / args.file)
 
@@ -167,6 +203,8 @@ def cells_of(path: Path) -> list[Cell]:
         return gate_cells()
     if path.name == "i386_gate.jsonl":
         return i386_gate_cells()
+    if path.name == "manuscript.jsonl":
+        return manuscript_cells(registered())
     if path.name == "structured.jsonl":
         return structured_cells()
     return [cell_of(parts["text"]["fields"]) for parts in stored(path).values() if "text" in parts]
@@ -423,6 +461,158 @@ def summary(path: Path) -> None:
             why = "" if found["probe"] else " (search)" if gap < 0 else " (text)"
             plant = f" | {text['back']:.3f} ({found['back_of_read']:.2f} of the read) | {gap:+.3f}{why}"
         print(f"{name} | {values} | {under} of {found['draws']} | {text['unread']:.3f}{plant} | {says}")
+
+
+def passed_views() -> tuple[list[dict], list[str]]:
+    """The views of the gate whose plant is READ on a stretch under both seeds, and every other view that was tried."""
+    gate = stored(OUT / "gate.jsonl")
+    entries, undecided = [], []
+    for name in CROSS_STRETCHES:
+        for view in GATE_VIEWS:
+            cells = [Cell(name, view, "plant", seed).name for seed in SEEDS]
+            if all("text" in gate.get(cell, {}) and verdict_of(gate[cell])["read"] for cell in cells):
+                entries.append({"stretch": name, "view": dataclasses.asdict(view)})
+            else:
+                undecided.append(f"{name} | {view}")
+    gated = {(cell.stretch, cell.view) for cell in gate_cells()}
+    tried = [*plant_cells(), *structured_cells()]
+    undecided += sorted({f"{cell.stretch} | {cell.view}" for cell in tried if (cell.stretch, cell.view) not in gated})
+    return entries, undecided
+
+
+def g_floor() -> dict[str, float]:
+    """The floor of G (G_FLOOR_RULE) and what it is taken from: the gate's nulls, the unread plants, the read plants."""
+    gate = stored(OUT / "gate.jsonl")
+    draws = [draw["gain"] for parts in gate.values() for found in nulls_of(parts).values() for draw in found]
+    unread, read = [], []
+    for name in ("plant.jsonl", "structured.jsonl", "gate.jsonl"):
+        for parts in stored(OUT / name).values():
+            if "text" not in parts or "back" not in parts["text"]:
+                continue
+            back = verdict_of(parts)["back_of_read"]
+            if back < 0.25:
+                unread.append(parts["text"]["gain"])
+            elif back >= BACK and name == "gate.jsonl":
+                read.append(parts["text"]["gain"])
+    return {
+        "g_floor": round(max(0.0, *draws, *unread), 4),
+        "highest_null_draw": round(max(draws), 4),
+        "null_draws": len(draws),
+        "highest_unread_plant": round(max(unread), 4),
+        "unread_plants": len(unread),
+        "lowest_read_plant": round(min(read), 4),
+        "read_plants": len(read),
+    }
+
+
+def register() -> None:
+    """
+    The registration before the manuscript: the rule, the views the gate passed, the views left undecided, the
+    prints of the files and of the reading layer.
+
+    Raises:
+        ValueError: A registration is already there.
+    """
+    if REGISTRATION.exists():
+        raise ValueError(f"{REGISTRATION.name} is already there: a new one is a new file by hand, the old kept as void")
+
+    entries, undecided = passed_views()
+    body = {
+        "origin": ORIGIN,
+        "registered": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
+        "read": READ_RULE,
+        "g": G_DEFINITION,
+        "g_floor_rule": G_FLOOR_RULE,
+        **g_floor(),
+        "plant_read": f"the four measures above every draw of every null under both seeds and at least {BACK} of the held-out words the key reads given back",
+        "seeds": list(SEEDS),
+        "draws": syll.DRAWS,
+        "restarts": syll.RESTARTS,
+        "manuscript": entries,
+        "undecided": undecided,
+        "files": file_shas(),
+        "sources": sources.fingerprint(),
+    }
+    REGISTRATION.write_text(
+        json.dumps({"sha256": rule.registration_sha(body), "registration": body}, ensure_ascii=False, indent=1) + "\n"
+    )
+    print(f"registered {rule.registration_sha(body)}: {len(entries)} views, {len(undecided)} undecided")
+
+
+def registered() -> dict:
+    """
+    The registration, checked against the files as they are now.
+
+    Raises:
+        ValueError: No registration, an edited one, or a file or the reading layer changed since.
+    """
+    if not REGISTRATION.exists():
+        raise ValueError("no registration: run `register` after the gate")
+
+    kept = json.loads(REGISTRATION.read_text())
+    if rule.registration_sha(kept["registration"]) != kept["sha256"]:
+        raise ValueError("the registration was edited after it was written")
+
+    changed = [name for name, sha in file_shas().items() if kept["registration"]["files"].get(name) != sha]
+    if changed:
+        raise ValueError(f"changed since the registration: {', '.join(changed)}")
+    if kept["registration"]["sources"] != sources.fingerprint():
+        raise ValueError("the reading layer changed since the registration")
+    return kept["registration"]
+
+
+def file_shas() -> dict[str, str]:
+    return {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest() for name in FILES}
+
+
+def manuscript_cells(registration: dict) -> list[Cell]:
+    return [
+        Cell(entry["stretch"], syll.View(**entry["view"]), "manuscript", seed)
+        for seed in registration["seeds"]
+        for entry in registration["manuscript"]
+    ]
+
+
+def verdict() -> None:
+    """The verdict by the registration, view by view, the plant of the gate beside the manuscript."""
+    registration = registered()
+    manuscript, gate = stored(OUT / "manuscript.jsonl"), stored(OUT / "gate.jsonl")
+    print(
+        f"registration {rule.registration_sha(registration)}; {len(registration['manuscript'])} views; rule: {registration['read']}"
+    )
+    print(
+        f"g_floor {registration['g_floor']} (highest null draw of the gate {registration['highest_null_draw']}, "
+        f"highest unread plant {registration['highest_unread_plant']}, lowest read plant {registration['lowest_read_plant']})"
+    )
+    print(
+        "view | seed | manuscript C E3 E5 G | draws under (C E3 E5 G), lowest over the nulls, of 20 | unread | plant C E3 E5 G | says"
+    )
+    reads = 0
+    for entry in registration["manuscript"]:
+        view = syll.View(**entry["view"])
+        said = []
+        for seed in registration["seeds"]:
+            parts = manuscript.get(Cell(entry["stretch"], view, "manuscript", seed).name, {})
+            if "text" not in parts:
+                print(f"{entry['stretch']} | {view} | seed {seed} | not run")
+                said.append(False)
+                continue
+
+            text, found = parts["text"], verdict_of(parts)
+            plant = gate[Cell(entry["stretch"], view, "plant", seed).name]["text"]
+            said.append(found["read"] and text["gain"] > registration["g_floor"])
+            print(
+                f"{entry['stretch']} | {view} | seed {seed} | "
+                + " ".join(f"{text[key]:.3f}" for key in syll.MEASURES)
+                + " | "
+                + " ".join(str(found["under"][key]) for key in syll.MEASURES)
+                + f" of {found['draws']} | {text['unread']:.3f} | "
+                + " ".join(f"{plant[key]:.3f}" for key in syll.MEASURES)
+                + f" | {'reads' if said[-1] else 'does not read'}"
+            )
+        reads += all(said)
+    print(f"views that read under both seeds: {reads} of {len(registration['manuscript'])}")
+    print(f"undecided (plant not read, not run on the manuscript): {len(registration['undecided'])}")
 
 
 def profiles() -> None:
