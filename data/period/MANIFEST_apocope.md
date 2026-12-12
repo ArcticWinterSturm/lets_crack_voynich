@@ -1,22 +1,22 @@
 # MANIFEST_apocope
 
-## Stav k 13. 10. 2026
+## State as of 13 Oct 2026
 
-Manifest popisuje 16 souborů ve 8 skupinách; všechny jsou na disku a všechny jsou v tabulce níže, nic nechybí ani nepřebývá. Skupiny `lombard` a `northitalian` mají další soubory v `MANIFEST_candidates.md` (`lombard_bonvesin_opere_minori.txt` a sedm souborů `northitalian_*`: pět `genovese`, `piedmontese_alione` a `short_verse`).
+The manifest describes 16 files in 8 groups; all are on disk and all are in the table below, nothing is missing and nothing is extra. The groups `lombard` and `northitalian` have further files in `MANIFEST_candidates.md` (`lombard_bonvesin_opere_minori.txt` and seven `northitalian_*` files: five `genovese`, `piedmontese_alione` and `short_verse`).
 
-| skupina | souborů | slov (`wc -w`) | slov (`\w+`) |
+| group | files | words (`wc -w`) | words (`\w+`) |
 |---|---|---|---|
-| `northitalian` | 1 | 68 730 | 67 674 |
-| `friulian` | 1 | 20 209 | 20 664 |
-| `romansh` | 2 | 101 897 | 103 644 |
-| `lombardapoc` | 2 | 9 825 | 9 695 |
-| `lombard` | 6 | 365 169 | 354 777 |
-| `ligurianapoc` | 2 | 59 237 | 59 399 |
-| `piedmontese` | 1 | 5 174 | 5 290 |
-| `sardinian` | 1 | 34 716 | 32 976 |
-| celkem | 16 | 664 957 | 654 119 |
+| `northitalian` | 1 | 68,730 | 67,674 |
+| `friulian` | 1 | 20,209 | 20,664 |
+| `romansh` | 2 | 101,897 | 103,644 |
+| `lombardapoc` | 2 | 9,825 | 9,695 |
+| `lombard` | 6 | 365,169 | 354,777 |
+| `ligurianapoc` | 2 | 59,237 | 59,399 |
+| `piedmontese` | 1 | 5,174 | 5,290 |
+| `sardinian` | 1 | 34,716 | 32,976 |
+| total | 16 | 664,957 | 654,119 |
 
-Počty slov v tabulkách níže jsou `\w+` tokeny, jak říká úvod, a s dnešními soubory se shodují přesně; `wc -w` dává u několika souborů o víc než 2 % jiné číslo jen kvůli jinému dělení slov (apostrofy, spojovníky), ne kvůli změně textu, proto je v řádcích souborů nahrazeno nebylo. Ricettario galante (Guerrini 1883) tu byl do 13. 10. 2026 jako `northitalian_ricettario_galante_bologna_1500_1520.txt`; bylo to druhé zpracování téhož vydání, které je v `MANIFEST_italianmed.md`, a soubor je smazaný. Čtou to skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`; berou texty s aspoň 12 000 slovy, z tohoto manifestu jich je 11) a vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech).
+The word counts in the tables below are `\w+` tokens, as the introduction says, and they match today's files exactly; for several files `wc -w` gives a different number by more than 2% only because of a different word division (apostrophes, hyphens), not because of a change in the text, so it was not replaced in the file rows. The Ricettario galante (Guerrini 1883) was here until 13 Oct 2026 as `northitalian_ricettario_galante_bologna_1500_1520.txt`; it was a second processing of the same edition that is in `MANIFEST_italianmed.md`, and the file is deleted. It is read by the per-text scans (`lm_scan.py`, `burst_scan.py`; they take texts with at least 12,000 words, of which 11 are from this manifest) and the per-group samples (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30,000 words per group, the same part from each work, in pieces of 2,000 words).
 
 Period corpora for apocope-oriented northern Italo-Romance / Rhaeto-Romance / Sardinian, Voynich project. Downloaded 2026-09-30. UTF-8, original spelling as in the source edition; editorial apparatus, notes, translations, page numbers removed heuristically (Python). Word = regex \w+ token; 'cons.-final' = share of tokens whose last letter is not a vowel (aeiou + accented), computed on the saved file. Prose is stored as paragraphs (OCR blocks joined, hyphenation repaired), verse one line per line.
 
