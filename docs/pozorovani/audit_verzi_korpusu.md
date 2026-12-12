@@ -1,33 +1,33 @@
-# Na které podobě textu která čísla stojí (audit tabulek, 6. 10. 2026)
+# Which form of the text which numbers stand on (audit of the tables, 6 Oct 2026)
 
-Zadání RemoteFox z noci na 6. 10.: co je změřené a v tabulkách, tomu se dá věřit, ale ověřit, že to stojí na posledních verzích korpusu. Od 4. 10. se měří proti vrstvenému korpusu (`scripts/corpus.py`, pět podob textu). Starší skripty čtou přepis vlastními čtenáři (`lines`, `pages`, `label_pages`, `q_marker`): text, jak je psán, bez sejmutí šumu a znaku navíc a bez řezu slitých slov.
+RemoteFox's assignment from the night to 6 Oct: what is measured and in the tables can be trusted, but verify that it stands on the latest versions of the corpus. Since 4 Oct measurements are made against the layered corpus (`scripts/corpus.py`, five forms of the text). Older scripts read the transcription with their own readers (`lines`, `pages`, `label_pages`, `q_marker`): the text as it is written, without removing noise and the extra sign and without a cut of the merged words.
 
-Jak audit vznikl: tři čtenáři (agenti) prošli `docs/FAKTA.md` řádek po řádku a u každého kódu dohledali skript a čtenáře, kterým čte text. Hlavní relace namátkou ověřila deset skriptů (seznam dole). Počty řádků jsou od čtenářů a přepočítané nejsou.
+How the audit came about: three readers (agents) went through `docs/FAKTA.md` line by line and for every code traced the script and the reader by which it reads the text. The main session spot-checked ten scripts (list below). The counts of lines are from the readers and have not been recomputed.
 
-## Co vyšlo
+## What came out
 
-- **Z 268 řádků s kódem jich 92 stojí na vrstveném korpusu nebo je po 4. 10. přeměřených, 145 jen na textu, jak je psán, a 15 je kvalitativních nebo bez dohledatelného skriptu.** Zbytek do součtu jsou stažené závěry oddílu N.
-- **Většina řádků „jen jak je psán“ měří věci, které řez slitých slov nemění:** stavbu slova, místa znaků, volné tvary, okraje řádku, tvary na skenech.
-- **Rizikových řádků je šestnáct.** Stojí na nich vyloučení nebo „co víme jistě“ v `docs/archiv/KARTA_2026-10-29.md` nebo `SIFRA.md` a očištění nebo řez by číslo mohly pohnout. U žádného audit nenašel důvod čekat, že by se závěr obrátil; chybějí čísla po podobách textu.
+- **Of 268 lines with a code, 92 stand on the layered corpus or have been remeasured since 4 Oct, 145 only on the text as it is written, and 15 are qualitative or without a traceable script.** The rest of the sum are withdrawn conclusions of section N.
+- **Most of the lines "only as written" measure things that the cut of merged words does not change:** word construction, places of signs, free forms, line edges, shapes on scans.
+- **There are sixteen risky lines.** The exclusions or "what we know for certain" in `docs/archiv/KARTA_2026-10-29.md` or `SIFRA.md` stand on them and cleaning or the cut could move the number. For none did the audit find a reason to expect the conclusion to reverse; what is missing are numbers by forms of the text.
 
-| kód | co říká | čím je změřen | co by očištění nebo řez mohly změnit |
+| code | what it says | by what it is measured | what cleaning or the cut could change |
 |---|---|---|---|
-| A13, A14, A15 | slovo na deseti místech; tři svázané části; sedmnáct nastavení předního kusu | `slot_rings.py` přes `label_pages` | čísla jsou zastaralá (slova mimo vzorec 28 → 8 %, předních kusů nad 1 % 22 / 15 / 14 místo 24 / 17 / 15); směr závěru drží |
-| D14, D15 | šev je sklon, ne zákon; tabulka „po kterém konci co přijde“ | `pages` | po řezu je šev silnější (0,24 → 0,35 bitu), podíly by se posunuly, směr drží |
-| D18 | šev sahá za první znak | `order_beyond_seam.py` přes `lines` | A19 říká „drží a je ostřejší“, čísla po podobách chybějí |
-| F4 | vazba sousedů je skoro celá na hranici slov | text, jak je psán | po řezu roste šev i návaznost, poměr se může změnit |
-| G5, G6, G8, G12 | konce a koncovky mimo všechny jazykové skupiny; konec i začátek patří slovu míň než v jazycích | text, jak je psán | po řezu jsou slova kratší a vazba kusů dvojnásobná (0,33 → 0,72 bitu); čísla by se mohla posunout k jazykům |
-| I10 | text stránky se k popiskům hlásí jen v lázních a slabě | text, jak je psán | podíly slov v textu se řezem mění |
-| P39, P41, P43 | stránka nemá vlastní opakované slovo; opakované řady ruky 2; lokalita slov | `lines`, `lm_gain` (2. a 3. 10.) | řez mění, co je „vlastní“ slovo dokumentu; po řezu jsou čísla jen pro část (vlastní slova 0,02 až 0,04; A19) |
-| P40 | žádný text nemá shluky, oblibu archu a nulovou návaznost naráz | text, jak je psán | návaznost po řezu 0,031, z části dílo řezu (C13) |
+| A13, A14, A15 | a word on ten places; three tied parts; seventeen settings of the front piece | `slot_rings.py` over `label_pages` | the numbers are out of date (words outside the pattern 28 → 8 %, front pieces over 1 % 22 / 15 / 14 instead of 24 / 17 / 15 places); the direction of the conclusion holds |
+| D14, D15 | the seam is a tendency, not a law; the table "what comes after which ending" | `pages` | after the cut the seam is stronger (0.24 → 0.35 bits), the shares would shift, the direction holds |
+| D18 | the seam reaches beyond the first sign | `order_beyond_seam.py` over `lines` | A19 says "it holds and is sharper", numbers by forms are missing |
+| F4 | the tie of neighbours is almost entirely on the word boundary | text as it is written | after the cut both the seam and the linkage grow, the ratio may change |
+| G5, G6, G8, G12 | endings and final parts outside all language groups; both the end and the beginning belong to the word less than in languages | text as it is written | after the cut the words are shorter and the tie of pieces double (0.33 → 0.72 bits); the numbers could shift toward languages |
+| I10 | the text of a page relates to the labels only in the baths and weakly | text as it is written | the shares of words in the text change with the cut |
+| P39, P41, P43 | a page has no own repeated word; repeated rows of hand 2; locality of words | `lines`, `lm_gain` (2 and 3 Oct) | the cut changes what an "own" word of a document is; after the cut the numbers are only for a part (own words 0.02 to 0.04; A19) |
+| P40 | no text has clusters, sheet preference and zero linkage at once | text as it is written | linkage after the cut 0.031, partly the work of the cut (C13) |
 
-## Co s tím
+## What to do about it
 
-- Šestnáct řádků přeměřit přes `corpus.lines(...)` ve všech pěti podobách textu; je to dluh v `TODO.md`.
-- Měření z noci na 6. 10. (F22 až F26, I35) čtou vrstvený korpus v pěti podobách. B9 čte syrový přepis, protože měří volné tvary, které vrstva `merged` slučuje.
+- Remeasure the sixteen lines through `corpus.lines(...)` in all five forms of the text; it is a debt in `TODO.md`.
+- The measurements from the night to 6 Oct (F22 to F26, I35) read the layered corpus in five forms. B9 reads the raw transcription, because it measures free forms, which the layer `merged` merges.
 
-## Namátková kontrola
+## Spot check
 
-Skripty a čím čtou text: `topic_locality.py` (`lines`), `order_beyond_seam.py` (`lines`, `q_marker`), `word_distance.py` (`pages`), `part_attention.py` (`pages`), `facts.py` (`lines`), `slot_rings.py` (`label_pages`), `todo_rules.py` (`lines`, `label_pages`), `transposition.py` (`q_marker`), `null_readings.py` (`label_pages`), `class_seam.py` (`order_beyond_seam`). Žádný z nich nečte `corpus`.
+Scripts and what they read the text with: `topic_locality.py` (`lines`), `order_beyond_seam.py` (`lines`, `q_marker`), `word_distance.py` (`pages`), `part_attention.py` (`pages`), `facts.py` (`lines`), `slot_rings.py` (`label_pages`), `todo_rules.py` (`lines`, `label_pages`), `transposition.py` (`q_marker`), `null_readings.py` (`label_pages`), `class_seam.py` (`order_beyond_seam`). None of them reads `corpus`.
 
-Meze: „rizikový“ je úsudek čtenářů, ne měření. Tabulky řádek po řádku, jak je čtenáři sepsali (bez diakritiky a bez redakce), jsou v `data/results/2026-10-06_audit_korpusu/`.
+Limits: "risky" is a judgement of the readers, not a measurement. The tables line by line, as the readers wrote them (without diacritics and unedited), are in `data/results/2026-10-06_audit_korpusu/`.

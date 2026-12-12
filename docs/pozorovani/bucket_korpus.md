@@ -1,306 +1,306 @@
-# Bucket korpus: každá jednotka jeden bucket
+# Bucket corpus: every unit one bucket
 
-*Pozorování, 6. 10. 2026. Návrh RemoteFox: „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní.“ ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#bucket-korpus-zadani-a-co-vyslo)). Skripty `scripts/corpus.py` (vrstva `bucket`, kontroly), `scripts/metrics.py` (podoba `bucket`, vzorky hutného textu), `scripts/archive/analysis/word_bits.py` (bity jednotky), `scripts/archive/analysis/extreme_corpora.py earn`; výpisy `data/corpus/build_run.txt`, `data/results/2026-10-06_word_bits/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`.*
+*Observation, 6 Oct 2026. RemoteFox's proposal: "If we know that every word is a bucket |beginning|root|ending|, wouldn't it make sense to have a normalisation where we make a corpus that has only this? No word 'a', if it stands alone, it should be merged to the one before or after; and throw out the illustrations and keep only dense text, where it is stable." ([wheel theory file](../../docs/pozorovani/bucket_korpus.md#bucket-corpus-the-assignment-and-what-came-out)). Scripts `scripts/corpus.py` (layer `bucket`, checks), `scripts/metrics.py` (form `bucket`, samples of dense text), `scripts/archive/analysis/word_bits.py` (bits of a unit), `scripts/archive/analysis/extreme_corpora.py earn`; outputs `data/corpus/build_run.txt`, `data/results/2026-10-06_word_bits/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`.*
 
-## Krátce
+## In short
 
-- **Podoba je postavená a je v systému měření.** Vychází z řezu na samostatná slova a 12 kusů bez jádra (`d`, `o`, `l`, `qo`, `r`, `s`, `ol`, `sol`, `sal`, `al`, `y`, `sor`) lepí k dalšímu slovu. Text odstavců má 34 730 jednotek (psaný 34 390, po řezu na samostatná slova 38 717).
-- **Podobá se psanému textu, ne řezům.** Lepení kusů vrací většinu toho, co řez rozdělil. Různých slov v 9 000 má B 1 418 (psaný 1 732, na samostatná slova 906), návaznost slov 0,010 bitu (psaný 0,005, opatrný řez 0,031).
-- **Kontrola na textu se známými hranicemi:** 96,8 % pravých jednotek vrácených celých; ze slitých hranic najde 78,1 %, ze zvlášť psaných kusů přilepí 77,7 %.
-- **Plané zásahy:** z 1 794 dvojic slepených přes mezeru rukopis 652 jako jedno slovo nepíše nikdy. Dvojici s kusem píše jinde dohromady v 64 %, dvojici s kontrolním slovem ve 23 %. Čtyři kusy z dvanácti (`al`, `sal`, `sol`, `sor`) vypadají v té kontrole jako slova.
-- **Zkouškou podoby prošla, s výhradou.** Rukopis od všech čtyř textů beze slov v ní pozná 12 měr z 36 (očištěný 11, opatrný řez 14) a z jedenácti měr očištěného textu drží 9. Podíl slov psaných jednou ale rukopis od slov losovaných podle dvou znaků neodliší, stejně jako v psaném textu.
-- **Jednotka nese 8,57 bitu** (B, prvních 20 000): začátek 2,06, jádro 4,26, koncovka 2,25. Jádro má 19 stejně častých voleb a bez jádra je 14,8 % jednotek.
-- **Kolik z „jádro má po rozdělení jen 13 voleb“ dělá řez: v B šest desetin.** Psaný text má 25 voleb, řez na samostatná slova 13, bucket korpus 19. Z poklesu o 0,96 bitu zůstane 0,38; zbytek zmizí, když se kusy bez jádra vrátí ke svým slovům. U ruky 2 a 3 je to stejně (59 a 55 %), u ruky 1 míň (37 %).
-- **Hutný text dává totéž:** jádro v B 27 / 13 / 20 voleb. V hutném vzorku zůstane ruce 1 7 024 slov z 10 481, ruce 2 9 574 z 10 806, ruce 3 11 520 z 11 703.
-- **Na bucket korpusu nejde testovat, jestli slovo bucket je.** Podoba na tom modelu stojí.
+- **The form is built and is in the measurement system.** It starts from the cut into standalone words and glues 12 pieces without a core (`d`, `o`, `l`, `qo`, `r`, `s`, `ol`, `sol`, `sal`, `al`, `y`, `sor`) to the next word. The paragraph text has 34,730 units (as written 34,390, after the cut into standalone words 38,717).
+- **It resembles the text as written, not the cuts.** The gluing of pieces returns most of what the cut divided. Distinct words in 9,000: B has 1,418 (as written 1,732, into standalone words 906), word linkage 0.010 bits (as written 0.005, careful cut 0.031).
+- **A check on a text with known boundaries:** 96.8 % of true units returned whole; of the merged boundaries it finds 78.1 %, of the separately written pieces it glues on 77.7 %.
+- **False hits:** of 1,794 pairs glued across a space, the manuscript never writes 652 as one word. It writes a pair with a piece together elsewhere in 64 %, a pair with a check word in 23 %. Four pieces of twelve (`al`, `sal`, `sol`, `sor`) look like words in that check.
+- **It passed the test of the form, with a caveat.** The manuscript is told apart from all four texts without words in it by 12 measures of 36 (cleaned 11, careful cut 14) and of the eleven measures of the cleaned text 9 hold. The share of words written once, however, does not tell the manuscript from words drawn by two signs, just as in the text as written.
+- **A unit carries 8.57 bits** (B, first 20,000): beginning 2.06, core 4.26, ending 2.25. The core has 19 equally frequent choices and 14.8 % of units are without a core.
+- **How much of "the core has only 13 choices after the split" is made by the cut: in B six tenths.** The text as written has 25 choices, the cut into standalone words 13, the bucket corpus 19. Of the drop of 0.96 bits 0.38 remains; the rest vanishes when pieces without a core are returned to their words. For hands 2 and 3 it is the same (59 and 55 %), for hand 1 less (37 %).
+- **Dense text gives the same:** core in B 27 / 13 / 20 choices. In the dense sample hand 1 keeps 7,024 words of 10,481, hand 2 9,574 of 10,806, hand 3 11,520 of 11,703.
+- **On the bucket corpus it cannot be tested whether a word is a bucket.** The form stands on that model.
 
-## Co podoba je
+## What the form is
 
-Hypotéza teorie kola říká, že pomůcka vydá na jednotku vstupu jeden bucket: začátek, jádro, koncovka. Žádná z pěti dosavadních [podob textu](../distributed/korpusy/korpusy.md) takovou jednotku nemá. Psaný text má slitá slova o dvou bucketech (`chedyqokal`) a řezy naopak vyrábějí jednotky, které bucket nejsou (`l`, `ol` odříznuté od slova). Bucket korpus je šestá podoba. Má jedno pravidlo se dvěma směry:
+The hypothesis of the wheel theory says that the aid gives out one bucket per unit of input: beginning, core, ending. None of the five existing [forms of the text](../distributed/korpusy/korpusy.md) has such a unit. The text as written has merged words of two buckets (`chedyqokal`) and the cuts on the contrary produce units that are not buckets (`l`, `ol` cut off from a word). The bucket corpus is the sixth form. It has one rule with two directions:
 
-- **Slovo ze dvou bucketů se rozdělí.** Bere se hotový [řez na samostatná slova](../distributed/korpusy/korpusy.md#rozdeleny-na-samostatna-slova) (vrstva `standing`): slovo mimo vzorec se rozdělí, jen když je celé řetízkem slov, která rukopis píše samostatně aspoň desetkrát. Nový řez se nepsal.
-- **Kus, který bucket není, se přilepí k sousedovi.** Kus je slovo bez jádra, které rukopis píše s dalším slovem většinou dohromady.
+- **A word of two buckets is split.** The finished [cut into standalone words](../distributed/korpusy/korpusy.md#rozdeleny-na-samostatna-slova) (layer `standing`) is taken: a word outside the pattern is split only when it is wholly a chain of words that the manuscript writes standalone at least ten times. No new cut was written.
+- **A piece that is not a bucket is glued to its neighbour.** A piece is a word without a core that the manuscript writes mostly together with the next word.
 
-K tomu vzorek **jen hutný text**: řádky odstavců, které nepřerušuje kresba. Není to vrstva, je to výběr řádků; podoba se dá měřit na celém textu i jen na hutném.
+On top of this a sample of **dense text only**: lines of paragraphs that are not interrupted by a drawing. It is not a layer, it is a selection of lines; the form can be measured on the whole text and on the dense one only.
 
-## Jak se pozná kus
+## How a piece is recognised
 
-Měří se stejně jako v `scripts/archive/analysis/glued_words.py` (`docs/FAKTA.md` A17), jen pro každé slovo, ne pro ruční seznam:
+It is measured in the same way as in `scripts/archive/analysis/glued_words.py` (`docs/FAKTA.md` A17), only for every word, not for a hand-made list:
 
-- **slitě:** psané slovo mimo vzorec začíná tímhle slovem a zbytek je slovo vzorce (`lchedy` = `l` + `chedy`);
-- **zvlášť:** slovo stojí před slovem vzorce a dohromady by slovem vzorce nebyly (`l chedy`).
+- **merged:** the written word outside the pattern begins with this word and the rest is a pattern word (`lchedy` = `l` + `chedy`);
+- **separately:** the word stands before a pattern word and together they would not be a pattern word (`l chedy`).
 
-Místa, kde se to poznat nedá (`o kedy` a `okedy` jsou obojí slova vzorce), se nepočítají na žádnou stranu. Kus je slovo, které má aspoň 20 takových míst a víc než 50 % z nich je psaných slitě. Učí se na textu odstavců bez šumu (34 390 slov), po sejmutí znaku navíc a se sloučenými volnými tvary.
+Places where this cannot be told (`o kedy` and `okedy` are both pattern words) are counted on neither side. A piece is a word that has at least 20 such places and more than 50 % of them are written merged. It is learned on the paragraph text without noise (34,390 words), after the removal of the extra sign and with the free forms merged.
 
-Kusem může být jen slovo **bez jádra**: samotná koncovka (`l`, `r`, `al`), samotný začátek (`o`, `d`, `qo`, `s`), nebo začátek s koncovkou (`ol`, `sol`). Slovo s jádrem je bucket vždycky. Takových slov bez jádra s aspoň 20 místy je 29 a kusem je 12 z nich:
+A piece can only be a word **without a core**: an ending alone (`l`, `r`, `al`), a beginning alone (`o`, `d`, `qo`, `s`), or a beginning with an ending (`ol`, `sol`). A word with a core is always a bucket. There are 29 such words without a core with at least 20 places and 12 of them are a piece:
 
-| slovo | slitě | zvlášť | podíl slitě | |
+| word | merged | separately | share merged | |
 |---|---|---|---|---|
-| `d` | 60 | 1 | 98 % | kus |
-| `o` | 230 | 13 | 95 % | kus |
-| `l` | 1 079 | 135 | 89 % | kus |
-| `qo` | 110 | 16 | 87 % | kus |
-| `r` | 271 | 111 | 71 % | kus |
-| `s` | 32 | 14 | 70 % | kus |
-| `ol` | 909 | 428 | 68 % | kus |
-| `sol` | 30 | 17 | 64 % | kus |
-| `sal` | 27 | 22 | 55 % | kus |
-| `al` | 161 | 133 | 55 % | kus |
-| `y` | 44 | 40 | 52 % | kus |
-| `sor` | 14 | 13 | 52 % | kus |
-| `dal` | 117 | 121 | 49 % | zůstává slovem |
-| `qol` | 94 | 108 | 47 % | zůstává slovem |
-| `dy` | 48 | 89 | 35 % | zůstává slovem |
-| `or` | 147 | 306 | 32 % | zůstává slovem |
-| `ar` | 90 | 221 | 29 % | zůstává slovem |
-| `dar` | 42 | 171 | 20 % | zůstává slovem |
-| `daiin` a `dain` | 14 | 648 | 2 % | zůstává slovem |
+| `d` | 60 | 1 | 98 % | piece |
+| `o` | 230 | 13 | 95 % | piece |
+| `l` | 1,079 | 135 | 89 % | piece |
+| `qo` | 110 | 16 | 87 % | piece |
+| `r` | 271 | 111 | 71 % | piece |
+| `s` | 32 | 14 | 70 % | piece |
+| `ol` | 909 | 428 | 68 % | piece |
+| `sol` | 30 | 17 | 64 % | piece |
+| `sal` | 27 | 22 | 55 % | piece |
+| `al` | 161 | 133 | 55 % | piece |
+| `y` | 44 | 40 | 52 % | piece |
+| `sor` | 14 | 13 | 52 % | piece |
+| `dal` | 117 | 121 | 49 % | stays a word |
+| `qol` | 94 | 108 | 47 % | stays a word |
+| `dy` | 48 | 89 | 35 % | stays a word |
+| `or` | 147 | 306 | 32 % | stays a word |
+| `ar` | 90 | 221 | 29 % | stays a word |
+| `dar` | 42 | 171 | 20 % | stays a word |
+| `daiin` and `dain` | 14 | 648 | 2 % | stays a word |
 
-Čísla jsou z celého textu odstavců. Na rukách 2 a 3, kde je měřil řádek A17, vyjde `l` 90 %, `r` 79 %, `ol` 70 %, `al` 55 %, `or` 34 %, `ar` 30 % (A17: 90 / 78 / 71 / 54 / 35 / 31 %; rozdíl dělá sejmutý šum a znak navíc).
+The numbers are from the whole paragraph text. On hands 2 and 3, where line A17 measured them, `l` comes out 90 %, `r` 79 %, `ol` 70 %, `al` 55 %, `or` 34 %, `ar` 30 % (A17: 90 / 78 / 71 / 54 / 35 / 31 %; the difference is made by the removed noise and extra sign).
 
-**Kam se kus lepí.** Dopředu, k nejbližší další jednotce téhož kusu psaní (řádek, nebo část řádku po jedné straně kresby). Víc kusů za sebou jde k témuž slovu. Kus na konci řádku nebo před kresbou jde dozadu. Kus psaní ze samých kusů zůstane jednou jednotkou, která bucket není.
+**Where a piece is glued.** Forward, to the nearest next unit of the same stretch of writing (a line, or a part of a line on one side of a drawing). Several pieces in a row go to the same word. A piece at the end of a line or before a drawing goes backward. A stretch of writing made only of pieces stays one unit that is not a bucket.
 
-## Co vrstva s textem udělá
+## What the layer does to the text
 
-Text odstavců, celý rukopis:
+Paragraph text, the whole manuscript:
 
-| | jednotek |
+| | units |
 |---|---|
-| jak je psán (bez šumu) | 34 390 |
-| po řezu na samostatná slova | 38 717 |
-| bucket korpus | 34 730 |
+| as written (without noise) | 34,390 |
+| after the cut into standalone words | 38,717 |
+| bucket corpus | 34,730 |
 
-- Slepeno je 3 999 kusů do 3 496 jednotek. U 1 302 z nich leží kus i slovo v jednom psaném slově: tam vrstva jen vrací řez na samostatná slova (`lchedy` → `l chedy` → `lchedy`). U 2 194 se lepí přes mezeru.
-- Dozadu, na konci řádku nebo před kresbou, šlo 536 kusů.
-- Kusů psaní ze samých kusů je 12.
-- Mimo vzorec slova je 22,5 % jednotek (psaný text 25,3 %, po řezu na samostatná slova 14,0 %). Lepení kusů tedy vrací většinu slov mimo vzorec, která řez odstranil.
+- 3,999 pieces are glued into 3,496 units. In 1,302 of them the piece and the word lie in one written word: there the layer only reverses the cut into standalone words (`lchedy` → `l chedy` → `lchedy`). In 2,194 the gluing is across a space.
+- Backward, at the end of a line or before a drawing, went 536 pieces.
+- Stretches of writing made only of pieces number 12.
+- Outside the word pattern are 22.5 % of units (text as written 25.3 %, after the cut into standalone words 14.0 %). The gluing of pieces therefore returns most of the words outside the pattern that the cut removed.
 
-Tytéž řádky ve třech podobách:
+The same lines in three forms:
 
-| řádek | očištěný | na samostatná slova | bucket korpus |
+| line | cleaned | into standalone words | bucket corpus |
 |---|---|---|---|
 | f50r.4 | `… or ar alol keodaiin ols` | `… or ar al ol keo daiin ols` | `… or ar alolkeo daiin ols` |
 | f58v.20 | `… okal ar chkalarol` | `… okal ar chkal ar ol` | `… okal ar chkal arol` |
 | f75r.12 | `… shey r ol cheey shey dy …` | `… shey r ol cheey shey dy …` | `… shey rolcheey shey dy …` |
 | f111r.10 | `… chedy lkeeody oraiin oty` | `… chedy l keeody oraiin oty` | `… chedy lkeeody oraiin oty` |
 
-Na f50r.4 je vidět i slabina: řez na samostatná slova rozdělil `keodaiin` na `keo` a `daiin` a kusy `al`, `ol` se pak přilepily ke `keo`.
+On f50r.4 a weakness is also visible: the cut into standalone words split `keodaiin` into `keo` and `daiin` and the pieces `al`, `ol` were then glued to `keo`.
 
-## Kontrola 1: text se známými hranicemi
+## Check 1: a text with known boundaries
 
-Postavená stejně jako první kontrola `scripts/archive/unglued.py check`: z textu odstavců rukou 2 a 3 zůstanou jen slova vzorce (každé je jedno slovo) a slijí se se sousedy s podíly, jaké má pro každé slovo rukopis. Pravý kus je slovo bez jádra slité dopředu ve víc než 50 %; pravá jednotka je slovo s kusy před sebou. Vrstva se učí jen ze slitého textu: slova stojící samostatně, kusy i řez.
+Built in the same way as the first check `scripts/archive/unglued.py check`: of the paragraph text of hands 2 and 3 only the pattern words remain (each is one word) and they are merged with neighbours with the shares that the manuscript has for each word. A true piece is a word without a core merged forward in more than 50 %; a true unit is a word with pieces before it. The layer is learned only from the merged text: words standing standalone, pieces and the cut.
 
-| | počet | správně |
+| | count | correct |
 |---|---|---|
-| pravých jednotek vrácených celých | 15 408 | 96,8 % |
-| jednotek vrstvy, které jsou pravé | 15 385 | 97,0 % |
-| hranice jednotek psané slitě (řez je má najít) | 817 | 78,1 % |
-| hranice jednotek psané s mezerou (mají zůstat) | 12 191 | 100,0 % |
-| kusy psané zvlášť od svého slova (mají se přilepit) | 373 | 77,7 % |
-| kusy psané se svým slovem dohromady (mají zůstat) | 440 | 95,2 % |
+| true units returned whole | 15,408 | 96.8 % |
+| units of the layer that are true | 15,385 | 97.0 % |
+| unit boundaries written merged (the cut should find them) | 817 | 78.1 % |
+| unit boundaries written with a space (should stay) | 12,191 | 100.0 % |
+| pieces written separately from their word (should be glued) | 373 | 77.7 % |
+| pieces written together with their word (should stay) | 440 | 95.2 % |
 
-- Řez uvnitř pravého slova: 53krát (0,33 % slov).
-- Z 814 pravých kusů skončí ve správné jednotce 81,2 %, samo zůstane 9,7 %, v jiné jednotce 9,1 %.
-- Pravých typů kusu je v tom textu 7 a vrstva se jich naučí 3 (`l`, `r`, `ol`; 681 z 814 výskytů). Nenaučí se `d`, `o`, `qo`, `sol`: v textu ze samých slov vzorce jejich slití skoro vždy dá zase slovo vzorce a není vidět. V rukopisu vidět je, protože tam stojí i slova mimo vzorec.
-- **Co kontrola nevidí.** Text je lehčí než rukopis (stejná výhrada jako u A18): slévá podle modelu kus + soused a nemá slova jako `odaiin` a `choky`. Podíly, podle kterých se slévá, se počítají přes všechna místa slova; vrstva se učí jen z míst, kde se slití dá poznat. Kontrola proto zkouší i to, jestli se oba seznamy sejdou.
+- A cut inside a true word: 53 times (0.33 % of words).
+- Of 814 true pieces 81.2 % end in the correct unit, 9.7 % remain alone, 9.1 % in a different unit.
+- There are 7 true types of piece in that text and the layer learns 3 of them (`l`, `r`, `ol`; 681 of 814 occurrences). It does not learn `d`, `o`, `qo`, `sol`: in a text made only of pattern words their merging almost always gives a pattern word again and is not visible. In the manuscript it is visible, because words outside the pattern stand there too.
+- **What the check does not see.** The text is lighter than the manuscript (the same caveat as for A18): it merges according to the model piece + neighbour and has no words like `odaiin` and `choky`. The shares according to which it merges are computed over all places of a word; the layer learns only from places where merging can be recognised. The check therefore also tests whether the two lists agree.
 
-## Kontrola 2: plané zásahy
+## Check 2: false hits
 
-Obdoba kontroly „druhé slovo řádku“ u znaku navíc. Slovo stojí před dalším psaným slovem a vrstva je slepí. Píše rukopis tutéž dvojici někde jako jedno slovo? A je mezera mezi nimi v přepisu nejistá?
+An analogue of the check "second word of a line" for the extra sign. A word stands before the next written word and the layer glues them. Does the manuscript write the same pair somewhere as one word? And is the space between them uncertain in the transcription?
 
-| skupina | typů | míst | dvojice je jinde psaná jako jedno slovo | nikdy | nejistá mezera |
+| group | types | places | the pair is written elsewhere as one word | never | uncertain space |
 |---|---|---|---|---|---|
-| kusy | 12 | 1 794 | 63,7 % | 652 | 41,4 % |
-| slova bez jádra, která zůstávají (kontrola) | 17 | 3 286 | 23,3 % | 2 521 | 9,8 % |
-| slova s jádrem psaná většinou slitě (nebraná) | 51 | 832 | 40,3 % | 497 | 29,4 % |
-| ostatní slova (kontrola) | 109 | 13 043 | 8,1 % | 11 983 | 4,7 % |
+| pieces | 12 | 1,794 | 63.7 % | 652 | 41.4 % |
+| words without a core that stay (check) | 17 | 3,286 | 23.3 % | 2,521 | 9.8 % |
+| words with a core written mostly merged (not taken) | 51 | 832 | 40.3 % | 497 | 29.4 % |
+| other words (check) | 109 | 13,043 | 8.1 % | 11,983 | 4.7 % |
 
-Všechny mezery uvnitř kusů psaní jsou nejisté v 8,1 %.
+All spaces inside stretches of writing are uncertain in 8.1 %.
 
-- **Slepení na dvojicích, které rukopis slitě nepíše nikdy: 652 z 1 794** (36 %). U 394 z nich stojí druhé slovo samostatně aspoň desetkrát, takže to není jen vzácnost slova.
-- **Kusy se od kontrolních slov liší:** dvojici s kusem píše rukopis jinde dohromady skoro třikrát častěji než dvojici se slovem, které zůstává (64 % proti 23 %), a mezera je čtyřikrát častěji nejistá.
-- **Ne všechny kusy stejně.** Po jednom:
+- **Gluing on pairs that the manuscript never writes merged: 652 of 1,794** (36 %). In 394 of them the second word stands standalone at least ten times, so it is not just the rarity of the word.
+- **Pieces differ from the check words:** the manuscript writes a pair with a piece together elsewhere almost three times more often than a pair with a word that stays (64 % against 23 %), and the space is four times more often uncertain.
+- **Not all pieces alike.** One by one:
 
-| kus | míst | dvojice jinde jako jedno slovo | nejistá mezera |
+| piece | places | pair elsewhere as one word | uncertain space |
 |---|---|---|---|
-| `o` | 147 | 81,6 % | 72,1 % |
-| `d` | 30 | 80,0 % | 70,0 % |
-| `l` | 162 | 79,6 % | 61,1 % |
-| `s` | 241 | 77,2 % | 43,6 % |
-| `r` | 129 | 64,3 % | 34,9 % |
-| `ol` | 560 | 63,9 % | 29,6 % |
-| `y` | 217 | 58,1 % | 60,8 % |
-| `qo` | 51 | 54,9 % | 47,1 % |
-| `al` | 184 | 39,7 % | 19,0 % |
-| `sal` | 30 | 23,3 % | 10,0 % |
-| `sol` | 25 | 20,0 % | 20,0 % |
-| `sor` | 18 | 16,7 % | 11,1 % |
+| `o` | 147 | 81.6 % | 72.1 % |
+| `d` | 30 | 80.0 % | 70.0 % |
+| `l` | 162 | 79.6 % | 61.1 % |
+| `s` | 241 | 77.2 % | 43.6 % |
+| `r` | 129 | 64.3 % | 34.9 % |
+| `ol` | 560 | 63.9 % | 29.6 % |
+| `y` | 217 | 58.1 % | 60.8 % |
+| `qo` | 51 | 54.9 % | 47.1 % |
+| `al` | 184 | 39.7 % | 19.0 % |
+| `sal` | 30 | 23.3 % | 10.0 % |
+| `sol` | 25 | 20.0 % | 20.0 % |
+| `sor` | 18 | 16.7 % | 11.1 % |
 
-`al`, `sal`, `sol` a `sor` se v téhle kontrole chovají jako slova, která zůstávají (23 %), ne jako kusy. Práh je vzal těsně (52 až 64 % slitě, `sal`, `sol`, `sor` na 27 až 49 místech). Dohromady je to 257 slepení z 1 794, která jsou nejspíš planá. Pravidlo jsem kvůli tomu neměnila.
+`al`, `sal`, `sol` and `sor` behave in this check like the words that stay (23 %), not like pieces. The threshold took them narrowly (52 to 64 % merged, `sal`, `sol`, `sor` on 27 to 49 places). Together that is 257 gluings of 1,794 that are most likely false. I did not change the rule because of it.
 
-## Kontrola 3: zaslouží si podoba místo?
+## Check 3: does the form earn its place?
 
-Stejná zkouška jako u ostatních podob (`scripts/archive/analysis/extreme_corpora.py earn`, výpis `data/extreme/earn_run.txt`): jazyk B a čtyři texty z něj, ze kterých někdo odstranil slova (znaky zamíchané uvnitř slov; znaky rozdané přes celý text; slova losovaná podle jednoho a podle dvou předchozích znaků). Každý projde vrstvami podoby jako stroj. Míra platí, když žádný z těch čtyř textů neleží v rozsahu B. Podmínka stanovená dřív: řez musí udržet aspoň dvě třetiny měr, které platí v očištěném textu (těch je 11).
+The same test as for the other forms (`scripts/archive/analysis/extreme_corpora.py earn`, output `data/extreme/earn_run.txt`): language B and four texts from it from which someone removed the words (signs shuffled inside words; signs dealt over the whole text; words drawn by one and by two previous signs). Each is run through the layers of the form as a machine. A measure holds when none of those four texts lies in the range of B. The condition set earlier: the cut must keep at least two thirds of the measures that hold in the cleaned text (there are 11 of them).
 
-| podoba | měr z 36, které poznají rukopis od všech čtyř kontrol | z jedenácti měr očištěného textu drží | jen od znaků zamíchaných ve slovech | jen od slov losovaných podle dvou znaků |
+| form | measures of 36 that tell the manuscript from all four checks | of the eleven measures of the cleaned text hold | only against signs shuffled in words | only against words drawn by two signs |
 |---|---|---|---|---|
-| jak je psán | 11 | 9 | 24 | 17 |
-| očištěný | 11 | 11 | 25 | 14 |
-| opatrně rozdělený | 14 | 11 | 29 | 17 |
-| volně rozdělený | 16 | 10 | 32 | 17 |
-| na samostatná slova | 14 | 10 | 27 | 15 |
-| **bucket korpus** | **12** | **9** | **28** | **17** |
-| do konce (jen studie) | 10 | 9 | 22 | 13 |
+| as written | 11 | 9 | 24 | 17 |
+| cleaned | 11 | 11 | 25 | 14 |
+| carefully split | 14 | 11 | 29 | 17 |
+| freely split | 16 | 10 | 32 | 17 |
+| into standalone words | 14 | 10 | 27 | 15 |
+| **bucket corpus** | **12** | **9** | **28** | **17** |
+| to the end (study only) | 10 | 9 | 22 | 13 |
 
-- **Prošla.** Drží 9 z 11 (podmínka je 8) a platných měr má víc než psaný a očištěný text. Proto je v `STACKS` v `scripts/metrics.py`, tedy mezi podobami, proti kterým se měří stroje.
-- **Ztratila** proti očištěnému textu shluky častých slov a slovo jednou na začátku řádku; **získala** návaznost jader, vazbu předního a zadního kusu a slova mimo vzorec.
-- **Výhrada: slova psaná jednou.** Opatrný a volný řez a řez na samostatná slova získaly podíl slov psaných jednou jako platnou míru. Bucket korpus ne: rukopis má 62,7 % (rozsah 59,6 až 65,9 %) a slova losovaná podle dvou znaků 64,9 %. Je na tom jako psaný a očištěný text. Tvrzení o slovech psaných jednou se o tuhle podobu opírat nemají.
-- **Pravidlo pro zařazení jsem si určila před během:** verdikt skriptu „zůstává“ a ne míň platných měr než očištěný text. Rozdělení „do konce“ má verdikt stejný, ale platných měr 10 a slovník v něm nepozná rukopis od žádné kontroly.
-- **Reference škály** (kus rukopisu proti rozsahu z jiného kusu, měr z 36): stránky střídavě 33, 34 a 36, půlky B 25 a 25, jazyk A 22, ruka 1 20. Jako u ostatních podob.
-- **Stroje proti téhle podobě** (doměřeno 6. 10. večer, 822 běhů; [výsledky](../distributed/korpusy/vysledky_stroju.md#bucket-korpus)): návod pro písaře 29 měr z 36, listy se seznamem slov 16 až 20 (S8 nad zamíchanými slovy vstupu 20, S1 nad zamíchanými 19, S1 18, S5a 16), Naibbe 14, kotouče M7 A 9, kontrola se zamíchanými písmeny 11; medián všech 73 řádků 10, nejméně 3. Reference: vzorek téhož textu 33 až 36, jiná část rukopisu 25, jazyk A 22, ruka 1 20.
+- **It passed.** It holds 9 of 11 (the condition is 8) and has more valid measures than the text as written and the cleaned one. Therefore it is in `STACKS` in `scripts/metrics.py`, that is, among the forms against which machines are measured.
+- **It lost** against the cleaned text the clusters of frequent words and the word once at the beginning of a line; **it gained** the linkage of cores, the tie of the front and back piece and words outside the pattern.
+- **Caveat: words written once.** The careful and free cut and the cut into standalone words gained the share of words written once as a valid measure. The bucket corpus did not: the manuscript has 62.7 % (range 59.6 to 65.9 %) and words drawn by two signs 64.9 %. It is in the same position as the text as written and the cleaned one. Claims about words written once should not lean on this form.
+- **The rule for inclusion I set before the run:** the verdict of the script "stays" and no fewer valid measures than the cleaned text. The split "to the end" has the same verdict, but 10 valid measures and the vocabulary in it does not tell the manuscript from any check.
+- **Scale references** (a part of the manuscript against a range from another part, measures of 36): pages alternately 33, 34 and 36, halves of B 25 and 25, language A 22, hand 1 20. As for the other forms.
+- **Machines against this form** (remeasured on the evening of 6 Oct, 822 runs; [results](../distributed/korpusy/vysledky_stroju.md#bucket-korpus)): the scribe's manual 29 measures of 36, folios with a list of words 16 to 20 (S8 over shuffled words of the input 20, S1 over shuffled 19, S1 18, S5a 16), Naibbe 14, discs M7 A 9, the check with shuffled letters 11; median of all 73 rows 10, least 3. References: a sample of the same text 33 to 36, another part of the manuscript 25, language A 22, hand 1 20.
 
-## Kolik nese jedna jednotka
+## How much one unit carries
 
-`scripts/archive/analysis/word_bits.py`, výpis `data/results/2026-10-06_word_bits/word_bits_run.txt`. Entropie jednotky a její řetězový rozklad podle `scripts/word_parts.py`: začátek; jádro při známém začátku; koncovka při známém začátku a jádru. Tři části dají dohromady entropii jednotky. V závorce počet stejně častých voleb (2^H) a počet různých hodnot. Volné tvary sloučené, prvních 20 000 jednotek.
+`scripts/archive/analysis/word_bits.py`, output `data/results/2026-10-06_word_bits/word_bits_run.txt`. The entropy of a unit and its chain decomposition according to `scripts/word_parts.py`: beginning; core given the beginning; ending given the beginning and core. The three parts together give the entropy of the unit. In brackets the number of equally frequent choices (2^H) and the number of distinct values. Free forms merged, first 20,000 units.
 
-Pět řádků rychlého počtu z 6. 10. ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#kolik-nese-jedna-jednotka-podle-podoby-textu)) vyšlo skriptem stejně, největší rozdíl je 0,005 bitu (zaokrouhlení).
+The five lines of the quick count from 6 Oct ([wheel theory file](../../docs/pozorovani/bucket_korpus.md#how-much-one-unit-carries-by-form-of-the-text)) came out the same by script, the largest difference is 0.005 bits (rounding).
 
-**Podoba B, celý text odstavců:**
+**Form B, the whole paragraph text:**
 
-| podoba textu | jednotka | začátek | jádro | koncovka | bez jádra | tři nejčastější jádra |
+| form of the text | unit | beginning | core | ending | without core | three most frequent cores |
 |---|---|---|---|---|---|---|
-| jak je psán | 8,91 | 2,05 (4 ze 7) | 4,64 (25 z 1 311) | 2,22 (5 z 16) | 16,3 % | `k` 24 %, prázdné 16 %, `ch` 12 % |
-| očištěný | 8,72 | 2,01 (4 ze 7) | 4,48 (22 z 1 193) | 2,23 (5 z 16) | 16,8 % | `k` 24 %, prázdné 17 %, `ch` 12 % |
-| opatrný řez | 7,50 | 1,92 (4 ze 7) | 3,41 (11 ze 716) | 2,16 (4 z 16) | 31,2 % | prázdné 31 %, `k` 24 %, `ch` 14 % |
-| volný řez | 7,38 | 2,00 (4 ze 7) | 3,15 (9 ze 465) | 2,24 (5 z 16) | 29,8 % | prázdné 30 %, `k` 25 %, `ch` 15 % |
-| na samostatná slova | 7,94 | 1,97 (4 ze 7) | 3,68 (13 z 581) | 2,29 (5 z 16) | 23,0 % | `k` 25 %, prázdné 23 %, `ch` 13 % |
-| **bucket korpus** | **8,57** | 2,06 (4 ze 7) | **4,26 (19 z 989)** | 2,25 (5 z 16) | **14,8 %** | `k` 26 %, prázdné 15 %, `ch` 13 % |
+| as written | 8.91 | 2.05 (4 of 7) | 4.64 (25 of 1,311) | 2.22 (5 of 16) | 16.3 % | `k` 24 %, empty 16 %, `ch` 12 % |
+| cleaned | 8.72 | 2.01 (4 of 7) | 4.48 (22 of 1,193) | 2.23 (5 of 16) | 16.8 % | `k` 24 %, empty 17 %, `ch` 12 % |
+| careful cut | 7.50 | 1.92 (4 of 7) | 3.41 (11 of 716) | 2.16 (4 of 16) | 31.2 % | empty 31 %, `k` 24 %, `ch` 14 % |
+| free cut | 7.38 | 2.00 (4 of 7) | 3.15 (9 of 465) | 2.24 (5 of 16) | 29.8 % | empty 30 %, `k` 25 %, `ch` 15 % |
+| into standalone words | 7.94 | 1.97 (4 of 7) | 3.68 (13 of 581) | 2.29 (5 of 16) | 23.0 % | `k` 25 %, empty 23 %, `ch` 13 % |
+| **bucket corpus** | **8.57** | 2.06 (4 of 7) | **4.26 (19 of 989)** | 2.25 (5 of 16) | **14.8 %** | `k` 26 %, empty 15 %, `ch` 13 % |
 
-**Ruce**, jádro v bitech a ve volbách, a podíl jednotek bez jádra (všechny jednotky ruky, podle podoby: ruka 1 10 246 až 12 153, ruka 2 10 633 až 13 126, ruka 3 11 591 až 14 774):
+**Hands**, the core in bits and in choices, and the share of units without a core (all units of the hand, by form: hand 1 10,246 to 12,153, hand 2 10,633 to 13,126, hand 3 11,591 to 14,774):
 
-| | jak je psán | na samostatná slova | bucket korpus |
+| | as written | into standalone words | bucket corpus |
 |---|---|---|---|
-| ruka 1 | 5,13 = 35 voleb, 17,0 % | 4,11 = 17 voleb, 21,7 % | 4,48 = 22 voleb, 17,1 % |
-| ruka 2 | 4,12 = 17 voleb, 18,4 % | 3,32 = 10 voleb, 24,8 % | 3,79 = 14 voleb, 16,8 % |
-| ruka 3 | 5,10 = 34 voleb, 13,9 % | 4,08 = 17 voleb, 21,6 % | 4,64 = 25 voleb, 12,9 % |
+| hand 1 | 5.13 = 35 choices, 17.0 % | 4.11 = 17 choices, 21.7 % | 4.48 = 22 choices, 17.1 % |
+| hand 2 | 4.12 = 17 choices, 18.4 % | 3.32 = 10 choices, 24.8 % | 3.79 = 14 choices, 16.8 % |
+| hand 3 | 5.10 = 34 choices, 13.9 % | 4.08 = 17 choices, 21.6 % | 4.64 = 25 choices, 12.9 % |
 
-Jednotka bucket korpusu nese u rukou 1 / 2 / 3 8,52 / 8,13 / 8,72 bitu.
+A unit of the bucket corpus carries for hands 1 / 2 / 3 8.52 / 8.13 / 8.72 bits.
 
-**Jen hutný text** (řádky odstavců bez kresby; B prvních 20 000 jednotek z 21 394, ruce 6 933 / 9 422 / 11 675 jednotek bucket korpusu):
+**Dense text only** (lines of paragraphs without a drawing; B first 20,000 units of 21,394, hands 6,933 / 9,422 / 11,675 units of the bucket corpus):
 
-| | jak je psán | na samostatná slova | bucket korpus |
+| | as written | into standalone words | bucket corpus |
 |---|---|---|---|
-| B | 4,74 = 27 voleb, 15,8 % | 3,71 = 13 voleb, 22,7 % | 4,35 = 20 voleb, 14,3 % |
-| ruka 1 | 5,07 = 34 voleb, 16,9 % | 4,10 = 17 voleb, 21,6 % | 4,43 = 22 voleb, 17,1 % |
-| ruka 2 | 4,08 = 17 voleb, 17,9 % | 3,29 = 10 voleb, 24,4 % | 3,76 = 14 voleb, 16,2 % |
-| ruka 3 | 5,10 = 34 voleb, 13,9 % | 4,08 = 17 voleb, 21,6 % | 4,64 = 25 voleb, 12,9 % |
+| B | 4.74 = 27 choices, 15.8 % | 3.71 = 13 choices, 22.7 % | 4.35 = 20 choices, 14.3 % |
+| hand 1 | 5.07 = 34 choices, 16.9 % | 4.10 = 17 choices, 21.6 % | 4.43 = 22 choices, 17.1 % |
+| hand 2 | 4.08 = 17 choices, 17.9 % | 3.29 = 10 choices, 24.4 % | 3.76 = 14 choices, 16.2 % |
+| hand 3 | 5.10 = 34 choices, 13.9 % | 4.08 = 17 choices, 21.6 % | 4.64 = 25 choices, 12.9 % |
 
-Hutný text se od celého liší nejvýš o dvě volby. Vyhodit řádky s kresbou na tomhle čísle nic nemění.
+Dense text differs from the whole by at most two choices. Throwing out the lines with a drawing changes nothing in this number.
 
-### Kolik z „13 voleb“ dělá řez
+### How much of "13 choices" is made by the cut
 
-Otázka, kvůli které podoba vznikla. Jádro B:
+The question for which the form came about. The core of B:
 
-| krok | jádro | voleb | bez jádra |
+| step | core | choices | without core |
 |---|---|---|---|
-| jak je psán | 4,64 | 25 | 16,3 % |
-| očištěný (šum a znak navíc pryč) | 4,48 | 22 | 16,8 % |
-| očištěný, kusy přilepené, nic neříznuto | 4,80 | 28 | 11,9 % |
-| na samostatná slova (řez, kusy stojí samy) | 3,68 | 13 | 23,0 % |
-| bucket korpus (řez, kusy přilepené) | 4,26 | 19 | 14,8 % |
+| as written | 4.64 | 25 | 16.3 % |
+| cleaned (noise and extra sign gone) | 4.48 | 22 | 16.8 % |
+| cleaned, pieces glued, nothing cut | 4.80 | 28 | 11.9 % |
+| into standalone words (cut, pieces stand alone) | 3.68 | 13 | 23.0 % |
+| bucket corpus (cut, pieces glued) | 4.26 | 19 | 14.8 % |
 
-- **Z poklesu o 0,96 bitu (25 → 13 voleb) zůstane v bucket korpusu 0,38 bitu (25 → 19).** Šest desetin poklesu byly jednotky bez jádra, které řez vyrobil z kusů, nebo kusy psané zvlášť. Po rukou zmizí 37 % (ruka 1), 59 % (ruka 2) a 55 % (ruka 3) poklesu.
-- **Co zůstává, má dvě části.** Očištění textu dělá 0,16 bitu (25 → 22). Zbylých 0,22 je účet dvou věcí proti sobě: přilepení zvlášť psaných kusů jádro zvedá (o 0,32 bitu, na 28 voleb, protože `l` před `chedy` dá jádro `lch`), řez slov o dvou jednotkách ho snižuje (o 0,54).
-- **Jednotek bez jádra je v bucket korpusu míň než v psaném textu** (14,8 % proti 16,3 %), protože se lepí i kusy, které rukopis píše zvlášť. Čekala jsem 17 až 19 %; ta předpověď nevyšla. Předpověď jádra (4,2 až 4,4 bitu) vyšla.
-- **„13 × 4 × 5 poloh“ platí jen pro text po řezu.** Kde je jednotkou bucket, je to 19 × 4 × 5, u ruky 3 25 × 4 × 5. Začátek a koncovka se mezi podobami skoro nehnou (1,92 až 2,06 a 2,16 až 2,29 bitu).
-- **Jednotka bucket korpusu nese 8,57 bitu,** o třetinu bitu míň než psané slovo a o 0,63 bitu víc než jednotka po řezu na samostatná slova. Slabiky čtyřiceti textů mají 7,38 až 8,69 bitu (medián 7,86), slova 7,83 až 10,51 (medián 8,96; `data/results/2026-10-04_syllable_units/syllable_units_run.txt`). Bucket leží v obou rozsazích, blíž slovu.
+- **Of the drop of 0.96 bits (25 → 13 choices) 0.38 bits remain in the bucket corpus (25 → 19).** Six tenths of the drop were units without a core that the cut made from pieces, or pieces written separately. By hands, 37 % (hand 1), 59 % (hand 2) and 55 % (hand 3) of the drop disappears.
+- **What remains has two parts.** Cleaning the text makes 0.16 bits (25 → 22). The remaining 0.22 is the account of two things against each other: gluing separately written pieces raises the core (by 0.32 bits, to 28 choices, because `l` before `chedy` gives the core `lch`), the cut of words of two units lowers it (by 0.54).
+- **There are fewer units without a core in the bucket corpus than in the text as written** (14.8 % against 16.3 %), because pieces that the manuscript writes separately are glued too. I expected 17 to 19 %; that prediction did not come out. The prediction of the core (4.2 to 4.4 bits) came out.
+- **"13 × 4 × 5 positions" holds only for the text after the cut.** Where the unit is a bucket, it is 19 × 4 × 5, for hand 3 25 × 4 × 5. The beginning and the ending hardly move between the forms (1.92 to 2.06 and 2.16 to 2.29 bits).
+- **A unit of the bucket corpus carries 8.57 bits,** a third of a bit less than a written word and 0.63 bits more than a unit after the cut into standalone words. Syllables of forty texts have 7.38 to 8.69 bits (median 7.86), words 7.83 to 10.51 (median 8.96; `data/results/2026-10-04_syllable_units/syllable_units_run.txt`). The bucket lies in both ranges, closer to the word.
 
-### Oprava na velikost vzorku
+### Correction for sample size
 
-Entropie spočítaná z četností vychází níž, tím víc, čím víc je různých hodnot. Dvě opravy:
+Entropy computed from frequencies comes out lower, the more so the more distinct values there are. Two corrections:
 
-- **Miller a Madow** (k entropii se přičte (K − 1) / (2 N ln 2)): jádro B vyjde 4,71 / 3,71 / 4,31 bitu místo 4,64 / 3,68 / 4,26 (psaný, na samostatná slova, bucket). Rozdíl mezi dvěma podobami se posune nejvýš o 0,06 bitu.
-- **Stejná délka:** všechny texty zkrácené na 9 425 jednotek (hutný text na 6 343). U rukou se rozdíly posunou nejvýš o 0,07 bitu. U B víc, až o 0,32 bitu (pokles z psaného textu k řezu 0,78 místo 0,96, k bucket korpusu 0,35 místo 0,38). To není chyba odhadu: prvních 9 425 jednotek B je jiný kus textu, skoro samá ruka 2.
-- **Mění to něco?** Pořadí podob ne: znaménko žádného z 32 srovnávaných rozdílů se nezměnilo. Podíl poklesu, který zůstane v bucket korpusu, je v B 40 % při 20 000 jednotkách a 45 % při 9 425. Čísla sama platí jako srovnání mezi řádky, ne jako absolutní bity.
+- **Miller and Madow** (to the entropy (K − 1) / (2 N ln 2) is added): the core of B comes out 4.71 / 3.71 / 4.31 bits instead of 4.64 / 3.68 / 4.26 (as written, into standalone words, bucket). The difference between two forms shifts by at most 0.06 bits.
+- **The same length:** all texts shortened to 9,425 units (dense text to 6,343). For hands the differences shift by at most 0.07 bits. For B more, up to 0.32 bits (the drop from the text as written to the cut 0.78 instead of 0.96, to the bucket corpus 0.35 instead of 0.38). That is not an estimation error: the first 9,425 units of B are a different piece of the text, almost all hand 2.
+- **Does it change anything?** The order of the forms no: the sign of none of the 32 compared differences changed. The share of the drop that remains in the bucket corpus is in B 40 % at 20,000 units and 45 % at 9,425. The numbers themselves hold as a comparison between rows, not as absolute bits.
 
-## Meze
+## Limits
 
-**Co je volba, a co by jiná volba udělala** (text odstavců, jednotek; jádro B):
+**What is a choice and what another choice would do** (paragraph text, units; core of B):
 
-| volba | kusů | jednotek | jádro B |
+| choice | pieces | units | core of B |
 |---|---|---|---|
-| práh 50 % (podoba) | 12 | 34 730 | 4,26 bitu, 19 voleb |
-| práh 40 % (přibude `dal`, `qol`) | 14 | 34 142 | |
-| práh 60 % (ubude `al`, `sal`, `sor`, `y`) | 8 | 35 720 | 4,06 bitu, 17 voleb |
-| kusy učené jen na rukách 2 a 3 (bez `s`, `sor`, `y`, s `dal`) | 10 | 35 238 | |
-| bez podmínky „bez jádra“ | 63 | 32 526 | 4,56 bitu, 24 voleb |
+| threshold 50 % (the form) | 12 | 34,730 | 4.26 bits, 19 choices |
+| threshold 40 % (`dal`, `qol` are added) | 14 | 34,142 | |
+| threshold 60 % (`al`, `sal`, `sor`, `y` drop out) | 8 | 35,720 | 4.06 bits, 17 choices |
+| pieces learned only on hands 2 and 3 (without `s`, `sor`, `y`, with `dal`) | 10 | 35,238 | |
+| without the condition "without a core" | 63 | 32,526 | 4.56 bits, 24 choices |
 
-- **Práh 50 %.** Rozhoduje o `al`, `sal`, `sol`, `sor`, `y` z jedné strany a o `dal`, `qol` z druhé. Kontrola planých zásahů říká, že `al`, `sal`, `sol`, `sor` jsou spíš slova. Odpověď na hlavní otázku se s prahem 60 % posune z 19 na 17 voleb.
-- **Podmínka „bez jádra“.** Bez ní je kusů 63, protože měření bere za „slité“ každé slovo mimo vzorec, které daným slovem začíná. U `l` to sedí. U `che`, `cho`, `cheo` to měří úzkost vzorce slova: `chodaiin` a `choky` nemusí být dvě slova. Když se takové slovo vezme za kus, slepí se řádky zvlášť psaných slov do jedné jednotky: f30v.7 `sho kcho tcho ctho sos` dá jedinou jednotku, 1 066 jednotek má dva a víc kusů, nejdelší má 18 znaků. Proto je slovo s jádrem bucket vždy. Zadání z 6. 10. se na kus ptá jen u jednotek bez jádra, ale výslovně podmínku neříká; zkusila jsem pravidlo bez ní a tohle je, co udělalo.
-- **Co je „bez jádra“.** Samotný začátek (`o`, `d`, `qo`, `s`) beru jako slovo bez jádra. `scripts/word_parts.py` mu jádro přiřkne, protože začátek odtrhává jen od delšího slova; v tabulkách bitů výš se tak počítá dál.
-- **Značky nastavení v měřeném textu nejsou.** Jestli jsou samostatně stojící znaky značky nastavení (teorie kola), mizí z textu na dvou místech. Znak navíc před prvním slovem řádku snímá vrstva `letters`, a tu má pět podob ze šesti (všechny kromě textu, jak je psán): 801 znaků u 3 319 prvních slov řádku (A21). A bucket korpus k tomu lepí k dalšímu slovu znaky stojící samostatně uvnitř řádku: přes mezeru 926 jednoznakových kusů (`s` 241, `y` 217, `l` 162, `o` 147, `r` 129, `d` 30) a 51krát `qo`. Z 1 794 slepení přes mezeru je 652 na dvojicích, které rukopis jako jedno slovo nepíše nikdy; to jsou místa, kde kus nejspíš není odtržený začátek slova. Ztracené to není: znak řádku je ve sloupci `letter` a slepené kusy jdou zpět odečíst ze sloupců `standing_stem` a `bucket_stem`. Test, kde je značka stavem, ji ale musí brát odtud, ne z textu podoby; správná jednotka pro něj je dvojice (značka, bucket).
-- **Směr.** Měří se jen slití s dalším slovem a lepí se dopředu. Kus, který rukopis lepí k předchozímu slovu (`am`, `dy`, `ain` za slovem), pravidlo nevidí a nechá ho stát.
-- **Řez je převzatý.** Slovo mimo vzorec, které není řetízkem samostatně psaných slov, zůstane celé: mimo vzorec je 22,5 % jednotek a o těch podoba neříká, jestli jsou jeden bucket. A kde řez na samostatná slova rozdělil `keodaiin` na `keo` a `daiin`, zůstanou dvě jednotky, z nichž druhá nemá jádro.
-- **Kus uvnitř nerozděleného slova** (`lr` na f34v.6) pravidlo nevidí.
-- **Jednotka slepená z kusu a slova může sama vypadat jako kus** (`s` + `or` = `sor`). Lepí se jednou, ne opakovaně.
+- **Threshold 50 %.** It decides about `al`, `sal`, `sol`, `sor`, `y` on one side and `dal`, `qol` on the other. The check of false hits says that `al`, `sal`, `sol`, `sor` are rather words. The answer to the main question shifts with the threshold 60 % from 19 to 17 choices.
+- **The condition "without a core".** Without it there are 63 pieces, because the measurement takes as "merged" every word outside the pattern that begins with the given word. For `l` that fits. For `che`, `cho`, `cheo` it measures the narrowness of the word pattern: `chodaiin` and `choky` need not be two words. When such a word is taken as a piece, lines of separately written words are glued into one unit: f30v.7 `sho kcho tcho ctho sos` gives a single unit, 1,066 units have two or more pieces, the longest has 18 signs. Therefore a word with a core is always a bucket. The assignment of 6 Oct asks about a piece only for units without a core, but does not state the condition explicitly; I tried the rule without it and this is what it did.
+- **What is "without a core".** A beginning alone (`o`, `d`, `qo`, `s`) I take as a word without a core. `scripts/word_parts.py` assigns it a core, because it separates the beginning only from a longer word; in the bit tables above it is counted that way further.
+- **Setting marks are not in the measured text.** Whether signs standing alone are setting marks (wheel theory), they vanish from the text in two places. The extra sign before the first word of a line is removed by the layer `letters`, and that is had by five forms of six (all except the text as written): 801 signs at 3,319 first words of a line (A21). And the bucket corpus in addition glues to the next word signs standing alone inside a line: across a space 926 one-sign pieces (`s` 241, `y` 217, `l` 162, `o` 147, `r` 129, `d` 30) and 51 times `qo`. Of 1,794 gluings across a space 652 are on pairs that the manuscript never writes as one word; those are places where the piece is most likely not a detached beginning of a word. It is not lost: the sign of the line is in the column `letter` and glued pieces can be subtracted back from the columns `standing_stem` and `bucket_stem`. A test where a mark is the state, however, must take it from there, not from the text of the form; the right unit for it is the pair (mark, bucket).
+- **Direction.** Only merging with the next word is measured and gluing is forward. A piece that the manuscript glues to the previous word (`am`, `dy`, `ain` after a word) the rule does not see and leaves it standing.
+- **The cut is borrowed.** A word outside the pattern that is not a chain of standalone written words stays whole: 22.5 % of units are outside the pattern and the form does not say about them whether they are one bucket. And where the cut into standalone words split `keodaiin` into `keo` and `daiin`, two units remain, of which the second has no core.
+- **A piece inside an unsplit word** (`lr` on f34v.6) the rule does not see.
+- **A unit glued from a piece and a word can itself look like a piece** (`s` + `or` = `sor`). It is glued once, not repeatedly.
 
-**Co kontroly nevidí.**
+**What the checks do not see.**
 
-- Podíl slití se měří jen tam, kde se slití dá poznat. U `s` je to 46 míst, ale před dalším slovem stojí 241krát; u `y` 84 míst proti 217. O většině výskytů rozhoduje menšina.
-- Text se známými hranicemi je lehčí než rukopis a slévá podle stejného modelu, jaký podoba předpokládá. Říká, jestli pravidlo dělá, co má, ne jestli má pravdu model.
-- „Rukopis tu dvojici nikdy nepíše jako jedno slovo“ u vzácného slova nic neznamená; proto vedle stojí kontrolní skupina a počet dvojic s běžným druhým slovem (394).
-- Zkouška se zamíchanými znaky stojí na dvou semínkách každé kontroly a kontrola z řetězu znaků opisuje slova rukopisu (výhrada páté recenze, platí pro všechny podoby).
+- The share of merging is measured only where merging can be recognised. For `s` that is 46 places, but it stands before the next word 241 times; for `y` 84 places against 217. A minority decides about most occurrences.
+- A text with known boundaries is lighter than the manuscript and merges according to the same model that the form assumes. It says whether the rule does what it should, not whether the model is right.
+- "The manuscript never writes this pair as one word" means nothing for a rare word; therefore beside it stands a check group and the number of pairs with an ordinary second word (394).
+- The test with shuffled signs stands on two seeds of each check and the check from a chain of signs copies words of the manuscript (the caveat of the fifth review, valid for all forms).
 
-**Kruh.** Bucket je náš model. Podoba vzniká tím, že se text do toho modelu srovná, takže na ní nejde testovat, jestli slovo bucket je, ani stavbu slova vůbec: počet voleb jádra, podíl jednotek bez jádra i „19 × 4 × 5“ jsou popis textu po téhle úpravě, ne měření pomůcky. Testovat se na ní dá to, co je mezi buckety: pořadí, vazba sousedů, bity na jednotku proti slabikám a slovům. Stav jen tehdy, když ho nese konec předchozí jednotky; stav zapsaný samostatnou značkou tahle podoba z textu maže (viz výš).
+**Circle.** The bucket is our model. The form comes about by arranging the text into that model, so it cannot be used to test whether a word is a bucket, nor the construction of a word at all: the number of choices of the core, the share of units without a core and "19 × 4 × 5" are a description of the text after this adjustment, not a measurement of the aid. What can be tested on it is what is between buckets: order, the tie of neighbours, bits per unit against syllables and words. A state only when it is carried by the end of the previous unit; a state written by a separate mark this form deletes from the text (see above).
 
-## Co dál
+## What next
 
-- Testy stavu a pořadí z teorie kola pustit na bucket korpusu vedle pěti podob; lamač tabulkové šifry má podobu `--form`, bucket v něm zatím není.
-- Kus lepený dozadu: totéž měření pro slití s předchozím slovem a rozhodnout, jestli `am`, `dy`, `ain` za slovem patří k němu.
-- Nezávislá recenze `scripts/corpus.py` (vrstva `bucket`) a `scripts/archive/analysis/word_bits.py`.
+- Run the tests of state and order from the wheel theory on the bucket corpus alongside the five forms; the cracker of the table cipher has the form `--form`, the bucket is not in it yet.
+- A piece glued backward: the same measurement for merging with the previous word and decide whether `am`, `dy`, `ain` after a word belong to it.
+- An independent review of `scripts/corpus.py` (layer `bucket`) and `scripts/archive/analysis/word_bits.py`.
 
-## Kolik nese jedna jednotka, podle podoby textu
+## How much one unit carries, by form of the text
 
-K otázce RemoteFox, co říkají bity o omezené abecedě. Bity na slovo jsou nejistota, které slovo přijde, když nevíme nic dalšího; 8,9 bitu je stejná nejistota jako losovat ze 480 stejně častých slov, ačkoli různých slov jsou v textu tisíce. Rozdíl mezi těmi dvěma čísly je to, že pár tvarů je hodně častých. Stejně se dá přepočítat každá část slova: kolika stejně častým volbám odpovídá.
+On RemoteFox's question what the bits say about a limited alphabet. Bits per word are the uncertainty of which word comes when we know nothing else; 8.9 bits is the same uncertainty as drawing from 480 equally frequent words, although the distinct words in the text number thousands. The difference between those two numbers is that a few forms are very frequent. In the same way every part of a word can be recomputed: how many equally frequent choices it corresponds to.
 
-Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový (začátek; jádro při známém začátku; koncovka při známém začátku a jádru). V závorce počet stejně častých voleb a počet různých doopravdy. Spočítáno skriptem (`scripts/archive/analysis/word_bits.py`, `data/results/2026-10-06_word_bits/word_bits_run.txt`; `docs/FAKTA.md` A49); rychlý počet z odpoledne vyšel stejně.
+Form B, first 20,000 words, free forms merged; the decomposition is a chain (beginning; core given the beginning; ending given the beginning and core). In brackets the number of equally frequent choices and the number of really distinct ones. Computed by script (`scripts/archive/analysis/word_bits.py`, `data/results/2026-10-06_word_bits/word_bits_run.txt`; `docs/FAKTA.md` A49); the quick count from the afternoon came out the same.
 
-| podoba textu | slovo | začátek | jádro | koncovka | tři nejčastější jádra |
+| form of the text | word | beginning | core | ending | three most frequent cores |
 |---|---|---|---|---|---|
-| jak je psán | 8,91 | 2,05 (4 ze 7) | 4,64 (25 z 1 311) | 2,22 (5 z 16) | `k` 24 %, prázdné 16 %, `ch` 12 % |
-| očištěný | 8,72 | 2,01 (4 ze 7) | 4,48 (22 z 1 193) | 2,23 (5 z 16) | `k` 24 %, prázdné 17 %, `ch` 12 % |
-| opatrný řez | 7,50 | 1,92 (4 ze 7) | 3,41 (11 ze 716) | 2,16 (5 z 16) | prázdné 31 %, `k` 24 %, `ch` 14 % |
-| volný řez | 7,38 | 2,00 (4 ze 7) | 3,15 (9 ze 465) | 2,24 (5 z 16) | prázdné 30 %, `k` 25 %, `ch` 15 % |
-| **na samostatná slova** | **7,94** | 1,97 (4 ze 7) | **3,68 (13 z 581)** | 2,29 (5 z 16) | `k` 25 %, prázdné 23 %, `ch` 13 % |
-| **bucket korpus** | **8,57** | 2,06 (4 ze 7) | **4,26 (19 z 989)** | 2,25 (5 z 16) | `k` 26 %, prázdné 15 %, `ch` 13 % |
+| as written | 8.91 | 2.05 (4 of 7) | 4.64 (25 of 1,311) | 2.22 (5 of 16) | `k` 24 %, empty 16 %, `ch` 12 % |
+| cleaned | 8.72 | 2.01 (4 of 7) | 4.48 (22 of 1,193) | 2.23 (5 of 16) | `k` 24 %, empty 17 %, `ch` 12 % |
+| careful cut | 7.50 | 1.92 (4 of 7) | 3.41 (11 of 716) | 2.16 (5 of 16) | empty 31 %, `k` 24 %, `ch` 14 % |
+| free cut | 7.38 | 2.00 (4 of 7) | 3.15 (9 of 465) | 2.24 (5 of 16) | empty 30 %, `k` 25 %, `ch` 15 % |
+| **into standalone words** | **7.94** | 1.97 (4 of 7) | **3.68 (13 of 581)** | 2.29 (5 of 16) | `k` 25 %, empty 23 %, `ch` 13 % |
+| **bucket corpus** | **8.57** | 2.06 (4 of 7) | **4.26 (19 of 989)** | 2.25 (5 of 16) | `k` 26 %, empty 15 %, `ch` 13 % |
 
-Stejnou mírou na 20 000 jednotkách 40 srovnávacích textů (`data/results/2026-10-04_syllable_units/syllable_units_run.txt`): slabika 7,38 až 8,69 bitu (medián 7,86), slovo 7,83 až 10,51 (medián 8,96).
+The same measure on 20,000 units of 40 comparison texts (`data/results/2026-10-04_syllable_units/syllable_units_run.txt`): syllable 7.38 to 8.69 bits (median 7.86), word 7.83 to 10.51 (median 8.96).
 
-- **Psané slovo nese tolik co slovo jazyka, jednotka po posledním rozdělení tolik co prostřední slabika, jednotka bucket korpusu leží mezi nimi, blíž slovu (8,57).** „Slabika na slabiku, nejvýš slovo“ sedí na bity, aniž by se muselo cokoli slévat, pokud zprávu nese celá jednotka.
-- **Pomůcka se chová jako 19 × 4 × 5 poloh, ne 13 × 4 × 5.** Jádro se řezem smrskne z 25 na 13 stejně častých voleb, ale šest desetin toho poklesu dělaly kusy bez jádra, které řez odřízl od jejich slov: v [bucket korpusu](#bucket-korpus-zadani-a-co-vyslo), kde se kusy vrátí, má jádro 19 voleb (ruce 1 / 2 / 3: 22 / 14 / 25). Začátek a koncovka se mezi podobami skoro nehnou. Řádově to sedí k počtům na kole (sedmnáct značek, pod nimi 6 až 13 různých věcí), ale počet stejně častých voleb a počet různých věcí na obrázku nejsou tatáž veličina.
-- **Kolik slévání která podoba potřebuje.** Když zprávu nese celá jednotka, žádné. Kdyby ji neslo jen jádro a vstupem byla slabika (7,9 bitu), padalo by na jedno jádro asi osmnáct různých slabik po řezu (jádro 3,7 bitu) a asi dvanáct v bucket korpusu (4,3 bitu).
-- **Kolik z toho je vidět jako stav.** Skoro nic: konec předchozího slova vysvětlí ze dvou bitů začátku asi čtvrt bitu (šev 0,13 až 0,25), arch z koncovky kolem 0,12 až 0,15. Zbytek je buď zpráva, nebo volba písaře. Věta „začátek je celý stav; na vstup zbývá pět až šest bitů“, která stála v listu vlastností šifry, byla silnější než měření.
-- **Meze.** Míra se z dvaceti tisíc slov počítá s chybou směrem dolů; platí srovnání mezi řádky, ne čísla sama. Starší rozklad 1,41 + 5,26 + 2,24 (A11) je z prvních dnů a dělil slovo jinak; dnešním dělením nevyjde, i když součet sedí. A čísla visí na podobě textu: řezy vyrábějí hlavně jednotky bez jádra (16 % jak je psán, 23 až 31 % po řezech). Proto návrh níž.
+- **A written word carries as much as a word of a language, a unit after the last split as much as a middle syllable, a unit of the bucket corpus lies between them, closer to the word (8.57).** "Syllable by syllable, at most a word" fits the bits without anything having to be merged, if the message is carried by the whole unit.
+- **The aid behaves like 19 × 4 × 5 positions, not 13 × 4 × 5.** The core shrinks by the cut from 25 to 13 equally frequent choices, but six tenths of that drop were made by pieces without a core that the cut separated from their words: in the [bucket corpus](#bucket-corpus-the-assignment-and-what-came-out), where the pieces are returned, the core has 19 choices (hands 1 / 2 / 3: 22 / 14 / 25). The beginning and the ending hardly move between the forms. In order of magnitude it fits the counts on the wheel (seventeen marks, with 6 to 13 distinct things under them), but the number of equally frequent choices and the number of distinct things in the picture are not the same quantity.
+- **How much merging each form needs.** When the message is carried by the whole unit, none. If it were carried only by the core and the input were a syllable (7.9 bits), about eighteen distinct syllables after the cut would fall on one core (core 3.7 bits) and about twelve in the bucket corpus (4.3 bits).
+- **How much of it is visible as a state.** Almost nothing: the end of the previous word explains of the two bits of the beginning about a quarter of a bit (seam 0.13 to 0.25), the sheet from the ending about 0.12 to 0.15. The rest is either the message or the scribe's choice. The sentence "the beginning is the whole state; five to six bits remain for the input", which stood in the sheet of properties of the cipher, was stronger than the measurement.
+- **Limits.** The measure is computed from twenty thousand words with a downward error; the comparison between rows holds, not the numbers themselves. The older decomposition 1.41 + 5.26 + 2.24 (A11) is from the first days and divided the word differently; with today's division it does not come out, even though the sum fits. And the numbers hang on the form of the text: the cuts produce mainly units without a core (16 % as written, 23 to 31 % after the cuts). Hence the proposal below.
 
-## Bucket korpus: zadání a co vyšlo
+## Bucket corpus: the assignment and what came out
 
-> „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní. Nazvat to bucket korpusem.“ (RemoteFox, 6. 10. 2026)
+> "If we know that every word is a bucket |beginning|root|ending|, wouldn't it make sense to have a normalisation where we make a corpus that has only this? No word 'a', if it stands alone, it should be merged to the one before or after; and throw out the illustrations and keep only dense text, where it is stable. Call it a bucket corpus." (RemoteFox, 6 Oct 2026)
 
-Hypotéza říká, že pomůcka vydá jeden bucket na jednotku vstupu, takže se má měřit na textu, kde je jednotkou právě jeden bucket. Žádná z pěti podob taková není: psaný text má slitá slova o dvou bucketech, řezy naopak vyrábějí kusy, které bucket nejsou.
+The hypothesis says that the aid gives out one bucket per unit of input, so it should be measured on a text where the unit is exactly one bucket. None of the five forms is such: the text as written has merged words of two buckets, the cuts on the contrary produce pieces that are not buckets.
 
-- **Jedno pravidlo, dva směry.** Slovo ze dvou bucketů se rozdělí (`chedyqokal` → `chedy` + `qokal`); kus, který bucket není, se přilepí k sousedovi. Ke kterému, říká rukopis sám: `l` píše dohromady s dalším slovem v 90 % případů, `r` v 78 %, `ol` v 71 % (A17), tedy dopředu.
-- **Jen hutný text.** Řádky přerušené kresbou a popisky ven; korpus už příznak přerušeného řádku a vzorky souvislého textu má. Odhad, že tím vypadne skoro celá ruka 1, nevyšel: v hutném vzorku zůstane ruce 1 7 024 slov z 10 481, ruce 2 9 574 z 10 806 a ruce 3 11 520 z 11 703.
-- **Kdy je jednotka bez jádra bucket.** `daiin` je zjevně slovo a jádro nemá; `ol` stojí samo ve čtvrtině případů, `or` a `ar` v polovině. Návrh: co se píše většinou slitě, je kus; co většinou samo, je slovo. Je to volba a výsledek na ní bude záviset.
-- **Kruh.** Bucket je náš model. Na takovém korpusu nejde testovat, jestli slovo bucket je; jde testovat, co je mezi buckety: pořadí, bity na jednotku, a stav, pokud ho nese konec předchozí jednotky.
-- **Značky nastavení v měřeném textu nejsou.** Jestli jsou samostatně stojící znaky značky nastavení (teorie kola), mizí z textu na dvou místech. Znak navíc před prvním slovem řádku snímá vrstva `letters`, a tu má pět podob ze šesti (všechny kromě textu, jak je psán): 801 znaků u 3 319 prvních slov řádku (A21). A bucket korpus k tomu lepí k dalšímu slovu znaky stojící samostatně uvnitř řádku: přes mezeru 926 jednoznakových kusů (`s` 241, `y` 217, `l` 162, `o` 147, `r` 129, `d` 30) a 51krát `qo`. Z 1 794 slepení přes mezeru je 652 na dvojicích, které rukopis jako jedno slovo nepíše nikdy; to jsou místa, kde kus nejspíš není odtržený začátek slova. Ztracené to není: znak řádku je ve sloupci `letter` a slepené kusy jdou zpět odečíst ze sloupců `standing_stem` a `bucket_stem`. Test, kde je značka stavem, ji ale musí brát odtud, ne z textu podoby; správná jednotka pro něj je dvojice (značka, bucket).
-- **Musí si místo zasloužit jako ostatní podoby:** kontrola na textu se známými hranicemi a zkouška, že v něm míry poznají rukopis od zamíchaných znaků ([Jak měříme](../distributed/system.md)). Rozdělení „do konce“ na té zkoušce vypadlo.
+- **One rule, two directions.** A word of two buckets is split (`chedyqokal` → `chedy` + `qokal`); a piece that is not a bucket is glued to its neighbour. To which one, the manuscript itself says: it writes `l` together with the next word in 90 % of cases, `r` in 78 %, `ol` in 71 % (A17), so forward.
+- **Dense text only.** Lines interrupted by a drawing and labels out; the corpus already has the flag of an interrupted line and samples of continuous text. The estimate that almost the whole of hand 1 would drop out did not come out: in the dense sample hand 1 keeps 7,024 words of 10,481, hand 2 9,574 of 10,806 and hand 3 11,520 of 11,703.
+- **When a unit without a core is a bucket.** `daiin` is obviously a word and has no core; `ol` stands alone in a quarter of cases, `or` and `ar` in half. Proposal: what is written mostly merged is a piece; what mostly alone is a word. It is a choice and the result will depend on it.
+- **Circle.** The bucket is our model. On such a corpus it cannot be tested whether a word is a bucket; what is between buckets can be tested: order, bits per unit, and a state, if it is carried by the end of the previous unit.
+- **Setting marks are not in the measured text.** Whether signs standing alone are setting marks (wheel theory), they vanish from the text in two places. The extra sign before the first word of a line is removed by the layer `letters`, and that is had by five forms of six (all except the text as written): 801 signs at 3,319 first words of a line (A21). And the bucket corpus in addition glues to the next word signs standing alone inside a line: across a space 926 one-sign pieces (`s` 241, `y` 217, `l` 162, `o` 147, `r` 129, `d` 30) and 51 times `qo`. Of 1,794 gluings across a space 652 are on pairs that the manuscript never writes as one word; those are places where the piece is most likely not a detached beginning of a word. It is not lost: the sign of the line is in the column `letter` and glued pieces can be subtracted back from the columns `standing_stem` and `bucket_stem`. A test where a mark is the state, however, must take it from there, not from the text of the form; the right unit for it is the pair (mark, bucket).
+- **It must earn its place like the other forms:** a check on a text with known boundaries and a test that in it the measures tell the manuscript from shuffled signs ([How we measure](../distributed/system.md)). The split "to the end" dropped out on that test.
 
-**Postaveno 6. 10. 2026 večer** ([dokument s kontrolami](../../docs/pozorovani/bucket_korpus.md), [stránka o korpusech](../distributed/korpusy/korpusy.md), A49). Je to šestá podoba vedle stávajících, ne náhrada posledního rozdělení.
+**Built on the evening of 6 Oct 2026** ([document with the checks](../../docs/pozorovani/bucket_korpus.md), [page about the corpora](../distributed/korpusy/korpusy.md), A49). It is the sixth form beside the existing ones, not a replacement of the last split.
 
-- **Co vyšlo z dat jako kus:** dvanáct slov bez jádra, která rukopis píše s dalším slovem většinou dohromady: `d`, `o`, `l`, `qo`, `r`, `s`, `ol`, `sol`, `sal`, `al`, `y`, `sor`. Slovy zůstávají `dal`, `qol`, `dy`, `or`, `ar`, `dar`, `daiin`. Slovo s jádrem je bucket vždy; bez té podmínky vyšlo kusů 63 a lepily se celé řádky zvlášť psaných slov.
-- **Podoba se podobá psanému textu, ne řezům.** Text odstavců má 34 730 jednotek (psaný 34 390, po řezu na samostatná slova 38 717); rozdělení slitých slov a přilepení kusů se v počtu skoro vyruší.
-- **Hlavní výsledek:** z poklesu jádra po řezu (25 → 13 stejně častých voleb) zůstane v bucket korpusu 25 → 19. Šest desetin poklesu dělaly kusy bez jádra (ruka 2 59 %, ruka 3 55 %, ruka 1 37 %). Jednotek bez jádra je 14,8 %, míň než v psaném textu (16,3 %). Hutný text dává totéž (27 / 13 / 20 voleb).
-- **Kontroly:** na textu se známými hranicemi vrátí 96,8 % jednotek celých, ze slitých hranic najde 78,1 % a ze zvlášť psaných kusů přilepí 77,7 %. Zkouškou podoby prošla (12 měr z 36 pozná rukopis od textů beze slov; očištěný text 11, opatrný řez 14), takže je mezi podobami pro stroje.
-- **Kde je slabá:** z 1 794 slepení přes mezeru je 652 na dvojicích, které rukopis slitě nepíše nikdy, a čtyři kusy (`al`, `sal`, `sol`, `sor`) se v té kontrole chovají spíš jako slova. S prahem 60 % místo 50 % vyjde jádro na 17 voleb místo 19. Podíl slov psaných jednou v téhle podobě rukopis od slov losovaných podle dvou znaků neodliší, stejně jako v psaném textu. Kus lepený dozadu (`am`, `dy` za slovem) pravidlo nevidí.
-- **Stroje proti téhle podobě** (822 běhů, [výsledky](../distributed/korpusy/vysledky_stroju.md#bucket-korpus)): návod pro písaře 29 měr z 36, listy se seznamem slov 16 až 20 (S8 nad zamíchanými slovy vstupu 20, S1 nad zamíchanými 19, S1 18, S5a 16), Naibbe 14, kotouče M7 A 9, kontrola se zamíchanými písmeny 11; medián všech 73 řádků 10, nejméně 3. Reference: vzorek téhož textu 33 až 36, jiná část rukopisu 25, jazyk A 22, ruka 1 20. Obraz je stejný jako v ostatních podobách: typický stroj má míň než polovinu toho, co jiná část rukopisu, a listy nad zamíchanými slovy vstupu vyjdou stejně nebo líp než nad textem, takže jejich blízkost dělají tabulky opsané z rukopisu.
-- **Co zbývá:** recenze neproběhla; lamač podobu nezná (`TODO.md`).
+- **What came out of the data as a piece:** twelve words without a core that the manuscript writes mostly together with the next word: `d`, `o`, `l`, `qo`, `r`, `s`, `ol`, `sol`, `sal`, `al`, `y`, `sor`. Words stay `dal`, `qol`, `dy`, `or`, `ar`, `dar`, `daiin`. A word with a core is always a bucket; without that condition there were 63 pieces and whole lines of separately written words were glued.
+- **The form resembles the text as written, not the cuts.** The paragraph text has 34,730 units (as written 34,390, after the cut into standalone words 38,717); the splitting of merged words and the gluing of pieces almost cancel in count.
+- **Main result:** of the drop of the core after the cut (25 → 13 equally frequent choices) 25 → 19 remains in the bucket corpus. Six tenths of the drop were made by pieces without a core (hand 2 59 %, hand 3 55 %, hand 1 37 %). Units without a core are 14.8 %, fewer than in the text as written (16.3 %). Dense text gives the same (27 / 13 / 20 choices).
+- **Checks:** on a text with known boundaries it returns 96.8 % of units whole, of merged boundaries it finds 78.1 % and of separately written pieces it glues on 77.7 %. It passed the test of the form (12 measures of 36 tell the manuscript from texts without words; cleaned text 11, careful cut 14), so it is among the forms for machines.
+- **Where it is weak:** of 1,794 gluings across a space 652 are on pairs that the manuscript never writes merged, and four pieces (`al`, `sal`, `sol`, `sor`) behave in that check rather like words. With a threshold of 60 % instead of 50 % the core comes out at 17 choices instead of 19. The share of words written once in this form does not tell the manuscript from words drawn by two signs, just as in the text as written. A piece glued backward (`am`, `dy` after a word) the rule does not see.
+- **Machines against this form** (822 runs, [results](../distributed/korpusy/vysledky_stroju.md#bucket-korpus)): the scribe's manual 29 measures of 36, folios with a list of words 16 to 20 (S8 over shuffled words of the input 20, S1 over shuffled 19, S1 18, S5a 16), Naibbe 14, discs M7 A 9, the check with shuffled letters 11; median of all 73 rows 10, least 3. References: a sample of the same text 33 to 36, another part of the manuscript 25, language A 22, hand 1 20. The picture is the same as in the other forms: a typical machine has less than half of what another part of the manuscript has, and folios over shuffled words of the input come out the same or better than over the text, so their closeness is made by tables copied from the manuscript.
+- **What remains:** the review did not take place; the cracker does not know the form (`TODO.md`).

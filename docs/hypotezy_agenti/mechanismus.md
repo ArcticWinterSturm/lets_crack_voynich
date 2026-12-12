@@ -1,377 +1,377 @@
-# Mechanismus: stroje, které by mohly vyrobit text rukopisu
+# Mechanism: machines that could produce the text of the manuscript
 
-> !! **[Třetí recenze](../pozorovani/recenze_2026-10-06.md) z 5. 10. 2026 změnila, jak číst závěry o stroji S1 a o testu periody.** Shrnutí níž, rámeček syntézy a „Co z toho plyne“ u strojů S1 až S3 jsou podle ní opravené. Jako záznam zůstaly neopravené: tabulka „Dotestované věci“ (mřížka po arších tam není „neviditelná“, test ji vidět nemohl; popisky S1 až S3 jsou do stroje vložené, ne změřené), „Co vyšlo, krátce“ a verdikt u S1 (šev mezi výjimkami chybí: S1 má 0,105 bitu proti 0,24 až 0,26), bod 4 v „Co text říká o pomůcce“, verdikt „nejbližší celek“ v souhrnné tabulce, a všude čísla míry „koncovka → další jádro“ (nula nedrží okraje řádku; s nulou, která je drží, má rukopis v A 0,054 místo 0,030 a v B 0,112 místo 0,082, zatím jen z recenze).
+> !! **The [third review](../pozorovani/recenze_2026-10-06.md) of 5 Oct 2026 changed how to read the conclusions about the machine S1 and about the period test.** The summary below, the synthesis box and "What follows from this" for the machines S1 to S3 are corrected according to it. Left uncorrected as a record: the table "Things tested further" (the grid by sheets is not "invisible" there, the test could not see it; the labels of S1 to S3 are built into the machine, not measured), "What came out, briefly" and the verdict for S1 (the seam between the exceptions is missing: S1 has 0.105 bits against 0.24 to 0.26), point 4 in "What the text says about the aid", the verdict "closest whole" in the summary table, and everywhere the numbers of the measure "ending → next core" (the null does not hold the edges of the line; with a null that holds them the manuscript has 0.054 in A instead of 0.030 and 0.112 in B instead of 0.082, so far only from the review).
 
-Otázka RemoteFox: jaká pomůcka se stavem vyrobí text s naměřenými vlastnostmi a popisky, kde totéž slovo stojí u různých věcí a tatáž věc vychází pokaždé jinak? Tahle stránka sbírá všechny zkoušené stroje na jednom místě: co text od pomůcky vyžaduje, každý stroj s nákresem, příkladem, měřením a verdiktem, a na konci souhrnnou tabulku. Testy T1 až T7 stojí u strojů a vlastností, které testují.
+RemoteFox's question: what aid with a state will produce a text with the measured properties and with labels where the same word stands by different things and the same thing comes out different every time? This page collects all the machines tried in one place: what the text requires of an aid, each machine with a drawing, an example, a measurement and a verdict, and at the end a summary table. The tests T1 to T7 stand by the machines and properties they test.
 
-Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčku, která slova jsou v seznamu) jsou vymyšlené: seřazené podle četnosti v zapisovaném textu, nejčastější na nejčastější kus rukopisu. Jde o to, aby byl vidět postup a aby měření mělo co měřit; nejsou to odhady skutečných tabulek. Ve všech pomůckách se zapisuje slovo *aqua*, aby šly srovnat. Příklady počítají skripty uvedené u každé skupiny, takže nakreslená pomůcka opravdu dává nakreslená slova.
+The tables inside the machines (which letter or syllable stands on which cell, which words are in the list) are invented: ordered by frequency in the written text, the most frequent onto the most frequent piece of the manuscript. The point is to make the procedure visible and to give the measurement something to measure; they are not estimates of real tables. In all the aids the word *aqua* is written, so that they can be compared. The examples are calculated by the scripts named at each group, so the drawn aid really gives the drawn words.
 
-**Proti čemu se tu měří.** Čísla rukopisu na téhle stránce jsou z textu, jak je psán, tedy se slitými slovy nerozdělenými; výjimkou je [tabulka proti odlitému rukopisu](#souhrnna-tabulka-proti-odlitemu-rukopisu) u konce. Od 4. 10. 2026 má měření jednu cestu se čtyřmi podobami rukopisu a tabulkou měr pro každou z nich: [Jak měříme](../distributed/system.md). Všechny stroje touhle cestou prošly (druhý běh 5. 10.): typický stroj má v rozsahu rukopisu 10 až 11 měr z 36, nejlepší šifry nad skutečným textem 16 až 20, návod pro písaře 25 až 30; jiná část rukopisu (jiná ruka a oddíl) má v téže škále 21 až 28, vzorek téhož textu 36 ([výsledky strojů](../distributed/korpusy/vysledky_stroju.md)). Obě souhrnné tabulky na konci jsou dřívější srovnání a zůstávají jako záznam.
+**What is measured against here.** The manuscript numbers on this page are from the text as it is written, i.e. with merged words not split; the exception is the [table against the cast manuscript](#summary-table-against-the-cast-manuscript) near the end. Since 4 Oct 2026 the measurement has one route with four forms of the manuscript and a table of measures for each of them: [How we measure](../distributed/system.md). All the machines went through this route (second run 5 Oct): a typical machine has in the range of the manuscript 10 to 11 measures of 36, the best ciphers over a real text 16 to 20, the scribe's guide 25 to 30; another part of the manuscript (another hand and section) has 21 to 28 on the same scale, a sample of the same text 36 ([machine results](../distributed/korpusy/vysledky_stroju.md)). Both summary tables at the end are earlier comparisons and stay as a record.
 
-## Shrnutí
+## Summary
 
-- **Slovo** je přední kus, počet `e` a zadní kus. Přední kus má kolem sedmnácti běžných nastavení, zadní kolem patnácti, ale části jsou svázané (0,56 až 0,74 bitu) a zavřené kombinace tvoří třídy, které popíšou tři zarážky.
-- **Slovník** je slovník slov, ne slabik: 3 290 různých slov na 20 000, dvě třetiny jen jednou. To platí pro text, jak je psán: po opatrném rozdělení slitých slov je různých slov 1 894, slovník je velký jako u slabik (v prvních 10 000 slovech 995, slabiky 545 až 1 362) a slovům odpovídá už jen tím, že slovník dál roste, a podílem slov psaných jednou (A19, C10; `docs/pozorovani/odlity_korpus.md`). I to je po druhé recenzi slabé: totéž dá proud slabik, kde je pár procent sousedů slitých, a co slova psaná jednou jsou, se od 5. 10. prověřuje. Délka slova je přitom úzká (rozptyl 1,56 znaku); druhý kus slova je krátký přívěsek, ne další slabika.
-- **Řádek ani odstavec nic nenastavují.** [Arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) mění četnosti kusů, ne jejich pořadí. Mezi slovy vede [šev](../../VLASTNOSTI.md#sev-mezi-slovy) o jednom článku, který se na konci řádku přetrhne. První slovo za kresbou uprostřed řádku se chová jako první slovo řádku (`docs/FAKTA.md` A35), takže jednotkou je souvislý kus psaní, ne řádek stránky. [Popisek](../../VLASTNOSTI.md#popisky-a-obrazky) je slovo bez souseda.
-- **Rukopis má zároveň nulovou návaznost slov (0,005 bitu) a nerovné četnosti jader** (čtyři nejčastější dělají 45 až 53 % slov). Obojí je změřeno na textu, jak je psán: po opatrném rozdělení slitých slov je návaznost v podobě B 0,033 (mezi plnými slovy 0,006) a čtyři jádra dělají 69 % slov (A19). Šifra psaná v pořadí řeči padá na návaznosti; stav měněný po každém slově pořadí schová, ale buď nechá stopu (koncovka prozradí další jádro), nebo srovná jádra naplocho.
-- **V dřívějším srovnání čtyř pásem byly nejblíž stroje s řetězem s dorazem** (O10, O2, M7 B): všechny čtyři míry v pásmu rukopisu při zápisu 1,4 znaku na písmeno vstupu. Padají na slovníku, který mají třikrát až čtyřikrát menší.
-- **Přeházení celých slov mřížkou** srazí návaznost bez stopy stavu (W3, W8, G1), ale [test periody](../archiv/EXPERIMENTY_do_2026-10-29.md#je-v-textu-videt-kolo-s-periodou) mřížku 3 × 3 až 6 × 6 v rukopisu nenajde, a délku slova to nespraví. Mřížka pevné velikosti je tím vyloučená jen slabě (test ji najde, jen když se při opisu nezměnil počet slov) a mřížku, jejíž velikost se mění po arších, test tak, jak běžel, vidět nemohl.
-- **[Řada značek](../pozorovani/rada_znacek.md)** (sloupec na f49v, kruh na f57v, sloupce na f66r) jako klíč nikam nevede: šifry nad ní (M8 až M11), tři pomůcky postavené doslova podle f57v (F1 až F3) i test T5 padají.
-- **Jako popis stavby slova** obstojí tři části na jedné ose se zarážkami (P6) a klidová poloha pro popisek (P2). Jako šifra nesedí žádný ze 74 strojů přehledu (P4 je totéž co M7 A a sedm strojů se na souhrnné míry neměřilo; jednou cestou měření prošlo zbylých 66, dvě podoby šifry Naibbe, návod pro písaře a čtyři kontroly).
-- **Proti rukopisu s rozdělenými slitými slovy** (`docs/pozorovani/odlity_korpus.md`, tabulka [na konci](#souhrnna-tabulka-proti-odlitemu-rukopisu)) nesedí taky nic: S1 a jeho zlepšení vypadnou na čtyřech jádrech, do čtyř pásem se mediánem vejde mřížka nad slabikami (po textech G1 u 8 ze 13, G4 u 7 ze 13; pořadí nahoře se tedy po řezu určit nedá). Body výš a níž jsou proti rukopisu, jak je psán.
-- **List se seznamem slov a zkratkou jedním políčkem, mřížka měněná po arších a pravidla opisu (S1, skupina h)** schová pořadí řeči, a to je jediné, co má z mechanismu. Četnosti jader, délku slova, okraje řádku a popisky má z tabulek a pravidel odečtených z rukopisu a týž stroj nad zamíchanými slovy vstupu vyjde stejně. Šev nesplní ani s tabulkou švu opsanou z rukopisu (0,105 bitu proti 0,24 až 0,26); chybí slova stojící jednou (34 % proti 65 %) a obliba archu (třetina). Jako „nejbližší celek“, jak jsme ho psaly 3. 10., po [třetí recenzi](../pozorovani/recenze_2026-10-06.md) neplatí.
+- **A word** is a front piece, a number of `e` and a back piece. The front piece has about seventeen ordinary settings, the back about fifteen, but the parts are bound (0.56 to 0.74 bits) and the closed combinations form classes that three stops describe.
+- **The vocabulary** is a vocabulary of words, not of syllables: 3,290 distinct words per 20,000, two thirds only once. This holds for the text as it is written: after a careful splitting of the merged words there are 1,894 distinct words, the vocabulary is as large as for syllables (in the first 10,000 words 995, syllables 545 to 1,362) and it corresponds to words only by the vocabulary continuing to grow, and by the share of words written once (A19, C10; `docs/pozorovani/odlity_korpus.md`). Even that is weak after the second review: the same is given by a stream of syllables where a few percent of neighbours are merged, and what the words written once are is being checked since 5 Oct. The word length is meanwhile narrow (variance 1.56 characters); the second piece of the word is a short appendage, not another syllable.
+- **The line and the paragraph set nothing.** The [sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) changes the frequencies of the pieces, not their order. Between the words runs a [seam](../../VLASTNOSTI.md#seam-between-words) of one link, which breaks at the end of the line. The first word after a drawing in the middle of a line behaves like the first word of a line (`docs/FAKTA.md` A35), so the unit is a continuous piece of writing, not a line of the page. A [label](../../VLASTNOSTI.md#labels-and-pictures) is a word without a neighbour.
+- **The manuscript has at once zero word linkage (0.005 bits) and unequal frequencies of cores** (the four most frequent make 45 to 53% of the words). Both are measured on the text as it is written: after a careful splitting of the merged words the linkage in form B is 0.033 (between full words 0.006) and four cores make 69% of the words (A19). A cipher written in the order of speech fails on linkage; a state changed after every word hides the order, but either leaves a trace (the ending betrays the next core) or flattens the cores.
+- **In the earlier comparison of four bands the closest were the machines with a chain with an end stop** (O10, O2, M7 B): all four measures in the band of the manuscript at a spelling of 1.4 characters per input letter. They fail on the vocabulary, which they have three to four times smaller.
+- **Shuffling whole words through a grid** knocks the linkage down without a trace of state (W3, W8, G1), but the [period test](../archiv/EXPERIMENTY_do_2026-10-29.md#je-v-textu-videt-kolo-s-periodou) does not find a 3 × 3 to 6 × 6 grid in the manuscript, and it does not repair the word length. A grid of fixed size is thus excluded only weakly (the test finds it only when the number of words did not change in copying) and a grid whose size changes by sheets the test, as it ran, could not see.
+- **A [row of marks](../pozorovani/rada_znacek.md)** (the column on f49v, the circle on f57v, the columns on f66r) leads nowhere as a key: the ciphers over it (M8 to M11), three aids built literally after f57v (F1 to F3) and the test T5 all fail.
+- **As a description of word structure** three parts on one axis with stops (P6) and a rest position for the label (P2) hold up. As a cipher none of the 74 machines of the overview fits (P4 is the same as M7 A and seven machines were not measured on the summary measures; the remaining 66 went through the one measurement route, two forms of the Naibbe cipher, the scribe's guide and four controls).
+- **Against the manuscript with split merged words** (`docs/pozorovani/odlity_korpus.md`, the table [at the end](#summary-table-against-the-cast-manuscript)) nothing fits either: S1 and its improvement drop out on the four cores, a grid over syllables fits into four bands by the median (after texts G1 for 8 of 13, G4 for 7 of 13; the order at the top thus cannot be determined after the cut). The points above and below are against the manuscript as it is written.
+- **A chart with a word list and an abbreviation in one cell, a grid changed by sheets and rules of copying (S1, group h)** hides the order of speech, and that is the only thing it has from the mechanism. The core frequencies, the word length, the edges of the line and the labels it has from tables and rules read off the manuscript, and the same machine over shuffled words of the input comes out the same. It does not fulfil the seam even with a seam table copied from the manuscript (0.105 bits against 0.24 to 0.26); it lacks the words standing once (34% against 65%) and the sheet preference (a third). As the "closest whole", as we wrote it on 3 Oct, it does not hold after the [third review](../pozorovani/recenze_2026-10-06.md).
 
-> !! **Žádný stroj nevyrobí rukopis celý.** Každý padá aspoň na jedné ze čtyř věcí: pořadí řeči (návaznost slov), četnosti jader, velikost slovníku, délka zápisu nebo slova. Stroje, které splní první dvě, mají malý slovník (kotouče se sedmnácti kusy umí kolem 860 slov); stroje se slovníkem slov mají jinou délku slova. Řádek, odstavec, popisek ani značka na okraji v rukopisu nic nenastavují. V měření jednou cestou (36 měr proti čtyřem podobám textu) má typický stroj v rozsahu rukopisu 10 až 11 měr a skoro všechny padají na švu a na slovech psaných jednou. Jestli podíl slov psaných jednou obstojí jako důvod proti konečné zásobě slov (kotouče, seznamy), se od 5. 10. prověřuje.
+> !! **No machine produces the whole manuscript.** Each fails on at least one of four things: the order of speech (word linkage), the frequencies of cores, the vocabulary size, the length of the spelling or of the word. The machines that fulfil the first two have a small vocabulary (discs with seventeen pieces manage about 860 words); the machines with a vocabulary of words have a different word length. The line, the paragraph, the label and the mark in the margin set nothing in the manuscript. In the measurement by one route (36 measures against four forms of the text) a typical machine has in the range of the manuscript 10 to 11 measures and nearly all fail on the seam and on the words written once. Whether the share of words written once holds up as a reason against a finite stock of words (discs, lists) is being checked since 5 Oct.
 
-## Co text od pomůcky vyžaduje
+## What the text requires of an aid
 
-Čísla jsou z měření rukopisu, [ruce 1 / 2 / 3](../../PISARI.md) odstavcového textu, kde není řečeno jinak; bity jsou nad týmž textem zamíchaným uvnitř větší jednotky. Podrobnosti jsou u skupin strojů níž a v `docs/pozorovani/krouzky.md`.
+The numbers are from measurements of the manuscript, [hands 1 / 2 / 3](../../PISARI.md) of the paragraph text, unless said otherwise; the bits are over the same text shuffled within a larger unit. Details are at the groups of machines below and in `docs/pozorovani/krouzky.md`.
 
-Tabulka měří text, jak je psán, se slitými slovy nerozdělenými. Rozdělení mění řádky o velikosti slovníku, délce slova, svázanosti částí, návaznosti slov, četnostech jader a švu; arch, okraje řádku a zarážky drží (`docs/pozorovani/odlity_korpus.md`, tabulka 1). Dnešní cesta měření je v [Jak měříme](../distributed/system.md); z téhle tabulky je v ní zatím jen část (šev, vazba kusů, arch po blocích 300 slov).
+The table measures the text as it is written, with merged words not split. The splitting changes the rows on vocabulary size, word length, boundness of parts, word linkage, core frequencies and the seam; the sheet, the edges of the line and the stops hold (`docs/pozorovani/odlity_korpus.md`, table 1). Today's measurement route is in [How we measure](../distributed/system.md); of this table only a part is in it so far (the seam, the coupling of pieces, the sheet in blocks of 300 words).
 
-| vlastnost textu | změřeno | co musí pomůcka mít |
+| property of the text | measured | what the aid must have |
 |---|---|---|
-| stavba slova | přední kus (začátek, lavice, vysoký znak): 17 nastavení nad 1 % slov, pokryjí 82 %; zadní kus (vše za `e`): 15 nastavení, 17 nejčastějších pokryje 94 %; počet `e` žádné / jedno / dvě, bez `e` 59 až 78 %; do vzorce padne 69 až 78 % slov | tři části: kotouč s 15 až 25 polohami vpředu, kotouč vzadu, malé počítadlo `e` |
-| části jsou svázané | přední × zadní kus 0,56 až 0,74 bitu, počet `e` s kusy 0,12 až 0,49; slovo nese 7,8 až 8,5 bitu, tři volné části by daly 9,5 až 9,9, deset volných míst 12,5 až 13,1 | části se nesmí nastavovat každá zvlášť; deset kroužků vazby nevyrobí (M7b) |
-| zarážky | tabulka 17 × 3 × 17: použito 60 % políček, z 555 slibných 274 zavřených; tři zarážky pokryjí 78 % zavřených s přesností 87 %; do zavřených padá 3,1 % slov; zavřená políčka tvoří třídy (rozptyl 2,9, společných 60 %) | zarážky mezi částmi podle tříd: počítadlo `e` zamčené při holém předním kusu, po `e` jen zadní kusy na `o`, `d`, `y`, `s`, holý koncový znak jen po holém předním kusu (P6) |
-| rozpočet slova | informace se dělí 1,4 + 5,3 + 2,2 bitu (začátek, jádro, koncovka; FAKTA A11); začátek je celý stav, z koncovky patří jádru 0,85 bitu | na vstup zbývá nejvýš pět až šest bitů na slovo |
-| velikost slovníku | 3 290 různých slov na 20 000 ([podoba B](../../RUKOPIS.md#dve-podoby-textu-a-a-b)); slova jazyků medián 3 442, slabiky 1 114 | tisíce nastavení na slovo; kotouč 17 × 3 × 17 (867 nastavení) nestačí |
-| jednorázová slova | 65 až 68 % různých slov jen jednou; slova jazyků 57 %, slabiky 32 % | psané slovo odpovídá slovu textu, ne slabice |
-| délka slova | rozptyl 1,56 znaku (slova psaná po slabikách 3,71); slova z 1 / 2 / 3 kusů 57 / 27 / 4 %, každý další kus přidá asi jeden znak (slabika tři a půl) | jedno nastavení na slovo a nanejvýš krátký přívěsek (`o`, `y`, `l`, `d`, `s`) |
-| [arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) | arch → zadní kus 0,126 / 0,131 / 0,120 bitu, → přední kus 0,156 / 0,143 / 0,087; po úrovních (ruce dohromady): složka 0,064, arch 0,049, stránka 0,045, odstavec 0,042; skutečné texty na archu 0,049 | změna obliby obou konců slova, velikostí jako změna tématu; žádný zvláštní díl na arch |
-| pořadí podílů mezi archy | pořadová korelace podílů zadních kusů dvou archů 0,68 až 0,75; seřazené podíly se mění o 0,105 až 0,132; pootočený kotouč dá korelaci 0,07, vyměněný 0,00 | nic se neotáčí ani nevyměňuje; mění se, jak často se který kus píše, ne co znamená |
-| řádek | řádek uvnitř odstavce nese nejvýš 0,027 bitu; první znak řádku → kusy dalších slov řádku −0,007 až 0,017 (stroj s klíčem řádku dá 0,09 až 0,16) | žádný klíč řádku, žádné počítadlo, žádný pásek po řádcích |
-| [písmeno na začátku řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) | prázdný začátek prvního slova 18 / 18 / 14 % proti 50 / 39 / 45 % uvnitř; navíc `y`, `s`, `d`; táž hodnota pod sebou 5,5 / 9,2 / 12,4 % proti 13,6 / 15,9 / 15,8 %; slabý směr `d` → `q` → `y`, pevný následník vysvětlí 26 až 31 % kroků | pravidlo písaře: písmeno podle slova, ke kterému se lepí, a jiné než o řádek výš (O10) |
-| konec řádku | poslední slovo bez `e` 90 / 79 / 78 % proti 75 / 60 / 57 %; končí `m` 10 / 14 / 23 % proti 2 / 1 / 1 %; různých posledních slov stejně jako uvnitř | tvar „před pauzou“ (bez `e`, `-m`), ne zvláštní slovo ani výplň; žádný stroj ho nevyrobí jinak než výplní |
-| první řádek odstavce | první slovo začíná `p` 40 / 53 / 57 %, `t` 22 / 20 / 24 %; o odstavci nic (−0,015 až 0,005) | ozdobný začátek, ne klíč odstavce |
-| [šev](../../VLASTNOSTI.md#sev-mezi-slovy) | poslední znak → první znak dalšího slova 0,133 / 0,254 / 0,236 bitu uvnitř řádku; slovo o dvě dál kolem nuly; přes zlom řádku −0,015 až 0,004 | stav pro další slovo se čte z konce právě napsaného slova, jeden článek, na konci řádku návrat do klidu |
-| [návaznost slov](../pozorovani/poradi_slov.md) | předchozí slovo říká o dalším 0,005 bitu, jádro o jádru 0,000 až 0,003, koncovka o dalším jádru 0,030 (A) až 0,082 (B) | pořadí řeči schované; stav nesmí nechat silnější stopu na hranici slov |
-| četnosti jader | čtyři nejčastější jádra dělají 45 % (A) a 53 % (B) slov | nerovné četnosti spolu s nulovou návazností |
-| [ozvěna](../archiv/EXPERIMENTY_do_2026-10-29.md#ozvena-vraci-se-stejne-jadro) | sousedé se stejným předním kusem 10,4 / 8,7 / 11,2 % proti 9,8 / 8,9 / 10,1 % v zamíchaném řádku | žádná část, která drží, dokud ji vstup nepohne |
-| [popisky](../../VLASTNOSTI.md#popisky-a-obrazky) | začátek `o-` před vysokým znakem 80 až 90 %; první písmeno o druhu věci nic (+0,005 bitu, p 0,13); konec jako poslední slovo řádku (bez `e` 90 a 84 %) | popisek je obyčejné slovo stroje ve stavu „nic před ním“ |
-| délka zápisu | podmínka zadání: písař, který šetří pergamen a inkoust, nenapíše zápis delší než asi dvojnásobek vstupu | nejvýš asi 2 znaky na písmeno vstupu |
+| word structure | front piece (beginning, bench, gallows): 17 settings above 1% of words, covering 82%; back piece (everything after `e`): 15 settings, the 17 most frequent cover 94%; number of `e` none / one / two, without `e` 59 to 78%; 69 to 78% of words fall into the pattern | three parts: a disc with 15 to 25 positions in front, a disc at the back, a small counter of `e` |
+| the parts are bound | front × back piece 0.56 to 0.74 bits, number of `e` with the pieces 0.12 to 0.49; a word carries 7.8 to 8.5 bits, three free parts would give 9.5 to 9.9, ten free places 12.5 to 13.1 | the parts must not be set each separately; ten rings do not produce the bond (M7b) |
+| stops | table 17 × 3 × 17: 60% of cells used, of 555 promising 274 closed; three stops cover 78% of the closed with a precision of 87%; 3.1% of words fall into the closed ones; the closed cells form classes (variance 2.9, 60% in common) | stops between the parts by classes: the counter of `e` locked at a bare front piece, after `e` only back pieces on `o`, `d`, `y`, `s`, a bare final sign only after a bare front piece (P6) |
+| word budget | information splits 1.4 + 5.3 + 2.2 bits (beginning, core, ending; FAKTA A11); the beginning is the whole state, of the ending 0.85 bits belong to the core | for the input at most five to six bits per word remain |
+| vocabulary size | 3,290 distinct words per 20,000 ([form B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b)); words of languages median 3,442, syllables 1,114 | thousands of settings per word; a disc 17 × 3 × 17 (867 settings) is not enough |
+| one-off words | 65 to 68% of distinct words only once; words of languages 57%, syllables 32% | the written word corresponds to a word of the text, not to a syllable |
+| word length | variance 1.56 characters (words written by syllables 3.71); words from 1 / 2 / 3 pieces 57 / 27 / 4%, each further piece adds about one character (a syllable three and a half) | one setting per word and at most a short appendage (`o`, `y`, `l`, `d`, `s`) |
+| [sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) | sheet → back piece 0.126 / 0.131 / 0.120 bits, → front piece 0.156 / 0.143 / 0.087; by levels (hands together): quire 0.064, sheet 0.049, page 0.045, paragraph 0.042; real texts on a sheet 0.049 | a change of the preference for both ends of the word, in size like a change of topic; no special part per sheet |
+| order of shares between sheets | rank correlation of the shares of back pieces of two sheets 0.68 to 0.75; the sorted shares change by 0.105 to 0.132; a turned disc gives a correlation of 0.07, a swapped one 0.00 | nothing is turned or swapped; what changes is how often which piece is written, not what it means |
+| line | a line within a paragraph carries at most 0.027 bits; the first sign of the line → the pieces of the further words of the line −0.007 to 0.017 (a machine with a line key gives 0.09 to 0.16) | no line key, no counter, no strip by lines |
+| [letter at the start of the line](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) | an empty beginning of the first word 18 / 18 / 14% against 50 / 39 / 45% inside; extra `y`, `s`, `d`; the same value under each other 5.5 / 9.2 / 12.4% against 13.6 / 15.9 / 15.8%; a weak direction `d` → `q` → `y`, a fixed successor explains 26 to 31% of the steps | a rule of the scribe: a letter by the word it sticks to, and a different one than one line above (O10) |
+| end of the line | last word without `e` 90 / 79 / 78% against 75 / 60 / 57%; ends in `m` 10 / 14 / 23% against 2 / 1 / 1%; as many distinct last words as inside | a form "before a pause" (without `e`, `-m`), not a special word or filler; no machine produces it other than by filler |
+| first line of a paragraph | the first word begins with `p` 40 / 53 / 57%, `t` 22 / 20 / 24%; nothing about the paragraph (−0.015 to 0.005) | an ornamental beginning, not a paragraph key |
+| [seam](../../VLASTNOSTI.md#seam-between-words) | last sign → first sign of the next word 0.133 / 0.254 / 0.236 bits within a line; the word two further around zero; across a line break −0.015 to 0.004 | the state for the next word is read from the end of the word just written, one link, at the end of the line a return to rest |
+| [word linkage](../pozorovani/poradi_slov.md) | the previous word says about the next 0.005 bits, a core about a core 0.000 to 0.003, an ending about the next core 0.030 (A) to 0.082 (B) | the order of speech hidden; the state must not leave a stronger trace at the word boundary |
+| core frequencies | the four most frequent cores make 45% (A) and 53% (B) of the words | unequal frequencies together with zero linkage |
+| [echo](../archiv/EXPERIMENTY_do_2026-10-29.md#ozvena-vraci-se-stejne-jadro) | neighbours with the same front piece 10.4 / 8.7 / 11.2% against 9.8 / 8.9 / 10.1% in a shuffled line | no part that holds until the input moves it |
+| [labels](../../VLASTNOSTI.md#labels-and-pictures) | beginning `o-` before a gallows 80 to 90%; the first letter says nothing about the kind of thing (+0.005 bits, p 0.13); the end like the last word of a line (without `e` 90 and 84%) | a label is an ordinary word of the machine in the state "nothing before it" |
+| length of the spelling | condition of the assignment: a scribe who saves parchment and ink does not write a spelling longer than about twice the input | at most about 2 characters per input letter |
 
-## Slovo AQUA ve všech pomůckách
+## The word AQUA in all the aids
 
-Délka je počet znaků zápisu na písmeno vstupu: medián měření, kde je; hvězdička znamená, že je spočítaná jen na větě `AQUA VITAE BIS IN DIE`.
+The length is the number of characters of spelling per input letter: the median of the measurement where there is one; an asterisk means it is calculated only on the sentence `AQUA VITAE BIS IN DIE`.
 
-| stroj | vstup | AQUA vyjde | délka | čte se zpět |
+| machine | input | AQUA comes out | length | reads back |
 |---|---|---|---|---|
-| M1 kotouč se třemi kruhy | písmena po dvojicích | `cham otar`, na dalším archu `chey qoty` | 1,81 | ano, kdo zná polohu kotouče |
-| M2 zkratka hesla | heslo | `y`, na jiném archu `eey` | pod 1 | ne: totéž dá každé slovo od samohlásky končící samohláskou |
-| M3 políčko tabulky | číslo položky (34) | `okaiin` | pod 1 | jen se seznamem |
-| M4 šev jako klíč | písmena, každé dvě číslice | `dkeedy otain aedy qokal char qool okey oaiin` | 9,8* | ano, s tabulkou |
-| M5 síť s věncem | písmena | `kol teedy char kar` | 3,8* | ano, se sítí |
-| M6 A slabiky, kotouč za arch | slabiky | `ar cheokar` | 1,79 | ano, s tabulkou |
-| M6 B slabiky, točí se po slově | slabiky | `al alkal` | 1,92 | ano, s tabulkou |
-| M6 C slabiky, běžící klíč | slabiky | `cheosar alchr` | 2,02 | s tabulkou a textem klíče |
-| M7 A dva kotouče a počítadlo `e` | slabiky | `chor tey`, na dalším archu `cham teain` | 1,38 | ano, až na osm slov |
-| M7 B totéž, točí se po slově | slabiky | podle slova před ním | 1,39 | ano, až na osm slov |
-| M7b a hranol, slabika jako číslo | slabiky | `qo am` | 0,97 | ano, se seznamem |
-| M7b b hranol, slabika po kusech | slabiky | `e otii` | 1,25 | 98 % slov |
-| M8 kolo se čtyřmi zastávkami | písmena po dvojicích | `otal okchey` (`okal kedy`, když písař napíše `k`) | 2,16 | ano |
-| M9 posuvný pásek | písmena po dvojicích | `rolky kcheal` na řádku se značkou `r`, `pokal kedy` se značkou `p` | 2,18 | ano |
-| M10 kolo s ukazatelem | písmena po dvojicích | `okd okchey` na začátku řádku | 2,21 | ano |
-| M11 list 17 × 17 s hesly | slova | `ofol` (heslo), hláskováno `okal kedy` | 2,11 | ano, s listem |
-| F1 kotouč sedmnácti značek f57v | písmena | `o d ‹172› o`, nastavení 4 `v k r v` | 1,0* | ano; text rukopisu jen z 55 % znaků |
-| F2 druhý prstenec proti čtvrtému | písmena | `v r l v` (čtvrtina 1), `otodal sheky o otodal` (čtvrtina 4) | 1,0* | ne: 17 značek dá 6 až 11 výstupů |
-| F3 tabulka položek f57v | písmena po dvojicích | `okeeod` + chybí (UA v tabulce není) | | jen 6 dvojic |
-| O1 značka řádku nastaví kotouč | slabiky | `ochdy tes` | 1,40 | 94 až 99 % slov |
-| O2 řetěz s dorazem | slabiky | `chor deaiin` | 1,37 | 94 až 99 % |
-| O3 pásek po řádcích | slabiky | `chor teaiin` | 1,37 | 94 až 99 % |
-| O4 klíč odstavce | slabiky | `ksor eaiin` | 1,38 | 94 až 99 % |
-| O5 sloupec jako druhá zpráva | slabiky | `ychor teaiin` | 1,37 | 94 až 99 % |
-| O6 výplň na okrajích | slabiky | `y chor teaiin oly` | 1,71 | 94 až 99 % |
-| O7 šev jako kontrolní znak | slabiky | `or pcheaiin` | 1,43 | 94 až 99 % |
-| O8 počítadlo řádků | slabiky | `chor teaiin` | 1,41 | 94 až 99 % |
-| O9 kontrolní slovo | slabiky | `chor teaiin dal` | 1,52 | 94 až 99 % |
-| O10 řetěz a zvyky okrajů | slabiky | `pchor deaiin` | 1,40 | 94 až 99 % |
-| P1 popisek nastavuje kotouč | slabiky | `chody teal` (kresba `ot…`), `cham teain` (kresba `ok…`) | 1,38 | ano |
-| P2 klidová poloha | slabiky | `dy chcther` | 1,46 | ano |
-| P3 vyměněný kotouč | slabiky | `char teody`, na dalším archu `chody tel` | 1,38 | ano |
-| P4 pootočený kotouč (= M7 A) | slabiky | `chor tey`, `cham teain` | 1,38 | ano |
-| P5 přední kotouč se nevrací | slabiky | `chdy ter` na začátku řádku, `otdy sher` uvnitř | 1,39 | ano |
-| P6 zarážky | slabiky | `chdy teeos` | 1,35 | 82 % slabik |
-| P7 mřížka na tabulce | slabiky | `chol teel`, na dalším archu `chdy teeal` | 1,42 | 87 % |
-| P8 `e` jako přenos | slabiky | `chor teey`, `cham teeain` | 1,46 | ano |
-| P9 seznam archu | slova | `cheeair`, na dalším archu `ctheeair` | 1,44 | ano |
-| P10 dvě sady kotoučů | slabiky | `chol kcheos` (ruka 1), `qoky ykeam` (ruka 2) | 1,44 | ano |
-| W1 slabiky slova za sebou | slova | `chortear` (`chamteody`) | 1,46 | 3 % slov jednoznačně, zbytek s jazykem |
-| W2 otočení po slově | slova | `chortear` | 1,46 | s jazykem |
-| W3 mřížka slov | slova | `chortear`, ve čtverci jinde | 1,46 | s jazykem a mřížkou |
-| W4 zkratka slova | slova | `chalqoeaiin` (`chrqoel`) | 1,21 | s jazykem |
-| W5 seznam a hláskování | slova | `yal` (`yr`) | 1,39 | 87 % jednoznačně |
-| W6 slabiky podle kotouče | slova | `chortear` | 1,46 | s jazykem |
-| W7 nomenklátor a zkratka | slova | `yal` (`yr`) | 1,17 | 97 % jednoznačně |
-| W8 nomenklátor, zkratka, mřížka, šev | slova | `yal`, ve čtverci jinde | 1,17 | šev sundán v 90 % slov |
-| G1 čtverec, v okénku slovo | slabiky | `or cheokor`, ve čtverci na 3. a 6. místě | 1,7 | ano, s mřížkou |
-| G2 čtverec z půlek slov | slabiky | `chain ter` | 1,4 | 97 % slov |
-| G3 pásek přes dva řádky | slabiky | `or cheokor` na 2. a 4. místě horního řádku | 1,7 | ano |
-| G4 mřížka podle archu | slabiky | jako G1 | 1,7 | ano |
-| S1 list, mřížka po arších, opis | slova | `kar` (v seznamu), v opisu `ykar` po slově na `-y` | 0,89 | slova seznamu ano, zkratky s jazykem |
-| S2 list s dvojníky | slova | `kar`, `pkar` na začátku odstavce | 0,91 | slova seznamu ano, zkratky s jazykem |
-| S3 list na řetězu | slova | `kar` na začátku řádku, uprostřed podle slova před ním | 0,94 | 57 % slov |
+| M1 disc with three circles | letters in pairs | `cham otar`, on the next sheet `chey qoty` | 1.81 | yes, whoever knows the position of the disc |
+| M2 headword abbreviation | headword | `y`, on another sheet `eey` | below 1 | no: every word beginning with a vowel and ending with a vowel gives the same |
+| M3 table cell | item number (34) | `okaiin` | below 1 | only with a list |
+| M4 seam as a key | letters, two digits each | `dkeedy otain aedy qokal char qool okey oaiin` | 9.8* | yes, with a table |
+| M5 net with a wreath | letters | `kol teedy char kar` | 3.8* | yes, with the net |
+| M6 A syllables, disc per sheet | syllables | `ar cheokar` | 1.79 | yes, with a table |
+| M6 B syllables, turns after a word | syllables | `al alkal` | 1.92 | yes, with a table |
+| M6 C syllables, running key | syllables | `cheosar alchr` | 2.02 | with a table and the text of the key |
+| M7 A two discs and a counter of `e` | syllables | `chor tey`, on the next sheet `cham teain` | 1.38 | yes, except for eight words |
+| M7 B the same, turns after a word | syllables | by the word before it | 1.39 | yes, except for eight words |
+| M7b a prism, a syllable as a number | syllables | `qo am` | 0.97 | yes, with a list |
+| M7b b prism, a syllable by pieces | syllables | `e otii` | 1.25 | 98% of words |
+| M8 wheel with four stops | letters in pairs | `otal okchey` (`okal kedy` when the scribe writes `k`) | 2.16 | yes |
+| M9 sliding strip | letters in pairs | `rolky kcheal` on a line with the mark `r`, `pokal kedy` with the mark `p` | 2.18 | yes |
+| M10 wheel with a pointer | letters in pairs | `okd okchey` at the start of a line | 2.21 | yes |
+| M11 chart 17 × 17 with headwords | words | `ofol` (headword), spelled out `okal kedy` | 2.11 | yes, with the chart |
+| F1 disc of seventeen marks of f57v | letters | `o d ‹172› o`, setting 4 `v k r v` | 1.0* | yes; the text of the manuscript only from 55% of the signs |
+| F2 second ring against the fourth | letters | `v r l v` (quadrant 1), `otodal sheky o otodal` (quadrant 4) | 1.0* | no: 17 marks give 6 to 11 outputs |
+| F3 table of items of f57v | letters in pairs | `okeeod` + missing (UA is not in the table) | | only 6 pairs |
+| O1 a line mark sets the disc | syllables | `ochdy tes` | 1.40 | 94 to 99% of words |
+| O2 chain with an end stop | syllables | `chor deaiin` | 1.37 | 94 to 99% |
+| O3 strip by lines | syllables | `chor teaiin` | 1.37 | 94 to 99% |
+| O4 paragraph key | syllables | `ksor eaiin` | 1.38 | 94 to 99% |
+| O5 column as a second message | syllables | `ychor teaiin` | 1.37 | 94 to 99% |
+| O6 filler at the margins | syllables | `y chor teaiin oly` | 1.71 | 94 to 99% |
+| O7 seam as a check sign | syllables | `or pcheaiin` | 1.43 | 94 to 99% |
+| O8 line counter | syllables | `chor teaiin` | 1.41 | 94 to 99% |
+| O9 check word | syllables | `chor teaiin dal` | 1.52 | 94 to 99% |
+| O10 chain and margin habits | syllables | `pchor deaiin` | 1.40 | 94 to 99% |
+| P1 a label sets the disc | syllables | `chody teal` (drawing `ot…`), `cham teain` (drawing `ok…`) | 1.38 | yes |
+| P2 rest position | syllables | `dy chcther` | 1.46 | yes |
+| P3 swapped disc | syllables | `char teody`, on the next sheet `chody tel` | 1.38 | yes |
+| P4 turned disc (= M7 A) | syllables | `chor tey`, `cham teain` | 1.38 | yes |
+| P5 the front disc does not return | syllables | `chdy ter` at the start of a line, `otdy sher` inside | 1.39 | yes |
+| P6 stops | syllables | `chdy teeos` | 1.35 | 82% of syllables |
+| P7 grid on a table | syllables | `chol teel`, on the next sheet `chdy teeal` | 1.42 | 87% |
+| P8 `e` as a carry | syllables | `chor teey`, `cham teeain` | 1.46 | yes |
+| P9 sheet list | words | `cheeair`, on the next sheet `ctheeair` | 1.44 | yes |
+| P10 two sets of discs | syllables | `chol kcheos` (hand 1), `qoky ykeam` (hand 2) | 1.44 | yes |
+| W1 syllables of a word in a row | words | `chortear` (`chamteody`) | 1.46 | 3% of words unambiguously, the rest with the language |
+| W2 turn after a word | words | `chortear` | 1.46 | with the language |
+| W3 grid of words | words | `chortear`, elsewhere in the square | 1.46 | with the language and the grid |
+| W4 abbreviation of a word | words | `chalqoeaiin` (`chrqoel`) | 1.21 | with the language |
+| W5 list and spelling out | words | `yal` (`yr`) | 1.39 | 87% unambiguously |
+| W6 syllables by disc | words | `chortear` | 1.46 | with the language |
+| W7 nomenclator and abbreviation | words | `yal` (`yr`) | 1.17 | 97% unambiguously |
+| W8 nomenclator, abbreviation, grid, seam | words | `yal`, elsewhere in the square | 1.17 | seam stripped in 90% of words |
+| G1 square, a word in the window | syllables | `or cheokor`, in the square at the 3rd and 6th place | 1.7 | yes, with the grid |
+| G2 square from halves of words | syllables | `chain ter` | 1.4 | 97% of words |
+| G3 strip over two lines | syllables | `or cheokor` at the 2nd and 4th place of the upper line | 1.7 | yes |
+| G4 grid by sheet | syllables | as G1 | 1.7 | yes |
+| S1 chart, grid by sheets, copying | words | `kar` (in the list), in copying `ykar` after a word in `-y` | 0.89 | words of the list yes, abbreviations with the language |
+| S2 chart with doubles | words | `kar`, `pkar` at the start of a paragraph | 0.91 | words of the list yes, abbreviations with the language |
+| S3 chart on a chain | words | `kar` at the start of a line, in the middle by the word before it | 0.94 | 57% of words |
 
-U M1 a M7 A vyjde totéž slovo na každém archu jinak, u M2 z *aqua* zbude jediná koncovka, u M4 stojí čtyři písmena osm slov.
+For M1 and M7 A the same word comes out different on every sheet, for M2 only a single ending remains of *aqua*, for M4 four letters take eight words.
 
-## Stroje
+## Machines
 
-**Jak se měří.** Stroj zapíše srovnávací texty z `data/period` (po jednom z každé jazykové skupiny; počet textů je u každé skupiny), z každého 20 000 slov, a zápis se měří stejně jako rukopis. Čísla jsou mediány přes texty.
+**How it is measured.** The machine writes the comparison texts from `data/period` (one from each language group; the number of texts is given at each group), 20,000 words from each, and the spelling is measured in the same way as the manuscript. The numbers are medians over the texts.
 
-- **fakta z 21:** kolik vlastností rukopisu ze síta `scripts/archive/facts.py` zápis splní;
-- **návaznost slov:** kolik bitů říká předchozí slovo o dalším (rukopis, jak je psán, 0,005);
-- **návaznost jader:** totéž jen na jádrech slov (rukopis 0,000 až 0,003);
-- **koncovka → jádro:** kolik bitů říká koncovka slova o jádru dalšího slova nad tímtéž textem zamíchaným v blocích po 300 slovech; stopa, kterou nechá stav řízený právě napsaným slovem (rukopis 0,030 v A, 0,082 v B);
-- **čtyři jádra:** díl slov, který dělají čtyři nejčastější jádra (rukopis 45 % v A, 53 % v B);
-- **různých slov na 20 000** (rukopis B, jak je psán, 3 290) a **slova doložená v B:** díl napsaných slov, která v rukopisu podoby B stojí;
-- **délka:** znaků zápisu na písmeno vstupu.
+- **facts out of 21:** how many properties of the manuscript from the sieve `scripts/archive/facts.py` the spelling fulfils;
+- **word linkage:** how many bits the previous word says about the next (the manuscript, as written, 0.005);
+- **core linkage:** the same only on the cores of words (the manuscript 0.000 to 0.003);
+- **ending → core:** how many bits the ending of a word says about the core of the next word over the same text shuffled in blocks of 300 words; a trace left by a state driven by the word just written (the manuscript 0.030 in A, 0.082 in B);
+- **four cores:** the share of words made by the four most frequent cores (the manuscript 45% in A, 53% in B);
+- **distinct words per 20,000** (manuscript B, as written, 3,290) and **words attested in B:** the share of written words that stand in the manuscript of form B;
+- **length:** characters of spelling per input letter.
 
-Hranice pro délku je podmínka zadání: zápis několikrát delší než vstup by písař šetřící pergamen nepsal.
+The limit for the length is a condition of the assignment: a spelling several times longer than the input would not be written by a scribe saving parchment.
 
-## (a) Kotouče a tabulky od nápadu (M1 až M7b)
+## (a) Discs and tables from the original idea (M1 to M7b)
 
-Obrázky kreslí `scripts/archive/mechanism_figures.py` a každý příklad v nich počítá kód; ukázky v blocích kódu počítá týž skript (u M7b `scripts/archive/machine_prism.py examples`). Šířky výsečí vnějšího kotouče u M1 jsou změřené podíly jader. Ukázky u M1, M4 a M5 jsou na větě `AQUA VITAE BIS IN DIE` (voda života dvakrát denně).
+The figures are drawn by `scripts/archive/mechanism_figures.py` and every example in them is computed by the code; the samples in code blocks are computed by the same script (for M7b `scripts/archive/machine_prism.py examples`). The widths of the sectors of the outer disc in M1 are measured shares of cores. The samples in M1, M4 and M5 are on the sentence `AQUA VITAE BIS IN DIE` (water of life twice a day).
 
-### M1. Šifrovací kotouč se třemi kruhy, pootočený jednou za arch
+### M1. Cipher disc with three circles, turned once per sheet
 
-![šifrovací kotouč: pevný kruh písmen a jader, otočný kotouč koncovek se začátky; zápis slova AQUA na dvou arších](../../images/mechanismus/m1_kotouce.svg)
+![cipher disc: a fixed circle of letters and cores, a rotating disc of endings with beginnings; the spelling of the word AQUA on two sheets](../../images/mechanismus/m1_kotouce.svg)
 
-**Z čeho vychází.** Slovo má začátek, jádro a koncovku a každá část se chová jinak. Jádro se neřídí ničím v okolí, tedy pevný kruh písmeno → jádro. Koncovka má oblibu po arších společnou všem jádrům, tedy kotouč písmeno → koncovka, pootočený jednou za arch; častá písmena pak na každém archu padnou na jiné koncovky a „móda archu“ vznikne sama. Začátek zprávu nenese a řídí se posledním znakem slova před ním ([šev](../../VLASTNOSTI.md#sev-mezi-slovy)): začátky jsou natištěné na témže kotouči pod koncovkami. Podoba bez vstupu (paleta, která slova jen vyrábí) je „[postup bez čitelného obsahu](../../HYPOTEZY.md#postup-bez-citelneho-obsahu)“ v `HYPOTEZY.md` a `scripts/archive/gen_e.py`; na ni míří kontroly v testu T1. Námitka RemoteFox: kdo si takovou pomůcku udělá, něco jí šifruje; proto je tu kotouč jako šifra.
+**What it starts from.** A word has a beginning, a core and an ending and each part behaves differently. The core is not governed by anything in the surroundings, so a fixed circle letter → core. The ending has a preference by sheets common to all cores, so a disc letter → ending, turned once per sheet; frequent letters then fall on different endings on every sheet and the "fashion of the sheet" arises by itself. The beginning does not carry the message and is governed by the last sign of the word before it ([seam](../../VLASTNOSTI.md#seam-between-words)): the beginnings are printed on the same disc under the endings. The form without input (a palette that only produces words) is the "[procedure without readable content](../../HYPOTEZY.md#postup-bez-citelneho-obsahu)" in `HYPOTEZY.md` and `scripts/archive/gen_e.py`; the checks in test T1 aim at it. RemoteFox's objection: whoever makes such an aid encrypts something with it; hence the disc here as a cipher.
 
-**Pomůcka.** Pevný kruh písmen a jader a otočný zelený kotouč koncovek se začátky; dva kruhy pergamenu na čepu, jedna pohyblivá část. Abeceda o 18 písmenech (K a Q se píšou jako C, V jako U, Y jako I, X a Z jako S). Jádra a koncovky jsou osmnáct nejčastějších v rukopisu, rozložení písmen je vymyšlené.
+**The aid.** A fixed circle of letters and cores and a rotating green disc of endings with beginnings; two circles of parchment on a pivot, one movable part. An alphabet of 18 letters (K and Q are written as C, V as U, Y as I, X and Z as S). The cores and endings are the eighteen most frequent in the manuscript, the layout of the letters is invented.
 
-**Vstup.** Písmena po dvojicích.
+**Input.** Letters in pairs.
 
-**Stav.** Poloha zeleného kotouče (jednou za arch) a konec minulého slova.
+**State.** The position of the green disc (once per sheet) and the end of the last word.
 
-**Krok.**
-1. První písmeno dvojice najdi na vnějším kruhu; pod ním je jádro.
-2. Druhé písmeno najdi na vnějším kruhu; jdi dovnitř na zelený kotouč, tam je koncovka.
-3. Před jádrem `k` a `t` napiš začátek, který stojí na kotouči pod koncovkou minulého slova.
-4. Na novém archu kotouč pootoč.
+**Step.**
+1. Find the first letter of the pair on the outer circle; under it is the core.
+2. Find the second letter on the outer circle; go inwards to the green disc, there is the ending.
+3. Before the core `k` and `t` write the beginning that stands on the disc under the ending of the last word.
+4. On a new sheet turn the disc.
 
-**Příklad.** AQUA je `cham otar` na jednom archu a `chey qoty` na dalším. Celá věta na dvou arších:
+**Example.** AQUA is `cham otar` on one sheet and `chey qoty` on the next. The whole sentence on two sheets:
 
 ```
 cham otar otdy shar al oko kedy pchdy y
 chey qoty qoto shy dy qokain okar pcho ol
 ```
 
-Zpět (počítá týž skript): `ACUAUITAEBISINDIEH`; lichý počet písmen se doplní písmenem H.
+Back (computed by the same script): `ACUAUITAEBISINDIEH`; an odd number of letters is padded with the letter H.
 
-**Co vyrobí.** Stavbu slova ze tří částí, šev, oblibu koncovek po arších napříč jádry, totéž slovo u různých věcí a tutéž věc pokaždé jinak, text, který [záměna znak za písmeno](docs/archiv/HYPOTEZY_2026-10-13.md#zamena-pismen-kazde-pismeno-jazyka-ma-svuj-znak) nerozlomí. Slovo ze dvou písmen umí nejvýš 18 × 18 = 324 různých slov.
+**What it produces.** A word structure of three parts, the seam, the preference of endings by sheets across cores, the same word by different things and the same thing different every time, a text that the [substitution of a sign for a letter](docs/archiv/HYPOTEZY_2026-10-13.md#zamena-pismen-kazde-pismeno-jazyka-ma-svuj-znak) does not break. A word of two letters can have at most 18 × 18 = 324 distinct words.
 
-**Co změřeno.** Kotoučem bylo zapsáno 574 srovnávacích textů (`scripts/archive/disc_cipher.py`, `data/results/2026-10-02_disc_cipher/disc_cipher_run.txt`). Kolik jádro slova říká o jádru dalšího slova: medián 0,088 bitu, nejméně 0,008, u 5 % textů do 0,027, nejvýš 0,574; rukopis 0,000 (A) až 0,003 (B) a tak nízko se nedostal žádný text. Tatáž písmena zamíchaná před zápisem dají 0,000, míra tedy měří pořadí písmen. V rodině šifer (oddíl g, „dvojice písmen“, 63 textů): fakta 13, návaznost slov 0,151, jader 0,055, koncovka → jádro 0,022, čtyři jádra 50 %, délka 1,81.
+**What was measured.** 574 comparison texts were written with the disc (`scripts/archive/disc_cipher.py`, `data/results/2026-10-02_disc_cipher/disc_cipher_run.txt`). How much the core of a word says about the core of the next word: median 0.088 bits, at least 0.008, for 5% of texts up to 0.027, at most 0.574; the manuscript 0.000 (A) to 0.003 (B) and no text got that low. The same letters shuffled before the writing give 0.000, so the measure measures the order of letters. In the family of ciphers (section g, "pairs of letters", 63 texts): facts 13, word linkage 0.151, cores 0.055, ending → core 0.022, four cores 50%, length 1.81.
 
-**Test T1: je „počasí“ archu poloha na kruhu?** Kotouč čeká, že archy popsané podíly 16 koncovek leží v rovině prvních dvou hlavních os na prstenci a že existuje jedno kruhové pořadí koncovek, ve kterém má každý arch zvýšené koncovky v jednom souvislém oblouku. Text bez obsahu (`gen_e`, `gen_d`) čeká nezávislé obliby, tedy mrak bez prstence a bez pořadí. Měří `scripts/archive/analysis/todo_mechanism.py t1`, výpis `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`: síla os proti slovům rozdaným náhodně, prstenec (rozptyl vzdálenosti od středu dělený střední vzdáleností; prstenec je nízko, mrak kolem 0,5), oblouk (podíl odložených archů, jejichž zvýšené koncovky tvoří jeden oblouk v pořadí nalezeném na druhé polovině) a sousedé na kruhu (korelace oblib). Vedle rukopisu tři zasazené podoby se stejnými velikostmi jednotek a rozptylem: kotouč s okénkem 4, rodiny (čtyři skupiny koncovek se společnou oblibou), zvyky (každá koncovka zvlášť). V závorce směrodatná odchylka deseti běhů, za lomítkem odchylky nad náhodnými pořadími.
+**Test T1: is the "weather" of the sheet a position on the circle?** The disc expects that the sheets described by the shares of the 16 endings lie in the plane of the first two principal axes on a ring and that there is one circular order of the endings in which every sheet has raised endings in one continuous arc. A text without content (`gen_e`, `gen_d`) expects independent preferences, i.e. a cloud without a ring and without an order. Measured by `scripts/archive/analysis/todo_mechanism.py t1`, printout `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`: the strength of the axes against words dealt at random, the ring (the variance of the distance from the centre divided by the mean distance; the ring is low, a cloud about 0.5), the arc (the share of held-out sheets whose raised endings form one arc in the order found on the other half) and neighbours on the circle (correlation of the preferences). Next to the manuscript three planted forms with the same sizes of units and the same variance: a disc with a window of 4, families (four groups of endings with a common preference), habits (each ending separately). In brackets the standard deviation of ten runs, after the slash the deviations above the random orders.
 
-| | osa 2 / osa 1 | prstenec | oblouk | sousedé |
+| | axis 2 / axis 1 | ring | arc | neighbours |
 |---|---|---|---|---|
-| ruka 1, herbář A, 23 archů | 0,44 | 0,35 | 0,09 / +2,0 | 0,20 / +3,4 |
-| zasazený kotouč | 0,61 (0,09) | 0,35 (0,05) | 0,24 / +6,0 | 0,21 / +4,0 |
-| zasazené rodiny | 0,54 (0,18) | 0,49 (0,08) | 0,25 / +6,7 | 0,35 / +5,2 |
-| zasazené zvyky | 0,66 (0,12) | 0,48 (0,06) | 0,03 / +0,3 | 0,03 / +1,1 |
-| slova rozdaná náhodně | | 0,58 (0,09) | 0,07 / 0,0 | −0,03 / +0,4 |
-| ruka 2, 28 stránek z 8 archů | 0,34 | 0,50 | 0,04 / +0,4 | 0,14 / +3,4 |
-| zasazený kotouč | 0,61 (0,17) | 0,25 (0,05) | 0,18 / +6,2 | 0,10 / +1,9 |
-| ruka 2, 11 archů | 0,31 | 0,13 | 0,10 / +2,6 | 0,29 / +3,0 |
-| zasazený kotouč | 0,59 (0,21) | 0,26 (0,09) | 0,27 / +9,1 | 0,21 / +2,8 |
-| ruka 3, 22 stránek z 6 archů | 0,42 | 0,32 | 0,00 / −0,4 | −0,01 / +0,4 |
-| zasazený kotouč | 0,57 (0,15) | 0,31 (0,11) | 0,08 / +2,0 | −0,01 / +0,4 |
-| ruka 3, 7 archů | 0,48 | 0,41 | 0,00 / −0,2 | −0,06 / −0,2 |
+| hand 1, herbal A, 23 sheets | 0.44 | 0.35 | 0.09 / +2.0 | 0.20 / +3.4 |
+| planted disc | 0.61 (0.09) | 0.35 (0.05) | 0.24 / +6.0 | 0.21 / +4.0 |
+| planted families | 0.54 (0.18) | 0.49 (0.08) | 0.25 / +6.7 | 0.35 / +5.2 |
+| planted habits | 0.66 (0.12) | 0.48 (0.06) | 0.03 / +0.3 | 0.03 / +1.1 |
+| words dealt at random | | 0.58 (0.09) | 0.07 / 0.0 | −0.03 / +0.4 |
+| hand 2, 28 pages of 8 sheets | 0.34 | 0.50 | 0.04 / +0.4 | 0.14 / +3.4 |
+| planted disc | 0.61 (0.17) | 0.25 (0.05) | 0.18 / +6.2 | 0.10 / +1.9 |
+| hand 2, 11 sheets | 0.31 | 0.13 | 0.10 / +2.6 | 0.29 / +3.0 |
+| planted disc | 0.59 (0.21) | 0.26 (0.09) | 0.27 / +9.1 | 0.21 / +2.8 |
+| hand 3, 22 pages of 6 sheets | 0.42 | 0.32 | 0.00 / −0.4 | −0.01 / +0.4 |
+| planted disc | 0.57 (0.15) | 0.31 (0.11) | 0.08 / +2.0 | −0.01 / +0.4 |
+| hand 3, 7 sheets | 0.48 | 0.41 | 0.00 / −0.2 | −0.06 / −0.2 |
 
-`gen_e` a `gen_d` dají osa 2 / osa 1 0,71 až 0,91, prstenec 0,42 až 0,53, oblouk 0,00 až 0,05, sousedy −0,07 až −0,01. 82 skutečných textů v blocích velikosti archů ruky 1: prstenec medián 0,55 (5 % 0,39), pod 0,35 jen 2 texty, oblouk nad náhodou 3 texty z 82, sousedé aspoň 2 odchylky nad náhodou 20 textů.
+`gen_e` and `gen_d` give axis 2 / axis 1 0.71 to 0.91, ring 0.42 to 0.53, arc 0.00 to 0.05, neighbours −0.07 to −0.01. 82 real texts in blocks of the size of the sheets of hand 1: ring median 0.55 (5% 0.39), below 0.35 only 2 texts, arc above chance 3 texts of 82, neighbours at least 2 deviations above chance 20 texts.
 
-Výsledek: **nerozhodnuto, čistý kotouč se nepotvrdil.** Proti mnoha nezávislým zvykům mluví ruce 1 a 2 (obliby koncovek drží spolu, sousedé 0,14 až 0,29 proti 0,00 až 0,03 u zvyků). Pro kotouč mluví jen prstenec u ruky 1 (0,35, jako zasazený kotouč); oblouk 0,09 leží na hranici náhody, kotouč dává 0,24. U ruky 3 test sílu nemá. Nejblíž číslům je „pár skupin koncovek se společnou oblibou“: pořadí nalezené u ruky 1 (`ey eey dy - eedy edy n ain y or am r l ar al ol`) dává vedle sebe koncovky s `e` a koncovky s `o` a `a`. Meze: sloupec nejširší prázdné výseče nerozlišuje a do závěru nevstupuje; prstenec ruky 1 leží přesně na hranici 0,35; kotouč s jiným okénkem zkoušen nebyl. Z druhé strany to potvrzuje měření „pootočení, nebo výměna kotouče“ ve skupině (d): pootočený kotouč by rozbil pořadí podílů mezi archy, rukopis ho drží.
+Result: **undecided, a pure disc was not confirmed.** Against many independent habits speak hands 1 and 2 (the preferences of endings hold together, neighbours 0.14 to 0.29 against 0.00 to 0.03 for habits). For the disc speaks only the ring at hand 1 (0.35, like the planted disc); the arc 0.09 lies at the border of chance, the disc gives 0.24. For hand 3 the test has no power. Closest to the numbers is "a few groups of endings with a common preference": the order found at hand 1 (`ey eey dy - eedy edy n ain y or am r l ar al ol`) puts next to each other the endings with `e` and the endings with `o` and `a`. Limits: the column of the widest empty sector is not distinguished and does not enter the conclusion; the ring of hand 1 lies exactly at the border of 0.35; a disc with a different window was not tried. From the other side this is confirmed by the measurement "turn, or swap of the disc" in group (d): a turned disc would break the order of shares between sheets, the manuscript holds it.
 
-**Verdikt: nedává smysl.** Dvě písmena za sebou jdou v pořadí řeči a v jádrech je to vidět (0,088 proti nejvýš 0,003), slovník má nejvýš 324 slov a pootočení kotouče po arších T1 nepotvrdil.
+**Verdict: makes no sense.** Two letters in a row go in the order of speech and it is visible in the cores (0.088 against at most 0.003), the vocabulary has at most 324 words and the turning of the disc by sheets was not confirmed by T1.
 
-### M2. Zkratka hesla, kde stav volí zaměnitelný tvar
+### M2. Headword abbreviation, where the state chooses an interchangeable form
 
-![převod hesla na jádro a třídu koncovky s příklady](../../images/mechanismus/m2_zkratka.svg)
+![conversion of a headword into a core and a class of ending, with examples](../../images/mechanismus/m2_zkratka.svg)
 
-**Z čeho vychází.** Z písařského zkracování: slovo uťaté za začátkem a značka za třídu konce (`-us`, `-um`, `-orum`), tironské noty s hlavním znakem a znakem koncovky, a italské šifry z počátku 15. století s víc zaměnitelnými znaky pro časté písmeno (mantovská šifra 1401). Historické údaje jsou z paměti, neověřené. Stav (obliba archu, šev) volí, který z rovnocenných tvarů se napíše.
+**What it starts from.** From scribal abbreviation: a word cut off after the beginning and a mark for the class of the end (`-us`, `-um`, `-orum`), Tironian notes with a main sign and a sign of the ending, and Italian ciphers from the beginning of the 15th century with several interchangeable signs for a frequent letter (the Mantuan cipher of 1401). The historical details are from memory, unverified. The state (sheet preference, seam) chooses which of the equivalent forms is written.
 
-**Pomůcka.** Malá tabulka začátek hesla → jádro a pět tříd koncovek, každá s několika podobami; seznam pár stálých značek za běžná slova. Jeden list, nic se nehýbe.
+**The aid.** A small table beginning of the headword → core and five classes of endings, each with several forms; a list of a few fixed marks for common words. One chart, nothing moves.
 
-**Vstup.** Heslo (jméno, přísada, vlastnost). Běžná slova (spojky, předložky) se píšou jednou ze stálých značek.
+**Input.** A headword (a name, an ingredient, a property). Common words (conjunctions, prepositions) are written by one of the fixed marks.
 
-**Stav.** Která podoba koncovky se na archu nosí, poslední znak, místo v řádku.
+**State.** Which form of the ending is worn on the sheet, the last sign, the place in the line.
 
-**Krok.**
-1. Začátek hesla → jádro (víc písmen na jedno jádro).
-2. Konec hesla → třída koncovky.
-3. Uvnitř třídy vezmi podobu, která se na archu nosí a sedí k dalšímu slovu.
-4. Začátek slova podle švu; `k` nebo `t`, jak jde ruka.
-5. Běžné slovo → značka (kandidáti `chedy`, `ol`, `daiin`, `aiin`, `or`).
+**Step.**
+1. Beginning of the headword → core (several letters to one core).
+2. End of the headword → class of the ending.
+3. Within the class take the form that is worn on the sheet and fits the next word.
+4. The beginning of the word by the seam; `k` or `t`, as the hand goes.
+5. Common word → mark (candidates `chedy`, `ol`, `daiin`, `aiin`, `or`).
 
-**Příklad.** Začátek `c`, `g`, `q` → `k`; `r`, `l` → `lk`; `p`, `b`, `f` → `ch`. Konec na `-r`, `-s` → třída R s podobami `ar`, `or`, `edy`; konec na samohlásku → třída Y s podobami `y`, `ey`, `eey`. AQUA je `y` na archu, kde se nosí `y`, a `eey` tam, kde se nosí `eey`. Heslo *calor* na archu „ar“: po slově na `-y` `qokar`, po slově na `-n` `okar`, jako popisek `okary`; na archu „edy“ `qokedy`, `okedy`. Hesla *color*, *cor*, *guttur*, *crater* dají totéž. Řádek receptu `aqua et calor in gutture pone rosam cum melle ter die`:
+**Example.** Beginning `c`, `g`, `q` → `k`; `r`, `l` → `lk`; `p`, `b`, `f` → `ch`. End in `-r`, `-s` → class R with the forms `ar`, `or`, `edy`; end in a vowel → class Y with the forms `y`, `ey`, `eey`. AQUA is `y` on a sheet where `y` is worn and `eey` where `eey` is worn. The headword *calor* on the sheet "ar": after a word in `-y` `qokar`, after a word in `-n` `okar`, as a label `okary`; on the sheet "edy" `qokedy`, `okedy`. The headwords *color*, *cor*, *guttur*, *crater* give the same. The line of a recipe `aqua et calor in gutture pone rosam cum melle ter die`:
 
 ```
-arch „ar“:   y daiin okar ol oky chy qolkar chedy dy qotar oty
-arch „edy“:  eey daiin okedy ol okeey cheey qolkedy chedy deey qotedy qoteey
+sheet "ar":   y daiin okar ol oky chy qolkar chedy dy qotar oty
+sheet "edy":  eey daiin okedy ol okeey cheey qolkedy chedy deey qotedy qoteey
 ```
 
-Zpět to přečíst nejde: `qokar` je *calor*, *color*, *cor*, *guttur*, *crater* i každé jiné slovo od `c`, `g`, `q` končící souhláskou. Je to otisk, ne zápis: různé věci vyjdou stejně, protože převod zahazuje skoro všechno, a tatáž věc jinde jinak, protože podobu dodal stav.
+It cannot be read back: `qokar` is *calor*, *color*, *cor*, *guttur*, *crater* and every other word from `c`, `g`, `q` ending in a consonant. It is a fingerprint, not a spelling: different things come out the same, because the conversion throws away almost everything, and the same thing elsewhere different, because the state supplied the form.
 
-**Co vyrobí.** Stavbu slova, nulovou návaznost (běžná slova jsou značky), těžkou hlavu slovníku ze značek. Nevyrobí čtyři jádra jako polovinu slov a shluky po arších místo po obrázcích (FAKTA H5, H6). O hesle nese asi tři až pět bitů z jádra a dva z třídy konce, tedy jedno až dvě písmena z pěti až šesti.
+**What it produces.** The word structure, zero linkage (the common words are marks), a heavy head of the vocabulary from marks. It does not produce four cores as half of the words and clusters by sheets instead of by pictures (FAKTA H5, H6). Of the headword it carries about three to five bits from the core and two from the class of the end, i.e. one to two letters of five to six.
 
-**Co změřeno.** Medián 17 z 21 faktů přes 63 jazykových skupin; stejné skóre ale dá zkratka i nad šumem bez jazyka a v jádrech pořadí hesel zůstává (`HYPOTEZY.md`, oddíl „[Hesla ve zkratce](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce)“). Vzácné heslo psané úplněji nebo dvě hesla bez mezery opraví podíl jednorázových slov a rozbije jiné věci.
+**What was measured.** Median 17 of 21 facts over 63 language groups; but the same score is given by the abbreviation also over noise without a language, and in the cores the order of the headwords remains (`HYPOTEZY.md`, section "[Headwords in abbreviation](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce)"). A rare headword written more fully or two headwords without a space repair the share of one-off words and break other things.
 
-**Test T2: slova, která se neřídí módou své koncovky.** M2 čeká malou stálou množinu značek, které se v blocích po 200 slovech shlukují míň, než předpovídají jejich části (četnost jádra krát četnost koncovky), stejnou u rukou 2 a 3. Měří `scripts/archive/analysis/todo_mechanism.py t2` na 60 nejčastějších slovech každé ruky; „značka“ je slovo rovnoměrné a zároveň aspoň 2 odchylky pod předpovědí.
+**Test T2: words that do not follow the fashion of their ending.** M2 expects a small fixed set of marks that cluster in blocks of 200 words less than their parts predict (frequency of the core times frequency of the ending), the same in hands 2 and 3. Measured by `scripts/archive/analysis/todo_mechanism.py t2` on the 60 most frequent words of each hand; a "mark" is a word that is evenly spread and at the same time at least 2 deviations below the prediction.
 
-| | rovnoměrných z 60 | pod částmi | značky |
+| | evenly spread of 60 | below the parts | marks |
 |---|---|---|---|
-| ruka 1 | 49 | 0 | 0 |
-| ruka 2 | 35 | 1 (`ol`) | 0 |
-| ruka 3 | 49 | 5 | 5: `chedy` (1,17 proti 2,06), `ol` (0,85 proti 1,58), `chckhy`, `air`, `okair` |
+| hand 1 | 49 | 0 | 0 |
+| hand 2 | 35 | 1 (`ol`) | 0 |
+| hand 3 | 49 | 5 | 5: `chedy` (1.17 against 2.06), `ol` (0.85 against 1.58), `chckhy`, `air`, `okair` |
 | `gen_e` | 49 | 2 | 2: `ain`, `chody` |
-| `gen_d` | 48 | 2 | 2: `ol` (1,38 proti 2,59), `chckhy` |
-| ruka 3 zamíchaná | 55 | 0 | 0 |
-| zkratka M2, latina / italština | 57 / 54 | 3 / 3 | 3 / 3 |
+| `gen_d` | 48 | 2 | 2: `ol` (1.38 against 2.59), `chckhy` |
+| hand 3 shuffled | 55 | 0 | 0 |
+| abbreviation M2, Latin / Italian | 57 / 54 | 3 / 3 | 3 / 3 |
 
-Ruce 2 a 3 nemají žádnou společnou značku; v ruce 2 jdou `chedy` a `ol` se svou koncovkou (korelace +0,57 a +0,51), v ruce 3 ne (+0,29 a +0,05). Ruka 2 má mezi 20 nejčastějšími slovy neobvykle málo rovnoměrných (0,25; z 409 textů je stejně nízko 8). Kontrola zasazených značek ve zkratce M2 neprošla; po opravě (`docs/pozorovani/dluzne_testy.md`, oddíl 5) najde test pevné značky jen ve 13 ze 48 případů a falešně neoznačí nic. Výsledek: **nerozhodnuto.** Pět označených slov ruky 3 odpovídá textu se čtyřmi až osmi pevnými značkami, ale `gen_d` bez obsahu označí dvě z nich (`ol`, `chckhy`) a test má malou sílu.
+Hands 2 and 3 have no common mark; in hand 2 `chedy` and `ol` go with their ending (correlation +0.57 and +0.51), in hand 3 not (+0.29 and +0.05). Hand 2 has among the 20 most frequent words an unusually small number of evenly spread ones (0.25; of 409 texts 8 are as low). The check of planted marks in the abbreviation M2 failed; after the repair (`docs/pozorovani/dluzne_testy.md`, section 5) the test finds fixed marks in only 13 of 48 cases and falsely marks nothing. Result: **undecided.** The five marked words of hand 3 correspond to a text with four to eight fixed marks, but `gen_d` without content marks two of them (`ol`, `chckhy`) and the test has little power.
 
-**Test T4: mají koncovky třídy?** M2 čeká, že totéž vzácné jádro má na různých arších koncovku ze stejné třídy, a že shoda po sloučení koncovek do 4 až 6 tříd vyskočí z 0,28 až 0,35 nad 0,5. Měří `scripts/archive/analysis/todo_mechanism.py t4` (jádra o aspoň třech znacích se 2 až 6 výskyty, třídy hledané na polovině jader a měřené na druhé; v závorce 95 % náhodných rozdělení). Varianta (b) bere jen 12 plných koncovek.
+**Test T4: do the endings have classes?** M2 expects that the same rare core has on different sheets an ending of the same class, and that after merging the endings into 4 to 6 classes the agreement jumps from 0.28 to 0.35 above 0.5. Measured by `scripts/archive/analysis/todo_mechanism.py t4` (cores of at least three characters with 2 to 6 occurrences, the classes searched on half of the cores and measured on the other; in brackets the 95% of random partitions). Variant (b) takes only 12 full endings.
 
-| | dvojic | bez slučování | 4 třídy | 5 tříd | 6 tříd |
+| | pairs | without merging | 4 classes | 5 classes | 6 classes |
 |---|---|---|---|---|---|
-| (a) ruka 1 / 2 / 3 | 768 / 481 / 592 | 0,34 / 0,35 / 0,31 | 0,63 / 0,67 / 0,65 (0,42 až 0,48) | 0,61 / 0,52 / 0,58 | 0,58 / 0,49 / 0,54 |
-| (a) `gen_e` | 436 | 0,29 | 0,48 (0,38) | 0,46 | 0,45 |
-| (b) ruka 1 / 2 / 3 | 454 / 317 / 436 | 0,30 / 0,23 / 0,23 | 0,47 / 0,34 / 0,40 (0,30 až 0,40) | 0,45 / 0,29 / 0,37 | 0,39 / 0,23 / 0,27 |
-| (b) `gen_e` | 356 | 0,26 | 0,29 (0,33) | 0,25 | 0,24 |
-| (b) ruka 3 + zasazené třídy 100 / 50 / 25 % | 436 | 0,34 / 0,17 / 0,15 | 1,00 / 0,31 / 0,23 | | |
+| (a) hand 1 / 2 / 3 | 768 / 481 / 592 | 0.34 / 0.35 / 0.31 | 0.63 / 0.67 / 0.65 (0.42 to 0.48) | 0.61 / 0.52 / 0.58 | 0.58 / 0.49 / 0.54 |
+| (a) `gen_e` | 436 | 0.29 | 0.48 (0.38) | 0.46 | 0.45 |
+| (b) hand 1 / 2 / 3 | 454 / 317 / 436 | 0.30 / 0.23 / 0.23 | 0.47 / 0.34 / 0.40 (0.30 to 0.40) | 0.45 / 0.29 / 0.37 | 0.39 / 0.23 / 0.27 |
+| (b) `gen_e` | 356 | 0.26 | 0.29 (0.33) | 0.25 | 0.24 |
+| (b) hand 3 + planted classes 100 / 50 / 25% | 436 | 0.34 / 0.17 / 0.15 | 1.00 / 0.31 / 0.23 | | |
 
-Skutečné texty mají bez slučování medián 0,77, s 5 třídami 0,85. Čísla v (a) dělá rozdělení „skoro všechno v jedné třídě a `n`, `r`, žádná zvlášť“; v (b) je to nad náhodou, ale do pásma textů nedosáhne. Společné třídy rukou 2 a 3 jsou `al ar am ain`, `ey edy`, `eey eedy`: koncovky se stejným začátkem, ne zaměnitelné podoby jedné třídy konce hesla. Kontrola po opravě (`docs/pozorovani/dluzne_testy.md`, oddíl 5): kde je vzácné jádro jedno heslo, hledání třídy najde (0,57 a 0,86), rukopis má 0,38 až 0,49. Výsledek: **vyloučená je podoba M2, kde jádro je celé heslo v jednom tvaru a koncovka jeho třída;** podobu, kde jádro je začátek ohýbaného slova, test nerozhodne.
+Real texts have a median of 0.77 without merging, 0.85 with 5 classes. The numbers in (a) are made by a partition "almost everything in one class and `n`, `r`, none separately"; in (b) it is above chance, but it does not reach the band of the texts. The common classes of hands 2 and 3 are `al ar am ain`, `ey edy`, `eey eedy`: endings with the same beginning, not interchangeable forms of one class of the end of a headword. The check after the repair (`docs/pozorovani/dluzne_testy.md`, section 5): where the rare core is one headword, the search for a class finds it (0.57 and 0.86), the manuscript has 0.38 to 0.49. Result: **the form M2 where the core is the whole headword in one shape and the ending its class is excluded;** the form where the core is the beginning of an inflected word the test does not decide.
 
-**Verdikt: nedává smysl.** Podobu s celým heslem v jádru vylučuje T4, čtyři jádra jako polovinu slov stroj nevyrobí, a je navíc nepravděpodobný: „otisk“ celé knihy, který nejde přečíst, nikdo v té době nedělal.
+**Verdict: makes no sense.** The form with the whole headword in the core is excluded by T4, the machine does not produce four cores as half of the words, and in addition it is improbable: a "fingerprint" of a whole book that cannot be read, nobody made at that time.
 
-### M3. Slovo jako číslo nebo políčko tabulky
+### M3. A word as a number or a cell of a table
 
-![tabulka jádro krát koncovka jako čísla položek](../../images/mechanismus/m3_tabulka.svg)
+![table core times ending as item numbers](../../images/mechanismus/m3_tabulka.svg)
 
-**Z čeho vychází.** Z číselných zápisů a tabulek: cisterciácké číslice skládají číslo z jedné značky se čtyřmi místy, řecké a hebrejské číslice mají pro každý řád vlastní písmena, Tacuinum sanitatis má věc v řádku a povahu, stupeň a užitek ve sloupcích (z paměti). Slovo tu je číslo položky, hodnota nebo adresa políčka; je to jediná podoba „popisek je souřadnice nebo hodnota“.
+**What it starts from.** From numerical notations and tables: Cistercian numerals compose a number from one mark with four places, Greek and Hebrew numerals have their own letters for every place, the Tacuinum sanitatis has a thing in the row and the nature, degree and use in the columns (from memory). The word here is the number of an item, a value or the address of a cell; it is the only form of "the label is a coordinate or a value".
 
-**Pomůcka.** Tabulka jádro × koncovka a seznam položek. Jeden list, nic se nehýbe.
+**The aid.** A table core × ending and a list of items. One chart, nothing moves.
 
-**Vstup.** Číslo položky v seznamu, hodnota (stupeň, dávka) nebo adresa políčka.
+**Input.** The number of an item in the list, a value (a degree, a dose) or the address of a cell.
 
-**Stav.** Kde se počítá od začátku (stránka, arch); jinak žádný.
+**State.** Where counting starts from (page, sheet); otherwise none.
 
-**Krok.** Vyšší řád nebo řádek tabulky → jádro; jednotky nebo sloupec → koncovka; šev a značky řádku jako písařská vrstva navíc.
+**Step.** The higher place or row of the table → core; units or column → ending; the seam and the line marks as an additional scribal layer.
 
-**Příklad.** Pod číslem 34 je v seznamu *aqua*: AQUA = `okaiin`. Řada položek 34, 31, 32, 12, 47, 34, 58, 26, 35, 34:
+**Example.** Under the number 34 in the list stands *aqua*: AQUA = `okaiin`. A series of items 34, 31, 32, 12, 47, 34, 58, 26, 35, 34:
 
 ```
 okaiin okal okar oar chy okaiin shdy otor okol okaiin
 ```
 
-Deset žen na f80r jako položky 31 až 35 místního seznamu: stejná „desítka“ `k`, různé „jednotky“ `aly`, `ary`, `ar`, `an`, `olo`. Zpět se slovo najde v tabulce a v seznamu se zjistí, co je pod číslem; bez seznamu zbude řada čísel.
+Ten women on f80r as items 31 to 35 of a local list: the same "tens" `k`, different "units" `aly`, `ary`, `ar`, `an`, `olo`. Back, the word is found in the table and the list shows what is under the number; without the list a series of numbers remains.
 
-![f80r: deset popisků nad řadou žen v lázních, očíslované](../../images/popisky/f80r.jpg)
+![f80r: ten labels above a row of women in baths, numbered](../../images/popisky/f80r.jpg)
 
-**Co vyrobí.** To, co žádný jazyk nemá: 1,8 až 2,0 bitu na znak, málo konců na kmeni, nulovou návaznost, 9 bitů na slovo (změřeno na [římských číslicích](../archiv/EXPERIMENTY_do_2026-10-29.md#text-z-cisel-psanych-rimskymi-cislicemi), FAKTA oddíl L, `scripts/archive/numerals.py`). Totéž slovo u různých věcí je u čísel samozřejmost, častá malá čísla dají těžkou hlavu.
+**What it produces.** What no language has: 1.8 to 2.0 bits per sign, few endings on a stem, zero linkage, 9 bits per word (measured on [Roman numerals](../archiv/EXPERIMENTY_do_2026-10-29.md#text-z-cisel-psanych-rimskymi-cislicemi), FAKTA section L, `scripts/archive/numerals.py`). The same word by different things is a matter of course for numbers, frequent small numbers give a heavy head.
 
-**Co změřeno.** Proti: popisky se v jednom prstenci opakují (`okaly` třikrát v prstenci f72r2) a nepočítají ani při neznámém začátku a směru (I15, I18); sousední slova nepočítají (F19); jádro o koncovce ví 0,85 bitu, řády čísla o sobě nevědí nic (G10); oblíbená koncovka archu napříč jádry by znamenala stejné jednotky ze všech desítek; šev u čísel není z čeho. Text stránky se na vzácné popisky neodkazuje: z 24 vzácných popisků postav není na vlastní stránce žádný (I13). Test T7 (skupina d) čeká u tříd nebo hodnot víc shod mezi popisky jedné kresby, než dá losování ze stránky; vyšlo jich míň.
+**What was measured.** Against: labels repeat within one ring (`okaly` three times in the ring of f72r2) and do not count even with an unknown beginning and direction (I15, I18); neighbouring words do not count (F19); the core knows 0.85 bits about the ending, the places of a number know nothing about each other (G10); a favourite ending of a sheet across cores would mean the same units from all the tens; there is nothing for a seam in numbers. The text of the page does not refer to the rare labels: of 24 rare labels of figures none stands on its own page (I13). Test T7 (group d) expects for classes or values more agreements between the labels of one drawing than a draw from the page gives; fewer came out.
 
-**Verdikt: nedává smysl.** Popisky se opakují a nepočítají, jádro a koncovka jsou svázané a T7 shody tříd nenašel; drží jen myšlenka, že slovo je notace, ne zápis hlásek.
+**Verdict: makes no sense.** Labels repeat and do not count, the core and the ending are bound and T7 did not find agreements of classes; what holds is only the idea that the word is a notation, not a spelling of sounds.
 
-### M4. Šev jako klíč
+### M4. Seam as a key
 
-![čtverec 5 × 5, tabulka začátků podle švu a zápis slova RE](../../images/mechanismus/m4_sev.svg)
+![square 5 × 5, a table of beginnings by the seam and the spelling of the word RE](../../images/mechanismus/m4_sev.svg)
 
-**Z čeho vychází.** Ze švu: začátek slova řídí poslední znak slova před ním, jen uvnitř řádku a dopředu, i u slov, která jsou v rukopisu jednou (FAKTA D1, D2, D5 až D7). Tady je ten znak klíč: řádek tabulky, ve kterém se číslice zprávy převede na druh začátku. Myšlenka nastavení psaného přímo do textu je u Albertiho (1467; z paměti); základ má `docs/hypotezy_agenti/koder.md` (rodina 4).
+**What it starts from.** From the seam: the beginning of a word is governed by the last sign of the word before it, only within a line and forwards, also for words that stand once in the manuscript (FAKTA D1, D2, D5 to D7). Here that sign is the key: a row of a table in which the digit of the message is converted into a kind of beginning. The idea of a setting written directly into the text is in Alberti (1467; from memory); the basis is in `docs/hypotezy_agenti/koder.md` (family 4).
 
-**Pomůcka.** Čtverec 5 × 5 (písmeno → dvě číslice) a tabulka o pěti řádcích (poslední znak `y`, `n`, `l`, `r`, `s`, jiný, začátek řádku) a pěti sloupcích (číslice) s druhem začátku v políčku (`qo-`, `o-`, holý vysoký znak, `ch-`, `d-`, `a-`, `l-`). Jeden list.
+**The aid.** A square 5 × 5 (letter → two digits) and a table of five rows (last sign `y`, `n`, `l`, `r`, `s`, other, start of a line) and five columns (digits) with the kind of beginning in the cell (`qo-`, `o-`, a bare gallows, `ch-`, `d-`, `a-`, `l-`). One chart.
 
-**Vstup.** Číslice 1 až 5; písmeno jsou dvě číslice.
+**Input.** Digits 1 to 5; a letter is two digits.
 
-**Stav.** Poslední znak předchozího slova; písař ho volí sám tím, jakou koncovku předtím vzal, a je vidět.
+**State.** The last sign of the previous word; the scribe chooses it himself by what ending he took before, and it is visible.
 
-**Krok.** Řádek tabulky podle posledního znaku, sloupec podle číslice, v políčku druh začátku dalšího slova; zbytek slova je volný jako v M1.
+**Step.** The row of the table by the last sign, the column by the digit, in the cell the kind of beginning of the next word; the rest of the word is free as in M1.
 
-**Příklad.** Po `-y`: 1 `qo`, 2 `o`, 3 `ch`, 4 `d`, 5 `l`; po `-n`: 1 `ch`, 2 `o`, 3 `d`, 4 `a`, 5 `qo`. Písmeno R = (2, 2): `okeedy` (2 na začátku řádku), `otain` (2 po `-y`). `AQUAVITAE` jsou číslice 1 2 4 1 2 3 1 2 4 3 1 3 1 4 1 2 1 1; AQUA je prvních osm slov:
+**Example.** After `-y`: 1 `qo`, 2 `o`, 3 `ch`, 4 `d`, 5 `l`; after `-n`: 1 `ch`, 2 `o`, 3 `d`, 4 `a`, 5 `qo`. The letter R = (2, 2): `okeedy` (2 at the start of a line), `otain` (2 after `-y`). `AQUAVITAE` are the digits 1 2 4 1 2 3 1 2 4 3 1 3 1 4 1 2 1 1; AQUA is the first eight words:
 
 ```
 dkeedy otain aedy qokal char qool okey oaiin akeedy chtain chedy chkal oar dol okey oaiin chkeedy qotain
 ```
 
-Zpět (počítá týž skript): `AQUAVITAE`. Na 9 písmen je potřeba 18 slov, 9,8 znaku na písmeno vstupu.
+Back (computed by the same script): `AQUAVITAE`. For 9 letters 18 words are needed, 9.8 characters per input letter.
 
-**Co vyrobí.** Šev přesně v jeho zvláštnostech: rozhoduje znak, ne slovo, směr je dopředný, platí i u jednorázových slov, na konci řádku se přeruší. Nejvýš jedno písmeno na dvě slova, v celém rukopisu kolem 17 tisíc písmen.
+**What it produces.** The seam exactly in its peculiarities: the sign decides, not the word, the direction is forward, it holds also for one-off words, it breaks at the end of the line. At most one letter per two words, in the whole manuscript about 17 thousand letters.
 
-**Co změřeno.** Čistá tabulka (každý řádek jen přeskládá tytéž sloupce) žádá stejné seřazené podíly začátků po každém konci; nejčastější začátek má ale 31 % po `-y`, 41 % po `-n`, 43 % po `-s`, 24 % po `-r` (D15). Ruka 1 šev skoro nemá (H11), třetina knihy by nenesla nic.
+**What was measured.** A pure table (every row only rearranges the same columns) asks for the same ordered shares of beginnings after every ending; but the most frequent beginning has 31% after `-y`, 41% after `-n`, 43% after `-s`, 24% after `-r` (D15). Hand 1 hardly has a seam (H11), a third of the book would carry nothing.
 
-**Test T3: odklíčování švu.** Každé slovo uvnitř řádku je dvojice (klíč = třída posledního znaku předchozího slova, nosič = jeden z 8 druhů začátku). Pro každý klíč se na lichých stránkách hledá přeznačení nosičů na číslice s největším ziskem z předchozí číslice a z číslice ob jednu, měří se na sudých. Proti tomu řetěz švu uvnitř stránky, slova zamíchaná v řádku, `gen_e` a zasazený klíč (latina a italština přes čtverec 5 × 5, čistě a s pětinou slov špatně). Měří `scripts/archive/analysis/todo_mechanism.py t3`.
+**Test T3: de-keying the seam.** Every word within a line is a pair (key = class of the last sign of the previous word, carrier = one of 8 kinds of beginning). For every key a relabelling of the carriers into digits with the largest gain from the previous digit and from the digit one back is searched on odd pages and measured on even ones. Against that: the seam chain within a page, words shuffled in the line, `gen_e` and a planted key (Latin and Italian through a square 5 × 5, pure and with a fifth of the words wrong). Measured by `scripts/archive/analysis/todo_mechanism.py t3`.
 
-Předběžný krok, vzdálenost seřazených podílů od společného profilu (v závorce, co dá výběr: průměr, nejvíc): ruka 1 531 (34, 66), ruka 2 821 (31, 64), ruka 3 686 (33, 59), `gen_e` 1334; zasazený klíč čistě 6 a 15, s pětinou chyb 47 a 79.
+A preliminary step, the distance of the ordered shares from the common profile (in brackets what a selection gives: mean, maximum): hand 1 531 (34, 66), hand 2 821 (31, 64), hand 3 686 (33, 59), `gen_e` 1334; planted key pure 6 and 15, with a fifth of errors 47 and 79.
 
-| zisk v bitech na odložených stránkách | z předchozí | ob jednu | uvnitř dvojice | přes dvojice | bez přeznačení |
+| gain in bits on the held-out pages | from the previous | one back | within a pair | across pairs | without relabelling |
 |---|---|---|---|---|---|
-| ruka 1 | +0,002 | −0,010 | −0,017 | +0,009 | +0,006 |
-| ruka 2 | +0,046 | +0,002 | +0,037 | +0,054 | +0,056 |
-| řetěz švu, ruka 2 | +0,014 | −0,013 | +0,003 | +0,010 | +0,023 |
-| ruka 3 | +0,038 | −0,002 | +0,032 | +0,024 | +0,048 |
-| řetěz švu, ruka 3 | +0,003 | −0,015 | −0,002 | −0,008 | +0,006 |
-| `gen_e` | +0,022 | +0,001 | +0,018 | +0,014 | +0,016 |
-| zasazený klíč, latina / italština | +0,105 / +0,138 | +0,029 / +0,011 | +0,443 / +0,500 | +0,034 / +0,026 | +0,022 / +0,023 |
-| totéž, pětina slov špatně | +0,064 / +0,065 | +0,003 / −0,003 | +0,185 / +0,179 | +0,013 / +0,020 | +0,012 / +0,015 |
+| hand 1 | +0.002 | −0.010 | −0.017 | +0.009 | +0.006 |
+| hand 2 | +0.046 | +0.002 | +0.037 | +0.054 | +0.056 |
+| seam chain, hand 2 | +0.014 | −0.013 | +0.003 | +0.010 | +0.023 |
+| hand 3 | +0.038 | −0.002 | +0.032 | +0.024 | +0.048 |
+| seam chain, hand 3 | +0.003 | −0.015 | −0.002 | −0.008 | +0.006 |
+| `gen_e` | +0.022 | +0.001 | +0.018 | +0.014 | +0.016 |
+| planted key, Latin / Italian | +0.105 / +0.138 | +0.029 / +0.011 | +0.443 / +0.500 | +0.034 / +0.026 | +0.022 / +0.023 |
+| the same, a fifth of the words wrong | +0.064 / +0.065 | +0.003 / −0.003 | +0.185 / +0.179 | +0.013 / +0.020 | +0.012 / +0.015 |
 
-Zasazený klíč test přečte z 85 a 94 %, s pětinou chyb z 81 %. Výsledek: **M4 neplatí.** Čistá tabulka padá na předběžném kroku (531 až 821 proti nejvýš 79). Rukopis nemá rozdíl mezi zarovnáními (zasazený klíč 0,18 až 0,50 uvnitř dvojice proti 0,01 až 0,03 přes dvojice) a přeznačení jeho zisk snižuje, místo aby ho zvedlo; ruka 1 nemá nic. Vedlejší nález: u rukou 2 a 3 druh začátku předpovídá druh začátku dalšího slova o 0,03 až 0,04 bitu víc, než vysvětlí šev, a zamíchání v řádku dá nulu. Meze: zkoušená podoba má 5 číslic, 8 druhů začátku a zarovnání od začátku řádku; písmeno přecházející přes konec řádku by smazalo rozdíl zarovnání a zbyl by jen argument s přeznačením.
+The test reads the planted key in 85 and 94%, with a fifth of errors in 81%. Result: **M4 does not hold.** The pure table fails on the preliminary step (531 to 821 against at most 79). The manuscript has no difference between the alignments (planted key 0.18 to 0.50 within a pair against 0.01 to 0.03 across pairs) and the relabelling lowers its gain instead of raising it; hand 1 has nothing. A side finding: for hands 2 and 3 the kind of beginning predicts the kind of beginning of the next word by 0.03 to 0.04 bits more than the seam explains, and shuffling in the line gives zero. Limits: the tried form has 5 digits, 8 kinds of beginning and an alignment from the start of the line; a letter crossing the end of the line would erase the difference of the alignment and only the argument with the relabelling would remain.
 
-**Verdikt: nedává smysl.** Zápis je desetkrát delší než vstup, seřazené podíly začátků po různých koncích se liší desetkrát víc, než tabulka dovolí, a odklíčování nic nenašlo.
+**Verdict: makes no sense.** The spelling is ten times longer than the input, the ordered shares of beginnings after different endings differ ten times more than a table allows, and the de-keying found nothing.
 
-### M5. Síť s otočným věncem koncovek
+### M5. A net with a rotating wreath of endings
 
-![síť tří kruhů a osmi směrů s věncem koncovek, zápis slova AQUA po písmenech](../../images/mechanismus/m5_sit.svg)
+![a net of three circles and eight directions with a wreath of endings, the spelling of the word AQUA by letters](../../images/mechanismus/m5_sit.svg)
 
-**Z čeho vychází.** Z nápadu RemoteFox: skautská „pavoučí síť“ a čtverec s okénky, jen místo písmen jádra a koncovky a otáčení podle koncovek.
+**What it starts from.** From RemoteFox's idea: the scouts' "spider web" and a square with windows, only instead of letters cores and endings and turning by endings.
 
-**Pomůcka.** Síť tří kruhů a osmi směrů, v každém políčku písmeno; kolem otočný věnec s osmi koncovkami. Jedna pohyblivá část.
+**The aid.** A net of three circles and eight directions, in each cell a letter; around it a rotating wreath with eight endings. One movable part.
 
-**Vstup.** Písmeno.
+**Input.** A letter.
 
-**Stav.** Poloha věnce; řídí ji koncovka právě napsaného slova, je vidět v textu.
+**State.** The position of the wreath; it is driven by the ending of the word just written, it is visible in the text.
 
-**Krok.** Najdi písmeno v síti; kruh, ve kterém leží, dá jádro. Jdi od písmene ven na věnec: koncovka, která tam stojí, je koncovka slova. Pak otoč věncem, až bude právě použitá koncovka nahoře u značky.
+**Step.** Find the letter in the net; the circle in which it lies gives the core. Go from the letter outwards to the wreath: the ending that stands there is the ending of the word. Then turn the wreath until the ending just used is at the top by the mark.
 
-**Příklad.** AQUA vyjde `kol teedy char kar`: totéž A poprvé `kol`, podruhé `kar`. `AQUAVITAE`:
+**Example.** AQUA comes out `kol teedy char kar`: the same A first `kol`, then `kar`. `AQUAVITAE`:
 
 ```
 kol teedy char kar chedy tedy chol kol ky
 ```
 
-Zpět (počítá týž skript): `AQUAVITAE`. Zápis 3,8 znaku na písmeno vstupu.
+Back (computed by the same script): `AQUAVITAE`. A spelling of 3.8 characters per input letter.
 
-**Co vyrobí.** Totéž písmeno pokaždé jinak, text, který nejde rozlomit záměnou. Síť umí jen 24 různých slov.
+**What it produces.** The same letter different every time, a text that cannot be broken by substitution. The net can make only 24 different words.
 
-**Co změřeno** (`scripts/archive/analysis/rotating_web.py`, 635 textů zapsaných sítí ve dvou rozloženích písmen a se třemi pravidly otáčení). Kolik koncovka říká o koncovce dalšího slova: rukopis 0,034 až 0,048 bitu, síť s písmeny rozdanými rovnoměrně 0,030 až 0,032; tahle míra síť nevylučuje (vyloučila by jen síť s písmeny podle četnosti, 0,10 až 0,48). Koncovky po otáčení vyjdou rovnoměrně (0,97 až 1,00 nejvyšší rozmanitosti), rukopis 0,84 až 0,94. Na sousední slovo ale v rukopisu reaguje hlavně začátek: poslední znak říká o začátku dalšího slova 0,2 až 0,36 bitu, o koncovce 0,03 až 0,05, a to druhé je z velké části barva řádku (stejně silná shoda koncovek je ob slovo; FAKTA P30). Věnec točený po slově by rozmazal oblibu koncovek, která drží celý arch.
+**What was measured** (`scripts/archive/analysis/rotating_web.py`, 635 texts written by the net in two layouts of letters and with three rules of turning). How much an ending says about the ending of the next word: the manuscript 0.034 to 0.048 bits, a net with letters dealt evenly 0.030 to 0.032; this measure does not exclude the net (it would exclude only a net with letters by frequency, 0.10 to 0.48). The endings after turning come out evenly (0.97 to 1.00 of the highest diversity), the manuscript 0.84 to 0.94. But on the neighbouring word the manuscript reacts mainly with the beginning: the last sign says about the beginning of the next word 0.2 to 0.36 bits, about the ending 0.03 to 0.05, and the latter is for the most part the colour of the line (an equally strong agreement of endings is at every other word; FAKTA P30). A wreath turned after a word would smear the preference for endings that holds for the whole sheet.
 
-**Verdikt: nedává smysl.** Síť umí 24 slov proti tisícům v rukopisu, a co se v textu řídí koncem předchozího slova, je začátek (M4), ne koncovka.
+**Verdict: makes no sense.** The net can make 24 words against thousands in the manuscript, and what in the text follows the end of the previous word is the beginning (M4), not the ending.
 
-### M6. Slabičná šifra ve třech podobách
+### M6. A syllable cipher in three forms
 
-![slabičná šifra: rozdělení na slabiky a tři způsoby posunu](../../images/mechanismus/m6_slabiky.svg)
+![syllable cipher: splitting into syllables and three ways of shift](../../images/mechanismus/m6_slabiky.svg)
 
-**Z čeho vychází.** Z nápadu RemoteFox: když dvě písmena na slovo dají malý slovník, vzít za jednotku slabiku.
+**What it starts from.** From RemoteFox's idea: when two letters per word give a small vocabulary, take a syllable as the unit.
 
-**Pomůcka.** Tabulka jader (1 494 řádků, tolik různých jader má [podoba B](../../RUKOPIS.md#dve-podoby-textu-a-a-b), seřazené podle četnosti) a kotouč koncovek s 18 místy. List a kotouč; posouvá se tabulka i kotouč.
+**The aid.** A table of cores (1,494 rows, that many different cores has [form B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b), ordered by frequency) and a disc of endings with 18 places. A chart and a disc; both the table and the disc move.
 
-**Vstup.** Slabika, dělená na první půlku (vše po samohlásku včetně: `qua`, `ca`, `lo`) a druhou půlku (co zbývá: `r` nebo nic).
+**Input.** A syllable, divided into the first half (everything up to and including the vowel: `qua`, `ca`, `lo`) and the second half (what remains: `r` or nothing).
 
-**Stav.** Posun tabulky a kotouče. Tři podoby se liší tím, kdo posun určuje:
-- **A:** kotouč koncovek otočený jednou za arch, tabulka stojí (M1 se slabikou);
-- **B:** tabulku posune koncovka právě napsaného slova, kotouč jeho jádro; stav je vidět v textu;
-- **C:** oba posuny určuje slabika jiného textu čteného souběžně (běžící klíč, v obrázku *pater noster qui es*); stav v textu vidět není.
+**State.** The shift of the table and of the disc. The three forms differ in who determines the shift:
+- **A:** the disc of endings turned once per sheet, the table stands (M1 with a syllable);
+- **B:** the table is moved by the ending of the word just written, the disc by its core; the state is visible in the text;
+- **C:** both shifts are determined by a syllable of another text read in parallel (a running key, in the figure *pater noster qui es*); the state is not visible in the text.
 
-**Krok.**
-1. Rozděl slovo na slabiky a slabiku na dvě půlky.
-2. První půlka má v tabulce řádek; přičti posun a napiš jádro.
-3. Druhá půlka má na kotouči místo; přičti posun a napiš koncovku.
-4. Před jádrem na `k` a `t` napiš začátek podle konce minulého slova.
-5. Podle podoby nastav posun pro další slovo.
+**Step.**
+1. Split the word into syllables and the syllable into two halves.
+2. The first half has a row in the table; add the shift and write the core.
+3. The second half has a place on the disc; add the shift and write the ending.
+4. Before a core in `k` and `t` write the beginning by the end of the last word.
+5. By the form set the shift for the next word.
 
-**Příklad.** AQUA je v A `ar cheokar`, v B `al alkal`, v C `cheosar alchr`. Věta `aqua vitae bis in die`:
+**Example.** AQUA is in A `ar cheokar`, in B `al alkal`, in C `cheosar alchr`. The sentence `aqua vitae bis in die`:
 
 ```
 A  ar cheokar arar pcheosar pchdn lkeey chckhhar
@@ -379,335 +379,335 @@ B  al alkal okeeol pcheokar cheedain chekaiiin aikhor
 C  cheosar alchr pchdn cheoekr okchodn lkor roiar
 ```
 
-Tabulky jsou seřazené podle slabik latinského herbáře (`data/period/latin_herbarium_egerton747.txt`) jako v `scripts/archive/cipher_family.py`.
+The tables are ordered by the syllables of a Latin herbal (`data/period/latin_herbarium_egerton747.txt`) as in `scripts/archive/cipher_family.py`.
 
-**Co vyrobí.** Slovník, který velikostí stačí (slabik jsou tisíce), slovo z jádra a koncovky, kolem dvou znaků na písmeno vstupu, u B a C totéž slovo pokaždé jinak.
+**What it produces.** A vocabulary that is sufficient in size (there are thousands of syllables), a word from a core and an ending, about two characters per input letter, in B and C the same word different every time.
 
-**Co změřeno** (50 textů psaných latinkou, mediány; řádky „slabiky“, „slabiky, oba kruhy se točí“ a „slabiky, běžící klíč“ v oddílu g). A: návaznost slov 0,636, jader 0,521, 10 faktů. B: návaznost 0,001, jádra 0,000, ale koncovka → jádro 0,205 a čtyři jádra 15 %, 11 faktů. C: všechny tři míry 0,000, čtyři jádra 9 %, 12 faktů.
+**What was measured** (50 texts written in the Latin alphabet, medians; the rows "syllables", "syllables, both circles turn" and "syllables, running key" in section g). A: word linkage 0.636, cores 0.521, 10 facts. B: linkage 0.001, cores 0.000, but ending → core 0.205 and four cores 15%, 11 facts. C: all three measures 0.000, four cores 9%, 12 facts.
 
-**Verdikt: nedává smysl.** A píše v pořadí řeči, B nechá stopu stavu a srovná jádra, C srovná jádra naplocho; žádná podoba nedá zároveň těžkou hlavu jader a nulové pořadí.
+**Verdict: makes no sense.** A writes in the order of speech, B leaves a trace of the state and flattens the cores, C flattens the cores; no form gives at once a heavy head of cores and a zero order.
 
-### M7. Dva kotouče po sedmnácti a počítadlo e
+### M7. Two discs of seventeen and a counter of e
 
-![dva kotouče po sedmnácti kusech a počítadlo e mezi nimi; zápis slova AQUA po slabikách na dvou arších](../../images/mechanismus/m7_dva_kotouce.svg)
+![two discs of seventeen pieces and a counter of e between them; the spelling of the word AQUA by syllables on two sheets](../../images/mechanismus/m7_dva_kotouce.svg)
 
-**Z čeho vychází.** Z měření tvaru slova v `docs/pozorovani/krouzky.md`: slovo se chová jako přední kus (vše před `e`: `qok`, `ch`, `ot`), počet `e` a zadní kus (vše za `e`: `aiin`, `dy`, `ol`). Přes ruce 1, 2 a 3 má přední kus 17 nastavení nad 1 % slov a zadní 15. M7 dělí slovo tam, kde ho dělí měření vazeb.
+**What it starts from.** From the measurement of the word shape in `docs/pozorovani/krouzky.md`: a word behaves as a front piece (everything before `e`: `qok`, `ch`, `ot`), a number of `e` and a back piece (everything after `e`: `aiin`, `dy`, `ol`). Across hands 1, 2 and 3 the front piece has 17 settings above 1% of words and the back 15. M7 divides the word where the measurement of the couplings divides it.
 
-**Pomůcka.** Tři vrstvy na jednom čepu: přední kotouč (17 předních kusů `ch qok d sh ∅ ok o ot s qot k cth qo t yk yt y`, pokryjí 82 % slov ve vzorci), pevný kroužek (17 začátků slabik na vnější stopě a 51 zbytků slabik ve třech stopách počítadla `e`) a zadní kotouč (17 zadních kusů `y dy aiin ol ar al or ain ∅ l o ody r am air s os`, pokryjí 94 %). Dva pergamenové kotouče a kroužek, dvě pohyblivé části. Kusy jsou skutečné, rozložení slabik vymyšlené (nejčastější část slabiky latinského herbáře na nejčastější kus).
+**The aid.** Three layers on one pivot: a front disc (17 front pieces `ch qok d sh ∅ ok o ot s qot k cth qo t yk yt y`, covering 82% of words in the pattern), a fixed small ring (17 beginnings of syllables on the outer track and 51 remainders of syllables in three tracks of the counter of `e`) and a back disc (17 back pieces `y dy aiin ol ar al or ain ∅ l o ody r am air s os`, covering 94%). Two parchment discs and a ring, two movable parts. The pieces are real, the layout of the syllables is invented (the most frequent part of a syllable of the Latin herbal onto the most frequent piece).
 
-**Vstup.** Slabika: začátek (souhlásky před první samohláskou) a zbytek (od první samohlásky). Latinský herbář má 49 začátků a 190 zbytků; 17 nejčastějších začátků pokryje 96 % slabik, 51 nejčastějších zbytků 92 %. Vzácnější se píšou náhradní slabikou.
+**Input.** A syllable: the beginning (consonants before the first vowel) and the remainder (from the first vowel). The Latin herbal has 49 beginnings and 190 remainders; the 17 most frequent beginnings cover 96% of syllables, the 51 most frequent remainders 92%. The rarer ones are written by a substitute syllable.
 
-**Stav.** Poloha kotoučů. **A:** zadní kotouč otočený jednou za arch, přední stojí. **B:** přední kotouč se pootočí o tolik míst, kolikátý zadní kus se právě napsal, zadní o tolik, kolikátý přední kus.
+**State.** The position of the discs. **A:** the back disc turned once per sheet, the front one stands. **B:** the front disc is turned by as many places as the ordinal of the back piece just written, the back one by as many as the ordinal of the front piece.
 
-**Krok.**
-1. Rozděl slovo na slabiky a slabiku na začátek a zbytek.
-2. Začátek slabiky najdi na vnější stopě; o políčko ven je přední kus.
-3. Zbytek najdi ve třech stopách počítadla; stopa říká počet `e`.
-4. Jdi od zbytku dovnitř na zadní kotouč; tam je zadní kus.
-5. Napiš přední kus, `e` a zadní kus.
-6. Na novém archu (A) nebo po každém slově (B) pootoč kotouče.
+**Step.**
+1. Split the word into syllables and the syllable into a beginning and a remainder.
+2. Find the beginning of the syllable on the outer track; one cell outwards is the front piece.
+3. Find the remainder in the three tracks of the counter; the track gives the number of `e`.
+4. Go from the remainder inwards to the back disc; there is the back piece.
+5. Write the front piece, `e` and the back piece.
+6. On a new sheet (A) or after every word (B) turn the discs.
 
-**Příklad.** AQUA jsou slabiky *a* a *qua*: na prvním archu `chor tey` (*a* bez začátku dá `ch`, zbytek `a` ve vnější stopě nad `or`; *qua* dá `t`, zbytek `ua` v prostřední stopě nad `y`), na dalším archu se zadním kotoučem pootočeným o 7 míst `cham teain`. Věta `aqua vite bis in die`:
+**Example.** AQUA are the syllables *a* and *qua*: on the first sheet `chor tey` (*a* without a beginning gives `ch`, the remainder `a` in the outer track above `or`; *qua* gives `t`, the remainder `ua` in the middle track above `y`), on the next sheet with the back disc turned by 7 places `cham teain`. The sentence `aqua vite bis in die`:
 
 ```
 chor tey kal qokain cthr chs ees
 cham teain kr qokair cthaiin chal eeal
 ```
 
-Zpět: `a qua vi te bis in die`; na téhle větě 1,6 znaku na písmeno vstupu.
+Back: `a qua vi te bis in die`; on this sentence 1.6 characters per input letter.
 
-**Co vyrobí.** Slova tvaru, jaký mají tři čtvrtiny slov rukopisu, krátký zápis (medián 1,38), u A zadní kusy měněné po arších, u B totéž slovo pokaždé jinak. Kotouče mají 867 nastavení; osm slov jde složit dvojím způsobem (`ol` je ∅ + `ol` i `o` + `l`; stejně `or`, `os`, `ody`, `dy`, `y`, `o`, `s`) a nastavení (∅, žádné `e`, ∅) nenapíše nic, takže různých slov je asi 860.
+**What it produces.** Words of the shape that three quarters of the words of the manuscript have, a short spelling (median 1.38), in A back pieces changed by sheets, in B the same word different every time. The discs have 867 settings; eight words can be composed in two ways (`ol` is ∅ + `ol` and also `o` + `l`; likewise `or`, `os`, `ody`, `dy`, `y`, `o`, `s`) and the setting (∅, no `e`, ∅) writes nothing, so there are about 860 distinct words.
 
-**Co změřeno** (50 textů psaných latinkou, 20 000 slov z každého, mediány; `scripts/archive/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run3.txt`):
+**What was measured** (50 texts written in the Latin alphabet, 20,000 words from each, medians; `scripts/archive/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run3.txt`):
 
-| | A, za arch | B, po slově | rukopis |
+| | A, per sheet | B, per word | manuscript |
 |---|---|---|---|
-| návaznost slov | 0,277 (nejméně 0,067) | 0,003 | 0,005 |
-| návaznost jader | 0,032 | 0,002 | 0,000 až 0,003 |
-| koncovka → jádro | 0,026 | 0,072 | 0,030 až 0,082 |
-| čtyři jádra | 51 % | 51 % | 45 až 53 % |
-| různých slov na prvních 10 000 | 723 | 823 | 2 378 (A), 1 807 (B) |
-| různých slov na 20 000 | 797 | 855 | 3 290 (B) |
-| z nich jen jednou | 8 % | 2 % | 65 až 68 % |
-| fakta z 21 | 10 | 9 | |
-| délka | 1,38 | 1,39 | |
+| word linkage | 0.277 (at least 0.067) | 0.003 | 0.005 |
+| core linkage | 0.032 | 0.002 | 0.000 to 0.003 |
+| ending → core | 0.026 | 0.072 | 0.030 to 0.082 |
+| four cores | 51% | 51% | 45 to 53% |
+| distinct words per first 10,000 | 723 | 823 | 2,378 (A), 1,807 (B) |
+| distinct words per 20,000 | 797 | 855 | 3,290 (B) |
+| of them only once | 8% | 2% | 65 to 68% |
+| facts out of 21 | 10 | 9 | |
+| length | 1.38 | 1.39 | |
 
-- **B má všechny čtyři míry, na kterých ostatní šifry padaly, v pásmu rukopisu.** Padá na slovníku (podíl jednorázových slov, různých slov na 9 000, pokrytí deseti nejčastějšími slovy), na bitech na znak, na oblibě koncovek po arších a na shlucích častých slov.
-- **Slovník je asi čtyřikrát menší než v rukopisu** a skoro žádné slovo nestojí jednou.
-- **Těžká hlava jader je tu zadarmo.** `qok`, `ok`, `k`, `yk` mají všechny jádro `k`, `qot`, `ot`, `t`, `yt` jádro `t`, šest kusů žádné; i při rovnoměrném výběru všech nastavení udělají čtyři jádra 32 % slov. Nerovnost je v seznamu kusů, ne v textu.
-- **Přední a zadní kus na sebe v rukopisu vidí** (0,56 až 0,74 bitu); v podobě B je posouvá předchozí slovo, takže by neměly mít nic společného. V tomto běhu to změřeno není.
+- **B has all four measures on which the other ciphers failed in the band of the manuscript.** It fails on the vocabulary (the share of one-off words, distinct words per 9,000, the coverage by the ten most frequent words), on bits per sign, on the preference for endings by sheets and on clusters of frequent words.
+- **The vocabulary is about four times smaller than in the manuscript** and almost no word stands once.
+- **The heavy head of cores comes for free here.** `qok`, `ok`, `k`, `yk` all have the core `k`, `qot`, `ot`, `t`, `yt` the core `t`, six pieces none; even with an even choice of all settings four cores make 32% of the words. The inequality is in the list of pieces, not in the text.
+- **The front and back piece see each other in the manuscript** (0.56 to 0.74 bits); in form B they are moved by the previous word, so they should have nothing in common. In this run that is not measured.
 
-Podoba A je stroj P4 ve skupině (d) (tam jsou k ní míry archu), podoba B s návratem do klidu na začátku řádku je O2 ve skupině (c).
+Form A is the machine P4 in group (d) (the sheet measures for it are there), form B with a return to rest at the start of a line is O2 in group (c).
 
-**Verdikt: nedává smysl.** A píše v pořadí řeči; B sedí na čtyřech mírách, ale slovník má asi čtyřikrát menší a skoro bez jednorázových slov. Pevné krokování po slově, které řídí aspoň polovinu slov, je navíc vyloučené měřením: hledání period kol v rukopisu žádnou periodu od 2 do 40 nenašlo a zasazené kolo s 4 až 17 polohami najde pokaždé (`docs/pozorovani/periody_kol.md`).
+**Verdict: makes no sense.** A writes in the order of speech; B fits on four measures, but has a vocabulary about four times smaller and almost without one-off words. A fixed stepping by word that drives at least half of the words is moreover excluded by measurement: the search for wheel periods in the manuscript found no period from 2 to 40 and finds a planted wheel with 4 to 17 positions every time (`docs/pozorovani/periody_kol.md`).
 
-### M7b. Hranol s navlečenými kroužky
+### M7b. A prism with threaded rings
 
-![hranol s deseti kroužky v klidu, zápis slova AQUA ve dvou podobách krok za krokem a výsledek s delší větou](../../images/mechanismus/m7b_hranol.svg)
+![a prism with ten rings at rest, the spelling of the word AQUA in two forms step by step and the result with a longer sentence](../../images/mechanismus/m7b_hranol.svg)
 
-**Z čeho vychází.** Slovo jde rozložit na deset míst a na každém stojí jedna z mála možností nebo nic (`scripts/archive/analysis/slot_rings.py`, `data/results/2026-10-02_slot_rings/slot_rings_run.txt`, `docs/pozorovani/krouzky.md`); do rozkladu padne 69 až 78 % slov. Počet stran kroužku je počet možností nad 2 % slov, proto jen velikosti 2, 3 a 6.
+**What it starts from.** A word can be decomposed into ten places and on each stands one of a few possibilities or nothing (`scripts/archive/analysis/slot_rings.py`, `data/results/2026-10-02_slot_rings/slot_rings_run.txt`, `docs/pozorovani/krouzky.md`); 69 to 78% of words fall into the decomposition. The number of sides of a ring is the number of possibilities above 2% of words, hence only the sizes 2, 3 and 6.
 
-| místo | strany kroužku | nic: ruka 1 / 2 / 3 | při počítání se točí |
+| place | sides of the ring | nothing: hand 1 / 2 / 3 | when counting it turns |
 |---|---|---|---|
-| začátek | nic, `o`, `qo`, `d`, `y`, `s` | 45 / 36 / 42 % | 1. |
-| lavice | nic, `ch`, `sh` | 70 / 75 / 75 % | 7. |
-| vysoký znak | nic, `k`, `t`, `p`, `cth`, `ckh` | 58 / 50 / 47 % | 4. |
-| lavice 2 | nic, `ch` | 88 / 93 / 92 % | 10. |
-| počet `e` | nic, `e`, `ee` | 78 / 61 / 59 % | 6. |
-| a/o | nic, `a`, `o` | 35 / 58 / 47 % | 3. |
-| počet `i` | nic, `ii`, `i` | 84 / 84 / 79 % | 9. |
-| `d` | nic, `d` | 94 / 71 / 78 % | 8. |
-| koncový znak | nic, `l`, `n`, `r`, `s`, `m` | 40 / 50 / 46 % | 2. |
-| `y` | nic, `y` | 71 / 53 / 59 % | 5. |
+| beginning | nothing, `o`, `qo`, `d`, `y`, `s` | 45 / 36 / 42% | 1st |
+| bench | nothing, `ch`, `sh` | 70 / 75 / 75% | 7th |
+| gallows | nothing, `k`, `t`, `p`, `cth`, `ckh` | 58 / 50 / 47% | 4th |
+| bench 2 | nothing, `ch` | 88 / 93 / 92% | 10th |
+| number of `e` | nothing, `e`, `ee` | 78 / 61 / 59% | 6th |
+| a/o | nothing, `a`, `o` | 35 / 58 / 47% | 3rd |
+| number of `i` | nothing, `ii`, `i` | 84 / 84 / 79% | 9th |
+| `d` | nothing, `d` | 94 / 71 / 78% | 8th |
+| final sign | nothing, `l`, `n`, `r`, `s`, `m` | 40 / 50 / 46% | 2nd |
+| `y` | nothing, `y` | 71 / 53 / 59% | 5th |
 
-**Pomůcka.** Dřevěná tyčka a deset kroužků ze dřeva nebo kosti (šestiboké, trojboké, destička), strany popsané inkoustem; deset pohyblivých částí, k tomu list se seznamem. Nastavení je 139 968.
+**The aid.** A wooden rod and ten rings of wood or bone (hexagonal, triangular, a tablet), the sides written in ink; ten movable parts, plus a chart with a list. There are 139,968 settings.
 
-**Vstup.** Slabika, ve dvou podobách. **a, slabika jako číslo:** slabiky stojí v seznamu od nejčastější a u každé je nastavení kroužků napočítané jako na počítadle (nejrychlejší je začátek, pak podle posledního sloupce tabulky); vynechají se nastavení, která píšou nic nebo dvojznačné slovo (3 976). **b, slabika po kusech:** začátek nastaví čtyři přední kroužky (210 nastavení), samohlásky tři počty (26), konec tři zadní (24); latinský herbář se na ně vejde z 100, 99,9 a 99,99 %.
+**Input.** A syllable, in two forms. **a, syllable as a number:** the syllables stand in the list from the most frequent and for each the setting of the rings is counted as on a counter (the fastest is the beginning, then by the last column of the table); the settings that write nothing or an ambiguous word (3,976) are left out. **b, syllable by pieces:** the beginning sets the four front rings (210 settings), the vowels three counts (26), the end the three back ones (24); the Latin herbal fits into them from 100, 99.9 and 99.99%.
 
-**Stav.** Žádný; táž slabika vyjde vždy stejně.
+**State.** None; the same syllable always comes out the same.
 
-**Krok.**
-1. Rozděl slovo na slabiky (v b ještě slabiku na začátek, samohlásky a konec).
-2. Najdi slabiku (v b každý kus) v seznamu.
-3. Otoč kroužky do nastavení ze seznamu; od minulého slova se v průměru otáčí 2,7 (a) nebo 3,6 (b) kroužku.
-4. Opiš strany obrácené k sobě zleva doprava a vynech prázdné.
+**Step.**
+1. Split the word into syllables (in b further the syllable into a beginning, vowels and an end).
+2. Find the syllable (in b each piece) in the list.
+3. Turn the rings into the setting from the list; since the last word on average 2.7 (a) or 3.6 (b) rings turn.
+4. Copy the sides facing you from left to right and leave out the empty ones.
 
-**Příklad** (`scripts/archive/machine_prism.py examples`, seznamy z latinského herbáře):
+**Example** (`scripts/archive/machine_prism.py examples`, lists from the Latin herbal):
 
 ```
-a, slabika jako číslo
-  a      2. v seznamu              začátek na qo                            qo
-  qua    65. v seznamu             a/o na a, koncový znak na m              am
-b, slabika po kusech
-  a      začátek nic 1., samohlásky a 3., konec nic 1.     počet e na e     e
-  qua    začátek q 14., samohlásky ua 9., konec nic 1.     o, t, ii         otii
+a, syllable as a number
+  a      2nd in the list              beginning on qo                          qo
+  qua    65th in the list             a/o on a, final sign on m                am
+b, syllable by pieces
+  a      beginning nothing 1st, vowels a 3rd, end nothing 1st     number of e on e     e
+  qua    beginning q 14th, vowels ua 9th, end nothing 1st         o, t, ii             otii
 
 aqua vite bis in die
-  a   qo am sal r sta s dtan          zpět: a qua vi te bis in die
-  b   e otii yko oa skon or yaii      zpět: a qua vi te bis in die
-AQUA se seznamy z jiného textu (Legenda aurea):  a  dn sks    b  e skeeii
+  a   qo am sal r sta s dtan          back: a qua vi te bis in die
+  b   e otii yko oa skon or yaii      back: a qua vi te bis in die
+AQUA with lists from another text (Legenda aurea):  a  dn sks    b  e skeeii
 ```
 
-**Co vyrobí.** Krátká slova, která všechna padnou do rozkladu na deset míst; v podobě a pro nejčastější slabiky jednoznakové a dvouznakové kousky (`o`, `qo`, `d`, `y`, `s`, `l`, `ol`). Zpět podoba a vždy, podoba b u mediánu 98,3 % slov (48 slov jde napsat dvojím způsobem).
+**What it produces.** Short words that all fall into the decomposition into ten places; in form a, for the most frequent syllables, one-character and two-character bits (`o`, `qo`, `d`, `y`, `s`, `l`, `ol`). Back: form a always, form b for a median of 98.3% of words (48 words can be written in two ways).
 
-**Co změřeno** (50 textů psaných latinkou, mediány; `scripts/archive/machine_prism.py`, `data/results/2026-10-03_machine_prism/machine_prism_run.txt`):
+**What was measured** (50 texts written in the Latin alphabet, medians; `scripts/archive/machine_prism.py`, `data/results/2026-10-03_machine_prism/machine_prism_run.txt`):
 
-| | a, číslo | b, po kusech | rukopis |
+| | a, number | b, by pieces | manuscript |
 |---|---|---|---|
-| fakta z 21 | 4 (nejvíc 7) | 4 (nejvíc 9) | |
-| návaznost slov | 0,939 | 0,863 | 0,005 |
-| návaznost jader | 0,028 | 0,317 | 0,000 až 0,003 |
-| koncovka → jádro | 0,048 | 0,168 | 0,030 až 0,082 |
-| místo v řádku → koncovka | 0,000 | 0,000 | 0,026 (A), 0,045 (B) |
-| čtyři jádra | 61 % | 40 % | 45 až 53 % |
-| doloženo v B | 55 % | 28 % | |
-| délka | 0,97 | 1,25 | |
-| různých slov na 10 000 / 20 000 | 838 / 1 114 | 810 / 1 062 | 2 378 (A) a 1 807 (B) / 3 290 (B) |
-| z nich jen jednou | 32 % | 30 % | 65 až 68 % |
-| nic na místě: začátek / lavice / vysoký znak | 13 / 100 / 71 % | 21 / 99 / 57 % | 36 až 45 / 70 až 75 / 47 až 58 % |
-| nic na místě: počet `e` / a/o / počet `i` | 100 / 59 / 100 % | 56 / 26 / 92 % | 59 až 78 / 35 až 58 / 79 až 84 % |
-| nic na místě: `d` / koncový znak / `y` | 100 / 26 / 97 % | 99 / 60 / 94 % | 71 až 94 / 40 až 50 / 53 až 71 % |
-| nejsilnější vazba dvou předních / dvou zadních míst | 0,004 / 0,014 | 0,017 / 0,037 | 0,36 až 0,40 / 0,59 až 0,66 |
-| bitů na slovo (kdyby místa byla volná) | 7,9 (8,1) | 7,9 (9,7) | 7,8 až 8,5 (12,5 až 13,1) |
+| facts out of 21 | 4 (at most 7) | 4 (at most 9) | |
+| word linkage | 0.939 | 0.863 | 0.005 |
+| core linkage | 0.028 | 0.317 | 0.000 to 0.003 |
+| ending → core | 0.048 | 0.168 | 0.030 to 0.082 |
+| place in the line → ending | 0.000 | 0.000 | 0.026 (A), 0.045 (B) |
+| four cores | 61% | 40% | 45 to 53% |
+| attested in B | 55% | 28% | |
+| length | 0.97 | 1.25 | |
+| distinct words per 10,000 / 20,000 | 838 / 1,114 | 810 / 1,062 | 2,378 (A) and 1,807 (B) / 3,290 (B) |
+| of them only once | 32% | 30% | 65 to 68% |
+| nothing in the place: beginning / bench / gallows | 13 / 100 / 71% | 21 / 99 / 57% | 36 to 45 / 70 to 75 / 47 to 58% |
+| nothing in the place: number of `e` / a/o / number of `i` | 100 / 59 / 100% | 56 / 26 / 92% | 59 to 78 / 35 to 58 / 79 to 84% |
+| nothing in the place: `d` / final sign / `y` | 100 / 26 / 97% | 99 / 60 / 94% | 71 to 94 / 40 to 50 / 53 to 71% |
+| strongest coupling of two front / two back places | 0.004 / 0.014 | 0.017 / 0.037 | 0.36 to 0.40 / 0.59 to 0.66 |
+| bits per word (if the places were free) | 7.9 (8.1) | 7.9 (9.7) | 7.8 to 8.5 (12.5 to 13.1) |
 
-Vazba je počet bitů, které dvě místa téhož slova sdílejí nad tímtéž po zamíchání druhého místa mezi slovy stránky (u šifry bloku po 300). Kontrola na ruce 2: místa zamíchaná každé zvlášť dají 0,000 až 0,001; slova z volných kroužků s podíly ruky 2 taky; zasazené pravidlo „`y` stojí právě tehdy, když je koncový znak v klidu“ dá vazbu 1,000 jen u té dvojice.
+The coupling is the number of bits that two places of the same word share above the same after shuffling the second place among the words of the page (for a cipher of a block of 300). A check on hand 2: places shuffled each separately give 0.000 to 0.001; words from free rings with the shares of hand 2 too; a planted rule "`y` stands exactly when the final sign is at rest" gives a coupling of 1.000 only for that pair.
 
-- **Pořadí řeči je vidět** (0,86 až 0,94 bitu), víc než u kterékoli šifry v rodině.
-- **Místa slova jsou skoro nezávislá:** nejsilnější vazba 0,04 (a) a 0,14 (b), v rukopisu 0,59 až 0,66.
-- **Točí se jiné kroužky:** latinský text vystačí se čtyřmi pěti nejrychlejšími, lavice, `e`, `d`, `i` a `y` v podobě a skoro nevyjdou z klidu. Shoda v bitech na slovo (7,9) jen opakuje, co nesou slabiky latiny.
+- **The order of speech is visible** (0.86 to 0.94 bits), more than for any cipher in the family.
+- **The places of the word are almost independent:** the strongest coupling 0.04 (a) and 0.14 (b), in the manuscript 0.59 to 0.66.
+- **Different rings turn:** a Latin text manages with the four or five fastest, the bench, `e`, `d`, `i` and `y` in form a hardly leave rest. The agreement in bits per word (7.9) only repeats what the syllables of Latin carry.
 
-**Verdikt: nedává smysl.** Každý kroužek nese svou část vstupu, takže místa slova vyjdou nezávislá, kdežto rukopis je má svázaná tak, že zadní místa se chovají jako jeden kus o patnácti až sedmnácti polohách, tedy kotouč z M7.
+**Verdict: makes no sense.** Every ring carries its part of the input, so the places of the word come out independent, whereas the manuscript has them bound so that the back places behave as one piece with fifteen to seventeen positions, i.e. the disc from M7.
 
-## (b) Šifry nad řadou značek (M8 až M11, F1 až F3)
+## (b) Ciphers over a row of marks (M8 to M11, F1 to F3)
 
-Na třech místech rukopisu vypadá, že si písař zapsal řadu značek s pevným pořadím: sloupec před řádky f49v (`p o r y e ɔ` třikrát), kruh sedmnácti značek na f57v (`o l d r v x k m p @169 t r @170 @171 y c @172` čtyřikrát dokola) a sloupce na f66r. Všechna tři místa jsou rozebraná v `docs/pozorovani/rada_znacek.md`, f57v jako nákres kotoučů v `docs/pozorovani/f57v_nakres_kotoucu.md`. Tady jsou stroje, které řadu používají jako nastavení, a test T5.
+In three places of the manuscript it looks as if the scribe wrote down a row of marks in a fixed order: the column before the lines of f49v (`p o r y e ɔ` three times), the circle of seventeen marks on f57v (`o l d r v x k m p @169 t r @170 @171 y c @172` four times round) and the columns on f66r. All three places are analysed in `docs/pozorovani/rada_znacek.md`, f57v as a sketch of the discs in `docs/pozorovani/f57v_nakres_kotoucu.md`. Here are the machines that use the row as a setting, and the test T5.
 
-**Společné pro M8 až M11.**
+**Common to M8 to M11.**
 
-- **Abeceda o 17 písmenech**, jedno pod každou značkou: A B C D E F G I L M N O P R S T U (K a Q se píšou C, V a W jako U, J a Y jako I, X a Z jako S, H se nepíše).
-- **Slovo zápisu jsou dvě písmena vstupu.** První dá přední kus, druhé zadní kus. Kusy jsou skutečné: sedmnáct předních (`ch qok ok ∅ k s chckh yk lch lk olk qo qokch okch kch ol r`) a sedmnáct zadních (`dy y ain ar al ol l r or am n o s d ary aly ody`), vybrané z nejčastějších kusů [podoby B](../../RUKOPIS.md#dve-podoby-textu-a-a-b) tak, aby každé složené slovo šlo rozložit jedním způsobem. Ze 867 slov, která kusy s nula až dvěma `e` složí, jich 421 v podobě B stojí.
-- **Počítadlo `e`** se píše z hlavy mezi kusy a říká, kde končí slovo vstupu: žádné `e` = tady nekončí, `e` = končí za dvojicí, `ee` = končí mezi oběma písmeny, `eee` = druhé písmeno je výplň.
-- **Rozložení je vymyšlené.** Ze stránek je jen řada značek, její pořadí a to, kde se opakuje. V obrázcích je rozložení zvolené tak, aby AQUA dalo čitelná slova; v měření dostane nejčastější písmeno textu nejčastější kus.
+- **An alphabet of 17 letters**, one under each mark: A B C D E F G I L M N O P R S T U (K and Q are written C, V and W as U, J and Y as I, X and Z as S, H is not written).
+- **A word of the spelling is two letters of the input.** The first gives the front piece, the second the back piece. The pieces are real: seventeen front ones (`ch qok ok ∅ k s chckh yk lch lk olk qo qokch okch kch ol r`) and seventeen back ones (`dy y ain ar al ol l r or am n o s d ary aly ody`), chosen from the most frequent pieces of [form B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) so that every composed word can be decomposed in one way. Of the 867 words that the pieces with zero to two `e` compose, 421 stand in form B.
+- **The counter of `e`** is written off the top of the head between the pieces and says where the word of the input ends: no `e` = it does not end here, `e` = it ends after the pair, `ee` = it ends between the two letters, `eee` = the second letter is filler.
+- **The layout is invented.** From the pages there is only the row of marks, its order and where it repeats. In the figures the layout is chosen so that AQUA gives readable words; in the measurement the most frequent letter of the text gets the most frequent piece.
 
-Obrázky a příklady počítá `scripts/archive/mark_figures.py`, měření `scripts/archive/cipher_marks.py`, výpis `data/results/2026-10-03_cipher_marks/cipher_marks_run.txt` (63 textů, jeden z každé jazykové skupiny, 20 000 slov z každého, mediány). Ukázky jsou na větě `AQUA VITAE BIS IN DIE`; zpět se čtou jako `ACUA UITAE BIS IN DIE`.
+The figures and examples are computed by `scripts/archive/mark_figures.py`, the measurement by `scripts/archive/cipher_marks.py`, printout `data/results/2026-10-03_cipher_marks/cipher_marks_run.txt` (63 texts, one from each language group, 20,000 words from each, medians). The samples are on the sentence `AQUA VITAE BIS IN DIE`; back they read as `ACUA UITAE BIS IN DIE`.
 
-### M8. Kolo se čtyřmi zastávkami, přepíná vysoký znak
+### M8. A wheel with four stops, switched by the gallows
 
-![kolo s řadou sedmnácti značek a otočným kotoučem se čtyřmi zastávkami k, t, p, f; zápis slova AQUA ve dvou polohách kotouče](../../images/mechanismus/m8_kolo_se_zastavkami.svg)
+![a wheel with a row of seventeen marks and a rotating disc with four stops k, t, p, f; the spelling of the word AQUA in two positions of the disc](../../images/mechanismus/m8_kolo_se_zastavkami.svg)
 
-**Z čeho vychází.** Na f57v stojí řada čtyřikrát dokola, každé opakování nad jednou postavou. Tady jsou čtyři opakování čtyři polohy kotouče, tedy čtyři abecedy. Přepíná vysoký znak: rukopis má čtyři (`k`, `t`, `p`, `f`) a stojí skoro jen v předním kusu.
+**What it starts from.** On f57v the row stands four times round, each repetition above one figure. Here the four repetitions are four positions of the disc, i.e. four alphabets. It is switched by the gallows: the manuscript has four (`k`, `t`, `p`, `f`) and they stand almost only in the front piece.
 
-**Pomůcka.** Pevný kruh se sedmnácti značkami a písmeny a otočný kotouč s předními a zadními kusy a se čtyřmi zastávkami `k`, `t`, `p`, `f`. Dva kruhy pergamenu nebo tenkého dřeva na čepu, jedna pohyblivá část.
+**The aid.** A fixed circle with seventeen marks and letters and a rotating disc with front and back pieces and with four stops `k`, `t`, `p`, `f`. Two circles of parchment or thin wood on a pivot, one movable part.
 
-**Vstup.** Písmena po dvojicích.
+**Input.** Letters in pairs.
 
-**Stav.** Zastávka kotouče; řekne ji vysoký znak minulého slova, jehož podobu si písař zvolil.
+**State.** The stop of the disc; it is told by the gallows of the last word, the form of which the scribe chose.
 
-**Krok.**
-1. První písmeno najdi na pevném kruhu; pod ním je přední kus.
-2. Druhé písmeno najdi na pevném kruhu; pod ním je zadní kus.
-3. Mezi kusy napiš počítadlo `e`.
-4. Má-li přední kus vysoký znak, napiš ho jako `k`, `t`, `p` nebo `f`, jak chceš, a kotouč otoč na tu zastávku.
+**Step.**
+1. Find the first letter on the fixed circle; under it is the front piece.
+2. Find the second letter on the fixed circle; under it is the back piece.
+3. Between the pieces write the counter of `e`.
+4. If the front piece has a gallows, write it as `k`, `t`, `p` or `f`, as you like, and turn the disc to that stop.
 
-**Příklad.** AQUA se píše A C U A. Kotouč stojí na `k`: AC dá `ok` a `al`, písař napíše vysoký znak jako `t`, tedy `otal`; kotouč se otočí na `t` a UA dá `okchey`. AQUA = `otal okchey`; s `k` v prvním slově `okal kedy`, s `p` `opal qoen`, s `f` `ofal qokcher`. Věta s vysokými znaky v pořadí t, k, p, k, f, t, k, k:
+**Example.** AQUA is written A C U A. The disc stands at `k`: AC gives `ok` and `al`, the scribe writes the gallows as `t`, so `otal`; the disc is turned to `t` and UA gives `okchey`. AQUA = `otal okchey`; with `k` in the first word `okal kedy`, with `p` `opal qoen`, with `f` `ofal qokcher`. A sentence with gallows in the order t, k, p, k, f, t, k, k:
 
 ```
 otal okchey pain qokn cheeary qofel otcheo qokam cheeey
 ```
 
-**Co vyrobí.** Čtyři prosté záměny střídané po slovech podle volby písaře.
+**What it produces.** Four simple substitutions alternating by words according to the scribe's choice.
 
-**Co změřeno.** Návaznost slov 0,419 (nejméně 0,061), jader 0,127, koncovka → jádro 0,147, čtyři jádra 32 % (čtyři abecedy rozprostřou častá písmena na víc kusů), různých slov 1 145, fakta 6 (nejvíc 10), délka 2,16.
+**What was measured.** Word linkage 0.419 (at least 0.061), cores 0.127, ending → core 0.147, four cores 32% (four alphabets spread the frequent letters over more pieces), distinct words 1,145, facts 6 (at most 10), length 2.16.
 
-**Verdikt: nedává smysl.** Přepínání srazí návaznost proti holé tabulce (0,957) na 0,419, do rukopisu chybějí dva řády; k tomu malý slovník a ploché jádra.
+**Verdict: makes no sense.** The switching knocks the linkage down from the bare table (0.957) to 0.419, two orders are missing to reach the manuscript; in addition a small vocabulary and flat cores.
 
-### M9. Posuvný pásek, značka před řádkem je jeho poloha
+### M9. A sliding strip, the mark before the line is its position
 
-![pevný pásek se značkami a písmeny, pod ním posuvný pásek s kusy slova a šesti značkami ze sloupce f49v; zápis slova AQUA na začátku řádku](../../images/mechanismus/m9_pasek_radku.svg)
+![a fixed strip with marks and letters, below it a sliding strip with pieces of the word and six marks from the column of f49v; the spelling of the word AQUA at the start of a line](../../images/mechanismus/m9_pasek_radku.svg)
 
-**Z čeho vychází.** Ze sloupce před řádky f49v (`p o r y e ɔ | k s | p o 2 y e ɔ | @164 | p o 2 y e ɔ | d y e k y`): šest značek se třikrát opakuje a u druhé až šesté stojí číslice 1 až 5. Tady je to šest poloh pomůcky. Jinde se značka píše jako první znak řádku, který se pod sebou skoro neopakuje (`docs/pozorovani/znacky_nastaveni.md`).
+**What it starts from.** From the column before the lines of f49v (`p o r y e ɔ | k s | p o 2 y e ɔ | @164 | p o 2 y e ɔ | d y e k y`): six marks repeat three times and at the second to sixth stand the digits 1 to 5. Here those are the six positions of the aid. Elsewhere a mark is written as the first sign of the line, which hardly repeats under itself (`docs/pozorovani/znacky_nastaveni.md`).
 
-**Pomůcka.** Pevný pásek se sedmnácti značkami a písmeny a pod ním posuvný pásek s předními a zadními kusy a se šesti značkami `p o r y e ɔ` na okraji. Dva proužky pergamenu, užší provlečený zářezy v širším; jedna pohyblivá část.
+**The aid.** A fixed strip with seventeen marks and letters and under it a sliding strip with front and back pieces and with six marks `p o r y e ɔ` at the margin. Two strips of parchment, the narrower threaded through slits in the wider; one movable part.
 
-**Vstup.** Písmena po dvojicích.
+**Input.** Letters in pairs.
 
-**Stav.** Poloha pásku 0 až 5; s novým řádkem o políčko dál, na začátku odstavce zpět na `p`.
+**State.** The position of the strip 0 to 5; with a new line one cell further, at the start of a paragraph back to `p`.
 
-**Krok.**
-1. Na novém řádku posuň pásek a značku napiš jako první znak řádku (`ɔ` přepis nezná, píše se `s`).
-2. Pod prvním písmenem je přední kus, pod druhým zadní kus.
-3. Mezi kusy napiš počítadlo `e`.
+**Step.**
+1. On a new line move the strip and write the mark as the first sign of the line (`ɔ` the transcription does not know, it is written `s`).
+2. Under the first letter is the front piece, under the second the back piece.
+3. Between the pieces write the counter of `e`.
 
-**Příklad.** AQUA na začátku třetího řádku (pásek na `r`): `rolky kcheal`; se značkami `p`, `o`, `y`, `e`, `ɔ` `pokal kedy`, `okchd okeary`, `yokchody olked`, `echo okchey`, `srain cheody`. Věta jako začátek řádku se značkou `p` a se značkou `y`:
+**Example.** AQUA at the start of the third line (the strip at `r`): `rolky kcheal`; with the marks `p`, `o`, `y`, `e`, `ɔ` `pokal kedy`, `okchd okeary`, `yokchody olked`, `echo okchey`, `srain cheody`. A sentence as the start of a line with the mark `p` and with the mark `y`:
 
 ```
 pokal kedy kain dy cheeary qokel qokeor okchain cheeey
 yokchody olked olkor kchd qokeey ykedy yker olor qokeeeain
 ```
 
-**Co vyrobí.** Znak navíc na začátku řádku, který se o řádek níž nikdy neopakuje, a uvnitř řádku jednu prostou záměnu.
+**What it produces.** An extra sign at the start of the line that is never repeated one line below, and within the line one simple substitution.
 
-**Co změřeno.** Návaznost slov 0,436 (nejméně 0,051), jader 0,098. Koncovka → jádro 0,068 je vada míry: zamíchání v blocích po 300 slovech přenese slova do řádků s jiným posunem; kontrola nad zamíchanými písmeny má −0,105. První znak řádku stojí o řádek níž znovu 0,00krát tolik, co dá náhoda (rukopis 0,38 v A a 0,68 v B), o dva řádky níž 1,33krát (rukopis 1,15 a 1,35); druhé číslo plyne z osmiřádkového odstavce a cyklu šesti značek. Různých slov 1 710 (díky značce přilepené k prvnímu slovu), čtyři jádra 35 %, fakta 7, délka 2,18.
+**What was measured.** Word linkage 0.436 (at least 0.051), cores 0.098. Ending → core 0.068 is a defect of the measure: shuffling in blocks of 300 words carries the words to lines with a different shift; the check over shuffled letters has −0.105. The first sign of the line stands one line below again 0.00 times as often as chance gives (the manuscript 0.38 in A and 0.68 in B), two lines below 1.33 times (the manuscript 1.15 and 1.35); the second number follows from the eight-line paragraph and the cycle of six marks. Distinct words 1,710 (thanks to the mark glued to the first word), four cores 35%, facts 7, length 2.18.
 
-**Verdikt: nedává smysl.** Píše v pořadí řeči a má malý slovník; jako pravidlo pro první znak řádku je nejblíž ze čtyř, ale pevný cyklus je přísnější než rukopis.
+**Verdict: makes no sense.** It writes in the order of speech and has a small vocabulary; as a rule for the first sign of the line it is the closest of the four, but a fixed cycle is stricter than the manuscript.
 
-### M10. Kolo s ukazatelem: značky jako číslice, počítá se dál
+### M10. A wheel with a pointer: marks as digits, counting goes on
 
-![kolo s řadou sedmnácti značek a s kusy slova pod pevným ukazatelem; zápis slova AQUA po písmenech](../../images/mechanismus/m10_kolo_s_ukazatelem.svg)
+![a wheel with a row of seventeen marks and with pieces of the word under a fixed pointer; the spelling of the word AQUA by letters](../../images/mechanismus/m10_kolo_s_ukazatelem.svg)
 
-**Z čeho vychází.** Řada na f57v je napsaná dokola; značky jsou číslice 1 až 17 a písmeno je počet kroků po kruhu od místa, kde se minule skončilo.
+**What it starts from.** The row on f57v is written round; the marks are the digits 1 to 17 and a letter is the number of steps along the circle from the place where it ended last time.
 
-**Pomůcka.** Jedno kolo na čepu se třemi kruhy (značky, přední kusy, zadní kusy) a pevný ukazatel na podložce; jedna pohyblivá část.
+**The aid.** One wheel on a pivot with three circles (marks, front pieces, back pieces) and a fixed pointer on a base; one movable part.
 
-**Vstup.** Písmena po dvojicích.
+**Input.** Letters in pairs.
 
-**Stav.** Značka, na které kolo stojí; na začátku řádku poslední značka řady (`@172`), jinak ta, u které skončil zadní kus minulého slova.
+**State.** The mark at which the wheel stands; at the start of a line the last mark of the row (`@172`), otherwise the one at which the back piece of the last word ended.
 
-**Krok.**
-1. První písmeno: otoč kolo o tolik značek, kolikáté je písmeno; pod ukazatelem čti přední kus.
-2. Druhé písmeno: otoč dál; pod ukazatelem čti zadní kus.
-3. Mezi kusy napiš počítadlo `e`. Kolo nevracej.
+**Step.**
+1. The first letter: turn the wheel by as many marks as is the ordinal of the letter; under the pointer read the front piece.
+2. The second letter: turn further; under the pointer read the back piece.
+3. Between the pieces write the counter of `e`. Do not return the wheel.
 
-**Příklad.** Na začátku řádku: A o 1 krok (`ok`), C o 3 dál (`d`), slovo nekončí: `okd`; U o 17 (celé kolo, `okch`), A o 1 (`y`): `okchey`. AQUA = `okd okchey`; uprostřed řádku po slově na `r`, `p` nebo `y` `chain qokealy`, `lks qokcher`, `ary kcheal`. Věta, pod ní totéž bez otáčení (holá tabulka):
+**Example.** At the start of a line: A by 1 step (`ok`), C by 3 further (`d`), the word does not end: `okd`; U by 17 (the whole wheel, `okch`), A by 1 (`y`): `okchey`. AQUA = `okd okchey`; in the middle of a line after a word in `r`, `p` or `y` `chain qokealy`, `lks qokcher`, `ary kcheal`. A sentence, under it the same without turning (a bare table):
 
 ```
 okd okchey chs lchs okeeal ykealy keor sody ykeeeol
 okal kedy kain dy cheeary qokel qokeor okchain cheeey
 ```
 
-**Co vyrobí.** Přední kus závislý na zadním kusu slova před ním; mělo schovat pořadí řeči.
+**What it produces.** A front piece dependent on the back piece of the word before it; it was meant to hide the order of speech.
 
-**Co změřeno.** Návaznost slov 0,579 (nejméně 0,116), jader 0,201, koncovka → jádro 0,362 a zůstane i nad zamíchanými písmeny (0,144): stav je napsaný v textu. Čtyři jádra 28 %, různých slov 786, fakta 6, délka 2,21.
+**What was measured.** Word linkage 0.579 (at least 0.116), cores 0.201, ending → core 0.362 and it stays even over shuffled letters (0.144): the state is written in the text. Four cores 28%, distinct words 786, facts 6, length 2.21.
 
-**Verdikt: nedává smysl.** Zadní kus se počítá od předního kusu téhož slova, takže slovo samo prozradí své druhé písmeno a s polohou kola i další přední kus; pořadí se neschová.
+**Verdict: makes no sense.** The back piece is counted from the front piece of the same word, so the word itself betrays its second letter and with the position of the wheel also the next front piece; the order is not hidden.
 
-### M11. List s tabulkou 17 × 17 a sloupcem hesel
+### M11. A chart with a table 17 × 17 and a column of headwords
 
-![list pergamenu s tabulkou 17 krát 17 nadepsanou značkami řady a se sloupcem sedmnácti hesel; zápis slova AQUA heslem i hláskováním](../../images/mechanismus/m11_tabulka_s_hesly.svg)
+![a sheet of parchment with a table 17 times 17 headed by the marks of the row and with a column of seventeen headwords; the spelling of the word AQUA by a headword and by spelling out](../../images/mechanismus/m11_tabulka_s_hesly.svg)
 
-**Z čeho vychází.** Na f66r stojí vedle sloupce 34 značek sloupec 15 slov stavěných jako tabulka (`rary dary fary`, `sals salf saly`); slovo končí značkou, u které stojí, 4krát z 15. V prvním a třetím prstenci f57v stojí značky po dvou nebo třech a za nimi slovo. Tady je to list: tabulka, jejíž řádky a sloupce jsou značky řady, a sloupec hesel.
+**What it starts from.** On f66r beside the column of 34 marks stands a column of 15 words built like a table (`rary dary fary`, `sals salf saly`); the word ends with the mark at which it stands, 4 times of 15. In the first and third ring of f57v the marks stand in twos or threes and after them a word. Here it is a chart: a table whose rows and columns are the marks of the row, and a column of headwords.
 
-![sloupec značek a sloupec slov vedle textu na f66r](../../images/cisla/f66r_sloupec.jpg)
+![a column of marks and a column of words beside the text on f66r](../../images/cisla/f66r_sloupec.jpg)
 
-**Pomůcka.** Jeden list: tabulka 17 × 17 (řádek = první písmeno, sloupec = druhé, v políčku přední a zadní kus) a sedmnáct hesel, nejčastějších slov vstupu, každé se slovem ze sloupce f66r (`sals dary salf fary qotesy doly saiin qolsa raral`) nebo z prstenců f57v (`soefchees rkedam ofol daiir opaiin shkeal sher okeeod`). Nic se nehýbe.
+**The aid.** One chart: a table 17 × 17 (row = first letter, column = second, in the cell a front and back piece) and seventeen headwords, the most frequent words of the input, each with a word from the column of f66r (`sals dary salf fary qotesy doly saiin qolsa raral`) or from the rings of f57v (`soefchees rkedam ofol daiir opaiin shkeal sher okeeod`). Nothing moves.
 
-**Vstup.** Slova; heslo celým slovem, ostatní po dvojicích písmen.
+**Input.** Words; a headword by the whole word, the others by pairs of letters.
 
-**Stav.** Žádný.
+**State.** None.
 
-**Krok.**
-1. Je slovo mezi hesly? Napiš slovo, které u něj stojí.
-2. Jinak opiš políčka pro dvojice písmen a mezi kusy vlož počítadlo `e`; liché písmeno doplň výplní (`eee`).
+**Step.**
+1. Is the word among the headwords? Write the word that stands by it.
+2. Otherwise copy the cells for the pairs of letters and insert the counter of `e` between the pieces; fill an odd letter with filler (`eee`).
 
-**Příklad.** V latinském herbáři je *aqua* dvanácté nejčastější slovo a stojí u něj `ofol`; hláskováno by bylo `okal kedy`. Hesla v obrázku: *et* `sals`, *in* `dary`, *est* `salf`, *cum* `fary`, *de* `qotesy`, *contra* `doly`, *ex* `saiin`, *ad* `qolsa`, *vel* `raral`, *eius* `soefchees`, *quod* `rkedam`, *aqua* `ofol`, *alii* `daiir`, *etiam* `opaiin`, *valet* `shkeal`, *si* `sher`, *per* `okeeod`. Věta, pod ní s listem, kde *aqua* a *in* mezi hesly nejsou:
+**Example.** In the Latin herbal *aqua* is the twelfth most frequent word and `ofol` stands by it; spelled out it would be `okal kedy`. The headwords in the figure: *et* `sals`, *in* `dary`, *est* `salf`, *cum* `fary`, *de* `qotesy`, *contra* `doly`, *ex* `saiin`, *ad* `qolsa`, *vel* `raral`, *eius* `soefchees`, *quod* `rkedam`, *aqua* `ofol`, *alii* `daiir`, *etiam* `opaiin`, *valet* `shkeal`, *si* `sher`, *per* `okeeod`. A sentence, under it with a chart where *aqua* and *in* are not among the headwords:
 
 ```
 ofol kain dy cheeary qokel dary okchain cheeey
 okal kedy kain dy cheeary qokel qokeor okchain cheeey
 ```
 
-**Co vyrobí.** Sedmnáct stálých častých slov a zbytek jako holá tabulka.
+**What it produces.** Seventeen fixed frequent words and the rest as a bare table.
 
-**Co změřeno.** Návaznost slov 0,922 (nejméně 0,370), jader 0,368, koncovka → jádro 0,415, čtyři jádra 41 %, různých slov 532, fakta 7 (nejvíc 11), délka 2,11.
+**What was measured.** Word linkage 0.922 (at least 0.370), cores 0.368, ending → core 0.415, four cores 41%, distinct words 532, facts 7 (at most 11), length 2.11.
 
-**Verdikt: nedává smysl.** Bez stavu padá jako holá tabulka; hesla zkrátí zápis, pořadí řeči neschovají.
+**Verdict: makes no sense.** Without a state it fails as a bare table; headwords shorten the spelling, they do not hide the order of speech.
 
-### Šifry nad řadou sedmnácti: srovnání
+### Ciphers over the row of seventeen: comparison
 
-Holá tabulka je list 17 × 17 bez hesel a bez stavu, ze kterého M8 až M11 vycházejí. Kontroly (na každém třetím textu, 21 textů) běží nad písmeny téhož textu v náhodném pořadí.
+The bare table is the chart 17 × 17 without headwords and without a state, from which M8 to M11 start. The checks (on every third text, 21 texts) run over the letters of the same text in random order.
 
-| šifra | textů | fakta z 21 | návaznost slov | návaznost jader | koncovka → jádro | čtyři jádra | různých slov na 20 000 | doloženo v B | délka |
+| cipher | texts | facts out of 21 | word linkage | core linkage | ending → core | four cores | distinct words per 20,000 | attested in B | length |
 |---|---|---|---|---|---|---|---|---|---|
-| holá tabulka 17 × 17 | 63 | 8 | 0,957 | 0,258 | 0,454 | 46 % | 518 | 71 % | 2,11 |
-| M8 kolo se zastávkami | 63 | 6 | 0,419 | 0,127 | 0,147 | 32 % | 1 145 | 58 % | 2,16 |
-| M9 posuvný pásek | 63 | 7 | 0,436 | 0,098 | 0,068 (vada míry) | 35 % | 1 710 | 56 % | 2,18 |
-| M10 kolo s ukazatelem | 63 | 6 | 0,579 | 0,201 | 0,362 | 28 % | 786 | 55 % | 2,21 |
-| M11 list s hesly | 63 | 7 | 0,922 | 0,368 | 0,415 | 41 % | 532 | 64 % | 2,11 |
-| holá tabulka bez počítadla `e` | 21 | 8 | 0,626 | 0,120 | 0,279 | 64 % | 258 | 81 % | 1,78 |
-| kontrola: holá tabulka / M8 / M9 / M10 / M11, zamíchaná písmena | 21 | 9 / 8 / 7 / 8 / 10 | 0,000 až 0,003 | 0,001 až 0,016 | 0,012 / 0,008 / −0,105 / 0,144 / 0,017 | 27 až 46 % | 859 / 1 299 / 2 147 / 866 / 891 | 55 až 69 % | 2,13 až 2,23 |
-| **rukopis** | | | 0,005 | 0,000 až 0,003 | 0,030 až 0,082 | 45 až 53 % | 3 290 (B) | | |
+| bare table 17 × 17 | 63 | 8 | 0.957 | 0.258 | 0.454 | 46% | 518 | 71% | 2.11 |
+| M8 wheel with stops | 63 | 6 | 0.419 | 0.127 | 0.147 | 32% | 1,145 | 58% | 2.16 |
+| M9 sliding strip | 63 | 7 | 0.436 | 0.098 | 0.068 (defect of the measure) | 35% | 1,710 | 56% | 2.18 |
+| M10 wheel with a pointer | 63 | 6 | 0.579 | 0.201 | 0.362 | 28% | 786 | 55% | 2.21 |
+| M11 chart with headwords | 63 | 7 | 0.922 | 0.368 | 0.415 | 41% | 532 | 64% | 2.11 |
+| bare table without the counter of `e` | 21 | 8 | 0.626 | 0.120 | 0.279 | 64% | 258 | 81% | 1.78 |
+| check: bare table / M8 / M9 / M10 / M11, shuffled letters | 21 | 9 / 8 / 7 / 8 / 10 | 0.000 to 0.003 | 0.001 to 0.016 | 0.012 / 0.008 / −0.105 / 0.144 / 0.017 | 27 to 46% | 859 / 1,299 / 2,147 / 866 / 891 | 55 to 69% | 2.13 to 2.23 |
+| **manuscript** | | | 0.005 | 0.000 to 0.003 | 0.030 to 0.082 | 45 to 53% | 3,290 (B) | | |
 
-- **Všechny čtyři píšou v pořadí řeči** (0,42 až 0,92). Čtyři nebo šest poloh nestačí; M10 má stav po slově, ale slovo prozradí své druhé písmeno.
-- **Slovník je malý:** dvě písmena a počítadlo dají nejvýš 1 156 slov; víc vyjde jen díky přidaným znakům (vysoký znak ve čtyřech podobách u M8, značka řádku u M9). Podíl jednorázových slov nesplní žádná šifra na žádném textu.
-- **Počítadlo `e` přidá pořadí:** konce slov jdou v řeči pravidelně (s ním 0,957, bez něj 0,626). Bez počítadla je zápis kratší (1,78) a čtyři jádra 64 %.
-- **Čtyři jádra v pásmu má jen holá tabulka (46 %),** a to rozložením: nejčastější písmena dostala nejčastější přední kusy. Každý stav, který písmena rozhází, podíl srazí.
-- **Délka 2,1 až 2,2** je nad hranicí; za větší část může počítadlo.
-- **Kontroly:** nad zamíchanými písmeny šifry splní 7 až 10 faktů, víc než nad skutečným textem; počet faktů tedy neříká, jestli za zápisem je text. U M10 zůstane koncovka → jádro i bez jazyka (0,144): je to stopa pomůcky.
+- **All four write in the order of speech** (0.42 to 0.92). Four or six positions are not enough; M10 has a state after the word, but the word betrays its second letter.
+- **The vocabulary is small:** two letters and the counter give at most 1,156 words; more comes out only thanks to added signs (the gallows in four forms in M8, the line mark in M9). The share of one-off words is not met by any cipher on any text.
+- **The counter of `e` adds order:** the ends of words go regularly in speech (with it 0.957, without it 0.626). Without the counter the spelling is shorter (1.78) and four cores 64%.
+- **Four cores in the band only the bare table has (46%),** and that by the layout: the most frequent letters got the most frequent front pieces. Every state that scatters the letters knocks the share down.
+- **Length 2.1 to 2.2** is above the limit; for the larger part the counter may be responsible.
+- **Checks:** over shuffled letters the ciphers satisfy 7 to 10 facts, more than over the real text; the number of facts thus does not say whether there is a text behind the spelling. In M10 ending → core stays even without a language (0.144): it is a trace of the aid.
 
-Meze: kusy a jejich počet jsou z podoby B a rozložení pod značkami nastavené podle četnosti písmen, což pomáhá u čtyř jader a škodí u návaznosti. Pořadí řeči ani malý slovník jiné rozložení nespraví, protože plynou z toho, že slovo jsou dvě písmena.
+Limits: the pieces and their count are from form B and the layout under the marks is set by letter frequency, which helps with four cores and harms with linkage. The order of speech and the small vocabulary no other layout will repair, because they follow from the word being two letters.
 
-### F1 až F3. Tři pomůcky postavené doslova podle f57v
+### F1 to F3. Three aids built literally after f57v
 
-Stránka f57v vypadá jako nákres kotouče (kružnice z jednoho vpichu po stejném kroku, řada sedmnácti čtyřikrát nad čtyřmi postavami); rozbor stránky je v `docs/pozorovani/f57v_nakres_kotoucu.md` (skript `scripts/archive/analysis/f57v_device.py`, výpis `data/results/2026-10-03_f57v_device/f57v_device_run.txt`). Tři pomůcky berou ze stránky doslova, co nabízí. Abeceda vstupu je doplněná: sedmnáct značek je sedmnáct písmen latinky podle abecedy (`A B C D E F G I L M N O P R S T U`; H vynechané, Q a K jako C, X a Z jako S, Y a J jako I, V jako U); ze stránky je jen pořadí značek, čtvrtý prstenec a položky. Jiné pořadí písmen změní jen to, které písmeno vyjde; počet přečtených znaků a zásoba znaků na tom nezávisí. [Síto](../archiv/EXPERIMENTY_do_2026-10-29.md#sito-faktu) z rodiny šifer na ně spuštěné není: všechny tři padají dřív, na zásobě znaků.
+The page f57v looks like a sketch of a disc (circles from one puncture at the same step, a row of seventeen four times above four figures); the analysis of the page is in `docs/pozorovani/f57v_nakres_kotoucu.md` (script `scripts/archive/analysis/f57v_device.py`, printout `data/results/2026-10-03_f57v_device/f57v_device_run.txt`). The three aids take literally what the page offers. The alphabet of the input is supplemented: seventeen marks are seventeen letters of the Latin alphabet in order (`A B C D E F G I L M N O P R S T U`; H left out, Q and K as C, X and Z as S, Y and J as I, V as U); from the page there is only the order of the marks, the fourth ring and the items. The [sieve](../archiv/EXPERIMENTY_do_2026-10-29.md#sito-faktu) from the family of ciphers is not run on them: all three fail earlier, on the stock of signs.
 
-#### F1. Kotouč se sedmnácti značkami
+#### F1. A disc with seventeen marks
 
-![Kotouč sedmnácti značek druhého prstence f57v otočný proti pevnému kruhu sedmnácti písmen; zápis slova AQUA ve čtyřech krocích a jiné nastavení](../../images/stroje/f57v_01_kotouc_sedmnact.svg)
+![A disc of seventeen marks of the second ring of f57v rotating against a fixed circle of seventeen letters; the spelling of the word AQUA in four steps and another setting](../../images/stroje/f57v_01_kotouc_sedmnact.svg)
 
-**Z čeho vychází.** Řada sedmnácti značek je jediná věc na stránce, která vypadá jako stupnice; čtyři opakování nad postavami jsou čtyři nastavení.
+**What it starts from.** The row of seventeen marks is the only thing on the page that looks like a scale; the four repetitions above the figures are four settings.
 
-**Pomůcka.** Pevný kruh se 17 písmeny a otočný kotouč se 17 značkami v pořadí řady; dva kruhy pergamenu na čepu, jedna pohyblivá část.
+**The aid.** A fixed circle with 17 letters and a rotating disc with 17 marks in the order of the row; two circles of parchment on a pivot, one movable part.
 
-**Vstup.** Písmena latinky.
+**Input.** Letters of the Latin alphabet.
 
-**Stav.** Pootočení kotouče 0 až 16; kolik, stránka neříká.
+**State.** The turn of the disc 0 to 16; how much, the page does not say.
 
-**Krok.**
-1. Nastav kotouč (pro celý text, nebo podle postavy).
-2. Najdi písmeno na pevném kruhu.
-3. Opiš značku, která stojí pod ním.
+**Step.**
+1. Set the disc (for the whole text, or by the figure).
+2. Find the letter on the fixed circle.
+3. Copy the mark that stands under it.
 
-**Příklad.**
+**Example.**
 
 ```
-nastavení 0: A=o B=l C=d D=r E=v F=x G=k I=m L=p M=‹169› N=t O=r2 P=‹170› R=‹171› S=y T=c U=‹172›
+setting 0: A=o B=l C=d D=r E=v F=x G=k I=m L=p M=‹169› N=t O=r2 P=‹170› R=‹171› S=y T=c U=‹172›
 AQUA -> A C U A -> o d ‹172› o
-nastavení 4: AQUA -> v k r v
-'aqua vitae est medicina omnium infirmitatum' (nastavení 0) ->
+setting 4: AQUA -> v k r v
+'aqua vitae est medicina omnium infirmitatum' (setting 0) ->
   o d ‹172› o . ‹172› m c o v . v y c . ‹169› v r m d m t o . r2 ‹169› t m ‹172› ‹169› . m t x m ‹171› ‹169› m c o c ‹172› ‹169›
 ```
 
-Zpět na textu rukopisu (nastavení 0; `r` čteno jako D; tečka je znak, který na kotouči není):
+Back on the text of the manuscript (setting 0; `r` read as D; the dot is a sign that is not on the disc):
 
 ```
 f1r.1   fachys ykal ar ataiin shol shory cthres y kor sholdy
@@ -716,172 +716,172 @@ f58r.1  kor cholfy shofchy otoralchy chofchol sholy otaly dal m
         GAD ·ABLS ·AL·S ANAD·B·S ·AL·AB ·ABS AN·BS C·B I
 ```
 
-**Co vyrobí.** Jednu značku na písmeno, slova stejně dlouhá jako latinská a plná vzácných znaků.
+**What it produces.** One mark per letter, words as long as the Latin ones and full of rare signs.
 
-**Co změřeno.** Celý text rukopisu přečtený zpět: přečtených znaků 55 % (latina a italština 100 %), slov celých 11 %, různých písmen 12 ze 17, nejčastější A 27 %, 7 písmen pod 0,1 %. Vzdálenost seřazených četností od latiny 0,32 (dvě půlky latiny 0,01, latina proti italštině 0,05, proti rovnoměrnému 0,24).
+**What was measured.** The whole text of the manuscript read back: signs read 55% (Latin and Italian 100%), whole words 11%, distinct letters 12 of 17, the most frequent A 27%, 7 letters below 0.1%. The distance of the ordered frequencies from Latin 0.32 (two halves of Latin 0.01, Latin against Italian 0.05, against even 0.24).
 
-**Verdikt: nedává smysl.** Polovina znaků rukopisu na kotouči není a sedm značek kotouče (`v x c` a čtyři vzácné tvary) v textu skoro nestojí; jazyk o sedmnácti písmenech by každé psal aspoň v 0,8 %.
+**Verdict: makes no sense.** Half of the signs of the manuscript are not on the disc and seven marks of the disc (`v x c` and four rare shapes) hardly stand in the text; a language of seventeen letters would write each at least in 0.8%.
 
-#### F2. Druhý prstenec proti čtvrtému, jak stojí na stránce
+#### F2. The second ring against the fourth, as they stand on the page
 
-![Tři mezikruží: písmena, značky druhého prstence a pod každou značkou to, co na stránce stojí ve čtvrtém prstenci; zápis slova AQUA a třetí čtvrtina](../../images/stroje/f57v_02_dva_kotouce.svg)
+![Three bands: letters, the marks of the second ring and under each mark what stands on the page in the fourth ring; the spelling of the word AQUA and the third quadrant](../../images/stroje/f57v_02_dva_kotouce.svg)
 
-**Z čeho vychází.** Druhý a čtvrtý prstenec mají tutéž zásobu značek (24 z 28). Čtou se doslova jako dva kotouče v nakreslené poloze: pod každou značkou řady se odečte, co stojí ve čtvrtém prstenci na stejném úhlu. Nastavení je čtvrtina (postava).
+**What it starts from.** The second and fourth ring have the same stock of marks (24 of 28). They are read literally as two discs in the drawn position: under each mark of the row is read off what stands in the fourth ring at the same angle. The setting is the quadrant (the figure).
 
-**Pomůcka.** Tři kruhy pergamenu na čepu (písmena, značky, čtvrtý prstenec), dvě pohyblivé části.
+**The aid.** Three circles of parchment on a pivot (letters, marks, the fourth ring), two movable parts.
 
-**Vstup.** Písmena. **Stav.** Čtvrtina 1 až 4.
+**Input.** Letters. **State.** Quadrant 1 to 4.
 
-**Krok.**
-1. Vyber čtvrtinu.
-2. Písmeno → značka řady (jako F1).
-3. Opiš, co stojí pod značkou ve čtvrtém prstenci.
+**Step.**
+1. Choose the quadrant.
+2. Letter → mark of the row (as F1).
+3. Copy what stands under the mark in the fourth ring.
 
-**Příklad.**
+**Example.**
 
 ```
-čtvrtina 1: o>v l>l d>r r>r v>m x>m k>aiin m>aiin p>aiin ‹169›>d t>‹170› r2>c ‹170›>f ‹171›>s y>y c>l ‹172›>l   (11 různých výstupů)
-čtvrtina 3: o>s l>s d>d r>y v>y x>dar k>dar m>dar p..‹170›>teodar ‹171›..‹172›>otodal   (6)
-AQUA: čtvrtina 1 -> v r l v; čtvrtina 2 -> k x l k; čtvrtina 3 -> s d otodal s; čtvrtina 4 -> otodal sheky o otodal
-'aqua vitae est medicina omnium infirmitatum' (čtvrtina 1) ->
+quadrant 1: o>v l>l d>r r>r v>m x>m k>aiin m>aiin p>aiin ‹169›>d t>‹170› r2>c ‹170›>f ‹171›>s y>y c>l ‹172›>l   (11 distinct outputs)
+quadrant 3: o>s l>s d>d r>y v>y x>dar k>dar m>dar p..‹170›>teodar ‹171›..‹172›>otodal   (6)
+AQUA: quadrant 1 -> v r l v; quadrant 2 -> k x l k; quadrant 3 -> s d otodal s; quadrant 4 -> otodal sheky o otodal
+'aqua vitae est medicina omnium infirmitatum' (quadrant 1) ->
   v r l v . l aiin l v m . m y l . d m r aiin r aiin ‹170› v . c d ‹170› aiin l d . aiin ‹170› m aiin s d aiin l v l l d
 ```
 
-**Co vyrobí.** Jednotlivé znaky a ve druhé polovině kruhu celá slova; různá písmena dají totéž (`teodar` = L, M, N, O nebo P).
+**What it produces.** Single signs and in the second half of the circle whole words; different letters give the same (`teodar` = L, M, N, O or P).
 
-**Co změřeno.** Zpět na celém textu je výstupem 31, 43, 20 a 21 % znaků (čtvrtiny 1 až 4), jako celé slovo 1 až 4 % slov. Čtvrtina 1 čte 32 % znaků, 9 písmen ze 17, vzdálenost od latiny 0,50.
+**What was measured.** Back on the whole text the output is 31, 43, 20 and 21% of the signs (quadrants 1 to 4), as a whole word 1 to 4% of the words. Quadrant 1 reads 32% of the signs, 9 letters of 17, the distance from Latin 0.50.
 
-**Verdikt: nedává smysl.** Převod nejde přečíst zpět (17 značek, 6 až 11 výstupů) a z textu rukopisu přečte třetinu znaků.
+**Verdict: makes no sense.** The conversion cannot be read back (17 marks, 6 to 11 outputs) and from the text of the manuscript it reads a third of the signs.
 
-#### F3. Tabulka položek
+#### F3. A table of items
 
-![Tabulka skupin značek z prvního a třetího prstence se slovy, sloupec pro každý prstenec; zápis AQUA: AQ se najde, UA v tabulce chybí](../../images/stroje/f57v_03_tabulka_polozek.svg)
+![A table of groups of marks from the first and third ring with words, a column for each ring; the spelling AQUA: AQ is found, UA is missing in the table](../../images/stroje/f57v_03_tabulka_polozek.svg)
 
-**Z čeho vychází.** Položky „značky + slovo“ v prvním a třetím prstenci jako kódová kniha: skupina značek (písmena) → slovo, sloupec = prstenec = nastavení.
+**What it starts from.** The items "marks + word" in the first and third ring as a codebook: a group of marks (letters) → a word, column = ring = setting.
 
-**Pomůcka.** Jeden list, žádný pohyblivý díl. **Vstup.** Písmena po dvou. **Stav.** Sloupec.
+**The aid.** One chart, no movable part. **Input.** Letters in twos. **State.** The column.
 
-**Krok.**
-1. Rozděl slovo na dvojice písmen.
-2. Každé písmeno → značka řady.
-3. Najdi řádek se skupinou značek a opiš slovo ze zvoleného sloupce.
+**Step.**
+1. Split the word into pairs of letters.
+2. Each letter → mark of the row.
+3. Find the line with the group of marks and copy the word from the chosen column.
 
-**Příklad.** AQUA → AC UA → `[o d] [‹172› o]` → sloupec 3. prstence `okeeod` + chybí, sloupec 1. prstence `soefchees` + chybí. Z 21 kusů delší věty tabulka zapíše dva:
+**Example.** AQUA → AC UA → `[o d] [‹172› o]` → column of the 3rd ring `okeeod` + missing, column of the 1st ring `soefchees` + missing. Of 21 pieces of a longer sentence the table writes two:
 
 ```
-'aqua vitae est medicina omnium infirmitatum', sloupec 1. prstence ->
+'aqua vitae est medicina omnium infirmitatum', column of the 1st ring ->
   soefchees [UA?] . [UI?] [TA?] saly . [ES?] [T?] . [ME?] [DI?] [CI?] [NA?] . [OM?] [NI?] [UM?] . [IN?] [FI?] [RM?] [IT?] [AT?] [UM?]
 ```
 
-**Co vyrobí.** Slovo na dvojici písmen jen pro šest dvojic (AC, AG, BA, LA, ED, EO) a pět písmen.
+**What it produces.** A word per pair of letters only for six pairs (AC, AG, BA, LA, ED, EO) and five letters.
 
-**Co změřeno.** V latinském textu je v tabulce 5,8 % dvojic písmen, v italském 9,1 %. Zpět tvoří slova tabulky 4,3 % slov rukopisu, z toho 3,7 % `daiin` a `aiin`. Slova položek nejsou častěji slova textu než jiná slova kruhů (53 % proti 54 %).
+**What was measured.** In a Latin text 5.8% of the pairs of letters are in the table, in an Italian one 9.1%. Back, the words of the table make 4.3% of the words of the manuscript, of which 3.7% `daiin` and `aiin`. The words of the items are not more often words of the text than other words of the circles (53% against 54%).
 
-**Verdikt: nedává smysl.** Většinu dvojic písmen nezapíše; jako výčet „značka a slovo“ obstojí, ale pravidlo v něm není.
+**Verdict: makes no sense.** It does not write most pairs of letters; as an enumeration "mark and word" it holds up, but there is no rule in it.
 
-**Varianta: značky jako čísla poloh dvou kotoučů s kusy slova.** První značka je poloha předního kusu, druhá zadního (přiřazení podle četnosti, stránka ho neukazuje). Z textu se přečte 57 % slov jako dvě písmena, seřazené četnosti předních „písmen“ jsou od latiny 0,09 a zadních 0,14, přední a zadní sdílejí 0,65 bitu (latinská dvojice písmen 0,67). Je to ale vlastnost slov rukopisu (M7), ne stránky: stránka spojení značky s kusem nedává a dvě písmena na slovo o pěti znacích jsou zápis 2,5krát delší než vstup.
+**Variant: marks as numbers of positions of two discs with pieces of the word.** The first mark is the position of the front piece, the second of the back (the assignment by frequency, the page does not show it). From the text 57% of words are read as two letters, the ordered frequencies of the front "letters" are 0.09 from Latin and of the back 0.14, the front and back share 0.65 bits (a Latin pair of letters 0.67). But that is a property of the words of the manuscript (M7), not of the page: the page does not give a connection of a mark with a piece, and two letters per word of five signs are a spelling 2.5 times longer than the input.
 
-### Test T5: vede klíč řádku na f49v někam?
+### Test T5: does the line key on f49v lead anywhere?
 
-> !! **Řada značek jako klíč řádku nikam nevede.** Značka na okraji neříká nic o slovech svého řádku ani na f49v, ani obecně na začátku řádků, a všechny tři stroje, které klíč řádku používají (M9, O1, O8), nechávají stopy, které rukopis nemá. Otevřené zůstává jen to, proč tam značky jsou (`docs/pozorovani/rada_znacek.md`).
+> !! **A row of marks as a line key leads nowhere.** The mark at the margin says nothing about the words of its line, neither on f49v, nor in general at the start of lines, and all three machines that use a line key (M9, O1, O8) leave traces that the manuscript does not have. What remains open is only why the marks are there (`docs/pozorovani/rada_znacek.md`).
 
-![f49v, horní polovina sloupce: vlevo bledé číslice 1 až 5, vedle nich sloupec znaků, vpravo text](../../images/cisla/f49v_sloupec_nahore.jpg)
+![f49v, the upper half of the column: on the left pale digits 1 to 5, beside them a column of signs, on the right the text](../../images/cisla/f49v_sloupec_nahore.jpg)
 
-![f57v, kruhy; druhý prstenec zvenku je řada jednotlivých znaků](../../images/cisla/f57v_kruhy.jpg)
+![f57v, circles; the second ring from the outside is a row of single signs](../../images/cisla/f57v_kruhy.jpg)
 
-**Co se testuje.** Na f49v stojí před každým z 26 řádků jeden znak (FAKTA E18, `docs/pozorovani/cisla.md`). Mechanismus s nastavením po řádcích čeká, že řádky pod stejným znakem jsou si bližší (společná jádra, profil koncovek, první slovo řádku); bez nastavení nic. Totéž na f66r a f76r.
+**What is tested.** On f49v before each of the 26 lines stands one sign (FAKTA E18, `docs/pozorovani/cisla.md`). A mechanism with a setting by lines expects that the lines under the same sign are closer to each other (common cores, the profile of endings, the first word of the line); without a setting nothing. The same on f66r and f76r.
 
-**Výsledek.**
+**Result.**
 
-1. **Řádky pod stejným znakem** (`data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, oddíl t5). Na f49v mají o něco podobnější profil koncovek (0,537 proti 0,463, p 0,07); jádra (p 0,25) ani první slovo (p 0,62) ne. Test má na 26 řádcích malou sílu: zasazený vliv znaku vidí s jistotou, jen když určuje aspoň polovinu slov řádku. Na f76r nic (p 0,99 a 0,89); na f66r znaky s řádky spárovat nejde (34 znaků vedle 20 řádků).
-2. **Je sloupec písmeno ze začátku řádku, napsané stranou?** (`scripts/archive/analysis/margin_key.py`, `data/results/2026-10-02_margin_key/margin_key_run.txt`). Řádky f49v začínají na `y`, `d` nebo `s` jen ve 12 % (stránky téže ruky medián 38 %, níž jen 5 z 88), přísnější míra rozdíl neukazuje (46 % proti 47 %).
-3. **Říká značka něco o obsahu řádku?** (`scripts/archive/analysis/column_f49v.py`, `data/results/2026-10-02_column_f49v/column_f49v_run.txt`). Nic: nejlepší shoda (`oke` v prvním slově 4 z 5 řádků pod `y`) vyjde stejně silná i při zamíchaných značkách v 600 z 5 000 případů.
-4. **Značka jako konec předchozího slova** pro první slovo řádku: neplatí, test měl sílu 59 až 93 % (`docs/pozorovani/dluzne_testy.md`, test 1).
-5. **Řádky rukopisu podle prvního písmene** se za prvním slovem neliší (skupina c, „Řádky podle prvního písmene“).
-6. **Tvary značek** sloupce proti kruhu f57v na skenu ve dvojnásobném rozlišení: `e` ani oblouček v řadě sedmnácti nejsou (`docs/pozorovani/skeny_dluhy.md`).
+1. **Lines under the same sign** (`data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, section t5). On f49v they have a somewhat more similar profile of endings (0.537 against 0.463, p 0.07); the cores (p 0.25) and the first word (p 0.62) do not. On 26 lines the test has little power: it sees a planted influence of the sign with certainty only when it determines at least half of the words of the line. On f76r nothing (p 0.99 and 0.89); on f66r the signs cannot be paired with lines (34 signs beside 20 lines).
+2. **Is the column a letter from the start of the line, written aside?** (`scripts/archive/analysis/margin_key.py`, `data/results/2026-10-02_margin_key/margin_key_run.txt`). The lines of f49v begin with `y`, `d` or `s` in only 12% (pages of the same hand median 38%, lower only 5 of 88), a stricter measure does not show a difference (46% against 47%).
+3. **Does the mark say something about the content of the line?** (`scripts/archive/analysis/column_f49v.py`, `data/results/2026-10-02_column_f49v/column_f49v_run.txt`). Nothing: the best agreement (`oke` in the first word of 4 of 5 lines under `y`) comes out equally strong with shuffled marks in 600 of 5,000 cases.
+4. **The mark as the end of the previous word** for the first word of the line: does not hold, the test had a power of 59 to 93% (`docs/pozorovani/dluzne_testy.md`, test 1).
+5. **Lines of the manuscript by the first letter** do not differ after the first word (group c, "Lines by the first letter").
+6. **The shapes of the marks** of the column against the circle of f57v on a scan in double resolution: neither `e` nor the small arc are in the row of seventeen (`docs/pozorovani/skeny_dluhy.md`).
 
-![značky e a ɔ ze sloupce f49v proti místům kruhu f57v a sloupci f66r](../../images/cisla/sloupec_kruh_e_obloucek.jpg)
+![marks e and ɔ from the column of f49v against places of the circle of f57v and the column of f66r](../../images/cisla/sloupec_kruh_e_obloucek.jpg)
 
-Sloupec po sloučení `f` = `p` a `@192;` = `r` je řada `p o r y e ɔ` třikrát přesně, s vložkou `k s`, jedním vzácným znakem a zbytkem `d y e k y`; cykly nehledí na hranice odstavců. Arabské číslice 1 až 5 stojí u `o r y e ɔ`, `p` číslo nemá: kdo je připsal, četl řadu jako značku `p` a pět očíslovaných míst.
+After merging `f` = `p` and `@192;` = `r` the column is the row `p o r y e ɔ` exactly three times, with an insert `k s`, one rare sign and the remainder `d y e k y`; the cycles do not respect paragraph boundaries. The Arabic digits 1 to 5 stand at `o r y e ɔ`, `p` has no number: whoever added them read the row as the mark `p` and five numbered places.
 
-| stroj na klíč řádku | jak klíčuje | co by v textu nechal | rukopis | verdikt |
+| line-key machine | how it keys | what it would leave in the text | manuscript | verdict |
 |---|---|---|---|---|
-| M9 posuvný pásek | značka = posun pásku, píše se jako první znak řádku | týž znak o dva řádky níž 1,33krát, o řádek níž nikdy | 1,15 a 1,35; 0,38 a 0,68 | nedává smysl |
-| O1 značka řádku nastaví kotouč | písmeno na začátku řádku nastaví kotouč koncovek | značka → koncovky řádku 0,158 bitu | −0,007 až 0,003 | nedává smysl |
-| O8 počítadlo řádků | první znak řádku je číslo řádku v cyklu | směr 51 sd, pevný kruh 77 % | 2,0 až 5,8 sd, 26 až 31 % | nedává smysl |
+| M9 sliding strip | mark = shift of the strip, written as the first sign of the line | the same sign two lines below 1.33 times, one line below never | 1.15 and 1.35; 0.38 and 0.68 | makes no sense |
+| O1 a line mark sets the disc | a letter at the start of the line sets the disc of endings | mark → endings of the line 0.158 bits | −0.007 to 0.003 | makes no sense |
+| O8 line counter | the first sign of the line is the number of the line in a cycle | direction 51 sd, fixed circle 77% | 2.0 to 5.8 sd, 26 to 31% | makes no sense |
 
-## (c) Stroje z okrajů řádku a řetězu (O1 až O10)
+## (c) Machines from the margins of the line and the chain (O1 to O10)
 
-> !! **Řádek ani odstavec nic nenastavují.** Značka před řádkem, vysoký znak odstavce, počet slov ani tvar posledního slova neříkají o slovech řádku nic měřitelného (nejvýš 0,003 bitu; stroj, který tak klíčuje, dá 0,09 až 0,20). Nastavuje se jednou za [arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b), a to oba konce slova. Mezi slovy jde řetěz dlouhý jeden článek, který se na konci řádku přetrhne. Písmeno na začátku řádku je předpona vybraná podle začátku slova, ne nastavení. Z deseti strojů obstojí jen dva postavené na řetězu s dorazem a návratu do klidu (O2, O10): jako jediné schovají pořadí řeči (0,007 a 0,010), slovník ale mají malý (987 a 1 359 různých slov proti 3 290).
+> !! **The line and the paragraph set nothing.** A mark before the line, the gallows of the paragraph, the number of words or the shape of the last word say nothing measurable about the words of the line (at most 0.003 bits; a machine that keys this way gives 0.09 to 0.20). The setting happens once per [sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b), and for both ends of the word. Between the words runs a chain one link long, which breaks at the end of the line. A letter at the start of the line is a prefix chosen by the beginning of the word, not a setting. Of ten machines only two built on a chain with an end stop and a return to rest hold up (O2, O10): they are the only ones to hide the order of speech (0.007 and 0.010), but they have a small vocabulary (987 and 1,359 distinct words against 3,290).
 
-Skript `scripts/archive/machines_edges.py`, výpis `data/results/2026-10-03_machines_edges/machines_edges_run.txt`, mezivýsledky ve `data/results/2026-10-03_machines_edges/`. Čísla jsou bity nad zamícháním, [ruce 1 / 2 / 3](../../PISARI.md), odstavcový text (ruka 1 10 481 slov ve 27 arších, ruka 2 10 806 v 11, ruka 3 11 703 v 8).
+Script `scripts/archive/machines_edges.py`, printout `data/results/2026-10-03_machines_edges/machines_edges_run.txt`, intermediate results in `data/results/2026-10-03_machines_edges/`. The numbers are bits above shuffling, [hands 1 / 2 / 3](../../PISARI.md), paragraph text (hand 1 10,481 words in 27 sheets, hand 2 10,806 in 11, hand 3 11,703 in 8).
 
-### Co se jak často otáčí: žebřík (změřeno)
+### What turns how often: the ladder (measured)
 
-Pro každou část slova: kolik bitů o ní říká arch, stránka uvnitř archu, odstavec uvnitř stránky, řádek uvnitř odstavce a sousední slovo v řádku (jen slova uvnitř řádku), každý stupeň nad slovy zamíchanými uvnitř nadřazené jednotky; vedle toho místo v řádku (první, uvnitř, poslední). Části: začátek (`qo`, `o`, `q`, `d`, `y`, `s` nebo nic), přední kus, počet `e`, zadní kus podle `scripts/archive/analysis/slot_rings.py` (slova mimo vzor, 22 až 31 %, se u nich nepočítají), první a poslední znak u všech slov.
+For each part of the word: how many bits about it are said by the sheet, the page within the sheet, the paragraph within the page, the line within the paragraph and the neighbouring word in the line (only words within a line), each step over words shuffled within the superior unit; beside it the place in the line (first, inside, last). The parts: beginning (`qo`, `o`, `q`, `d`, `y`, `s` or nothing), front piece, number of `e`, back piece by `scripts/archive/analysis/slot_rings.py` (words outside the pattern, 22 to 31%, are not counted for them), the first and last sign for all words.
 
-| část | arch | stránka | odstavec | řádek | soused | místo v řádku |
+| part | sheet | page | paragraph | line | neighbour | place in the line |
 |---|---|---|---|---|---|---|
-| začátek | 0,061 / 0,071 / 0,019 | 0,028 / 0,021 / 0,017 | 0,006 / 0,019 / 0,025 | −0,002 / −0,015 / 0,016 | 0,004 / 0,020 / 0,007 | 0,046 / 0,050 / 0,092 |
-| přední kus | 0,156 / 0,143 / 0,087 | 0,050 / 0,052 / 0,038 | 0,024 / 0,043 / 0,070 | 0,011 / 0,000 / 0,025 | 0,094 / 0,179 / 0,162 | 0,123 / 0,118 / 0,151 |
-| počet `e` | 0,094 / 0,039 / 0,034 | 0,015 / 0,018 / 0,017 | 0,007 / 0,017 / 0,022 | 0,014 / 0,016 / 0,011 | 0,008 / −0,002 / 0,011 | 0,012 / 0,010 / 0,010 |
-| zadní kus | 0,126 / 0,131 / 0,120 | 0,067 / 0,050 / 0,046 | 0,029 / 0,046 / 0,067 | 0,018 / 0,015 / 0,016 | 0,026 / 0,044 / 0,072 | 0,075 / 0,082 / 0,090 |
-| první znak | 0,105 / 0,103 / 0,050 | 0,042 / 0,032 / 0,034 | 0,012 / 0,018 / 0,042 | 0,027 / 0,007 / 0,025 | 0,043 / 0,061 / 0,057 | 0,086 / 0,115 / 0,153 |
-| poslední znak | 0,073 / 0,061 / 0,035 | 0,046 / 0,017 / 0,020 | 0,013 / 0,022 / 0,027 | 0,020 / 0,000 / 0,005 | 0,000 / 0,006 / 0,015 | 0,056 / 0,043 / 0,072 |
+| beginning | 0.061 / 0.071 / 0.019 | 0.028 / 0.021 / 0.017 | 0.006 / 0.019 / 0.025 | −0.002 / −0.015 / 0.016 | 0.004 / 0.020 / 0.007 | 0.046 / 0.050 / 0.092 |
+| front piece | 0.156 / 0.143 / 0.087 | 0.050 / 0.052 / 0.038 | 0.024 / 0.043 / 0.070 | 0.011 / 0.000 / 0.025 | 0.094 / 0.179 / 0.162 | 0.123 / 0.118 / 0.151 |
+| number of `e` | 0.094 / 0.039 / 0.034 | 0.015 / 0.018 / 0.017 | 0.007 / 0.017 / 0.022 | 0.014 / 0.016 / 0.011 | 0.008 / −0.002 / 0.011 | 0.012 / 0.010 / 0.010 |
+| back piece | 0.126 / 0.131 / 0.120 | 0.067 / 0.050 / 0.046 | 0.029 / 0.046 / 0.067 | 0.018 / 0.015 / 0.016 | 0.026 / 0.044 / 0.072 | 0.075 / 0.082 / 0.090 |
+| first sign | 0.105 / 0.103 / 0.050 | 0.042 / 0.032 / 0.034 | 0.012 / 0.018 / 0.042 | 0.027 / 0.007 / 0.025 | 0.043 / 0.061 / 0.057 | 0.086 / 0.115 / 0.153 |
+| last sign | 0.073 / 0.061 / 0.035 | 0.046 / 0.017 / 0.020 | 0.013 / 0.022 / 0.027 | 0.020 / 0.000 / 0.005 | 0.000 / 0.006 / 0.015 | 0.056 / 0.043 / 0.072 |
 
-Kontrola (ruka 2, zadní kus nahrazený vymyšlenou hodnotou o osmi možnostech): slova zamíchaná přes ruku dají všude −0,003 až 0,008; jedna hodnota na arch se ukáže jen na archu (0,271), jedna na řádek na řádku (0,228), hodnota opsaná ze souseda na sousedovi (0,271) i na řádku (0,293), vlastní hodnota na začátku řádku jen v místě v řádku (0,113). Řetěz se tedy ukáže i na úrovni řádku, opačně ne: malé číslo u řádku v rukopisu je opravdu malé.
+A check (hand 2, the back piece replaced by an invented value with eight possibilities): words shuffled across the hand give everywhere −0.003 to 0.008; one value per sheet shows only at the sheet (0.271), one per line at the line (0.228), a value copied from the neighbour at the neighbour (0.271) and at the line (0.293), an own value at the start of the line only in the place in the line (0.113). A chain thus shows even at the level of the line, not the other way round: the small number at the line in the manuscript is really small.
 
-- **Nejvíc se mění po arších** a hýbe oběma konci slova (zadní kus 0,12 až 0,13, přední 0,09 až 0,16). Stránka uvnitř archu nese 0,015 až 0,067, odstavec u ruky 3 skoro tolik co stránka.
-- **Řádek uvnitř odstavce nejvýš 0,027:** řádek nic nenastavuje.
-- **Sousední slovo** říká o předním kusu 0,09 až 0,18 bitu, o zadním 0,03 až 0,07, o počtu `e` nic: jeden článek řetězu nastaví hlavně začátek dalšího slova.
+- **It changes most by sheets** and moves both ends of the word (back piece 0.12 to 0.13, front 0.09 to 0.16). The page within the sheet carries 0.015 to 0.067, the paragraph for hand 3 almost as much as the page.
+- **The line within the paragraph at most 0.027:** the line sets nothing.
+- **The neighbouring word** says about the front piece 0.09 to 0.18 bits, about the back 0.03 to 0.07, about the number of `e` nothing: one link of the chain sets mainly the beginning of the next word.
 
-### Paměť řetězu a šev (změřeno)
+### The memory of the chain and the seam (measured)
 
-| část | n+1 | n+2 | n+3 | přes zlom řádku | první slovo pod prvním | poslední pod posledním |
+| part | n+1 | n+2 | n+3 | across the line break | the first word under the first | the last under the last |
 |---|---|---|---|---|---|---|
-| začátek | 0,005 / 0,021 / 0,006 | −0,002 / 0,011 / 0,004 | 0,001 / −0,008 / 0,008 | 0,001 / −0,001 / 0,014 | 0,142 / 0,095 / 0,014 | −0,037 / −0,026 / −0,033 |
-| přední kus | 0,089 / 0,177 / 0,163 | 0,005 / −0,006 / −0,010 | −0,020 / 0,009 / −0,004 | 0,016 / 0,024 / −0,008 | −0,013 / 0,139 / 0,006 | −0,104 / −0,039 / −0,050 |
-| počet `e` | 0,007 / −0,002 / 0,011 | −0,005 / 0,001 / 0,004 | −0,003 / 0,001 / −0,001 | −0,003 / 0,005 / 0,010 | −0,022 / 0,022 / 0,006 | −0,008 / −0,004 / 0,001 |
-| zadní kus | 0,027 / 0,046 / 0,072 | −0,001 / 0,011 / 0,002 | 0,006 / 0,004 / −0,005 | −0,010 / 0,018 / 0,004 | −0,045 / 0,008 / 0,006 | −0,127 / −0,072 / 0,047 |
-| první znak | 0,042 / 0,063 / 0,056 | 0,005 / 0,004 / 0,011 | 0,001 / −0,002 / 0,005 | 0,003 / −0,008 / −0,008 | 0,147 / 0,124 / 0,034 | −0,056 / −0,002 / −0,020 |
-| poslední znak | 0,002 / 0,007 / 0,014 | −0,001 / 0,000 / 0,002 | 0,002 / −0,001 / −0,003 | 0,004 / 0,006 / 0,003 | −0,055 / 0,010 / 0,000 | −0,053 / 0,009 / 0,006 |
+| beginning | 0.005 / 0.021 / 0.006 | −0.002 / 0.011 / 0.004 | 0.001 / −0.008 / 0.008 | 0.001 / −0.001 / 0.014 | 0.142 / 0.095 / 0.014 | −0.037 / −0.026 / −0.033 |
+| front piece | 0.089 / 0.177 / 0.163 | 0.005 / −0.006 / −0.010 | −0.020 / 0.009 / −0.004 | 0.016 / 0.024 / −0.008 | −0.013 / 0.139 / 0.006 | −0.104 / −0.039 / −0.050 |
+| number of `e` | 0.007 / −0.002 / 0.011 | −0.005 / 0.001 / 0.004 | −0.003 / 0.001 / −0.001 | −0.003 / 0.005 / 0.010 | −0.022 / 0.022 / 0.006 | −0.008 / −0.004 / 0.001 |
+| back piece | 0.027 / 0.046 / 0.072 | −0.001 / 0.011 / 0.002 | 0.006 / 0.004 / −0.005 | −0.010 / 0.018 / 0.004 | −0.045 / 0.008 / 0.006 | −0.127 / −0.072 / 0.047 |
+| first sign | 0.042 / 0.063 / 0.056 | 0.005 / 0.004 / 0.011 | 0.001 / −0.002 / 0.005 | 0.003 / −0.008 / −0.008 | 0.147 / 0.124 / 0.034 | −0.056 / −0.002 / −0.020 |
+| last sign | 0.002 / 0.007 / 0.014 | −0.001 / 0.000 / 0.002 | 0.002 / −0.001 / −0.003 | 0.004 / 0.006 / 0.003 | −0.055 / 0.010 / 0.000 | −0.053 / 0.009 / 0.006 |
 
-| šev | uvnitř řádku | přes zlom řádku |
+| seam | within a line | across the line break |
 |---|---|---|
-| poslední znak → první znak dalšího slova | 0,133 / 0,254 / 0,236 | −0,015 / −0,008 / 0,004 |
-| poslední znak → začátek | 0,039 / 0,158 / 0,132 | −0,007 / −0,016 / 0,001 |
-| zadní kus → začátek | 0,055 / 0,171 / 0,167 | 0,049 / −0,010 / −0,009 |
-| zadní kus → přední kus | 0,140 / 0,250 / 0,253 | 0,006 / 0,008 / −0,002 |
-| přední kus → přední kus | 0,065 / 0,161 / 0,150 | 0,031 / 0,013 / 0,004 |
-| zadní kus → zadní kus | 0,029 / 0,024 / 0,059 | −0,012 / 0,018 / 0,009 |
-| zadní kus → počet `e` | 0,001 / 0,012 / 0,019 | 0,002 / 0,028 / 0,027 |
+| last sign → first sign of the next word | 0.133 / 0.254 / 0.236 | −0.015 / −0.008 / 0.004 |
+| last sign → beginning | 0.039 / 0.158 / 0.132 | −0.007 / −0.016 / 0.001 |
+| back piece → beginning | 0.055 / 0.171 / 0.167 | 0.049 / −0.010 / −0.009 |
+| back piece → front piece | 0.140 / 0.250 / 0.253 | 0.006 / 0.008 / −0.002 |
+| front piece → front piece | 0.065 / 0.161 / 0.150 | 0.031 / 0.013 / 0.004 |
+| back piece → back piece | 0.029 / 0.024 / 0.059 | −0.012 / 0.018 / 0.009 |
+| back piece → number of `e` | 0.001 / 0.012 / 0.019 | 0.002 / 0.028 / 0.027 |
 
-Řetěz sahá o jedno slovo (n+2 kolem nuly) a přes zlom řádku nejde nic; stav pro další slovo se čte z konce právě napsaného slova. [Šev](../../VLASTNOSTI.md#sev-mezi-slovy) přes konec řádku je přerušený úplně i v dalších podobách cíle a písmeno navíc ho nenahrazuje (`docs/pozorovani/dluzne_testy.md`, test 3). Okrajových dvojic je kolem tisíce na ruku, sloupce u okrajů kolísají asi o ±0,05; kladné a stálé jsou jen první znak a začátek prvního slova pod sebou u rukou 1 a 2.
+The chain reaches one word (n+2 around zero) and across the line break nothing goes; the state for the next word is read from the end of the word just written. The [seam](../../VLASTNOSTI.md#seam-between-words) across the end of the line is broken completely even in further forms of the target and an extra letter does not replace it (`docs/pozorovani/dluzne_testy.md`, test 3). Edge pairs are about a thousand per hand, the columns at the edges fluctuate by about ±0.05; positive and stable are only the first sign and the beginning of the first word under each other for hands 1 and 2.
 
-### Okraje řádku: první slovo, první slovo odstavce, poslední slovo (změřeno)
+### Margins of the line: the first word, the first word of the paragraph, the last word (measured)
 
-- **První slovo řádku** (od druhého řádku odstavce): prázdný začátek 18 / 18 / 14 % proti 50 / 39 / 45 %; písmeno navíc `y` 17 % proti 5 % (ruka 1), `s` 15 % proti 3 % (ruka 2), `d` 24 % a `y` 22 % proti 3 % (ruka 3). Přední kus se od vnitřku liší o 1,1 / 1,4 / 2,2 bitu, zadní o 0,2 / 0,2 / 0,3, počet `e` vůbec.
-- **První slovo odstavce:** první znak `p` 40 / 53 / 57 %, `t` 22 / 20 / 24 %; zadní kus `ol` a `or` častěji, `y` méně.
-- **Poslední slovo řádku:** bez `e` 90 / 79 / 78 % proti 75 / 60 / 57 %; končí `m` 10 / 14 / 23 % proti 2 / 1 / 1 %; začíná `d` 33 / 16 / 10 % proti 15 / 8 / 3 %. U ruky 1 ubývá `-l`, u rukou 2 a 3 `-r`. Do vzoru slova nepadne 33 / 41 / 49 % posledních slov proti 19 / 22 / 28 % uvnitř.
-- **Rozmanitost:** z prvních 1 209 / 1 038 / 888 slov stojí na konci řádku 658 / 508 / 569 různých, uvnitř 579 / 463 / 488, na začátku 611 / 476 / 482; deset nejčastějších dělá na konci 23 / 16 / 12 %, uvnitř 21 / 23 / 16 %. Okrajová slova nejsou z krátkého seznamu.
+- **The first word of the line** (from the second line of the paragraph): empty beginning 18 / 18 / 14% against 50 / 39 / 45%; extra letter `y` 17% against 5% (hand 1), `s` 15% against 3% (hand 2), `d` 24% and `y` 22% against 3% (hand 3). The front piece differs from the inside by 1.1 / 1.4 / 2.2 bits, the back by 0.2 / 0.2 / 0.3, the number of `e` not at all.
+- **The first word of the paragraph:** first sign `p` 40 / 53 / 57%, `t` 22 / 20 / 24%; back piece `ol` and `or` more often, `y` less.
+- **The last word of the line:** without `e` 90 / 79 / 78% against 75 / 60 / 57%; ends in `m` 10 / 14 / 23% against 2 / 1 / 1%; begins with `d` 33 / 16 / 10% against 15 / 8 / 3%. For hand 1 `-l` decreases, for hands 2 and 3 `-r`. 33 / 41 / 49% of the last words do not fall into the word pattern against 19 / 22 / 28% inside.
+- **Diversity:** of the first 1,209 / 1,038 / 888 words at the end of a line stand 658 / 508 / 569 distinct, inside 579 / 463 / 488, at the start 611 / 476 / 482; the ten most frequent make at the end 23 / 16 / 12%, inside 21 / 23 / 16%. The margin words are not from a short list.
 
-### Nastavuje okrajové slovo řádek? (změřeno)
+### Does the margin word set the line? (measured)
 
-Kolik bitů říká část okrajového slova o částech všech slov uvnitř téhož řádku (nebo odstavce), uvnitř každé stránky zvlášť; značky se přehazují mezi řádky téže stránky a řádek zůstává celý.
+How many bits a part of the margin word says about the parts of all the words inside the same line (or paragraph), within each page separately; the marks are shuffled between the lines of the same page and the line stays whole.
 
-| okrajová část → části řádku | začátek | přední kus | počet `e` | zadní kus | první znak | poslední znak |
+| margin part → parts of the line | beginning | front piece | number of `e` | back piece | first sign | last sign |
 |---|---|---|---|---|---|---|
-| první znak řádku | 0,000 / −0,001 / 0,003 | 0,017 / 0,002 / 0,015 | −0,006 / −0,002 / 0,003 | 0,001 / −0,006 / 0,006 | 0,009 / −0,005 / 0,012 | −0,003 / 0,002 / 0,003 |
-| začátek prvního slova | −0,006 / −0,002 / 0,005 | −0,001 / −0,009 / −0,006 | −0,003 / −0,002 / −0,004 | 0,001 / −0,013 / −0,014 | −0,010 / −0,008 / −0,001 | 0,001 / 0,000 / −0,007 |
-| zadní kus posledního slova | −0,007 / −0,006 / 0,000 | −0,007 / 0,021 / −0,009 | 0,006 / 0,002 / −0,003 | 0,009 / −0,006 / 0,012 | −0,010 / 0,004 / −0,001 | 0,001 / 0,006 / 0,006 |
-| poslední znak řádku | 0,002 / 0,005 / 0,002 | −0,003 / −0,003 / 0,007 | −0,002 / 0,000 / 0,001 | 0,017 / −0,002 / −0,002 | 0,005 / 0,001 / 0,001 | 0,016 / −0,002 / −0,001 |
-| první znak odstavce | 0,002 / −0,002 / 0,000 | −0,006 / −0,020 / 0,002 | 0,000 / −0,001 / 0,003 | −0,005 / −0,009 / −0,001 | 0,003 / −0,005 / −0,003 | 0,002 / −0,006 / 0,001 |
+| first sign of the line | 0.000 / −0.001 / 0.003 | 0.017 / 0.002 / 0.015 | −0.006 / −0.002 / 0.003 | 0.001 / −0.006 / 0.006 | 0.009 / −0.005 / 0.012 | −0.003 / 0.002 / 0.003 |
+| beginning of the first word | −0.006 / −0.002 / 0.005 | −0.001 / −0.009 / −0.006 | −0.003 / −0.002 / −0.004 | 0.001 / −0.013 / −0.014 | −0.010 / −0.008 / −0.001 | 0.001 / 0.000 / −0.007 |
+| back piece of the last word | −0.007 / −0.006 / 0.000 | −0.007 / 0.021 / −0.009 | 0.006 / 0.002 / −0.003 | 0.009 / −0.006 / 0.012 | −0.010 / 0.004 / −0.001 | 0.001 / 0.006 / 0.006 |
+| last sign of the line | 0.002 / 0.005 / 0.002 | −0.003 / −0.003 / 0.007 | −0.002 / 0.000 / 0.001 | 0.017 / −0.002 / −0.002 | 0.005 / 0.001 / 0.001 | 0.016 / −0.002 / −0.001 |
+| first sign of the paragraph | 0.002 / −0.002 / 0.000 | −0.006 / −0.020 / 0.002 | 0.000 / −0.001 / 0.003 | −0.005 / −0.009 / −0.001 | 0.003 / −0.005 / −0.003 | 0.002 / −0.006 / 0.001 |
 
-Zamíchaný rukopis dá −0,005 až 0,010; stroje, které značkou klíčují, 0,141 (O8), 0,158 (O1) a 0,092 (O4), stroje bez klíče řádku −0,005 až 0,008. Míra značku umí najít a v rukopisu žádnou nenajde. Poslední znak řádku → počet slov v řádku: −0,005 / 0,014 / 0,049 (O9 dá 2,244). Starší verze míry, která míchala slova řádku místo značek, dávala 0,020 až 0,029 i strojům bez klíče, protože slova jednoho řádku jsou si podobná; platí jen čísla v tabulce.
+The shuffled manuscript gives −0.005 to 0.010; the machines that key by a mark 0.141 (O8), 0.158 (O1) and 0.092 (O4), the machines without a line key −0.005 to 0.008. The measure can find a mark and finds none in the manuscript. Last sign of the line → number of words in the line: −0.005 / 0.014 / 0.049 (O9 gives 2.244). An older version of the measure, which shuffled the words of the line instead of the marks, gave 0.020 to 0.029 even to machines without a key, because the words of one line are similar to each other; only the numbers in the table hold.
 
-### Řádky podle prvního písmene (změřeno)
+### Lines by the first letter (measured)
 
-Liší se slova v řádku podle toho, jakým písmenem řádek začíná? Řádky odstavcového textu (aspoň tři slova) jsou rozdělené podle prvního znaku; v každé skupině se počítá, jak často mají slova ZA prvním slovem nejčastější koncovky, jádra a začátky `qo-` a `o-`, proti všem řádkům téže ruky. Přerozdělení: první znaky se tisíckrát rozdají znovu mezi řádky téže stránky. Skript `scripts/archive/analysis/line_groups.py`, výpis `data/results/2026-10-03_line_groups/line_groups_run.txt`. Ruka 1:
+Do the words in a line differ by the letter with which the line begins? The lines of the paragraph text (at least three words) are divided by the first sign; in each group it is counted how often the words AFTER the first word have the most frequent endings, cores and the beginnings `qo-` and `o-`, against all lines of the same hand. Redistribution: the first signs are dealt again a thousand times among the lines of the same page. Script `scripts/archive/analysis/line_groups.py`, printout `data/results/2026-10-03_line_groups/line_groups_run.txt`. Hand 1:
 
 ```
      group  lines      -y    -dy   -edy  -aiin   -ain    -ol    -or    -al    -ar      -      k      t     ch     sh    qo-     o-  words
@@ -898,923 +898,923 @@ Liší se slova v řádku podle toho, jakým písmenem řádek začíná? Řádk
      how much the groups differ from the rest: 5.878; first glyphs dealt again among the lines of the page: as much or more in 1 of 1000
 ```
 
-Kontrola, kde písmeno opravdu posouvá koncovky slov za prvním slovem (tytéž řádky, koncovky posunuté klíčem podle prvního znaku): rozdíl 57,5 místo 5,9 a koncovky skupin jsou v tabulce vidět na první pohled (ve výpisu).
+A check where the letter really shifts the endings of the words after the first word (the same lines, the endings shifted by a key according to the first sign): the difference 57.5 instead of 5.9 and the endings of the groups are visible in the table at first sight (in the printout).
 
-| stejně velký rozdíl při přerozdělení | ruka 1 | ruka 2 | ruka 3 |
+| the same large difference after redistribution | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| všechny skupiny | 1 z 1 000 | 42 z 1 000 | 0 z 1 000 |
-| bez řádků začínajících vysokým znakem (`p`, `f`, `k`, `t`) | 700 z 1 000 | 537 z 1 000 | 243 z 1 000 |
-| jen `y`, `d`, `s`, `o` (písmeno navíc) | 697 z 1 000 | 524 z 1 000 | 252 z 1 000 |
-| kontrola s klíčem podle prvního znaku | 0 z 1 000 | 0 z 1 000 | 0 z 1 000 |
+| all groups | 1 of 1,000 | 42 of 1,000 | 0 of 1,000 |
+| without lines beginning with a gallows (`p`, `f`, `k`, `t`) | 700 of 1,000 | 537 of 1,000 | 243 of 1,000 |
+| only `y`, `d`, `s`, `o` (an extra letter) | 697 of 1,000 | 524 of 1,000 | 252 of 1,000 |
+| check with a key by the first sign | 0 of 1,000 | 0 of 1,000 | 0 of 1,000 |
 
-Řádky se liší jen tehdy, když začínají vysokým znakem: řádky na `p`/`f` jsou hlavně první řádky odstavců a mají jiná jádra (méně `k` a `ch`) a o slovo víc (FAKTA E13). Řádky začínající písmenem navíc nebo `q`, `ch`, `sh` se neliší víc než náhodou. Měření se netýká prvního slova samotného (o tom další dva oddíly) ani vlivu na pár procent slov.
+The lines differ only when they begin with a gallows: the lines on `p`/`f` are mainly the first lines of paragraphs and have different cores (fewer `k` and `ch`) and one word more (FAKTA E13). Lines beginning with an extra letter or `q`, `ch`, `sh` do not differ more than by chance. The measurement does not concern the first word itself (about that the next two sections) nor an influence on a few percent of words.
 
-### Proč písmeno na začátku řádku (změřeno)
+### Why a letter at the start of the line (measured)
 
-- **Písmeno a první slovo spolu silně souvisí** (FAKTA E14): před slovem na `t` stojí `y` v 93 %, před `k` `y` v 75 %, před `l` `o` v 84 %, před `a` `s` v polovině případů, před `sh` `d` ve 44 %.
-- **Na zbytek řádku písmeno nesahá** (předchozí oddíl).
-- **Jako konec předchozího slova se chová jen u `s` a `o`** (`docs/pozorovani/dluzne_testy.md`, test 2). U `y` a `d`, která dělají 51 až 65 % případů, ne: po slově na `-y` začíná další slovo na `qok`/`qot`, po písmenu `y` na začátku řádku rovnou na `k`/`t` (`ykal`, ne `yqokal`). `y` stojí místo `qo`: slova na `yk-`/`yt-` mají v 79 až 87 % dvojče na `ok-`/`ot-`.
-- **Kontrolní znak ani počítadlo řádků to není:** stroje O8 a O9 nechávají stopy, které rukopis nemá.
+- **The letter and the first word are strongly related** (FAKTA E14): before a word in `t` stands `y` in 93%, before `k` `y` in 75%, before `l` `o` in 84%, before `a` `s` in half of the cases, before `sh` `d` in 44%.
+- **The letter does not reach the rest of the line** (the previous section).
+- **It behaves as the end of the previous word only for `s` and `o`** (`docs/pozorovani/dluzne_testy.md`, test 2). For `y` and `d`, which make 51 to 65% of the cases, not: after a word in `-y` the next word begins with `qok`/`qot`, after the letter `y` at the start of a line directly with `k`/`t` (`ykal`, not `yqokal`). `y` stands in place of `qo`: the words in `yk-`/`yt-` have in 79 to 87% a twin in `ok-`/`ot-`.
+- **It is neither a check sign nor a line counter:** the machines O8 and O9 leave traces that the manuscript does not have.
 
-### Nastavuje písmeno první slovo? (změřeno)
+### Does the letter set the first word? (measured)
 
-**Nenastavuje.** Základ prvního slova (slovo bez písmena navíc) je obyčejné slovo z vnitřku řádku beze stopy po písmenu a písmeno se k němu vybírá podle jeho prvních jednoho dvou znaků, s volností mezi dvěma třemi písmeny, kterou nic dalšího neřídí.
+**It does not.** The base of the first word (the word without the extra letter) is an ordinary word from the inside of a line with no trace of the letter and the letter is chosen for it by its first one or two signs, with a freedom between two or three letters that nothing else governs.
 
-Kdyby písmeno nastavovalo pomůcku pro první slovo, nechalo by v základu stopu i mimo jeho začátek (koncovka, počet `e`, délka). Skript `scripts/archive/analysis/line_letter.py`, výpis `data/results/2026-10-03_line_letter/line_letter_run.txt`; ruce 1, 2, 3 zvlášť, řádky aspoň o třech slovech. Písmeno + základ se čte kritériem ze `scripts/archive/analysis/extra_letter.py` (první slovo začíná `y`, `d`, `s` nebo `o` a slovo bez prvního znaku je uvnitř řádků aspoň třikrát a častější než celé slovo); koncovka je zadní kus podle `scripts/word_parts.py`. Základ se srovnává se slovy uvnitř řádku se stejným prvním znakem: základ `kal` po `y` proti slovům `kal…`, ne proti `qokal`/`okal` (od slov bez předpony je vzdálen 0,19 / 0,16 / 0,16, od slov `qo-`/`o-` + týž začátek 0,44 / 0,36 / 0,38). Kritérium samo vybírá podle koncovky (`daiin` je uvnitř častější než `aiin`, takže `d` + `aiin` se nepřečte), proto rozhoduje srovnání (iii): základ na začátku řádku proti základu uvnitř řádku čtenému týmž kritériem, se stejným písmenem a prvním znakem. Zasazený signál posune koncovky základů klíčem podle písmene, u všech nebo u čtvrtiny.
+If the letter set the aid for the first word, it would leave a trace in the base also outside its beginning (ending, number of `e`, length). Script `scripts/archive/analysis/line_letter.py`, printout `data/results/2026-10-03_line_letter/line_letter_run.txt`; hands 1, 2, 3 separately, lines of at least three words. The letter + base is read by the criterion from `scripts/archive/analysis/extra_letter.py` (the first word begins with `y`, `d`, `s` or `o` and the word without the first sign occurs inside lines at least three times and more often than the whole word); the ending is the back piece by `scripts/word_parts.py`. The base is compared with words inside the line with the same first sign: the base `kal` after `y` against the words `kal…`, not against `qokal`/`okal` (from words without a prefix it is 0.19 / 0.16 / 0.16 away, from the words `qo-`/`o-` + the same beginning 0.44 / 0.36 / 0.38). The criterion itself selects by the ending (`daiin` is more frequent inside than `aiin`, so `d` + `aiin` is not read), hence the comparison (iii) decides: the base at the start of the line against the base inside the line read by the same criterion, with the same letter and first sign. A planted signal shifts the endings of the bases by a key according to the letter, for all or for a quarter.
 
-**1. Základ proti slovům uvnitř.** Vzdálenost rozdělení koncovek nad přerozdělením značek „první slovo“ a „uvnitř“ mezi slova téže stránky se stejným prvním znakem; v závorce kolikrát z 1 000 vyjde aspoň tolik.
+**1. The base against words inside.** The distance of the distribution of endings over a redistribution of the marks "first word" and "inside" among words of the same page with the same first sign; in brackets how many times of 1,000 at least as much comes out.
 
-| | ruka 1 | ruka 2 | ruka 3 |
+| | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| prvních slov čtených jako písmeno + základ | 426 | 367 | 353 |
-| základ proti slovům uvnitř se stejným prvním znakem | +0,114 (0) | +0,072 (0) | +0,079 (0) |
-| kontrola: první slova řádků na `q`, `ch`, `sh` proti slovům uvnitř | +0,062 (18) | +0,073 (26) | +0,142 (0) |
-| kontrola: základy slov uvnitř řádku čtených týmž kritériem (843 / 921 / 520) | +0,081 (0) | +0,066 (0) | +0,075 (0) |
-| **(iii) základ na začátku proti základu uvnitř** | **+0,030 (187)** | **+0,021 (56)** | **+0,053 (9)** |
-| (iii), počet `e`, z 1 000 | 522 | 76 | 307 |
-| (iii), délka, z 1 000 | 195 | 474 | 435 |
-| (iii) se zasazeným signálem, všechny základy | +0,062 (0) | +0,099 (0) | +0,110 (0) |
-| (iii) se zasazeným signálem, čtvrtina základů | +0,033 (127) | +0,017 (6) | +0,058 (32) |
+| first words read as a letter + base | 426 | 367 | 353 |
+| the base against words inside with the same first sign | +0.114 (0) | +0.072 (0) | +0.079 (0) |
+| check: first words of lines on `q`, `ch`, `sh` against words inside | +0.062 (18) | +0.073 (26) | +0.142 (0) |
+| check: bases of words inside the line read by the same criterion (843 / 921 / 520) | +0.081 (0) | +0.066 (0) | +0.075 (0) |
+| **(iii) the base at the start against the base inside** | **+0.030 (187)** | **+0.021 (56)** | **+0.053 (9)** |
+| (iii), number of `e`, of 1,000 | 522 | 76 | 307 |
+| (iii), length, of 1,000 | 195 | 474 | 435 |
+| (iii) with a planted signal, all bases | +0.062 (0) | +0.099 (0) | +0.110 (0) |
+| (iii) with a planted signal, a quarter of the bases | +0.033 (127) | +0.017 (6) | +0.058 (32) |
 
-Velký rozdíl proti slovům uvnitř vyjde stejně i u slov uvnitř čtených týmž kritériem: dělá ho kritérium a slovník. Při stejném písmenu a prvním znaku se základ na začátku řádku neliší v rukou 1 a 2 a v počtu `e` a délce nikde. Ruka 3 má malý posun koncovek (na začátku víc `-aiin`/`-ain`, 26 proti 14 %, méně `-edy` a `-al`/`-ar`), velikostí asi čtvrtina základů s posunutou koncovkou; při třech rukou a třech vlastnostech může být náhoda. Posun u všech základů test vidí ve všech rukou, posun u čtvrtiny jen v ruce 2. První slovo řádku má i bez písmena trochu jiný tvar (v ruce 1 méně `e`, 14 proti 34 %); to patří k začátku řádku, ne k písmenu.
+The large difference against words inside comes out the same also for words inside read by the same criterion: it is made by the criterion and the vocabulary. With the same letter and first sign the base at the start of the line does not differ in hands 1 and 2 and in the number of `e` and length nowhere. Hand 3 has a small shift of endings (at the start more `-aiin`/`-ain`, 26 against 14%, fewer `-edy` and `-al`/`-ar`), in size about a quarter of the bases with a shifted ending; with three hands and three properties it can be chance. A shift in all bases the test sees in all hands, a shift in a quarter only in hand 2. The first word of the line has even without the letter a somewhat different shape (in hand 1 fewer `e`, 14 against 34%); that belongs to the start of the line, not to the letter.
 
-**2. Závisí základ na písmenu i mimo začátek?** Rozdíl skupin podle písmene nad přerozdělením písmen mezi řádky téže ruky se stejným prvním znakem základu, na jeden základ; koncovky, v závorce délka. Počet `e` se podle písmene neliší v žádné ruce.
+**2. Does the base depend on the letter also outside the beginning?** The difference of groups by the letter over a redistribution of letters among lines of the same hand with the same first sign of the base, per one base; endings, in brackets the length. The number of `e` does not differ by letter in any hand.
 
-| | ruka 1 | ruka 2 | ruka 3 |
+| | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| základy na začátku řádku | 0,027 (0,024) | 0,026 (0,029) | 0,041 (0,035) |
-| kontrola: základy uvnitř řádku | 0,053 (0,066) | 0,066 (0,105) | 0,039 (0,080) |
-| zasazený signál, všechny základy | 0,083 (0,078) | 0,093 (0,077) | 0,105 (0,071) |
-| zasazený signál, čtvrtina základů | 0,026 (0,026) | 0,014 (0,008) | 0,022 (0,000) |
+| bases at the start of a line | 0.027 (0.024) | 0.026 (0.029) | 0.041 (0.035) |
+| check: bases inside the line | 0.053 (0.066) | 0.066 (0.105) | 0.039 (0.080) |
+| planted signal, all bases | 0.083 (0.078) | 0.093 (0.077) | 0.105 (0.071) |
+| planted signal, a quarter of the bases | 0.026 (0.026) | 0.014 (0.008) | 0.022 (0.000) |
 
-Rozdíly podle písmene jsou skutečné, ale stejně velké nebo větší vyjdou uvnitř řádku. Základ na `a` po `d` končí na začátku řádku na `-ar` v 93 / 50 / 75 %, po `s` na `-aiin` v 37 / 34 / 40 %, a uvnitř řádku je obraz stejný: `dar` a `daiin` jsou slova, `saiin` skoro ne. Je to slovník, ne nastavení.
+The differences by letter are real, but equally large or larger come out inside the line. A base on `a` after `d` ends at the start of a line in `-ar` in 93 / 50 / 75%, after `s` in `-aiin` in 37 / 34 / 40%, and inside the line the picture is the same: `dar` and `daiin` are words, `saiin` hardly. It is the vocabulary, not a setting.
 
-**3. Co řídí písmeno.** Řádky s písmenem, nad kterými je další řádek: 439 / 379 / 354. Bity, které písmeno sdílí s věcí v řádku tabulky nad rámec prvního znaku základu, nad přerozdělením; v závorce kolikrát z 200 vyjde aspoň tolik.
+**3. What governs the letter.** Lines with a letter above which there is another line: 439 / 379 / 354. The bits that the letter shares with the thing in the row of the table above beyond the first sign of the base, over a redistribution; in brackets how many times of 200 at least as much comes out.
 
-| | ruka 1 | ruka 2 | ruka 3 |
+| | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| týž základ dvakrát na začátku řádku, totéž písmeno | 38 % z 1 768 dvojic | 58 % z 2 175 | 61 % z 1 537 |
-| totéž po přerozdělení | 36 % | 56 % | 56 % |
-| zasazeno pevné písmeno pro každý základ | 100 % (46 %) | 100 % (72 %) | 100 % (81 %) |
-| celý základ | +0,047 (6) | +0,047 (3) | +0,053 (8) |
-| první dva znaky základu | +0,065 (0) | +0,046 (1) | +0,055 (1) |
-| písmeno nebo první znak řádku nad | +0,069 (0) | +0,024 (29) | +0,005 (81) |
-| poslední znak řádku nad | −0,043 (199) | −0,005 (113) | −0,013 (146) |
-| stránka | +0,026 (33) | +0,051 (2) | +0,035 (21) |
-| zasazeno pevné písmeno pro základ: celý základ | +0,77 (0) | +0,44 (0) | +0,42 (0) |
-| zasazeno pevné písmeno pro stránku a první znak: stránka | +0,47 (0) | +0,41 (0) | +0,40 (0) |
+| the same base twice at the start of a line, the same letter | 38% of 1,768 pairs | 58% of 2,175 | 61% of 1,537 |
+| the same after redistribution | 36% | 56% | 56% |
+| a fixed letter planted for every base | 100% (46%) | 100% (72%) | 100% (81%) |
+| the whole base | +0.047 (6) | +0.047 (3) | +0.053 (8) |
+| the first two signs of the base | +0.065 (0) | +0.046 (1) | +0.055 (1) |
+| the letter or first sign of the line above | +0.069 (0) | +0.024 (29) | +0.005 (81) |
+| the last sign of the line above | −0.043 (199) | −0.005 (113) | −0.013 (146) |
+| page | +0.026 (33) | +0.051 (2) | +0.035 (21) |
+| a fixed letter planted for the base: the whole base | +0.77 (0) | +0.44 (0) | +0.42 (0) |
+| a fixed letter planted for the page and first sign: page | +0.47 (0) | +0.41 (0) | +0.40 (0) |
 
-Písmeno patří k začátku slova, ne ke slovu: celý základ přidá stejně málo jako první dva znaky (asi 0,05 bitu), pevné písmeno pro slovo by dalo osmkrát až šestnáctkrát víc, a týž základ dostane jinde jiné písmeno ve 40 až 60 %. Mimo slovo písmeno nic neřídí: konec řádku nad nic, stránka 0,03 až 0,05 proti 0,4 u zasazené, řádek nad jen v ruce 1 (+0,07, známé vyhýbání pod sebou). Data sedí na pořadí „nejdřív slovo, pak k němu písmeno podle začátku, s volností“; opačný směr nevylučují, ale nic ho nepodporuje. Měření stojí na kritériu písmeno + základ, takže slova, která kritérium nepřečte (`daiin` na začátku řádku), v něm nejsou.
+The letter belongs to the beginning of the word, not to the word: the whole base adds as little as the first two signs (about 0.05 bits), a fixed letter for a word would give eight to sixteen times more, and the same base gets elsewhere a different letter in 40 to 60%. Outside the word the letter governs nothing: the end of the line above nothing, the page 0.03 to 0.05 against 0.4 for a planted one, the line above only in hand 1 (+0.07, the known avoidance under each other). The data fit the order "first the word, then the letter for it by the beginning, with freedom"; the opposite direction they do not exclude, but nothing supports it. The measurement rests on the criterion letter + base, so the words that the criterion does not read (`daiin` at the start of a line) are not in it.
 
-**Výsledek pro čtení písmene:**
+**Result for reading the letter:**
 
-- **Sada předpon vybraná podle slova: sedí.** Písmeno se volí podle prvních jednoho dvou znaků slova ze dvou tří možností, slovo zůstává nezměněné.
-- **Nastavení pomůcky pro první slovo: nesedí.** Nastavení, které změní jen první znak a nenechá stopu v koncovce, počtu `e`, délce ani zbytku řádku, se od výběru předpony nedá odlišit; jako díl pomůcky nic nedělá.
-- **Počáteční hodnota řetězu: nesedí.** Konec řádku nad o písmenu neříká nic a `y` a `d` tabulce švu neodpovídají.
-- **Kontrolní znak, počítadlo řádků, klíč řádku: nesedí** (O1, O8, O9, T5).
+- **A set of prefixes chosen by the word: fits.** The letter is chosen by the first one or two signs of the word from two or three possibilities, the word stays unchanged.
+- **A setting of the aid for the first word: does not fit.** A setting that changes only the first sign and leaves no trace in the ending, the number of `e`, the length or the rest of the line cannot be told from the choice of a prefix; as a part of an aid it does nothing.
+- **An initial value of the chain: does not fit.** The end of the line above says nothing about the letter and `y` and `d` do not correspond to the seam table.
+- **A check sign, a line counter, a line key: do not fit** (O1, O8, O9, T5).
 
-### Krokování prvního znaku řádku a test T6 (změřeno)
+### Stepping of the first sign of the line and test T6 (measured)
 
-První znak řádku proti prvnímu znaku řádku pod ním (řádky jednoho odstavce, `f` čteno jako `p`; rozvádí `docs/pozorovani/znacky_nastaveni.md`, bod 3). Míry: kolik dvojic má tentýž znak (proti řádkům zamíchaným v odstavci); nesouměrnost (součet |a nad b − b nad a|) proti otáčení dvojic mincí a proti znakům rozdaným znovu mezi řádky na stejném místě odstavce; podíl kroků k nejčastějšímu následníkovi (pevný kruh by měl skoro 100 %).
+The first sign of the line against the first sign of the line under it (lines of one paragraph, `f` read as `p`; elaborated by `docs/pozorovani/znacky_nastaveni.md`, point 3). Measures: how many pairs have the same sign (against lines shuffled in the paragraph); asymmetry (the sum of |a above b − b above a|) against flipping the pairs by a coin and against signs dealt again among the lines at the same place of the paragraph; the share of steps to the most frequent successor (a fixed circle would have almost 100%).
 
-| skupina | kroků | stejný znak (zamíchaně) | nesouměrnost (mince; z 1 000 stejně) | místo v odstavci zachováno (z 300) | nejlepší kruh |
+| group | steps | the same sign (shuffled) | asymmetry (coin; of 1,000 equal) | place in the paragraph kept (of 300) | best circle |
 |---|---|---|---|---|---|
-| ruka 1, od 2. řádku | 1 023 | 5,5 % (13,6 %) | 253 (153 ± 19; 0) | 153 ± 16; 0 | 31 % |
-| ruka 2, od 2. řádku | 896 | 9,2 % (15,9 %) | 208 (150 ± 16; 1) | 143 ± 13; 0 | 29 % |
-| ruka 3, od 2. řádku | 598 | 12,4 % (15,8 %) | 140 (113 ± 14; 28) | 124 ± 13; 36 | 26 % |
-| ruka 1, od 4. řádku | 598 | 5,5 % (14,4 %) | 157 (114 ± 14; 6) | 103 ± 14; 0 | 31 % |
-| ruka 2, od 4. řádku | 595 | 8,7 % (16,0 %) | 149 (119 ± 14; 15) | 112 ± 13; 2 | 30 % |
-| ruka 3, od 4. řádku | 226 | 11,5 % (15,5 %) | 72 (70 ± 8; 430) | 60 ± 8; 29 | 29 % |
-| ruka 1 / 2, řádek 2 → 3 | 225 / 157 | 5,8 / 8,3 % | 116 / 80 | 111 ± 5; 61 / 72 ± 5; 17 | 37 % |
-| herbář (H) | 1 074 | 5,8 % (13,4 %) | 254 (163 ± 19; 0) | 163 ± 17; 0 | 30 % |
-| lázně (B) | 563 | 9,1 % (16,8 %) | 124 (104 ± 13; 82) | 100 ± 13; 13 | 35 % |
-| recepty (S) | 561 | 12,8 % (16,2 %) | 139 (109 ± 13; 11) | 118 ± 12; 19 | 26 % |
-| farmacie (P) | 136 | 5,1 % (12,4 %) | 47 (44 ± 7; 401) | 43 ± 6; 71 | 35 % |
+| hand 1, from the 2nd line | 1,023 | 5.5% (13.6%) | 253 (153 ± 19; 0) | 153 ± 16; 0 | 31% |
+| hand 2, from the 2nd line | 896 | 9.2% (15.9%) | 208 (150 ± 16; 1) | 143 ± 13; 0 | 29% |
+| hand 3, from the 2nd line | 598 | 12.4% (15.8%) | 140 (113 ± 14; 28) | 124 ± 13; 36 | 26% |
+| hand 1, from the 4th line | 598 | 5.5% (14.4%) | 157 (114 ± 14; 6) | 103 ± 14; 0 | 31% |
+| hand 2, from the 4th line | 595 | 8.7% (16.0%) | 149 (119 ± 14; 15) | 112 ± 13; 2 | 30% |
+| hand 3, from the 4th line | 226 | 11.5% (15.5%) | 72 (70 ± 8; 430) | 60 ± 8; 29 | 29% |
+| hand 1 / 2, line 2 → 3 | 225 / 157 | 5.8 / 8.3% | 116 / 80 | 111 ± 5; 61 / 72 ± 5; 17 | 37% |
+| herbal (H) | 1,074 | 5.8% (13.4%) | 254 (163 ± 19; 0) | 163 ± 17; 0 | 30% |
+| baths (B) | 563 | 9.1% (16.8%) | 124 (104 ± 13; 82) | 100 ± 13; 13 | 35% |
+| recipes (S) | 561 | 12.8% (16.2%) | 139 (109 ± 13; 11) | 118 ± 12; 19 | 26% |
+| pharmacy (P) | 136 | 5.1% (12.4%) | 47 (44 ± 7; 401) | 43 ± 6; 71 | 35% |
 
-- **Vyhýbání má každá ruka, směr jen ruce 1 a 2,** a drží i od čtvrtého řádku. Na druhém a třetím řádku odstavce směr vysvětlí z velké části místo v odstavci.
-- **Směr je u všech rukou stejný:** `q` nad `ch` 28:13, 21:10, 6:1; `o` nad `q` 78:46, 31:20, 17:6; `d` nad `q` 40:24, 56:35, 18:5; `q` nad `y` 32:12, 28:15, 8:6; `y` nad `d` 39:26, 34:17, 35:27. Kruh `d` → `q` → `y` → `d` má 111 / 118 / 61 kroků po směru a 62 / 67 / 38 proti; kruh je vybraný až po pohledu na dvojice, je to popis.
-- **Pevný kruh to není:** nejlepší následník vysvětlí 26 až 31 % kroků (po zamíchání 20 až 27 %). Tři stejné znaky pod sebou 3 / 10 / 3, čekáno 2,4 / 6,2 / 5,4. Druhé slovo řádku nemá směr ani vyhýbání.
-- Podrobněji (`docs/pozorovani/dluzne_testy.md`, test 4): směr přežije kontrolu, která drží složení podle polohy v odstavci (131 proti 74 ± 10), ale o dva řádky níž krok nepokračuje, žádná délka cyklu nevyčnívá a po odtržení písmena navíc směr hluboko v odstavci zmizí: patří tomu, co je na začátku řádku vidět.
+- **Every hand has the avoidance, the direction only hands 1 and 2,** and it holds also from the fourth line. On the second and third line of the paragraph the direction is explained for the most part by the place in the paragraph.
+- **The direction is the same for all hands:** `q` above `ch` 28:13, 21:10, 6:1; `o` above `q` 78:46, 31:20, 17:6; `d` above `q` 40:24, 56:35, 18:5; `q` above `y` 32:12, 28:15, 8:6; `y` above `d` 39:26, 34:17, 35:27. The circle `d` → `q` → `y` → `d` has 111 / 118 / 61 steps with the direction and 62 / 67 / 38 against; the circle is chosen only after looking at the pairs, it is a description.
+- **It is not a fixed circle:** the best successor explains 26 to 31% of the steps (after shuffling 20 to 27%). Three equal signs under each other 3 / 10 / 3, expected 2.4 / 6.2 / 5.4. The second word of the line has neither a direction nor avoidance.
+- In more detail (`docs/pozorovani/dluzne_testy.md`, test 4): the direction survives a check that holds the composition by the position in the paragraph (131 against 74 ± 10), but two lines lower the step does not continue, no cycle length stands out, and after detaching the extra letter the direction deep in the paragraph disappears: it belongs to what is visible at the start of the line.
 
-**Test T6: jdou začátky řádků pod sebou po kruhu?** Kotouč pootočený po řádku čeká jedno kruhové pořadí znaků, ve kterém jsou přechody soustředěné na krok o jedno a dvě místa a které drží na odložené polovině; pouhé vyhýbání čeká chybějící stejný znak a ostatní rovnoměrně. Měří `scripts/archive/analysis/todo_mechanism.py t6`: řádky od druhého, 8 nejčastějších prvních znaků, všech 5 040 kruhových pořadí na polovině odstavců, míra (podíl přechodů o jedno nebo dvě místa nad četnostmi) na druhé polovině.
+**Test T6: do the starts of lines under each other go along a circle?** A disc turned by a line expects one circular order of signs in which the transitions are concentrated on a step of one and two places and which holds on a held-out half; mere avoidance expects the missing same sign and the others even. Measured by `scripts/archive/analysis/todo_mechanism.py t6`: lines from the second, the 8 most frequent first signs, all 5,040 circular orders on half of the paragraphs, the measure (the share of transitions by one or two places above the frequencies) on the other half.
 
-| | jazyk A (1 014 přechodů) | jazyk B (1 314) | `gen_e` |
+| | language A (1,014 transitions) | language B (1,314) | `gen_e` |
 |---|---|---|---|
-| stejný znak pod sebou (podle četností) | 5,9 % (15,3 %) | 12,2 % (15,7 %) | 11,4 % (15,1 %) |
-| celková vazba | 0,235 bitu | 0,144 bitu | 0,034 bitu |
-| **krok po kruhu, odložená polovina** | **+0,100** | **+0,064** | −0,013 |
-| řádky zamíchané | +0,016 ± 0,018 (nejvíc +0,076) | +0,013 ± 0,015 (nejvíc +0,051) | +0,006 ± 0,014 |
-| jen vyhýbání | +0,005 ± 0,016 (nejvíc +0,039) | +0,002 ± 0,012 (nejvíc +0,027) | −0,001 ± 0,013 |
-| zasazený kruh, celá vazba | +0,191 ± 0,022 (krok v 27 % řádků) | +0,159 ± 0,013 (21 %) | |
-| zasazený kruh, poloviční | +0,076 ± 0,027 | +0,063 ± 0,021 | |
-| náhodné obliby dvojic bez kruhu | +0,097 ± 0,030; 18 běhů ze 40 aspoň jako rukopis | +0,087 ± 0,027; 32 ze 40 | |
+| the same sign under each other (by frequencies) | 5.9% (15.3%) | 12.2% (15.7%) | 11.4% (15.1%) |
+| total coupling | 0.235 bits | 0.144 bits | 0.034 bits |
+| **a step along the circle, held-out half** | **+0.100** | **+0.064** | −0.013 |
+| lines shuffled | +0.016 ± 0.018 (at most +0.076) | +0.013 ± 0.015 (at most +0.051) | +0.006 ± 0.014 |
+| avoidance only | +0.005 ± 0.016 (at most +0.039) | +0.002 ± 0.012 (at most +0.027) | −0.001 ± 0.013 |
+| planted circle, whole coupling | +0.191 ± 0.022 (a step in 27% of lines) | +0.159 ± 0.013 (21%) | |
+| planted circle, half | +0.076 ± 0.027 | +0.063 ± 0.021 | |
+| random preferences of pairs without a circle | +0.097 ± 0.030; 18 runs of 40 at least like the manuscript | +0.087 ± 0.027; 32 of 40 | |
 
-Nejlepší pořadí: A `o s q y ch d t sh`, B `d s q sh ch o y t`; nejsilnější přechody A `q→ch` 2,8×, `o→q` 2,0×, B `q→ch` 3,2×, `q→sh` 2,4×. Výsledek: **kruh se nepotvrdil, pouhé vyhýbání ale nestačí.** Rukopis má víc než vyhýbání (vazba 0,235 a 0,144 bitu proti 0,034 u `gen_e`), ale stejný krok dají náhodné obliby dvojic bez kruhu. Kotouč nesoucí celou vazbu je 4 a 7 odchylek nad rukopisem, tedy vyloučený; kotouč v polovině síly nejde od oblib dvojic odlišit. Úspornější popis je několik oblíbených dvojic (`o→q`, `q→ch`, `y→o`) a vyhýbání stejnému znaku, tedy pravidlo oka na hotové stránce, ne stav pomůcky. Stejný test kruhu, puštěný na sousední slova místo začátků řádků, dopadl stejně: rukopis je nad zamíchaným textem, ale stejně vysoko vyjdou náhodné obliby dvojic sousedních slov bez kruhu (`docs/pozorovani/periody_kol.md`).
+The best order: A `o s q y ch d t sh`, B `d s q sh ch o y t`; the strongest transitions A `q→ch` 2.8×, `o→q` 2.0×, B `q→ch` 3.2×, `q→sh` 2.4×. Result: **the circle was not confirmed, but mere avoidance is not enough.** The manuscript has more than avoidance (coupling 0.235 and 0.144 bits against 0.034 for `gen_e`), but the same step is given by random preferences of pairs without a circle. A disc carrying the whole coupling is 4 and 7 deviations above the manuscript, so excluded; a disc at half strength cannot be told from the preferences of pairs. A more economical description is a few favourite pairs (`o→q`, `q→ch`, `y→o`) and avoidance of the same sign, i.e. a rule of the eye on a finished page, not a state of the aid. The same circle test, run on neighbouring words instead of line starts, came out the same: the manuscript is above the shuffled text, but equally high come out random preferences of pairs of neighbouring words without a circle (`docs/pozorovani/periody_kol.md`).
 
-### Společný základ strojů O1 až O10
+### The common base of machines O1 to O10
 
-Tělo je M7: slabika se dělí na začátek a zbytek; začátek vybere přední kus ze sedmnácti (`ch qok d sh ∅ ok o ot s qot k cth qo t yk yt y`); zbytek leží v jednom ze tří kruhů po sedmnácti, kruh dá počet `e` a místo zadní kus (`y dy aiin ol ar al or ain ∅ l o ody r air s os d`; `am` vynechané, protože ho dva stroje píšou jen na konci řádku); kotouč zadních kusů se pootočí jednou za arch (30 řádků). Mění se jen díl, který vychází z okraje nebo ze švu. Řádek má 7 až 12 slov, odstavec 3 až 8 řádků. Ukázky jsou na tabulkách latinského herbáře se zeleným kotoučem pootočeným o 5 políček (jiný arch o 12), věta `aqua vite bis in die` na dva řádky.
+The body is M7: a syllable is divided into a beginning and a remainder; the beginning chooses a front piece of seventeen (`ch qok d sh ∅ ok o ot s qot k cth qo t yk yt y`); the remainder lies in one of three circles of seventeen, the circle gives the number of `e` and the place the back piece (`y dy aiin ol ar al or ain ∅ l o ody r air s os d`; `am` left out, because two machines write it only at the end of a line); the disc of back pieces is turned once per sheet (30 lines). Only the part that comes from the margin or from the seam changes. A line has 7 to 12 words, a paragraph 3 to 8 lines. The samples are on the tables of the Latin herbal with the green disc turned by 5 cells (another sheet by 12), the sentence `aqua vite bis in die` on two lines.
 
-Každý stroj zapsal 20 000 slov z devíti textů psaných latinkou (albánština, baskičtina, kastilština, finština, havajština, kannadština, leónština, maltština, střední holandština; prvních devět z každé třetí jazykové skupiny, víc se do času nevešlo); čísla jsou mediány přes devět textů a můžou se na víc textech posunout o jeden fakt. Míry jsou ty z rodiny šifer a k nim míry okrajů spočítané stejnou funkcí na rukopisu i na strojích. Čtení zpět hrubou silou (všechny slabiky a značky ve stavu, který zná čtenář): 94 až 99 % slov jednoznačně u všech strojů.
+Every machine wrote 20,000 words from nine texts written in the Latin alphabet (Albanian, Basque, Castilian, Finnish, Hawaiian, Kannada, Leonese, Maltese, Middle Dutch; the first nine from every third language group, more did not fit into the time); the numbers are medians over nine texts and on more texts they can shift by one fact. The measures are those from the family of ciphers and to them the measures of the margins computed by the same function on the manuscript and on the machines. Reading back by brute force (all syllables and marks in the state known to the reader): 94 to 99% of words unambiguously for all machines.
 
-#### O1. Kotouč, který se na začátku řádku nastaví značkou
+#### O1. A disc that is set at the start of a line by a mark
 
-![O1: kotouč se značkami řádku; zápis AQUA](../../images/stroje/okraje_01_znacka_radku.svg)
+![O1: a disc with line marks; the spelling AQUA](../../images/stroje/okraje_01_znacka_radku.svg)
 
-**Z čeho vychází.** Z [písmena navíc na začátku řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) a z toho, že se první znak pod sebou neopakuje. Kdyby písmeno bylo klíč, je to pět poloh (∅, `y`, `d`, `s`, `o`), nastavení za řádek, a písař ho musí napsat, aby ho čtenář znal.
+**What it starts from.** From the [extra letter at the start of the line](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) and from the fact that the first sign does not repeat under itself. If the letter were a key, it is five positions (∅, `y`, `d`, `s`, `o`), a setting per line, and the scribe has to write it so that the reader knows it.
 
-**Pomůcka.** Podložka se začátky slabik, kruhy zbytků a předních kusů, otočný kotouč zadních kusů s jezdcem na arch, u středu pět značek; dva kotouče z pergamenu na kolíčku, jedna pohyblivá část. **Vstup.** Slabiky. **Stav.** Poloha kotouče: arch + značka řádku (0, 3, 6, 9, 12 políček).
+**The aid.** A base with the beginnings of syllables, circles of remainders and front pieces, a rotating disc of back pieces with a slider for the sheet, five marks near the centre; two discs of parchment on a peg, one movable part. **Input.** Syllables. **State.** The position of the disc: sheet + line mark (0, 3, 6, 9, 12 cells).
 
-**Krok.**
-1. Na začátku řádku zvol značku jinou než o řádek výš a otoč kotouč k ní.
-2. Slabiky zapiš tělem.
-3. Před první slovo napiš značku; začíná-li na `q`, značku ∅.
+**Step.**
+1. At the start of a line choose a mark different from the one a line above and turn the disc to it.
+2. Write the syllables by the body.
+3. Before the first word write the mark; if it begins with `q`, the mark ∅.
 
-**Příklad.**
+**Example.**
 
 ```
-aqua: ochdy tes            (jiný arch: och tear)
-   a     o + ch + ∅ + dy  = ochdy     značka o, kotouč o 12 políček dál
+aqua: ochdy tes            (another sheet: och tear)
+   a     o + ch + ∅ + dy  = ochdy     mark o, the disc 12 cells further
    qua   ∅ + t + e + s    = tes
    ochdy tes ky qokaiin
-   dcthdy chol eear       značka d
+   dcthdy chol eear       mark d
 ```
 
-**Co změřeno.** Značka → zadní kusy řádku 0,158 bitu (rukopis −0,007 až 0,003); řádek → zadní kus 0,171 (0,012 až 0,018); vyhýbání 7,1 % proti 13,6 %, směr žádný (−0,1 sd, rukopis 2,0 až 5,8); první znak řádku se liší od vnitřku o 0,61 bitu (0,50 / 0,90 / 1,59). Návaznost slov 0,196, čtyři jádra 45 %, délka 1,40, fakta 10.
+**What was measured.** Mark → back pieces of the line 0.158 bits (manuscript −0.007 to 0.003); line → back piece 0.171 (0.012 to 0.018); avoidance 7.1% against 13.6%, no direction (−0.1 sd, manuscript 2.0 to 5.8); the first sign of the line differs from the inside by 0.61 bits (0.50 / 0.90 / 1.59). Word linkage 0.196, four cores 45%, length 1.40, facts 10.
 
-**Verdikt: nedává smysl.** Značka jako klíč řádku by v zadních kusech nechala stopu desetkrát silnější, než rukopis unese.
+**Verdict: makes no sense.** A mark as a line key would leave in the back pieces a trace ten times stronger than the manuscript tolerates.
 
-#### O2. Řetěz s dorazem
+#### O2. A chain with an end stop
 
-![O2: tři kruhy, oba vnitřní se po každém slově otočí podle právě napsaného slova; zápis AQUA](../../images/stroje/okraje_02_retez_s_dorazem.svg)
+![O2: three circles, both inner ones turn after every word by the word just written; the spelling AQUA](../../images/stroje/okraje_02_retez_s_dorazem.svg)
 
-**Z čeho vychází.** Ze švu (zadní kus → přední kus 0,13 až 0,26 bitu), z řetězu dlouhého jedno slovo a z přerušení na zlomu řádku. Díl, který po každém slově dorazí na právě napsaný konec a na konci řádku se vrátí do klidu; návrat písař zapíše tahem `m`.
+**What it starts from.** From the seam (back piece → front piece 0.13 to 0.26 bits), from a chain one word long and from the break at the line break. A part that after every word runs up to the end just written and at the end of the line returns to rest; the scribe records the return by a stroke `m`.
 
-**Pomůcka.** Podložka se začátky slabik a kruhy zbytků, otočný kruh předních kusů a otočný kotouč zadních kusů s drobně připsaným pořadím; tři kruhy z pergamenu na ose, dvě pohyblivé části. **Vstup.** Slabiky. **Stav.** Natočení obou kruhů (dané právě napsaným slovem) a nastavení archu.
+**The aid.** A base with the beginnings of syllables and circles of remainders, a rotating circle of front pieces and a rotating disc of back pieces with the order written in small writing; three circles of parchment on an axis, two movable parts. **Input.** Syllables. **State.** The turn of both circles (given by the word just written) and the setting of the sheet.
 
-**Krok.**
-1. Na začátku řádku dej oba kruhy do klidu.
-2. Slabiku zapiš tělem.
-3. Otoč kruh předních kusů o tolik políček, kolikátý je právě napsaný zadní kus, a kotouč zadních kusů o tolik, kolikátý je právě napsaný přední kus.
-4. Končí-li poslední slovo řádku na `r`, napiš místo `r` tah `m`.
+**Step.**
+1. At the start of a line put both circles to rest.
+2. Write the syllable by the body.
+3. Turn the circle of front pieces by as many cells as is the ordinal of the back piece just written, and the disc of back pieces by as many as is the ordinal of the front piece just written.
+4. If the last word of the line ends in `r`, write a stroke `m` instead of `r`.
 
-**Příklad.**
+**Example.**
 
 ```
-aqua: chor deaiin          (jiný arch: chair qotel)
-   a     ∅ + ch + ∅ + or  = chor      z klidu; pak doraz: přední kruh o 6, zadní o 0
+aqua: chor deaiin          (another sheet: chair qotel)
+   a     ∅ + ch + ∅ + or  = chor      from rest; then the stop: the front circle by 6, the back by 0
    qua   ∅ + d + e + aiin = deaiin
    chor deaiin qoain saiin
    cthr qo qoeeo
 ```
 
-**Co změřeno.** Šev uvnitř řádku 0,106 bitu (rukopis 0,133 / 0,254 / 0,236), přes zlom −0,002; zadní kus → přední kus 0,348 (0,134 až 0,256), tedy silnější; slovo o dvě dál 0,001. Návaznost slov 0,007 (8 textů z 9 do 0,025; jeden 0,086), jader 0,002, koncovka → jádro 0,065, místo v řádku → koncovka 0,017, čtyři jádra 46 %: všechno v pásmu rukopisu. `m` na konci řádku 24 % (rukopis 10 až 23 %). Slov bez `e` na konci řádku 80 % jako uvnitř (rukopis 78 až 90 % proti 57 až 75 %); první slovo řádku se liší od vnitřku jen o 0,30 bitu. Délka 1,37, fakta 10 (7 až 10); padá na slovníku (987 různých slov), podílu jednorázových slov, bitech na znak, oblibě koncovek po arších a shlucích častých slov. Bez návratu do klidu je to M7 B (9 faktů).
+**What was measured.** The seam within a line 0.106 bits (manuscript 0.133 / 0.254 / 0.236), across the break −0.002; back piece → front piece 0.348 (0.134 to 0.256), so stronger; the word two further 0.001. Word linkage 0.007 (8 texts of 9 up to 0.025; one 0.086), cores 0.002, ending → core 0.065, place in the line → ending 0.017, four cores 46%: everything in the band of the manuscript. `m` at the end of the line 24% (manuscript 10 to 23%). Words without `e` at the end of the line 80% as inside (manuscript 78 to 90% against 57 to 75%); the first word of the line differs from the inside by only 0.30 bits. Length 1.37, facts 10 (7 to 10); it fails on the vocabulary (987 distinct words), the share of one-off words, bits per sign, the preference for endings by sheets and the clusters of frequent words. Without the return to rest it is M7 B (9 facts).
 
-**Verdikt: dává smysl jako kostra:** jediný druh stroje, který schová pořadí řeči a nechá šev jen uvnitř řádku; sám nestačí, slovník má třikrát menší a konec řádku bez `e` nevyrobí.
+**Verdict: makes sense as a skeleton:** the only kind of machine that hides the order of speech and leaves the seam only within a line; alone it is not enough, it has a vocabulary three times smaller and does not produce the end of the line without `e`.
 
-#### O3. Pásek posouvaný po řádcích
+#### O3. A strip moved by lines
 
-![O3: pevné pásky a posuvný pásek zadních kusů; zápis AQUA](../../images/stroje/okraje_03_pasek_po_radcich.svg)
+![O3: fixed strips and a sliding strip of back pieces; the spelling AQUA](../../images/stroje/okraje_03_pasek_po_radcich.svg)
 
-**Z čeho vychází.** Začátek řádku se chová jako místo, kde se pomůcka nastavuje; nejprostší pomůcka bez psané značky je pásek posunutý s každým řádkem o políčko, na novém odstavci znovu.
+**What it starts from.** The start of a line behaves like a place where the aid is set; the simplest aid without a written mark is a strip moved with every line by a cell, at a new paragraph again.
 
-**Pomůcka.** Pevné pásky (začátky s předními kusy, tři pásky zbytků) a posuvný pásek zadních kusů; proužky pergamenu nebo dřevěná pravítka, jedna pohyblivá část. **Vstup.** Slabiky. **Stav.** Arch + číslo řádku v odstavci.
+**The aid.** Fixed strips (beginnings with front pieces, three strips of remainders) and a sliding strip of back pieces; strips of parchment or wooden rulers, one movable part. **Input.** Syllables. **State.** Sheet + number of the line in the paragraph.
 
-**Krok.** Na začátku archu nastav pásek, na začátku odstavce ho vrať; s každým dalším řádkem posuň o políčko; slabiky zapiš tělem.
+**Step.** At the start of a sheet set the strip, at the start of a paragraph return it; with each further line move it by a cell; write the syllables by the body.
 
-**Příklad.**
+**Example.**
 
 ```
-aqua: chor teaiin          (jiný arch: chair tel)
+aqua: chor teaiin          (another sheet: chair tel)
    chor teaiin kal qokain
-   cthair chos eed        pásek o políčko dál
+   cthair chos eed        the strip a cell further
 ```
 
-**Co změřeno.** Řádek → zadní kus 0,174 bitu (rukopis 0,012 až 0,018); první znak řádku 0,006 bitu od vnitřku (0,50 až 1,59). Návaznost slov 0,214, čtyři jádra 46 %, délka 1,37, fakta 9.
+**What was measured.** Line → back piece 0.174 bits (manuscript 0.012 to 0.018); the first sign of the line 0.006 bits from the inside (0.50 to 1.59). Word linkage 0.214, four cores 46%, length 1.37, facts 9.
 
-**Verdikt: nedává smysl.** Posun po řádcích by byl v zadních kusech desetkrát vidět a okraje řádku nevysvětlí.
+**Verdict: makes no sense.** A shift by lines would be visible ten times in the back pieces and does not explain the margins of the line.
 
-#### O4. Klíč odstavce vysokým znakem
+#### O4. A paragraph key by a gallows
 
-![O4: tabulka předních kusů o čtyřech řádcích p, t, k, f a posuvný pásek; zápis AQUA](../../images/stroje/okraje_04_klic_odstavce.svg)
+![O4: a table of front pieces with four rows p, t, k, f and a sliding strip; the spelling AQUA](../../images/stroje/okraje_04_klic_odstavce.svg)
 
-**Z čeho vychází.** Z prvního slova odstavce (`p` 40 až 57 %, `t` 20 až 24 %) a z toho, že u ruky 3 nese odstavec skoro tolik co stránka. Klíč odstavce o čtyřech polohách, ohlášený vysokým znakem.
+**What it starts from.** From the first word of the paragraph (`p` 40 to 57%, `t` 20 to 24%) and from the fact that for hand 3 the paragraph carries almost as much as the page. A paragraph key with four positions, announced by a gallows.
 
-**Pomůcka.** Tabulka na listu (sloupce začátky slabik, čtyři řádky `p`, `t`, `k`, `f` s předními kusy posunutými o čtyři políčka), pásky zbytků a posuvný pásek zadních kusů; jedna pohyblivá část. **Vstup.** Slabiky. **Stav.** Řádek tabulky (za odstavec), posun pásku (za arch).
+**The aid.** A table on a chart (columns the beginnings of syllables, four rows `p`, `t`, `k`, `f` with front pieces shifted by four cells), strips of remainders and a sliding strip of back pieces; one movable part. **Input.** Syllables. **State.** The row of the table (per paragraph), the shift of the strip (per sheet).
 
-**Krok.** Na začátku odstavce zvol řádek tabulky a jeho znak napiš před první slovo; přední kus čti v tom řádku, zbytek tělem.
+**Step.** At the start of a paragraph choose a row of the table and write its sign before the first word; read the front piece in that row, the remainder by the body.
 
-**Příklad.**
+**Example.**
 
 ```
-aqua: ksor eaiin           (jiný arch: ksair el)
-   a     k + s + ∅ + or   = ksor      odstavec v řádku k
+aqua: ksor eaiin           (another sheet: ksair el)
+   a     k + s + ∅ + or   = ksor      paragraph in the row k
    qua   ∅ + ∅ + e + aiin = eaiin
    ksor eaiin qokal qotain
    dr ss qoeeos
 ```
 
-**Co změřeno.** Znak odstavce → přední kusy odstavce 0,092 bitu (rukopis −0,015 až 0,005). Návaznost slov 0,094, čtyři jádra 49 %, délka 1,38, fakta 7.
+**What was measured.** Sign of the paragraph → front pieces of the paragraph 0.092 bits (manuscript −0.015 to 0.005). Word linkage 0.094, four cores 49%, length 1.38, facts 7.
 
-**Verdikt: nedává smysl.** Vysoký znak odstavce v rukopisu o odstavci nic neříká.
+**Verdict: makes no sense.** The gallows of the paragraph in the manuscript says nothing about the paragraph.
 
-#### O5. Dva průchody: sloupec začátků je druhá zpráva
+#### O5. Two passes: the column of beginnings is a second message
 
-![O5: kotouč a tabulka 5 × 5 pro sloupec značek; zápis AQUA](../../images/stroje/okraje_05_dva_pruchody.svg)
+![O5: a disc and a table 5 × 5 for the column of marks; the spelling AQUA](../../images/stroje/okraje_05_dva_pruchody.svg)
 
-**Z čeho vychází.** Vazba prvních znaků jde svisle (0,12 až 0,15 bitu u rukou 1 a 2): sloupec začátků čtený shora dolů by mohl nést vlastní zprávu připsanou ve druhém průchodu. Písmeno jsou dvě značky pod sebou z tabulky 5 × 5 bez úhlopříčky.
+**What it starts from.** The coupling of the first signs goes vertically (0.12 to 0.15 bits for hands 1 and 2): the column of beginnings read from top to bottom could carry its own message written in a second pass. A letter is two marks under each other from a table 5 × 5 without the diagonal.
 
-**Pomůcka.** Kotouč těla a lísteček s tabulkou 5 × 5; jedna pohyblivá část. **Vstup.** Slabiky pro slova, druhý text pro sloupec. **Stav.** Kotouč; místo ve druhé zprávě.
+**The aid.** A body disc and a small slip with a table 5 × 5; one movable part. **Input.** Syllables for the words, a second text for the column. **State.** The disc; the place in the second message.
 
-**Krok.** První průchod: slabiky tělem. Druhý průchod: písmeno druhé zprávy najdi v tabulce; řádek je značka pro tento řádek textu, sloupec pro další; připiš ji před první slovo.
+**Step.** First pass: syllables by the body. Second pass: find the letter of the second message in the table; the row is the mark for this line of the text, the column for the next; write it before the first word.
 
-**Příklad.**
-
-```
-aqua: ychor teaiin         (jiný arch: ychair tel)
-   ychor teaiin kal qokain      značka y
-   cthr chs eeos                značka ∅; y nad ∅ je políčko 5, tedy písmeno R
-```
-
-**Co změřeno.** Vyhýbání slabé (12,3 % proti 15,6 %), směr žádný (0,2 sd); tabulka bez úhlopříčky zakazuje tři stejné značky pod sebou, rukopis jich má 3 / 10 / 3 (čekáno 2,4 / 6,2 / 5,4). Návaznost slov 0,265, čtyři jádra 44 %, délka 1,37, fakta 10.
-
-**Verdikt: nedává smysl.** Sloupec jako zpráva nevyrobí směr a rukopis má tři stejné začátky pod sebou tak často, jak dá náhoda.
-
-#### O6. Zpráva jen uvnitř řádku, na okrajích výplň
-
-![O6: kotouč a dva seznamy výplní pro začátek a konec řádku; zápis AQUA](../../images/stroje/okraje_06_vypln_na_okrajich.svg)
-
-**Z čeho vychází.** První a poslední slovo řádku mají jiný tvar než slova uvnitř; okrajová slova by nic nenesla a dorovnávala řádek.
-
-**Pomůcka.** Kotouč těla a dva seznamy po osmi slovech na okraji podložky (začátek `daiin saiin dain sain y sol sar dar`, konec `dam am daiin dy dal oly otam aiin`); jedna pohyblivá část. **Vstup.** Slabiky. **Stav.** Kotouč; slovo, kterým začal řádek výš.
-
-**Krok.** Na začátku řádku napiš slovo ze seznamu začátků jiné než o řádek výš, slabiky tělem, řádek uzavři slovem ze seznamu konců.
-
-**Příklad.**
+**Example.**
 
 ```
-aqua: y chor teaiin oly    (jiný arch: y chair tel oly)
+aqua: ychor teaiin         (another sheet: ychair tel)
+   ychor teaiin kal qokain      mark y
+   cthr chs eeos                mark ∅; y above ∅ is the cell 5, i.e. the letter R
+```
+
+**What was measured.** Avoidance weak (12.3% against 15.6%), no direction (0.2 sd); the table without the diagonal forbids three equal marks under each other, the manuscript has 3 / 10 / 3 of them (expected 2.4 / 6.2 / 5.4). Word linkage 0.265, four cores 44%, length 1.37, facts 10.
+
+**Verdict: makes no sense.** A column as a message does not produce a direction and the manuscript has three equal beginnings under each other as often as chance gives.
+
+#### O6. A message only inside the line, filler at the margins
+
+![O6: a disc and two lists of fillers for the start and end of a line; the spelling AQUA](../../images/stroje/okraje_06_vypln_na_okrajich.svg)
+
+**What it starts from.** The first and last word of the line have a different shape from the words inside; the margin words would carry nothing and would pad the line.
+
+**The aid.** A body disc and two lists of eight words at the edge of the base (start `daiin saiin dain sain y sol sar dar`, end `dam am daiin dy dal oly otam aiin`); one movable part. **Input.** Syllables. **State.** The disc; the word with which the line above began.
+
+**Step.** At the start of a line write a word from the list of starts different from the one a line above, the syllables by the body, close the line with a word from the list of ends.
+
+**Example.**
+
+```
+aqua: y chor teaiin oly    (another sheet: y chair tel oly)
    y chor teaiin kal qokain oly
    daiin cthr chs eeos aiin
 ```
 
-**Co změřeno.** Na okrajích osm slov; rukopis má na konci řádku 658 / 508 / 569 různých slov z 1 209 / 1 038 / 888, jako uvnitř. `m` na konci 38 % (10 až 23 %), bez `e` na konci 100 % (78 až 90 %), místo v řádku → koncovka 0,262 (0,026 a 0,045). Návaznost slov 0,184, čtyři jádra 57 %, délka 1,71, fakta 9.
+**What was measured.** Eight words at the margins; the manuscript has at the end of a line 658 / 508 / 569 distinct words of 1,209 / 1,038 / 888, as inside. `m` at the end 38% (10 to 23%), without `e` at the end 100% (78 to 90%), place in the line → ending 0.262 (0.026 and 0.045). Word linkage 0.184, four cores 57%, length 1.71, facts 9.
 
-**Verdikt: nedává smysl.** Okrajová slova rukopisu jsou stejně rozmanitá jako slova uvnitř, nejsou to výplně z krátkého seznamu.
+**Verdict: makes no sense.** The margin words of the manuscript are as diverse as the words inside, they are not fillers from a short list.
 
-#### O7. Šev jako kontrolní znak
+#### O7. The seam as a check sign
 
-![O7: kotouč s barevnými tečkami a tabulka 3 × 3; zápis AQUA](../../images/stroje/okraje_07_sev_kontrolni_znak.svg)
+![O7: a disc with coloured dots and a table 3 × 3; the spelling AQUA](../../images/stroje/okraje_07_sev_kontrolni_znak.svg)
 
-**Z čeho vychází.** Ze švu a z toho, že začátek slova nenese zprávu: kontrolní znak spočítaný z předchozího slova pozná vypadlé slovo; první slovo řádku bere znak z prvního slova řádku výš.
+**What it starts from.** From the seam and from the fact that the beginning of the word does not carry the message: a check sign computed from the previous word recognises a dropped word; the first word of the line takes the sign from the first word of the line above.
 
-**Pomůcka.** Kotouč s holými jádry, každé políčko obou kruhů s jednou ze tří barevných teček, a lísteček 3 × 3 (tečka × tečka → ∅, `o`, `qo`); jedna pohyblivá část. **Vstup.** Slabiky. **Stav.** Tečky posledního slova a prvního slova řádku výš.
+**The aid.** A disc with bare cores, each cell of both circles with one of three coloured dots, and a small slip 3 × 3 (dot × dot → ∅, `o`, `qo`); one movable part. **Input.** Syllables. **State.** The dots of the last word and of the first word of the line above.
 
-**Krok.** Slabiku zapiš s holým jádrem; začíná-li jádro na `k`, `t`, `l`, `p` nebo `r`, napiš před něj znak z tabulky podle teček minulého slova.
+**Step.** Write the syllable with a bare core; if the core begins with `k`, `t`, `l`, `p` or `r`, write before it a sign from the table by the dots of the last word.
 
-**Příklad.**
+**Example.**
 
 ```
-aqua: or pcheaiin          (jiný arch: air opchel)
+aqua: or pcheaiin          (another sheet: air opchel)
    or pcheaiin cthal kain
    lchr s sheeos
 ```
 
-**Co změřeno.** Šev 0,028 bitu (0,13 až 0,25): znak závisí na celém minulém slově, a fakt „poslední znak předpovídá líp než celé slovo“ padá ve všech 9 textech. Čtyři jádra 30 %, návaznost slov 0,360 (nejhorší z deseti), délka 1,43, fakta 8.
+**What was measured.** Seam 0.028 bits (0.13 to 0.25): the sign depends on the whole last word, and the fact "the last sign predicts better than the whole word" fails in all 9 texts. Four cores 30%, word linkage 0.360 (the worst of ten), length 1.43, facts 8.
 
-**Verdikt: nedává smysl.** Šev rukopisu se řídí posledním znakem slova, kontrolní znak z celého slova ho nevyrobí.
+**Verdict: makes no sense.** The seam of the manuscript follows the last sign of the word, a check sign from the whole word does not produce it.
 
-#### O8. Začátek řádku jako počítadlo řádků
+#### O8. The start of a line as a line counter
 
-![O8: kotouč a destička s pěti dírkami a kolíčkem; zápis AQUA](../../images/stroje/okraje_08_pocitadlo_radku.svg)
+![O8: a disc and a tablet with five holes and a peg; the spelling AQUA](../../images/stroje/okraje_08_pocitadlo_radku.svg)
 
-**Z čeho vychází.** Ze směru krokování (`q` nad `ch` 55:24, kruh `d` → `q` → `y`): počítadlo, které krokuje v pevném pořadí a posouvá koncovky.
+**What it starts from.** From the direction of the stepping (`q` above `ch` 55:24, the circle `d` → `q` → `y`): a counter that steps in a fixed order and shifts the endings.
 
-**Pomůcka.** Kotouč těla a destička s pěti dírkami a kolíčkem (nebo provázek s pěti uzly) se značkami ∅, `y`, `d`, `s`, `o`; dvě pohyblivé části. **Vstup.** Slabiky. **Stav.** Poloha kolíčku; kotouč = arch + 3 × poloha.
+**The aid.** A body disc and a tablet with five holes and a peg (or a string with five knots) with the marks ∅, `y`, `d`, `s`, `o`; two movable parts. **Input.** Syllables. **State.** The position of the peg; disc = sheet + 3 × position.
 
-**Krok.** S každým řádkem přendej kolíček o dírku dál, pootoč kotouč o tři políčka a značku napiš před první slovo; slabiky tělem.
+**Step.** With each line move the peg a hole further, turn the disc by three cells and write the mark before the first word; syllables by the body.
 
-**Příklad.**
-
-```
-aqua: chor teaiin          (jiný arch: chair tel)
-   chor teaiin kal qokain       kolíček u ∅
-   ycthos chy eedy              kolíček u y, kotouč o 3 dál
-```
-
-**Co změřeno.** Směr 51 sd nad mincí (rukopis 2,0 až 5,8), nejlepší kruh 77 % kroků (26 až 31 %); značka → zadní kusy řádku 0,141 bitu, řádek → zadní kus 0,200. Návaznost slov 0,209, čtyři jádra 46 %, délka 1,41, fakta 9.
-
-**Verdikt: nedává smysl.** Počítadlo dá pevný kruh a stopu v koncovkách; rukopis má slabý směr a koncovky řádku na značce nezávisí.
-
-#### O9. Kontrolní slovo na konci řádku
-
-![O9: kotouč a pět kamínků s koncovkami; zápis AQUA](../../images/stroje/okraje_09_kontrolni_slovo.svg)
-
-**Z čeho vychází.** Poslední slovo řádku častěji začíná `d` a nemá `e`; mezi nejčastějšími posledními slovy ruky 1 jsou `daiin`, `dy`, `dar`, `dal`, `dam`. Rodina `d` + koncovka jako kontrolní slovo o počtu slov řádku.
-
-**Pomůcka.** Kotouč těla a pět kamínků s koncovkami `am aiin al ar y`; jedna pohyblivá část. **Vstup.** Slabiky. **Stav.** Kamínek, u kterého písař stojí.
-
-**Krok.** Za každé slovo postup o kamínek; na konci řádku napiš `d` a koncovku, u které stojíš.
-
-**Příklad.**
+**Example.**
 
 ```
-aqua: chor teaiin dal      (jiný arch: chair tel dal)
-   chor teaiin kal qokain dy     čtyři slova
-   cthr chs eeos dar             tři slova
+aqua: chor teaiin          (another sheet: chair tel)
+   chor teaiin kal qokain       peg at ∅
+   ycthos chy eedy              peg at y, the disc 3 further
 ```
 
-**Co změřeno.** Poslední znak → počet slov v řádku 2,244 bitu (rukopis −0,005 / 0,014 / 0,049); místo v řádku → koncovka 0,161. Návaznost slov 0,224, čtyři jádra 52 %, délka 1,52, fakta 10.
+**What was measured.** Direction 51 sd above the coin (manuscript 2.0 to 5.8), best circle 77% of steps (26 to 31%); mark → back pieces of the line 0.141 bits, line → back piece 0.200. Word linkage 0.209, four cores 46%, length 1.41, facts 9.
 
-**Verdikt: nedává smysl.** Poslední slovo řádku o délce řádku nic neříká a koncová slova jsou rozmanitá, ne pět tvarů.
+**Verdict: makes no sense.** A counter gives a fixed circle and a trace in the endings; the manuscript has a weak direction and the endings of the line do not depend on the mark.
 
-#### O10. Řetěz s dorazem a zvyky okrajů
+#### O9. A check word at the end of the line
 
-![O10: tři kruhy s dorazem a tabulka písmen před řádkem; zápis AQUA](../../images/stroje/okraje_10_retez_a_zvyky.svg)
+![O9: a disc and five pebbles with endings; the spelling AQUA](../../images/stroje/okraje_09_kontrolni_slovo.svg)
 
-**Z čeho vychází.** Ze všech měření okrajů dohromady: klíč je jen v nastavení archu a v řetězu (O2); okraje jsou pevná pravidla písma: písmeno před prvním slovem řádku podle slova, ke kterému se lepí (E14), jiné než o řádek výš, před `q` nic; první slovo odstavce `p` (dvě třetiny) nebo `t`; poslední slovo řádku na `r` končí `m`.
+**What it starts from.** The last word of the line more often begins with `d` and has no `e`; among the most frequent last words of hand 1 are `daiin`, `dy`, `dar`, `dal`, `dam`. A family `d` + ending as a check word about the number of words of the line.
 
-**Pomůcka.** Jako O2 a k tomu tabulka písmen před řádkem (`t`, `k`, `ch` → `y`; `l`, `e` → `o`; `a` → `s`; `sh` → `d`; zjednodušení z E14, ne změřená tabulka); dvě pohyblivé části. **Vstup.** Slabiky. **Stav.** Jako O2; písmeno před řádkem výš.
+**The aid.** A body disc and five pebbles with the endings `am aiin al ar y`; one movable part. **Input.** Syllables. **State.** The pebble at which the scribe stands.
 
-**Krok.**
-1. Jako O2, kroky 1 až 4.
-2. Před první slovo řádku napiš písmeno podle jeho prvního znaku; je-li stejné jako o řádek výš, napiš `d` místo `y` a `y` místo ostatních; před `q` nic.
-3. Před první slovo odstavce napiš `p` nebo `t`.
+**Step.** For every word advance by a pebble; at the end of the line write `d` and the ending at which you stand.
 
-**Příklad.**
+**Example.**
 
 ```
-aqua: pchor deaiin         (jiný arch: pchair qotel)
-   a     p + ch + ∅ + or  = pchor     první slovo odstavce
+aqua: chor teaiin dal      (another sheet: chair tel dal)
+   chor teaiin kal qokain dy     four words
+   cthr chs eeos dar             three words
+```
+
+**What was measured.** Last sign → number of words in the line 2.244 bits (manuscript −0.005 / 0.014 / 0.049); place in the line → ending 0.161. Word linkage 0.224, four cores 52%, length 1.52, facts 10.
+
+**Verdict: makes no sense.** The last word of the line says nothing about the length of the line and the final words are diverse, not five shapes.
+
+#### O10. A chain with an end stop and margin habits
+
+![O10: three circles with an end stop and a table of letters before the line; the spelling AQUA](../../images/stroje/okraje_10_retez_a_zvyky.svg)
+
+**What it starts from.** From all the measurements of the margins together: the key is only in the setting of the sheet and in the chain (O2); the margins are fixed rules of the writing: a letter before the first word of the line by the word it sticks to (E14), different from the one a line above, before `q` nothing; the first word of the paragraph `p` (two thirds) or `t`; the last word of the line ending in `r` ends with `m`.
+
+**The aid.** As O2 and in addition a table of letters before the line (`t`, `k`, `ch` → `y`; `l`, `e` → `o`; `a` → `s`; `sh` → `d`; a simplification of E14, not a measured table); two movable parts. **Input.** Syllables. **State.** As O2; the letter before the line above.
+
+**Step.**
+1. As O2, steps 1 to 4.
+2. Before the first word of the line write a letter by its first sign; if it is the same as a line above, write `d` instead of `y` and `y` instead of the others; before `q` nothing.
+3. Before the first word of the paragraph write `p` or `t`.
+
+**Example.**
+
+```
+aqua: pchor deaiin         (another sheet: pchair qotel)
+   a     p + ch + ∅ + or  = pchor     first word of the paragraph
    qua   ∅ + d + e + aiin = deaiin
    pchor deaiin qoain saiin
    cthr qo qoeeo
 ```
 
-**Co změřeno.** Fakta 11 (10 až 12, nejvíc z deseti). Návaznost slov 0,010 (jednou 0,085), jader 0,003, koncovka → jádro 0,040, čtyři jádra 45 %. Šev uvnitř 0,109, přes zlom −0,002. První znak řádku se liší od vnitřku o 0,60 bitu (rukopis 0,50 / 0,90 / 1,59); táž hodnota pod sebou 16,3 % proti 19,7 % zamíchaně (poměr 0,83; rukopis 0,40 / 0,58 / 0,77); směr 1,6 sd (5,8 / 3,3 / 2,0); nejlepší kruh 32 % (26 až 31 %); značka → slova řádku 0,005; `m` na konci 24 %. Délka 1,40. Padá na slovníku (1 359 různých slov), bitech na znak, jednorázových slovech, oblibě koncovek po arších a shlucích; slov bez `e` na konci řádku nepřibude. Vyhýbání v rukopisu je silnější, takže písař se tomu, co stojí o řádek výš, vyhýbal víc, než pravidlo předpokládá.
+**What was measured.** Facts 11 (10 to 12, the most of the ten). Word linkage 0.010 (once 0.085), cores 0.003, ending → core 0.040, four cores 45%. Seam within a line 0.109, across the break −0.002. The first sign of the line differs from the inside by 0.60 bits (manuscript 0.50 / 0.90 / 1.59); the same value under each other 16.3% against 19.7% shuffled (ratio 0.83; manuscript 0.40 / 0.58 / 0.77); direction 1.6 sd (5.8 / 3.3 / 2.0); best circle 32% (26 to 31%); mark → words of the line 0.005; `m` at the end 24%. Length 1.40. It fails on the vocabulary (1,359 distinct words), bits per sign, one-off words, the preference for endings by sheets and clusters; words without `e` at the end of the line do not increase. The avoidance in the manuscript is stronger, so the scribe avoided what stands a line above more than the rule assumes.
 
-**Verdikt: nerozhodnuto jako celá pomůcka, dává smysl pro okraje a řetěz:** pravidlo vybírat písmeno podle slova a nebrat totéž co o řádek výš vyrobí vyhýbání i slabý směr bez klíče; slovník a konec řádku nesedí.
+**Verdict: undecided as a whole aid, makes sense for the margins and the chain:** the rule of choosing a letter by the word and not taking the same as a line above produces the avoidance and also a weak direction without a key; the vocabulary and the end of the line do not fit.
 
-### Souhrn O1 až O10
+### Summary of O1 to O10
 
-| stroj | vlastnost | splní ji? | návaznost slov | čtyři jádra | délka | fakta | verdikt |
+| machine | property | met? | word linkage | four cores | length | facts | verdict |
 |---|---|---|---|---|---|---|---|
-| O1 značka řádku | písmeno navíc, vyhýbání | vyhýbání ano; stopa 0,158 (do 0,003) | 0,196 | 45 % | 1,40 | 10 | nedává |
-| O2 řetěz s dorazem | šev, zlom, `m` | ano: šev 0,106, zlom −0,002, `m` 24 % | 0,007 | 46 % | 1,37 | 10 | kostra |
-| O3 pásek po řádcích | začátek řádku jako nastavení | ne: řádek 0,174 (do 0,018) | 0,214 | 46 % | 1,37 | 9 | nedává |
-| O4 klíč odstavce | `p`/`t` v odstavci | ne: 0,092 (do 0,005) | 0,094 | 49 % | 1,38 | 7 | nedává |
-| O5 druhá zpráva | svislá vazba | ne: směr 0,2 sd | 0,265 | 44 % | 1,37 | 10 | nedává |
-| O6 výplň | tvar okrajových slov | ne: 8 slov proti 508 až 658 | 0,184 | 57 % | 1,71 | 9 | nedává |
-| O7 kontrolní znak | šev | ne: 0,028 (0,13 až 0,25) | 0,360 | 30 % | 1,43 | 8 | nedává |
-| O8 počítadlo řádků | směr krokování | ne: 51 sd, kruh 77 % | 0,209 | 46 % | 1,41 | 9 | nedává |
-| O9 kontrolní slovo | `d` + koncovka na konci | ne: 2,244 (do 0,049) | 0,224 | 52 % | 1,52 | 10 | nedává |
-| O10 řetěz a zvyky | všechno z okrajů | ano kromě konce bez `e` | 0,010 | 45 % | 1,40 | 11 | nerozhodnuto |
-| **rukopis** | | | 0,005 | 45 / 53 % | | | |
+| O1 line mark | extra letter, avoidance | avoidance yes; trace 0.158 (up to 0.003) | 0.196 | 45% | 1.40 | 10 | makes no sense |
+| O2 chain with an end stop | seam, break, `m` | yes: seam 0.106, break −0.002, `m` 24% | 0.007 | 46% | 1.37 | 10 | skeleton |
+| O3 strip by lines | start of a line as a setting | no: line 0.174 (up to 0.018) | 0.214 | 46% | 1.37 | 9 | makes no sense |
+| O4 paragraph key | `p`/`t` in the paragraph | no: 0.092 (up to 0.005) | 0.094 | 49% | 1.38 | 7 | makes no sense |
+| O5 second message | vertical coupling | no: direction 0.2 sd | 0.265 | 44% | 1.37 | 10 | makes no sense |
+| O6 filler | shape of the margin words | no: 8 words against 508 to 658 | 0.184 | 57% | 1.71 | 9 | makes no sense |
+| O7 check sign | seam | no: 0.028 (0.13 to 0.25) | 0.360 | 30% | 1.43 | 8 | makes no sense |
+| O8 line counter | direction of stepping | no: 51 sd, circle 77% | 0.209 | 46% | 1.41 | 9 | makes no sense |
+| O9 check word | `d` + ending at the end | no: 2.244 (up to 0.049) | 0.224 | 52% | 1.52 | 10 | makes no sense |
+| O10 chain and habits | everything from the margins | yes except the end without `e` | 0.010 | 45% | 1.40 | 11 | undecided |
+| **manuscript** | | | 0.005 | 45 / 53% | | | |
 
-Pomůcka podle okrajů **nemá** díl nastavovaný po řádcích, klíč odstavce, výplně ani kontrolní slova. **Má** nastavení jednou za arch, které hýbe oběma konci slova, a řetěz o jednom článku: po napsaném slově se dorazí podle jeho konce a na konci řádku se vrátí do klidu. Fyzicky tři kruhy z pergamenu na jedné ose. Okraje řádku jsou pravidla písaře (předpona podle slova, jiná než o řádek výš; `p` nebo `t` na začátku odstavce; `m` na konci řádku). Otevřené zůstávají slovník a konec řádku bez `e`, který žádný z deseti strojů nevyrobí jinak než výplní.
+The aid according to the margins **does not have** a part set by lines, a paragraph key, fillers or check words. It **has** a setting once per sheet, which moves both ends of the word, and a chain of one link: after a written word it runs up to a stop by its end and at the end of the line returns to rest. Physically three circles of parchment on one axis. The margins of the line are rules of the scribe (a prefix by the word, different from the one a line above; `p` or `t` at the start of a paragraph; `m` at the end of a line). Open remain the vocabulary and the end of the line without `e`, which none of the ten machines produces other than by filler.
 
-## (d) Stroje z popisků, archu a gramatiky (P1 až P10)
+## (d) Machines from labels, sheet and grammar (P1 to P10)
 
-Měření i stroje počítá `scripts/archive/machines_labels.py`, výpis měření je `data/results/2026-10-03_machines_labels/machines_labels_run.txt`, řádky strojů po textech `data/machines_labels_rows.jsonl`, ukázky `scripts/archive/machines_labels.py samples`. Slovo se dělí jako ve `scripts/archive/analysis/slot_rings.py`: přední kus (začátek, lavice a vysoký znak), počet `e` a zadní kus; u slov, která do vzoru nesedí, se přední kus bere zepředu a zadní zezadu.
+The measurements and the machines are computed by `scripts/archive/machines_labels.py`, the printout of the measurements is `data/results/2026-10-03_machines_labels/machines_labels_run.txt`, the rows of machines by texts `data/machines_labels_rows.jsonl`, the samples `scripts/archive/machines_labels.py samples`. The word is divided as in `scripts/archive/analysis/slot_rings.py`: the front piece (beginning, bench and gallows), the number of `e` and the back piece; for words that do not fit the pattern the front piece is taken from the front and the back from the back.
 
-### Nastavuje první písmeno popisku něco? (změřeno)
+### Does the first letter of a label set anything? (measured)
 
-> !! **Ne.** První písmeno popisku neříká nic o druhu věci, o místě v kresbě ani o sousedním popisku, a stránku „nastavuje“ přesně tak málo, jak stránka nastavuje první písmena slov v běžném textu. Je to výchozí začátek slova, před kterým nic nestojí: `o-` před vysokým znakem, stejně jako po slově zakončeném souhláskou.
+> !! **No.** The first letter of a label says nothing about the kind of thing, about the place in the drawing or about the neighbouring label, and it "sets" the page exactly as little as the page sets the first letters of words in an ordinary text. It is the default beginning of a word with nothing before it: `o-` before a gallows, just as after a word ending in a consonant.
 
-[918 popisků](../../VLASTNOSTI.md#popisky-a-obrazky) o dvou a více znacích, první slovo každého; bity nad týmiž prvními písmeny zamíchanými uvnitř stránky (nebo oddílu a ruky), 300 zamíchání; zasazený signál znamená, že 30 % popisků dostane první písmeno určené tím, co se testuje.
+[918 labels](../../VLASTNOSTI.md#labels-and-pictures) of two or more signs, the first word of each; bits above the same first letters shuffled within a page (or section and hand), 300 shuffles; a planted signal means that 30% of the labels get a first letter determined by what is being tested.
 
-| co by první písmeno mohlo říkat | rukopis, bity nad zamícháním | p | zasazený signál |
+| what the first letter might say | manuscript, bits above shuffling | p | planted signal |
 |---|---|---|---|
-| druh věci (postava, hvězda, kus rostliny, nádoba), uvnitř stránky | +0,005 | 0,13 | +0,059 (+11,5 sd) |
-| druh věci, uvnitř oddílu | +0,014 | 0,007 | +0,076 |
-| třetina stránky | +0,005 | 0,12 | +0,165 |
-| čtvrtina prstence | +0,011 | 0,19 | +0,27 až +0,32 |
-| popisek otvírá prstenec, nebo v něm pokračuje (zodiak) | +0,014 | 0,06 | +0,09 |
-| poslední znak předchozího popisku (762 dvojic) | +0,035 | pod 0,001 | +0,21 |
-| první písmeno předchozího popisku | −0,016 | 0,86 | +0,19 |
-| nejčastější zadní kus textu téže stránky | +0,022 | 0,003 | +0,09 |
-| stránka | +0,081 | pod 0,001 | +0,29 |
-| arch | +0,032 | pod 0,001 | |
+| the kind of thing (figure, star, a piece of a plant, vessel), within a page | +0.005 | 0.13 | +0.059 (+11.5 sd) |
+| the kind of thing, within a section | +0.014 | 0.007 | +0.076 |
+| a third of the page | +0.005 | 0.12 | +0.165 |
+| a quadrant of the ring | +0.011 | 0.19 | +0.27 to +0.32 |
+| the label opens a ring or continues in it (zodiac) | +0.014 | 0.06 | +0.09 |
+| the last sign of the previous label (762 pairs) | +0.035 | below 0.001 | +0.21 |
+| the first letter of the previous label | −0.016 | 0.86 | +0.19 |
+| the most frequent back piece of the text of the same page | +0.022 | 0.003 | +0.09 |
+| page | +0.081 | below 0.001 | +0.29 |
+| sheet | +0.032 | below 0.001 | |
 
-- První písmeno popisku: `o` 62,9 %, `d` 9,4 %, `y` 7,7 %, `ch` 5,7 %, `s` 4,5 %; nese 1,86 bitu (první písmeno slova uvnitř řádku 2,25).
-- Číslo u druhu věci uvnitř oddílu zmizí při míchání uvnitř stránky: dělají ho různé druhy věcí na různých stránkách.
-- [Šev](../../VLASTNOSTI.md#sev-mezi-slovy) mezi sousedními popisky je slabý (0,035 bitu, v textu 0,135 až 0,261): popisky nejsou řetěz slov psaných za sebou.
-- Stránka říká o prvním písmenu popisků +0,081 bitu, o prvním písmenu slov textu +0,082 (ruka 1) a +0,051 (ruka 2): popisky nosí módu stránky (FAKTA P15), nic navíc.
-- První písmeno je svázané s vysokým znakem téhož slova jako v textu (+0,333, v textu ruky 1 +0,348), protože `o-` patří před `k` a `t`.
+- The first letter of a label: `o` 62.9%, `d` 9.4%, `y` 7.7%, `ch` 5.7%, `s` 4.5%; it carries 1.86 bits (the first letter of a word inside a line 2.25).
+- The number for the kind of thing within a section disappears when shuffling within a page: it is made by different kinds of things on different pages.
+- The [seam](../../VLASTNOSTI.md#seam-between-words) between neighbouring labels is weak (0.035 bits, in the text 0.135 to 0.261): the labels are not a chain of words written in a row.
+- The page says about the first letter of labels +0.081 bits, about the first letter of words of the text +0.082 (hand 1) and +0.051 (hand 2): labels carry the fashion of the page (FAKTA P15), nothing more.
+- The first letter is bound to the gallows of the same word as in the text (+0.333, in the text of hand 1 +0.348), because `o-` belongs before `k` and `t`.
 
-### Kterému místu v textu se popisek podobá (změřeno)
+### Which place in the text does a label resemble (measured)
 
-Jensenova a Shannonova divergence rozložení části popisku od téže části slov na daném místě textu (oba vzorky stažené na stejnou velikost); v závorce rozdíl dvou vzorků téhož místa.
+The Jensen–Shannon divergence of the distribution of a part of a label from the same part of the words at a given place of the text (both samples reduced to the same size); in brackets the difference of two samples of the same place.
 
-| ruka | první písmeno | začátek | přední kus | počet `e` | zadní kus |
+| hand | first letter | beginning | front piece | number of `e` | back piece |
 |---|---|---|---|---|---|
-| 1 (farmacie) | poslední slovo řádku 0,216 (0,034) | poslední slovo 0,169 (0,009) | poslední slovo 0,291 (0,078) | poslední slovo 0,006 (0,005) | poslední slovo 0,195 (0,070) |
-| 2 (lázně) | poslední slovo 0,250 (0,051) | poslední slovo 0,196 (0,021) | poslední slovo 0,342 (0,112) | poslední slovo 0,011 (0,011) | po `-y` 0,196 (0,085) |
-| 4 (zodiak, nebe, růžice) | po `-n` 0,094 (0,019) | po `-n` 0,054 (0,010) | po `-n` 0,192 (0,052) | po `-l` 0,003 (0,002) | po `-r` 0,107 (0,034) |
+| 1 (pharmacy) | last word of the line 0.216 (0.034) | last word 0.169 (0.009) | last word 0.291 (0.078) | last word 0.006 (0.005) | last word 0.195 (0.070) |
+| 2 (baths) | last word 0.250 (0.051) | last word 0.196 (0.021) | last word 0.342 (0.112) | last word 0.011 (0.011) | after `-y` 0.196 (0.085) |
+| 4 (zodiac, sky, rosette) | after `-n` 0.094 (0.019) | after `-n` 0.054 (0.010) | after `-n` 0.192 (0.052) | after `-l` 0.003 (0.002) | after `-r` 0.107 (0.034) |
 
-- Zadní kus a počet `e` popisku jsou tvar posledního slova řádku: bez `e` 90 % (ruka 1) a 84 % (ruka 2), u posledních slov řádku 92 a 82 %, uvnitř řádku 77 a 62 %.
-- Začátek popisku není žádné místo v textu: i nejbližší je desetkrát dál, než dá velikost vzorku. Popisky začínají `o-` v 54, 64 a 68 % (ruce 1, 2, 4), poslední slova řádku v 15, 29 a 36 %, první slova řádku v 18, 9 a 43 %.
-- Před holým vysokým znakem mají popisky `o-` v 80 až 90 %. Nejbližší řádky tabulky švu jsou „po `-s`, `-r`, `-n`“, nejdál „začátek řádku“ a „po `-y`“: popisek je slovo, jako by před ním stálo slovo zakončené souhláskou, nebo nic.
+- The back piece and the number of `e` of a label are the shape of the last word of the line: without `e` 90% (hand 1) and 84% (hand 2), for the last words of the line 92 and 82%, inside the line 77 and 62%.
+- The beginning of a label is no place in the text: even the nearest is ten times further than the sample size gives. Labels begin with `o-` in 54, 64 and 68% (hands 1, 2, 4), last words of the line in 15, 29 and 36%, first words of the line in 18, 9 and 43%.
+- Before a bare gallows the labels have `o-` in 80 to 90%. The nearest rows of the seam table are "after `-s`, `-r`, `-n`", the farthest "start of the line" and "after `-y`": a label is a word as if a word ending in a consonant stood before it, or nothing.
 
-### Jak často se co otáčí: úrovně a arch (změřeno)
+### How often what turns: levels and the sheet (measured)
 
-Kolik bitů o části slova ví každá jednotka navíc proti jednotce o stupeň větší (část zamíchaná uvnitř větší jednotky; rozptyl zamíchání 0,000 až 0,008). Ruce 1 až 3 dohromady, 32 990 slov v 19 složkách, 46 arších, 189 stránkách, 690 odstavcích a 3 891 řádcích. U skutečných textů stojí za úrovně bloky 4 400, 1 100, 275, 70 a 10 slov. Totéž po jednotlivých rukou je ve [skupině (c), „Žebřík“](#co-se-jak-casto-otaci-zebrik-zmereno).
+How many bits about a part of the word each unit knows in addition against the unit one step larger (the part shuffled within the larger unit; the spread of shuffling 0.000 to 0.008). Hands 1 to 3 together, 32,990 words in 19 quires, 46 sheets, 189 pages, 690 paragraphs and 3,891 lines. For real texts blocks of 4,400, 1,100, 275, 70 and 10 words stand for the levels. The same by individual hands is in [group (c), "The ladder"](#what-turns-how-often-the-ladder-measured).
 
-| část | bitů celkem | složka | arch | stránka | odstavec | řádek | všechny úrovně |
+| part | bits in total | quire | sheet | page | paragraph | line | all levels |
 |---|---|---|---|---|---|---|---|
-| začátek | 2,12 | 0,024 | 0,024 | 0,019 | 0,016 | 0,004 | 0,087 |
-| přední kus | 4,61 | 0,061 | 0,055 | 0,044 | 0,041 | 0,031 | 0,232 |
-| počet `e` | 1,23 | 0,036 | 0,010 | 0,013 | 0,014 | 0,012 | 0,086 |
-| zadní kus | 3,99 | 0,064 | 0,049 | 0,045 | 0,042 | 0,025 | 0,225 |
-| celé slovo | 10,16 | 0,162 | 0,087 | 0,063 | 0,031 | 0,011 | 0,354 |
-| skutečné texty, poslední dvě písmena (medián 63) | | 0,030 | 0,049 | 0,070 | 0,070 | 0,002 | |
+| beginning | 2.12 | 0.024 | 0.024 | 0.019 | 0.016 | 0.004 | 0.087 |
+| front piece | 4.61 | 0.061 | 0.055 | 0.044 | 0.041 | 0.031 | 0.232 |
+| number of `e` | 1.23 | 0.036 | 0.010 | 0.013 | 0.014 | 0.012 | 0.086 |
+| back piece | 3.99 | 0.064 | 0.049 | 0.045 | 0.042 | 0.025 | 0.225 |
+| the whole word | 10.16 | 0.162 | 0.087 | 0.063 | 0.031 | 0.011 | 0.354 |
+| real texts, the last two letters (median 63) | | 0.030 | 0.049 | 0.070 | 0.070 | 0.002 | |
 
-Kontroly: zadní kus zamíchaný v celé ruce dá −0,003 až +0,001; zasazená [obliba archu](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) se objeví na archu (+0,099) a ve složce (+0,041), obliba odstavce na odstavci (+0,096) a stránce (+0,046).
+Checks: a back piece shuffled across the whole hand gives −0.003 to +0.001; a planted [sheet preference](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) shows at the sheet (+0.099) and in the quire (+0.041), a paragraph preference at the paragraph (+0.096) and the page (+0.046).
 
-- **Přední kus se s archem mění stejně jako zadní** (0,055 proti 0,049). Počet `e` se mění hlavně se složkou a jeho pořadí nikdy: na všech arších je nejčastější „žádné `e`“, pořadí podílů má mezi archy korelaci 0,96 až 1,00.
-- **Žádná úroveň nevyčnívá.** Obliba archu je velikostí taková, jakou má každý text se změnou tématu. Liší se jen řádek: rukopis 0,025 až 0,031, texty medián 0,002 (95 % 0,079); co to na řádku dělá, ukazuje [skupina (c)](#c-stroje-z-okraju-radku-a-retezu-o1-az-o10): je to řetěz mezi sousedy, ne nastavení řádku.
+- **The front piece changes with the sheet in the same way as the back** (0.055 against 0.049). The number of `e` changes mainly with the quire and its order never: on all sheets the most frequent is "no `e`", the order of shares has a correlation of 0.96 to 1.00 between sheets.
+- **No level stands out.** The sheet preference is in size such as every text with a change of topic has. Only the line differs: manuscript 0.025 to 0.031, texts median 0.002 (95% 0.079); what that does at the line is shown by [group (c)](#c-machines-from-the-margins-of-the-line-and-the-chain-o1-to-o10): it is a chain between neighbours, not a setting of the line.
 
-**Pootočení, nebo výměna kotouče?** Archy o 300 a více slovech, podíly 17 nejčastějších zadních kusů. „Pořadí“ je průměrná pořadová korelace podílů dvou archů, „stejný první“ podíl dvojic archů se stejným nejčastějším kusem, „seřazené“ rozdíl podílů seřazených podle velikosti (pootočený nebo vyměněný kotouč je nemění), „bity“ arch → zadní kus.
+**A turn, or a swap of the disc?** Sheets of 300 and more words, the shares of the 17 most frequent back pieces. "Order" is the mean rank correlation of the shares of two sheets, "same first" the share of pairs of sheets with the same most frequent piece, "sorted" the difference of shares sorted by size (a turned or swapped disc does not change them), "bits" sheet → back piece.
 
-| | pořadí | stejný první | seřazené | bity |
+| | order | same first | sorted | bits |
 |---|---|---|---|---|
-| ruka 1, 20 archů | 0,73 | 65 % | 0,131 | 0,195 |
-| kusy rozdané archům náhodně | 0,85 | 100 % | 0,066 | 0,088 |
-| zasazený kotouč pootočený kamkoli | 0,07 | 6 % | 0,069 | 0,538 |
-| zasazený kotouč pootočený o jedno místo nebo vůbec | 0,62 | 32 % | 0,075 | 0,204 |
-| zasazený jiný kotouč na každém archu | 0,00 | 6 % | 0,065 | 0,611 |
-| zasazená výměna čtyř kusů | 0,55 | 72 % | 0,070 | 0,220 |
-| zasazený týž kotouč, jen jiné obliby kusů | 0,69 | 72 % | 0,145 | 0,148 |
-| ruka 2, 11 archů | 0,68 | 67 % | 0,132 | 0,165 |
-| ruka 3, 8 archů | 0,75 | 39 % | 0,105 | 0,132 |
+| hand 1, 20 sheets | 0.73 | 65% | 0.131 | 0.195 |
+| pieces dealt to sheets at random | 0.85 | 100% | 0.066 | 0.088 |
+| a planted disc turned anywhere | 0.07 | 6% | 0.069 | 0.538 |
+| a planted disc turned by one place or not at all | 0.62 | 32% | 0.075 | 0.204 |
+| a planted different disc on every sheet | 0.00 | 6% | 0.065 | 0.611 |
+| a planted swap of four pieces | 0.55 | 72% | 0.070 | 0.220 |
+| a planted same disc, only different preferences of pieces | 0.69 | 72% | 0.145 | 0.148 |
+| hand 2, 11 sheets | 0.68 | 67% | 0.132 | 0.165 |
+| hand 3, 8 sheets | 0.75 | 39% | 0.105 | 0.132 |
 
-U rukou 2 a 3 dávají zasazené podoby totéž. Pootočení kamkoli a výměna kotouče jsou vyloučené (pořadí 0,00 až 0,07, rukopis 0,68 až 0,75); pootočení o jedno místo nebo výměna několika kusů nechají seřazené podíly na místě (0,04 až 0,08, rukopis 0,105 až 0,132). Sedí jen „týž kotouč, jiné obliby“: arch nemění, co který kus znamená, ale jak často se píše. Tahle podoba je zasazená z podílů samotného rukopisu, takže seřazené podíly jí sedí z definice; vyloučené jsou jen pootočení a výměna.
+For hands 2 and 3 the planted forms give the same. A turn anywhere and a swap of the disc are excluded (order 0.00 to 0.07, manuscript 0.68 to 0.75); a turn by one place or a swap of several pieces leave the sorted shares in place (0.04 to 0.08, manuscript 0.105 to 0.132). Only "the same disc, different preferences" fits: the sheet does not change what each piece means, but how often it is written. This form is planted from the shares of the manuscript itself, so the sorted shares fit it by definition; excluded are only the turn and the swap.
 
-**Jsou ruce tentýž stroj s jinou sadou kotoučů?** Polovina součtu rozdílů podílů, kusy na místě / podíly seřazené podle velikosti.
+**Are the hands the same machine with a different set of discs?** Half of the sum of the differences of the shares, pieces in place / shares sorted by size.
 
-| | přední kus | počet `e` | zadní kus |
+| | front piece | number of `e` | back piece |
 |---|---|---|---|
-| ruka 1 proti ruce 2 | 0,291 / 0,179 | 0,161 / 0,161 | 0,383 / 0,107 |
-| ruka 1 proti ruce 3 | 0,320 / 0,102 | 0,153 / 0,153 | 0,330 / 0,091 |
-| ruka 2 proti ruce 3 | 0,180 / 0,119 | 0,050 / 0,050 | 0,140 / 0,122 |
-| liché proti sudým stránkám téže ruky | 0,055 až 0,094 / 0,039 až 0,058 | 0,010 až 0,020 | 0,045 až 0,072 / 0,032 až 0,051 |
+| hand 1 against hand 2 | 0.291 / 0.179 | 0.161 / 0.161 | 0.383 / 0.107 |
+| hand 1 against hand 3 | 0.320 / 0.102 | 0.153 / 0.153 | 0.330 / 0.091 |
+| hand 2 against hand 3 | 0.180 / 0.119 | 0.050 / 0.050 | 0.140 / 0.122 |
+| odd against even pages of the same hand | 0.055 to 0.094 / 0.039 to 0.058 | 0.010 to 0.020 | 0.045 to 0.072 / 0.032 to 0.051 |
 
-Ruka 1 a ruka 2 se liší hlavně tím, které kusy píšou, méně strmostí rozložení. Počet `e` ale ruka 1 používá jinak (bez `e` 77,6 % proti 61 %), a to výměna kotoučů nevysvětlí.
+Hand 1 and hand 2 differ mainly in which pieces they write, less in the steepness of the distribution. But hand 1 uses the number of `e` differently (without `e` 77.6% against 61%), and that a swap of discs does not explain.
 
-### Gramatika: co smí stát vedle čeho (změřeno)
+### Grammar: what may stand beside what (measured)
 
-Pravidla z `docs/gramatika/KATALOG.md` a `docs/gramatika/SYNTEZA.md` a co by znamenala mechanicky:
+The rules from `docs/gramatika/KATALOG.md` and `docs/gramatika/SYNTEZA.md` and what they would mean mechanically:
 
-| pravidlo (násobek nezávislého čekání) | mechanicky |
+| rule (multiple of the independent expectation) | mechanically |
 |---|---|
-| `q` + `l` nikdy (0×), `q` + nic 3,5× | zarážka: začátek `q` drží koncovku na „nic“ |
-| `d` + `ey`, `eey`, `eedy`, `l` 0,2× až 0,3×; `s` + `eey`, `eedy`, `l` totéž; `y` + `l` 0,2× | holý začátek nepustí počítadlo `e` (zarážka 1) |
-| `o` + `r` 2,2×, `o` + `l` 2,7× | holý začátek a holý koncový znak (zarážka 3) |
-| `qo` + `eedy` 2,5×, `eey` 1,7× | žádná zarážka, jen obliba |
-| jádra na `ch`, `sh` skoro bez `qo-`, `o-` (3 578 z 4 039 holých) | začátek se otočí jen při prázdné lavici |
-| `chckh` bere v 311 ze 445 případů `-y`, mřížka plná ze 14 % | po vrostlém vysokém znaku jen `-y` |
-| jádro `s` bere v 330 ze 349 případů nic | zarážka |
-| `che`, `ke`, `kee` berou `-ol`, `-or`; `cho`, `cheo`, `keo` nic nebo `-dy` | po `e` stojí `o` (zarážka 2) |
-| `ai` + `r` 229 z 258, `i`, `oi` + `n` | počet `i` a koncový znak se točí spolu |
-| `ched`, `ked`, `chd` berou `-ain`, `-ar`, `-al`, nic, ne koncovky s `e` | po `d` není `e` |
-| [obsazenost mřížky](../gramatika/KATALOG.md#jak-plna-je-mrizka) předpona × koncovka: `k` 66 %, `ch` 61 %, `chckh` 14 %, `s` 10 % | různě dlouhé seznamy povolených poloh u různých jader |
+| `q` + `l` never (0×), `q` + nothing 3.5× | a stop: the beginning `q` holds the ending at "nothing" |
+| `d` + `ey`, `eey`, `eedy`, `l` 0.2× to 0.3×; `s` + `eey`, `eedy`, `l` the same; `y` + `l` 0.2× | a bare beginning does not let the counter of `e` through (stop 1) |
+| `o` + `r` 2.2×, `o` + `l` 2.7× | a bare beginning and a bare final sign (stop 3) |
+| `qo` + `eedy` 2.5×, `eey` 1.7× | no stop, only a preference |
+| cores in `ch`, `sh` almost without `qo-`, `o-` (3,578 of 4,039 bare) | the beginning turns only at an empty bench |
+| `chckh` takes in 311 of 445 cases `-y`, the grid is 14% full | after an embedded gallows only `-y` |
+| the core `s` takes in 330 of 349 cases nothing | a stop |
+| `che`, `ke`, `kee` take `-ol`, `-or`; `cho`, `cheo`, `keo` nothing or `-dy` | after `e` stands `o` (stop 2) |
+| `ai` + `r` 229 of 258, `i`, `oi` + `n` | the number of `i` and the final sign turn together |
+| `ched`, `ked`, `chd` take `-ain`, `-ar`, `-al`, nothing, not endings with `e` | after `d` there is no `e` |
+| the [occupancy of the grid](../gramatika/KATALOG.md#jak-plna-je-mrizka) prefix × ending: `k` 66%, `ch` 61%, `chckh` 14%, `s` 10% | lists of allowed positions of different lengths for different cores |
 
-Tabulka přední kus × počet `e` × zadní kus (17 × 3 × 17 = 867 políček, ruce 1 až 3, slova, která do vzoru sedí přesně):
+The table front piece × number of `e` × back piece (17 × 3 × 17 = 867 cells, hands 1 to 3, words that fit the pattern exactly):
 
-- Použito 521 políček (60 %). Okraje slibují aspoň pět slov v 555 políčkách a 274 z nich (49 %) je zavřených nebo skoro zavřených (nejvýš pětina slibu).
-- Tři zarážky: **(1)** počet `e` jde nastavit jen po předním kusu s lavicí nebo vysokým znakem (0,06 slibu), **(2)** po `e` stojí jen zadní kus na `o` nebo `d`, nebo `y` či `s` (0,15 slibu), **(3)** holý koncový znak nebo nic stojí jen po holém předním kusu (0,14 slibu). Pokryjí 213 z 274 zavřených políček (78 %); z 245 políček, která zavírají, je zavřených 213 (87 %). Do políček zavřených zarážkami padá 3,1 % slov. Zarážky jsou vybrané podle téže tabulky, takže je to popis, ne nezávislý test.
-- Největší zavřená políčka mimo zarážky: `ch` + `aiin` (47 slov místo 247), `qok` + `dy` (3 místo 226), stejně `ok`, `ot` + `dy`, `sh` + `aiin`, `ain`, `al`.
-- **Zakázané kombinace jsou zarážky podle tříd.** Rukopis zavírá předním kusům 1 až 12 zadních kusů (rozptyl 2,9) a dva přední kusy mají společných 60 % zavřených kusů. Spojené kotouče (úhlopříčky) dají rozptyl 0,0 a 25 %, dvě třídy se zarážkami 2,3 a 56 %, náhodné rozházení 1,8 a 35 %.
+- 521 cells used (60%). The margins promise at least five words in 555 cells and 274 of them (49%) are closed or almost closed (at most a fifth of the promise).
+- Three stops: **(1)** the number of `e` can be set only after a front piece with a bench or a gallows (0.06 of the promise), **(2)** after `e` stands only a back piece in `o` or `d`, or `y` or `s` (0.15 of the promise), **(3)** a bare final sign or nothing stands only after a bare front piece (0.14 of the promise). They cover 213 of 274 closed cells (78%); of the 245 cells that they close, 213 are closed (87%). 3.1% of words fall into the cells closed by stops. The stops are chosen by the same table, so it is a description, not an independent test.
+- The largest closed cells outside the stops: `ch` + `aiin` (47 words instead of 247), `qok` + `dy` (3 instead of 226), likewise `ok`, `ot` + `dy`, `sh` + `aiin`, `ain`, `al`.
+- **The forbidden combinations are stops by classes.** The manuscript closes for the front pieces 1 to 12 back pieces (variance 2.9) and two front pieces have 60% of closed pieces in common. Linked discs (diagonals) give a variance of 0.0 and 25%, two classes with stops 2.3 and 56%, a random scatter 1.8 and 35%.
 
-Počet `e` × zadní kus, násobek slibu (čte se po sloupcích):
+The number of `e` × back piece, multiple of the promise (read by columns):
 
-| | `y` | `dy` | `aiin` | `ol` | `ar` | `al` | `or` | `ain` | nic | `l` | `o` | `ody` | `r` | `am` | `air` | `s` | `os` |
+| | `y` | `dy` | `aiin` | `ol` | `ar` | `al` | `or` | `ain` | nothing | `l` | `o` | `ody` | `r` | `am` | `air` | `s` | `os` |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| bez `e` | 0,5 | 0,1 | 1,5 | 1,0 | 1,4 | 1,4 | 1,1 | 1,5 | 1,4 | 1,5 | 0,8 | 0,6 | 1,5 | 1,4 | 1,5 | 0,4 | 0,6 |
-| `e` | 1,4 | 2,9 | 0,0 | 1,3 | 0,3 | 0,3 | 1,1 | 0,1 | 0,1 | 0,0 | 1,4 | 2,1 | 0,0 | 0,2 | 0,0 | 1,3 | 2,0 |
-| `ee` | 2,7 | 2,4 | 0,0 | 0,4 | 0,1 | 0,1 | 0,5 | 0,0 | 0,1 | 0,0 | 1,4 | 1,2 | 0,0 | 0,1 | 0,0 | 3,6 | 1,2 |
+| without `e` | 0.5 | 0.1 | 1.5 | 1.0 | 1.4 | 1.4 | 1.1 | 1.5 | 1.4 | 1.5 | 0.8 | 0.6 | 1.5 | 1.4 | 1.5 | 0.4 | 0.6 |
+| `e` | 1.4 | 2.9 | 0.0 | 1.3 | 0.3 | 0.3 | 1.1 | 0.1 | 0.1 | 0.0 | 1.4 | 2.1 | 0.0 | 0.2 | 0.0 | 1.3 | 2.0 |
+| `ee` | 2.7 | 2.4 | 0.0 | 0.4 | 0.1 | 0.1 | 0.5 | 0.0 | 0.1 | 0.0 | 1.4 | 1.2 | 0.0 | 0.1 | 0.0 | 3.6 | 1.2 |
 
-### Ozvěna: drží se přední kus, dokud ho něco nezmění? (změřeno)
+### Echo: does the front piece hold until something changes it? (measured)
 
-**Ne.** Sousední slova v řádku mají stejný přední kus v 10,4 / 8,7 / 11,2 % (ruce 1 / 2 / 3), slova zamíchaná v řádku v 9,8 / 8,9 / 10,1 %; zadní kus 14,9 / 17,2 / 14,3 % proti 13,5 / 16,1 / 12,6 %. Běh, který už trvá dvě tři slova, pokračuje jako v zamíchaném řádku. Zasazené „přední kus se v 15 % slov podrží“ dá 23 % proti 13,7 % (+31 sd). Proti slovům zamíchaným v celé stránce je stejný přední kus o 1,5 až 2,5 bodu častější o jedno až dvě slova dál a pak se ztrácí: ozvěna je barva řádku a nejbližšího okolí, ne setrvačnost. Skutečné texty se opakování prvních dvou písmen v sousedství spíš vyhýbají (medián −0,012).
+**No.** Neighbouring words in a line have the same front piece in 10.4 / 8.7 / 11.2% (hands 1 / 2 / 3), words shuffled in the line in 9.8 / 8.9 / 10.1%; the back piece 14.9 / 17.2 / 14.3% against 13.5 / 16.1 / 12.6%. A run that has lasted two or three words continues as in a shuffled line. A planted "the front piece is held in 15% of words" gives 23% against 13.7% (+31 sd). Against words shuffled over the whole page the same front piece is 1.5 to 2.5 points more frequent one or two words further and then it vanishes: the echo is the colour of the line and the nearest surroundings, not inertia. Real texts rather avoid a repetition of the first two letters in the neighbourhood (median −0.012).
 
-### Test T7: jsou popisky jedné kresby sourozenci víc, než dá malá zásoba?
+### Test T7: are the labels of one drawing siblings more than a small stock gives?
 
-Totéž slovo stojí u ženy, trubky, hvězdy i kořene a tatáž věc vychází pokaždé jinak. Popisek s jádrem na vysoký znak je v 92 % `ok-` (FAKTA D9), dvě třetiny popisků v lázních mají jádro na vysoký znak (P10), `k` a `t` jsou jeden znak (B1) a koncovek je šestnáct: deset popisků jedné kresby má šest až sedm slov tvaru `ok` + koncovka i bez vztahu mezi nimi (řada `okaly okary okar okan okolo` na f80r). Popisky nosí koncovky textu své stránky (f84r `-edy`, f80r `-al`/`-ar`/`-ain`; P15) a mezi stránkami se skoro nesdílejí (I11, I18). Pořadové značky to nejsou: popisky se v kresbě opakují (`okaly` třikrát v prstenci f72r2, `daldy` a `dal` po dvou na f75v; I15) a nepočítají (I18). Popisků je 1 037 a různých slov 801 (`docs/popisky/SLOVA.md`).
+The same word stands by a woman, a pipe, a star and a root and the same thing comes out different every time. A label with a core in a gallows is in 92% `ok-` (FAKTA D9), two thirds of the labels in the baths have a core in a gallows (P10), `k` and `t` are one sign (B1) and there are sixteen endings: ten labels of one drawing have six to seven words of the shape `ok` + ending even without a relation between them (the row `okaly okary okar okan okolo` on f80r). The labels carry the endings of the text of their page (f84r `-edy`, f80r `-al`/`-ar`/`-ain`; P15) and between pages they are hardly shared (I11, I18). They are not ordinal marks: labels repeat in a drawing (`okaly` three times in the ring of f72r2, `daldy` and `dal` twice each on f75v; I15) and do not count (I18). There are 1,037 labels and 801 distinct words (`docs/popisky/SLOVA.md`).
 
-![popisky u koupajících se žen na f80r, deset popisků v horní řadě](../../images/popisky/f80r.jpg)
+![labels by the bathing women on f80r, ten labels in the upper row](../../images/popisky/f80r.jpg)
 
-**Co se testuje.** Pro každou kresbu s aspoň pěti popisky podíl dvojic se stejným jádrem, průměrná vzdálenost popisků a počet doslova stejných dvojic, proti losování stejného počtu slov ze čtyř zdrojů. Stejné jako losování z téže stránky: popisek je slovo ve stavu stránky. Podobnější: popisky se odvozují jeden z druhého (řada). Méně shod: písař rozlišoval věci (jména). Víc shod: třídy nebo hodnoty (M3). Měří `scripts/archive/analysis/todo_mechanism.py t7`; 62 skupin, 3 117 dvojic, 300 losování. Zápis: rukopis | průměr losování (odchylek).
+**What is tested.** For every drawing with at least five labels the share of pairs with the same core, the mean distance of the labels and the number of literally equal pairs, against a draw of the same number of words from four sources. The same as a draw from the same page: a label is a word in the state of the page. More similar: the labels are derived from one another (a row). Fewer agreements: the scribe distinguished things (names). More agreements: classes or values (M3). Measured by `scripts/archive/analysis/todo_mechanism.py t7`; 62 groups, 3,117 pairs, 300 draws. Format: manuscript | mean of the draws (deviations).
 
-| zdroj losování | skupin | stejné jádro % | vzdálenost | stejné dvojice |
+| source of the draw | groups | same core % | distance | same pairs |
 |---|---|---|---|---|
-| popisky oddílu | 62 | 3,66 \| 2,84 (+1,5) | 0,68 \| 0,70 (−3,2) | 22 \| 10,2 (+3,4) |
-| konce řádků stránky, tvar s `o-` | 33 | 3,36 \| 2,95 (+0,7) | 0,71 \| 0,76 (−6,3) | 6 \| 17,5 (−3,1) |
-| konce řádků jiné stránky archu | 35 | 3,43 \| 2,76 (+1,3) | 0,70 \| 0,76 (−5,9) | 6 \| 15,6 (−2,4) |
-| slova textu stránky stejné délky | 58 | 3,65 \| 4,89 (−1,8) | 0,67 \| 0,66 (+0,7) | 21 \| 41,2 (−3,0) |
+| labels of the section | 62 | 3.66 \| 2.84 (+1.5) | 0.68 \| 0.70 (−3.2) | 22 \| 10.2 (+3.4) |
+| line ends of the page, shape with `o-` | 33 | 3.36 \| 2.95 (+0.7) | 0.71 \| 0.76 (−6.3) | 6 \| 17.5 (−3.1) |
+| line ends of another page of the sheet | 35 | 3.43 \| 2.76 (+1.3) | 0.70 \| 0.76 (−5.9) | 6 \| 15.6 (−2.4) |
+| words of the text of the page of the same length | 58 | 3.65 \| 4.89 (−1.8) | 0.67 \| 0.66 (+0.7) | 21 \| 41.2 (−3.0) |
 
-| kontroly (proti všem takto vyrobeným popiskům) | stejné jádro % | vzdálenost | stejné dvojice |
+| checks (against all labels made in this way) | same core % | distance | same pairs |
 |---|---|---|---|
-| jména, každé jednou ve skupině | 0,22 \| 0,36 (−1,1) | 0,88 \| 0,88 (+0,5) | 0 \| 5,7 (−2,4) |
-| římská čísla od 1 | 2,34 \| 10,12 (−11,8) | 0,65 \| 0,61 (+4,2) | 0 \| 242,6 (−15,2) |
-| římská čísla náhodná | 8,15 \| 7,41 (+1,1) | 0,59 \| 0,59 (+0,5) | 115 \| 103,7 (+1,2) |
-| deset tříd, stejné šance | 19,96 \| 19,99 (0,0) | 0,51 \| 0,50 (+0,1) | 579 \| 577,5 (0,0) |
-| deset tříd, dvě oblíbené na skupinu | 25,99 \| 18,01 (+6,8) | 0,48 \| 0,54 (−4,8) | 729 \| 465,2 (+8,4) |
+| names, each once in a group | 0.22 \| 0.36 (−1.1) | 0.88 \| 0.88 (+0.5) | 0 \| 5.7 (−2.4) |
+| Roman numerals from 1 | 2.34 \| 10.12 (−11.8) | 0.65 \| 0.61 (+4.2) | 0 \| 242.6 (−15.2) |
+| Roman numerals random | 8.15 \| 7.41 (+1.1) | 0.59 \| 0.59 (+0.5) | 115 \| 103.7 (+1.2) |
+| ten classes, equal chances | 19.96 \| 19.99 (0.0) | 0.51 \| 0.50 (+0.1) | 579 \| 577.5 (0.0) |
+| ten classes, two favourite per group | 25.99 \| 18.01 (+6.8) | 0.48 \| 0.54 (−4.8) | 729 \| 465.2 (+8.4) |
 
-Po oddílech: lázně (8 skupin) proti popiskům oddílu nic, proti slovům stránky stejné jádro 6,83 proti 15,79 % (−2,6); zodiak (26 skupin) proti popiskům oddílu stejné dvojice 15 proti 6,4 (+2,9); farmacie (21 až 22 skupin) proti slovům stránky stejné jádro 0,96 proti 2,87 % (−2,0).
+By sections: baths (8 groups) against the labels of the section nothing, against the words of the page same core 6.83 against 15.79% (−2.6); zodiac (26 groups) against the labels of the section same pairs 15 against 6.4 (+2.9); pharmacy (21 to 22 groups) against the words of the page same core 0.96 against 2.87% (−2.0).
 
-Výsledek: **popisky jedné kresby nejsou sourozenci víc, než dá stav stránky.** Proti popiskům celého oddílu jsou si o něco bližší (22 stejných dvojic proti 10), ale ten příklon celý vysvětlí stránka: proti slovům textu téže stránky stejné délky vyjde vzdálenost stejně (0,67 proti 0,66). Nejsou to jména po jednom ani pořadová čísla a shod je míň, než by daly třídy (M3). Doslova stejných dvojic je míň než při losování z textu stránky (21 proti 41); mezi „písař se shodám vyhýbal“ a „popisky jsou vzácnější slova než běžný text“ výpis nerozliší. Meze: kontroly jsou jen proti losování z celku a používají jiný řez jádra.
+Result: **the labels of one drawing are not siblings more than the state of the page gives.** Against the labels of the whole section they are somewhat closer (22 equal pairs against 10), but that inclination is entirely explained by the page: against the words of the text of the same page of the same length the distance comes out the same (0.67 against 0.66). They are neither names one by one nor ordinal numbers and there are fewer agreements than classes would give (M3). Literally equal pairs are fewer than in a draw from the text of the page (21 against 41); between "the scribe avoided agreements" and "labels are rarer words than ordinary text" the printout does not distinguish. Limits: the checks are only against a draw from the whole and use a different cut of the core.
 
-Do popisku se tak vejdou tři až pět bitů o věci a věcí je přes osm set; že totéž slovo stojí u různých věcí, je při tomhle rozpočtu nutné. Popisek nese nejvýš značku, které rozumí ten, kdo jméno zná; jméno nést nemůže (námitka RemoteFox „k obrázku se píše jméno“ platí).
+Into a label thus fit three to five bits about the thing and there are over eight hundred things; that the same word stands by different things is necessary with this budget. A label carries at most a mark that is understood by the one who knows the name; it cannot carry the name (RemoteFox's objection "a name is written by the picture" holds).
 
-### Stroje P1 až P10
+### Machines P1 to P10
 
-Všechny píšou slabiku jako jedno slovo: začátek slabiky (do první samohlásky) vybere přední kus, zbytek slabiky počet `e` a zadní kus, jako M7. Liší se tím, co se kdy hýbe. Kotouče nesou 17 nejčastějších předních a zadních kusů rukopisu. Měřeno jako rodina šifer na 50 textech psaných latinkou (20 000 slov, řádky po 10 slovech, odstavce po 8 řádcích, „arch“ po 300 slovech, „stránka“ po 150), k tomu míry vlastnosti, ze které stroj vychází, spočítané touž funkcí na stroji i na rukopisu (rukopis v blocích po 300 slovech uvnitř archů). „Čte se zpět“ je podíl jednoznačně čitelných slabik. Každý obrázek má pomůcku v klidu, zápis AQUA po slabikách a výsledek se dvěma nastaveními. Věta je vždy `aqua vite bis in die`.
+All write a syllable as one word: the beginning of the syllable (up to the first vowel) chooses the front piece, the remainder of the syllable the number of `e` and the back piece, as M7. They differ in what moves when. The discs carry the 17 most frequent front and back pieces of the manuscript. Measured as a family of ciphers on 50 texts written in the Latin alphabet (20,000 words, lines of 10 words, paragraphs of 8 lines, a "sheet" of 300 words, a "page" of 150), plus the measures of the property from which the machine starts, computed by the same function on the machine and on the manuscript (the manuscript in blocks of 300 words within sheets). "Reads back" is the share of unambiguously readable syllables. Every figure has the aid at rest, the spelling of AQUA by syllables and a result with two settings. The sentence is always `aqua vite bis in die`.
 
-#### P1. Popisek říká, jak je kotouč natočený
+#### P1. A label says how the disc is turned
 
-![P1: kolo se zeleným kotoučem, popisek kresby říká, kam kotouč natočit; zápis slova AQUA](../../images/stroje/popisky_01_popisek_nastavuje.svg)
+![P1: a wheel with a green disc, the label of the drawing says where to turn the disc; the spelling of the word AQUA](../../images/stroje/popisky_01_popisek_nastavuje.svg)
 
-**Z čeho vychází.** Z dojmu RemoteFox, že první písmeno popisku něco nastavuje, a z toho, že popisky nosí módu stránky. Kotouč s jednou polohou na kresbu, kterou popisek zapíše svým prvním kusem.
+**What it starts from.** From RemoteFox's impression that the first letter of a label sets something, and from the fact that labels carry the fashion of the page. A disc with one position per drawing, which the label records by its first piece.
 
-**Pomůcka.** Deska s popsanými kruhy a na kolíku kotouč zadních kusů s červenou značkou; jedna pohyblivá část se 17 polohami, přestavovaná u každé kresby (ve stroji za 150 slov).
+**The aid.** A board with written circles and on a peg a disc of back pieces with a red mark; one movable part with 17 positions, reset for every drawing (in the machine per 150 words).
 
-**Vstup.** Slabiky; u kresby první slabika jména věci. **Stav.** Natočení kotouče, zapsané v popisku.
+**Input.** Syllables; for a drawing the first syllable of the name of the thing. **State.** The turn of the disc, recorded in the label.
 
-**Krok.**
-1. U nové kresby natoč kotouč a popisek začni předním kusem, na který ukazuje značka; za něj počet `e` a zadní kus první slabiky jména.
-2. Začátek slabiky dá přední kus, zbytek počet `e` a zadní kus z kotouče.
+**Step.**
+1. At a new drawing turn the disc and begin the label with the front piece to which the mark points; after it the number of `e` and the back piece of the first syllable of the name.
+2. The beginning of the syllable gives the front piece, the remainder the number of `e` and the back piece from the disc.
 
-**Příklad.**
+**Example.**
 
 ```
-kresba s popiskem ot…  (popisek nádoby s vodou: otody)
+drawing with a label ot…  (label of a vessel with water: otody)
   aqua vite bis in die  chody teal ko qokr cthy chol eeol
-kresba s popiskem ok…  (popisek nádoby s vodou: okam)
+drawing with a label ok…  (label of a vessel with water: okam)
   aqua vite bis in die  cham teain kr qokair cthaiin chal eeal
 ```
 
-**Co vyrobí.** Popisky jedné kresby se stejným začátkem.
+**What it produces.** Labels of one drawing with the same beginning.
 
-**Co změřeno.** Dvojice popisků stránky se stejným prvním znakem 96 % (rukopis 33 % ruka 1, 53 % ruka 2); první znak popisku → mód stránky 2,306 bitu (rukopis 0,038 a 0,045); popisky na `o` 19 % (rukopis 54 a 64 %). Fakta 9, návaznost slov 0,231, jader 0,026, koncovka → jádro 0,032, čtyři jádra 51 %, délka 1,38, různých slov 800.
+**What was measured.** Pairs of labels of a page with the same first sign 96% (manuscript 33% hand 1, 53% hand 2); first sign of the label → fashion of the page 2.306 bits (manuscript 0.038 and 0.045); labels on `o` 19% (manuscript 54 and 64%). Facts 9, word linkage 0.231, cores 0.026, ending → core 0.032, four cores 51%, length 1.38, distinct words 800.
 
-**Verdikt: nedává smysl.** Popisky jedné stránky by měly skoro vždy stejný začátek a první znak by předpověděl módu stránky o dva bity; v rukopisu je obojí na úrovni běžného textu.
+**Verdict: makes no sense.** The labels of one page would almost always have the same beginning and the first sign would predict the fashion of the page by two bits; in the manuscript both are at the level of ordinary text.
 
-#### P2. Popisek je slovo psané z klidové polohy
+#### P2. A label is a word written from the rest position
 
-![P2: kolo bez pohyblivých částí a tabulka švu; zápis slova AQUA a popisek k růži](../../images/stroje/popisky_02_klidova_poloha.svg)
+![P2: a wheel without movable parts and a seam table; the spelling of the word AQUA and a label for a rose](../../images/stroje/popisky_02_klidova_poloha.svg)
 
-**Z čeho vychází.** Začátek popisku odpovídá řádku tabulky švu „po `-n`, `-r`, `-s`“, koncovka konci řádku. Pomůcka potřebuje díl, který píše začátek podle konce slova před ním, s klidovou polohou „nic před tím = `o-`“, zvláštním řádkem pro začátek řádku a tvarem před pauzou.
+**What it starts from.** The beginning of a label corresponds to the row of the seam table "after `-n`, `-r`, `-s`", the ending to the end of a line. The aid needs a part that writes the beginning by the end of the word before it, with the rest position "nothing before it = `o-`", a special row for the start of a line and a shape before a pause.
 
-**Pomůcka.** Deska s kruhy a přilepeným kotoučem zadních kusů (v modrém kruhu střed slova bez začátku) a tabulka švu na pergamenu (řádky „začátek řádku“, „po `-y`“, „po `-n`“, „po `-r`“, „po `-l`“, „nic před tím“; sloupce `o-`, `qo-`, `y-`, nic). Žádná pohyblivá část.
+**The aid.** A board with circles and a glued-on disc of back pieces (in the blue circle the middle of the word without a beginning) and a seam table on parchment (rows "start of a line", "after `-y`", "after `-n`", "after `-r`", "after `-l`", "nothing before it"; columns `o-`, `qo-`, `y-`, nothing). No movable part.
 
-**Vstup.** Slabiky. **Stav.** Poslední znak právě napsaného slova a to, jestli je začátek řádku.
+**Input.** Syllables. **State.** The last sign of the word just written and whether it is the start of a line.
 
-**Krok.**
-1. Začátek slabiky dá střed slova, zbytek počet `e` a zadní kus.
-2. Začíná-li střed holým vysokým znakem, napiš před něj začátek z řádku tabulky švu; na začátku řádku řádek „začátek řádku“, v popisku `o-`.
-3. Na konci řádku a v popisku přidej za `-ar`, `-al`, `-ol`, `-or` někdy `-y` (ve stroji 30 %).
+**Step.**
+1. The beginning of the syllable gives the middle of the word, the remainder the number of `e` and the back piece.
+2. If the middle begins with a bare gallows, write before it the beginning from the row of the seam table; at the start of a line the row "start of a line", in a label `o-`.
+3. At the end of a line and in a label add after `-ar`, `-al`, `-ol`, `-or` sometimes `-y` (in the machine 30%).
 
-**Příklad.**
+**Example.**
 
 ```
 aqua vite bis in die   dy chcther chckhy qokaiin opain o sheeo
-tytéž slabiky jako popisky: dy chcther chckhy okaiin opain o sheeo
-rosa na začátku řádku  tol tchdy;   po slově chedy: qotol;   popisek: otol
+the same syllables as labels: dy chcther chckhy okaiin opain o sheeo
+rosa at the start of a line  tol tchdy;   after the word chedy: qotol;   label: otol
 ```
 
-**Co vyrobí.** Šev mezi slovy, popisky na `o-`, koncovky popisků jako na konci řádku.
+**What it produces.** The seam between words, labels in `o-`, endings of labels as at the end of a line.
 
-**Co změřeno.** Popisky na `o` před vysokým znakem 100 % (rukopis 80 a 90 %); šev 0,135 bitu (rukopis 0,139 ruka 1, 0,258 ruka 2); stejný první znak popisků stránky 30 % (33 a 53 %). Fakta 10, návaznost slov 0,563, jader 0,292, koncovka → jádro 0,285, čtyři jádra 36 %, délka 1,46, různých slov 1 274.
+**What was measured.** Labels in `o` before a gallows 100% (manuscript 80 and 90%); seam 0.135 bits (manuscript 0.139 hand 1, 0.258 hand 2); the same first sign of the labels of a page 30% (33 and 53%). Facts 10, word linkage 0.563, cores 0.292, ending → core 0.285, four cores 36%, length 1.46, distinct words 1,274.
 
-**Verdikt: dává smysl jako popis popisků a švu, ne jako šifra:** šifra po slabikách nechá návaznost 0,563 a začátek řízený předchozím slovem stopu 0,285.
+**Verdict: makes sense as a description of labels and the seam, not as a cipher:** a cipher by syllables leaves a linkage of 0.563 and a beginning governed by the previous word a trace of 0.285.
 
-#### P3. Kotouč zadních kusů vyměněný na každém archu
+#### P3. A disc of back pieces swapped on every sheet
 
-![P3: kolo s výměnným kotoučem; vedle kotouč pro další arch; zápis slova AQUA](../../images/stroje/popisky_03_vymeneny_kotouc.svg)
+![P3: a wheel with a swappable disc; beside it the disc for the next sheet; the spelling of the word AQUA](../../images/stroje/popisky_03_vymeneny_kotouc.svg)
 
-**Z čeho vychází.** Z obliby koncovek po arších (H3 až H6) v podobě „na každém archu jiný kotouč“: tytéž zadní kusy v jiném pořadí.
+**What it starts from.** From the preference for endings by sheets (H3 to H6) in the form "a different disc on every sheet": the same back pieces in a different order.
 
-**Pomůcka.** Deska s kruhy a několik kotoučů z pergamenu, na archu se nasadí jeden; jedna výměnná část, jednou za arch. **Vstup.** Slabiky. **Stav.** Nasazený kotouč.
+**The aid.** A board with circles and several discs of parchment, one is put on for a sheet; one swappable part, once per sheet. **Input.** Syllables. **State.** The disc put on.
 
-**Krok.** Na novém archu nasaď kotouč archu; začátek slabiky dá přední kus, zbytek počet `e` a místo na kotouči.
+**Step.** On a new sheet put on the disc of the sheet; the beginning of the syllable gives the front piece, the remainder the number of `e` and the place on the disc.
 
-**Příklad.**
-
-```
-první arch  aqua: char teody   aqua vite bis in die: char teody kain qokal cthdy chaiin eeaiin
-další arch  aqua: chody tel    aqua vite bis in die: chody tel kain qokor cthdy chair eeair
-```
-
-**Co změřeno.** Pořadová korelace podílů zadních kusů dvou bloků 0,00 (rukopis 0,67 až 0,70); seřazené podíly 0,043 (0,047 až 0,061); blok → zadní kus 0,365 bitu (0,115 až 0,147). Fakta 9, návaznost slov 0,113 (dva texty z 50 do 0,025), jader 0,020, koncovka → jádro 0,016, čtyři jádra 51 %, délka 1,38, různých slov 794.
-
-**Verdikt: nedává smysl.** Vyměněný kotouč rozbije pořadí podílů mezi archy a dá trojnásobnou oblibu; v rukopisu se mění výška podílů, ne to, který kus je nejčastější.
-
-#### P4. Kotouč zadních kusů pootočený na každém archu (= M7 A)
-
-![P4: kolo se zeleným kotoučem pootočeným jednou za arch; zápis slova AQUA](../../images/stroje/popisky_04_pootoceny_kotouc.svg)
-
-**Z čeho vychází.** Z téže obliby v podobě „kotouč se na archu pootočí“; je to M7 A (šifra „syllables, two discs“ ve `scripts/archive/cipher_family.py`), tady s mírami archu.
-
-**Pomůcka.** Deska s kruhy a kotouč zadních kusů na kolíku; jedna pohyblivá část se 17 polohami, jednou za arch. **Vstup.** Slabiky. **Stav.** Natočení kotouče.
-
-**Krok.** Jako P3, jen se kotouč pootočí.
-
-**Příklad.**
+**Example.**
 
 ```
-první arch  aqua: chor tey     aqua vite bis in die: chor tey kal qokain cthr chs ees
-další arch  aqua: cham teain   aqua vite bis in die: cham teain kr qokair cthaiin chal eeal
+first sheet  aqua: char teody   aqua vite bis in die: char teody kain qokal cthdy chaiin eeaiin
+next sheet   aqua: chody tel    aqua vite bis in die: chody tel kain qokor cthdy chair eeair
 ```
 
-**Co změřeno.** Pořadová korelace 0,00, seřazené podíly 0,041, blok → zadní kus 0,367 bitu. Text podle `data/results/2026-10-02_cipher_family/cipher_family_run3.txt` (neměřeno znovu): fakta 10, návaznost slov 0,277, jader 0,032, koncovka → jádro 0,026, čtyři jádra 51 %, délka 1,38, různých slov 797.
+**What was measured.** Rank correlation of the back-piece shares of two blocks 0.00 (manuscript 0.67 to 0.70); sorted shares 0.043 (0.047 to 0.061); block → back piece 0.365 bits (0.115 to 0.147). Facts 9, word linkage 0.113 (two texts out of 50 up to 0.025), core 0.020, ending → core 0.016, four cores 51 %, length 1.38, distinct words 794.
 
-**Verdikt: nedává smysl.** Pootočení kamkoli je v míře archu totéž co výměna; pootočení o jedno místo by korelaci udrželo, ale nechá seřazené podíly beze změny. Pevné krokování po slově, které řídí aspoň polovinu slov, je navíc vyloučené měřením: hledání period kol v rukopisu žádnou periodu od 2 do 40 nenašlo a zasazené kolo s 4 až 17 polohami najde pokaždé (`docs/pozorovani/periody_kol.md`).
+**Verdict: does not make sense.** The replaced disc breaks the order of the shares between sheets and gives a threefold preference; in the manuscript the height of the shares changes, not which piece is the most frequent.
 
-#### P5. Přední kotouč se nevrací
+#### P4. Back-piece disc turned on every sheet (= M7 A)
 
-![P5: kolo s otočným modrým kotoučem na kraji, který se po každém slově přetočí; zápis slova AQUA](../../images/stroje/popisky_05_setrvacnost.svg)
+![P4: wheel with a green disc turned once per sheet; spelling of the word AQUA](../../images/stroje/popisky_04_pootoceny_kotouc.svg)
 
-**Z čeho vychází.** Z ozvěny jádra do tří čtyř slov, vyložené jako setrvačnost: přední kus drží, dokud ho vstup nepohne. Začátek slabiky říká, o kolik přední kotouč pootočit; nejčastější začátek (samohláska) ho nepootočí.
+**Where it comes from.** From the same preference in the form "the disc is turned on the sheet"; it is M7 A (the cipher "syllables, two discs" in `scripts/archive/cipher_family.py`), here with the sheet measures.
 
-**Pomůcka.** Tři kotouče z pergamenu na kolíku (deska se začátky slabik, modrý kotouč předních kusů na kraji, kotouč zbytků a zadních kusů); jedna pohyblivá část, po každém slově, domů na začátku řádku. **Vstup.** Slabiky. **Stav.** Přední kus slova před tím.
+**Aid.** A board with rings and a disc of back pieces on a peg; one moving part with 17 positions, once per sheet. **Input.** Syllables. **State.** The turn of the disc.
 
-**Krok.**
-1. Nad začátkem slabiky je na modrém kotouči, jak právě stojí, přední kus.
-2. Zbytek slabiky dá počet `e` a zadní kus.
-3. Otoč modrým kotoučem, až bude napsaný přední kus pod ukazatelem; na začátku řádku ho vrať domů.
+**Step.** As in P3, only the disc is turned.
 
-**Příklad.**
+**Example.**
 
 ```
-na začátku řádku  aqua: chdy ter   aqua vite bis in die: chdy ter oy otaiin qokain qoko okeeo
-uvnitř řádku      aqua: otdy sher  aqua vite bis in die: otdy sher ty ykaiin sain so qoeeo
+first sheet  aqua: chor tey     aqua vite bis in die: chor tey kal qokain cthr chs ees
+next sheet   aqua: cham teain   aqua vite bis in die: cham teain kr qokair cthaiin chal eeal
 ```
 
-**Co změřeno.** Sousedé se stejným předním kusem nad zamícháním v řádku 0,077 (rukopis +0,001 až +0,012); čtyři jádra 64 %. Fakta 6, návaznost slov 0,383, jader 0,024, koncovka → jádro 0,031, délka 1,39, různých slov 852.
+**What was measured.** Rank correlation 0.00, sorted shares 0.041, block → back piece 0.367 bits. Text according to `data/results/2026-10-02_cipher_family/cipher_family_run3.txt` (not measured again): facts 10, word linkage 0.277, core 0.032, ending → core 0.026, four cores 51 %, length 1.38, distinct words 797.
 
-**Verdikt: nedává smysl.** Přední kus, který se drží, je vidět okamžitě a zvedne čtyři jádra na 64 %; ozvěna rukopisu je barva řádku.
+**Verdict: does not make sense.** A turn to anywhere is, at the sheet level, the same as a replacement; a turn by one place would keep the correlation but leaves the sorted shares unchanged. A fixed stepping per word that drives at least half of the words is moreover excluded by measurement: the search for wheel periods in the manuscript found no period from 2 to 40, and it finds a planted wheel with 4 to 17 positions every time (`docs/pozorovani/periody_kol.md`).
 
-#### P6. Tři kroužky na tyčce se zarážkami
+#### P5. The front disc does not return
 
-![P6: tyčka se třemi kroužky a kolíčky mezi nimi; řádek tabulky se zavřenými polohami; zápis slova AQUA](../../images/stroje/popisky_06_zarazky.svg)
+![P5: wheel with a rotating blue disc on the edge that is turned again after every word; spelling of the word AQUA](../../images/stroje/popisky_05_setrvacnost.svg)
 
-**Z čeho vychází.** Z gramatiky: zavřená políčka tvoří třídy a tři zarážky jich pokryjí 78 %. Tři části na jedné ose a mezi nimi zarážky.
+**Where it comes from.** From the echo of the core within three or four words, interpreted as inertia: the front piece holds until the input moves it. The beginning of the syllable says by how much to turn the front disc; the most frequent beginning (a vowel) does not turn it.
 
-**Pomůcka.** Dřevěná tyčka se třemi kroužky (17, 3 a 17 stran) a kolíčky mezi nimi, které některé polohy nepustí; dva seznamy na pergamenu (začátky a zbytky slabik v pořadí). Tři pohyblivé části. **Vstup.** Slabiky. **Stav.** Žádný; zarážky jsou pevné.
+**Aid.** Three parchment discs on a peg (a board with syllable beginnings, a blue disc of front pieces on the edge, a disc of remainders and back pieces); one moving part, after every word, home at the start of a line. **Input.** Syllables. **State.** The front piece of the word before.
 
-**Krok.**
-1. Začátek slabiky má v seznamu místo; tolikátou stranu předního kroužku obrať k sobě.
-2. Zbytek slabiky má v seznamu místo n; otáčej kroužkem `e` a zadním kroužkem a počítej jen polohy, které zarážky pustí; nastav n-tou.
-3. Opiš tři strany.
+**Step.**
+1. Above the beginning of the syllable, on the blue disc, as it currently stands, is the front piece.
+2. The remainder of the syllable gives the number of `e` and the back piece.
+3. Turn the blue disc until the written front piece is under the pointer; at the start of a line, return it home.
 
-**Příklad.**
-
-```
-se zarážkami  aqua: chdy teeos   aqua vite bis in die: chdy teeos ky qokaiin cthain cham am
-bez zarážek   aqua: chdy ter     aqua vite bis in die: chdy ter ky qokaiin cthain cho eeo
-```
-
-**Co změřeno.** Slova v políčkách zavřených zarážkami 0 % (rukopis 2 až 4 %, ostatní stroje 18 až 33 %); použitá políčka 44 % (rukopis 40 až 46 %, ostatní stroje 50 až 98 %); slova, jejichž zadní kus bere `e` skoro vždy nebo skoro nikdy, 36 % (rukopis 28, 66 a 70 %, ostatní stroje 0 až 13 %); počet `e` ~ zadní kus 0,133 bitu (rukopis 0,12 až 0,42). Čte se zpět 82 % slabik. Fakta 8, návaznost slov 0,660, jader 0,095, koncovka → jádro 0,142, čtyři jádra 68 %, délka 1,35, různých slov 378.
-
-**Verdikt: dává smysl jako popis stavby slova** (jediný stroj, který vyrobí zavřená políčka i vazbu `e` na zadní kus), **ne jako šifra:** pořadí řeči zůstane vidět (0,660) a zarážky ubírají polohy, takže se hůř čte zpět.
-
-#### P7. Mřížka s okénky položená na tabulce
-
-![P7: tabulka na listu a mřížka s okénky položená jinak na každém archu; zápis slova AQUA](../../images/stroje/popisky_07_mrizka.svg)
-
-**Z čeho vychází.** Tabulka je ze dvou třetin plná a [arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) má oblibu, která se týká všech předních kusů: mřížka s okénky, přiložená na každém archu jinak, zakryje třetinu tabulky, na každém archu jinou.
-
-**Pomůcka.** Tabulka na listu (řádek pro přední kus, sloupce zadních kusů třikrát pro žádné, jedno a dvě `e`) a druhý list s vyřezanými okénky; jedna pohyblivá část, jednou za arch. **Vstup.** Slabiky. **Stav.** Posun mřížky.
-
-**Krok.** Na novém archu přilož mřížku posunutou na místo archu; začátek slabiky vybere řádek, zbytek říká, kolikáté viditelné políčko opsat.
-
-**Příklad.**
+**Example.**
 
 ```
-první arch  aqua: chol teel    aqua vite bis in die: chol teel kdy qokar cthody chr edy
-další arch  aqua: chdy teeal   aqua vite bis in die: chdy teeal kdy qokol ctho cham air
+at the start of a line  aqua: chdy ter   aqua vite bis in die: chdy ter oy otaiin qokain qoko okeeo
+inside a line           aqua: otdy sher  aqua vite bis in die: otdy sher ty ykaiin sain so qoeeo
 ```
 
-**Co změřeno.** Pořadová korelace 0,52 (rukopis 0,67 až 0,70), seřazené podíly 0,023 (0,047 až 0,061), blok → zadní kus 0,078 bitu (0,115 až 0,147). Čte se zpět 87 %. Fakta 10, návaznost slov 0,134, jader 0,020, koncovka → jádro 0,034, čtyři jádra 59 %, délka 1,42, různých slov 806.
+**What was measured.** Neighbours with the same front piece above the shuffle in the line 0.077 (manuscript +0.001 to +0.012); four cores 64 %. Facts 6, word linkage 0.383, core 0.024, ending → core 0.031, length 1.39, distinct words 852.
 
-**Verdikt: nedává smysl,** ze strojů měněných s archem je ale nejblíž: pořadí podílů udrží zčásti, oblibu dá slabší a pořadí řeči zůstane vidět.
+**Verdict: does not make sense.** A front piece that holds is visible at once and raises the four cores to 64 %; the echo of the manuscript is the colour of the line.
 
-#### P8. Počet `e` jako přenos ze zadního kotouče
+#### P6. Three small rings on a rod with stops
 
-![P8: kolo se zeleným kotoučem se značkou a dva kamínky; zápis slova AQUA](../../images/stroje/popisky_08_prenos_e.svg)
+![P6: rod with three small rings and pegs between them; table row with closed positions; spelling of the word AQUA](../../images/stroje/popisky_06_zarazky.svg)
 
-**Z čeho vychází.** Z otázky, jestli je počet `e` počítadlo, které přičte, když zadní kotouč přeteče přes svůj začátek. P4 se značkou na kotouči: leží-li zbytek slabiky za značkou, přičte se jedno `e`.
+**Where it comes from.** From the grammar: the closed cells form classes and three stops cover 78 % of them. Three parts on one axis with stops between them.
 
-**Pomůcka.** Deska s kruhy, kotouč zadních kusů se značkou a dva kamínky; jedna pohyblivá část, jednou za arch. **Vstup.** Slabiky. **Stav.** Natočení kotouče a s ním místo přenosu.
+**Aid.** A wooden rod with three small rings (17, 3 and 17 sides) and pegs between them that do not let some positions through; two lists on parchment (beginnings and remainders of syllables in order). Three moving parts. **Input.** Syllables. **State.** None; the stops are fixed.
 
-**Krok.**
-1. Jako P4.
-2. Leží-li zbytek po směru hodin od ukazatele až za značkou, přidej kamínek, o jedno `e` víc; po dvou `e` se počítá znovu.
+**Step.**
+1. The beginning of the syllable has a place in the list; turn that many sides of the front ring toward you.
+2. The remainder of the syllable has place n in the list; turn the `e` ring and the back ring and count only the positions that the stops let through; set the n-th one.
+3. Copy the three sides.
 
-**Příklad.**
-
-```
-první arch  aqua: chor teey     aqua vite bis in die: chor teey kal qokain cthr chs ees
-další arch  aqua: cham teeain   aqua vite bis in die: cham teeain kr qokair ctheaiin cheal al
-```
-
-**Co změřeno.** Počet `e` ~ zadní kus 0,067 bitu (rukopis 0,121 ruka 1, 0,41 až 0,42 ruce 2 a 3); slova se zadním kusem, který `e` bere skoro vždy nebo skoro nikdy, 12 % (28 až 70 %); slova v zavřených políčkách 33 % (2 až 4 %). Fakta 9, návaznost slov 0,330, jader 0,043, koncovka → jádro 0,027, čtyři jádra 43 %, délka 1,46, různých slov 818.
-
-**Verdikt: nedává smysl.** Přenos dá každému zadnímu kusu všechny počty `e`; rukopis má kusy, které `e` berou skoro vždy (`dy`, `ody`, `os`), a jiné skoro nikdy (`aiin`, `ain`, `ar`, `al`, `l`, `r`): počet `e` je zarážka, ne přenos.
-
-#### P9. Seznam archu a kolo
-
-![P9: seznam čtyřiceti slov psaný pro arch a kolo pro ostatní slova; zápis slova AQUA](../../images/stroje/popisky_09_seznam_archu.svg)
-
-**Z čeho vychází.** Arch ví o celém slově 0,087 bitu, víc než o kterékoli části, a slovník má těžkou hlavu. Nomenklátor: nejčastější slova mají hotový zápis v seznamu psaném pro každý arch znovu, ostatní se píšou po slabikách.
-
-**Pomůcka.** Seznam čtyřiceti slov na pergamenu (přední kus, `ee`, zadní kus) a kolo bez `ee`, aby se slovo ze seznamu poznalo. Žádná pohyblivá část, seznam se mění za arch. **Vstup.** Slova. **Stav.** Seznam archu.
-
-**Krok.** Je slovo v seznamu archu? Opiš jeho zápis; jinak ho napiš po slabikách.
-
-**Příklad.**
+**Example.**
 
 ```
-první arch  aqua: cheeair    aqua vite bis in die: cheeair ky qokaiin cthain qokees o
-další arch  aqua: ctheeair   aqua vite bis in die: ctheeair ky qokaiin cthain deer o
+with stops     aqua: chdy teeos   aqua vite bis in die: chdy teeos ky qokaiin cthain cham am
+without stops  aqua: chdy ter     aqua vite bis in die: chdy ter ky qokaiin cthain cho eeo
 ```
 
-**Co změřeno.** Blok → celé slovo 0,323 bitu (rukopis 0,057 až 0,151); slova ze seznamu 24 %. Fakta 8, návaznost slov 0,577, jader 0,072, koncovka → jádro 0,108, čtyři jádra 52 %, délka 1,44, různých slov 756.
+**What was measured.** Words in cells closed by the stops 0 % (manuscript 2 to 4 %, other machines 18 to 33 %); cells used 44 % (manuscript 40 to 46 %, other machines 50 to 98 %); words whose back piece takes `e` almost always or almost never 36 % (manuscript 28, 66 and 70 %, other machines 0 to 13 %); number of `e` ~ back piece 0.133 bits (manuscript 0.12 to 0.42). 82 % of syllables read back. Facts 8, word linkage 0.660, core 0.095, ending → core 0.142, four cores 68 %, length 1.35, distinct words 378.
 
-**Verdikt: nedává smysl.** Seznam archu dá několikrát silnější oblibu celých slov a slova psaná kolem nesou pořadí řeči.
+**Verdict: makes sense as a description of word construction** (the only machine that produces both the closed cells and the tie of `e` to the back piece), **not as a cipher:** the order of speech stays visible (0.660) and the stops take away positions, so it reads back worse.
 
-#### P10. Dvě sady kotoučů, pro každou ruku jedna
+#### P7. A grille with windows laid on the table
 
-![P10: kolo ruky 1 a kusy kola ruky 2; zápis slova AQUA oběma](../../images/stroje/popisky_10_dve_sady.svg)
+![P7: table on a folio and a grille with windows laid differently on every sheet; spelling of the word AQUA](../../images/stroje/popisky_07_mrizka.svg)
 
-**Z čeho vychází.** Ruka 1 a ruka 2 píšou jiné přední i zadní kusy se zčásti podobným rozložením: tentýž stroj, každý písař s vlastními kusy. Nic se neotáčí, takže je to i zkouška, co dá pevný stroj.
+**Where it comes from.** The table is two thirds full and the [sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) has a preference that concerns all front pieces: a grille with windows, laid on differently on every sheet, covers a third of the table, a different third on every sheet.
 
-**Pomůcka.** Dvě kola stavby P4 s přilepeným kotoučem, každé s kusy své ruky; žádná pohyblivá část. **Vstup.** Slabiky. **Stav.** Která ruka píše.
+**Aid.** A table on a folio (a row for the front piece, columns of back pieces three times for none, one and two `e`) and a second folio with cut-out windows; one moving part, once per sheet. **Input.** Syllables. **State.** The shift of the grille.
 
-**Krok.** Jako P4 bez otáčení, každý písař svým kolem.
+**Step.** On a new sheet, lay the grille shifted to the place of the sheet; the beginning of the syllable selects the row, the remainder says which visible cell to copy.
 
-**Příklad.**
+**Example.**
 
 ```
-kolo ruky 1  aqua: chol kcheos  aqua vite bis in die: chol kcheos ky daiin qotody chr seer
-kolo ruky 2  aqua: qoky ykeam   aqua vite bis in die: qoky ykeam kdy chaiin qool qokor oeeor
+first sheet  aqua: chol teel    aqua vite bis in die: chol teel kdy qokar cthody chr edy
+next sheet   aqua: chdy teeal   aqua vite bis in die: chdy teeal kdy qokol ctho cham air
 ```
 
-**Co změřeno.** Kolem ruky 2 doloženo v B 52 %, kolem ruky 1 v A 54 %. Bez otáčení pořadová korelace 0,69, seřazené podíly 0,012, blok → zadní kus 0,026 bitu: tolik obliby po arších dá samo téma vstupu. Fakta 8, návaznost slov 0,820, jader 0,093, koncovka → jádro 0,145, čtyři jádra 65 %, délka 1,44, různých slov 615.
+**What was measured.** Rank correlation 0.52 (manuscript 0.67 to 0.70), sorted shares 0.023 (0.047 to 0.061), block → back piece 0.078 bits (0.115 to 0.147). 87 % reads back. Facts 10, word linkage 0.134, core 0.020, ending → core 0.034, four cores 59 %, length 1.42, distinct words 806.
 
-**Verdikt: nedává smysl jako šifra** (pevné kolo nechá pořadí celé); ukazuje ale, že pevný stroj má pořadí podílů jako rukopis a oblibu jen asi pětkrát slabší, tedy chybí zesílení obliby, ne otáčení.
+**Verdict: does not make sense,** but of the machines changed with the sheet it is the closest: it keeps the order of the shares partly, gives a weaker preference and the order of speech stays visible.
 
-### Souhrn P1 až P10
+#### P8. Number of `e` as a carry from the back disc
 
-| stroj | vlastnost, ze které vychází | splní ji | návaznost slov | čtyři jádra | délka | fakta | verdikt |
+![P8: wheel with a green disc with a mark and two pebbles; spelling of the word AQUA](../../images/stroje/popisky_08_prenos_e.svg)
+
+**Where it comes from.** From the question whether the number of `e` is a counter that adds one when the back disc overflows over its beginning. P4 with a mark on the disc: if the remainder of the syllable lies beyond the mark, one `e` is added.
+
+**Aid.** A board with rings, a disc of back pieces with a mark and two pebbles; one moving part, once per sheet. **Input.** Syllables. **State.** The turn of the disc and with it the place of the carry.
+
+**Step.**
+1. As in P4.
+2. If the remainder lies, clockwise from the pointer, beyond the mark, add a pebble, one `e` more; after two `e` counting starts again.
+
+**Example.**
+
+```
+first sheet  aqua: chor teey     aqua vite bis in die: chor teey kal qokain cthr chs ees
+next sheet   aqua: cham teeain   aqua vite bis in die: cham teeain kr qokair ctheaiin cheal al
+```
+
+**What was measured.** Number of `e` ~ back piece 0.067 bits (manuscript 0.121 hand 1, 0.41 to 0.42 hands 2 and 3); words with a back piece that takes `e` almost always or almost never 12 % (28 to 70 %); words in closed cells 33 % (2 to 4 %). Facts 9, word linkage 0.330, core 0.043, ending → core 0.027, four cores 43 %, length 1.46, distinct words 818.
+
+**Verdict: does not make sense.** The carry gives every back piece all the counts of `e`; the manuscript has pieces that take `e` almost always (`dy`, `ody`, `os`) and others almost never (`aiin`, `ain`, `ar`, `al`, `l`, `r`): the number of `e` is a stop, not a carry.
+
+#### P9. List of the sheet and the wheel
+
+![P9: list of forty words written for the sheet and a wheel for the other words; spelling of the word AQUA](../../images/stroje/popisky_09_seznam_archu.svg)
+
+**Where it comes from.** The sheet knows 0.087 bits about the whole word, more than about any part, and the vocabulary has a heavy head. A nomenclator: the most frequent words have a ready spelling in a list written anew for every sheet, the others are written by syllables.
+
+**Aid.** A list of forty words on parchment (front piece, `ee`, back piece) and a wheel without `ee`, so that a word from the list can be recognised. No moving part, the list changes per sheet. **Input.** Words. **State.** The list of the sheet.
+
+**Step.** Is the word in the list of the sheet? Copy its spelling; otherwise write it by syllables.
+
+**Example.**
+
+```
+first sheet  aqua: cheeair    aqua vite bis in die: cheeair ky qokaiin cthain qokees o
+next sheet   aqua: ctheeair   aqua vite bis in die: ctheeair ky qokaiin cthain deer o
+```
+
+**What was measured.** Block → whole word 0.323 bits (manuscript 0.057 to 0.151); words from the list 24 %. Facts 8, word linkage 0.577, core 0.072, ending → core 0.108, four cores 52 %, length 1.44, distinct words 756.
+
+**Verdict: does not make sense.** The list of the sheet gives a several times stronger preference for whole words and the words written around it carry the order of speech.
+
+#### P10. Two sets of discs, one for each hand
+
+![P10: wheel of hand 1 and pieces of the wheel of hand 2; spelling of the word AQUA by both](../../images/stroje/popisky_10_dve_sady.svg)
+
+**Where it comes from.** Hand 1 and hand 2 write different front and back pieces with a partly similar distribution: the same machine, each scribe with his own pieces. Nothing turns, so it is also a test of what a fixed machine gives.
+
+**Aid.** Two wheels of the P4 construction with a glued-on disc, each with the pieces of its hand; no moving part. **Input.** Syllables. **State.** Which hand writes.
+
+**Step.** As in P4 without turning, each scribe with his own wheel.
+
+**Example.**
+
+```
+wheel of hand 1  aqua: chol kcheos  aqua vite bis in die: chol kcheos ky daiin qotody chr seer
+wheel of hand 2  aqua: qoky ykeam   aqua vite bis in die: qoky ykeam kdy chaiin qool qokor oeeor
+```
+
+**What was measured.** Attested around hand 2 in B 52 %, around hand 1 in A 54 %. Without turning, rank correlation 0.69, sorted shares 0.012, block → back piece 0.026 bits: that much preference across sheets is given by the topic of the input alone. Facts 8, word linkage 0.820, core 0.093, ending → core 0.145, four cores 65 %, length 1.44, distinct words 615.
+
+**Verdict: does not make sense as a cipher** (a fixed wheel leaves the order whole); it shows, however, that a fixed machine has the order of shares like the manuscript and a preference only about five times weaker, so what is missing is an amplification of the preference, not a turn.
+
+### Summary of P1 to P10
+
+| machine | property it is based on | satisfies it | word linkage | four cores | length | facts | verdict |
 |---|---|---|---|---|---|---|---|
-| P1 popisek nastavuje kotouč | první písmeno popisku | ne: stejný začátek 96 % (33 až 53 %) | 0,231 | 51 % | 1,38 | 9 | nedává |
-| P2 klidová poloha | začátek popisku jako po souhlásce | ano: `o-` 100 % (80 až 90 %), šev 0,135 | 0,563 | 36 % | 1,46 | 10 | jako popis ano |
-| P3 vyměněný kotouč | obliba po arších | ne: pořadí podílů 0,00 (0,7) | 0,113 | 51 % | 1,38 | 9 | nedává |
-| P4 pootočený kotouč | obliba po arších | ne: pořadí podílů 0,00 | 0,277 | 51 % | 1,38 | 10 | nedává |
-| P5 setrvačnost | ozvěna | ne: sousedé 0,077 (do 0,012) | 0,383 | 64 % | 1,39 | 6 | nedává |
-| P6 zarážky | zavřená políčka | ano: 0 % v zavřených, `e` vázané 36 % | 0,660 | 68 % | 1,35 | 8 | jako popis ano |
-| P7 mřížka na tabulce | obliba a plnost tabulky | zčásti: pořadí 0,52, obliba 0,078 | 0,134 | 59 % | 1,42 | 10 | nedává |
-| P8 `e` jako přenos | počet `e` | ne: `e` vázané 12 % | 0,330 | 43 % | 1,46 | 9 | nedává |
-| P9 seznam archu | obliba celých slov | ne: 0,323 (0,06 až 0,15) | 0,577 | 52 % | 1,44 | 8 | nedává |
-| P10 dvě sady | rozdíl rukou | zčásti: doloženo 54 a 52 % | 0,820 | 65 % | 1,44 | 8 | nedává |
-| rukopis | | | 0,005 | 45 a 53 % | | | |
+| P1 label sets the disc | first letter of the label | no: same beginning 96 % (33 to 53 %) | 0.231 | 51 % | 1.38 | 9 | does not make sense |
+| P2 rest position | beginning of the label as after a consonant | yes: `o-` 100 % (80 to 90 %), seam 0.135 | 0.563 | 36 % | 1.46 | 10 | yes as a description |
+| P3 replaced disc | preference across sheets | no: order of shares 0.00 (0.7) | 0.113 | 51 % | 1.38 | 9 | does not make sense |
+| P4 turned disc | preference across sheets | no: order of shares 0.00 | 0.277 | 51 % | 1.38 | 10 | does not make sense |
+| P5 inertia | echo | no: neighbours 0.077 (up to 0.012) | 0.383 | 64 % | 1.39 | 6 | does not make sense |
+| P6 stops | closed cells | yes: 0 % in closed cells, `e` tied 36 % | 0.660 | 68 % | 1.35 | 8 | yes as a description |
+| P7 grille on the table | preference and fullness of the table | partly: order 0.52, preference 0.078 | 0.134 | 59 % | 1.42 | 10 | does not make sense |
+| P8 `e` as a carry | number of `e` | no: `e` tied 12 % | 0.330 | 43 % | 1.46 | 9 | does not make sense |
+| P9 list of the sheet | preference for whole words | no: 0.323 (0.06 to 0.15) | 0.577 | 52 % | 1.44 | 8 | does not make sense |
+| P10 two sets | difference of hands | partly: attested 54 and 52 % | 0.820 | 65 % | 1.44 | 8 | does not make sense |
+| manuscript | | | 0.005 | 45 and 53 % | | | |
 
-Popisky a arch nepotřebují žádnou zvláštní část pomůcky: popisek je slovo bez souseda a arch mění četnosti, ne polohu. Na pomůcku ukazuje jen gramatika slova (tři části na jedné ose se zarážkami, P6). Všech deset strojů nechá mezi slovy 0,1 až 0,8 bitu. Meze: míry archu u strojů jsou na blocích po 300 slovech, u rukopisu na blocích uvnitř archů, takže velikost obliby u P7 a P10 je srovnaná jen zhruba; u ruky 4 jsou slova z kruhů a paprsků, ne z odstavců.
+Labels and the sheet need no special part of the aid: a label is a word without a neighbour and the sheet changes frequencies, not the position. Only the grammar of the word points to an aid (three parts on one axis with stops, P6). All ten machines leave 0.1 to 0.8 bits between words. Limits: the sheet measures for the machines are on blocks of 300 words, for the manuscript on blocks inside sheets, so the size of the preference for P7 and P10 is compared only roughly; for hand 4 the words are from rings and rays, not from paragraphs.
 
-## (e) Psané slovo = slovo textu (W1 až W8)
+## (e) Written word = word of the text (W1 to W8)
 
-> !! **Na slovník sedí, na délku slova ne.** Podíl jednorázových slov (rukopis 65 %, slova jazyků 57 %, slabiky 32 %) i počet různých slov odpovídá slovům, ne slabikám. Slovo složené z nastavení kotoučů po slabikách má ale rozptyl délky v mediánu 3,7 znaku, rukopis 1,56: v rukopisu přidá každý další kus slova jen asi jeden znak, ve slově ze slabik tři a půl. Žádný z osmi strojů nesplní zároveň délku slova, slovník a nulovou návaznost. Slovník a návaznost jsou tu z textu, jak je psán; po rozdělení slitých slov je slovník velký jako u slabik a návaznost v podobě B 0,033 (A19, C10).
+> !! **It fits the vocabulary, not the word length.** The share of once-only words (manuscript 65 %, words of languages 57 %, syllables 32 %) and the number of distinct words both correspond to words, not syllables. A word composed from disc settings by syllables, however, has a median length spread of 3.7 characters, the manuscript 1.56: in the manuscript every further piece of the word adds only about one character, in a word made of syllables three and a half. None of the eight machines satisfies word length, vocabulary and zero linkage at the same time. The vocabulary and the linkage are here from the text as it is written; after splitting the merged words the vocabulary is as large as for syllables and the linkage in form B is 0.033 (A19, C10).
 
-Měří `scripts/archive/machines_words.py`, výpis `data/results/2026-10-03_machines_words/machines_words_run.txt`, mezivýsledky v `data/results/2026-10-03_machines_words/`. Kus je jedno nastavení dvou kotoučů z M7 (přední kus, počet `e`, zadní kus); takový kotouč umí 859 různých slov. Každé slovo se rozloží na co nejmenší počet kusů. Rukopis je odstavcový text [rukou 2 a 3](../../PISARI.md#kdo-co-napsal), jak je přepsaný (22 509 slov); srovnávací texty jsou skupiny psané latinkou s textem nad 400 kB (50 textů, 20 000 slov z každého; čeština z největšího staročeského textu). „Zápis slovo za slovo“ je stroj W1.
+Measured by `scripts/archive/machines_words.py`, output `data/results/2026-10-03_machines_words/machines_words_run.txt`, intermediate results in `data/results/2026-10-03_machines_words/`. A piece is one setting of the two discs from M7 (front piece, number of `e`, back piece); such a disc can produce 859 distinct words. Every word is decomposed into the smallest possible number of pieces. The manuscript is the paragraph text of [hands 2 and 3](../../PISARI.md#kdo-co-napsal), as transcribed (22,509 words); the comparison texts are groups written in Latin script with a text over 400 kB (50 texts, 20,000 words from each; Czech from the largest Old Czech text). "Spelling word by word" is machine W1.
 
-### Délka slova (změřeno)
+### Word length (measured)
 
-| | znaků ve slově | rozptyl | slov z 1 / 2 / 3 / více kusů | nejde rozložit | znaků u slov z 1 / 2 / 3 kusů |
+| | characters per word | spread | words of 1 / 2 / 3 / more pieces | cannot be decomposed | characters in words of 1 / 2 / 3 pieces |
 |---|---|---|---|---|---|
-| rukopis, ruce 2 a 3 | 4,49 | 1,57 | 57 / 27 / 4 / 0 % | 12 % | 4,0 / 5,1 / 6,3 |
-| rukopis, ruka 1 | 3,98 | 1,51 | 55 / 26 / 5 / 0 % | 15 % | 3,3 / 4,8 / 5,9 |
-| latina (herbář), slovo za slovem | 8,31 | 4,68 | 29 / 33 / 23 / 15 % | 0 | 3,4 / 7,4 / 10,9 |
-| italština (Boccaccio) | 7,12 | 4,16 | 41 / 29 / 20 / 10 % | 0 | 3,6 / 7,1 / 10,3 |
-| stará čeština | 6,29 | 3,84 | 48 / 35 / 13 / 5 % | 0 | 3,3 / 7,3 / 11,3 |
-| středohornoněmčina (Herbort) | 4,67 | 2,43 | 64 / 29 / 6 / 1 % | 0 | 3,8 / 7,2 / 10,7 |
-| medián 50 textů | 6,28 | 3,71 | 48 / 30 / 14 / 5 % | 0 | |
+| manuscript, hands 2 and 3 | 4.49 | 1.57 | 57 / 27 / 4 / 0 % | 12 % | 4.0 / 5.1 / 6.3 |
+| manuscript, hand 1 | 3.98 | 1.51 | 55 / 26 / 5 / 0 % | 15 % | 3.3 / 4.8 / 5.9 |
+| Latin (herbal), word by word | 8.31 | 4.68 | 29 / 33 / 23 / 15 % | 0 | 3.4 / 7.4 / 10.9 |
+| Italian (Boccaccio) | 7.12 | 4.16 | 41 / 29 / 20 / 10 % | 0 | 3.6 / 7.1 / 10.3 |
+| Old Czech | 6.29 | 3.84 | 48 / 35 / 13 / 5 % | 0 | 3.3 / 7.3 / 11.3 |
+| Middle High German (Herbort) | 4.67 | 2.43 | 64 / 29 / 6 / 1 % | 0 | 3.8 / 7.2 / 10.7 |
+| median of 50 texts | 6.28 | 3.71 | 48 / 30 / 14 / 5 % | 0 | |
 
-- **Počet kusů by seděl na jazyk s krátkými slovy:** aspoň tolik jednokusových slov jako rukopis má 13 textů z 50 (středohornoněmčina 64 %, 1,45 slabiky na slovo).
-- **Délka ve znacích nesedí na žádný:** rozptyl nižší než rukopis má jen jeden text z 50 (téměř jednoslabičný jazyk); délky by muselo změnit 38 % slov.
-- **Druhý kus slova rukopisu je krátký:** 4,0 → 5,1 → 6,3 znaku, kdežto slabika přidá tři a půl (3,4 → 7,2 → 10,8). Je to krátký přívěsek (`o`, `y`, `l`, `d`, `s`), ne další nastavení celé slabiky.
+- **The number of pieces would fit a language with short words:** at least as many one-piece words as the manuscript are in 13 texts out of 50 (Middle High German 64 %, 1.45 syllables per word).
+- **The length in characters fits none:** a spread lower than the manuscript is in only one text out of 50 (an almost monosyllabic language); the lengths would have to change for 38 % of the words.
+- **The second piece of a manuscript word is short:** 4.0 → 5.1 → 6.3 characters, whereas a syllable adds three and a half (3.4 → 7.2 → 10.8). It is a short appendage (`o`, `y`, `l`, `d`, `s`), not another setting of a whole syllable.
 
-Kontroly: se zamíchanými znaky ve slovech jde jako jeden kus zapsat 9 % slov a 49 % nejde rozložit; 3 000 slepených dvojic jednokusových slov rozklad najde jako dva kusy z 99 %.
+Checks: with shuffled characters in the words, 9 % of the words can be written as one piece and 49 % cannot be decomposed; 3,000 glued pairs of one-piece words are decomposed as two pieces in 99 % of cases.
 
-### Jsou vzácná slova slepence dvou běžných? (změřeno)
+### Are rare words compounds of two common ones? (measured)
 
-Slovo stojící jednou je slepenec, když jde rozříznout na dvě slova, která stojí aspoň pětkrát; srovnání s náhodnými řetězci stejné délky ze stejných kusů.
+A once-only word is a compound if it can be cut into two words that occur at least five times; compared with random strings of the same length from the same pieces.
 
-| | slov jednou | slepenec | náhodné řetězce | poměr |
+| | words once | compound | random strings | ratio |
 |---|---|---|---|---|
-| rukopis, ruce 2 a 3 | 2 882 | 54,0 % | 44,1 % | 1,22 |
-| rukopis, ruka 1 | 2 041 | 45,3 % | 33,4 % | 1,35 |
-| medián 50 textů, slovo za slovem | | 6,5 % | 6,4 % | 1,18 (0,75 až 33,8) |
-| medián 50 textů, slova samotná | | 4,8 % | 1,9 % | 2,57 |
+| manuscript, hands 2 and 3 | 2,882 | 54.0 % | 44.1 % | 1.22 |
+| manuscript, hand 1 | 2,041 | 45.3 % | 33.4 % | 1.35 |
+| median of 50 texts, word by word | | 6.5 % | 6.4 % | 1.18 (0.75 to 33.8) |
+| median of 50 texts, words alone | | 4.8 % | 1.9 % | 2.57 |
 
-Míra „slovo = slovo textu“ ani nepotvrdí, ani nevyvrátí: poměr 1,18 dá kterýkoli jazyk zapsaný slovo za slovem. Zasazená dvacetina slepených sousedů je vidět na latině (12krát), na rukopisu skoro nic nezmění, protože 57 % sousedních dvojic rukopisu jsou dvě běžná slova. Dvě sousední slova rukopisu napsaná dohromady dají existující slovo v 7,1 %, dvě náhodná v 3,4 %: hranice slova je nestálá (FAKTA P4).
+The measure "word = word of the text" neither confirms nor refutes: a ratio of 1.18 is given by any language written word by word. A planted twentieth of glued neighbours is visible on Latin (12 times), on the manuscript it changes almost nothing, because 57 % of the neighbouring pairs in the manuscript are two common words. Two neighbouring manuscript words written together give an existing word in 7.1 %, two random ones in 3.4 %: the word boundary is unstable (FAKTA P4).
 
-### Křivka četností (změřeno)
+### Frequency curve (measured)
 
-| | sklon (300 nejčastějších) | deset nejčastějších | jednou stojících | různých slov na 20 000 |
+| | slope (300 most frequent) | ten most frequent | occurring once | distinct words per 20,000 |
 |---|---|---|---|---|
-| [rukopis B](../../RUKOPIS.md#dve-podoby-textu-a-a-b) (volné varianty sloučené) | −1,04 | 22 % | 65 % | 3 290 |
-| rukopis A (11 231 slov) | −0,96 | 20 % | 67 % | 2 578 |
-| ruce 2 a 3, jak jsou přepsané | −0,91 | 15 % | 68 % | 4 261 |
-| slova textů, medián 50 | −0,94 (−1,25 až −0,39) | 22 % | 57 % (19 až 89) | 3 442 |
-| slabiky textů, medián 50 | −1,01 (−1,90 až −0,71) | 24 % | 32 % (17 až 55) | 1 114 |
+| [manuscript B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b) (free variants merged) | −1.04 | 22 % | 65 % | 3,290 |
+| manuscript A (11,231 words) | −0.96 | 20 % | 67 % | 2,578 |
+| hands 2 and 3, as transcribed | −0.91 | 15 % | 68 % | 4,261 |
+| words of the texts, median 50 | −0.94 (−1.25 to −0.39) | 22 % | 57 % (19 to 89) | 3,442 |
+| syllables of the texts, median 50 | −1.01 (−1.90 to −0.71) | 24 % | 32 % (17 to 55) | 1,114 |
 
-Podíl jednou stojících je u slov blíž rukopisu než u slabik ve 49 textech z 50, počet různých ve 37 z 50; sklon a deset nejčastějších nerozliší. Slovník rukopisu je slovník slov, ne slabik; to platí pro text, jak je psán (po rozdělení slitých slov viz C10). Malé kotouče s jedním nastavením na slabiku dají 794 různých slov a 13 % jednou, kotouč bez otáčení se slovem textu 3 425 a 57 % (`scripts/archive/analysis/vocabulary_of_discs.py`, `data/results/2026-10-03_vocabulary_of_discs/vocabulary_of_discs_run.txt`).
+The share of those occurring once is closer to the manuscript for words than for syllables in 49 texts out of 50, the number of distinct ones in 37 out of 50; the slope and the ten most frequent do not tell them apart. The vocabulary of the manuscript is a vocabulary of words, not syllables; this holds for the text as it is written (after splitting the merged words see C10). Small discs with one setting per syllable give 794 distinct words and 13 % once, a disc without turning with a word of the text 3,425 and 57 % (`scripts/archive/analysis/vocabulary_of_discs.py`, `data/results/2026-10-03_vocabulary_of_discs/vocabulary_of_discs_run.txt`).
 
-### Popisky jako jména (změřeno)
+### Labels as names (measured)
 
-| | slov | z víc než jednoho kusu | kusů | znaků |
+| | words | of more than one piece | pieces | characters |
 |---|---|---|---|---|
-| popisky, všechny výskyty | 1 164 | 70 % | 1,82 | 4,91 |
-| odstavcový text, všechny výskyty | 34 863 | 44 % | 1,42 | 4,33 |
-| popisky, každé různé slovo jednou | 837 | 84 % | 2,08 | 5,40 |
-| text, každé různé slovo jednou | 7 022 | 93 % | 2,21 | 5,51 |
-| text, slova stojící jednou | 4 776 | 98 % | 2,43 | 5,83 |
-| popisky, které v textu nikde nestojí | 447 | 100 % | 2,60 | 6,19 |
+| labels, all occurrences | 1,164 | 70 % | 1.82 | 4.91 |
+| paragraph text, all occurrences | 34,863 | 44 % | 1.42 | 4.33 |
+| labels, every distinct word once | 837 | 84 % | 2.08 | 5.40 |
+| text, every distinct word once | 7,022 | 93 % | 2.21 | 5.51 |
+| text, words occurring once | 4,776 | 98 % | 2.43 | 5.83 |
+| labels that occur nowhere in the text | 447 | 100 % | 2.60 | 6.19 |
 
-Popisky jsou složitější než běžný výskyt slova jen proto, že jsou vzácné; mezi stejně vzácnými slovy jsou spíš jednodušší (84 proti 92 %, losování nejvýš 95 %). Nejdelší jsou popisky, které v textu nejsou (2,6 kusu, 6,2 znaku), což sedí na [jména věcí](docs/archiv/HYPOTEZY_2026-10-13.md#popisky-jako-jmena-cisla-nebo-nazvy), která v řeči nepadnou.
+Labels are more complex than an ordinary occurrence of a word only because they are rare; among equally rare words they are rather simpler (84 against 92 %, draws at most 95 %). The longest are the labels that are not in the text (2.6 pieces, 6.2 characters), which fits [names of things](docs/archiv/HYPOTEZY_2026-10-13.md#popisky-jako-jmena-cisla-nebo-nazvy) that do not fall in speech.
 
-### Stroje W1 až W8
+### Machines W1 to W8
 
-Všechny mají kotouč z M7: podložku se 17 začátky slabik a stopami zbytků (51 ve třech stopách, u strojů se seznamem 34 ve dvou), modrý kruh 17 předních kusů a zelený kotouč 17 zadních kusů, otočený jednou za arch (300 slov). Začátky a zbytky za sedmnáctým a padesátým prvním místem připadnou obtočením na cizí políčko. Každý stroj zapsal 20 000 slov ze čtyř textů (latinský herbář, italština, stará čeština, středohornoněmčina; víc se do času na plně vytíženém stroji nevešlo), v řádcích po deseti slovech; čísla jsou mediány čtyř textů. [Šev](../../VLASTNOSTI.md#sev-mezi-slovy), okraje řádku a popisky nejsou součástí kotoučů (u W8 je šev vrstva při opisu); popisek je slovo zapsané jako slovo textu. Ukázky jsou na větě `aqua vitae bis in die`.
+All have the disc from M7: a base plate with 17 syllable beginnings and tracks of remainders (51 in three tracks, for the machines with a list 34 in two), a blue ring of 17 front pieces and a green disc of 17 back pieces, turned once per sheet (300 words). Beginnings and remainders beyond the seventeenth and fifty-first place fall by wrapping around onto a foreign cell. Every machine wrote 20,000 words from four texts (a Latin herbal, Italian, Old Czech, Middle High German; more did not fit into the time on a fully loaded machine), in lines of ten words; the numbers are medians of the four texts. The [seam](../../VLASTNOSTI.md#seam-between-words), the line edges and the labels are not part of the discs (for W8 the seam is a layer in the copying); a label is a word written as a word of the text. The samples are on the sentence `aqua vitae bis in die`.
 
-**Otáčení po arších rozdělí každé slovo textu do až sedmnácti podob.** Kotouč bez otáčení dá na 20 000 slov 3 425 různých slov, W1 s otáčením 8 012. Proto mají všechny stroje deset nejčastějších slov jen na 2 až 9 % textu (rukopis 15 až 22 %), oblibu koncovek po arších 290 až 700 mbit (rukopis 70 až 200) a shluky častých slov 4,4 až 5,0 (rukopis 1,25 až 2,0).
+**Turning per sheet splits every word of the text into up to seventeen forms.** A disc without turning gives 3,425 distinct words per 20,000 words, W1 with turning 8,012. Therefore all machines have the ten most frequent words on only 2 to 9 % of the text (manuscript 15 to 22 %), the preference of endings across sheets 290 to 700 mbit (manuscript 70 to 200) and clusters of frequent words 4.4 to 5.0 (manuscript 1.25 to 2.0).
 
-#### W1. Slabiky jednoho slova psané za sebou
+#### W1. Syllables of one word written one after another
 
-![W1: kotouč, zápis slabik a a qua a výsledné slovo chortear](../../images/stroje/slova_01_slabiky_za_sebou.svg)
+![W1: disc, spelling of the syllables a and qua and the resulting word chortear](../../images/stroje/slova_01_slabiky_za_sebou.svg)
 
-**Z čeho vychází.** Ze slovníku: slova textu po slabikách dají slovník velikosti a tvaru rukopisu. Jedno nastavení na slabiku, nastavení slova za sebou, mezera za slovem.
+**Where it comes from.** From the vocabulary: words of the text by syllables give a vocabulary of the size and shape of the manuscript. One setting per syllable, the settings of a word one after another, a space after the word.
 
-**Pomůcka.** Podložka a dva pergamenové kruhy na kolíčku; jedna pohyblivá část (zelený kotouč). **Vstup.** Slova po slabikách. **Stav.** Poloha zeleného kotouče na archu.
+**Aid.** A base plate and two parchment rings on a small peg; one moving part (the green disc). **Input.** Words by syllables. **State.** Position of the green disc on the sheet.
 
-**Krok.**
-1. Rozděl slovo na slabiky, slabiku na začátek a zbytek.
-2. Začátek dá přední kus, stopa zbytku počet `e`, směrem ke středu zadní kus.
-3. Další slabiku téhož slova piš hned za ni bez mezery; za slovem mezera. Na novém archu pootoč kotouč.
+**Step.**
+1. Split the word into syllables, a syllable into a beginning and a remainder.
+2. The beginning gives the front piece, the track of the remainder the number of `e`, the direction toward the centre the back piece.
+3. Write the next syllable of the same word right after it without a space; a space after the word. On a new sheet, turn the disc.
 
-**Příklad.**
+**Example.**
 
 ```
-aqua              a-qua                     chortear   (jiný arch chamteody)
+aqua              a-qua                     chortear   (another sheet chamteody)
 a    ch + ∅ + or
 qua  t + e + ar
-tento arch:  chortear kalqokee cthr chair eeair
-jiný arch:   chamteody krqokees cthaiin char eear
-zpět:        a-qua (a další tři rozdělení) | vi-tae (a další) | bis / bo-dis | in / o-din | die / dui-din / ...
+this sheet:     chortear kalqokee cthr chair eeair
+another sheet:  chamteody krqokees cthaiin char eear
+back:           a-qua (and three more splittings) | vi-tae (and more) | bis / bo-dis | in / o-din | die / dui-din / ...
 ```
 
-Jednoznačně jde psané slovo rozdělit jen u 3 % slov; čtenář vybere rozdělení, které dá slovo.
+A written word can be split unambiguously in only 3 % of words; the reader selects the splitting that gives a word.
 
-**Co změřeno.** Návaznost slov 0,168, jader 0,085, koncovka → jádro 0,072, čtyři jádra 23 %, doloženo v rukopisu 35 %, délka 1,46, 8 012 různých slov a 72 % jednou, rozptyl délky slova 4,09, slova z 1 / 2 / 3 kusů 44 / 32 / 16 %, fakta 4,5.
+**What was measured.** Word linkage 0.168, core 0.085, ending → core 0.072, four cores 23 %, attested in the manuscript 35 %, length 1.46, 8,012 distinct words and 72 % once, spread of word length 4.09, words of 1 / 2 / 3 pieces 44 / 32 / 16 %, facts 4.5.
 
-**Verdikt: nedává smysl.** Píše v pořadí řeči a slova jsou dvakrát až třikrát rozptýlenější v délce.
+**Verdict: does not make sense.** It writes in the order of speech and the words are two to three times more spread in length.
 
-#### W2. Kotouče pootočené po každém slově
+#### W2. Discs turned after every word
 
-![W2: zápis AQUA a poloha kotoučů po dopsaném slově](../../images/stroje/slova_02_otoceni_po_slove.svg)
+![W2: spelling of AQUA and the position of the discs after the finished word](../../images/stroje/slova_02_otoceni_po_slove.svg)
 
-**Z čeho vychází.** Z nulové návaznosti: stav měněný po každém slově pořadí schová (M7 B); tady se oba kruhy točí po slově.
+**Where it comes from.** From the zero linkage: a state changed after every word hides the order (M7 B); here both rings turn after the word.
 
-**Pomůcka.** Tři kruhy na ose, dvě pohyblivé části. **Vstup.** Slova po slabikách. **Stav.** Poloha obou kruhů, daná posledním nastavením předchozího slova.
+**Aid.** Three rings on an axis, two moving parts. **Input.** Words by syllables. **State.** Position of both rings, given by the last setting of the previous word.
 
-**Krok.** Jako W1 v současné poloze; po slově otoč modrý kruh o tolik políček, kolik kusů stojí na zeleném kotouči před posledním napsaným zadním kusem, a zelený o tolik, kolik jich stojí na modrém kruhu před posledním předním kusem.
+**Step.** As W1 in the current position; after the word turn the blue ring by as many cells as there are pieces on the green disc before the last written back piece, and the green one by as many as there are on the blue ring before the last front piece.
 
-**Příklad.**
+**Example.**
 
 ```
-tento arch:  chortear ykdyokeear yty chr yeeair
-jiný arch:   chamteody lqoeeody okair ykl teedy
+this sheet:     chortear ykdyokeear yty chr yeeair
+another sheet:  chamteody lqoeeody okair ykl teedy
 ```
 
-**Co změřeno.** Návaznost slov 0,000, jader 0,000, ale koncovka → jádro 0,117; 11 520 různých slov a 90 % jednou, deset nejčastějších 2 %; rozptyl délky 3,85; šev 0,160 (rukopis 0,248) vzniká sám ze stopy stavu; fakta 7.
+**What was measured.** Word linkage 0.000, core 0.000, but ending → core 0.117; 11,520 distinct words and 90 % once, ten most frequent 2 %; spread of length 3.85; seam 0.160 (manuscript 0.248) arises by itself from the trace of the state; facts 7.
 
-**Verdikt: nedává smysl.** Pořadí schová, ale slovník rozmetá (devět slov z deseti jednou) a nechá stopu stavu. Pevné krokování po slově, které řídí aspoň polovinu slov, je navíc vyloučené měřením: hledání period kol v rukopisu žádnou periodu od 2 do 40 nenašlo a zasazené kolo s 4 až 17 polohami najde pokaždé (`docs/pozorovani/periody_kol.md`).
+**Verdict: does not make sense.** It hides the order, but scatters the vocabulary (nine words out of ten once) and leaves a trace of the state. A fixed stepping per word that drives at least half of the words is moreover excluded by measurement: the search for wheel periods in the manuscript found no period from 2 to 40, and it finds a planted wheel with 4 to 17 positions every time (`docs/pozorovani/periody_kol.md`).
 
-#### W3. Slova psaná okénky otočné mřížky
+#### W3. Words written through the windows of a rotating grille
 
-![W3: mřížka 4 × 4 na listu, čtyři polohy a opsaný čtverec](../../images/stroje/slova_03_mrizka_slov.svg)
+![W3: 4 × 4 grille on a folio, four positions and the copied square](../../images/stroje/slova_03_mrizka_slov.svg)
 
-**Z čeho vychází.** Mřížka slova nemění, jen přehází jejich pořadí: slovník zůstane, pořadí se ztratí.
+**Where it comes from.** A grille does not change the words, only shuffles their order: the vocabulary stays, the order is lost.
 
-**Pomůcka.** Kotouč z W1 a čtverec tuhého pergamenu 6 × 6 s devíti okénky, vyříznutými tak, aby dvě slova psaná po sobě nestála vedle sebe; dvě pohyblivé části. **Vstup.** Slova. **Stav.** Poloha mřížky (čtyři) a kotouče (arch).
+**Aid.** The disc from W1 and a 6 × 6 square of stiff parchment with nine windows, cut so that two words written one after another do not stand side by side; two moving parts. **Input.** Words. **State.** Position of the grille (four) and of the disc (sheet).
 
-**Krok.**
-1. Slovo zapiš jako u W1 do dalšího volného okénka.
-2. Když jsou okénka plná, otoč mřížku o čtvrt kruhu; po čtyřech polohách opiš čtverec po řádcích.
+**Step.**
+1. Write the word as in W1 into the next free window.
+2. When the windows are full, turn the grille by a quarter turn; after four positions copy the square by lines.
 
-**Příklad.** Věta o šestnácti slovech v mřížce 4 × 4:
+**Example.** A sentence of sixteen words in a 4 × 4 grille:
 
 ```
 eeair            chair            chortear         qookeal
@@ -1823,115 +1823,115 @@ oteeokos         cheeocth         chl              shoraldam
 chair            dteos            chl              chdyteos
 ```
 
-**Co změřeno.** Návaznost slov 0,008, jader 0,001, koncovka → jádro 0,002, čtyři jádra 23 %; sousedé textu nejsou sousedy zápisu nikdy; slovník, délka a kusy jako W1 (7 956 různých, rozptyl 4,10); šev 0,000; fakta 5,5.
+**What was measured.** Word linkage 0.008, core 0.001, ending → core 0.002, four cores 23 %; neighbours of the text are never neighbours of the spelling; vocabulary, length and pieces as W1 (7,956 distinct, spread 4.10); seam 0.000; facts 5.5.
 
-**Verdikt: nedává smysl.** Pořadí schová úplně, ale tvar a délku slov nechá jako W1.
+**Verdict: does not make sense.** It hides the order completely, but leaves the shape and length of the words as W1.
 
-#### W4. Zkratka: první a poslední slabika
+#### W4. Abbreviation: first and last syllable
 
-![W4: zápis AQUA a slova RECIPE zkráceného na re a pe](../../images/stroje/slova_04_zkratka_prvni_posledni.svg)
+![W4: spelling of AQUA and of the word RECIPE abbreviated to re and pe](../../images/stroje/slova_04_zkratka_prvni_posledni.svg)
 
-**Z čeho vychází.** Z úzkého pásu délek: zkratka slova na první a poslední slabiku (písařská suspenze) omezí slovo na dvě nastavení.
+**Where it comes from.** From the narrow band of lengths: abbreviating a word to the first and last syllable (scribal suspension) limits the word to two settings.
 
-**Pomůcka.** Kotouč z W1, jedna pohyblivá část. **Vstup.** Slova; ze slova o třech a víc slabikách jen první a poslední. **Stav.** Poloha kotouče.
+**Aid.** The disc from W1, one moving part. **Input.** Words; of a word of three or more syllables only the first and the last. **State.** Position of the disc.
 
-**Krok.** Má-li slovo víc než dvě slabiky, vynech prostřední; dál jako W1.
+**Step.** If the word has more than two syllables, omit the middle one; otherwise as W1.
 
-**Příklad.**
-
-```
-aqua              chalqoeaiin   (jiný arch chrqoel)
-tento arch:  chalqoeaiin kqokee cthody chair sheear
-jiný arch:   chrqoel ksqokees cthdy char sheeody
-zpět:        a-qua | vi-tium | bis (a další) | in / i-rin | die (a další)
-```
-
-`vitae` se čte `vi-tium`: zbytek `ae` je vzácný a připadne na políčko `ium`.
-
-**Co změřeno.** Návaznost slov 0,176, jader 0,071; rozptyl délky 2,48; slova z 1 / 2 kusů 44 / 56 %; 7 060 různých slov, 66 % jednou; čtyři jádra 24 %; délka 1,21; fakta 5.
-
-**Verdikt: nedává smysl.** Délku stáhne jen do půlky cesty a pořadí řeči nechá.
-
-#### W5. Seznam častých slov a hláskování ostatních
-
-![W5: list se seznamem, AQUA ze seznamu, VITAE hláskované](../../images/stroje/slova_05_seznam_a_hlaskovani.svg)
-
-**Z čeho vychází.** 57 % slov rukopisu nemá `e` a většina slov je z jednoho kusu: nejčastější slova dostanou jedno nastavení bez `e`, ostatní se hláskují nastaveními s `e`.
-
-**Pomůcka.** List s tabulkou 16 × 17 s 272 nejčastějšími slovy a kotouč s dvěma stopami zbytků (`e`, `ee`); jedna pohyblivá část. **Vstup.** Slova. **Stav.** Poloha kotouče, platí pro seznam i hláskování.
-
-**Krok.** Slovo ze seznamu: přední kus jeho sloupce a zadní kus, na který kotouč ukazuje u jeho řádku. Jinak hláskuj po slabikách se zbytky ve stopách s `e`.
-
-**Příklad.**
+**Example.**
 
 ```
-aqua              yal   (ze seznamu; jiný arch yr)
-tento arch:  yal cthealcheeam keody qokal otam
-jiný arch:   yr cthercheeol kedy qokr otol
-zpět:        aqua | vi-tae / vi-to-lus | bis | in | die
+aqua              chalqoeaiin   (another sheet chrqoel)
+this sheet:     chalqoeaiin kqokee cthody chair sheear
+another sheet:  chrqoel ksqokees cthdy char sheeody
+back:           a-qua | vi-tium | bis (and more) | in / i-rin | die (and more)
 ```
 
-**Co změřeno.** Návaznost slov 0,058, jader 0,007; čtyři jádra 39 %; slova z 1 / 2 / 3 kusů 67 / 14 / 13 %, ale rozptyl délky 5,06, nejširší ze všech; 6 225 různých slov, 79 % jednou; doloženo 51 %; jednoznačně rozdělitelných 87 %; délka 1,39; fakta 5,5.
+`vitae` is read as `vi-tium`: the remainder `ae` is rare and falls onto the cell `ium`.
 
-**Verdikt: nedává smysl.** Krátkých slov je dost, ale hláskovaná vzácná slova jsou dlouhá, rozptyl délky je trojnásobný a pořadí zůstane.
+**What was measured.** Word linkage 0.176, core 0.071; spread of length 2.48; words of 1 / 2 pieces 44 / 56 %; 7,060 distinct words, 66 % once; four cores 24 %; length 1.21; facts 5.
 
-#### W6. Slabiky v pořadí, jak jdou po kotouči
+**Verdict: does not make sense.** It pulls the length down only halfway and leaves the order of speech.
 
-![W6: slabiky slova napsané v pořadí předních kusů na kruhu](../../images/stroje/slova_06_slabiky_podle_kotouce.svg)
+#### W5. A list of frequent words and spelling out the others
 
-**Z čeho vychází.** Z pevného pořadí znaků ve slově (poziční pevnost 0,80): kusy slova psané v pořadí daném kotoučem.
+![W5: folio with a list, AQUA from the list, VITAE spelled out](../../images/stroje/slova_05_seznam_a_hlaskovani.svg)
 
-**Pomůcka.** Kotouč z W1, jedna pohyblivá část. **Vstup.** Slova po slabikách. **Stav.** Poloha kotouče.
+**Where it comes from.** 57 % of the words of the manuscript have no `e` and most words are of one piece: the most frequent words get one setting without `e`, the others are spelled out with settings with `e`.
 
-**Krok.** Připrav nastavení všech slabik slova; obejdi modrý kruh od ukazatele a napiš je v pořadí, v jakém narazíš na jejich přední kusy.
+**Aid.** A folio with a 16 × 17 table with the 272 most frequent words and a disc with two tracks of remainders (`e`, `ee`); one moving part. **Input.** Words. **State.** Position of the disc, valid for the list and the spelling alike.
 
-**Příklad.**
+**Step.** A word from the list: the front piece of its column and the back piece at which the disc points for its row. Otherwise spell out by syllables with the remainders in the tracks with `e`.
 
-```
-slabiky:     a-qua tae-vi bis in die
-tento arch:  chortear qokeekal cthr chair eeair
-```
-
-**Co změřeno.** Poziční pevnost 0,79 (W1 0,78, rukopis 0,80); ostatní jako W1 (návaznost 0,212, rozptyl délky 4,12); fakta 5,5.
-
-**Verdikt: nedává smysl.** Pevné pořadí znaků má rukopis i bez toho a přerovnání nic jiného nezmění.
-
-#### W7. Nomenklátor na listu a zkratka zbytku
-
-![W7: AQUA ze seznamu, RECIPE zkrácené na re a pe](../../images/stroje/slova_07_nomenklator_a_zkratka.svg)
-
-**Z čeho vychází.** Z úzkého pásu délek a podílu jednokusových slov: časté slovo je jedno nastavení (seznam z W5), ostatní nejvýš dvě (zkratka z W4).
-
-**Pomůcka.** List s 272 slovy a kotouč se dvěma stopami; jedna pohyblivá část. **Vstup.** Slova. **Stav.** Poloha kotouče.
-
-**Krok.** Slovo ze seznamu jako u W5; jiné zkrať na první a poslední slabiku a napiš z kotouče s `e` nebo `ee`.
-
-**Příklad.**
+**Example.**
 
 ```
-aqua              yal   (jiný arch yr)
-tento arch:  yal ctheqokees keo qokal otam
-jiný arch:   yr cthesqokeeal key qokr otol
-zpět:        aqua | vi-tom | bis | in | die
+aqua              yal   (from the list; another sheet yr)
+this sheet:     yal cthealcheeam keody qokal otam
+another sheet:  yr cthercheeol kedy qokr otol
+back:           aqua | vi-tae / vi-to-lus | bis | in | die
 ```
 
-**Co změřeno.** Slova z 1 / 2 kusů 67 / 33 %, rozptyl délky 2,86; návaznost slov 0,069, jader 0,009; koncovka → jádro 0,016; čtyři jádra 39 %; 5 771 různých slov, 74 % jednou; doloženo 52 %; jednoznačně 97 %; délka 1,17; fakta 5,5.
+**What was measured.** Word linkage 0.058, core 0.007; four cores 39 %; words of 1 / 2 / 3 pieces 67 / 14 / 13 %, but spread of length 5.06, the widest of all; 6,225 distinct words, 79 % once; attested 51 %; unambiguously splittable 87 %; length 1.39; facts 5.5.
 
-**Verdikt: nedává smysl.** Počet kusů sedí, ale pořadí řeči zůstane a délka je skoro dvakrát rozptýlenější.
+**Verdict: does not make sense.** There are enough short words, but spelled-out rare words are long, the spread of length is threefold and the order remains.
 
-#### W8. Nomenklátor, zkratka, mřížka a šev při opisu
+#### W6. Syllables in the order in which they run along the disc
 
-![W8: seznam, zkratka, mřížka 4 × 4 a čtverec opsaný se švem](../../images/stroje/slova_08_nomenklator_mrizka_sev.svg)
+![W6: syllables of the word written in the order of the front pieces on the ring](../../images/stroje/slova_06_slabiky_podle_kotouce.svg)
 
-**Z čeho vychází.** Ze všeho najednou: seznam a zkratka (W7) pro úzký pás délek, mřížka (W3) pro nulovou návaznost se zachovanými četnostmi, šev jako vrstva při opisu (po `-y` `qo-`, po `-n`, `-l`, `-r` `o-`).
+**Where it comes from.** From the fixed order of signs in a word (positional rigidity 0.80): pieces of the word written in the order given by the disc.
 
-**Pomůcka.** List s tabulkou, kotouč a mřížka 6 × 6; dvě pohyblivé části. **Vstup.** Slova. **Stav.** Poloha kotouče (arch) a mřížky.
+**Aid.** The disc from W1, one moving part. **Input.** Words by syllables. **State.** Position of the disc.
 
-**Krok.**
-1. Slovo zapiš jako u W7 do okénka mřížky; po zaplnění okének mřížku otoč.
-2. Plný čtverec opiš po řádcích; slovo na `k` nebo `t` dostane začátek podle konce slova před ním (po `-y` `qo`, po `-n`, `-l`, `-r`, `-s`, `-m` `o`), na začátku řádku nic.
+**Step.** Prepare the settings of all syllables of the word; go around the blue ring from the pointer and write them in the order in which you come across their front pieces.
 
-**Příklad.** Věta o šestnácti slovech, mřížka 4 × 4, opsaná se švem:
+**Example.**
+
+```
+syllables:      a-qua tae-vi bis in die
+this sheet:     chortear qokeekal cthr chair eeair
+```
+
+**What was measured.** Positional rigidity 0.79 (W1 0.78, manuscript 0.80); the rest as W1 (linkage 0.212, spread of length 4.12); facts 5.5.
+
+**Verdict: does not make sense.** The manuscript has a fixed order of signs even without it and the rearrangement changes nothing else.
+
+#### W7. Nomenclator on a folio and abbreviation of the remainder
+
+![W7: AQUA from the list, RECIPE abbreviated to re and pe](../../images/stroje/slova_07_nomenklator_a_zkratka.svg)
+
+**Where it comes from.** From the narrow band of lengths and the share of one-piece words: a frequent word is one setting (the list from W5), the others at most two (the abbreviation from W4).
+
+**Aid.** A folio with 272 words and a disc with two tracks; one moving part. **Input.** Words. **State.** Position of the disc.
+
+**Step.** A word from the list as in W5; abbreviate another to the first and last syllable and write it from the disc with `e` or `ee`.
+
+**Example.**
+
+```
+aqua              yal   (another sheet yr)
+this sheet:     yal ctheqokees keo qokal otam
+another sheet:  yr cthesqokeeal key qokr otol
+back:           aqua | vi-tom | bis | in | die
+```
+
+**What was measured.** Words of 1 / 2 pieces 67 / 33 %, spread of length 2.86; word linkage 0.069, core 0.009; ending → core 0.016; four cores 39 %; 5,771 distinct words, 74 % once; attested 52 %; unambiguously 97 %; length 1.17; facts 5.5.
+
+**Verdict: does not make sense.** The number of pieces fits, but the order of speech remains and the length is almost twice as spread.
+
+#### W8. Nomenclator, abbreviation, grille and seam in the copying
+
+![W8: list, abbreviation, 4 × 4 grille and the square copied with a seam](../../images/stroje/slova_08_nomenklator_mrizka_sev.svg)
+
+**Where it comes from.** From everything at once: the list and abbreviation (W7) for the narrow band of lengths, the grille (W3) for zero linkage with preserved frequencies, the seam as a layer in the copying (after `-y` `qo-`, after `-n`, `-l`, `-r` `o-`).
+
+**Aid.** A folio with a table, a disc and a 6 × 6 grille; two moving parts. **Input.** Words. **State.** Position of the disc (sheet) and of the grille.
+
+**Step.**
+1. Write the word as in W7 into a window of the grille; when the windows are filled, turn the grille.
+2. Copy the full square by lines; a word on `k` or `t` gets its beginning according to the end of the word before it (after `-y` `qo`, after `-n`, `-l`, `-r`, `-s`, `-m` `o`), at the start of a line nothing.
+
+**Example.** A sentence of sixteen words, 4 × 4 grille, copied with a seam:
 
 ```
 otam             qokal            yal              ykl
@@ -1940,56 +1940,56 @@ oeerctheear      cheerkeain       chal             shealdeair
 qokal            okol             chal             ys
 ```
 
-**Co vyrobí.** Slova W7 bez pořadí řeči; čtenář nejdřív sundá šev (správně v 90 % slov), pak položí mřížku.
+**What it produces.** The words of W7 without the order of speech; the reader first takes off the seam (correct in 90 % of words), then lays on the grille.
 
-**Co změřeno.** Návaznost slov 0,001, jader 0,000, koncovka → jádro 0,000, čtyři jádra 40 %; slova z 1 / 2 kusů 67 / 33 %, rozptyl délky 2,85; 5 743 různých slov, 74 % jednou, deset nejčastějších 6 %; šev 0,041 (rukopis 0,248); doloženo 53 %; délka 1,17; fakta 7,5 (padá na bitech na znak, rozptylu délky, poměru různých slov k délce, entropii slov, deseti nejčastějších, vazbě znaků přes hranici slova a uvnitř řádku, poměru délek dvaceti nejčastějších, oblibě koncovek po arších a shlucích).
+**What was measured.** Word linkage 0.001, core 0.000, ending → core 0.000, four cores 40 %; words of 1 / 2 pieces 67 / 33 %, spread of length 2.85; 5,743 distinct words, 74 % once, ten most frequent 6 %; seam 0.041 (manuscript 0.248); attested 53 %; length 1.17; facts 7.5 (fails on bits per sign, spread of length, ratio of distinct words to length, word entropy, ten most frequent, sign tie across the word boundary and inside the line, ratio of lengths of the twenty most frequent, preference of endings across sheets and clusters).
 
-**Verdikt: nedává smysl v téhle podobě, ze W je nejblíž:** pořadí a stopu stavu srovná na úroveň rukopisu, padá na délce slova, slabém švu (dostanou ho jen slova na `k` a `t`) a otáčení po arších, které rozdělí častá slova do mnoha podob.
+**Verdict: does not make sense in this form, of the W machines it is the closest:** it brings the order and the trace of the state to the level of the manuscript, it fails on word length, on a weak seam (only words on `k` and `t` get it) and on turning per sheet, which splits frequent words into many forms.
 
-### Souhrn W1 až W8
+### Summary of W1 to W8
 
-Rukopis: návaznost 0,005, čtyři jádra 45 až 53 %, rozptyl délky 1,56, kusy 58 / 27 / 4 %.
+Manuscript: linkage 0.005, four cores 45 to 53 %, spread of length 1.56, pieces 58 / 27 / 4 %.
 
-| stroj | vlastnost | splní ji? | návaznost slov | čtyři jádra | rozptyl délky | kusy 1 / 2 / 3 | délka | fakta | verdikt |
+| machine | property | satisfies it? | word linkage | four cores | spread of length | pieces 1 / 2 / 3 | length | facts | verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| W1 slabiky za sebou | slovník slov | ne, otáčení ho zdvojí (8 012) | 0,168 | 23 % | 4,09 | 44 / 32 / 16 % | 1,46 | 4,5 | nedává |
-| W2 otočení po slově | nulová návaznost | ano, ale stopa 0,117 a 90 % jednou | 0,000 | 23 % | 3,85 | 44 / 31 / 16 % | 1,46 | 7 | nedává |
-| W3 mřížka slov | návaznost při zachovaných četnostech | ano (0,008) | 0,008 | 23 % | 4,10 | 44 / 32 / 16 % | 1,46 | 5,5 | nedává |
-| W4 zkratka | úzký pás délek | napůl (2,48) | 0,176 | 24 % | 2,48 | 44 / 56 / 0 % | 1,21 | 5 | nedává |
-| W5 seznam a hláskování | slova bez `e`, jednokusová | podíl ano, délka ne | 0,058 | 39 % | 5,06 | 67 / 14 / 13 % | 1,39 | 5,5 | nedává |
-| W6 slabiky podle kotouče | pevné pořadí znaků | nic nezmění | 0,212 | 24 % | 4,12 | 44 / 32 / 16 % | 1,46 | 5,5 | nedává |
-| W7 nomenklátor a zkratka | pás délek, jednokusová | kusy skoro, délka ne | 0,069 | 39 % | 2,86 | 67 / 33 / 0 % | 1,17 | 5,5 | nedává |
-| W8 nomenklátor, zkratka, mřížka, šev | W3 a W7, šev | pořadí ano, šev slabě, délka ne | 0,001 | 40 % | 2,85 | 67 / 33 / 0 % | 1,17 | 7,5 | nedává, nejblíž |
+| W1 syllables one after another | vocabulary of words | no, turning doubles it (8,012) | 0.168 | 23 % | 4.09 | 44 / 32 / 16 % | 1.46 | 4.5 | does not make sense |
+| W2 turn after the word | zero linkage | yes, but trace 0.117 and 90 % once | 0.000 | 23 % | 3.85 | 44 / 31 / 16 % | 1.46 | 7 | does not make sense |
+| W3 grille of words | linkage with preserved frequencies | yes (0.008) | 0.008 | 23 % | 4.10 | 44 / 32 / 16 % | 1.46 | 5.5 | does not make sense |
+| W4 abbreviation | narrow band of lengths | halfway (2.48) | 0.176 | 24 % | 2.48 | 44 / 56 / 0 % | 1.21 | 5 | does not make sense |
+| W5 list and spelling out | words without `e`, one-piece | share yes, length no | 0.058 | 39 % | 5.06 | 67 / 14 / 13 % | 1.39 | 5.5 | does not make sense |
+| W6 syllables by disc | fixed order of signs | changes nothing | 0.212 | 24 % | 4.12 | 44 / 32 / 16 % | 1.46 | 5.5 | does not make sense |
+| W7 nomenclator and abbreviation | band of lengths, one-piece | pieces almost, length no | 0.069 | 39 % | 2.86 | 67 / 33 / 0 % | 1.17 | 5.5 | does not make sense |
+| W8 nomenclator, abbreviation, grille, seam | W3 and W7, seam | order yes, seam weakly, length no | 0.001 | 40 % | 2.85 | 67 / 33 / 0 % | 1.17 | 7.5 | does not make sense, closest |
 
-Slovo = slovo textu potřebuje stroj, který každé slovo zapíše jedním nastavením a jen výjimečně přidá krátký přívěsek (při 859 nastaveních tedy seznam slov, ne hláskování), klíč, který nemění všechna slova archu najednou, a skrytí pořadí přeházením celých slov: jen to (W3, W8) srazilo návaznost na úroveň rukopisu bez stopy stavu.
+Word = word of the text needs a machine that writes every word with one setting and only exceptionally adds a short appendage (with 859 settings, therefore a list of words, not spelling out), a key that does not change all the words of a sheet at once, and hiding the order by shuffling whole words: only that (W3, W8) brought the linkage down to the level of the manuscript without a trace of the state.
 
-## (f) Otočná mřížka (G1 až G4)
+## (f) Rotating grille (G1 to G4)
 
-> !! **Mřížka nad slovy v rukopisu není vidět.** Mřížka nad celými slovy pořadí řeči rozhází a četnosti nechá (návaznost slov 0,60 → 0,016, čtyři jádra beze změny). [Test periody](../pozorovani/periody_kol.md), který mřížku 3 × 3 až 6 × 6 v textu o 11 000 slovech najde s jistotou 95 až 100 % a v zamíchaných textech nenašel nic, nedá u rukou 1, 2 a 3 při žádném zarovnání (ruka, stránka, odstavec, řádek) víc než z 6,2; práh nálezu je 12. Platí to, pokud políčko mřížky je slovo přepisu a čtverce začínají se stránkou, odstavcem nebo řádkem. [Šev](../../VLASTNOSTI.md#sev-mezi-slovy) ani značky na krajích řádku mřížka nevyrobí.
+> !! **A grille over words is not visible in the manuscript.** A grille over whole words scatters the order of speech and leaves the frequencies (word linkage 0.60 → 0.016, four cores unchanged). The [period test](../pozorovani/periody_kol.md), which finds a 3 × 3 to 6 × 6 grille in a text of 11,000 words with a certainty of 95 to 100 % and found nothing in shuffled texts, gives for hands 1, 2 and 3 at no alignment (hand, page, paragraph, line) more than z 6.2; the threshold of a finding is 12. This holds if a cell of the grille is a word of the transcription and the squares begin with a page, a paragraph or a line. The grille does not produce the [seam](../../VLASTNOSTI.md#seam-between-words) or the marks at the line edges.
 
-Kód: `scripts/archive/machines_grille.py` (stroje, příklady, měření, výpis `data/results/2026-10-03_machines_grille/machines_grille_run.txt`), `scripts/archive/analysis/grille_test.py` (test periody, výpis `data/results/2026-10-03_grille_test/grille_test_run.txt`), `scripts/archive/grille_figures.py` (obrázky). Tabulky slabik a kusů jsou tytéž jako u M6 A a M7 A; mřížky jsou vyřezané náhodně tak, aby každé políčko přišlo pod okénko právě jednou.
+Code: `scripts/archive/machines_grille.py` (machines, examples, measurements, output `data/results/2026-10-03_machines_grille/machines_grille_run.txt`), `scripts/archive/analysis/grille_test.py` (period test, output `data/results/2026-10-03_grille_test/grille_test_run.txt`), `scripts/archive/grille_figures.py` (figures). The tables of syllables and pieces are the same as for M6 A and M7 A; the grilles are cut randomly so that every cell comes under a window exactly once.
 
-**Co je to za pomůcku.** Čtverec z pergamenu nebo tenkého plechu rozdělený na políčka, čtvrtina políček vyříznutá jako okénka. Mřížka se položí na list se stejným čtvercem a do okének se píše po řádcích; pak se otočí o čtvrt otáčky a píše se dál. Po čtyřech polohách je čtverec plný a opíše se po řádcích do knihy. Ze čtyř políček, která na sebe otáčení převádí, se vyřízne vždy jedno; u liché velikosti zůstane prostřední políčko samo a píše se do něj jen v první poloze. Obvyklé velikosti podle RemoteFox jsou 3 × 3 až nejvýš asi 6 × 6. Otočná mřížka je v literatuře spojená s Fleissnerem (1881), Cardanova mřížka (1550) se neotáčí; doklad otočné mřížky z doby rukopisu (radiokarbon 1404 až 1438) není znám (z paměti, neověřeno). Mřížka slova nevyrábí, jen určuje, kam které přijde: každý stroj má tabulku, která dělá slova, a mřížku, která je přehází. Aby šel čtverec otočit, musí mít čtvercová políčka; čtverec 6 × 6 slov by byl vysoký jako šest řádků a široký jako řádek.
+**What kind of aid it is.** A square of parchment or thin sheet metal divided into cells, a quarter of the cells cut out as windows. The grille is laid on a folio with the same square and one writes into the windows by lines; then it is turned by a quarter turn and one writes on. After four positions the square is full and is copied by lines into the book. Of the four cells that the turning maps onto each other, exactly one is cut out; with an odd size the middle cell remains alone and is written into only in the first position. The usual sizes according to RemoteFox are 3 × 3 up to at most about 6 × 6. A rotating grille is associated in the literature with Fleissner (1881), Cardano's grille (1550) does not turn; no evidence of a rotating grille from the time of the manuscript (radiocarbon 1404 to 1438) is known (from memory, unverified). The grille does not produce words, it only determines where each goes: every machine has a table that makes the words and a grille that shuffles them. For the square to be turnable, it must have square cells; a 6 × 6 square of words would be as tall as six lines and as wide as a line.
 
-### G1. Čtverec, v každém okénku celé slovo
+### G1. Square, a whole word in every window
 
-![G1: čtverec 4 × 4 v klidu, ve čtyřech polohách a opsaný po řádcích](../../images/stroje/mrizka_01_ctverec_slova.svg)
+![G1: 4 × 4 square at rest, in four positions and copied by lines](../../images/stroje/mrizka_01_ctverec_slova.svg)
 
-**Z čeho vychází.** Z rozporu, na kterém padla rodina šifer: rukopis nemá návaznost slov a přitom nerovné četnosti jader. Přeskládání slov mění jen pořadí, ne kolikrát které slovo stojí: tabulka bez stavu a mřížka se čtyřmi polohami.
+**Where it comes from.** From the contradiction on which a family of ciphers failed: the manuscript has no word linkage and yet unequal frequencies of cores. Rearranging words changes only the order, not how many times each word occurs: a table without a state and a grille with four positions.
 
-**Pomůcka.** Čtverec 6 × 6 (v obrázku 4 × 4) z pergamenu s 9 okénky a značkou v rohu, za odpoledne nožem a pravítkem; jedna pohyblivá část. K tomu slabičná tabulka na listu.
+**Aid.** A 6 × 6 square (4 × 4 in the figure) of parchment with 9 windows and a mark in the corner, made in an afternoon with a knife and a ruler; one moving part. Together with it a syllable table on a folio.
 
-**Vstup.** Text po slabikách. **Stav.** Poloha mřížky (1 až 4) a kolik okének je zaplněno.
+**Input.** Text by syllables. **State.** Position of the grille (1 to 4) and how many windows are filled.
 
-**Krok.**
-1. Slabiku přelož tabulkou na slovo.
-2. Napiš slovo do dalšího volného okénka (po řádcích zleva doprava).
-3. Když jsou okénka polohy plná, otoč mřížku o 90° po směru hodin.
-4. Plný čtverec opiš po řádcích a polož mřížku na nový čtverec.
+**Step.**
+1. Translate the syllable by the table into a word.
+2. Write the word into the next free window (by lines from left to right).
+3. When the windows of the position are full, turn the grille by 90° clockwise.
+4. Copy the full square by lines and lay the grille on a new square.
 
-Dvě podoby: okénka náhodně, a okénka tak, aby žádná dvě slova psaná po sobě nestála v řádku vedle sebe.
+Two forms: windows random, and windows such that no two words written one after another stand next to each other in a line.
 
-**Příklad.** AQUA jsou slabiky `a` a `qua`, tabulka z nich dá `or` a `cheokor`; ve čtverci 4 × 4 padnou na 3. a 6. místo, mezi nimi dvě slova z jiných slabik.
+**Example.** AQUA is the syllables `a` and `qua`, the table gives `or` and `cheokor` from them; in a 4 × 4 square they fall on the 3rd and 6th place, with two words from other syllables between them.
 
 ```
 G1, square 4 x 4; windows cut at (row, column): (1,3) (2,2) (2,4) (4,1)
@@ -2015,7 +2015,7 @@ G1, square 4 x 4; windows cut at (row, column): (1,3) (2,2) (2,4) (4,1)
    read back through the grille: a qua vi tae bis in die re ci pe ra di cem et fo lia
 ```
 
-Delší věta ve čtverci 6 × 6:
+A longer sentence in a 6 × 6 square:
 
 ```
 G1, square 6 x 6; windows cut at (row, column): (1,1) (1,5) (2,3) (2,6) (4,1) (4,3) (4,5) (5,2) (6,3)
@@ -2024,37 +2024,37 @@ G1, square 6 x 6; windows cut at (row, column): (1,1) (1,5) (2,3) (2,6) (4,1) (4
    read back through the grille: re ci pe ra di cem et fo lia sal viae et co que in vi no al bo us que ad con sum ptio nem me die ta tis et da bi be re ma
 ```
 
-**Co vyrobí.** Slova slabičné šifry přeházená po blocích 36 slov; 1,7 znaku na písmeno vstupu; zpět beze ztráty (12 textů přečteno přesně).
+**What it produces.** The words of the syllable cipher shuffled in blocks of 36 words; 1.7 characters per letter of input; back without loss (12 texts read exactly).
 
-**Co změřeno** (12 textů, každá druhá jazyková skupina psaná latinkou, mediány):
+**What was measured** (12 texts, every second language group written in Latin script, medians):
 
-| | návaznost slov | návaznost jader | koncovka → jádro | čtyři jádra | sousedé ze vstupu vedle sebe |
+| | word linkage | core linkage | ending → core | four cores | neighbours from the input side by side |
 |---|---|---|---|---|---|
-| slabiky v pořadí řeči (bez mřížky) | 0,604 | 0,532 | 0,048 | 24 % | 100 % |
-| G1, okénka náhodně | 0,042 | 0,014 | 0,007 | 24 % | 22 % |
-| G1, okénka nikdy vedle sebe | 0,016 | 0,001 | 0,001 | 24 % | 0 % |
-| rukopis | 0,005 | 0,000 až 0,003 | 0,030 až 0,082 | 45 až 53 % | |
+| syllables in the order of speech (without grille) | 0.604 | 0.532 | 0.048 | 24 % | 100 % |
+| G1, windows random | 0.042 | 0.014 | 0.007 | 24 % | 22 % |
+| G1, windows never side by side | 0.016 | 0.001 | 0.001 | 24 % | 0 % |
+| manuscript | 0.005 | 0.000 to 0.003 | 0.030 to 0.082 | 45 to 53 % | |
 
-Fakta 7 (nejlépe 8), doloženo v B 51 %, různých slov na 20 000 2 731, z nich jednou 36 %. Čtyři jádra jsou na 24 % kvůli tabulce slabik. Náhodná okénka nechají pětinu sousedů vedle sebe (0,04 bitu); okénka bez sousedů dají 0,016 (10 z 12 textů pod 0,025), pořád trojnásobek rukopisu, protože sousedé stojí ob jedno nebo dvě místa.
+Facts 7 (best 8), attested in B 51 %, distinct words per 20,000 2,731, of them once 36 %. Four cores are at 24 % because of the syllable table. Random windows leave a fifth of the neighbours side by side (0.04 bits); windows without neighbours give 0.016 (10 of 12 texts under 0.025), still threefold the manuscript, because the neighbours stand every other place or two places apart.
 
-**Verdikt: nerozhodnuto jako myšlenka, nedává smysl v téhle podobě.** Přeskládání po blocích je jediná zkoušená věc, která rozpor rodiny šifer řeší, ale zbytková návaznost je trojnásobná a test periody takovou mřížku v rukopisu nenachází.
+**Verdict: undecided as an idea, does not make sense in this form.** Rearranging in blocks is the only tested thing that resolves the contradiction of the family of ciphers, but the residual linkage is threefold and the period test does not find such a grille in the manuscript.
 
-### G2. Čtverec z půlek: přední a zadní kus z různých slabik
+### G2. Square of halves: front and back piece from different syllables
 
-![G2: mřížka nad půlkami slov, ve čtyřech polohách](../../images/stroje/mrizka_02_casti_slova.svg)
+![G2: grille over halves of words, in four positions](../../images/stroje/mrizka_02_casti_slova.svg)
 
-**Z čeho vychází.** Slovo je přední kus + počet `e` + zadní kus a kusy jdou rozříznout; mřížka nad políčky velikosti půlky slova přehází kusy. Dva kotouče z M7 A a mřížka 6 × 6 půlek, sloupce půlek se střídají.
+**Where it comes from.** A word is front piece + number of `e` + back piece and the pieces can be cut apart; a grille over cells the size of half a word shuffles the pieces. Two discs from M7 A and a 6 × 6 grille of halves, columns of halves alternating.
 
-**Pomůcka.** Čtverec 6 × 6 půlek (v obrázku 4 × 4), 9 okének; na listu tři slova na řádek po dvou půlkách. Jedna pohyblivá část (mřížka), dva papírové kotouče se neotáčejí. Každá poloha má okénka nad levými i pravými půlkami.
+**Aid.** A 6 × 6 square of halves (4 × 4 in the figure), 9 windows; on the folio three words per line of two halves each. One moving part (the grille), two paper discs do not turn. Every position has windows over both left and right halves.
 
-**Vstup.** Text po slabikách. **Stav.** Poloha mřížky a dvě fronty kusů.
+**Input.** Text by syllables. **State.** Position of the grille and two queues of pieces.
 
-**Krok.**
-1. Každou slabiku přelož na přední a zadní kus a napiš je do dvou front (na voskovou tabulku).
-2. Okénko nad levou půlkou dostane další přední kus, nad pravou další zadní kus.
-3. Po zaplnění polohy otoč mřížku; plný čtverec opiš, dvě půlky vedle sebe jsou slovo.
+**Step.**
+1. Translate every syllable into a front and a back piece and write them into two queues (on a wax tablet).
+2. The window over a left half gets the next front piece, the one over a right half the next back piece.
+3. After a position is filled, turn the grille; copy the full square, two halves side by side are a word.
 
-**Příklad.** AQUA: `a` dá `ch` a `dy`, `qua` dá `t` a `er`; psaná slova jsou `chain` (přední z `a`, zadní z `bis`) a `ter`.
+**Example.** AQUA: `a` gives `ch` and `dy`, `qua` gives `t` and `er`; the written words are `chain` (front from `a`, back from `bis`) and `ter`.
 
 ```
 G2, square 4 x 4 half cells (8 words); windows cut at: (1,1) (1,3) (3,2) (4,3)
@@ -2068,26 +2068,26 @@ G2, square 4 x 4 half cells (8 words); windows cut at: (1,1) (1,3) (3,2) (4,3)
    read back through the grille: ch|dy t|er k|y qok|ain cth|ain ch|o -|eeo sh|aiin
 ```
 
-**Co vyrobí.** Slova z kusů dvou různých slabik, 1,4 znaku na písmeno; čtenář psané slovo rozřízne správně u 97 % slov.
+**What it produces.** Words from pieces of two different syllables, 1.4 characters per letter; the reader cuts a written word correctly in 97 % of words.
 
-**Co změřeno** (12 textů). Návaznost slov 0,000, jader 0,000, koncovka → jádro 0,001, čtyři jádra 52 %, doloženo v B 55 %, fakta 11,5 (nejlépe 13). Různých slov na 20 000 jen 808 a jednou 7 %.
+**What was measured** (12 texts). Word linkage 0.000, core 0.000, ending → core 0.001, four cores 52 %, attested in B 55 %, facts 11.5 (best 13). Distinct words per 20,000 only 808 and once 7 %.
 
-**Verdikt: nedává smysl.** Pořadí schová a jádra sedí, ale slovník je čtyřikrát menší, stejná vada jako u M7; mřížka slovník nezvětší.
+**Verdict: does not make sense.** It hides the order and the cores fit, but the vocabulary is four times smaller, the same flaw as for M7; the grille does not enlarge the vocabulary.
 
-### G3. Pásek přes dva řádky, obracený a otáčený
+### G3. Strip across two lines, flipped and turned
 
-![G3: pásek přes dva řádky ve čtyřech polohách](../../images/stroje/mrizka_03_pasek.svg)
+![G3: strip across two lines in four positions](../../images/stroje/mrizka_03_pasek.svg)
 
-**Z čeho vychází.** Řádek je v rukopisu jednotka a slovo je široké: obdélník má taky čtyři polohy bez překryvu (jak leží, otočený o 180°, rubem nahoru, obojí). Pásek 2 × 8 políček na dva řádky, 4 okénka.
+**Where it comes from.** The line is a unit in the manuscript and the word is wide: a rectangle also has four positions without overlap (as it lies, turned by 180°, turned over, both). A strip of 2 × 8 cells for two lines, 4 windows.
 
-**Pomůcka.** Proužek pergamenu na šířku řádku a výšku dvou řádků se značkou v rohu; jedna pohyblivá část, nemusí být čtvercový. **Vstup.** Text po slabikách. **Stav.** Poloha pásku.
+**Aid.** A strip of parchment the width of a line and the height of two lines with a mark in the corner; one moving part, it need not be square. **Input.** Text by syllables. **State.** Position of the strip.
 
-**Krok.**
-1. Slabiku přelož tabulkou na slovo a piš do okének po řádcích.
-2. Po zaplnění otoč pásek koncem napřed, pak rubem nahoru, pak znovu koncem napřed.
-3. Dva plné řádky opiš do knihy.
+**Step.**
+1. Translate the syllable by the table into a word and write it into the windows by lines.
+2. After it is filled, turn the strip end first, then turn it over, then end first again.
+3. Copy the two full lines into the book.
 
-**Příklad.** AQUA: `or` a `cheokor` na místa 2 a 4 horního řádku.
+**Example.** AQUA: `or` and `cheokor` at places 2 and 4 of the upper line.
 
 ```
 G3, strip 2 x 8; windows cut at (row, column): (1,2) (1,4) (1,8) (2,6)
@@ -2100,683 +2100,683 @@ G3, strip 2 x 8; windows cut at (row, column): (1,2) (1,4) (1,8) (2,6)
    read back through the grille: a qua vi tae bis in die re ci pe ra di cem et fo lia
 ```
 
-**Co změřeno** (12 textů). Návaznost slov 0,019 (9 z 12 pod 0,025), jader 0,002, koncovka → jádro 0,002, čtyři jádra 24 %, fakta 7, různých slov 2 694, 1,7 znaku na písmeno.
+**What was measured** (12 texts). Word linkage 0.019 (9 of 12 under 0.025), core 0.002, ending → core 0.002, four cores 24 %, facts 7, distinct words 2,694, 1.7 characters per letter.
 
-**Verdikt: nedává smysl.** Měří se jako G1 a řádek, ze kterého vychází, mu nic nedá: opsané řádky pásku nemají první ani poslední slovo jinak než ostatní.
+**Verdict: does not make sense.** It is measured like G1 and the line it is based on gives it nothing: the copied lines of the strip have neither a first nor a last word that differs from the others.
 
-### G4. Na každém archu mřížka jiné velikosti
+### G4. A grille of a different size on every sheet
 
-![G4: čtyři mřížky různé velikosti a dva archy](../../images/stroje/mrizka_04_velikosti.svg)
+![G4: four grilles of different sizes and two sheets](../../images/stroje/mrizka_04_velikosti.svg)
 
-**Z čeho vychází.** Arch má oblíbené koncovky, tedy se na archu něco nastavuje; u mřížky nejjednodušeji velikost. Čtyři mřížky (3 × 3 až 6 × 6) v pouzdře a poznámka na okraji archu.
+**Where it comes from.** The sheet has favoured endings, so something is set on the sheet; for a grille most simply the size. Four grilles (3 × 3 to 6 × 6) in a case and a note on the margin of the sheet.
 
-**Pomůcka.** Čtyři výměnné mřížky z pergamenu, jedna leží. **Vstup.** Text po slabikách a volba mřížky pro arch. **Stav.** Která mřížka leží, její poloha a zaplnění.
+**Aid.** Four interchangeable parchment grilles, one lies in place. **Input.** Text by syllables and the choice of a grille for the sheet. **State.** Which grille lies, its position and how full it is.
 
-**Krok.** Na začátku archu vyber mřížku a poznamenej ji na okraj; piš jako u G1; čtverce archu opisuj jeden za druhým.
+**Step.** At the start of the sheet select a grille and note it on the margin; write as in G1; copy the squares of the sheet one after another.
 
-**Příklad.** AQUA ve čtverci 4 × 4 jako u G1; na archu s mřížkou 5 × 5 dá věta 25 slabik do 7 okének v první poloze (s prostředním) a po 6 v dalších.
+**Example.** AQUA in a 4 × 4 square as in G1; on a sheet with a 5 × 5 grille a sentence of 25 syllables goes into 7 windows in the first position (with the middle one) and 6 in each of the others.
 
-**Co změřeno** (12 textů). Návaznost slov 0,017 (9 z 12 pod 0,025), jader 0,001, koncovka → jádro 0,002, čtyři jádra 24 %, fakta 8; blok 9 až 36 slov.
+**What was measured** (12 texts). Word linkage 0.017 (9 of 12 under 0.025), core 0.001, ending → core 0.002, four cores 24 %, facts 8; block 9 to 36 words.
 
-**Verdikt: nedává smysl.** Čísla jako u G1; test periody ji vidí hůř, což pomůcce nic nedává, a poznámka na okraji archu by v rukopisu musela být vidět.
+**Verdict: does not make sense.** Numbers as for G1; the period test sees it worse, which gives the aid nothing, and a note on the margin of the sheet would have to be visible in the manuscript.
 
-### Test periody: jde mřížka poznat?
+### Period test: can a grille be recognised?
 
-![Skládání přes periodu: text z mřížky při správném a špatném N, rukopis při nejlepším nalezeném N, a hrbolatost podle N](../../images/stroje/mrizka_05_slozeni.svg)
+![Folding over the period: text from a grille at the correct and wrong N, the manuscript at the best N found, and the lumpiness by N](../../images/stroje/mrizka_05_slozeni.svg)
 
-**Jak to funguje.** Mřížka položí sousedy ze vstupu pokaždé na tatáž dvě místa čtverce. Když se text rozřeže na kusy po N slovech a pro každé místo v kusu a každý posun d sečte, jak moc k sobě patří slovo na tom místě a slovo o d dál, pak při správném N některá místa svítí, při špatném se to rozmaže.
+**How it works.** The grille puts the neighbours from the input every time on the same two places of the square. If the text is cut into pieces of N words and for every place in a piece and every shift d it is summed up how much the word at that place and the word d further belong together, then at the correct N some places light up, at a wrong one it is smeared out.
 
-**Postup** (`scripts/archive/analysis/grille_test.py`):
-1. Tabulka sousedů z téhož textu: o kolik častěji stojí druhé slovo 1 až 24 míst za prvním, než dávají četnosti (logaritmus poměru, hodnocená dvojice se ze svého počtu vynechá), srovnaná na řádky a sloupce.
-2. Každé místo p a posun d dostane hodnotu dvojice (slovo na p, slovo na p + d).
-3. Skládání: hodnoty se sečtou podle p modulo N, od každého kusu se odečte průměr; míra je chí-kvadrát profilu proti rovnému v odchylkách (hrbolatost z).
-4. Spektrum: tytéž hodnoty jako periodogram; výkon v prvních šesti čarách na násobcích 1/N.
-5. N od 8 do 200. Nález je, když nejvyšší z stojí na správném N a je aspoň 12; práh je nad vším, co daly texty bez mřížky (zamíchané nejvýš 8,8, jeden text se skutečnou periodou ve zdroji 10,4; spektrum na zamíchaném textu až 12,6).
+**Procedure** (`scripts/archive/analysis/grille_test.py`):
+1. A table of neighbours from the same text: by how much more often the second word stands 1 to 24 places after the first than the frequencies give (logarithm of the ratio, the pair being evaluated is left out of its own count), arranged into rows and columns.
+2. Every place p and shift d gets the value of the pair (word at p, word at p + d).
+3. Folding: the values are summed by p modulo N, the mean is subtracted from every piece; the measure is the chi-square of the profile against a flat one in deviations (lumpiness z).
+4. Spectrum: the same values as a periodogram; the power in the first six lines at multiples of 1/N.
+5. N from 8 to 200. A finding is when the highest z stands at the correct N and is at least 12; the threshold is above everything that texts without a grille gave (shuffled at most 8.8, one text with a real period in the source 10.4; spectrum on a shuffled text up to 12.6).
 
-**Síla.** 20 textů, z každého 11 000 jednotek zapsaných náhodně vyříznutou mřížkou, a tytéž texty zamíchané uvnitř stránek po 300 slovech; vstup jako obyčejná slova textu, nebo jako slova slabičné tabulky (návaznost 0,6 bitu). „Správné N nalezeno“, v závorce „zamíchaný text: něco nalezeno“.
+**Power.** 20 texts, from each 11,000 units written by a randomly cut grille, and the same texts shuffled inside pages of 300 words; input as ordinary words of the text, or as words of a syllable table (linkage 0.6 bits). "Correct N found", in brackets "shuffled text: something found".
 
-| blok | skládání, slova textu | skládání, slabičná tabulka | spektrum, slova textu | spektrum, slabičná tabulka | z při správném N, medián a nejméně |
+| block | folding, words of the text | folding, syllable table | spectrum, words of the text | spectrum, syllable table | z at the correct N, median and lowest |
 |---|---|---|---|---|---|
-| 9 (3 × 3) | 95 % (0 %) | 100 % (0 %) | 95 % (0 %) | 100 % (0 %) | 29,3; 10,7 |
-| 16 (4 × 4) | 95 % (0 %) | 95 % (0 %) | 90 % (0 %) | 95 % (0 %) | 32,6; 14,4 |
-| 25 (5 × 5) | 100 % (0 %) | 100 % (0 %) | 100 % (0 %) | 100 % (0 %) | 36,1; 17,4 |
-| 36 (6 × 6) | 100 % (0 %) | 100 % (0 %) | 60 % (10 %) | 30 % (0 %) | 34,0; 13,1 |
-| 64 a 100 (doplněk) | | 100 % (0 %) | | 50 a 25 % (0 %) | |
+| 9 (3 × 3) | 95 % (0 %) | 100 % (0 %) | 95 % (0 %) | 100 % (0 %) | 29.3; 10.7 |
+| 16 (4 × 4) | 95 % (0 %) | 95 % (0 %) | 90 % (0 %) | 95 % (0 %) | 32.6; 14.4 |
+| 25 (5 × 5) | 100 % (0 %) | 100 % (0 %) | 100 % (0 %) | 100 % (0 %) | 36.1; 17.4 |
+| 36 (6 × 6) | 100 % (0 %) | 100 % (0 %) | 60 % (10 %) | 30 % (0 %) | 34.0; 13.1 |
+| 64 and 100 (supplement) | | 100 % (0 %) | | 50 and 25 % (0 %) | |
 
-Skládání je citlivější než spektrum: spektrum u větších bloků vybere dělitel, protože ostrý vzor mřížky rozdělí výkon do mnoha čar.
+Folding is more sensitive than the spectrum: for larger blocks the spectrum picks out a divisor, because the sharp pattern of the grille splits the power into many lines.
 
-![Spektrum: text z mřížky 6 × 6 a tři ruce rukopisu](../../images/stroje/mrizka_06_spektrum.svg)
+![Spectrum: text from a 6 × 6 grille and three hands of the manuscript](../../images/stroje/mrizka_06_spektrum.svg)
 
-**Kdy test slepne** (10 textů, slabičná tabulka, skládání, N po čtyřech):
+**When the test goes blind** (10 texts, syllable table, folding, N in steps of four):
 
-| případ | nalezeno | z, medián |
+| case | found | z, median |
 |---|---|---|
-| stránky po 150 až 350 slovech, poslední čtverec nedopsaný, začátky stránek známé | 100 % | 33 až 96 |
-| totéž, začátky stránek neznámé | 0 % | 4 až 5 |
-| okénka plněná po sloupcích | 100 % | 27 až 71 |
-| v každém druhém čtverci se při opisu ztratí slovo | 0 % | 4 až 5 |
-| G2 měřeno na celých slovech | 1 z 10 | 4,8 |
-| G2 měřeno přední kus proti zadnímu | 10 z 10 (N = 18) | 78,5 |
-| G3 | 10 z 10 (N = 16, někdy 8) | 88,0 |
-| G4 | 0 z 10 | 7,4 |
+| pages of 150 to 350 words, last square unfinished, page beginnings known | 100 % | 33 to 96 |
+| the same, page beginnings unknown | 0 % | 4 to 5 |
+| windows filled by columns | 100 % | 27 to 71 |
+| in every second square a word is lost in copying | 0 % | 4 to 5 |
+| G2 measured on whole words | 1 of 10 | 4.8 |
+| G2 measured front piece against back | 10 of 10 (N = 18) | 78.5 |
+| G3 | 10 of 10 (N = 16, sometimes 8) | 88.0 |
+| G4 | 0 of 10 | 7.4 |
 
-Test potřebuje, aby se nezměnilo počítání míst (žádné ztracené, přidané ani mezerou rozdělené slovo) a aby se vědělo, kde čtverce začínají.
+The test needs the counting of places not to change (no lost, added or space-split word) and it needs to be known where the squares begin.
 
-**Rukopis.** [Ruce 1, 2 a 3](../../PISARI.md) zvlášť (10 481, 10 806 a 11 703 slov odstavcového textu), N od 8 do 200, čtverce přes celou ruku, nebo od každé stránky, odstavce či řádku. Nejvyšší z:
+**Manuscript.** [Hands 1, 2 and 3](../../PISARI.md) separately (10,481, 10,806 and 11,703 words of paragraph text), N from 8 to 200, squares across the whole hand, or from every page, paragraph or line. The highest z:
 
-| | celá slova | slova bez začátku | stejné stránky zamíchané |
+| | whole words | words without the beginning | the same pages shuffled |
 |---|---|---|---|
-| ruka 1 | 4,2 až 5,5 | 4,1 až 5,8 | 1,4 až 4,7 |
-| ruka 2 | 3,7 až 5,8 | 4,4 až 5,9 | 4,1 až 4,8 |
-| ruka 3 | 3,7 až 6,2 | 3,6 až 7,2 | 2,5 až 4,7 |
+| hand 1 | 4.2 to 5.5 | 4.1 to 5.8 | 1.4 to 4.7 |
+| hand 2 | 3.7 to 5.8 | 4.4 to 5.9 | 4.1 to 4.8 |
+| hand 3 | 3.7 to 6.2 | 3.6 to 7.2 | 2.5 to 4.7 |
 
-Na velikostech 9, 16, 25, 36 je z nejvýš 5,5 a nejlepší N skáče bez řádu. Přední kus proti zadnímu dá v odstavcích a na řádcích rukou 2 a 3 z 8 až 19, ale zvednuté přes všechna N naráz; bez prvního řádku odstavce spadne na 4,5 až 6,9 a s bloky od druhého slova řádku na 6,0 až 9,9: je to první řádek odstavce a první slovo řádku, ne perioda. Mřížku s jinými začátky, s velikostí měněnou po arších, s políčky, která se při opisu slévají a dělí, nebo mřížku nad znaky či slabikami uvnitř řádku tento test nevyloučí; ty jsou v `TODO.md`.
+At sizes 9, 16, 25, 36 the z is at most 5.5 and the best N jumps without order. Front piece against back gives in paragraphs and on lines of hands 2 and 3 a z of 8 to 19, but raised across all N at once; without the first line of the paragraph it falls to 4.5 to 6.9 and with blocks from the second word of the line to 6.0 to 9.9: it is the first line of the paragraph and the first word of the line, not a period. A grille with different beginnings, with a size changed per sheet, with cells that merge and split in copying, or a grille over signs or syllables inside a line is not excluded by this test; those are in `TODO.md`.
 
-**Proti dřívějším mírám.** [Stará míra zisku ze slova](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) o 1 až 300 míst zpět (`scripts/archive/analysis/word_distance.py`, F16) dává na textech z mřížky na vzdálenostech 1 / 2 / 3 / 4: bez mřížky 0,884 / 0,377 / 0,182 / 0,115, mřížka 3 × 3 0,144 / 0,076 / 0,066 / 0,034, mřížka 6 × 6 0,070 / 0,047 / 0,021 / 0,025; rukopis na vzdálenostech 2 až 4 nejvýš 0,004. Mřížku nad slovy se silnou návazností by tedy viděla i ona. Test periody navíc najde mřížku plněnou po sloupcích, určí velikost čtverce a pracuje i se slabou vazbou obyčejných slov.
+**Against the earlier measures.** The [old measure of the gain from a word](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) 1 to 300 places back (`scripts/archive/analysis/word_distance.py`, F16) gives on texts from a grille at distances 1 / 2 / 3 / 4: without a grille 0.884 / 0.377 / 0.182 / 0.115, 3 × 3 grille 0.144 / 0.076 / 0.066 / 0.034, 6 × 6 grille 0.070 / 0.047 / 0.021 / 0.025; the manuscript at distances 2 to 4 at most 0.004. A grille over words with a strong linkage would therefore be seen by it as well. The period test moreover finds a grille filled by columns, determines the size of the square and also works with the weak tie of ordinary words.
 
-### Periody kol: táž stavba nad kusy slova (změřeno)
+### Wheel periods: the same construction over the pieces of a word (measured)
 
-Tentýž přístup (skládání přes periodu a spektrum) hledal nad předním kusem, počtem `e` a zadním kusem kolo krokované po slově, po řádku, po archu a jen v řádcích se stejným prvním písmenem, pro 2 až 40 poloh (`docs/pozorovani/periody_kol.md`, skript `scripts/archive/analysis/wheel_periods.py`, výpis `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`). **V rukopisu nic:** nejvyšší skóre 4,1 při prahu 5, kontroly bez kola dávají až 4,5. Síla: kolo krokované po slově, které řídí aspoň polovinu slov, najde test pokaždé (4 až 17 poloh, i dvě kola naráz); kolo krokované po řádku jen tehdy, když řídí každý řádek; kolo po archu test nerozhodne, archů je málo. Kruh posouvaný podle obsahu dopadl jako T6: rukopis je nad zamíchaným textem, ale stejně vysoko jsou náhodné obliby dvojic sousedních slov.
+The same approach (folding over the period and the spectrum) searched, over the front piece, the number of `e` and the back piece, for a wheel stepped per word, per line, per sheet and only in lines with the same first letter, for 2 to 40 positions (`docs/pozorovani/periody_kol.md`, script `scripts/archive/analysis/wheel_periods.py`, output `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`). **Nothing in the manuscript:** the highest score 4.1 at a threshold of 5, controls without a wheel give up to 4.5. Power: the test finds a wheel stepped per word that drives at least half of the words every time (4 to 17 positions, even two wheels at once); a wheel stepped per line only when it drives every line; a wheel per sheet the test does not decide, there are few sheets. A ring shifted according to the content turned out like T6: the manuscript is above the shuffled text, but random preferences for pairs of neighbouring words are just as high.
 
-### Co mřížka neumí (změřeno)
+### What a grille cannot do (measured)
 
-- **Šev.** Poslední znak slova → první znak dalšího (nad zamíchanou stránkou): rukopis 0,138 / 0,257 / 0,238, text z mřížky 0,000 u všech čtyř strojů. Šev vznikne jen vrstvou při opisu (`-y` → `qo-`, `-n`, `-l`, `-r` → `o-` u slov na `k` a `t`): G1 0,265, G3 0,253, G4 0,259 bitu, návaznost slov se zvedne jen z 0,016 na 0,020 a vrstva jde sundat z 99,9 % (u G2 jen z 89 % a šev skoro nevznikne, 0,021).
-- **Značky na krajích řádku.** První slovo řádku začíná na `y`, `d` nebo `s` u 36 až 44 % řádků, uvnitř 7 až 24 % slov; v G1 se švem 3,9 % na začátku i uvnitř. Místo v řádku → koncovka: rukopis 0,026 a 0,045, všechny čtyři stroje 0,000.
-- **Arch.** Oblíbené koncovky archu mřížka neudělá; dělá je kotouč otočený jednou za arch.
+- **Seam.** Last sign of a word → first sign of the next (over a shuffled page): manuscript 0.138 / 0.257 / 0.238, text from a grille 0.000 for all four machines. The seam arises only through a layer in the copying (`-y` → `qo-`, `-n`, `-l`, `-r` → `o-` for words on `k` and `t`): G1 0.265, G3 0.253, G4 0.259 bits, word linkage rises only from 0.016 to 0.020 and the layer can be taken off in 99.9 % (for G2 only in 89 % and the seam almost does not arise, 0.021).
+- **Marks on the line edges.** The first word of a line begins with `y`, `d` or `s` in 36 to 44 % of lines, inside 7 to 24 % of words; in G1 with a seam 3.9 % at the beginning and inside alike. Place in the line → ending: manuscript 0.026 and 0.045, all four machines 0.000.
+- **Sheet.** A grille does not make the favoured endings of the sheet; a disc turned once per sheet makes them.
 
-| stroj | vlastnost | splní ji | návaznost slov | čtyři jádra | délka | verdikt |
+| machine | property | satisfies it | word linkage | four cores | length | verdict |
 |---|---|---|---|---|---|---|
-| G1 okénka náhodně / nikdy vedle sebe | návaznost při nerovných četnostech | napůl: 0,042 / 0,016, četnosti beze změny | 0,042 / 0,016 | 24 % (tabulka) | 1,7 | nedává; jako myšlenka nerozhodnuto |
-| G2 čtverec půlek | slovo z předního a zadního kusu | ano: 0,000 a 52 % | 0,000 | 52 % | 1,4 | nedává (808 slov) |
-| G3 pásek 2 × 8 | řádek jako jednotka | ne: řádky bez krajů | 0,019 | 24 % | 1,7 | nedává |
-| G4 mřížka podle archu | arch jako nastavení | ne | 0,017 | 24 % | 1,7 | nedává |
-| rukopis | | | 0,005 | 45 až 53 % | | |
+| G1 windows random / never side by side | linkage with unequal frequencies | halfway: 0.042 / 0.016, frequencies unchanged | 0.042 / 0.016 | 24 % (table) | 1.7 | does not make sense; as an idea undecided |
+| G2 square of halves | word from a front and a back piece | yes: 0.000 and 52 % | 0.000 | 52 % | 1.4 | does not make sense (808 words) |
+| G3 strip 2 × 8 | line as a unit | no: lines without edges | 0.019 | 24 % | 1.7 | does not make sense |
+| G4 grille by sheet | sheet as a setting | no | 0.017 | 24 % | 1.7 | does not make sense |
+| manuscript | | | 0.005 | 45 to 53 % | | |
 
-Mřížka tedy může být nanejvýš střední vrstvou: tabulka dává slova a četnosti, mřížka maže pořadí, šev a značky řádku přibývají až při opisu, a mezi vrstvami není vazba, kterou by šlo změřit.
+A grille can therefore at most be the middle layer: the table gives the words and frequencies, the grille erases the order, the seam and the line marks are added only in the copying, and between the layers there is no tie that could be measured.
 
-## (g) Rodina úsporných šifer
+## (g) Family of economical ciphers
 
-Otázka RemoteFox: mohla by rukopis [vyrobit úsporná šifra postavená na třech částech slova](../archiv/EXPERIMENTY_do_2026-10-29.md#muze-rukopis-vyrobit-usporna-sifra-na-trech-castech-slova), tedy taková, která není delší než asi dvojnásobek vstupu? Šifry zapsaly po jednom textu z každé jazykové skupiny v `data/period` (63 textů; šifry se slabikami a šifra bez samohlásek 50 textů psaných latinkou), z každého 20 000 slov. Počítá `scripts/archive/cipher_family.py` (hranol `scripts/archive/machine_prism.py`); výpisy `data/results/2026-10-02_cipher_family/cipher_family_run1.txt` (dávka 1), `data/results/2026-10-02_cipher_family/cipher_family_run2.txt` (dávka 2), `data/results/2026-10-02_cipher_family/cipher_family_run3.txt` (dávka 3), `data/results/2026-10-03_machine_prism/machine_prism_run.txt` (dávka 4). Mediány přes texty.
+RemoteFox's question: could the manuscript be [produced by an economical cipher built on three parts of a word](../archiv/EXPERIMENTY_do_2026-10-29.md#muze-rukopis-vyrobit-usporna-sifra-na-trech-castech-slova), that is, one that is not longer than about twice the input? The ciphers wrote one text from every language group in `data/period` (63 texts; the ciphers with syllables and the cipher without vowels 50 texts written in Latin script), 20,000 words from each. Computed by `scripts/archive/cipher_family.py` (prism `scripts/archive/machine_prism.py`); outputs `data/results/2026-10-02_cipher_family/cipher_family_run1.txt` (batch 1), `data/results/2026-10-02_cipher_family/cipher_family_run2.txt` (batch 2), `data/results/2026-10-02_cipher_family/cipher_family_run3.txt` (batch 3), `data/results/2026-10-03_machine_prism/machine_prism_run.txt` (batch 4). Medians across texts.
 
-| šifra | dávka | textů | fakta z 21 | návaznost slov | návaznost jader | koncovka → jádro | čtyři jádra | délka |
+| cipher | batch | texts | facts of 21 | word linkage | core linkage | ending → core | four cores | length |
 |---|---|---|---|---|---|---|---|---|
-| dvojice písmen (M1): první dá jádro z pevného kruhu, druhé koncovku z kotouče otočeného za arch | 1 | 63 | 13 | 0,151 | 0,055 | 0,022 | 50 % | 1,81 |
-| slabiky (M6 A): začátek slabiky se samohláskou dá jádro, zbytek koncovku | 1 | 50 | 10 | 0,636 | 0,521 | 0,046 | 25 % | 1,79 |
-| trojice písmen: jedno na jádro, jedno na koncovku, jedno na začátek | 1 | 63 | 7 | 0,112 | 0,014 | 0,009 | 45 % | 1,38 |
-| souhlásky: samohlásky vynechané, souhlásky po dvojicích | 1 | 50 | 12 | 0,065 | 0,013 | 0,013 | 54 % | 1,81 |
-| dvojice, oba kruhy se točí: kruh jader pootočí napsaná koncovka, kotouč koncovek napsané jádro | 1 | 63 | 13 | 0,011 | 0,003 | 0,255 | 34 % | 1,89 |
-| slabiky, oba kruhy se točí (M6 B) | 1 | 50 | 11 | 0,001 | 0,000 | 0,205 | 15 % | 1,92 |
-| slabiky, krok po řádku: kruhy se s každým slovem řádku posunou o místo, na novém řádku znovu | 1 | 50 | 10 | 0,099 | 0,040 | 0,051 | 16 % | 1,87 |
-| slabiky, běžící klíč (M6 C): kruhy nastavuje jiný text čtený souběžně | 1 | 50 | 12 | 0,000 | 0,000 | 0,000 | 9 % | 2,02 |
-| slabiky, klíč ze vstupu: kruhy nastaví slabika napsaná těsně předtím, jak stála ve vstupu | 1 | 50 | 9 | 0,239 | 0,260 | 0,058 | 10 % | 2,02 |
-| kontrola, zamíchaná písmena: dvojice písmen nad písmeny téhož textu v náhodném pořadí | 1 | 63 | 14 | 0,004 | 0,000 | 0,000 | 50 % | 1,81 |
-| indikátor: slovo je jedno písmeno; jádro si písař volí z pár oblíbených a říká jím, ve které abecedě je koncovka | 2 | 63 | 14 | 0,042 | 0,039 | 0,004 | 76 % | 3,3 |
-| slabiky, běžící klíč u čtvrtiny slov | 2 | 50 | 9 | 0,198 | 0,119 | 0,020 | 21 % | 1,9 |
-| slabiky, běžící klíč u poloviny slov | 2 | 50 | 10 | 0,032 | 0,010 | 0,007 | 17 % | 1,9 |
-| slabiky, běžící klíč u tří čtvrtin slov | 2 | 50 | 12 | 0,000 | 0,000 | 0,001 | 9 % | 2,0 |
-| slabiky s výplní: po každé druhé slabice slovo bez významu z oblíbených jader | 2 | 50 | 11 | 0,082 | 0,099 | 0,011 | 45 % | 2,4 |
-| slabiky, řádek na přeskáčku (napřed sudé, pak liché) | 2 | 50 | 9 | 0,164 | 0,090 | 0,014 | 25 % | 1,8 |
-| jen první slabika každého slova | 2 | 50 | 10 | 0,279 | 0,129 | 0,017 | 32 % | 1,7 |
-| dva kotouče a počítadlo `e`, zadní kotouč za arch (M7 A) | 3 | 50 | 10 | 0,277 | 0,032 | 0,026 | 51 % | 1,4 |
-| dva kotouče a počítadlo `e`, oba se točí (M7 B) | 3 | 50 | 9 | 0,003 | 0,002 | 0,072 | 51 % | 1,4 |
-| hranol, slabika jako číslo (M7b a) | 4 | 50 | 4 | 0,939 | 0,028 | 0,048 | 61 % | 0,97 |
-| hranol, slabika po kusech (M7b b) | 4 | 50 | 4 | 0,863 | 0,317 | 0,168 | 40 % | 1,25 |
-| **rukopis** | | | | 0,005 | 0,000 až 0,003 | 0,030 (A), 0,082 (B) | 45 (A), 53 % (B) | |
+| pairs of letters (M1): the first gives the core from a fixed ring, the second the ending from a disc turned per sheet | 1 | 63 | 13 | 0.151 | 0.055 | 0.022 | 50 % | 1.81 |
+| syllables (M6 A): the beginning of a syllable with a vowel gives the core, the remainder the ending | 1 | 50 | 10 | 0.636 | 0.521 | 0.046 | 25 % | 1.79 |
+| triples of letters: one for the core, one for the ending, one for the beginning | 1 | 63 | 7 | 0.112 | 0.014 | 0.009 | 45 % | 1.38 |
+| consonants: vowels omitted, consonants in pairs | 1 | 50 | 12 | 0.065 | 0.013 | 0.013 | 54 % | 1.81 |
+| pairs, both rings turn: the ring of cores is turned by the written ending, the disc of endings by the written core | 1 | 63 | 13 | 0.011 | 0.003 | 0.255 | 34 % | 1.89 |
+| syllables, both rings turn (M6 B) | 1 | 50 | 11 | 0.001 | 0.000 | 0.205 | 15 % | 1.92 |
+| syllables, step per line: the rings shift by a place with every word of the line, anew on a new line | 1 | 50 | 10 | 0.099 | 0.040 | 0.051 | 16 % | 1.87 |
+| syllables, running key (M6 C): the rings are set by another text read in parallel | 1 | 50 | 12 | 0.000 | 0.000 | 0.000 | 9 % | 2.02 |
+| syllables, key from the input: the rings are set by the syllable written just before, as it stood in the input | 1 | 50 | 9 | 0.239 | 0.260 | 0.058 | 10 % | 2.02 |
+| check, shuffled letters: pairs of letters over the letters of the same text in random order | 1 | 63 | 14 | 0.004 | 0.000 | 0.000 | 50 % | 1.81 |
+| indicator: a word is one letter; the scribe chooses the core from a few favourites and uses it to say which alphabet the ending is in | 2 | 63 | 14 | 0.042 | 0.039 | 0.004 | 76 % | 3.3 |
+| syllables, running key on a quarter of the words | 2 | 50 | 9 | 0.198 | 0.119 | 0.020 | 21 % | 1.9 |
+| syllables, running key on half of the words | 2 | 50 | 10 | 0.032 | 0.010 | 0.007 | 17 % | 1.9 |
+| syllables, running key on three quarters of the words | 2 | 50 | 12 | 0.000 | 0.000 | 0.001 | 9 % | 2.0 |
+| syllables with filler: after every second syllable a word without meaning from the favourite cores | 2 | 50 | 11 | 0.082 | 0.099 | 0.011 | 45 % | 2.4 |
+| syllables, line in a jumble (even first, then odd) | 2 | 50 | 9 | 0.164 | 0.090 | 0.014 | 25 % | 1.8 |
+| only the first syllable of every word | 2 | 50 | 10 | 0.279 | 0.129 | 0.017 | 32 % | 1.7 |
+| two discs and an `e` counter, back disc per sheet (M7 A) | 3 | 50 | 10 | 0.277 | 0.032 | 0.026 | 51 % | 1.4 |
+| two discs and an `e` counter, both turn (M7 B) | 3 | 50 | 9 | 0.003 | 0.002 | 0.072 | 51 % | 1.4 |
+| prism, syllable as a number (M7b a) | 4 | 50 | 4 | 0.939 | 0.028 | 0.048 | 61 % | 0.97 |
+| prism, syllable by pieces (M7b b) | 4 | 50 | 4 | 0.863 | 0.317 | 0.168 | 40 % | 1.25 |
+| **manuscript** | | | | 0.005 | 0.000 to 0.003 | 0.030 (A), 0.082 (B) | 45 (A), 53 % (B) | |
 
-- **Šifra, která píše v pořadí řeči, padá na návaznosti slov.** Šifry bez stavu měněného po slově nechají mezi sousedními slovy 0,07 až 0,94 bitu. Posun, který jen počítá slova v řádku, řídí se předchozí slabikou vstupu, přeháže řádek nebo píše jen první slabiky, pořadí neschová.
-- **Stav měněný po každém slově pořadí schová, ale něco za to zaplatí.** Když ho určuje právě napsané slovo, návaznost spadne na 0,001 až 0,011, ale předchozí koncovka prozradí další jádro (0,2 bitu proti 0,03 až 0,08); když ho určuje něco mimo text (běžící klíč), stopa nezůstane, ale četnosti jader se srovnají naplocho (9 %).
-- **Mezi „pořadí je vidět“ a „četnosti jsou ploché“ není poloha, která by seděla.** Čím větší díl slov klíč zakryje, tím míň je vidět pořadí a tím plošší jsou jádra: čtvrtina 0,198 a 21 %, polovina 0,032 a 17 %, tři čtvrtiny 0,000 a 9 %. Výplň četnosti spraví (45 %), pořadí neschová (0,082) a prodlouží zápis.
-- **Nejblíž z prvních dvou dávek je indikátor:** nerovná jádra má zadarmo, protože je volí písař, splní 14 faktů, návaznost 0,042 (nejníž 0,028); pořád osmkrát víc než rukopis a zápis třikrát delší než vstup.
-- **M7 B je první šifra s nerovnými jádry (51 %) a bez pořadí (0,003),** ale nerovné četnosti jsou ze seznamu sedmnácti předních kusů, ne z textu, a šifra padá na slovníku (855 různých slov na 20 000, 2 % jednou; podrobně oddíl M7).
-- **Dvě písmena na slovo nestačí na slovník** (nejvýš 18 × 18); jednotkou musí být slabika nebo něco většího.
-- **Kontrola:** tatáž písmena zamíchaná dají návaznost nula a 14 faktů z 21, víc než kterákoli šifra nad skutečným textem (4 až 14). Počet splněných faktů tedy neříká, jestli za zápisem je text.
+- **A cipher that writes in the order of speech fails on word linkage.** Ciphers without a state changed per word leave 0.07 to 0.94 bits between neighbouring words. A shift that merely counts the words in a line, is governed by the previous syllable of the input, shuffles the line or writes only the first syllables does not hide the order.
+- **A state changed after every word hides the order, but pays something for it.** When it is determined by the word just written, the linkage drops to 0.001 to 0.011, but the previous ending gives away the next core (0.2 bits against 0.03 to 0.08); when it is determined by something outside the text (a running key), no trace remains, but the frequencies of the cores flatten out (9 %).
+- **Between "the order is visible" and "the frequencies are flat" there is no position that would fit.** The larger the share of words the key covers, the less the order is visible and the flatter the cores are: a quarter 0.198 and 21 %, a half 0.032 and 17 %, three quarters 0.000 and 9 %. Filler repairs the frequencies (45 %), does not hide the order (0.082) and lengthens the writing.
+- **Closest of the first two batches is the indicator:** it has unequal cores for free, because the scribe chooses them, satisfies 14 facts, linkage 0.042 (lowest 0.028); still eight times more than the manuscript and a spelling three times longer than the input.
+- **M7 B is the first cipher with unequal cores (51 %) and without order (0.003),** but the unequal frequencies come from the list of seventeen front pieces, not from the text, and the cipher fails on the vocabulary (855 distinct words per 20,000, 2 % once; in detail in the section on M7).
+- **Two letters per word are not enough for the vocabulary** (at most 18 × 18); the unit must be a syllable or something larger.
+- **Check:** the same letters shuffled give linkage zero and 14 facts of 21, more than any cipher over a real text (4 to 14). The number of satisfied facts therefore does not say whether there is a text behind the spelling.
 
-Žádná z 21 šifer nedá zároveň nerovné četnosti jader z textu a žádné pořadí řeči při zápisu nejvýš dvakrát delším než vstup. Je to 21 vyzkoušených šifer, ne důkaz o celé rodině; neměřený zůstává stav, který v textu vidět není a přitom četnosti jader nesrovná.
+None of the 21 ciphers gives both unequal frequencies of the cores from the text and no order of speech at a spelling at most twice as long as the input. These are 21 tried ciphers, not a proof about the whole family; what remains unmeasured is a state that is not visible in the text and yet does not flatten the frequencies of the cores.
 
-## (h) Syntéza: co z toho plyne pro pomůcku
+## (h) Synthesis: what follows for the aid
 
-> !! **List se seznamem slov, jehož slova přehází mřížka měněná po arších, s pravidly opisu (S1), schová pořadí řeči; nic dalšího z mechanismu nemá.** Čtyři míry [souhrnné tabulky](#souhrnna-tabulka-vsech-stroju-proti-rukopisu-jak-je-psan) splní mediánem přes 50 textů (návaznost slov 0,000, čtyři jádra 41 %, 2 108 různých slov, 0,89 znaku na písmeno); po textech je splní 14 z 50. Četnosti jader, délku slova, okraje řádku i [popisky](../../VLASTNOSTI.md#popisky-a-obrazky) má z tabulek a pravidel odečtených z rukopisu a týž stroj nad zamíchanými slovy vstupu vyjde stejně. [Šev](../../VLASTNOSTI.md#sev-mezi-slovy) nesplní ani s tabulkou švu opsanou z rukopisu: 0,105 bitu proti 0,24 až 0,26 u rukou 2 a 3. [Test periody](#test-periody-jde-mrizka-poznat), jak běžel, mřížku nenašel, ale vidět ji nemohl: skládal přes celý text jednou velikostí. Skládaný od začátku archu ji u S1 vidí; na rukopisu takhle neběžel. Padá na podílu slov stojících jednou (34 % proti 65 %), na slovníku (2 108 různých slov proti 3 290; bez losovaného začátku slova 1 046 proti 2 363) a na oblibě archu, která je třikrát slabší. Dvojníky slov (S2) pořadí řeči neschovají, řetěz nad listem (S3) nechá stopu a srovná jádra. Kolo krokované po slově nad polovinou slov a kolo po řádku nad každým řádkem v textu nejsou; arch a slabší kola test nerozhodne. Opraveno podle [třetí recenze](../pozorovani/recenze_2026-10-06.md); dřív tu stálo, že S1 je rukopisu nejblíž a splní i šev.
+> !! **A folio with a list of words whose words are shuffled by a grille changed per sheet, with copying rules (S1), hides the order of speech; it has nothing else of the mechanism.** It satisfies the four measures of the [summary table](#summary-table-of-all-machines-against-the-manuscript-as-it-is-written) by the median across 50 texts (word linkage 0.000, four cores 41 %, 2,108 distinct words, 0.89 characters per letter); by texts it satisfies them in 14 of 50. The frequencies of the cores, the word length, the line edges and the [labels](../../VLASTNOSTI.md#labels-and-pictures) it has from tables and rules read off the manuscript, and the same machine over shuffled words of the input comes out the same. It does not satisfy the [seam](../../VLASTNOSTI.md#seam-between-words) even with a seam table copied from the manuscript: 0.105 bits against 0.24 to 0.26 for hands 2 and 3. The [period test](#period-test-can-a-grille-be-recognised), as it ran, did not find the grille, but it could not see it: it folded across the whole text with a single size. Folded from the beginning of the sheet it sees it for S1; it did not run that way on the manuscript. It fails on the share of words occurring once (34 % against 65 %), on the vocabulary (2,108 distinct words against 3,290; without the drawn beginning of the word 1,046 against 2,363) and on the sheet preference, which is three times weaker. Doubles of words (S2) do not hide the order of speech, a chain over the folio (S3) leaves a trace and flattens the cores. A wheel stepped per word over half of the words and a wheel per line over every line are not in the text; a sheet and weaker wheels the test does not decide. Corrected according to the [third review](../pozorovani/recenze_2026-10-06.md); it used to say here that S1 is closest to the manuscript and also satisfies the seam.
 
-Platí proti textu, jak je psán. Proti rukopisu s rozdělenými slitými slovy S1 vypadne z pásma čtyř jader a první místo ztratí ([tabulka proti odlitému rukopisu](#souhrnna-tabulka-proti-odlitemu-rukopisu)).
+It holds against the text as it is written. Against the manuscript with the merged words split, S1 drops out of the band of four cores and loses first place ([table against the cast manuscript](#summary-table-against-the-cast-manuscript)).
 
-Oddíl má tři části: co z nedotažených věcí šlo dotestovat, co každý závěr říká o fyzické pomůcce, a tři stroje složené z toho, co v jednotlivých strojích fungovalo.
+The section has three parts: which of the unfinished things could be tested to the end, what each conclusion says about the physical aid, and three machines composed of what worked in the individual machines.
 
-### Dotestované věci
+### Things tested to the end
 
-Ze 65 strojů a testů T1 až T7 zůstalo nedotažených patnáct věcí: poznámky „neměřeno“, „změřeno jen na N textech“, „nerozhodnuto“ a „test tohle nevyloučí“. Devět šlo dotestovat stejným měřením, u šesti to nejde nebo to dělá jiná práce. Měří `scripts/archive/machines_synthesis.py` (režimy `extra` a `period`), výpis `data/machines_synthesis/run.log`, řádky po textech `data/machines_synthesis/extra.jsonl`, `data/machines_synthesis/runs.jsonl` a `data/machines_synthesis/period.jsonl`.
+Of 65 machines and the tests T1 to T7, fifteen things remained unfinished: the notes "not measured", "measured only on N texts", "undecided" and "the test does not exclude this". Nine could be tested to the end by the same measurement, for six it cannot be done or other work does it. Measured by `scripts/archive/machines_synthesis.py` (modes `extra` and `period`), output `data/machines_synthesis/run.log`, lines by texts `data/machines_synthesis/extra.jsonl`, `data/machines_synthesis/runs.jsonl` and `data/machines_synthesis/period.jsonl`.
 
-**Nová míra: vazba předního a zadního kusu.** Kolik bitů říká přední kus slova (se začátkem) o jeho zadním kusu, nad zadními kusy zamíchanými v blocích po 300 slovech. Rukopis 0,35 (jazyk A) a 0,32 (B); je to jiný řez slova než u čísla 0,56 až 0,74 nahoře, proto se srovnává jen s tímhle. Kontrola: M7 B, kde oba kusy posouvá předchozí slovo, má dát skoro nulu, a dá 0,026.
+**New measure: the tie of the front and back piece.** How many bits the front piece of a word (with the beginning) says about its back piece, over back pieces shuffled in blocks of 300 words. Manuscript 0.35 (language A) and 0.32 (B); it is a different cut of the word than the number 0.56 to 0.74 above, therefore it is compared only with this. Check: M7 B, where both pieces are shifted by the previous word, should give almost zero, and gives 0.026.
 
-| co bylo nedotažené | jak dotestováno | výsledek |
+| what was unfinished | how tested | result |
 |---|---|---|
-| M7 B a O2: „přední a zadní kus na sebe v rukopisu vidí; v podobě B by neměly mít nic společného, změřeno není“ | vazba kusů a míry listu na 13 textech (každá čtvrtá skupina) | **potvrzeno, B vazbu ničí:** M7 B 0,026, M7 A 0,061, rukopis 0,32 až 0,35; v zavřených políčkách M7 B 20 % slov (rukopis 2 až 4 %), počet `e` o zadním kusu 0,000 bitu (rukopis 0,12 až 0,42). Kotouče točené zvlášť nevyrobí stavbu slova, i když pořadí schovají |
-| W8 změřen jen na čtyřech textech | týž stroj na 17 textech (každá třetí skupina) | čísla drží: návaznost 0,001 (15 ze 17 do 0,025), čtyři jádra 42 %, 4 705 různých slov, rozptyl délky 2,68, šev 0,039, fakta 8 |
-| O10 na devíti textech, „nerozhodnuto jako celá pomůcka“ | týž stroj na 17 textech | čísla drží: návaznost 0,011 (15 ze 17), koncovka → jádro 0,032, čtyři jádra 46 %, 1 352 různých slov, fakta 10; padá dál na slovníku |
-| konec řádku bez `e`: „žádný stroj ho nevyrobí jinak než výplní“ | pravidlo opisu ve S1 až S3: řádek se láme za slovem bez `e`, když je skoro plný (8 až 11 slov) | **pravidlo zlomu stačí, ale přestřelí:** poslední slovo bez `e` 95 % proti 59 % uvnitř (rukopis 76 až 87 % proti 54 až 74 %); `-m` na konci 22 % proti 3 % uvnitř (rukopis 11 až 18 % proti 1 až 2 %) |
-| W8: slabý šev, „dostanou ho jen slova na `k` a `t`“ | lísteček švu odečtený z rukopisu pro všechna slova (S1 až S3) | šev 0,105 až 0,152 bitu (rukopis 0,136 ruka 1, 0,26 a 0,24 ruce 2 a 3; W8 0,039); začátek jde při čtení sundat jedním způsobem u 90 % slov |
-| G1 „nerozhodnuto jako myšlenka“; test periody „nevyloučí mřížku s velikostí měněnou po arších“ | S1 je mřížka nad celými slovy listu, 3 × 3 až 6 × 6 po arších; test periody na 7 textech | **mřížku po arších test skládaný přes celý text nevidí (velikosti 9 a 25 se nezkoušely):** nejvyšší skóre 3,8 až 9,0 (práh 12), nejlepší N nikdy 9, 16, 25 ani 36; tentýž test na S2 bez mřížky dá 2,9 až 10,2. Návaznost slov 0,000 na všech 50 textech |
-| „neměřený zůstává stav, který v textu vidět není a přitom četnosti jader nesrovná“ (rodina šifer) | S2: volné dvojníky slov seznamu, žádný stav v textu | **pořadí neschová:** návaznost 0,177 (nejníž 0,033, žádný text do 0,025); dvojníky pořadí jen rozředí |
-| P10: „chybí zesílení obliby, ne otáčení“ | S2: písař volí dvojníka s koncem, který je módou archu (2,5krát častěji) | **nezesílí:** arch → zadní kus 0,041 jako bez módy (S1 0,042), rukopis 0,110 až 0,154; dvojníky má jen šedesát nejčastějších slov a na koncovky archu to nestačí |
-| P2 „dává smysl jako popis popisků“ | popisky S1 až S3 psané řádkem švu „nic před tím“ | `o-` před vysokým znakem 100 % (rukopis 80 a 90 %), popisky na `o` 52 % (54 a 64 %) |
+| M7 B and O2: "the front and back piece see each other in the manuscript; in form B they should have nothing in common, not measured" | tie of pieces and folio measures on 13 texts (every fourth group) | **confirmed, B destroys the tie:** M7 B 0.026, M7 A 0.061, manuscript 0.32 to 0.35; in closed cells M7 B 20 % of words (manuscript 2 to 4 %), number of `e` about the back piece 0.000 bits (manuscript 0.12 to 0.42). Discs turned separately do not produce the construction of a word, even if they hide the order |
+| W8 measured on only four texts | the same machine on 17 texts (every third group) | the numbers hold: linkage 0.001 (15 of 17 up to 0.025), four cores 42 %, 4,705 distinct words, spread of length 2.68, seam 0.039, facts 8 |
+| O10 on nine texts, "undecided as a whole aid" | the same machine on 17 texts | the numbers hold: linkage 0.011 (15 of 17), ending → core 0.032, four cores 46 %, 1,352 distinct words, facts 10; it still fails on the vocabulary |
+| end of line without `e`: "no machine produces it other than by filler" | a copying rule in S1 to S3: the line breaks after a word without `e` when it is almost full (8 to 11 words) | **the break rule suffices, but overshoots:** last word without `e` 95 % against 59 % inside (manuscript 76 to 87 % against 54 to 74 %); `-m` at the end 22 % against 3 % inside (manuscript 11 to 18 % against 1 to 2 %) |
+| W8: weak seam, "only words on `k` and `t` get it" | a seam slip read off the manuscript for all words (S1 to S3) | seam 0.105 to 0.152 bits (manuscript 0.136 hand 1, 0.26 and 0.24 hands 2 and 3; W8 0.039); the beginning can be taken off in reading in one way for 90 % of words |
+| G1 "undecided as an idea"; the period test "does not exclude a grille with a size changed per sheet" | S1 is a grille over whole words of the folio, 3 × 3 to 6 × 6 per sheet; period test on 7 texts | **a grille per sheet is not seen by a test folded across the whole text (sizes 9 and 25 were not tried):** highest score 3.8 to 9.0 (threshold 12), best N never 9, 16, 25 or 36; the same test on S2 without a grille gives 2.9 to 10.2. Word linkage 0.000 on all 50 texts |
+| "what remains unmeasured is a state that is not visible in the text and yet does not flatten the frequencies of the cores" (family of ciphers) | S2: free doubles of the words of the list, no state in the text | **it does not hide the order:** linkage 0.177 (lowest 0.033, no text up to 0.025); doubles only dilute the order |
+| P10: "what is missing is an amplification of the preference, not a turn" | S2: the scribe chooses a double with an ending that is the fashion of the sheet (2.5 times more often) | **it does not amplify:** sheet → back piece 0.041 as without a fashion (S1 0.042), manuscript 0.110 to 0.154; only the sixty most frequent words have doubles and that is not enough for the endings of the sheet |
+| P2 "makes sense as a description of labels" | labels of S1 to S3 written with the seam row "nothing before" | `o-` before a gallows 100 % (manuscript 80 and 90 %), labels on `o` 52 % (54 and 64 %) |
 
-**Co dotestovat nejde nebo to dělá jiná práce:**
+**What cannot be tested to the end or other work does it:**
 
-- **T1, kotouč s jiným okénkem** (M1). Netřeba: pootočení i výměnu kotouče po arších vylučuje měření pořadí podílů ve skupině (d) (pořadová korelace 0,00 proti 0,67 až 0,75 v rukopisu) a to platí pro každé okénko, protože jakékoli okénko přesune kusy na jiná místa.
-- **T2, značky pro běžná slova** (M2, „test má malou sílu“). Síla roste jen s počtem slov jedné ruky a ten je daný; jiný test na stejných datech by měl tutéž mez.
-- **T4, podoba „jádro je začátek ohýbaného slova“.** Tu podobu mají právě zkratky strojů S1 až S3 (první slabika → políčko, konec slova → předpona), jenže T4 hledá třídu konce v koncovce, ne v předponě; pro předponu by byl potřeba nový test a ten tady není.
-- **T6, kotouč v poloviční síle** (krokování prvního znaku řádku). Hledání period kol (`docs/pozorovani/periody_kol.md`): kolo krokované po řádku, které by řídilo první slovo každého řádku, v rukopisu není; kolo, které řídí jen část řádků, test nevyloučí, takže poloviční síla zůstává otevřená.
-- **T7, „písař se shodám vyhýbal“, nebo „popisky jsou vzácnější slova“.** Na rozlišení je potřeba zdroj vzácných slov se stejnou četností jako popisky, který rukopis nemá; s 1 037 popisky se to rozhodnout nedá.
-- **M9, vada míry koncovka → jádro.** Je to vada míry u stroje, který padá na pořadí řeči (0,436), oprava by verdikt nezměnila.
+- **T1, a disc with a different window** (M1). Not needed: both the turn and the replacement of the disc per sheet are excluded by the measurement of the order of shares in group (d) (rank correlation 0.00 against 0.67 to 0.75 in the manuscript) and that holds for every window, because any window moves the pieces to other places.
+- **T2, marks for ordinary words** (M2, "the test has little power"). The power grows only with the number of words of one hand and that is given; another test on the same data would have the same limit.
+- **T4, the form "the core is the beginning of an inflected word".** That form is held by precisely the abbreviations of machines S1 to S3 (first syllable → cell, word ending → prefix), but T4 looks for the ending class in the ending, not in the prefix; for the prefix a new test would be needed and there is none here.
+- **T6, a disc at half strength** (stepping of the first sign of the line). The search for wheel periods (`docs/pozorovani/periody_kol.md`): a wheel stepped per line that would drive the first word of every line is not in the manuscript; a wheel that drives only some of the lines the test does not exclude, so half strength remains open.
+- **T7, "the scribe avoided coincidences", or "labels are rarer words".** To tell them apart one needs a source of rare words with the same frequency as the labels, which the manuscript does not have; with 1,037 labels it cannot be decided.
+- **M9, the flaw of the measure ending → core.** It is a flaw of the measure for a machine that fails on the order of speech (0.436), a correction would not change the verdict.
 
-### Co text říká o pomůcce
+### What the text says about the aid
 
-Každá řádka tabulky „[Co text od pomůcky vyžaduje](#co-text-od-pomucky-vyzaduje)“ (nahoře) přeložená na fyzickou věc, jednou větou:
+Every row of the table "[What the text requires of the aid](#what-the-text-requires-of-the-aid)" (above) translated into a physical thing, in one sentence:
 
-| vlastnost textu | co z ní plyne pro pomůcku |
+| property of the text | what follows from it for the aid |
 |---|---|
-| stavba slova | slovo se bere z jednoho políčka tabulky, jejíž řádky jsou přední kusy a sloupce počet `e` se zadním kusem; tři části slova jsou tři okraje jednoho listu, ne tři kola |
-| části jsou svázané | políčko se vybírá celé, ne dvěma kotouči nastavovanými každý zvlášť; vazba je v tom, která políčka jsou vyplněná |
-| zarážky | tabulka má proškrtnutá políčka podle tří pravidel a písař píše jen do otevřených; zarážka je vlastnost listu, ne kolíček na ose |
-| rozpočet slova | začátek slova (1,4 bitu) zprávu nenese a dodá ho až opis; na políčko zbývá pět až šest bitů, tedy list o několika stech otevřených políčkách |
-| velikost slovníku | několik set políček na 3 290 různých slov nestačí; slovník musí přibrat tím, co se k políčku přidá (předpona, začátek) |
-| jednorázová slova | psané slovo patří jednomu slovu textu, ne slabice; vzácné slovo vstupu dostane vzácný tvar |
-| délka slova | jedno políčko na slovo a nanejvýš krátká předpona (`l`, `ol`, `r`), nikdy dvě plná nastavení za sebou |
-| arch | na archu se nic neotáčí ani nevyměňuje; obliba archu přichází ze vstupu (téma) nebo ze zvyku písaře, který volí mezi rovnocennými tvary |
-| pořadí podílů mezi archy | tentýž list platí pro celou knihu; mění se, jak často se které políčko použije, ne co znamená |
-| řádek | řádek nemá polohu pomůcky; začátek řádku je jen místo, kde se šev vrací do klidu |
-| písmeno na začátku řádku | lísteček předpon pro opis (podle prvního znaku slova, jiná než o řádek výš), mimo šifru |
-| konec řádku | tvar „před pauzou“ dělá opis: řádek se láme za slovem bez `e` a koncové `r` se píše jako `m` |
-| první řádek odstavce | ozdobné `p` nebo `t` před prvním slovem odstavce, pravidlo písma |
-| šev | začátek slova (`qo`, `o`, `d`, `y`, `s` nebo nic) se při opisu volí podle posledního znaku slova před ním v témže řádku; lísteček s tabulkou švu, jeden článek |
-| návaznost slov | pevný list nechá pořadí řeči celé, takže je potřeba přeházet celá slova, nebo stav, který pořadí rozbije bez stopy |
-| četnosti jader | nerovnost jader je v listu (častá slova vstupu stojí na častých políčkách); stav ani přeházení nesmí měnit, které políčko slovo dostane, nanejvýš volit mezi rovnocennými |
-| ozvěna | nic nedrží polohu přes několik slov |
-| popisky | popisek je slovo z listu napsané s řádkem tabulky švu „nic před tím“ (`o-` před vysokým znakem) |
-| délka zápisu | políčko na slovo dá kolem jednoho znaku na písmeno vstupu, hluboko pod hranicí |
+| word construction | a word is taken from one cell of a table whose rows are front pieces and whose columns are the number of `e` with the back piece; the three parts of a word are three edges of one folio, not three wheels |
+| parts are tied | the cell is selected whole, not by two discs set each separately; the tie lies in which cells are filled in |
+| stops | the table has crossed-out cells according to three rules and the scribe writes only into the open ones; a stop is a property of the folio, not a peg on an axis |
+| word budget | the beginning of the word (1.4 bits) carries no message and is supplied only by the copying; five to six bits remain for the cell, that is, a folio of a few hundred open cells |
+| vocabulary size | a few hundred cells for 3,290 distinct words are not enough; the vocabulary must grow by what is added to the cell (prefix, beginning) |
+| once-only words | the written word belongs to one word of the text, not to a syllable; a rare word of the input gets a rare form |
+| word length | one cell per word and at most a short prefix (`l`, `ol`, `r`), never two full settings one after another |
+| sheet | nothing is turned or replaced on the sheet; the sheet preference comes from the input (topic) or from the habit of the scribe, who chooses between equivalent forms |
+| order of shares between sheets | the same folio holds for the whole book; what changes is how often which cell is used, not what it means |
+| line | a line has no position of the aid; the beginning of a line is only the place where the seam returns to rest |
+| letter at the beginning of a line | a slip of prefixes for copying (by the first sign of the word, different from the one a line above), outside the cipher |
+| end of line | the "before a pause" form is made by the copying: the line breaks after a word without `e` and the final `r` is written as `m` |
+| first line of a paragraph | an ornamental `p` or `t` before the first word of the paragraph, a rule of the script |
+| seam | the beginning of a word (`qo`, `o`, `d`, `y`, `s` or nothing) is chosen in copying by the last sign of the word before it in the same line; a slip with a seam table, one link |
+| word linkage | a fixed folio leaves the order of speech whole, so whole words must be shuffled, or a state that breaks the order without a trace |
+| frequencies of cores | the inequality of the cores is in the folio (frequent words of the input stand on frequent cells); neither a state nor shuffling may change which cell a word gets, at most choose between equivalents |
+| echo | nothing holds a position across several words |
+| labels | a label is a word from the folio written with the seam row "nothing before" (`o-` before a gallows) |
+| length of spelling | a cell per word gives about one character per letter of input, far below the limit |
 
-Z toho plyne pomůcka o dvou až třech dílech a s pravidly opisu:
+From this follows an aid of two to three parts and with copying rules:
 
-1. **List s tabulkou** přední kus × (počet `e`, zadní kus) s proškrtnutými políčky; jedno políčko na jedno slovo textu.
-2. **Seznam častých slov na políčkách** (nomenklátor): nejčastější slovo vstupu na nejčastějším políčku.
-3. **Zkratka pro ostatní slova jedním políčkem:** začátek první slabiky vybere řádek, zbytek první slabiky otevřené políčko v řádku, konec slova krátkou předponu; předpona zároveň říká, že slovo není ze seznamu.
-4. **Nic se nemění po řádcích ani po arších a nic se pevně nekrokuje po slově:** kolo krokované po slově, které by řídilo aspoň polovinu slov, by hledání period kol našlo, a nenašlo nic (`docs/pozorovani/periody_kol.md`).
-5. **Pořadí řeči se schová bez stopy a bez srovnání četností:** přeházením celých slov, nebo volbou mezi rovnocennými tvary téhož slova.
-6. **Pravidla opisu:** začátek slova podle švu, předpona prvního slova řádku, `p`/`t` na začátku odstavce, zlom řádku za slovem bez `e`, koncové `r` jako `m`; popisek s řádkem švu „nic před tím“.
+1. **A folio with a table** front piece × (number of `e`, back piece) with crossed-out cells; one cell per word of the text.
+2. **A list of frequent words on the cells** (nomenclator): the most frequent word of the input on the most frequent cell.
+3. **An abbreviation for the other words by one cell:** the beginning of the first syllable selects the row, the remainder of the first syllable the open cell in the row, the end of the word a short prefix; the prefix also says that the word is not from the list.
+4. **Nothing changes per line or per sheet and nothing is fixedly stepped per word:** a wheel stepped per word that would drive at least half of the words would be found by the search for wheel periods, and it found nothing (`docs/pozorovani/periody_kol.md`).
+5. **The order of speech is hidden without a trace and without evening out the frequencies:** by shuffling whole words, or by a choice between equivalent forms of the same word.
+6. **Copying rules:** the beginning of the word by the seam, a prefix of the first word of a line, `p`/`t` at the start of a paragraph, a line break after a word without `e`, final `r` as `m`; a label with the seam row "nothing before".
 
-Tabulka i seznamy ve strojích S1 až S3 jsou vymyšlené stejně jako jinde na stránce: políčka jsou otevřená tam, kde rukopis daný tvar aspoň třikrát má, a seřazená podle četnosti v rukopisu; nejčastější slovo vstupu dostane nejčastější políčko.
+The table and lists in machines S1 to S3 are invented in the same way as elsewhere on the page: cells are open where the manuscript has the given form at least three times, and arranged by frequency in the manuscript; the most frequent word of the input gets the most frequent cell.
 
-### Stroje S1 až S3
+### Machines S1 to S3
 
-**Předpovědi, zapsané před měřením.** Všechny tři mají tentýž list a tatáž pravidla opisu, takže by měly shodně splnit délku slova (rozptyl kolem 1,6 až 1,9, slova z jednoho a dvou kusů), šev (0,13 až 0,25 bitu), předpony řádku, konec řádku bez `e`, popisky na `o-`, čtyři jádra 45 až 53 % a délku zápisu kolem jednoho znaku na písmeno. Slovník čekám 2 500 až 3 500 různých slov. Obliba archu bude slabší než v rukopisu, protože se nic neotáčí (P10: asi pětkrát), pořadí oblíbenosti mezi archy zůstane. Liší se tím, jak schovají pořadí řeči:
+**Predictions, written down before the measurement.** All three have the same folio and the same copying rules, so they should satisfy alike the word length (spread around 1.6 to 1.9, words of one and two pieces), the seam (0.13 to 0.25 bits), line prefixes, end of line without `e`, labels on `o-`, four cores 45 to 53 % and a spelling length of about one character per letter. I expect a vocabulary of 2,500 to 3,500 distinct words. The sheet preference will be weaker than in the manuscript because nothing is turned (P10: about five times), the order of preference among sheets will remain. They differ in how they hide the order of speech:
 
-- **S1 (mřížka po arších):** návaznost slov 0,005 až 0,02, stopa koncovka → jádro pod 0,03, test periody nic nenajde, protože velikost mřížky se po arších mění.
-- **S2 (dvojníky):** dvojníky pořadí jen rozředí; návaznost 0,03 až 0,08, tedy nad rukopisem. Móda archu při volbě dvojníka zesílí oblibu archu a pořadí oblíbenosti nechá.
-- **S3 (řetěz):** návaznost pod 0,02, ale stopa koncovka → jádro 0,06 až 0,2 a slabší vazba předního a zadního kusu, protože se oba kruhy točí zvlášť; slovník větší, víc slov jednou.
+- **S1 (grille per sheet):** word linkage 0.005 to 0.02, trace ending → core under 0.03, the period test will find nothing because the size of the grille changes per sheet.
+- **S2 (doubles):** doubles only dilute the order; linkage 0.03 to 0.08, that is above the manuscript. The sheet fashion at the choice of a double strengthens the sheet preference and leaves the order of preference.
+- **S3 (chain):** linkage under 0.02, but the trace ending → core 0.06 to 0.2 and a weaker tie of the front and back piece, because both rings turn separately; a larger vocabulary, more words once.
 
-**Co vyšlo, krátce.** Společné části dopadly, jak se čekalo, kromě čtyř jader (41 % u S1, ne 45 až 53 %) a slovníku (2 000 až 2 700 různých slov a jen 34 až 40 % jednou). U S1 vyšla předpověď celá, u S2 hůř (návaznost 0,177), u S3 stopa ještě silnější (0,366) a vazba kusů naopak drží, protože řetěz padá jen na otevřená políčka.
+**What came out, briefly.** The common parts came out as expected, except for four cores (41 % for S1, not 45 to 53 %) and the vocabulary (2,000 to 2,700 distinct words and only 34 to 40 % once). For S1 the prediction came out whole, for S2 worse (linkage 0.177), for S3 the trace is stronger still (0.366) and the tie of pieces on the contrary holds, because the chain falls only on open cells.
 
-#### Společné: list a opis
+#### Common: folio and copying
 
-**List.** Pergamen s tabulkou: 20 řádků jsou jádra (přední kus bez začátku: nic, `k`, `ch`, `t`, `sh`, `kch`, `tch`, `cth`, `pch`…), 60 sloupců je počet `e` se zadním kusem (`aiin`, `edy`, `y`, `ar`, `ol`, `ey`, `eey`…). Otevřených je 514 políček (tam, kde rukopis daný tvar má aspoň dvakrát), ostatní jsou proškrtnutá. Na horní polovině otevřených políček (podle četnosti) stojí slova seznamu: nejčastější slovo vstupu na nejčastějším políčku. K listu dva lístečky: předpony (konec slova → `l` nebo `ol`, jinak nic) a švu (začátek slova podle posledního znaku slova před ním a prvního znaku nového slova, s podíly z rukopisu). Za odpoledne: list a dva lístečky perem a pravítkem, žádná pohyblivá část.
+**Folio.** Parchment with a table: 20 rows are cores (front piece without the beginning: nothing, `k`, `ch`, `t`, `sh`, `kch`, `tch`, `cth`, `pch`…), 60 columns are the number of `e` with the back piece (`aiin`, `edy`, `y`, `ar`, `ol`, `ey`, `eey`…). 514 cells are open (where the manuscript has the given form at least twice), the others are crossed out. On the upper half of the open cells (by frequency) stand the words of the list: the most frequent word of the input on the most frequent cell. With the folio come two slips: of prefixes (word ending → `l` or `ol`, otherwise nothing) and of the seam (the beginning of a word by the last sign of the word before it and the first sign of the new word, with shares from the manuscript). In an afternoon: the folio and two slips with a pen and a ruler, no moving part.
 
-**Zkratka.** Slovo, které není v seznamu, se píše jedním políčkem: začátek první slabiky (souhlásky do samohlásky) vybere řádek, zbytek první slabiky vybere jedno z volných otevřených políček řádku (těch, kde slovo seznamu nestojí), a druhé nebo třetí nejčastější koncové písmeno textu přidá předponu `l` nebo `ol`. Čtenář pozná zkratku podle toho, že políčko není v seznamu; zkratku dočte jazykem (první slabika a třída konce), jednoznačná je u 5 % zkratek.
+**Abbreviation.** A word that is not in the list is written by one cell: the beginning of the first syllable (consonants up to the vowel) selects the row, the remainder of the first syllable selects one of the free open cells of the row (those where a word of the list does not stand), and the second or third most frequent final letter of the text adds the prefix `l` or `ol`. The reader recognises an abbreviation by the cell not being in the list; the abbreviation is completed by the language (first syllable and ending class), it is unambiguous for 5 % of abbreviations.
 
-**Opis.** (1) Začátek slova (`qo`, `o`, `d`, `y`, `s` nebo nic) podle lístečku švu, jen uvnitř řádku. (2) První slovo řádku dostane začátek z řádku „začátek řádku“, jiný než první znak řádku nad ním. (3) První slovo odstavce dostane `p` nebo `t`. (4) Řádek se láme za slovem bez `e`, když má aspoň o slovo méně, než písař chtěl (8 až 11 slov), nejpozději o slovo později; koncové `r` posledního slova se píše jako `m`. (5) Popisek: slovo s řádkem „nic před tím“, `o` před vysokým znakem. Začátek nenese zprávu, takže list ho nemá.
+**Copying.** (1) The beginning of the word (`qo`, `o`, `d`, `y`, `s` or nothing) by the seam slip, only inside a line. (2) The first word of a line gets a beginning from the row "beginning of line", different from the first sign of the line above. (3) The first word of a paragraph gets `p` or `t`. (4) The line breaks after a word without `e` when it has at least a word fewer than the scribe wanted (8 to 11 words), at the latest a word later; the final `r` of the last word is written as `m`. (5) Label: a word with the row "nothing before", `o` before a gallows. The beginning carries no message, so the folio does not have it.
 
-**Jak se měří.** Jako rodina šifer ([oddíl g](#g-rodina-uspornych-sifer)): 50 textů, jeden z každé jazykové skupiny psané latinkou (první soubor skupiny nad 400 kB), 20 000 slov z každého, mediány. K tomu míry tvaru slova ze skupiny (e), míry archu, vazby `e` a popisků ze skupiny (d) spočítané touž funkcí na rukopisu (bloky po 300 slovech uvnitř archů), okraje řádku, šev a vazba kusů touž funkcí na jazyku A a B. Skript `scripts/archive/machines_synthesis.py`, výpis `data/machines_synthesis/run.log`, řádky `data/machines_synthesis/runs.jsonl`, rukopis `data/machines_synthesis/reference.json`, ukázky `data/machines_synthesis/examples.json`, obrázky `scripts/archive/synthesis_figures.py`.
+**How it is measured.** Like the family of ciphers ([section g](#g-family-of-economical-ciphers)): 50 texts, one from every language group written in Latin script (the first file of the group over 400 kB), 20,000 words from each, medians. In addition the word-shape measures from group (e), the sheet, `e` tie and label measures from group (d) computed by the same function on the manuscript (blocks of 300 words inside sheets), line edges, seam and tie of pieces by the same function on language A and B. Script `scripts/archive/machines_synthesis.py`, output `data/machines_synthesis/run.log`, lines `data/machines_synthesis/runs.jsonl`, manuscript `data/machines_synthesis/reference.json`, samples `data/machines_synthesis/examples.json`, figures `scripts/archive/synthesis_figures.py`.
 
-| | S1 mřížka po arších | S2 dvojníky | S3 řetěz | rukopis |
+| | S1 grille per sheet | S2 doubles | S3 chain | manuscript |
 |---|---|---|---|---|
-| fakta z 21 | 13 (nejvíc 16) | 11 | 11 | |
-| návaznost slov | **0,000** (50 z 50 do 0,025) | 0,177 (0 z 50) | 0,060 (4 z 50) | 0,005 |
-| návaznost jader | 0,000 | 0,066 | 0,091 | 0,000 až 0,003 |
-| koncovka → jádro | −0,031 | 0,106 | 0,366 | 0,030 až 0,082 |
-| čtyři jádra | 41 % | 39 % | 18 % | 45 a 53 % |
-| různých slov na 20 000 | 2 108 (1 275 až 2 684) | 2 022 | 2 722 | 3 290 |
-| z nich jednou | 34 % | 35 % | 40 % | 65 až 68 % |
-| doloženo v B | 47 % | 44 % | 42 % | |
-| rozptyl délky slova | 1,43 | 1,46 | 1,38 | 1,56 |
-| slova z 1 / 2 / 3 kusů, nejde rozložit | 60 / 18 / 4 %, 17 % | 57 / 19 / 6 %, 18 % | 40 / 24 / 6 %, 29 % | 57 / 27 / 4 %, 12 % |
-| šev | 0,105 | 0,114 | 0,152 | 0,136 / 0,26 / 0,24 |
-| vazba předního a zadního kusu | 0,44 | 0,51 | 0,59 | 0,35 (A), 0,32 (B) |
-| počet `e` o zadním kusu | 0,36 | 0,38 | 0,35 | 0,12 / 0,42 / 0,41 |
-| slova v proškrtnutých políčkách | 10 % | 12 % | 23 % | 2 až 4 % |
-| první slovo řádku bez začátku, proti vnitřku | 42 / 53 % | 41 / 52 % | 42 / 54 % | 21 až 23 / 47 až 52 % |
-| poslední slovo bez `e`, proti vnitřku | 95 / 59 % | 94 / 57 % | 95 / 58 % | 76 až 87 / 54 až 74 % |
-| poslední slovo na `-m`, proti vnitřku | 22 / 3 % | 22 / 3 % | 20 / 3 % | 11 až 18 / 1 až 2 % |
-| týž první znak pod sebou (poměr k zamíchání) | 0,41 | 0,41 | 0,42 | 0,39 (A), 0,67 (B) |
-| arch → zadní kus | 0,042 | 0,041 | 0,010 | 0,110 / 0,154 / 0,147 |
-| pořadová korelace podílů archů; seřazené podíly | 0,73; 0,011 | 0,71; 0,010 | 0,74; 0,003 | 0,67 až 0,70; 0,044 až 0,064 |
-| popisky: `o-` před vysokým znakem; na `o` | 100 %; 52 % | 100 %; 55 % | 100 %; 52 % | 80 a 90 %; 54 a 64 % |
-| délka zápisu | 0,89 | 0,91 | 0,94 | |
+| facts of 21 | 13 (most 16) | 11 | 11 | |
+| word linkage | **0.000** (50 of 50 up to 0.025) | 0.177 (0 of 50) | 0.060 (4 of 50) | 0.005 |
+| core linkage | 0.000 | 0.066 | 0.091 | 0.000 to 0.003 |
+| ending → core | −0.031 | 0.106 | 0.366 | 0.030 to 0.082 |
+| four cores | 41 % | 39 % | 18 % | 45 and 53 % |
+| distinct words per 20,000 | 2,108 (1,275 to 2,684) | 2,022 | 2,722 | 3,290 |
+| of them once | 34 % | 35 % | 40 % | 65 to 68 % |
+| attested in B | 47 % | 44 % | 42 % | |
+| spread of word length | 1.43 | 1.46 | 1.38 | 1.56 |
+| words of 1 / 2 / 3 pieces, cannot be decomposed | 60 / 18 / 4 %, 17 % | 57 / 19 / 6 %, 18 % | 40 / 24 / 6 %, 29 % | 57 / 27 / 4 %, 12 % |
+| seam | 0.105 | 0.114 | 0.152 | 0.136 / 0.26 / 0.24 |
+| tie of front and back piece | 0.44 | 0.51 | 0.59 | 0.35 (A), 0.32 (B) |
+| number of `e` about the back piece | 0.36 | 0.38 | 0.35 | 0.12 / 0.42 / 0.41 |
+| words in crossed-out cells | 10 % | 12 % | 23 % | 2 to 4 % |
+| first word of a line without a beginning, against inside | 42 / 53 % | 41 / 52 % | 42 / 54 % | 21 to 23 / 47 to 52 % |
+| last word without `e`, against inside | 95 / 59 % | 94 / 57 % | 95 / 58 % | 76 to 87 / 54 to 74 % |
+| last word on `-m`, against inside | 22 / 3 % | 22 / 3 % | 20 / 3 % | 11 to 18 / 1 to 2 % |
+| same first sign one under another (ratio to shuffle) | 0.41 | 0.41 | 0.42 | 0.39 (A), 0.67 (B) |
+| sheet → back piece | 0.042 | 0.041 | 0.010 | 0.110 / 0.154 / 0.147 |
+| rank correlation of sheet shares; sorted shares | 0.73; 0.011 | 0.71; 0.010 | 0.74; 0.003 | 0.67 to 0.70; 0.044 to 0.064 |
+| labels: `o-` before a gallows; on `o` | 100 %; 52 % | 100 %; 55 % | 100 %; 52 % | 80 and 90 %; 54 and 64 % |
+| length of spelling | 0.89 | 0.91 | 0.94 | |
 
-Arch → zadní kus a seřazené podíly jsou nad kusy rozdanými archům náhodně, rukopis po rukou 1 / 2 / 3. Šev rukopisu je táž míra po rukou.
+Sheet → back piece and sorted shares are over pieces dealt randomly to sheets, the manuscript by hands 1 / 2 / 3. The seam of the manuscript is the same measure by hands.
 
-#### S1. List se seznamem slov, mřížka po arších a pravidla opisu
+#### S1. A folio with a list of words, a grille per sheet and copying rules
 
-![S1: list s tabulkou a slovy seznamu, lísteček předpon a švu, mřížka z pergamenu; zápis AQUA ve čtyřech polohách mřížky a opis](../../images/stroje/synteza_01_seznam_a_mrizka.svg)
+![S1: folio with a table and the words of the list, slip of prefixes and seam, parchment grille; spelling of AQUA in four positions of the grille and the copy](../../images/stroje/synteza_01_seznam_a_mrizka.svg)
 
-**Z čeho vychází.** Ze všech řádek tabulky požadavků najednou: slovo je jedno políčko listu (stavba, vazba, zarážky, délka), častá slova mají vlastní políčko (těžká hlava slovníku), pořadí řeči schová jen přeházení celých slov (W3, W8, G1), a aby ho test periody neviděl, mění se velikost mřížky po arších (G4). Šev, okraje řádku a popisky jsou pravidla opisu (O10, P2).
+**Where it comes from.** From all the rows of the table of requirements at once: a word is one cell of the folio (construction, tie, stops, length), frequent words have their own cell (the heavy head of the vocabulary), the order of speech is hidden only by shuffling whole words (W3, W8, G1), and so that the period test does not see it, the size of the grille changes per sheet (G4). The seam, line edges and labels are copying rules (O10, P2).
 
-**Pomůcka.** List s tabulkou a dva lístečky (výše) a čtyři mřížky z tuhého pergamenu 3 × 3, 4 × 4, 5 × 5 a 6 × 6 s okénky vyříznutými nožem; jedna pohyblivá část, mřížka. Velikost se bere podle pořadí archu (první arch 3 × 3, druhý 4 × 4…), takže ji čtenář zná bez poznámky. Doklad otočné mřížky z doby rukopisu chybí ([oddíl f](#f-otocna-mrizka-g1-az-g4)).
+**Aid.** A folio with a table and two slips (above) and four grilles of stiff parchment 3 × 3, 4 × 4, 5 × 5 and 6 × 6 with windows cut with a knife; one moving part, the grille. The size is taken by the order of the sheet (first sheet 3 × 3, second 4 × 4…), so the reader knows it without a note. Evidence of a rotating grille from the time of the manuscript is missing ([section f](#f-rotating-grille-g1-to-g4)).
 
-**Vstup.** Slova textu. **Stav.** Mřížka archu, její poloha a kolik okének je plných; nic se neodvozuje z napsaného.
+**Input.** Words of the text. **State.** The grille of the sheet, its position and how many windows are full; nothing is derived from what is written.
 
-**Krok.**
-1. Slovo najdi v seznamu; je-li tam, opiš jeho políčko. Jinak zkratka: řádek podle začátku první slabiky, volné políčko podle jejího zbytku, předpona podle posledního písmene.
-2. Napiš ho do dalšího okénka mřížky; po zaplnění okének otoč mřížku o čtvrt kruhu, po čtyřech polohách opiš čtverec po řádcích na voskovou tabulku.
-3. Do knihy opiš s pravidly opisu (začátek podle švu, předpona řádku, `p`/`t` odstavce, zlom za slovem bez `e`, `-m`).
+**Step.**
+1. Find the word in the list; if it is there, copy its cell. Otherwise the abbreviation: row by the beginning of the first syllable, free cell by its remainder, prefix by the last letter.
+2. Write it into the next window of the grille; when the windows are full, turn the grille by a quarter turn, after four positions copy the square by lines onto a wax tablet.
+3. Copy into the book with the copying rules (beginning by the seam, line prefix, `p`/`t` of the paragraph, break after a word without `e`, `-m`).
 
-**Příklad** (`scripts/archive/machines_synthesis.py examples`, tabulky latinského herbáře; *aqua* je v něm 16. nejčastější slovo):
-
-```
-aqua    v seznamu: řádek k, sloupec ar              -> kar
-        mřížka 3 × 3 (první arch) ji dá na 3. místo; po slově na -y opis přidá y -> ykar
-věta aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo
-  po mřížce:  et recipe aqua in vitae folia radicem bis die albo salviae in et coque vino
-  políčka:    aiin tcheody kar l pchody kair tcham olchckhd keed eaiin ch l aiin kcheody cheey
-              (recipe, vitae, radicem, bis, albo, salviae jsou zkratky; bis má předponu ol)
-  opis:       taiin tcheody ykar ol pchody kair tcham dolchckhd / keed seaiin ch ol daiin okcheody cheey
-```
-
-**Co vyrobí.** Slova o jednom políčku a krátké předponě bez pořadí řeči; totéž slovo pokaždé s jiným začátkem; šev jen uvnitř řádku; popisky na `o-`.
-
-**Co změřeno.** Tabulka výše. Všechny čtyři míry souhrnné tabulky v pásmu; test periody na 7 textech nic nenajde ([dotesty výše](#dotestovane-veci)). Padá na podílu slov stojících jednou (34 %; ve faktech „hapax share“ na všech 50 textech), na slovníku (2 108 proti 3 290), na bitech na znak a vazbě znaků přes hranici slova, na oblibě archu (0,042 proti 0,11 až 0,15, seřazené podíly čtyřikrát menší) a na shlucích častých slov (1,19, rukopis 1,25 až 2,0). Čtyři jádra 41 % jsou na hranici jazyka A (45 %): slova seznamu mají 60 %, zkratky padají na vzácná políčka. První slovo řádku má začátek častěji než v rukopisu nemá (42 % bez začátku proti 21 až 23 %) a konec řádku bez `e` přestřelí (95 %).
-
-**Verdikt: dává smysl jako nejbližší celek, nerozhodnuto jako pomůcka rukopisu:** jediný stroj, který splní pořadí, četnosti, délku slova, šev, okraje a popisky najednou; slovník je o třetinu menší a slov jednou polovina, protože zkratka jedním políčkem slévá vzácná slova, a obliba archu bez otáčení nestačí.
-
-#### S2. List se seznamem, kde častá slova mají dvojníky
-
-![S2: list, kde slovo et stojí na mnoha políčkách; zápis AQUA a výsledek na dvou arších s různou módou](../../images/stroje/synteza_02_seznam_s_dvojniky.svg)
-
-**Z čeho vychází.** Z otevřené otázky rodiny šifer: stav, který v textu vidět není a přitom četnosti jader nesrovná. Volba mezi dvojníky (historicky homofony nomenklátorů) je takový stav; dvojníci leží na častých políčkách, takže četnosti zůstanou. Móda archu při volbě dvojníka je zkouška, jestli obliba archu může být zvyk písaře (P10).
-
-**Pomůcka.** List jako u S1; seznam má polovinu slov a horní políčka připadnou šedesáti nejčastějším slovům jako dvojníci podle toho, jak často se slovo píše (na latinském herbáři dostane *et* 130 políček). Žádná pohyblivá část.
-
-**Vstup.** Slova. **Stav.** Žádný; móda archu (dva oblíbené konce) v hlavě písaře.
-
-**Krok.**
-1. Slovo ze seznamu: vyber jedno z jeho políček, raději (2,5krát) takové, jehož konec je módou archu. Ostatní slova jako zkratka u S1.
-2. Opis jako u S1, bez mřížky.
-
-**Příklad.**
+**Example** (`scripts/archive/machines_synthesis.py examples`, tables of the Latin herbal; *aqua* is the 16th most frequent word in it):
 
 ```
-aqua    v seznamu, jedno políčko: řádek k, sloupec ar -> kar; první slovo odstavce -> pkar
-věta    kar tched olpoly l kched pchal pchar ody kair ch par kom l cheey eaiin
-        (et jednou jako ody, podruhé jako par)
-opis    pkar tched dolpoly l okched ypchal pchar sody kair ch / opar kom ol cheey qeaiin
+aqua    in the list: row k, column ar              -> kar
+        the 3 × 3 grille (first sheet) puts it at the 3rd place; for a word on -y the copying adds y -> ykar
+sentence aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo
+  after the grille:  et recipe aqua in vitae folia radicem bis die albo salviae in et coque vino
+  cells:             aiin tcheody kar l pchody kair tcham olchckhd keed eaiin ch l aiin kcheody cheey
+                     (recipe, vitae, radicem, bis, albo, salviae are abbreviations; bis has the prefix ol)
+  copy:              taiin tcheody ykar ol pchody kair tcham dolchckhd / keed seaiin ch ol daiin okcheody cheey
 ```
 
-**Co vyrobí.** Totéž slovo pokaždé jinak; pořadí řeči rozředěné.
+**What it produces.** Words of one cell and a short prefix without the order of speech; the same word every time with a different beginning; the seam only inside a line; labels on `o-`.
 
-**Co změřeno.** Návaznost slov 0,177 (nejníž 0,033), jader 0,066, koncovka → jádro 0,106; ostatní jako S1. Móda archu nezesílí oblibu archu (0,041).
+**What was measured.** The table above. All four measures of the summary table in the band; the period test on 7 texts finds nothing ([tests to the end above](#things-tested-to-the-end)). It fails on the share of words occurring once (34 %; in the facts "hapax share" on all 50 texts), on the vocabulary (2,108 against 3,290), on bits per sign and the sign tie across the word boundary, on the sheet preference (0.042 against 0.11 to 0.15, sorted shares four times smaller) and on clusters of frequent words (1.19, manuscript 1.25 to 2.0). Four cores 41 % are at the edge of language A (45 %): words of the list have 60 %, abbreviations fall onto rare cells. The first word of a line has a beginning more often than in the manuscript (42 % without a beginning against 21 to 23 %) and the end of line without `e` overshoots (95 %).
 
-**Verdikt: nedává smysl.** Volní dvojníci pořadí neschovají, jen ho rozředí, a na oblibu archu nestačí; zbývající otázka rodiny šifer má tedy odpověď „ne, aspoň v téhle podobě“.
+**Verdict: makes sense as the closest whole, undecided as an aid of the manuscript:** the only machine that satisfies order, frequencies, word length, seam, edges and labels at once; the vocabulary is a third smaller and words once are half, because an abbreviation by one cell merges rare words, and the sheet preference without turning is not enough.
 
-#### S3. List na řetězu s dorazem (kolo se dvěma prsteny)
+#### S2. A folio with a list where frequent words have doubles
 
-![S3: list, lísteček švu a kolo se dvěma prsteny (jádra a sloupce listu); zápis AQUA a pootočení po slově](../../images/stroje/synteza_03_seznam_na_retezu.svg)
+![S2: folio where the word et stands on many cells; spelling of AQUA and the result on two sheets with different fashion](../../images/stroje/synteza_02_seznam_s_dvojniky.svg)
 
-**Z čeho vychází.** Z O2 a O10, jediných strojů, které pořadí schovaly stavem, přenesených na list se slovy: místo slabik se po řetězu posouvá políčko celého slova. Zarážky listu (proškrtnutá políčka) mají udržet vazbu kusů, kterou M7 B ničí.
+**Where it comes from.** From the open question of the family of ciphers: a state that is not visible in the text and yet does not flatten the frequencies of the cores. The choice between doubles (historically the homophones of nomenclators) is such a state; the doubles lie on frequent cells, so the frequencies stay. The sheet fashion at the choice of a double is a test of whether the sheet preference can be a habit of the scribe (P10).
 
-**Pomůcka.** List a lístečky jako u S1 a kolo ze dvou prstenů pergamenu na čepu: vnitřní prsten jader má 34 míst (častá jádra víckrát: nic osmkrát, `k` pětkrát, `ch` třikrát), vnější prsten 60 sloupců listu. Dvě pohyblivé části.
+**Aid.** A folio as for S1; the list has half of the words and the upper cells fall to the sixty most frequent words as doubles according to how often the word is written (on the Latin herbal *et* gets 130 cells). No moving part.
 
-**Vstup.** Slova. **Stav.** Pootočení obou prstenů, dané právě napsaným slovem; na začátku řádku klid.
+**Input.** Words. **State.** None; the sheet fashion (two favoured endings) in the head of the scribe.
 
-**Krok.**
-1. Najdi políčko slova (seznam nebo zkratka jako u S1).
-2. Řádek čti o tolik míst dál na vnitřním prstenu, sloupec o tolik dál na vnějším, kolik ukazuje pootočení; padne-li to na proškrtnuté políčko, jdi k dalšímu otevřenému v řádku.
-3. Pootoč vnitřní prsten o tolik míst, kolikátý je napsaný sloupec, vnější o tolik, kolikáté je místo napsaného jádra. Na začátku řádku vrať oba do klidu.
-4. Opis jako u S1.
+**Step.**
+1. A word from the list: choose one of its cells, preferably (2.5 times) one whose end is the fashion of the sheet. Other words as the abbreviation in S1.
+2. Copying as in S1, without the grille.
 
-**Příklad.**
+**Example.**
 
 ```
-aqua    první slovo řádku, klid: řádek k, sloupec ar -> kar; potom vnitřní prsten o 3, vnější o 8
-věta    kar pod olchckhol eeor keed shckhedy cthes eor chkaly am teol shckhedy aiiin keey al
-opis    tkar pod solchckhol seeor okeed shckhedy cthes yeor chkaly dam / daiin okcheody tcheos okeey sal
+aqua    in the list, one cell: row k, column ar -> kar; first word of a paragraph -> pkar
+sentence  kar tched olpoly l kched pchal pchar ody kair ch par kom l cheey eaiin
+          (et once as ody, the second time as par)
+copy      pkar tched dolpoly l okched ypchal pchar sody kair ch / opar kom ol cheey qeaiin
 ```
 
-**Co vyrobí.** Slova listu přeházená řetězem; vazba kusů zůstane (0,59), protože se píše jen do otevřených políček.
+**What it produces.** The same word differently every time; the order of speech diluted.
 
-**Co změřeno.** Koncovka → jádro 0,366, čtyři jádra 18 %, návaznost slov 0,060 (O2 nad slabikami 0,007: řádek o deseti slovech začíná z klidu a častá slova jsou pak vidět), slova v proškrtnutých políčkách 23 %, arch → zadní kus 0,010; zpět jednoznačně jen 57 % slov, protože víc sloupců řádku dorazí na totéž otevřené políčko.
+**What was measured.** Word linkage 0.177 (lowest 0.033), core 0.066, ending → core 0.106; the rest as S1. The sheet fashion does not strengthen the sheet preference (0.041).
 
-**Verdikt: nedává smysl.** Řetěz nad listem nechá silnou stopu, srovná jádra a smaže oblibu archu; drží jen vazbu kusů.
+**Verdict: does not make sense.** Free doubles do not hide the order, only dilute it, and are not enough for the sheet preference; the remaining question of the family of ciphers therefore has the answer "no, at least in this form".
 
-#### Co z toho plyne
+#### S3. A folio on a chain with a stop (a wheel with two rings)
 
-- **Pořadí řeči schová bez stopy jen přeházení celých slov.** Stav po slově (S3, M7 B, O2) nechá stopu nebo srovná jádra, dvojníky (S2) pořadí jen rozředí, pevné krokování po slově, které by řídilo aspoň polovinu slov, vylučují periody kol. U S1 pořadí schová mřížka: bez ní má týž stroj návaznost slov 0,13 až 0,14.
-- **Délka slova, okraje řádku a popisky jdou do stroje vložit pravidly opisu a tabulkou; šev takhle vložit nejde (0,105 proti 0,24 až 0,26):** jedno políčko na slovo, krátká předpona a pravidla opisu je dají u všech tří strojů, nezávisle na tom, jak se schovává pořadí. Vložené ale není vysvětlené: políčka jsou slova rukopisu bez začátku a pravidlo popisku (`o` před vysoký znak) je ve stroji napsané natvrdo, takže 100 % u popisků je z konstrukce, ne z měření. Pravidlo opisu „začátek podle posledního znaku“ vyrobí asi 40 % švu rukopisu; zbytek sedí v těle slova.
-- **Zbývají dvě věci, které nesplní žádný ze 74 strojů:** slovník s dvěma třetinami slov stojících jednou (zkratka jedním políčkem slévá vzácná slova, hláskování po slabikách dá dlouhá slova) a obliba archu bez otáčení (pevný list dá třetinu). Obojí by mohlo mít společnou příčinu, kterou list nemá: vzácná slova psaná pokaždé trochu jinak podle archu. To je další otázka, ne výsledek. Co slova stojící jednou jsou, se od 5. 10. prověřuje: po volném rozdělení slitých slov jich v textu odstavců zbývá asi 1 215 a rychlý počet říká, že 1 110 z nich jde zapsat jako řetízek dvou až čtyř běžných slov. Hotový výsledek to není; do té doby platí první z těch dvou věcí jen s výhradou.
-- **Kruh.** Z 15 měr, které má S1 v jednotné cestě měření v rozsahu proti textu, jak je psán, dělá mřížka dvě (návaznost slov, opakované dvojice), text vstupu dvě a zbytek tabulky. Týž stroj nad zamíchanými slovy vstupu má 13 / 17 / 15 / 13 měr z 36, S1 sám 15 / 15 / 15 / 14. S1 tedy ukazuje, že jde postavit stroj, který pořadí schová a tabulky rukopisu nepokazí; není to stroj, který by z textu vyrobil něco, co rukopis má ([třetí recenze](../pozorovani/recenze_2026-10-06.md)).
+![S3: folio, seam slip and a wheel with two rings (cores and columns of the folio); spelling of AQUA and the turn after a word](../../images/stroje/synteza_03_seznam_na_retezu.svg)
 
-### Stroje S4 až S8: velký list, přívěsek a dlouhé kotouče
+**Where it comes from.** From O2 and O10, the only machines that hid the order by a state, transferred to a folio with words: instead of syllables, the cell of the whole word is shifted along the chain. The stops of the folio (crossed-out cells) are to keep the tie of pieces that M7 B destroys.
 
-> !! **Dvouvrstvý slovník díru S1 nezavře.** Větší list a přívěsek nesoucí konec slova (S5a) přidají slovník (3 064 slov proti 2 108) a rozptyl délky, slov stojících jednou je ale 42 % proti 65 až 68 %. Všechna vzácná slova udrží jen úplný glosář (S8: 4 750 slov, 64 % jednou), a ten vrátí slova vázaná na místo v textu, která rukopis nemá. Obliba archu je u všech strojů jen téma vstupu a zůstává na třetině.
+**Aid.** The folio and slips as for S1 and a wheel of two parchment rings on a pivot: the inner ring of cores has 34 places (frequent cores several times: nothing eight times, `k` five times, `ch` three times), the outer ring 60 columns of the folio. Two moving parts.
 
-**Z čeho vychází.** Ze dvou vrstev slovníku (`docs/FAKTA.md` A16): do vzorce přední kus + počet `e` + zadní kus padne 72 % slov a jen 1 397 různých; zbylých 28 % nese dvě třetiny slovníku a z 81 % jde rozříznout na dvě slova ve vzorci, typicky `l` nebo `ol` před běžným slovem. S1 má 514 políček a předponu jen u zkratek. Otázka RemoteFox: kolik z jeho díry dělá velikost listu, kolik přívěsek a jestli pomůžou delší kotouče.
+**Input.** Words. **State.** The turn of both rings, given by the word just written; at the start of a line rest.
 
-**Předpovědi, zapsané před měřením** (v docstringu `scripts/archive/machines_appended.py`). S4: 2 800 slov, 40 % jednou. S5a: 3 200 slov, 45 %, rozptyl délky 1,55, pětina slov s přívěskem. S5b: 4 500 slov a 55 % jednou, stejně i nad zamíchaným vstupem; obliba zadního kusu se nezmění, obliba prvního znaku aspoň zdvojnásobí. S6: návaznost 0,03, stopa 0,25, čtyři jádra 22 %, 3 500 slov. S7: čtyři jádra 45 %, 1 800 slov, vazba kusů 0,25. S8: 5 500 slov, 62 % jednou, vlastní slova 0,3 na dokument a poměr vázaných slov 1,45.
+**Step.**
+1. Find the cell of the word (list or abbreviation as in S1).
+2. Read the row that many places further on the inner ring, the column that many further on the outer one, as the turn shows; if it falls on a crossed-out cell, go to the next open one in the row.
+3. Turn the inner ring by as many places as the number of the written column, the outer one by as many as the place of the written core. At the start of a line return both to rest.
+4. Copying as in S1.
 
-**Co vyšlo, krátce.** S4, S5a a S8 podle předpovědi. U S5b obliba archu z volby přívěsku nevznikla vůbec. S6 dopadl hůř, než se čekalo: návaznost 0,330 místo 0,03 a slovník nepřibyl. U S7 vyšla vazba kusů opačně (0,77).
+**Example.**
 
-#### Společné: velký list a přívěsky
+```
+aqua    first word of a line, rest: row k, column ar -> kar; then the inner ring by 3, the outer by 8
+sentence  kar pod olchckhol eeor keed shckhedy cthes eor chkaly am teol shckhedy aiiin keey al
+copy      tkar pod solchckhol seeor okeed shckhedy cthes yeor chkaly dam / daiin okcheody tcheos okeey sal
+```
 
-**Velký list.** Tabulka S1 s otevřeným každým políčkem, kde rukopis daný tvar má aspoň jednou: 49 řádků (jádra), 156 sloupců (počet `e` se zadním kusem), 1 016 otevřených políček. Číslo 1 397 z A16 počítá slova i se začátkem, který list nemá a dodává ho opis.
+**What it produces.** Words of the folio shuffled by the chain; the tie of pieces stays (0.59), because one writes only into open cells.
 
-**Přívěsky.** Krátké kusy, které rukopis lepí před slovo, odečtené ze slov mimo vzorec rozříznutých na kus do dvou znaků a slovo ve vzorci, podle prvního znaku toho slova: před `k` `l` 355, `ol` 315, `che` 112, `she` 71; před `ch` `l` 276, `ol` 128, `r` 40; před `a` `r` 134, `ol` 85, `or` 74; před `o` `ch` 405, `l` 140, `sh` 121. Nejvýš šest na znak. Smí se použít jen přívěsek, se kterým slovo vypadne ze vzorce, jinak by se četlo jako jiné políčko (`ch` + `ol` = `chol`).
+**What was measured.** Ending → core 0.366, four cores 18 %, word linkage 0.060 (O2 over syllables 0.007: a line of ten words starts from rest and frequent words are then visible), words in crossed-out cells 23 %, sheet → back piece 0.010; unambiguously back only 57 % of words, because several columns of a line arrive at the same open cell.
 
-**Jak se měří.** Jako S1 až S3: 50 textů, 20 000 slov, mediány, tytéž funkce. K tomu lokalita slov (`docs/FAKTA.md` P43: vlastní opakované slovo na dokument o 90 slovech a poměr slov vázaných na odstavec, slova bez začátku), podíl slov mimo vzorec, obliba archu na prvním znaku za začátkem a čitelnost zpět. **Kontrola na kruh:** tentýž stroj nad týmž textem se zamíchanými slovy vstupu. Skript `scripts/archive/machines_appended.py`, souhrn `data/results/2026-10-03_machines_appended/summary_run.txt`, tabulky a příklady `data/results/2026-10-03_machines_appended/tables_run.txt`, řádky `data/results/2026-10-03_machines_appended/runs.jsonl`.
+**Verdict: does not make sense.** A chain over a folio leaves a strong trace, flattens the cores and erases the sheet preference; it keeps only the tie of pieces.
 
-| | S1 | S4 | S5a | S5b | S6 | S7 | S8 | rukopis |
+#### What follows from this
+
+- **The order of speech is hidden without a trace only by shuffling whole words.** A state after a word (S3, M7 B, O2) leaves a trace or flattens the cores, doubles (S2) only dilute the order, and a fixed stepping per word that would drive at least half of the words is excluded by the wheel periods. For S1 the grille hides the order: without it the same machine has word linkage 0.13 to 0.14.
+- **Word length, line edges and labels can be put into a machine by copying rules and a table; the seam cannot be put in this way (0.105 against 0.24 to 0.26):** one cell per word, a short prefix and the copying rules give them for all three machines, independently of how the order is hidden. What is put in is not explained, though: the cells are words of the manuscript without the beginning and the label rule (`o` before a gallows) is written into the machine hard, so the 100 % for labels is from the construction, not from measurement. The copying rule "beginning by the last sign" produces about 40 % of the seam of the manuscript; the rest sits in the body of the word.
+- **Two things remain that none of the 74 machines satisfies:** a vocabulary with two thirds of words occurring once (an abbreviation by one cell merges rare words, spelling out by syllables gives long words) and a sheet preference without turning (a fixed folio gives a third). Both could have a common cause that the folio does not have: rare words written every time a little differently according to the sheet. That is the next question, not a result. What the words occurring once are has been under examination since 5 Oct: after a free splitting of the merged words about 1,215 of them remain in the paragraph text and a quick count says that 1,110 of them can be written as a chain of two to four ordinary words. It is not a finished result; until then the first of those two things holds only with a caveat.
+- **The circle.** Of the 15 measures that S1 has in the unified measurement path in the range against the text as it is written, the grille makes two (word linkage, repeated pairs), the text of the input two and the rest the table. The same machine over shuffled words of the input has 13 / 17 / 15 / 13 measures of 36, S1 itself 15 / 15 / 15 / 14. S1 therefore shows that a machine can be built that hides the order and does not spoil the tables of the manuscript; it is not a machine that would make from the text something that the manuscript has ([third review](../pozorovani/recenze_2026-10-06.md)).
+
+### Machines S4 to S8: a large folio, an appendage and long discs
+
+> !! **A two-layer vocabulary does not close the hole of S1.** A larger folio and an appendage carrying the end of a word (S5a) add vocabulary (3,064 words against 2,108) and spread of length, but words occurring once are 42 % against 65 to 68 %. All the rare words are held only by a full glossary (S8: 4,750 words, 64 % once), and that brings back words tied to a place in the text, which the manuscript does not have. The sheet preference is for all machines only the topic of the input and stays at a third.
+
+**Where it comes from.** From the two layers of the vocabulary (`docs/FAKTA.md` A16): into the pattern front piece + number of `e` + back piece fall 72 % of words and only 1,397 distinct ones; the remaining 28 % carry two thirds of the vocabulary and 81 % of them can be cut into two words in the pattern, typically `l` or `ol` before an ordinary word. S1 has 514 cells and a prefix only for abbreviations. RemoteFox's question: how much of its hole is made by the size of the folio, how much by the appendage and whether longer discs would help.
+
+**Predictions, written down before the measurement** (in the docstring of `scripts/archive/machines_appended.py`). S4: 2,800 words, 40 % once. S5a: 3,200 words, 45 %, spread of length 1.55, a fifth of the words with an appendage. S5b: 4,500 words and 55 % once, the same over a shuffled input; the preference for the back piece will not change, the preference for the first sign will at least double. S6: linkage 0.03, trace 0.25, four cores 22 %, 3,500 words. S7: four cores 45 %, 1,800 words, tie of pieces 0.25. S8: 5,500 words, 62 % once, own words 0.3 per document and a ratio of tied words of 1.45.
+
+**What came out, briefly.** S4, S5a and S8 as predicted. For S5b the sheet preference did not arise from the choice of the appendage at all. S6 turned out worse than expected: linkage 0.330 instead of 0.03 and the vocabulary did not grow. For S7 the tie of pieces came out the opposite way (0.77).
+
+#### Common: large folio and appendages
+
+**Large folio.** The table of S1 with every cell open where the manuscript has the given form at least once: 49 rows (cores), 156 columns (number of `e` with the back piece), 1,016 open cells. The number 1,397 from A16 counts words including the beginning, which the folio does not have and the copying supplies.
+
+**Appendages.** Short pieces that the manuscript glues before a word, read off from words outside the pattern cut into a piece of up to two signs and a word in the pattern, by the first sign of that word: before `k` `l` 355, `ol` 315, `che` 112, `she` 71; before `ch` `l` 276, `ol` 128, `r` 40; before `a` `r` 134, `ol` 85, `or` 74; before `o` `ch` 405, `l` 140, `sh` 121. At most six per sign. Only an appendage with which the word falls out of the pattern may be used, otherwise it would be read as another cell (`ch` + `ol` = `chol`).
+
+**How it is measured.** Like S1 to S3: 50 texts, 20,000 words, medians, the same functions. In addition the locality of words (`docs/FAKTA.md` P43: own repeated word per document of 90 words and the ratio of words tied to the paragraph, words without the beginning), the share of words outside the pattern, the sheet preference on the first sign after the beginning and readability back. **Circle check:** the same machine over the same text with the words of the input shuffled. Script `scripts/archive/machines_appended.py`, summary `data/results/2026-10-03_machines_appended/summary_run.txt`, tables and examples `data/results/2026-10-03_machines_appended/tables_run.txt`, lines `data/results/2026-10-03_machines_appended/runs.jsonl`.
+
+| | S1 | S4 | S5a | S5b | S6 | S7 | S8 | manuscript |
 |---|---|---|---|---|---|---|---|---|
-| fakta z 21 | 13 | 12 | 12 | 10 | 10 | 14 | 12 | |
-| návaznost slov | 0,000 | 0,000 | 0,000 | 0,000 | 0,330 (0 z 50 do 0,025) | 0,000 | 0,000 | 0,005 |
-| koncovka → jádro | −0,031 | −0,028 | −0,030 | −0,032 | 0,652 | −0,029 | −0,024 | 0,030 až 0,082 |
-| čtyři jádra | 41 % | 41 % | 40 % | 31 % | 36 % | 33 % | 41 % | 45 a 53 % |
-| různých slov na 20 000 | 2 108 | 2 790 | 3 064 | 4 550 | 2 096 | 1 988 | 4 750 | 3 290 (sloučeno), 4 261 (jak je v přepisu) |
-| z nich jednou | 34 % | 38 % | 42 % | 50 % | 30 % | 41 % | 64 % | 65 až 68 % |
-| doloženo v B | 47 % | 46 % | 43 % | 41 % | 40 % | 34 % | 45 % | |
-| rozptyl délky slova | 1,43 | 1,41 | 1,60 | 1,60 | 1,21 | 1,50 | 1,51 | 1,56 |
-| slova mimo vzorec | 12 % | 8 % | 22 % | 31 % | 1 % | 26 % | 15 % | 27,5 % |
-| vazba předního a zadního kusu | 0,44 | 0,48 | 0,45 | 0,29 | 0,60 | 0,77 | 0,34 | 0,35 (A), 0,32 (B) |
-| slova v proškrtnutých políčkách | 10 % | 8 % | 5 % | 8 % | 20 % | 17 % | 6 % | 2 až 4 % |
-| šev | 0,105 | 0,101 | 0,099 | 0,105 | 0,117 | 0,078 | 0,098 | 0,136 / 0,26 / 0,24 |
-| arch → zadní kus | 0,042 | 0,054 | 0,056 | 0,053 | 0,007 | 0,050 | 0,047 | 0,110 / 0,154 / 0,147 |
-| arch → první znak za začátkem | 0,026 | 0,027 | 0,026 | 0,025 | 0,001 | 0,029 | 0,057 | 0,100 / 0,076 / 0,082 |
-| vlastní opakované slovo na dokument | 0,02 | 0,04 | 0,06 | 0,07 | 0,00 | 0,05 | 0,28 | 0,07 / 0,05 / 0,01 |
-| poměr slov vázaných na odstavec | 1,27 | 1,33 | 1,36 | 1,31 | 1,04 | 1,26 | 1,38 | 1,13 / 1,15 / 1,08 |
-| vstup určen jednoznačně | 69 % | 80 % | 81 % | 80 % | 2 % | 19 % | 100 % | |
-| délka zápisu | 0,89 | 0,88 | 0,94 | 0,96 | 0,88 | 0,97 | 0,91 | |
+| facts of 21 | 13 | 12 | 12 | 10 | 10 | 14 | 12 | |
+| word linkage | 0.000 | 0.000 | 0.000 | 0.000 | 0.330 (0 of 50 up to 0.025) | 0.000 | 0.000 | 0.005 |
+| ending → core | −0.031 | −0.028 | −0.030 | −0.032 | 0.652 | −0.029 | −0.024 | 0.030 to 0.082 |
+| four cores | 41 % | 41 % | 40 % | 31 % | 36 % | 33 % | 41 % | 45 and 53 % |
+| distinct words per 20,000 | 2,108 | 2,790 | 3,064 | 4,550 | 2,096 | 1,988 | 4,750 | 3,290 (merged), 4,261 (as in the transcription) |
+| of them once | 34 % | 38 % | 42 % | 50 % | 30 % | 41 % | 64 % | 65 to 68 % |
+| attested in B | 47 % | 46 % | 43 % | 41 % | 40 % | 34 % | 45 % | |
+| spread of word length | 1.43 | 1.41 | 1.60 | 1.60 | 1.21 | 1.50 | 1.51 | 1.56 |
+| words outside the pattern | 12 % | 8 % | 22 % | 31 % | 1 % | 26 % | 15 % | 27.5 % |
+| tie of front and back piece | 0.44 | 0.48 | 0.45 | 0.29 | 0.60 | 0.77 | 0.34 | 0.35 (A), 0.32 (B) |
+| words in crossed-out cells | 10 % | 8 % | 5 % | 8 % | 20 % | 17 % | 6 % | 2 to 4 % |
+| seam | 0.105 | 0.101 | 0.099 | 0.105 | 0.117 | 0.078 | 0.098 | 0.136 / 0.26 / 0.24 |
+| sheet → back piece | 0.042 | 0.054 | 0.056 | 0.053 | 0.007 | 0.050 | 0.047 | 0.110 / 0.154 / 0.147 |
+| sheet → first sign after the beginning | 0.026 | 0.027 | 0.026 | 0.025 | 0.001 | 0.029 | 0.057 | 0.100 / 0.076 / 0.082 |
+| own repeated word per document | 0.02 | 0.04 | 0.06 | 0.07 | 0.00 | 0.05 | 0.28 | 0.07 / 0.05 / 0.01 |
+| ratio of words tied to the paragraph | 1.27 | 1.33 | 1.36 | 1.31 | 1.04 | 1.26 | 1.38 | 1.13 / 1.15 / 1.08 |
+| input determined unambiguously | 69 % | 80 % | 81 % | 80 % | 2 % | 19 % | 100 % | |
+| length of spelling | 0.89 | 0.88 | 0.94 | 0.96 | 0.88 | 0.97 | 0.91 | |
 
-Okraje řádku a popisky vyšly u všech jako u S1 (dělá je opis). Vstupní texty samy: 3 442 různých slov, 57 % jednou, vlastní slova 0,33, poměr vázaných 1,45.
+Line edges and labels came out for all as for S1 (the copying does them). The input texts themselves: 3,442 distinct words, 57 % once, own words 0.33, ratio of tied 1.45.
 
-**Co je vložené a co je zkouška.** Políčka, přívěsky, šev a pravidla řádku jsou odečtené z rukopisu, takže tvar a délka slova, šev, okraje, popisky, zavřená políčka, „doloženo v B“ a podíl mimo vzorec vyjdou z velké části zadarmo. Zkouška jsou slova jednou, slovník, obliba archu, lokalita, návaznost, stopa a čtyři jádra. Kontrola se zamíchaným vstupem: slovník a slova jednou vyjdou u každého stroje stejně (dělají je četnosti slov vstupu a tabulka, ne pořadí); obliba archu spadne u všech na 0,000 a lokalita na poměr 1,00, obojí je tedy téma vstupu a stroj k němu nic nepřidá; návaznost S6 zůstane 0,267, vyrábí ji řetěz.
+**What is put in and what is a test.** The cells, appendages, seam and line rules are read off from the manuscript, so the shape and length of the word, seam, edges, labels, closed cells, "attested in B" and the share outside the pattern come out largely for free. The test is words once, vocabulary, sheet preference, locality, linkage, trace and four cores. Check with a shuffled input: the vocabulary and words once come out the same for every machine (they are made by the frequencies of the words of the input and the table, not by the order); the sheet preference drops for all to 0.000 and locality to a ratio of 1.00, so both are the topic of the input and the machine adds nothing to it; the linkage of S6 stays 0.267, the chain makes it.
 
-#### S4. Velký list
+#### S4. Large folio
 
-**Z čeho vychází.** Z otázky, kolik z díry S1 dělá velikost listu. **Pomůcka.** List S1 s 1 016 otevřenými políčky; na horní polovině slova seznamu, zbytek pro zkratky. Lístečky a mřížky jako S1. **Vstup, stav, krok.** Jako S1.
+**Where it comes from.** From the question how much of the hole of S1 is made by the size of the folio. **Aid.** The folio of S1 with 1,016 open cells; on the upper half the words of the list, the rest for abbreviations. Slips and grilles as S1. **Input, state, step.** As S1.
 
-**Příklad** (tabulky latinského herbáře):
-
-```
-aqua    v seznamu: řádek k, sloupec ar -> kar; v opisu qokar
-věta po mřížce:  in aqua recipe et vitae die bis radicem folia in salviae albo et vino coque
-políčka:         l kar tchaly aiin cthan kshey pcheeody keain kair l chiin cthes aiin cheey ail
-opis:            pl qokar tchaly daiin cthan qokshey qopcheeody okeain okaim / l chiin cthes aiin cheey dail
-```
-
-**Co vyrobí.** Totéž co S1 s větším seznamem (77 % slov ze seznamu místo 68 %). **Co změřeno.** 2 790 různých slov (1 571 až 3 611), 38 % jednou, vstup jednoznačně u 80 % slov. Ostatní jako S1.
-
-**Verdikt: nedává jako oprava S1.** Dvojnásobný list přidá třetinu slovníku a čtyři body slov jednou; díra je jinde.
-
-#### S5. Velký list a přívěsek
-
-**Z čeho vychází.** Z druhé vrstvy slovníku: čtvrtina slov má před běžným slovem krátký kus. Dvě podoby toho, co kus nese.
-
-**Pomůcka.** List S4 a lísteček přívěsků podle prvního znaku políčka. **Vstup.** Slova. **Stav.** Mřížka archu; u S5b navíc móda archu v hlavě písaře.
-
-**Krok S5a.** Slovo mimo seznam dostane místo předpony přívěsek podle posledního písmene: nejčastější poslední písmena žádný, další první, druhý… přívěsek, který před políčko smí. Přívěsek zároveň říká, že slovo není ze seznamu.
-
-**Krok S5b.** S4, a písař před 26 % slov bez předpony přilepí přívěsek podle chuti, 2,5krát častěji jeden ze dvou, které má na archu v oblibě. Nic nenese, čtenář ho sundá.
-
-**Příklad.**
+**Example** (tables of the Latin herbal):
 
 ```
-aqua    S5a i S5b: kar (v seznamu, bez přívěsku)
+aqua    in the list: row k, column ar -> kar; in the copy qokar
+sentence after the grille:  in aqua recipe et vitae die bis radicem folia in salviae albo et vino coque
+cells:                      l kar tchaly aiin cthan kshey pcheeody keain kair l chiin cthes aiin cheey ail
+copy:                       pl qokar tchaly daiin cthan qokshey qopcheeody okeain okaim / l chiin cthes aiin cheey dail
+```
+
+**What it produces.** The same as S1 with a larger list (77 % of words from the list instead of 68 %). **What was measured.** 2,790 distinct words (1,571 to 3,611), 38 % once, input unambiguous for 80 % of words. The rest as S1.
+
+**Verdict: does not make sense as a repair of S1.** A double folio adds a third of the vocabulary and four points of words once; the hole is elsewhere.
+
+#### S5. Large folio and appendage
+
+**Where it comes from.** From the second layer of the vocabulary: a quarter of the words have a short piece before an ordinary word. Two forms of what the piece carries.
+
+**Aid.** The folio of S4 and a slip of appendages by the first sign of the cell. **Input.** Words. **State.** The grille of the sheet; for S5b in addition the sheet fashion in the head of the scribe.
+
+**Step S5a.** A word outside the list gets, instead of a prefix, an appendage by the last letter: the most frequent last letters none, the next the first, the second… an appendage that is allowed before the cell. The appendage also says that the word is not from the list.
+
+**Step S5b.** S4, and before 26 % of the words without a prefix the scribe glues on an appendage at will, 2.5 times more often one of the two that he favours on the sheet. It carries nothing, the reader takes it off.
+
+**Example.**
+
+```
+aqua    S5a and S5b: kar (in the list, without an appendage)
 S5a     recipe -> ol + tchaly = oltchaly, vitae -> she + cthan = shecthan, salviae -> r + chiin = rchiin
-        opis: tl kar doltchaly daiin shecthan okshey qopcheeody ykeain kaim / ol rchiin cthes aiin cheey dail
-S5b     et jednou aiin, podruhé olaiin; salviae lchiin
-        opis: pl qokar tchaly dolaiin cthan ykshey qopcheeody ykeain okair ol / olchiin cthes aiin cheey dail
+        copy: tl kar doltchaly daiin shecthan okshey qopcheeody ykeain kaim / ol rchiin cthes aiin cheey dail
+S5b     et once aiin, the second time olaiin; salviae lchiin
+        copy: pl qokar tchaly dolaiin cthan ykshey qopcheeody ykeain okair ol / olchiin cthes aiin cheey dail
 ```
 
-**Co změřeno.** S5a: přívěsek u 21 % slov, 3 064 různých slov (1 604 až 4 166), 42 % jednou, rozptyl délky 1,60, mimo vzorec 22 %, zavřená políčka 5 %, vstup jednoznačně u 81 %. Obliba archu 0,056, poměr vázaných slov 1,36. S5b: 4 550 slov a 50 % jednou, nad zamíchaným vstupem 4 532 a 50 %; obliba prvního znaku 0,025 (S4 0,027), z módy písaře samotné 0,007 (rukopis 0,076 až 0,100); čtyři jádra 31 %, slovo se rozloží jedním způsobem jen u 72 %.
+**What was measured.** S5a: appendage on 21 % of words, 3,064 distinct words (1,604 to 4,166), 42 % once, spread of length 1.60, outside the pattern 22 %, closed cells 5 %, input unambiguous for 81 %. Sheet preference 0.056, ratio of tied words 1.36. S5b: 4,550 words and 50 % once, over a shuffled input 4,532 and 50 %; preference for the first sign 0.025 (S4 0.027), from the scribe's fashion alone 0.007 (manuscript 0.076 to 0.100); four cores 31 %, a word is decomposed in one way in only 72 %.
 
-**Verdikt: S5a dává smysl jako zlepšení S1, díru nezavírá; S5b nedává.** S5a je rukopisu blíž než S1 ve slovníku, délce slova a podílu mimo vzorec a nic neztrácí; slov jednou má 42 % a oblibu archu třetinovou. Volná vata slovník nafoukne kostkou, pokazí jádra a oblibu archu v téhle síle nevyrobí.
+**Verdict: S5a makes sense as an improvement of S1, does not close the hole; S5b does not make sense.** S5a is closer to the manuscript than S1 in the vocabulary, word length and share outside the pattern and loses nothing; words once are 42 % and the sheet preference a third. Free filler inflates the vocabulary by a die roll, spoils the cores and does not produce the sheet preference at this strength.
 
-#### S6. Dlouhé kotouče se zarážkami a řetězem
+#### S6. Long discs with stops and a chain
 
-**Z čeho vychází.** Z A16: kusů je víc než sedmnáct, a z řetězu s dorazem (M7 B, O2, S3). **Pomůcka.** Dva kotouče na čepu, žádný seznam: přední s 49 jádry na 154 místech, zadní se 156 počty `e` a zadními kusy na 347 místech (častý kus víckrát), zavřené kombinace jako zarážky. Kotouč s 347 místy má při čitelném písmu přes půl metru. **Vstup.** Slova. **Stav.** Pootočení obou kotoučů podle napsaného slova.
+**Where it comes from.** From A16: there are more than seventeen pieces, and from the chain with a stop (M7 B, O2, S3). **Aid.** Two discs on a pivot, no list: the front one with 49 cores on 154 places, the back one with 156 counts of `e` and back pieces on 347 places (a frequent piece several times), closed combinations as stops. A disc with 347 places is, with legible script, over half a metre across. **Input.** Words. **State.** The turn of both discs according to the word written.
 
-**Krok.**
-1. Začátek první slabiky nastaví přední kotouč, její zbytek zadní; na zavřené kombinaci jdi k další otevřené.
-2. Čti o pootočení dál.
-3. Přední kotouč otoč o místo napsaného zadního kusu, zadní o místo napsaného jádra; na začátku řádku klid.
-4. Opis jako S1, bez mřížky.
+**Step.**
+1. The beginning of the first syllable sets the front disc, its remainder the back one; on a closed combination go to the next open one.
+2. Read on by the turn.
+3. Turn the front disc by the place of the written back piece, the back one by the place of the written core; at the start of a line rest.
+4. Copying as S1, without the grille.
 
-**Příklad.**
-
-```
-aqua    první slovo řádku, klid: jádro nic, sloupec aiin -> aiin; potom kotouče o 0 a 0
-věta    aiin kchol keel al kail chy y ky ey aly chy tal shcthdy shtaiin aiin
-opis    taiin qokchol okeel dal okail chy dy / dy ar pshod chl kal shcthal cheor okoin
-```
-
-**Co změřeno.** Návaznost slov 0,330 (nejníž 0,158, žádný text do 0,025) a 0,267 i nad zamíchaným vstupem; koncovka → jádro 0,652; 2 096 slov, 30 % jednou; rozptyl délky 1,21; zavřená políčka 20 %; obliba archu 0,007; zpět jde určit 2 % slov, protože víc nastavení dopadne na totéž místo a slova se stejnou první slabikou splývají.
-
-**Verdikt: nedává smysl.** Delší kotouče slovník nespraví, řetěz nad nimi nechá stopu osmkrát silnější než rukopis a text nejde přečíst.
-
-#### S7. Dlouhé kotouče, přívěsek, mřížka po arších
-
-**Z čeho vychází.** S6 bez řetězu. Dva kotouče se zarážkami bez otáčení jsou totéž co list, takže se od S5a liší jen tím, že nemá seznam slov. **Pomůcka.** Kotouče S6 v klidu, lísteček přívěsků, mřížky S1. **Stav.** Mřížka archu.
-
-**Krok.** První slabika nastaví kotouče jako u S6; poslední písmeno dá přívěsek jako u S5a (čtvrtina slov); mřížka a opis jako S1.
-
-**Příklad.**
+**Example.**
 
 ```
-aqua    jádro nic, sloupec aiin -> aiin; v opisu saiin
-věta    y chckhedy aiin oley kchol cthar chckhaiin chcthody tail raly cheo oley y kar lkchol
-opis    ty chckhedy saiin doley qokchol cthar chckhaiin chcthody tail oraly / cheo soley dy qokar olkchol
+aqua    first word of a line, rest: core nothing, column aiin -> aiin; then the discs by 0 and 0
+sentence  aiin kchol keel al kail chy y ky ey aly chy tal shcthdy shtaiin aiin
+copy      taiin qokchol okeel dal okail chy dy / dy ar pshod chl kal shcthal cheor okoin
 ```
 
-**Co změřeno.** 1 988 slov (818 až 4 028), 41 % jednou, čtyři jádra 33 %, vazba kusů 0,77, doloženo v B 34 %, zavřená políčka 17 %, šev 0,078, zpět 19 %.
+**What was measured.** Word linkage 0.330 (lowest 0.158, no text up to 0.025) and 0.267 even over a shuffled input; ending → core 0.652; 2,096 words, 30 % once; spread of length 1.21; closed cells 20 %; sheet preference 0.007; back 2 % of words can be determined, because several settings land on the same place and words with the same first syllable merge.
 
-**Verdikt: nedává smysl.** Bez seznamu splývají slova se stejnou první slabikou a častá slova vstupu svážou oba kotouče dvakrát silněji než rukopis.
+**Verdict: does not make sense.** Longer discs do not repair the vocabulary, the chain over them leaves a trace eight times stronger than the manuscript and the text cannot be read.
 
-#### S8. Velký list jako úplný glosář
+#### S7. Long discs, appendage, grille per sheet
 
-**Z čeho vychází.** Z horní meze: kolik ze vstupu udrží políčko s přívěskem, když má každé slovo vlastní tvar. **Pomůcka.** List S4 a glosář všech slov textu seřazených podle četnosti (na 20 000 slov kolem 3 400 hesel): první dávka na holých políčkách, další na týchž políčkách s prvním, druhým… přívěskem. Mřížky a lístečky jako S1. Glosář o tisících hesel z 15. století doložený není.
+**Where it comes from.** S6 without the chain. Two discs with stops without turning are the same as a folio, so it differs from S5a only in not having a list of words. **Aid.** The discs of S6 at rest, a slip of appendages, the grilles of S1. **State.** The grille of the sheet.
 
-**Krok.** Najdi slovo v glosáři, napiš políčko a přívěsek jeho dávky; mřížka a opis jako S1.
+**Step.** The first syllable sets the discs as in S6; the last letter gives the appendage as in S5a (a quarter of the words); grille and copying as S1.
 
-**Příklad.**
+**Example.**
 
 ```
-aqua    16. nejčastější slovo: řádek k, sloupec ar -> kar; v opisu qokar
-        recipe (není mezi prvními 1 016) -> al + kair = alkair
-opis    paiin dalkair qokar ol setchol okair okeain opcheeody okshey cthes / qetchdy ol aiin dail cheey
+aqua    core nothing, column aiin -> aiin; in the copy saiin
+sentence  y chckhedy aiin oley kchol cthar chckhaiin chcthody tail raly cheo oley y kar lkchol
+copy      ty chckhedy saiin doley qokchol cthar chckhaiin chcthody tail oraly / cheo soley dy qokar olkchol
 ```
 
-**Co změřeno.** 4 750 slov (1 840 až 10 081), 64 % jednou, přívěsek u 14 % slov, vstup jednoznačně u 100 % (u textů se slovníkem nad kapacitu listu míň). Vlastní opakované slovo 0,28 na dokument (rukopis 0,01 až 0,07, holý vstup 0,33), poměr vázaných slov 1,38 (rukopis 1,08 až 1,15).
+**What was measured.** 1,988 words (818 to 4,028), 41 % once, four cores 33 %, tie of pieces 0.77, attested in B 34 %, closed cells 17 %, seam 0.078, back 19 %.
 
-**Verdikt: nedává smysl jako pomůcka, platí jako mez.** Slova stojící jednou jdou vyrobit jen tak, že vzácné slovo vstupu dostane vlastní tvar; pak ale zůstane vidět, o čem text je, a to rukopis neukazuje.
+**Verdict: does not make sense.** Without a list, words with the same first syllable merge and the frequent words of the input tie both discs twice as strongly as in the manuscript.
 
-#### Co z S4 až S8 plyne
+#### S8. Large folio as a full glossary
 
-- **Díra S1 je ve zkratce, ne ve velikosti listu.** Dvojnásobný list přidá čtyři body slov jednou, přívěsek další čtyři; úplný glosář třicet.
-- **Slova jednou a lokalita jdou proti sobě.** Stroj, který vzácná slova vstupu slévá (S1, S4, S5a), má málo slov jednou; stroj, který je drží (S8), má vlastní slova dokumentu jako text. Rukopis má obojí naráz: 65 až 68 % slov jednou a skoro žádná vlastní opakovaná slova.
-- **Obliba archu není ve stroji.** U všech strojů je celá ze vstupu (nad zamíchaným vstupem 0,000) a stojí na třetině rukopisu; volba přívěsku podle módy dala v zkoušené síle 0,007 bitu.
-- **Řetěz nad dlouhými kotouči je horší než nad krátkými.**
-- Dávka neprošla nezávislou recenzí.
+**Where it comes from.** From the upper limit: how much of the input a cell with an appendage can hold when every word has its own form. **Aid.** The folio of S4 and a glossary of all the words of the text arranged by frequency (for 20,000 words about 3,400 entries): the first batch on bare cells, the next on the same cells with the first, second… appendage. Grilles and slips as S1. A glossary of thousands of entries from the 15th century is not attested.
 
-## Stroje proti rukopisu s rozdělenými slitými slovy
+**Step.** Find the word in the glossary, write the cell and the appendage of its batch; grille and copying as S1.
 
-> !! **Proti rukopisu s rozdělenými slitými slovy nesedí taky nic, jen jinak.** Odlitý rukopis má menší slovník (1 894 slov na 20 000), čtyři jádra dělají 69 % slov a návaznost slov v B je 0,033. List se seznamem slov (S1, S4, S5a, S8) tím vypadne z pásma čtyř jader (45 až 48 %) a ztratí první místo; do všech čtyř pásem se vejde mřížka nad slabikami (G1, G4), mimo tabulku Naibbe a návod pro písaře. Slova psaná jednou (63 % u opatrného řezu) nemá žádný stroj.
+**Example.**
 
-Krátký kus (`l`, `ol`, `r`…) se v rukopisu píše dohromady s dalším slovem (`docs/FAKTA.md` A17) a všechny stroje se měřily proti téhle slité podobě. `docs/pozorovani/odlity_korpus.md` má rukopis s rozdělenými slitými slovy, jeho vlastnosti vedle sebe a přeměřené stroje; tady je jen nová souhrnná tabulka. Stroj se před měřením rozřízne stejnou funkcí jako rukopis. Pásma čtyř měr jsou z odlitého rukopisu: návaznost slov −0,013 až 0,053, čtyři jádra 50 až 74 %, aspoň 1 151 různých slov, délka do 2,0. V závorce je táž míra na textu, jak ho stroj napsal, proti rukopisu jak je psán a na týchž textech (ty jsou výběrem z textů staré tabulky, proto se čísla od ní mírně liší). Skript `scripts/archive/analysis/unglued_machines.py`, výpisy `data/unglued/machines_summary_run.txt` a `data/unglued/machines_table_run.txt`, řádky `data/unglued/machines_runs.jsonl`.
+```
+aqua    16th most frequent word: row k, column ar -> kar; in the copy qokar
+        recipe (not among the first 1,016) -> al + kair = alkair
+copy    paiin dalkair qokar ol setchol okair okeain opcheeody okshey cthes / qetchdy ol aiin dail cheey
+```
 
-### Souhrnná tabulka proti odlitému rukopisu
+**What was measured.** 4,750 words (1,840 to 10,081), 64 % once, appendage on 14 % of words, input unambiguous for 100 % (for texts with a vocabulary above the capacity of the folio less). Own repeated word 0.28 per document (manuscript 0.01 to 0.07, bare input 0.33), ratio of tied words 1.38 (manuscript 1.08 to 1.15).
 
-Tabulka měří proti rukopisu odlitému opatrně (`data/unglued/careful.txt`), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání z noci 4. 10. 2026 a zůstává jako záznam. Dnešní cesta měření je v [Jak měříme](../distributed/system.md): stroje proti tabulkám čtyř korpusů s rozsahy z půlek; výsledek je ve [výsledcích strojů](../distributed/korpusy/vysledky_stroju.md): typický stroj má v rozsahu 10 až 11 měr z 36, jiná část rukopisu 21 až 28, vzorek téhož textu 36. Korpus „opatrně rozdělený“ má tam navíc sejmutý šum a znak navíc na začátku řádku a odstavce, proto se jeho čísla od zdejších mírně liší (různých slov na 20 000 v B 1 708 místo 1 894).
+**Verdict: does not make sense as an aid, holds as a limit.** Words occurring once can be made only by giving a rare word of the input its own form; but then it stays visible what the text is about, and the manuscript does not show that.
 
-| nové místo | staré | stroj | textů | slov rozříznuto | v pásmu (dřív) | návaznost slov (dřív) | čtyři jádra (dřív) | různých slov na 20 000 (dřív) | z nich jednou (dřív) | fakta z 21 (dřív) | na čem padá teď (dřív) |
+#### What follows from S4 to S8
+
+- **The hole of S1 is in the abbreviation, not in the size of the folio.** A double folio adds four points of words once, an appendage another four; a full glossary thirty.
+- **Words once and locality work against each other.** A machine that merges the rare words of the input (S1, S4, S5a) has few words once; a machine that holds them (S8) has the own words of a document like the text. The manuscript has both at once: 65 to 68 % of words once and almost no own repeated words.
+- **The sheet preference is not in the machine.** For all machines it is entirely from the input (over a shuffled input 0.000) and stands at a third of the manuscript; the choice of the appendage by fashion gave, at the strength tried, 0.007 bits.
+- **A chain over long discs is worse than over short ones.**
+- The batch has not passed an independent review.
+
+## Machines against the manuscript with the merged words split
+
+> !! **Against the manuscript with the merged words split nothing fits either, only differently.** The cast manuscript has a smaller vocabulary (1,894 words per 20,000), four cores make up 69 % of the words and the word linkage in B is 0.033. The folio with a list of words (S1, S4, S5a, S8) therefore drops out of the band of four cores (45 to 48 %) and loses first place; into all four bands fits a grille over syllables (G1, G4), apart from the table Naibbe and the scribe's manual. Words written once (63 % for the careful cut) are not had by any machine.
+
+A short piece (`l`, `ol`, `r`…) is written in the manuscript together with the next word (`docs/FAKTA.md` A17) and all the machines were measured against this merged form. `docs/pozorovani/odlity_korpus.md` has the manuscript with the merged words split, its properties side by side and the remeasured machines; here is only the new summary table. A machine is cut before the measurement by the same function as the manuscript. The bands of the four measures are from the cast manuscript: word linkage −0.013 to 0.053, four cores 50 to 74 %, at least 1,151 distinct words, length up to 2.0. In brackets is the same measure on the text as the machine wrote it, against the manuscript as it is written and on the same texts (those are a selection from the texts of the old table, therefore the numbers differ slightly from it). Script `scripts/archive/analysis/unglued_machines.py`, outputs `data/unglued/machines_summary_run.txt` and `data/unglued/machines_table_run.txt`, lines `data/unglued/machines_runs.jsonl`.
+
+### Summary table against the cast manuscript
+
+The table measures against the manuscript cast carefully (`data/unglued/careful.txt`), with four bands chosen by hand. It is an earlier comparison from the night of 4 Oct 2026 and stays as a record. Today's measurement path is in [How we measure](../distributed/system.md): machines against the tables of four corpora with ranges from halves; the result is in the [results of the machines](../distributed/korpusy/vysledky_stroju.md): a typical machine has 10 to 11 of 36 measures in range, another part of the manuscript 21 to 28, a sample of the same text 36. The corpus "carefully split" has there in addition the noise taken off and the extra sign at the beginning of a line and paragraph, so its numbers differ slightly from the ones here (distinct words per 20,000 in B 1,708 instead of 1,894).
+
+| new rank | old | machine | texts | words cut | in band (before) | word linkage (before) | four cores (before) | distinct words per 20,000 (before) | of them once (before) | facts of 21 (before) | what it fails on now (before) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| | | **rukopis odlitý opatrně, B (A)** | | 17,9 % | 4 | 0,033 (A 0,007) | 69 % (A 55 %) | 1 894 (A 1 764) | 63 % | 21 (A 14) | |
-| 1 | 12 | G1 čtverec, slovo v okénku | 13 | 29 % | 4 (3) | 0,049 (0,028) | 56 % (27 %) | 1 389 (2 451) | 32 % (33 %) | 10 (7) | slova jednou, lokalita slov (perioda) |
-| 2 | 36 | G4 mřížka podle archu | 13 | 30 % | 4 (2) | 0,052 (0,031) | 57 % (27 %) | 1 348 (2 425) | 31 % (32 %) | 10 (6) | slova jednou, lokalita slov (návaznost) |
-| 3 | 17 | dvojice, oba kruhy se točí | 10 | 21 % | 3 (2) | 0,036 (0,014) | 61 % (34 %) | 420 (487) | 0 % (0 %) | 14 (12,5) | slovník (stopa) |
-| 4 | 51 | jen první slabika | 10 | 27 % | 3 (1) | 0,250 (0,284) | 58 % (31 %) | 1 884 (3 205) | 37 % (37 %) | 12,5 (10) | návaznost (návaznost) |
-| 5 | 1 | S1 list se seznamem, mřížka po arších, opis | 25 | 10 % | 3 (4) | 0,011 (0,000) | 48 % (44 %) | 1 565 (2 093) | 33 % (34 %) | 12 (13) | jádra (slova jednou, arch) |
-| 6 | 3 | S4 velký list (1 016 políček), mřížka po arších | 25 | 6 % | 3 (4) | 0,006 (0,000) | 46 % (43 %) | 2 238 (2 781) | 37 % (38 %) | 12 (13) | jádra (slova jednou, arch) |
-| 7 | 4 | S8 list jako úplný glosář, přívěsek = dávka | 25 | 8 % | 3 (4) | 0,001 (0,000) | 48 % (43 %) | 2 850 (4 410) | 50 % (63 %) | 12 (12) | jádra (lokalita slov) |
-| 8 | 50 | běžící klíč u poloviny slov | 10 | 33 % | 3 (1) | 0,055 (0,032) | 50 % (18 %) | 2 662 (4 699) | 44 % (42 %) | 11,5 (9,5) | návaznost (jádra) |
-| 9 | 7 | G2 čtverec z půlek | 13 | 0 % | 3 (3) | 0,001 (0,001) | 53 % (53 %) | 783 (783) | 11 % (11 %) | 11 (11) | slovník (slovník) |
-| 10 | 20 | běžící klíč u tří čtvrtin slov | 10 | 35 % | 3 (2) | 0,021 (0,000) | 44 % (10 %) | 3 156 (5 502) | 42 % (40 %) | 11 (12) | jádra (jádra) |
-| 11 | 46 | M6 A slabiky, kotouč za arch | 10 | 29 % | 3 (1) | 0,400 (0,611) | 56 % (27 %) | 2 080 (3 554) | 41 % (40 %) | 11 (9,5) | návaznost (návaznost) |
-| 12 | 53 | řádek na přeskáčku | 10 | 29 % | 3 (1) | 0,154 (0,163) | 56 % (27 %) | 2 107 (3 580) | 41 % (41 %) | 11 (9) | návaznost (návaznost) |
-| 13 | 15 | S7 dlouhé kotouče, přívěsek, mřížka | 10 | 12 % | 3 (2) | 0,041 (0,001) | 43 % (32 %) | 1 490 (1 922) | 40 % (41 %) | 11 (13,5) | jádra (slovník, vazba kusů) |
-| 14 | 52 | běžící klíč u čtvrtiny slov | 10 | 31 % | 3 (1) | 0,149 (0,188) | 53 % (23 %) | 2 419 (4 243) | 43 % (43 %) | 10,5 (9) | návaznost (návaznost) |
-| 15 | 6 | S5b velký list, přívěsek podle módy archu | 10 | 22 % | 3 (3) | 0,008 (0,000) | 49 % (31 %) | 2 614 (4 528) | 49 % (51 %) | 10,5 (10,5) | jádra (jádra, arch) |
-| 16 | 2 | S5a velký list, přívěsek nese konec slova, mřížka | 25 | 5 % | 3 (4) | 0,011 (0,000) | 45 % (43 %) | 2 631 (2 963) | 42 % (42 %) | 10 (12) | jádra (slova jednou, arch) |
-| 17 | 13 | G3 pásek přes dva řádky | 13 | 30 % | 3 (3) | 0,060 (0,045) | 56 % (27 %) | 1 417 (2 509) | 31 % (32 %) | 10 (6) | návaznost (perioda) |
-| 18 | 8 | O10 řetěz a zvyky okrajů | 9 | 0 % | 3 (3) | 0,011 (0,010) | 45 % (45 %) | 1 313 (1 359) | 22 % (23 %) | 9 (11) | jádra (slovník) |
-| 19 | 21 | M6 B slabiky, točí se po slově | 10 | 30 % | 3 (2) | 0,020 (0,002) | 45 % (15 %) | 2 430 (4 067) | 42 % (41 %) | 9 (11) | jádra (jádra) |
-| 20 | 10 | M7 B dva kotouče, točí se po slově | 25 | 0 % | 3 (3) | 0,004 (0,004) | 52 % (52 %) | 853 (853) | 2 % (2 %) | 8 (9) | slovník (slovník) |
-| 21 | 5 | W8 nomenklátor, zkratka, mřížka, šev | 13 | 2 % | 3 (4) | 0,017 (0,004) | 44 % (43 %) | 3 871 (4 133) | 71 % (71 %) | 7 (8) | jádra (délka slova) |
-| 22 | 37 | trojice písmen | 10 | 15 % | 3 (2) | 0,120 (0,124) | 62 % (47 %) | 1 376 (1 736) | 9 % (8 %) | 6 (7) | návaznost (návaznost) |
-| 23 | 11 | W2 otočení po slově | 4 | 11 % | 3 (3) | 0,004 (0,000) | 35 % (23 %) | 8 078 (11 520) | 89 % (90 %) | 4,5 (7) | jádra (slovník) |
-| 24 | 62 | M7b a hranol, slabika jako číslo | 10 | 0 % | 3 (1) | 0,955 (0,955) | 57 % (57 %) | 1 248 (1 248) | 32 % (32 %) | 4,5 (3,5) | návaznost (vazby) |
-| 25 | 18 | M1 kotouč se třemi kruhy | 10 | 15 % | 2 (2) | 0,149 (0,165) | 70 % (52 %) | 414 (484) | 2 % (1 %) | 15 (13) | návaznost, slovník (návaznost) |
-| 26 | 19 | souhlásky | 10 | 14 % | 2 (2) | 0,085 (0,070) | 70 % (54 %) | 402 (472) | 2 % (2 %) | 15 (13) | návaznost, slovník (návaznost) |
-| 27 | 45 | výplň | 10 | 19 % | 2 (1) | 0,060 (0,079) | 65 % (47 %) | 1 776 (2 878) | 44 % (44 %) | 12 (11) | návaznost, délka (návaznost) |
-| 28 | 44 | M6 C slabiky, běžící klíč | 10 | 35 % | 2 (1) | 0,022 (0,000) | 44 % (10 %) | 3 084 (5 491) | 42 % (41 %) | 11 (11) | jádra, délka (jádra) |
-| 29 | 49 | slabiky, krok po řádku | 10 | 33 % | 2 (1) | 0,099 (0,091) | 49 % (16 %) | 2 273 (3 891) | 44 % (41 %) | 10,5 (10) | návaznost, jádra (návaznost) |
-| 30 | 48 | P7 mřížka na tabulce | 10 | 0 % | 2 (1) | 0,115 (0,115) | 56 % (56 %) | 829 (829) | 5 % (5 %) | 10,5 (10) | návaznost, slovník (arch) |
-| 31 | 23 | S3 list na řetězu s dorazem | 10 | 10 % | 2 (2) | 0,075 (0,055) | 26 % (19 %) | 1 716 (2 706) | 31 % (40 %) | 10 (11) | návaznost, jádra (stopa, jádra) |
-| 32 | 33 | O6 výplň na okrajích | 9 | 0 % | 2 (2) | 0,184 (0,184) | 57 % (57 %) | 749 (749) | 9 % (9 %) | 10 (9) | návaznost, slovník (rozmanitost) |
-| 33 | 26 | O9 kontrolní slovo | 9 | 0 % | 2 (2) | 0,224 (0,224) | 52 % (52 %) | 755 (755) | 8 % (8 %) | 10 (10) | návaznost, slovník (konec řádku) |
-| 34 | 47 | P2 klidová poloha | 10 | 0 % | 2 (1) | 0,560 (0,560) | 36 % (36 %) | 1 342 (1 342) | 26 % (26 %) | 9,5 (9,5) | návaznost, jádra (návaznost) |
-| 35 | 58 | P10 dvě sady kotoučů | 10 | 0 % | 2 (1) | 0,833 (0,833) | 63 % (63 %) | 652 (652) | 13 % (13 %) | 9,5 (8) | návaznost, slovník (návaznost) |
-| 36 | 9 | O2 řetěz s dorazem | 9 | 0 % | 2 (3) | 0,007 (0,007) | 46 % (46 %) | 987 (987) | 7 % (7 %) | 9 (10) | jádra, slovník (slovník) |
-| 37 | 22 | S2 list s dvojníky slov | 10 | 12 % | 2 (2) | 0,247 (0,191) | 46 % (40 %) | 1 399 (1 996) | 35 % (35 %) | 9 (11) | návaznost, jádra (návaznost) |
-| 38 | 25 | O5 sloupec jako druhá zpráva | 9 | 3 % | 2 (2) | 0,255 (0,265) | 46 % (44 %) | 1 186 (1 520) | 27 % (36 %) | 9 (10) | návaznost, jádra (směr) |
-| 39 | 57 | P6 zarážky | 10 | 0 % | 2 (1) | 0,638 (0,638) | 67 % (67 %) | 388 (388) | 6 % (6 %) | 9 (8) | návaznost, slovník (návaznost) |
-| 40 | 35 | P9 seznam archu | 10 | 0 % | 2 (2) | 0,547 (0,547) | 51 % (51 %) | 781 (781) | 5 % (5 %) | 9 (8) | návaznost, slovník (arch) |
-| 41 | 16 | S6 dlouhé kotouče na řetězu | 10 | 0 % | 2 (2) | 0,312 (0,312) | 36 % (36 %) | 2 126 (2 136) | 30 % (30 %) | 8 (10) | návaznost, jádra (návaznost, stopa) |
-| 42 | 24 | O1 značka řádku | 9 | 2 % | 2 (2) | 0,199 (0,196) | 46 % (45 %) | 1 191 (1 459) | 25 % (31 %) | 8 (10) | návaznost, jádra (značka) |
-| 43 | 34 | O8 počítadlo řádků | 9 | 3 % | 2 (2) | 0,213 (0,209) | 47 % (46 %) | 1 272 (1 624) | 27 % (36 %) | 7 (9) | návaznost, jádra (kruh) |
-| 44 | 41 | W4 zkratka | 4 | 22 % | 2 (2) | 0,206 (0,176) | 40 % (24 %) | 3 737 (7 060) | 64 % (66 %) | 6,5 (5) | návaznost, jádra (návaznost) |
-| 45 | 61 | W6 slabiky podle kotouče | 4 | 12 % | 2 (1) | 0,257 (0,212) | 34 % (24 %) | 5 804 (7 882) | 71 % (71 %) | 6,5 (5,5) | návaznost, jádra (návaznost) |
-| 46 | 40 | W7 nomenklátor a zkratka | 4 | 2 % | 2 (2) | 0,084 (0,069) | 39 % (39 %) | 5 366 (5 771) | 74 % (74 %) | 6 (5,5) | návaznost, jádra (návaznost) |
-| 47 | 60 | P5 přední kotouč se nevrací | 10 | 0 % | 2 (1) | 0,362 (0,362) | 61 % (61 %) | 854 (854) | 1 % (1 %) | 6 (6) | návaznost, slovník (setrvačnost) |
-| 48 | 42 | W1 slabiky za sebou | 4 | 13 % | 2 (2) | 0,223 (0,168) | 34 % (23 %) | 5 596 (8 012) | 71 % (72 %) | 5,5 (4,5) | návaznost, jádra (návaznost) |
-| 49 | 14 | W3 mřížka slov | 4 | 13 % | 2 (3) | 0,084 (0,008) | 35 % (23 %) | 5 514 (7 956) | 71 % (72 %) | 5 (5,5) | návaznost, jádra (délka slova) |
-| 50 | 39 | W5 seznam a hláskování | 4 | 1 % | 2 (2) | 0,062 (0,058) | 39 % (39 %) | 6 067 (6 225) | 79 % (79 %) | 5 (5,5) | návaznost, jádra (délka slova) |
-| 51 | 43 | M7b b hranol, slabika po kusech | 10 | 0 % | 2 (2) | 0,887 (0,887) | 37 % (37 %) | 1 172 (1 172) | 31 % (31 %) | 5 (3,5) | návaznost, jádra (vazby) |
-| 52 | 32 | O3 pásek po řádcích | 9 | 0 % | 1 (2) | 0,214 (0,214) | 46 % (46 %) | 787 (787) | 8 % (8 %) | 10 (9) | návaznost, jádra, slovník (řádek) |
-| 53 | 64 | slabiky, klíč ze vstupu | 10 | 33 % | 1 (0) | 0,189 (0,216) | 43 % (11 %) | 3 026 (5 253) | 43 % (39 %) | 9,5 (9) | návaznost, jádra, délka (návaznost) |
-| 54 | 27 | M7 A dva kotouče za arch (= P4) | 10 | 0 % | 1 (2) | 0,249 (0,249) | 50 % (50 %) | 818 (818) | 6 % (6 %) | 9 (9) | návaznost, jádra, slovník (návaznost) |
-| 55 | 30 | P3 vyměněný kotouč | 10 | 0 % | 1 (2) | 0,101 (0,101) | 49 % (49 %) | 822 (822) | 6 % (6 %) | 9 (9) | návaznost, jádra, slovník (arch) |
-| 56 | 31 | P8 `e` jako přenos | 10 | 0 % | 1 (2) | 0,297 (0,297) | 42 % (42 %) | 834 (834) | 4 % (4 %) | 9 (10) | návaznost, jádra, slovník (`e`) |
-| 57 | 29 | P1 popisek nastavuje kotouč | 10 | 0 % | 1 (2) | 0,188 (0,188) | 48 % (48 %) | 821 (821) | 5 % (5 %) | 8,5 (8,5) | návaznost, jádra, slovník (popisky) |
-| 58 | 54 | holá tabulka 17 × 17 | 10 | 15 % | 1 (1) | 0,937 (1,024) | 65 % (48 %) | 410 (522) | 9 % (11 %) | 8,5 (8) | návaznost, slovník, délka (návaznost) |
-| 59 | 56 | O7 kontrolní znak | 9 | 15 % | 1 (1) | 0,293 (0,360) | 44 % (30 %) | 1 062 (1 458) | 17 % (17 %) | 8 (8) | návaznost, jádra, slovník (šev) |
-| 60 | 66 | M8 kolo se čtyřmi zastávkami | 10 | 21 % | 1 (0) | 0,407 (0,466) | 53 % (32 %) | 837 (1 126) | 12 % (11 %) | 8 (6) | návaznost, slovník, délka (návaznost) |
-| 61 | 59 | M11 list s hesly | 10 | 17 % | 1 (1) | 0,938 (1,016) | 61 % (42 %) | 426 (530) | 11 % (12 %) | 8 (7) | návaznost, slovník, délka (návaznost) |
-| 62 | 55 | holá tabulka bez počítadla `e` | 10 | 16 % | 1 (1) | 0,591 (0,622) | 84 % (66 %) | 188 (252) | 3 % (4 %) | 8 (7,5) | návaznost, jádra, slovník (návaznost) |
-| 63 | 38 | O4 klíč odstavce | 9 | 0 % | 1 (2) | 0,094 (0,094) | 49 % (49 %) | 1 117 (1 151) | 23 % (24 %) | 7 (7) | návaznost, jádra, slovník (odstavec) |
-| 64 | 65 | M9 posuvný pásek | 10 | 22 % | 1 (0) | 0,445 (0,515) | 54 % (36 %) | 1 129 (1 682) | 30 % (33 %) | 6,5 (7) | návaznost, slovník, délka (návaznost) |
-| 65 | 63 | indikátor | 10 | 4 % | 0 (0) | 0,057 (0,046) | 81 % (76 %) | 408 (480) | 6 % (5 %) | 16 (14) | návaznost, jádra, slovník, délka (délka) |
-| 66 | 67 | M10 kolo s ukazatelem | 10 | 25 % | 0 (0) | 0,597 (0,694) | 50 % (28 %) | 590 (788) | 5 % (4 %) | 7 (6) | návaznost, jádra, slovník, délka (návaznost) |
+| | | **manuscript cast carefully, B (A)** | | 17.9 % | 4 | 0.033 (A 0.007) | 69 % (A 55 %) | 1,894 (A 1,764) | 63 % | 21 (A 14) | |
+| 1 | 12 | G1 square, word in a window | 13 | 29 % | 4 (3) | 0.049 (0.028) | 56 % (27 %) | 1,389 (2,451) | 32 % (33 %) | 10 (7) | words once, locality of words (period) |
+| 2 | 36 | G4 grille by sheet | 13 | 30 % | 4 (2) | 0.052 (0.031) | 57 % (27 %) | 1,348 (2,425) | 31 % (32 %) | 10 (6) | words once, locality of words (linkage) |
+| 3 | 17 | pairs, both rings turn | 10 | 21 % | 3 (2) | 0.036 (0.014) | 61 % (34 %) | 420 (487) | 0 % (0 %) | 14 (12.5) | vocabulary (trace) |
+| 4 | 51 | only the first syllable | 10 | 27 % | 3 (1) | 0.250 (0.284) | 58 % (31 %) | 1,884 (3,205) | 37 % (37 %) | 12.5 (10) | linkage (linkage) |
+| 5 | 1 | S1 folio with a list, grille per sheet, copying | 25 | 10 % | 3 (4) | 0.011 (0.000) | 48 % (44 %) | 1,565 (2,093) | 33 % (34 %) | 12 (13) | cores (words once, sheet) |
+| 6 | 3 | S4 large folio (1,016 cells), grille per sheet | 25 | 6 % | 3 (4) | 0.006 (0.000) | 46 % (43 %) | 2,238 (2,781) | 37 % (38 %) | 12 (13) | cores (words once, sheet) |
+| 7 | 4 | S8 folio as a full glossary, appendage = batch | 25 | 8 % | 3 (4) | 0.001 (0.000) | 48 % (43 %) | 2,850 (4,410) | 50 % (63 %) | 12 (12) | cores (locality of words) |
+| 8 | 50 | running key on half of the words | 10 | 33 % | 3 (1) | 0.055 (0.032) | 50 % (18 %) | 2,662 (4,699) | 44 % (42 %) | 11.5 (9.5) | linkage (cores) |
+| 9 | 7 | G2 square of halves | 13 | 0 % | 3 (3) | 0.001 (0.001) | 53 % (53 %) | 783 (783) | 11 % (11 %) | 11 (11) | vocabulary (vocabulary) |
+| 10 | 20 | running key on three quarters of the words | 10 | 35 % | 3 (2) | 0.021 (0.000) | 44 % (10 %) | 3,156 (5,502) | 42 % (40 %) | 11 (12) | cores (cores) |
+| 11 | 46 | M6 A syllables, disc per sheet | 10 | 29 % | 3 (1) | 0.400 (0.611) | 56 % (27 %) | 2,080 (3,554) | 41 % (40 %) | 11 (9.5) | linkage (linkage) |
+| 12 | 53 | line in a jumble | 10 | 29 % | 3 (1) | 0.154 (0.163) | 56 % (27 %) | 2,107 (3,580) | 41 % (41 %) | 11 (9) | linkage (linkage) |
+| 13 | 15 | S7 long discs, appendage, grille | 10 | 12 % | 3 (2) | 0.041 (0.001) | 43 % (32 %) | 1,490 (1,922) | 40 % (41 %) | 11 (13.5) | cores (vocabulary, tie of pieces) |
+| 14 | 52 | running key on a quarter of the words | 10 | 31 % | 3 (1) | 0.149 (0.188) | 53 % (23 %) | 2,419 (4,243) | 43 % (43 %) | 10.5 (9) | linkage (linkage) |
+| 15 | 6 | S5b large folio, appendage by the fashion of the sheet | 10 | 22 % | 3 (3) | 0.008 (0.000) | 49 % (31 %) | 2,614 (4,528) | 49 % (51 %) | 10.5 (10.5) | cores (cores, sheet) |
+| 16 | 2 | S5a large folio, appendage carries the end of the word, grille | 25 | 5 % | 3 (4) | 0.011 (0.000) | 45 % (43 %) | 2,631 (2,963) | 42 % (42 %) | 10 (12) | cores (words once, sheet) |
+| 17 | 13 | G3 strip across two lines | 13 | 30 % | 3 (3) | 0.060 (0.045) | 56 % (27 %) | 1,417 (2,509) | 31 % (32 %) | 10 (6) | linkage (period) |
+| 18 | 8 | O10 chain and edge habits | 9 | 0 % | 3 (3) | 0.011 (0.010) | 45 % (45 %) | 1,313 (1,359) | 22 % (23 %) | 9 (11) | cores (vocabulary) |
+| 19 | 21 | M6 B syllables, turn after every word | 10 | 30 % | 3 (2) | 0.020 (0.002) | 45 % (15 %) | 2,430 (4,067) | 42 % (41 %) | 9 (11) | cores (cores) |
+| 20 | 10 | M7 B two discs, turn after every word | 25 | 0 % | 3 (3) | 0.004 (0.004) | 52 % (52 %) | 853 (853) | 2 % (2 %) | 8 (9) | vocabulary (vocabulary) |
+| 21 | 5 | W8 nomenclator, abbreviation, grille, seam | 13 | 2 % | 3 (4) | 0.017 (0.004) | 44 % (43 %) | 3,871 (4,133) | 71 % (71 %) | 7 (8) | cores (word length) |
+| 22 | 37 | triples of letters | 10 | 15 % | 3 (2) | 0.120 (0.124) | 62 % (47 %) | 1,376 (1,736) | 9 % (8 %) | 6 (7) | linkage (linkage) |
+| 23 | 11 | W2 turn after the word | 4 | 11 % | 3 (3) | 0.004 (0.000) | 35 % (23 %) | 8,078 (11,520) | 89 % (90 %) | 4.5 (7) | cores (vocabulary) |
+| 24 | 62 | M7b a prism, syllable as a number | 10 | 0 % | 3 (1) | 0.955 (0.955) | 57 % (57 %) | 1,248 (1,248) | 32 % (32 %) | 4.5 (3.5) | linkage (ties) |
+| 25 | 18 | M1 disc with three rings | 10 | 15 % | 2 (2) | 0.149 (0.165) | 70 % (52 %) | 414 (484) | 2 % (1 %) | 15 (13) | linkage, vocabulary (linkage) |
+| 26 | 19 | consonants | 10 | 14 % | 2 (2) | 0.085 (0.070) | 70 % (54 %) | 402 (472) | 2 % (2 %) | 15 (13) | linkage, vocabulary (linkage) |
+| 27 | 45 | filler | 10 | 19 % | 2 (1) | 0.060 (0.079) | 65 % (47 %) | 1,776 (2,878) | 44 % (44 %) | 12 (11) | linkage, length (linkage) |
+| 28 | 44 | M6 C syllables, running key | 10 | 35 % | 2 (1) | 0.022 (0.000) | 44 % (10 %) | 3,084 (5,491) | 42 % (41 %) | 11 (11) | cores, length (cores) |
+| 29 | 49 | syllables, step per line | 10 | 33 % | 2 (1) | 0.099 (0.091) | 49 % (16 %) | 2,273 (3,891) | 44 % (41 %) | 10.5 (10) | linkage, cores (linkage) |
+| 30 | 48 | P7 grille on the table | 10 | 0 % | 2 (1) | 0.115 (0.115) | 56 % (56 %) | 829 (829) | 5 % (5 %) | 10.5 (10) | linkage, vocabulary (sheet) |
+| 31 | 23 | S3 folio on a chain with a stop | 10 | 10 % | 2 (2) | 0.075 (0.055) | 26 % (19 %) | 1,716 (2,706) | 31 % (40 %) | 10 (11) | linkage, cores (trace, cores) |
+| 32 | 33 | O6 filler on the edges | 9 | 0 % | 2 (2) | 0.184 (0.184) | 57 % (57 %) | 749 (749) | 9 % (9 %) | 10 (9) | linkage, vocabulary (diversity) |
+| 33 | 26 | O9 check word | 9 | 0 % | 2 (2) | 0.224 (0.224) | 52 % (52 %) | 755 (755) | 8 % (8 %) | 10 (10) | linkage, vocabulary (end of line) |
+| 34 | 47 | P2 rest position | 10 | 0 % | 2 (1) | 0.560 (0.560) | 36 % (36 %) | 1,342 (1,342) | 26 % (26 %) | 9.5 (9.5) | linkage, cores (linkage) |
+| 35 | 58 | P10 two sets of discs | 10 | 0 % | 2 (1) | 0.833 (0.833) | 63 % (63 %) | 652 (652) | 13 % (13 %) | 9.5 (8) | linkage, vocabulary (linkage) |
+| 36 | 9 | O2 chain with a stop | 9 | 0 % | 2 (3) | 0.007 (0.007) | 46 % (46 %) | 987 (987) | 7 % (7 %) | 9 (10) | cores, vocabulary (vocabulary) |
+| 37 | 22 | S2 folio with doubles of words | 10 | 12 % | 2 (2) | 0.247 (0.191) | 46 % (40 %) | 1,399 (1,996) | 35 % (35 %) | 9 (11) | linkage, cores (linkage) |
+| 38 | 25 | O5 column as a second message | 9 | 3 % | 2 (2) | 0.255 (0.265) | 46 % (44 %) | 1,186 (1,520) | 27 % (36 %) | 9 (10) | linkage, cores (direction) |
+| 39 | 57 | P6 stops | 10 | 0 % | 2 (1) | 0.638 (0.638) | 67 % (67 %) | 388 (388) | 6 % (6 %) | 9 (8) | linkage, vocabulary (linkage) |
+| 40 | 35 | P9 list of the sheet | 10 | 0 % | 2 (2) | 0.547 (0.547) | 51 % (51 %) | 781 (781) | 5 % (5 %) | 9 (8) | linkage, vocabulary (sheet) |
+| 41 | 16 | S6 long discs on a chain | 10 | 0 % | 2 (2) | 0.312 (0.312) | 36 % (36 %) | 2,126 (2,136) | 30 % (30 %) | 8 (10) | linkage, cores (linkage, trace) |
+| 42 | 24 | O1 line mark | 9 | 2 % | 2 (2) | 0.199 (0.196) | 46 % (45 %) | 1,191 (1,459) | 25 % (31 %) | 8 (10) | linkage, cores (mark) |
+| 43 | 34 | O8 line counter | 9 | 3 % | 2 (2) | 0.213 (0.209) | 47 % (46 %) | 1,272 (1,624) | 27 % (36 %) | 7 (9) | linkage, cores (circle) |
+| 44 | 41 | W4 abbreviation | 4 | 22 % | 2 (2) | 0.206 (0.176) | 40 % (24 %) | 3,737 (7,060) | 64 % (66 %) | 6.5 (5) | linkage, cores (linkage) |
+| 45 | 61 | W6 syllables by disc | 4 | 12 % | 2 (1) | 0.257 (0.212) | 34 % (24 %) | 5,804 (7,882) | 71 % (71 %) | 6.5 (5.5) | linkage, cores (linkage) |
+| 46 | 40 | W7 nomenclator and abbreviation | 4 | 2 % | 2 (2) | 0.084 (0.069) | 39 % (39 %) | 5,366 (5,771) | 74 % (74 %) | 6 (5.5) | linkage, cores (linkage) |
+| 47 | 60 | P5 front disc does not return | 10 | 0 % | 2 (1) | 0.362 (0.362) | 61 % (61 %) | 854 (854) | 1 % (1 %) | 6 (6) | linkage, vocabulary (inertia) |
+| 48 | 42 | W1 syllables one after another | 4 | 13 % | 2 (2) | 0.223 (0.168) | 34 % (23 %) | 5,596 (8,012) | 71 % (72 %) | 5.5 (4.5) | linkage, cores (linkage) |
+| 49 | 14 | W3 grille of words | 4 | 13 % | 2 (3) | 0.084 (0.008) | 35 % (23 %) | 5,514 (7,956) | 71 % (72 %) | 5 (5.5) | linkage, cores (word length) |
+| 50 | 39 | W5 list and spelling out | 4 | 1 % | 2 (2) | 0.062 (0.058) | 39 % (39 %) | 6,067 (6,225) | 79 % (79 %) | 5 (5.5) | linkage, cores (word length) |
+| 51 | 43 | M7b b prism, syllable by pieces | 10 | 0 % | 2 (2) | 0.887 (0.887) | 37 % (37 %) | 1,172 (1,172) | 31 % (31 %) | 5 (3.5) | linkage, cores (ties) |
+| 52 | 32 | O3 strip by lines | 9 | 0 % | 1 (2) | 0.214 (0.214) | 46 % (46 %) | 787 (787) | 8 % (8 %) | 10 (9) | linkage, cores, vocabulary (line) |
+| 53 | 64 | syllables, key from the input | 10 | 33 % | 1 (0) | 0.189 (0.216) | 43 % (11 %) | 3,026 (5,253) | 43 % (39 %) | 9.5 (9) | linkage, cores, length (linkage) |
+| 54 | 27 | M7 A two discs per sheet (= P4) | 10 | 0 % | 1 (2) | 0.249 (0.249) | 50 % (50 %) | 818 (818) | 6 % (6 %) | 9 (9) | linkage, cores, vocabulary (linkage) |
+| 55 | 30 | P3 replaced disc | 10 | 0 % | 1 (2) | 0.101 (0.101) | 49 % (49 %) | 822 (822) | 6 % (6 %) | 9 (9) | linkage, cores, vocabulary (sheet) |
+| 56 | 31 | P8 `e` as a carry | 10 | 0 % | 1 (2) | 0.297 (0.297) | 42 % (42 %) | 834 (834) | 4 % (4 %) | 9 (10) | linkage, cores, vocabulary (`e`) |
+| 57 | 29 | P1 label sets the disc | 10 | 0 % | 1 (2) | 0.188 (0.188) | 48 % (48 %) | 821 (821) | 5 % (5 %) | 8.5 (8.5) | linkage, cores, vocabulary (labels) |
+| 58 | 54 | bare table 17 × 17 | 10 | 15 % | 1 (1) | 0.937 (1.024) | 65 % (48 %) | 410 (522) | 9 % (11 %) | 8.5 (8) | linkage, vocabulary, length (linkage) |
+| 59 | 56 | O7 check sign | 9 | 15 % | 1 (1) | 0.293 (0.360) | 44 % (30 %) | 1,062 (1,458) | 17 % (17 %) | 8 (8) | linkage, cores, vocabulary (seam) |
+| 60 | 66 | M8 wheel with four stops | 10 | 21 % | 1 (0) | 0.407 (0.466) | 53 % (32 %) | 837 (1,126) | 12 % (11 %) | 8 (6) | linkage, vocabulary, length (linkage) |
+| 61 | 59 | M11 folio with headwords | 10 | 17 % | 1 (1) | 0.938 (1.016) | 61 % (42 %) | 426 (530) | 11 % (12 %) | 8 (7) | linkage, vocabulary, length (linkage) |
+| 62 | 55 | bare table without an `e` counter | 10 | 16 % | 1 (1) | 0.591 (0.622) | 84 % (66 %) | 188 (252) | 3 % (4 %) | 8 (7.5) | linkage, cores, vocabulary (linkage) |
+| 63 | 38 | O4 paragraph key | 9 | 0 % | 1 (2) | 0.094 (0.094) | 49 % (49 %) | 1,117 (1,151) | 23 % (24 %) | 7 (7) | linkage, cores, vocabulary (paragraph) |
+| 64 | 65 | M9 sliding strip | 10 | 22 % | 1 (0) | 0.445 (0.515) | 54 % (36 %) | 1,129 (1,682) | 30 % (33 %) | 6.5 (7) | linkage, vocabulary, length (linkage) |
+| 65 | 63 | indicator | 10 | 4 % | 0 (0) | 0.057 (0.046) | 81 % (76 %) | 408 (480) | 6 % (5 %) | 16 (14) | linkage, cores, vocabulary, length (length) |
+| 66 | 67 | M10 wheel with a pointer | 10 | 25 % | 0 (0) | 0.597 (0.694) | 50 % (28 %) | 590 (788) | 5 % (4 %) | 7 (6) | linkage, cores, vocabulary, length (linkage) |
 
-V tabulce je 66 strojů; P4 je totéž co M7 A a sedm strojů z konce staré tabulky (M2, M3, M4, M5, F1, F2, F3) se na tyhle míry neměřilo. Mimo starou tabulku:
+The table has 66 machines; P4 is the same as M7 A and seven machines from the end of the old table (M2, M3, M4, M5, F1, F2, F3) were not measured on these measures. Outside the old table:
 
-| mimo starou tabulku | textů | slov rozříznuto | v pásmu | návaznost slov | čtyři jádra | různých slov na 20 000 | z nich jednou | fakta z 21 | koncovka → jádro | šev | vlastní slova | na čem padá |
+| outside the old table | texts | words cut | in band | word linkage | four cores | distinct words per 20,000 | of them once | facts of 21 | ending → core | seam | own words | what it fails on |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| návod pro písaře (`gen_e`), tři běhy | 3 | 19 % | 4 | 0,025 | 71 % | 1 391 | 52 % | 20 | 0,121 | 0,337 | 0,18 | slova jednou, lokalita slov |
-| Naibbe, autorovy tabulky | 11 | 20 % | 4 | 0,051 | 61 % | 2 007 | 43 % | 12 | 0,093 | 0,121 | 0,00 | slova jednou, arch |
-| kontrola: zamíchaná písmena (rodina šifer) | 25 | 15 % | 3 | 0,019 | 70 % | 416 | 1 % | 16 | 0,057 | 0,414 | 0,00 | slovník |
-| Naibbe, tabulka opisovaná od sousedů (p = 0,9) | 10 | 20 % | 3 | 0,093 | 60 % | 2 080 | 42 % | 14 | 0,102 | 0,126 | 0,02 | návaznost |
-| kontrola: S1 nad zamíchanými slovy vstupu | 25 | 10 % | 3 | 0,008 | 48 % | 1 573 | 34 % | 12 | 0,051 | 0,150 | 0,00 | jádra |
-| kontrola: S8 nad zamíchanými slovy vstupu | 25 | 8 % | 3 | 0,000 | 48 % | 2 865 | 50 % | 11 | −0,005 | 0,128 | 0,00 | jádra |
-| kontrola: S5a nad zamíchanými slovy vstupu | 25 | 4 % | 3 | 0,009 | 45 % | 2 619 | 42 % | 10 | 0,042 | 0,139 | 0,00 | jádra |
+| scribe's manual (`gen_e`), three runs | 3 | 19 % | 4 | 0.025 | 71 % | 1,391 | 52 % | 20 | 0.121 | 0.337 | 0.18 | words once, locality of words |
+| Naibbe, the author's tables | 11 | 20 % | 4 | 0.051 | 61 % | 2,007 | 43 % | 12 | 0.093 | 0.121 | 0.00 | words once, sheet |
+| check: shuffled letters (family of ciphers) | 25 | 15 % | 3 | 0.019 | 70 % | 416 | 1 % | 16 | 0.057 | 0.414 | 0.00 | vocabulary |
+| Naibbe, table copied from neighbours (p = 0.9) | 10 | 20 % | 3 | 0.093 | 60 % | 2,080 | 42 % | 14 | 0.102 | 0.126 | 0.02 | linkage |
+| check: S1 over shuffled words of the input | 25 | 10 % | 3 | 0.008 | 48 % | 1,573 | 34 % | 12 | 0.051 | 0.150 | 0.00 | cores |
+| check: S8 over shuffled words of the input | 25 | 8 % | 3 | 0.000 | 48 % | 2,865 | 50 % | 11 | −0.005 | 0.128 | 0.00 | cores |
+| check: S5a over shuffled words of the input | 25 | 4 % | 3 | 0.009 | 45 % | 2,619 | 42 % | 10 | 0.042 | 0.139 | 0.00 | cores |
 
-Při shodě v pásmech rozhoduje počet faktů síta s rozsahy posunutými pro odlitý rukopis. Zamíchaná písmena splní 16 faktů, tedy víc než všechny stroje nad textem kromě indikátoru; pořadí uvnitř skupiny se stejným počtem pásem proto neříká skoro nic. Pásmo návaznosti nevyřadí žádný stroj, který měl dřív nulu, a S1 je pod pásmem čtyř jader o dva body.
+When the bands tie, the number of facts of the sieve with the ranges shifted for the cast manuscript decides. Shuffled letters satisfy 16 facts, so more than all the machines over a text except the indicator; the order inside a group with the same number of bands therefore says almost nothing. The linkage band excludes no machine that had zero before, and S1 is under the band of four cores by two points.
 
-## Souhrnná tabulka všech strojů proti rukopisu, jak je psán
+## Summary table of all machines against the manuscript as it is written
 
-Tabulka měří proti rukopisu, jak je psán (slitá slova nerozdělená, volné varianty sloučené), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání a zůstává jako záznam; dnešní cesta měření s rozsahy z půlek je v [Jak měříme](../distributed/system.md) a její výsledek ve [výsledcích strojů](../distributed/korpusy/vysledky_stroju.md): typický stroj má v rozsahu 10 až 11 měr z 36, jiná část rukopisu 21 až 28, vzorek téhož textu 36.
+The table measures against the manuscript as it is written (merged words not split, free variants merged), with four bands chosen by hand. It is an earlier comparison and stays as a record; today's measurement path with ranges from halves is in [How we measure](../distributed/system.md) and its result in the [results of the machines](../distributed/korpusy/vysledky_stroju.md): a typical machine has 10 to 11 of 36 measures in range, another part of the manuscript 21 to 28, a sample of the same text 36.
 
-Seřazeno podle blízkosti k rukopisu: sloupec „v pásmu“ počítá, kolik ze čtyř měr stroj splní (návaznost slov do 0,025, čtyři jádra 40 až 58 %, aspoň 2 000 různých slov na 20 000, délka do 2,0), při shodě rozhoduje počet faktů. Stroje, které na tyhle míry měřené nejsou, jsou na konci. Fakta jsou mediány z různých sad textů (rodina šifer a M 50 až 63 textů, O 9 textů, W 4 texty, G 12 textů), takže mezi skupinami jsou srovnatelná jen zhruba. Kontrola se zamíchanými písmeny stroj není a v tabulce chybí. Pomůcka: kotouč (kruhy na čepu), pásek, tabulka (list), mřížka, hranol.
+Sorted by closeness to the manuscript: the column "in band" counts how many of the four measures the machine satisfies (word linkage up to 0.025, four cores 40 to 58 %, at least 2,000 distinct words per 20,000, length up to 2.0), when tied the number of facts decides. Machines that were not measured on these measures are at the end. The facts are medians from different sets of texts (family of ciphers and M 50 to 63 texts, O 9 texts, W 4 texts, G 12 texts), so between groups they are comparable only roughly. The check with shuffled letters is not a machine and is missing from the table. Aid: disc (rings on a pivot), strip, table (folio), grille, prism.
 
-| stroj | vychází z | pomůcka | v pásmu | návaznost slov | čtyři jádra | různých slov na 20 000 | délka | fakta z 21 | verdikt | na čem padá |
+| machine | based on | aid | in band | word linkage | four cores | distinct words per 20,000 | length | facts of 21 | verdict | what it fails on |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **rukopis** | | | 4 | 0,005 | 45 / 53 % | 3 290 | | 21 | | |
-| S1 list se seznamem, mřížka po arších, opis | syntéza | tabulka, mřížka | 4 | 0,000 | 41 % | 2 108 | 0,89 | 13 | nejbližší celek, nerozhodnuto | slova jednou, arch |
-| S5a velký list, přívěsek nese konec slova, mřížka | dvě vrstvy slovníku | tabulka, mřížka | 4 | 0,000 | 40 % | 3 064 | 0,94 | 12 | zlepšení S1, nerozhodnuto | slova jednou, arch |
-| S4 velký list (1 016 políček), mřížka po arších | velikost listu | tabulka, mřížka | 4 | 0,000 | 41 % | 2 790 | 0,88 | 12 | nedává jako oprava | slova jednou, arch |
-| S8 list jako úplný glosář, přívěsek = dávka | horní mez slovníku | tabulka, mřížka | 4 | 0,000 | 41 % | 4 750 | 0,91 | 12 | nedává (jako mez ano) | lokalita slov |
-| W8 nomenklátor, zkratka, mřížka, šev | slovo = slovo textu | tabulka, kotouč, mřížka | 4 | 0,001 | 40 % | 5 743 | 1,17 | 7,5 | nedává | délka slova |
-| S5b velký list, přívěsek podle módy archu | obliba archu bez otáčení | tabulka, mřížka | 3 | 0,000 | 31 % | 4 550 | 0,96 | 10 | nedává | jádra, arch |
-| G2 čtverec z půlek | stavba slova | mřížka, kotouč | 3 | 0,000 | 52 % | 808 | 1,4 | 11,5 | nedává | slovník |
-| O10 řetěz a zvyky okrajů | šev, okraje řádku | kotouč | 3 | 0,010 | 45 % | 1 359 | 1,40 | 11 | nerozhodnuto | slovník |
-| O2 řetěz s dorazem | šev | kotouč | 3 | 0,007 | 46 % | 987 | 1,37 | 10 | dává smysl jako kostra | slovník |
-| M7 B dva kotouče, točí se po slově | stavba slova | kotouč | 3 | 0,003 | 51 % | 855 | 1,39 | 9 | nedává | slovník |
-| W2 otočení po slově | nulová návaznost | kotouč | 3 | 0,000 | 23 % | 11 520 | 1,46 | 7 | nedává | slovník |
-| G1 čtverec, slovo v okénku | návaznost při nerovných četnostech | mřížka | 3 | 0,042 / 0,016 | 24 % | 2 731 | 1,7 | 7 | nerozhodnuto jako myšlenka | perioda |
-| G3 pásek přes dva řádky | řádek jako jednotka | mřížka | 3 | 0,019 | 24 % | 2 694 | 1,7 | 7 | nedává | perioda |
-| W3 mřížka slov | nulová návaznost | kotouč, mřížka | 3 | 0,008 | 23 % | 7 956 | 1,46 | 5,5 | nedává | délka slova |
-| S7 dlouhé kotouče, přívěsek, mřížka | delší kotouče | kotouč, mřížka | 2 | 0,000 | 33 % | 1 988 | 0,97 | 14 | nedává | slovník, vazba kusů |
-| S6 dlouhé kotouče na řetězu | delší kotouče, řetěz | kotouč | 2 | 0,330 | 36 % | 2 096 | 0,88 | 10 | nedává | návaznost, stopa |
-| dvojice, oba kruhy se točí | nulová návaznost | kotouč | 2 | 0,011 | 34 % | | 1,89 | 13 | nedává | stopa |
-| M1 kotouč se třemi kruhy | obliba po arších | kotouč | 2 | 0,151 | 50 % | nejvýš 324 | 1,81 | 13 | nedává | návaznost |
-| souhlásky | úspornost | kotouč | 2 | 0,065 | 54 % | | 1,81 | 12 | nedává | návaznost |
-| běžící klíč u tří čtvrtin slov | nulová návaznost | kotouč, tabulka | 2 | 0,000 | 9 % | | 2,0 | 12 | nedává | jádra |
-| M6 B slabiky, točí se po slově | nulová návaznost | kotouč, tabulka | 2 | 0,001 | 15 % | | 1,92 | 11 | nedává | jádra |
-| S2 list s dvojníky slov | skrytý stav bez srovnání jader | tabulka | 2 | 0,177 | 39 % | 2 022 | 0,91 | 11 | nedává | návaznost |
-| S3 list na řetězu s dorazem | řetěz nad slovy | tabulka, kotouč | 2 | 0,060 | 18 % | 2 722 | 0,94 | 11 | nedává | stopa, jádra |
-| O1 značka řádku | písmeno na začátku řádku | kotouč | 2 | 0,196 | 45 % | | 1,40 | 10 | nedává | značka |
-| O5 sloupec jako druhá zpráva | svislá vazba začátků | kotouč, tabulka | 2 | 0,265 | 44 % | | 1,37 | 10 | nedává | směr |
-| O9 kontrolní slovo | konec řádku | kotouč | 2 | 0,224 | 52 % | | 1,52 | 10 | nedává | konec řádku |
-| M7 A dva kotouče za arch (= P4) | stavba slova, arch | kotouč | 2 | 0,277 | 51 % | 797 | 1,38 | 10 | nedává | návaznost |
-| P4 pootočený kotouč (= M7 A) | obliba po arších | kotouč | 2 | 0,277 | 51 % | 797 | 1,38 | 10 | nedává | arch |
-| P1 popisek nastavuje kotouč | první písmeno popisku | kotouč | 2 | 0,231 | 51 % | 800 | 1,38 | 9 | nedává | popisky |
-| P3 vyměněný kotouč | obliba po arších | kotouč | 2 | 0,113 | 51 % | 794 | 1,38 | 9 | nedává | arch |
-| P8 `e` jako přenos | počet `e` | kotouč | 2 | 0,330 | 43 % | 818 | 1,46 | 9 | nedává | `e` |
-| O3 pásek po řádcích | začátek řádku | pásek | 2 | 0,214 | 46 % | | 1,37 | 9 | nedává | řádek |
-| O6 výplň na okrajích | tvar okrajových slov | kotouč | 2 | 0,184 | 57 % | | 1,71 | 9 | nedává | rozmanitost |
-| O8 počítadlo řádků | směr krokování | kotouč | 2 | 0,209 | 46 % | | 1,41 | 9 | nedává | kruh |
-| P9 seznam archu | obliba slov po arších | tabulka, kotouč | 2 | 0,577 | 52 % | 756 | 1,44 | 8 | nedává | arch |
-| G4 mřížka podle archu | arch | mřížka | 2 | 0,017 | 24 % | | 1,7 | 8 | nedává | návaznost |
-| trojice písmen | úspornost | kotouč | 2 | 0,112 | 45 % | | 1,38 | 7 | nedává | návaznost |
-| O4 klíč odstavce | první slovo odstavce | tabulka, pásek | 2 | 0,094 | 49 % | | 1,38 | 7 | nedává | odstavec |
-| W5 seznam a hláskování | jednokusová slova | tabulka, kotouč | 2 | 0,058 | 39 % | 6 225 | 1,39 | 5,5 | nedává | délka slova |
-| W7 nomenklátor a zkratka | délka a kusy slova | tabulka, kotouč | 2 | 0,069 | 39 % | 5 771 | 1,17 | 5,5 | nedává | návaznost |
-| W4 zkratka | délka slova | kotouč | 2 | 0,176 | 24 % | 7 060 | 1,21 | 5 | nedává | návaznost |
-| W1 slabiky za sebou | slovník | kotouč | 2 | 0,168 | 23 % | 8 012 | 1,46 | 4,5 | nedává | návaznost |
-| M7b b hranol, slabika po kusech | deset míst slova | hranol | 2 | 0,863 | 40 % | 1 062 | 1,25 | 4 | nedává | vazby |
-| M6 C slabiky, běžící klíč | nulová návaznost | kotouč, tabulka | 1 | 0,000 | 9 % | | 2,02 | 12 | nedává | jádra |
-| výplň | nerovná jádra | kotouč, tabulka | 1 | 0,082 | 45 % | | 2,4 | 11 | nedává | návaznost |
-| M6 A slabiky, kotouč za arch | slovník | kotouč, tabulka | 1 | 0,636 | 25 % | | 1,79 | 10 | nedává | návaznost |
-| P2 klidová poloha | popisky, šev | kotouč, tabulka | 1 | 0,563 | 36 % | 1 274 | 1,46 | 10 | nedává (jako popis ano) | návaznost |
-| P7 mřížka na tabulce | obliba po arších | tabulka, mřížka | 1 | 0,134 | 59 % | 806 | 1,42 | 10 | nedává | arch |
-| slabiky, krok po řádku | nulová návaznost | kotouč, tabulka | 1 | 0,099 | 16 % | | 1,87 | 10 | nedává | návaznost |
-| běžící klíč u poloviny slov | nulová návaznost | kotouč, tabulka | 1 | 0,032 | 17 % | | 1,9 | 10 | nedává | jádra |
-| jen první slabika | úspornost | kotouč, tabulka | 1 | 0,279 | 32 % | | 1,7 | 10 | nedává | návaznost |
-| běžící klíč u čtvrtiny slov | nulová návaznost | kotouč, tabulka | 1 | 0,198 | 21 % | | 1,9 | 9 | nedává | návaznost |
-| řádek na přeskáčku | nulová návaznost | kotouč, tabulka | 1 | 0,164 | 25 % | | 1,8 | 9 | nedává | návaznost |
-| holá tabulka 17 × 17 | řada značek | tabulka | 1 | 0,957 | 46 % | 518 | 2,11 | 8 | nedává | návaznost |
-| holá tabulka bez počítadla `e` | řada značek | tabulka | 1 | 0,626 | 64 % | 258 | 1,78 | 8 | nedává | návaznost |
-| O7 kontrolní znak | šev | kotouč, tabulka | 1 | 0,360 | 30 % | | 1,43 | 8 | nedává | šev |
-| P6 zarážky | zavřená políčka | hranol | 1 | 0,660 | 68 % | 378 | 1,35 | 8 | nedává (jako popis ano) | návaznost |
-| P10 dvě sady kotoučů | rozdíl rukou | kotouč | 1 | 0,820 | 65 % | 615 | 1,44 | 8 | nedává | návaznost |
-| M11 list s hesly | řada značek, f66r | tabulka | 1 | 0,922 | 41 % | 532 | 2,11 | 7 | nedává | návaznost |
-| P5 přední kotouč se nevrací | ozvěna | kotouč | 1 | 0,383 | 64 % | 852 | 1,39 | 6 | nedává | setrvačnost |
-| W6 slabiky podle kotouče | pořadí znaků | kotouč | 1 | 0,212 | 24 % | | 1,46 | 5,5 | nedává | návaznost |
-| M7b a hranol, slabika jako číslo | deset míst slova | hranol | 1 | 0,939 | 61 % | 1 114 | 0,97 | 4 | nedává | vazby |
-| indikátor | nerovná jádra | kotouč | 0 | 0,042 | 76 % | | 3,3 | 14 | nedává | délka |
-| slabiky, klíč ze vstupu | nulová návaznost | kotouč, tabulka | 0 | 0,239 | 10 % | | 2,02 | 9 | nedává | návaznost |
-| M9 posuvný pásek | sloupec f49v | pásek | 0 | 0,436 | 35 % | 1 710 | 2,18 | 7 | nedává | návaznost |
-| M8 kolo se čtyřmi zastávkami | řada f57v | kotouč | 0 | 0,419 | 32 % | 1 145 | 2,16 | 6 | nedává | návaznost |
-| M10 kolo s ukazatelem | řada f57v | kotouč | 0 | 0,579 | 28 % | 786 | 2,21 | 6 | nedává | návaznost |
-| M2 zkratka hesla | písařské zkratky | tabulka | | | | | pod 1 | 17 | nedává | čitelnost |
-| M3 slovo jako číslo | číselné zápisy | tabulka | | | | | pod 1 | | nedává | popisky |
-| M5 síť s věncem | otáčení po slově | kotouč | | | | nejvýš 24 | 3,8 | | nedává | slovník |
-| M4 šev jako klíč | šev | tabulka | | | | | 9,8 | | nedává | délka |
-| F1 kotouč sedmnácti značek | řada f57v | kotouč | | | | | 1,0 | | nedává | znaky |
-| F2 druhý proti čtvrtému prstenci | prstence f57v | kotouč | | | | | 1,0 | | nedává | čitelnost |
-| F3 tabulka položek | položky f57v | tabulka | | | | | | | nedává | pokrytí |
+| **manuscript** | | | 4 | 0.005 | 45 / 53 % | 3,290 | | 21 | | |
+| S1 folio with a list, grille per sheet, copying | synthesis | table, grille | 4 | 0.000 | 41 % | 2,108 | 0.89 | 13 | closest whole, undecided | words once, sheet |
+| S5a large folio, appendage carries the end of the word, grille | two layers of the vocabulary | table, grille | 4 | 0.000 | 40 % | 3,064 | 0.94 | 12 | improvement of S1, undecided | words once, sheet |
+| S4 large folio (1,016 cells), grille per sheet | size of the folio | table, grille | 4 | 0.000 | 41 % | 2,790 | 0.88 | 12 | does not make sense as a repair | words once, sheet |
+| S8 folio as a full glossary, appendage = batch | upper limit of the vocabulary | table, grille | 4 | 0.000 | 41 % | 4,750 | 0.91 | 12 | does not make sense (as a limit yes) | locality of words |
+| W8 nomenclator, abbreviation, grille, seam | word = word of the text | table, disc, grille | 4 | 0.001 | 40 % | 5,743 | 1.17 | 7.5 | does not make sense | word length |
+| S5b large folio, appendage by the fashion of the sheet | sheet preference without turning | table, grille | 3 | 0.000 | 31 % | 4,550 | 0.96 | 10 | does not make sense | cores, sheet |
+| G2 square of halves | word construction | grille, disc | 3 | 0.000 | 52 % | 808 | 1.4 | 11.5 | does not make sense | vocabulary |
+| O10 chain and edge habits | seam, line edges | disc | 3 | 0.010 | 45 % | 1,359 | 1.40 | 11 | undecided | vocabulary |
+| O2 chain with a stop | seam | disc | 3 | 0.007 | 46 % | 987 | 1.37 | 10 | makes sense as a skeleton | vocabulary |
+| M7 B two discs, turn after every word | word construction | disc | 3 | 0.003 | 51 % | 855 | 1.39 | 9 | does not make sense | vocabulary |
+| W2 turn after the word | zero linkage | disc | 3 | 0.000 | 23 % | 11,520 | 1.46 | 7 | does not make sense | vocabulary |
+| G1 square, word in a window | linkage with unequal frequencies | grille | 3 | 0.042 / 0.016 | 24 % | 2,731 | 1.7 | 7 | undecided as an idea | period |
+| G3 strip across two lines | line as a unit | grille | 3 | 0.019 | 24 % | 2,694 | 1.7 | 7 | does not make sense | period |
+| W3 grille of words | zero linkage | disc, grille | 3 | 0.008 | 23 % | 7,956 | 1.46 | 5.5 | does not make sense | word length |
+| S7 long discs, appendage, grille | longer discs | disc, grille | 2 | 0.000 | 33 % | 1,988 | 0.97 | 14 | does not make sense | vocabulary, tie of pieces |
+| S6 long discs on a chain | longer discs, chain | disc | 2 | 0.330 | 36 % | 2,096 | 0.88 | 10 | does not make sense | linkage, trace |
+| pairs, both rings turn | zero linkage | disc | 2 | 0.011 | 34 % | | 1.89 | 13 | does not make sense | trace |
+| M1 disc with three rings | preference across sheets | disc | 2 | 0.151 | 50 % | at most 324 | 1.81 | 13 | does not make sense | linkage |
+| consonants | economy | disc | 2 | 0.065 | 54 % | | 1.81 | 12 | does not make sense | linkage |
+| running key on three quarters of the words | zero linkage | disc, table | 2 | 0.000 | 9 % | | 2.0 | 12 | does not make sense | cores |
+| M6 B syllables, turn after every word | zero linkage | disc, table | 2 | 0.001 | 15 % | | 1.92 | 11 | does not make sense | cores |
+| S2 folio with doubles of words | hidden state without flattening the cores | table | 2 | 0.177 | 39 % | 2,022 | 0.91 | 11 | does not make sense | linkage |
+| S3 folio on a chain with a stop | chain over words | table, disc | 2 | 0.060 | 18 % | 2,722 | 0.94 | 11 | does not make sense | trace, cores |
+| O1 line mark | letter at the start of a line | disc | 2 | 0.196 | 45 % | | 1.40 | 10 | does not make sense | mark |
+| O5 column as a second message | vertical tie of beginnings | disc, table | 2 | 0.265 | 44 % | | 1.37 | 10 | does not make sense | direction |
+| O9 check word | end of line | disc | 2 | 0.224 | 52 % | | 1.52 | 10 | does not make sense | end of line |
+| M7 A two discs per sheet (= P4) | word construction, sheet | disc | 2 | 0.277 | 51 % | 797 | 1.38 | 10 | does not make sense | linkage |
+| P4 turned disc (= M7 A) | preference across sheets | disc | 2 | 0.277 | 51 % | 797 | 1.38 | 10 | does not make sense | sheet |
+| P1 label sets the disc | first letter of the label | disc | 2 | 0.231 | 51 % | 800 | 1.38 | 9 | does not make sense | labels |
+| P3 replaced disc | preference across sheets | disc | 2 | 0.113 | 51 % | 794 | 1.38 | 9 | does not make sense | sheet |
+| P8 `e` as a carry | number of `e` | disc | 2 | 0.330 | 43 % | 818 | 1.46 | 9 | does not make sense | `e` |
+| O3 strip by lines | beginning of a line | strip | 2 | 0.214 | 46 % | | 1.37 | 9 | does not make sense | line |
+| O6 filler on the edges | shape of edge words | disc | 2 | 0.184 | 57 % | | 1.71 | 9 | does not make sense | diversity |
+| O8 line counter | direction of stepping | disc | 2 | 0.209 | 46 % | | 1.41 | 9 | does not make sense | circle |
+| P9 list of the sheet | preference for words across sheets | table, disc | 2 | 0.577 | 52 % | 756 | 1.44 | 8 | does not make sense | sheet |
+| G4 grille by sheet | sheet | grille | 2 | 0.017 | 24 % | | 1.7 | 8 | does not make sense | linkage |
+| triples of letters | economy | disc | 2 | 0.112 | 45 % | | 1.38 | 7 | does not make sense | linkage |
+| O4 paragraph key | first word of a paragraph | table, strip | 2 | 0.094 | 49 % | | 1.38 | 7 | does not make sense | paragraph |
+| W5 list and spelling out | one-piece words | table, disc | 2 | 0.058 | 39 % | 6,225 | 1.39 | 5.5 | does not make sense | word length |
+| W7 nomenclator and abbreviation | length and pieces of a word | table, disc | 2 | 0.069 | 39 % | 5,771 | 1.17 | 5.5 | does not make sense | linkage |
+| W4 abbreviation | word length | disc | 2 | 0.176 | 24 % | 7,060 | 1.21 | 5 | does not make sense | linkage |
+| W1 syllables one after another | vocabulary | disc | 2 | 0.168 | 23 % | 8,012 | 1.46 | 4.5 | does not make sense | linkage |
+| M7b b prism, syllable by pieces | ten places of a word | prism | 2 | 0.863 | 40 % | 1,062 | 1.25 | 4 | does not make sense | ties |
+| M6 C syllables, running key | zero linkage | disc, table | 1 | 0.000 | 9 % | | 2.02 | 12 | does not make sense | cores |
+| filler | unequal cores | disc, table | 1 | 0.082 | 45 % | | 2.4 | 11 | does not make sense | linkage |
+| M6 A syllables, disc per sheet | vocabulary | disc, table | 1 | 0.636 | 25 % | | 1.79 | 10 | does not make sense | linkage |
+| P2 rest position | labels, seam | disc, table | 1 | 0.563 | 36 % | 1,274 | 1.46 | 10 | does not make sense (as a description yes) | linkage |
+| P7 grille on the table | preference across sheets | table, grille | 1 | 0.134 | 59 % | 806 | 1.42 | 10 | does not make sense | sheet |
+| syllables, step per line | zero linkage | disc, table | 1 | 0.099 | 16 % | | 1.87 | 10 | does not make sense | linkage |
+| running key on half of the words | zero linkage | disc, table | 1 | 0.032 | 17 % | | 1.9 | 10 | does not make sense | cores |
+| only the first syllable | economy | disc, table | 1 | 0.279 | 32 % | | 1.7 | 10 | does not make sense | linkage |
+| running key on a quarter of the words | zero linkage | disc, table | 1 | 0.198 | 21 % | | 1.9 | 9 | does not make sense | linkage |
+| line in a jumble | zero linkage | disc, table | 1 | 0.164 | 25 % | | 1.8 | 9 | does not make sense | linkage |
+| bare table 17 × 17 | row of marks | table | 1 | 0.957 | 46 % | 518 | 2.11 | 8 | does not make sense | linkage |
+| bare table without an `e` counter | row of marks | table | 1 | 0.626 | 64 % | 258 | 1.78 | 8 | does not make sense | linkage |
+| O7 check sign | seam | disc, table | 1 | 0.360 | 30 % | | 1.43 | 8 | does not make sense | seam |
+| P6 stops | closed cells | prism | 1 | 0.660 | 68 % | 378 | 1.35 | 8 | does not make sense (as a description yes) | linkage |
+| P10 two sets of discs | difference of hands | disc | 1 | 0.820 | 65 % | 615 | 1.44 | 8 | does not make sense | linkage |
+| M11 folio with headwords | row of marks, f66r | table | 1 | 0.922 | 41 % | 532 | 2.11 | 7 | does not make sense | linkage |
+| P5 front disc does not return | echo | disc | 1 | 0.383 | 64 % | 852 | 1.39 | 6 | does not make sense | inertia |
+| W6 syllables by disc | order of signs | disc | 1 | 0.212 | 24 % | | 1.46 | 5.5 | does not make sense | linkage |
+| M7b a prism, syllable as a number | ten places of a word | prism | 1 | 0.939 | 61 % | 1,114 | 0.97 | 4 | does not make sense | ties |
+| indicator | unequal cores | disc | 0 | 0.042 | 76 % | | 3.3 | 14 | does not make sense | length |
+| syllables, key from the input | zero linkage | disc, table | 0 | 0.239 | 10 % | | 2.02 | 9 | does not make sense | linkage |
+| M9 sliding strip | column f49v | strip | 0 | 0.436 | 35 % | 1,710 | 2.18 | 7 | does not make sense | linkage |
+| M8 wheel with four stops | row f57v | disc | 0 | 0.419 | 32 % | 1,145 | 2.16 | 6 | does not make sense | linkage |
+| M10 wheel with a pointer | row f57v | disc | 0 | 0.579 | 28 % | 786 | 2.21 | 6 | does not make sense | linkage |
+| M2 abbreviation of a headword | scribal abbreviations | table | | | | | under 1 | 17 | does not make sense | legibility |
+| M3 word as a number | numerical notations | table | | | | | under 1 | | does not make sense | labels |
+| M5 net with a garland | turning per word | disc | | | | at most 24 | 3.8 | | does not make sense | vocabulary |
+| M4 seam as a key | seam | table | | | | | 9.8 | | does not make sense | length |
+| F1 disc of seventeen marks | row f57v | disc | | | | | 1.0 | | does not make sense | signs |
+| F2 second against the fourth ring | rings of f57v | disc | | | | | 1.0 | | does not make sense | legibility |
+| F3 table of items | items of f57v | table | | | | | | | does not make sense | coverage |
 
-V tabulce je 74 strojů (P4 je totéž co M7 A; posledních sedm se na tyhle míry neměřilo). Dva dávají smysl jako popis části textu (P2 popisky a šev, P6 stavba slova), dva jako kostra nebo celek, který zůstává nerozhodnutý (O2, O10), mřížka G1 jako myšlenka a S1 jako stroj, který schová pořadí řeči, ale všechno ostatní má z tabulek rukopisu a šev nesplní (skupina h; verdikt „nejbližší celek“ v tabulce je z 3. 10. a po [třetí recenzi](../pozorovani/recenze_2026-10-06.md) neplatí); jako šifra, která vyrobí celý rukopis, nesedí žádný.
+The table has 74 machines (P4 is the same as M7 A; the last seven were not measured on these measures). Two make sense as a description of a part of the text (P2 labels and seam, P6 word construction), two as a skeleton or a whole that remains undecided (O2, O10), the grille G1 as an idea and S1 as a machine that hides the order of speech, but has everything else from the tables of the manuscript and does not satisfy the seam (group h; the verdict "closest whole" in the table is from 3 Oct and after the [third review](../pozorovani/recenze_2026-10-06.md) does not hold); as a cipher that produces the whole manuscript none fits.
