@@ -1,24 +1,24 @@
-# Refaktoring scripts/: manifest (fáze 0)
+# Refactoring scripts/: manifest (phase 0)
 
-Stav 29. 10. 2026. Nic se nepřesunulo, tohle je jen třídění. Každý soubor z toplevelu `scripts/` (605 `.py`, 4 `.c`, 14 `.json`, 13 `.md`) a složky `dev/`, `wheels_decryption/` mají řádek v `docs/distributed/refaktor/manifest.toml` (cíl, důvod, poslední změna, importéři, pool, testy, FAKTA, hraniční, co vytáhnout do boxu); testy tamtéž jako `[[test]]`. Graf importů je z AST a počítá jen jména, která se opravdu používají.
+State of 29 Oct 2026. Nothing has been moved; this is only sorting. Every file in the top level of `scripts/` (605 `.py`, 4 `.c`, 14 `.json`, 13 `.md`) and the folders `dev/`, `wheels_decryption/` has a row in `docs/distributed/refaktor/manifest.toml` (target, reason, last change, importers, pool, tests, FAKTA, borderline, what to pull out into the box); tests are there too as `[[test]]`. The import graph comes from the AST and counts only the names that are really used.
 
-## Počty podle cíle
+## Counts by target
 
-| cíl | souborů |
+| target | files |
 |---|---|
-| `archive/analysis` (stará měření) | 283, z toho 16 s `prepsat = true` |
-| `archive` (lamače, generátory, nástroje, mrtvé rodiny, jejich data) | 178 |
+| `archive/analysis` (old measurements) | 283, of which 16 with `prepsat = true` |
+| `archive` (crackers, generators, tools, dead families, their data) | 178 |
 | `figures` | 41 |
 | `analysis/*` | 55 |
-| `box/*` (celé moduly) | 36 |
-| `toplevel` | 14 (`lamac_queue.py` a 13 rejstříků `.md`) |
+| `box/*` (whole modules) | 36 |
+| `toplevel` | 14 (`lamac_queue.py` and 13 `.md` registers) |
 | `pool` | 12 |
 | `wheel_vm` | 11 |
 | `bruteforcers/*` | 5 |
 | `tools` | 3 |
-| `smazat` | 0 (prázdný ani duplicitní soubor tu není) |
+| `smazat` | 0 (there is no empty or duplicate file here) |
 
-Hraničních je 62 (z toho 13 rejstříků `.md`).
+There are 62 borderline cases (of which 13 are `.md` registers).
 
 ## analysis/ (55)
 
@@ -31,99 +31,99 @@ Hraničních je 62 (z toho 13 rejstříků `.md`).
 - **popisky** (4): `label_state`, `rosette_known_text`, `rosette_path_reverse`, `rosette_roman_read`
 - **f66r** (3): `column_char_line_info`, `line_sign_turn`, `qline_moves`
 
-Všech 55 čte přes `box.sources`, `canon_alphabet`, `page_readings` nebo `cipher_units` / `core_vocabulary` (nad kanonem), je změněných po 19. 10. a jejich FAKTA stojí ve `smer.md`, `remotefox_sifra_zjisteni.md` nebo jsou ✔ z posledních dní.
+All 55 read through `box.sources`, `canon_alphabet`, `page_readings` or `cipher_units` / `core_vocabulary` (over the canon), were changed after 19 Oct, and their FAKTA stand in `smer.md`, `remotefox_sifra_zjisteni.md` or are ✔ from the last few days.
 
 ## box/
 
-Celé moduly (36):
+Whole modules (36):
 
-- **sources** (8): `canon_alphabet`, `corpus`, `q_marker`, `pages`, `page_readings` (+ `page_readings.json`), `reading_templates`, `f57v_glyph_angles` (měří data, která `box.sources.wheel` čte)
+- **sources** (8): `canon_alphabet`, `corpus`, `q_marker`, `pages`, `page_readings` (+ `page_readings.json`), `reading_templates`, `f57v_glyph_angles` (measures the data that `box.sources.wheel` reads)
 - **wheel** (3): `f57v_reading`, `f57v_drawing`, `figure_parts`
 - **language** (17): `lines`, `word_parts`, `language_model`, `lm_gain`, `metrics`, `markov_match`, `variants`, `merge_test`, `kt_rule`, `substitute`, `word_link`, `cipher_units`, `cipher_units_slots`, `core_vocabulary`, `syllable_id`, `endings`, `burst`
 - **plaintext** (4): `period_battery`, `real_scripts`, `forward`, `self_citation` (Timm)
-- **score** (3): `geo_readback_floor`, `geo_readback2_floor`, `geo_readback3_floor` (`wheel_vm_power_merge` zůstává ve `wheel_vm/`, viz hraniční)
+- **score** (3): `geo_readback_floor`, `geo_readback2_floor`, `geo_readback3_floor` (`wheel_vm_power_merge` stays in `wheel_vm/`, see borderline)
 - **control** (1): `page_seed`
-- **job, native, memory**: celý modul žádný. `box/job` dostane pomocníky úloh vytažené z `lamac.py` (checkpoint, status, `bundle_file`, `pid_alive`); `box/native` a `box/memory` jsou nový kód (ze čtyř vzorů `X.c + X_lib.py + build_X.py` je jeden zamčený ve `wheel_vm/` a tři patří mrtvým rodinám).
+- **job, native, memory**: no whole module at all. `box/job` gets the job helpers pulled out of `lamac.py` (checkpoint, status, `bundle_file`, `pid_alive`); `box/native` and `box/memory` are new code (of the four patterns `X.c + X_lib.py + build_X.py`, one is locked in `wheel_vm/` and three belong to dead families).
 
-Vytažená jména (pole `vytahnout`; modul pak jde do svého cíle bez nich): do **wheel** z `geo_readback` (41: `World`, `Page`, `WheelTable`, `Machine`…), `geo_readback2` (14), `icount_instruction`, `wheel_atlas`, `lamac_kolo.load_rings`, `wheel_programs.Wheel`, `f57v_device.fold`; do **language** z `word_order_operations` (25), `seam_table_canon`, `word_link_bound`, `e_state_mark`, `sieve_grammar`, `lamac_ramstav` (`core_span`, `unit_kind`, `Reading`), `class_search` a pěti dalších po jednom jménu; do **sources** z `unglued` (6, rozdělování slepených slov v `corpus`), `label_pages.read`, `slot_rings.cut`; do **plaintext** z `geo_readback` (`LatinModel`, `PLANT_TEXT`, `fold`, `letters_back`…); do **score** z `geo_readback`, `wheel_e_inverse` (pásma sigma), `lamac_view.piece_verdict`; do **control** z `page_e_given_skeleton`, `bench_shape_page` a nuly, které předepisuje skill: `order_beyond_seam.seam_shuffle`, `null_readings.permuted`; do **figures** pomocníci knihoven figur z `wheel_device_trial`, `wheel_device_step2`, `f66r_wheel_match`.
+Names pulled out (field `vytahnout`; the module then goes to its target without them): into **wheel** from `geo_readback` (41: `World`, `Page`, `WheelTable`, `Machine`…), `geo_readback2` (14), `icount_instruction`, `wheel_atlas`, `lamac_kolo.load_rings`, `wheel_programs.Wheel`, `f57v_device.fold`; into **language** from `word_order_operations` (25), `seam_table_canon`, `word_link_bound`, `e_state_mark`, `sieve_grammar`, `lamac_ramstav` (`core_span`, `unit_kind`, `Reading`), `class_search` and five others one name each; into **sources** from `unglued` (6, splitting of glued words in `corpus`), `label_pages.read`, `slot_rings.cut`; into **plaintext** from `geo_readback` (`LatinModel`, `PLANT_TEXT`, `fold`, `letters_back`…); into **score** from `geo_readback`, `wheel_e_inverse` (sigma bands), `lamac_view.piece_verdict`; into **control** from `page_e_given_skeleton`, `bench_shape_page` and the nulls that the skill prescribes: `order_beyond_seam.seam_shuffle`, `null_readings.permuted`; into **figures** the helpers of the figure libraries from `wheel_device_trial`, `wheel_device_step2`, `f66r_wheel_match`.
 
-## Živé mimo analysis a box
+## Live outside analysis and box
 
 - **bruteforcers/geo_readback**: `geo_readback`, `geo_readback2`, `geo_readback3`, `geo_readback_qonly_probe`; **bruteforcers/label_readback**: `label_readback`
-- **wheel_vm** (11, beze změny do VM2): `wheel_vm`, `wheel_vm.c`, `wheel_vm_lib`, `build_wheel_vm`, `wheel_vm_power`, `wheel_vm_power_merge`, `wheel_vm_power_rerank`, `wheel_vm_power_rerank_probe`, `wheel_vm_known`, `wheel_vm_known_scribe`, `wheel_vm_bench`
+- **wheel_vm** (11, unchanged until VM2): `wheel_vm`, `wheel_vm.c`, `wheel_vm_lib`, `build_wheel_vm`, `wheel_vm_power`, `wheel_vm_power_merge`, `wheel_vm_power_rerank`, `wheel_vm_power_rerank_probe`, `wheel_vm_known`, `wheel_vm_known_scribe`, `wheel_vm_bench`
 - **pool** (12): `lamac_api`, `lamac_api_setup`, `lamac_bootstrap`, `lamac_dashboard`, `lamac_deploy`, `lamac_put_aside`, `lamac_view`, `lamac_metrics`, `lamac_pull`, `move_pool_outputs`, `pool_outputs`, `box_bundle_probe`
 - **tools** (3): `build_site`, `clean_sync`, `corpus_table`
-- **figures** (41): knihovny figur (`f57v_turntable`, `f66r_figure`, `theory_page_figures`, `f57v_virtual_wheel`, `label_pages`) a obrázky, které stojí jen na nich, na boxu a na `f57v_strips`. 16 dalších obrázků jde do archivu s měřením, které kreslí.
+- **figures** (41): figure libraries (`f57v_turntable`, `f66r_figure`, `theory_page_figures`, `f57v_virtual_wheel`, `label_pages`) and the pictures that stand only on them, on the box and on `f57v_strips`. 16 further pictures go to the archive together with the measurement they draw.
 
-## Uzávěr
+## Closure
 
-Kontrola (`manifest_check.py`, mimo repo; počítá graf znovu z kódu): 638 záznamů na 638 souborů, **0 hran z živého kódu do archivu** mimo vytažená jména, **0 hran mezi cílovými složkami** mimo `box/`, 15 hran, které fáze 1 řeže (pole `rez`: `metrics` zahodí 9 importů tabulek strojů, tři `*_floor` importy své rodiny). Zkouška opaku: `lines.py` přepsaný v kopii manifestu na `archive` dá 11 porušení a exit 1.
+Check (`manifest_check.py`, outside the repo; it recomputes the graph from the code): 638 entries for 638 files, **0 edges from live code into the archive** apart from the pulled-out names, **0 edges between target folders** apart from `box/`, 15 edges that phase 1 cuts (field `rez`: `metrics` drops 9 imports of machine tables, three `*_floor` imports of their family). Test of the opposite: `lines.py` rewritten to `archive` in a copy of the manifest gives 11 violations and exit 1.
 
-Výjimky v kontrole: `toplevel` ↔ `pool` (runner a jeho klient), import z `wheel_vm/` (do VM2 se nesahá; `q_anchor_sieve` z něj bere interpret) a `box/control/examples`, které dnes importují analýzy `abbreviation_law` a `page_e_given_skeleton` (ve fázi 1 se přestěhují k nim).
+Exceptions in the check: `toplevel` ↔ `pool` (the runner and its client), the import from `wheel_vm/` (VM2 is not touched; `q_anchor_sieve` takes its interpreter from there) and `box/control/examples`, which today import the analyses `abbreviation_law` and `page_e_given_skeleton` (in phase 1 they move next to them).
 
-## Top 20 hraničních
+## Top 20 borderline
 
-1. `lamac.py` → archive. Je to lamač z 13. 10., ale i výchozí skript úlohy bez prefixu v `lamac_queue` a zdroj `pull_checkpoint`, `put_status`, `bundle_file`, `pid_alive` pro runner, `geo_readback` a `box.report` → ty do `box/job`.
-2. `geo_readback.py` → bruteforcers. Zároveň je to de facto knihovna světa kola pro `wheel_vm`, `label_readback` a osm analýz: z jeho 131 jmen jich 51 jde do boxu (38 %). Druhá možnost: celý modul do `box/wheel` a vlna 1 zvlášť.
-3. `metrics.py` → box/language. Jen se střihem: tabulky strojů (`machines_*`, `cipher_family`, `facts`, `core_gain`…) jdou do archivu.
-4. `wheel_vm_power_merge.py` → wheel_vm. Zadání ho chce v `box/score`, ale `wheel_vm*` je do VM2 zamčené.
-5. `verify_collect.py` → archive. Zadání ho řadí do pool, jenže ověřuje jen checkpointy síta (`sieve_axes`, `sieve_pool`).
-6. `word_order_operations.py` → analysis/sev. Osm analýz stránky bere 25 z jeho 58 jmen; možná rovnou celý do `box/language`.
-7. `fingerprints.py` → archive. Skill voynich (Kanon, bod 3) ho jmenuje jako kanonickou čtečku, živý kód ho ale neimportuje a nahradil ho `box.sources`.
-8. `facts.py` → archive. Síto faktů (FAKTA oddíl M, `test_facts.py`); živě ho používal jen `metrics` a to se řeže.
-9. `canon_recount.py` → archive/analysis (`prepsat`). Nese I169 až I171 (ve `smer.md`), ale stojí na osmi starých měřeních.
-10. `quarter_automaton.py` → archive/analysis (`prepsat`), stojí na mrtvém `solver_kolo` (jeho `Wheel` a vlastní `Progress`).
-11. `seam_ring_place.py`, `seam_physics.py` → archive/analysis (`prepsat`), stojí na vnitřku `lamac_hruba` a na `solver_kolo`.
-12. `order_beyond_seam.py`, `null_readings.py` → archive/analysis. Nuly `seam_shuffle` a `permuted`, které skill předepisuje, jdou do `box/control`.
-13. `wheel_e_inverse.py` → analysis/stranka. Jeho pásma sigma bere vlna 2 i její floor, ta jdou do `box/score`.
-14. `label_pages.py` → figures. Jeho čtečka popisků `read()` čte ZL napřímo, patří do `box/sources`.
-15. `f57v_virtual_wheel.py` → figures. Překrývá se s `box.wheel`, dnes ho importují už jen figury.
-16. `figure_parts.py` → box/wheel. Kreslicí primitiva pod `f57v_drawing`; žádný jiný box se nehodí.
-17. `reading_templates.py` → box/sources. Je to nástroj (šablony jeho čtení), ale `page_readings` z něj čte stránky.
-18. `page_seed.py` → box/control. Pevná náhoda po stránkách; patří spíš do control než do sources.
-19. `box_bundle_probe.py` → pool. Sonda nasazení, nikdo ji neimportuje.
-20. Měření nad mrtvými rodinami s FAKTA ve `smer.md` / `sifra_zjisteni` (16, např. `hruba_replace_strength` = I199, `sieve_grammar` = I205) → archive/analysis, ne archive. Do toho 4 obrázky, které jmenuje tabulka původu v `build_site` (`grille_figures`, `mark_figures`, `mechanism_figures`, `synthesis_figures`), a 13 rejstříků `.md`, které se po přesunu přegenerují.
+1. `lamac.py` → archive. It is the cracker of 13 Oct, but also the default script of a job without a prefix in `lamac_queue` and the source of `pull_checkpoint`, `put_status`, `bundle_file`, `pid_alive` for the runner, `geo_readback` and `box.report` → those go to `box/job`.
+2. `geo_readback.py` → bruteforcers. At the same time it is de facto the library of the wheel world for `wheel_vm`, `label_readback` and eight analyses: of its 131 names, 51 go to the box (38 %). The other option: the whole module into `box/wheel` and wave 1 separately.
+3. `metrics.py` → box/language. Only with a cut: the machine tables (`machines_*`, `cipher_family`, `facts`, `core_gain`…) go to the archive.
+4. `wheel_vm_power_merge.py` → wheel_vm. The brief wants it in `box/score`, but `wheel_vm*` is locked until VM2.
+5. `verify_collect.py` → archive. The brief puts it in pool, but it verifies only checkpoints of the sieve (`sieve_axes`, `sieve_pool`).
+6. `word_order_operations.py` → analysis/sev. Eight page analyses take 25 of its 58 names; maybe straight into `box/language` as a whole.
+7. `fingerprints.py` → archive. The voynich skill (Canon, point 3) names it as the canonical reader, but live code does not import it and `box.sources` replaced it.
+8. `facts.py` → archive. The sieve of facts (FAKTA section M, `test_facts.py`); only `metrics` used it live and that is being cut.
+9. `canon_recount.py` → archive/analysis (`prepsat`). It carries I169 to I171 (in `smer.md`), but stands on eight old measurements.
+10. `quarter_automaton.py` → archive/analysis (`prepsat`), stands on the dead `solver_kolo` (its `Wheel` and its own `Progress`).
+11. `seam_ring_place.py`, `seam_physics.py` → archive/analysis (`prepsat`), stand on the internals of `lamac_hruba` and on `solver_kolo`.
+12. `order_beyond_seam.py`, `null_readings.py` → archive/analysis. The nulls `seam_shuffle` and `permuted`, which the skill prescribes, go to `box/control`.
+13. `wheel_e_inverse.py` → analysis/stranka. Its sigma bands are taken by wave 2 and its floor; they go to `box/score`.
+14. `label_pages.py` → figures. Its label reader `read()` reads ZL directly and belongs in `box/sources`.
+15. `f57v_virtual_wheel.py` → figures. It overlaps with `box.wheel`, today only figures import it.
+16. `figure_parts.py` → box/wheel. Drawing primitives under `f57v_drawing`; no other box fits.
+17. `reading_templates.py` → box/sources. It is a tool (templates of his reading), but `page_readings` reads pages from it.
+18. `page_seed.py` → box/control. Fixed randomness by pages; it belongs rather in control than in sources.
+19. `box_bundle_probe.py` → pool. A deployment probe, nobody imports it.
+20. Measurements over dead families with FAKTA in `smer.md` / `sifra_zjisteni` (16, e.g. `hruba_replace_strength` = I199, `sieve_grammar` = I205) → archive/analysis, not archive. Including 4 pictures named by the origin table in `build_site` (`grille_figures`, `mark_figures`, `mechanism_figures`, `synthesis_figures`), and 13 `.md` registers, which are regenerated after the move.
 
-## Testy
+## Tests
 
-Ze 129 souborů v `tests/` (1 774 testů v `--collect-only`, 93 dalších integration; `test_lamac_native.py` padá při sběru bez dockeru):
+Of the 129 files in `tests/` (1,774 tests in `--collect-only`, 93 more integration; `test_lamac_native.py` fails at collection without docker):
 
-- **smazat 59 souborů, 534 testů**, z měření 26. 10. dohromady ~580 s: všechny `test_kostra*`, `test_sieve*`, `test_sito*`, `test_lamac*` kromě `test_lamac_api`, `_bootstrap`, `_dashboard`, `_metrics`, `_queue`, `_try`, `_view`, `test_solver_kolo*`, `test_reverzni_solver`, `test_wheel_programs`, `test_key_cap`, `test_night`, `test_facts`, `test_fingerprints*`, `test_f66r_stateful_wheel`, `test_inverse_sieve`, `test_native_sieve`, `test_seam_constraints`, `test_marker_position`, `test_quarter_automaton`, `test_wheel_part_gate`, `test_wheel_ring3_parts`, `test_wheel_assembly`, `test_bench_reading`, `test_verify_collect`
-- **zůstává 51** (přesune se se svým předmětem), **do boxu 9** (`test_canon_alphabet`, `test_page_readings` → box/sources; `test_language_model*`, `test_cipher_units_slots` → box/language; `test_geo_readback_floor` → box/score; tři z `tests/box`)
-- **rozdělit 10**: test živého modulu, který sahá i do archivu: `test_lamac_queue` (`lamac.PUSH_EVERY`…, spouští `lamac_verdict.py`), `test_bundle_subdir`, `test_lamac_view` (`lamac_hruba_rank`), `test_move_pool_outputs` (`verify_collect`), `test_page_seed` (`marker_position`, `quarter_automaton`), `test_corpus` (`words_once`), `test_word_link` (`lamac_hruba.read_lines`), `test_label_readback` a `box/test_report_progress` (`lamac` jako modul), `box/test_sources_parity` (srovnání s `fingerprints.readings` a `f66r_wheel_match`)
+- **delete 59 files, 534 tests**, from the measurement of 26 Oct altogether ~580 s: all `test_kostra*`, `test_sieve*`, `test_sito*`, `test_lamac*` except `test_lamac_api`, `_bootstrap`, `_dashboard`, `_metrics`, `_queue`, `_try`, `_view`, `test_solver_kolo*`, `test_reverzni_solver`, `test_wheel_programs`, `test_key_cap`, `test_night`, `test_facts`, `test_fingerprints*`, `test_f66r_stateful_wheel`, `test_inverse_sieve`, `test_native_sieve`, `test_seam_constraints`, `test_marker_position`, `test_quarter_automaton`, `test_wheel_part_gate`, `test_wheel_ring3_parts`, `test_wheel_assembly`, `test_bench_reading`, `test_verify_collect`
+- **51 stay** (they move with their subject), **9 go to the box** (`test_canon_alphabet`, `test_page_readings` → box/sources; `test_language_model*`, `test_cipher_units_slots` → box/language; `test_geo_readback_floor` → box/score; three from `tests/box`)
+- **split 10**: a test of a live module that also reaches into the archive: `test_lamac_queue` (`lamac.PUSH_EVERY`…, runs `lamac_verdict.py`), `test_bundle_subdir`, `test_lamac_view` (`lamac_hruba_rank`), `test_move_pool_outputs` (`verify_collect`), `test_page_seed` (`marker_position`, `quarter_automaton`), `test_corpus` (`words_once`), `test_word_link` (`lamac_hruba.read_lines`), `test_label_readback` and `box/test_report_progress` (`lamac` as a module), `box/test_sources_parity` (comparison with `fingerprints.readings` and `f66r_wheel_match`)
 
-Budoucí `tests/` po skupinách. Doby jsou z jednoho měření 26. 10. (x86, za běhu jiných agentek); testy psané později změřené nejsou.
+Future `tests/` by groups. The times are from one measurement of 26 Oct (x86, while other agents were running); tests written later have not been measured.
 
-| skupina | souborů | testů | unit s | integration s | neměřených souborů |
+| group | files | tests | unit s | integration s | unmeasured files |
 |---|---|---|---|---|---|
-| box (dnešní `tests/box`) | 13 | 100 | ? | ? | 13 |
-| box/sources | 3 | 50 | 11,3 | 0 | 0 |
-| box/language | 4 | 35 | 2,7 | 43 | 0 |
-| box/control | 1 | 3 | 3,6 | 22 | 0 |
+| box (today's `tests/box`) | 13 | 100 | ? | ? | 13 |
+| box/sources | 3 | 50 | 11.3 | 0 | 0 |
+| box/language | 4 | 35 | 2.7 | 43 | 0 |
+| box/control | 1 | 3 | 3.6 | 22 | 0 |
 | box/score | 1 | 2 | ? | ? | 1 |
 | bruteforcers/geo_readback | 5 | 111 | ? | ? | 5 |
 | bruteforcers/label_readback | 1 | 4 | ? | ? | 1 |
 | wheel_vm | 4 | 41 | ? | ? | 4 |
-| pool | 6 | 438 | 4,7 | 0 | 1 |
-| toplevel (runner) | 2 | 179 | 0,7 | 0 | 1 |
-| tools | 1 | 6 | 0,2 | 0 | 0 |
-| analysis (8 témat) | 27 | 262 | 1,1 | 0 | 23 |
+| pool | 6 | 438 | 4.7 | 0 | 1 |
+| toplevel (runner) | 2 | 179 | 0.7 | 0 | 1 |
+| tools | 1 | 6 | 0.2 | 0 | 0 |
+| analysis (8 topics) | 27 | 262 | 1.1 | 0 | 23 |
 
-Nad 60 s sám o sobě není žádný změřený test, který zůstává; nejdelší jsou `test_language_model` (integration 43 s) a `test_page_seed` (integration 22 s). Nad 60 s jsou jen testy ke smazání: `test_sito_stateful` (integration 174 s) a `test_lamac_sito` (73 s). 502 testů ve 48 souborech po 26. 10. změřených není; než se rozhodne o slow markeru, potřebují jeden běh `--durations` po skupinách (dnes jsem ho nepouštěla, běží pool).
+No measured test that stays is over 60 s on its own; the longest are `test_language_model` (integration 43 s) and `test_page_seed` (integration 22 s). Only tests slated for deletion are over 60 s: `test_sito_stateful` (integration 174 s) and `test_lamac_sito` (73 s). 502 tests in 48 files that were not measured after 26 Oct need one `--durations` run by groups before a decision about a slow marker (I did not run it today, the pool is running).
 
-## Odkazy v dokumentech
+## Links in documents
 
-- **Markdown odkazů do přesouvaných souborů je 0.** Všech 182 md odkazů do `scripts/` míří na `INDEX.md` a 12 tematických stránek. Ty zůstávají na místě, jen se přegenerují.
-- **Kódových cest `scripts/X.py` v md je 3 438 (na 612 souborů)**: 1 413 v běžných dokumentech, 309 v `remotefox/`, 1 076 v `docs/archiv`, 640 v tematických stránkách. `build_site` z nich dělá odkazy přes přesnou cestu; po přesunu přestanou odkazovat, chybu to nehodí. Místo přepisu stačí jedno pravidlo v `build_site`: `scripts/X.py` najít podle jména souboru v novém stromu. Na `remotefox/` se tak nesahá (bez jeho pokynu se tam nepíše).
-- Řetězce `scripts/X` v kódu: 216 (97 souborů), z toho 20 v tabulce původu obrázků v `build_site`.
+- **Markdown links into the files being moved: 0.** All 182 md links into `scripts/` point at `INDEX.md` and 12 topic pages. Those stay in place, they are only regenerated.
+- **Code paths `scripts/X.py` in md: 3,438 (in 612 files)**: 1,413 in ordinary documents, 309 in `remotefox/`, 1,076 in `docs/archiv`, 640 in the topic pages. `build_site` makes links of them through the exact path; after the move they stop linking, which throws no error. Instead of rewriting, one rule in `build_site` is enough: find `scripts/X.py` by file name in the new tree. `remotefox/` is thereby left alone (nothing is written there without his instruction).
+- Strings `scripts/X` in code: 216 (97 files), of which 20 in the origin table of pictures in `build_site`.
 
-## Proti seznamům z 26. 10.
+## Against the lists of 26 Oct
 
-- Skripty: z 535 tehdejších shoda archiv → archiv u 301. **86 tehdy živých jde do archivu**: hlavně rodiny hrubé síly, kostry, síta a solveru, které tehdy běžely, a generátory, které táhl `metrics` (teď řez). **38 tehdejších archivních je živých**: 34 figur a knihoven figur (26. 10. se figury braly jako archiv, pokud je nejmenovala tabulka `build_site`), `clean_sync`, `corpus_table`, `label_state`, `self_citation` (Timm, podlaha geometrického hledání). 70 skriptů je novějších než seznam.
-- Testy: 32 tehdy živých se maže (stejné rodiny), 5 tehdy archivních zůstává (`test_cipher_units_slots`, `test_seam_row_step`, `test_seam_table_canon`, `test_wheel_atlas`, `test_wheel_letter_turn`), 37 testů je novějších.
+- Scripts: of the 535 at that time, archive → archive agrees for 301. **86 that were live then go to the archive**: mainly the families of brute force, skeletons, sieves and solver that were running then, and the generators that `metrics` pulled in (now a cut). **38 that were archive then are live**: 34 figures and figure libraries (on 26 Oct figures were taken as archive unless `build_site` table named them), `clean_sync`, `corpus_table`, `label_state`, `self_citation` (Timm, the floor of the geometric search). 70 scripts are newer than the list.
+- Tests: 32 that were live then are deleted (the same families), 5 that were archive then stay (`test_cipher_units_slots`, `test_seam_row_step`, `test_seam_table_canon`, `test_wheel_atlas`, `test_wheel_letter_turn`), 37 tests are newer.
 
-## Co z toho plyne pro fázi 1
+## What follows for phase 1
 
-- Ploché importy (`import lines`) po přesunu do podsložek přestanou fungovat: změní se 469 importních hran v 271 živých souborech a 359 v testech. Buď balíčky (`from box.language import lines`), nebo `PYTHONPATH` přes všechny složky; je to rozhodnutí, ne mechanika.
-- Balík kódu pro pool nese jen `scripts/*.py`, `scripts/*.json` a `scripts/box/`, takže `bruteforcers/` a `wheel_vm/` v něm nejsou. `lamac_queue.SCRIPTS` skládá cestu jako `"../scripts/" + jméno` a úloha bez prefixu spouští `lamac.py` (archiv).
-- Tabulka původu obrázků v `build_site` jmenuje 10 skriptů, které jdou do archivu (`grille_figures`, `mark_figures`, `mechanism_figures`, `synthesis_figures`, `machine_prism`, `machines_*`, `f57v_device`, `wheel_periods`), a dalších sedm, které jdou do `figures/` a `box/`: 20 cest k přepisu, obrázky zůstanou.
+- Flat imports (`import lines`) stop working after the move into subfolders: 469 import edges in 271 live files and 359 in tests change. Either packages (`from box.language import lines`), or `PYTHONPATH` across all folders; this is a decision, not mechanics.
+- The code bundle for the pool carries only `scripts/*.py`, `scripts/*.json` and `scripts/box/`, so `bruteforcers/` and `wheel_vm/` are not in it. `lamac_queue.SCRIPTS` builds the path as `"../scripts/" + name` and a job without a prefix runs `lamac.py` (archive).
+- The origin table of pictures in `build_site` names 10 scripts that go to the archive (`grille_figures`, `mark_figures`, `mechanism_figures`, `synthesis_figures`, `machine_prism`, `machines_*`, `f57v_device`, `wheel_periods`), and seven more that go to `figures/` and `box/`: 20 paths to rewrite, the pictures stay.

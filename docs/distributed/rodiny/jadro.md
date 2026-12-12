@@ -1,40 +1,40 @@
-# Jádro slova jako písmeno nebo slabika
+# Word core as a letter or syllable
 
-## Myšlenka
+## Idea
 
-Slovo rukopisu má rám (začátek a koncovku) a jádro (vysoký znak a běh `e` mezi nimi). Rám je z velké části klíč, obsah je v jádru. Pak by posloupnost jader měla být jazyk: jedno jádro = jedno písmeno, nebo jedno jádro = slabika 1 až 3 písmen. Kolo k tomu není potřeba.
+A word of the manuscript has a frame (beginning and ending) and a core (the gallows and the run of `e` between them). The frame is largely key, the content is in the core. Then the sequence of cores should be language: one core = one letter, or one core = a syllable of 1 to 3 letters. The wheel is not needed for that.
 
-## Jak
+## How
 
-- Z každého slova rukou 2 a 3 se vezme jádro (`word_parts`, volné tvary sloučené).
-- Lamač hledá klíč jádro → 0 až 1 písmeno, nebo jádro → 0 až 3 písmena; jedno písmeno smí mít víc jader. Míra jsou bity na písmeno podle trigramů jazyka, za složitý klíč se platí.
-- **Nula**: jádra zpřeházená přes celý text (tytéž četnosti, bez pořadí), tři nuly.
-- Deset jazyků × písmeno a slabika = 20 běhů.
+- From every word of hands 2 and 3 the core is taken (`word_parts`, free forms merged).
+- The cracker searches for a key core → 0 to 1 letters, or core → 0 to 3 letters; one letter may have several cores. The measure is bits per letter by the trigrams of the language, a complex key is paid for.
+- **Null**: the cores shuffled across the whole text (the same frequencies, no order), three nulls.
+- Ten languages × letter and syllable = 20 runs.
 
-## Kontrola
+## Check
 
-Text jazyka napsaný jedno písmeno (slabika) na slovo, jádra přidělená podle četností; lamač musí dát aspoň 0,10 nad nulou a vrátit jádra k písmenům. Prošla v 15 z 20 běhů (zisk +0,20 až +0,69). V pěti (písmeno: střední francouzština, kastilština; slabika: kastilština, střední angličtina, raná nová horní němčina) dala kontrola zisk, ale klíč se k písmenům nevrátil; ty běhy jsou slabé.
+A text of the language written one letter (syllable) per word, the cores assigned by frequencies; the cracker has to give at least 0.10 above the null and return the cores to the letters. It passed in 15 of 20 runs (gain +0.20 to +0.69). In five (letter: Middle French, Castilian; syllable: Castilian, Middle English, Early New High German) the check gave a gain, but the key did not return to the letters; those runs are weak.
 
-## Co vyšlo
+## What came out
 
-Rukopis dává −0,01 až +0,05 bitu nad nulou, v rozpětí nul (0,002 až 0,018) nebo těsně nad ním, pod prahem 0,10. Rozluštěný text má ve slovníku jazyka 3 až 16 % slov.
+The manuscript gives −0.01 to +0.05 bits above the null, within the range of the nulls (0.002 to 0.018) or just above it, below the threshold 0.10. The deciphered text has 3 to 16 % of words in the dictionary of the language.
 
-Verdikt: **slabé, přepočítává se**: jádro z `lines.GLYPHS` a `word_parts` nad EVA ([audit](../../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) ř. 20). V abecedě kola s nulou, která drží rámy, zkouší totéž [rám je stav](ram_stav.md): `cap1` ne.
+Verdict: **weak, being recomputed**: the core from `lines.GLYPHS` and `word_parts` over EVA ([audit](../../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) l. 20). In the wheel alphabet with a null that holds the frames, [the frame is state](ram_stav.md) tries the same: `cap1` no.
 
-## Co z toho plyne pro stroj
+## What follows for the machine
 
-Jádro samo o sobě není písmeno ani slabika s pevným klíčem. Obsah je nejspíš v jádru jako celku spolu s tím, co nastavuje rám nebo řádek, nebo v jiné jednotce.
+The core by itself is neither a letter nor a syllable with a fixed key. The content is probably in the core as a whole together with what the frame or the line sets, or in another unit.
 
-## Meze
+## Limits
 
-- Nula drží jen četnosti jader, ne stránku ani šev.
-- Klíč je jeden na celý text; jádro, jehož význam se mění se stavem (stránkou, rámem), tím testem neprošlo.
+- The null holds only the frequencies of the cores, not the page or the seam.
+- The key is one for the whole text; a core whose meaning changes with the state (the page, the frame) did not pass this test.
 
-## Soubory a kódy
+## Files and codes
 
 - Script: `scripts/archive/lamac_jadro.py`.
-- Výpisy: `data/lamac_jadro_<jednotka>_<jazyk>_run.txt`.
-- FAKTA: I121 v [tabulkách měření](../../FAKTA.md).
-- Zápis s tabulkou všech 20 běhů: [jádro slova](../../archiv/EXPERIMENTY_do_2026-10-29.md#jadro-slova-jako-pismeno-nebo-slabika-i121).
+- Dumps: `data/lamac_jadro_<jednotka>_<jazyk>_run.txt`.
+- FAKTA: I121 in the [measurement tables](../../FAKTA.md).
+- Write-up with a table of all 20 runs: [word core](../../archiv/EXPERIMENTY_do_2026-10-29.md#jadro-slova-jako-pismeno-nebo-slabika-i121).
 
-Stav: **hotovo** (14. a 15. 10.).
+State: **done** (14 and 15 Oct).

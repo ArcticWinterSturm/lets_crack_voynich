@@ -1,41 +1,41 @@
-# Kolo jako přepisovací pravidla
+# Wheel as rewriting rules
 
-## Myšlenka
+## Idea
 
-Kolo nemusí být šifrovací stroj, který se otáčí; může to být tabulka. Dvojice, které na kole stojí u sebe, by byly pravidla „tohle piš místo tamtoho“: pár značek `o d` na prstencích 1 a 3 znamená `o` → `d`, a položka prstence 3 je tatáž věc jako místa řady sedmnácti, která stojí nad ní (RemoteFox 13. 10. nad první čtvrtinou: `ol` = `daiin`, `dr` = `otey`, `vx` = `ofchey`, `km` = `shes`). Když text pravidla zná, musí po přepisu vypadat víc jako slova knihy nebo jako jazyk než po přepisu zpřeházenou tabulkou.
+The wheel need not be a cipher machine that turns; it can be a table. The pairs that stand next to each other on the wheel would be rules "write this in place of that": a pair of marks `o d` on rings 1 and 3 means `o` → `d`, and an item of ring 3 is the same thing as the places of the row of seventeen that stand above it (RemoteFox 13 Oct over the first quadrant: `ol` = `daiin`, `dr` = `otey`, `vx` = `ofchey`, `km` = `shes`). If the text knows the rules, after the rewriting it must look more like words of the book or like language than after rewriting with a shuffled table.
 
-## Jak
+## How
 
-Dvě varianty.
+Two variants.
 
-- **Páry značek (I114).** Pár je pravidlo jednoho glyfu za jiný, uplatněné v začátku a jádru slova, oběma směry, samo i s dalšími páry do ±6 políček na témž prstenci. Míra: z přepsaných slov podíl těch, která v knize stojí. Nula: 200 náhodných párů z 15 nejčastějších glyfů. 24 testů.
-- **Tabulka po úhlu (I116).** Každá položka prstence 3 (a 1, 4) proti místům řady, jejichž střed leží v jejím oblouku. Osm hypotéz: prstenec 3, 1, 4, 3 a 1 dohromady, 3, 1 a 4 dohromady, střídavě liché a sudé slovo, podle třídy slova, podle čtvrtiny řádku. Přepis oběma směry: slovo knihy rovné položce → značky řady nad ní (A), nebo běh značek řady uvnitř slova → položka (B). Míra: bity textu pod jedním volným klíčem (lamač, 250 řádků rukou 2 a 3, 150 000 tahů), nižší je blíž jazyku. Nula: tatáž tabulka s položkami zpřeházenými mezi oblouky, dvě zpřeházení.
+- **Pairs of marks (I114).** A pair is a rule of one glyph for another, applied in the beginning and core of a word, in both directions, alone and with further pairs up to ±6 cells on the same ring. Measure: of the rewritten words, the share of those that stand in the book. Null: 200 random pairs of the 15 most frequent glyphs. 24 tests.
+- **Table by angle (I116).** Every item of ring 3 (and 1, 4) against the places of the row whose center lies in its arc. Eight hypotheses: ring 3, 1, 4, 3 and 1 together, 3, 1 and 4 together, alternating odd and even word, by word class, by quarter of the line. Rewriting in both directions: a word of the book equal to an item → marks of the row above it (A), or a run of marks of the row inside a word → item (B). Measure: bits of the text under one free key (cracker, 250 lines of hands 2 and 3, 150,000 moves), lower is closer to language. Null: the same table with the items shuffled among the arcs, two shufflings.
 
-## Kontrola
+## Check
 
-Zasazený text, který by pravidla znal, ani jedna varianta nemá; jedinou oporou je nula (náhodné páry, zpřeházená tabulka). Verdikt je proto „ne“ jen ve smyslu „nic nad nulou“.
+A planted text that would know the rules, neither variant has; the only support is the null (random pairs, shuffled table). The verdict is therefore "no" only in the sense "nothing above the null".
 
-## Co vyšlo
+## What came out
 
-- **Páry značek: ne.** Nejlepší `d` → `o` 0,50 (20. z 200 náhodných párů), `s` → `y` 0,55 (12.), `m` → `l` 0,61 (6., jen 105 slov); při 24 testech jsou dva pod 5 % čekané. Ostatní páry 0,01 až 0,28, uprostřed nuly (průměr 0,19, medián 0,10). Okna ±6 políček nepřidávají (−0,41 až +0,23, bez řádu).
-- **Tabulka po úhlu: ne.** Směr slovo → značky −0,05 až +0,04 bitu proti zpřeházené tabulce, směr běh značek → položka −0,07 až +0,09; obojí v rozpětí zpřeházených tabulek. Zasaženo 3 až 10 % slov (A), 150 až 330 běhů (B).
+- **Pairs of marks: no.** Best `d` → `o` 0.50 (20th of 200 random pairs), `s` → `y` 0.55 (12th), `m` → `l` 0.61 (6th, only 105 words); with 24 tests two are below 5 % expected. The other pairs 0.01 to 0.28, in the middle of the nulls (mean 0.19, median 0.10). Windows of ±6 cells add nothing (−0.41 to +0.23, no order).
+- **Table by angle: no.** The direction word → marks −0.05 to +0.04 bits against the shuffled table, the direction run of marks → item −0.07 to +0.09; both within the range of the shuffled tables. 3 to 10 % of words hit (A), 150 to 330 runs (B).
 
-Verdikt: **slabé, přepočítává se**: lamač před opravou 15. 10., bez zasazené kontroly, čtení nad EVA ([audit](../../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) ř. 16, 36).
+Verdict: **weak, being recomputed**: cracker before the fix of 15 Oct, without a planted check, reading over EVA ([audit](../../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) l. 16, 36).
 
-## Co z toho plyne pro stroj
+## What follows for the machine
 
-Dvojice na kole nejsou doslovná přepisovací pravidla, ani jako záměna glyfu, ani jako slovo ↔ značky řady. Zůstává, že skupina značek na prstencích 1 a 3 se slovem za ní je příklad pravidla švu (12 ze 14 skupin, I90): páry fungují jako „po této značce jde tento začátek“, ne jako „tohle místo tamtoho“. Páry se proto vracejí jako substituční tabulka za kolem v patře 4 [kostry](kostra.md).
+The pairs on the wheel are not literal rewriting rules, neither as a swap of a glyph nor as word ↔ marks of the row. What remains is that a group of marks on rings 1 and 3 with the word after it is an example of the seam rule (12 of 14 groups, I90): the pairs work as "after this mark goes this beginning", not as "this in place of that". The pairs therefore return as a substitution table behind the wheel in tier 4 of the [skeleton](kostra.md).
 
-## Meze
+## Limits
 
-- Páry: jen záměna jednoho glyfu v začátku a jádru; slovo knihy jako měřítko říká, co text zná, ne co je čitelné; prstenec 4 a střed nezkoušené.
-- Tabulka po úhlu: pravidla jen jako doslovný přepis, bez otočení kola; zasažena nejvýš desetina slov.
+- Pairs: only a swap of one glyph in the beginning and core; a word of the book as a yardstick says what the text knows, not what is readable; ring 4 and the center untried.
+- Table by angle: rules only as a literal rewriting, without turning the wheel; at most a tenth of words hit.
 
-## Soubory a kódy
+## Files and codes
 
-- Scripty: `scripts/archive/analysis/wheel_pair_rules.py`, `scripts/archive/analysis/wheel_table_rules.py`.
-- Výpisy: `data/results/2026-10-13_wheel_pair_rules/wheel_pair_rules_run.txt`, `data/wheel_table_rules_*_run.txt`.
-- FAKTA: I114, I116 v [tabulkách měření](../../FAKTA.md).
-- Zápisy: [páry značek](../../../remotefox/remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-kola-primitivni-prepisovaci-pravidla), [tabulka po úhlu](../../archiv/EXPERIMENTY_do_2026-10-29.md#kolo-jako-tabulka-pravidel-po-uhlu-osm-hypotez).
+- Scripts: `scripts/archive/analysis/wheel_pair_rules.py`, `scripts/archive/analysis/wheel_table_rules.py`.
+- Dumps: `data/results/2026-10-13_wheel_pair_rules/wheel_pair_rules_run.txt`, `data/wheel_table_rules_*_run.txt`.
+- FAKTA: I114, I116 in the [measurement tables](../../FAKTA.md).
+- Write-ups: [pairs of marks](../../../remotefox/remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-kola-primitivni-prepisovaci-pravidla), [table by angle](../../archiv/EXPERIMENTY_do_2026-10-29.md#kolo-jako-tabulka-pravidel-po-uhlu-osm-hypotez).
 
-Stav: **hotovo** (13. 10.).
+State: **done** (13 Oct).

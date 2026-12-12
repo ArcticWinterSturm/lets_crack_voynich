@@ -1,47 +1,47 @@
-# Nastav kolo podle znaku a čti
+# Set the wheel by a sign and read
 
-## Myšlenka
+## Idea
 
-Na několika místech rukopis dává dvojici „znak a slovo vedle něj“: znak před řádkem na f49v a f76r a první slovo řádku, znak sloupce f66r a slovo vedle, poslední značka skupiny na prstencích 1 a 3 kola a slovo za ní, písmeno navíc na začátku řádku a slovo pod ním. Kdyby znak říkal, jak nastavit kolo, pak kolo nastavené znakem A ukáže položku, ze které se dá vyčíst slovo B. Zadání RemoteFox 12. 10.: pustit na nastavení kola constraint solver, který teorie vyřazuje.
+In several places the manuscript gives a pair "a sign and the word next to it": the sign before a line on f49v and f76r and the first word of the line, the column sign of f66r and the word next to it, the last mark of a group on rings 1 and 3 of the wheel and the word after it, the extra letter at the start of a line and the word under it. If the sign said how to set the wheel, then a wheel set by sign A would show an item from which word B can be read. The brief from RemoteFox, 12 Oct: run a constraint solver on the setting of the wheel, which eliminates theories.
 
-## Jak
+## How
 
-Teorie je jedna volba z každého řádku:
+A theory is one choice from every row:
 
-- kde znak A stojí: řada sedmnácti (prstenec 2), její kopie 1 až 4, nebo prstenec 4;
-- proti čemu se otáčí: ukazatel `v` prstence 4, `vo` prstence 3, nakreslená počáteční čára (309°), nebo bez otočení;
-- co se otáčí: prstence 3 a 4 dohromady;
-- kde se čte: pevný prstenec 1 pod ukazatelem otočených prstenců, nebo otočený prstenec 3 pod pevnou značkou;
-- geometrie: nejbližší položka, každá položka v okně, každá položka čtvrtiny;
-- rys slova, který se porovnává: první glyf, poslední glyf, začátek, koncovka, první glyf jádra.
+- where sign A stands: the row of seventeen (ring 2), its copies 1 to 4, or ring 4;
+- against what it turns: the pointer `v` of ring 4, `vo` of ring 3, the drawn start line (309°), or no turn;
+- what turns: rings 3 and 4 together;
+- where it is read: the fixed ring 1 under the pointer of the turned rings, or the turned ring 3 under a fixed mark;
+- geometry: the nearest item, every item in a window, every item of the quadrant;
+- the feature of the word that is compared: first glyph, last glyph, beginning, ending, first glyph of the core.
 
-Celkem 825 konzistentních teorií. Teorie dává trefu, když rys slova B je týž rys přečtené položky. **Nula**: slova téhož zdroje zpřeházená mezi znaky; z = odstup tref od nuly. Teorie se řadí podle tref nad nulou na listech a kole (kde je A vypsané), kniha stojí vedle.
+825 consistent theories in all. A theory scores a hit when the feature of word B is the same feature of the item read. **Null**: the words of the same source shuffled among the signs; z = the distance of the hits from the null. The theories are ranked by hits above the null on the folios and the wheel (where A is written out), the book stands beside.
 
-## Kontrola
+## Check
 
-Páry vyrobené jednou teorií (náhodný znak řady A, slovo = položka, kterou teorie přečte): zasazená teorie vyjde v 60 ze 60 případů, z +14. Prostor je zdegenerovaný: 76 teorií má na kontrole z ≥ 3. **Prošla**, s tou výhradou.
+Pairs made by one theory (a random sign of the row A, word = the item that the theory reads): the planted theory comes out in 60 of 60 cases, from +14. The space is degenerate: 76 theories have z ≥ 3 on the check. **Passed**, with that caveat.
 
-## Co vyšlo
+## What came out
 
-- Listy a kolo: nejlepší teorie z +3,2 až +3,8 (trefy 3 z 19, 1 z 5, 4 z 25, 4 z 15), při 825 teoriích tedy náhoda.
-- Kniha (písmeno navíc, šev): až z +12, ale proti kolu s přeházenými položkami jen +1,3 až +3,0. Trefy dělá tabulka písmene navíc (E14), ne kolo.
+- Folios and wheel: the best theory z +3.2 to +3.8 (hits 3 of 19, 1 of 5, 4 of 25, 4 of 15), so with 825 theories chance.
+- Book (extra letter, seam): up to z +12, but against a wheel with shuffled items only +1.3 to +3.0. The hits are made by the table of the extra letter (E14), not by the wheel.
 
-Verdikt: **slabé, přepočítává se**: slova přes `extra_letter.read` a `lines.GLYPHS` nad EVA ([audit](../../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) ř. 18).
+Verdict: **weak, being recomputed**: words through `extra_letter.read` and `lines.GLYPHS` over EVA ([audit](../../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) l. 18).
 
-## Co z toho plyne pro stroj
+## What follows for the machine
 
-Znak vedle slova není nastavení kola, ze kterého se slovo přečte, na žádném z listů ani na kole. Znaky před řádky ani nic neříkají o celém řádku (I99, I104).
+A sign next to a word is not a setting of the wheel from which the word is read, on any of the folios or on the wheel. The signs before lines do not say anything about the whole line either (I99, I104).
 
-## Meze
+## Limits
 
-- Zdegenerovaný prostor (76 rovnocenných teorií na kontrole); malé zdroje (5 až 25 párů).
-- Jen otočení prstenců 3 a 4 dohromady, jen čtení jedné položky nebo okna.
+- Degenerate space (76 equivalent theories on the check); small sources (5 to 25 pairs).
+- Only turning of rings 3 and 4 together, only reading of one item or window.
 
-## Soubory a kódy
+## Files and codes
 
-- Scripty: `scripts/archive/wheel_pair_solver.py`, `scripts/archive/wheel_pair_solver_null.py`.
-- Výpisy: `data/results/2026-10-12_wheel_pair_solver/wheel_pair_solver_run.txt`, `data/results/2026-10-12_wheel_pair_solver_null/wheel_pair_solver_null_run.txt`.
-- FAKTA: I100 v [tabulkách měření](../../FAKTA.md).
-- Zápis: [nastavení kola podle znaku](../../../remotefox/remotefox_analyza_kola_pokusy.md#vyrabi-nektere-nastaveni-kola-podle-znaku-slovo-vedle-nej).
+- Scripts: `scripts/archive/wheel_pair_solver.py`, `scripts/archive/wheel_pair_solver_null.py`.
+- Dumps: `data/results/2026-10-12_wheel_pair_solver/wheel_pair_solver_run.txt`, `data/results/2026-10-12_wheel_pair_solver_null/wheel_pair_solver_null_run.txt`.
+- FAKTA: I100 in the [measurement tables](../../FAKTA.md).
+- Write-up: [setting the wheel by a sign](../../../remotefox/remotefox_analyza_kola_pokusy.md#vyrabi-nektere-nastaveni-kola-podle-znaku-slovo-vedle-nej).
 
-Stav: **hotovo** (12. 10.).
+State: **done** (12 Oct).

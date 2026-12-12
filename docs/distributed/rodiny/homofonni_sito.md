@@ -1,53 +1,53 @@
-# Homofonní síto
+# Homophonic sieve
 
-## Myšlenka
+## Idea
 
-[Síto programů](sito.md) šifruje každé písmeno vždy touž položkou kola. Na startovním kruhu se ale texty opakují (`l` stojí 5×, `r`, `s`, `y` 3×), takže písař mohl mít pro jedno písmeno víc položek a střídat je. Kdyby to byla ta šifra, francouzština zašifrovaná s homofony se musí rukopisu podobat víc než bez nich. Volba podle předchozího písmene nebo místa ve slově je zároveň nejmenší šifra se stavem: kolo stojí, ale co se napíše, závisí na tom, co bylo před tím. Otázku položil RemoteFox 16. 10.
+The [sieve of programs](sito.md) always enciphers every letter by the same item of the wheel. On the starting circle, however, the texts repeat (`l` stands 5×, `r`, `s`, `y` 3×), so the scribe could have had several items for one letter and alternated them. If that were the cipher, French enciphered with homophones has to resemble the manuscript more than without them. Choosing by the previous letter or by the place in the word is at the same time the smallest cipher with state: the wheel stands still, but what is written depends on what came before. The question was put by RemoteFox on 16 Oct.
 
-## Jak
+## How
 
-- Písmeno smí mít 2 (H2) nebo 3 (H3) položky startovního kruhu, vybrané z opakovaných textů kruhu.
-- Položka se volí třemi způsoby: dokola (`cycle`), podle předchozího písmene (`prev`), podle místa ve slově (`pos`).
-- Programy: 29 298 programů prvního seznamu síta, které vyšly nad nulou; řez 2/3, stará francouzština. To je 6 variant × 29 298 programů.
-- Míra, brána a nula jako v sítu: 36 měr rukopisu a podíl slov knihy, nula je tentýž program na kole se zamíchanými texty prstenců.
-- Pravidlo předem: varianta vyhrává, když nejlepší zisk měr nebo slov knihy převýší síto bez homofonů na týchž programech a řezu.
+- A letter may have 2 (H2) or 3 (H3) items of the starting circle, chosen from the repeated texts of the circle.
+- The item is chosen in three ways: round-robin (`cycle`), by the previous letter (`prev`), by the place in the word (`pos`).
+- Programs: 29,298 programs of the first list of the sieve that came out above the null; cut 2/3, Old French. That is 6 variants × 29,298 programs.
+- The measure, gate and null as in the sieve: 36 measures of the manuscript and the share of words of the book, the null is the same program on a wheel with shuffled ring texts.
+- Rule in advance: a variant wins if the best gain of measures or of words of the book exceeds the sieve without homophones on the same programs and cut.
 
-## Kontrola
+## Check
 
-Zasazená šifra s homofony dá 28 až 31 ze 36 měr (bez homofonů 23 v témže běhu). Měří se ale proti vlastní referenci (třetiny zasazeného textu), ne proti rukopisu: kontrola říká, že síto homofonní šifru pozná, ne že by mohla padnout do rozpětí rukopisu. Kontrola na neviděném textu (I127) prošla pro síto jako celek, ne zvlášť pro homofony.
+A planted cipher with homophones gives 28 to 31 of 36 measures (without homophones 23 in the same run). It is measured, however, against its own reference (thirds of the planted text), not against the manuscript: the check says that the sieve recognizes a homophonic cipher, not that it could fall within the range of the manuscript. The check on an unseen text (I127) passed for the sieve as a whole, not separately for homophones.
 
-## Co vyšlo
+## What came out
 
-| varianta | nad nulou | nejlepší zisk měr | slova knihy nad nulou |
+| variant | above the null | best gain of measures | words of the book above the null |
 |---|---|---|---|
-| H2 `cycle` | 6 896 z 19 968 | +8 (9 ze 36 proti 1) | +16,8 b. (18,6 % proti 1,8 %) |
-| H2 `prev` | 5 900 z 19 187 | +7 (9 ze 36 proti 2) | +17,1 b. (20,2 % proti 3,1 %) |
-| H2 `pos` | 5 690 z 18 612 | +8 (10 ze 36 proti 2) | +16,4 b. (22,4 % proti 5,9 %) |
-| H3 `cycle` | 6 614 z 20 262 | +7 (7 ze 36 proti 0) | +17,8 b. (20,0 % proti 2,2 %) |
-| H3 `prev` | 6 005 z 19 586 | +7 (10 ze 36 proti 3) | +17,8 b. (20,0 % proti 2,2 %) |
-| H3 `pos` | 5 782 z 18 790 | +7 (11 ze 36 proti 4) | +21,6 b. (25,4 % proti 3,8 %) |
-| bez homofonů, v1, řez 2/3 | 9 499 z 31 853 | +8 (10 ze 36 proti 2) | +26,1 b. (28,2 % proti 2,1 %) |
+| H2 `cycle` | 6,896 of 19,968 | +8 (9 of 36 against 1) | +16.8 b. (18.6 % against 1.8 %) |
+| H2 `prev` | 5,900 of 19,187 | +7 (9 of 36 against 2) | +17.1 b. (20.2 % against 3.1 %) |
+| H2 `pos` | 5,690 of 18,612 | +8 (10 of 36 against 2) | +16.4 b. (22.4 % against 5.9 %) |
+| H3 `cycle` | 6,614 of 20,262 | +7 (7 of 36 against 0) | +17.8 b. (20.0 % against 2.2 %) |
+| H3 `prev` | 6,005 of 19,586 | +7 (10 of 36 against 3) | +17.8 b. (20.0 % against 2.2 %) |
+| H3 `pos` | 5,782 of 18,790 | +7 (11 of 36 against 4) | +21.6 b. (25.4 % against 3.8 %) |
+| without homophones, v1, cut 2/3 | 9,499 of 31,853 | +8 (10 of 36 against 2) | +26.1 b. (28.2 % against 2.1 %) |
 
-Žádná varianta síto bez homofonů nepřekoná: měr +7 až +8 proti +8, slova knihy o 4,5 až 9,7 bodu níž. Stav (`prev`, `pos`) nedá víc než prosté střídání (`cycle`).
+No variant beats the sieve without homophones: measures +7 to +8 against +8, words of the book 4.5 to 9.7 points lower. State (`prev`, `pos`) does not give more than plain alternation (`cycle`).
 
-Verdikt: **ne** pro rodinu „písmeno = jedna z 2 až 3 položek, kolo otočené jen na stránku a řádek“.
+Verdict: **no** for the family "letter = one of 2 to 3 items, the wheel turned only to the page and line".
 
-## Co z toho plyne pro stroj
+## What follows for the machine
 
-Homofony na startovním kruhu ani nejmenší stav (volba podle předchozího písmene nebo místa ve slově) z francouzštiny text tvaru rukopisu nevyrobí. Chybějící tvar rukopisu tedy nedělá to, že by kolo mělo pro písmeno jen jednu položku; další krok je kolo, které se během psaní otáčí ([síto se stavem](sito_stavove.md)).
+Homophones on the starting circle, or the smallest state (choice by the previous letter or the place in the word), do not make a text of the shape of the manuscript out of French. So what the manuscript's shape lacks is not due to the wheel having only one item for a letter; the next step is a wheel that turns while writing ([sieve with state](sito_stavove.md)).
 
-## Meze
+## Limits
 
-- Jen řez 2/3, jen stará francouzština, jen programy prvního seznamu nad nulou.
-- Homofony jen pro písmena, jejichž text se na startovním kruhu opakuje.
-- U 5 773 až 6 324 programů na variantu neprojde branou vlastní nula; ty jsou bez verdiktu.
-- 36 měr měří tvar textu, ne mechanismus (I128).
+- Only cut 2/3, only Old French, only programs of the first list above the null.
+- Homophones only for letters whose text repeats on the starting circle.
+- For 5,773 to 6,324 programs per variant the gate of their own null does not pass; those are without a verdict.
+- 36 measures measure the shape of the text, not the mechanism (I128).
 
-## Soubory a kódy
+## Files and codes
 
-- Script: `scripts/archive/lamac_sito.py` (`--homophones`, `--choose`, `--tag`), seznam programů `data/wheel_programs_list_v1_nad_nulou.jsonl`.
-- Výpisy: `data/pool/lamac_sito_*of30_ofr_c23_h*_run.txt`.
-- FAKTA: I124 v [tabulkách měření](../../FAKTA.md).
-- Zápis: [homofonní síto](../../archiv/EXPERIMENTY_do_2026-10-29.md#homofonni-sito-i124).
+- Script: `scripts/archive/lamac_sito.py` (`--homophones`, `--choose`, `--tag`), program list `data/wheel_programs_list_v1_nad_nulou.jsonl`.
+- Dumps: `data/pool/lamac_sito_*of30_ofr_c23_h*_run.txt`.
+- FAKTA: I124 in the [measurement tables](../../FAKTA.md).
+- Write-up: [homophonic sieve](../../archiv/EXPERIMENTY_do_2026-10-29.md#homofonni-sito-i124).
 
-Stav: **hotovo** (16. 10.).
+State: **done** (16 Oct).

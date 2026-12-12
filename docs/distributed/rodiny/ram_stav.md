@@ -1,50 +1,50 @@
-# Rám je stav, jádro je obsah
+# The frame is state, the core is content
 
-## Myšlenka
+## Idea
 
-Prstenec 3 píše `okeeod` → `lkeeol` → `dkedar` (prstenec 1 nad ním `rkedam`): jedno jádro (`k` a běh `e`), přední rámy `o l d r` jsou místa 1 až 4 řady sedmnácti po pořádku, zadní rámy `od ol dar dam`. Písař píše jednotku otevřeného textu jako jádro (pevný klíč) a rám podle toho, kde kolo stojí; místo se posouvá po řádku (I95) a na novém řádku začíná znovu. Luštit = číst jádra klíčem, rám je jen stav.
+Ring 3 writes `okeeod` → `lkeeol` → `dkedar` (ring 1 above it `rkedam`): one core (`k` and a run of `e`), the front frames `o l d r` are places 1 to 4 of the row of seventeen in order, the back frames `od ol dar dam`. The scribe writes a unit of the plaintext as the core (fixed key) and the frame according to where the wheel stands; the place moves along the line (I95) and starts again on a new line. To decipher = to read the cores with a key, the frame is only state.
 
-## Jak
+## How
 
-- Rukopis v abecedě kola podle kanonu (`canon_alphabet.unit_readings`): `ee` dvě `e`, znak v lavici `e` + znak + `e` v libovolném pořadí, lavice se `s`, `r` nebo `d` devět čtení, rodina `a` jedna jednotka, holé `c` před vysokým znakem načatá lavice, `k`/`t` a `p`/`f` zvlášť, `q` se nechává. Slovo jednoho zápisu bere čtení jádra, které nejčastěji píšou jednoznačná slova knihy.
-- **Jádro** = úsek od prvního do posledního vysokého znaku nebo lavice se znakem, s během `e` vedle něj; před ním přední rám, za ním zadní. Slovo bez vysokého znaku a lavice: jádro je první běh `e`, jinak prázdné jádro.
-- Ruce 2 a 3: 2 277 řádků, 22 064 slov, 441 typů jádra, prázdné jádro 24,7 %.
-- **Lamač:** posloupnost jader všech slov v pořadí, řádky celé, pod trigramy jazyka (`lamac.Scorer`). `cap1`: jádro → 0 nebo 1 písmeno, písmeno nejvýš na jednom jádru; `cap2`: písmeno nejvýš na dvou jádrech; `unit`: 1 až 3 písmena na jádro; `frame`: klíč zvlášť pro každou třídu předního rámu.
-- **Nula:** jádra zamíchaná jen mezi slovy téže ruky se stejným předním rámem a stejným místem v řádku (místa od 8 jako jedno). Drží rámy, šev, místo v řádku, stránky, prázdná jádra a počet každého typu jádra. 4 losy, 400 000 tahů.
-- **Skóre:** zisk = bity na jádro nuly − bity na jádro textu (jako s3b). Předpověď „platí“: zisk aspoň 3× rozpětí losů nuly a nad +0,05.
-- 9 jazyků: latina, kastilština, raná nová horní němčina, střední francouzština, středověká italština, střední angličtina, střední horní němčina, okcitánština, stará čeština.
+- The manuscript in the wheel alphabet by the canon (`canon_alphabet.unit_readings`): `ee` two `e`, a sign in the bench `e` + sign + `e` in any order, bench with `s`, `r` or `d` nine readings, family `a` one unit, bare `c` before a gallows a begun bench, `k`/`t` and `p`/`f` separately, `q` is left. A word of one spelling takes the reading of the core that unambiguous words of the book write most often.
+- **Core** = the stretch from the first to the last gallows or bench with a sign, with a run of `e` beside it; before it the front frame, after it the back one. A word without a gallows and bench: the core is the first run of `e`, otherwise an empty core.
+- Hands 2 and 3: 2,277 lines, 22,064 words, 441 types of core, empty core 24.7 %.
+- **Cracker:** the sequence of cores of all words in order, whole lines, under the trigrams of the language (`lamac.Scorer`). `cap1`: core → 0 or 1 letter, a letter on at most one core; `cap2`: a letter on at most two cores; `unit`: 1 to 3 letters per core; `frame`: a key separately for every class of the front frame.
+- **Null:** cores shuffled only among words of the same hand with the same front frame and the same place in the line (places from 8 as one). It holds frames, seam, place in the line, pages, empty cores and the count of every type of core. 4 draws, 400,000 moves.
+- **Score:** gain = bits per core of the null − bits per core of the text (as in s3b). Prediction "holds": gain at least 3× the range of the draws of the null and above +0.05.
+- 9 languages: Latin, Castilian, Early New High German, Middle French, medieval Italian, Middle English, Middle High German, Occitan, Old Czech.
 
-## Kontrola
+## Check
 
-Skutečné řádky a rámy vzorku, jádra nahrazená textem jazyka drženým stranou: jedno písmeno na slovo s jádrem pevným klíčem písmeno → jádro, podíl F slov jako výplň (jádro z rukopisu bez písmene), 4 % jader špatně, 2 % písmen vynechaných. Navíc rukopis s jádry jednou zamíchanými jako v nule (zisk má být ~0).
+The real lines and frames of the sample, the cores replaced by a text of the language held aside: one letter per word with the core by a fixed key letter → core, share F of words as filler (core from the manuscript without a letter), 4 % of cores wrong, 2 % of letters omitted. In addition the manuscript with the cores shuffled once as in the null (gain should be ~0).
 
-- **`cap1` prošla.** Latina: F 0,3 +0,220, 14 ze 16 nejčastějších písmen zpět; F 0,5 +0,085 (rozpětí 0,014), 13 ze 16; zamíchaná jádra +0,003. Ostatních 8 jazyků: F 0,3 prošla v 8 z 8 (+0,095 až +0,313), F 0,5 v 5 z 8, zamíchaná jádra nic v 8 z 8.
-- **`cap2` a `unit` neprošly:** skóre dá klíči zhroucenému na častá písmena 3,65 bitu na jádro, zasazenému klíči 4,22.
-- **`frame` neprošla:** F 0,5 +0,046, 3 ze 16 písmen; zamíchaná jádra +0,019 při rozpětí 0,054.
+- **`cap1` passed.** Latin: F 0.3 +0.220, 14 of the 16 most frequent letters back; F 0.5 +0.085 (range 0.014), 13 of 16; shuffled cores +0.003. The other 8 languages: F 0.3 passed in 8 of 8 (+0.095 to +0.313), F 0.5 in 5 of 8, shuffled cores nothing in 8 of 8.
+- **`cap2` and `unit` failed:** the score gives a key collapsed to the frequent letters 3.65 bits per core, the planted key 4.22.
+- **`frame` failed:** F 0.5 +0.046, 3 of 16 letters; shuffled cores +0.019 at a range of 0.054.
 
-## Co vyšlo
+## What came out
 
-Rukopis, `cap1`: zisk −0,019 až +0,011 při rozpětí nul 0,003 až 0,011, ve všech 9 jazycích v rozpětí (latina −0,006, kastilština −0,019, střední francouzština +0,008, středověká italština +0,011). Přečtený proud je kaše (latina `sssis esses sssui …`).
+Manuscript, `cap1`: gain −0.019 to +0.011 at a range of the nulls 0.003 to 0.011, in all 9 languages within the range (Latin −0.006, Castilian −0.019, Middle French +0.008, medieval Italian +0.011). The stream read is mush (Latin `sssis esses sssui …`).
 
-Verdikt: **ne** pro `cap1` (jádro = jedno písmeno pevným klíčem, rám jen stav); `cap2`, `unit` a `frame` bez verdiktu (kontrola neprošla).
+Verdict: **no** for `cap1` (core = one letter by a fixed key, frame only state); `cap2`, `unit` and `frame` without a verdict (check failed).
 
-Varianta `shift` (25. a 26. 10., [I191](../../archiv/EXPERIMENTY_do_2026-10-29.md#ram-je-stav-jadro-cte-klic-otoceny-po-tride-ramu-i191)): jeden klíč jádro → buňka, buňky seřazené po řadě, po prstenci 3 nebo v mřížce znak × počet `e`, klíč otočený o posun podle třídy předního rámu. Kontrola čte zasazený text do 60 % slov výplně a zamíchané pořadí buněk padá (1 ze 16 písmen); rukopis ve všech 29 bězích (ruce 1 až 3, ruce 2+3 v 9 jazycích, pět stránek, stránky zvlášť) v nule: **ne do 60 % výplně**, nad tím je test slepý (rukopis v režimu I140 nejde od nuly odlišit). Pevný klíč v téže kostře čte zasazený text do 50 % výplně; podmínka „zasazený klíč musí projít“ u částečné šifry přefitování neměří.
+Variant `shift` (25 and 26 Oct, [I191](../../archiv/EXPERIMENTY_do_2026-10-29.md#ram-je-stav-jadro-cte-klic-otoceny-po-tride-ramu-i191)): one key core → cell, the cells ordered along the row, along ring 3 or in a grid sign × number of `e`, the key turned by a shift according to the class of the front frame. The check reads a planted text up to 60 % of filler words and a shuffled order of cells fails (1 of 16 letters); the manuscript in all 29 runs (hands 1 to 3, hands 2+3 in 9 languages, five pages, pages separately) in the null: **no up to 60 % filler**, above that the test is blind (the manuscript in the mode of I140 cannot be told from the null). A fixed key in the same skeleton reads a planted text up to 50 % filler; the condition "the planted key must pass" does not measure overfitting for a partial cipher.
 
-## Co z toho plyne pro stroj
+## What follows for the machine
 
-Jádro samo, čtené jedním klíčem přes celou knihu, jazyk nenese, ani když se rám bere jako stav a nula drží rámy, šev i místo v řádku. Obsah tedy buď mění význam se stavem jinak než výměnou celé tabulky, nebo není v jádru jako jedno písmeno.
+The core by itself, read by one key across the whole book, does not carry language, even when the frame is taken as state and the null holds frames, seam and place in the line. So the content either changes meaning with the state otherwise than by swapping a whole table, or is not in the core as a single letter.
 
-## Meze
+## Limits
 
-- Klíč je jeden pro celou knihu; homofony a klíč po třídě rámu bez prošlé kontroly.
-- Řez jádra je pevný (první až poslední vysoký znak nebo lavice); jádro jako celek s rámem (víc písmen) jen ve variantě `unit`, která kontrolou neprošla.
-- F 0,5 prošla jen v 6 z 9 jazyků; řidší šifra může propadnout.
+- The key is one for the whole book; homophones and a key by frame class without a passed check.
+- The cut of the core is fixed (first to last gallows or bench); the core as a whole with the frame (several letters) only in the variant `unit`, which failed the check.
+- F 0.5 passed only in 6 of 9 languages; a sparser cipher may fail.
 - FAKTA I149.
 
-## Soubory a kódy
+## Files and codes
 
 - Script: `scripts/archive/lamac_ramstav.py` (`--check`, `--variant cap1|cap2|unit|frame`).
-- Výpisy: kontrola latiny `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/lamac_ramstav_check_run.txt`, kontroly ostatních jazyků `data/lamac_ramstav_check_cap1_<jazyk>_<plant>_run.txt`, rukopis `data/lamac_ramstav_cap1_<jazyk>_run.txt`, souhrn všech 9 jazyků `data/results/2026-10-21_ramstav_check/ramstav_check_0627.txt`.
-- Starší test jádra ve čtení před kanonem: [jádro slova](jadro.md) (I121).
+- Dumps: Latin check `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/lamac_ramstav_check_run.txt`, checks of the other languages `data/lamac_ramstav_check_cap1_<jazyk>_<plant>_run.txt`, manuscript `data/lamac_ramstav_cap1_<jazyk>_run.txt`, summary of all 9 languages `data/results/2026-10-21_ramstav_check/ramstav_check_0627.txt`.
+- An older test of the core in the reading before the canon: [word core](jadro.md) (I121).
 
-Stav: **hotovo** pro `cap1` (21. 10.) a `shift` (26. 10.).
+State: **done** for `cap1` (21 Oct) and `shift` (26 Oct).

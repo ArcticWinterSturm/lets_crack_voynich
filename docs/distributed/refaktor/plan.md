@@ -1,103 +1,103 @@
-# Refaktoring scripts/ a data/: plán
+# Refactoring scripts/ and data/: plan
 
-Stav 29. 10. 2026. Manifest skriptů: [manifest_souhrn.md](manifest_souhrn.md) (data v `manifest.toml`). Manifest dat: [data_souhrn.md](data_souhrn.md) (D0), data v `data_manifest.toml` (přepočtený pro D1), mapa přesunu `data_moves.tsv`.
+State of 29 Oct 2026. Script manifest: [manifest_souhrn.md](manifest_souhrn.md) (data in `manifest.toml`). Data manifest: [data_souhrn.md](data_souhrn.md) (D0), data in `data_manifest.toml` (recomputed for D1), move map `data_moves.tsv`.
 
-## Proč (RemoteFox 29. 10. 2026)
+## Why (RemoteFox 29 Oct 2026)
 
-- „ve scripts je nablito na toplevelu stovky scriptu. chtel bych to rozdelit a strukturovat“
-- „aby se v tom i ja vyznal a aby to i pro subagenty bylo jasne strukturovany a prehledny, aby se zahodil balast historie tohohle mesice“
-- „rad bych se zacal trochu vic norit do kodu, zatim je to 100% vibecoded a architektonicky nam to trochu pada na hlavu“
-- Boxy: „zadny agent nemusel vymyslet standardni komponenty a mohl je proste importovat“; nový lamač „importuje nacitani voynichstiny, pichne do toho svuj teorem overovac jako kod, pichne do toho progress bar a checkovani vystupu“.
-- `analysis/`: „jedno misto kde jsou vsechny analyzy co delame modernima zpusobama nad mnou zvalidovanyma strankama … soucasny pohled formou kodu na voynicha“.
-- Archiv: „to ze archiv prestane jit spustit je ok“.
-- Testy: „chci aby agenti mohli pridat kod a spustit jen relativne maly subset testu co skonci pod pet minut“; „nema smysl pri pridani bruteforceru testovat znova nacitace abecedy … uz odladeny komponenty“.
-- Data: „slozky po datumech ve kterych je jasny readme co to bylo, co to zmerilo, co je vysledek, mozna odkaz na script nebo bruteforcer“; `results/yyyy-mm-dd_jmeno/`, případně `results/yyyy-mm-dd_rodina/yyyy-mm-dd_jmeno/`; „data asi nemaj bejt v gitu. vysledky pokud jsou maly muzou byt“.
-- VM a zdroje přepínají výklad abecedy (TODO T128, [zadání VM2](../vm/wheel_vm2_zadani_2026-10-29.md)); VM zůstává mimo box, na toplevelu `scripts/`.
+- "scripts has hundreds of scripts dumped in the toplevel. i'd like to split it up and structure it"
+- "so that i can find my way around it and so that it's clearly structured and easy to survey for the subagents too, so that the ballast of this month's history gets thrown out"
+- "i'd like to start digging into the code a bit more, so far it's 100% vibecoded and architecturally it's starting to fall on our heads"
+- Boxes: "no agent has to invent standard components and could simply import them"; the new cracker "imports the loading of voynichese, plugs its theorem verifier into it as code, plugs a progress bar into it and the output checking".
+- `analysis/`: "one place where all the analyses we do in modern ways over the pages validated by me are … the current view of the voynich in the form of code".
+- Archive: "it's ok that the archive stops being runnable".
+- Tests: "i want agents to be able to add code and run only a relatively small subset of tests that finishes in under five minutes"; "it makes no sense to test the alphabet loaders again when adding a bruteforcer … already debugged components".
+- Data: "folders by date with a clear readme of what it was, what it measured, what the result is, maybe a link to the script or bruteforcer"; `results/yyyy-mm-dd_name/`, possibly `results/yyyy-mm-dd_family/yyyy-mm-dd_name/`; "data probably shouldn't be in git. results if they are small can be".
+- The VM and sources switch the reading of the alphabet (TODO T128, [VM2 brief](../vm/wheel_vm2_zadani_2026-10-29.md)); the VM stays outside the box, in the top level of `scripts/`.
 
-## Cílový strom
+## Target tree
 
 ```
 scripts/
-  lamac_queue.py        runner (systemd unity na strojích ho volají touto cestou)
-  box/                  knihovna: sources, wheel, language, plaintext, score, control, report, memory, job, native
-  bruteforcers/<jméno>/ lamač = README + ověřovač teorému; zbytek z box
-  analysis/<téma>/      živé analýzy nad kanonem a jeho čteními
-  wheel_vm/             VM (beze změny do VM2)
+  lamac_queue.py        runner (the systemd units on the machines call it by this path)
+  box/                  library: sources, wheel, language, plaintext, score, control, report, memory, job, native
+  bruteforcers/<name>/  cracker = README + theorem verifier; the rest from box
+  analysis/<topic>/     live analyses over the canon and its readings
+  wheel_vm/             VM (unchanged until VM2)
   pool/ figures/ tools/ glyphs/ plants/
-  archive/ archive/analysis/   zamrzlý doklad, nespustitelný, README s řádkem na skript
-tests/                  zrcadlí strom; agent pouští jen testy svého kódu
-data/results/yyyy-mm-dd_jmeno/   README (co, míra, výsledek, skript, commit, FAKTA) + výpisy
+  archive/ archive/analysis/   frozen evidence, not runnable, README with a line per script
+tests/                  mirrors the tree; an agent runs only the tests of her code
+data/results/yyyy-mm-dd_name/   README (what, measure, result, script, commit, FAKTA) + dumps
 ```
 
-## Rozhodnutí
+## Decisions
 
-| bod | rozhodnutí | proč |
+| item | decision | why |
 |---|---|---|
-| archiv | zamrzlý, nespustitelný; testy archivu do `tests/archive/`, pytest je nesbírá (RemoteFox: „testy asi můžeme přesunout do archivu taky, nemusíme je mazat“) | starý fakt se reprodukuje checkoutem commitu |
-| importy | absolutní z kořene `scripts/` (`from box.language import lines`), každá složka balík, `PYTHONPATH=../scripts` beze změny | jedno pravidlo; žádné `PYTHONPATH` přes všechny složky (kolize jmen, skrytá struktura) |
-| runner | zůstává na toplevelu | přesun = přepsat unity na strojích; samostatně po review (T130) |
-| pool | balík nese všechny živé podsložky; mapa runneru s cestami; úloha bez prefixu = chyba (dnes spouští `lamac.py`, ten jde do archivu) | fail loud |
-| odkazy v dokumentech | po každém přesunu se cesty (`scripts/X.py`, `data/…`) v dokumentech i `remotefox/` přepíšou podle manifestu (RemoteFox: „dokumenty i remotefox/ můžeš přepsat pokud jde o nějaké odkazy“); chybějící cíl = chyba buildu | agentky čtou markdown ze souborů, ne z webu: mapa jen v buildu by jim nechala staré cesty |
-| `wheel_vm_power_merge` | zůstává ve `wheel_vm/` | `wheel_vm*` zamčené do VM2 |
-| `verify_collect` | archiv | ověřuje jen checkpointy síta; obchůzka ve skillu se upraví |
-| `fingerprints` | archiv | kanonická čtečka je `box.sources`; skill `voynich` (Kanon, bod 3) se upraví |
-| výstupy | `data/results/…`; `checkpoints/`, `pool/`, `try/` zůstávají | píše do nich runner na strojích |
-| testy | strom testů zrcadlí kód; skupina pod 5 min; celá sada při slévání do `main` | odladěné komponenty se znova netestují |
+| archive | frozen, not runnable; archive tests go to `tests/archive/`, pytest does not collect them (RemoteFox: "we can probably move the tests to the archive too, we don't have to delete them") | an old fact is reproduced by checking out the commit |
+| imports | absolute from the root of `scripts/` (`from box.language import lines`), every folder a package, `PYTHONPATH=../scripts` unchanged | one rule; no `PYTHONPATH` across all folders (name collisions, hidden structure) |
+| runner | stays in the top level | moving = rewriting the units on the machines; separately after review (T130) |
+| pool | the bundle carries all live subfolders; runner map with paths; a job without a prefix = error (today it runs `lamac.py`, which goes to the archive) | fail loud |
+| links in documents | after each move the paths (`scripts/X.py`, `data/…`) in documents and `remotefox/` are rewritten according to the manifest (RemoteFox: "you can rewrite the documents and remotefox/ if it's about some links"); a missing target = build error | agents read markdown from files, not from the web: a map only in the build would leave them with the old paths |
+| `wheel_vm_power_merge` | stays in `wheel_vm/` | `wheel_vm*` locked until VM2 |
+| `verify_collect` | archive | verifies only sieve checkpoints; the oversight round in the skill is adjusted |
+| `fingerprints` | archive | the canonical reader is `box.sources`; the skill `voynich` (Canon, point 3) is adjusted |
+| outputs | `data/results/…`; `checkpoints/`, `pool/`, `try/` stay | the runner on the machines writes into them |
+| tests | the test tree mirrors the code; a group under 5 min; the whole suite when merging into `main` | debugged components are not tested again |
 
-## Baterie analýz (cíl fáze 3a)
+## Battery of analyses (goal of phase 3a)
 
-RemoteFox 29. 10.: „ty analysis scripty by mozna melo jit nejak pustit vsechny. vsechny vrati nejaky vysledky. collector vezme vsechny vysledky a dumpne je do dvou souboru analysis_results.toml pro vas a analysis.md pro me, ktery bude nekde ve strance. to je ten pohled statistikou a analyzama na voynich. kdyz zformujeme novou hypotezu o interpretaci abecedy, nebo udelame cisty prepis stranek s chybama, tak to proste pustime znova, prectem si vysledky a dal s nima pracujeme“.
+RemoteFox 29 Oct: "those analysis scripts should maybe be runnable all at once somehow. all of them return some results. a collector takes all the results and dumps them into two files, analysis_results.toml for you and analysis.md for me, which will be somewhere in the page. that's the view of voynich through statistics and analyses. when we form a new hypothesis about the interpretation of the alphabet, or make a clean transcription of pages with errors, we just run it again, read the results and keep working with them".
 
-- Smlouva: každá analýza `run(sources) -> Result`; `sources` = `box.sources` s volbou přepisu (jeho čtení / ZL / nový přepis) a profilu abecedy (T128). `Result`: otázka, pojmenovaná čísla, nula a kontrola (prošla / ne), verdikt slovem, FAKTA kód. Skript jde pustit i sám.
-- Runner `analysis/run_all.py --transcription … --alphabet … [--fast]`; těžké analýzy přes pool.
-- Collector: `data/results/YYYY-MM-DD_analysis_<přepis>_<abeceda>/analysis_results.toml` (agenti) a `analysis.md` (RemoteFox, na webu), s diffem proti minulému běhu: co se pohnulo a kam.
-- Analýza s neprošlou kontrolou je v `analysis.md` označená, její číslo není fakt.
-- Jeden seznam stránek, které nesou výsledky (jeden TOML, ne u každé analýzy; RemoteFox: „to spis asi jeden list, treba toml se seznamem mist. idealne bych se casem chtel spousty stranek zbavit, na druhou stranu kdyz to prepocitame, tak v soucasnosti je chci updatovat“): po běhu baterie se podle něj aktualizují; hypotézy na jeho stránkách jen s jeho potvrzením. Seznam je zároveň mapa toho, které stránky časem zrušit.
-- `Result` a collector jsou komponenta boxu (fáze 2), lamače hlásí stejným tvarem.
-- Dva druhy stránek (RemoteFox 29. 10.): **wiki** = jen současný stav, nanejvýš odkaz na staré (FAKTA, KARTA, SIFRA, smer, TODO, abeceda…; analýza kola časem taky); **výzkum a log** = postupné zápisy s historií (ZMENY, log, EXPERIMENTY, pokusy o kole), časem do archivu. FAKTA jako wiki: baterie přepisuje čísla u kódu na současná, historie hodnot je v EXPERIMENTY a v gitu; stažené zůstávají ve FAKTA ve vlastním oddílu dole (RemoteFox: „je to v podstate neco jako vedecka metoda … ty stazeny by mely byt nekde dole at to neprudi ale je ok tam mit stazeni“). Seznam stránek s výsledky nese pole `druh = "wiki" | "log"`.
-- První běh nad jeho čteními přepočítá i tabulku švu (I145; RemoteFox: „prepocitej znova, mas pravdu“) a výsledek jde jemu dřív, než se cokoli přepíše.
+- Contract: every analysis `run(sources) -> Result`; `sources` = `box.sources` with a choice of transcription (his reading / ZL / new transcription) and of alphabet profile (T128). `Result`: the question, named numbers, null and check (passed / no), verdict in a word, FAKTA code. A script can also be run on its own.
+- Runner `analysis/run_all.py --transcription … --alphabet … [--fast]`; heavy analyses through the pool.
+- Collector: `data/results/YYYY-MM-DD_analysis_<transcription>_<alphabet>/analysis_results.toml` (agents) and `analysis.md` (RemoteFox, on the web), with a diff against the previous run: what moved and where.
+- An analysis with a failed check is marked in `analysis.md`; its number is not a fact.
+- One list of pages that carry results (one TOML, not one per analysis; RemoteFox: "that's more like one sheet, say a toml with a list of places. ideally i'd like to get rid of lots of pages over time, on the other hand when we recompute it, i currently want to update them"): after a run of the battery they are updated according to it; hypotheses on his pages only with his confirmation. The list is at the same time a map of which pages to retire over time.
+- `Result` and the collector are a component of the box (phase 2), crackers report in the same shape.
+- Two kinds of pages (RemoteFox 29 Oct): **wiki** = only the current state, at most a link to the old (FAKTA, KARTA, SIFRA, smer, TODO, alphabet…; the wheel analysis too in time); **research and log** = gradual entries with history (ZMENY, log, EXPERIMENTY, attempts on the wheel), eventually to the archive. FAKTA as wiki: the battery overwrites the numbers at a code with the current ones, the history of values is in EXPERIMENTY and in git; withdrawn ones stay in FAKTA in a section of their own at the bottom (RemoteFox: "it's basically like the scientific method … the withdrawn ones should be somewhere at the bottom so it doesn't bother but it's ok to have them there"). The list of pages with results carries the field `druh = "wiki" | "log"`.
+- The first run over his readings also recomputes the seam table (I145; RemoteFox: "recompute it again, you're right") and the result goes to him before anything is overwritten.
 
-## Web: direktivy a build jako balík
+## Web: directives and the build as a package
 
-RemoteFox 29. 10. k synced blokům a datům v markdownu: „idealni by bylo neco jako synced blocks, co se nejak berou z canonical source a zobrazuji jinde“; „v markdownu specialni snippet code, co zpusobi vlozeni toml dat … aby to nemuselo byt jen jako tabulka, ale treba vizualizace co se rebuilduje na zaklade dat. ale nechci tim zpomalovat generovani webu kdyz se source nezmenil“; k návrhu „souhlasim, dobry napad“; build „klidne muzes taky nejak zrefactorovat … rozdelit vic na podmoduly“.
+RemoteFox 29 Oct on synced blocks and data in markdown: "ideal would be something like synced blocks that are taken from a canonical source somehow and displayed elsewhere"; "in markdown a special snippet code that causes toml data to be inserted … so that it doesn't have to be only a table, but maybe a visualization that is rebuilt based on the data. but i don't want to slow down generating the web when the source hasn't changed"; on the proposal "i agree, good idea"; build "you can also refactor it somehow … split it more into submodules".
 
-- Direktiva = fenced blok s info stringem: `include` (oddíl jiné stránky podle kotvy nadpisu = synced block; kanonické místo zůstává, kde je), `fakta`, `todo`, `teorie` (řádky z TOML), `results` (výsledky baterie / hlavička README výsledku, `view = …`).
-- Renderer = modul s `depends(args) -> [cesty]` a `render(args, data) -> html`; vedle README výsledku smí ležet `view.py` (vlastní pohled).
-- Cache: klíč stránky = sha markdownu + sha závislostí + sha kódu rendereru; beze změny zdroje se nic nepočítá.
-- Fail loud: neznámá direktiva, chybějící kotva, neexistující kód = chyba buildu.
-- `FAKTA.md` a `TODO.md` = úvod + direktiva; ručně se píše jen TOML. Agentky: stav se píše jednou na kanonickém místě, jinde `include`.
-- `build_site.py` (2 756 řádků v jednom souboru) → balík (cache, dokumenty, direktivy a renderery, odkazy, galerie a skeny, náhledy, CLI) s README a testy po částech. Po fázi 1a (ta mění pravidlo odkazů v `build_site.py`).
+- Directive = fenced block with an info string: `include` (a section of another page by heading anchor = synced block; the canonical place stays where it is), `fakta`, `todo`, `teorie` (rows from TOML), `results` (results of the battery / README header of a result, `view = …`).
+- Renderer = a module with `depends(args) -> [paths]` and `render(args, data) -> html`; next to the README of a result there may be a `view.py` (its own view).
+- Cache: page key = sha of the markdown + sha of the dependencies + sha of the renderer code; with the source unchanged nothing is computed.
+- Fail loud: unknown directive, missing anchor, nonexistent code = build error.
+- `FAKTA.md` and `TODO.md` = introduction + directive; only the TOML is written by hand. Agents: the state is written once at the canonical place, elsewhere `include`.
+- `build_site.py` (2,756 lines in one file) → a package (cache, documents, directives and renderers, links, galleries and scans, previews, CLI) with a README and tests by parts. After phase 1a (which changes the link rule in `build_site.py`).
 
 ## Data (manifest [data_souhrn.md](data_souhrn.md))
 
-- 1 042 souborů a 60 složek: výsledky 764, job listy 132, vstupy 51, pool 48, err 30, odpad 9, cache 8. `results/`: 460 položek za 30 dní, 47 obalů rodin, 404 samostatných.
-- Vstupy zůstávají na místě (48 má čtenáře, `ZL3b-n.txt` čte 87 skriptů); `input/` se nezakládá, dokud je čtenáři neberou přes `box.sources`.
-- Odkazy: cesty v dokumentech i `remotefox/` se přepíšou podle manifestu (92 markdown odkazů, 1 368 cest v backtickách). Odkaz na chybějící cíl dnes build jen vypíše → bude chyba.
-- Git (RemoteFox 29. 10.: „data asi nemaj bejt v gitu. vysledky pokud jsou maly muzou byt“, zúženo: „jo, přesně“): ven jen to, co roste nebo se přegenerovává — velké výsledky (práh listu 1 MB), mezipaměti, provozní snímky (checkpointy v gitu nejsou). Statické vstupy, které už v gitu jsou (skeny, `period/`, `plants/`, `kolo_pomucka`), zůstávají: historie se nepřepisuje, takže by `git rm --cached` nic neušetřil a klon by přišel o zdrojový materiál.
-- Před změnou `.gitignore` musí `wt.py` linkovat do worktree i ignorované položky (dnes jen neverzované neignorované).
-- Odpad (provozní snímky, `pytest_*` krom měření dob, 3 složky) smazat po výpisu nanečisto.
-- Generátor a kontrola manifestu do `scripts/tools/refaktor/` (dnes mimo repo); před přesunem se manifest přepočítá (`data/` roste).
-- **D1 (větev `data_d1`, 29. 10.):** 2 549 souborů a 18 složek do `data/results/` (694 běhů, 45 obalů rodin), README s hlavičkou u každé složky a katalog [data/results/README.md](../../../data/results/README.md); z gitu 1 516 souborů (68 MB: listy nad 1 MB a cache), statické vstupy zůstaly; vlna 3d a job listy se čtenáři (i přes f-string a konstantu modulu) zůstaly na toplevelu; odpad smazán. Po slití krok `data_move.py main` v hlavním stromu ([README nástrojů](../../../scripts/tools/refaktor/README.md)).
+- 1,042 files and 60 folders: results 764, job lists 132, inputs 51, pool 48, err 30, waste 9, cache 8. `results/`: 460 items over 30 days, 47 family envelopes, 404 standalone.
+- Inputs stay in place (48 have readers, `ZL3b-n.txt` is read by 87 scripts); `input/` is not created until the readers go through `box.sources`.
+- Links: the paths in documents and `remotefox/` are rewritten according to the manifest (92 markdown links, 1,368 paths in backticks). A link to a missing target is today only printed by the build → it will be an error.
+- Git (RemoteFox 29 Oct: "data probably shouldn't be in git. results if they are small can be", narrowed: "yes, exactly"): out only what grows or is regenerated — big results (list threshold 1 MB), caches, operational snapshots (checkpoints are not in git). Static inputs that are already in git (scans, `period/`, `plants/`, `kolo_pomucka`) stay: history is not rewritten, so `git rm --cached` would save nothing and a clone would lose source material.
+- Before changing `.gitignore`, `wt.py` must link ignored items into the worktree too (today only unversioned non-ignored ones).
+- Waste (operational snapshots, `pytest_*` except timing measurements, 3 folders) is deleted after a dry-run listing.
+- The generator and check of the manifest go to `scripts/tools/refaktor/` (today outside the repo); before the move the manifest is recomputed (`data/` grows).
+- **D1 (branch `data_d1`, 29 Oct):** 2,549 files and 18 folders into `data/results/` (694 runs, 45 family envelopes), a README with a header in every folder and the catalog [data/results/README.md](../../../data/results/README.md); out of git 1,516 files (68 MB: lists over 1 MB and caches), static inputs stayed; wave 3d and job lists with readers (even through an f-string and a module constant) stayed in the top level; waste deleted. After the merge, the step `data_move.py main` in the main tree ([README of the tools](../../../scripts/tools/refaktor/README.md)).
 
-## Rohatka zdrojů
+## The sources door
 
-`tests/box/test_sources_only_door.py` (zdroje se čtou jen přes `box.sources`) dnes skenuje jen `scripts/*.py`; `scripts/tools/site/scans.py` a `scripts/tools/refaktor/` čtou ZL mimo její dohled a po fázi 3 by neviděla nic. Ve fázi 2: sken do hloubky (mimo `archive/`), výjimky pro nástroje jako pojmenované řádky s důvodem.
+`tests/box/test_sources_only_door.py` (sources are read only through `box.sources`) today scans only `scripts/*.py`; `scripts/tools/site/scans.py` and `scripts/tools/refaktor/` read ZL outside its sight and after phase 3 it would see nothing. In phase 2: a deep scan (outside `archive/`), exceptions for tools as named lines with a reason.
 
-## Pořadí
+## Order
 
-1a archiv skriptů → balík `build_site` (direktivy, chybějící cíl = chyba) + přepis cest podle manifestů → D1 přesun dat (+ `wt.py`, `.gitignore`) → 1b (po verdiktu 3d a deployi runneru) → 2 → 3, 3a → 4.
+1a archive of scripts → package `build_site` (directives, missing target = error) + rewrite of paths according to the manifests → D1 data move (+ `wt.py`, `.gitignore`) → 1b (after the verdict of 3d and the deploy of the runner) → 2 → 3, 3a → 4.
 
-## Fáze
+## Phases
 
-| fáze | co | kdy |
+| phase | what | when |
 |---|---|---|
-| 0 | manifest skriptů ✔ (uzávěr 0 / 0); manifest dat | 29. 10. |
-| 1a | archiv všeho, co nemá vytahovaná jména ani řezané hrany; README archivu; pravidlo v `build_site` | hned |
-| 1b | vytažení jmen (`vytahnout`) do boxu (`box/job` z `lamac.py`, `box/wheel` z `geo_readback`…), zbytek do archivu | po verdiktu vlny 3d a po deployi opravy runneru (sha registrace `geo_readback3`) |
-| D | data podle manifestu dat; D1 ve větvi `data_d1`, čeká na slití a krok `main` | po 1a (stejné dokumenty) |
-| 2 | box: language, plaintext, score (tři floory → jeden, test parity na hotových checkpointech), memory, job, native, profil abecedy | po resetu 30. 10. |
-| 3 | `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`; mapa runneru; deploy | mezi vlnami |
-| 3a | analýzy sjednotit na `box.sources` (jeho čtení, kde existují; RemoteFox: „tohle asi chce sjednotit a projet znova analýzy a pak updatovat dokumenty s měřeníma“): 23 z 55 čte text mimo box (21 jen `canon_alphabet` / `corpus` / `cipher_units` / `core_vocabulary`, 2 smíšeně; odhad z importů 29. 10.) → přepsat; pak všech 55 znovu, výstupy do `data/results/`, tabulka staré číslo → nové, změny do FAKTA, dokumentů a měření na jeho stránkách | po fázi 2 (box.language) |
-| 4 | šablona lamače, README všude (oddíl „Jak to funguje v kódu“ [Bruteforceru](../bruteforcer.md#jak-to-funguje-v-kodu) přejde do README krabiček), skilly | nakonec |
+| 0 | script manifest ✔ (closure 0 / 0); data manifest | 29 Oct |
+| 1a | archive of everything that has no pulled-out names or cut edges; README of the archive; rule in `build_site` | now |
+| 1b | pulling out the names (`vytahnout`) into the box (`box/job` from `lamac.py`, `box/wheel` from `geo_readback`…), the rest to the archive | after the verdict of wave 3d and after the deploy of the runner fix (sha registration `geo_readback3`) |
+| D | data according to the data manifest; D1 in branch `data_d1`, waits for the merge and the `main` step | after 1a (the same documents) |
+| 2 | box: language, plaintext, score (three floors → one, parity test on finished checkpoints), memory, job, native, alphabet profile | after the reset of 30 Oct |
+| 3 | `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`; runner map; deploy | between waves |
+| 3a | unify the analyses on `box.sources` (his readings where they exist; RemoteFox: "this probably wants to be unified and the analyses gone through again and then the documents with the measurements updated"): 23 of 55 read text outside the box (21 only `canon_alphabet` / `corpus` / `cipher_units` / `core_vocabulary`, 2 mixed; estimate from imports of 29 Oct) → rewrite; then all 55 again, outputs into `data/results/`, a table old number → new, changes into FAKTA, documents and measurements on his pages | after phase 2 (box.language) |
+| 4 | cracker template, README everywhere (the section "How it works in code" of the [Bruteforcer](../bruteforcer.md#jak-to-funguje-v-kodu) moves into the READMEs of the boxes), skills | last |
 
-Každá fáze ve worktree; slévá controller, po slití build v hlavním checkoutu, celá sada testů, kontrola uzávěru 0.
+Every phase in a worktree; the controller merges, after the merge a build in the main checkout, the whole test suite, a check of closure 0.
