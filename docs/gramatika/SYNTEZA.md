@@ -1,320 +1,320 @@
-# Syntéza: dá se z toho odvodit gramatika?
+# Synthesis: can a grammar be derived from this?
 
-Odpověď na otázku RemoteFox z 2. 10. 2026: dá se z toho, co víme, odvodit gramatika, a co může určovat podstatná jména a co slovesa. Podklady: [tři pokusy o gramatiku](../archiv/EXPERIMENTY_do_2026-10-29.md#tri-lingviste-pokus-o-gramatiku) (`docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`), katalog částí slova (`docs/gramatika/KATALOG.md`), paralelní místa (`docs/gramatika/PARALELY.md`), [sedm čtenářů](../archiv/EXPERIMENTY_do_2026-10-29.md#sedm-ctenaru-cteni-ocima) (`docs/pozorovani/SOUHRN.md`, `docs/pozorovani/cast_1.md` až `cast_7.md`), tabulky měření (`docs/FAKTA.md`), popisky (`docs/popisky/PREHLED.md`) a text sám (`data/cteni/`). Nic se tu nepočítalo strojem; kde uvádím počet, je to prosté dohledání slova v čtecích souborech a říkám to.
+An answer to RemoteFox's question of 2 Oct 2026: can a grammar be derived from what we know, and what could mark nouns and what verbs. Sources: [three attempts at a grammar](../archiv/EXPERIMENTY_do_2026-10-29.md#tri-lingviste-pokus-o-gramatiku) (`docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`), the catalogue of word parts (`docs/gramatika/KATALOG.md`), parallel places (`docs/gramatika/PARALELY.md`), [seven readers](../archiv/EXPERIMENTY_do_2026-10-29.md#sedm-ctenaru-cteni-ocima) (`docs/pozorovani/SOUHRN.md`, `docs/pozorovani/cast_1.md` to `cast_7.md`), the measurement tables (`docs/FAKTA.md`), the labels (`docs/popisky/PREHLED.md`) and the text itself (`data/cteni/`). Nothing here was counted by machine; where I give a count, it is a plain lookup of the word in the reading files, and I say so.
 
-## Shrnutí
+## Summary
 
-1. Gramatiku jazyka z toho odvodit nejde. Jde odvodit gramatiku zápisu: jak se staví slovo, řádek a odstavec.
-2. Když se od slova odečte všechno, co se řídí místem (začátek řádku, konec řádku, první řádek odstavce, sousední znak, slovo o samotě), zbudou dvě místa: jádro a rodina koncovky. To je celé „tvarosloví“.
-3. Slova se dělí do pěti tříd podle chování. Dělí je první znak jádra a místo v řádku, ne vztah k jiným slovům. Žádná třída nemá vlastní koncovky, takže sloveso od jména odlišit není čím.
-4. Popisky nedávají „tvar jména“. Dávají tvar slova, za kterým nic nenásleduje; stejný tvar má poslední slovo řádku. Jediná stopa slovního druhu: slova na `ch-`/`sh-` a slovo `daiin` jsou mezi popisky vzácná, slova s vysokým znakem a slova typu `dar`, `dal` běžná.
-5. Skoro všechno, co tři pokusy nazvaly skladbou (`qokain` + `chedy`, `ol` + `chedy`, slovo na `-s` + `aiin`), je šev mezi slovy nebo jinak položená mezera.
-6. Jediný kandidát na skutečné pořadí slov je [v herbáři ruky 1](../../PISARI.md): `chol daiin` (dvacetkrát) proti `daiin chol` (třikrát).
-7. Verdikt: tvarosloví bez skladby, a většina toho tvarosloví je pravopis polohy.
+1. A grammar of the language cannot be derived from this. A grammar of the writing can: how a word, a line and a paragraph are built.
+2. When everything governed by place is subtracted from a word (start of line, end of line, first line of a paragraph, neighbouring sign, a word standing alone), two places remain: the core and the ending family. That is the whole "morphology".
+3. Words fall into five classes by behaviour. They are divided by the first sign of the core and by place in the line, not by relation to other words. No class has endings of its own, so there is nothing to tell a verb from a noun by.
+4. Labels do not give a "form of a noun". They give the form of a word with nothing after it; the last word of a line has the same form. The only trace of a part of speech: words in `ch-`/`sh-` and the word `daiin` are rare among labels, words with a gallows and words of the type `dar`, `dal` are common.
+5. Almost everything the three attempts called syntax (`qokain` + `chedy`, `ol` + `chedy`, a word in `-s` + `aiin`) is a seam between words or a differently placed gap.
+6. The only candidate for a real word order is [in the herbal of hand 1](../../PISARI.md): `chol daiin` (twenty times) against `daiin chol` (three times).
+7. Verdict: morphology without syntax, and most of that morphology is the orthography of position.
 
-## Jak číst jistotu
+## How to read certainty
 
-U každého tvrzení stojí jedna ze čtyř značek:
+Each claim carries one of four marks:
 
-- **vidím:** ověřeno na řádcích v `data/cteni/`, adresy jsou u toho;
-- **pokus:** tvrdí to jeden z pokusů o gramatiku nebo čtenář, sám jsem neověřoval;
-- **změřeno:** je v `docs/FAKTA.md`, řádek v závorce;
-- **domněnka:** můj výklad, bez opory v měření.
+- **I see:** checked on lines in `data/cteni/`, addresses given with it;
+- **attempt:** one of the attempts at a grammar or a reader claims it, I did not check it myself;
+- **measured:** it is in `docs/FAKTA.md`, row in brackets;
+- **conjecture:** my interpretation, with no support in a measurement.
 
-Slova jsou v přepisu EVA. Slovo `qokeedy` není výslovnost, je to jméno pro tvar (`RUKOPIS.md`).
+Words are in EVA transcription. The word `qokeedy` is not a pronunciation, it is a name for a shape (`RUKOPIS.md`).
 
-## 1. Co dělají části slova
+## 1. What the parts of a word do
 
-Slovo má tři přihrádky: začátek, jádro, koncovka (změřeno: A4, G11). Tady je každá část zvlášť: co ji řídí a co z ní zbude.
+A word has three compartments: beginning, core, ending (measured: A4, G11). Here each part is taken separately: what governs it and what is left of it.
 
-### 1.1 Začátek
+### 1.1 Beginning
 
-| část | co ji řídí | zdroj | je to gramatika? |
+| part | what governs it | source | is it grammar? |
 |---|---|---|---|
-| `qo-` proti `o-` proti ničemu před `k`/`t` | poslední znak slova před ním: po `-y` nejčastěji `qok…`, po `-n` a `-r` `ok…`, po `-o` holé `k…` | změřeno: D2, D5, D6 | ne, [šev mezi slovy](../../VLASTNOSTI.md#sev-mezi-slovy) |
-| `o-` u slova o samotě | výchozí tvar; popisky s jádrem na `k` mají `ok-` v 92 % | změřeno: D9 | ne, tvar bez souseda |
-| `y-`, `d-`, `s-` před `ch`/`sh`, `o-` před `l` | první slovo řádku; které písmeno, to určí znak, ke kterému se lepí | změřeno: E3, E14 | ne, značka řádku |
-| `p`, `f` místo `t`, `k` (před `ch`) | první řádek odstavce, v celém řádku | změřeno: E5, A12 | ne, zdobení řádku |
-| `k` proti `t`, `ch` proti `sh` | nic; ruka má setrvačnost | změřeno: B1–B3 | ne, dva tvary jednoho znaku |
-| `l-`, `r-` před jádrem (`lchedy`, `rshedy`) | zčásti odtržený konec `-ol` předchozího slova, zčásti nejasné; hustě jen na některých stránkách | pokus: lázně 1.7, recepty; čtenáři 6 a 7 | nerozhodnuto |
+| `qo-` versus `o-` versus nothing before `k`/`t` | the last sign of the word before it: after `-y` most often `qok…`, after `-n` and `-r` `ok…`, after `-o` bare `k…` | measured: D2, D5, D6 | no, [seam between words](../../VLASTNOSTI.md#seam-between-words) |
+| `o-` on a word standing alone | default form; labels with a core in `k` have `ok-` in 92% | measured: D9 | no, a form without a neighbour |
+| `y-`, `d-`, `s-` before `ch`/`sh`, `o-` before `l` | first word of a line; which letter, that is decided by the sign it sticks to | measured: E3, E14 | no, a line mark |
+| `p`, `f` instead of `t`, `k` (before `ch`) | first line of a paragraph, across the whole line | measured: E5, A12 | no, decoration of the line |
+| `k` versus `t`, `ch` versus `sh` | nothing; the hand has inertia | measured: B1–B3 | no, two forms of one sign |
+| `l-`, `r-` before a core (`lchedy`, `rshedy`) | partly a detached ending `-ol` of the previous word, partly unclear; dense only on some pages | attempt: baths 1.7, recipes; readers 6 and 7 | undecided |
 
-Co z toho plyne: `qokedy`, `okedy` a `kedy` je jedno slovo ve třech podobách podle souseda. Řádek f84v.8 `qokedy okedy qokeedy okeedy shedy qoky` není výčet „X, s X“, je to čtyřikrát totéž (vidím). Stejně f81v.11 `yshey qokeey okeey oky ykeey qoky oky lky olchy ky dsholyd`: jedno `k…y` s pěti začátky.
+What follows: `qokedy`, `okedy` and `kedy` is one word in three forms depending on the neighbour. The line f84v.8 `qokedy okedy qokeedy okeedy shedy qoky` is not an enumeration "X, with X", it is the same thing four times (I see). The same for f81v.11 `yshey qokeey okeey oky ykeey qoky oky lky olchy ky dsholyd`: one `k…y` with five beginnings.
 
-Tři pokusy četly `qo-` jako předložku, spojku nebo člen (herbář, třída B; lázně 1.1; recepty, třída Q). Proti tomu stojí měření: rozhoduje poslední znak předchozího slova, ne to, které slovo to je, a platí to i u slov, která jsou v rukopisu jednou (D5, D7). Předložku nespouští písmeno. Pravidla, která se čtenářům nerozbila („před `q` nikdy nestojí řádková značka“, „`qo` není poslední v řádku“), k tomu sedí: obě značky se perou o stejné místo na začátku slova.
+Three attempts read `qo-` as a preposition, conjunction or article (herbal, class B; baths 1.1; recipes, class Q). Against this stands the measurement: the last sign of the previous word decides, not which word it is, and this holds even for words that occur once in the manuscript (D5, D7). A letter does not trigger a preposition. The rules that did not break for the readers ("a line mark never stands before `q`", "`qo` is not last in a line") fit this: both marks fight over the same place at the start of a word.
 
-### 1.2 Koncovka
+### 1.2 Ending
 
-| část | co ji řídí | zdroj | je to gramatika? |
+| part | what governs it | source | is it grammar? |
 |---|---|---|---|
-| `-m` (`-am`, `-om`), `-g` | konec řádku; nahrazuje `-l`/`-r` nebo se k nim přidává (`otal` → `otam`, `otar` → `otaram`) | změřeno: E4, D16 | ne, tvar před pauzou |
-| přidané `-y` za `-al`, `-ar`, `-ol`, `-or`, `-ain` (`okal` → `okaly`, `okaldy`) | častější tam, kde za slovem nic není | změřeno: D16; vidím níže | ne, tvar před pauzou |
-| `-ey`, `-eey` | jen když něco následuje; na konci řádku a v popisku skoro nikdy | změřeno: D16, D17 | ne, tvar uprostřed |
-| `-ain` proti `-aiin` | ruka a úsek stránky | změřeno: B4 | ne, zvyk |
-| počet `e` (`-ey`/`-eey`, `-edy`/`-eedy`) | zčásti jádro, zčásti stránka | změřeno: B5, H9 | viz 1.3 |
-| `-al` / `-ar` / `-ol` / `-or` | zčásti jádro, zčásti stránka; sousední slovo ne | změřeno: B5, G2 | viz 1.3 |
-| `-dy`, `-dar`, `-dal`, `-dain` za `e` nebo `o` | `d` + běžná koncovka; totéž stojí i zvlášť jako `dy`, `dar`, `dal`, `daiin` | pokus: všechny tři; čtenář 4 | viz 1.3 |
+| `-m` (`-am`, `-om`), `-g` | end of line; replaces `-l`/`-r` or is added to them (`otal` → `otam`, `otar` → `otaram`) | measured: E4, D16 | no, a form before a pause |
+| added `-y` after `-al`, `-ar`, `-ol`, `-or`, `-ain` (`okal` → `okaly`, `okaldy`) | more frequent where nothing follows the word | measured: D16; I see below | no, a form before a pause |
+| `-ey`, `-eey` | only when something follows; at the end of a line and in a label almost never | measured: D16, D17 | no, a form in the middle |
+| `-ain` versus `-aiin` | hand and section of the page | measured: B4 | no, habit |
+| number of `e` (`-ey`/`-eey`, `-edy`/`-eedy`) | partly core, partly page | measured: B5, H9 | see 1.3 |
+| `-al` / `-ar` / `-ol` / `-or` | partly core, partly page; the neighbouring word not | measured: B5, G2 | see 1.3 |
+| `-dy`, `-dar`, `-dal`, `-dain` after `e` or `o` | `d` + a common ending; the same also stands separately as `dy`, `dar`, `dal`, `daiin` | attempt: all three; reader 4 | see 1.3 |
 
-Přidané `-y` jsem dohledal na stránkách lázní a receptů (f75r–f84v, f106r–f113v). Tvarů `okaly`, `otaly`, `qokaly`, `okary`, `otary`, `okaldy`, `okoldy` a podobných je tam 33 a z nich 11 stojí poslední v řádku: `qokaly` (f77r.26), `qotary` (f77r.31), `okaly` (f84v.2), `okaly` (f106r.33), `qokaldy` (f107v.6). Tvarů bez `-y` (`okal`, `otar`, `qokal`…) je 432 a posledních v řádku 35. Tvar s `-y` tedy stojí na konci zhruba čtyřikrát častěji, ale dvě třetiny jeho výskytů jsou uprostřed řádku (f80r.31 `okalol okaly qokeedy oly`). Je to sklon, ne zákon; přesná čísla pro celý text jsou v D16.
+I looked up the added `-y` on the pages of the baths and recipes (f75r–f84v, f106r–f113v). There are 33 shapes `okaly`, `otaly`, `qokaly`, `okary`, `otary`, `okaldy`, `okoldy` and similar, and 11 of them stand last in a line: `qokaly` (f77r.26), `qotary` (f77r.31), `okaly` (f84v.2), `okaly` (f106r.33), `qokaldy` (f107v.6). Shapes without `-y` (`okal`, `otar`, `qokal`…) number 432, with 35 last in a line. So the shape with `-y` stands at the end roughly four times more often, but two thirds of its occurrences are in the middle of a line (f80r.31 `okalol okaly qokeedy oly`). It is a tendency, not a law; the exact numbers for the whole text are in D16.
 
-Koncovka `-m` je jediná, jejíž úlohu vidí všichni tři pokusy i všech sedm čtenářů. Hezky je to vidět na třech řádcích pod sebou, f112r.6–8: končí `oteeyoram`, `oteedyram`, `dairam` (vidím). A na f106v.4: `chdal chdam charam`, tři stupně téhož na konci řádku.
+The ending `-m` is the only one whose role all three attempts and all seven readers see. It is seen nicely on three lines one under another, f112r.6–8: they end `oteeyoram`, `oteedyram`, `dairam` (I see). And on f106v.4: `chdal chdam charam`, three degrees of the same at the end of a line.
 
-### 1.3 Co zbude
+### 1.3 What is left
 
-Po odečtení zbude:
+After subtraction what is left is:
 
 ```
-JÁDRO  +  [e / ee / o / eo]  +  [d]  +  KONEC z {y, ain, al, ar, ol, or, nic}
+CORE  +  [e / ee / o / eo]  +  [d]  +  END from {y, ain, al, ar, ol, or, nothing}
 ```
 
-- **Jádro** nese většinu informace slova (5,3 bitu z 8,9; změřeno: A11). Jader je ale málo: `k`, prázdné, `ch` a `kch` dělají polovinu všech slov (změřeno: G11).
-- **Koncovka** nese čtvrtinu (2,2 bitu; G3). Každé časté jádro bere skoro všechny (u `k` obsazeno 74 ze 112 políček; `KATALOG.md`).
-- **Co volbu koncovky řídí:** [stránka a arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) (změřeno: H4, H5, G12), o něco jádro (B5, G10), sousední slovo ne (G1, G2). Řádek f80r.13 `tchedy qotair cheol qokal qokal cheety qokaiin qokar qokain chedy qokam` má u jednoho jádra šest různých konců (vidím).
+- **The core** carries most of the information of a word (5.3 bits out of 8.9; measured: A11). But there are few cores: `k`, empty, `ch` and `kch` make up half of all words (measured: G11).
+- **The ending** carries a quarter (2.2 bits; G3). Every common core takes almost all of them (for `k` 74 of 112 cells are filled; `KATALOG.md`).
+- **What governs the choice of ending:** [page and sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) (measured: H4, H5, G12), somewhat the core (B5, G10), not the neighbouring word (G1, G2). The line f80r.13 `tchedy qotair cheol qokal qokal cheety qokaiin qokar qokain chedy qokam` has six different endings on one core (I see).
 
-Vložené `d` je nejzajímavější zbytek. Tři pokusy a čtenář 4 nezávisle došli k tomu, že `chedy` je `che` + `d` + `y` a že za `d` jde dát jakýkoli konec: `chedy`, `chedar`, `chedal`, `chedain`, `chedol`, `ched` (f114v.2 `dshedal qoteody choddy otol chedal otain chedol chedain shedy`; vidím). V herbáři ruky 1 je totéž s `o`: `chody`, `chodaiin`, `chodar`, a psáno zvlášť `cho daiin`, `sho dy` (pokus: herbář 2.4). Slova `daiin`, `dar`, `dal`, `dy` jsou tedy tatáž věc s prázdným jádrem. V jazyce by se taková věc jmenovala příklonka (krátké slovo, které se lepí za předchozí). Co znamená, nevím, a okolí to neřekne: `shedal qokar shedal` (f83v.11) stojí proti `shedy qokar shedy` (f76r.29).
+The inserted `d` is the most interesting remainder. Three attempts and reader 4 independently arrived at the point that `chedy` is `che` + `d` + `y` and that any ending can follow `d`: `chedy`, `chedar`, `chedal`, `chedain`, `chedol`, `ched` (f114v.2 `dshedal qoteody choddy otol chedal otain chedol chedain shedy`; I see). In the herbal of hand 1 it is the same with `o`: `chody`, `chodaiin`, `chodar`, and written separately `cho daiin`, `sho dy` (attempt: herbal 2.4). The words `daiin`, `dar`, `dal`, `dy` are thus the same thing with an empty core. In a language such a thing would be called a clitic (a short word that sticks behind the previous one). What it means I do not know, and the surroundings will not say: `shedal qokar shedal` (f83v.11) stands against `shedy qokar shedy` (f76r.29).
 
-**Dá se některá část číst jako pád, číslo, čas, člen?** Ne. Pád a shodu by prozradilo okolí, které tvar vynucuje. Všichni tři pokusy takové okolí hledali a našli jen místo v řádku. Číslo nebo počet by prozradila řada, která roste; neroste (změřeno: F19; pokus: recepty 2.6, `qokeedy qokeedy qokeedy qotey qokeey qokeey otedy` na f108v.40). Člen nebo předložku by prozradilo pevné místo před jménem; `qo-` a `o-` se řídí znakem před sebou.
+**Can some part be read as case, number, tense, article?** No. Case and agreement would be betrayed by a surrounding that forces the form. All three attempts looked for such a surrounding and found only place in the line. Number or quantity would be betrayed by a series that grows; it does not grow (measured: F19; attempt: recipes 2.6, `qokeedy qokeedy qokeedy qotey qokeey qokeey otedy` on f108v.40). An article or preposition would be betrayed by a fixed place before a noun; `qo-` and `o-` are governed by the sign before them.
 
-## 2. Slovní druhy
+## 2. Parts of speech
 
-Slovní druh je skupina slov, která se chová stejně: stojí na stejných místech a bere stejné tvary. Podle chování jde text rozdělit do pěti tříd. Značky jsou moje; v závorce, jak třídu jmenují tři pokusy.
+A part of speech is a group of words that behave the same: they stand in the same places and take the same forms. By behaviour the text can be divided into five classes. The marks are mine; in brackets, how the three attempts name the class.
 
-| třída | tvar | příklady | čím se liší |
+| class | shape | examples | what sets it apart |
 |---|---|---|---|
-| **K** (herbář B; lázně Q, O; recepty Q, O, K) | vysoký znak `k`/`t` + koncovka, případně `kch`/`tch` | `okain`, `qokeedy`, `otal`, `kedy`, `qotchy`, `okchdy` | bere `qo-`/`o-`; opakuje se za sebou; je nejčastějším popiskem |
-| **C** (herbář A; lázně C; recepty C) | `ch`/`sh` + koncovka | `chedy`, `shey`, `chol`, `cheor`, `shedal` | nebere `qo-`/`o-`; bere značku řádku (`dshedy`, `ychol`); samo řádek skoro nezačíná; popiskem bývá zřídka |
-| **X** (herbář C; lázně C-l; recepty X) | `ch`/`sh` + `ckh`/`cth`, nebo holé `cth`/`ckh` | `chckhy`, `shecthy`, `cthy`, `cthol` | skoro jen konec `-y`/`-ey`; nezačíná řádek; v herbáři často poslední v řádku |
-| **D** (herbář D; lázně D; recepty D) | `d`/`s` + koncovka, bez jádra | `daiin`, `dain`, `dar`, `dal`, `dy`, `saiin`, `sar`, `sol` | okraje řádku; stejná věc stojí přilepená za jiným slovem |
-| **P** (herbář K; lázně p; recepty A, M) | holá koncovka nebo jedno písmeno | `ol`, `or`, `ar`, `al`, `aiin`, `am`, `s`, `y`, `l`, `r` | kousky slov psané zvlášť |
+| **K** (herbal B; baths Q, O; recipes Q, O, K) | gallows `k`/`t` + ending, possibly `kch`/`tch` | `okain`, `qokeedy`, `otal`, `kedy`, `qotchy`, `okchdy` | takes `qo-`/`o-`; repeats in a row; is the most frequent label |
+| **C** (herbal A; baths C; recipes C) | `ch`/`sh` + ending | `chedy`, `shey`, `chol`, `cheor`, `shedal` | does not take `qo-`/`o-`; takes a line mark (`dshedy`, `ychol`); itself almost never starts a line; is rarely a label |
+| **X** (herbal C; baths C-l; recipes X) | `ch`/`sh` + `ckh`/`cth`, or bare `cth`/`ckh` | `chckhy`, `shecthy`, `cthy`, `cthol` | almost only the ending `-y`/`-ey`; does not start a line; in the herbal often last in a line |
+| **D** (herbal D; baths D; recipes D) | `d`/`s` + ending, without a core | `daiin`, `dain`, `dar`, `dal`, `dy`, `saiin`, `sar`, `sol` | edges of a line; the same thing stands stuck behind another word |
+| **P** (herbal K; baths p; recipes A, M) | bare ending or a single letter | `ol`, `or`, `ar`, `al`, `aiin`, `am`, `s`, `y`, `l`, `r` | bits of words written separately |
 
-### K: kandidát na jméno
+### K: a candidate for a name
 
-**Jak se pozná.** Po odtržení `qo-`/`o-`/`y-` začíná `k` nebo `t`.
-**Proč jméno.** [Popisky u kreseb](../popisky/PREHLED.md) jsou z velké většiny tahle třída v podobě `ok-`/`ot-`: f80r `okaly`, `okary`, `okar`, `okan`; f82v `otedy`, `okain`, `okol`, `okoldy`, `oteedy`; f84r `okedy`, `otedy`, `otoly`, `otaly` (vidím). Totéž slovo stojí v textu téže stránky: `okaly` v popisku f80r.3 a v řádku f80r.31; `okedy` v popisku f84r.4 a pětkrát v textu f84r (`docs/popisky/f84r.md`).
+**How to recognize it.** After detaching `qo-`/`o-`/`y-`, it starts with `k` or `t`.
+**Why a name.** [Labels at drawings](../popisky/PREHLED.md) are in great majority this class in the form `ok-`/`ot-`: f80r `okaly`, `okary`, `okar`, `okan`; f82v `otedy`, `okain`, `okol`, `okoldy`, `oteedy`; f84r `okedy`, `otedy`, `otoly`, `otaly` (I see). The same word stands in the text of the same page: `okaly` in the label f80r.3 and in line f80r.31; `okedy` in the label f84r.4 and five times in the text of f84r (`docs/popisky/f84r.md`).
 
-![popisek okaly u kresby, f80r.3](../../images/popisky/f80r_3.jpg)
+![label okaly at a drawing, f80r.3](../../images/popisky/f80r_3.jpg)
 
-![popisek okedy u kresby, f84r.4](../../images/popisky/f84r_4.jpg)
-**Protipříklady.** (a) Táž slova stojí u různých věcí; v lázních u postav i u trubek (změřeno: I12). (b) Popisky se liší jedním koncem: dvanáct postav na f82r má `okor`, `okal`, `okaldy`, `darol`, `darary` (pokus: lázně 5.5). (c) Třída K se opakuje čtyřikrát až pětkrát za sebou: `qokedy qokedy qokedy qokedy` (f75r.13), pětkrát `okaiin` na f113v.22. Jméno věci se v popisu takhle neřetězí.
-**Jistota.** Že K je jedna třída se čtyřmi podobami začátku: vysoká. Že je to jméno: nízká až střední, viz oddíl 3.
+![label okedy at a drawing, f84r.4](../../images/popisky/f84r_4.jpg)
+**Counterexamples.** (a) The same words stand at different things; in the baths at figures and at pipes (measured: I12). (b) Labels differ by one ending: twelve figures on f82r have `okor`, `okal`, `okaldy`, `darol`, `darary` (attempt: baths 5.5). (c) Class K repeats four to five times in a row: `qokedy qokedy qokedy qokedy` (f75r.13), five times `okaiin` on f113v.22. The name of a thing is not chained like this in a description.
+**Certainty.** That K is one class with four forms of the beginning: high. That it is a name: low to medium, see section 3.
 
-### C: kandidát na „to druhé“
+### C: a candidate for "the other one"
 
-**Jak se pozná.** Začíná `ch` nebo `sh`.
-**Čím se liší od K.** Nikdy nedostane `qo-`/`o-` (99–100 % holé; změřeno: D3). Na začátku řádku dostane `y-`, `d-`, `s-`, `t-`, `p-`: `dshedy` (f75r.16), `ycheor` (f3r.2), `ycheol` (f106r.33). Holé `ch-` řádek skoro neotvírá (3–5 % začátků řádků proti 18 % uvnitř; změřeno: E13).
-**Proč „sloveso nebo přívlastek“.** V lázních a receptech se C střídá s K: f111v.39 `dsheey qokal chedy chcthy qokain chedy lkeey shey qokain chedy lchdy`, třikrát `K chedy` (vidím). A C je mezi popisky řidší než v textu.
-**Protipříklady.** (a) Střídání je šev: slovo na `-n` má za sebou `ch-` 1,6× častěji a slovo na `-y` má za sebou `qo-` 1,7× častěji (změřeno: D15). Řada `qokain chedy qokain chedy` se tedy drží sama, bez jakéhokoli vztahu mezi slovy. (b) Pořadí K C a C K je stejně časté: `shey qokey shey qokain` (f116r.40; pokus: recepty). (c) C bere tytéž koncovky jako K (`chedy`/`okedy`, `chedar`/`okedar`, `chol`/`okol`). (d) Rozdíl „bere `o-`, nebere `o-`“ jde za prvním znakem jádra, ne za třídou slova: `o-` berou jádra začínající `k`, `l`, `r`, `p`, `e`, neberou jádra na `ch`, `d`, `s`, `a`, `y` (změřeno: D3, `docs/pozorovani/hranice_slov.md`). (e) Ve farmacii a u ruky 4 C popiskem je: `chor` (f102v2.4), `cheor` (f102v2.11), `sheol` (f89v2.5).
+**How to recognize it.** It starts with `ch` or `sh`.
+**How it differs from K.** It never gets `qo-`/`o-` (99–100% bare; measured: D3). At the start of a line it gets `y-`, `d-`, `s-`, `t-`, `p-`: `dshedy` (f75r.16), `ycheor` (f3r.2), `ycheol` (f106r.33). Bare `ch-` almost never opens a line (3–5% of line starts against 18% inside; measured: E13).
+**Why "a verb or an attribute".** In the baths and recipes C alternates with K: f111v.39 `dsheey qokal chedy chcthy qokain chedy lkeey shey qokain chedy lchdy`, three times `K chedy` (I see). And C is rarer among labels than in the text.
+**Counterexamples.** (a) The alternation is a seam: a word in `-n` has `ch-` behind it 1.6× more often and a word in `-y` has `qo-` behind it 1.7× more often (measured: D15). The series `qokain chedy qokain chedy` thus holds itself up, without any relation between the words. (b) The order K C and C K is equally frequent: `shey qokey shey qokain` (f116r.40; attempt: recipes). (c) C takes the same endings as K (`chedy`/`okedy`, `chedar`/`okedar`, `chol`/`okol`). (d) The difference "takes `o-`, does not take `o-`" follows the first sign of the core, not the class of the word: `o-` is taken by cores starting with `k`, `l`, `r`, `p`, `e`, not taken by cores in `ch`, `d`, `s`, `a`, `y` (measured: D3, `docs/pozorovani/hranice_slov.md`). (e) In the pharmacy section and with hand 4 C is a label: `chor` (f102v2.4), `cheor` (f102v2.11), `sheol` (f89v2.5).
 
-![popisek chor, f102v2.4](../../images/popisky/f102v2_4.jpg)
+![label chor, f102v2.4](../../images/popisky/f102v2_4.jpg)
 
-![popisek sheol, f89v2.5](../../images/popisky/f89v2_5.jpg)
-**Jistota.** Že C a K jsou dvě třídy tvarem: vysoká. Že je to jiný slovní druh než K: nízká.
+![label sheol, f89v2.5](../../images/popisky/f89v2_5.jpg)
+**Certainty.** That C and K are two classes by shape: high. That it is a different part of speech from K: low.
 
-### X: kandidát na neohebné slovo
+### X: a candidate for an uninflected word
 
-**Jak se pozná.** Vysoký znak vrostlý do `ch` (`ckh`, `cth`).
-**Čím se liší.** Skoro neohýbá: jádro `chckh` má 445 výskytů, z toho 311 končí `-y` a 437 je bez předpony; stejně časté jádro `pch` má obsazeno 51 políček, `chckh` 16 (`KATALOG.md`). V herbáři zavírá řádek a stojí po `daiin`: `chol daiin cthy` (f3r.3, f15v.11; vidím). V lázních stojí po slově na `-ain`: `qokain chckhy` (pokus: lázně M10), což je zase šev po `-n`.
-**Čím by to bylo.** Příslovce, přívlastek za jménem nebo částice. Pokus o herbář navrhl sloveso na konci věty a sám ho odmítl, protože X má stejné konce jako C.
-**Jistota.** Že je to třída s chudším tvaroslovím a vlastním místem: střední. Co je: žádná.
+**How to recognize it.** A gallows grown into `ch` (`ckh`, `cth`).
+**How it differs.** It almost does not inflect: the core `chckh` has 445 occurrences, of which 311 end in `-y` and 437 are without a prefix; the equally frequent core `pch` has 51 cells filled, `chckh` 16 (`KATALOG.md`). In the herbal it closes a line and stands after `daiin`: `chol daiin cthy` (f3r.3, f15v.11; I see). In the baths it stands after a word in `-ain`: `qokain chckhy` (attempt: baths M10), which is again a seam after `-n`.
+**What it would be.** An adverb, an attribute behind a noun, or a particle. The attempt at the herbal proposed a verb at the end of a sentence and itself rejected it, because X has the same endings as C.
+**Certainty.** That it is a class with poorer morphology and its own place: medium. What it is: none.
 
-### D: kandidát na gramatické slovo
+### D: a candidate for a grammatical word
 
-**Jak se pozná.** `d` nebo `s` a hned koncovka.
-**Čím se liší.** Nejčastější slovo textu (`daiin`) je odtud. Stojí na okrajích řádku: v prvním dílu (f1r–f38r) je `daiin` poslední v řádku 72× a první 30× (dohledáno). V receptech otvírá řádek `daiin`/`saiin`/`sain` a za ním stojí C: `daiin sheor qoteey daiin okchedy sheos aiin` (f113r.38). Řada na `s-` je řádková značka `s` + totéž co řada na `d-` (pokus: lázně 1.5).
-**Čím by to bylo.** Příklonka, ukazovací slovo, spojka „a pak“. Pro: malá uzavřená sada, volná i přilepená podoba (`sho daiin` / `shodaiin`). Proti: stojí dvakrát až třikrát za sebou (`daiin daiin` f5v.3, `dy dy dy` f14v.6), před čímkoli a po čemkoli, a její hustota skáče po stránkách (`daiin` zaplaví f81v.3–9, `dol` f84v.12–18, `dar` f84r; pokus: lázně 7). Předložka ani spojka se na jedné stránce nezdesateronásobí.
-**Jistota.** Že D je uzavřená třída s chováním funkčních slov: střední. Že to funkční slova jsou: nízká.
+**How to recognize it.** `d` or `s` and right after it an ending.
+**How it differs.** The most frequent word of the text (`daiin`) is from here. It stands at the edges of a line: in the first part (f1r–f38r) `daiin` is last in a line 72 times and first 30 times (looked up). In the recipes `daiin`/`saiin`/`sain` opens a line and C stands after it: `daiin sheor qoteey daiin okchedy sheos aiin` (f113r.38). A series in `s-` is the line mark `s` + the same as a series in `d-` (attempt: baths 1.5).
+**What it would be.** A clitic, a demonstrative, the conjunction "and then". For: a small closed set, a free and a stuck form (`sho daiin` / `shodaiin`). Against: it stands two to three times in a row (`daiin daiin` f5v.3, `dy dy dy` f14v.6), before anything and after anything, and its density jumps across pages (`daiin` floods f81v.3–9, `dol` f84v.12–18, `dar` f84r; attempt: baths 7). A preposition or conjunction does not increase tenfold on one page.
+**Certainty.** That D is a closed class with the behaviour of function words: medium. That they are function words: low.
 
-### P: kousky
+### P: bits
 
-Všechny tři pokusy došly k témuž: `ar`, `al`, `or`, `aiin`, `am`, `s`, `l`, `r` jsou koncovky a začátky psané zvlášť. `otar am` (f112r.5) je `otaram` (f107r.11); `ches aiin` (f113r.6) je `chosaiin` (f106v.31); `tcheol kain` (f107r.9) je `cheo lkain` (f115v.27) je `sheo l kain` (f106r.30). Mezera jde z okolních znaků odhadnout na 94–96 % (změřeno: E11) a polovinu vazby mezi sousedy dělají právě tyhle nepovinné mezery (D10).
+All three attempts arrived at the same thing: `ar`, `al`, `or`, `aiin`, `am`, `s`, `l`, `r` are endings and beginnings written separately. `otar am` (f112r.5) is `otaram` (f107r.11); `ches aiin` (f113r.6) is `chosaiin` (f106v.31); `tcheol kain` (f107r.9) is `cheo lkain` (f115v.27) is `sheo l kain` (f106r.30). The gap can be guessed from the surrounding signs at 94–96% (measured: E11) and half of the binding between neighbours is made precisely by these optional gaps (D10).
 
-„Slovo na `-s` má za sebou `aiin`“ (pokus: recepty, pravidlo 10) je nejpevnější spojení v receptech. Je to šev (po `-s` přijde `a-` šestkrát častěji; D15) a zároveň rozdělené `saiin`. Skladba to není.
+"A word in `-s` has `aiin` behind it" (attempt: recipes, rule 10) is the firmest connection in the recipes. It is a seam (after `-s` comes `a-` six times more often; D15) and at the same time a split `saiin`. It is not syntax.
 
-### Co mezi třídami chybí
+### What is missing among the classes
 
-- **Sloveso.** Žádná třída nemá koncovky, které jiná nemá. Žádná nestojí na pevném místě vůči K.
-- **Číslovka.** Žádná malá uzavřená třída před K. Počet `e` a počet `i` nepočítají: stojí vedle sebe v libovolném pořadí (`dain daiin` i `daiin dain`; změřeno: F19).
-- **Spojka.** Nejlepší kandidát byl `s` v herbáři (`chol s cheol` f3r.16). V lázních stojí samostatné `s` jen před samohláskou (`s aiin`, `s ar`), tedy je to odtržený začátek. V herbáři stojí `s` na konci řádku, kde nemá co spojovat, a další řádek začíná čímkoli: po f15v.5 `…cthy s` jde `qotchey`, po f24r.18 `…chol s` jde `yol`, po f6v.6 `…chocthhy s` jde `ychos` (vidím). Jako spojka nedrží.
+- **Verb.** No class has endings that another lacks. None stands in a fixed place relative to K.
+- **Numeral.** No small closed class before K. The number of `e` and the number of `i` do not count: they stand beside each other in any order (`dain daiin` and `daiin dain`; measured: F19).
+- **Conjunction.** The best candidate was `s` in the herbal (`chol s cheol` f3r.16). In the baths a standalone `s` stands only before a vowel (`s aiin`, `s ar`), so it is a detached beginning. In the herbal `s` stands at the end of a line, where it has nothing to join, and the next line starts with anything: after f15v.5 `…cthy s` comes `qotchey`, after f24r.18 `…chol s` comes `yol`, after f6v.6 `…chocthhy s` comes `ychos` (I see). It does not hold as a conjunction.
 
-## 3. Popisky jako klíč
+## 3. Labels as a key
 
-Otázka zněla: slova u kreseb jsou skoro jistě označení věcí; jaký mají tvar a dá se ten tvar hledat v textu?
+The question was: the words at drawings are almost certainly designations of things; what shape do they have and can that shape be looked for in the text?
 
-**Jaký tvar mají** (vidím; prošel jsem všechny popisky v `data/cteni/`):
+**What shape they have** (I see; I went through all the labels in `data/cteni/`):
 
-- Začátek skoro vždy `o-` + vysoký znak (`ok-`, `ot-`, `op-`, `of-`), méně `y-`, `d-`, `s-`. Na `qo-` jen hrstka: `qokal` (f75v, f66r, fRos), `qotedy`, `qoted` (f75v).
-- Uvnitř hodně `al`, `ar`, `ol`, `or` a jejich řetězy: `otalar`, `otaldar`, `okaram`, `otaraldy`, `darary`, `sororl`, `ololary`.
-- Na konci `-y`, `-dy`, `-am` nebo nic: `okaly`, `okaldy`, `okalam`, `okal`. Skoro nikdy `-ey`/`-eey`.
-- Víceslovný popisek je slovo a za ním kousek třídy P: `otar am`, `otar al` (f70v2.22–23) vedle `otalar`, `otalam` (f70v2.24–25); `okeey ary` (f72r1.16, f72r2.12). První slovo víceslovného popisku má `-eey`, tedy tvar „něco následuje“.
+- The beginning almost always `o-` + gallows (`ok-`, `ot-`, `op-`, `of-`), less `y-`, `d-`, `s-`. On `qo-` only a handful: `qokal` (f75v, f66r, fRos), `qotedy`, `qoted` (f75v).
+- Inside a lot of `al`, `ar`, `ol`, `or` and their chains: `otalar`, `otaldar`, `okaram`, `otaraldy`, `darary`, `sororl`, `ololary`.
+- At the end `-y`, `-dy`, `-am` or nothing: `okaly`, `okaldy`, `okalam`, `okal`. Almost never `-ey`/`-eey`.
+- A multi-word label is a word and behind it a bit of class P: `otar am`, `otar al` (f70v2.22–23) beside `otalar`, `otalam` (f70v2.24–25); `okeey ary` (f72r1.16, f72r2.12). The first word of a multi-word label has `-eey`, that is the form "something follows".
 
-**Co z toho je tvar jména a co tvar slova o samotě.** Skoro všechno je to druhé:
+**What of this is the form of a name and what the form of a word standing alone.** Almost all of it is the latter:
 
-| rys popisku | týž rys jinde | zdroj |
+| feature of the label | the same feature elsewhere | source |
 |---|---|---|
-| `o-`, ne `qo-` | výchozí tvar jádra na `k`, když před ním nic není | změřeno: D9 |
-| `-y` navíc, žádné `-ey`/`-eey`, často bez koncovky | poslední slovo řádku | změřeno: D16, D17 |
-| `-am` | poslední slovo řádku | změřeno: E4 |
-| `p`/`f` kdekoli | první řádek odstavce | čtenář 4 |
+| `o-`, not `qo-` | default form of a core in `k` when nothing is before it | measured: D9 |
+| extra `-y`, no `-ey`/`-eey`, often without an ending | last word of a line | measured: D16, D17 |
+| `-am` | last word of a line | measured: E4 |
+| `p`/`f` anywhere | first line of a paragraph | reader 4 |
 
-Popisky lázní `ydy`, `loly`, `oty`, `ory`, `olky`, `dary` jsou přímo slova, kterými končí řádky: `loly` končí f75v.5, f77r.9, f79r.2, f81r.12 (`docs/popisky/f84r.md`). Popisek `dshedy` (f84r.12) je slovo, které jinak otvírá řádky (f75r.16, .31, .42).
+The labels of the baths `ydy`, `loly`, `oty`, `ory`, `olky`, `dary` are directly words with which lines end: `loly` ends f75v.5, f77r.9, f79r.2, f81r.12 (`docs/popisky/f84r.md`). The label `dshedy` (f84r.12) is a word that otherwise opens lines (f75r.16, .31, .42).
 
-![popisek loly u kresby, f84r.5](../../images/popisky/f84r_5.jpg)
+![label loly at a drawing, f84r.5](../../images/popisky/f84r_5.jpg)
 
-![popisek dshedy u kresby, f84r.12](../../images/popisky/f84r_12.jpg)
+![label dshedy at a drawing, f84r.12](../../images/popisky/f84r_12.jpg)
 
-**Dá se tedy „tvar jména“ hledat v textu?** Ne v tom smyslu, jak zněla otázka. Když v textu hledám tvar popisku, najdu konce řádků, ne jména.
+**Can the "form of a name" thus be looked for in the text?** Not in the sense the question was meant. When I look in the text for the form of a label, I find ends of lines, not names.
 
-**Co po odečtení polohy zbude.** Jedna věc. Mezi jednoslovnými popisky jsem nenašel ani jedno holé `daiin`, `dain`, `aiin`, `ol`, `chedy`, `shedy`, `chey`, `shey`, `chol`, tedy nejčastější slova textu. Slov na `ch-`/`sh-` je mezi popisky málo a část z nich má vpředu písmeno (`dchol`, `dchdy`, `ochey`, `dshedy`). Naproti tomu slova třídy K a slova `dar`, `dal`, `dary`, `daldy`, `darol`, `sary`, `saral` jsou popisky běžně. Projekt změřil totéž z jiné strany: jen 13 % popisků je mezi stovkou nejčastějších slov (I2).
+**What is left after subtracting position.** One thing. Among one-word labels I did not find a single bare `daiin`, `dain`, `aiin`, `ol`, `chedy`, `shedy`, `chey`, `shey`, `chol`, that is the most frequent words of the text. Words in `ch-`/`sh-` are few among labels and some of them have a letter in front (`dchol`, `dchdy`, `ochey`, `dshedy`). On the other hand words of class K and the words `dar`, `dal`, `dary`, `daldy`, `darol`, `sary`, `saral` are common labels. The project measured the same from another side: only 13% of labels are among the hundred most frequent words (I2).
 
-To je jediný rozdíl mezi třídami, který nevysvětlí šev ani řádek: **K a část D „umí stát u věci“, C a `daiin` skoro ne.** Je to nejlepší odpověď, jakou na „co může být jméno“ mám. Dvě výhrady: holé `ch-` se vyhýbá i začátku řádku, takže může jít zase jen o polohu („slovo na začátku úseku nezačíná na `ch`“); a v lázních je slovo z popisku na vlastní stránce jen o čtvrtinu častější než jinde na archu (změřeno: I10, I13).
+That is the only difference between classes that is explained neither by the seam nor by the line: **K and part of D "can stand at a thing", C and `daiin` almost cannot.** It is the best answer I have to "what can be a name". Two caveats: bare `ch-` avoids the start of a line too, so again it may only be position ("a word at the start of a section does not begin in `ch`"); and in the baths a word from a label is only a quarter more frequent on its own page than elsewhere on the sheet (measured: I10, I13).
 
-**Mají popisková slova v textu stálého souseda?** Hledal jsem, protože jméno by mělo mít u sebe přívlastek nebo sloveso. Nemají. `okedy` na f84r: po `shedy` (.18), po `ol` (.25), po `ykar` (.36), po `shekedy` (.45), po `oror` (.46). `olkeedy` na f82v: po `qokal` (.18), po `otain` (.23), po `qokaiin` (.29).
+**Do the label words have a stable neighbour in the text?** I looked, because a name should have an attribute or a verb beside it. They do not. `okedy` on f84r: after `shedy` (.18), after `ol` (.25), after `ykar` (.36), after `shekedy` (.45), after `oror` (.46). `olkeedy` on f82v: after `qokal` (.18), after `otain` (.23), after `qokaiin` (.29).
 
-## 4. Stavba řádku a odstavce
+## 4. Structure of the line and the paragraph
 
-**Je tu něco jako věta?** Ne. Jednotkou je řádek písma, a ten se láme podle šířky místa vedle kresby (změřeno: E1, E2). Úseky, které se v rukopisu vracejí, přitom přes zlom řádku pokračují a slovo po zlomu dostane značku: uprostřed řádku `doiin chor chor` (f35v.21), přes zlom `doiin chor ytoy` / `dchor` (f4r.1–2) (vidím). Řádek je jednotka zápisu, ne řeči.
+**Is there something like a sentence here?** No. The unit is a line of writing, and that breaks according to the width of the space beside the drawing (measured: E1, E2). Sections that return in the manuscript nevertheless continue across the line break, and the word after the break gets a mark: in the middle of a line `doiin chor chor` (f35v.21), across a break `doiin chor ytoy` / `dchor` (f4r.1–2) (I see). The line is a unit of writing, not of speech.
 
-**Šablona, na které se tři pokusy shodnou:**
+**The template on which the three attempts agree:**
 
 ```
-ODSTAVEC = první řádek (první slovo s p/t/k/f vpředu, p/f i v dalších slovech)
-           + další řádky
-           + poslední řádek kratší
+PARAGRAPH = first line (first word with p/t/k/f in front, p/f also in further words)
+            + further lines
+            + last line shorter
 
-ŘÁDEK    = [slovo se značkou y-/d-/s-  nebo  daiin/saiin/sar/sol]
-           + střed: K a C bez pevného pořadí, občas X
-           + [slovo na -m  nebo  krátké slovo na -y  nebo  dy/dar/dal/daiin]
+LINE      = [word with the mark y-/d-/s-  or  daiin/saiin/sar/sol]
+            + middle: K and C in no fixed order, occasionally X
+            + [word in -m  or  short word in -y  or  dy/dar/dal/daiin]
 ```
 
-Příklad, kde sedí celá: f80r.43 `sor sheckhy qokar checkhy okain sheckhy qokeey ly`. Příklad, kde nesedí nic: f75r.38 `qokeedy qokeedy qokedy qokedy qokeedy ldy`.
+An example where it fits entirely: f80r.43 `sor sheckhy qokar checkhy okain sheckhy qokeey ly`. An example where nothing fits: f75r.38 `qokeedy qokeedy qokedy qokedy qokeedy ldy`.
 
-Podle pokusu o lázně splní celou šablonu asi třetina řádků, zbytek dvě části ze tří. Střed řádku nemá pořadí u žádného z pokusů. Co o místě v řádku víme změřeně: místo říká o slově málo (6–20 tisícin bitu; F15) a všechno, co o sobě sousedé vědí, vede z konce slova do začátku hned dalšího (F17).
+According to the attempt at the baths, about a third of the lines satisfy the whole template, the rest two parts out of three. The middle of the line has no order in any of the attempts. What we know of the place in the line by measurement: place says little about a word (6–20 thousandths of a bit; F15) and everything the neighbours know about each other leads from the end of a word to the start of the very next one (F17).
 
-**Formule.** Řada čtyř stejných slov se v rukopisu dvakrát nenajde (`PARALELY.md`). Nejbližší věci formuli: `qokal otal otam` na konci f106v.12 i f107r.41; `y cheeo l` + slovo na `k` jako začátek posledního řádku hesla (f106r.26 `ycheeo lkeey`; pokus: recepty 5.2); `daiin` + slovo na `sh-`/`ch-` jako začátek řádku. Všechno jsou začátky nebo konce řádků, tedy zase poloha.
+**Formula.** A series of four identical words is not found twice in the manuscript (`PARALELY.md`). The nearest things to a formula: `qokal otal otam` at the end of f106v.12 and f107r.41; `y cheeo l` + a word in `k` as the start of the last line of an entry (f106r.26 `ycheeo lkeey`; attempt: recipes 5.2); `daiin` + a word in `sh-`/`ch-` as the start of a line. All of these are starts or ends of lines, that is again position.
 
-**[Paralelní místa](PARALELY.md): co se mění a co drží.** Při návratu úseku drží jádra a jejich pořadí. Mění se:
+**[Parallel places](PARALELY.md): what changes and what holds.** When a section returns, the cores and their order hold. What changes:
 
-| co se změnilo | příklad | co to je |
+| what changed | example | what it is |
 |---|---|---|
-| značka řádku | `schedy qolchedy qokaiin chcthy` (f80v.3, začátek řádku) ↔ `shedy qolchedy qokain chckhy` (f81v.17, uvnitř řádku) | poloha |
-| přilepení | `koldy` / `dar shedy qokain shedy` (f75r.39–40) ↔ `koldy` / `tshedy qokain shedy` (f80v.13–14) | mezera |
-| `t` → `p` | `qotchody` / `otain sheody chan` (f5r.3–4) ↔ `qopcheody otaiin chan` (f21r.1, první řádek) | první řádek odstavce |
-| `cth` ↔ `ckh`, `-ain` ↔ `-aiin`, `k` ↔ `t` | tytéž dvojice výše | volné tvary |
-| `-eey` ↔ `-edy`, `-ol` ↔ `-or` | `qolchey qokeey qokeey chedy` (f76r.19) ↔ `qolchey qokeey qokedy chedy` (f83r.25); `chor cthy` / `ycheor` (f3r.19–20) ↔ `chol cthy` / `ycheor` (f10r.5–6) | rodina koncovky |
+| line mark | `schedy qolchedy qokaiin chcthy` (f80v.3, start of line) ↔ `shedy qolchedy qokain chckhy` (f81v.17, inside a line) | position |
+| sticking | `koldy` / `dar shedy qokain shedy` (f75r.39–40) ↔ `koldy` / `tshedy qokain shedy` (f80v.13–14) | gap |
+| `t` → `p` | `qotchody` / `otain sheody chan` (f5r.3–4) ↔ `qopcheody otaiin chan` (f21r.1, first line) | first line of a paragraph |
+| `cth` ↔ `ckh`, `-ain` ↔ `-aiin`, `k` ↔ `t` | the same pairs as above | free forms |
+| `-eey` ↔ `-edy`, `-ol` ↔ `-or` | `qolchey qokeey qokeey chedy` (f76r.19) ↔ `qolchey qokeey qokedy chedy` (f83r.25); `chor cthy` / `ycheor` (f3r.19–20) ↔ `chol cthy` / `ycheor` (f10r.5–6) | ending family |
 
-Gramaticky by „mění se konec, drží kmen“ znamenalo tutéž větu v jiném pádu nebo čísle. Tady se ale mění přesně ty části, které se mění i bez jakékoli fráze kolem, a první čtyři řádky tabulky jsou čistá poloha a pravopis. Zbývá poslední řádek, a ten říká jen to, co oddíl 1.3: koncovku volí místo v knize. Paralely tedy potvrzují rozklad slova na části a o skladbě neříkají nic.
+Grammatically, "the ending changes, the stem holds" would mean the same sentence in another case or number. Here, though, exactly those parts change that change even without any phrase around them, and the first four rows of the table are pure position and orthography. The last row remains, and it says only what section 1.3 does: the ending is chosen by the place in the book. So the parallels confirm the decomposition of a word into parts and say nothing about syntax.
 
-## 5. Kde se pokusy shodují, kde se liší a co přežije
+## 5. Where the attempts agree, where they differ and what survives
 
-**Shodují se všichni tři (a sedm čtenářů k tomu):**
+**All three agree (and the seven readers with them):**
 
-1. Slovo jsou přihrádky plněné nezávisle; tabulky jsou skoro plné; žádné nepravidelné slovo.
-2. `qo-` je oddělitelný začátek, ne součást slova.
-3. `p`/`f` patří prvnímu řádku odstavce, písmeno navíc prvnímu slovu řádku, `-m` poslednímu.
-4. Částice jsou koncovky psané zvlášť; mezera je nestálá.
-5. Koncovku neřídí sousední slovo, řídí ji stránka.
-6. Pravidla, která se nerozbila, jsou všechna o poloze.
-7. Tvarosloví ano, skladba ne.
+1. A word is compartments filled independently; the tables are almost full; no irregular word.
+2. `qo-` is a detachable beginning, not a part of the word.
+3. `p`/`f` belongs to the first line of a paragraph, an extra letter to the first word of a line, `-m` to the last.
+4. Particles are endings written separately; the gap is unstable.
+5. The ending is not governed by the neighbouring word, it is governed by the page.
+6. The rules that did not break are all about position.
+7. Morphology yes, syntax no.
 
-**Liší se:**
+**They differ:**
 
-| otázka | herbář (ruka 1) | lázně (ruka 2) | recepty (ruka 3) | co přežije |
+| question | herbal (hand 1) | baths (hand 2) | recipes (hand 3) | what survives |
 |---|---|---|---|---|
-| co je kořen | `ch`/`sh`, ostatní se odvozuje přidáním zepředu | buď `k`/`t`/`ch`/`sh`, nebo koncovka (`ar`, `ol`…) a před ní předpony | `k`/`t` a `ch`/`sh` jako dva kmeny | rozdíl jde za [jazykem A a B](../../RUKOPIS.md#dve-podoby-textu-a-a-b): v A jsou C-slova většina, v B K-slova. Není to spor o gramatiku |
-| co je `qo-` | předložka nebo spojka přisátá k slovu | „textový“ tvar proti „jmenovacímu“ `o-` | spojka, sloveso, nebo míra | šev (D2). Čtení lázní je nejblíž: `o-` je tvar bez souseda |
-| co je C | jméno (nese nejvíc koncovek) | přísudek, přívlastek, nebo spona | druhý kmen, jméno nebo sloveso | nic; každý to určil podle toho, co v jeho části převažuje |
-| co je X | zavírač skupiny a řádku, možná sloveso na konci | druh C, stojí po `qokain` | neohebný přívlastek za jménem | třída s chudými tvary; místo za `-ain` je šev |
-| `-ol` proti `-or` | rod nebo pád, shoda sousedů | bez rozdílu | bez rozdílu | barva stránky (f15v samé `-or`, f1v samé `-ol`) |
-| e-tvary proti a-tvarům | — | e-tvary se řetězí, a-tvary se pojí s C | — | šev: `-y` → `qo-`, `-n` → `ch-` |
-| `s` | spojka „a“ | odtržená řádková značka | řádková značka | značka; viz oddíl 2 |
-| počet `e`, počet `i` | stupeň nebo počítadlo | stupeň bez významu | počet (dávky), neprokázáno | nepočítá (F19); `-ain`/`-aiin` je zvyk ruky |
+| what is the root | `ch`/`sh`, the rest derived by adding in front | either `k`/`t`/`ch`/`sh`, or an ending (`ar`, `ol`…) and prefixes before it | `k`/`t` and `ch`/`sh` as two stems | the difference follows [language A and B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b): in A the C-words are the majority, in B the K-words. It is not a dispute about grammar |
+| what is `qo-` | a preposition or conjunction sucked onto a word | a "textual" form against the "naming" `o-` | a conjunction, a verb, or a measure | seam (D2). The reading of the baths is the nearest: `o-` is a form without a neighbour |
+| what is C | a name (carries the most endings) | a predicate, an attribute, or a copula | a second stem, a name or a verb | nothing; each decided according to what prevails in his part |
+| what is X | a closer of a group and of a line, possibly a verb at the end | a kind of C, stands after `qokain` | an uninflected attribute behind a name | a class with poor forms; the place after `-ain` is a seam |
+| `-ol` versus `-or` | gender or case, agreement of neighbours | no difference | no difference | colour of the page (f15v all `-or`, f1v all `-ol`) |
+| e-forms versus a-forms | — | e-forms chain, a-forms combine with C | — | seam: `-y` → `qo-`, `-n` → `ch-` |
+| `s` | the conjunction "and" | a detached line mark | a line mark | a mark; see section 2 |
+| number of `e`, number of `i` | degree or counter | a degree without meaning | quantity (doses), not proven | does not count (F19); `-ain`/`-aiin` is a habit of the hand |
 
-Dva jevy, které pokus o lázně označil za jedinou skutečnou skladbu („C nejsou popisky“ a „a-tvary se pojí s C, e-tvary se řetězí“), dopadly různě. Druhý je šev. První přežil, ve slabší podobě z oddílu 3.
+Two phenomena that the attempt at the baths marked as the only real syntax ("C are not labels" and "a-forms combine with C, e-forms chain") came out differently. The second is a seam. The first survived, in the weaker form of section 3.
 
-**Co jsem hledal navíc a co vyšlo.** Šel jsem po tom, co mohli přehlédnout, protože každý četl jednu část.
+**What I additionally looked for and what came out.** I went after what they could have overlooked, because each read one part.
 
-- *Pořadí slov, které nedělá šev.* Ruka 1 má šev skoro nulový (změřeno: H11), takže pořadí u ní šev nevysvětlí. V prvním dílu (f1r–f38r) stojí `chol daiin` dvacetkrát a `daiin chol` třikrát (f15r.3, f16v.8, f24r.18); v dílech 2 a 5 (další herbář a farmacie) dvanáctkrát proti čtyřem (dohledáno). Není to jen konec řádku: `otol chol daiin chkaiin shoiin` (f28v.5), `qotor chol daiin otaiin qotor` (f36v.2), `otchy chol daiin qotol ytol` (f19v.3). U `chor` to neplatí (`chor daiin` sedmkrát, `daiin chor` pětkrát) a u ostatních slov na `-ol` je sklon slabší, asi tři ku dvěma. Projekt má totéž číslem: `chol dain` 49/13 (F14). Je to jediné místo, kde vidím dvě slova, která chtějí stát v daném pořadí a šev to nevysvětlí. Výhrada: `chol` skoro nikdy nekončí řádek (jednou ze 126 řádků, kde stojí) a `daiin` ho končí často, takže část sklonu dělá poloha.
-- *Tvar popisku je tvar konce řádku.* Viz oddíl 3. Tohle v žádném z pokusů není, i když změřeno to je (D16).
-- *`d` jako společná vrstva A i B.* V A volné `daiin` a `-odaiin`, `-ody`; v B skoro povinné `-edy`. Sedí s tím, že `chol` v A odpovídá `chedy` v B (změřeno: H1). Domněnka: přechod A→B je z velké části to, že se `d` přestěhovalo ze samostatného slova do koncovky.
+- *Word order that is not made by the seam.* Hand 1 has an almost zero seam (measured: H11), so the seam does not explain the order for it. In the first part (f1r–f38r) `chol daiin` stands twenty times and `daiin chol` three times (f15r.3, f16v.8, f24r.18); in parts 2 and 5 (the other herbal and the pharmacy) twelve times against four (looked up). It is not only the end of a line: `otol chol daiin chkaiin shoiin` (f28v.5), `qotor chol daiin otaiin qotor` (f36v.2), `otchy chol daiin qotol ytol` (f19v.3). For `chor` it does not hold (`chor daiin` seven times, `daiin chor` five times) and for other words in `-ol` the tendency is weaker, about three to two. The project has the same as a number: `chol dain` 49/13 (F14). It is the only place where I see two words that want to stand in a given order and the seam does not explain it. A caveat: `chol` almost never ends a line (once out of 126 lines where it stands) and `daiin` ends it often, so part of the tendency is made by position.
+- *The shape of a label is the shape of the end of a line.* See section 3. This is in none of the attempts, although it is measured (D16).
+- *`d` as a common layer of both A and B.* In A free `daiin` and `-odaiin`, `-ody`; in B almost obligatory `-edy`. It fits with `chol` in A corresponding to `chedy` in B (measured: H1). Conjecture: the transition A→B is to a large extent that `d` moved from a separate word into the ending.
 
-## 6. Verdikt
+## 6. Verdict
 
-**(b) s velkým kusem (c): je tu tvarosloví bez skladby, a většina toho tvarosloví je pravopis polohy.**
+**(b) with a big piece of (c): there is morphology without syntax here, and most of that morphology is the orthography of position.**
 
-Důvody:
+Reasons:
 
-1. **Skladba chybí.** Tři pokusy nezávisle, sedm čtenářů a měření (F1, F16, G1, G2) říkají totéž: žádné pravidlo typu „po slově X má slovo Y tvar Z“. Hledal jsem, co přehlédli; našel jsem jedno pořadí dvou slov u jedné ruky (`chol daiin`) a jeden rozdíl mezi třídami v popiscích. Na gramatiku to nestačí.
-2. **Z tvarosloví zbudou dvě místa.** Začátek slova je celý šev a značka řádku. Z koncovky je `-m`, přidané `-y`, `-ey`/`-eey` a `-ain`/`-aiin` věc místa a ruky. Zbývá jádro a rodina koncovky s volitelným `d`.
-3. **To, co zbude, se nechová jako ohýbání.** Koncovku volí stránka a arch, ne věta. Tabulky jsou plné, bez děr a bez nepravidelných tvarů u nejčastějších slov, což skutečné tvarosloví nemá. Slovo si svou koncovku nenese na jiný arch (G12).
-4. **Slovní druhy jsou třídy tvaru.** Dělí je první znak jádra. Jméno od slovesa nejde odlišit, protože všechny třídy berou stejné konce a stojí v libovolném pořadí.
+1. **Syntax is missing.** Three attempts independently, seven readers and the measurements (F1, F16, G1, G2) say the same: no rule of the type "after word X, word Y has form Z". I looked for what they overlooked; I found one order of two words for one hand (`chol daiin`) and one difference between classes in labels. That is not enough for a grammar.
+2. **Two places remain of the morphology.** The beginning of a word is entirely seam and line mark. Of the ending, `-m`, the added `-y`, `-ey`/`-eey` and `-ain`/`-aiin` are a matter of place and hand. What remains is the core and the ending family with an optional `d`.
+3. **What remains does not behave like inflection.** The ending is chosen by the page and the sheet, not by the sentence. The tables are full, without holes and without irregular forms for the most frequent words, which real morphology does not have. A word does not carry its ending to another sheet (G12).
+4. **Parts of speech are classes of shape.** They are divided by the first sign of the core. A noun cannot be told from a verb, because all classes take the same endings and stand in any order.
 
-**Nejlepší popis, co jde dát** (gramatika zápisu):
+**The best description that can be given** (grammar of the writing):
 
-- slovo = `[značka místa]` + `[qo/o podle souseda]` + jádro + `[e/o]` + `[d]` + konec + `[tvar před pauzou]`;
-- pět tříd K, C, X, D, P; K a D umí stát u kresby, C a `daiin` skoro ne;
-- řádek = značený začátek + střed bez pořadí + značený konec; odstavec = zdobený první řádek + řádky + krátký dojezd;
-- oblibu koncovek a jader určuje arch.
+- word = `[place mark]` + `[qo/o by the neighbour]` + core + `[e/o]` + `[d]` + end + `[form before a pause]`;
+- five classes K, C, X, D, P; K and D can stand at a drawing, C and `daiin` almost cannot;
+- line = marked start + middle without order + marked end; paragraph = decorated first line + lines + short run-out;
+- the popularity of endings and cores is determined by the sheet.
 
-**Co to říká o tom, čím text je.** Tenhle popis sedí na obě možnosti, které projekt nechal ve hře (`HYPOTEZY.md`): [postup bez čitelného obsahu](../../HYPOTEZY.md#postup-bez-citelneho-obsahu) i [hesla bez pořadí řeči](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce). Hesla by vysvětlila, proč K a D stojí u kreseb a proč skladba chybí. Proti nim mluví, že na skutečná jména je jader málo a liší se jedním koncem. Z gramatiky samotné mezi nimi rozhodnout nejde.
+**What this says about what the text is.** This description fits both options that the project left in play (`HYPOTEZY.md`): [a procedure without readable content](../../HYPOTEZY.md#postup-bez-citelneho-obsahu) and [entries without speech order](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce). Entries would explain why K and D stand at drawings and why syntax is missing. Against them speaks that for real names there are too few cores and they differ by one ending. From the grammar alone it is not possible to decide between them.
 
-**Co jsem hledal a nenašel:**
+**What I looked for and did not find:**
 
-1. Okolí, které vynucuje koncovku (pád, shodu). Shoda `otchol chol` / `otchor chor` z herbáře se šíří na celý řádek a stránku.
-2. Sloveso: třídu s vlastními konci nebo s pevným místem vůči slovům z popisků, a stálého souseda popiskového slova v textu.
-3. Spojku a číslovku: `s` jako „a“ nedrží, počet `e`/`i` nepočítá.
+1. A surrounding that forces an ending (case, agreement). The agreement `otchol chol` / `otchor chor` from the herbal spreads to the whole line and page.
+2. A verb: a class with endings of its own or with a fixed place relative to the label words, and a stable neighbour of a label word in the text.
+3. A conjunction and a numeral: `s` as "and" does not hold, the number of `e`/`i` does not count.
 
-## 7. Co zkusit dál
+## 7. What to try next
 
-Šest testů, každý jde spočítat. Podle pravidel projektu každý nejdřív na textu, kde odpověď známe, a na zamíchaném.
+Six tests, each can be counted. By the rules of the project each first on a text where we know the answer, and on a shuffled one.
 
-**T1. Je tvar popisku jen tvar konce řádku?**
-Co: popsat každé slovo rysy tvaru (začátek, první znak jádra, rodina koncovky, přidané `-y`, `-m`). Naučit rozlišovat „poslední slovo řádku“ od „slovo uprostřed“ a pustit to na jednoslovné popisky, po oddílech a rukách. Pak srovnat složení jader u popisků a u posledních slov řádků téhož archu.
-Výsledek: když popisky vyjdou jako konce řádků a složení jader se neliší, popisky nejsou zvláštní druh slova a „jméno“ padá úplně. Když mají popisky víc jader na vysoký znak a míň na `ch` než konce řádků, existuje třída „umí stát u věci“ nezávislá na poloze.
-Kontrola: dobový herbář nebo seznam s nadpisy položek; tam musí nadpisy vyjít jako jiná třída než konce řádků.
+**T1. Is the shape of a label just the shape of the end of a line?**
+What: describe every word by features of shape (beginning, first sign of the core, ending family, added `-y`, `-m`). Train to tell "last word of a line" from "word in the middle" and run it on one-word labels, by sections and hands. Then compare the composition of cores in labels and in the last words of lines of the same sheet.
+Result: if labels come out as ends of lines and the composition of cores does not differ, labels are not a special kind of word and the "name" fails completely. If labels have more cores in a gallows and fewer in `ch` than ends of lines, there exists a class "can stand at a thing" independent of position.
+Check: a period herbal or a list with headings of items; there the headings must come out as a different class from ends of lines.
 
-**T2. `chol daiin` u ruky 1: slovo, znak, nebo poloha?**
-Co: u ruky 1 spočítat dvojice `X daiin` a `daiin X` zvlášť podle posledního znaku X (`-l`, `-r`, `-y`, `-n`) a zvlášť pro jednotlivá častá X (`chol`, `shol`, `cthol`, `chor`). Jen vnitřní pozice řádku (ne první dvě a poslední dvě slova). Srovnat se zamícháním slov uvnitř řádku.
-Výsledek: nesouměrnost jen u `chol` znamená vazbu dvou konkrétních slov, první svého druhu. Nesouměrnost u všech slov na `-l` znamená šev i u ruky 1. Když ve vnitřních pozicích zmizí, byla to poloha v řádku.
+**T2. `chol daiin` for hand 1: a word, a sign, or position?**
+What: for hand 1 count the pairs `X daiin` and `daiin X` separately by the last sign of X (`-l`, `-r`, `-y`, `-n`) and separately for individual frequent X (`chol`, `shol`, `cthol`, `chor`). Only inner positions of the line (not the first two and last two words). Compare with a shuffle of words within the line.
+Result: an asymmetry only for `chol` means a binding of two specific words, the first of its kind. An asymmetry for all words in `-l` means a seam for hand 1 too. If it disappears in the inner positions, it was position in the line.
 
-**T3. Zbude po odečtení pravopisu nějaká návaznost?**
-Co: každé slovo převést na základní tvar: odříznout `qo-`/`o-` u jader na vysoký znak, odříznout písmeno navíc u prvního slova řádku, sloučit `k`/`t`, `ch`/`sh`, `p`/`f` s `k`, `-ain`/`-aiin`, vrátit `-m` na `-l`/`-r`, sloučit `-y`/`-ey`/`-eey`, srovnat mezery u kousků třídy P. Na tom proudu znovu změřit [zisk slova](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (F1), shodu koncovek (G1) a opakované řady (F18), po rukách.
-Výsledek: když zisk slova zůstane u nuly, pravopis žádnou skladbu nezakrýval a verdikt platí. Když vyskočí nad 0,02 (nejnižší skutečný text), zakrýval. Čekám první výsledek: na jádrech samotných je zisk 0,001 (F2) a ruka 2 po sloučení má opakované řady jen z šesti nejčastějších slov.
-Kontrola: skutečný text, na který se uměle nasadí šev, značky řádku a volné tvary; převod musí vrátit původní zisk.
+**T3. Does any linkage remain after subtracting orthography?**
+What: convert every word to a base form: cut `qo-`/`o-` for cores in a gallows, cut the extra letter of the first word of a line, merge `k`/`t`, `ch`/`sh`, `p`/`f` with `k`, `-ain`/`-aiin`, return `-m` to `-l`/`-r`, merge `-y`/`-ey`/`-eey`, align gaps for bits of class P. On this stream measure again the [word gain](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (F1), the agreement of endings (G1) and repeated series (F18), by hand.
+Result: if the word gain stays at zero, orthography hid no syntax and the verdict holds. If it jumps above 0.02 (the lowest real text), it did hide it. I expect the first result: on the cores alone the gain is 0.001 (F2) and hand 2 after merging has repeated series only from the six most frequent words.
+Check: a real text on which a seam, line marks and free forms are artificially imposed; the conversion must return the original gain.
 
-**T4. Říká koncovka něco o slovním druhu, nebo je to šev?**
-Co: fakt G3 („slova se stejnou koncovkou mají podobné okolí, 1,29×“) rozdělit na okolí vlevo a okolí vpravo, uvnitř stránky.
-Výsledek: když je podobnost jen vpravo, je to šev (koncovka určuje začátek dalšího slova) a koncovka o druhu slova neříká nic. Když je i vlevo, nese koncovka něco o tom, kam slovo patří, a stojí za to hledat dál.
-Kontrola: italština, kde koncovka předpovídá okolí z obou stran.
+**T4. Does the ending say anything about the part of speech, or is it a seam?**
+What: split fact G3 ("words with the same ending have a similar surrounding, 1.29×") into the surrounding on the left and the surrounding on the right, within a page.
+Result: if the similarity is only on the right, it is a seam (the ending determines the beginning of the next word) and the ending says nothing about the kind of word. If it is on the left too, the ending carries something about where the word belongs, and it is worth looking further.
+Check: Italian, where the ending predicts the surrounding from both sides.
 
-**T5. Je `d` jedna vrstva v A i v B?**
-Co: po stránkách spočítat podíl volného `d`-slova za slovem (`X daiin`, `X dy`, `X dar`) a podíl přilepeného (`X-odaiin`, `X-ody`, `X-edy`, `X-edar`). Seřadit stránky podle přepínače `cho`/`che` (FAKTA, oddíl O).
-Výsledek: když součet obou drží a jen se přelévá z volného do přilepeného, je `d` jedna věc a přechod A→B je změna pravopisu mezery. Když součet v B výrazně roste, je `-edy` nová koncovka a s `daiin` nesouvisí.
+**T5. Is `d` one layer in both A and B?**
+What: by pages count the share of the free `d`-word after a word (`X daiin`, `X dy`, `X dar`) and the share of the stuck one (`X-odaiin`, `X-ody`, `X-edy`, `X-edar`). Order the pages by the `cho`/`che` switch (FAKTA, section O).
+Result: if the sum of both holds and only flows from free to stuck, `d` is one thing and the transition A→B is a change in the orthography of the gap. If the sum in B grows markedly, `-edy` is a new ending and has nothing to do with `daiin`.
 
-**T6. Drží se některé základní slovo jednoho hesla?** (malá naděje)
-Co: v receptech u každého odstavce najít základní tvar (z T3), který se v něm vrací a v sousedních dvou odstavcích chybí, jako `chedar` na f115r.4–7 (pokus: recepty). Srovnat se zamícháním odstavců uvnitř stránky.
-Výsledek: víc takových slov než v zamíchaném textu by byla první stopa obsahu vázaného na heslo. Projekt už měřil [skok slovníku na hranici odstavce](../archiv/EXPERIMENTY_do_2026-10-29.md#skace-slovnik-na-hranici-odstavce) a metoda nerozlišovala (`EXPERIMENTY.md`); se základními tvary místo syrových slov může mít větší sílu, ale nečekám to.
+**T6. Does some base word hold within one entry?** (small hope)
+What: in the recipes find for each paragraph a base form (from T3) that returns in it and is missing in the two neighbouring paragraphs, like `chedar` on f115r.4–7 (attempt: recipes). Compare with a shuffle of paragraphs within a page.
+Result: more such words than in a shuffled text would be the first trace of content bound to an entry. The project already measured the [vocabulary jump at the paragraph boundary](../archiv/EXPERIMENTY_do_2026-10-29.md#skace-slovnik-na-hranici-odstavce) and the method did not discriminate (`EXPERIMENTY.md`); with base forms instead of raw words it may have more power, but I do not expect it.
 
-## Dodatek: co vyšlo, když se testy spočítaly
+## Appendix: what came out when the tests were counted
 
-Tři z navržených testů jsou spočítané (`scripts/archive/analysis/grammar_tests.py`; čísla ve `docs/FAKTA.md`, řádky P9–P11).
+Three of the proposed tests are counted (`scripts/archive/analysis/grammar_tests.py`; numbers in `docs/FAKTA.md`, rows P9–P11).
 
-- **T2, `chol daiin`.** Není to pořadí slov. Slovo na `-l` stojí před slovem na `d-` častěji než za ním (165 proti 91) a poloha v řádku to vysvětlí jen zčásti. Je to šev znaků `-l` → `d-`, který má i ruka 1; `chol` se od ostatních slov na `-l` průkazně neliší.
-- **T1, popisek a konec řádku.** Koncovka popisku je koncovka slova, za kterým nic není; začátek je začátek slova, před kterým nic není (jako první slovo řádku). Rozdíl v jádrech, který vyšel napoprvé, zmizí, když se srovnají slova stejné délky: popisky jsou prostě delší. Věta „popisky nedávají tvar jména“ ze shrnutí tedy platí celá.
-- **T3** už v projektu byl: návaznost slov na jádrech bez začátků a koncovek je 0,001 (řádek F2).
-- **Nový test:** kdyby slova s vysokým znakem byla jména, měla by se držet stránek jako obsahová slova. V mediánu se všechny třídy rozkládají stejně (0,93, 0,90, 0,93). Test by ale poznal jen to, kdyby se stránek držela aspoň třetina slov třídy.
+- **T2, `chol daiin`.** It is not word order. A word in `-l` stands before a word in `d-` more often than after it (165 against 91) and position in the line explains this only partly. It is a seam of the signs `-l` → `d-`, which hand 1 also has; `chol` does not differ demonstrably from other words in `-l`.
+- **T1, label and end of line.** The ending of a label is the ending of a word with nothing after it; the beginning is the beginning of a word with nothing before it (like the first word of a line). The difference in cores that came out the first time disappears when words of the same length are compared: labels are simply longer. So the sentence "labels do not give a form of a name" from the summary holds entirely.
+- **T3** was already in the project: the word linkage on cores without beginnings and endings is 0.001 (row F2).
+- **A new test:** if words with a gallows were names, they should stick to pages like content words. In the median all classes are spread equally (0.93, 0.90, 0.93). But the test would notice only if at least a third of the words of a class stuck to a page.
 
-- **T4, koncovka a druh slova** (`scripts/archive/analysis/grammar_tests2.py`, řádek P12). Slova se stejnou koncovkou mají podobné okolí hlavně vpravo, což je šev; skutečné jazyky to mají obráceně. V podobě B zbývá vlevo malý signál a je to ozvěna téže koncovky u sousedů (`-edy` po `-edy`). Koncovka slovo do třídy neřadí.
-- **T5, `d` jako jedna vrstva** (řádek P13). V silné podobě padla. Součet volného `d` a přilepeného `-od…`/`-ed…` na stránce roste od čisté A po čistou B skoro dvakrát, takže `-edy` v B není přilepené `daiin` z A, ale z větší části nová koncovka. Uvnitř A se volné `d` za `-od…` mění při stejném součtu; tam domněnka drží.
-- **T6, slovo jednoho hesla v receptech** (řádek P14). Nepotvrdilo se: slov vázaných na odstavec je stejně jako v zamíchaném textu. Latinský herbář a lékařský spis je mají výrazně. Test by viděl, kdyby vlastní slovo měla čtvrtina odstavců a víc.
+- **T4, ending and kind of word** (`scripts/archive/analysis/grammar_tests2.py`, row P12). Words with the same ending have a similar surrounding mainly on the right, which is a seam; real languages have it the other way round. In form B a small signal remains on the left and it is an echo of the same ending at the neighbours (`-edy` after `-edy`). The ending does not sort a word into a class.
+- **T5, `d` as one layer** (row P13). In the strong form it failed. The sum of free `d` and stuck `-od…`/`-ed…` on a page grows from pure A to pure B almost twofold, so `-edy` in B is not the stuck `daiin` of A, but largely a new ending. Within A the free `d` after `-od…` changes at the same sum; there the conjecture holds.
+- **T6, a word of one entry in the recipes** (row P14). Not confirmed: there are as many words bound to a paragraph as in a shuffled text. A Latin herbal and a medical treatise have them markedly. The test would have seen it if a quarter of the paragraphs or more had a word of their own.
 
-Verdikt se nemění. Stopa slovního druhu v jádrech popisků se po kontrole délky slova rozplynula; koncovka slovo do třídy neřadí; odstavec receptů se nechová jako heslo o jedné věci.
+The verdict does not change. The trace of a part of speech in the cores of labels dissolved after checking for word length; the ending does not sort a word into a class; a paragraph of the recipes does not behave like an entry about one thing.
 
-### Po rozdělení slitých slov (5. 10. 2026)
+### After splitting merged words (5 Oct 2026)
 
-Všechno výš počítá se slovy, jak jsou psaná. Na opatrně a volně rozděleném textu ([po řezu](po_rezu.md); FAKTA P44 až P49) se verdikt nemění: tvarosloví ano, skladba ne.
+Everything above counts with words as they are written. On the carefully and loosely split text ([after the cut](po_rezu.md); FAKTA P44 to P49) the verdict does not change: morphology yes, syntax no.
 
-- Testy P9 až P14 platí i po řezu, některé o něco slaběji.
-- Řádek z oddílu 1.1 „`l-`, `r-` … nerozhodnuto“ je rozhodnut: je to odříznutý kus. Slov mimo pět tříd je po řezu 5 % místo 18 %.
-- Třída P (kousky) je po řezu čtvrtina slov (26,5 % místo 11,4 %) a tvoří vlastní třídy podle okolí. Pomocná slova jazyka to nejsou: o dalším slově říkají polovinu toho co krátká slova nejslabšího jazyka a řetězí se.
-- Začátek slova slovo do třídy neřadí, stejně jako koncovka.
-- Pořadí tříd stoupne jen uvnitř psaných slov (kus → zbytek); mezi psanými slovy zůstává, co bylo.
-- [Pátá recenze](../pozorovani/recenze_2026-10-05_e.md) dvě věci z toho dokumentu oslabila. Pořadí tříd nad šev je po řezu slabší než u šesti jazyků z osmi, ne „čtvrtina nejslabšího“: přes všechna slova má rukopis 75 tisícin bitu a jazyky po stejném poškození 93 až 333 (P46). A test mince nedokládá, že slitá slova jsou dvě slova bez mezery: rukopis se zamíchanými slovy a zachovaným švem vyjde skoro stejně (P48). Verdikt se tím nemění.
+- Tests P9 to P14 hold after the cut too, some a little more weakly.
+- The row of section 1.1 "`l-`, `r-` … undecided" is decided: it is a cut-off piece. Words outside the five classes are 5% after the cut instead of 18%.
+- Class P (bits) is a quarter of the words after the cut (26.5% instead of 11.4%) and forms classes of its own by surrounding. They are not auxiliary words of a language: they say half as much about the next word as the short words of the weakest language, and they chain.
+- The beginning of a word does not sort a word into a class, just like the ending.
+- The order of classes rises only inside written words (piece → rest); between written words it stays as it was.
+- The [fifth review](../pozorovani/recenze_2026-10-05_e.md) weakened two things of that document. The order of classes above the seam is weaker after the cut than in six languages out of eight, not "a quarter of the weakest": over all words the manuscript has 75 thousandths of a bit and the languages after the same damage 93 to 333 (P46). And the coin test does not demonstrate that merged words are two words without a gap: the manuscript with shuffled words and a preserved seam comes out almost the same (P48). The verdict does not change because of this.

@@ -1,177 +1,177 @@
-# Kodér: kde může sedět zpráva a jak ji hledat (2. 10. 2026)
+# Encoder: where a message can sit and how to look for it (2 Oct 2026)
 
-Pohled teorie informace a kryptoanalýzy. Předpoklad zadání: za textem je běžný jazyk a kodér, který zvládne písař z hlavy (jedna až dvě malé tabulky, jedna až dvě operace na jednotku, stav viditelný na stránce nebo udržitelný v hlavě, volné volby „kostkou“). Čísla jsou z `VLASTNOSTI.md` a `docs/FAKTA.md`; kde počítám sám, je to označeno jako **odhad**. Nic jsem nespouštěl. Tabulky v příkladech jsou vymyšlené pro ukázku, ne nalezené.
+The view of information theory and cryptanalysis. The premise of the assignment: behind the text is an ordinary language and an encoder that a scribe can manage from his head (one or two small tables, one or two operations per unit, a state visible on the page or sustainable in the head, free choices "by dice"). The numbers are from `VLASTNOSTI.md` and `docs/FAKTA.md`; where I count myself, it is marked as an **estimate**. I ran nothing. The tables in the examples are invented for illustration, not found.
 
-Značení: slovo = Voynichovo slovo; jednotka = kus otevřeného textu (písmeno, slabika, slovo); ρ = podíl slov, která nesou zprávu; g = vzájemná informace sousedních jednotek otevřeného textu.
+Notation: word = a Voynich word; unit = a piece of plaintext (letter, syllable, word); ρ = the share of words that carry the message; g = the mutual information of neighbouring units of the plaintext.
 
-## A. Co plyne z faktů 3 a 4 dohromady
+## A. What follows from facts 3 and 4 together
 
-### A1. Základní nerovnost
+### A1. The basic inequality
 
-Dekodér z hlavy je funkce `u = d(slovo, viditelný stav)` s popisem v desítkách položek. Proud `u` je pak otevřený text sám (nebo jeho zobrazení) a nese jeho závislosti v plné síle. Soukromá náhoda (kostka, homofony) pravou vzájemnou informaci nesnižuje, jen ji schová před odhadem, který počítá s celými slovy. Po sloučení slov do tříd dekodéru se vrátí. Proto platí:
+A decoder from the head is a function `u = d(word, visible state)` with a description in tens of items. The stream `u` is then the plaintext itself (or its mapping) and carries its dependencies at full strength. Private randomness (dice, homophones) does not lower the true mutual information, it only hides it from an estimate that counts with whole words. After merging words into the classes of the decoder it returns. Therefore:
 
-- Kodér, který zachovává pořadí a píše jednotku do přihrádky, přenese do proudu té přihrádky závislost ρ² · g (obě sousední místa musí být nosná).
-- Projekt změřil proud písmen 44 jazykových skupin: g = 0,28–0,93 bitu na vzdálenost 1, 0,09–0,33 na 2, 0,03–0,13 na 3. Proud slov: [held-out zisk](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) medián 0,25, minimum 0,020.
-- Voynich: všech 81 políček „část → část“ na vzdálenost 2–4 leží v −0,020 až 0,017; na vzdálenost 1 je nenulový jen konec → začátek (0,03–0,11) a ten řídí znak, ne slovo (D5).
+- An encoder that preserves the order and writes a unit into a compartment carries over into the stream of that compartment a dependence ρ² · g (both neighbouring places must be carriers).
+- The project measured the stream of letters of 44 language groups: g = 0.28–0.93 bits at distance 1, 0.09–0.33 at 2, 0.03–0.13 at 3. The stream of words: [held-out gain](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) median 0.25, minimum 0.020.
+- Voynich: all 81 cells "part → part" at distance 2–4 lie within −0.020 to 0.017; at distance 1 only the end → beginning is nonzero (0.03–0.11) and that is governed by a sign, not by the word (D5).
 
-Z toho: písmenový proud v kterékoli jedné přihrádce má ρ ≤ √(0,02 / 0,28) = **0,27**. Slovní proud má ρ ≤ √(0,005 / 0,25) = **0,14** pro typický text a ρ ≤ 0,5 pro nejméně návazný text z 503.
+From this: a stream of letters in any single compartment has ρ ≤ √(0.02 / 0.28) = **0.27**. A stream of words has ρ ≤ √(0.005 / 0.25) = **0.14** for a typical text and ρ ≤ 0.5 for the least linked text of 503.
 
-Citlivost se dá zvednout. Pro tabulku k × k nad N = 30 000 dvojic je nulové očekávání vzájemné informace (k − 1)² / (2N ln 2): pro k = 5 je to 0,0004 bitu se směrodatnou odchylkou 0,00014; pro k = 16 je to 0,005 ± 0,0005 (**odhad**). Sdružený test přes celý rukopis tedy vidí závislost od 0,002 bitu a strop klesne na ρ ≤ √(0,002 / 0,28) = **0,085**.
+The sensitivity can be raised. For a table k × k over N = 30,000 pairs the null expectation of mutual information is (k − 1)² / (2N ln 2): for k = 5 it is 0.0004 bits with a standard deviation 0.00014; for k = 16 it is 0.005 ± 0.0005 (**estimate**). A pooled test over the whole manuscript thus sees a dependence from 0.002 bits and the ceiling falls to ρ ≤ √(0.002 / 0.28) = **0.085**.
 
-### A2. Kam se poděje redundance
+### A2. Where the redundancy goes
 
-Písař z hlavy neumí komprimovat. Latina má asi 4,0 bitu na písmeno bez kontextu a 1,5–2 bity s kontextem; rozdíl se musí někde objevit jako závislost. Jsou jen čtyři cesty, jak ho neukázat:
+A scribe from the head cannot compress. Latin has about 4.0 bits per letter without context and 1.5–2 bits with context; the difference must appear somewhere as a dependence. There are only four ways not to show it:
 
-1. **Klíč dlouhý jako zpráva.** Z hlavy nejde, leda je klíč vidět na stránce (předchozí slovo, řádek nad, značka řádku). Pak ho vidí i útočník a závislost se vrátí po podmínění klíčem.
-2. **Zničit pořadí před šifrováním.** Hesla bez vět v náhodném pořadí. Pak g = 0 a žádná statistika pořadí nemá co najít.
-3. **Zředit.** Zpráva jen v malém podílu míst, zbytek zvyk.
-4. **Rozprostřít** jednotku přes vzdálená slova. Vzdálenosti 2–12 a svislý i šikmý směr jsou změřené nuly (F16, E15), takže zbývá jen krok delší než 12 slov mimo mřížku řádků. To z hlavy nejde.
+1. **A key as long as the message.** From the head it is impossible, unless the key is visible on the page (the previous word, the line above, the line mark). Then the attacker sees it too and the dependence returns after conditioning on the key.
+2. **Destroy the order before encryption.** Entries without sentences in random order. Then g = 0 and no statistic of order has anything to find.
+3. **Dilute.** The message only in a small share of places, the rest habit.
+4. **Spread** a unit across distant words. Distances 2–12 and the vertical and diagonal direction are measured zeros (F16, E15), so only a step longer than 12 words outside the grid of lines remains. That is not possible from the head.
 
-### A3. Co říkají šev, shluky a počasí archu
+### A3. What the seam, clusters and sheet weather say
 
-- **[Šev](../../VLASTNOSTI.md#sev-mezi-slovy)** (konec → začátek dalšího slova, dopředný, platí i pro slova s jedním výskytem, totéž slovo má `qo-` po `-y` v 52 % a jinak v 17 %): předpona není vlastnost slova, ale místa. Přihrádka předpony (1,41 bitu) je tedy buď zvyk, nebo kanál klíčovaný viditelným stavem. Slovníkový obsah nenese.
-- **Koncovka** se u téhož jádra střídá v jednom řádku (P3) a jde za archem (H4, H9). Jádro o ní ví 0,85 z 2,24 bitu. Volných zbývá asi 1,4 bitu a z nich 0,07–0,2 bere arch.
-- **Shluky jader** (kostry slov se shlukují 1,5–1,7, H8): jádro nemůže být písmeno ani slabika pod pevnou tabulkou, protože četnosti písmen jsou v blocích po 200 slovech stálé (šifra s pevným klíčem 0,9–1,0). Jádro je buď jednotka velikosti slova (téma), nebo zvyk s pomalým stavem, nebo tabulka, která se mění po arších.
-- **[Opakované řady 4 slov](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovane-rady-tri-az-sesti-slov) 0–5,6 z 1000** proti mediánu 87: pevné zobrazení slova na slovo je vyloučené. Klíč s n stejně častými hodnotami sníží počet opakování n-krát; z mediánu 87 pod 5,6 je třeba n ≥ 16, z pátého percentilu (14) stačí n ≥ 3.
-- **Řetězce 16 znaků se opakují jako v textech**: náhoda není na úrovni znaků. Volí se celé slovo nebo celá přihrádka.
+- **[The seam](../../VLASTNOSTI.md#seam-between-words)** (end → beginning of the next word, forward, holds also for words with a single occurrence, the same word has `qo-` after `-y` in 52% and otherwise in 17%): the prefix is not a property of a word, but of a place. The compartment of the prefix (1.41 bits) is thus either a habit, or a channel keyed by a visible state. It does not carry dictionary content.
+- **The ending** alternates on the same core in one line (P3) and follows the sheet (H4, H9). The core knows 0.85 of 2.24 bits about it. About 1.4 bits remain free and of these 0.07–0.2 is taken by the sheet.
+- **Clusters of cores** (word skeletons cluster 1.5–1.7, H8): the core cannot be a letter or a syllable under a fixed table, because the frequencies of letters are stable in blocks of 200 words (a cipher with a fixed key 0.9–1.0). The core is either a unit of the size of a word (a topic), or a habit with a slow state, or a table that changes by sheets.
+- **[Repeated series of 4 words](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovane-rady-tri-az-sesti-slov) 0–5.6 per 1,000** against a median of 87: a fixed mapping word to word is excluded. A key with n equally frequent values lowers the number of repetitions n-fold; from a median of 87 to below 5.6 we need n ≥ 16, from the fifth percentile (14) n ≥ 3 suffices.
+- **Strings of 16 signs repeat as in texts**: chance is not at the level of signs. The whole word or the whole compartment is chosen.
 
-### A4. Rozpočet po kanálech
+### A4. Budget by channels
 
-| kanál | hrubá kapacita (bit/slovo) | co je změřeno | strop pro zprávu se zachovaným pořadím | strop pro zprávu bez pořadí |
+| channel | gross capacity (bit/word) | what is measured | ceiling for a message with preserved order | ceiling for a message without order |
 |---|---|---|---|---|
-| jádro | 5,26 | jádro → jádro ≈ 0 na 1–4; shlukuje se | 0,27 × 5,26 = **1,4**; po sdruženém testu 0,45 | asi 5 |
-| koncovka | 2,24 (při známém zbytku 1,4) | proud koncovek 0,03 (písmena ≥ 0,22); počasí archu | **0,4–0,6** | asi 1,2 |
-| předpona | 1,41 | jen šev 0,03–0,11 | **0,4**; s klíčem ze švu až 1,3 (rodina 4) | 0 (je to vlastnost místa) |
-| [volné tvary](../archiv/EXPERIMENTY_do_2026-10-29.md#2-volne-varianty-dva-tvary-jedno-pismeno) `k/t`, `ch/sh`, `ain/aiin` | 0,6–0,9 (**odhad**: gallows v 43–54 % slov × entropie 0,91–0,98, `aiin` 0,1–0,16, zbytek `ch/sh`) | žádný kód pevné délky 3–8 (B8); setrvačnost 62,5 proti 57,5 % (B3) | **≤ 0,9**, jen kód proměnné délky | totéž |
-| místo: mezery | asi 0,1 (**odhad**: volitelná mezera u 10–15 % slov × 0,77 bitu) | 94–96 % mezer dáno okolím | **≤ 0,1** | totéž |
-| místo: začátek řádku | asi 0,1–0,2 | písmeno navíc dané následujícím znakem z 0,63–0,80 bitu; vazba jen o řádek | **≈ 0** jako proud; možný jako klíč (rodina 3) | — |
-| řídká místa | ρ × 9 | proud vzácných slov 0,000 (F13) | značená místa: **vyloučeno** tam, kde se zkoušelo; neznačená: 0,14 × 9 = **1,3** | — |
-| dlouhý dosah (arch) | asi 20 bitů na arch | 52 archů | **0,02** | — |
+| core | 5.26 | core → core ≈ 0 at 1–4; it clusters | 0.27 × 5.26 = **1.4**; after the pooled test 0.45 | about 5 |
+| ending | 2.24 (1.4 with a known remainder) | stream of endings 0.03 (letters ≥ 0.22); sheet weather | **0.4–0.6** | about 1.2 |
+| prefix | 1.41 | only the seam 0.03–0.11 | **0.4**; with a key from the seam up to 1.3 (family 4) | 0 (it is a property of a place) |
+| [free forms](../archiv/EXPERIMENTY_do_2026-10-29.md#2-volne-varianty-dva-tvary-jedno-pismeno) `k/t`, `ch/sh`, `ain/aiin` | 0.6–0.9 (**estimate**: gallows in 43–54% of words × entropy 0.91–0.98, `aiin` 0.1–0.16, the rest `ch/sh`) | no fixed-length code 3–8 (B8); inertia 62.5 against 57.5% (B3) | **≤ 0.9**, only a variable-length code | the same |
+| place: gaps | about 0.1 (**estimate**: an optional gap in 10–15% of words × 0.77 bits) | 94–96% of gaps given by the surrounding | **≤ 0.1** | the same |
+| place: start of a line | about 0.1–0.2 | an extra letter given by the following sign from 0.63–0.80 bits; the binding only by a line | **≈ 0** as a stream; possible as a key (family 3) | — |
+| sparse places | ρ × 9 | stream of rare words 0.000 (F13) | marked places: **excluded** where tried; unmarked: 0.14 × 9 = **1.3** | — |
+| long range (sheet) | about 20 bits per sheet | 52 sheets | **0.02** | — |
 
-Součet pro zprávu, která drží pořadí: nejvýš asi **1–1,5 bitu na slovo**, tedy 0,25–0,35 písmene na slovo, v celém rukopise 10–13 tisíc písmen (asi 2 000 latinských slov). Po sdruženém testu s citlivostí 0,002 bitu by strop byl 0,35 bitu na slovo, asi 3 000 písmen. Plnou rychlostí (5–7 bitů na slovo) projde jen zpráva bez pořadí: pytel hesel.
+The sum for a message that holds the order: at most about **1–1.5 bits per word**, that is 0.25–0.35 of a letter per word, in the whole manuscript 10–13 thousand letters (about 2,000 Latin words). After a pooled test with a sensitivity of 0.002 bits the ceiling would be 0.35 bits per word, about 3,000 letters. At full speed (5–7 bits per word) only a message without order passes: a bag of entries.
 
-## B. Rodiny kodérů
+## B. Families of encoders
 
-Pořadí podle toho, jak snadno by to dělal písař 15. století. U každé je řečeno, jak stojí proti měřením. Příklad: „Recipe radicem ireos et coque in aqua pluviali donec tertia pars consumatur“.
+Ordered by how easily a 15th-century scribe would do it. For each it is said how it stands against the measurements. Example: "Recipe radicem ireos et coque in aqua pluviali donec tertia pars consumatur".
 
-### 1. Zkratka nad heslovitým textem, koncovka volná
+### 1. An abbreviation over a telegraphic text, ending free
 
-**Stav.** Poslední znak předchozího slova; [obliba koncovek na archu](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b).
-**Vstup.** Text zbavený funkčních slov (vypadne `et`, `in`, `donec`); hesla bez větného pořadí.
-**Tabulky.** A (první písmeno → přihrádka gallows, 8 tříd): `c g q → k`, `r l → t`, `p b f → p`, `a e o u → nic`, `i → l`, `t d → lk`, `s x → lt`, `m n → f`. B (druhé písmeno → střed): `a → ch`, `e → e`, `i → ee`, `o → sh`, `u → che`, `r l → she`, jiná souhláska `→ ched`. C (poslední písmeno → trojice koncovek): `a e → y dy edy`; `i o u → ey eey eedy`; `m n → ain aiin am`; `s → ol al l`; ostatní `→ ar or r`.
-**Výstup.** A + B + jedna koncovka z trojice (ta, která sedí k dalšímu slovu a k oblibě archu); `o-/qo-` před gallows podle švu.
-**Příklad.** recipe `tedy`, radicem `qotchaiin`, ireos `lsheol`, coque `okshedy`, aqua `chedy`, pluviali `psheey`, tertia `olkedy`, pars `pchol`, consumatur `okshor`. `coque` a `consumatur` mají stejné jádro: čtenář musí recept znát.
-**Rychlost.** Jedno heslo na slovo; pevně dané asi 3 + 2,8 + 2,3 = 8 bitů, tedy 2 písmena na slovo z průměrných 5,5 (**odhad**).
-**Dekodér.** Tři tabulky a znalost oboru; je to paměťová pomůcka, ne jednoznačný zápis.
-**Proti měřením.** `head_ciphers.py` dal 16 z 21, ale jen nad zamíchaným seznamem. [Skutečné seznamy a recepty návaznost mají](../archiv/EXPERIMENTY_do_2026-10-29.md#maji-skutecne-seznamy-a-tabulky-navaznost-slov) (0,13–0,56, F11). Rodina tedy potřebuje, aby pořadí hesel bylo náhodné, a to žádný z 503 textů nemá.
-**Test.** Shoda třídy koncovky u vzácných jader. Jednotky: dvojice výskytů téhož jádra s 2–6 výskyty a délkou ≥ 3 znaky. Statistika: podíl dvojic, jejichž koncovky padnou do stejné třídy, při nejlepším dělení 16 koncovek do 5 tříd (hledat dělení na polovině dat, měřit na druhé). Zpráva: ≥ 0,7 (slovo určuje poslední písmeno). `gen_d`: totéž hledání dá asi 0,3–0,4. Rozhodující je ale vnější kotva (oddíl C).
+**State.** The last sign of the previous word; [the favour of endings on a sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b).
+**Input.** A text stripped of function words (`et`, `in`, `donec` drop out); entries without sentence order.
+**Tables.** A (first letter → compartment of gallows, 8 classes): `c g q → k`, `r l → t`, `p b f → p`, `a e o u → nothing`, `i → l`, `t d → lk`, `s x → lt`, `m n → f`. B (second letter → middle): `a → ch`, `e → e`, `i → ee`, `o → sh`, `u → che`, `r l → she`, another consonant `→ ched`. C (last letter → a triple of endings): `a e → y dy edy`; `i o u → ey eey eedy`; `m n → ain aiin am`; `s → ol al l`; the others `→ ar or r`.
+**Output.** A + B + one ending of the triple (the one that fits the next word and the favour of the sheet); `o-/qo-` before a gallows by the seam.
+**Example.** recipe `tedy`, radicem `qotchaiin`, ireos `lsheol`, coque `okshedy`, aqua `chedy`, pluviali `psheey`, tertia `olkedy`, pars `pchol`, consumatur `okshor`. `coque` and `consumatur` have the same core: the reader must know the recipe.
+**Speed.** One entry per word; fixed about 3 + 2.8 + 2.3 = 8 bits, that is 2 letters per word out of an average 5.5 (**estimate**).
+**Decoder.** Three tables and knowledge of the field; it is a mnemonic aid, not an unambiguous record.
+**Against the measurements.** `head_ciphers.py` gave 16 of 21, but only over a shuffled list. [Real lists and recipes have linkage](../archiv/EXPERIMENTY_do_2026-10-29.md#maji-skutecne-seznamy-a-tabulky-navaznost-slov) (0.13–0.56, F11). The family thus needs the order of entries to be random, and none of the 503 texts has that.
+**Test.** The agreement of the class of the ending for rare cores. Units: pairs of occurrences of the same core with 2–6 occurrences and a length ≥ 3 signs. Statistic: the share of pairs whose endings fall into the same class under the best division of 16 endings into 5 classes (search the division on half of the data, measure on the other). Message: ≥ 0.7 (the last letter determines the word). `gen_d`: the same search gives about 0.3–0.4. The deciding one, however, is an external anchor (section C).
 
-### 2. Nosná slova značená volným tvarem, zbytek výplň
+### 2. Carrier words marked by a free form, the rest filler
 
-**Stav.** Žádný; výplň se píše zvykem jako v `gen_d`.
-**Vstup.** Písmeno.
-**Tabulka.** Písmeno → koncovka (16 položek, abeceda stažená na 16): `e → y`, `i → aiin`, `a → edy`, `u → ol`, `t → ain`, `s → ar`, `r → dy`, `n → ey`, `o → or`, `m → al`, `c → eey`, `l → eedy`, `p → am`…
-**Výstup.** Nosné slovo má gallows `t`, výplň má `k` nebo žádné gallows.
-**Příklad.** RECIPE: `qokeedy` **`otdy`** `chedy qokain shedy` **`oty`** `ol` **`qoteey`** `chey daiin okal` **`otaiin`** `shedy qokedy` **`otam`** `chol` **`qoty`**.
-**Rychlost.** Podíl slov s `t` je asi 0,18 (**odhad**: gallows 43–54 % × `t` 33–42 %), tedy 0,18 písmene na slovo, v rukopise asi 6 800 písmen.
-**Dekodér.** Pravidlo značky a tabulka 16 položek.
-**Proti měřením.** ρ = 0,18 je pod stropem 0,27 pro neznačený proud. Vybraný proud ale nikdo neměřil. Proti mluví B1 (okolí `k` a `t` podobné z 0,965–0,989) a B4 (podíl `aiin` [jde za rukou](../../PISARI.md)).
-**Test.** Pro každý dvojtvar (`k/t`, `ch/sh`, `ain/aiin`, `e/ee`, `o/qo`, `p/f`) a obě polarity vybrat podposloupnost slov s danou hodnotou a spočítat held-out zisk koncovky (a prvního znaku jádra) z předchozího prvku podposloupnosti. Srovnání: 1000 náhodných podposloupností téže velikosti z týchž řádků. Zpráva: ≥ 0,2 bitu. Výplň: 0 ± 0,01. Totéž pro dalších asi 50 viditelných predikátů (slovo po značce řádku, slovo před `-m`, délka ≥ 7…); je to zobecnění F13.
+**State.** None; the filler is written by habit as in `gen_d`.
+**Input.** A letter.
+**Table.** Letter → ending (16 items, the alphabet contracted to 16): `e → y`, `i → aiin`, `a → edy`, `u → ol`, `t → ain`, `s → ar`, `r → dy`, `n → ey`, `o → or`, `m → al`, `c → eey`, `l → eedy`, `p → am`…
+**Output.** A carrier word has the gallows `t`, the filler has `k` or no gallows.
+**Example.** RECIPE: `qokeedy` **`otdy`** `chedy qokain shedy` **`oty`** `ol` **`qoteey`** `chey daiin okal` **`otaiin`** `shedy qokedy` **`otam`** `chol` **`qoty`**.
+**Speed.** The share of words with `t` is about 0.18 (**estimate**: gallows 43–54% × `t` 33–42%), that is 0.18 of a letter per word, in the manuscript about 6,800 letters.
+**Decoder.** A rule of the mark and a table of 16 items.
+**Against the measurements.** ρ = 0.18 is below the ceiling 0.27 for an unmarked stream. But the selected stream nobody measured. Against speak B1 (the surrounding of `k` and `t` similar from 0.965–0.989) and B4 (the share of `aiin` [follows the hand](../../PISARI.md)).
+**Test.** For every two-form pair (`k/t`, `ch/sh`, `ain/aiin`, `e/ee`, `o/qo`, `p/f`) and both polarities select the subsequence of words with the given value and count the held-out gain of the ending (and of the first sign of the core) from the previous element of the subsequence. Comparison: 1,000 random subsequences of the same size from the same lines. Message: ≥ 0.2 bits. Filler: 0 ± 0.01. The same for about 50 further visible predicates (the word after a line mark, the word before `-m`, length ≥ 7…); it is a generalization of F13.
 
-### 3. Klíč řádku psaný značkou na jeho začátku
+### 3. A line key written by a mark at its start
 
-**Stav.** Řada r tabulky pro celý řádek; volí se volně, jen ne stejná jako nad ním (to je E12). Značka (`y s d o q` nebo nic) je klíč psaný otevřeně.
-**Vstup.** Slovo otevřeného textu, zkrácené jako v rodině 1.
-**Tabulka.** Tabulka A jako kruh `nic k t p l lk lt f`; značka určí posun (`nic` 0, `y` 1, `d` 2, `s` 3, `o` 4, `q` 5).
-**Výstup.** Jako v rodině 1, jen přihrádka gallows posunutá o r.
-**Příklad.** `recipe` (r → `t`): v řádku bez značky `tedy`, v řádku `y` posun 1 → `pedy`, v řádku `d` posun 2 → `ledy`. Stejná fráze vyjde stejně jen v řádcích se stejnou značkou.
-**Rychlost.** Jako rodina 1, ale nad souvislým textem: 2 písmena na slovo.
-**Dekodér.** Tabulka A a 6 posunů.
-**Proti měřením.** Vysvětluje reset na konci řádku (E1) a vyhýbání se stejnému znaku pod sebou. Značek je účinně asi 6, opakované řady sníží z 87 na 14, ne pod 5,6; zisk slova z 0,25 nejvýš na 0,04. Projde jen s neobvykle málo návazným textem. Proti: písmeno navíc je z 0,63–0,80 bitu dané následujícím znakem (`y` před `t` v 93 %), což vypadá na pravopis, ne na klíč.
-**Test.** Vzájemná informace mezi značkou řádku a prvním znakem jádra u slov na 3. a dalším místě řádku (první dvě slova vynechat kvůli E14), nad nulou získanou zamícháním značek mezi řádky téže stránky. Zpráva s posunem: 0,1–0,5 bitu. Zvyk: 0 ± 0,002. Druhý test: poměr četnosti společných řad 3 slov mezi dvojicemi řádků se stejnou a s různou značkou (při stejné vzdálenosti stránek). Zpráva: ≥ 5. Zvyk: 1.
+**State.** A row r of the table for the whole line; it is chosen freely, only not the same as the one above (that is E12). The mark (`y s d o q` or nothing) is a key written openly.
+**Input.** A word of plaintext, abbreviated as in family 1.
+**Table.** Table A as a circle `nothing k t p l lk lt f`; the mark determines the shift (`nothing` 0, `y` 1, `d` 2, `s` 3, `o` 4, `q` 5).
+**Output.** As in family 1, only the compartment of gallows shifted by r.
+**Example.** `recipe` (r → `t`): in a line without a mark `tedy`, in a line `y` shift 1 → `pedy`, in a line `d` shift 2 → `ledy`. The same phrase comes out the same only in lines with the same mark.
+**Speed.** As family 1, but over a continuous text: 2 letters per word.
+**Decoder.** Table A and 6 shifts.
+**Against the measurements.** It explains the reset at the end of a line (E1) and the avoidance of the same sign one under another. There are effectively about 6 marks, repeated series fall from 87 to 14, not below 5.6; the word gain from 0.25 at most to 0.04. It passes only with an unusually little linked text. Against: the extra letter is given from 0.63–0.80 bits by the following sign (`y` before `t` in 93%), which looks like orthography, not a key.
+**Test.** The mutual information between the line mark and the first sign of the core for words at the 3rd and further place of the line (omit the first two words because of E14), above the zero obtained by shuffling marks between lines of the same page. A message with a shift: 0.1–0.5 bits. Habit: 0 ± 0.002. A second test: the ratio of the frequency of common series of 3 words between pairs of lines with the same and with a different mark (at the same distance of pages). Message: ≥ 5. Habit: 1.
 
-### 4. Autoklíč ze švu
+### 4. An autokey from the seam
 
-**Stav.** Poslední znak předchozího slova, g ∈ {`y`, `n`, `l`, `r/s`, jiné}. Koncovku si písař volí volně, čímž sám losuje klíč pro další slovo a píše ho otevřeně.
-**Vstup.** Číslice 1–5; písmeno = dvě číslice ze čtverce 5 × 5 (řádek 1: `e i a u t`, 2: `s r n o m`, 3: `c l p d q`, 4: `b g f h x`).
-**Tabulka.** 5 řad × 5 začátků. Po `y`: 1 `qo`, 2 `o`, 3 `ch`, 4 `d`, 5 `a`. Po `n`: 1 `ch`, 2 `o`, 3 `d`, 4 `a`, 5 `qo`. Po `r/s`: 1 `a`, 2 `ch`…
-**Výstup.** Začátek slova podle tabulky, zbytek slova zvyk.
-**Příklad.** R = (2,2), E = (1,1), začátek řádku se čte jako řada `y`: `okeedy` (2) `otain` (2; končí `n`) `chedy` (1 po `n`) `qokal` (1 po `y`). Nejčastější číslice 1 dá právě `qo` po `-y` a `ch` po `-n`, tedy tvar tabulky D15.
-**Rychlost.** Nejvýš 1,3 bitu na slovo; jedno písmeno na dvě slova.
-**Dekodér.** Tabulka 5 × 5 začátků a čtverec.
-**Proti měřením.** Bez podmínění klíčem je začátek → začátek nula, i když zpráva existuje (klíč je náhodný a nezávislý), takže F17 tuhle rodinu nevylučuje. Čistá permutační tabulka ale žádá, aby seřazený profil pravděpodobností začátků byl po každém konci stejný; D15 dává vrcholy 31 % (po `y`), 41 % (po `n`), 43 % (po `s`), 24 % (po `r`), což stejný profil není. Čistá podoba je tím skoro vyřízená, zbývá podoba se šumem.
-**Test.** (a) Shoda profilů: seřadit p(začátek | poslední znak) sestupně pro každou řadu, změřit Jensenovu–Shannonovu vzdálenost mezi řadami proti bootstrapu. Čistý autoklíč: 0 (šum vzorku asi 0,001 bitu). Zvyk: libovolné. (b) Odklíčování: pro každou řadu hledat permutaci začátků (5 řad × 7! možností, stoupáním), která maximalizuje vzájemnou informaci odklíčovaného proudu na vzdálenost 1 a 2; měřit na odložené polovině. Zpráva: ≥ 0,1 bitu a rozdíl mezi sudým a lichým zarovnáním. `gen_d` a text zamíchaný v řádku: 0 ± 0,01.
+**State.** The last sign of the previous word, g ∈ {`y`, `n`, `l`, `r/s`, other}. The scribe chooses the ending freely, thereby he himself draws the key for the next word and writes it openly.
+**Input.** A digit 1–5; a letter = two digits from a square 5 × 5 (row 1: `e i a u t`, 2: `s r n o m`, 3: `c l p d q`, 4: `b g f h x`).
+**Table.** 5 rows × 5 beginnings. After `y`: 1 `qo`, 2 `o`, 3 `ch`, 4 `d`, 5 `a`. After `n`: 1 `ch`, 2 `o`, 3 `d`, 4 `a`, 5 `qo`. After `r/s`: 1 `a`, 2 `ch`…
+**Output.** The beginning of the word by the table, the rest of the word habit.
+**Example.** R = (2,2), E = (1,1), the start of a line is read as row `y`: `okeedy` (2) `otain` (2; ends in `n`) `chedy` (1 after `n`) `qokal` (1 after `y`). The most frequent digit 1 gives exactly `qo` after `-y` and `ch` after `-n`, that is the shape of table D15.
+**Speed.** At most 1.3 bits per word; one letter per two words.
+**Decoder.** A table of 5 × 5 beginnings and the square.
+**Against the measurements.** Without conditioning on the key the beginning → beginning is zero even if a message exists (the key is random and independent), so F17 does not exclude this family. A pure permutation table, however, demands that the sorted profile of probabilities of beginnings be the same after every ending; D15 gives peaks of 31% (after `y`), 41% (after `n`), 43% (after `s`), 24% (after `r`), which is not the same profile. The pure form is thereby almost dealt with, the form with noise remains.
+**Test.** (a) Agreement of profiles: sort p(beginning | last sign) descending for every row, measure the Jensen–Shannon distance between rows against a bootstrap. A pure autokey: 0 (sample noise about 0.001 bits). Habit: arbitrary. (b) De-keying: for every row search for a permutation of beginnings (5 rows × 7! possibilities, by hill climbing) that maximizes the mutual information of the de-keyed stream at distance 1 and 2; measure on a held-out half. Message: ≥ 0.1 bits and a difference between even and odd alignment. `gen_d` and a text shuffled within a line: 0 ± 0.01.
 
-### 5. Délka běhu ve volném tvaru
+### 5. The length of a run in a free form
 
-**Stav.** Počítadlo do nejvýš asi 20.
-**Vstup.** Písmeno s pořadím četnosti i (`e` 1, `i` 2, `a` 3, `u` 4, `t` 5, `s` 6, `r` 7, `n` 8, `o` 9, `m` 10, `c` 11, `l` 12, `p` 13…).
-**Tabulka.** Jen pořadí písmen.
-**Výstup.** i − 1 slov s `ch` a pak jedno se `sh` (počítají se jen slova, která `ch/sh` mají); slova sama jsou zvyk.
-**Příklad.** RECIPE = běhy 7, 1, 11, 2, 13, 1: šest `ch`-slov a `sh`-slovo; hned `sh`-slovo; deset `ch` a `sh`; a tak dál. Celkem 35 slov s `ch/sh` na 6 písmen.
-**Rychlost.** Asi 0,15 písmene na slovo s tímto znakem; v rukopise 1–2 tisíce písmen (**odhad**).
-**Dekodér.** Pořadí abecedy.
-**Proti měřením.** B8 testoval jen kód pevné délky, B3 jen shodu sousedů. Délky běhů nikdo neměřil. Proti: `ch/sh` se na začátku stránky volí jinak (B8) a volba má setrvačnost, jakou má ruka.
-**Test.** Pro každý dvojtvar a obě polarity: posloupnost délek běhů mezi výskyty značeného tvaru; vzájemná informace sousedních délek (délky ≥ 12 sloučit). Zpráva: 0,28–0,93 bitu, protože běh je písmeno. Zvyk: geometrické rozdělení a 0 ± 0,01 po odečtení zamíchaných běhů v rámci stránky.
+**State.** A counter up to at most about 20.
+**Input.** A letter with the frequency rank i (`e` 1, `i` 2, `a` 3, `u` 4, `t` 5, `s` 6, `r` 7, `n` 8, `o` 9, `m` 10, `c` 11, `l` 12, `p` 13…).
+**Table.** Only the order of letters.
+**Output.** i − 1 words with `ch` and then one with `sh` (only the words that have `ch/sh` are counted); the words themselves are habit.
+**Example.** RECIPE = runs 7, 1, 11, 2, 13, 1: six `ch`-words and a `sh`-word; right away a `sh`-word; ten `ch` and a `sh`; and so on. Altogether 35 words with `ch/sh` for 6 letters.
+**Speed.** About 0.15 of a letter per word with this sign; in the manuscript 1–2 thousand letters (**estimate**).
+**Decoder.** The order of the alphabet.
+**Against the measurements.** B8 tested only a fixed-length code, B3 only the agreement of neighbours. The lengths of runs nobody measured. Against: `ch/sh` is chosen differently at the start of a page (B8) and the choice has inertia, such as the hand has.
+**Test.** For every two-form pair and both polarities: the sequence of lengths of runs between occurrences of the marked form; the mutual information of neighbouring lengths (merge lengths ≥ 12). Message: 0.28–0.93 bits, because a run is a letter. Habit: a geometric distribution and 0 ± 0.01 after subtracting shuffled runs within a page.
 
-### 6. Kód dvojic (řádkové a sloupcové slovo), třída ze dvou přihrádek
+### 6. A code of pairs (a row word and a column word), a class from two compartments
 
-**Stav.** Sudé nebo liché slovo.
-**Vstup.** Písmeno jako (řádek, sloupec) ve čtverci 5 × 5.
-**Tabulka.** Číslo začátku (jiné 0, `o` 1, `qo` 2, `ch/sh` 3, `d/s/y` 4) a číslo konce (`y` 0, `n` 1, `l` 2, `r` 3, jiné 4). Třída slova = součet modulo 5.
-**Výstup.** První slovo dvojice má třídu řádku, druhé třídu sloupce. Každou třídu dá 5 kombinací, takže šev i počasí archu jde splnit zároveň.
-**Příklad.** R = (2,2): `okain` (1 + 1), `cham` (3 + 4 = 7 → 2). E = (1,1): `otedy` (1 + 0), `raiin` (0 + 1).
-**Rychlost.** 0,5 písmene na slovo.
-**Dekodér.** Dvě řady po pěti a čtverec.
-**Proti měřením.** Pro třídu podle jedné přihrádky je to vyloučené (F17, G9). Třída ze dvou přihrádek zkoušená nebyla. Sčítání modulo 5 u každého slova je pro písaře na hraně; rychlost 0,5 písmene na slovo je nad stropem z A, pokud třídu najdu.
-**Test.** Přes všechna přiřazení čísel (dvě zobrazení do Z_m, m = 4–6, stoupáním) maximalizovat rozdíl: vzájemná informace tříd sousedních slov při sudém zarovnání od začátku řádku minus při lichém. Zpráva: 0,2 bitu (uvnitř písmene asi 0,3, přes hranici písmen asi 0,1) a k tomu 0,1–0,3 bitu na vzdálenost 2. Výplň: 0 ± 0,01 (kalibrovat stejným hledáním na `gen_d`).
+**State.** An even or odd word.
+**Input.** A letter as (row, column) in a square 5 × 5.
+**Table.** The number of the beginning (other 0, `o` 1, `qo` 2, `ch/sh` 3, `d/s/y` 4) and the number of the end (`y` 0, `n` 1, `l` 2, `r` 3, other 4). The class of the word = the sum modulo 5.
+**Output.** The first word of a pair has the class of the row, the second the class of the column. Each class is given by 5 combinations, so the seam and the sheet weather can be satisfied at once.
+**Example.** R = (2,2): `okain` (1 + 1), `cham` (3 + 4 = 7 → 2). E = (1,1): `otedy` (1 + 0), `raiin` (0 + 1).
+**Speed.** 0.5 of a letter per word.
+**Decoder.** Two series of five and the square.
+**Against the measurements.** For a class by a single compartment it is excluded (F17, G9). A class from two compartments has not been tried. Addition modulo 5 for every word is on the edge for a scribe; the speed of 0.5 of a letter per word is above the ceiling from A, if I find the class.
+**Test.** Over all assignments of numbers (two mappings into Z_m, m = 4–6, by hill climbing) maximize the difference: the mutual information of classes of neighbouring words at even alignment from the start of a line minus at odd. Message: 0.2 bits (inside a letter about 0.3, across the boundary of letters about 0.1) and in addition 0.1–0.3 bits at distance 2. Filler: 0 ± 0.01 (calibrate with the same search on `gen_d`).
 
-### 7. Volitelná mezera
+### 7. An optional gap
 
-**Stav.** Žádný.
-**Vstup.** Bit.
-**Tabulka.** Žádná; bit = odtržená nebo přilepená koncovka (`otaram` / `otar am`, `sain` / `s ain`).
-**Příklad.** Písmena R, E pěti bity (10001, 00101): deset míst s volitelnou mezerou, tedy asi 70–100 slov.
-**Rychlost.** Nejvýš 0,1 bitu na slovo, 0,02 písmene na slovo, v rukopise několik set písmen.
-**Dekodér.** Seznam odtržitelných kousků a pětibitová abeceda.
-**Proti měřením.** `sain` 142 : `s ain` 41 je daleko od půl na půl; kód pevné délky by měl propad entropie na zarovnání.
-**Test.** Proud rozhodnutí na místech, kde jsou obě podoby doložené aspoň 10×: rozdíl entropie skupin mezi zarovnáními pro délky 3–8 (jako `bit_channel.py`) a podíl odtržení po rukách. Zpráva: propad −0,3 až −0,5 a stejný podíl u všech rukou. Zvyk: propad do −0,06 a podíl podle ruky a archu.
+**State.** None.
+**Input.** A bit.
+**Table.** None; bit = a detached or stuck ending (`otaram` / `otar am`, `sain` / `s ain`).
+**Example.** The letters R, E by five bits (10001, 00101): ten places with an optional gap, that is about 70–100 words.
+**Speed.** At most 0.1 bits per word, 0.02 of a letter per word, in the manuscript several hundred letters.
+**Decoder.** A list of detachable pieces and a five-bit alphabet.
+**Against the measurements.** `sain` 142 : `s ain` 41 is far from half and half; a fixed-length code would have a dip of entropy at the alignment.
+**Test.** The stream of decisions at places where both forms are attested at least 10×: the difference of entropy of groups between alignments for lengths 3–8 (like `bit_channel.py`) and the share of detachment by hands. Message: a dip of −0.3 to −0.5 and the same share for all hands. Habit: a dip up to −0.06 and the share by hand and sheet.
 
-### Shrnutí rodin
+### Summary of families
 
-| rodina | písmen na slovo | stav vůči měřením | co chybí změřit |
+| family | letters per word | standing against measurements | what is missing to measure |
 |---|---|---|---|
-| 1 zkratka nad hesly | 2 (jedno heslo) | projde jen s náhodným pořadím hesel | shoda tříd koncovek; vnější kotva |
-| 2 značená nosná slova | 0,18 | nezkoušeno | zisk ve vybraných podposloupnostech |
-| 3 klíč řádku | 2 | napjaté (málo klíčů, E14) | značka × vnitřek řádku |
-| 4 autoklíč ze švu | 0,3 | čistá podoba skoro padá na D15 | profily a odklíčování |
-| 5 délka běhu | 0,15 | nezkoušeno | vazba sousedních běhů |
-| 6 kód dvojic ze dvou přihrádek | 0,5 | nezkoušeno, pro písaře těžké | rozdíl zarovnání |
-| 7 volitelná mezera | 0,02 | nepravděpodobné | zarovnání a ruce |
+| 1 abbreviation over entries | 2 (one entry) | passes only with a random order of entries | agreement of classes of endings; external anchor |
+| 2 marked carrier words | 0.18 | not tried | gain in selected subsequences |
+| 3 line key | 2 | strained (few keys, E14) | mark × interior of a line |
+| 4 autokey from the seam | 0.3 | the pure form almost falls on D15 | profiles and de-keying |
+| 5 run length | 0.15 | not tried | binding of neighbouring runs |
+| 6 code of pairs from two compartments | 0.5 | not tried, hard for a scribe | difference of alignment |
+| 7 optional gap | 0.02 | improbable | alignment and hands |
 
-## C. Rozhodující test
+## C. The deciding test
 
-**Co statistika rozhodnout umí.** Každý kodér, který zachovává pořadí a má dekodér s malou tabulkou nad viditelným stavem, musí mít proud `d(slovo, stav)` se závislostí jazyka. Třída takových dekodérů je konečná a prohledatelná. Jeden program:
+**What a statistic can decide.** Every encoder that preserves the order and has a decoder with a small table over a visible state must have a stream `d(word, state)` with the dependence of a language. The class of such decoders is finite and searchable. One program:
 
-1. Parametrizovat `d` jako tabulku (předpona 7 × třída jádra asi 12 × koncovka 16) × (viditelný stav: poslední znak předchozího slova, značka řádku, místo v řádku, sudost) → třída z nejvýš 25, případně s výběrem podposloupnosti podle jednoho viditelného predikátu.
-2. Hledat `d` maximalizující held-out vzájemnou informaci proudu tříd na vzdálenost 1–3.
-3. Kalibrovat: každou z rodin 2–7 zasadit s latinským a italským textem do výstupu `gen_d` při ρ = 1, 0,3, 0,1 a ověřit, že ji hledání najde; totéž hledání na čistém `gen_d` dá hladinu šumu.
+1. Parametrize `d` as a table (prefix 7 × class of core about 12 × ending 16) × (visible state: the last sign of the previous word, the line mark, the place in the line, evenness) → a class of at most 25, possibly with a selection of a subsequence by one visible predicate.
+2. Search for the `d` that maximizes the held-out mutual information of the stream of classes at distance 1–3.
+3. Calibrate: plant each of families 2–7 with Latin and Italian text into the output of `gen_d` at ρ = 1, 0.3, 0.1 and check that the search finds it; the same search on pure `gen_d` gives the noise level.
 
-Je to rozšíření `letter_hmm.py` o podmínění viditelným stavem a o výběr podposloupnosti; právě tyhle dvě věci dosud chybí. Vyjde-li Voynich na hladině `gen_d`, je vyloučená každá zpráva se zachovaným pořadím nad asi 0,35 bitu na slovo (asi 3 000 písmen v celém rukopise) v celé povolené třídě.
+It is an extension of `letter_hmm.py` by conditioning on a visible state and by selection of a subsequence; precisely these two things are so far missing. If Voynich comes out at the level of `gen_d`, every message with a preserved order above about 0.35 bits per word (about 3,000 letters in the whole manuscript) is excluded in the whole permitted class.
 
-**Co statistika rozhodnout neumí.** Dvě věci zůstanou:
+**What a statistic cannot decide.** Two things remain:
 
-- **Pytel hesel** (rodina 1 s náhodným pořadím). `gen_d` má malý slovník odstavce, a to je přesně model pytle. Rozdíl mezi „slova odstavce něco označují“ a „slova odstavce jsou vylosovaná“ ve statistice textu samotného není. Žádná míra pořadí, opakování ani shluků je neoddělí.
-- **Zpráva pod stropem citlivosti** (pod 0,1 písmene na slovo, v neznačených místech).
+- **A bag of entries** (family 1 with a random order). `gen_d` has a small vocabulary of a paragraph, and that is exactly the model of a bag. The difference between "the words of a paragraph designate something" and "the words of a paragraph are drawn" is not in the statistics of the text itself. No measure of order, repetition or clusters separates them.
+- **A message below the sensitivity ceiling** (below 0.1 of a letter per word, in unmarked places).
 
-Obráceně: statistika, kterou má generátor bez obsahu a zpráva mít nemůže, neexistuje. Kodér s volnými volbami může zvyk napodobit v každé přihrádce, kterou nepoužije.
+Conversely: a statistic that a generator without content has and a message cannot have does not exist. An encoder with free choices can imitate habit in every compartment that it does not use.
 
-**Kotva, která rozhodne.** Vzájemná informace mezi slovem a veličinou mimo text, při kontrole na arch:
+**An anchor that decides.** Mutual information between a word and a quantity outside the text, with a check for the sheet:
 
-1. **[Táž rostlina na dvou arších](../reserse/pharma_herbal_matches.md)** (I4): 5 silných párů dává p = 0,005, čtyři z nich test inspirovaly. Předem zapsaný seznam asi 20 nových párů od lidí, kteří popisky neviděli; statistika jako v `label_test.py`, srovnání s jinými popisky téže stránky a s jinými stránkami téhož herbářového archu. Generátor bez obsahu dá percentil 0,5. Při stejné síle efektu dá 20 párů p pod 10⁻⁴ (**odhad**).
-2. **[Opravy písaře na skenech](../pozorovani/opravy.md).** Kdo píše výplň, nemá co opravovat. Opravy měnící jádro (ne tvar tahu) jsou doklad, že existovala správná podoba. Počítat: počet oprav na 1000 slov a která přihrádka se opravuje; srovnat s rodinami (rodina 1 opravuje jádro a třídu koncovky, rodiny 2 a 5 dvojtvary, rodina 4 začátky).
+1. **[The same plant on two sheets](../reserse/pharma_herbal_matches.md)** (I4): 5 strong pairs give p = 0.005, four of them inspired the test. A list of about 20 new pairs written down in advance by people who did not see the labels; the statistic as in `label_test.py`, comparison with other labels of the same page and with other pages of the same herbal sheet. A generator without content gives the percentile 0.5. At the same effect size 20 pairs give p below 10⁻⁴ (**estimate**).
+2. **[Corrections by the scribe on the scans](../pozorovani/opravy.md).** Whoever writes filler has nothing to correct. Corrections that change the core (not the shape of a stroke) are evidence that a correct form existed. Count: the number of corrections per 1,000 words and which compartment is corrected; compare with the families (family 1 corrects the core and the class of ending, families 2 and 5 two-form pairs, family 4 beginnings).
 
-![f78r.29, vymazané slovo: setřená plocha mezi chy a ol](../../images/opravy/f78r.29.jpg)
-3. **Chyby opisu** (přeskok oka mezi stejnými slovy, zdvojení řádku): doklad předlohy, ne obsahu, ale odliší psaní z hlavy od opisování.
+![f78r.29, an erased word: a scraped area between chy and ol](../../images/opravy/f78r.29.jpg)
+3. **Copying errors** (the eye skipping between identical words, a doubled line): evidence of an original, not of content, but it distinguishes writing from the head from copying.
 
-Bez takové kotvy lze říct jen tohle: zpráva se zachovaným pořadím se vejde nejvýš do 1–1,5 bitu na slovo a po navrženém hledání do 0,35 bitu; všechno ostatní, co slovo nese (asi 7,5 bitu), je buď pytel hesel, nebo zvyk, a text sám mezi nimi nerozhodne.
+Without such an anchor only this can be said: a message with a preserved order fits at most into 1–1.5 bits per word and after the proposed search into 0.35 bits; everything else that a word carries (about 7.5 bits) is either a bag of entries, or habit, and the text itself will not decide between them.

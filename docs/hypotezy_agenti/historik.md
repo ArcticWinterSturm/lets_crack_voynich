@@ -1,152 +1,152 @@
-# Historik: jakým postupem mohl text vzniknout (2. 10. 2026)
+# Historian: by what procedure the text could have come into being (2 Oct 2026)
 
-Četl jsem jen `VLASTNOSTI.md`, `docs/FAKTA.md` (oddíly L, P, řádky E12–E17, F16–F20, G9–G11) a začátek `gramatika/recepty_ruka3.md`. Nic jsem nepočítal. Historické údaje a letopočty jsou z hlavy, na webu jsem je neověřoval; u každého zdroje to platí. Tabulky v příkladech jsou vymyšlené, aby byl postup vidět, ne odhad skutečné tabulky.
+I read only `VLASTNOSTI.md`, `docs/FAKTA.md` (sections L, P, rows E12–E17, F16–F20, G9–G11) and the beginning of `gramatika/recepty_ruka3.md`. I counted nothing. The historical data and years are from memory, I did not verify them on the web; this holds for every source. The tables in the examples are invented so that the procedure can be seen, not an estimate of the real table.
 
-Příkladová věta: *Recipe radicem ireos et coque in aqua pluviali donec tertia pars consumatur.*
+The example sentence: *Recipe radicem ireos et coque in aqua pluviali donec tertia pars consumatur.*
 
-## 0. Co z omezení 3 a 4 plyne dřív, než se cokoli navrhne
+## 0. What follows from constraints 3 and 4 before anything is proposed
 
-Souvislý text má mezi sousedními jednotkami vazbu, ať je jednotkou písmeno, slabika nebo slovo (naměřeno: písmena nejméně 0,22 bitu, slova nejméně 0,020). Každý postup, který jednotku textu převádí na slovo rukopisu stále stejně, tu vazbu přenese. Voynich má 0,005. Zbývají čtyři cesty a žádná pátá:
+A continuous text has a binding between neighbouring units, whether the unit is a letter, a syllable or a word (measured: letters at least 0.22 bits, words at least 0.020). Every procedure that converts a unit of the text into a word of the manuscript always the same way carries this binding over. Voynich has 0.005. Four paths remain and no fifth:
 
-1. **Klíč, který se mění a není periodický po slovech** (mění se po řádku, po odstavci, nebo běží podle textu známého zpaměti).
-2. **Zpráva je řídká:** většina slov je výplň, text nesou jen označená slova (víc než zkoušených 50 % nul).
-3. **Zdroj sám nemá pořadí:** výčet položek, jejichž pořadí neurčuje tvar slova.
-4. **Slovo rukopisu není jednotka:** jednotkou je řetězec znaků a mezery jsou položené volně. Pak se opakují řetězce znaků, ale ne řady „slov“. To je přesně to, co říká F18.
+1. **A key that changes and is not periodic over words** (it changes per line, per paragraph, or runs according to a text known by heart).
+2. **The message is sparse:** most words are filler, only marked words carry the text (more than the tested 50% of nulls).
+3. **The source itself has no order:** an enumeration of items whose order is not determined by the form of the word.
+4. **The word of the manuscript is not a unit:** the unit is a string of signs and the gaps are placed freely. Then strings of signs repeat, but not series of "words". That is exactly what F18 says.
 
-Návrhy níž jsou seřazené podle toho, jak dobře některou z těch cest poskytují postupem, který se ve 14.–15. století opravdu dělal. Řádkové jevy (omezení 6) beru jako společnou písařskou vrstvu a vykládám je zvlášť v oddíle A0.
+The proposals below are ordered by how well they provide one of those paths by a procedure that was really done in the 14th–15th century. Line phenomena (constraint 6) I take as a common scribal layer and I explain them separately in section A0.
 
-## A0. Písařská vrstva, společná všem návrhům
+## A0. The scribal layer, common to all proposals
 
-Tyto zvyky jsou doložené a s šifrou nesouvisí:
+These habits are attested and have nothing to do with a cipher:
 
-- **První řádek ozdobným písmem.** Listiny papežské i císařské kanceláře píší první řádek protaženým písmem (litterae elongatae), stejná písmena v něm mají jiný, vysoký tvar. `p`/`f` soustředěné [v prvním řádku odstavce](../archiv/EXPERIMENTY_do_2026-10-29.md#znaci-zdobne-p-f-zacatek-odstavce) i uvnitř slov vypadají jako ozdobný tvar `k`/`t` pro první řádek, ne jako jiná písmena. Test: v prvním řádku odstavce nahraď `p→k`, `f→t` a změř, zda rozdělení jader a koncovek prvního řádku splyne s ostatními řádky.
-- **Zkracování u pravého okraje.** Písaři u konce řádku zkracují víc (suspenze s vlnovkou místo `-m`, `-rum`). `-m`/`-g` [na konci řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#am-a-g-na-konci-radku) tomu odpovídá. Proti: stojí i na konci krátkých řádků (recepty, třída M), takže značí konec úseku, ne nedostatek místa.
-- **Značka na začátku řádku.** Ve veršovaných rukopisech a v seznamech stojí první písmeno řádku v odděleném sloupci. To je pozadí, ne výklad; výklad nabízí návrh 1.
+- **The first line in ornamental script.** Documents of the papal and imperial chancery write the first line in extended script (litterae elongatae), the same letters in it have a different, tall form. `p`/`f` concentrated [in the first line of a paragraph](../archiv/EXPERIMENTY_do_2026-10-29.md#znaci-zdobne-p-f-zacatek-odstavce) and inside words look like an ornamental form of `k`/`t` for the first line, not like different letters. Test: in the first line of a paragraph replace `p→k`, `f→t` and measure whether the distribution of cores and endings of the first line merges with the other lines.
+- **Abbreviation at the right edge.** Scribes abbreviate more at the end of a line (suspension with a tilde instead of `-m`, `-rum`). `-m`/`-g` [at the end of a line](../archiv/EXPERIMENTY_do_2026-10-29.md#am-a-g-na-konci-radku) corresponds to this. Against: it also stands at the end of short lines (recipes, class M), so it marks the end of a section, not a lack of space.
+- **A mark at the start of a line.** In verse manuscripts and in lists the first letter of a line stands in a separate column. That is background, not an interpretation; an interpretation is offered by proposal 1.
 
-## A. Postupy, seřazené
+## A. Procedures, ordered
 
-### 1. Kotouč s ukazatelem, který se mění po řádcích
+### 1. A disc with a pointer that changes by lines
 
-**Z čeho roste.** Lullovy otočné kruhy (Ars brevis 1308, čtvrtá figura: tři soustředné kruhy s písmeny BCDEFGHIK, čtou se trojice). Giovanni Fontana, Padova a Benátky, asi 1420–1440: šifrovaný *Bellicorum instrumentorum liber* a *Secretum de thesauro experimentorum ymaginationis hominum* s otočnými kotouči a válci na skládání znaků; to je stejná doba a stejný kraj jako pergamen. Alberti, *De componendis cifris* (asi 1466–67): kotouč, jehož nastavení se po několika slovech mění a nové nastavení se **zapíše do šifrového textu jako jedno písmeno**. Alberti je o 30–60 let mladší než pergamen; návrh tvrdí, že stejná myšlenka byla v Padově dřív v ruce, ne že ji někdo popsal.
-Zkracování slova na začátek a konec je starší a běžné: právnické *notae iuris* a suspenze (Cappelli, *Lexicon abbreviaturarum*).
+**What it grows from.** Lull's rotating circles (Ars brevis 1308, the fourth figure: three concentric circles with the letters BCDEFGHIK, read in triples). Giovanni Fontana, Padua and Venice, about 1420–1440: the encrypted *Bellicorum instrumentorum liber* and *Secretum de thesauro experimentorum ymaginationis hominum* with rotating discs and cylinders for composing signs; that is the same time and the same region as the parchment. Alberti, *De componendis cifris* (about 1466–67): a disc whose setting changes after several words and the new setting is **written into the ciphertext as one letter**. Alberti is 30–60 years younger than the parchment; the proposal claims that the same idea was in Padua already earlier in hand, not that someone described it.
+Abbreviating a word to its beginning and end is older and common: the legal *notae iuris* and suspensions (Cappelli, *Lexicon abbreviaturarum*).
 
-**Postup.**
-1. Písař má jednu tabulku tří sloupců (dá se nosit v hlavě): první souhláska slova → třída jádra; první samohláska → e-řada; poslední písmeno → třída koncovky se třemi tvary.
-2. Na začátku řádku zvolí nastavení, jiné než na řádku nad ním, a zapíše ho jedním písmenem před první slovo (`y d s o t` …). Nastavení posune sloupec jader o daný počet míst.
-3. Každé slovo předlohy zapíše jedním slovem: posunuté jádro, e-řada, jeden ze tří tvarů koncovky. Ze tří tvarů bere ten, který je [na tomto archu](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) v oblibě a který se dobře váže na začátek dalšího slova.
-4. Slova o dvou písmenech píše jen koncovkou.
-5. Začátek `o-`/`qo-` přidá podle posledního znaku předchozího slova (po `-y` raději `qo-`).
+**Procedure.**
+1. The scribe has one table of three columns (it can be carried in the head): the first consonant of a word → a class of core; the first vowel → the e-series; the last letter → a class of ending with three forms.
+2. At the start of a line he chooses a setting, different from the line above, and writes it with one letter before the first word (`y d s o t` …). The setting shifts the column of cores by a given number of places.
+3. Every word of the original he writes with one word: the shifted core, the e-series, one of the three forms of the ending. Of the three forms he takes the one that is [favoured on this sheet](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) and that binds well to the beginning of the next word.
+4. Words of two letters he writes only with an ending.
+5. The beginning `o-`/`qo-` he adds according to the last sign of the previous word (after `-y` preferably `qo-`).
 
-**Tabulka (vymyšlená).**
-Třídy jader v pořadí na kotouči: ∅, K (`k`/`t`), CH (`ch`/`sh`), KCH, LK, LCH, D. Volba `k`/`t` a `ch`/`sh` nic nenese.
-První souhláska: c q g → K; p b f v → CH; t d → KCH; r l → LK; s x → LCH; m n → D; samohláska a h → ∅.
-První samohláska: a → nic; e → `e`; i → `ee`; o → `eo`; u → `o`.
-Poslední písmeno: samohláska → {`y`, `dy`, `al`}; m n → {`aiin`, `ain`, `am`}; s x → {`s`, `r`, `ar`}; t r l c d → {`ol`, `or`, `l`}.
-Nastavení: `y` = posun 0, `d` = posun 1, `s` = posun 2.
+**The table (invented).**
+Classes of cores in the order on the disc: ∅, K (`k`/`t`), CH (`ch`/`sh`), KCH, LK, LCH, D. The choice of `k`/`t` and `ch`/`sh` carries nothing.
+First consonant: c q g → K; p b f v → CH; t d → KCH; r l → LK; s x → LCH; m n → D; vowel a h → ∅.
+First vowel: a → nothing; e → `e`; i → `ee`; o → `eo`; u → `o`.
+Last letter: vowel → {`y`, `dy`, `al`}; m n → {`aiin`, `ain`, `am`}; s x → {`s`, `r`, `ar`}; t r l c d → {`ol`, `or`, `l`}.
+Setting: `y` = shift 0, `d` = shift 1, `s` = shift 2.
 
-**Příklad.** Řádek 1, nastavení `d` (posun o 1: ∅→K, K→CH, CH→KCH, KCH→LK, LK→LCH, LCH→D, D→∅):
+**Example.** Line 1, setting `d` (shift by 1: ∅→K, K→CH, CH→KCH, KCH→LK, LK→LCH, LCH→D, D→∅):
 
-| slovo | třída, samohláska, konec | po posunu | výsledek |
+| word | class, vowel, ending | after the shift | result |
 |---|---|---|---|
-| Recipe | LK, e, samohláska | LCH + e + dy | `d·lchedy` (s písmenem nastavení) |
+| Recipe | LK, e, vowel | LCH + e + dy | `d·lchedy` (with the letter of the setting) |
 | radicem | LK, a, m | LCH + ain | `lshain` |
 | ireos | ∅, ee, s | K + ee + s | `okees` |
-| et | jen koncovka | ol | `ol` |
-| coque | K, eo, samohláska | CH + eo + dy | `cheody` |
-| in | jen koncovka | aiin | `aiin` |
+| et | only an ending | ol | `ol` |
+| coque | K, eo, vowel | CH + eo + dy | `cheody` |
+| in | only an ending | aiin | `aiin` |
 
-Řádek 2, nastavení `s` (posun o 2: ∅→CH, K→KCH, CH→LK, KCH→LCH, LK→D, LCH→∅, D→K):
+Line 2, setting `s` (shift by 2: ∅→CH, K→KCH, CH→LK, KCH→LCH, LK→D, LCH→∅, D→K):
 
-| slovo | třída, samohláska, konec | po posunu | výsledek |
+| word | class, vowel, ending | after the shift | result |
 |---|---|---|---|
-| aqua | ∅, a, samohláska | CH + al | `s·chal` |
-| pluviali | CH, o, samohláska | LK + o + dy | `lkody` |
+| aqua | ∅, a, vowel | CH + al | `s·chal` |
+| pluviali | CH, o, vowel | LK + o + dy | `lkody` |
 | donec | KCH, eo, c | LCH + eo + l | `lcheol` |
-| tertia | KCH, e, samohláska | LCH + e + dy | `olchedy` |
+| tertia | KCH, e, vowel | LCH + e + dy | `olchedy` |
 | pars | CH, a, s | LK + ar | `lkar` |
 | consumatur | K, eo, r | KCH + eo + l | `qokcheol` |
 
-Celé: `dlchedy lshain okees ol cheody aiin` / `schal lkody lcheol olchedy lkar qokcheol`.
+The whole: `dlchedy lshain okees ol cheody aiin` / `schal lkody lcheol olchedy lkar qokcheol`.
 
-**Co vysvětlí.** 1 a 2 (slovo je řada přihrádek z tabulky; plné tabulky, žádné nepravidelné slovo). 6: [písmeno navíc před prvním slovem řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) je zápis nastavení; vyhýbá se písmenu nad sebou, protože pravidlo zní „na novém řádku jiné nastavení“; „všechno se na konci řádku resetuje“. Vazba „písmeno navíc se vybírá podle slova, které následuje“ (E14) se tu čte obráceně: následující slovo je dané nastavením. 5: koncovku volí písař ze tří tvarů podle obliby na archu, proto ji neřídí soused, ale arch. 7 a 8 zčásti (krátká slova jsou koncovky; [popisky](../archiv/SIFRA_2026-10-13.md#popisky) jsou obyčejná slova).
-**Jak splní 3 a 4.** Totéž slovo předlohy vyjde v každém nastavení jinak a tentýž tvar znamená v různých nastaveních různá slova, takže vazba měřená přes celý text se ředí. Při sedmi nastaveních sdílí nastavení sedmina dvojic řádků; [opakované čtveřice slov](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovane-rady-tri-az-sesti-slov) by klesly zhruba na sedminu běžné hodnoty (medián textů 87 → asi 12 z 1000), dál je sníží volný tvar koncovky. Voynich má 0–5,6, pětiprocentní hranice textů je 13,8. Řádově to vychází, těsně.
-**Co poruší.** Uvnitř jednoho řádku je převod pevný, takže vazba sousedních slov uvnitř řádků téhož nastavení musí být jako v jazyce. Jestli tam není, návrh je mrtvý. Hrozny častých slov (5, vlastnost 17) nevysvětlí nic jiného než obsah. E14 říká, že písmeno navíc se dá z 0,63–0,80 bitu určit z prvního znaku základu; to sedí jen tehdy, když první slovo řádku je samo silně určené nastavením, což je divné.
-**Čtení.** Čtenář přečte písmeno nastavení, posune zpět a dostane kostru slova: třída první souhlásky, první samohláska, třída posledního písmene. To je čtení silné zkratky; jde tomu, kdo zná žánr (recept, herbář), a je mnohoznačné pro kohokoli jiného. `lk-e-samohláska` je `recipe`, ale i `lege`, `rege`, `leni`.
-**Rozhodující test.** Rozděl řádky [podle prvního glyfu řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#nesou-radky-se-stejnym-prvnim-pismenem-jina-slova) (třídy `y`, `d`, `s`, `o`, `t`, `q`, `sh`, ostatní). První slovo řádku vynech. (a) [Zisk z předchozího slova](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) počítej zvlášť v každé třídě, s kontrolou zamíchání pořadí slov uvnitř řádku; potvrzení: v třídách zisk ≥ 0,020, vyvrácení: zůstane kolem 0,005. (b) Změř vzájemnou informaci mezi třídou řádku a jádry slov na 3. a dalším místě řádku, proti zamíchání přiřazení tříd řádkům uvnitř stránky; potvrzení: zřetelně nad nulou. (c) Opakované čtveřice slov počítej jen mezi řádky stejné třídy a jen mezi řádky různé třídy; potvrzení: první číslo několikrát větší.
+**What it explains.** 1 and 2 (a word is a series of compartments from a table; full tables, no irregular word). 6: [an extra letter before the first word of a line](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) is a record of the setting; it avoids a letter on top of itself, because the rule is "on a new line a different setting"; "everything resets at the end of a line". The binding "the extra letter is chosen according to the following word" (E14) is read here the other way round: the following word is given by the setting. 5: the ending is chosen by the scribe from three forms according to the favour on the sheet, therefore it is governed not by the neighbour but by the sheet. 7 and 8 partly (short words are endings; [labels](../archiv/SIFRA_2026-10-13.md#popisky) are ordinary words).
+**How it satisfies 3 and 4.** The same word of the original comes out differently in every setting and the same form means different words in different settings, so the binding measured over the whole text is diluted. With seven settings a setting shares a seventh of the pairs of lines; [repeated quadruples of words](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovane-rady-tri-az-sesti-slov) would fall to roughly a seventh of the usual value (median of texts 87 → about 12 per 1,000), the free form of the ending lowers them further. Voynich has 0–5.6, the five percent boundary of texts is 13.8. In order of magnitude it comes out, narrowly.
+**What it breaks.** Inside one line the conversion is fixed, so the binding of neighbouring words inside lines of the same setting must be as in a language. If it is not there, the proposal is dead. Clusters of frequent words (5, property 17) are explained by nothing other than content. E14 says that the extra letter can be determined from the first sign of the base from 0.63–0.80 bits; that fits only if the first word of a line is itself strongly determined by the setting, which is strange.
+**Reading.** The reader reads the letter of the setting, shifts back and gets the skeleton of the word: the class of the first consonant, the first vowel, the class of the last letter. That is the reading of a strong abbreviation; it works for someone who knows the genre (recipe, herbal) and is ambiguous for anyone else. `lk-e-vowel` is `recipe`, but also `lege`, `rege`, `leni`.
+**Deciding test.** Divide the lines [by the first glyph of the line](../archiv/EXPERIMENTY_do_2026-10-29.md#nesou-radky-se-stejnym-prvnim-pismenem-jina-slova) (classes `y`, `d`, `s`, `o`, `t`, `q`, `sh`, others). Omit the first word of the line. (a) Count the [gain from the previous word](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) separately in each class, with a check by shuffling the order of words inside a line; confirmation: in the classes the gain ≥ 0.020, refutation: it stays around 0.005. (b) Measure the mutual information between the class of the line and the cores of words at the 3rd and further place of the line, against shuffling the assignment of classes to lines within a page; confirmation: clearly above zero. (c) Count repeated quadruples of words only between lines of the same class and only between lines of different classes; confirmation: the first number several times larger.
 
-### 2. Řídká zpráva ve výplni
+### 2. A sparse message in filler
 
-**Z čeho roste.** Nuly („nihil importantes“) jsou v italských šifrách od začátku 15. století: mantovská šifra 1401 s homofony pro samohlásky, benátské klíče z doby dóžete Michela Stena (1411), sbírka Tranchedino (Vídeň, Cod. 2398, asi 1450–1496); přehled Meister, *Die Anfänge der modernen diplomatischen Geheimschrift* (1902). Návody radí nuly sypat hustě. Výplň sama je to, co už umí `gen_d`: slova z přihrádek s oblibou podle archu.
+**What it grows from.** Nulls ("nihil importantes") are in Italian ciphers from the beginning of the 15th century: the Mantuan cipher of 1401 with homophones for vowels, the Venetian keys from the time of Doge Michele Steno (1411), the Tranchedino collection (Vienna, Cod. 2398, about 1450–1496); an overview in Meister, *Die Anfänge der modernen diplomatischen Geheimschrift* (1902). The manuals advise strewing nulls densely. The filler itself is what `gen_d` can already do: words from compartments with a favour by sheet.
 
-**Postup.**
-1. Písař píše výplň: skládá slova z přihrádek, jak mu jdou pod ruku, s oblibou koncovek toho dne (archu).
-2. Když má zapsat písmeno zprávy, napíše slovo zvláštního tvaru, které se ve výplni samo nevyskytne. Kandidát: slovo s lavicí (`ckh`/`cth`), v receptech skoro neohebné a stojící uvnitř řádku.
-3. Písmeno určuje stavba toho slova: začátek {`ch`, `sh`, nic} × `e` ano/ne × lavice {`ckh`, `cth`} × konec {`y`, `ey`} = 24 tvarů na 23 písmen.
+**Procedure.**
+1. The scribe writes filler: he composes words from compartments as they come to his hand, with the favour of endings of that day (the sheet).
+2. When he has to write a letter of the message, he writes a word of a special form, which does not occur in the filler itself. A candidate: a word with a bench (`ckh`/`cth`), in the recipes almost uninflected and standing inside a line.
+3. The letter is determined by the structure of that word: the beginning {`ch`, `sh`, nothing} × `e` yes/no × bench {`ckh`, `cth`} × end {`y`, `ey`} = 24 forms for 23 letters.
 
-**Tabulka (vymyšlená).** Pořadí písmen a b c d e f g h i k l m n o p q r s t u x y z = 0–22. Číslo = 8 × začátek (0 `ch`, 1 `sh`, 2 nic) + 4 × `e` + 2 × lavice (0 `ckh`, 1 `cth`) + konec (0 `y`, 1 `ey`).
+**The table (invented).** The order of letters a b c d e f g h i k l m n o p q r s t u x y z = 0–22. Number = 8 × beginning (0 `ch`, 1 `sh`, 2 nothing) + 4 × `e` + 2 × bench (0 `ckh`, 1 `cth`) + end (0 `y`, 1 `ey`).
 
-**Příklad.** Z věty jen první slovo, zbytek stejně:
+**Example.** From the sentence only the first word, the rest the same:
 
-| písmeno | číslo | rozklad | slovo |
+| letter | number | decomposition | word |
 |---|---|---|---|
-| R | 16 | nic, bez e, ckh, y | `ckhy` |
+| R | 16 | nothing, without e, ckh, y | `ckhy` |
 | E | 4 | ch, e, ckh, y | `checkhy` |
-| C | 2 | ch, bez e, cth, y | `chcthy` |
-| I | 8 | sh, bez e, ckh, y | `shckhy` |
+| C | 2 | ch, without e, cth, y | `chcthy` |
+| I | 8 | sh, without e, ckh, y | `shckhy` |
 | P | 14 | sh, e, cth, y | `shecthy` |
 | E | 4 | ch, e, ckh, y | `checkhy` |
 
-V řádku: `qokeedy chedy ckhy okain shedy qokal checkhy otedy …` Na dvanáct slov věty (64 písmen) by padlo několik set slov rukopisu.
+In a line: `qokeedy chedy ckhy okain shedy qokal checkhy otedy …` For twelve words of the sentence (64 letters) several hundred words of the manuscript would fall.
 
-**Co vysvětlí.** 1–8 všechno, co vysvětlí generátor bez obsahu, protože devět desetin textu generátor je. 3 a 4: výplň nemá pořadí; nosná slova jsou řídká a jejich vazbu měření přes všechna slova neuvidí. 8: popisky jsou výplň.
-**Co poruší.** Tady používám `ch`/`sh` a `ckh`/`cth` jako nosiče, i když jsou to jinde volné varianty; tvrzení je, že volné jsou jen ve výplni. Zpráva je krátká: při 4 % nosných slov asi 1 500 písmen na celý rukopis (podíl slov s lavicí neznám, je třeba změřit). Drahý rukopis pro půl strany textu je slabý motiv; silnější je čtení „rukopis je obal“.
-**Čtení.** Jednoznačné a rychlé pro toho, kdo ví, která slova platí. Nikdo jiný je nenajde.
-**Rozhodující test.** Pro každou značku, která vyčleňuje 2–15 % slov (lavice `ckh`/`cth`; slova s `p`/`f` mimo první řádek odstavce; slovo hned po řádkovém `-m`; první slovo odstavce bez gallows; slova s `eee`; slova na `-g`), vyber proud označených slov v pořadí čtení. Změř (a) zisk z předchozího označeného slova proti zamíchanému proudu, (b) shodu tvaru četností s četnostmi písmen latiny a italštiny po seřazení (test na tvar rozdělení, 20–24 tříd), (c) index shody dvojic. Potvrzení: některý proud má zisk v pásmu písmen (≥ 0,2 bitu) a 20–24 tvarů s rozdělením jako abeceda. Vyvrácení: všechny proudy jsou jako zamíchané.
+**What it explains.** 1–8 everything that a generator without content explains, because nine tenths of the text is a generator. 3 and 4: the filler has no order; the carrier words are sparse and their binding is not seen by a measurement over all words. 8: labels are filler.
+**What it breaks.** Here I use `ch`/`sh` and `ckh`/`cth` as carriers, although elsewhere they are free variants; the claim is that they are free only in the filler. The message is short: at 4% carrier words about 1,500 letters for the whole manuscript (I do not know the share of words with a bench, it has to be measured). An expensive manuscript for half a page of text is a weak motive; the reading "the manuscript is a wrapper" is stronger.
+**Reading.** Unambiguous and fast for someone who knows which words count. Nobody else will find them.
+**Deciding test.** For every mark that singles out 2–15% of words (the bench `ckh`/`cth`; words with `p`/`f` outside the first line of a paragraph; the word right after a line-final `-m`; the first word of a paragraph without a gallows; words with `eee`; words in `-g`), select the stream of marked words in reading order. Measure (a) the gain from the previous marked word against a shuffled stream, (b) the agreement of the shape of frequencies with the frequencies of letters of Latin and Italian after sorting (a test for the shape of a distribution, 20–24 classes), (c) the index of coincidence of pairs. Confirmation: some stream has a gain in the band of letters (≥ 0.2 bits) and 20–24 forms with a distribution like an alphabet. Refutation: all streams are like the shuffled ones.
 
-### 3. Paměťový zápis výčtu, který písař zná
+### 3. A mnemonic record of an enumeration that the scribe knows
 
-**Z čeho roste.** Cisiojanus (13.–15. století, i český): kalendář zapsaný po slabikách, každá slabika je den, „slova“ jsou úlomky jmen svatých a pořadí slov nedává větu. *Barbara, Celarent* (Petrus Hispanus, Summulae logicales, asi 1240): umělá slova, kde každé místo ve slově nese jinou věc (samohlásky druh soudu, první souhláska cíl převodu, `s p m c` úkon). To je doložené středověké slovo z nezávislých přihrádek, které se nedá přečíst bez znalosti toho, co shrnuje. Guidonské názvy tónů (`G sol re ut`) jsou totéž.
+**What it grows from.** Cisiojanus (13th–15th century, also Czech): a calendar written in syllables, every syllable is a day, the "words" are fragments of names of saints and the order of words does not give a sentence. *Barbara, Celarent* (Petrus Hispanus, Summulae logicales, about 1240): artificial words where every place in a word carries a different thing (the vowels the kind of judgement, the first consonant the target of conversion, `s p m c` the operation). That is an attested medieval word of independent compartments that cannot be read without knowing what it summarizes. The Guidonian names of tones (`G sol re ut`) are the same.
 
-**Postup.** Stejná tabulka jako v návrhu 1, bez kotouče. Písař nezapisuje větu, ale položky (jména bylin, hvězd, dnů, nemocí, přísad), každou jedním slovem: první souhláska → jádro, první samohláska → e-řada, poslední písmeno → třída koncovky, tvar koncovky volně podle archu a podle dalšího slova.
+**Procedure.** The same table as in proposal 1, without the disc. The scribe does not write a sentence, but items (names of herbs, stars, days, diseases, ingredients), each with one word: the first consonant → core, the first vowel → e-series, the last letter → class of ending, the form of the ending freely according to the sheet and the next word.
 
-**Příklad** (tabulka z návrhu 1, bez posunu):
+**Example** (the table from proposal 1, without a shift):
 
-| slovo | rozklad | výsledek |
+| word | decomposition | result |
 |---|---|---|
-| Recipe | LK, e, samohláska | `olkedy` |
+| Recipe | LK, e, vowel | `olkedy` |
 | radicem | LK, a, m | `lkaiin` |
 | ireos | ∅, ee, s | `oees` |
-| et | jen koncovka | `ol` |
-| coque | K, eo, samohláska | `qokeody` |
-| in | jen koncovka | `aiin` |
-| aqua | ∅, a, samohláska | `al` |
-| pluviali | CH, o, samohláska | `shody` |
+| et | only an ending | `ol` |
+| coque | K, eo, vowel | `qokeody` |
+| in | only an ending | `aiin` |
+| aqua | ∅, a, vowel | `al` |
+| pluviali | CH, o, vowel | `shody` |
 | donec | KCH, eo, c | `kcheol` |
-| tertia | KCH, e, samohláska | `otchedy` |
+| tertia | KCH, e, vowel | `otchedy` |
 | pars | CH, a, s | `char` |
 | consumatur | K, eo, r | `qokeol` |
 
-**Co vysvětlí.** 1, 2, 5, 7, 8. Je to `head_ciphers.py` („první dvě + poslední“ s volnou koncovkou), který má naměřeno 16 z 21.
-**Jak splní 3 a 4.** Jen když zdroj není věta. Nad souvislým textem dává zisk slova 0,11–0,78, to je změřeno a návrh tím nad větami končí. Nad výčtem bez pořadí dává 0,000.
-**Co poruší.** Podíl jednorázových slov (0,34 proti 0,66), pokrytí deseti nejčastějšími slovy, ABA, hrozny častých slov. Řádkové jevy nechává písařské vrstvě.
-**Čtení.** Nazpět se číst nedá. Je to pomůcka pro toho, kdo výčet zná, stejně jako Cisiojanus.
-**Rozhodující test.** Vezmi skutečné středověké výčty s pořadím, které nesouvisí s tvarem slova (seznam přísad uvnitř receptů antidotáře bez „ana“ a měr; Cisiojanus; jména hvězd podle souhvězdí; seznamy stupňů z oddílu B), zapiš je tímto postupem a pusť [síto](../archiv/EXPERIMENTY_do_2026-10-29.md#sito-faktu). Potvrzení: některý skutečný výčet projde ≥ 18 z 21 bez míchání. Vyvrácení: každý skutečný výčet má zisk slova > 0,02 a nulu dá jen umělé zamíchání. Pak zdroj takový neexistoval.
+**What it explains.** 1, 2, 5, 7, 8. It is `head_ciphers.py` ("the first two + the last" with a free ending), which has measured 16 of 21.
+**How it satisfies 3 and 4.** Only when the source is not a sentence. Over a continuous text it gives a word gain of 0.11–0.78, that is measured, and the proposal thereby ends for sentences. Over an enumeration without order it gives 0.000.
+**What it breaks.** The share of single-use words (0.34 against 0.66), coverage by the ten most frequent words, ABA, clusters of frequent words. The line phenomena it leaves to the scribal layer.
+**Reading.** It cannot be read backwards. It is an aid for someone who knows the enumeration, just like Cisiojanus.
+**Deciding test.** Take real medieval enumerations with an order unrelated to the form of the word (a list of ingredients inside the recipes of an antidotary without "ana" and measures; Cisiojanus; names of stars by constellation; lists of degrees from section B), write them down by this procedure and run the [sieve](../archiv/EXPERIMENTY_do_2026-10-29.md#sito-faktu). Confirmation: some real enumeration passes ≥ 18 of 21 without shuffling. Refutation: every real enumeration has a word gain > 0.02 and zero is given only by an artificial shuffling. Then such a source did not exist.
 
-### 4. Běžící klíč z modlitby
+### 4. A running key from a prayer
 
-**Z čeho roste.** Kotouč jako v návrhu 1; klíčem není písmeno na začátku řádku, ale text, který písař umí zpaměti (Pater noster, Credo, žalm). Popsáno je to až u Bellasa (1553) a pak u Vigenèra; pro rok 1420 doklad není. Uvádím to, protože je to jediný ruční postup, který vazbu sousedů ruší úplně.
+**What it grows from.** The disc as in proposal 1; the key is not a letter at the start of a line, but a text that the scribe knows by heart (Pater noster, Credo, a psalm). It is described only in Bellaso (1553) and then in Vigenère; for the year 1420 there is no evidence. I mention it because it is the only manual procedure that cancels the binding of neighbours entirely.
 
-**Postup.**
-1. Jednotkou je písmeno předlohy. Písař má tabulku 23 jader, očíslovanou.
-2. K číslu písmene přičte číslo písmene modlitby (na kotouči: otočí vnitřní kruh na písmeno modlitby a čte).
-3. Výsledné jádro zapíše jako slovo: začátek podle švu, koncovka podle obliby archu.
-4. Na začátku odstavce nebo stránky začne modlitbu znovu.
+**Procedure.**
+1. The unit is a letter of the original. The scribe has a table of 23 cores, numbered.
+2. To the number of the letter he adds the number of a letter of the prayer (on the disc: he turns the inner circle to the letter of the prayer and reads).
+3. The resulting core he writes as a word: the beginning by the seam, the ending by the favour of the sheet.
+4. At the start of a paragraph or page he begins the prayer again.
 
-**Tabulka (vymyšlená).** Písmena a–z = 0–22 jako v návrhu 2. Jádra: 0 ∅, 1 `k`, 2 `ch`, 3 `kch`, 4 `ke`, 5 `kee`, 6 `che`, 7 `chee`, 8 `ked`, 9 `keed`, 10 `ched`, 11 `cheed`, 12 `d`, 13 `kche`, 14 `kched`, 15 `chd`, 16 `kd`, 17 `kchd`, 18 `cho`, 19 `ko`, 20 `o`, 21 `ckhe`, 22 `chckh`.
+**The table (invented).** The letters a–z = 0–22 as in proposal 2. The cores: 0 ∅, 1 `k`, 2 `ch`, 3 `kch`, 4 `ke`, 5 `kee`, 6 `che`, 7 `chee`, 8 `ked`, 9 `keed`, 10 `ched`, 11 `cheed`, 12 `d`, 13 `kche`, 14 `kched`, 15 `chd`, 16 `kd`, 17 `kchd`, 18 `cho`, 19 `ko`, 20 `o`, 21 `ckhe`, 22 `chckh`.
 
-**Příklad.** RECIPE s klíčem PATERN:
+**Example.** RECIPE with the key PATERN:
 
-| písmeno + klíč | součet mod 23 | jádro | slovo |
+| letter + key | sum mod 23 | core | word |
 |---|---|---|---|
 | R 16 + P 14 | 7 | `chee` | `cheey` |
 | E 4 + A 0 | 4 | `ke` | `qokey` |
@@ -155,41 +155,41 @@ V řádku: `qokeedy chedy ckhy okain shedy qokal checkhy otedy …` Na dvanáct 
 | P 14 + R 16 | 7 | `chee` | `sheey` |
 | E 4 + N 12 | 16 | `kd` | `okdy` |
 
-Celá věta by dala 64 slov.
+The whole sentence would give 64 words.
 
-**Co vysvětlí.** 1, 2, 3, 4 (součet dvou textů nemá skoro žádnou vazbu sousedů a nic se neopakuje), 5 zčásti (koncovka podle archu), 7.
-**Co poruší.** Doklad pro tu dobu chybí. Rychlost: sčítání u každého písmene. Celý rukopis by nesl jen asi 38 tisíc písmen, šest tisíc slov. Hrozny častých slov a opakování slova ob jedno (2,6×) z klíče nevzniknou. Bohatý slovník jader (2 219) se do tabulky 23 jader nevejde; zbytek by musel být šum písaře.
-**Čtení.** Jednoznačné, když čtenář zná modlitbu a ví, kde se začíná znovu.
-**Rozhodující test.** (a) Shoda jader slov vzdálených o L míst pro L = 41–600, zvlášť s počítáním od začátku odstavce a od začátku stránky; potvrzení: ostrý vrchol na jedné délce a jejích násobcích. (b) Vzájemná informace mezi jádrem a pořadovým číslem slova od začátku odstavce (1–60), proti zamíchání odstavců; potvrzení: nad nulou i po vynechání prvního řádku. Vyvrácení: obojí ploché.
+**What it explains.** 1, 2, 3, 4 (the sum of two texts has almost no binding of neighbours and nothing repeats), 5 partly (the ending by the sheet), 7.
+**What it breaks.** Evidence for that time is missing. Speed: an addition for every letter. The whole manuscript would carry only about 38 thousand letters, six thousand words. Clusters of frequent words and repetition of a word every other one (2.6×) do not arise from the key. The rich vocabulary of cores (2,219) does not fit into a table of 23 cores; the rest would have to be scribal noise.
+**Reading.** Unambiguous when the reader knows the prayer and knows where it starts again.
+**Deciding test.** (a) The agreement of cores of words L places apart for L = 41–600, separately counting from the start of a paragraph and from the start of a page; confirmation: a sharp peak at one length and its multiples. (b) The mutual information between the core and the ordinal number of the word from the start of the paragraph (1–60), against shuffling paragraphs; confirmation: above zero even after omitting the first line. Refutation: both flat.
 
-### 5. Zápis vlastností místo vět (Lull, stupně léčiv)
+### 5. A record of properties instead of sentences (Lull, degrees of medicines)
 
-**Z čeho roste.** Lull, *Liber principiorum medicinae* (asi 1274–78) a *Ars compendiosa medicinae*: léčiva a jejich stupně se zapisují písmeny (A teplo, B sucho, C vlhko, D chlad a složené komory). *Tacuinum sanitatis* (Ibn Butlán, latinsky 13. století): každá věc je řádek tabulky s povahou, stupněm, užitkem, škodou. *Circa instans*: u každé byliny „teplá a suchá ve druhém stupni“. Za textem je latina scholastické farmacie, ale zapsaná jako komory, ne jako věty.
+**What it grows from.** Lull, *Liber principiorum medicinae* (about 1274–78) and *Ars compendiosa medicinae*: medicines and their degrees are written with letters (A heat, B dryness, C moisture, D cold and compound chambers). *Tacuinum sanitatis* (Ibn Butlān, in Latin 13th century): every thing is a row of a table with nature, degree, benefit, harm. *Circa instans*: for every herb "warm and dry in the second degree". Behind the text is the Latin of scholastic pharmacy, but written as chambers, not as sentences.
 
-**Postup.** Písař nepíše větu, ale u každé věci nebo úkonu jedno slovo složené z přihrádek: `q` = úkon (bez `q` věc), gallows = teplé (bez = studené), lavička `ch` = suché (bez = vlhké), e-řada = stupeň, `d` = vařené nebo složené, koncovka = druh věci (kořen, list, voda, víno …, asi 16).
+**Procedure.** The scribe does not write a sentence, but for every thing or operation one word composed from compartments: `q` = operation (without `q` a thing), gallows = warm (without = cold), bench `ch` = dry (without = moist), e-series = degree, `d` = boiled or compound, ending = kind of thing (root, leaf, water, wine …, about 16).
 
-**Příklad.** Kosatec je v *Circa instans* teplý a suchý ve druhém stupni (z hlavy, neověřeno).
+**Example.** Iris is in *Circa instans* warm and dry in the second degree (from memory, not verified).
 
-| část věty | obsah | přihrádky | slovo |
+| part of the sentence | content | compartments | word |
 |---|---|---|---|
-| Recipe radicem ireos | úkon; teplé, suché, 2. stupeň; kořen (`-ar`) | q·o·k·ch·ee·ar | `qokcheear` |
-| et coque in aqua pluviali | vařené; studené, vlhké, 1. stupeň; voda (`-ol`) | o·e·d·ol | `oedol` |
-| donec tertia pars consumatur | míra: třetina (`-s`), tři | eee·s | `eees` |
+| Recipe radicem ireos | operation; warm, dry, 2nd degree; root (`-ar`) | q·o·k·ch·ee·ar | `qokcheear` |
+| et coque in aqua pluviali | boiled; cold, moist, 1st degree; water (`-ol`) | o·e·d·ol | `oedol` |
+| donec tertia pars consumatur | measure: a third (`-s`), three | eee·s | `eees` |
 
-**Co vysvětlí.** 1 a 2 úplně (komory jsou z definice plná tabulka). 8: popisky jsou věci, ne úkony, proto bez `qo-`; stejné slovo u různých předmětů je stejná povaha. 4: žádné formule, protože „vezmi“ a „vař“ nejsou slova, ale přihrádky. 3 zčásti: povahy po sobě jdoucích přísad na sobě závisí málo.
-**Co poruší.** `k`/`t` a `ch`/`sh` by musely být volné, to sedí; ale koncovka by se řídila věcí, ne archem (5), a šev (konec → začátek dalšího) by neměl vzniknout vůbec. Slovník by byl malý a bez dvou třetin jednorázových slov. Stránka herbáře by měla mít jedno převládající jádro (povahu své rostliny), a naměřeno je, že jednotkou je arch, ne stránka.
-**Čtení.** Jednoznačné v tom, co nese (povaha, stupeň, druh), ale věc samu nepojmenuje; jméno dává obrázek.
-**Rozhodující test.** Na herbářových stránkách změř soustředění třídy jádra (gallows ano/ne × `ch` ano/ne × délka e-řady) po stránkách proti zamíchání slov mezi stránkami téhož archu. Potvrzení: stránka má svou převládající třídu zřetelně nad úrovní archu a rozdělení délky e-řady má čtyři stupně s poměry stálými napříč oddíly. Vyvrácení: stránka se od archu neliší (to čekám).
+**What it explains.** 1 and 2 entirely (chambers are by definition a full table). 8: labels are things, not operations, hence without `qo-`; the same word at different objects is the same nature. 4: no formulas, because "take" and "boil" are not words but compartments. 3 partly: natures of successive ingredients depend little on each other.
+**What it breaks.** `k`/`t` and `ch`/`sh` would have to be free, which fits; but the ending would be governed by the thing, not by the sheet (5), and the seam (end → beginning of the next) should not arise at all. The vocabulary would be small and without two thirds of single-use words. A page of the herbal would have one prevailing core (the nature of its plant), and what is measured is that the unit is the sheet, not the page.
+**Reading.** Unambiguous in what it carries (nature, degree, kind), but it does not name the thing itself; the name is given by the picture.
+**Deciding test.** On the herbal pages measure the concentration of the class of core (gallows yes/no × `ch` yes/no × length of the e-series) by pages against shuffling words between pages of the same sheet. Confirmation: a page has its prevailing class clearly above the level of the sheet and the distribution of the length of the e-series has four degrees with ratios constant across sections. Refutation: a page does not differ from the sheet (which I expect).
 
-### 6. Slabičná těsnopisná písmena
+### 6. Syllabic shorthand letters
 
-**Z čeho roste.** Slabičné tironské noty v italských notářských listinách 9.–11. století (Schiaparelli, studie o *tachigrafia sillabica*, 1910–1915). Tironská nota má hlavní znak a pomocný znak pro koncovku na pevném místě (Schmitz, *Commentarii notarum Tironianarum*, 1893). Jan z Tilbury (*Ars notaria*, asi 1174) navrhl nové těsnopisné písmo se skládanými znaky. Znaky `9`, `4o`, `-rum` v rukopise jsou tvarem běžné latinské zkratky s pevným místem ve slově.
+**What it grows from.** Syllabic Tironian notes in Italian notarial documents of the 9th–11th century (Schiaparelli, studies on *tachigrafia sillabica*, 1910–1915). A Tironian note has a main sign and an auxiliary sign for the ending in a fixed place (Schmitz, *Commentarii notarum Tironianarum*, 1893). John of Tilbury (*Ars notaria*, about 1174) proposed a new shorthand script with composed signs. The signs `9`, `4o`, `-rum` in the manuscript are the shape of a common Latin abbreviation with a fixed place in a word.
 
-**Postup.** Jedno slovo rukopisu = jedna slabika: gallows a lavička = náslovná souhláska, e-řada a `o`/`a` = samohláska, koncovka = závěr slabiky. Slabiky jednoho slova píše písař někdy dohromady, někdy zvlášť.
+**Procedure.** One word of the manuscript = one syllable: gallows and bench = initial consonant, e-series and `o`/`a` = vowel, ending = close of the syllable. The syllables of one word the scribe writes sometimes together, sometimes separately.
 
-**Příklad** (vymyšlená tabulka: r → `l`, c → `k`, p → `ch`, d → `t`; e → `e`, i → `ee`, a → `a`; otevřená slabika `-y`, zavřená na m → `-aiin`, na s → `-s`):
+**Example** (an invented table: r → `l`, c → `k`, p → `ch`, d → `t`; e → `e`, i → `ee`, a → `a`; an open syllable `-y`, closed on m → `-aiin`, on s → `-s`):
 
-| slabika | slovo |
+| syllable | word |
 |---|---|
 | re | `ley` |
 | ci | `keey` |
@@ -198,57 +198,57 @@ Celá věta by dala 64 slov.
 | di | `teey` |
 | cem | `keaiin` |
 
-**Co vysvětlí.** 1, 2 (čínština po slabikách je jediný text s touto stavbou a s 2,1 bitu na znak), 7 (hranice slov jsou hranice slabik a kolísají).
-**Co poruší.** 3 a 4 naplno: slabiky po sobě mají vazbu 0,45–0,59 i nad seznamem (změřeno). Samotné je to mrtvé. Uvádím to jako písmo, které by mohlo ležet pod návrhem 1 nebo 4 místo slovní zkratky.
-**Čtení.** Plné a jednoznačné.
-**Rozhodující test.** [Útok „slabika na slovo“](../archiv/EXPERIMENTY_do_2026-10-29.md#utok-na-slabika-na-slovo) podle FAKTA L nemá sílu, tedy nic nevyloučil. Náhradní test: v jazyce je rozdělení délky slova ve slabikách stálé (1–4) a první slabika slova má jiné rozdělení než poslední. Změř, zda se slova rukopisu dají rozdělit do dvou tříd „začíná slovo / pokračuje slovo“ tak, aby se zisk mezi sousedy uvnitř skupin zvedl (skrytý dvoustavový model nad slovy, stavy bez nápovědy). Potvrzení: model najde stavy s délkou běhu kolem 2–3 a zisk uvnitř běhu roste. Vyvrácení: stavy odpovídají jen místu v řádku.
+**What it explains.** 1, 2 (Chinese by syllables is the only text with this structure and with 2.1 bits per sign), 7 (word boundaries are syllable boundaries and they fluctuate).
+**What it breaks.** 3 and 4 in full: syllables in a row have a binding of 0.45–0.59 even over a list (measured). By itself it is dead. I mention it as a script that could lie beneath proposal 1 or 4 in place of a word abbreviation.
+**Reading.** Full and unambiguous.
+**Deciding test.** [The attack "syllable to word"](../archiv/EXPERIMENTY_do_2026-10-29.md#utok-na-slabika-na-slovo) according to FAKTA L has no power, so it excluded nothing. A substitute test: in a language the distribution of the length of a word in syllables is stable (1–4) and the first syllable of a word has a different distribution from the last. Measure whether the words of the manuscript can be divided into two classes "a word begins / a word continues" so that the gain between neighbours inside the groups rises (a hidden two-state model over words, states without hints). Confirmation: the model finds states with a run length around 2–3 and the gain inside a run grows. Refutation: the states correspond only to the place in the line.
 
-### 7. Slovo jako číslo do rejstříku
+### 7. A word as a number into a register
 
-**Z čeho roste.** Nomenklátor Gabriela de Lavinde (1379): slova a jména mají vlastní znaky. Cisterciácké číslice (13.–15. století; King, *The Ciphers of the Monks*, 2001): jedno číslo je jeden znak složený ze čtyř přihrádek (jednotky, desítky, stovky, tisíce). Řecké a hebrejské číslice písmeny mají pro každý řád vlastní sadu znaků, tedy pevné místo znaku ve slově.
+**What it grows from.** The nomenclator of Gabriele de Lavinde (1379): words and names have signs of their own. Cistercian numerals (13th–15th century; King, *The Ciphers of the Monks*, 2001): one number is one sign composed of four compartments (units, tens, hundreds, thousands). Greek and Hebrew numerals by letters have for every order a set of signs of its own, that is a fixed place of a sign in a word.
 
-**Postup.** Každé slovo rukopisu je číslo zapsané po řádech: `q`, `o`, `l` jsou vyšší řády (ano/ne), gallows a lavička střední, e-řada počítá 0–3, koncovka je řád jednotek (16 hodnot). Číslo ukazuje do rejstříku slov.
+**Procedure.** Every word of the manuscript is a number written by orders: `q`, `o`, `l` are higher orders (yes/no), gallows and bench middle, the e-series counts 0–3, the ending is the order of units (16 values). The number points into a register of words.
 
-**Příklad** (rejstřík vymyšlený: recipe 9, radix 141, ireos 318; koncovky 0–15 v pořadí `y dy ey al ar ol or aiin ain am s r l in ir m`; e-řada × 16; `k` = +64; `ch` = +128; `o` = +256):
+**Example** (the register invented: recipe 9, radix 141, ireos 318; endings 0–15 in the order `y dy ey al ar ol or aiin ain am s r l in ir m`; e-series × 16; `k` = +64; `ch` = +128; `o` = +256):
 
-| slovo | číslo | rozklad | zápis |
+| word | number | decomposition | spelling |
 |---|---|---|---|
-| Recipe | 9 | koncovka 9 | `am` |
-| radicem | 141 = 128 + 13 | `ch` + koncovka 13 | `chin` |
-| ireos | 318 = 256 + 48 + 14 | `o` + `eee` + koncovka 14 | `oeeeir` |
+| Recipe | 9 | ending 9 | `am` |
+| radicem | 141 = 128 + 13 | `ch` + ending 13 | `chin` |
+| ireos | 318 = 256 + 48 + 14 | `o` + `eee` + ending 14 | `oeeeir` |
 
-**Co vysvětlí.** 1 a 2 lépe než cokoli jiného: čísla jsou plná tabulka bez výjimek, znaky řádů mají pevné místo, mezera je nadbytečná. Naměřeno: [text z římských číslic](../archiv/EXPERIMENTY_do_2026-10-29.md#text-z-cisel-psanych-rimskymi-cislicemi) trefí 1,8–2,0 bitu na znak, 8–10 konců, nulový zisk slova a 9 bitů na slovo, tedy to, co žádný jazyk. Pevnost pozic, na které římské číslice padají, by písmo s vlastní sadou znaků pro každý řád mělo.
-**Co poruší.** Rejstřík se z hlavy nosit nedá. 3 a 4: číslo slova je pořád to slovo, vazba zůstane. Šev a obliba koncovek po arších nevzniknou, pokud jednotky nejsou volné.
-**Čtení.** Jednoznačné s rejstříkem, nemožné bez něj.
-**Rozhodující test.** Zopakuj `numerals.py` s číslicemi po řádech s vlastní sadou znaků (řecký vzor) nad čísly, která nepočítají (např. čísla slov latinského textu v abecedním rejstříku). Potvrzení stavby: pevnost pozic ≥ 0,75 a ostatní shody zůstanou. Vyvrácení postupu jako celku: zisk slova nad textem zůstane ≥ 0,02 (to čekám).
+**What it explains.** 1 and 2 better than anything else: numbers are a full table without exceptions, signs of orders have a fixed place, the gap is redundant. Measured: [a text of Roman numerals](../archiv/EXPERIMENTY_do_2026-10-29.md#text-z-cisel-psanych-rimskymi-cislicemi) hits 1.8–2.0 bits per sign, 8–10 endings, zero word gain and 9 bits per word, that is what no language has. The firmness of positions, on which Roman numerals fall, would be had by a script with a set of signs of its own for every order.
+**What it breaks.** A register cannot be carried in the head. 3 and 4: the number of a word is still that word, the binding stays. The seam and the favour of endings by sheets do not arise, unless the units are free.
+**Reading.** Unambiguous with the register, impossible without it.
+**Deciding test.** Repeat `numerals.py` with numerals by orders with a set of signs of their own (the Greek model) over numbers that do not count (e.g. numbers of words of a Latin text in an alphabetical register). Confirmation of the structure: firmness of positions ≥ 0.75 and the other agreements remain. Refutation of the procedure as a whole: the word gain over the text stays ≥ 0.02 (which I expect).
 
-## B. Jaký původní text by omezení 3–5 dělal přirozenými
+## B. What original text constraints 3–5 would make natural
 
-1. **Kniha losů.** *Experimentarius* (připisovaný Bernardu Silvestrovi), *Prenostica Socratis Basilei*, *Liber Alfadhol*, pozdější italské *libri delle sorti*. Odpovědi jsou schválně rozházené, aby je tazatel nenašel bez losu. Bez pořadí jsou ale řádky, ne slova v nich. Test: zisk mezi sousedními slovy uvnitř řádku by zůstal, mezi řádky nula; v rukopise je nula všude, takže jen s návrhem 3 navrch.
-2. **Tabulky stupňů zvěrokruhu.** Seznamy, kde každý z 360 stupňů má vlastnost z malé sady (mužský, ženský, světlý, temný, kouřový, prázdný, studna, zvyšující štěstí); pořadí působí náhodně. To je skutečný středověký text bez vazby sousedů. Test: slovník by měl 8–12 slov; v zodiaku počítej různá slova v prstencích po 30 popiscích. Proti: popisky zodiaku mají slovník bohatý.
-3. **Přísady receptu.** Uvnitř receptu je pořadí přísad volné a jména se v sousedních receptech vracejí (hrozny, opakování ob jedno). Test: z latinského antidotáře vyjmi jen jména přísad, zapiš návrhem 3, pusť síto; srovnej zvlášť hrozny častých slov a ABA.
-4. **Cisiojanus a jiné paměťové verše po slabikách.** Slova jsou úlomky jmen, věta není. Test: zařaď latinský, německý a český Cisiojanus do korpusu 503 textů a změř zisk slova.
-5. **Litanie a seznamy jmen.** Změřeno na Liber Iuratus: nepodobá se (slova se neopakují). Odpadá.
-6. **Glosář.** Změřeno 0,15. Hildegardin glosář (asi 1 000 jmen řazených od Boha po hmyz, s rodinami koncovek) má pořadí věcné, ne abecední; test: zařadit ho do korpusu, čekám hodnotu pod 0,15, ale ne nulu.
-7. **Záznam losování** (geomantické figury, hody kostkou). Šestnáct figur odpovídá počtu šestnácti koncovek a proud je z definice bez paměti. Test: figury z náhodných teček jsou stejně časté a nemají barvu podle archu; koncovky ji mají. Odpadá, pokud koncovku nevolí ruka.
-8. **Verš.** Reset na konci řádku, značka začátku a konce řádku a ozvěny (`tedy otedy tedy`) mluví pro řádek jako verš. Verš ale vazbu sousedů má. Test: korpus už verše obsahuje; vyber jen je a ověř, že žádný neklesne pod 0,02.
+1. **A book of lots.** *Experimentarius* (attributed to Bernardus Silvestris), *Prenostica Socratis Basilei*, *Liber Alfadhol*, later Italian *libri delle sorti*. The answers are deliberately scattered so that the asker would not find them without a draw. But it is the lines that have no order, not the words in them. Test: the gain between neighbouring words inside a line would stay, between lines zero; in the manuscript it is zero everywhere, so only with proposal 3 on top.
+2. **Tables of degrees of the zodiac.** Lists where each of the 360 degrees has a property from a small set (masculine, feminine, bright, dark, smoky, empty, well, increasing fortune); the order appears random. That is a real medieval text without a binding of neighbours. Test: the vocabulary would have 8–12 words; in the zodiac count distinct words in the rings of 30 labels. Against: the labels of the zodiac have a rich vocabulary.
+3. **Ingredients of a recipe.** Inside a recipe the order of ingredients is free and the names return in neighbouring recipes (clusters, repetition every other one). Test: from a Latin antidotary take out only the names of ingredients, write them down by proposal 3, run the sieve; compare separately clusters of frequent words and ABA.
+4. **Cisiojanus and other mnemonic verses by syllables.** The words are fragments of names, there is no sentence. Test: put the Latin, German and Czech Cisiojanus into the corpus of 503 texts and measure the word gain.
+5. **Litanies and lists of names.** Measured on Liber Iuratus: it does not resemble (words do not repeat). Dropped.
+6. **A glossary.** Measured 0.15. Hildegard's glossary (about 1,000 names ordered from God to insects, with families of endings) has a factual order, not an alphabetical one; test: put it into the corpus, I expect a value below 0.15, but not zero.
+7. **A record of drawing lots** (geomantic figures, dice throws). Sixteen figures correspond to the number of sixteen endings and the stream is by definition without memory. Test: figures from random dots are equally frequent and have no colour by sheet; the endings have it. Dropped, unless the hand chooses the ending.
+8. **Verse.** The reset at the end of a line, the mark of the start and end of a line and echoes (`tedy otedy tedy`) speak for the line as a verse. But verse has a binding of neighbours. Test: the corpus already contains verses; select only them and check that none falls below 0.02.
 
-Žádný druh textu sám omezení 3 nesplní na úrovni 0,005 bez zkratkového zápisu, který z položky nechá jen dvě tři přihrádky.
+No kind of text alone satisfies constraint 3 at the level of 0.005 without a shorthand record that leaves of an item only two or three compartments.
 
-## C. Co bylo vyloučeno příliš rychle
+## C. What was excluded too fast
 
-1. **Klíč.** Vyloučen je jen [klíč posouvaný po slovech](../archiv/EXPERIMENTY_do_2026-10-29.md#klic-ktery-se-posouva-s-kazdym-slovem) s periodou 2–40. Nezkoušeno: [klíč po řádcích zapsaný prvním písmenem řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#klic-po-radcich-zapsany-prvnim-znakem-radku) (návrh 1), klíč po odstavcích, [běžící klíč](../archiv/EXPERIMENTY_do_2026-10-29.md#bezici-klic-z-textu-znameho-zpameti) delší než 40 (Pater noster má asi 49 slov a přes 250 písmen), klíč po arších. Barva archu je přitom přímý náznak, že nějaké nastavení se s archem mění.
-2. **Nuly.** Zkoušeno do 50 %. Nezkoušeno: 80–95 % výplně s nosnými slovy poznatelnými podle tvaru (návrh 2).
-3. **„Jakýkoli pevný předpis padá na opakovaných řadách slov.“** Platí pro jeden předpis na celý text. Při k předpisech střídaných po řádcích klesne počet opakování asi k-krát; pro k = 7–15 to dává rozsah, který Voynich má. Tvrzení potřebuje test po třídách řádků.
-4. **Opakování dlouhých řetězců znaků.** F18 říká, že řetězce 16 znaků bez mezer se opakují jako v textech, a přičítá to malému slovníku. Jestli `gen_d` dává stejných 71–122 z 1000, je to pravda. Jestli dává méně, je v rukopise opakovaný obsah, který jen kolísavé mezery a volné koncovky schovaly před počítáním po slovech. To je levný a rozhodující test a v souborech, které jsem četl, jeho výsledek nevidím.
-5. **Slovo jako jednotka.** [Mezera jde z 94–96 % vrátit z okolí](../archiv/EXPERIMENTY_do_2026-10-29.md#je-mezera-dana-okolnimi-znaky) a hranice kolísají. Zisk 0,005 je měřen na slovech oddělených mezerou. Zopakoval bych ho na jednotkách řezaných pravidlem (řez před každým gallows; řez před každým `ch`/`sh`/gallows, kterému nepředchází `o`/`l`/`q`). Vazba částí uvnitř slova je 0,36 bitu, v pásmu písmen jazyků; že ji celou dělá stavba slova, je závěr z porovnání s `gen_a`, který měl stavbu naladěnou podle Voynichu.
-6. **Slabika na slovo.** Útok „nemá sílu“, takže nevyloučil nic.
-7. **Homofony.** Vyloučena je náhodná volba. Volba podle švu a obliby archu není náhodná a je to právě to, co dělá `head_ciphers.py` s 16 z 21.
+1. **The key.** Only a [key shifted per word](../archiv/EXPERIMENTY_do_2026-10-29.md#klic-ktery-se-posouva-s-kazdym-slovem) with a period of 2–40 is excluded. Not tried: a [key per line written by the first letter of the line](../archiv/EXPERIMENTY_do_2026-10-29.md#klic-po-radcich-zapsany-prvnim-znakem-radku) (proposal 1), a key per paragraph, a [running key](../archiv/EXPERIMENTY_do_2026-10-29.md#bezici-klic-z-textu-znameho-zpameti) longer than 40 (the Pater noster has about 49 words and over 250 letters), a key per sheet. The colour of the sheet is at the same time a direct hint that some setting changes with the sheet.
+2. **Nulls.** Tried up to 50%. Not tried: 80–95% filler with carrier words recognizable by shape (proposal 2).
+3. **"Any fixed rule fails on repeated series of words."** It holds for one rule for the whole text. With k rules alternated per line, the number of repetitions falls about k-fold; for k = 7–15 that gives the range that Voynich has. The claim needs a test by classes of lines.
+4. **Repetition of long strings of signs.** F18 says that strings of 16 signs without gaps repeat as in texts, and attributes it to the small vocabulary. If `gen_d` gives the same 71–122 per 1,000, it is true. If it gives fewer, there is repeated content in the manuscript that only the fluctuating gaps and free endings hid from counting by words. That is a cheap and deciding test and in the files I read I do not see its result.
+5. **The word as a unit.** [The gap can be recovered from the surrounding at 94–96%](../archiv/EXPERIMENTY_do_2026-10-29.md#je-mezera-dana-okolnimi-znaky) and boundaries fluctuate. The gain 0.005 is measured on words separated by a gap. I would repeat it on units cut by a rule (a cut before every gallows; a cut before every `ch`/`sh`/gallows that is not preceded by `o`/`l`/`q`). The binding of parts inside a word is 0.36 bits, in the band of letters of languages; that the whole of it is made by the structure of the word is a conclusion from the comparison with `gen_a`, which had the structure tuned to Voynich.
+6. **Syllable to word.** The attack "has no power", so it excluded nothing.
+7. **Homophones.** A random choice is excluded. A choice by the seam and the favour of the sheet is not random and that is exactly what `head_ciphers.py` does with 16 of 21.
 
-## Pořadí testů podle ceny
+## Order of tests by cost
 
-1. C4: opakování šestnáctiznakových řetězců v `gen_d` proti rukopisu.
-2. Návrh 1: zisk slova, jádra a opakované čtveřice po třídách prvního glyfu řádku.
-3. Návrh 2: proudy označených slov.
-4. A0: sloučení `p→k`, `f→t` v prvním řádku odstavce.
-5. Návrh 4: shody na vzdálenost 41–600 a vazba na pořadí slova v odstavci.
+1. C4: repetition of sixteen-sign strings in `gen_d` against the manuscript.
+2. Proposal 1: word gain, cores and repeated quadruples by classes of the first glyph of the line.
+3. Proposal 2: streams of marked words.
+4. A0: merging `p→k`, `f→t` in the first line of a paragraph.
+5. Proposal 4: agreements at a distance of 41–600 and the binding to the order of the word in a paragraph.
