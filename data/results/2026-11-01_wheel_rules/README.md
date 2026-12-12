@@ -13,7 +13,7 @@ skript = "scripts/analysis/kolo/wheel_rules.py"
 skripty = ["scripts/analysis/kolo/wheel_rules.py", "scripts/box/wheel/envelope.py", "scripts/box/control/run.py"]
 commit = "a47d1bf0"
 verdikt = "zčásti"
-vysledek = "(1) q is not a rule of the unit after o (H(Q|U) 0.867 bits against 0.241 for the planted rule, p 0.0005), but it depends on it (I(Q;U) 0.114, null 0.003, Holm 0.002) and moreover on the end of the previous word (I(Q;E|U) 0.099 against 0.021) and weakly on the place in the line: zčásti. (2) The registered rule formally holds (T 1.13, p 0.0035, Holm 0.007), but it is carried only by a few single-letter words (l ~ o 26 per line against 6.9): without them T 0.37, p 0.22, without the most frequent minimal pair of each pair p 0.40, first half of the book p 0.10; as a rewriting rule slabé. (3) The little leg of 172 points in quadrants 1 to 4 at ofol (63°), dkals (140°; the upper part of the stroke before the bend at oty/pchchy, 149°), qokar (230°), saly (313°); description, rank of use 7th, 25th, 1st, 21st of 51 by pieces. (4) p/f in the first line of a paragraph also outside the first word holds: 39.5 against 3.0 per thousand units, R 13, p 0.0005, in all seven sections; his four pages 60.4 against 5.2, but without power (nerozhodnuto)."
+vysledek = "(1) q is not a rule of the unit after o (H(Q|U) 0.867 bits against 0.241 for the planted rule, p 0.0005), but it depends on it (I(Q;U) 0.114, null 0.003, Holm 0.002) and moreover on the end of the previous word (I(Q;E|U) 0.099 against 0.021) and weakly on the place in the line: partly. (2) The registered rule formally holds (T 1.13, p 0.0035, Holm 0.007), but it is carried only by a few single-letter words (l ~ o 26 per line against 6.9): without them T 0.37, p 0.22, without the most frequent minimal pair of each pair p 0.40, first half of the book p 0.10; as a rewriting rule weak. (3) The little leg of 172 points in quadrants 1 to 4 at ofol (63°), dkals (140°; the upper part of the stroke before the bend at oty/pchchy, 149°), qokar (230°), saly (313°); description, rank of use 7th, 25th, 1st, 21st of 51 by pieces. (4) p/f in the first line of a paragraph also outside the first word holds: 39.5 against 3.0 per thousand units, R 13, p 0.0005, in all seven sections; his four pages 60.4 against 5.2, but without power (undecided)."
 fakta = ["I253", "I254", "I255"]
 soubory = ["wheel_rules_run.txt", "wheel_rules_summary.json"]
 data_v_gitu = true
@@ -32,16 +32,16 @@ vyplneno = "by hand (agent wheel_rules, 1 Nov 2026)"
 
 | test | measure | check | manuscript | p (Holm) | verdict |
 |---|---|---|---|---|---|
-| 1 dependence on U | I(Q;U) | passed | 0.114 bits, null 0.003 ± 0.001 | 0.0005 (0.002) | **platí**, hands 1 / 2 / 3 / 5: 0.112 / 0.164 / 0.107 / 0.146 |
+| 1 dependence on U | I(Q;U) | passed | 0.114 bits, null 0.003 ± 0.001 | 0.0005 (0.002) | **holds**, hands 1 / 2 / 3 / 5: 0.112 / 0.164 / 0.107 / 0.146 |
 | 1 rule? | H(Q\|U) against the planted rule | passed | 0.867 against 0.241 ± 0.008 | 0.0005 | **q is not a rule** (88 % of the uncertainty remains) |
-| 1 end of the previous word | I(Q;E\|U) | passed | 0.099 against 0.021 ± 0.001 | 0.0005 | platí (outside the family) |
+| 1 end of the previous word | I(Q;E\|U) | passed | 0.099 against 0.021 ± 0.001 | 0.0005 | holds (outside the family) |
 | 1 place in the line | I(Q;L\|U) | no check | 0.015 against 0.006 | 0.0005 | alongside, small |
-| 2 pairs of ring 1 | T, line, without the edge words | passed | T 1.13, null 0.05 ± 0.41 | 0.0035 (0.007) | formally holds, **post hoc carried by one minimal pair, slabé** |
+| 2 pairs of ring 1 | T, line, without the edge words | passed | T 1.13, null 0.05 ± 0.41 | 0.0035 (0.007) | formally holds, **post hoc carried by one minimal pair, weak** |
 | 2 alongside | neighbouring lines / page / with the edge words | – | 0.65 (p 0.048) / 0.06 (p 0.42) / 1.12 (p 0.0005) | – | alongside |
 | 2 post hoc | without single-letter words / without the most frequent minimal pair / without f102v2 / halves | – | 0.37 (p 0.22) / 0.15 (p 0.40) / 1.05 (p 0.0025) / 0.81 (p 0.10) and 0.97 (p 0.0125) | – | not seen without single-letter words |
 | 3 little leg of 172 | description | – | see below | – | no verdict |
-| 4 p/f, book | log R without the first words of lines | passed | 2.59 (R 13.3), null 0.19 ± 0.09 | 0.0005 (0.002) | **platí** |
-| 4 p/f, his 4 pages | the same | failed (planted 1.5× seen 1 of 20) | 2.45 (R 11.6), null 0.19 ± 0.48 | 0.0005 | nerozhodnuto (power); direction and strength as in the book |
+| 4 p/f, book | log R without the first words of lines | passed | 2.59 (R 13.3), null 0.19 ± 0.09 | 0.0005 (0.002) | **holds** |
+| 4 p/f, his 4 pages | the same | failed (planted 1.5× seen 1 of 20) | 2.45 (R 11.6), null 0.19 ± 0.48 | 0.0005 | undecided (power); direction and strength as in the book |
 
 **(1) `q` on real words.** Of the words with `q`, 2.3 % do not have the letter `o` after `q`. Of the words in `qo`, 84.2 % are before `o` + a gallows and 13.5 % before `o` + other. Among the words in `o`, `q` is on 50.8 % of the words with `o` + a gallows (4,486 of 8,837) and on 20.2 % of the words with `o` + other (717 of 3,556). By hands this is 1: 44.6 / 20.1 %, 2: 59.5 / 20.0 %, 3: 46.8 / 20.2 %, 5: 43.9 / 10.0 %. By the unit after `o`: `qok` 3,079 of 5,123 words with `ok`, `qot` 1,099 of 2,959, `qol` 246 of 1,747, `qor` 29 of 570, `qop` 164 of 473, `qockh` 69 of 101. The rule "before `ok`/`ot` always, elsewhere never" would give 100 % and 0 %; the manuscript has 60 % and 37 % against 14 % and 5 %. `q` keeps to `ok`/`ot` (`qokar` has `ok`), but it is optional, and what still determines it is the end of the previous word (seam, I160) more than the place in the line.
 

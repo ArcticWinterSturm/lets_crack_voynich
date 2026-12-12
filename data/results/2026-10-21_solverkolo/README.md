@@ -20,8 +20,8 @@ Family wrapper: runs of one family of tasks or a series of the same script, each
 
 | date | run | verdict | FAKTA |
 |---|---|---|---|
-| 2026-10-22 | [solverkolo_B_summary](2026-10-22_solverkolo_B_summary/README.md) | ne / s výhradou | I147 |
-| 2026-10-22 | [solverkolo_Bs_summary](2026-10-22_solverkolo_Bs_summary/README.md) | ne / s výhradou | I147 |
+| 2026-10-22 | [solverkolo_B_summary](2026-10-22_solverkolo_B_summary/README.md) | no / with a caveat | I147 |
+| 2026-10-22 | [solverkolo_Bs_summary](2026-10-22_solverkolo_Bs_summary/README.md) | no / with a caveat | I147 |
 | 2026-10-22 | [solverkolo_motion](2026-10-22_solverkolo_motion/README.md) | — | — |
 | 2026-10-22 | [solverkolo_motion_m3](2026-10-22_solverkolo_motion_m3/README.md) | — | — |
 

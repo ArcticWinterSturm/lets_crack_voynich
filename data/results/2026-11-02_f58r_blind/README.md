@@ -13,7 +13,7 @@ skript = "scripts/bruteforcers/f58r_blind/f58r_blind.py"
 skripty = ["scripts/bruteforcers/f58r_blind/f58r_blind.py", "scripts/bruteforcers/f58r_blind/f58r_blind_floor.py", "scripts/bruteforcers/f58r_blind/f58r_blind_power.py"]
 commit = "0360dae3"
 verdikt = "nerozhodnuto"
-vysledek = "Kontrola neprošla: the Latin plant has the true program 3rd of 6 by language gain (bare gain +2,766 bits, the language not), ENHG 1st of 6, but with Maori and 0.00 letters; the negative passed. The plaintext of the Latin plant alone (193 letters) gives Latin against the shared model only +3.0 bits (lower tail: on 100 windows of 193 letters the median is +31.9, the floor for 10⁴ candidates +62, I258), ENHG +61.6. The manuscript was not read; not to the pool."
+vysledek = "Kontrola failed: the Latin plant has the true program 3rd of 6 by language gain (bare gain +2,766 bits, the language not), ENHG 1st of 6, but with Maori and 0.00 letters; the negative passed. The plaintext of the Latin plant alone (193 letters) gives Latin against the shared model only +3.0 bits (lower tail: on 100 windows of 193 letters the median is +31.9, the floor for 10⁴ candidates +62, I258), ENHG +61.6. The manuscript was not read; not to the pool."
 fakta = []
 soubory = ["f58r_blind_controls_run.txt", "f58r_blind_power_run.txt", "f58r_blind_cost_run.txt", "controls/", "probe/"]
 data_v_gitu = true
@@ -22,7 +22,7 @@ vyplneno = "by hand (agent f58r_blind, 2 Nov 2026)"
 
 **What was done.** The cracker `scripts/bruteforcers/f58r_blind/` (README there): space (live human space of 61,812 programs, wave 1 without the sign column 864, Program 0 on layer 1 144), setting per paragraph (start 17 × beak 68 [× D2 68], Program 0 start × turn), variant `reset` (cursor back along the line) and `flow`, all readings of a word as a minimal automaton, two-stage search, plants as the text of the job, verdict. Text: his reading of f58r (`box.sources`, sha `470f1744f345`), paragraph 1 = 15 lines, 135 words, 26 with more readings.
 
-**Result (nerozhodnuto, kontrola neprošla).** `f58r_blind_controls_run.txt`:
+**Result (undecided, check failed).** `f58r_blind_controls_run.txt`:
 
 | plant | true program | rank by language gain | language of the winner | bare gain of the true one | letters back |
 |---|---|---|---|---|---|

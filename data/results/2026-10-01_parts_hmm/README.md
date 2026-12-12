@@ -14,7 +14,7 @@ skript = "scripts/archive/parts_hmm.py"
 skripty = ["scripts/archive/parts_hmm.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí. Voynich +0.13 to +0.19, content-free generator +0.14 to +0.17, simulated cipher +0.035 to +0.044. The couplings of the parts are word construction, no trace of letters."
+vysledek = "holds. Voynich +0.13 to +0.19, content-free generator +0.14 to +0.17, simulated cipher +0.035 to +0.044. The couplings of the parts are word construction, no trace of letters."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Útok na „část slova = písmeno“"
 fakta = []
 soubory = ["parts_hmm.tsv"]

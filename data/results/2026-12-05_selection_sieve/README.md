@@ -50,24 +50,24 @@ Stream = the selected words in order, by lines and pages; the reader reads it as
 
 | filter, K | hand | held-out letters | letters back | C | E | read |
 |---|---|---|---|---|---|---|
-| `qo` 48 | 2 | 424 | 0.88 | −4.23 \| +1.6 / +0.8 \| 20 / 19 | 0.52 \| 19 / 20 | ne |
-| `qo` 48 | 3 | 359 | 0.79 | −4.32 \| +0.8 / +0.7 \| 18 / 19 | 0.44 \| 14 / 14 | ne |
-| `qo` 64 | 2 / 3 | 432 / 363 | 0.93 / 0.68 | 17 / 20 and 20 / 20 | 9 / 7 and 9 / 11 | ne / ne |
-| `gallows` 48 | 2 | 542 | 0.84 | −3.80 \| +5.5 / +4.2 \| 20 / 20 | 0.58 \| 20 / 20 | **ano** |
-| `gallows` 48 | 3 | 571 | 0.79 | −4.00 \| +5.4 / +3.3 \| 20 / 20 | 0.55 \| 20 / 20 | **ano** |
-| `gallows` 64 | 2 / 3 | 571 / 661 | 0.89 / 0.77 | 20 / 20 and 20 / 20 | 20 / 20 and 17 / 14 | ano / ne |
-| `bench` 48 | 2 / 3 | 410 / 422 | 0.82 / 0.85 | 20 / 20 and 20 / 20 | 19 / 17 and 19 / 16 | ne / ne |
-| `bench` 64 | 2 / 3 | 425 / 457 | 0.81 / 0.66 | 20 / 20 and 20 / 20 | 19 / 17 and 20 / 19 | ne / ne |
-| `dy` 48 | 2 / 3 | 478 / 345 | 0.71 / 0.92 | 20 / 20 and 20 / 20 | 18 / 16 and 20 / 20 | ne / ano |
-| `dy` 64 | 2 / 3 | 490 / 367 | 0.83 / 0.79 | 20 / 20 and 20 / 20 | 19 / 18 and 14 / 11 | ne / ne |
-| `after` 48 and 64 | 2 / 3 | 65 to 74 | 0.00 to 0.20 | 3 to 17 | 9 to 20 | ne |
+| `qo` 48 | 2 | 424 | 0.88 | −4.23 \| +1.6 / +0.8 \| 20 / 19 | 0.52 \| 19 / 20 | no |
+| `qo` 48 | 3 | 359 | 0.79 | −4.32 \| +0.8 / +0.7 \| 18 / 19 | 0.44 \| 14 / 14 | no |
+| `qo` 64 | 2 / 3 | 432 / 363 | 0.93 / 0.68 | 17 / 20 and 20 / 20 | 9 / 7 and 9 / 11 | no / no |
+| `gallows` 48 | 2 | 542 | 0.84 | −3.80 \| +5.5 / +4.2 \| 20 / 20 | 0.58 \| 20 / 20 | **yes** |
+| `gallows` 48 | 3 | 571 | 0.79 | −4.00 \| +5.4 / +3.3 \| 20 / 20 | 0.55 \| 20 / 20 | **yes** |
+| `gallows` 64 | 2 / 3 | 571 / 661 | 0.89 / 0.77 | 20 / 20 and 20 / 20 | 20 / 20 and 17 / 14 | yes / no |
+| `bench` 48 | 2 / 3 | 410 / 422 | 0.82 / 0.85 | 20 / 20 and 20 / 20 | 19 / 17 and 19 / 16 | no / no |
+| `bench` 64 | 2 / 3 | 425 / 457 | 0.81 / 0.66 | 20 / 20 and 20 / 20 | 19 / 17 and 20 / 19 | no / no |
+| `dy` 48 | 2 / 3 | 478 / 345 | 0.71 / 0.92 | 20 / 20 and 20 / 20 | 18 / 16 and 20 / 20 | no / yes |
+| `dy` 64 | 2 / 3 | 490 / 367 | 0.83 / 0.79 | 20 / 20 and 20 / 20 | 19 / 18 and 14 / 11 | no / no |
+| `after` 48 and 64 | 2 / 3 | 65 to 74 | 0.00 to 0.20 | 3 to 17 | 9 to 20 | no |
 
-- The key search returns almost everywhere (0.66 to 0.93), except for `after`. The gate fails on the battery: 345 to 490 held-out letters are too few for E (for the reader it passed only at ~1,000 letters). **The measure is blind at the stream length of `qo`, `bench`, `dy` and `after`**; those filters are not run on the manuscript and the verdict for them is "nerozhodnuto".
+- The key search returns almost everywhere (0.66 to 0.93), except for `after`. The gate fails on the battery: 345 to 490 held-out letters are too few for E (for the reader it passed only at ~1,000 letters). **The measure is blind at the stream length of `qo`, `bench`, `dy` and `after`**; those filters are not run on the manuscript and the verdict for them is "undecided".
 - Only `gallows` K48 passes in both hands. The family I wanted to judge as a whole (5 filters × 2 K = 10 views) has thereby shrunk to one view.
 
 ## Registration and the verdict in advance
 
-`registration.json` (sha256 `3b0f2b1f…`, after the gate, before the manuscript, with file fingerprints). Number of views stated in advance: 10 (20 cells). Only a view read against both nulls in both hands counts as read, and its lowest z must in addition be an outlier against the whole family (at least 3.5 robust deviations above the median); the best filter is not chosen after seeing the view. Because only a single view goes to the manuscript, the family has no spread and the outlier criterion cannot be met: the verdict can only be "ne" (not read in both hands) or "nerozhodnuto" (read, but the family too small). This is written in the registration before the run.
+`registration.json` (sha256 `3b0f2b1f…`, after the gate, before the manuscript, with file fingerprints). Number of views stated in advance: 10 (20 cells). Only a view read against both nulls in both hands counts as read, and its lowest z must in addition be an outlier against the whole family (at least 3.5 robust deviations above the median); the best filter is not chosen after seeing the view. Because only a single view goes to the manuscript, the family has no spread and the outlier criterion cannot be met: the verdict can only be "no" (not read in both hands) or "undecided" (read, but the family too small). This is written in the registration before the run.
 
 ## Manuscript
 
@@ -78,7 +78,7 @@ Stream = the selected words in order, by lines and pages; the reader reads it as
 | 2 | 1,956 / 571 | 550 | −4.73 \| −0.8 / −0.6 \| 1 / 4 | 0.34 \| −1.2 / −1.1 \| 0 / 0 | z +0.2 / +0.3, above 15 / 13 |
 | 3 | 2,784 / 1,057 | 565 | −4.61 \| +0.5 / +0.8 \| 16 / 16 | 0.38 \| −0.4 / −0.3 \| 4 / 5 | z +0.3 / +0.1, above 13 / 11 |
 
-**Verdict according to the registration: ne** ("not so, and the gate read the plant of that view in both hands") for the words with a gallows, K48, 12 pages, both hands. The stream of words with a gallows lies within the nulls, in hand 2 even below them (E below all 40 draws): neither the order of the words with a gallows within a line nor the selection of exactly these words gives the battery anything that another subset of the same shape does not give. For `qo-`, the bench, `-dy` and "after `daiin` …": **nerozhodnuto**, not measured.
+**Verdict according to the registration: no** ("not so, and the gate read the plant of that view in both hands") for the words with a gallows, K48, 12 pages, both hands. The stream of words with a gallows lies within the nulls, in hand 2 even below them (E below all 40 draws): neither the order of the words with a gallows within a line nor the selection of exactly these words gives the battery anything that another subset of the same shape does not give. For `qo-`, the bench, `-dy` and "after `daiin` …": **undecided**, not measured.
 
 What the solver writes (hand 2): "ueuatostrcdmamdueuccuadaeeuittatccoauocitttutaiimstiiiieuieettteeoiacmereuericuortassre".
 

@@ -360,7 +360,7 @@ stav = "nezkouseno"
 verdikt = ""
 fakta = "I144"
 osa = "B, D, E, F"
-poznamka = "Written down on 20 Oct at his instruction. p2v3 finished \"nothing\", but with an alignment flaw → slabé; p2v4 and p3v4 wait behind the indicator s3c. Tier 3 reads Latin letters."
+poznamka = "Written down on 20 Oct at his instruction. p2v3 finished \"nothing\", but with an alignment flaw → weak; p2v4 and p3v4 wait behind the indicator s3c. Tier 3 reads Latin letters."
 
 [[teorie]]
 id = "kostra_word"
@@ -765,7 +765,7 @@ stav = "zkouseno"
 verdikt = "ne"
 fakta = "I146"
 osa = "D"
-poznamka = "A hidden position k = 13 nerozhodnuto (row krok_rada_k13). For the procedure of 26 Oct: a different form was tested (a fixed relation of starts without a key)."
+poznamka = "A hidden position k = 13 undecided (row krok_rada_k13). For the procedure of 26 Oct: a different form was tested (a fixed relation of starts without a key)."
 
 [[teorie]]
 id = "sev_tabulka_prechodu"
@@ -900,7 +900,7 @@ verdikt = "platí (data of the wheel)"
 fakta = "I230, I236, I278, I287"
 osa = "A, I"
 remotefox = "26 Oct ~22:15: \"it probably directly strikes out this family 'look for the sign on 4'; you can still find it on 3, or somehow differently, the beak, the letter below\"; \"169v is not there, right\"."
-agent = "Data (`box.sources.wheel`, RemoteFox's reading): ring 1 lacks `x 169v 170 171 172`, 3 lacks `m 169v 170 171`, 4 lacks `169v 172`; since 5 Nov ring 4 lacks also `171` (`171'` is a sign of its own, I236). A hypothesis (Fable): a sign of the row without a counterpart on the output rings cannot be a copied letter → rather an instruction (fits RemoteFox's 17:45 \"x is for example a jump up by a row\"). Tested: as a turn and a quadrant on two programs nothing (I278); as switching the output ring, writing a bench or copying from a selected ring (`sign_ring`) without filler ne, coverage of the words of f58r at most 0.815 under the threshold 0.95 (I287, 6 Nov)."
+agent = "Data (`box.sources.wheel`, RemoteFox's reading): ring 1 lacks `x 169v 170 171 172`, 3 lacks `m 169v 170 171`, 4 lacks `169v 172`; since 5 Nov ring 4 lacks also `171` (`171'` is a sign of its own, I236). A hypothesis (Fable): a sign of the row without a counterpart on the output rings cannot be a copied letter → rather an instruction (fits RemoteFox's 17:45 \"x is for example a jump up by a row\"). Tested: as a turn and a quadrant on two programs nothing (I278); as switching the output ring, writing a bench or copying from a selected ring (`sign_ring`) without filler no, coverage of the words of f58r at most 0.815 under the threshold 0.95 (I287, 6 Nov)."
 poznamka = "Found by the diagnosis of `wheel_vm` (26 Oct evening): enciphering on a hole silently wrote the previous piece, reading forbade it → a plant 20 % flawed, the interpreter C therefore \"failed\" on a known answer (I230). Out 132,192 of 347,004 live programs of tier 1 of `wheel_vm` (38.1 %, input from ring 4). Catalog section 4, P-B. The geometric counter-sign (opposite, the same ray, the beak) remains."
 
 [[teorie]]
@@ -949,7 +949,7 @@ fakta = "I235, I238, I242"
 osa = "A, B, D, F"
 remotefox = "28 Oct: \"across here, a piece of this and a jump over that\", not \"three times this and two back\"; the setting of the wheel may be known, because it stands before the line; 27 Oct: q = pick `qokar`."
 agent = "Across as an axis thread / ruler / both (cuts `box.wheel`), a jump ±2 (axis ±1|2), piece = a continuous run of the reading of an item, a word 1 to 3 pieces of at most 3 moves, an unexplained word leaves the state; null `qokar` swapped with 19 items of ring 1, null of the gain negative texts."
-poznamka = "The wheel as drawn; a turn of the inner disc by the sign at a line over this grammar slabé, in practice ne (I245; TODO T122, `docs/pozorovani/f66r_radek5_qokar.md`); further `slovo_sloupce_blok`, `disky_radek_stranka`. Related `q_jen_z_qokar`, `postup_tvar_cteni`."
+poznamka = "The wheel as drawn; a turn of the inner disc by the sign at a line over this grammar weak, in practice no (I245; TODO T122, `docs/pozorovani/f66r_radek5_qokar.md`); further `slovo_sloupce_blok`, `disky_radek_stranka`. Related `q_jen_z_qokar`, `postup_tvar_cteni`."
 
 [[teorie]]
 id = "stred_mapa_skoku"
@@ -994,7 +994,7 @@ verdikt = "open; the catalog is being built (T138). Today's VM generates a piece
 fakta = "I197, I198, I363, I364"
 osa = "B"
 remotefox = "1 Nov: \"if we take the text as ciphertext, then the tokens that make it up are the envelope of the cleartext -> latin inside, some operations, something from the wheel that forms the envelope\"; \"how do you do it the other way?\"; on the `a` family: \"either it is a counter/flag, or the wheel cut it off somehow weirdly\"; discs: \"it could be three\"."
-agent = "A bench with a gallows (1 Nov): (1) the opener `c` from place 16 of the row (or ring 4 place 8) + a gallows, (2) the ligature of a gallows with `ch`/`ee` in one item; the ligature on four pages ne (I250), the opener nerozhodnuto (the check against the wheel kontrola neprošla, the manuscript of the book goes against the continuation from X). The inverse path (a decomposition into pieces of the wheel as the first layer, the cost for a human as a weight, not a filter) was proposed by the controller; RemoteFox accepted it. Page `remotefox/remotefox_analyza_obalka.md`."
+agent = "A bench with a gallows (1 Nov): (1) the opener `c` from place 16 of the row (or ring 4 place 8) + a gallows, (2) the ligature of a gallows with `ch`/`ee` in one item; the ligature on four pages no (I250), the opener undecided (the check against the wheel check failed, the manuscript of the book goes against the continuation from X). The inverse path (a decomposition into pieces of the wheel as the first layer, the cost for a human as a weight, not a filter) was proposed by the controller; RemoteFox accepted it. Page `remotefox/remotefox_analyza_obalka.md`."
 
 [[teorie]]
 id = "lavice_priznak"

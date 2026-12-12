@@ -16,9 +16,9 @@ Family wrapper: runs of one family of tasks or a series of the same script, each
 
 | date | run | verdict | FAKTA |
 |---|---|---|---|
-| 2026-10-24 | [sieve_readback_audit_control](2026-10-24_sieve_readback_audit_control/README.md) | zčásti | — |
-| 2026-10-24 | [sieve_readback_audit_control_designed](2026-10-24_sieve_readback_audit_control_designed/README.md) | zčásti | — |
+| 2026-10-24 | [sieve_readback_audit_control](2026-10-24_sieve_readback_audit_control/README.md) | partly | — |
+| 2026-10-24 | [sieve_readback_audit_control_designed](2026-10-24_sieve_readback_audit_control_designed/README.md) | partly | — |
 | 2026-10-24 | [sieve_readback_audit_examples](2026-10-24_sieve_readback_audit_examples/README.md) | — | — |
-| 2026-10-24 | [sieve_readback_audit_measure](2026-10-24_sieve_readback_audit_measure/README.md) | zčásti | — |
-| 2026-10-24 | [sieve_readback_audit_measure_designed](2026-10-24_sieve_readback_audit_measure_designed/README.md) | zčásti | — |
-| 2026-10-24 | [sieve_readback_audit_sample](2026-10-24_sieve_readback_audit_sample/README.md) | zčásti | — |
+| 2026-10-24 | [sieve_readback_audit_measure](2026-10-24_sieve_readback_audit_measure/README.md) | partly | — |
+| 2026-10-24 | [sieve_readback_audit_measure_designed](2026-10-24_sieve_readback_audit_measure_designed/README.md) | partly | — |
+| 2026-10-24 | [sieve_readback_audit_sample](2026-10-24_sieve_readback_audit_sample/README.md) | partly | — |

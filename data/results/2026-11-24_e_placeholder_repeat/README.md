@@ -76,7 +76,7 @@ The check passed in all three runs (plant 9 of 10, negatives 0 of 10).
 
 **One thing, or two?** Both properties go with the language, not with the hand: even inside hand 3 I380 holds on the pages of A (p 0.0006) and not on the pages of B (0.053), just as the bench behaves there according to the language. But one does not explain the other. Reading the bench by hand does not create the tie in hand 1 (canon 0.0020, `X` 0.0014) and does not complete it in hands 2 and 3 (0.10 and 0.026). The break in B lies on `ch`/`sh` + `e` + `d`, not at the bench.
 
-**Verdict:** two properties of language A that go together (in A `e` is governed by neighbours in the row and the bench stands without `e` on the left; in B neither). One does not explain the other, so whether it is one mechanism (a different way of writing `e` in A) is otevřené. Limit: pages of A outside hand 1 are only two (167 runs, 25 benches without power).
+**Verdict:** two properties of language A that go together (in A `e` is governed by neighbours in the row and the bench stands without `e` on the left; in B neither). One does not explain the other, so whether it is one mechanism (a different way of writing `e` in A) is open. Limit: pages of A outside hand 1 are only two (167 runs, 25 benches without power).
 
 **Axes decided by the subagent (not him):**
 - halves by alternating pages in the ZL order (odd = the 1st, 3rd, … page of A);
@@ -88,7 +88,7 @@ The check passed in all three runs (plant 9 of 10, negatives 0 of 10).
 **Limits:**
 - The repeat on A cannot be blind, because the hypothesis arose on the whole of A.
 - The variant `ch` in B is not blind, because it arose from the breaks of B. It is blind only on the even pages of A, where the rule changes almost nothing.
-- Without a declared power (rule on the rank), so "weak" in B is not "ne".
+- Without a declared power (rule on the rank), so "weak" in B is not "no".
 - `ch_tune_run.txt` was printed by the script before a single change of the listing text (the label "scored runs" → "runs"; the numbers are all runs).
 
 **Files:** (in this folder; scripts in `workbench/b0/2026-11-24_znak/`) `halves_run.txt` (repeat of I380 on halves and hands of A), `ch_tune_run.txt` (tuning on the odd pages of A), `ch_judge_run.txt` (new registration, judgement on the even pages of A and in B), `hands_bench_run.txt` (hands 1 to 3 with the bench by hand), `hand3_b_run.txt` (B pages of hand 3), `hand_pages_run.txt` (sample f101r and f76r).

@@ -34,7 +34,7 @@ vyplneno = "subagent of thread b0 (worktree `zdi_1124`), 24 Nov 2026; FAKTA is w
 | MHG, 17 classes | 0.723 / 0.544 / 0.307 | 0.848 / 0.762 / 0.588 | 0.862 / 0.776 / 0.613 |
 | Latin, own letters | 0.792 / 0.346 / 0.163 | 0.824 / 0.650 / 0.446 | 0.850 / 0.667 / 0.477 |
 
-Platí (for the most part): the space in the manuscript is given by the surroundings of the signs much more than in languages. RemoteFox's "almost 100 %" did not come out, it is 0.88 to 0.90. The uncertain spaces of the transcription (2,463 commas) are returned by the rule only in 0.52: the rule hesitates where the transcription hesitates.
+Holds (for the most part): the space in the manuscript is given by the surroundings of the signs much more than in languages. RemoteFox's "almost 100 %" did not come out, it is 0.88 to 0.90. The uncertain spaces of the transcription (2,463 commas) are returned by the rule only in 0.52: the rule hesitates where the transcription hesitates.
 
 **The pair rule as a list** (`spaces_show_run.txt`, learned on ZL without f49v and f66r): a space always after `aiin aiiin ain n an`, always before `q`; never after `ch sh e i k t p f d o q` and benches, never before `e i n an`. The other side decides after `y` (a space before `q o ch d l sh s …`, not before `k t air`), after `l` (before `ch o d sh q l r` and benches, not before `k y s t aiin e ar al …`), after `r`, `ar`, `al`, `s`.
 

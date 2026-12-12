@@ -24,7 +24,7 @@ vyplneno = "by hand (the wheel agent, 4 Nov 2026)"
 
 **f66r** (`colops_page_part00_run.txt`, `colops_page_part13_run.txt`, commit `5364e91d`, logic of the measure and reading unchanged against `5859902f`): list = programs of up to two steps through another ring, one quadrant, output item, sign, `unit`, `before`, `after`, `unitbefore`, `unitafter`, whose book differs between settings (1,563); a sample of parts 0 and 13 of 26 (121 programs), quick straightener (`QUICK`). Line `R` = program, V, words read, rel+o, null, p, abs, setting per line.
 
-**Result:** The measure recognises the column when the text carries it, but on f66r in the sample of 121 programs nothing above chance (4 with p <= 0.05, expected ~6); the only candidate (four lines with the sign `d` on one setting) is a tie of the straightener on lines that read 1 to 4 words. Slabé.
+**Result:** The measure recognises the column when the text carries it, but on f66r in the sample of 121 programs nothing above chance (4 with p <= 0.05, expected ~6); the only candidate (four lines with the sign `d` on one setting) is a tie of the straightener on lines that read 1 to 4 words. Weak.
 
 **Limits:** the programs read f66r from 18 % of words (median), so the setting of a line is often a tie; lines below 3 words read should be undetermined (test A does it, I275, `--min-words 3`). Only programs of up to two steps, one rotatable disc, a sample of 121 of 1,563, quick straightener. The model of operations is a shift (relative); RemoteFox's "I copy where the beak points" is an absolute aim, which the side measure abs measures (p <= 0.05 for 8 of 121). H2 (the column turns ring 1 against the row) on two turns by coverage: nothing (write-up, section 6).
 

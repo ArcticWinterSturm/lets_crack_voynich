@@ -20,7 +20,7 @@ vyplneno = "builder (branch usek_1207), 7 Dec 2026"
 
 **Where the assignment came from.** The line of the outer reader of 4 Dec 2026 (`remotefox/remotefox_otoceni_a_uprava.md`); RemoteFox to it on the evening of 7 Dec: "yeah, try everything she wanted to try". The hypothesis is hers, not his: the meaning of the edit is not constant, it is governed by the setting of the section. Support: I417, I418 (the first paragraph of f57r has `-eody` 15 of 15, the second `-edy`), I290, I371. It follows `2026-12-07_anchor_shift_reader` (I422), where there was one key per 12 pages.
 
-**Result:** ne. None of the 20 views whose plant the gate recognised reads on the manuscript: C and E do not stand above the nulls in any of the 36 cells (the median of draws below the text is 9 and 10 of 20), while plants of the same shape with switching are returned by the reader from 0.54 to 1.00 letters and the setting of held-out sections is hit from 0.93 to 1.00 on 12 pages and from 0.67 to 0.89 for the shift from a sign on 6 and 3 pages. The settings that the reader finds on the manuscript are not settings: it hands out the same ones to rotated sections too.
+**Result:** no. None of the 20 views whose plant the gate recognised reads on the manuscript: C and E do not stand above the nulls in any of the 36 cells (the median of draws below the text is 9 and 10 of 20), while plants of the same shape with switching are returned by the reader from 0.54 to 1.00 letters and the setting of held-out sections is hit from 0.93 to 1.00 on 12 pages and from 0.67 to 0.89 for the shift from a sign on 6 and 3 pages. The settings that the reader finds on the manuscript are not settings: it hands out the same ones to rotated sections too.
 
 **Limits:** anchor from the wheel and reach `near` (there is no free anchor here); stem N4 and edit according to `stem_common`; first reading of the word from `box.sources`; one seed per cell, one plant per cell; shift by lines, shift with `whole near`, with anchor `first` / `last`, on 6 and 3 pages, the regime M = 4 and f57r + f66r + f88v (except for one view) are undecided because the reader does not find even the plant, and the regime M = 2 by pages and on 6 pages because the found plant was not read by the gate; a plant with 5% errors is found only by the regime M = 2 on hand 2; the battery is Latin.
 
@@ -47,23 +47,23 @@ vyplneno = "builder (branch usek_1207), 7 Dec 2026"
 
 | setting | axis, length | letters back | setting of held-out sections | gate (C and E above all draws) |
 |---|---|---|---|---|
-| shift by paragraphs | `sum near` `tall`, 12 pages | 1.00 / 1.00 | 1.00 / 1.00 | ano / ano |
-| shift by pages | the same | 1.00 / 1.00 | 1.00 / 1.00 | ano / ano |
+| shift by paragraphs | `sum near` `tall`, 12 pages | 1.00 / 1.00 | 1.00 / 1.00 | yes / yes |
+| shift by pages | the same | 1.00 / 1.00 | 1.00 / 1.00 | yes / yes |
 | shift by lines | the same | 0.07 / 0.08 | 0.08 / 0.09 | not found |
-| regime M = 2, 3 by paragraphs | the same | 0.99 to 1.00 | 1.00 | ano / ano |
-| regime M = 4 by paragraphs | the same | 0.97 / 0.16 | 1.00 / 0.22 | ano / not found |
-| regime M = 2 by lines | the same | 1.00 / 0.82 | 1.00 / 0.93 | ano / ano |
-| regime M = 2 by pages | the same | 1.00 / 1.00 | 1.00 / 1.00 | ne / ne (E above 18 and 19 draws of `sections`) |
-| regime given by `o` (`half`, `any`) | the same, only hand 3 | 1.00 | given | ano |
-| shift from a sign (`char`, `anchor`) | the same | 0.99 to 1.00 | 0.96 to 0.98 | ano / ano |
-| shift given by the place of the sign, regime from a sign | the same | 0.98 to 1.00 | given | ano / ano |
+| regime M = 2, 3 by paragraphs | the same | 0.99 to 1.00 | 1.00 | yes / yes |
+| regime M = 4 by paragraphs | the same | 0.97 / 0.16 | 1.00 / 0.22 | yes / not found |
+| regime M = 2 by lines | the same | 1.00 / 0.82 | 1.00 / 0.93 | yes / yes |
+| regime M = 2 by pages | the same | 1.00 / 1.00 | 1.00 / 1.00 | no / no (E above 18 and 19 draws of `sections`) |
+| regime given by `o` (`half`, `any`) | the same, only hand 3 | 1.00 | given | yes |
+| shift from a sign (`char`, `anchor`) | the same | 0.99 to 1.00 | 0.96 to 0.98 | yes / yes |
+| shift given by the place of the sign, regime from a sign | the same | 0.98 to 1.00 | given | yes / yes |
 | shift by paragraphs | `whole near`; anchor `first`, `last` | 0.07 to 0.09, only `first` hand 2 1.00 | | not found |
-| regime M = 2 by paragraphs | `whole near`; `first`; `last` | 0.89 to 1.00 | 1.00 | ano / ano |
-| shift from sign `char`, regime `o` `any` | `whole near` | 0.99 | 0.97 to 1.00 | ano |
+| regime M = 2 by paragraphs | `whole near`; `first`; `last` | 0.89 to 1.00 | 1.00 | yes / yes |
+| shift from sign `char`, regime `o` `any` | `whole near` | 0.99 | 0.97 to 1.00 | yes |
 | shift by paragraphs | 6 pages; 3 pages | 0.99 / 0.09; 0.05 / 0.07 | | not found (both hands at once) |
-| regime M = 2 by paragraphs | 6 pages; 3 pages | 1.00 / 0.73; 1.00 / 1.00 | 1.00 / 0.93; 1.00 | ano / ne; ano / ano |
-| shift from sign `char` | 6 pages; 3 pages | 0.99 to 1.00 | 0.67 to 0.89 (unread 11 to 33%) | ano / ano |
-| f66r + f57r + f88v | 10 settings by sections | 0.04 to 0.22; `sign_place` 0.54 | | only `sign_place` ano |
+| regime M = 2 by paragraphs | 6 pages; 3 pages | 1.00 / 0.73; 1.00 / 1.00 | 1.00 / 0.93; 1.00 | yes / no; yes / yes |
+| shift from sign `char` | 6 pages; 3 pages | 0.99 to 1.00 | 0.67 to 0.89 (unread 11 to 33%) | yes / yes |
+| f66r + f57r + f88v | 10 settings by sections | 0.04 to 0.22; `sign_place` 0.54 | | only `sign_place` yes |
 
 - **The reader with a section does not see switching where there is none, and the extra freedom costs nothing in letters:** a plant written with ONE key is read by the reader `shift` and `regime2` from 1.00 in both hands; `shift` gives it one setting on all paragraphs.
 - **The reader with one key does not see switching:** a plant with a shift by paragraphs it reads from 0.07 and 0.08, a plant with two regimes from 0.46 and 0.26. That is the hole that I419 to I422 had.
@@ -81,7 +81,7 @@ vyplneno = "builder (branch usek_1207), 7 Dec 2026"
 
 `manuscript.jsonl`, `manuscript_run.txt`, `verdict_run.txt`; 36 cells, once.
 
-**Verdict according to the registration: ne, 0 of 20 views.** C and E above all draws of all nulls in 0 of 36 cells; a single null is jumped by the manuscript with all 20 draws in 7 (C) and 5 (E) of 162 comparisons, never all nulls of a cell.
+**Verdict according to the registration: no, 0 of 20 views.** C and E above all draws of all nulls in 0 of 36 cells; a single null is jumped by the manuscript with all 20 draws in 7 (C) and 5 (E) of 162 comparisons, never all nulls of a cell.
 
 | setting (12 pages, `sum near`, `tall`) | hand 2: C, fewest draws below the text | hand 3 | how many settings, neighbours same / by chance (median `sections`) |
 |---|---|---|---|

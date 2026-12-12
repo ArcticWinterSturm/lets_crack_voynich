@@ -30,7 +30,7 @@ The planted text as in the check (20 pages, random step, 19 nulls), but part of 
 | plant coverage (nulls) | 0.196 (0.20) | 0.367 (0.37) | 0.336 (0.06 to 0.37) | 0.225 (0.22) |
 | words replaced | 80% | 63% | 66% | 78% |
 | 0 vword none | 5.693 (5.807 to 5.825) 100% | 5.132 (5.255 to 5.319) 100% | 5.490 (5.586 to 6.013) 100% | 4.684 (4.868 to 4.889) 100% |
-| 3 char none | 5.818 (5.833 to 5.846) 100% | 5.228 (5.279 to 5.317) 25% | 5.648 (5.629 to 6.026) 50%, neprošla | 4.844 (4.850 to 4.864) 100% |
+| 3 char none | 5.818 (5.833 to 5.846) 100% | 5.228 (5.279 to 5.317) 25% | 5.648 (5.629 to 6.026) 50%, failed | 4.844 (4.850 to 4.864) 100% |
 | 4 line none | 5.640 (5.814 to 5.829) 100% | 5.096 (5.254 to 5.309) 100% | 5.333 (5.538 to 6.017) 100% | 4.700 (4.872 to 4.890) 100% |
 
 11 of 12 passed; char for c4above did not (plant 5.648, lowest null 5.629). Gap between the plant and the nearest null: vword and line 0.10 to 0.21 bits, char 0.006 to 0.051 bits, and with char the nearest wrong step lies only 0.003 bits above the correct one (c3whole, signs), for c3first1 three of the four wrong steps below it (power 25%), for c4above all four at 5.645 to 5.648. So the check in manuscript mode determines the wheel step for vword and line, not for char. For comparison the manuscript (vword): for copy3 the best steps lie inside the band of nulls or below it by 0.05 bits (c3first1 k21, k43), the plant in manuscript mode is below the nulls on the same devices by 0.11 to 0.12 (vword).
@@ -39,22 +39,22 @@ The planted text as in the check (20 pages, random step, 19 nulls), but part of 
 
 | device, step | bits | nulls (19) | nulls ≤ manuscript | coverage (nulls) | stands out |
 |---|---|---|---|---|---|
-| c3whole k0 | 5.551 | 5.551 to 5.551 | 19 | 0.196 (0.196) | ne |
-| c3whole k17 | 5.772 | 5.668 to 5.763 | 19 | 0.196 (0.196) | ne |
-| c3whole k34 | 5.671 | 5.593 to 5.700 | 14 | 0.196 (0.196) | ne |
-| c3whole k51 | 5.772 | 5.668 to 5.764 | 19 | 0.196 (0.196) | ne |
-| c3first1 k17 | 5.167 | 5.145 to 5.273 | 1 | 0.367 (0.367) | ne |
-| c3first1 k21 | 5.259 | 5.311 to 5.434 | 0 | 0.367 (0.367) | ano |
-| c3first1 k43 | 5.300 | 5.343 to 5.447 | 0 | 0.367 (0.367) | ano |
-| c3first1 k45 | 5.288 | 5.274 to 5.408 | 3 | 0.367 (0.367) | ne |
-| c4above k13 | 5.813 | 5.443 to 6.026 | 10 | 0.336 (0.09 to 0.58) | ne |
-| c4above k16 | 5.798 | 5.451 to 6.027 | 8 | 0.336 (0.09 to 0.58) | ne |
-| c4above k17 | 5.612 | 5.194 to 5.985 | 6 | 0.336 (0.09 to 0.58) | ne |
-| c4above k54 | 5.790 | 5.434 to 6.031 | 8 | 0.336 (0.09 to 0.58) | ne |
-| signs k0 | 4.684 | 4.575 to 4.610 | 19 | 0.235 (0.235) | ne |
-| signs k15 | 4.853 | 4.765 to 4.877 | 10 | 0.225 (0.225 to 0.235) | ne |
-| signs k30 | 4.903 | 4.768 to 4.889 | 19 | 0.225 (0.227 to 0.235) | ne |
-| signs k45 | 4.867 | 4.806 to 4.897 | 14 | 0.225 (0.220 to 0.235) | ne |
+| c3whole k0 | 5.551 | 5.551 to 5.551 | 19 | 0.196 (0.196) | no |
+| c3whole k17 | 5.772 | 5.668 to 5.763 | 19 | 0.196 (0.196) | no |
+| c3whole k34 | 5.671 | 5.593 to 5.700 | 14 | 0.196 (0.196) | no |
+| c3whole k51 | 5.772 | 5.668 to 5.764 | 19 | 0.196 (0.196) | no |
+| c3first1 k17 | 5.167 | 5.145 to 5.273 | 1 | 0.367 (0.367) | no |
+| c3first1 k21 | 5.259 | 5.311 to 5.434 | 0 | 0.367 (0.367) | yes |
+| c3first1 k43 | 5.300 | 5.343 to 5.447 | 0 | 0.367 (0.367) | yes |
+| c3first1 k45 | 5.288 | 5.274 to 5.408 | 3 | 0.367 (0.367) | no |
+| c4above k13 | 5.813 | 5.443 to 6.026 | 10 | 0.336 (0.09 to 0.58) | no |
+| c4above k16 | 5.798 | 5.451 to 6.027 | 8 | 0.336 (0.09 to 0.58) | no |
+| c4above k17 | 5.612 | 5.194 to 5.985 | 6 | 0.336 (0.09 to 0.58) | no |
+| c4above k54 | 5.790 | 5.434 to 6.031 | 8 | 0.336 (0.09 to 0.58) | no |
+| signs k0 | 4.684 | 4.575 to 4.610 | 19 | 0.235 (0.235) | no |
+| signs k15 | 4.853 | 4.765 to 4.877 | 10 | 0.225 (0.225 to 0.235) | no |
+| signs k30 | 4.903 | 4.768 to 4.889 | 19 | 0.225 (0.227 to 0.235) | no |
+| signs k45 | 4.867 | 4.806 to 4.897 | 14 | 0.225 (0.220 to 0.235) | no |
 
 k0 is degenerate (no wheel): for c3whole the nulls are bit for bit equal to the manuscript, for signs all nulls lie below it.
 

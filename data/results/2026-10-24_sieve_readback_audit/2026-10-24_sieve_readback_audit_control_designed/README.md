@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/sieve_readback_audit.py"
 skripty = ["scripts/archive/analysis/sieve_readback_audit.py"]
 commit = "9f1e2b8c"
 verdikt = "zčásti"
-vysledek = "zčásti an artifact. On a sample of 480 cores that the cut of measure 2 removed (40 per input), the ambiguity of readback is almost entirely from the wheel (pieces of different cells look the same; amb2 ≤ 0.1 0 of 480). But the cut measured a reader without a language and three random keys: a reader with a trigram of letters (≤ 10 % wrong letters) reads 147 of 480 = 30.6 %, with a designed key 34.6 %. Inputs from the row of seventeen are read by 12 to 19 of 40, from the signs of rings 1 and 3 1 to 4 of 40."
+vysledek = "partly an artifact. On a sample of 480 cores that the cut of measure 2 removed (40 per input), the ambiguity of readback is almost entirely from the wheel (pieces of different cells look the same; amb2 ≤ 0.1 0 of 480). But the cut measured a reader without a language and three random keys: a reader with a trigram of letters (≤ 10 % wrong letters) reads 147 of 480 = 30.6 %, with a designed key 34.6 %. Inputs from the row of seventeen are read by 12 to 19 of 40, from the signs of rings 1 and 3 1 to 4 of 40."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Audit of the sieve readback (I186)"
 fakta = []
 soubory = ["sieve_readback_audit_control_designed_run.txt"]

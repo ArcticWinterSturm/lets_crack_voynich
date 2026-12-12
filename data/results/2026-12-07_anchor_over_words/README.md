@@ -20,7 +20,7 @@ vyplneno = "builder (branch spoj_1207), 7 and 8 Dec 2026"
 
 **Where the assignment came from.** The picture of the outer reader of 7 Dec 2026 (`remotefox/remotefox_otoceni_a_uprava.md`, section 7): the scribe leaves a finger on the carrying stem and on the words in a row clicks small edits; the stem gives the starting place on the wheel and the edit says "by how many places (or to which ring)" to move from it. It is not RemoteFox's thesis; on the picture of 7 Dec he wrote "yeah, I agree; this is my intuition for two months, I just don't know how" and gave the go-ahead to try it. It follows two readers of the same day, each with one half of the picture: `2026-12-07_grouped_edit_reader` (I421: a letter in the edits of 2 to 4 words, the stem discarded) and `2026-12-07_anchor_shift_reader` (I422: one letter per word at the place anchor + shift). Here is the combination of both and the second half of the sentence about the ring.
 
-**Result:** ne. The manuscript does not stand above the nulls in any of the 50 cells (25 views × both hands); plants of the same shape are returned by reader B from 0.93 to 1.00 letters and the gate recognises them. Family A was not built in the first run (the runs are not above the shuffled line); the addendum below built it and measured it with a reader, with the same result.
+**Result:** no. The manuscript does not stand above the nulls in any of the 50 cells (25 views × both hands); plants of the same shape are returned by reader B from 0.93 to 1.00 letters and the gate recognises them. Family A was not built in the first run (the runs are not above the shuffled line); the addendum below built it and measured it with a reader, with the same result.
 
 **Limits:** Latin only; one key per section (a key that changes per page the readers do not see); stem N4 and edit according to `box.battery.edit_digits`, first reading of the word from `box.sources`; the phase of the groups fixed at zero at the start of a line or paragraph; for C one quadrant of the wheel per section and a fixed position of the discs; f57r + f66r, the axes with the sum of anchors at k = 3 and the view `k2s8` undecided; one seed per cell.
 
@@ -94,7 +94,7 @@ Plant B keeps the profile of the manuscript (fewer classes because rare groups a
 
 `manuscript.jsonl`, `manuscript_run.txt`, `verdict_run.txt`; 50 cells, once.
 
-**Verdict according to the registration: ne.** Reads 0 of 25 views.
+**Verdict according to the registration: no.** Reads 0 of 25 views.
 
 How many of the 20 draws of each null lie below the manuscript (least / median / most over axes and nulls) and z:
 
@@ -217,7 +217,7 @@ Computation: probe and gate 16.4 core-hours, manuscript 5.8; total 22.2 core-hou
 
 Added after the first run according to the supplemented assignment and from the oversight of the outer reader; no point is a sentence of RemoteFox. A separate registration `registration_addition.json` (sha256 `2e897ba1…`), the first registration and its files stayed unchanged. Code: `spoj_more.py`, `spoj_more_run.py`, demo `spoj_more_show.py`; descriptions `anchor_lags.py`, `anchor_places.py`, `ring_entropy_quarter.py`.
 
-**Result of the addendum:** ne. Reads 0 of 94 views (188 cells); C and E both above all draws of all nulls in no cell, C alone in none, E alone in two. Plants of the same axes are returned by the reader from 0.77 to 1.00 letters.
+**Result of the addendum:** no. Reads 0 of 94 views (188 cells); C and E both above all draws of all nulls in no cell, C alone in none, E alone in two. Plants of the same axes are returned by the reader from 0.77 to 1.00 letters.
 
 ### What was measured in addition
 
@@ -277,7 +277,7 @@ Two errors in the plant of family C of the first run, both confirmed: (1) the gr
 
 The sentence of the first run that plant C "cannot keep" the profile of the manuscript was for the most part an error of the plant; for `tall` and `first` the corrected plant keeps it, for `last` not.
 
-Gate with the corrected plant (12 pages, both hands): `ending first` passes (as before), newly `e first` and `ending tall`, and `e tall` with the variant `cut`. No longer passing are `prefix first`, `prefix last` and `e tall` (and on 6 pages `ending tall`): their "ne" from the first run rests on a gate that read a plant without three to four letters and is therefore weaker (the views themselves on the manuscript lay within the nulls). Where the corrected plant passes, it returns almost whole (0.78 to 1.00 letters, C −3.15 to −3.32), but the lowest z stays small (C 2.8, E 2.6): the nulls `r2_order` and `matched` lie close, a fixed position of the wheel is a fixed substitution. The strength of C did not rise through the fix, it only moved to other axes.
+Gate with the corrected plant (12 pages, both hands): `ending first` passes (as before), newly `e first` and `ending tall`, and `e tall` with the variant `cut`. No longer passing are `prefix first`, `prefix last` and `e tall` (and on 6 pages `ending tall`): their "no" from the first run rests on a gate that read a plant without three to four letters and is therefore weaker (the views themselves on the manuscript lay within the nulls). Where the corrected plant passes, it returns almost whole (0.78 to 1.00 letters, C −3.15 to −3.32), but the lowest z stays small (C 2.8, E 2.6): the nulls `r2_order` and `matched` lie close, a fixed position of the wheel is a fixed substitution. The strength of C did not rise through the fix, it only moved to other axes.
 
 ### Probe and gate of the addendum
 

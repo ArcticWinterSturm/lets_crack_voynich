@@ -22,7 +22,7 @@ vyplneno = "by hand (write-up, 14 Nov 2026)"
 
 **What already stood.** A bench as a flag was measured on 1 Nov over the drawn wheel and the envelope (`scripts/analysis/kolo/bench_flag.py`, `data/results/2026-11-01_bench_flag/`): I251 (at a bench the wheel does not jump; "another quadrant" nor "resetting" no, "another circle" and "cleartext" open), I252 (a bench interrupts a run of units), earlier I215, I217, I241. The whole book in ZL and the reading `ch` = `ee`. Here the same is tried forward with rotating discs, on his four pages and in today's reading.
 
-**Verdict: slabé ne.** Not one of the three readings of a bench writes more words at benches than at drawn places. The test has no planted text, so it does not say that it would see a true flag; and it holds only for this family of procedures, which itself did not pass on 13 Nov (I314 to I320).
+**Verdict: weak ne.** Not one of the three readings of a bench writes more words at benches than at drawn places. The test has no planted text, so it does not say that it would see a true flag; and it holds only for this family of procedures, which itself did not pass on 13 Nov (I314 to I320).
 
 **Numbers** (1,159 procedures = seeds of 13 Nov, words ≥ 0.5 and distinguishable letters ≥ 0.7; 1,135 words, 53 benches: f66r 18, f58r 11, f49v 10, f85r1 14; 200 draws). "Draw" = the first draw read as if it were text, against the others.
 

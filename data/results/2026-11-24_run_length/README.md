@@ -74,7 +74,7 @@ The surroundings, the page and the line are the same for `qokeeody` and `qokeody
 - Lines against pieces, inner against all others and the condition on the sign after the run move the number only by 0.02 to 0.04.
 - The units are the same in both probes: canon, `ch` a unit (not `ee`), a bench `ckh`/`cth` is not `k`/`t`. Neither probe removes the extra sign at the start of a line.
 - **Which number holds for which question:**
-  - "When a run of `e` is after a gallows, is it longer in the first word?" Yes: B +0.10 to +0.15 (z 4.7 to 5.9), A +0.09 to +0.11 (z 2.1 to 2.6, hraniční), his pages nothing (z 0.2, 116 runs). My number holds, also in the definition D4'.
+  - "When a run of `e` is after a gallows, is it longer in the first word?" Yes: B +0.10 to +0.15 (z 4.7 to 5.9), A +0.09 to +0.11 (z 2.1 to 2.6, borderline), his pages nothing (z 0.2, 116 runs). My number holds, also in the definition D4'.
   - "Does a word with a gallows in the first word of a line have more often two or more `e` immediately after it?" Hardly: B +0.029 (z 2.8), A −0.029. The number of `line_plan` (d) holds. The first word, namely, has somewhat more often no `e`.
   - Both together: the first word in B is rather at the extremes (no `e`, or a long run), not simply "more `e`".
 - **By place in the line** (D4', share of 2+ at the 1st to 6th word): B 0.65 / 0.57 / 0.55 / 0.54 / 0.50 / 0.53 falls from the first word; A 0.53 / 0.51 / 0.37 / 0.33 / 0.42 / 0.42, so the first and second word high, then a jump down. "The second word is the highest" from `line_plan` is in D4 in A and on his pages (0.09 / 0.14 and 0.09 / 0.21), so in the version with zeros.

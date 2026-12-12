@@ -17,4 +17,4 @@ Family wrapper: runs of one family of tasks or a series of the same script, each
 | date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-26 | [geo_readback_beside](2026-10-26_geo_readback_beside/README.md) | — | — |
-| 2026-10-26 | [geo_readback_controls](2026-10-26_geo_readback_controls/README.md) | slabé | — |
+| 2026-10-26 | [geo_readback_controls](2026-10-26_geo_readback_controls/README.md) | weak | — |

@@ -30,7 +30,7 @@
 # not in vytahnout, nor a name from a module of another target folder (shared names belong in box/; exceptions: toplevel <-> pool,
 # import from wheel_vm/ into VM2, box/control/examples examples that will move next to the analyses). State at the time of writing: 0 and 0.
 #
-# [[test]] — one per file in tests/: predmet (the module the test is about), verdikt (zustava / box / rozdelit / smazat),
+# [[test]] — one per file in tests/: predmet (the module the test is about), verdict (zustava / box / rozdelit / smazat),
 #   slozka (future folder in tests/), testu (count from pytest --collect-only without integration), unit_s and integration_s
 #   (wall time from the measurement of 26 Oct 2026, otherwise missing = not measured), archivni (modules in the archive that the test stands on).
 #

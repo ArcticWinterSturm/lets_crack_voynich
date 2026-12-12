@@ -19,7 +19,7 @@ vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
 
 RemoteFox 11 Nov 17:54: "just try X ideas, you have a time budget of ~ an hour and then give me some summary". Starting point: the shape "all pieces of the word at one position of the wheel" has a floor at around a fifth of the words (`../2026-11-11_between/`), a free turn inside the word writes everything (`../2026-11-11_taken/`).
 
-## 1. Autokey inside the word (`chain`): ne
+## 1. Autokey inside the word (`chain`): no
 
 A word is two to three sections of one piece each. The first stands anywhere, each further one is written with the mark of one ring on the sign determined by the key. 256 words that are not written at one position. Written | key drawn from the same distribution (range of 20 draws) | best single held sign:
 
@@ -33,11 +33,11 @@ A word is two to three sections of one piece each. The first stands anywhere, ea
 - One held sign writes almost always more than the key.
 - The mark of one ring holds only one mutual position of two discs; the pieces from the other rings are free. The test is therefore weak.
 
-## 2. Fixed human turn (`turns`): ne
+## 2. Fixed human turn (`turns`): no
 
 A word in two sections cut anywhere, with one disc turned between them. How many of the 256 words each turn writes (grid of half a degree): best 144 to 147, median 118 to 123. A turn by 1 to 4 signs of the row in both directions, a quarter and a half lie in the middle of the distribution (of 33 values two in the top 6 %: disc 1 by two signs and by a quarter). The null with spliced words (second section from another word of the same length) comes out higher than the text (166 to 173) and is biased: a splice can lose the hard place of the word. I do not read it.
 
-## 3. `kch`, `tch` as a spelled-out bench: ne (probe)
+## 3. `kch`, `tch` as a spelled-out bench: no (probe)
 
 `ch` after a gallows read as `e`: whole 44 → 66 of 109 words (61 %). `ch` after another sign: 21 → 31 of 57 (54 %). Skipping `ch` gives about 75 % in both cases. Adjacency of a gallows changes nothing. A probe over `ways.Wired` and `line_ways.unbenched`, there is no command in the repo.
 
@@ -61,7 +61,7 @@ The solver discards the sign on which the mark lies. Here it is a separate piece
 - The difference between `ch`/`sh` and the others is in the last column. A sober explanation: `k`, `t`, `e`, `o`, `d`, `l`, `a` stand on the wheel also as separate items, so they do not need the new piece; `ch` and `sh` hardly stand alone. A piece from the middle between two marks gave a bare `ch` too and added only two words; this one added eighteen, because it holds one mutual position instead of two.
 - The counts are small. The numbers are from `line_ways.py gain --on` (`gain_on_four_pages_run.txt`); `taken --on` did not finish within the limit.
 
-## 5. Only `ch` and `sh` are written under the mark: slabé
+## 5. Only `ch` and `sh` are written under the mark: weak
 
 A narrower form of point 4 (`line_ways.py gain --on --on-signs ch,sh`). For `ch` the new piece is `ch` itself in 5 of 11 newly written words, for `sh` in 3 of 3, for the other signs in none. Members without a way 257 → 230, breaks 454 → 420, ways only an eighth more (17,779 → 19,933). Words with `ch` inside whole 40 → 46 %, with `sh` 40 → 45 %; but also `k` 66 → 69 % and `t` 67 → 71 %, so the difference against the other signs is small. `qokchdy` and `okchdy` are still not written.
 

@@ -20,10 +20,10 @@ Family wrapper: runs of one family of tasks or a series of the same script, each
 
 | date | run | verdict | FAKTA |
 |---|---|---|---|
-| 2026-10-23 | [marker_position_five_reps30_seeded](2026-10-23_marker_position_five_reps30_seeded/README.md) | žádný verdikt fakta se neobrátil / s výhradou | I165 |
-| 2026-10-23 | [marker_position_five_reps30_seeded_remotefox](2026-10-23_marker_position_five_reps30_seeded_remotefox/README.md) | žádný verdikt fakta se neobrátil / s výhradou | I165 |
+| 2026-10-23 | [marker_position_five_reps30_seeded](2026-10-23_marker_position_five_reps30_seeded/README.md) | no verdict of a fact flipped / with a caveat | I165 |
+| 2026-10-23 | [marker_position_five_reps30_seeded_remotefox](2026-10-23_marker_position_five_reps30_seeded_remotefox/README.md) | no verdict of a fact flipped / with a caveat | I165 |
 | 2026-10-23 | [marker_position_remotefox](2026-10-23_marker_position_remotefox/README.md) | — | — |
-| 2026-10-23 | [marker_position_seeded](2026-10-23_marker_position_seeded/README.md) | s výhradou | I165 |
+| 2026-10-23 | [marker_position_seeded](2026-10-23_marker_position_seeded/README.md) | with a caveat | I165 |
 | 2026-10-23 | [marker_position_seeded_remotefox](2026-10-23_marker_position_seeded_remotefox/README.md) | — | — |
 
 Files: [marker_position_run.txt](marker_position_run.txt).

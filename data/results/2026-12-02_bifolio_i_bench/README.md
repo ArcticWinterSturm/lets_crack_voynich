@@ -54,7 +54,7 @@ Missing folios: f109 and f110 (the inner double leaf of quire T) are lost and ar
 
 **Prediction.** Main test: `ch_share` comes out (p < 0.01), `i_mean` more weakly (0.01 to 0.1), both mainly from quire T; `e_mean` and `k_share` not (I209); `n_words` mirrors in T. After subtracting `n_words` `ch_share` stays, `i_mean` in T weakens. A: nothing. Herbal double leaves of hand 2: little (5), does not decide. Vocabulary: the mirror of `ch_share` will be in the own surplus inside the skeletons, not in the part of the vocabulary. Uncertain readings: without a mirror.
 
-**Verdict rule.** "Holds" when the main test gives p < 0.01 for `i_mean` or `ch_share`, check 4 passes and the effect survives the subtraction of `n_words` (p < 0.05 on the residuals). Otherwise "holds only in two quires" / "it is density" / "ne". Because the main scope is exactly those two quires, "holds" here means "holds in M + T together"; the rest of B is decided only by the lines on the side. Two tests at the level 0.01 give about 0.02 together.
+**Verdict rule.** "Holds" when the main test gives p < 0.01 for `i_mean` or `ch_share`, check 4 passes and the effect survives the subtraction of `n_words` (p < 0.05 on the residuals). Otherwise "holds only in two quires" / "it is density" / "no". Because the main scope is exactly those two quires, "holds" here means "holds in M + T together"; the rest of B is decided only by the lines on the side. Two tests at the level 0.01 give about 0.02 together.
 
 ## Change of the check after the first run (2 Dec 2026 01:49 CET, manuscript still unmeasured)
 
@@ -62,7 +62,7 @@ The first registration (rule `8821877e…`, check only; output [bifolio_mirror_c
 
 I fixed the tool, not the measure: the strength of the planting on real pages is now in multiples of the sd of folios of the quire. The check stands on ±2 sd (the double leaf then carries about 0.8 of the variance of folios; the claim to repeat has r 0.68 to 0.78) on real pages with dealt folios (at least 16 of 20) and on ±0.15 on dealt words (at least 18 of 20); the setting per page and per folio is planted on both bases (at most 2 of 20). The measure, null, scope and verdict rule did not change. The change is in the registration in the field `changes`.
 
-Test of the second registration without the manuscript (rule `e7364ab8…`): all checks passed; strength curve on real pages: ±1 sd 8 (`ch`) and 10 (`i`) of 20, ±1.5 sd 15 and 19, ±2 sd 19 and 19. **Limit of the test, known in advance:** a mirror that carries less than about half of the variance of folios is mostly not seen by a test with 11 double leaves; "ne" will therefore mean at most "slabé".
+Test of the second registration without the manuscript (rule `e7364ab8…`): all checks passed; strength curve on real pages: ±1 sd 8 (`ch`) and 10 (`i`) of 20, ±1.5 sd 15 and 19, ±2 sd 19 and 19. **Limit of the test, known in advance:** a mirror that carries less than about half of the variance of folios is mostly not seen by a test with 11 double leaves; "no" will therefore mean at most "weak".
 
 ## Výsledky (2 Dec 2026 01:53 CET; registration `dc0a8b51…`, 00:50:03 UTC)
 
@@ -118,7 +118,7 @@ Folio by folio (without first lines; folio = mean of recto and verso; double lea
 
 In both quires `ch_share` is low on the outer double leaf (M 0.46 and 0.54 against 0.58 to 0.68 for double leaves 2 to 4; T 0.49 and 0.57 against 0.74 to 0.89 for double leaves 2 to 5) and lower on the inner one (M 0.52 and 0.56; T 0.77 and 0.69); `i_mean` likewise. It reads also as an arc over each half of the quire (M by folio: 0.46 0.60 0.63 0.58 0.52 | 0.56 0.61 0.68 0.63 0.54).
 
-**Which double leaves carry it** ([bifolio_leave_out_run.txt](bifolio_leave_out_run.txt), added afterwards after looking, no line is a verdict). `ch_share`, M + T: without any one double leaf r +0.544 to +0.781 (p 0.0007 to 0.0102; T1 = f103 ~ f116 takes away the most: p 0.0102, quire T alone then +0.430, p 0.1233). Without those adjacent today (M5, T6) +0.784 (p 0.0032, 9 double leaves); without the outer ones (M1, T1) +0.531 (p 0.0119); without both +0.160 (p 0.1655, 7 double leaves). `i_mean`: without the adjacent +0.449 (p 0.0188), without the outer +0.645 (p 0.0036), without both +0.267 (p 0.1128). Limit: with 7 double leaves the test has no strength (the strength curve is for 11), so "nothing without both" is weak, not "ne".
+**Which double leaves carry it** ([bifolio_leave_out_run.txt](bifolio_leave_out_run.txt), added afterwards after looking, no line is a verdict). `ch_share`, M + T: without any one double leaf r +0.544 to +0.781 (p 0.0007 to 0.0102; T1 = f103 ~ f116 takes away the most: p 0.0102, quire T alone then +0.430, p 0.1233). Without those adjacent today (M5, T6) +0.784 (p 0.0032, 9 double leaves); without the outer ones (M1, T1) +0.531 (p 0.0119); without both +0.160 (p 0.1655, 7 double leaves). `i_mean`: without the adjacent +0.449 (p 0.0188), without the outer +0.645 (p 0.0036), without both +0.267 (p 0.1128). Limit: with 7 double leaves the test has no strength (the strength curve is for 11), so "nothing without both" is weak, not "no".
 
 **Density (point 5).** `n_words` mirrors by itself only in T (+0.526, p 0.1074; M −0.120). After subtracting `n_words`: M + T `ch_share` +0.621 (p 0.0031), `i_mean` +0.400 (p 0.0492); M `ch_share` +0.688 (p 0.0185), `i_mean` +0.421 (p 0.1394); T `ch_share` +0.565 (p 0.0577), `i_mean` +0.382 (p 0.1456). In quire T both quantities go against the word count of the page (`i_mean` r −0.630, p 0.0008; `ch_share` −0.452, p 0.0283; 23 pages), in quire M not (−0.232 and −0.118). **Quire T without f108v, f111r, f111v, f116r** (the four longest pages; 4 double leaves remain): `ch_share` +0.095 (p 0.3342), `i_mean` +0.163 (p 0.2656), `n_words` −0.402. The mirror of quire T thus stands on double leaves 1 and 6 with long pages; in M density plays no role.
 
@@ -148,17 +148,17 @@ Quires M and T, without first lines of paragraphs (with all lines on the side), 
 - **(3)** the original correlation by page, null by a shift of one quantity in a circle by the order of pages of the quire, all combinations of shifts (M 20 × T 23 = 460 with the zero one, smallest p 0.0022; M alone 0.05, T alone 0.0435);
 - **(0)** the original correlation against pages dealt in the quire (the number of the first run).
 
-**Verdict in advance:** "page setting" when (2) gives p < 0.01, or (2) p < 0.05 and at the same time (1) p < 0.01; "arc of the quire" when (1) and (2) both give p > 0.1; otherwise "nerozhodnuto". When (2) does not see a planted setting: "nerozhodnuto, the test has no strength".
+**Verdict in advance:** "page setting" when (2) gives p < 0.01, or (2) p < 0.05 and at the same time (1) p < 0.01; "arc of the quire" when (1) and (2) both give p > 0.1; otherwise "undecided". When (2) does not see a planted setting: "undecided, the test has no strength".
 
 **Check** on the words of M and T dealt among the pages of the quire, 20 draws: (i) an arc planted into both quantities by position (outer and inner double leaf down, others up; `ch` ±0.08, `i` ±0.20) with a setting of its own for each page for each quantity separately, without a common one: (0) must report (at least 18 of 20), the verdict must not say "setting" (at most 2 of 20); (ii) one hidden value of a page moves both quantities (a strength that gives a correlation by page around 0.6), alone and above the arc: the verdict must say "setting" (at least 16 of 20); words dealt without anything: at most 2 of 20.
 
 Test of the check without the manuscript (strengths chosen once, not tuned): without a link "setting" 0 of 20; arc: (0) reports 20 of 20, "setting" 1 of 20 (says "arc" 14 of 20); common setting (median r by page +0.645): "setting" 19 of 20, of which (2) alone p < 0.01 only 15 of 20; above the arc 18 of 20 ((2) alone 13 of 20). Half strength (r around 0.3): 4 of 20. **Limit in advance:** (2) on 21 folios sees a common setting of strength r 0.6 in two thirds to three quarters of the draws, together with (1) in nine of ten; a link of strength r 0.3 the test does not see. Null (3) does not remove the arc (on a planted arc it reports 20 of 20 at p < 0.05), so alone it decides nothing.
 
-**Prediction.** The link partly stays: (1) r +0.3 to +0.5 with p < 0.05, (2) r +0.3 to +0.4 with p between 0.01 and 0.1, (3) p under 0.05. By the rule most likely "nerozhodnuto", "setting" if (1) comes out under 0.01. f108 (recto `ch` 0.882, verso 0.655; `i` 1.633 against 1.519) will be among the folios that carry (2).
+**Prediction.** The link partly stays: (1) r +0.3 to +0.5 with p < 0.05, (2) r +0.3 to +0.4 with p between 0.01 and 0.1, (3) p under 0.05. By the rule most likely "undecided", "setting" if (1) comes out under 0.01. f108 (recto `ch` 0.882, verso 0.655; `i` 1.633 against 1.519) will be among the folios that carry (2).
 
 ### Result A (2 Dec 2026 02:04 CET; registration `212a2640…`, 01:01:22 UTC; [bifolio_page_link_run.txt](bifolio_page_link_run.txt))
 
-**Verdict: nerozhodnuto, and most of the +0.633 is the arc of the quire.** The check passed (without a link "setting" 0 of 20, arc 1 of 20 and (0) on it reports 20 of 20, common setting 19 of 20, above the arc 18 of 20). The test thus has the strength for a page setting of strength r 0.6 and would see such a setting; in the manuscript it does not see it. After subtracting the position about half of the link remains (r +0.25 to +0.33), and that the test sees only in 4 of 20 draws, so it can be neither confirmed nor excluded.
+**Verdict: undecided, and most of the +0.633 is the arc of the quire.** The check passed (without a link "setting" 0 of 20, arc 1 of 20 and (0) on it reports 20 of 20, common setting 19 of 20, above the arc 18 of 20). The test thus has the strength for a page setting of strength r 0.6 and would see such a setting; in the manuscript it does not see it. After subtracting the position about half of the link remains (r +0.25 to +0.33), and that the test sees only in 4 of 20 draws, so it can be neither confirmed nor excluded.
 
 M + T, without first lines (p one-sided):
 
@@ -170,7 +170,7 @@ M + T, without first lines (p one-sided):
 | (2) Pearson of the differences, folios dealt in the quire | +0.374 | 0.0295 |
 | (3) shift in a circle (460 combinations, smallest p 0.0022) | +0.633 | 0.0022 |
 
-Rule: (2) is not under 0.01; (2) is under 0.05, but (1) is not under 0.01; (1) is not above 0.1. So "nerozhodnuto". With all lines weaker: (1) +0.174 (p 0.1525), (2) +0.231 (p 0.0453). (3) comes out at the smallest attainable p, but the circular null does not remove the arc (on a planted arc it reports 20 of 20), so it decides nothing.
+Rule: (2) is not under 0.01; (2) is under 0.05, but (1) is not under 0.01; (1) is not above 0.1. So "undecided". With all lines weaker: (1) +0.174 (p 0.1525), (2) +0.231 (p 0.0453). (3) comes out at the smallest attainable p, but the circular null does not remove the arc (on a planted arc it reports 20 of 20), so it decides nothing.
 
 By quires (on the side, few folios): M (1) +0.394 (p 0.0525), (2) +0.276 (p 0.1316, 10 folios); T (1) +0.107 (p 0.3824), (2) +0.462 (p 0.0044, 11 folios; with all lines +0.203, p 0.1746). Quire T only from the four middle double leaves (16 pages, without f108v, f111r, f111v, f116r and their incomplete double leaves): (0) −0.019 (p 0.5371), (1) −0.067, (2) +0.487 (p 0.0175, 8 folios). The correlation by page of quire T thus stands entirely on double leaves 1 and 6; the number +0.518 from the first run counted also f103r, f103v and f108r (19 pages).
 
@@ -202,7 +202,7 @@ Folios of measure (2), recto − verso (without first lines; share = contributio
 
 The same plus/minus sign of both differences is found in 15 of 21 folios. It is carried by f82 (+0.097), f108 (+0.084) and f76 (+0.059), together +0.240 of +0.326. **f108:** the verso has 162 words more than the recto and at the same time a lower `ch` (by 0.227, the largest difference of `ch` of all folios) and a lower `i` (by 0.113); it is the same long page f108v that carries the mirror and the density of quire T. Without f108 (afterwards): r +0.312, p 0.0276 (20 folios); so it does not make the result by itself. At f76 a lower `i` goes with the longer page (−0.566 at +174 words), at f75 and f78 the differences go against each other.
 
-**Prediction against the result.** "The link partly stays" and "nerozhodnuto" fit; (2) came out in the band (+0.326, p 0.012), (1) weaker than expected (+0.247, p 0.077 instead of p < 0.05).
+**Prediction against the result.** "The link partly stays" and "undecided" fit; (2) came out in the band (+0.326, p 0.012), (1) weaker than expected (+0.247, p 0.077 instead of p < 0.05).
 
 **What this changes at point 7 above.** The sentence "the firmest number of the experiment and a double leaf is not needed for it" does not hold at that strength: the correlation +0.633 is for the most part the same arc of the quire as the mirror. The separate link of pages is at most half and undecided.
 
@@ -216,15 +216,15 @@ Statistic as in the main test (without first lines; with all on the side), two n
 - **A:** quires A (8 folios, 4 pairings), B (6, 3), C (8, 4), D (6, 3; double leaf 2 is in language B, the circle goes over the remaining folios), G (6, 3): 432 different combinations, smallest attainable p 0.0023;
 - **B:** M (10 folios, 5 pairings), T (12, 6): 30 combinations, **smallest attainable p 0.0333**. Under the circular null B therefore cannot give p < 0.01, whatever is in the data.
 
-**Verdict in advance:** "double leaf" when p under the circular null < 0.01; "neighbourhood, not double leaf" when it is > 0.1 and at the same time the null with dealt folios gave < 0.01; otherwise "nerozhodnuto". For B "double leaf" is unattainable.
+**Verdict in advance:** "double leaf" when p under the circular null < 0.01; "neighbourhood, not double leaf" when it is > 0.1 and at the same time the null with dealt folios gave < 0.01; otherwise "undecided". For B "double leaf" is unattainable.
 
 **Check** on the words of the quires dealt among the pages of the quire, 20 draws, A and B separately: nothing planted; memory of neighbouring folios without a double leaf (a random walk over folios, step 1 sd of the real folios of the quire, `t` ↔ `k`); a setting per double leaf ±2 sd. Test without the manuscript: A nothing 0 of 20, walk 0 of 20, double leaf 16 of 20 under the circular null (under dealt folios 20 of 20); B nothing 0 and walk 0 of 20 (at p < 0.05: 1 and 0), double leaf under the circular null at p < 0.05 15 of 20, at p < 0.01 necessarily 0. The walk does not report even under the null with dealt folios (0 of 20 in A and B): a plain memory of neighbours does not make a false mirror even there.
 
-**Prediction.** B will not reach p < 0.01 under the circular null. A: circular p between 0.01 and 0.1, so "nerozhodnuto" with a lean to neighbourhood, because in M the mirror of `k_share` stood on the adjacent double leaf.
+**Prediction.** B will not reach p < 0.01 under the circular null. A: circular p between 0.01 and 0.1, so "undecided" with a lean to neighbourhood, because in M the mirror of `k_share` stood on the adjacent double leaf.
 
 ### Result B (2 Dec 2026 02:04 CET; registration `509ecf01…`, 01:03:21 UTC; [bifolio_k_share_run.txt](bifolio_k_share_run.txt))
 
-**Verdict: nerozhodnuto in A; in B undecidable by this null.** The check passed (the numbers in the registration above, the run repeated them).
+**Verdict: undecided in A; in B undecidable by this null.** The check passed (the numbers in the registration above, the run repeated them).
 
 | group | r | p, folios dealt | p, circular shift | smallest attainable |
 |---|---|---|---|---|
@@ -235,7 +235,7 @@ Statistic as in the main test (without first lines; with all on the side), two n
 | quire M | +0.343 | 0.1256 | 0.2000 | 0.2000 |
 | quire T | +0.807 | 0.0103 | 0.1667 | 0.1667 |
 
-In A the circular null could give p < 0.01 and did not (0.0301; 13 of 432 combinations of shifts are at least as good), but it is not above 0.1 either: "nerozhodnuto". In B the real pairing is the best of all 30 combinations (in M the best of 5, in T of 6), more that null cannot say. The same on the side for `ch_share` in B (r +0.764, circular p 0.0333 = the smallest) and `i_mean` (0.0667, second best of 30); in A `i_mean` 0.0301, `n_words` 0.0278, `ch_share` 0.5046, `e_mean` 0.1250.
+In A the circular null could give p < 0.01 and did not (0.0301; 13 of 432 combinations of shifts are at least as good), but it is not above 0.1 either: "undecided". In B the real pairing is the best of all 30 combinations (in M the best of 5, in T of 6), more that null cannot say. The same on the side for `ch_share` in B (r +0.764, circular p 0.0333 = the smallest) and `i_mean` (0.0667, second best of 30); in A `i_mean` 0.0301, `n_words` 0.0278, `ch_share` 0.5046, `e_mean` 0.1250.
 
 "Neighbourhood, not double leaf" it is not: the similarity of neighbouring folios in `k_share` is small (within quires r +0.130, +0.128, +0.432, −0.686, −0.099 in A; +0.048 in M, +0.199 in T) and a planted memory of neighbours does not make a mirror under either null (0 of 20).
 

@@ -16,6 +16,6 @@ Family wrapper: runs of one family of tasks or a series of the same script, each
 
 | date | run | verdict | FAKTA |
 |---|---|---|---|
-| 2026-10-22 | [sieve_readback_check](2026-10-22_sieve_readback_check/README.md) | řeže silně / s výhradou | I158 |
-| 2026-10-22 | [sieve_readback_pilot](2026-10-22_sieve_readback_pilot/README.md) | řeže silně / s výhradou | I158 |
+| 2026-10-22 | [sieve_readback_check](2026-10-22_sieve_readback_check/README.md) | cuts strongly / with a caveat | I158 |
+| 2026-10-22 | [sieve_readback_pilot](2026-10-22_sieve_readback_pilot/README.md) | cuts strongly / with a caveat | I158 |
 | 2026-10-22 | [sieve_readback_survivors](2026-10-22_sieve_readback_survivors/README.md) | — | — |

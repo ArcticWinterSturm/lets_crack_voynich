@@ -18,7 +18,7 @@ data_v_gitu = true
 vyplneno = "builder (worktree poradi_1125), 25 Nov 2026"
 ```
 
-**Where this comes from.** RemoteFox, 25 Nov 2026 (chat of the wheel agent): "mozna mas nejaky specificky vystupni slova, takze z qokaru opisujes qo nebo qok obcas vickrat, protoze po kruhu 1 neskaces nahodne." The idea that the scribe walked along neighbouring items and that a letter of the plaintext was a step is a hypothesis of the wheel agent, not his. All the axes below are choices of the agents.
+**Where this comes from.** RemoteFox, 25 Nov 2026 (chat of the wheel agent): "maybe you have some specific output words, so from qokar you copy qo or qok sometimes more times, because you don't jump randomly along circle 1." The idea that the scribe walked along neighbouring items and that a letter of the plaintext was a step is a hypothesis of the wheel agent, not his. All the axes below are choices of the agents.
 
 **Result:** Ne. On f66r the share of short steps is 0.225 against 0.160 (N1, p 0.279) and 0.172 (N2, p 0.331); the planted walk gives 0.64 to 0.86 and the check passed. None of the five other pages is above the mean of both nulls.
 
@@ -48,7 +48,7 @@ Main variant: common beginning of at least 2 units, a word without an item is sk
 
 **What N3 does not distinguish.** Shuffling the words within a line leaves the same words in the line. The planted walk gives 0.640 on it (almost as much as the unshuffled one, 0.767), because the finger stays close within a line. N3 therefore does not distinguish a walk from a line whose words simply begin alike; that is why the verdict rests only on N1 and N2.
 
-The output of `box.control` ends with the word `weak`: a box without a declared strength gives no "ne". The gate written into the registration (ne when f66r does not come out and the check passes; it reaches only as far as the weak walk shown by the planted texts) gives NE.
+The output of `box.control` ends with the word `weak`: a box without a declared strength gives no "no". The gate written into the registration (no when f66r does not come out and the check passes; it reaches only as far as the weak walk shown by the planted texts) gives NE.
 
 ### Axes on f66r (no verdict)
 

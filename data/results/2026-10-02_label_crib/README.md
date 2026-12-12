@@ -14,7 +14,7 @@ skript = "scripts/archive/label_crib.py"
 skripty = ["scripts/archive/label_crib.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí (they will not). 651 names in eleven lists; the best key reads 4–7 labels out of 380, the same as with random words of the text, while the method almost always finds the planted ten names. `doaro` = Taurus does not read any further label."
+vysledek = "holds (they will not). 651 names in eleven lists; the best key reads 4–7 labels out of 380, the same as with random words of the text, while the method almost always finds the planted ten names. `doaro` = Taurus does not read any further label."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Vypadnou z popisků názvy měsíců, znamení nebo hvězd?"
 fakta = []
 soubory = ["label_crib.tsv"]

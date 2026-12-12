@@ -18,7 +18,7 @@ data_v_gitu = true
 vyplneno = "builder (worktree flow_1125), 25 Nov 2026"
 ```
 
-**Where this comes from.** Flow E is a hypothesis of the agents from the break of flows A to D ([thread_beak_flow](../2026-11-25_thread_beak_flow/README.md)), not his words. It relies on two sentences of his from 25 Nov 2026 (chat of the wheel agent): "mozna mas nejaky specificky vystupni slova, takze z qokaru opisujes qo nebo qok obcas vickrat, protoze po kruhu 1 neskaces nahodne" and on the assumption that a word carries two to four letters (according to the brief of the wheel agent; I did not see the literal wording).
+**Where this comes from.** Flow E is a hypothesis of the agents from the break of flows A to D ([thread_beak_flow](../2026-11-25_thread_beak_flow/README.md)), not his words. It relies on two sentences of his from 25 Nov 2026 (chat of the wheel agent): "maybe you have some specific output words, so from qokar you copy qo or qok sometimes more times, because you don't jump randomly along circle 1" and on the assumption that a word carries two to four letters (according to the brief of the wheel agent; I did not see the literal wording).
 
 ## Flow E as a whole procedure
 
@@ -59,7 +59,7 @@ Words of f66r taken apart by the reader's rule without a setting:
 | without beginning of an item | 3 | 6.6 ± 8.0 |
 | without ending of an item | 5 | 12.1 ± 9.2 |
 
-- **One sign of the row in the middle has 55 words, the dealt wheel gives 58.** The check passed (planted text 147 against 117), strength 1.00: ne.
+- **One sign of the row in the middle has 55 words, the dealt wheel gives 58.** The check passed (planted text 147 against 117), strength 1.00: no.
 - Of those 55 the middle is `o` in 27 (`she·o·l`, `d·o·r`, `che·o·r`: the ending is the one-sign mark `l` or `r`), `e` in 11, `k` 5, `d` 4, `t` 3, `l` 2, `p` 1, `y` 1.
 - **Only four words have the run `ee`**: `qok·ee·dar`, `qok·ee·dy`, `qok·ee·s`, `qok·ee·y`. `-edy` arises almost always as a beginning ending in `e` + `dy` (`oke·dy`, `che·dy`, `she·dy`), not as an `e` from the row.
 - **Other middle (115 words)** is most often `che` (9), `ch` (6), `cth` (5), `ai`, `sh`, `aii`, `she` (4 each), `te`, `ol`, `al` (3 each). Sorted: 33 are the beginning of an item of ring 3 (`che`, `ch`, `sh`, `she`, `ke`, `te`, `ot`), 15 bench gallows, 18 another piece with `ch` or `sh`, 8 the ending of an item of ring 3, 5 the beginning of an item of ring 1, 36 others. This sorting is a description without a null.

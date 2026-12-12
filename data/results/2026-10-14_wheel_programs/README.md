@@ -14,7 +14,7 @@ skript = "scripts/archive/wheel_programs.py"
 skripty = ["scripts/archive/wheel_programs.py"]
 commit = "aef81825"
 verdikt = "ne"
-vysledek = "ne. Program = a letter on ring 1 to 4, up to two moves (below, above, opposite, by a quarter, mirrored, beside, twin), a copy (whole item, half, sign, projection onto the neighbouring ring), possibly a second path merged; 384,564 programs give 111,859 different tables. Annealed 3,909 (all 1,031 simple paths, pairs with a coverage of at least 40 %), null = the same program on the wheel with the text of the items shuffled. Above the reading without a wheel positive 0 of 3,909; above the null median −0.02. The machine by the page of the theory (`lamac_teorie.py`, 6 pages) and row → row with the page + line: where the check passed, the wheel reads 0.9 to 1.4 bits worse than without the wheel."
+vysledek = "no. Program = a letter on ring 1 to 4, up to two moves (below, above, opposite, by a quarter, mirrored, beside, twin), a copy (whole item, half, sign, projection onto the neighbouring ring), possibly a second path merged; 384,564 programs give 111,859 different tables. Annealed 3,909 (all 1,031 simple paths, pairs with a coverage of at least 40 %), null = the same program on the wheel with the text of the items shuffled. Above the reading without a wheel positive 0 of 3,909; above the null median −0.02. The machine by the page of the theory (`lamac_teorie.py`, 6 pages) and row → row with the page + line: where the check passed, the wheel reads 0.9 to 1.4 bits worse than without the wheel."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Brute force over procedures on the wheel: does any procedure read the manuscript better than no wheel?"
 fakta = []
 soubory = ["wheel_programs_run.txt"]

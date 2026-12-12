@@ -20,7 +20,7 @@ vyplneno = "builder (branch dvojice_1208), 8 Dec 2026"
 
 **Where the assignment came from.** A hypothesis of the outer reader of 8 Dec 2026 and a supplemented assignment; it is not RemoteFox's thesis. His is only the sentence about the number of signs per word (`remotefox/remotefox_loupani_obalky_skrtani.md`, 10 Nov 2026, ~19:45): "to me one sign seems terribly little, that would be realistically a few pages of text for the whole Voynich. I'd rather expect 2-4". The hypothesis adds to it where the two letters are (stem, edit), and claims a blind spot: a reader from stems alone reads every second letter, a reader from edits alone the second half, readers (stem, edit) → one letter squash the pair into one, and in all three cases the language disappears.
 
-**Result:** ne. The manuscript does not stand above the nulls in any of the 23 views that the gate recognised (0 of 23; 2 of 92 cells pass with one seed and not with the other). Plants of the same shape are returned by the reader from 0.73 to 1.00 letters and it reads them as Latin. The blind spot is real on plants: a text written with two letters per word is not read by three readers of one letter (C −4.67 to −5.00 against −3.38 and −3.43 for the reader of two letters).
+**Result:** no. The manuscript does not stand above the nulls in any of the 23 views that the gate recognised (0 of 23; 2 of 92 cells pass with one seed and not with the other). Plants of the same shape are returned by the reader from 0.73 to 1.00 letters and it reads them as Latin. The blind spot is real on plants: a text written with two letters per word is not read by three readers of one letter (C −4.67 to −5.00 against −3.38 and −3.43 for the reader of two letters).
 
 **Limits:**
 

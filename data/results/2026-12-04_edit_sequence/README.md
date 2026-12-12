@@ -22,7 +22,7 @@ vyplneno = "builder (worktree retez_1204), 4 Dec 2026"
 
 **Result.** It cannot be told apart by order, and it is visible why. A message written without state in digits (a letter over three words, ~0.7 bit per word) has 0.009 to 0.014 bit between neighbouring digits already in pure Latin, and after dilution with words that carry nothing the measure sees it in 1 of 20 texts. The manuscript itself is not without memory, though: in hand 2 the edit of a word knows about the edits of the three words before it 0.027 bit, against 0.010 for edits dealt by page. It is little (1 % of 1.74 bits), 40 % of it is repetition of the same symbol and almost all of it survives dealing within a line: edits hold a line, not the order of words in it. Hand 3 has it three times weaker and nothing above nulls (b) and (s).
 
-> !! The verdict by registration is "nerozhodnuto", because the check failed (it was written in advance as expected). The numbers of the manuscript below are a description, not a verdict.
+> !! The verdict by registration is "undecided", because the check failed (it was written in advance as expected). The numbers of the manuscript below are a description, not a verdict.
 
 ## What the chain and the measure are (written before measuring)
 
@@ -36,7 +36,7 @@ vyplneno = "builder (worktree retez_1204), 4 Dec 2026"
 
 ## Verdict in advance
 
-For B hand 2 and hand 3, from the range of `window 3` of twenty planted messages on the words of that hand: "`e` and ending do not carry the letters of a message along the row without state" when the hand is under the range and p against nulls (a) and (b) is over 0.05; "has order like a planted text" when it lies within the range; otherwise nerozhodnuto. The word only with a passed check. The registration's prediction said that a stream of ternary digits of Latin has 0.009 to 0.014 bit between two digits (measured on pure Latin), that a message in digits would be almost invisible, the check "message seen" would fail and the verdict would be nerozhodnuto by construction. That is how it came out.
+For B hand 2 and hand 3, from the range of `window 3` of twenty planted messages on the words of that hand: "`e` and ending do not carry the letters of a message along the row without state" when the hand is under the range and p against nulls (a) and (b) is over 0.05; "has order like a planted text" when it lies within the range; otherwise undecided. The word only with a passed check. The registration's prediction said that a stream of ternary digits of Latin has 0.009 to 0.014 bit between two digits (measured on pure Latin), that a message in digits would be almost invisible, the check "message seen" would fail and the verdict would be undecided by construction. That is how it came out.
 
 ## Check (`plants_1_run.txt` to `plants_5_run.txt`)
 
@@ -85,7 +85,7 @@ Planted texts have the words and stems of hand 2 (10,843 words, 8,249 symbols in
 - **Hand 2:** a word 1, 2, 3 places back adds 0.0145, 0.0074 and 0.0054 bit (for null a 0.0061, 0.0020, 0.0018). Above null (a) it is 0.017 bit, above null (s) 0.009: half is explained by position and seam. Above null (b) 0.003 (p 0.030).
 - **Hand 3:** above null (a) only windows 1 and 2 (0.006 and 0.007 bit); position and seam explain almost all of it (null s 0.0068 and 0.0082) and window 3 does not differ from any null.
 - **A:** nothing.
-- **Gate:** both hands lie ABOVE the range of the planted message; by registration nerozhodnuto (the check failed). By the fixed p from the first brief (both hands, nulls a and b under 0.01) also nerozhodnuto: the largest p 0.915, the smallest 0.005.
+- **Gate:** both hands lie ABOVE the range of the planted message; by registration undecided (the check failed). By the fixed p from the first brief (both hands, nulls a and b under 0.01) also undecided: the largest p 0.915, the smallest 0.005.
 
 **Chains S1 to S5, other lines: `window 3` against nulls, with and without repetition** (value; null a (p); null b (p))
 

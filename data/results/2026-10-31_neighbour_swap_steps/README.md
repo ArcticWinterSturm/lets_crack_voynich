@@ -13,7 +13,7 @@ skript = "scripts/analysis/slovo/neighbour_swap_steps.py"
 skripty = ["scripts/analysis/slovo/neighbour_swap_steps.py"]
 commit = "3083e78f"
 verdikt = "ne"
-vysledek = "ne: swaps between similar neighbours do not sit on a fixed step along the row of the wheel. The coherence along the row is LOWER for neighbours than for non-neighbouring similar pairs of the same page (κ 0.028 against 0.046, z −2.12, in the salts −1.41 to −2.05; rs_hook −2.03, bench=unit −2.61, ZL −2.17), t → k 71 against 88.6 in the null (a); the check passed with margin (POS z of κ +11.4, quarter strength +4.9; NEG −1.93). There are more similar neighbours than after shuffling the page (1,899 against 1,609, z +10.1), but only a little more than after shuffling within a line (1,849, z +1.7): similarity is a matter of the line, not of neighbourhood."
+vysledek = "no: swaps between similar neighbours do not sit on a fixed step along the row of the wheel. The coherence along the row is LOWER for neighbours than for non-neighbouring similar pairs of the same page (κ 0.028 against 0.046, z −2.12, in the salts −1.41 to −2.05; rs_hook −2.03, bench=unit −2.61, ZL −2.17), t → k 71 against 88.6 in the null (a); the check passed with margin (POS z of κ +11.4, quarter strength +4.9; NEG −1.93). There are more similar neighbours than after shuffling the page (1,899 against 1,609, z +10.1), but only a little more than after shuffling within a line (1,849, z +1.7): similarity is a matter of the line, not of neighbourhood."
 fakta = []
 soubory = ["neighbour_swap_steps_run.txt", "neighbour_swap_steps_rs_hook_run.txt", "neighbour_swap_steps_bench_unit_run.txt", "neighbour_swap_steps_zl_run.txt", "neighbour_swap_steps_salts.txt"]
 data_v_gitu = true
@@ -35,9 +35,9 @@ vyplneno = "by hand (agent sousede, 31 Oct 2026 22:16)"
 | POS (+4 along the row, 204 pairs) | most frequent shift 4, z ≥ 4 | shift 4 (share 0.289 against 0.167), z of κ +11.39 | +10.52 to +12.98 |
 | POS quarter strength (46 pairs, printout only) | — | z of κ +4.91 | — |
 | NEG (random swaps, 209 pairs) | z < 2 | z of κ −1.93 | −3.11 to −1.53 |
-| manuscript | z < 2, "ne" | z of κ −2.12 | −2.05 to −1.41 |
+| manuscript | z < 2, "no" | z of κ −2.12 | −2.05 to −1.41 |
 
-**The check first failed and the tool changed (also recorded in the printout, "Changes after a look").** The first deciding number was "the largest excess of one shift over the null (a) against the largest in the draws of the null" (z of the step). The registered NEG draw passed (1.0 to 1.4), but in salts 1–5 it did not pass even once (z +2.15 to +8.37). Random swaps weighted by unit frequencies pile up on a few pairs of letters (`o → y`, `l → e`) and every change in *which* letters are swapped comes out as an excess of some shift. So the measure did not measure a fixed step. It was replaced by κ with a permuted row; similarity, nulls and plants stayed. The manuscript had been measured with the old measure by then (z of the step +2.61 at shift 11, not 4). The second prediction for κ is written before the κ run. The verdict rule (z of κ ≥ 4 platí, 2 to 4 slabé, < 2 ne = the 2σ margin of the battery) was also set only after a look.
+**The check first failed and the tool changed (also recorded in the printout, "Changes after a look").** The first deciding number was "the largest excess of one shift over the null (a) against the largest in the draws of the null" (z of the step). The registered NEG draw passed (1.0 to 1.4), but in salts 1–5 it did not pass even once (z +2.15 to +8.37). Random swaps weighted by unit frequencies pile up on a few pairs of letters (`o → y`, `l → e`) and every change in *which* letters are swapped comes out as an excess of some shift. So the measure did not measure a fixed step. It was replaced by κ with a permuted row; similarity, nulls and plants stayed. The manuscript had been measured with the old measure by then (z of the step +2.61 at shift 11, not 4). The second prediction for κ is written before the κ run. The verdict rule (z of κ ≥ 4 holds, 2 to 4 weak, < 2 no = the 2σ margin of the battery) was also set only after a look.
 
 **Result: ne.** Swaps between similar neighbours do not sit on a fixed step along the row of the wheel, in any reading:
 
@@ -71,10 +71,10 @@ Shifts above the null (a) (|z| ≥ 2) are scattered over different pairs of lett
 
 **Limits.**
 - The measure sees only pairs that differ by 1–2 units. A turn that shifts *every* unit on the row does not produce a similar word and this test is blind to it. The plant assumes that the wheel moves 1–2 units between the words (added by the agent, axis).
-- One fixed step for the whole book. A step that changes by page or by pair is caught only by the share of equal shifts within a pair (0.055 against 0.080, ne), on 163 pairs. A step per page was not measured separately.
+- One fixed step for the whole book. A step that changes by page or by pair is caught only by the share of equal shifts within a pair (0.055 against 0.080, no), on 163 pairs. A step per page was not measured separately.
 - The similarity (1 / 2 edits by length), the certain place of `r` = 4, `f`/`p` one place, one optimal alignment (diagonal from the end) and the pair of readings with the smallest distance are choices of the agent (axes). The `a` family, `s`, `q`, `i`, `n` are off the row and their swaps (504) have no shift.
 - The plant stands on manuscript words (realistic vocabulary and seam), not on plaintext under the wheel. Its strength is the controller's rough excess; the resolution of the measure is around 50 pairs in the book (quarter strength from +4.9).
-- The deciding number and the verdict rule were set only after a look at the manuscript (section Check); the old measure would have given "slabé" at shift 11, not at 4.
+- The deciding number and the verdict rule were set only after a look at the manuscript (section Check); the old measure would have given "weak" at shift 11, not at 4.
 - Only neighbours directly side by side. Pairs every other word (`qoteedy … qokeedy`, f85r1.8) are in the null (a), not in the measure.
 - Related to I213 (`neighbour_wheel_steps`, 26 Oct, check failed): there swaps as adjacent and opposite items of the wheel against a shuffled wheel, here the shift along the row against a shuffled row and non-neighbours of the same page.
 

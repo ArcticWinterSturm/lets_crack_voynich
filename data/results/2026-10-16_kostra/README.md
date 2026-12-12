@@ -21,8 +21,8 @@ Envelope of a family: runs of one family of tasks or a series of the same script
 | date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-18 | [kostra_p2v2nx_weak](2026-10-18_kostra_p2v2nx_weak/README.md) | — | — |
-| 2026-10-20 | [kostra_checks_units](2026-10-20_kostra_checks_units/README.md) | platí | I139 |
-| 2026-10-21 | [kostra_p2v3_k2c23copy4wholernearest](2026-10-21_kostra_p2v3_k2c23copy4wholernearest/README.md) | ne / s výhradou | I144 |
+| 2026-10-20 | [kostra_checks_units](2026-10-20_kostra_checks_units/README.md) | holds | I139 |
+| 2026-10-21 | [kostra_p2v3_k2c23copy4wholernearest](2026-10-21_kostra_p2v3_k2c23copy4wholernearest/README.md) | no / with a caveat | I144 |
 | 2026-10-21 | [kostra_p2v4_check](2026-10-21_kostra_p2v4_check/README.md) | — | — |
 | 2026-10-21 | [kostra_p2v4_tries](2026-10-21_kostra_p2v4_tries/README.md) | — | — |
 | 2026-10-21 | [kostra_p2v4_tries2](2026-10-21_kostra_p2v4_tries2/README.md) | — | — |

@@ -10,8 +10,8 @@ nula = "By the same code, bodies stay in place. Null c (verdict for different bo
 kontrola = "`box.control`, third registration (rule sha256 262642e6…), before measuring the manuscript. PASSED, 10 of 10: planted texts on the words, bodies and shape of B hands 2 and 3, 5 % local errors, 20 of each. Read as a setting: choice per word 0, batch of the body per line 0, per two lines 1, per paragraph 2 of 20; setting per line, per two lines and per paragraph 20, 20 and 20 of 20, kept by half 20, 20 and 20 of 20. The first registration (verdict above null n) failed the check, the second had a wrong size gate; the manuscript was not measured under them."
 skript = "workbench/b0/2026-12-04_vlozene_o/inserted_common.py (pattern, body, pairs, values, nulls, planted texts), inserted_held.py (registration, parts of the run, gates), inserted_probe.py (strength probes before registration), inserted_show.py (example on words), inserted_beside.py (description after looking), test_inserted_common.py, test_inserted_held.py; from workbench/b0/2026-12-04_konec/ending_common.py the table, drops and the null of shifted boundaries, from workbench/b0/2026-12-04_kmen/stem_common.py the stem, from workbench/b0/2026-12-04_fraze/phrase_common.py the dealing, from workbench/b0/2026-11-24_meze/meze_line_unit.py `pooled`"
 commit = "see git log"
-verdikt = "Podle registrace NEROZHODNUTO (NIC SE NEDRŽÍ) na hlavní variantě (B ruce 2 a 3): nastavení přes těla tam není a dávku těla míra také nevidí. Po pohledu, bez verdiktu: na f66r je to dávka jednoho těla (`k y`), přes těla nic; jediné místo v B, kde `o` nesou různá těla pohromadě, je první odstavec f57r, rubu listu s kolem."
-vysledek = "B hands 2 and 3: of 5,786 pairs of different bodies 52 have `o` in both words, `both` 0.00899 against null c 0.00906 (p 0.555) and null n 0.00896 (p 0.534); a planted setting gives 0.013 to 0.053. Pairs of the same body: 6 of 1,441, 0.00416 against null n 0.00339 (p 0.271). Drops at the boundaries +0.44 sd of null b (p 0.561). On the side, the whole of B (with hand 5, so with f66r and f57r): 115 of 6,316, 0.0182 against c 0.0151 (p 0.025), against n 0.0180 (p 0.416); the word NEROZHODNUTO. After looking: pages of B outside hands 2 and 3 (9 pages) 50 of 297 against c 0.112 (p 0.004); f57r alone 20 of 32 (0.625 against 0.334, p 0.010); f66r alone 3 of 35 (0.086 against 0.100, p 0.678), for the same body 17 of 33 (0.515 against 0.343, p 0.101); hand 5 without f57r and f66r 10 of 127 (p 0.131)."
+verdikt = "Podle registrace NEROZHODNUTO (NOTHING HOLDS) na hlavní variantě (B ruce 2 a 3): nastavení přes těla tam není a dávku těla míra také nevidí. Po pohledu, bez verdiktu: na f66r je to dávka jednoho těla (`k y`), přes těla nic; jediné místo v B, kde `o` nesou různá těla pohromadě, je první odstavec f57r, rubu listu s kolem."
+vysledek = "B hands 2 and 3: of 5,786 pairs of different bodies 52 have `o` in both words, `both` 0.00899 against null c 0.00906 (p 0.555) and null n 0.00896 (p 0.534); a planted setting gives 0.013 to 0.053. Pairs of the same body: 6 of 1,441, 0.00416 against null n 0.00339 (p 0.271). Drops at the boundaries +0.44 sd of null b (p 0.561). On the side, the whole of B (with hand 5, so with f66r and f57r): 115 of 6,316, 0.0182 against c 0.0151 (p 0.025), against n 0.0180 (p 0.416); the word UNDECIDED. After looking: pages of B outside hands 2 and 3 (9 pages) 50 of 297 against c 0.112 (p 0.004); f57r alone 20 of 32 (0.625 against 0.334, p 0.010); f66r alone 3 of 35 (0.086 against 0.100, p 0.678), for the same body 17 of 33 (0.515 against 0.343, p 0.101); hand 5 without f57r and f66r 10 of 127 (p 0.131)."
 fakta = ["I416"]
 soubory = ["counts_run.txt", "probe_B_hand_2_run.txt", "probe_B_hand_3_run.txt", "probe_B_hands_2_and_3_run.txt", "probe_half_paragraph_run.txt", "probe_second_run.txt", "probe_third_run.txt", "first_registration_plants_1_run.txt", "plants_1_run.txt", "plants_2_run.txt", "plants_3_run.txt", "plants_4_run.txt", "plants_5_run.txt", "manuscript_run.txt", "beside_post_hoc_run.txt", "show_run.txt", "rows_plants-1.json", "rows_plants-2.json", "rows_plants-3.json", "rows_plants-4.json", "rows_plants-5.json", "rows_manuscript.json"]
 data_v_gitu = true
@@ -20,7 +20,7 @@ vyplneno = "builder (worktree vlozene_o_1204), 4 Dec 2026"
 
 **Question.** I415 showed that what switches on f66r between lines .53 and .54 is not the ending of the word but the `o` inserted before `dy`. Is it an `o` of a setting of a stretch (then words of other bodies in the stretch have it too), or a batch of one body written again (then it agrees only within the body)?
 
-**Result.** In B hands 2 and 3 there is no setting across bodies: pairs of different bodies with `o` in both words number 52, the null gives 52.4. A planted setting, even kept only by half, the measure found in 20 texts of 20. A batch of the body is not seen there by the measure either (6 pairs of the same body, p 0.27), so the registration's word is "nerozhodnuto (nic se nedrží)", not "only a batch of the body". On f66r itself it is after looking a batch of the body `k y` and nothing across bodies. One place, however, behaves like a setting: the first paragraph of f57r.
+**Result.** In B hands 2 and 3 there is no setting across bodies: pairs of different bodies with `o` in both words number 52, the null gives 52.4. A planted setting, even kept only by half, the measure found in 20 texts of 20. A batch of the body is not seen there by the measure either (6 pairs of the same body, p 0.27), so the registration's word is "undecided (nothing holds)", not "only a batch of the body". On f66r itself it is after looking a batch of the body `k y` and nothing across bodies. One place, however, behaves like a setting: the first paragraph of f57r.
 
 > !! The registration's verdict holds for B hands 2 and 3, where neither f66r nor f57r is (ZL lists them as hand 5). Everything about f66r, f57r and hand 5 is a description after looking on units far below the size on which the check passed.
 
@@ -30,7 +30,7 @@ vyplneno = "builder (worktree vlozene_o_1204), 4 Dec 2026"
 - **Body:** the stem N4 (`stem_common`) of the word after taking out that `o`. `qokeeody`, `qokeody`, `qokedy` → `k y`; `cheody`, `chedy` → `ch y`; `sheody` → `sh y`; `oteeody` → `t y` (test `test_sign_and_body_of_the_words_of_the_question`).
 - **Free body:** the unit writes it both with `o` and without. Pairs are made only of words of free bodies.
 - **Pair:** two words with the pattern on one page, 1 to 10 words apart; separately pairs of different bodies and pairs of the same body.
-- **The word of the verdict** (B hands 2 and 3): "setting across bodies" when `both` of different bodies has p ≤ 0.01 above null c; "only a batch of the body" when it has p > 0.05 and `both` of the same body has p ≤ 0.01 above null n; "nerozhodnuto (nic se nedrží)" when both p > 0.05; otherwise nerozhodnuto.
+- **The word of the verdict** (B hands 2 and 3): "setting across bodies" when `both` of different bodies has p ≤ 0.01 above null c; "only a batch of the body" when it has p > 0.05 and `both` of the same body has p ≤ 0.01 above null n; "undecided (nothing holds)" when both p > 0.05; otherwise undecided.
 - **The size gate** is on the unit, not on a row of the table: a unit is measured when it has at least as many pairs of different bodies as the smallest shape (the main unit, every second page of it) on which all registered planted texts were read correctly.
 
 ## Counts (`counts_run.txt`; without a look at position)
@@ -51,7 +51,7 @@ vyplneno = "builder (worktree vlozene_o_1204), 4 Dec 2026"
 
 Planted texts have the words, bodies and shape of B hands 2 and 3 (21,810 words, share of `o` 0.062); a word keeps its body and only gets or loses `o`. Choice = `o` of the word of null n. Batch = every stretch and every body draws separately. Setting = the stretch draws once for all bodies. 5 % of words keep the `o` from the text of the choice (local error). Medians over 20 texts.
 
-| planted | `both` of different bodies / null c / null n | `both` of the same body / null n | read as: setting / batch / nothing / nerozhodnuto |
+| planted | `both` of different bodies / null c / null n | `both` of the same body / null n | read as: setting / batch / nothing / undecided |
 |---|---|---|---|
 | choice per word | 0.0090 / 0.0091 / 0.0089 | 0.0035 / 0.0034 | **0** / 0 / 20 / 0 |
 | batch of the body per line | 0.0048 / 0.0052 / 0.0046 | 0.0318 / 0.0182 | **0** / 19 / 1 / 0 |
@@ -66,7 +66,7 @@ Planted texts have the words, bodies and shape of B hands 2 and 3 (21,810 words,
 
 On the side, without a check:
 
-| planted | read as: setting / batch / nothing / nerozhodnuto |
+| planted | read as: setting / batch / nothing / undecided |
 |---|---|
 | batch of the body kept by half: line, two lines, paragraph | 0 / 11 / 4 / 5; 0 / 15 / 4 / 1; 0 / 10 / 6 / 4 |
 | every second page (2,816 pairs): choice; batches | 0 / 0 / 20 / 0; 1 / 17 / 0 / 2, 0 / 19 / 0 / 1, 0 / 19 / 0 / 1 |
@@ -85,7 +85,7 @@ On the side, without a check:
 
 ## Manuscript (`manuscript_run.txt`; measured once)
 
-**B hands 2 and 3 (main variant): NEROZHODNUTO (NIC SE NEDRŽÍ).**
+**B hands 2 and 3 (main variant): UNDECIDED (NOTHING HOLDS).**
 
 | value | manuscript | null c (p) | null n (p) | null a (p) | null s (p) |
 |---|---|---|---|---|---|
@@ -99,7 +99,7 @@ On the side, without a check:
 - Null sn (both neighbours) moves only 5 % of the words and says nothing (p 1.000).
 - Without the outermost words of a line (4,157 pairs): 0.00914 against c 0.00967 (p 0.675). Without first lines of paragraphs (4,190): 0.00573 against 0.00638 (p 0.771).
 
-**B all hands (on the side; with hand 5, so with f66r and f57r): NEROZHODNUTO.** `both` of different bodies 0.01821 (115 of 6,316) against null c 0.01511 (p 0.025), null a 0.01515 (p 0.020), null n 0.01802 (p 0.416). The same body 0.02431 (38 of 1,563) against n 0.02121 (p 0.070), and a 0.01791 (p 0.027). Nine pages outside hands 2 and 3 add 63 pairs to 52.
+**B all hands (on the side; with hand 5, so with f66r and f57r): UNDECIDED.** `both` of different bodies 0.01821 (115 of 6,316) against null c 0.01511 (p 0.025), null a 0.01515 (p 0.020), null n 0.01802 (p 0.416). The same body 0.02431 (38 of 1,563) against n 0.02121 (p 0.070), and a 0.01791 (p 0.027). Nine pages outside hands 2 and 3 add 63 pairs to 52.
 
 ### After looking (`beside_post_hoc_run.txt`; without a verdict, units under the size of the check)
 
@@ -183,7 +183,7 @@ Except for f57r, in every window words of the same or other bodies without `o` a
 
 ## Limits
 
-- The registration's verdict is "nerozhodnuto (nic se nedrží)". "There is no setting across bodies in hands 2 and 3" stands on the registered check (20 of 20 even by half); "only a batch of the body" the registration did not say.
+- The registration's verdict is "undecided (nothing holds)". "There is no setting across bodies in hands 2 and 3" stands on the registered check (20 of 20 even by half); "only a batch of the body" the registration did not say.
 - The verdict for different bodies is read above null c, not above null n, which the brief set as the main one. Null n is in every table; on the main variant both say the same (p 0.555 and 0.534).
 - Null c holds the batches of the body, but not the seam; the seam is carried by the planted choice (0 of 20). It reads a batch per paragraph as a setting in 2 of 20, at the edge of what is allowed.
 - All nulls deal within a page: a setting that holds a whole page is not visible.

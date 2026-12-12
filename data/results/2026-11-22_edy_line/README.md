@@ -20,7 +20,7 @@ vyplneno = "by hand (write-up, 23 Nov 2026)"
 
 **Question.** A hypothesis of the wheel agent, given to the subagent on 22 Nov 2026 07:25: `shedy` = `she` + `d` (the start of an item of ring 4) + `y` (the end of an item of ring 1), one line of a mark across rings 4 and 1; to verify that all `-edy` of his pages go at the same T, against a dealt wheel.
 
-**Verdict: slabé ne.** The wheel does not prefer the ending `-edy` so as to stand on one base; over 12 bases the drawn wheel is at the upper edge of the draws more often than the null would expect, but the bases are similar to each other and the selection is after looking.
+**Verdict: weak ne.** The wheel does not prefer the ending `-edy` so as to stand on one base; over 12 bases the drawn wheel is at the upper edge of the draws more often than the null would expect, but the bases are similar to each other and the selection is after looking.
 
 - **The best base `pair`** (`two.near|pair|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/0011|ar3.18.head.4|br4.1.tail.1`): `-edy` 80 occurrences, written 37 (0.463), all at T2 as `d` + `y` (`y` = the end of `saly` of ring 1). The dealt wheel 17.9 (1 of 10 draws the same or higher), `matched` 27.8 (2 of 10). "At one T" is trivial: it is the same piece.
 - **All 12 bases** (`-edy`, written of 80; the mean of `matched`; draws of `matched` the same or higher):

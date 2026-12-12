@@ -20,7 +20,7 @@ Family wrapper: runs of one family of tasks or a series of the same script, each
 
 | date | run | verdict | FAKTA |
 |---|---|---|---|
-| 2026-10-23 | [sieve_targets_bench_e](2026-10-23_sieve_targets_bench_e/README.md) | rozhodnutí remotefoxe 23. 10 / s výhradou / platí | I173, I175 |
+| 2026-10-23 | [sieve_targets_bench_e](2026-10-23_sieve_targets_bench_e/README.md) | RemoteFox's decision of 23 Oct / with a caveat / holds | I173, I175 |
 | 2026-10-23 | [sieve_targets_m28](2026-10-23_sieve_targets_m28/README.md) | — | — |
 | 2026-10-26 | [sieve_targets_remotefox](2026-10-26_sieve_targets_remotefox/README.md) | — | — |
 

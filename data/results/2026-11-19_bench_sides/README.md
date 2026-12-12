@@ -24,7 +24,7 @@ A bench gallows is according to him a flag (L33): a setting, a different disc th
 
 ## What came out
 
-**Result:** slabé ne. The influence of a bench reaches only the neighbouring word and even there it is a known seam or the spelling of the word.
+**Result:** weak ne. The influence of a bench reaches only the neighbouring word and even there it is a known seam or the spelling of the word.
 
 `sides_run.txt`, the distance of pivots with a bench and bare ones, in brackets the dealt (z; dealings as far of 500):
 
@@ -43,7 +43,7 @@ Pivots with a bench: four pages 51 (`t` 23, `k` 15, `p` 10, `f` 3), A 989, B 928
 - **The end of the word before is the seam from I330.** Split by the place of the gallows in the word (`split_run.txt`): a bench at the start of a word A z +12.5, B z +5.3 (after `-n` almost always, I330); after `o` / `qo` / `y` A z +0.2, B z +1.8; inside a word A z −0.1, B z +8.7. For a bench inside a word in B it is carried by the first sign of the word: when the groups are also split by it (`same_start_run.txt`), z +1.1 remains (words in `ch` after `-n`: with a bench 129 of 332, bare 85 of 278).
 - **The only new trace, selected after looking.** After a word with a bench inside the next word begins with `ch` rarely: A 0.09 against 0.32 (`same_start`, z +2.3, 5 of 500), four pages 1 of 27 against 17 of 69 (`split`), by pages (all pivots, at least 8 with and without a bench) in A after a word with a bench less `ch` on 39 pages and more on 14. In B not: 0.15 against 0.13.
 
-**Limits:** without a planted text, so the "ne" is weak; the distance of distributions is a coarse measure that sums all starts of words; the trace with `ch` was selected from the printout after looking and did not repeat in B; a pivot is a word with exactly one gallows, words with two are not counted; a bench is not read as a bare gallows, it is the measured thing.
+**Limits:** without a planted text, so the "no" is weak; the distance of distributions is a coarse measure that sums all starts of words; the trace with `ch` was selected from the printout after looking and did not repeat in B; a pivot is a word with exactly one gallows, words with two are not counted; a bench is not read as a bare gallows, it is the measured thing.
 
 **Files:** `sides_run.txt` (neighbouring words, the line before and after, `p`/`f`, by pages), `split_run.txt` (by the place of the gallows in the word and by pages), `same_start_run.txt` (A and B, a bench inside a word, groups also by the first sign).
 

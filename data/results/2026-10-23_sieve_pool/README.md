@@ -16,14 +16,14 @@ Family wrapper: runs of one family of tasks or a series of the same script, each
 
 | date | run | verdict | FAKTA |
 |---|---|---|---|
-| 2026-10-23 | [sieve_pool_check](2026-10-23_sieve_pool_check/README.md) | kontrola prošla, cena je známá / rozhodnutí remotefoxe 23. 10 / kontrola prošla / platí | I168, I181 |
+| 2026-10-23 | [sieve_pool_check](2026-10-23_sieve_pool_check/README.md) | check passed, the price is known / RemoteFox's decision of 23 Oct / check passed / holds | I168, I181 |
 | 2026-10-23 | [sieve_pool_check_3lang](2026-10-23_sieve_pool_check_3lang/README.md) | — | — |
-| 2026-10-23 | [sieve_pool_pilot_l2](2026-10-23_sieve_pool_pilot_l2/README.md) | kontrola prošla, cena je známá / platí | I168 |
-| 2026-10-23 | [sieve_pool_pilot_l2_m1](2026-10-23_sieve_pool_pilot_l2_m1/README.md) | kontrola prošla, cena je známá | — |
-| 2026-10-23 | [sieve_pool_skip_pilot](2026-10-23_sieve_pool_skip_pilot/README.md) | nerozhodnuto / s výhradou | I172 |
-| 2026-10-24 | [sieve_pool_check_m3](2026-10-24_sieve_pool_check_m3/README.md) | kontrola prošla / platí | I187 |
-| 2026-10-24 | [sieve_pool_check_m3u](2026-10-24_sieve_pool_check_m3u/README.md) | kontrola prošla / platí | I187 |
+| 2026-10-23 | [sieve_pool_pilot_l2](2026-10-23_sieve_pool_pilot_l2/README.md) | check passed, the price is known / holds | I168 |
+| 2026-10-23 | [sieve_pool_pilot_l2_m1](2026-10-23_sieve_pool_pilot_l2_m1/README.md) | check passed, the price is known | — |
+| 2026-10-23 | [sieve_pool_skip_pilot](2026-10-23_sieve_pool_skip_pilot/README.md) | undecided / with a caveat | I172 |
+| 2026-10-24 | [sieve_pool_check_m3](2026-10-24_sieve_pool_check_m3/README.md) | check passed / holds | I187 |
+| 2026-10-24 | [sieve_pool_check_m3u](2026-10-24_sieve_pool_check_m3u/README.md) | check passed / holds | I187 |
 | 2026-10-24 | [sieve_pool_span_cost](2026-10-24_sieve_pool_span_cost/README.md) | — | — |
-| 2026-10-26 | [sieve_pool_check_m4](2026-10-26_sieve_pool_check_m4/README.md) | kontrola neprošla / ne | I205 |
+| 2026-10-26 | [sieve_pool_check_m4](2026-10-26_sieve_pool_check_m4/README.md) | check failed / no | I205 |
 | 2026-10-26 | [sieve_pool_check_m4_zl](2026-10-26_sieve_pool_check_m4_zl/README.md) | — | — |
-| 2026-10-26 | [sieve_pool_negative_m4](2026-10-26_sieve_pool_negative_m4/README.md) | kontrola neprošla / ne | I205 |
+| 2026-10-26 | [sieve_pool_negative_m4](2026-10-26_sieve_pool_negative_m4/README.md) | check failed / no | I205 |

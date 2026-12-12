@@ -16,6 +16,6 @@ Family wrapper: runs of one family of tasks or a series of the same script, each
 
 | date | run | verdict | FAKTA |
 |---|---|---|---|
-| 2026-10-24 | [sieve_alphabet_check](2026-10-24_sieve_alphabet_check/README.md) | platí | I185 |
-| 2026-10-24 | [sieve_alphabet_letters](2026-10-24_sieve_alphabet_letters/README.md) | platí | I185 |
-| 2026-10-24 | [sieve_alphabet_regress](2026-10-24_sieve_alphabet_regress/README.md) | platí | I185 |
+| 2026-10-24 | [sieve_alphabet_check](2026-10-24_sieve_alphabet_check/README.md) | holds | I185 |
+| 2026-10-24 | [sieve_alphabet_letters](2026-10-24_sieve_alphabet_letters/README.md) | holds | I185 |
+| 2026-10-24 | [sieve_alphabet_regress](2026-10-24_sieve_alphabet_regress/README.md) | holds | I185 |

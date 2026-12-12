@@ -139,10 +139,10 @@ Registration through `box.control` before the first line of each run (sha in the
 
 | run | check: planted member within the 5th place | above both nulls | text from a shuffled column | check | manuscript | shuffled column | dealt wheel | verdict |
 |---|---|---|---|---|---|---|---|---|
-| f66r geo | 16 of 16 | 14 of 16 | 0 of 4 | **prošla** | +16.7 | 17.8 ± 3.0, p 0.65 | 18.4, p 0.69 | **ne** (power 1.00) |
-| f66r ring | 15 of 20 | 3 of 20 | 0 of 5 | neprošla | +0.7 | 3.6 ± 3.5, p 0.78 | 1.2, p 0.59 | nerozhodnuto |
-| f49v geo | 8 of 20 | 16 of 20 | 2 of 5 | neprošla | +6.4 | 9.9 ± 3.7, p 0.81 | 7.5, p 0.63 | nerozhodnuto |
-| f49v ring | 8 of 20 | 1 of 20 | 0 of 5 | neprošla | +0.6 | 2.5 ± 4.3, p 0.67 | 2.9, p 0.88 | nerozhodnuto |
+| f66r geo | 16 of 16 | 14 of 16 | 0 of 4 | **passed** | +16.7 | 17.8 ± 3.0, p 0.65 | 18.4, p 0.69 | **no** (power 1.00) |
+| f66r ring | 15 of 20 | 3 of 20 | 0 of 5 | failed | +0.7 | 3.6 ± 3.5, p 0.78 | 1.2, p 0.59 | undecided |
+| f49v geo | 8 of 20 | 16 of 20 | 2 of 5 | failed | +6.4 | 9.9 ± 3.7, p 0.81 | 7.5, p 0.63 | undecided |
+| f49v ring | 8 of 20 | 1 of 20 | 0 of 5 | failed | +0.6 | 2.5 ± 4.3, p 0.67 | 2.9, p 0.88 | undecided |
 
 - **f66r geo:** the planted text gives 27.8 to 43.5 against the null 16 to 20 (16 texts; p at the floor of what is attainable, 0.012 and 0.038). The manuscript lies in the middle of the null. The measure would see a planted signal of share 0.3.
 - **f66r ring:** the sets at hand are whole rings and they overlap; the planted line member stands above the shuffled column (median p 0.017), but not above the wheel dealt across rings (median p 0.094), the planted block member is not visible at all (median p 0.59). The same limit as for the wide sectors in `column_state`.
@@ -190,7 +190,7 @@ The hypothesis from section 5 (the subagent's): the inscription on the margin na
 | letter agreement only (10): words from pieces of items that carry the inscription, without neighbours | −4.6 to +7.0 | p 0.59 to 0.99 | p 0.089 to 0.85 | p max ≤ 0.05 in ≤ 0.2 | 0 of 10 |
 | position from inscriptions dealt among blocks (5) | 9.4 to 21.8 | p 0.15 to 0.55 | p 0.010 to 0.72 | p max ≤ 0.05 in ≤ 0.2 | 0 of 5 |
 
-**Manuscript: +12.9** (the same member as in section 2). Inscriptions dealt among blocks 7.6 ± 4.7, **p 0.15**; wheel with dealt rings 3 and 4 10.2, **p 0.26**. **Verdict: ne**, at power 1.00 (a planted position of share 0.3 gives 29 to 67).
+**Manuscript: +12.9** (the same member as in section 2). Inscriptions dealt among blocks 7.6 ± 4.7, **p 0.15**; wheel with dealt rings 3 and 4 10.2, **p 0.26**. **Verdict: no**, at power 1.00 (a planted position of share 0.3 gives 29 to 67).
 
 **Sample** (best member; "only with neighbours" = the word does not go from the item of the inscription, it goes only with the items around):
 
@@ -213,7 +213,7 @@ Two blocks where it does not go:
 
 ## Limits
 
-- The verdict "ne" holds for the family as described: at hand is the ray or the ray ± one place of the row at the place where the sign was set. Wider windows and reading elsewhere than at the set sign are not there.
+- The verdict "no" holds for the family as described: at hand is the ray or the ray ± one place of the row at the place where the sign was set. Wider windows and reading elsewhere than at the set sign are not there.
 - The measure takes a word that decomposes ENTIRELY into pieces at hand; bench gallows are outside the wheel.
 - Membership is "the whole item is that sign". A sign inside a longer item is not counted.
 - 195 only as 172; 195 as a sign outside the wheel not run.

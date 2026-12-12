@@ -62,7 +62,7 @@ Planted check (strength 0.5): held −0.089 / −0.016 / −0.028 / −0.049 / �
 | mode of the run of line 1 → run | +0.0284 (z +5.5; hand +10.1) | +1.4 | +4.1 | +1.4 / +0.5 / +5.4 |
 
 - Power of the check (first unit → gallows of the rest, z ≥ 3): a held setting 5 of 5 at strength 0.3 and 0.5; with drift inside 1 and 3 of 5; drift by words 0 of 5.
-- **Verdict (2): ne for the first sign, first word and gallows of the first line** (with a check that finds a held setting 5 of 5).
+- **Verdict (2): no for the first sign, first word and gallows of the first line** (with a check that finds a held setting 5 of 5).
 - A weak yes only for the length of the run of `e`: the mode of the run of the first line predicts the mode of the run of the rest above the page (ZL z +5.5, carried by B and hand 3). That is a drift of a stretch (the first line neighbours the rest), not a sign of a setting; the hand does not change the condition (against the null of the hand z +10.1, so mainly the page).
 - The boundaries of hand and language (I392) are carried as a condition: A, B and hands separately and a null in the same hand. Nothing changes by that.
 
@@ -124,7 +124,7 @@ After the reverse `p`→`k`, `f`→`t`:
 - (b) Words of the own page, however, hardly increase by the remapping: 0.015 → 0.099 (`p`→`t`, `f`→`k` 0.103). That is the level of a line of a foreign hand (0.125), not of a remapped line of the same page (0.967).
 - A and B: in B the break vanishes (−0.003, z −1.2), in A +0.016 (z +2.8) remains with either axis; hand 1 +0.015, hands 2 and 3 ≈ 0.
 
-**Verdict: ne for "the same text", platí for "`p`/`f` instead of `k`/`t` in frequencies".** Ne with a check. The first line of a paragraph writes `p` and `f` exactly in the proportion in which the rest writes `k` and `t` (after the remapping both the break and the difference of the distribution vanish). Its words, however, become after the remapping words of the own page only in 10 % (a remapped ordinary line of the same page 97 %), like a line from another page. So the first line is not the same text of the page with letters exchanged, it is another content written with `p`/`f`. Limits: the share of words of the page depends on the size of the vocabulary of the page; check (iii) takes a foreign hand, not "another kind of text" in general.
+**Verdict: no for "the same text", holds for "`p`/`f` instead of `k`/`t` in frequencies".** Ne with a check. The first line of a paragraph writes `p` and `f` exactly in the proportion in which the rest writes `k` and `t` (after the remapping both the break and the difference of the distribution vanish). Its words, however, become after the remapping words of the own page only in 10 % (a remapped ordinary line of the same page 97 %), like a line from another page. So the first line is not the same text of the page with letters exchanged, it is another content written with `p`/`f`. Limits: the share of words of the page depends on the size of the vocabulary of the page; check (iii) takes a foreign hand, not "another kind of text" in general.
 
 **(3) What remains after the remapping** (first line against the second line of a paragraph, ZL):
 - length of a word 4.21 against 3.78 units (A 3.93 / 3.57, B 4.36 / 3.90);

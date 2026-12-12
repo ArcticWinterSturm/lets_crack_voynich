@@ -20,7 +20,7 @@ vyplneno = "builder (branch stav_1208), 8 and 9 Dec 2026"
 
 **Where the assignment came from.** A hypothesis from the break of the reader of two letters per word (I430, 8 Dec 2026: the manuscript stands above the null `halves` and not above `adjust`) and independently of the outer reader; it is not RemoteFox's thesis. Two sentences of his on which the hypothesis builds, verbatim: 14 Nov 2026 19:41 (chat of the wheel agent) "the seam is obviously an imprint of state, that's been measured several times already."; and about the wheel (wording from I338) "turn the wheel after every sign you write … the sign would tell me by how much". That the state is carried by the ending of the previous word, that it shifts the key or selects a table, and all the axes below are from the builders and the reader. The cleaned text as an axis and "the bench resets the state" are a proposal of the reader from the oversight during the build, passed on by the assignment of the addendum.
 
-**Result:** ne. None of the 10 registered views of the raw text reads the manuscript (0 of 40 cells; plants of the same shape are returned by the reader from 0.92 to 1.00 letters and read as Latin). On the cleaned text (addendum: `l`-words cut, the first line of a paragraph out, the bench written out, the bench as a resetting of the state) none of the 18 views reads (0 of 72 cells). And the main test turned out against the hypothesis in the form in which it was given: **no procedure with a state produces a seam of the strength of the book**. The manuscript has +0.297 (hand 2) and +0.272 bits (hand 3); plants where the state shifts or selects the table of edits (S1, S2K, S2E, S2P) and where the state is hidden (S4) have up to +0.03, that is nothing; closest are S2A `last` (+0.214 / +0.182, that is 0.72 / 0.67 of the seam of the manuscript) and S1A (`last` +0.161 / +0.201, that is 0.54 / 0.74), at most three quarters. **The bench after `-n -r -s`** (hand 2: 0.46 against 0.08 after `-y -o`) is produced by none at the strength of the book; at most a third of the difference is had by S2A `end3` (0.23 against 0.09) and S2A `last` (0.22 against 0.08), for the others the difference is small, none, or reversed.
+**Result:** no. None of the 10 registered views of the raw text reads the manuscript (0 of 40 cells; plants of the same shape are returned by the reader from 0.92 to 1.00 letters and read as Latin). On the cleaned text (addendum: `l`-words cut, the first line of a paragraph out, the bench written out, the bench as a resetting of the state) none of the 18 views reads (0 of 72 cells). And the main test turned out against the hypothesis in the form in which it was given: **no procedure with a state produces a seam of the strength of the book**. The manuscript has +0.297 (hand 2) and +0.272 bits (hand 3); plants where the state shifts or selects the table of edits (S1, S2K, S2E, S2P) and where the state is hidden (S4) have up to +0.03, that is nothing; closest are S2A `last` (+0.214 / +0.182, that is 0.72 / 0.67 of the seam of the manuscript) and S1A (`last` +0.161 / +0.201, that is 0.54 / 0.74), at most three quarters. **The bench after `-n -r -s`** (hand 2: 0.46 against 0.08 after `-y -o`) is produced by none at the strength of the book; at most a third of the difference is had by S2A `end3` (0.23 against 0.09) and S2A `last` (0.22 against 0.08), for the others the difference is small, none, or reversed.
 
 | | seam above shuffled lines, bits: hand 2 / hand 3 | bench after `-n -r -s` / after `-y -o`, hand 2 |
 |---|---|---|
@@ -146,36 +146,36 @@ Readers with a state already failed on 18 to 24 Nov. None of them had the stem a
 
 | view | back, hand 2 / hand 3 | found − planted key | C of the plant | E of the plant | probe (2 / 3) | gate, seeds 1 and 2 (2 / 3) | overall |
 |---|---|---|---|---|---|---|---|
-| `S1A state end7 reset line` | 0.99 / 1.00 | +0.00 / +0.00 | −3.33 / −3.22 | 0.71 / 0.77 | ano / ano | ano ano / ano ano | passed |
-| `S1A state last reset line` | 0.99 / 1.00 | +0.01 / +0.01 | −3.30 / −3.30 | 0.73 / 0.74 | ano / ano | ano ano / ano ano | passed |
-| `S1A state mask reset line` | 0.99 / 0.99 | +0.01 / +0.01 | −3.33 / −3.29 | 0.74 / 0.74 | ano / ano | ano ano / ano ano | passed |
-| `S1A state anchor reset line` | 0.11 / 0.09 | −0.24 / −0.47 | −4.45 / −4.50 | 0.49 / 0.42 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S1A state end7 reset paragraph` | 1.00 / 1.00 | +0.00 / +0.00 | −3.19 / −3.22 | 0.80 / 0.78 | ano / ano | ano ano / ano ano | passed |
-| `S1A state end7 reset line opening setting` | 0.99 / 1.00 | +0.01 / +0.00 | −3.32 / −3.29 | 0.56 / 0.60 | ano / ano | ano ano / ano ano | passed |
-| `S2A state end7 reset line` | 0.97 / 0.97 | +0.03 / +0.03 | −3.32 / −3.30 | 0.72 / 0.70 | ano / ano | ano ano / ano ano | passed |
-| `S2A state last reset line` | 0.93 / 0.93 | +0.09 / +0.10 | −3.51 / −3.45 | 0.62 / 0.61 | ano / ano | ano ano / ano ano | passed |
-| `S2A state end3 reset line` | 0.99 / 0.97 | +0.01 / +0.04 | −3.27 / −3.45 | 0.72 / 0.63 | ano / ano | ano ano / ano ano | passed |
-| `S1 edit parts state end7 reset line` | 1.00 / 0.09 | +0.00 / −1.35 | −3.17 / −4.60 | 0.81 / 0.42 | ano / ne | – ano / ne – | nerozhodnuto |
-| `S1 state end7 reset line` | 0.12 / 0.11 | −1.16 / −1.19 | −4.70 / −4.87 | 0.42 / 0.40 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2K edit parts state end2 reset line` | 0.50 / 1.00 | −0.81 / +0.00 | −4.06 / −3.15 | 0.47 / 0.82 | ne / ano | ne – / ano – | nerozhodnuto |
-| `S2K edit parts state end3 reset line` | 0.98 / 0.96 | −0.04 / −0.17 | −3.23 / −3.33 | 0.78 / 0.75 | ano / ano | ano ano / ano ano | passed |
-| `S2K edit parts state end6 reset line` | 0.11 / 0.08 | −1.04 / −1.13 | −4.79 / −4.90 | 0.40 / 0.40 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2K state end3 reset line` | 0.20 / 0.22 | −0.75 / −0.63 | −4.63 / −4.43 | 0.43 / 0.39 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2P state end2 reset line` | 0.02 / 0.09 | +0.20 / +0.21 | −3.97 / −4.15 | 0.46 / 0.39 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2P state end3 reset line` | 0.29 / 0.19 | +0.19 / +0.21 | −3.88 / −4.06 | 0.43 / 0.41 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2M state end2 reset line` | 0.19 / 0.21 | +0.63 / +0.43 | −3.61 / −3.68 | 0.44 / 0.43 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2E state end3 reset line` | 0.95 / 0.96 | +0.04 / +0.04 | −3.47 / −3.35 | 0.67 / 0.71 | ano / ano | ano ano / ano ano | passed |
-| `S2E state end6 reset line` | 0.83 / 0.92 | +0.11 / +0.07 | −3.66 / −3.38 | 0.55 / 0.67 | ano / ano | ano ne / ano ano | nerozhodnuto |
-| `S3 state end7 start start3 reset paragraph` | 0.17 / nejde | +1.82 / – | −4.50 / nejde | 0.42 / nejde | ne / ne | ne – / ne – | nerozhodnuto |
-| `S3 state last start fine reset paragraph` | 0.91 / 0.91 | +0.11 / +0.12 | −3.46 / −3.44 | 0.62 / 0.64 | ano / ano | ano ano / ano ano | passed |
-| `S3 state mask start fine reset paragraph` | 0.91 / 0.26 | +0.09 / −0.17 | −3.46 / −4.08 | 0.61 / 0.39 | ano / ne | ano ano / ne – | nerozhodnuto |
-| `S3 state last start fine reset line opening setting` | 0.90 / 0.89 | +0.10 / +0.12 | −3.54 / −3.58 | 0.42 / 0.46 | ano / ano | ano ano / ano ano | passed |
-| `S3W state end7 start start3 reset paragraph` | 0.04 / 0.13 | +0.39 / +0.45 | −3.82 / −4.05 | 0.48 / 0.43 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S3W state last start fine reset paragraph` | 0.11 / 0.15 | +0.22 / +0.17 | −3.98 / −4.44 | 0.48 / 0.38 | ano / ne | ne ne / ne – | nerozhodnuto |
-| `S4W reset line` | 0.00 / 1.00 | +0.01 / +0.00 | −4.50 / −4.09 | 0.44 / 0.52 | ne / ano | ne – / ne ne | nerozhodnuto |
-| `S4E edit parts reset line` | 0.08 / 0.08 | +0.90 / +1.06 | −2.56 / −2.63 | 0.77 / 0.78 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S4WE edit parts reset line` | 0.06 / 0.07 | −1.95 / −1.77 | −4.64 / −4.45 | 0.48 / 0.48 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S4WE edit parts reset paragraph` | 0.05 / 0.06 | −2.13 / −2.18 | −4.65 / −4.78 | 0.47 / 0.45 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S1A state end7 reset line` | 0.99 / 1.00 | +0.00 / +0.00 | −3.33 / −3.22 | 0.71 / 0.77 | yes / yes | yes yes / yes yes | passed |
+| `S1A state last reset line` | 0.99 / 1.00 | +0.01 / +0.01 | −3.30 / −3.30 | 0.73 / 0.74 | yes / yes | yes yes / yes yes | passed |
+| `S1A state mask reset line` | 0.99 / 0.99 | +0.01 / +0.01 | −3.33 / −3.29 | 0.74 / 0.74 | yes / yes | yes yes / yes yes | passed |
+| `S1A state anchor reset line` | 0.11 / 0.09 | −0.24 / −0.47 | −4.45 / −4.50 | 0.49 / 0.42 | no / no | no – / no – | undecided |
+| `S1A state end7 reset paragraph` | 1.00 / 1.00 | +0.00 / +0.00 | −3.19 / −3.22 | 0.80 / 0.78 | yes / yes | yes yes / yes yes | passed |
+| `S1A state end7 reset line opening setting` | 0.99 / 1.00 | +0.01 / +0.00 | −3.32 / −3.29 | 0.56 / 0.60 | yes / yes | yes yes / yes yes | passed |
+| `S2A state end7 reset line` | 0.97 / 0.97 | +0.03 / +0.03 | −3.32 / −3.30 | 0.72 / 0.70 | yes / yes | yes yes / yes yes | passed |
+| `S2A state last reset line` | 0.93 / 0.93 | +0.09 / +0.10 | −3.51 / −3.45 | 0.62 / 0.61 | yes / yes | yes yes / yes yes | passed |
+| `S2A state end3 reset line` | 0.99 / 0.97 | +0.01 / +0.04 | −3.27 / −3.45 | 0.72 / 0.63 | yes / yes | yes yes / yes yes | passed |
+| `S1 edit parts state end7 reset line` | 1.00 / 0.09 | +0.00 / −1.35 | −3.17 / −4.60 | 0.81 / 0.42 | yes / no | – yes / no – | undecided |
+| `S1 state end7 reset line` | 0.12 / 0.11 | −1.16 / −1.19 | −4.70 / −4.87 | 0.42 / 0.40 | no / no | no – / no – | undecided |
+| `S2K edit parts state end2 reset line` | 0.50 / 1.00 | −0.81 / +0.00 | −4.06 / −3.15 | 0.47 / 0.82 | no / yes | no – / yes – | undecided |
+| `S2K edit parts state end3 reset line` | 0.98 / 0.96 | −0.04 / −0.17 | −3.23 / −3.33 | 0.78 / 0.75 | yes / yes | yes yes / yes yes | passed |
+| `S2K edit parts state end6 reset line` | 0.11 / 0.08 | −1.04 / −1.13 | −4.79 / −4.90 | 0.40 / 0.40 | no / no | no – / no – | undecided |
+| `S2K state end3 reset line` | 0.20 / 0.22 | −0.75 / −0.63 | −4.63 / −4.43 | 0.43 / 0.39 | no / no | no – / no – | undecided |
+| `S2P state end2 reset line` | 0.02 / 0.09 | +0.20 / +0.21 | −3.97 / −4.15 | 0.46 / 0.39 | no / no | no – / no – | undecided |
+| `S2P state end3 reset line` | 0.29 / 0.19 | +0.19 / +0.21 | −3.88 / −4.06 | 0.43 / 0.41 | no / no | no – / no – | undecided |
+| `S2M state end2 reset line` | 0.19 / 0.21 | +0.63 / +0.43 | −3.61 / −3.68 | 0.44 / 0.43 | no / no | no – / no – | undecided |
+| `S2E state end3 reset line` | 0.95 / 0.96 | +0.04 / +0.04 | −3.47 / −3.35 | 0.67 / 0.71 | yes / yes | yes yes / yes yes | passed |
+| `S2E state end6 reset line` | 0.83 / 0.92 | +0.11 / +0.07 | −3.66 / −3.38 | 0.55 / 0.67 | yes / yes | yes no / yes yes | undecided |
+| `S3 state end7 start start3 reset paragraph` | 0.17 / nejde | +1.82 / – | −4.50 / nejde | 0.42 / nejde | no / no | no – / no – | undecided |
+| `S3 state last start fine reset paragraph` | 0.91 / 0.91 | +0.11 / +0.12 | −3.46 / −3.44 | 0.62 / 0.64 | yes / yes | yes yes / yes yes | passed |
+| `S3 state mask start fine reset paragraph` | 0.91 / 0.26 | +0.09 / −0.17 | −3.46 / −4.08 | 0.61 / 0.39 | yes / no | yes yes / no – | undecided |
+| `S3 state last start fine reset line opening setting` | 0.90 / 0.89 | +0.10 / +0.12 | −3.54 / −3.58 | 0.42 / 0.46 | yes / yes | yes yes / yes yes | passed |
+| `S3W state end7 start start3 reset paragraph` | 0.04 / 0.13 | +0.39 / +0.45 | −3.82 / −4.05 | 0.48 / 0.43 | no / no | no – / no – | undecided |
+| `S3W state last start fine reset paragraph` | 0.11 / 0.15 | +0.22 / +0.17 | −3.98 / −4.44 | 0.48 / 0.38 | yes / no | no no / no – | undecided |
+| `S4W reset line` | 0.00 / 1.00 | +0.01 / +0.00 | −4.50 / −4.09 | 0.44 / 0.52 | no / yes | no – / no no | undecided |
+| `S4E edit parts reset line` | 0.08 / 0.08 | +0.90 / +1.06 | −2.56 / −2.63 | 0.77 / 0.78 | no / no | no – / no – | undecided |
+| `S4WE edit parts reset line` | 0.06 / 0.07 | −1.95 / −1.77 | −4.64 / −4.45 | 0.48 / 0.48 | no / no | no – / no – | undecided |
+| `S4WE edit parts reset paragraph` | 0.05 / 0.06 | −2.13 / −2.18 | −4.65 / −4.78 | 0.47 / 0.45 | no / no | no – / no – | undecided |
 
 - **10 views passed** (S1A × 5, S2A × 3, S2K `parts` `end3`, S2E `end3`), plus two views of S3 that were not registered.
 - **Search, not text:** S1 (both forms of the edit; with components the key returned whole in hand 2 and not at all in hand 3), S2K with the whole edit and with `end2`, `end6`, S1A with the state `anchor`, S4WE. For S1 neither a five times longer budget of the direct annealing nor two stages helped (back 0.08 to 0.14).
@@ -204,16 +204,16 @@ A text written with a state is not seen by readers without a state and vice vers
 
 | view | text | C of the manuscript (hand 2 s1, s2 / hand 3 s1, s2) | E of the manuscript | medians of nulls C | C above all 20 draws: `line` / `seam` / `adjust` / `halves` (of 4 cells) | E above all 20: the same | reads |
 |---|---|---|---|---|---|---|---|
-| `S1A state end7 reset line` | raw | −4.64, −4.70 / −4.91, −4.96 | 0.42, 0.38 / 0.40, 0.39 | −4.90 to −4.66 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
-| `S1A state last reset line` | raw | −4.66, −4.78 / −4.91, −4.86 | 0.37, 0.42 / 0.38, 0.40 | −4.91 to −4.68 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
-| `S1A state mask reset line` | raw | −4.52, −4.64 / −4.83, −4.70 | 0.44, 0.40 / 0.37, 0.40 | −4.87 to −4.55 | 1 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S1A state end7 reset paragraph` | raw | −4.66, −4.66 / −4.87, −4.84 | 0.42, 0.45 / 0.37, 0.41 | −4.88 to −4.66 | 0 / 0 / · / 0 | 0 / 1 / · / 0 | ne |
-| `S1A state end7 reset line opening setting` | raw | −4.47, −4.42 / −4.70, −4.76 | 0.36, 0.31 / 0.34, 0.31 | −4.72 to −4.51 | 1 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
-| `S2A state end7 reset line` | raw | −4.66, −4.65 / −4.67, −4.66 | 0.43, 0.45 / 0.38, 0.39 | −4.85 to −4.57 | 2 / 0 / · / 2 | 1 / 0 / · / 0 | ne |
-| `S2A state last reset line` | raw | −4.56, −4.57 / −4.70, −4.64 | 0.40, 0.40 / 0.38, 0.38 | −4.80 to −4.52 | 1 / 0 / · / 3 | 0 / 0 / · / 0 | ne |
-| `S2A state end3 reset line` | raw | −4.59, −4.55 / −4.70, −4.77 | 0.48, 0.39 / 0.36, 0.40 | −4.69 to −4.46 | 0 / 0 / · / 0 | 0 / 1 / · / 0 | ne |
-| `S2K edit parts state end3 reset line` | raw | −4.60, −4.66 / −4.87, −4.79 | 0.40, 0.36 / 0.38, 0.43 | −4.91 to −4.68 | 0 / 1 / 0 / 3 | 0 / 1 / 0 / 1 | ne |
-| `S2E state end3 reset line` | raw | −4.51, −4.41 / −4.60, −4.58 | 0.48, 0.40 / 0.44, 0.41 | −4.82 to −4.29 | 0 / 0 / 0 / 3 | 0 / 0 / 0 / 1 | ne |
+| `S1A state end7 reset line` | raw | −4.64, −4.70 / −4.91, −4.96 | 0.42, 0.38 / 0.40, 0.39 | −4.90 to −4.66 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | no |
+| `S1A state last reset line` | raw | −4.66, −4.78 / −4.91, −4.86 | 0.37, 0.42 / 0.38, 0.40 | −4.91 to −4.68 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | no |
+| `S1A state mask reset line` | raw | −4.52, −4.64 / −4.83, −4.70 | 0.44, 0.40 / 0.37, 0.40 | −4.87 to −4.55 | 1 / 0 / · / 2 | 0 / 0 / · / 0 | no |
+| `S1A state end7 reset paragraph` | raw | −4.66, −4.66 / −4.87, −4.84 | 0.42, 0.45 / 0.37, 0.41 | −4.88 to −4.66 | 0 / 0 / · / 0 | 0 / 1 / · / 0 | no |
+| `S1A state end7 reset line opening setting` | raw | −4.47, −4.42 / −4.70, −4.76 | 0.36, 0.31 / 0.34, 0.31 | −4.72 to −4.51 | 1 / 0 / · / 0 | 0 / 0 / · / 0 | no |
+| `S2A state end7 reset line` | raw | −4.66, −4.65 / −4.67, −4.66 | 0.43, 0.45 / 0.38, 0.39 | −4.85 to −4.57 | 2 / 0 / · / 2 | 1 / 0 / · / 0 | no |
+| `S2A state last reset line` | raw | −4.56, −4.57 / −4.70, −4.64 | 0.40, 0.40 / 0.38, 0.38 | −4.80 to −4.52 | 1 / 0 / · / 3 | 0 / 0 / · / 0 | no |
+| `S2A state end3 reset line` | raw | −4.59, −4.55 / −4.70, −4.77 | 0.48, 0.39 / 0.36, 0.40 | −4.69 to −4.46 | 0 / 0 / · / 0 | 0 / 1 / · / 0 | no |
+| `S2K edit parts state end3 reset line` | raw | −4.60, −4.66 / −4.87, −4.79 | 0.40, 0.36 / 0.38, 0.43 | −4.91 to −4.68 | 0 / 1 / 0 / 3 | 0 / 1 / 0 / 1 | no |
+| `S2E state end3 reset line` | raw | −4.51, −4.41 / −4.60, −4.58 | 0.48, 0.40 / 0.44, 0.41 | −4.82 to −4.29 | 0 / 0 / 0 / 3 | 0 / 0 / 0 / 1 | no |
 
 - **Read 0 of 10 views, 0 of 40 cells.** C and E above all 20 draws of at least one null is had by a single cell (hand 3, S2K, one seed, null `halves`).
 - By nulls over 40 cells, C above all 20 draws: `line` 5, `seam` 1, `halves` 13, `adjust` 0 of 8; E: `line` 1, `seam` 3, `halves` 2, `adjust` 0.
@@ -272,47 +272,47 @@ Gate, all 18 views passed (the plant read in both hands under both seeds; `gate_
 
 | view | back, hand 2 / hand 3 | found − planted key | C of the plant | E of the plant | probe (2 / 3) | gate, seeds 1 and 2 (2 / 3) | overall |
 |---|---|---|---|---|---|---|---|
-| `S1A state end7 reset line` | 1.00 / 0.99 | +0.00 / +0.00 | −3.27 / −3.28 | 0.76 / 0.78 | ano / ano | ano ano / ano ano | passed |
-| `S1A state last reset line` | 0.99 / 0.98 | +0.00 / +0.01 | −3.30 / −3.28 | 0.75 / 0.78 | ano / ano | ano ano / ano ano | passed |
-| `S1A state mask reset line` | 1.00 / 0.97 | +0.00 / +0.01 | −3.36 / −3.49 | 0.73 / 0.68 | ano / ano | ano ano / ano ano | passed |
-| `S1A state end7 reset paragraph` | 1.00 / 0.99 | +0.00 / +0.00 | −3.20 / −3.26 | 0.80 / 0.81 | ano / ano | ano ano / ano ano | passed |
-| `S1A state end7 reset line opening setting` | 1.00 / 1.00 | +0.00 / +0.00 | −3.29 / −3.31 | 0.60 / 0.60 | ano / ano | ano ano / ano ano | passed |
-| `S2A state end7 reset line` | 0.94 / 0.95 | +0.05 / +0.04 | −3.41 / −3.42 | 0.69 / 0.70 | ano / ano | ano ano / ano ano | passed |
-| `S2A state last reset line` | 0.89 / 0.86 | +0.12 / +0.13 | −3.54 / −3.70 | 0.59 / 0.57 | ano / ano | ano ano / ano ano | passed |
-| `S2A state end3 reset line` | 0.99 / 0.99 | +0.02 / +0.03 | −3.32 / −3.32 | 0.73 / 0.75 | ano / ano | ano ano / ano ano | passed |
-| `S2K edit parts state end3 reset line` | 0.98 / 0.98 | −0.09 / −0.09 | −3.30 / −3.30 | 0.79 / 0.80 | ano / ano | ano ano / ano ano | passed |
-| `S2E state end3 reset line` | 0.91 / 0.90 | +0.07 / +0.07 | −3.53 / −3.50 | 0.59 / 0.62 | ano / ano | ano ano / ano ano | passed |
-| `S2E state end6 reset line` | 0.87 / 0.81 | +0.11 / +0.14 | −3.64 / −3.81 | 0.58 / 0.54 | ano / ano | ano ano / ano ano | passed |
-| `S1A bench zero state end7 reset line` | 0.99 / 1.00 | +0.01 / +0.01 | −3.35 / −3.28 | 0.69 / 0.79 | ano / ano | ano ano / ano ano | passed |
-| `S1A bench step state end7 reset line` | 1.00 / 1.00 | +0.00 / +0.00 | −3.25 / −3.27 | 0.77 / 0.78 | ano / ano | ano ano / ano ano | passed |
-| `S2A bench zero state end7 reset line` | 0.97 / 0.94 | +0.05 / +0.04 | −3.39 / −3.41 | 0.68 / 0.66 | ano / ano | ano ano / ano ano | passed |
-| `S1A bench held state end7 reset line` | 0.99 / 1.00 | +0.01 / +0.01 | −3.28 / −3.32 | 0.77 / 0.75 | ano / ano | ano ano / ano ano | passed |
-| `S2A bench held state end7 reset line` | 0.84 / 0.80 | +0.13 / +0.13 | −3.62 / −3.75 | 0.57 / 0.56 | ano / ano | ano ano / ano ano | passed |
-| `S1A state end7 reset line` | 0.99 / 0.99 | +0.00 / +0.01 | −3.32 / −3.29 | 0.76 / 0.76 | ano / ano | ano ano / ano ano | passed |
-| `S2A state end7 reset line` | 0.97 / 0.94 | +0.03 / +0.03 | −3.34 / −3.47 | 0.70 / 0.66 | ano / ano | ano ano / ano ano | passed |
+| `S1A state end7 reset line` | 1.00 / 0.99 | +0.00 / +0.00 | −3.27 / −3.28 | 0.76 / 0.78 | yes / yes | yes yes / yes yes | passed |
+| `S1A state last reset line` | 0.99 / 0.98 | +0.00 / +0.01 | −3.30 / −3.28 | 0.75 / 0.78 | yes / yes | yes yes / yes yes | passed |
+| `S1A state mask reset line` | 1.00 / 0.97 | +0.00 / +0.01 | −3.36 / −3.49 | 0.73 / 0.68 | yes / yes | yes yes / yes yes | passed |
+| `S1A state end7 reset paragraph` | 1.00 / 0.99 | +0.00 / +0.00 | −3.20 / −3.26 | 0.80 / 0.81 | yes / yes | yes yes / yes yes | passed |
+| `S1A state end7 reset line opening setting` | 1.00 / 1.00 | +0.00 / +0.00 | −3.29 / −3.31 | 0.60 / 0.60 | yes / yes | yes yes / yes yes | passed |
+| `S2A state end7 reset line` | 0.94 / 0.95 | +0.05 / +0.04 | −3.41 / −3.42 | 0.69 / 0.70 | yes / yes | yes yes / yes yes | passed |
+| `S2A state last reset line` | 0.89 / 0.86 | +0.12 / +0.13 | −3.54 / −3.70 | 0.59 / 0.57 | yes / yes | yes yes / yes yes | passed |
+| `S2A state end3 reset line` | 0.99 / 0.99 | +0.02 / +0.03 | −3.32 / −3.32 | 0.73 / 0.75 | yes / yes | yes yes / yes yes | passed |
+| `S2K edit parts state end3 reset line` | 0.98 / 0.98 | −0.09 / −0.09 | −3.30 / −3.30 | 0.79 / 0.80 | yes / yes | yes yes / yes yes | passed |
+| `S2E state end3 reset line` | 0.91 / 0.90 | +0.07 / +0.07 | −3.53 / −3.50 | 0.59 / 0.62 | yes / yes | yes yes / yes yes | passed |
+| `S2E state end6 reset line` | 0.87 / 0.81 | +0.11 / +0.14 | −3.64 / −3.81 | 0.58 / 0.54 | yes / yes | yes yes / yes yes | passed |
+| `S1A bench zero state end7 reset line` | 0.99 / 1.00 | +0.01 / +0.01 | −3.35 / −3.28 | 0.69 / 0.79 | yes / yes | yes yes / yes yes | passed |
+| `S1A bench step state end7 reset line` | 1.00 / 1.00 | +0.00 / +0.00 | −3.25 / −3.27 | 0.77 / 0.78 | yes / yes | yes yes / yes yes | passed |
+| `S2A bench zero state end7 reset line` | 0.97 / 0.94 | +0.05 / +0.04 | −3.39 / −3.41 | 0.68 / 0.66 | yes / yes | yes yes / yes yes | passed |
+| `S1A bench held state end7 reset line` | 0.99 / 1.00 | +0.01 / +0.01 | −3.28 / −3.32 | 0.77 / 0.75 | yes / yes | yes yes / yes yes | passed |
+| `S2A bench held state end7 reset line` | 0.84 / 0.80 | +0.13 / +0.13 | −3.62 / −3.75 | 0.57 / 0.56 | yes / yes | yes yes / yes yes | passed |
+| `S1A state end7 reset line` | 0.99 / 0.99 | +0.00 / +0.01 | −3.32 / −3.29 | 0.76 / 0.76 | yes / yes | yes yes / yes yes | passed |
+| `S2A state end7 reset line` | 0.97 / 0.94 | +0.03 / +0.03 | −3.34 / −3.47 | 0.70 / 0.66 | yes / yes | yes yes / yes yes | passed |
 
 Manuscript (`verdict_addition_run.txt`; 18 views × 2 hands × 2 seeds = 72 cells):
 
 | view | text | C of the manuscript (hand 2 s1, s2 / hand 3 s1, s2) | E of the manuscript | medians of nulls C | C above all 20 draws: `line` / `seam` / `adjust` / `halves` (of 4 cells) | E above all 20: the same | reads |
 |---|---|---|---|---|---|---|---|
-| `S1A state end7 reset line` | clean | −4.49, −4.54 / −4.89, −4.81 | 0.46, 0.43 / 0.43, 0.36 | −4.82 to −4.32 | 1 / 0 / · / 0 | 0 / 0 / · / 2 | ne |
-| `S1A state last reset line` | clean | −4.45, −4.53 / −4.70, −4.67 | 0.42, 0.39 / 0.46, 0.39 | −4.85 to −4.47 | 0 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S1A state mask reset line` | clean | −4.62, −4.55 / −4.58, −4.65 | 0.41, 0.39 / 0.44, 0.39 | −4.83 to −4.52 | 0 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S1A state end7 reset paragraph` | clean | −4.57, −4.53 / −4.61, −4.78 | 0.44, 0.40 / 0.40, 0.42 | −4.85 to −4.51 | 1 / 0 / · / 1 | 0 / 0 / · / 0 | ne |
-| `S1A state end7 reset line opening setting` | clean | −4.27, −4.28 / −4.71, −4.53 | 0.32, 0.35 / 0.33, 0.36 | −4.67 to −4.34 | 0 / 1 / · / 1 | 0 / 0 / · / 0 | ne |
-| `S2A state end7 reset line` | clean | −4.39, −4.25 / −4.80, −4.59 | 0.44, 0.43 / 0.35, 0.40 | −4.75 to −4.39 | 2 / 1 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S2A state last reset line` | clean | −4.39, −4.30 / −4.63, −4.68 | 0.44, 0.42 / 0.36, 0.39 | −4.79 to −4.32 | 1 / 0 / · / 3 | 0 / 0 / · / 0 | ne |
-| `S2A state end3 reset line` | clean | −4.24, −4.27 / −4.64, −4.63 | 0.42, 0.43 / 0.37, 0.39 | −4.65 to −4.34 | 1 / 0 / · / 1 | 0 / 0 / · / 0 | ne |
-| `S2K edit parts state end3 reset line` | clean | −4.42, −4.49 / −4.66, −4.68 | 0.42, 0.42 / 0.44, 0.41 | −4.88 to −4.42 | 2 / 0 / 0 / 4 | 0 / 0 / 0 / 0 | ne |
-| `S2E state end3 reset line` | clean | −4.03, −4.08 / −4.57, −4.55 | 0.46, 0.42 / 0.42, 0.39 | −4.71 to −4.10 | 2 / 0 / 0 / 4 | 0 / 0 / 0 / 0 | ne |
-| `S2E state end6 reset line` | clean | −4.17, −4.24 / −4.57, −4.56 | 0.44, 0.41 / 0.41, 0.38 | −4.81 to −4.16 | 1 / 0 / 0 / 4 | 0 / 0 / 0 / 1 | ne |
-| `S1A bench zero state end7 reset line` | clean | −4.54, −4.50 / −4.65, −4.78 | 0.42, 0.43 / 0.43, 0.45 | −4.85 to −4.51 | 0 / 0 / · / 1 | 0 / 1 / · / 1 | ne |
-| `S1A bench step state end7 reset line` | clean | −4.49, −4.55 / −4.68, −4.77 | 0.42, 0.47 / 0.43, 0.39 | −4.83 to −4.38 | 0 / 0 / · / 1 | 0 / 0 / · / 1 | ne |
-| `S2A bench zero state end7 reset line` | clean | −4.31, −4.34 / −4.71, −4.57 | 0.43, 0.44 / 0.40, 0.37 | −4.82 to −4.39 | 2 / 0 / · / 1 | 0 / 0 / · / 0 | ne |
-| `S1A bench held state end7 reset line` | clean | −4.63, −4.69 / −4.79, −4.69 | 0.41, 0.44 / 0.39, 0.42 | −4.90 to −4.47 | 1 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S2A bench held state end7 reset line` | clean | −4.23, −4.15 / −4.61, −4.76 | 0.41, 0.41 / 0.37, 0.39 | −4.77 to −4.34 | 3 / 1 / · / 3 | 0 / 0 / · / 0 | ne |
-| `S1A state end7 reset line` | clean+bench | −4.52, −4.53 / −4.83, −4.72 | 0.46, 0.39 / 0.44, 0.41 | −4.86 to −4.38 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
-| `S2A state end7 reset line` | clean+bench | −4.41, −4.28 / −4.65, −4.64 | 0.42, 0.47 / 0.36, 0.42 | −4.82 to −4.38 | 1 / 0 / · / 4 | 1 / 0 / · / 1 | ne |
+| `S1A state end7 reset line` | clean | −4.49, −4.54 / −4.89, −4.81 | 0.46, 0.43 / 0.43, 0.36 | −4.82 to −4.32 | 1 / 0 / · / 0 | 0 / 0 / · / 2 | no |
+| `S1A state last reset line` | clean | −4.45, −4.53 / −4.70, −4.67 | 0.42, 0.39 / 0.46, 0.39 | −4.85 to −4.47 | 0 / 0 / · / 2 | 0 / 0 / · / 0 | no |
+| `S1A state mask reset line` | clean | −4.62, −4.55 / −4.58, −4.65 | 0.41, 0.39 / 0.44, 0.39 | −4.83 to −4.52 | 0 / 0 / · / 2 | 0 / 0 / · / 0 | no |
+| `S1A state end7 reset paragraph` | clean | −4.57, −4.53 / −4.61, −4.78 | 0.44, 0.40 / 0.40, 0.42 | −4.85 to −4.51 | 1 / 0 / · / 1 | 0 / 0 / · / 0 | no |
+| `S1A state end7 reset line opening setting` | clean | −4.27, −4.28 / −4.71, −4.53 | 0.32, 0.35 / 0.33, 0.36 | −4.67 to −4.34 | 0 / 1 / · / 1 | 0 / 0 / · / 0 | no |
+| `S2A state end7 reset line` | clean | −4.39, −4.25 / −4.80, −4.59 | 0.44, 0.43 / 0.35, 0.40 | −4.75 to −4.39 | 2 / 1 / · / 2 | 0 / 0 / · / 0 | no |
+| `S2A state last reset line` | clean | −4.39, −4.30 / −4.63, −4.68 | 0.44, 0.42 / 0.36, 0.39 | −4.79 to −4.32 | 1 / 0 / · / 3 | 0 / 0 / · / 0 | no |
+| `S2A state end3 reset line` | clean | −4.24, −4.27 / −4.64, −4.63 | 0.42, 0.43 / 0.37, 0.39 | −4.65 to −4.34 | 1 / 0 / · / 1 | 0 / 0 / · / 0 | no |
+| `S2K edit parts state end3 reset line` | clean | −4.42, −4.49 / −4.66, −4.68 | 0.42, 0.42 / 0.44, 0.41 | −4.88 to −4.42 | 2 / 0 / 0 / 4 | 0 / 0 / 0 / 0 | no |
+| `S2E state end3 reset line` | clean | −4.03, −4.08 / −4.57, −4.55 | 0.46, 0.42 / 0.42, 0.39 | −4.71 to −4.10 | 2 / 0 / 0 / 4 | 0 / 0 / 0 / 0 | no |
+| `S2E state end6 reset line` | clean | −4.17, −4.24 / −4.57, −4.56 | 0.44, 0.41 / 0.41, 0.38 | −4.81 to −4.16 | 1 / 0 / 0 / 4 | 0 / 0 / 0 / 1 | no |
+| `S1A bench zero state end7 reset line` | clean | −4.54, −4.50 / −4.65, −4.78 | 0.42, 0.43 / 0.43, 0.45 | −4.85 to −4.51 | 0 / 0 / · / 1 | 0 / 1 / · / 1 | no |
+| `S1A bench step state end7 reset line` | clean | −4.49, −4.55 / −4.68, −4.77 | 0.42, 0.47 / 0.43, 0.39 | −4.83 to −4.38 | 0 / 0 / · / 1 | 0 / 0 / · / 1 | no |
+| `S2A bench zero state end7 reset line` | clean | −4.31, −4.34 / −4.71, −4.57 | 0.43, 0.44 / 0.40, 0.37 | −4.82 to −4.39 | 2 / 0 / · / 1 | 0 / 0 / · / 0 | no |
+| `S1A bench held state end7 reset line` | clean | −4.63, −4.69 / −4.79, −4.69 | 0.41, 0.44 / 0.39, 0.42 | −4.90 to −4.47 | 1 / 0 / · / 2 | 0 / 0 / · / 0 | no |
+| `S2A bench held state end7 reset line` | clean | −4.23, −4.15 / −4.61, −4.76 | 0.41, 0.41 / 0.37, 0.39 | −4.77 to −4.34 | 3 / 1 / · / 3 | 0 / 0 / · / 0 | no |
+| `S1A state end7 reset line` | clean+bench | −4.52, −4.53 / −4.83, −4.72 | 0.46, 0.39 / 0.44, 0.41 | −4.86 to −4.38 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | no |
+| `S2A state end7 reset line` | clean+bench | −4.41, −4.28 / −4.65, −4.64 | 0.42, 0.47 / 0.36, 0.42 | −4.82 to −4.38 | 1 / 0 / · / 4 | 1 / 0 / · / 1 | no |
 
 - **Read 0 of 18 views, 0 of 72 cells.** By nulls, C above all 20 draws: `line` 18, `seam` 3, `halves` 36, `adjust` 0 of 12; E: `line` 1, `seam` 1, `halves` 6.
 - Cleaning sharpens the picture but does not turn it: against `halves` C stands in half of the cells (raw text a third; S2K and both S2E in 4 of 4), so the binding of a word to the state of the word before is cleaner after the `l`-words are cut; against the null that keeps the seam nothing is left again (3 of 72).

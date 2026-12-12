@@ -58,7 +58,7 @@ Gate through the battery (`gate.jsonl`, both nulls; 45 cells):
 
 `registration.json` (sha256 `e424f716…`, written after the gate and before the first run on the manuscript, with fingerprints of eight files and of the reading layer; the manuscript run verifies it and refuses after a change of a file). `registration_void_1.json` is void: the shell erased one word from its note; the rules, cells and fingerprints are the same and the manuscript did not run under it.
 
-Verdict in advance: "reads" = a view (axis × language) read in both hands and each of (C and E against `line` and `deal`) at least as good as the weakest plant that the gate recognized has on that hand; "ne" = the hands are not read and the gate recognized the plant of the same view, hand and length; "nerozhodnuto" = the gate did not pass there, and such axes and lengths are not run on the manuscript. There are 11 views (8 axes "omit" in Latin, three more languages at K64), each needs both hands.
+Verdict in advance: "reads" = a view (axis × language) read in both hands and each of (C and E against `line` and `deal`) at least as good as the weakest plant that the gate recognized has on that hand; "no" = the hands are not read and the gate recognized the plant of the same view, hand and length; "undecided" = the gate did not pass there, and such axes and lengths are not run on the manuscript. There are 11 views (8 axes "omit" in Latin, three more languages at K64), each needs both hands.
 
 ## Manuscript
 
@@ -80,7 +80,7 @@ Verdict in advance: "reads" = a view (axis × language) read in both hands and e
 
 The weakest plant that the gate recognized (z): hand 2 C 3.9 / 2.4 and E 1.4 / 1.7; hand 3 C 5.2 / 3.0 and E 1.6 / 1.1. Plants have C −3.5 to −4.0 and E 0.50 to 0.70.
 
-**Verdict by registration: ne.** Literally: "no: the hands are not read and the gate read the plant of that axis, language, hand and length". It reads 0 of 11 views. It holds for 12 pages of each hand, the axis "omit" and four languages of the search; for f57r + f66r and for sections of 1,000 to 1,500 words it is **nerozhodnuto** (the instrument is blind at that length).
+**Verdict by registration: no.** Literally: "no: the hands are not read and the gate read the plant of that axis, language, hand and length". It reads 0 of 11 views. It holds for 12 pages of each hand, the axis "omit" and four languages of the search; for f57r + f66r and for sections of 1,000 to 1,500 words it is **undecided** (the instrument is blind at that length).
 
 - **The cheaper explanation first:** how much the distribution of frequencies of the K classes alone gives without order is said by the null `all`. Hand 2, K48: text C −4.52, `all` −4.66, `line` −4.62; E 0.45 / 0.41 / 0.41. Hand 3: text −4.73, `all` −4.65, `line` −4.72; E 0.39 / 0.43 / 0.40. The nulls `all` and `line` lie on each other: almost all that the battery sees in the manuscript is given by the frequencies of the classes, and a many-to-1 key brings them to Latin for free (C around −4.6 and E around 0.41 is had by a completely shuffled text too).
 - **Hand 2 is not exactly in the middle of the nulls.** C is above 16 to 20 draws of `line` in 7 of 8 Latin views and the own `order` above 17 to 20 draws in 7 of 8; hand 3 lies in the middle. The shift is small (C by 0.04 to 0.21 bit above the median of the null, the plant by 0.7 to 1.0) and does not hold in E. It is the order of words within a line of hand 2 that the null `line` destroys; language according to the battery it is not.

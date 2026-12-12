@@ -17,8 +17,8 @@ Family envelope: runs of one family of tasks or a series of the same script, eac
 | date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-27 | [geo_readback3_show](2026-10-27_geo_readback3_show/README.md) | — | — |
-| 2026-10-28 | [geo_readback3b](2026-10-28_geo_readback3b/README.md) | ne / s výhradou | I244 |
-| 2026-10-28 | [geo_readback3b_controls](2026-10-28_geo_readback3b_controls/README.md) | ne / s výhradou | I244 |
+| 2026-10-28 | [geo_readback3b](2026-10-28_geo_readback3b/README.md) | no / with a caveat | I244 |
+| 2026-10-28 | [geo_readback3b_controls](2026-10-28_geo_readback3b_controls/README.md) | no / with a caveat | I244 |
 | 2026-10-28 | [geo_readback3b_floor](2026-10-28_geo_readback3b_floor/README.md) | — | — |
-| 2026-10-28 | [geo_readback3c](2026-10-28_geo_readback3c/README.md) | ne / s výhradou | I244 |
+| 2026-10-28 | [geo_readback3c](2026-10-28_geo_readback3c/README.md) | no / with a caveat | I244 |
 | 2026-10-28 | [geo_readback3c_floor](2026-10-28_geo_readback3c_floor/README.md) | — | — |

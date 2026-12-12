@@ -13,7 +13,7 @@ skript = "scripts/vm2/gate.py"
 skripty = ["scripts/vm2/gate.py", "scripts/vm2/oracle_vm1.c", "scripts/vm2/legacy.py", "scripts/vm2/macros.py", "scripts/vm2/vm2.c"]
 commit = "f16ccd65"
 verdikt = "platí"
-vysledek = "platí: 0 differences in all three tiers. Tables: 395,280 programs (10,368 machines of wave 1, 384,912 combinations of the human space), 260,393,448,288 items. Writing: 72,180 programs, 21,026,700 words. Reading back: 72,740 programs (wave 1, 61,812 live ones of the human space, 560 on the plants of wheel_vm_known), 20,876,380 words, letters, states and the value of the word ending identical."
+vysledek = "holds: 0 differences in all three tiers. Tables: 395,280 programs (10,368 machines of wave 1, 384,912 combinations of the human space), 260,393,448,288 items. Writing: 72,180 programs, 21,026,700 words. Reading back: 72,740 programs (wave 1, 61,812 live ones of the human space, 560 on the plants of wheel_vm_known), 20,876,380 words, letters, states and the value of the word ending identical."
 fakta = []
 soubory = ["vm2_gate_tables_0_run.txt", "vm2_gate_tables_1_run.txt", "vm2_gate_forward_run.txt", "vm2_gate_decode_0_run.txt", "vm2_gate_decode_1_run.txt"]
 data_v_gitu = true
@@ -24,7 +24,7 @@ vyplneno = "by hand (agent vm2_core, 1 Nov 2026)"
 
 **Set.** Tier 1: wave 1 = 216 batches × 4 programs (direction, sense) × 17 alphabet starts, WORD0 for all 10,368 machines on the events of f66r; human space = all 384,912 combinations of `wheel_vm.HUMAN_AXES` with the unit `letter` (also the dead ones; the twin `verbose` has the same tables, the unit only changes the sections of the page) × 17 starts, `1|2|3|4` × D2 ∈ {0, 5, 34, 67}. Tier 2: all 10,368 machines of wave 1 (Latin of the plant in the word lengths of f66r and also by words; verbose one letter per word) and all 61,812 live programs of the human space at a drawn setting (start, D2, B per line, marks; seed 1101). Tier 3: f66r (wave 1 and the live human space at the same draw) and the plants `wheel_vm_known` (his seed and order of draws, three phases, the whole space of the true program, text and random words, setting written during encryption).
 
-**Result (platí).** 0 differences.
+**Result (holds).** 0 differences.
 
 | tier | programs | compared | differences | time (12 processes, x86) |
 |---|---|---|---|---|

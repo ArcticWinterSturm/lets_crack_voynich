@@ -20,7 +20,7 @@ vyplneno = "builder (branch kotva_1207), 7 Dec 2026"
 
 **Where the assignment came from.** A hypothesis of the outer reader; RemoteFox gave the go-ahead to try it on 7 Dec, it is not his sentence. It follows `2026-12-05_homofon_reader` (I419): there every pair (stem, edit) had a free letter and 41 to 59% of the words were discarded. The additive key is its special case with few parameters, so it reads every word whose stem and edit occurred in training. Before the registration, at the suggestion of the outer reader, there were added a fixed anchor from the wheel, the null `r2_order`, clean components of the sum and a side rule for f57r + f66r.
 
-**Result:** ne. The manuscript does not stand above the nulls in any of the 80 cells (C above all 20 draws of all nulls: 0; the number of draws below the text has a median of 8 to 17 of 20), while plants of the same shape are returned by the reader with the anchor from the wheel from 0.79 to 1.00 letters and the gate recognises them. The share of unread words is small, as it should be: 0 to 2.5% with the anchor from the wheel (7.5% for hand 3 when a stem without a row sign is not read), 13 to 20% with the free anchor.
+**Result:** no. The manuscript does not stand above the nulls in any of the 80 cells (C above all 20 draws of all nulls: 0; the number of draws below the text has a median of 8 to 17 of 20), while plants of the same shape are returned by the reader with the anchor from the wheel from 0.79 to 1.00 letters and the gate recognises them. The share of unread words is small, as it should be: 0 to 2.5% with the anchor from the wheel (7.5% for hand 3 when a stem without a row sign is not read), 13 to 20% with the free anchor.
 
 **Limits:** one key per 12 pages (a key that changes per page this reader does not see); stem N4 and edit according to `stem_common`; first reading of the word from `box.sources`; the free anchor has a weak search (ceiling below) and in both hands passes the gate only on one axis; f57r + f66r undecided; one seed per cell.
 
@@ -77,7 +77,7 @@ The plant has fewer classes (rare pairs are drawn with replacement) and 0.2 to 0
 
 `manuscript.jsonl`, `manuscript_run.txt`, `verdict_run.txt`; 80 cells, once.
 
-**Verdict according to the registration: ne.** Reads 0 of 31 views; alongside: C stands in 0 of 41 views; the side rule on f57r + f66r does not stand (`order` above 0 to 6 of 20 draws).
+**Verdict according to the registration: no.** Reads 0 of 31 views; alongside: C stands in 0 of 41 views; the side rule on f57r + f66r does not stand (`order` above 0 to 6 of 20 draws).
 
 How many of the 20 draws of each null lie below the manuscript (least / median / most over axes and nulls) and z:
 
@@ -141,7 +141,7 @@ The babble `qokeeody qokeody qokeody` reads as `u r r`: three words of the same 
 - Other languages and 5% errors only on the axis `sum near` (free anchor and anchor `tall`); the battery (solver and dictionary) is Latin.
 - In the split of f57r + f66r the key is learned on f66r and f57r is read; the opposite split (key from f57r, 87 words) I did not run.
 - One search seed per cell, one plant per cell of the gate. The rule "above all 20 draws" has a resolution of 1 / 21.
-- Free anchor: the search does not reach the basin of the true key (ceiling above), its "ne" is therefore weaker than for the anchor from the wheel.
+- Free anchor: the search does not reach the basin of the true key (ceiling above), its "no" is therefore weaker than for the anchor from the wheel.
 
 ## How to run it
 

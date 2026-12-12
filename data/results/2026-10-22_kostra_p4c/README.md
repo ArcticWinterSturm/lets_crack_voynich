@@ -20,16 +20,16 @@ Family wrapper: runs of one family of tasks or a series of the same script, each
 
 | date | run | verdict | FAKTA |
 |---|---|---|---|
-| 2026-10-22 | [kostra_p4c_candidates](2026-10-22_kostra_p4c_candidates/README.md) | ne | I155 |
+| 2026-10-22 | [kostra_p4c_candidates](2026-10-22_kostra_p4c_candidates/README.md) | no | I155 |
 | 2026-10-22 | [kostra_p4c_candidates_nulls](2026-10-22_kostra_p4c_candidates_nulls/README.md) | — | — |
 | 2026-10-22 | [kostra_p4c_candidates_shape](2026-10-22_kostra_p4c_candidates_shape/README.md) | — | — |
-| 2026-10-23 | [kostra_p4c_readback](2026-10-23_kostra_p4c_readback/README.md) | slabé | — |
+| 2026-10-23 | [kostra_p4c_readback](2026-10-23_kostra_p4c_readback/README.md) | weak | — |
 | 2026-10-23 | [kostra_p4c_readback_remotefox](2026-10-23_kostra_p4c_readback_remotefox/README.md) | — | — |
-| 2026-10-23 | [kostra_p4c_readback_seeded](2026-10-23_kostra_p4c_readback_seeded/README.md) | ne | I164 |
-| 2026-10-23 | [kostra_p4c_readback_seeded_remotefox](2026-10-23_kostra_p4c_readback_seeded_remotefox/README.md) | ne | I164 |
-| 2026-10-23 | [kostra_p4c_skip_readback](2026-10-23_kostra_p4c_skip_readback/README.md) | nerozhodnuto / s výhradou | I172 |
-| 2026-10-23 | [kostra_p4c_skip_readback_control](2026-10-23_kostra_p4c_skip_readback_control/README.md) | nerozhodnuto | — |
-| 2026-10-23 | [kostra_p4c_skip_readback_control_seeded](2026-10-23_kostra_p4c_skip_readback_control_seeded/README.md) | nerozhodnuto | — |
-| 2026-10-23 | [kostra_p4c_skip_readback_control_seeded_remotefox](2026-10-23_kostra_p4c_skip_readback_control_seeded_remotefox/README.md) | nerozhodnuto | — |
+| 2026-10-23 | [kostra_p4c_readback_seeded](2026-10-23_kostra_p4c_readback_seeded/README.md) | no | I164 |
+| 2026-10-23 | [kostra_p4c_readback_seeded_remotefox](2026-10-23_kostra_p4c_readback_seeded_remotefox/README.md) | no | I164 |
+| 2026-10-23 | [kostra_p4c_skip_readback](2026-10-23_kostra_p4c_skip_readback/README.md) | undecided / with a caveat | I172 |
+| 2026-10-23 | [kostra_p4c_skip_readback_control](2026-10-23_kostra_p4c_skip_readback_control/README.md) | undecided | — |
+| 2026-10-23 | [kostra_p4c_skip_readback_control_seeded](2026-10-23_kostra_p4c_skip_readback_control_seeded/README.md) | undecided | — |
+| 2026-10-23 | [kostra_p4c_skip_readback_control_seeded_remotefox](2026-10-23_kostra_p4c_skip_readback_control_seeded_remotefox/README.md) | undecided | — |
 
 Files: [kostra_p4c_jobs.txt](kostra_p4c_jobs.txt).

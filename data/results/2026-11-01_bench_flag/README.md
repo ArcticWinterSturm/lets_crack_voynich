@@ -13,7 +13,7 @@ skript = "scripts/analysis/kolo/bench_flag.py"
 skripty = ["scripts/analysis/kolo/bench_flag.py", "scripts/box/wheel/envelope.py", "scripts/box/control/run.py"]
 commit = "f51a452c"
 verdikt = "ne"
-vysledek = "No jump at the bench: in the book the profile of the quadrants at a bench changes the same as at a bare gallows of the same page, place and X (paragraph D 0.2061 against 0.2070, p 0.61; line 0.2005 against 0.2086, p 0.94, check passed, power 1.00 for a quarter and 0.90 for a reset, the test would see 0.26 / 0.44 of a planted jump). Reset against quarter (H) slabé, moot without a jump. Benches are not more regular than gallows, on the contrary they cluster (z −4.5, p 1.00). Across a bench the link of the units is much weaker than across a bare gallows (z 25.7, p 0.001; check passed, it sees flag 1 to 4, not canon): a bench interrupts the run of a piece, but the wheel does not take from elsewhere after it. Four pages: nerozhodnuto (power)."
+vysledek = "No jump at the bench: in the book the profile of the quadrants at a bench changes the same as at a bare gallows of the same page, place and X (paragraph D 0.2061 against 0.2070, p 0.61; line 0.2005 against 0.2086, p 0.94, check passed, power 1.00 for a quarter and 0.90 for a reset, the test would see 0.26 / 0.44 of a planted jump). Reset against quarter (H) weak, moot without a jump. Benches are not more regular than gallows, on the contrary they cluster (z −4.5, p 1.00). Across a bench the link of the units is much weaker than across a bare gallows (z 25.7, p 0.001; check passed, it sees flag 1 to 4, not canon): a bench interrupts the run of a piece, but the wheel does not take from elsewhere after it. Four pages: undecided (power)."
 fakta = ["I251", "I252"]
 soubory = ["bench_flag_run.txt", "bench_flag_summary.json"]
 data_v_gitu = true
@@ -32,17 +32,17 @@ vyplneno = "by hand (agent bench_flag, 1 Nov 2026)"
 
 | text, scope | measure (variant) | check | manuscript against gallows | verdict |
 |---|---|---|---|---|
-| book, paragraph (main) | D (4, quarter) | failed: cleartext seen 2 of 4 (excess 0.006) | D 0.2061, null 0.2070, p 0.61, 967 points | ne by the numbers, formally the check failed; power 1.00, visible 0.16 of the planted |
+| book, paragraph (main) | D (4, quarter) | failed: cleartext seen 2 of 4 (excess 0.006) | D 0.2061, null 0.2070, p 0.61, 967 points | no by the numbers, formally the check failed; power 1.00, visible 0.16 of the planted |
 | book, paragraph | D (3, reset) | failed (same) | same | same; visible 0.24 of the planted |
-| book, line | D (4) | passed | D 0.2005, null 0.2086, p 0.94, 262 points | **ne** (power 1.00, visible 0.26 of the planted) |
-| book, line | D (3) | passed | same | **ne** (power 0.90) |
+| book, line | D (4) | passed | D 0.2005, null 0.2086, p 0.94, 262 points | **no** (power 1.00, visible 0.26 of the planted) |
+| book, line | D (3) | passed | same | **no** (power 0.90) |
 | book, ring 2 as output | D (4 / 3) | failed (cleartext 2 of 4) | D 0.2113, null 0.2122, p 0.63 | as main |
-| book, paragraph / line | H (3 against 4) | paragraph failed (reset 3 of 4), line passed | H −0.0033 (p 0.95) / −0.0024 (p 0.37) | slabé (power 0.75 / 0.58); moot without a jump |
-| book | gaps | passed | −0.941, null −0.863, z −4.5, p 1.00 | **ne**: benches cluster, they are not more regular |
-| book | interruption | passed (flag 1–4 seen 4 of 4, z ≈ 15; canon 0 of 4) | 0.075, null −0.349, z 25.7, p 0.001 | **platí**: across a bench the link is weaker than across a bare gallows |
-| four pages, paragraph | D (4 / 3) | failed (quarter 11 of 20, reset 7 of 20) | D 0.2024, null 0.2125, p 0.71, 31 points | nerozhodnuto (power 0.15) |
-| four pages | gaps | passed | −1.012, null −0.938, p 0.76 | ne (power 0.92) |
-| four pages | interruption | failed (flag 0 to 3 of 20) | z 6.7, p 0.001 | nerozhodnuto (check) |
+| book, paragraph / line | H (3 against 4) | paragraph failed (reset 3 of 4), line passed | H −0.0033 (p 0.95) / −0.0024 (p 0.37) | weak (power 0.75 / 0.58); moot without a jump |
+| book | gaps | passed | −0.941, null −0.863, z −4.5, p 1.00 | **no**: benches cluster, they are not more regular |
+| book | interruption | passed (flag 1–4 seen 4 of 4, z ≈ 15; canon 0 of 4) | 0.075, null −0.349, z 25.7, p 0.001 | **holds**: across a bench the link is weaker than across a bare gallows |
+| four pages, paragraph | D (4 / 3) | failed (quarter 11 of 20, reset 7 of 20) | D 0.2024, null 0.2125, p 0.71, 31 points | undecided (power 0.15) |
+| four pages | gaps | passed | −1.012, null −0.938, p 0.76 | no (power 0.92) |
+| four pages | interruption | failed (flag 0 to 3 of 20) | z 6.7, p 0.001 | undecided (check) |
 
 By variants: **(4) next quadrant: ne.** **(3) reset: ne.** At a bench the wheel does not change where it takes pieces from any more than at a bare gallows. **(1) another ring and (2) cleartext: not excluded and indistinguishable from each other.** A bench interrupts the link of units, which fits X from elsewhere without a jump of the state (1, 2). But the reading of the canon `e` X `e`, which the plant "canon" does not model (see Limits), would give the same.
 
@@ -59,9 +59,9 @@ Jumps like the one at f66r.3 are equally frequent around bare gallows: the mean 
 
 **Limits.**
 
-- The plant copies whole items or their cuts. A quadrant is carried only by a piece that stands on the wheel at one place (`dkals`, `otal`); a single letter or a short cut (`e` from `soefchees`) stands in every quadrant. A scribe who takes only letters or short pieces has not been tried and the test would not see a jump: "ne" holds only for a scribe with whole items or large pieces (added by the controller on 1 Nov).
+- The plant copies whole items or their cuts. A quadrant is carried only by a piece that stands on the wheel at one place (`dkals`, `otal`); a single letter or a short cut (`e` from `soefchees`) stands in every quadrant. A scribe who takes only letters or short pieces has not been tried and the test would not see a jump: "no" holds only for a scribe with whole items or large pieces (added by the controller on 1 Nov).
 - The plant knows only a wheel that takes pieces from the ray of the place on the row in the drawn position (70 % of the pieces), 30 % from anywhere and 10 % from the row. The state changes only at a bench and goes on across the end of a line. A scribe whose pieces are not locally bound (takes from the whole wheel regardless of the state) has nothing to show a jump with. But the locality of the manuscript is a third, not zero.
-- In the main run the check formally failed: a scribe with a lone X without a jump shows a small excess of D in the book (0.003 to 0.006), because a bench interrupts a piece, whereas a bare gallows lies inside a piece. The manuscript lies below the null (−0.0008), so below this excess too. A cleanly passed verdict "ne" is given by the line scope.
+- In the main run the check formally failed: a scribe with a lone X without a jump shows a small excess of D in the book (0.003 to 0.006), because a bench interrupts a piece, whereas a bare gallows lies inside a piece. The manuscript lies below the null (−0.0008), so below this excess too. A cleanly passed verdict "no" is given by the line scope.
 - H (3 against 4) takes quadrants in the drawn position. It does not see a planted quarter (Fq 0 of 20, 1 of 4 in the probe), so 3 and 4 are distinguished only through the planted reset. On four pages it is not possible at all.
 - Gaps assume a wheel that turns uniformly (a bench at every transition of a quadrant). A wheel that jumps only on a signal from the plaintext need not give regular gaps.
 - Interruption separates a flag (1 to 4) from a bench that is X inside a piece like a bare gallows. It does not separate it from the canon `e` X `e`, where the neighbours of the bench neighbour `e`, not X. The excess of the manuscript (0.42) is three times the excess of the planted flags (0.14).
