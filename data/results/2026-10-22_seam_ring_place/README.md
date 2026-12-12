@@ -4,23 +4,23 @@
 [rodina]
 id = "seam_ring_place"
 datum = 2026-10-22
-title = "série skriptu scripts/archive/analysis/seam_ring_place.py"
+title = "series of the script scripts/archive/analysis/seam_ring_place.py"
 description = "Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet?"
-zdroj = "série běhů téhož skriptu (scripts/archive/analysis/seam_ring_place.py)"
+zdroj = "series of runs of the same script (scripts/archive/analysis/seam_ring_place.py)"
 listy = ["2026-10-23_seam_ring_place_remotefox", "2026-10-23_seam_ring_place_seeded_remotefox"]
 soubory = ["seam_ring_place_run.txt"]
 verdikt = "ne / s výhradou"
-vysledek = "ne. Test B (pravidlo s klíčem: jedno rozdělení první jednotky na místo) přes 21 vstupů a ruce 23 / 1 / 123: průměrné p proti přeházeným kolům 0,20 až 0,89. Test A (I81, první jednotka položky o krok dál): p proti přeházeným prstencům 0,13 až 0,99. · I154: I75 a I81 v abecedě kola (místo poslední jednotky na prstenci 1, 3, 4 → první jednotka dalšího slova): nic (test B (jedno rozdělení první jednotky na místo, přes 21 vstupů × ruce 23 / 1 / 123): průměrné p proti přeházeným kolům 0,20 až 0,89; test A (I81, položka o krok dál): z vysoké u všech prstenců, ale p proti přeházeným prstencům 0,13 až 0,99 (nejníž prstenec 4, ruka 1, 0,13))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: I75 a I81 v abecedě kola: místo poslední jednotky na prstenci (I154); docs/fakta/fakta.toml I154"
+vysledek = "ne. Test B (a rule with a key: one split of the first unit per place) over 21 inputs and hands 23 / 1 / 123: mean p against shuffled wheels 0.20 to 0.89. Test A (I81, the first unit of the item a step further): p against shuffled rings 0.13 to 0.99. · I154: I75 and I81 in the wheel alphabet (place of the last unit on ring 1, 3, 4 → the first unit of the next word): nothing (test B (one split of the first unit per place, over 21 inputs × hands 23 / 1 / 123): mean p against shuffled wheels 0.20 to 0.89; test A (I81, item a step further): z high for all rings, but p against shuffled rings 0.13 to 0.99 (lowest ring 4, hand 1, 0.13))"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: I75 and I81 in the wheel alphabet: place of the last unit on the ring (I154); docs/fakta/fakta.toml I154"
 fakta = ["I154"]
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-23 | [seam_ring_place_remotefox](2026-10-23_seam_ring_place_remotefox/README.md) | — | — |
 | 2026-10-23 | [seam_ring_place_seeded_remotefox](2026-10-23_seam_ring_place_seeded_remotefox/README.md) | — | — |
 
-Soubory: [seam_ring_place_run.txt](seam_ring_place_run.txt).
+Files: [seam_ring_place_run.txt](seam_ring_place_run.txt).

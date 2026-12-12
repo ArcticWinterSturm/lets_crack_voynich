@@ -3,7 +3,7 @@
 ```toml
 jmeno = "inverse_sieve_check_records"
 datum = 2026-10-24
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "inverse_sieve"
 co = "The inverse sieve: read the MANUSCRIPT back through a machine of the sieve's space without the key, and ask whether the sequence it yields links word to word as a language does (RemoteFox, 24 Oct 202…"
 otazka = "The inverse sieve: read the MANUSCRIPT back through a machine of the sieve's space without the key, and ask whether the sequence it yields links word to word as a language does (RemoteFox, 24 Oct 2026: \"computers do billions of instructions a second, we cannot test one hypothesis for tens of minutes\"; \"just pour the voynich into it and see what comes out\"). The forward sieve (sieve_pool.py) enciphers period texts and compares statistics, ~4 min a machine; this is one pass over the text a machine."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The inverse sieve: read the MANUSCRIPT back through a machine of the sieve's space without the key, and ask whether the sequence it yields links word to word as a language does (RemoteFox, 24 Oct 202…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: `inverse_sieve_check_records.jsonl`.
+Files: `inverse_sieve_check_records.jsonl`.

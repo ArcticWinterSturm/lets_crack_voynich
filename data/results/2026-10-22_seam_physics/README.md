@@ -4,23 +4,23 @@
 [rodina]
 id = "seam_physics"
 datum = 2026-10-22
-title = "série skriptu scripts/archive/analysis/seam_physics.py"
+title = "series of the script scripts/archive/analysis/seam_physics.py"
 description = "The seam as a physical property of the wheel: can the place where the wheel stands after the last piece of a word predict, from the wheel alone (no key, no language), which unit the next word starts…"
-zdroj = "série běhů téhož skriptu (scripts/archive/analysis/seam_physics.py)"
+zdroj = "series of runs of the same script (scripts/archive/analysis/seam_physics.py)"
 listy = ["2026-10-23_seam_physics_remotefox", "2026-10-23_seam_physics_seeded_remotefox"]
 soubory = ["seam_physics_run.txt"]
 verdikt = "ne / s výhradou"
-vysledek = "ne pro paprsek a sousední položku, slabé pro čtvrtinu. Po poslední jednotce slova stojí kolo na položce, která ji nese; další slovo začne první jednotkou položky s ní svázané (paprsek na jiný prstenec, táž čtvrtina, další nebo předchozí položka). Ze 102 pravidel (prstenec × vstup značka / konec / cokoli × vztah) na knize (8 podob a rozdělení rukou, 8 594 až 29 281 dvojic) žádné s p ≤ 0,01 proti rozdaným prstencům; na pěti stránkách jedno v podobě careful a jiné v loose (náhoda čeká 1), nad všemi 19 zamíchanými koly na obou nikde. · I167: Šev jen z kola (po poslední jednotce stojí kolo na položce, další slovo začne položkou na paprsku, ve čtvrtině, vedle): žádné ze 102 pravidel (kniha (8 podob a rozdělení rukou, 8 594 až 29 281 dvojic): 0 pravidel s p ≤ 0,01; 5 stránek: 1 pravidlo v podobě careful a jiné v loose (očekávaná náhoda 1), žádné na obou)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Fyzický šev z geometrie kola (I167); docs/fakta/fakta.toml I167"
+vysledek = "ne for the ray and the neighboring item, slabé for the quadrant. After the last unit of a word the wheel stands on the item that carries it; the next word starts with the first unit of the item tied to it (ray to another ring, the same quadrant, the next or previous item). Of 102 rules (ring × input mark / end / anything × relation) on the book (8 forms and splits of hands, 8,594 to 29,281 pairs) none with p ≤ 0.01 against dealt rings; on five pages one in form careful and another in loose (chance expects 1), above all 19 shuffled wheels on both nowhere. · I167: Seam from the wheel alone (after the last unit the wheel stands on an item, the next word starts with an item on the ray, in the quadrant, next to it): none of the 102 rules (book (8 forms and splits of hands, 8,594 to 29,281 pairs): 0 rules with p ≤ 0.01; 5 pages: 1 rule in form careful and another in loose (expected chance 1), none on both)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Physical seam from the geometry of the wheel (I167); docs/fakta/fakta.toml I167"
 fakta = ["I167"]
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-23 | [seam_physics_remotefox](2026-10-23_seam_physics_remotefox/README.md) | — | — |
 | 2026-10-23 | [seam_physics_seeded_remotefox](2026-10-23_seam_physics_seeded_remotefox/README.md) | — | — |
 
-Soubory: [seam_physics_run.txt](seam_physics_run.txt).
+Files: [seam_physics_run.txt](seam_physics_run.txt).

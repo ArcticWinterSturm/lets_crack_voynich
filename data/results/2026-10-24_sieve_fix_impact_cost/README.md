@@ -3,9 +3,9 @@
 ```toml
 jmeno = "sieve_fix_impact_cost"
 datum = 2026-10-24
-datum_zdroj = "git: commit 59f74055, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 59f74055, which added the oldest file"
 rodina = ""
-co = "Dvě vady síta a měření 2 (I180)"
+co = "Two flaws of the sieve and measure 2 (I180)"
 otazka = "how many of today's survivors each fix cuts, and how many new survivors the neutral nulls could bring."
 mira = "nezapsáno"
 nula = "a sample of the records that reached floors 2+3 (survivors of some hand, and cores cut for every hand): sieve_pool.evaluate again (readback mark, so floors 2+3 run whatever the readback says) with the record's seed and stream (class records: their split streams), the neutral nulls of measure 2; the verdict per hand against the record's. A new survivor = cut for the hand before, passes now."
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/sieve_fix_impact.py"
 skripty = ["scripts/archive/analysis/sieve_fix_impact.py"]
 commit = "59f74055"
 verdikt = "platí"
-vysledek = "platí; měření 1 přeživší nadsazovalo. (1) Čtení zpět porovnávalo buňky, takže klíč 19 písmen složený na méně buněk četl zpět s 0,0; čtenář teď rozlišuje písmena (víc písmen na jedné buňce je víceznačných). (2) Výplně byly slova rukou 2+3, takže při F 0,3 až 0,5 byla polovina „šifry“ rukopis; výplň je teď kus, který kolo napíše pro náhodné písmeno (pravidlo švu volí jen první symbol). Dopad na 13 856 záznamů měření 1, které došly do pater 2+3: čtení zpět na písmenech nechá z přeživších ruky 1 297 z 1 081, ruky 2 732 z 1 638, ruky 3 108 z 215. Neutrální výplně na vzorku přeživších: patra 2+3 projde dál ruka 1 0 z 31, ruka 2 8 z 31 (z toho 5 čte zpět na písmenech), ruka 3 2 ze 3 (0); z jader dřív vyříznutých u všech rukou projde nově ruka 2 11 z 60 (2 čtou zpět). Cena měření 2: řez ~0,4 dne poolu (638 jádro-hodin), doplněk ~21 dní (30 266 jádro-hodin). · I180: Dvě vady síta (čtení zpět na buňkách místo písmen, výplně ze slov rukopisu): měření 1 přeživší nadsazovalo, měření 2 je opravuje (13 856 záznamů měření 1: čtení zpět na písmenech nechá z přeživších ruky 1 / 2 / 3 297 z 1 081, 732 z 1 638, 108 z 215; neutrální výplně (vzorek): patra 2+3 projde dál 0 z 31 / 8 z 31 / 2 ze 3; cena měření 2: řez ~0,4 dne, doplněk ~21 dní)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Dvě vady síta a měření 2 (I180); docs/fakta/fakta.toml I180"
+vysledek = "platí; measure 1 overstated the survivors. (1) Readback compared cells, so a key of 19 letters composed onto fewer cells read back with 0.0; the reader now distinguishes letters (more letters on one cell are ambiguous). (2) The fillers were words of hands 2+3, so at F 0.3 to 0.5 half of the \"cipher\" was the manuscript; the filler is now a piece that the wheel writes for a random letter (the rule of the seam chooses only the first symbol). Impact on the 13,856 records of measure 1 that reached floors 2+3: readback on letters leaves of the survivors hand 1 297 of 1,081, hand 2 732 of 1,638, hand 3 108 of 215. Neutral fillers on a sample of survivors: floors 2+3 are still passed by hand 1 0 of 31, hand 2 8 of 31 (of which 5 read back on letters), hand 3 2 of 3 (0); of the cores previously cut at all hands hand 2 newly passes 11 of 60 (2 read back). Cost of measure 2: cut ~0.4 day of the pool (638 core-hours), complement ~21 days (30,266 core-hours). · I180: Two flaws of the sieve (readback on cells instead of letters, fillers from the words of the manuscript): measure 1 overstated the survivors, measure 2 corrects them (13,856 records of measure 1: readback on letters leaves of the survivors hands 1 / 2 / 3 297 of 1,081, 732 of 1,638, 108 of 215; neutral fillers (sample): floors 2+3 still passed by 0 of 31 / 8 of 31 / 2 of 3; cost of measure 2: cut ~0.4 day, complement ~21 days)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Two flaws of the sieve and measure 2 (I180); docs/fakta/fakta.toml I180"
 fakta = ["I180"]
 soubory = ["sieve_fix_impact_cost_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Dvě vady síta a měření 2 (I180)
+Two flaws of the sieve and measure 2 (I180)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [sieve_fix_impact_cost_run.txt](sieve_fix_impact_cost_run.txt).
+Files: [sieve_fix_impact_cost_run.txt](sieve_fix_impact_cost_run.txt).

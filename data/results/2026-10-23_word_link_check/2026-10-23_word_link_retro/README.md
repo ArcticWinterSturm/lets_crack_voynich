@@ -3,9 +3,9 @@
 ```toml
 jmeno = "word_link_retro"
 datum = 2026-10-23
-datum_zdroj = "git: commit b93c1d0a, který přidal nejstarší soubor"
+datum_zdroj = "git: commit b93c1d0a, which added the oldest file"
 rodina = "word_link_check"
-co = "Vazba slovo → slovo na rukopisu a zpětně (I163)"
+co = "Word → word link on the manuscript and backwards (I163)"
 otazka = "(check) does the link fall with the decipherment going wrong, and is it ~0 at 0 %? Does the guard call periodic goulash degenerate and real languages language? (manuscript) is the link of the manuscript's words ~0, on the five pages and the whole book? (retro) do the readings of the finished brute force runs have a link, and of what class?"
 mira = "word_link.judge: excess of the observed MI over the in-line permutation (DRAWS draws) for whole words, their inner part (edges off: they carry the seam), length, the TOP words + other; diversity; the band of the period languages of the same shape; the class degenerate / garbage / language / none."
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/word_link_check.py"
 skripty = ["scripts/archive/analysis/word_link_check.py"]
 commit = "b93c1d0a"
 verdikt = "slabé / s výhradou"
-vysledek = "slabé. Pět stránek (f66r, f49v, f58r, f85r1, f85r2) proti švové nule ~0 (slovo −0,034, vnitřek +0,014, jádro +0,035 bitu). Celá kniha (32 819 slov) je nad švovou nulou (slovo +0,039, z 6,4; vnitřek +0,069, z 10,1; délka +0,011, z 15,0), ale jen zlomek dobových jazyků (celá slova +0,09 až +0,65) a nese to délka slov a mělký šev: jádro bez dvou krajních jednotek spadne na +0,011, šev tedy sahá dvě jednotky do slova. Třída `language` u celé knihy stojí na nule přeházení v řádku, kterou šev rozbíjí; na stejné špatné nule stálo i Rosettino +0,087 (šifrový text proti přeházení na stránce). Zpětně: 17 čtení rukopisu lamači (15 starých, 2 nejlepší programy s3b nově přežíhané) `degenerate`, 6 dalších čtení `lamac_hruba_read` 6 z 6 `degenerate`; 18 140 záznamů hruby s3c pod v54 (1 325 checkpointů) všechny `degenerate`. Zisk dvou přežíhaných programů s3b se nezopakoval. · I163: Rukopis pod `word_link` (ZL přes kanon): 5 stránek ~0, celá kniha nad švovou nulou jen slabě, nese ji délka slov a mělký šev; všechna dosavadní čtení rukopisu lamači jsou `degenerate` (5 stránek proti švové nule: slovo −0,034 (z −1,9), vnitřek +0,014, jádro +0,035; celá kniha (32 819 slov): slovo +0,039 (z 6,4), vnitřek +0,069 (z 10,1), jádro +0,011, délka +0,011 (z 15,0) proti jazykům celá slova +0,09 až +0,65; zpětně 17 čtení rukopisu (15 starých, 2 nově přežíhané nejlepší programy s3b) `degenerate`, 6 dalších čtení 6 z 6 `degenerate`; 18 140 záznamů hruby s3c pod v54 (1 325 checkpointů) všechny `degenerate`)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Vazba slovo → slovo na rukopisu a zpětně (I163); docs/fakta/fakta.toml I163"
+vysledek = "slabé. Five pages (f66r, f49v, f58r, f85r1, f85r2) against the seam null ~0 (word −0.034, inside +0.014, core +0.035 bit). The whole book (32,819 words) is above the seam null (word +0.039, z 6.4; inside +0.069, z 10.1; length +0.011, z 15.0), but only a fraction of period languages (whole words +0.09 to +0.65) and it is carried by the word length and the shallow seam: the core without the two edge units drops to +0.011, so the seam reaches two units into the word. The class `language` for the whole book stands on the null of shuffling in the line, which the seam breaks; Rosetta's +0.087 stood on the same bad null (ciphertext against shuffling on the page). Backwards: 17 readings of the manuscript by crackers (15 old, 2 best programs s3b newly re-annealed) `degenerate`, 6 further readings `lamac_hruba_read` 6 of 6 `degenerate`; 18,140 records of brute force s3c under v54 (1,325 checkpoints) all `degenerate`. The gain of the two re-annealed programs s3b did not repeat. · I163: The manuscript under `word_link` (ZL through the canon): 5 pages ~0, the whole book above the seam null only weakly, carried by the word length and the shallow seam; all readings of the manuscript by crackers so far are `degenerate` (5 pages against the seam null: word −0.034 (z −1.9), inside +0.014, core +0.035; whole book (32,819 words): word +0.039 (z 6.4), inside +0.069 (z 10.1), core +0.011, length +0.011 (z 15.0) against languages whole words +0.09 to +0.65; backwards 17 readings of the manuscript (15 old, 2 newly re-annealed best programs s3b) `degenerate`, 6 further readings 6 of 6 `degenerate`; 18,140 records of brute force s3c under v54 (1,325 checkpoints) all `degenerate`)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Word → word link on the manuscript and backwards (I163); docs/fakta/fakta.toml I163"
 fakta = ["I163"]
 soubory = ["word_link_retro_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Vazba slovo → slovo na rukopisu a zpětně (I163)
+Word → word link on the manuscript and backwards (I163)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [word_link_retro_run.txt](word_link_retro_run.txt).
+Files: [word_link_retro_run.txt](word_link_retro_run.txt).

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "line_start_state_seeded"
 datum = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1cf09888, which added the oldest file"
 rodina = "line_start_state"
 co = "The setting of a line from its start: can a reader who opens the book anywhere learn the wheel's setting at the start of a line from the text?"
 otazka = "does the first unit of a line (or the extra glyph in front of its first word, I99, the letters layer of corpus.py) carry information about the REST of the line beyond what the seam and the place in the line give? A line written from one setting fixed by its start ties its first unit to the pieces of all its words."
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/line_start_state.py"
 skripty = ["scripts/archive/analysis/line_start_state.py"]
 commit = "1cf09888"
 verdikt = "s výhradou"
-vysledek = "I159: První znak řádku nese stav pro zbytek řádku: v rukou 1 a 2 slabě, v ruce 3 ne (jednotky slov 3 a dál nad nulou švu: ruka 1 +0,0045 až +0,0056 bitu (z 3,4 až 4,5), ruka 2 +0,0071 až +0,0079 (z 5,3 až 6,6), ruka 3 +0,0005 až +0,0017 (z 0,4 až 1,5); se čteními RemoteFoxe ruka 1 +0,0044 až +0,0056, jinak stejně; nad nulou stránky i oběma zároveň drží; síla pětina až dvě pětiny zasazeného indikátoru (+0,0207))"
+vysledek = "I159: The first sign of a line carries state for the rest of the line: weakly in hands 1 and 2, not in hand 3 (units of words 3 onward above the seam null: hand 1 +0.0045 to +0.0056 bit (z 3.4 to 4.5), hand 2 +0.0071 to +0.0079 (z 5.3 to 6.6), hand 3 +0.0005 to +0.0017 (z 0.4 to 1.5); with RemoteFox's readings hand 1 +0.0044 to +0.0056, otherwise the same; above the null of the page and both at once it holds; strength a fifth to two fifths of the planted indicator (+0.0207))"
 zdroj_vysledku = "docs/fakta/fakta.toml I159"
 fakta = ["I159"]
 soubory = ["line_start_state_seeded_run.txt"]
@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 The setting of a line from its start: can a reader who opens the book anywhere learn the wheel's setting at the start of a line from the text?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [line_start_state_seeded_run.txt](line_start_state_seeded_run.txt).
+Files: [line_start_state_seeded_run.txt](line_start_state_seeded_run.txt).

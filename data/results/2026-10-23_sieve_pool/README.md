@@ -12,9 +12,9 @@ soubory = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-23 | [sieve_pool_check](2026-10-23_sieve_pool_check/README.md) | kontrola prošla, cena je známá / rozhodnutí remotefoxe 23. 10 / kontrola prošla / platí | I168, I181 |
 | 2026-10-23 | [sieve_pool_check_3lang](2026-10-23_sieve_pool_check_3lang/README.md) | — | — |

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "quarter_automaton_remotefox"
 datum = 2026-10-23
-datum_zdroj = "git: commit a686b759, který přidal nejstarší soubor"
+datum_zdroj = "git: commit a686b759, which added the oldest file"
 rodina = "quarter_automaton"
 co = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open)."
 otazka = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open). The row is the same in every quarter except place 9: quarters 1 and 2 hold `f`, 3 and 4 hold `p`, so `f` / `p` in the text may be the visible half of the state (1-2 vs 3-4). Scope (RemoteFox, 22 Oct): only the pages f66r, f49v, f58r, f85r1, f85r2, each alone and the five together; the rest of the manuscript is not measured. A page is one hand."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open).
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [quarter_automaton_remotefox_run.txt](quarter_automaton_remotefox_run.txt).
+Files: [quarter_automaton_remotefox_run.txt](quarter_automaton_remotefox_run.txt).

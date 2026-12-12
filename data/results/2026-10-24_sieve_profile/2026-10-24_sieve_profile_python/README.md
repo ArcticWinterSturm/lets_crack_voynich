@@ -3,7 +3,7 @@
 ```toml
 jmeno = "sieve_profile_python"
 datum = 2026-10-24
-datum_zdroj = "git: commit 5a2c1635, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 5a2c1635, which added the oldest file"
 rodina = "sieve_profile"
 co = "Where the time of the sieve (sieve_pool.py, l2x / l2xd) goes, on real cores."
 otazka = "which parts of a core's run cost what: floor 1, the readback, and in floors 2+3 the walk (the text of the machine with the scribe, sieve_axes.generate), every measure step of sieve_targets.Lazy (its own time without the burns), the burns (draws of steps not measured, sieve_targets.burn), the free groups."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Where the time of the sieve (sieve_pool.py, l2x / l2xd) goes, on real cores.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [sieve_profile_python.json](sieve_profile_python.json).
+Files: [sieve_profile_python.json](sieve_profile_python.json).

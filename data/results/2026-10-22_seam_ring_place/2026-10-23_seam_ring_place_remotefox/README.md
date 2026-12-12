@@ -3,7 +3,7 @@
 ```toml
 jmeno = "seam_ring_place_remotefox"
 datum = 2026-10-23
-datum_zdroj = "git: commit a686b759, který přidal nejstarší soubor"
+datum_zdroj = "git: commit a686b759, which added the oldest file"
 rodina = "seam_ring_place"
 co = "Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet?"
 otazka = "Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet? I75 and I81 again in the canon, and the key-free side of a rule of turns whose input is a ring other than the row (RemoteFox 22 Oct 2026: s and the a family are on the wheel; \"prevword does not turn after them\" is our model, input and output on the row of seventeen, not the wheel)."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Does the place of a word's last unit on a ring of f57v tell the first unit of the next word, read in the wheel's alphabet?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [seam_ring_place_remotefox_run.txt](seam_ring_place_remotefox_run.txt).
+Files: [seam_ring_place_remotefox_run.txt](seam_ring_place_remotefox_run.txt).

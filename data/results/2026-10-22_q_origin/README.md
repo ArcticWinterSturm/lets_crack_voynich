@@ -4,24 +4,24 @@
 [rodina]
 id = "q_origin"
 datum = 2026-10-22
-title = "série skriptu scripts/analysis/q/q_origin.py"
+title = "series of the script scripts/analysis/q/q_origin.py"
 description = "Where does the scribe get q at the start of a word?"
-zdroj = "série běhů téhož skriptu (scripts/analysis/q/q_origin.py)"
+zdroj = "series of runs of the same script (scripts/analysis/q/q_origin.py)"
 listy = ["2026-10-23_q_origin_remotefox", "2026-10-23_q_origin_seeded", "2026-10-23_q_origin_seeded_remotefox"]
 soubory = ["q_origin_run.txt"]
 verdikt = "`q` není volná předpona / platí"
-vysledek = "`q` není volná předpona. Na pěti stránkách (f66r, f49v, f58r, f85r1, f85r2; 441 slov na `o`) `q` závisí na konci předchozího slova (0,111 bitu, p < 0,003; po `-y` 61 % slov `q o` proti 35 % slov `o`) a na jednotce za `o` (0,214 bitu; `q o k` 79, `q o t` 36, `q o p` 9 proti `o t` 97, `o l` 62, `o k` 54, `o r` 27; `q o l` a `q o r` skoro nikdy). Šev tedy jde přes `q`. Značka nastavení, pravidlo a vazba na slovo se na této velikosti rozlišit nedají. · I160: `q` na začátku slova není volná předpona: závisí na konci předchozího slova (šev jde přes `q`) a na jednotce za `o` (5 stránek, 441 slov na `o`: konec slova před 0,111 bitu, p < 0,003 (po `-y` 61 % slov `q o` proti 35 % `o`); jednotka za `o` 0,214 bitu (`q o k` 79, `q o t` 36, `q o l`/`q o r` skoro nikdy proti `o l` 62, `o r` 27))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Odkud `q` na začátku slova (I160); docs/fakta/fakta.toml I160"
+vysledek = "`q` is not a free prefix. On five pages (f66r, f49v, f58r, f85r1, f85r2; 441 words on `o`) `q` depends on the end of the previous word (0.111 bit, p < 0.003; after `-y` 61 % of words `q o` against 35 % of words `o`) and on the unit after `o` (0.214 bit; `q o k` 79, `q o t` 36, `q o p` 9 against `o t` 97, `o l` 62, `o k` 54, `o r` 27; `q o l` and `q o r` almost never). So the seam goes through `q`. Setting mark, rule and word link cannot be told apart at this size. · I160: `q` at the start of a word is not a free prefix: it depends on the end of the previous word (the seam goes through `q`) and on the unit after `o` (5 pages, 441 words on `o`: word ending before 0.111 bit, p < 0.003 (after `-y` 61 % of words `q o` against 35 % `o`); unit after `o` 0.214 bit (`q o k` 79, `q o t` 36, `q o l`/`q o r` almost never against `o l` 62, `o r` 27))"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Where `q` at the start of a word comes from (I160); docs/fakta/fakta.toml I160"
 fakta = ["I160"]
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-23 | [q_origin_remotefox](2026-10-23_q_origin_remotefox/README.md) | — | — |
 | 2026-10-23 | [q_origin_seeded](2026-10-23_q_origin_seeded/README.md) | — | — |
 | 2026-10-23 | [q_origin_seeded_remotefox](2026-10-23_q_origin_seeded_remotefox/README.md) | — | — |
 
-Soubory: [q_origin_run.txt](q_origin_run.txt).
+Files: [q_origin_run.txt](q_origin_run.txt).

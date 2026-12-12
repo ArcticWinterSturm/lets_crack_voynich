@@ -3,7 +3,7 @@
 ```toml
 jmeno = "sieve_readback_survivors"
 datum = 2026-10-22
-datum_zdroj = "git: commit 1fe1a020, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1fe1a020, which added the oldest file"
 rodina = "sieve_readback"
 co = "Readback: can the owner of the book read a machine's text back, unambiguously, with the wheel in his hand?"
 otazka = "a reader who knows the wheel, the program, the key and the setting (the turn at the start of a line, the page's turn, the indicator) gets a text of the machine; does he cut every word into the pieces of the wheel and get the plain letters (the cells of the key) back in one way, deciding each piece with a short look ahead?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Readback: can the owner of the book read a machine's text back, unambiguously, with the wheel in his hand?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [sieve_readback_survivors.txt](sieve_readback_survivors.txt).
+Files: [sieve_readback_survivors.txt](sieve_readback_survivors.txt).

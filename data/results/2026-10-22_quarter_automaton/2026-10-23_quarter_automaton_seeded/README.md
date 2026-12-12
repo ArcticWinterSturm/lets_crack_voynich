@@ -3,7 +3,7 @@
 ```toml
 jmeno = "quarter_automaton_seeded"
 datum = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1cf09888, which added the oldest file"
 rodina = "quarter_automaton"
 co = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open)."
 otazka = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open). The row is the same in every quarter except place 9: quarters 1 and 2 hold `f`, 3 and 4 hold `p`, so `f` / `p` in the text may be the visible half of the state (1-2 vs 3-4). Scope (RemoteFox, 22 Oct): only the pages f66r, f49v, f58r, f85r1, f85r2, each alone and the five together; the rest of the manuscript is not measured. A page is one hand."
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/quarter_automaton.py"
 skripty = ["scripts/archive/analysis/quarter_automaton.py"]
 commit = "1cf09888"
 verdikt = "s výhradou"
-vysledek = "I166: Střed kola jako automat nad čtyřmi čtvrtinami (f/p jako půlka stavu, HMM 4 čtvrtin, nápisy jako podmínky Mealy, přítok do čtvrtiny 1): na pěti stránkách ne nebo nerozlišitelné; automat zůstává osou síta (f/p (81 výskytů) nerozlišitelné na všech stránkách; HMM: pravé kolo 7., 8. a 11. z 20 (jednotka, slovo, řádek); Mealy p 0,092 (5 stránek; čtení RemoteFoxe 0,089); vysoký znak K/FP/T v buňce nad švovou nulou z +12,5 (+13,0), pořadí po řádku ne; přítok do 1 (normováno obsazeností) rukopis 20., 18. a 11. z 20)"
+vysledek = "I166: The center of the wheel as an automaton over four quadrants (f/p as half of the state, HMM of 4 quadrants, inscriptions as conditions of Mealy, inflow into quadrant 1): on five pages no or indistinguishable; the automaton stays an axis of the sieve (f/p (81 occurrences) indistinguishable on all pages; HMM: true wheel 7th, 8th and 11th of 20 (unit, word, line); Mealy p 0.092 (5 pages; RemoteFox's readings 0.089); gallows K/FP/T in the cell above the seam null from +12.5 (+13.0), order by line no; inflow into 1 (normalized by occupancy) manuscript 20th, 18th and 11th of 20)"
 zdroj_vysledku = "docs/fakta/fakta.toml I166"
 fakta = ["I166"]
 soubory = ["quarter_automaton_seeded_run.txt"]
@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open).
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [quarter_automaton_seeded_run.txt](quarter_automaton_seeded_run.txt).
+Files: [quarter_automaton_seeded_run.txt](quarter_automaton_seeded_run.txt).

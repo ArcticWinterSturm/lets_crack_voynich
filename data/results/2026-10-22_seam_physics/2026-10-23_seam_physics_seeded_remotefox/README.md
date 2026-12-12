@@ -3,7 +3,7 @@
 ```toml
 jmeno = "seam_physics_seeded_remotefox"
 datum = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1cf09888, which added the oldest file"
 rodina = "seam_physics"
 co = "The seam as a physical property of the wheel: can the place where the wheel stands after the last piece of a word predict, from the wheel alone (no key, no language), which unit the next word starts…"
 otazka = "The seam as a physical property of the wheel: can the place where the wheel stands after the last piece of a word predict, from the wheel alone (no key, no language), which unit the next word starts with? (RemoteFox, 22 Oct 2026: \"the seam will surely be some physical property of how it is used\"; then the first unit of a word is, at least in part, an imprint of the wheel's position, a state marker at word_first, and the seam table is predictable from the wheel.)"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The seam as a physical property of the wheel: can the place where the wheel stands after the last piece of a word predict, from the wheel alone (no key, no language), which unit the next word starts…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [seam_physics_seeded_remotefox_run.txt](seam_physics_seeded_remotefox_run.txt).
+Files: [seam_physics_seeded_remotefox_run.txt](seam_physics_seeded_remotefox_run.txt).

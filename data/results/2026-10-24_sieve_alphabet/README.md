@@ -4,17 +4,17 @@
 [rodina]
 id = "sieve_alphabet"
 datum = 2026-10-24
-title = "série skriptu scripts/archive/analysis/sieve_alphabet.py"
+title = "series of the script scripts/archive/analysis/sieve_alphabet.py"
 description = "The plain alphabet shrunk to the number of cells, an axis of the sieve (RemoteFox, 24 Oct 2026, approved the axis; the merges and their order are the agent's)."
-zdroj = "série běhů téhož skriptu (scripts/archive/analysis/sieve_alphabet.py)"
+zdroj = "series of runs of the same script (scripts/archive/analysis/sieve_alphabet.py)"
 listy = ["2026-10-24_sieve_alphabet_check", "2026-10-24_sieve_alphabet_letters", "2026-10-24_sieve_alphabet_regress"]
 soubory = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-24 | [sieve_alphabet_check](2026-10-24_sieve_alphabet_check/README.md) | platí | I185 |
 | 2026-10-24 | [sieve_alphabet_letters](2026-10-24_sieve_alphabet_letters/README.md) | platí | I185 |

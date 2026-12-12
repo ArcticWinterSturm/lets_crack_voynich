@@ -4,9 +4,9 @@
 [rodina]
 id = "sieve_targets"
 datum = 2026-10-22
-title = "série skriptu scripts/archive/analysis/sieve_targets.py"
+title = "series of the script scripts/archive/analysis/sieve_targets.py"
 description = "The targets of the sieve of machines (catalog of conditions, 22 Oct 2026, M1 to M27): every fixed finding that can be measured on a generated text, measured on the manuscript in ONE alphabet that a m…"
-zdroj = "série běhů téhož skriptu (scripts/archive/analysis/sieve_targets.py)"
+zdroj = "series of runs of the same script (scripts/archive/analysis/sieve_targets.py)"
 listy = ["2026-10-23_sieve_targets_bench_e", "2026-10-23_sieve_targets_m28", "2026-10-26_sieve_targets_remotefox"]
 soubory = ["sieve_targets_run.txt"]
 verdikt = ""
@@ -16,12 +16,12 @@ fakta = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-23 | [sieve_targets_bench_e](2026-10-23_sieve_targets_bench_e/README.md) | rozhodnutí remotefoxe 23. 10 / s výhradou / platí | I173, I175 |
 | 2026-10-23 | [sieve_targets_m28](2026-10-23_sieve_targets_m28/README.md) | — | — |
 | 2026-10-26 | [sieve_targets_remotefox](2026-10-26_sieve_targets_remotefox/README.md) | — | — |
 
-Soubory: [sieve_targets_run.txt](sieve_targets_run.txt).
+Files: [sieve_targets_run.txt](sieve_targets_run.txt).

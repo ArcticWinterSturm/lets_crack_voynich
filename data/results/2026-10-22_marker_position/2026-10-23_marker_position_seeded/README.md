@@ -3,7 +3,7 @@
 ```toml
 jmeno = "marker_position_seeded"
 datum = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1cf09888, which added the oldest file"
 rodina = "marker_position"
 co = "Setting markers in the manuscript: is a unit at a fixed place of the line or word written by the scribe as a mark of the wheel's setting rather than by the wheel?"
 otazka = "for each position P (line_first: the first unit of a line; word_first: the first unit of a word that has a word before it in the line; word_last: the last unit of a word of two or more units) two things: (a) independence of the PREVIOUS context: I(X; previous), X the unit at P; (b) the marker determines what FOLLOWS: I(X; following). A pseudorandom marker: (a) about zero AND (b) above zero. A state marker: (a) above zero (the state it copies came from what was written before) and (b) above zero. Text without a marker: both as the language and the machine give, i.e. (a) and (b) above zero in a text with word structure. So the test separates \"pseudorandom\" from \"state or no marker\"; state and…"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/marker_position.py"
 skripty = ["scripts/archive/analysis/marker_position.py"]
 commit = "1cf09888"
 verdikt = "s výhradou"
-vysledek = "I165: Značka nastavení (znak, který kolo nenapíše, jen nastaví): žádná poloha není pseudonáhodná značka; první a poslední znak slova jsou na pěti stránkách „řízené“ (stav, nebo žádná značka, nerozlišitelné), první znak řádku rozlišitelný až s 30 planty a nese jen zbytek prvního slova (nejspíš stavba slova, nerozhodnuto) (5 stránek dohromady: word_first a word_last rozlišitelné, `driven` 12 z 12 čtení; line_first s 30 planty rozlišitelné (síla 90 / 91 %), rukopis pseudonáhodně 8 z 12 čtení (ZL) / 7 z 12 (čtení RemoteFoxe), nese jen `rest_w1` (dřív s 20 planty nerozlišitelné, kontrola 78 %); síto (200 strojů, patra 1 až 3): bez značky projde 15, s některou značkou 31 (18 nových), nejvíc line_first pseudonáhodná 23 a stavová 17, word_last stavová 0)"
+vysledek = "I165: Setting mark (a sign that the wheel does not write, it only sets): no place is a pseudorandom mark; the first and last sign of a word are \"driven\" on five pages (state, or no mark, indistinguishable), the first sign of a line is distinguishable only with 30 plants and is carried only by the rest of the first word (most likely the construction of the word, nerozhodnuto) (5 pages together: word_first and word_last distinguishable, `driven` 12 of 12 readings; line_first with 30 plants distinguishable (strength 90 / 91 %), the manuscript pseudorandom in 8 of 12 readings (ZL) / 7 of 12 (RemoteFox's readings), carried only by `rest_w1` (before with 20 plants indistinguishable, check 78 %); sieve (200 machines, floors 1 to 3): 15 pass without a mark, 31 with some mark (18 new), most line_first pseudorandom 23 and state 17, word_last state 0)"
 zdroj_vysledku = "docs/fakta/fakta.toml I165"
 fakta = ["I165"]
 soubory = ["marker_position_seeded_run.txt"]
@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 Setting markers in the manuscript: is a unit at a fixed place of the line or word written by the scribe as a mark of the wheel's setting rather than by the wheel?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [marker_position_seeded_run.txt](marker_position_seeded_run.txt).
+Files: [marker_position_seeded_run.txt](marker_position_seeded_run.txt).

@@ -3,9 +3,9 @@
 ```toml
 jmeno = "word_link_sieve"
 datum = 2026-10-23
-datum_zdroj = "git: commit b93c1d0a, který přidal nejstarší soubor"
+datum_zdroj = "git: commit b93c1d0a, which added the oldest file"
 rodina = "word_link_check"
-co = "Vazba slovo → slovo (`word_link`) jako míra čteného textu (I162)"
+co = "Word → word link (`word_link`) as a measure of read text (I162)"
 otazka = "(check) does the link fall with the decipherment going wrong, and is it ~0 at 0 %? Does the guard call periodic goulash degenerate and real languages language? (manuscript) is the link of the manuscript's words ~0, on the five pages and the whole book? (retro) do the readings of the finished brute force runs have a link, and of what class?"
 mira = "word_link.judge: excess of the observed MI over the in-line permutation (DRAWS draws) for whole words, their inner part (edges off: they carry the seam), length, the TOP words + other; diversity; the band of the period languages of the same shape; the class degenerate / garbage / language / none."
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/word_link_check.py"
 skripty = ["scripts/archive/analysis/word_link_check.py"]
 commit = "b93c1d0a"
 verdikt = "platí"
-vysledek = "platí jako míra stavu, ne klíče. Vzájemná informace sousedních slov v řádku (celá slova, vnitřek bez krajních jednotek, jádro bez dvou, délka, top 20 slov, předvídatelnost dalšího slova) nad nulou na témž textu: přeházení slov v řádku, nebo švová nula (každé slovo vyměněné za slovo se stejnými okraji). Pojistka třídí čtení proti pásmu 9 dobových jazyků téhož tvaru: `degenerate` (pod pásmem rozmanitosti, kaše z pár slov), `garbage` (nad pásmem, cyklus), `language`, `none`. Na 23 zasazených strojích síta klesá podíl `language` se správností čtení: plný klíč 21, polovina 9, čtvrtina 8, nic 5; klíč 0 % při pravém stavu dá zase 21 (přejmenování písmen vazbu nemění), stav 0 % při pravém klíči 5. Míra tedy pozná, že stav a otočení sedí, ale klíč ne. Přirozená slova jazyků vyjdou `language` ve 23 z 27, guláš z půlek slov (písmena přeřezaná na délky slov rukopisu) jen v 5 z 27: jazyk rozsekaný jinak než po slovech míra neprozradí. Do síta: M28 (vnitřek proti švové nule) zasazené stroje 23 z 23 ve 100 % tahů, řeže 13 ze 102 náhodných strojů (hlavně jednotka slovo) → do příští kontroly síta ano; M28c (jádro) kontrolou neprošla (30 až 100 %); M28w (celá slova) řeže 2 ze 102 jako M13, nic navíc. · I162: Vazba slovo → další slovo v řádku (`word_link`: celá slova, vnitřek bez krajních jednotek, jádro, délka, top 20, předvídatelnost; nula přeházení v řádku nebo švová; pojistka `degenerate` / `garbage` / `language` / `none` proti pásmu dobových jazyků) jako míra čteného textu funguje, ale je…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Vazba slovo → slovo (`word_link`) jako míra čteného textu (I162); docs/fakta/fakta.toml I162"
+vysledek = "platí as a measure of state, not of the key. The mutual information of neighboring words in a line (whole words, inside without the edge units, core without two, length, top 20 words, predictability of the next word) above the null on the same text: shuffling of words in the line, or the seam null (every word replaced by a word with the same edges). A safeguard sorts the readings against the band of 9 period languages of the same shape: `degenerate` (below the band of variety, mush of a few words), `garbage` (above the band, a cycle), `language`, `none`. On 23 planted machines of the sieve the share of `language` falls with the correctness of the reading: full key 21, half 9, quarter 8, nothing 5; key 0 % with the true state gives 21 again (renaming the letters does not change the link), state 0 % with the true key 5. So the measure recognizes that state and turn fit but the key does not. Natural words of languages come out `language` in 23 of 27, a goulash of half-words (letters cut to the lengths of the words of the manuscript) in only 5 of 27: a language chopped otherwise than by words is not betrayed by the measure. Into the sieve: M28 (inside against the seam null) planted machines 23 of 23 in 100 % of draws, cuts 13 of 102 random machines (mainly the unit word) → into the next check of the sieve yes; M28c (core) failed the check (30 to 100 %); M28w (whole words) cuts 2 of 102 like M13, nothing extra. · I162: Word → next word link in a line (`word_link`: whole words, inside without the edge units, core, length, top 20, predictability; null shuffling in the line or the seam null; safeguard `degenerate` / `garbage` / `language` / `none` against the band of period languages) as a measure of read text works, but is…"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Word → word link (`word_link`) as a measure of read text (I162); docs/fakta/fakta.toml I162"
 fakta = ["I162"]
 soubory = ["word_link_sieve_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Vazba slovo → slovo (`word_link`) jako míra čteného textu (I162)
+Word → word link (`word_link`) as a measure of read text (I162)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [word_link_sieve_run.txt](word_link_sieve_run.txt).
+Files: [word_link_sieve_run.txt](word_link_sieve_run.txt).

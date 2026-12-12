@@ -3,9 +3,9 @@
 ```toml
 jmeno = "sieve_profile_native"
 datum = 2026-10-24
-datum_zdroj = "git: commit d848327e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit d848327e, which added the oldest file"
 rodina = "sieve_profile"
-co = "Síto zrychlené, verdikty bit po bitu (I177)"
+co = "Sieve sped up, verdicts bit by bit (I177)"
 otazka = "which parts of a core's run cost what: floor 1, the readback, and in floors 2+3 the walk (the text of the machine with the scribe, sieve_axes.generate), every measure step of sieve_targets.Lazy (its own time without the burns), the burns (draws of steps not measured, sieve_targets.burn), the free groups."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/sieve_profile.py"
 skripty = ["scripts/archive/sieve_profile.py"]
 commit = "d848327e"
 verdikt = "platí"
-vysledek = "platí. (1) Jádra slepá k řidiči otočení (`sieve_axes.rule_blind`: 6 108 z 21 504 tříd program × buňka × automat, 28,4 % jader, 76 % jádro-sekund řezu `l2x`) píšou pod každým pravidlem týž text, takže se třída počítá jednou (prostor `l2xd`). (2) Patra 2+3 měří text jen do první padlé podmínky a přeskočené losy „spálí“, takže verdikt, pády a značky jsou jako plné měření; na 8 jádrech 2 258 → 958 s (−58 %). (3) Dvojčata programů (výstup obloukem na týž prstenec = paprsek, na sousední = projekce; 42 ze 192 programů délky 2) se nepouštějí, berou záznam dvojčete; přejmenování znaků jako symetrie neplatí. (4) Nativní jádro v C (chůze, čtení zpět, spálení losů, M1 M2 M3a M3y M9e M9a M14 M28; generátor = MT19937 Pythonu, `-ffp-contract=off`, `log2` z libm) pro x86_64 i aarch64, shodné s Pythonem bit po bitu; patra 2+3 221 → 28 ms na text (×7,9), přehrané úlohy ×5,7 až ×7,1. Profil v Pythonu: chůze 39 %, M1 27 %, spálení 14 %, M14 5 %."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Síto zrychlené, verdikty bit po bitu (I177)"
+vysledek = "platí. (1) Cores blind to the driver of the turn (`sieve_axes.rule_blind`: 6,108 of 21,504 classes program × cell × automaton, 28.4 % of cores, 76 % of core-seconds of the cut `l2x`) write the same text under every rule, so the class is counted once (space `l2xd`). (2) Floors 2+3 measure the text only up to the first failed condition and skipped draws are \"burnt\", so the verdict, the failures and the marks are as in a full measurement; on 8 cores 2,258 → 958 s (−58 %). (3) Twins of programs (output by an arc onto the same ring = ray, onto a neighboring one = projection; 42 of 192 programs of length 2) are not run, they take the record of the twin; renaming of signs does not hold as a symmetry. (4) Native core in C (walk, readback, burning of draws, M1 M2 M3a M3y M9e M9a M14 M28; generator = MT19937 of Python, `-ffp-contract=off`, `log2` from libm) for x86_64 and aarch64, identical to Python bit by bit; floors 2+3 221 → 28 ms per text (×7.9), replayed jobs ×5.7 to ×7.1. Profile in Python: walk 39 %, M1 27 %, burning 14 %, M14 5 %."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Sieve sped up, verdicts bit by bit (I177)"
 fakta = []
 soubory = ["sieve_profile_native.json", "sieve_profile_native_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Síto zrychlené, verdikty bit po bitu (I177)
+Sieve sped up, verdicts bit by bit (I177)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [sieve_profile_native.json](sieve_profile_native.json), [sieve_profile_native_run.txt](sieve_profile_native_run.txt).
+Files: [sieve_profile_native.json](sieve_profile_native.json), [sieve_profile_native_run.txt](sieve_profile_native_run.txt).

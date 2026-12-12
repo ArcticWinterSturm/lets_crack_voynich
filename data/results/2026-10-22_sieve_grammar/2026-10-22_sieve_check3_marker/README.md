@@ -3,7 +3,7 @@
 ```toml
 jmeno = "sieve_check3_marker"
 datum = 2026-10-22
-datum_zdroj = "git: commit c4645761, který přidal nejstarší soubor"
+datum_zdroj = "git: commit c4645761, which added the oldest file"
 rodina = "sieve_grammar"
 co = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that c…"
 otazka = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that cannot meet them out, the brute force only over the rest, \"from years to days\"). A sieve of NECESSARY conditions, not a proof."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that c…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [sieve_check3_marker_run.txt](sieve_check3_marker_run.txt).
+Files: [sieve_check3_marker_run.txt](sieve_check3_marker_run.txt).

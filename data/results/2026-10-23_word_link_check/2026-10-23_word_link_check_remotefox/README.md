@@ -3,7 +3,7 @@
 ```toml
 jmeno = "word_link_check_remotefox"
 datum = 2026-10-23
-datum_zdroj = "git: commit a686b759, který přidal nejstarší soubor"
+datum_zdroj = "git: commit a686b759, which added the oldest file"
 rodina = "word_link_check"
 co = "The check of word_link.py (the link word -> next word inside a line against the in-line permutation, with the guard of diversity and the band of period languages), its value on the manuscript, and th…"
 otazka = "(check) does the link fall with the decipherment going wrong, and is it ~0 at 0 %? Does the guard call periodic goulash degenerate and real languages language? (manuscript) is the link of the manuscript's words ~0, on the five pages and the whole book? (retro) do the readings of the finished brute force runs have a link, and of what class?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The check of word_link.py (the link word -> next word inside a line against the in-line permutation, with the guard of diversity and the band of period languages), its value on the manuscript, and th…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [word_link_check_remotefox_run.txt](word_link_check_remotefox_run.txt).
+Files: [word_link_check_remotefox_run.txt](word_link_check_remotefox_run.txt).

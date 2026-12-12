@@ -3,7 +3,7 @@
 ```toml
 jmeno = "sieve_targets_remotefox"
 datum = 2026-10-26
-datum_zdroj = "git: commit 35aacdf5, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 35aacdf5, which added the oldest file"
 rodina = "sieve_targets"
 co = "The targets of the sieve of machines (catalog of conditions, 22 Oct 2026, M1 to M27): every fixed finding that can be measured on a generated text, measured on the manuscript in ONE alphabet that a m…"
 otazka = "what value does the manuscript give for each condition in the wheel's alphabet (the canon), and how far does it move between hands, stacks and halves, so that a sieve can cut machines whose text lies outside?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The targets of the sieve of machines (catalog of conditions, 22 Oct 2026, M1 to M27): every fixed finding that can be measured on a generated text, measured on the manuscript in ONE alphabet that a m…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [sieve_targets_remotefox_run.txt](sieve_targets_remotefox_run.txt).
+Files: [sieve_targets_remotefox_run.txt](sieve_targets_remotefox_run.txt).

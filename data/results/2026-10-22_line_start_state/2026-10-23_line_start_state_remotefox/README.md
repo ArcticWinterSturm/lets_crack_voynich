@@ -3,7 +3,7 @@
 ```toml
 jmeno = "line_start_state_remotefox"
 datum = 2026-10-23
-datum_zdroj = "git: commit a686b759, který přidal nejstarší soubor"
+datum_zdroj = "git: commit a686b759, which added the oldest file"
 rodina = "line_start_state"
 co = "The setting of a line from its start: can a reader who opens the book anywhere learn the wheel's setting at the start of a line from the text?"
 otazka = "does the first unit of a line (or the extra glyph in front of its first word, I99, the letters layer of corpus.py) carry information about the REST of the line beyond what the seam and the place in the line give? A line written from one setting fixed by its start ties its first unit to the pieces of all its words."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The setting of a line from its start: can a reader who opens the book anywhere learn the wheel's setting at the start of a line from the text?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [line_start_state_remotefox_run.txt](line_start_state_remotefox_run.txt).
+Files: [line_start_state_remotefox_run.txt](line_start_state_remotefox_run.txt).

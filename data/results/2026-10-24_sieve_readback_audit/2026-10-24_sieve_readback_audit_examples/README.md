@@ -3,7 +3,7 @@
 ```toml
 jmeno = "sieve_readback_audit_examples"
 datum = 2026-10-24
-datum_zdroj = "git: commit 9f1e2b8c, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 9f1e2b8c, which added the oldest file"
 rodina = "sieve_readback_audit"
 co = "Is the readback cut of the sieve (sieve_axes.judge_readback, measure 2) a property of the machines or of the way the measure is built?"
 otazka = "where does the ambiguity amb2 come from, letter by letter, on real cut cores; and does a reader who also knows the language (as the owner of the book did) read the cut cores back? Decompose at the true cut of every letter, the candidates (cell, end) that survive the look ahead (exactly sieve_axes.Reader.ambiguous) fall in one class: clear (one candidate, one letter); key (one cell, one end, but the key put several letters of the text on that cell); seg (one cell, several ends: the letter is known, only where its piece ends is not); cell (several cells: pieces of different cells look alike within the look ahead). amb2 counts key + seg + cell."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Is the readback cut of the sieve (sieve_axes.judge_readback, measure 2) a property of the machines or of the way the measure is built?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [sieve_readback_audit_examples_run.txt](sieve_readback_audit_examples_run.txt).
+Files: [sieve_readback_audit_examples_run.txt](sieve_readback_audit_examples_run.txt).

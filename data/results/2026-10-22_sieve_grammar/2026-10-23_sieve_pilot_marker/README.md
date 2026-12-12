@@ -3,9 +3,9 @@
 ```toml
 jmeno = "sieve_pilot_marker"
 datum = 2026-10-23
-datum_zdroj = "git: commit b1736327, který přidal nejstarší soubor"
+datum_zdroj = "git: commit b1736327, which added the oldest file"
 rodina = "sieve_grammar"
-co = "Značka nastavení, pilot (I165)"
+co = "Setting mark, pilot (I165)"
 otazka = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that cannot meet them out, the brute force only over the rest, \"from years to days\"). A sieve of NECESSARY conditions, not a proof."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/sieve_grammar.py"
 skripty = ["scripts/archive/analysis/sieve_grammar.py"]
 commit = "b1736327"
 verdikt = "žádná poloha není pseudonáhodná značka / s výhradou"
-vysledek = "žádná poloha není pseudonáhodná značka. Značka = znak, který kolo nenapíše, jen jím písař kolo nastaví (stavová: opíše znak řady u otočení; pseudonáhodná: vybere znak a kolo podle něj nastaví). Na pěti stránkách dohromady jsou první i poslední znak slova rozlišitelné a čtou se `driven` ve 12 z 12 čtení (stav, nebo žádná značka; to se rozlišit nedá); první znak řádku kontrola nerozliší. Na jednotlivých stránkách je skoro všechno nerozlišitelné. V sítu (200 strojů, patra 1 až 3) projde bez značky 15, s některou značkou 31 (18 nových), nejvíc s pseudonáhodnou (23) a stavovou (17) značkou na začátku řádku; stavová na konci slova 0. Přeživší jdou do `scripts/archive/sieve_marker_survivors.json`. · I165: Značka nastavení (znak, který kolo nenapíše, jen nastaví): žádná poloha není pseudonáhodná značka; první a poslední znak slova jsou na pěti stránkách „řízené“ (stav, nebo žádná značka, nerozlišitelné), první znak řádku rozlišitelný až s 30 planty a nese jen zbytek prvního slova (nejspíš stavba slova, nerozhodnuto) (5 stránek dohromady: word_first a word_last rozlišitelné, `driven` 12 z 12 čtení; line_first s 30 planty rozlišitelné (síla 90 / 91 %), rukopis pseudonáhodně 8 z 12 čtení (ZL) / 7 z 12 (čtení RemoteFoxe), nese jen `rest_w1` (dřív s 20 planty nerozlišitelné, kontrola 78 %); síto (200 strojů, patra 1 až 3): bez značky projde 15, s některou značkou 31 (18 nových), nejvíc line_first pseudonáhodná 23 a stavová 17, word_last stavová 0)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Značka nastavení, pilot (I165); docs/fakta/fakta.toml I165"
+vysledek = "no place is a pseudorandom mark. Mark = a sign that the wheel does not write, the scribe only uses it to set the wheel (state mark: copies the sign of the row at the turn; pseudorandom: picks a sign and sets the wheel by it). On five pages together the first and the last sign of a word are distinguishable and are read `driven` in 12 of 12 readings (state, or no mark; these cannot be told apart); the first sign of a line is not distinguished by the check. On single pages almost everything is indistinguishable. In the sieve (200 machines, floors 1 to 3) 15 pass without a mark, 31 with some mark (18 new), most with a pseudorandom (23) and a state (17) mark at the start of a line; state at the end of a word 0. The survivors go to `scripts/archive/sieve_marker_survivors.json`. · I165: Setting mark (a sign that the wheel does not write, it only sets): no place is a pseudorandom mark; the first and last sign of a word are \"driven\" on five pages (state, or no mark, indistinguishable), the first sign of a line is distinguishable only with 30 plants and is carried only by the rest of the first word (most likely the construction of the word, nerozhodnuto) (5 pages together: word_first and word_last distinguishable, `driven` 12 of 12 readings; line_first with 30 plants distinguishable (strength 90 / 91 %), the manuscript pseudorandom in 8 of 12 readings (ZL) / 7 of 12 (RemoteFox's readings), carried only by `rest_w1` (before with 20 plants indistinguishable, check 78 %); sieve (200 machines, floors 1 to 3): 15 pass without a mark, 31 with some mark (18 new), most line_first pseudorandom 23 and state 17, word_last state 0)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Setting mark, pilot (I165); docs/fakta/fakta.toml I165"
 fakta = ["I165"]
 soubory = ["sieve_pilot_marker_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Značka nastavení, pilot (I165)
+Setting mark, pilot (I165)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [sieve_pilot_marker_run.txt](sieve_pilot_marker_run.txt).
+Files: [sieve_pilot_marker_run.txt](sieve_pilot_marker_run.txt).

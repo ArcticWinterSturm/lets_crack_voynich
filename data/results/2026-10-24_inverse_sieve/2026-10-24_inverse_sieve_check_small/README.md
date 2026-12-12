@@ -3,9 +3,9 @@
 ```toml
 jmeno = "inverse_sieve_check_small"
 datum = 2026-10-24
-datum_zdroj = "git: commit d86192ae, který přidal nejstarší soubor"
+datum_zdroj = "git: commit d86192ae, which added the oldest file"
 rodina = "inverse_sieve"
-co = "Inverzní síto bez klíče (I178)"
+co = "Inverse sieve without a key (I178)"
 otazka = "The inverse sieve: read the MANUSCRIPT back through a machine of the sieve's space without the key, and ask whether the sequence it yields links word to word as a language does (RemoteFox, 24 Oct 2026: \"computers do billions of instructions a second, we cannot test one hypothesis for tens of minutes\"; \"just pour the voynich into it and see what comes out\"). The forward sieve (sieve_pool.py) enciphers period texts and compares statistics, ~4 min a machine; this is one pass over the text a machine."
 mira = "word_link on the reading (a word = the tuple of its cells): the excess of the plug-in MI of neighbouring words in a line over the in-line permutation (DRAWS), variants word, inner (cells off both edges), top; the raw excess, never the z (word_link.py 372-375: the null's sd has no floor). Beside it the excess over the seam null of word_link (a word swapped for one with the same first and last cell). Coverage (the share of the text's units the reader cuts into pieces, nulls and errors are skipped) and cover_x = coverage of the text minus coverage of the same text with the units shuffled inside every word (a machine that covers anything covers both; the true one covers its own text)."
 nula = "(1) machines: the same text read by many machines of the space; a decipherment stands out of their distribution. (2) for the link, the seam-kept shuffle of the text itself (order_beyond_seam: every word swapped for a word of the same page-free pool with the same first and last coarse symbol), read by the same machine: what a machine finds in a text whose words carry nothing but the seam. (3) for cover_x, the text with the units shuffled inside the words. (4) the level of a decipherment: the true machines of the check."
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/inverse_sieve.py"
 skripty = ["scripts/archive/analysis/inverse_sieve.py"]
 commit = "d86192ae"
 verdikt = "kontrola neprošla"
-vysledek = "kontrola neprošla. Text se čte zpátky strojem bez klíče (buňka = znak, skryté otočení řádku nebo stránky podle nejlepšího čtení, Viterbiho řez, výplně přeskočené); skóre = vazba slov čtení a pokrytí nad nulou s jednotkami zamíchanými ve slovech. Na 16 zasazených textech (8 strojů, latina a stará čeština, tvar ruky 2) dá vazba slov pravý stroj na první místo v 0 z 16 (první nebo shodně v 10); pokrytí ho dá první mezi náhodnými v 10 z 16, `cover_x` první v 6 z 16 (u strojů s víceznakovými kusy +0,37 až +0,47). Na rukopisu (914 přeživších síta měření 1 a 300 náhodných jader, ruce 1 až 3) přeživší nad náhodnými nevystoupí: `cover_x` přeživších nejvýš +0,063 / +0,087 / +0,071, náhodných +0,058 / +0,079 / +0,074."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Inverzní síto bez klíče (I178)"
+vysledek = "kontrola neprošla. The text is read back by a machine without a key (cell = sign, hidden turn of the line or page by the best reading, Viterbi cut, fillers skipped); score = word link of the reading and coverage above the null with units shuffled within words. On 16 planted texts (8 machines, Latin and Old Czech, shape of hand 2) the word link puts the true machine first in 0 of 16 (first or tied in 10); coverage puts it first among the random ones in 10 of 16, `cover_x` first in 6 of 16 (for machines with multi-sign pieces +0.37 to +0.47). On the manuscript (914 survivors of the sieve measure 1 and 300 random cores, hands 1 to 3) the survivors do not stand out above the random ones: `cover_x` of the survivors at most +0.063 / +0.087 / +0.071, of random +0.058 / +0.079 / +0.074."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Inverse sieve without a key (I178)"
 fakta = []
 soubory = ["inverse_sieve_check_small_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Inverzní síto bez klíče (I178)
+Inverse sieve without a key (I178)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [inverse_sieve_check_small_run.txt](inverse_sieve_check_small_run.txt).
+Files: [inverse_sieve_check_small_run.txt](inverse_sieve_check_small_run.txt).

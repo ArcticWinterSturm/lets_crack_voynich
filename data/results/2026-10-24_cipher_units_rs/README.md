@@ -3,9 +3,9 @@
 ```toml
 jmeno = "cipher_units_rs"
 datum = 2026-10-24
-datum_zdroj = "git: commit 2d1fb28d, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 2d1fb28d, which added the oldest file"
 rodina = ""
-co = "Stavební kameny šifrového textu (I182)"
+co = "Building blocks of the ciphertext (I182)"
 otazka = "What the ciphertext is built of: the manuscript cut into its recurring pieces without the wheel, whether the pieces lie on the wheel of f57v, and which order of the row of seventeen the pieces themselves imply."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/cipher_units.py"
 skripty = ["scripts/cipher_units.py"]
 commit = "2d1fb28d"
 verdikt = "ne"
-vysledek = "ne pro tři míry, kontroly prošly. Rukopis se rozloží (MDL, po rukách; ruka 2 nahoře `y`, `ol`, `qok`, `dy`, `eedy`; `qoke|dy`, `qok|eedy`), ale kusy leží na f57v souvisle stejně často jako na kole s přeházenými položkami nebo rozdanými do jiných prstenců (z −0,6 až +0,7), celými slovy kola jsou méně často než náhodná slova textu (z −4,1 až −6,4) a z přechodů se pořadí řady nevrátí (nejlepší cyklus = pořadí slova `olkeedy`). Kontroly strojů kola (celá položka, chůze po prstenci, chůze po řadě; cizí kusy F 0,3, 4 % lokálních chyb) řez i polohu najdou (z +7,8 až +11,8). · I182: Stavební kameny šifrového textu (RemoteFox 24. 10.): rukopis se rozloží na kusy, ale na f57v nesedí líp než na přeházeném kole; kusy nejsou slova kola, řada sedmnácti se z přechodů nevrátí (MDL řez (po typech): úspora 0,353 / 0,422 / 0,369 bitu na jednotku, pět stránek 0,274; ruka 2 slovo 1 / 2 / 3 kusy 39 / 54 / 6 %, nahoře `y`, `ol`, `qok`, `o`, `dy`, `l`, `eedy`; souvislá chůze po prstenci 0,850 / 0,794 / 0,805 (pět stránek 0,918) proti nule pořadí z +0,7 / −0,1 / −0,5 / −0,6, proti nule prstenců stejně; celá slova kola 0,103 / 0,060 / 0,066 proti slovům textu 0,32 / 0,34 / 0,22 (z −4,9 / −6,4 / −4,1); seriace řady (9! cyklů): nejlepší sdílí 0 až 3 z 10 párů, cyklus řady v horních 16 až 70 %, nejlepší cyklus `o l k e d y t m r p` = pořadí slova)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Stavební kameny šifrového textu (I182); docs/fakta/fakta.toml I182"
+vysledek = "ne for three measures, the checks passed. The manuscript decomposes (MDL, by hands; hand 2 on top `y`, `ol`, `qok`, `dy`, `eedy`; `qoke|dy`, `qok|eedy`), but the pieces lie on f57v contiguously as often as on a wheel with shuffled items or items dealt into other rings (z −0.6 to +0.7), they are whole words of the wheel less often than random words of the text (z −4.1 to −6.4) and the order of the row does not return from the transitions (the best cycle = the order of the word `olkeedy`). Checks of the machines of the wheel (whole item, walk along the ring, walk along the row; foreign pieces F 0.3, 4 % of local errors) find both the cut and the position (z +7.8 to +11.8). · I182: Building blocks of the ciphertext (RemoteFox 24 Oct): the manuscript decomposes into pieces, but on f57v it does not fit better than on a shuffled wheel; the pieces are not words of the wheel, the row of seventeen does not return from the transitions (MDL cut (by types): saving 0.353 / 0.422 / 0.369 bit per unit, five pages 0.274; hand 2 word 1 / 2 / 3 pieces 39 / 54 / 6 %, on top `y`, `ol`, `qok`, `o`, `dy`, `l`, `eedy`; contiguous walk along the ring 0.850 / 0.794 / 0.805 (five pages 0.918) against the null of order z +0.7 / −0.1 / −0.5 / −0.6, against the null of rings the same; whole words of the wheel 0.103 / 0.060 / 0.066 against words of the text 0.32 / 0.34 / 0.22 (z −4.9 / −6.4 / −4.1); seriation of the row (9! cycles): the best shares 0 to 3 of 10 pairs, the cycle of the row in the top 16 to 70 %, the best cycle `o l k e d y t m r p` = the order of the word)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Building blocks of the ciphertext (I182); docs/fakta/fakta.toml I182"
 fakta = ["I182"]
 soubory = ["cipher_units_rs_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Stavební kameny šifrového textu (I182)
+Building blocks of the ciphertext (I182)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [cipher_units_rs_run.txt](cipher_units_rs_run.txt).
+Files: [cipher_units_rs_run.txt](cipher_units_rs_run.txt).

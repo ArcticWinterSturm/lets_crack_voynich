@@ -4,24 +4,24 @@
 [rodina]
 id = "bench_reading_axis"
 datum = 2026-10-23
-title = "série skriptu scripts/analysis/lavice/bench_reading_axis.py"
+title = "series of the script scripts/analysis/lavice/bench_reading_axis.py"
 description = "The reading of the bench (EVA ch) as an axis, not a fixed choice (RemoteFox 23 Oct 2026: \"the main problem is that ch is almost absent from the rings\"; whatever ch is, the wheel must be able to write…"
-zdroj = "série běhů téhož skriptu (scripts/analysis/lavice/bench_reading_axis.py)"
+zdroj = "series of runs of the same script (scripts/analysis/lavice/bench_reading_axis.py)"
 listy = ["2026-10-23_bench_reading_axis_seeded", "2026-10-23_bench_reading_axis_seeded_zl", "2026-10-23_bench_reading_axis_zl"]
 soubory = ["bench_reading_axis_run.txt"]
 verdikt = ""
-vysledek = "kolo `ee` od `e` nerozliší; síto bere obojí a kontrola s tím prošla. Pět stránek (čtení RemoteFoxe f49v a f66r, jinde ZL; 418 lavic): zisk jednotek na kus kola nad nulou A (`ee`) +0,343, B (`e`) +0,287, C (vlastní jednotka) +0,296 (z 5,2 / 5,5 / 5,8), ale kontrola míry kola neprošla: pravé čtení vyjde navrch v 9 z 18 zasazených textů (v ZL 11 z 18, pod pevnou náhodou na stránku 11 a 10). Lavice stojí na začátku běhu `e`: v knize (ZL, 34 863 slov odstavců) 9 981 na začátku proti 158 dál v běhu (63 : 1), na pěti stránkách 412 : 5 (82 : 1). Volbu lavice proti `e e` předpovídá znak před během: po začátku slova lavicí 99 %, po `p`/`f` 96 až 100 %, po `k` 21 až 60 % a po `t` 39 až 86 % podle ruky. Jestli volba nese stav, na pěti stránkách nevyjde (žádný činitel nad z 3); v knize nese hlavně stránku (z 26,2), znak za během a předchozí volbu na řádku (z 12,8). Síto (lavice čtená po slově `ee` nebo `e`, pásmo = obal obou, 29 plantů): kontrola prošla, drží 16 podmínek (M2 M3a M3y M4 M6 M7 M8 M9e M9a M11 M13 M14b M15 M27h M27x M28), nové řidiče otočení zařazeny; plant čtený s lavicí `e` projde jen obalem (nejmenší společná propustnost obal 95 %, samotné `ee` 55 %, samotné `e` 15 %)."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Holá lavice (ZL `ch`) jako `ee`, nebo `e` (I173)"
+vysledek = "the wheel does not tell `ee` from `e`; the sieve takes both and the check passed with that. Five pages (RemoteFox's readings f49v and f66r, elsewhere ZL; 418 benches): gain of units per piece of wheel above the null A (`ee`) +0.343, B (`e`) +0.287, C (own unit) +0.296 (z 5.2 / 5.5 / 5.8), but the check of the wheel measure failed: the true reading comes out on top in 9 of 18 planted texts (in ZL 11 of 18, under fixed chance per page 11 and 10). The bench stands at the start of a run of `e`: in the book (ZL, 34,863 words of paragraphs) 9,981 at the start against 158 further in the run (63 : 1), on five pages 412 : 5 (82 : 1). The choice of a bench against `e e` is predicted by the sign before the run: after the start of a word by a bench 99 %, after `p`/`f` 96 to 100 %, after `k` 21 to 60 % and after `t` 39 to 86 % by hand. Whether the choice carries state does not come out on five pages (no factor above z 3); in the book it carries mainly the page (z 26.2), the sign after the run and the previous choice on the line (z 12.8). Sieve (bench read by word as `ee` or `e`, band = envelope of both, 29 plants): the check passed, 16 conditions hold (M2 M3a M3y M4 M6 M7 M8 M9e M9a M11 M13 M14b M15 M27h M27x M28), new turn drivers added; a plant read with the bench `e` passes only through the envelope (smallest common pass rate envelope 95 %, `ee` alone 55 %, `e` alone 15 %)."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bare bench (ZL `ch`) as `ee`, or `e` (I173)"
 fakta = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-23 | [bench_reading_axis_seeded](2026-10-23_bench_reading_axis_seeded/README.md) | — | — |
 | 2026-10-23 | [bench_reading_axis_seeded_zl](2026-10-23_bench_reading_axis_seeded_zl/README.md) | — | — |
 | 2026-10-23 | [bench_reading_axis_zl](2026-10-23_bench_reading_axis_zl/README.md) | — | — |
 
-Soubory: [bench_reading_axis_run.txt](bench_reading_axis_run.txt).
+Files: [bench_reading_axis_run.txt](bench_reading_axis_run.txt).

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "q_origin_seeded_remotefox"
 datum = 2026-10-23
-datum_zdroj = "git: commit 1cf09888, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1cf09888, which added the oldest file"
 rodina = "q_origin"
 co = "Where does the scribe get q at the start of a word?"
 otazka = "Where does the scribe get q at the start of a word? On the wheel q stands only in the item qokar (ring 1); in the manuscript q stands first in its word (q o ... in nearly all), and the sieve of machines needs a mechanism that writes it (sieve_grammar.py, scribe axis q: none / prefix_o / y_to_qo; theory odkud_q). Five hypotheses side by side, none chosen (RemoteFox 22 Oct 2026: test them all):"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Where does the scribe get q at the start of a word?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [q_origin_seeded_remotefox_run.txt](q_origin_seeded_remotefox_run.txt).
+Files: [q_origin_seeded_remotefox_run.txt](q_origin_seeded_remotefox_run.txt).
