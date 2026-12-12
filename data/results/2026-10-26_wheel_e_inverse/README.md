@@ -3,9 +3,9 @@
 ```toml
 jmeno = "wheel_e_inverse"
 datum = 2026-10-26
-datum_zdroj = "git: commit 73036b9b, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 73036b9b, which added the oldest file"
 rodina = ""
-co = "Které použití kola vyrobí stránkový počet `e` a `i` (I224)"
+co = "Which use of the wheel produces the per-page count of `e` and `i` (I224)"
 otazka = "Which setting of the wheel writes how many e (and i) per word on a page, and does that fit the manuscript?"
 mira = "exactly the measure of I219 / I220 (f66r_column_e): e = e_state_mark.parse(written).total, key = its skeleton; i = the number of i of the a family (ai+n) as i_state_mark, key = the word with the run blanked. The machine's units are joined into a string (ch is e e in the canon, a bench e X e; parse counts them as it counts the manuscript's ch / bench). sigma = f66r_column_e.page_sigma: the sd of the true page means of the excess per word over the key's mean, sqrt(var of the page means - mean sampling variance); for the machine a \"page\" is a setting. Beside: the same without a key (the raw number per word), for both. Manuscript: hands 2 and 3 (I220 holds there), hand 1 beside; his reading whe…"
 nula = "the pages' excesses permuted among the pages of the hand (NULL_DRAWS); f66r: the signs permuted."
@@ -14,16 +14,16 @@ skript = "scripts/analysis/stranka/wheel_e_inverse.py"
 skripty = ["scripts/analysis/stranka/wheel_e_inverse.py"]
 commit = "73036b9b"
 verdikt = "platí"
-vysledek = "žádný stroj vlny 1 to nezopakuje (0 z 544 pro `e` i `i`); opis kusů kola počet `i` měnit nemůže. Kolo zná rodinu `a` s `n` jen jako `aiin` (`opaiin`, `saiin`, `aiin`, `chedaiin`, `daiin`), takže opis nikdy nedá `ain` ani `aiiin`: σ_i = 0 u všech strojů ze stavby kola. Počet `e` vzhledem ke kostře opis celé položky taky nemění (σ_e = 0 přesně); nenulové jen při useknuté půlce, jednom znaku nebo `e` z prstence 4 (v pásmu rukopisu 36 strojů, hlavně krok „žádný“). Obrácení na nastavení po stránkách je pod rozlišením (kontrola neprošla: jedno číslo na stránku nastavení neurčí). · I224: Opis kusů kola stránkový počet `i` vyrobit nemůže a počet `e` jen useknutím položky: kolo zná rodinu `a` s `n` jen jako `aiin`, takže σ_i = 0 u všech strojů vlny 1; opis celé položky má σ_e vzhledem ke kostře 0. Žádný z 544 strojů nezopakuje stránkové kolísání `e` a `i` rukopisu. (σ_i = 0 u 544 / 544; σ_e: 507 pod pásmem, 36 v pásmu, 0 nad (rukopis σ_e 0,143 / 0,164, σ_i 0,155 / 0,149); `e`+`i` v pásmu 0 / 544)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Které použití kola vyrobí stránkový počet `e` a `i` (I224); docs/fakta/fakta.toml I224"
+vysledek = "no wave 1 machine repeats it (0 of 544 for `e` and `i`); copying pieces of the wheel cannot change the count of `i`. The wheel knows the family `a` with `n` only as `aiin` (`opaiin`, `saiin`, `aiin`, `chedaiin`, `daiin`), so the copying never gives `ain` or `aiiin`: σ_i = 0 for all machines from the build of the wheel. The count of `e` relative to the skeleton is not changed by copying a whole item either (σ_e = 0 exactly); nonzero only with a truncated half, a single sign or `e` from ring 4 (36 machines in the manuscript's band, mainly the step \"none\"). The inversion to per-page settings is below resolution (check failed: one number per page does not determine the setting). · I224: Copying pieces of the wheel cannot produce the per-page count of `i`, and the count of `e` only by truncating an item: the wheel knows the family `a` with `n` only as `aiin`, so σ_i = 0 for all wave 1 machines; copying a whole item has σ_e relative to the skeleton 0. None of the 544 machines repeats the per-page fluctuation of `e` and `i` of the manuscript. (σ_i = 0 for 544 / 544; σ_e: 507 below the band, 36 in the band, 0 above (manuscript σ_e 0.143 / 0.164, σ_i 0.155 / 0.149); `e`+`i` in the band 0 / 544)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Which use of the wheel produces the per-page count of `e` and `i` (I224); docs/fakta/fakta.toml I224"
 fakta = ["I224"]
 soubory = ["wheel_e_inverse_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Které použití kola vyrobí stránkový počet `e` a `i` (I224)
+Which use of the wheel produces the per-page count of `e` and `i` (I224)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [wheel_e_inverse_run.txt](wheel_e_inverse_run.txt).
+Files: [wheel_e_inverse_run.txt](wheel_e_inverse_run.txt).

@@ -3,9 +3,9 @@
 ```toml
 jmeno = "geo_readback2c_controls"
 datum = 2026-10-28
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (unversioned)"
 rodina = "geo_readback2"
-co = "Geometrické hledání se čtením zpět, vlna 2 na f66r (fáze B, B2, C2; I238)"
+co = "Geometric search with read-back, wave 2 on f66r (phases B, B2, C2; I238)"
 otazka = "nezapsáno"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "nezapsáno"
 skripty = []
 commit = "nezapsáno"
 verdikt = "ne / s výhradou"
-vysledek = "ne v 86 z 306 tříd 2aq (pro skoro úplnou šifru), jinde slabé; stránka nepřečtena. Pod kanonem `sh`+`y` (registrace 4c5f5ad4) kontrola 5 z 5: planty nad svou podlahou + 50 (+1 947 / +1 743 / +1 092), čtou zpět nejhůř 0,35, Timm vynechaný pod podlahou ostatních semínek (nejvýš −266,4). f66r: pravé kolo 336 proti maximu přeházených kol 1 043 (poslední z 21), znaky sloupce 307 / 298, řádky 216 / 288; excess −707, nad podlahou −757, kandidát žádný; nejlepší stroj (`letter beak after step cipherclass T34 out alt31`) vysvětlí 0,71 slov. Síla pod kotvou (3 060 plantů 2aq, každý čtený jako f66r): „ne“ 86 z 306 tříd, 220 pod rozlišením; stejně 86 pro obě hodnoty osy qonly (kus, který je jen `q`, písař opíše jako `q`, nebo jako kus o glyf dál; RemoteFox 28. 10.: „buď opíše q, nebo opíše kus“), tabulky se liší v jednotlivých buňkách o 0,1. · I238: Vlna 2 geometrického hledání s kotvou `q` f66r nepřečetla: ve 307 152 strojích 2aq (stroje vlny 2, které umí napsat `q` výběrem `qokar`; `q` = skok na `qokar`, zbytek slova od toho stavu) pod kanonem `sh`+`y` pravé kolo nečte stránku líp než přeházená kola; planty se najdou a přečtou. Síla pod kotvou: „ne pro skoro úplnou šifru“ v 86 z 306 tříd (stejně, ať písař kus, který je jen `q`, opíše jako `q`, nebo jako další kus), zbylých 220 pod rozlišením, tam slabé. (G wheel 336 proti max nul 1 043, signs 307 / 298, lines 216 / 288; excess −707, nad podlahou −757, poslední z 21, kandidát 0; nejlepší stroj (`letter beak after step cipherclass T34 out…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Geometrické hledání se čtením zpět, vlna 2 na f66r (fáze B, B2, C2; I238); docs/fakta/fakta.toml I238"
+vysledek = "ne in 86 of 306 classes 2aq (for a nearly complete cipher), elsewhere slabé; page not read. Under the canon `sh`+`y` (registration 4c5f5ad4) check 5 of 5: plants above their floor + 50 (+1,947 / +1,743 / +1,092), read back at worst 0.35, Timm left out below the floor of the other seeds (at most −266.4). f66r: true wheel 336 against the maximum of the shuffled wheels 1,043 (last of 21), column signs 307 / 298, lines 216 / 288; excess −707, above the floor −757, no candidate; the best machine (`letter beak after step cipherclass T34 out alt31`) explains 0.71 of the words. Power under the anchor (3,060 plants 2aq, each read as f66r): \"ne\" 86 of 306 classes, 220 below resolution; the same 86 for both values of the axis qonly (a piece that is only `q` the scribe copies as `q`, or as a piece one glyph further; RemoteFox 28 Oct: \"either he copies q, or he copies the piece\"), the tables differ in single cells by 0.1. · I238: Wave 2 of the geometric search with the anchor `q` did not read f66r: in 307,152 machines 2aq (wave 2 machines that can write `q` by selecting `qokar`; `q` = jump to `qokar`, the rest of the word from that state) under the canon `sh`+`y` the true wheel does not read the page better than the shuffled wheels; plants are found and read. Power under the anchor: \"ne for a nearly complete cipher\" in 86 of 306 classes (the same whether the scribe copies a piece that is only `q` as `q` or as a further piece), the remaining 220 below resolution, slabé there. (G wheel 336 against max of nulls 1,043, signs 307 / 298, lines 216 / 288; excess −707, above the floor −757, last of 21, candidate 0; best machine (`letter beak after step cipherclass T34 out…"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Geometric search with read-back, wave 2 on f66r (phases B, B2, C2; I238); docs/fakta/fakta.toml I238"
 fakta = ["I238"]
 soubory = ["geo_readback2c_controls.err", "geo_readback2c_controls_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Geometrické hledání se čtením zpět, vlna 2 na f66r (fáze B, B2, C2; I238)
+Geometric search with read-back, wave 2 on f66r (phases B, B2, C2; I238)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
 Soubory: [geo_readback2c_controls.err](geo_readback2c_controls.err), [geo_readback2c_controls_run.txt](geo_readback2c_controls_run.txt).

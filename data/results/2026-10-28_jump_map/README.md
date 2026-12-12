@@ -3,9 +3,9 @@
 ```toml
 jmeno = "jump_map"
 datum = 2026-10-28
-datum_zdroj = "git: commit 946fedaa, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 946fedaa, which added the oldest file"
 rodina = ""
-co = "Střed kola jako mapa skoků (I243)"
+co = "Centre of the wheel as a map of jumps (I243)"
 otazka = "Is an inscription of the centre of f57v a named jump, its ray pointing at the target on the wheel, and do words that begin with the target of a jump behave like the words with q?"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/analysis/kolo/jump_map.py"
 skripty = ["scripts/analysis/kolo/jump_map.py"]
 commit = "946fedaa"
 verdikt = "s výhradou"
-vysledek = "text skok nepotvrzuje; `sh` se jako `q` nechová. Spouštěč: `q` po `-y` 1,58 / 1,68 / 1,77×, `sh` po `-y` 0,70 / 0,54 / 0,65×, lifty `sh` proti `q` přes třídy švu r −0,52 / −0,48 / −0,30 (opačný profil). Opakování: totéž q-slovo za sebou proti volné nule 4,3 / 2,7 / 3,4×, proti stránce 0,40 / 1,19 / 1,51×, proti stránce a švu 0,35 / 1,16 / 1,19×: většinu nese stránka a šev. `sh` nad stránkou neopakuje (0,68 / 0,49 / 0,57×). Skok: `q` z 0,64 / 0,31 / −0,05 (síla 0,04 / 0,13 / 0,09), `sh` −0,40 / −1,46 / −3,06, obojí slabé při prošlé kontrole (plant medián z 4,2 / 4,4); `so`, `dk`, `ot`, `pch` pod rozlišením (plant neprošel). `q` zůstává kotvou výběru kusu (I235, I238), ne posunem stavu pro další slovo. · I243: Střed kola jako mapa skoků: text nepotvrzuje (výklad controllera z RemoteFoxových paprsků: nápis = pojmenovaný skok, paprsek míří na cíl). Slova na `sh` se jako slova na `q` nechovají v žádné míře: spouštěč švu má opačný profil, opakování za sebou nad stránkou není. Opakování q-slov drží z většiny stránka a šev (nad nulou švu ~1,2× v rukou 2 a 3). Další slovo po `q` blíž `qokar` než nula není (slabé), `so` / `dk` / `ot` / `pch` pod rozlišením. `q` zůstává kotvou výběru kusu, ne posunem stavu. (spouštěč: lifty `sh` proti `q` přes třídy švu r −0,52 / −0,48 / −0,30; q po `-y` 1,58 / 1,68 / 1,77×, `sh` po `-y` 0,70 / 0,54 / 0,65×; totéž q-slovo za sebou proti nule stránky 0,40 / 1,19 / 1,51×, švu 0,35 / 1,16 / 1,19×; skok q z 0,64 / 0,31 / −0,05 (síla 0,04 / 0,13 / 0,09), `s…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Střed kola jako mapa skoků (I243); docs/fakta/fakta.toml I243"
+vysledek = "the text does not confirm a jump; `sh` does not behave like `q`. Trigger: `q` after `-y` 1.58 / 1.68 / 1.77×, `sh` after `-y` 0.70 / 0.54 / 0.65×, lifts of `sh` against `q` across seam classes r −0.52 / −0.48 / −0.30 (opposite profile). Repetition: the same q-word in a row against the free null 4.3 / 2.7 / 3.4×, against the page 0.40 / 1.19 / 1.51×, against the page and the seam 0.35 / 1.16 / 1.19×: most of it is carried by the page and the seam. `sh` does not repeat above the page (0.68 / 0.49 / 0.57×). Jump: `q` z 0.64 / 0.31 / −0.05 (power 0.04 / 0.13 / 0.09), `sh` −0.40 / −1.46 / −3.06, both slabé with the check passed (plant median z 4.2 / 4.4); `so`, `dk`, `ot`, `pch` below resolution (plant failed). `q` stays the anchor of the choice of a piece (I235, I238), not a shift of state for the next word. · I243: Centre of the wheel as a map of jumps: the text does not confirm it (interpretation by the controller from RemoteFox's rays: inscription = a named jump, the ray points at the target). Words on `sh` do not behave like words on `q` in any measure: the seam trigger has the opposite profile, repetition in a row above the page is absent. The repetition of q-words is held mostly by the page and the seam (above the seam null ~1.2× in hands 2 and 3). The next word after `q` is not closer to `qokar` than the null (slabé), `so` / `dk` / `ot` / `pch` below resolution. `q` stays the anchor of the choice of a piece, not a shift of state. (trigger: lifts of `sh` against `q` across seam classes r −0.52 / −0.48 / −0.30; q after `-y` 1.58 / 1.68 / 1.77×, `sh` after `-y` 0.70 / 0.54 / 0.65×; the same q-word in a row against the null of the page 0.40 / 1.19 / 1.51×, of the seam 0.35 / 1.16 / 1.19×; jump q z 0.64 / 0.31 / −0.05 (power 0.04 / 0.13 / 0.09), `s…"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Centre of the wheel as a map of jumps (I243); docs/fakta/fakta.toml I243"
 fakta = ["I243"]
 soubory = ["jump_map_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Střed kola jako mapa skoků (I243)
+Centre of the wheel as a map of jumps (I243)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [jump_map_run.txt](jump_map_run.txt).
+Files: [jump_map_run.txt](jump_map_run.txt).

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "wheel_vm_power"
 datum = 2026-10-27
-datum_zdroj = "git: commit 368af444, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 368af444, which added the oldest file"
 rodina = ""
 co = "The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that…"
 otazka = "The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that its \"nothing\" on the manuscript means something? Success is the winner reading the text (a twin of the true program counts), not the true program coming first. wheel_vm_known ran one draw a phase, which is noise; this runs many."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment write-up that the files name.
 
-Soubory: [wheel_vm_power_run.txt](wheel_vm_power_run.txt).
+Files: [wheel_vm_power_run.txt](wheel_vm_power_run.txt).

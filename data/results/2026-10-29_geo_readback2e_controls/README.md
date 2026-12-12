@@ -3,9 +3,9 @@
 ```toml
 jmeno = "geo_readback2e_controls"
 datum = 2026-10-29
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (unversioned)"
 rodina = ""
-co = "Geometrické hledání se čtením zpět, vlna 2 na f66r se vstupem na prstenci 4 (I246)"
+co = "Geometric search with read-back, wave 2 on f66r with the input on ring 4 (I246)"
 otazka = "nezapsáno"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "nezapsáno"
 skripty = []
 commit = "nezapsáno"
 verdikt = "slabé / s výhradou"
-vysledek = "slabé, stránka nepřečtena; „ne“ pro skoro úplnou šifru jen v 11 z 252 tříd, 241 pod rozlišením. Kontrola 5 z 5 (`box.control` geo_readback2_floor 2aq4, pravidlo 57d4336c): planty nad svou podlahou + 50 +571 / +153 / +719, čtou zpět nejhůř 0,365, Timm vynechaný nejvýš −275,5. f66r: pravé kolo 238 proti maximu přeházených kol 755 (poslední z 21), znaky sloupce 220 / 290, řádky 195 / 271; excess −517, nad podlahou −567, kandidát žádný; předpověď sedí. Síla pod kotvou (2 520 plantů, T + 50 = 1 379,3 bitu) dává tytéž počty pro qonly `q` i `piece`; z 11 tříd „ne“ je 10 s jednotkou `verbose`; vstup 4 je od vstupu 2 rozlišen v 248 z 252 tříd. Proti vstupu na řadě prstence 2 (I238: −707 / −757, „ne“ v 86 z 306) leží f66r stejně v nulách, planty jsou ale slabší (+153 až +719 proti +1 092 až +1 947) a „ne“ pokrývá jen 11 tříd. · I246: Vlna 2 se vstupem na prstenci 4 f66r nepřečetla: ve 291 600 strojích 2aq4 (vlna 2 s kotvou `q`, písmeno na abecedě prstence 4 = 17 jednoznakových znaků na 30 položkách; RemoteFox 28. 10.: „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“) pravé kolo nečte stránku líp než přeházená kola; planty se najdou a přečtou. „Ne pro skoro úplnou šifru“ jen v 11 z 252 tříd (10 z nich jednotka `verbose`), 241 pod rozlišením: slabé. (G wheel 238 proti max nul 755, signs 220 / 290, lines 195 / 271; excess −517, nad podlahou −567, poslední z 21, kandidát 0; planty A1–A3 nad podlahou +571 / +153 / +719, zpět nejhůř 0,365; Timm vynechaný nejvýš −275,5; síla 2 520…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Geometrické hledání se čtením zpět, vlna 2 na f66r se vstupem na prstenci 4 (I246); docs/fakta/fakta.toml I246"
+vysledek = "slabé, page not read; \"ne\" for a nearly complete cipher only in 11 of 252 classes, 241 below resolution. Check 5 of 5 (`box.control` geo_readback2_floor 2aq4, rule 57d4336c): plants above their floor + 50 +571 / +153 / +719, read back at worst 0.365, Timm left out at most −275.5. f66r: true wheel 238 against the maximum of the shuffled wheels 755 (last of 21), column signs 220 / 290, lines 195 / 271; excess −517, above the floor −567, no candidate; the prediction holds. Power under the anchor (2,520 plants, T + 50 = 1,379.3 bits) gives the same counts for qonly `q` and `piece`; of the 11 classes with \"ne\", 10 have the unit `verbose`; input 4 is distinguished from input 2 in 248 of 252 classes. Against the input on the row of ring 2 (I238: −707 / −757, \"ne\" in 86 of 306) f66r lies in the nulls the same, but the plants are weaker (+153 to +719 against +1,092 to +1,947) and \"ne\" covers only 11 classes. · I246: Wave 2 with the input on ring 4 did not read f66r: in 291,600 machines 2aq4 (wave 2 with the anchor `q`, the letter on the alphabet of ring 4 = 17 one-sign signs on 30 items; RemoteFox 28 Oct: \"it does not have to be the Latin alphabet on 2, maybe it is on 4, but rather on 2\") the true wheel does not read the page better than the shuffled wheels; plants are found and read. \"Ne for a nearly complete cipher\" only in 11 of 252 classes (10 of them the unit `verbose`), 241 below resolution: slabé. (G wheel 238 against max of nulls 755, signs 220 / 290, lines 195 / 271; excess −517, above the floor −567, last of 21, candidate 0; plants A1–A3 above the floor +571 / +153 / +719, back at worst 0.365; Timm left out at most −275.5; power 2,520…"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Geometric search with read-back, wave 2 on f66r with the input on ring 4 (I246); docs/fakta/fakta.toml I246"
 fakta = ["I246"]
 soubory = ["geo_readback2e_controls.err", "geo_readback2e_controls_run.txt"]
 data_v_gitu = false
 vyplneno = "auto"
 ```
 
-Geometrické hledání se čtením zpět, vlna 2 na f66r se vstupem na prstenci 4 (I246)
+Geometric search with read-back, wave 2 on f66r with the input on ring 4 (I246)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: `geo_readback2e_controls.err`, [geo_readback2e_controls_run.txt](geo_readback2e_controls_run.txt).
+Files: `geo_readback2e_controls.err`, [geo_readback2e_controls_run.txt](geo_readback2e_controls_run.txt).

@@ -3,10 +3,10 @@
 ```toml
 jmeno = "wheel_inversion_seam"
 datum = 2026-10-26
-datum_zdroj = "git: commit 736b8091, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 736b8091, which added the oldest file"
 rodina = ""
-co = "Two questions of RemoteFox on the wheel of f57v that never went through whole (TODO, 11 Oct and 8/9 Oct 2026; 26 Oct 2026: \"inverze substitucí je další kandidát\", \"kolo jako tabulka švu ..."
-otazka = "Two questions of RemoteFox on the wheel of f57v that never went through whole (TODO, 11 Oct and 8/9 Oct 2026; 26 Oct 2026: \"inverze substitucí je další kandidát\", \"kolo jako tabulka švu ... tohle mělo dávno projít\")."
+co = "Two questions of RemoteFox on the wheel of f57v that never went through whole (TODO, 11 Oct and 8/9 Oct 2026; 26 Oct 2026: \"the inversion of substitutions is another candidate\", \"the wheel as a seam table ..."
+otazka = "Two questions of RemoteFox on the wheel of f57v that never went through whole (TODO, 11 Oct and 8/9 Oct 2026; 26 Oct 2026: \"the inversion of substitutions is another candidate\", \"the wheel as a seam table ... this should have gone through long ago\")."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -14,7 +14,7 @@ skript = "scripts/analysis/kolo/wheel_inversion_seam.py"
 skripty = ["scripts/analysis/kolo/wheel_inversion_seam.py"]
 commit = "736b8091"
 verdikt = "platí / ne / s výhradou"
-vysledek = "I90: Skupina značek prstenců 1 a 3 kola f57v se slovem za sebou se čte jako příklad pravidla švu: poslední značka je konec předchozího slova a slovo má začátek, který text po tom konci píše nejčastěji (12 skupin ze 14 (ruka 1: 11 ze 13). V prvním prstenci po značce 8 z 8, po slově 8 z 19; třetí 4 ze 6 a 6 z 9. První značka jako konec 4 z 9; značky jako rám slova před sebou 0 z 12, za sebou 1 z 12; konec slova před skupinou 12 z 18. Šest dvojic je samo švem: `o d` 2,4krát, `s y` 1,9krát, `o k` 2,0krát v pořadí; `o` → `l` 3,0krát, `r` → `a` 3,1krát, `o` → `p` 2,0krát obráceně. Od textu ke kolu: 35 pravidel, 14 má na kole místo, 22 míst z 27 nese začátek pravidla. f66r, znak před řádkem: 8 z 21; v abecedě kola I145. Nula 26. 10. (značky stojí, slova rozdaná znovu, 1 000 losů): 12 ze 14 proti průměru 6,2, p 0,004 (všechny položky rozdané p 0,001, značky a slova mezi svými místy p 0,002; s háčkem `r`/`s` 13 z 15, p 0,007; ruka 1 12 z 13)) · I192: Prstence 1 a 3 kola f57v nenesou tabulku švu víc než kolo s rozdanými položkami: ze všech míst konec → začátek sedí na šev I145 tolik jako náhodou (10 švů z 34 proti 9,6 u rozdaného kola (p 0,52); po směru hodinových ručiček 8 proti 6,1 (p 0,21); 1 000 losů, nuly N1 (všechny položky), N2 (značky a slova mezi svými místy), N3 (jen slova)) · I193: Dvojice značek prstenců 1 a 3 jsou po směru hodinových ručiček dvojice švu: 5 z 9 při liftu ≥ 2 (lift ≥ 2: 5 z 9 (podíl 0,56; N1 0,17, p 0,007; N2 p 0,008; s háčkem `r`/`s` p 0,014); lift ≥ 1,5:…"
+vysledek = "I90: A group of marks of rings 1 and 3 of the f57v wheel with the word after it reads as an example of the seam rule: the last mark is the end of the previous word and the word has the start that the text writes most often after that end (12 groups of 14 (hand 1: 11 of 13). In the first ring after the mark 8 of 8, after the word 8 of 19; third 4 of 6 and 6 of 9. First mark as the end 4 of 9; marks as a frame of the word before 0 of 12, after 1 of 12; end of the word before the group 12 of 18. Six pairs are themselves a seam: `o d` 2.4 times, `s y` 1.9 times, `o k` 2.0 times in order; `o` → `l` 3.0 times, `r` → `a` 3.1 times, `o` → `p` 2.0 times reversed. From text to wheel: 35 rules, 14 have a place on the wheel, 22 places of 27 carry the start of the rule. f66r, sign before the line: 8 of 21; in the wheel alphabet I145. Null 26 Oct (marks stay, words dealt anew, 1,000 draws): 12 of 14 against a mean of 6.2, p 0.004 (all items dealt p 0.001, marks and words among their own places p 0.002; with the `r`/`s` hook 13 of 15, p 0.007; hand 1 12 of 13)) · I192: Rings 1 and 3 of the f57v wheel do not carry a seam table any more than a wheel with dealt items: from all places end → start fits the seam I145 as much as by chance (10 seams of 34 against 9.6 for a dealt wheel (p 0.52); clockwise 8 against 6.1 (p 0.21); 1,000 draws, nulls N1 (all items), N2 (marks and words among their own places), N3 (words only)) · I193: Pairs of marks of rings 1 and 3 are clockwise seam pairs: 5 of 9 at lift ≥ 2 (lift ≥ 2: 5 of 9 (share 0.56; N1 0.17, p 0.007; N2 p 0.008; with the `r`/`s` hook p 0.014); lift ≥ 1.5:…"
 zdroj_vysledku = "docs/fakta/fakta.toml I90; docs/fakta/fakta.toml I192; docs/fakta/fakta.toml I193; docs/fakta/fakta.toml I194; docs/fakta/fakta.toml I195"
 fakta = ["I90", "I192", "I193", "I194", "I195"]
 soubory = ["wheel_inversion_seam.md", "wheel_inversion_seam_run.txt"]
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Two questions of RemoteFox on the wheel of f57v that never went through whole (TODO, 11 Oct and 8/9 Oct 2026; 26 Oct 2026: "inverze substitucí je další kandidát", "kolo jako tabulka švu ...
+Two questions of RemoteFox on the wheel of f57v that never went through whole (TODO, 11 Oct and 8/9 Oct 2026; 26 Oct 2026: "the inversion of substitutions is another candidate", "the wheel as a seam table ...
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [wheel_inversion_seam.md](wheel_inversion_seam.md), [wheel_inversion_seam_run.txt](wheel_inversion_seam_run.txt).
+Files: [wheel_inversion_seam.md](wheel_inversion_seam.md), [wheel_inversion_seam_run.txt](wheel_inversion_seam_run.txt).

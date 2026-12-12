@@ -3,7 +3,7 @@
 ```toml
 jmeno = "wheel_vm_power_rerank_probe"
 datum = 2026-10-27
-datum_zdroj = "git: commit c9329830, který přidal nejstarší soubor"
+datum_zdroj = "git: commit c9329830, which added the oldest file"
 rodina = ""
 co = "Power probe for wheel_vm_power_rerank, before any rerank of the 160 jobs: which score of the decoded text tells a reading from mush when the decoder itself carries a language?"
 otazka = "Does a score the bigram decoder cannot manufacture see the ceiling, put the true program above its twin and stay quiet on a page of random words that the search itself set up?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Power probe for wheel_vm_power_rerank, before any rerank of the 160 jobs: which score of the decoded text tells a reading from mush when the decoder itself carries a language?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment write-up that the files name.
 
-Soubory: [wheel_vm_power_rerank_probe_run.txt](wheel_vm_power_rerank_probe_run.txt).
+Files: [wheel_vm_power_rerank_probe_run.txt](wheel_vm_power_rerank_probe_run.txt).

@@ -3,9 +3,9 @@
 ```toml
 jmeno = "wheel_atlas_rules"
 datum = 2026-10-26
-datum_zdroj = "git: commit 9e03e3d1, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 9e03e3d1, which added the oldest file"
 rodina = ""
-co = "Sdílené pravidlo skládání nad atlasem kola (I197)"
+co = "Shared composition rule over the wheel atlas (I197)"
 otazka = "The atlas (wheel_atlas.py) says where on the wheel the pieces of every word can be taken. Every sign stands on the wheel five times and more, so that a word CAN be composed says nothing (I188); the information is in a rule shared by many words: the pieces of a word lie to each other in the same way (neighbours on a ring, the same ray, a fixed number of places of the row apart, a frame from a pair of marks around a core). This script counts, for every such rule, the words whose pieces can be taken that way, and asks whether the real wheel gives more of them than a shuffled one."
 mira = "Words covered by each rule: distinct words (types) and their occurrences (tokens), for f66r (RemoteFox's reading) and the 200 commonest words of the book; greedy cover: how many rules for 50 / 80 / 95 % of the tokens with two pieces or more."
 nula = "The same wheel with the texts of its items dealt anew among the items' places, within each ring (rings 1, 3, 4 and the centre's inscriptions among themselves; a mark stays a mark where its text goes): the same pieces, the same composability (single-piece words come out identical by construction), the geometry broken. Null (b) also deals the seventeen signs of the row anew, the same order in all four copies. DRAWS draws each; verdict per rule: the real wheel against the mean and spread of the draws (z) and against the best draw."
@@ -14,16 +14,16 @@ skript = "scripts/analysis/kolo/wheel_atlas_rules.py"
 skripty = ["scripts/analysis/kolo/wheel_atlas_rules.py"]
 commit = "9e03e3d1"
 verdikt = "ne"
-vysledek = "ne. Nejlepší z 3,1 v jedné nule ze 184 testů, žádné pravidlo nad z 3 v obou nulách (položky rozdané v prstenci; a k tomu řada v náhodném pořadí; 20 losů); rám z dvojice značek 4 až 7 slov proti 2 až 3 náhodně; hladové pokrytí v rozpětí nul. · I197: Sdílené pravidlo skládání slov z kusů f57v nad atlasem kola (23 vztahů: stejná položka, sousední, stejný paprsek, stejné místo řady v jiné čtvrtině, posun po řadě ±1 až ±8, jeden prstenec, jen celé položky, rám z dvojice značek): ne (slova f66r ve čtení RemoteFoxe a 200 nejčastějších slov knihy: žádné pravidlo nad z 3 v obou nulách (položky rozdané znovu v prstenci; a k tomu řada v náhodném pořadí; 20 losů), nejlepší z 3,1 v jedné nule ze 184 testů; rám z dvojice značek 4 až 7 slov proti 2 až 3 náhodně; hladové pokrytí v rozpětí nul; předpověď předem: nic)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Sdílené pravidlo skládání nad atlasem kola (I197); docs/fakta/fakta.toml I197"
+vysledek = "ne. Best z 3.1 in one null out of 184 tests, no rule above z 3 in both nulls (items dealt within the ring; and the row in random order as well; 20 draws); a frame from a pair of marks 4 to 7 words against 2 to 3 at random; greedy cover within the range of the nulls. · I197: Shared rule for composing words from pieces of f57v over the wheel atlas (23 relations: same item, neighbouring, same ray, same row place in another quadrant, shift along the row ±1 to ±8, one ring, whole items only, frame from a pair of marks): ne (words of f66r in RemoteFox's reading and the 200 most frequent words of the book: no rule above z 3 in both nulls (items dealt anew within the ring; and the row in random order as well; 20 draws), best z 3.1 in one null out of 184 tests; frame from a pair of marks 4 to 7 words against 2 to 3 at random; greedy cover within the range of the nulls; prediction beforehand: nothing)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Shared composition rule over the wheel atlas (I197); docs/fakta/fakta.toml I197"
 fakta = ["I197"]
 soubory = ["wheel_atlas_rules_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Sdílené pravidlo skládání nad atlasem kola (I197)
+Shared composition rule over the wheel atlas (I197)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [wheel_atlas_rules_run.txt](wheel_atlas_rules_run.txt).
+Files: [wheel_atlas_rules_run.txt](wheel_atlas_rules_run.txt).

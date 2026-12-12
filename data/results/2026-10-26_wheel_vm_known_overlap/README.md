@@ -3,9 +3,9 @@
 ```toml
 jmeno = "wheel_vm_known_overlap"
 datum = 2026-10-26
-datum_zdroj = "git: commit 1658c7d1, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1658c7d1, which added the oldest file"
 rodina = ""
-co = "Interpret `wheel_vm` se známou odpovědí (I230)"
+co = "Interpreter `wheel_vm` on a known answer (I230)"
 otazka = "Why does the true program of phase C in wheel_vm_known not read back? The same program, the same plain text and the same drawn settings (wheel_vm_known's seed and draws), written by four scribes: (a) none, (b) 4 % local slips only, (c) F 0.1 foreign units only, (d) both (wheel_vm_known's); and as the control of the hypothesis the same program without its marker (count none) under (d)."
 mira = "per scribe and draw, at the drawn settings: letters back (geo_readback.letters_back) over all words, over the words of a line before its first word whose final run of e differs from the clean word's, and after it; the share of words whose run differs. The search (wheel_vm_known's: 17 starts x B 68 per line, raw score of the true program alone): start found, letters back at the found settings, raw score at the drawn settings minus at the found ones (bits; < 0: the score prefers wrong settings)."
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/wheel_vm_known_scribe.py"
 skripty = ["scripts/wheel_vm_known_scribe.py"]
 commit = "1658c7d1"
 verdikt = "dvě vady opravené, přeměření slabé / s výhradou"
-vysledek = "dvě vady opravené, přeměření slabé. (1) Přetečení hlavičky: blok stránky přepisoval registry prstenců 2 a 3; po opravě čte fáze A při vylosovaném nastavení zpět 0,70 písmen místo 0,37. (2) Díry prstence 4: prstenec 4 nemá znak pro místa 10 a 17 řady (`169v`, `172`); šifrování tam tiše psalo kus předchozího písmene, čtení to zakazovalo, takže plant fáze C byl z 20 % vadný a jeho „selhání“ byla vada plantu. Interpret takové písmeno teď odmítne a `find` na prstenci je ven (žádný prstenec nemá všech 17 znaků řady, I236): 132 192 z 347 004 živých programů patra 1 (38,1 %). Přeměření s platnými planty na jednom losu: pravý program podle přebytku A 3., B 7., C 4.; čte zpět 0,44 / 0,30 / 0,11 (náhoda 0,07 / 0,05 / 0,10); počátek abecedy A a B správně, C ne. Nuly prošly (přeházené kolo: pravý program 5. až 7., náhodná slova 9. až 35.). · I230: Interpret `wheel_vm` na známé odpovědi: dvě vady opravené, přeměření slabé. Přetečení hlavičky přepisovalo registry prstenců 2 a 3; díry prstence 4 (místa 10 a 17 řady, `169v`, `172`): šifrování tam tiše psalo předchozí kus, čtení to zakazovalo (plant C z 20 % vadný). `find` na prstenci je proto ven. S platnými planty na jednom losu: pravý program podle přebytku A 3., B 7., C 4., C nenajde počátek abecedy. (oprava hlavičky: A čte zpět 0,70 místo 0,37; `find` ven: 132 192 z 347 004 živých programů patra 1 (38,1 %); A rank 3 ze 120, zpět 0,44 (náhoda 0,07); B 7. z 80, 0,30 (0,05); C 4. z 80, 0,11 (0,10); nuly: přeházené kolo pravý program 5. až 7…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Interpret `wheel_vm` se známou odpovědí (I230); docs/fakta/fakta.toml I230"
+vysledek = "two defects fixed, re-measurement slabé. (1) Header overflow: the page block overwrote the registers of rings 2 and 3; after the fix phase A reads back 0.70 of the letters at a drawn setting instead of 0.37. (2) Holes of ring 4: ring 4 has no sign for the row places 10 and 17 (`169v`, `172`); the encryption silently wrote a piece of the previous letter there, the reading forbade it, so the plant of phase C was 20 % defective and its \"failure\" was a defect of the plant. The interpreter now rejects such a letter and `find` on a ring is out (no ring has all 17 signs of the row, I236): 132,192 of 347,004 live programs of tier 1 (38.1 %). Re-measurement with valid plants on one draw: the true program by excess A 3rd, B 7th, C 4th; reads back 0.44 / 0.30 / 0.11 (chance 0.07 / 0.05 / 0.10); start of the alphabet right in A and B, not in C. The nulls passed (shuffled wheel: true program 5th to 7th, random words 9th to 35th). · I230: Interpreter `wheel_vm` on a known answer: two defects fixed, re-measurement slabé. The header overflow overwrote the registers of rings 2 and 3; holes of ring 4 (row places 10 and 17, `169v`, `172`): the encryption silently wrote the previous piece there, the reading forbade it (plant C 20 % defective). `find` on a ring is therefore out. With valid plants on one draw: the true program by excess A 3rd, B 7th, C 4th, C does not find the start of the alphabet. (header fix: A reads back 0.70 instead of 0.37; `find` out: 132,192 of 347,004 live programs of tier 1 (38.1 %); A rank 3 of 120, back 0.44 (chance 0.07); B 7th of 80, 0.30 (0.05); C 4th of 80, 0.11 (0.10); nulls: shuffled wheel true program 5th to 7…"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Interpreter `wheel_vm` on a known answer (I230); docs/fakta/fakta.toml I230"
 fakta = ["I230"]
 soubory = ["wheel_vm_known_overlap_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Interpret `wheel_vm` se známou odpovědí (I230)
+Interpreter `wheel_vm` on a known answer (I230)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [wheel_vm_known_overlap_run.txt](wheel_vm_known_overlap_run.txt).
+Files: [wheel_vm_known_overlap_run.txt](wheel_vm_known_overlap_run.txt).

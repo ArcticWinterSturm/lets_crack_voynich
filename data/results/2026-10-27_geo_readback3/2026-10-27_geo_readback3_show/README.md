@@ -3,7 +3,7 @@
 ```toml
 jmeno = "geo_readback3_show"
 datum = 2026-10-27
-datum_zdroj = "git: commit ae73224c, který přidal nejstarší soubor"
+datum_zdroj = "git: commit ae73224c, which added the oldest file"
 rodina = "geo_readback3"
 co = "Geometric search with reading back, wave 3 on f66r: the step of the wheel by the count of i (and of e)."
 otazka = "Geometric search with reading back, wave 3 on f66r: the step of the wheel by the count of i (and of e). Does a machine of wave 2's q space (2aq: the q writers of 2a, q a jump to qokar), whose scribe turns the wheel by the number of i of the a family (or of e) he has just written, read f66r back into Latin above the three nulls, its Timm floor and 50 bits; and where it does not, could the test have seen it, and could it tell the count step from the same machine without it?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Geometric search with reading back, wave 3 on f66r: the step of the wheel by the count of i (and of e).
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment write-up that the files name.
 
 Soubory: [geo_readback3_show_run.txt](geo_readback3_show_run.txt).

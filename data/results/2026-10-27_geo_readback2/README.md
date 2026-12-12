@@ -10,15 +10,15 @@ zdroj = "docs/distributed/rodiny/rodiny.toml"
 listy = ["2026-10-27_geo_readback2_floor", "2026-10-27_geo_readback2b2", "2026-10-27_geo_readback2b2_floor", "2026-10-27_geo_readback2b2_floor2", "2026-10-28_geo_readback2c_controls", "2026-10-28_geo_readback2c_floor", "2026-10-28_geo_readback2d", "2026-10-28_geo_readback2d_floor"]
 soubory = ["geo_readback2_run.txt"]
 verdikt = "ne"
-vysledek = "ne v 86 z 306 tříd 2aq (pro skoro úplnou šifru), jinde slabé; stránka nepřečtena. Pod kanonem `sh`+`y` (registrace 4c5f5ad4) kontrola 5 z 5: planty nad svou podlahou + 50 (+1 947 / +1 743 / +1 092), čtou zpět nejhůř 0,35, Timm vynechaný pod podlahou ostatních semínek (nejvýš −266,4). f66r: pravé kolo 336 proti maximu přeházených kol 1 043 (poslední z 21), znaky sloupce 307 / 298, řádky 216 / 288; excess −707, nad podlahou −757, kandidát žádný; nejlepší stroj (`letter beak after step cipherclass T34 out alt31`) vysvětlí 0,71 slov. Síla pod kotvou (3 060 plantů 2aq, každý čtený jako f66r): „ne“ 86 z 306 tříd, 220 pod rozlišením; stejně 86 pro obě hodnoty osy qonly (kus, který je jen `q`, písař opíše jako `q`, nebo jako kus o glyf dál; RemoteFox 28. 10.: „buď opíše q, nebo opíše kus“), tabulky se liší v jednotlivých buňkách o 0,1."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Geometrické hledání se čtením zpět, vlna 2 na f66r (fáze B, B2, C2; I238)"
+vysledek = "ne in 86 of 306 classes 2aq (for a nearly complete cipher), elsewhere slabé; page not read. Under the canon `sh`+`y` (registration 4c5f5ad4) check 5 of 5: plants above their floor + 50 (+1,947 / +1,743 / +1,092), read back at worst 0.35, Timm left out below the floor of the other seeds (at most −266.4). f66r: true wheel 336 against the maximum of the shuffled wheels 1,043 (last of 21), column signs 307 / 298, lines 216 / 288; excess −707, above the floor −757, no candidate; the best machine (`letter beak after step cipherclass T34 out alt31`) explains 0.71 of the words. Power under the anchor (3,060 plants 2aq, each read as f66r): \"ne\" 86 of 306 classes, 220 below resolution; the same 86 for both values of the axis qonly (a piece that is only `q` the scribe copies as `q`, or as a piece one glyph further; RemoteFox 28 Oct: \"either he copies q, or he copies the piece\"), the tables differ in single cells by 0.1."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Geometric search with read-back, wave 2 on f66r (phases B, B2, C2; I238)"
 fakta = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family envelope: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-27 | [geo_readback2_floor](2026-10-27_geo_readback2_floor/README.md) | — | — |
 | 2026-10-27 | [geo_readback2b2](2026-10-27_geo_readback2b2/README.md) | ne | — |
@@ -29,4 +29,4 @@ Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve v
 | 2026-10-28 | [geo_readback2d](2026-10-28_geo_readback2d/README.md) | ne / s výhradou | I238 |
 | 2026-10-28 | [geo_readback2d_floor](2026-10-28_geo_readback2d_floor/README.md) | — | — |
 
-Soubory: [geo_readback2_run.txt](geo_readback2_run.txt).
+Files: [geo_readback2_run.txt](geo_readback2_run.txt).

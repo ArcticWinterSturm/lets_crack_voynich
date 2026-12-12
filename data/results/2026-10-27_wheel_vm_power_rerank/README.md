@@ -3,7 +3,7 @@
 ```toml
 jmeno = "wheel_vm_power_rerank"
 datum = 2026-10-27
-datum_zdroj = "git: commit 1399cf24, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1399cf24, which added the oldest file"
 rodina = ""
 co = "Floor 1 of wheel_vm reranked by the reading: does a trigram of Latin over the decoded text put the program that READS first, where the excess put a twin that does not (data/results/2026-10-27_wheel_v…"
 otazka = "The excess (wheel_vm.ReadBack: the page's log2 likelihood ratio minus the same search on random words) sees the structural half of a program (it explains the cipher's pieces); its reading half rests on a unigram and bigram over the 17 classes, which a reflected alphabet, a moved origin or a freer view (ruler = the ray or the other side) pass almost unchanged. Stage 2: the TOP programs by excess, decoded at the start and B per line their search found, the decoded text scored by a trigram of Latin over the 17 classes (geo_readback.LatinModel.log2_trigram, the same held-out text as the search), against the same program decoding pages of random words."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Floor 1 of wheel_vm reranked by the reading: does a trigram of Latin over the decoded text put the program that READS first, where the excess put a twin that does not (data/results/2026-10-27_wheel_v…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment write-up that the files name.
 
-Soubory: [wheel_vm_power_rerank_run.txt](wheel_vm_power_rerank_run.txt).
+Files: [wheel_vm_power_rerank_run.txt](wheel_vm_power_rerank_run.txt).
