@@ -12,23 +12,23 @@ REPO = Path(__file__).resolve().parents[2]
 I290 = 'slovo = "qokeeody"\nnatoceni = [-30]\n'
 THEORIES = '''
 [stranka]
-nadpis = "Loupání obálky"
-uvod = "Úvod."
-co_delame = "Co děláme."
-kde_stojime = "Kde stojíme."
-jak_cist = "Jak číst."
+nadpis = "Peeling the envelope"
+uvod = "Introduction."
+co_delame = "What we are doing."
+kde_stojime = "Where we stand."
+jak_cist = "How to read."
 
 [[stranka.jeho]]
-cas = "8. 11. 02:24:25"
+cas = "8 Nov 02:24:25"
 kde = "chat"
-text = "chceme najit vrchni level"
+text = "we want to find the top level"
 
 [[teorie]]
 id = "L01"
-nazev = "Cesta niti I290"
+nazev = "The path of thread I290"
 kdo = "Fable"
-stav = {{ Opus = "drží místně", Fable = "padla" }}
-tvrdi = "Čtyři slova z jedné niti."
+stav = {{ Opus = "holds locally", Fable = "failed" }}
+tvrdi = "Four words from one thread."
 kolo = """
 ```kolo
 {block}```
@@ -37,10 +37,10 @@ kolo = """
 TASKS = '''
 [[ukol]]
 id = "LU1"
-co = "Zkusit o řádek níž"
+co = "Try one line down"
 teorie = ["L01"]
 kdo = "Opus"
-stav = "navržený"
+stav = "proposed"
 '''
 
 
@@ -127,8 +127,8 @@ def test_page_and_pictures_follow_the_registers(tmp_path: Path) -> None:
     assert first.written and first.drawn == 1
     assert "```kolo" not in page
     assert f"](../{first.pictures[0].as_posix()})" in page
-    assert "Opus: drží místně · Fable: padla" in page
-    assert "> !! (RemoteFox, 8. 11. 02:24:25, chat) „chceme najit vrchni level“" in page
+    assert "Opus: holds locally · Fable: failed" in page
+    assert "> !! (RemoteFox, 8 Nov 02:24:25, chat) \"we want to find the top level\"" in page
     assert Image.open(tmp_path / first.pictures[0]).size[0] > 800
 
     again = generator.generate(tmp_path)
@@ -143,7 +143,7 @@ def test_page_and_pictures_follow_the_registers(tmp_path: Path) -> None:
 def test_a_state_outside_the_list_fails_loud(tmp_path: Path) -> None:
     write_registers(tmp_path, I290)
     path = tmp_path / generator.THEORIES
-    path.write_text(path.read_text(encoding="utf-8").replace('stav = { Opus = "drží místně", Fable = "padla" }', 'stav = "asi"'), encoding="utf-8")
+    path.write_text(path.read_text(encoding="utf-8").replace('stav = { Opus = "holds locally", Fable = "failed" }', 'stav = "maybe"'), encoding="utf-8")
 
     with pytest.raises(ValueError, match="state"):
         generator.generate(tmp_path)
