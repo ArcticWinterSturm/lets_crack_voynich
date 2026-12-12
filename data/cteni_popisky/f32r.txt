@@ -1,21 +1,21 @@
-# f32r: herbář, ruka 1, arch D1
+# f32r: herbal, hand 1, sheet D1
 
-f32r.1: fchaiin shykeody daiiody dain sho tchy [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) qopy
-f32r.2: [okor](Popisek f82r.34, u postavy; a 2 dalších.) [okchor](Popisek f68r2.15, u hvězdy.) sheor ckhy [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) dshodar qotchol
-f32r.3: qokchor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dol dcheodain [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f32r.4: schor dshor ytsho dain [daiin](Popisek f66r.82, popisek; a 4 dalších.) choddal
-f32r.5: qotchy qokchy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f32r.1: fchaiin shykeody daiiody dain sho tchy [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) qopy
+f32r.2: [okor](Label f82r.34, at a figure; and 2 more.) [okchor](Label f68r2.15, at a star.) sheor ckhy [dal](Label f67r2.58, at a star; and 3 more.) dshodar qotchol
+f32r.3: qokchor [chor](Label f99v.28, at a piece of a plant; and 1 more.) cthol [chol](Label f68r2.25, at a star; and 1 more.) dol dcheodain [daiin](Label f66r.82, label; and 4 more.)
+f32r.4: schor dshor ytsho dain [daiin](Label f66r.82, label; and 4 more.) choddal
+f32r.5: qotchy qokchy [daiin](Label f66r.82, label; and 4 more.)
 f32r.6: fcho tcheychedy
-f32r.7: [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) dol ol [dair](Popisek f69r.14, popisek; a 1 dalších.)
-f32r.8: qo ar [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f32r.9: dytchor [dary](Popisek f66r.4, popisek; a 2 dalších.)
-f32r.10: [dchor](Popisek fRos.9, popisek.) ctho [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f32r.7: [otol](Label f68r1.25, at a star; and 4 more.) dol ol [dair](Label f69r.14, label; and 1 more.)
+f32r.8: qo ar [daiin](Label f66r.82, label; and 4 more.) [dam](Label f65r.1, at a plant; and 1 more.)
+f32r.9: dytchor [dary](Label f66r.4, label; and 2 more.)
+f32r.10: [dchor](Label fRos.9, label.) ctho [daiin](Label f66r.82, label; and 4 more.)
 f32r.11: shos chckhol n
 f32r.12: shodaiin
-f32r.13: otcho rol dain [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthy
-f32r.14: schey qot shey [daiin](Popisek f66r.82, popisek; a 4 dalších.) cths
-f32r.15: qokchy qotol [doiir](Popisek f84r.6, u postavy.) ol
-f32r.16: otchol [chey](Popisek f69r.8, popisek.) soty
+f32r.13: otcho rol dain [daiin](Label f66r.82, label; and 4 more.) cthy
+f32r.14: schey qot shey [daiin](Label f66r.82, label; and 4 more.) cths
+f32r.15: qokchy qotol [doiir](Label f84r.6, at a figure.) ol
+f32r.16: otchol [chey](Label f69r.8, label.) soty
 f32r.17: chokeol dchoty
 f32r.18: doiin sho shy
-f32r.19: dol [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.)
+f32r.19: dol [dchol](Label f68r2.12, at a star; and 1 more.) [dan](Label f71v.10, at a figure in the zodiac; and 1 more.)

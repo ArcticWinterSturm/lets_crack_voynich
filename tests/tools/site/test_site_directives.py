@@ -118,7 +118,7 @@ def test_section_with_other_columns_gets_its_own_table(registers: Path) -> None:
 
     page = rendered(registers)
     assert page.count("<table>") == 2
-    assert "<th>proč neplatí</th>" in page
+    assert "<th>why it fails</th>" in page
     assert "<td>F1: a word is no word of a language</td>" in page
 
 
@@ -262,7 +262,7 @@ def test_results_are_sentences_by_day_newest_first(results: Path) -> None:
 
     page = rendered(results)
     assert site.missing_references == []
-    assert page.index('<h3 id="29-10">') < page.index('<h3 id="28-10">') < page.index("Bez zapsaného výsledku")
+    assert page.index('<h3 id="29-oct">') < page.index('<h3 id="28-oct">') < page.index("Without a written result")
     assert (
         f'<li>Alpha — <strong>ne</strong>; FAKTA A1 · <a href="{GITHUB_RESULTS}/2026-10-28_alpha/README.md">'
         "README</a></li>" in page
@@ -271,8 +271,8 @@ def test_results_are_sentences_by_day_newest_first(results: Path) -> None:
         f'<li>Beta — <strong>platí</strong> · README <a href="{GITHUB_RESULTS}/2026-10-29_beta/README.md">beta</a>, '
         f'<a href="{GITHUB_RESULTS}/2026-10-29_beta_controls/README.md">beta</a></li>' in page
     )
-    folded = page.split('<details class="fold"><summary>3 běhy, jejichž README nemá výsledek ani verdikt</summary>')[1]
-    assert folded.index("Gamma") < folded.index("rodina <code>fam</code>: 2 běhy")
+    folded = page.split('<details class="fold"><summary>3 runs whose README has neither a result nor a verdict</summary>')[1]
+    assert folded.index("Gamma") < folded.index("family <code>fam</code>: 2 runs")
     assert f'<a href="{GITHUB_RESULTS}/2026-10-27_fam/README.md">README</a>' in folded
 
 
@@ -284,7 +284,7 @@ def test_results_filters(results: Path) -> None:
     page = rendered(results)
     assert "Alpha" not in page
     assert page.count("Beta") == 1
-    assert "1 běh," in page and "2 běhy" in page
+    assert "1 run whose" in page and "2 runs" in page
 
 
 def test_results_filter_choosing_nothing_fails_the_build(results: Path) -> None:
@@ -313,7 +313,7 @@ def test_new_result_shows_on_the_page(results: Path) -> None:
     write_result(results, "2026-10-30_delta", run_header("2026-10-30", "Delta", "slabé"))
     cli.build(jobs=1)
 
-    assert '<h3 id="30-10">' in rendered(results)
+    assert '<h3 id="30-oct">' in rendered(results)
 
 
 def test_brief_cuts_at_a_word_and_never_inside_code() -> None:
@@ -414,13 +414,13 @@ def test_envelope_summary_becomes_tables(registers: Path) -> None:
     cli.build(jobs=1)
 
     page = rendered(registers)
-    assert ">67 778</td>" in page
-    assert ">nejde</td>" in page
+    assert ">67,778</td>" in page
+    assert ">impossible</td>" in page
     assert "<code>shola?m</code>" in page
-    assert ">1 z 4</td>" in page
+    assert ">1 of 4</td>" in page
     assert "<code>a+in</code> (w+a)" in page
     assert "<code>r1:39 [q]okar@222</code>" in page
-    assert page.index("67 778") < page.index("shola?m") < page.index("a+in")
+    assert page.index("67,778") < page.index("shola?m") < page.index("a+in")
 
 
 def test_envelope_with_an_unknown_table_fails_the_build(registers: Path) -> None:
@@ -438,7 +438,7 @@ def test_envelope_renders_the_summary_of_the_generator() -> None:
 
     text = obalka.render({}, {obalka.SUMMARY: summary.read_text(encoding="utf-8")})
 
-    assert "| **celkem** |" in text
+    assert "| **total** |" in text
     assert "`daiin`" in text
 
 
@@ -544,13 +544,13 @@ def test_envelope_compares_the_modes_ring_2_and_the_readings_of_benches(register
     cli.build(jobs=1)
 
     page = rendered(registers)
-    assert ">kolo (výchozí)</td>" in page
-    assert ">408 258</td>" in page
-    assert ">1,24 / 1,26</td>" in page
-    assert ">7 z 373</td>" in page
-    assert ">1,70 / 1,93</td>" in page
-    assert ">nejde / nejde</td>" in page
-    assert page.index("kolo (výchozí)") < page.index("7 z 373") < page.index("1,70 / 1,93")
+    assert ">wheel (default)</td>" in page
+    assert ">408,258</td>" in page
+    assert ">1.24 / 1.26</td>" in page
+    assert ">7 of 373</td>" in page
+    assert ">1.70 / 1.93</td>" in page
+    assert ">impossible / impossible</td>" in page
+    assert page.index("wheel (default)") < page.index("7 of 373") < page.index("1.70 / 1.93")
 
 
 def test_envelope_line_shows_its_words_capped_with_the_rest_counted() -> None:
@@ -570,7 +570,7 @@ def test_envelope_line_counts_collapsed_readings_and_adds_their_letters_to_the_l
     assert "x2 readings   {canon tee | ligature X-first}" in text
     assert "    … 6 more decompositions: f66r_envelope.tsv" in text
     assert "  e: r2:15@34  r4:8@8" in text
-    assert "nejvýš 6 rozkladů na slovo" in text
+    assert "at most 6 decompositions per word" in text
 
 
 def test_envelope_line_needs_a_locus_the_catalogue_has() -> None:

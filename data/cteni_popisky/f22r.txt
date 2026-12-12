@@ -1,15 +1,15 @@
-# f22r: herbář, ruka 1, arch C3
+# f22r: herbal, hand 1, sheet C3
 
-f22r.1: pol [olshy](Popisek f84r.7, u postavy.) fcholy [shol](Popisek f89r2.10, u kusu rostliny.) dpchy [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) [okoly](Popisek f70v1.13, u postavy v zodiaku.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [opchy](Popisek f102v2.13, u kusu rostliny.) s [ocphy](Popisek f68r1.31, u hvězdy.)
-f22r.2: ol oiin [shol](Popisek f89r2.10, u kusu rostliny.) o kor qokchol [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) cthor dain ckhy dom
-f22r.3: qokol dykaiin o [kchy](Popisek f67r2.10, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthol ctholo [dar](Popisek f67v1.4, popisek; a 4 dalších.) shain
-f22r.4: pchaiin ofchy [daiin](Popisek f66r.82, popisek; a 4 dalších.) cfhy doroiin ypchol sy schor [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f22r.5: ol [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokchy [dar](Popisek f67v1.4, popisek; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) oldor [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) y choldchy
+f22r.1: pol [olshy](Label f84r.7, at a figure.) fcholy [shol](Label f89r2.10, at a piece of a plant.) dpchy [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) [okoly](Label f70v1.13, at a figure in the zodiac.) [daiin](Label f66r.82, label; and 4 more.) [opchy](Label f102v2.13, at a piece of a plant.) s [ocphy](Label f68r1.31, at a star.)
+f22r.2: ol oiin [shol](Label f89r2.10, at a piece of a plant.) o kor qokchol [daiin](Label f66r.82, label; and 4 more.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) cthor dain ckhy dom
+f22r.3: qokol dykaiin o [kchy](Label f67r2.10, label.) [daiin](Label f66r.82, label; and 4 more.) cthol ctholo [dar](Label f67v1.4, label; and 4 more.) shain
+f22r.4: pchaiin ofchy [daiin](Label f66r.82, label; and 4 more.) cfhy doroiin ypchol sy schor [daiin](Label f66r.82, label; and 4 more.)
+f22r.5: ol [daiin](Label f66r.82, label; and 4 more.) qokchy [dar](Label f67v1.4, label; and 4 more.) [daiin](Label f66r.82, label; and 4 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) oldor [oky](Label f68r3.15, at a star; and 7 more.) y choldchy
 f22r.6: y chokshchy ctheeb
-f22r.7: kchol [shol](Popisek f89r2.10, u kusu rostliny.) dsheor chdoly ytaiin ol otchy cphal
-f22r.8: [dchor](Popisek fRos.9, popisek.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) ctholy qoky chotaiin chocthy [dchor](Popisek fRos.9, popisek.)
-f22r.9: [odaiin](Popisek f68r2.9, u hvězdy.) dain cthy ctheo r oraiino
-f22r.10: kchol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthoiin [dchor](Popisek fRos.9, popisek.) [chey](Popisek f69r.8, popisek.) qokol dy opchol [oldam](Popisek f89r1.3, u kusu rostliny.)
-f22r.11: doiin yckhody qokchy [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) [otoldy](Popisek fRos.45, popisek; a 3 dalších.) [yty](Popisek f72v3.32, u postavy v zodiaku.) dol or dchchy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f22r.12: odchaiin cthy [okchy](Popisek f67r2.5, popisek; a 1 dalších.) [kchy](Popisek f67r2.10, popisek.) [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) ydaiin
-f22r.13: [dchor](Popisek fRos.9, popisek.) dy dain qockhy ykol [okain](Popisek f67r2.28, popisek; a 3 dalších.)
+f22r.7: kchol [shol](Label f89r2.10, at a piece of a plant.) dsheor chdoly ytaiin ol otchy cphal
+f22r.8: [dchor](Label fRos.9, label.) [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) [daiin](Label f66r.82, label; and 4 more.) ctholy qoky chotaiin chocthy [dchor](Label fRos.9, label.)
+f22r.9: [odaiin](Label f68r2.9, at a star.) dain cthy ctheo r oraiino
+f22r.10: kchol [chor](Label f99v.28, at a piece of a plant; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) cthoiin [dchor](Label fRos.9, label.) [chey](Label f69r.8, label.) qokol dy opchol [oldam](Label f89r1.3, at a piece of a plant.)
+f22r.11: doiin yckhody qokchy [oky](Label f68r3.15, at a star; and 7 more.) [otoldy](Label fRos.45, label; and 3 more.) [yty](Label f72v3.32, at a figure in the zodiac.) dol or dchchy [daiin](Label f66r.82, label; and 4 more.)
+f22r.12: odchaiin cthy [okchy](Label f67r2.5, label; and 1 more.) [kchy](Label f67r2.10, label.) [dchol](Label f68r2.12, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) ydaiin
+f22r.13: [dchor](Label fRos.9, label.) dy dain qockhy ykol [okain](Label f67r2.28, label; and 3 more.)

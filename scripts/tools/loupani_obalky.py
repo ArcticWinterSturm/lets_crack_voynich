@@ -45,7 +45,7 @@ DRAWN_FROM = (
     SCRIPTS / "box" / "wheel" / "disc.py",
 )
 KOLO = re.compile(r"^```kolo[ \t]*\n(.*?)^```[ \t]*$", re.MULTILINE | re.DOTALL)
-STATES = ("drží", "padla", "otevřená", "navržená", "běží")
+STATES = ("holds", "failed", "open", "proposed", "running")
 THEORY_FIELDS = {"id", "nazev", "kdo", "stav", "tvrdi", "stoji_na", "jeho", "vyklad", "kolo"}
 TASK_FIELDS = {"id", "co", "teorie", "kdo", "stav", "pozn"}
 PAGE_FIELDS = {"nadpis", "uvod", "co_delame", "jeho", "kde_stojime", "jak_cist", "dal"}
@@ -131,25 +131,25 @@ def render_page(theories: dict, tasks: dict) -> str:
     lines = [
         f"# {page['nadpis']}",
         "",
-        f"Stránka je vygenerovaná z [`{THEORIES.name}`]({THEORIES.name}) a [`{TASKS.name}`]({TASKS.name}) skriptem `scripts/tools/loupani_obalky.py` (pouští ho i build webu); obrázky kreslí `scripts/figures/thread_word_figure.py` z bloků `kolo` v těch souborech. Ručně se mění jen toml.",
+        f"The page is generated from [`{THEORIES.name}`]({THEORIES.name}) and [`{TASKS.name}`]({TASKS.name}) by the script `scripts/tools/loupani_obalky.py` (the site build runs it too); the pictures are drawn by `scripts/figures/thread_word_figure.py` from the `kolo` blocks in those files. Only the toml is changed by hand.",
         "",
         page["uvod"].strip(),
         "",
-        "## Co děláme",
+        "## What we are doing",
         "",
         page["co_delame"].strip(),
         "",
     ]
     lines += [quoted(quote) for quote in page.get("jeho", [])]
-    lines += ["## Kde stojíme", "", page["kde_stojime"].strip(), "", "## Jak číst obrázky", "", page["jak_cist"].strip(), ""]
+    lines += ["## Where we stand", "", page["kde_stojime"].strip(), "", "## How to read the pictures", "", page["jak_cist"].strip(), ""]
 
-    lines += ["## Teorie a pozorování", "", "| | teorie | čí | stav |", "|---|---|---|---|"]
+    lines += ["## Theories and observations", "", "| | theory | whose | state |", "|---|---|---|---|"]
     lines += [f"| {t['id']} | {cell(t['nazev'])} | {cell(t['kdo'])} | {cell(state_text(t['stav']))} |" for t in theories["teorie"]]
     lines.append("")
     for theory in theories["teorie"]:
         lines += theory_section(theory)
 
-    lines += ["## Co je další", ""]
+    lines += ["## What is next", ""]
     if page.get("dal"):
         lines += [page["dal"].strip(), ""]
     lines += [task_line(task) for task in tasks["ukol"]]
@@ -157,7 +157,7 @@ def render_page(theories: dict, tasks: dict) -> str:
 
 
 def quoted(quote: dict) -> str:
-    return f"> !! (RemoteFox, {quote['cas']}, {quote['kde']}) „{quote['text']}“\n"
+    return f"> !! (RemoteFox, {quote['cas']}, {quote['kde']}) \"{quote['text']}\"\n"
 
 
 def cell(text: str) -> str:
@@ -176,25 +176,25 @@ def theory_section(theory: dict) -> list[str]:
     lines = [
         f"### {theory['id']} · {theory['nazev']}",
         "",
-        f"**Čí:** {theory['kdo']} · **stav:** {state_text(theory['stav'])}",
+        f"**Whose:** {theory['kdo']} · **state:** {state_text(theory['stav'])}",
         "",
-        f"**Tvrdí:** {theory['tvrdi'].strip()}",
+        f"**Claims:** {theory['tvrdi'].strip()}",
         "",
     ]
     if theory.get("stoji_na"):
-        lines += ["**Stojí na:** " + ", ".join(f"`{ground}`" for ground in theory["stoji_na"]), ""]
+        lines += ["**Stands on:** " + ", ".join(f"`{ground}`" for ground in theory["stoji_na"]), ""]
     lines += [quoted(quote) for quote in theory.get("jeho", [])]
     for who, reading in theory.get("vyklad", {}).items():
-        lines += [f"**Výklad ({who}):** {reading.strip()}", ""]
+        lines += [f"**Interpretation ({who}):** {reading.strip()}", ""]
     if theory.get("kolo"):
         lines += [theory["kolo"].strip(), ""]
     return lines
 
 
 def task_line(task: dict) -> str:
-    theories = f" · k {', '.join(task['teorie'])}" if task.get("teorie") else ""
+    theories = f" · for {', '.join(task['teorie'])}" if task.get("teorie") else ""
     note = f" {task['pozn'].strip()}" if task.get("pozn") else ""
-    return f"- **{task['id']} · {task['co'].strip()}**{theories} · kdo: {task['kdo']} · stav: {task['stav']}.{note}"
+    return f"- **{task['id']} · {task['co'].strip()}**{theories} · who: {task['kdo']} · state: {task['stav']}.{note}"
 
 
 def expand_pictures(text: str, root: Path, done: Generated) -> str:

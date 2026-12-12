@@ -1,10 +1,10 @@
-# f2v: herbář, ruka 1, arch A2
+# f2v: herbal, hand 1, sheet A2
 
-f2v.1: kooiin cheo pchor [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) odain [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [dair](Popisek f69r.14, popisek; a 1 dalších.) shty
-f2v.2: kcho [kchy](Popisek f67r2.10, popisek.) sho [shol](Popisek f89r2.10, u kusu rostliny.) qotcho loeees qoty [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f2v.3: otchy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) lshy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) chodain chcthy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f2v.4: sho cholo [cheor](Popisek f102v2.11, u kusu rostliny.) chodaiin
-f2v.5: kchor shy daiiin chckom s shey [dor](Popisek fRos.146, popisek.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f2v.6: [dor](Popisek fRos.146, popisek.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) keol chy [chty](Popisek f66r.82, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) o tchor chan
-f2v.7: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chotchey qoteeey chokeos chees chr cheaiin
-f2v.8: chokoishe [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cheol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dolody
+f2v.1: kooiin cheo pchor [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) odain [chor](Label f99v.28, at a piece of a plant; and 1 more.) [dair](Label f69r.14, label; and 1 more.) shty
+f2v.2: kcho [kchy](Label f67r2.10, label.) sho [shol](Label f89r2.10, at a piece of a plant.) qotcho loeees qoty [chor](Label f99v.28, at a piece of a plant; and 1 more.) [daiin](Label f66r.82, label; and 4 more.)
+f2v.3: otchy [chor](Label f99v.28, at a piece of a plant; and 1 more.) lshy [chol](Label f68r2.25, at a star; and 1 more.) [chody](Label f89v2.12, at a piece of a plant.) chodain chcthy [daiin](Label f66r.82, label; and 4 more.)
+f2v.4: sho cholo [cheor](Label f102v2.11, at a piece of a plant.) chodaiin
+f2v.5: kchor shy daiiin chckom s shey [dor](Label fRos.146, label.) [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.)
+f2v.6: [dor](Label fRos.146, label.) [chol](Label f68r2.25, at a star; and 1 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) keol chy [chty](Label f66r.82, label.) [daiin](Label f66r.82, label; and 4 more.) o tchor chan
+f2v.7: [daiin](Label f66r.82, label; and 4 more.) chotchey qoteeey chokeos chees chr cheaiin
+f2v.8: chokoishe [chor](Label f99v.28, at a piece of a plant; and 1 more.) cheol [chol](Label f68r2.25, at a star; and 1 more.) dolody

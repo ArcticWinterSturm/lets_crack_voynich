@@ -1,11 +1,11 @@
-# f94r: herbář, ruka 3, arch Q2
+# f94r: herbal, hand 3, sheet Q2
 
-f94r.1: tchedy opaiir chedaiin dsheedy qopchedal keodaiin [otalaiin](Popisek f70v1.14, u postavy v zodiaku; a 1 dalších.) oar
-f94r.2: [dor](Popisek fRos.146, popisek.) [cheody](Popisek f89r2.19, u kusu rostliny.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [odor](Popisek f101v.17, u kusu rostliny.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) [okair](Popisek f69r.15, popisek.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) daiir qotar [okar](Popisek f67r2.3, popisek; a 4 dalších.) [olaiin](Popisek f72r3.24, u postavy v zodiaku; a 2 dalších.)
-f94r.3: todal cholky [qokal](Popisek f66r.13, popisek; a 2 dalších.) [shdy](Popisek fRos.66, popisek.) qoky [otody](Popisek f70v2.9, u postavy v zodiaku; a 2 dalších.) qokolchey qokair opary
-f94r.4: shor [olkeedy](Popisek f82v.39, u postavy.) ol kchdy cheedy kalchdy chedaiin or [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [kar](Popisek f73r.31, u postavy v zodiaku.) am
-f94r.5: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chekar olkaiin olkeody ykaiin [otain](Popisek f72r1.9, u postavy v zodiaku; a 1 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) [okeedy](Popisek f73r.11, u postavy v zodiaku.) ykaro
-f94r.6: [saiin](Popisek f66r.12, popisek.) [choky](Popisek f99r.23, u kusu rostliny.) qotchdy [otaly](Popisek f70v2.15, u postavy v zodiaku; a 8 dalších.) chedy [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) dy chckhaiin chk qof
-f94r.7: pchedar [oraiin](Popisek fRos.91, popisek.) [cheor](Popisek f102v2.11, u kusu rostliny.) kas or als o xockhhy olkain am
-f94r.8: [yty](Popisek f72v3.32, u postavy v zodiaku.) qokaiin ykal [chdy](Popisek f69r.14, popisek; a 2 dalších.) qoky [osain](Popisek f102v2.25, u kusu rostliny.) chykaidy [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f94r.9: [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) dytchdy
+f94r.1: tchedy opaiir chedaiin dsheedy qopchedal keodaiin [otalaiin](Label f70v1.14, at a figure in the zodiac; and 1 more.) oar
+f94r.2: [dor](Label fRos.146, label.) [cheody](Label f89r2.19, at a piece of a plant.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [odor](Label f101v.17, at a piece of a plant.) [okal](Label f67r2.22, label; and 6 more.) [okair](Label f69r.15, label.) [oky](Label f68r3.15, at a star; and 7 more.) daiir qotar [okar](Label f67r2.3, label; and 4 more.) [olaiin](Label f72r3.24, at a figure in the zodiac; and 2 more.)
+f94r.3: todal cholky [qokal](Label f66r.13, label; and 2 more.) [shdy](Label fRos.66, label.) qoky [otody](Label f70v2.9, at a figure in the zodiac; and 2 more.) qokolchey qokair opary
+f94r.4: shor [olkeedy](Label f82v.39, at a figure.) ol kchdy cheedy kalchdy chedaiin or [chol](Label f68r2.25, at a star; and 1 more.) [kar](Label f73r.31, at a figure in the zodiac.) am
+f94r.5: [daiin](Label f66r.82, label; and 4 more.) chekar olkaiin olkeody ykaiin [otain](Label f72r1.9, at a figure in the zodiac; and 1 more.) [dar](Label f67v1.4, label; and 4 more.) [okeedy](Label f73r.11, at a figure in the zodiac.) ykaro
+f94r.6: [saiin](Label f66r.12, label.) [choky](Label f99r.23, at a piece of a plant.) qotchdy [otaly](Label f70v2.15, at a figure in the zodiac; and 8 more.) chedy [dal](Label f67r2.58, at a star; and 3 more.) dy chckhaiin chk qof
+f94r.7: pchedar [oraiin](Label fRos.91, label.) [cheor](Label f102v2.11, at a piece of a plant.) kas or als o xockhhy olkain am
+f94r.8: [yty](Label f72v3.32, at a figure in the zodiac.) qokaiin ykal [chdy](Label f69r.14, label; and 2 more.) qoky [osain](Label f102v2.25, at a piece of a plant.) chykaidy [dam](Label f65r.1, at a plant; and 1 more.)
+f94r.9: [otar](Label f67r2.57, at a star; and 5 more.) [chdy](Label f69r.14, label; and 2 more.) dytchdy

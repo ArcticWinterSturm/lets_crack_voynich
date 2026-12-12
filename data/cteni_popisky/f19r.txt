@@ -1,15 +1,15 @@
-# f19r: herbář, ruka 1, arch C3
+# f19r: herbal, hand 1, sheet C3
 
-f19r.1: pchor qodchy qotshy dy tchy qotchy qoky [daiin](Popisek f66r.82, popisek; a 4 dalších.) dchydy
-f19r.2: dshy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) y tchy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dytchy chordy [daiin](Popisek f66r.82, popisek; a 4 dalších.) dyty
-f19r.3: oscheor shy tdaiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [dor](Popisek fRos.146, popisek.) yky
-f19r.4: qokorar [daiin](Popisek f66r.82, popisek; a 4 dalších.) chckhy shy kchor
-f19r.5: otchy tchy qoky [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f19r.6: yshor shy [daiin](Popisek f66r.82, popisek; a 4 dalších.) otytchy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f19r.7: qok cho ky cthar [dor](Popisek fRos.146, popisek.) chan [dar](Popisek f67v1.4, popisek; a 4 dalších.)
-f19r.8: or [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) daky [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) dorl shy
-f19r.9: qotchor dy [dor](Popisek fRos.146, popisek.) y tchy [kchy](Popisek f67r2.10, popisek.) shdaiin
-f19r.10: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ykchor chordy
-f19r.11: qotchy qolody choldy [cthyd](Popisek f68r3.18, u hvězdy.)
-f19r.12: ykchor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) daiinol
+f19r.1: pchor qodchy qotshy dy tchy qotchy qoky [daiin](Label f66r.82, label; and 4 more.) dchydy
+f19r.2: dshy [chor](Label f99v.28, at a piece of a plant; and 1 more.) y tchy [chol](Label f68r2.25, at a star; and 1 more.) dytchy chordy [daiin](Label f66r.82, label; and 4 more.) dyty
+f19r.3: oscheor shy tdaiin [chol](Label f68r2.25, at a star; and 1 more.) [dor](Label fRos.146, label.) yky
+f19r.4: qokorar [daiin](Label f66r.82, label; and 4 more.) chckhy shy kchor
+f19r.5: otchy tchy qoky [daiin](Label f66r.82, label; and 4 more.)
+f19r.6: yshor shy [daiin](Label f66r.82, label; and 4 more.) otytchy [daiin](Label f66r.82, label; and 4 more.)
+f19r.7: qok cho ky cthar [dor](Label fRos.146, label.) chan [dar](Label f67v1.4, label; and 4 more.)
+f19r.8: or [chor](Label f99v.28, at a piece of a plant; and 1 more.) daky [dal](Label f67r2.58, at a star; and 3 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) dorl shy
+f19r.9: qotchor dy [dor](Label fRos.146, label.) y tchy [kchy](Label f67r2.10, label.) shdaiin
+f19r.10: [daiin](Label f66r.82, label; and 4 more.) cthor [chol](Label f68r2.25, at a star; and 1 more.) ykchor chordy
+f19r.11: qotchy qolody choldy [cthyd](Label f68r3.18, at a star.)
+f19r.12: ykchor [chor](Label f99v.28, at a piece of a plant; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) daiinol
 f19r.13: os octhor ytchor

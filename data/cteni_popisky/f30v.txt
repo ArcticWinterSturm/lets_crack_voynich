@@ -1,13 +1,13 @@
-# f30v: herbář, ruka 1, arch D3
+# f30v: herbal, hand 1, sheet D3
 
 f30v.1: shosaiin chocthey sho chepchy shor sheaiin
-f30v.2: qotchor chy she kchor chory keor ol chy [daiin](Popisek f66r.82, popisek; a 4 dalších.) ctholdy
-f30v.3: chotchol [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthol doiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) chokeor [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) chtoithy
-f30v.4: otchey [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) checkhy qotchod [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f30v.5: dain choty chkol ytor [cheoldy](Popisek f72v2.9, u postavy v zodiaku; a 1 dalších.)
-f30v.6: qokeeor chokol chokeody [dair](Popisek f69r.14, popisek; a 1 dalších.) y
+f30v.2: qotchor chy she kchor chory keor ol chy [daiin](Label f66r.82, label; and 4 more.) ctholdy
+f30v.3: chotchol [daiin](Label f66r.82, label; and 4 more.) cthol doiin [daiin](Label f66r.82, label; and 4 more.) chokeor [dal](Label f67r2.58, at a star; and 3 more.) chtoithy
+f30v.4: otchey [daiin](Label f66r.82, label; and 4 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) checkhy qotchod [daiin](Label f66r.82, label; and 4 more.)
+f30v.5: dain choty chkol ytor [cheoldy](Label f72v2.9, at a figure in the zodiac; and 1 more.)
+f30v.6: qokeeor chokol chokeody [dair](Label f69r.14, label; and 1 more.) y
 f30v.7: chakchy sho kcho tcho ctho sos
 f30v.8: oyshy cheotol cphoaiin cphey
-f30v.9: qotchor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) cheolsos
-f30v.10: sho sheoldy otcheor [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f30v.11: sol chokcheey [daiin](Popisek f66r.82, popisek; a 4 dalších.) kchydy
+f30v.9: qotchor [chor](Label f99v.28, at a piece of a plant; and 1 more.) [sheey](Label f68r2.29, at a star; and 1 more.) cheolsos
+f30v.10: sho sheoldy otcheor [daiin](Label f66r.82, label; and 4 more.)
+f30v.11: sol chokcheey [daiin](Label f66r.82, label; and 4 more.) kchydy

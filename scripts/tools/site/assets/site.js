@@ -37,7 +37,7 @@
     loading = true;
     results.hidden = false;
     content.hidden = true;
-    results.innerHTML = '<p class="meta">Načítám index…</p>';
+    results.innerHTML = '<p class="meta">Loading the index…</p>';
     const tag = document.createElement("script");
     tag.src = root + "site/a/search_index.js";
     tag.onload = () => {
@@ -87,9 +87,9 @@
     }
     hits.sort((a, b) => b.score - a.score);
     const shown = hits.slice(0, 100);
-    const note = hits.length > shown.length ? " (zobrazeno prvních " + shown.length + ")" : "";
-    results.innerHTML = "<h1>Hledání: " + esc(query.value) + "</h1>" +
-      '<p class="meta">Nalezeno ' + hits.length + " oddílů" + note + ". Všechna slova musí být v témže oddílu.</p>" +
+    const note = hits.length > shown.length ? " (showing the first " + shown.length + ")" : "";
+    results.innerHTML = "<h1>Search: " + esc(query.value) + "</h1>" +
+      '<p class="meta">Found ' + hits.length + " sections" + note + ". All words must be in the same section.</p>" +
       shown.map(({ s, position }) => {
         const page = index.p[s.p];
         return '<a class="hit" href="' + root + page.u + (s.a ? "#" + s.a : "") + '"><b>' + esc(s.h || page.t) +

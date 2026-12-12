@@ -1,16 +1,16 @@
-# f47v: herbář, ruka 1, arch F2
+# f47v: herbal, hand 1, sheet F2
 
-f47v.1: psheot [cheor](Popisek f102v2.11, u kusu rostliny.) cholsho chopchy [sal](Popisek f70v1.3, u postavy v zodiaku.) [sary](Popisek f67v2.20, v diagramu; a 1 dalších.)
+f47v.1: psheot [cheor](Label f102v2.11, at a piece of a plant.) cholsho chopchy [sal](Label f70v1.3, at a figure in the zodiac.) [sary](Label f67v2.20, in a diagram; and 1 more.)
 f47v.2: dsheey shy cphy otchey daiidy chory daiiy
-f47v.3: [shol](Popisek f89r2.10, u kusu rostliny.) [char](Popisek f69r.9, popisek; a 3 dalších.) [oteol](Popisek f100r.20, u kusu rostliny.) [dor](Popisek fRos.146, popisek.) otchol chkchy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f47v.4: qotol [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) kol sho keechy qoty cthy
-f47v.5: dsholy shees [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [ody](Popisek f70v2.6, u postavy v zodiaku.) shy sy [sary](Popisek f67v2.20, v diagramu; a 1 dalších.)
-f47v.6: [chody](Popisek f89v2.12, u kusu rostliny.) [cheor](Popisek f102v2.11, u kusu rostliny.) [saiin](Popisek f66r.12, popisek.) dochod [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.)
-f47v.7: pchodaiin [dair](Popisek f69r.14, popisek; a 1 dalších.) dcthy
-f47v.8: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheotar chodaly [sal](Popisek f70v1.3, u postavy v zodiaku.)
-f47v.9: qotcheey chety [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dain
-f47v.10: chotcho ltchey o tcho tchy dy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) [dar](Popisek f67v1.4, popisek; a 4 dalších.)
-f47v.11: [oteey](Popisek f72r3.9, u postavy v zodiaku; a 3 dalších.) cho [chdy](Popisek f69r.14, popisek; a 2 dalších.) chy key chyky dchy [daiin](Popisek f66r.82, popisek; a 4 dalších.) chy
-f47v.12: chy cho keesy chy chy cheky chochy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f47v.13: dshy [daiin](Popisek f66r.82, popisek; a 4 dalších.) chdlety chaiin dcheey [otald](Popisek f70v2.10, u postavy v zodiaku.)
-f47v.14: [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ctchey
+f47v.3: [shol](Label f89r2.10, at a piece of a plant.) [char](Label f69r.9, label; and 3 more.) [oteol](Label f100r.20, at a piece of a plant.) [dor](Label fRos.146, label.) otchol chkchy [daiin](Label f66r.82, label; and 4 more.)
+f47v.4: qotol [sheey](Label f68r2.29, at a star; and 1 more.) kol sho keechy qoty cthy
+f47v.5: dsholy shees [chor](Label f99v.28, at a piece of a plant; and 1 more.) [ody](Label f70v2.6, at a figure in the zodiac.) shy sy [sary](Label f67v2.20, in a diagram; and 1 more.)
+f47v.6: [chody](Label f89v2.12, at a piece of a plant.) [cheor](Label f102v2.11, at a piece of a plant.) [saiin](Label f66r.12, label.) dochod [chol](Label f68r2.25, at a star; and 1 more.)
+f47v.7: pchodaiin [dair](Label f69r.14, label; and 1 more.) dcthy
+f47v.8: [daiin](Label f66r.82, label; and 4 more.) cheotar chodaly [sal](Label f70v1.3, at a figure in the zodiac.)
+f47v.9: qotcheey chety [chol](Label f68r2.25, at a star; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) dain
+f47v.10: chotcho ltchey o tcho tchy dy [chol](Label f68r2.25, at a star; and 1 more.) [chody](Label f89v2.12, at a piece of a plant.) [dar](Label f67v1.4, label; and 4 more.)
+f47v.11: [oteey](Label f72r3.9, at a figure in the zodiac; and 3 more.) cho [chdy](Label f69r.14, label; and 2 more.) chy key chyky dchy [daiin](Label f66r.82, label; and 4 more.) chy
+f47v.12: chy cho keesy chy chy cheky chochy [daiin](Label f66r.82, label; and 4 more.)
+f47v.13: dshy [daiin](Label f66r.82, label; and 4 more.) chdlety chaiin dcheey [otald](Label f70v2.10, at a figure in the zodiac.)
+f47v.14: [chol](Label f68r2.25, at a star; and 1 more.) ctchey

@@ -1,8 +1,8 @@
-# f90r2: herbář, ruka 1, arch O1
+# f90r2: herbal, hand 1, sheet O1
 
 f90r2.1: toealchs shakol sheo qoekeey soeeol qoteody
-f90r2.2: [saiin](Popisek f66r.12, popisek.) ckheo [saiin](Popisek f66r.12, popisek.) qockhey s [ykeeody](Popisek f73v.18, u postavy v zodiaku.) s cheey [chos](Popisek f100v.13, u kusu rostliny.) ckhs
-f90r2.3: dsheeos qokeod qokeo [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ol [okal](Popisek f67r2.22, popisek; a 6 dalších.) [saiin](Popisek f66r.12, popisek.) ctheo s ar
-f90r2.4: al s oin cheo ro sokeey qokeeas al [aral](Popisek f72r3.32, u postavy v zodiaku.) oyr
-f90r2.5: ychor ckhor qoeeor [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) dom olcheo rodaiin
-f90r2.6: [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokor okoiin [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f90r2.2: [saiin](Label f66r.12, label.) ckheo [saiin](Label f66r.12, label.) qockhey s [ykeeody](Label f73v.18, at a figure in the zodiac.) s cheey [chos](Label f100v.13, at a piece of a plant.) ckhs
+f90r2.3: dsheeos qokeod qokeo [chol](Label f68r2.25, at a star; and 1 more.) ol [okal](Label f67r2.22, label; and 6 more.) [saiin](Label f66r.12, label.) ctheo s ar
+f90r2.4: al s oin cheo ro sokeey qokeeas al [aral](Label f72r3.32, at a figure in the zodiac.) oyr
+f90r2.5: ychor ckhor qoeeor [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) dom olcheo rodaiin
+f90r2.6: [daiin](Label f66r.82, label; and 4 more.) qokor okoiin [daiin](Label f66r.82, label; and 4 more.)

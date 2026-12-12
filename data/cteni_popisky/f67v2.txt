@@ -1,10 +1,10 @@
-# f67v2: kosmologie, ruka 4, arch I1
+# f67v2: cosmology, hand 4, sheet I1
 
-f67v2.3: [tol](Popisek f67r2.56, u hvězdy.) or [ain](Popisek fRos.3, popisek; a 1 dalších.) am [otoly](Popisek f72v3.10, u postavy v zodiaku; a 3 dalších.) sair g
-f67v2.4: [daiin](Popisek f67r2.56, u hvězdy; a 4 dalších.) taedaiin ar [okor](Popisek fRos.43, popisek; a 2 dalších.)
-f67v2.5: [okeey](Popisek f69r.8, popisek; a 5 dalších.) keoy salal
+f67v2.3: [tol](Label f67r2.56, at a star.) or [ain](Label fRos.3, label; and 1 more.) am [otoly](Label f72v3.10, at a figure in the zodiac; and 3 more.) sair g
+f67v2.4: [daiin](Label f67r2.56, at a star; and 4 more.) taedaiin ar [okor](Label fRos.43, label; and 2 more.)
+f67v2.5: [okeey](Label f69r.8, label; and 5 more.) keoy salal
 f67v2.6: ykaralam olalade odam
-f67v2.7: taol daig sakar [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f67v2.8: solair cphey solal [daly](Popisek fRos.37, popisek.)
-f67v2.9: [okeal](Popisek f72r2.16, u postavy v zodiaku.) ar okaldam
-f67v2.10: koain [opal](Popisek f72v3.30, u postavy v zodiaku; a 1 dalších.) ol ofolain oar
+f67v2.7: taol daig sakar [dam](Label f65r.1, at a plant; and 1 more.)
+f67v2.8: solair cphey solal [daly](Label fRos.37, label.)
+f67v2.9: [okeal](Label f72r2.16, at a figure in the zodiac.) ar okaldam
+f67v2.10: koain [opal](Label f72v3.30, at a figure in the zodiac; and 1 more.) ol ofolain oar

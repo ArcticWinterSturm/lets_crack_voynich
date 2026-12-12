@@ -1,15 +1,15 @@
-# f66v: herbář, ruka 5, arch H1
+# f66v: herbal, hand 5, sheet H1
 
-f66v.1: okeodof sheod ychoopy opch [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [dor](Popisek fRos.146, popisek.) sheefy ytody daldeam
-f66v.2: teodal tchedy dshey okshedy [okeedy](Popisek f73r.11, u postavy v zodiaku.) dcheeky [daldy](Popisek f75v.22, u postavy; a 1 dalších.) qotal sy
-f66v.3: ytos s or sheeky okechdy okeedal [dar](Popisek f67v1.4, popisek; a 4 dalších.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) cheky
-f66v.4: shokeshy [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheos chety dol chckhy [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) ko [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) chekal [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f66v.5: [shdy](Popisek fRos.66, popisek.) shedefam qokedy chokal [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f66v.6: tchod sheody shckhed [chos](Popisek f100v.13, u kusu rostliny.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) sheo keody chepar sheopam
-f66v.7: qokeos sheody chekeos [chody](Popisek f89v2.12, u kusu rostliny.) kotody qotchdy chckhd ytchdy
-f66v.8: dchekeedy [cheody](Popisek f89r2.19, u kusu rostliny.) qokchdy qokol keedy cheky chety kody
-f66v.9: pody sheody chpadar [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) fchdly cheoseesey [kchy](Popisek f67r2.10, popisek.) qofchal
-f66v.10: dshal keedy qok or [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) dol kaldaiin [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [dokal](Popisek f75v.20, u postavy.) okag
-f66v.11: yteeod aiin shekeod [saiin](Popisek f66r.12, popisek.) ykofar [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) chedy karc
-f66v.12: qekar [okedy](Popisek f72v1.28, u postavy v zodiaku; a 3 dalších.) cheky [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) chekal chckhy [kal](Popisek f77v.1, u trubky, kádě nebo vody.) [kal](Popisek f77v.1, u trubky, kádě nebo vody.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) chkchody
-f66v.13: ydees shey [daiin](Popisek f66r.82, popisek; a 4 dalších.) dalkal ykedaiin shedar [okchdy](Popisek f78r.2, u trubky, kádě nebo vody; a 3 dalších.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
+f66v.1: okeodof sheod ychoopy opch [dal](Label f67r2.58, at a star; and 3 more.) [dor](Label fRos.146, label.) sheefy ytody daldeam
+f66v.2: teodal tchedy dshey okshedy [okeedy](Label f73r.11, at a figure in the zodiac.) dcheeky [daldy](Label f75v.22, at a figure; and 1 more.) qotal sy
+f66v.3: ytos s or sheeky okechdy okeedal [dar](Label f67v1.4, label; and 4 more.) [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) [chody](Label f89v2.12, at a piece of a plant.) cheky
+f66v.4: shokeshy [daiin](Label f66r.82, label; and 4 more.) cheos chety dol chckhy [dal](Label f67r2.58, at a star; and 3 more.) ko [dal](Label f67r2.58, at a star; and 3 more.) chekal [dal](Label f67r2.58, at a star; and 3 more.)
+f66v.5: [shdy](Label fRos.66, label.) shedefam qokedy chokal [dal](Label f67r2.58, at a star; and 3 more.)
+f66v.6: tchod sheody shckhed [chos](Label f100v.13, at a piece of a plant.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) sheo keody chepar sheopam
+f66v.7: qokeos sheody chekeos [chody](Label f89v2.12, at a piece of a plant.) kotody qotchdy chckhd ytchdy
+f66v.8: dchekeedy [cheody](Label f89r2.19, at a piece of a plant.) qokchdy qokol keedy cheky chety kody
+f66v.9: pody sheody chpadar [sheey](Label f68r2.29, at a star; and 1 more.) fchdly cheoseesey [kchy](Label f67r2.10, label.) qofchal
+f66v.10: dshal keedy qok or [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) dol kaldaiin [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) [dokal](Label f75v.20, at a figure.) okag
+f66v.11: yteeod aiin shekeod [saiin](Label f66r.12, label.) ykofar [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) [otar](Label f67r2.57, at a star; and 5 more.) chedy karc
+f66v.12: qekar [okedy](Label f72v1.28, at a figure in the zodiac; and 3 more.) cheky [dal](Label f67r2.58, at a star; and 3 more.) chekal chckhy [kal](Label f77v.1, at a pipe, a tub or water.) [kal](Label f77v.1, at a pipe, a tub or water.) [dar](Label f67v1.4, label; and 4 more.) chkchody
+f66v.13: ydees shey [daiin](Label f66r.82, label; and 4 more.) dalkal ykedaiin shedar [okchdy](Label f78r.2, at a pipe, a tub or water; and 3 more.) [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.)

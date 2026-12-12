@@ -1,30 +1,30 @@
-# f1r: text, ruka 1, arch A1
+# f1r: text, hand 1, sheet A1
 
-f1r.1: fachys ykal ar ataiin [shol](Popisek f89r2.10, u kusu rostliny.) shory cthres y kor sholdy
-f1r.2: [sory](Popisek f99r.39, u kusu rostliny.) ckhar or y kair chtaiin [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) ase cthar cthar [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.)
+f1r.1: fachys ykal ar ataiin [shol](Label f89r2.10, at a piece of a plant.) shory cthres y kor sholdy
+f1r.2: [sory](Label f99r.39, at a piece of a plant.) ckhar or y kair chtaiin [shar](Label f71v.16, at a figure in the zodiac; and 1 more.) ase cthar cthar [dan](Label f71v.10, at a figure in the zodiac; and 1 more.)
 f1r.3: syaiir sheky or ykaiin shod cthoary cthes daraiin sy
-f1r.4: soiin [oteey](Popisek f72r3.9, u postavy v zodiaku; a 3 dalších.) [oteos](Popisek f69r.5, popisek; a 1 dalších.) roloty cthiar [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) or [okan](Popisek f80r.10, u postavy.)
+f1r.4: soiin [oteey](Label f72r3.9, at a figure in the zodiac; and 3 more.) [oteos](Label f69r.5, label; and 1 more.) roloty cthiar [daiin](Label f66r.82, label; and 4 more.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) or [okan](Label f80r.10, at a figure.)
 f1r.5: sair y chear cthaiin cphar cfhaiin
 f1r.6: ydaraishy
-f1r.7: odar cy [shol](Popisek f89r2.10, u kusu rostliny.) cphoy oydar sh s cfhoaiin shodary
-f1r.8: yshey shody okchoy otchol chocthy os chy dain [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) kos
-f1r.9: [daiin](Popisek f66r.82, popisek; a 4 dalších.) shos cfhol shody
+f1r.7: odar cy [shol](Label f89r2.10, at a piece of a plant.) cphoy oydar sh s cfhoaiin shodary
+f1r.8: yshey shody okchoy otchol chocthy os chy dain [chor](Label f99v.28, at a piece of a plant; and 1 more.) kos
+f1r.9: [daiin](Label f66r.82, label; and 4 more.) shos cfhol shody
 f1r.10: dain os teody
-f1r.11: ydain cphesaiin [ols](Popisek f67r2.2, popisek; a 2 dalších.) cphey ytain shoshy cphodal es
-f1r.12: oksho kshoy otairin [oteol](Popisek f100r.20, u kusu rostliny.) [okan](Popisek f80r.10, u postavy.) shodain sckhey [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f1r.11: ydain cphesaiin [ols](Label f67r2.2, label; and 2 more.) cphey ytain shoshy cphodal es
+f1r.12: oksho kshoy otairin [oteol](Label f100r.20, at a piece of a plant.) [okan](Label f80r.10, at a figure.) shodain sckhey [daiin](Label f66r.82, label; and 4 more.)
 f1r.13: shoy ckhey kodaiin cphy cphodaiils cthey sho oldain d
-f1r.14: dain oiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [odaiin](Popisek f68r2.9, u hvězdy.) chodain [chdy](Popisek f69r.14, popisek; a 2 dalších.) [okain](Popisek f67r2.28, popisek; a 3 dalších.) cthy kod
-f1r.15: [daiin](Popisek f66r.82, popisek; a 4 dalších.) shckhey ckeo r [char](Popisek f69r.9, popisek; a 3 dalších.) shey kol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) kor chal
-f1r.16: sho [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) shodan kshy [kchy](Popisek f67r2.10, popisek.) d or chodaiin sho koeam
+f1r.14: dain oiin [chol](Label f68r2.25, at a star; and 1 more.) [odaiin](Label f68r2.9, at a star.) chodain [chdy](Label f69r.14, label; and 2 more.) [okain](Label f67r2.28, label; and 3 more.) cthy kod
+f1r.15: [daiin](Label f66r.82, label; and 4 more.) shckhey ckeo r [char](Label f69r.9, label; and 3 more.) shey kol [chol](Label f68r2.25, at a star; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) kor chal
+f1r.16: sho [chol](Label f68r2.25, at a star; and 1 more.) shodan kshy [kchy](Label f67r2.10, label.) d or chodaiin sho koeam
 f1r.17: ycho tchey chekain sheo pshol dydyd cthy daictoy
-f1r.18: yto [shol](Popisek f89r2.10, u kusu rostliny.) she kodshey cphealy [dar](Popisek f67v1.4, popisek; a 4 dalších.) [ain](Popisek fRos.3, popisek; a 1 dalších.) dain ckhyds
-f1r.19: dchar shcthaiin okaiir [chey](Popisek f69r.8, popisek.) cthols dlocto
-f1r.20: shok [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chey](Popisek f69r.8, popisek.) dain ckhey
-f1r.21: [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) daiiin
-f1r.22: cpho shaiin shokcheey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) tshodeesy shey pydeey cha ro [dar](Popisek f67v1.4, popisek; a 4 dalších.)
-f1r.23: ydoin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dain cthal [dar](Popisek f67v1.4, popisek; a 4 dalších.) shear kaiin [dar](Popisek f67v1.4, popisek; a 4 dalších.) shey cthar
-f1r.24: cho kaiin shoaiin [okol](Popisek f67v1.5, popisek; a 6 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) far cthol [daiin](Popisek f66r.82, popisek; a 4 dalších.) ctholdar
-f1r.25: ycheey [okeey](Popisek f69r.8, popisek; a 5 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) okchey kokaiin [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f1r.26: dcheo shody koshey cthy ok [chey](Popisek f69r.8, popisek.) keey keey [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) chtor
-f1r.27: [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chok choty chotey
+f1r.18: yto [shol](Label f89r2.10, at a piece of a plant.) she kodshey cphealy [dar](Label f67v1.4, label; and 4 more.) [ain](Label fRos.3, label; and 1 more.) dain ckhyds
+f1r.19: dchar shcthaiin okaiir [chey](Label f69r.8, label.) cthols dlocto
+f1r.20: shok [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chey](Label f69r.8, label.) dain ckhey
+f1r.21: [otol](Label f68r1.25, at a star; and 4 more.) daiiin
+f1r.22: cpho shaiin shokcheey [chol](Label f68r2.25, at a star; and 1 more.) tshodeesy shey pydeey cha ro [dar](Label f67v1.4, label; and 4 more.)
+f1r.23: ydoin [chol](Label f68r2.25, at a star; and 1 more.) dain cthal [dar](Label f67v1.4, label; and 4 more.) shear kaiin [dar](Label f67v1.4, label; and 4 more.) shey cthar
+f1r.24: cho kaiin shoaiin [okol](Label f67v1.5, label; and 6 more.) [daiin](Label f66r.82, label; and 4 more.) far cthol [daiin](Label f66r.82, label; and 4 more.) ctholdar
+f1r.25: ycheey [okeey](Label f69r.8, label; and 5 more.) [oky](Label f68r3.15, at a star; and 7 more.) [daiin](Label f66r.82, label; and 4 more.) okchey kokaiin [dal](Label f67r2.58, at a star; and 3 more.)
+f1r.26: dcheo shody koshey cthy ok [chey](Label f69r.8, label.) keey keey [dal](Label f67r2.58, at a star; and 3 more.) chtor
+f1r.27: [chol](Label f68r2.25, at a star; and 1 more.) chok choty chotey
 f1r.28: dchaiin

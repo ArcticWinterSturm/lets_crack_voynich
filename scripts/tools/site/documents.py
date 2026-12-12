@@ -231,15 +231,15 @@ class Documents:
         cards.append(
             (
                 f"{SITE_DIR}/g/index.html",
-                "Galerie",
-                f"{len(self.images)} obrázků a skenů",
+                "Gallery",
+                f"{len(self.images)} images and scans",
             )
         )
         cards.append(
             (
                 f"{SITE_DIR}/soubory.html",
-                "Soubory",
-                f"{len(self.listed_files)} skriptů a nástrojů",
+                "Files",
+                f"{len(self.listed_files)} scripts and tools",
             )
         )
         items = "".join(
@@ -252,8 +252,8 @@ class Documents:
     def render_source_meta(self, page_out: str, source: str) -> str:
         stats = (config.ROOT / source).stat()
         return (
-            f'<p class="meta">Zdroj: <a href="{relative_href(page_out, source)}">{html.escape(source)}</a>'
-            f" · {format_size(stats.st_size)} · poslední změna {format_time(stats.st_mtime)}</p>"
+            f'<p class="meta">Source: <a href="{relative_href(page_out, source)}">{html.escape(source)}</a>'
+            f" · {format_size(stats.st_size)} · last change {format_time(stats.st_mtime)}</p>"
         )
 
     def write_file_pages(self) -> None:
@@ -262,7 +262,7 @@ class Documents:
             text = (config.ROOT / path).read_text(encoding="utf-8", errors="replace")
             delimiter = TABLE_SUFFIXES.get(suffix_of(path))
             content = render_delimited_table(text, delimiter) if delimiter else f"<pre>{html.escape(text)}</pre>"
-            back = f'<p class="crumbs"><a href="{relative_href(out, SITE_DIR + "/soubory.html", dir_anchor(parent_of(path)))}">Soubory</a> / {html.escape(parent_of(path))}</p>'
+            back = f'<p class="crumbs"><a href="{relative_href(out, SITE_DIR + "/soubory.html", dir_anchor(parent_of(path)))}">Files</a> / {html.escape(parent_of(path))}</p>'
             heading = f"<h1>{html.escape(posixpath.basename(path))}</h1>"
             body = back + heading + self.render_source_meta(out, path) + content
 
@@ -273,10 +273,10 @@ class Documents:
     def write_files_overview(self) -> None:
         out = f"{SITE_DIR}/soubory.html"
         parts = [
-            "<h1>Soubory</h1>",
-            '<p class="meta">Skripty, testy a nástroje. Malé textové soubory mají vlastní stránku, ostatní jsou jen '
-            "vyjmenované s odkazem na originál. Data (<code>data/</code>) tu nejsou, odkazy na ně vedou na GitHub.</p>",
-            '<input id="ui-filter" type="search" placeholder="Filtrovat podle názvu…">',
+            "<h1>Files</h1>",
+            '<p class="meta">Scripts, tests and tools. Small text files have a page of their own, the others are only '
+            "listed with a link to the original. The data (<code>data/</code>) is not here, links to it lead to GitHub.</p>",
+            '<input id="ui-filter" type="search" placeholder="Filter by name…">',
         ]
         by_directory = group_by_folder(self.listed_files)
         for directory in self.file_dirs():
@@ -285,17 +285,17 @@ class Documents:
             rows = "".join(self.render_file_row(out, path) for path in sorted(paths, key=natural_key))
             parts.append(
                 f'<details class="dir" id="{dir_anchor(directory)}"><summary><strong>{html.escape(directory)}/</strong>'
-                f" <span>{len(paths)} souborů · {format_size(total)}</span></summary>"
-                f'<div class="tw"><table class="files"><thead><tr><th>soubor</th><th>velikost</th>'
-                f"<th>změněno</th><th>popis</th></tr></thead><tbody>{rows}</tbody></table></div></details>"
+                f" <span>{len(paths)} files · {format_size(total)}</span></summary>"
+                f'<div class="tw"><table class="files"><thead><tr><th>file</th><th>size</th>'
+                f"<th>changed</th><th>description</th></tr></thead><tbody>{rows}</tbody></table></div></details>"
             )
 
-        self.write_page(out, "Soubory", "".join(parts), wide=True)
+        self.write_page(out, "Files", "".join(parts), wide=True)
 
     def render_file_row(self, page_out: str, path: str) -> str:
         stats = (config.ROOT / path).stat()
         name = posixpath.basename(path)
-        note = describe_file(path) if path in self.viewable_files else "jen odkaz na originál"
+        note = describe_file(path) if path in self.viewable_files else "only a link to the original"
         return (
             f'<tr data-name="{html.escape(name.lower())}">'
             f'<td><a href="{relative_href(page_out, self.targets[path])}">{html.escape(name)}</a></td>'

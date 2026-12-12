@@ -1,16 +1,16 @@
-# f19v: herbář, ruka 1, arch C3
+# f19v: herbal, hand 1, sheet C3
 
-f19v.1: pochaiin cthor chpcheos [opchey](Popisek f70v1.3, u postavy v zodiaku.) py [kchy](Popisek f67r2.10, popisek.)
-f19v.2: qokchy kchol sor qokchos [ykchy](Popisek f67r2.7, popisek.) darom
-f19v.3: otchy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) qotol ytol daiiin
-f19v.4: ytch chcthy qotol [daiin](Popisek f66r.82, popisek; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f19v.5: qotchy qoteey [daiin](Popisek f66r.82, popisek; a 4 dalších.) doty qot
+f19v.1: pochaiin cthor chpcheos [opchey](Label f70v1.3, at a figure in the zodiac.) py [kchy](Label f67r2.10, label.)
+f19v.2: qokchy kchol sor qokchos [ykchy](Label f67r2.7, label.) darom
+f19v.3: otchy [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) qotol ytol daiiin
+f19v.4: ytch chcthy qotol [daiin](Label f66r.82, label; and 4 more.) [daiin](Label f66r.82, label; and 4 more.)
+f19v.5: qotchy qoteey [daiin](Label f66r.82, label; and 4 more.) doty qot
 f19v.6: ychoy kchor cthol chocthy s
 f19v.7: ycho r chaiin cthor
-f19v.8: toy tchey qo [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) qokchs dom
-f19v.9: ychor [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ytol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) ddor
-f19v.10: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokor y okchan
-f19v.11: qotol [dor](Popisek fRos.146, popisek.) [okchor](Popisek f68r2.15, u hvězdy.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthor [otam](Popisek f72r2.29, u postavy v zodiaku.)
-f19v.12: [otch](Popisek fRos.57, popisek.) okchodshy [daiin](Popisek f66r.82, popisek; a 4 dalších.) or [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) dais
-f19v.13: yees ykchol [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) ytor ytar ytchor ytaiin
+f19v.8: toy tchey qo [dchol](Label f68r2.12, at a star; and 1 more.) qokchs dom
+f19v.9: ychor [oky](Label f68r3.15, at a star; and 7 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) ytol [chol](Label f68r2.25, at a star; and 1 more.) [oky](Label f68r3.15, at a star; and 7 more.) ddor
+f19v.10: [daiin](Label f66r.82, label; and 4 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) qokor y okchan
+f19v.11: qotol [dor](Label fRos.146, label.) [okchor](Label f68r2.15, at a star.) [daiin](Label f66r.82, label; and 4 more.) cthor [otam](Label f72r2.29, at a figure in the zodiac.)
+f19v.12: [otch](Label fRos.57, label.) okchodshy [daiin](Label f66r.82, label; and 4 more.) or [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) dais
+f19v.13: yees ykchol [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) ytor ytar ytchor ytaiin
 f19v.14: otchol cheaiin cthol

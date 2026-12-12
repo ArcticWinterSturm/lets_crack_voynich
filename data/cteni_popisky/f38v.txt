@@ -1,10 +1,10 @@
-# f38v: herbář, ruka 1, arch E3
+# f38v: herbal, hand 1, sheet E3
 
-f38v.1: okchop [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) shotol [oteol](Popisek f100r.20, u kusu rostliny.) okeea s [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) d aiin d
-f38v.2: choiin shey key sho oiin s [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ldy okeaiin o kom
-f38v.3: qokeey keor [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okey](Popisek f72v3.5, u postavy v zodiaku.) keey [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dair](Popisek f69r.14, popisek; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) s
-f38v.4: [okeey](Popisek f69r.8, popisek; a 5 dalších.) d aiin qokeey chotey tody [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) aiiin d
-f38v.5: qoty [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [oteeol](Popisek f71r.15, u postavy v zodiaku.) dody cheod [chody](Popisek f89v2.12, u kusu rostliny.)
-f38v.6: sho keeey key tey [daiin](Popisek f66r.82, popisek; a 4 dalších.) daiiin dain dain
-f38v.7: [daiin](Popisek f66r.82, popisek; a 4 dalších.) qol chy dain or [daiin](Popisek f66r.82, popisek; a 4 dalších.) dain [daldy](Popisek f75v.22, u postavy; a 1 dalších.)
-f38v.8: o aiin [char](Popisek f69r.9, popisek; a 3 dalších.) chshol chokaiin
+f38v.1: okchop [chol](Label f68r2.25, at a star; and 1 more.) shotol [oteol](Label f100r.20, at a piece of a plant.) okeea s [chor](Label f99v.28, at a piece of a plant; and 1 more.) d aiin d
+f38v.2: choiin shey key sho oiin s [chol](Label f68r2.25, at a star; and 1 more.) ldy okeaiin o kom
+f38v.3: qokeey keor [daiin](Label f66r.82, label; and 4 more.) [okey](Label f72v3.5, at a figure in the zodiac.) keey [daiin](Label f66r.82, label; and 4 more.) [dair](Label f69r.14, label; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) s
+f38v.4: [okeey](Label f69r.8, label; and 5 more.) d aiin qokeey chotey tody [oky](Label f68r3.15, at a star; and 7 more.) aiiin d
+f38v.5: qoty [daiin](Label f66r.82, label; and 4 more.) [chol](Label f68r2.25, at a star; and 1 more.) [oteeol](Label f71r.15, at a figure in the zodiac.) dody cheod [chody](Label f89v2.12, at a piece of a plant.)
+f38v.6: sho keeey key tey [daiin](Label f66r.82, label; and 4 more.) daiiin dain dain
+f38v.7: [daiin](Label f66r.82, label; and 4 more.) qol chy dain or [daiin](Label f66r.82, label; and 4 more.) dain [daldy](Label f75v.22, at a figure; and 1 more.)
+f38v.8: o aiin [char](Label f69r.9, label; and 3 more.) chshol chokaiin

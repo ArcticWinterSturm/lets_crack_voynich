@@ -1,8 +1,8 @@
 """
 {obalka}, view `tabulky`: the numbers of the envelope catalogue as tables, read from the summary its generator writes
 (data/results/2026-11-01_envelope_catalog/envelope_summary.json, scripts/analysis/kolo/envelope_catalog.py), so that
-remotefox/remotefox_analyza_obalka.md never types them (RemoteFox 1 Nov 2026: „ať když časem třeba zredukujeme ty
-počty nebo možnosti, tak nemusíme přepisovat ručně“). Arguments: `tabulka`, one or a list of TABLES in the order
+remotefox/remotefox_analyza_obalka.md never types them (RemoteFox 1 Nov 2026: "so that if we perhaps reduce the
+counts or options over time, we do not have to rewrite by hand"). Arguments: `tabulka`, one or a list of TABLES in the order
 wanted (all of them when left out); `souhrn`, another summary as a path from the project root.
 
 `tabulka = "radek"` with `lokus` (a line, e.g. "f66r.56") shows that line of the catalogue in the default mode as the
@@ -25,16 +25,17 @@ ARGUMENTS = {"tabulka", "souhrn", "lokus", "rozkladu"}
 SUMMARY = Path("data/results/2026-11-01_envelope_catalog/envelope_summary.json")
 LINE = "radek"
 SHOWN = 6
+IMPOSSIBLE = "impossible"
 COSTS = re.compile(r"^    \d+p \d+c \d+a \d+w  (\[[^\]]*\] )?")
 READINGS = re.compile(r"   x(\d+) readings")
 DECOMPOSITIONS = re.compile(r", (\d+) decompositions?, ")
-MODE_NAMES = {"wheel": "kolo", "bench": "lavice (kanon)"}
-SETTING_NAMES = {"with ring 2": "s prstencem 2", "ring 2 input only": "prstenec 2 jen vstup"}
+MODE_NAMES = {"wheel": "wheel", "bench": "bench (canon)"}
+SETTING_NAMES = {"with ring 2": "with ring 2", "ring 2 input only": "ring 2 as input only"}
 READING_NAMES = {
-    "canon": "kanon: `e` X `e` v pořadí",
-    "opener": "otvírák: `c` místa 16 řady + X",
-    "ligature X-first": "ligatura, X před `ch` / `ee`",
-    "ligature X-last": "ligatura, X za `ch` / `ee`",
+    "canon": "canon: `e` X `e` in order",
+    "opener": "opener: `c` of place 16 of the row + X",
+    "ligature X-first": "ligature, X before `ch` / `ee`",
+    "ligature X-last": "ligature, X after `ch` / `ee`",
 }
 
 
@@ -107,7 +108,7 @@ def line_view(locus: str, text: str, shown: int) -> str:
 
     legend = legend_of(lines)
     out += ["", "Legend:"] + [legend[letter] for letter in dict.fromkeys(letters) if letter in legend]
-    sentence = f"Řádek `{locus}` z katalogu obálky (mód kola), nejvýš {shown} rozkladů na slovo; celé v `{page}_envelope.txt`, všechny rozklady v `{page}_envelope.tsv`."
+    sentence = f"Line `{locus}` of the envelope catalogue (wheel mode), at most {shown} decompositions per word; the whole in `{page}_envelope.txt`, all decompositions in `{page}_envelope.tsv`."
     return sentence + "\n\n```text\n" + "\n".join(out) + "\n```"
 
 
@@ -145,7 +146,7 @@ def legend_of(lines: list[str]) -> dict[str, str]:
 
 def pages_table(summary: dict) -> str:
     lines = [
-        "| stránka | zdroj | řádků | slov | variant | rozkladů | rozložených slov | nerozložených (s `q` / bez) |",
+        "| page | source | lines | words | variants | decompositions | decomposed words | not decomposed (with `q` / without) |",
         "|---|---|---:|---:|---:|---:|---:|---:|",
     ]
     for page in summary["pages"]:
@@ -156,7 +157,7 @@ def pages_table(summary: dict) -> str:
         )
     total = summary["total"]
     lines.append(
-        f"| **celkem** | | {total['lines']} | {number(total['words'])} | {number(total['variants'])} | {number(total['decompositions'])} | {number(total['decomposable'])} | {total['undecomposable']} |"
+        f"| **total** | | {total['lines']} | {number(total['words'])} | {number(total['variants'])} | {number(total['decompositions'])} | {number(total['decomposable'])} | {total['undecomposable']} |"
     )
     return "\n".join(lines)
 
@@ -165,12 +166,12 @@ def fewest_table(summary: dict) -> str:
     pages = summary["pages"]
     sizes = sorted({size for page in pages for size in page["fewest_pieces"]}, key=size_order)
     lines = [
-        "| nejméně kusů | " + " | ".join(page["page"] for page in pages) + " | celkem |",
+        "| fewest pieces | " + " | ".join(page["page"] for page in pages) + " | total |",
         "|---:|" + "---:|" * (len(pages) + 1),
     ]
     for size in sizes:
         counts = [page["fewest_pieces"].get(size, 0) for page in pages]
-        label = "nejde" if size == "None" else size
+        label = IMPOSSIBLE if size == "None" else size
         lines.append(f"| {label} | " + " | ".join(str(count) for count in counts) + f" | {sum(counts)} |")
     return "\n".join(lines)
 
@@ -180,35 +181,35 @@ def undecomposable_table(summary: dict) -> str:
     stuck = [(page["page"], word) for page in summary["pages"] for word in page.get("variants_without", [])]
     lines = []
     if words:
-        lines += ["| stránka | lokus | slovo | `q` | proč |", "|---|---|---|---|---|"]
+        lines += ["| page | locus | word | `q` | why |", "|---|---|---|---|---|"]
         lines += [
-            f"| {page} | {word['locus']} | `{word['written']}` | {'ano' if word['q'] else 'ne'} | {cell(word['why'])} |"
+            f"| {page} | {word['locus']} | `{word['written']}` | {'yes' if word['q'] else 'no'} | {cell(word['why'])} |"
             for page, word in words
         ]
     else:
-        lines.append("Každé slovo všech stránek katalogu jde rozložit na kusy kola.")
+        lines.append("Every word of all pages of the catalogue can be decomposed into pieces of the wheel.")
     if stuck:
-        lines += ["", "Varianty bez rozkladu u slov, která se rozloží v jiné variantě:", ""]
-        lines += ["| stránka | lokus | slovo | variant bez rozkladu | proč |", "|---|---|---|---:|---|"]
+        lines += ["", "Variants without a decomposition for words that decompose in another variant:", ""]
+        lines += ["| page | locus | word | variants without a decomposition | why |", "|---|---|---|---:|---|"]
         lines += [
-            f"| {page} | {word['locus']} | `{word['written']}` | {word['variants']} z {word['of']} | {cell(word['why'])} |"
+            f"| {page} | {word['locus']} | `{word['written']}` | {word['variants']} of {word['of']} | {cell(word['why'])} |"
             for page, word in stuck
         ]
     return "\n".join(lines)
 
 
 def q_table(summary: dict) -> str:
-    places = ", ".join(f"`{place}`" for place in summary["wheel"]["q"]) or "nikde"
+    places = ", ".join(f"`{place}`" for place in summary["wheel"]["q"]) or "nowhere"
     lines = [
-        f"`q` na prstencích 1 až 4: {places}.",
+        f"`q` on rings 1 to 4: {places}.",
         "",
-        "| stránka | slov s `q` | nejméně kusů (počet kusů: slov) |",
+        "| page | words with `q` | fewest pieces (number of pieces: words) |",
         "|---|---:|---|",
     ]
     for page in summary["pages"]:
         found = page["q_words"]
         shape = ", ".join(
-            f"{'nejde' if size == 'None' else size}: {count}"
+            f"{IMPOSSIBLE if size == 'None' else size}: {count}"
             for size, count in sorted(found["fewest_pieces"].items(), key=lambda item: size_order(item[0]))
         )
         lines.append(f"| {page['page']} | {found['words']} | {shape} |")
@@ -217,32 +218,32 @@ def q_table(summary: dict) -> str:
 
 def a_family_table(summary: dict) -> str:
     lines = [
-        "| slovo | ZL, text odstavců | ZL, všechny lokusy | na stránkách katalogu | celá položka na kole | nejlevnější rozklad | kusů | řezů `a` | nejméně kusů bez řezu `a` |",
+        "| word | ZL, text of paragraphs | ZL, all loci | on pages of the catalogue | whole item on the wheel | cheapest decomposition | pieces | cuts of `a` | fewest pieces without a cut of `a` |",
         "|---|---:|---:|---:|---|---|---:|---:|---:|",
     ]
     for row in summary["a_family"]:
-        whole = ", ".join(f"`{place}`" for place in row["whole_items"]) or "ne"
-        cheapest = f"`{row['cheapest']}` ({row['cheapest_kinds']})" if row["cheapest"] else "nejde"
-        without = row["fewest_pieces_without_a_cut"] if row["fewest_pieces_without_a_cut"] is not None else "nejde"
+        whole = ", ".join(f"`{place}`" for place in row["whole_items"]) or "no"
+        cheapest = f"`{row['cheapest']}` ({row['cheapest_kinds']})" if row["cheapest"] else IMPOSSIBLE
+        without = row["fewest_pieces_without_a_cut"] if row["fewest_pieces_without_a_cut"] is not None else IMPOSSIBLE
         lines.append(
             f"| `{row['form']}` | {number(row['zl_paragraphs'])} | {number(row['zl_every_locus'])} | {row['catalog_pages']} | {cell(whole)} | {cell(cheapest)} | {row['fewest_pieces']} | {row['cheapest_a_cuts']} | {without} |"
         )
     lines += [
         "",
-        "Druhy kusů: w = stojí někde jako celá položka, c = jen jako řez položky, a = jen jako řez uvnitř znaku rodiny `a`.",
+        "Kinds of pieces: w = stands somewhere as a whole item, c = only as a cut of an item, a = only as a cut inside a sign of the family `a`.",
     ]
     return "\n".join(lines)
 
 
 def a_family_signs_table(summary: dict) -> str:
-    lines = ["| znak rodiny `a` | položky prstenců 1 až 4, kde stojí |", "|---|---|"]
+    lines = ["| sign of the family `a` | items of rings 1 to 4 where it stands |", "|---|---|"]
     for row in summary["wheel"]["a_family_signs"]:
         lines.append(f"| `{row['sign']}` | {cell(', '.join(row['items']))} |")
     return "\n".join(lines)
 
 
 def largest_table(summary: dict) -> str:
-    lines = ["| stránka | lokus | slovo | variant | rozkladů |", "|---|---|---|---:|---:|"]
+    lines = ["| page | locus | word | variants | decompositions |", "|---|---|---|---:|---:|"]
     for page in summary["pages"]:
         for word in page["largest"][:3]:
             lines.append(
@@ -254,13 +255,13 @@ def largest_table(summary: dict) -> str:
 def modes_table(summary: dict) -> str:
     sizes = sorted({size for row in summary["modes"] for size in row["fewest_pieces"]}, key=size_order)
     lines = [
-        "| mód | slov | variant | rozkladů | rozložených slov | nejméně kusů "
-        + " / ".join("nejde" if size == "None" else size for size in sizes)
+        "| mode | words | variants | decompositions | decomposed words | fewest pieces "
+        + " / ".join(IMPOSSIBLE if size == "None" else size for size in sizes)
         + " |",
         "|---|---:|---:|---:|---:|---|",
     ]
     for row in summary["modes"]:
-        name = MODE_NAMES.get(row["mode"], row["mode"]) + (" (výchozí)" if row["default"] else "")
+        name = MODE_NAMES.get(row["mode"], row["mode"]) + (" (default)" if row["default"] else "")
         shape = " / ".join(str(row["fewest_pieces"].get(size, 0)) for size in sizes)
         lines.append(
             f"| {name} | {number(row['words'])} | {number(row['variants'])} | {number(row['decompositions'])} | {number(row['decomposable'])} | {shape} |"
@@ -272,9 +273,9 @@ def ring2_table(summary: dict) -> str:
     found = summary["ring2_excluded"]
     rings = ", ".join(map(str, found["rings"]))
     lines = [
-        f"Prstenec 2 (řada) jen jako vstup: kusy jen z prstenců {rings}, otvírák jen místo 8 prstence 4. Nejlevnější rozklad slova s prstencem 2 / bez něj.",
+        f"Ring 2 (the row) as input only: pieces only from rings {rings}, the opener only place 8 of ring 4. The cheapest decomposition of a word with ring 2 / without it.",
         "",
-        "| stránka | rozložených slov | rozkladů | kusů (průměr) | řezů (průměr) | celých položek (průměr) | dražších slov |",
+        "| page | decomposed words | decompositions | pieces (mean) | cuts (mean) | whole items (mean) | dearer words |",
         "|---|---:|---:|---:|---:|---:|---:|",
     ]
     for row in found["pages"]:
@@ -285,7 +286,7 @@ def ring2_table(summary: dict) -> str:
             pair(row["mean_cuts"], decimal),
             pair(row["mean_wholes"], decimal),
         ]
-        lines.append(f"| {row['page']} | " + " | ".join(cells) + f" | {row['dearer']} z {row['words']} |")
+        lines.append(f"| {row['page']} | " + " | ".join(cells) + f" | {row['dearer']} of {row['words']} |")
     return "\n".join(lines)
 
 
@@ -295,9 +296,9 @@ def benches_table(summary: dict) -> str:
     openers = ", ".join(f"`{place}`" for place in summary["wheel"].get("openers", []))
     first = found[settings[0]]
     lines = [
-        f"Slova s lavicí s vysokým znakem (`ckh`, `cth`, `cph`, `cfh`) na stránkách katalogu: {first['words']}. Otvírák na kole: {openers}. Buňky: {' / '.join(SETTING_NAMES.get(setting, setting) for setting in settings)}.",
+        f"Words with a bench gallows (`ckh`, `cth`, `cph`, `cfh`) on the pages of the catalogue: {first['words']}. Opener on the wheel: {openers}. Cells: {' / '.join(SETTING_NAMES.get(setting, setting) for setting in settings)}.",
         "",
-        "| čtení lavice | rozloží se | dosáhne nejlevnějšího rozkladu slova | kusů (průměr) | řezů (průměr) |",
+        "| reading of the bench | decomposes | reaches the cheapest decomposition of the word | pieces (mean) | cuts (mean) |",
         "|---|---:|---:|---:|---:|",
     ]
     for k, row in enumerate(first["readings"]):
@@ -317,7 +318,7 @@ def pair(values: dict, shown) -> str:
 
 
 def decimal(value: float | None) -> str:
-    return "nejde" if value is None else f"{value:.2f}".replace(".", ",")
+    return IMPOSSIBLE if value is None else f"{value:.2f}"
 
 
 def size_order(size: str) -> tuple[bool, int]:
@@ -325,7 +326,7 @@ def size_order(size: str) -> tuple[bool, int]:
 
 
 def number(value: int) -> str:
-    return f"{value:,}".replace(",", " ")
+    return f"{value:,}"
 
 
 TABLES = {

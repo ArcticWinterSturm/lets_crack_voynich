@@ -49,8 +49,8 @@ def render(args: dict, data: dict[Path, str]) -> str:
         lines += ["", f"{heading} {day_label(day)}", ""]
         lines += [sentence(same) for same in same_sentences(written[day])]
     if unwritten:
-        lines += ["", f"{heading} Bez zapsaného výsledku", ""]
-        lines += [f"{TOGGLE} {count_of_runs(len(unwritten))}, jejichž README nemá výsledek ani verdikt", ""]
+        lines += ["", f"{heading} Without a written result", ""]
+        lines += [f"{TOGGLE} {count_of_runs(len(unwritten))} whose README has neither a result nor a verdict", ""]
         lines += unwritten_lines(unwritten)
 
     return "\n".join(lines).lstrip("\n") + "\n"
@@ -96,9 +96,12 @@ def select_runs(runs: list[Run], args: dict) -> list[Run]:
     return chosen
 
 
+MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
 def day_label(day: str) -> str:
     date = datetime.date.fromisoformat(day)
-    return f"{date.day}. {date.month}."
+    return f"{date.day} {MONTHS[date.month - 1]}"
 
 
 def same_sentences(runs: list[Run]) -> list[list[Run]]:
@@ -114,7 +117,7 @@ def same_sentences(runs: list[Run]) -> list[list[Run]]:
 def sentence(runs: list[Run]) -> str:
     """One sentence for runs that read the same; the link of each is the name of its run when there are more."""
     header = runs[0].header
-    verdict = f"**{header['verdikt']}**" if header.get("verdikt") else "bez verdiktu"
+    verdict = f"**{header['verdikt']}**" if header.get("verdikt") else "no verdict"
     codes = header.get("fakta", [])
     facts = f"; FAKTA {', '.join(codes)}" if codes else ""
     if len(runs) == 1:
@@ -162,7 +165,7 @@ def unwritten_lines(runs: list[Run]) -> list[str]:
             last = max(run.day for run in members)
             family = members[0].header.get("rodina") or posixpath.basename(wrapper)
             readme = f"{RESULTS.as_posix()}/{wrapper}/README.md"
-            line = f"- **{day_label(last)}** · rodina `{family}`: {count_of_runs(len(members))} · [README]({readme})"
+            line = f"- **{day_label(last)}** · family `{family}`: {count_of_runs(len(members))} · [README]({readme})"
             dated.append((last, wrapper, line))
             continue
 
@@ -173,8 +176,4 @@ def unwritten_lines(runs: list[Run]) -> list[str]:
 
 
 def count_of_runs(count: int) -> str:
-    if count == 1:
-        return "1 běh"
-    if 2 <= count <= 4:
-        return f"{count} běhy"
-    return f"{count} běhů"
+    return "1 run" if count == 1 else f"{count} runs"

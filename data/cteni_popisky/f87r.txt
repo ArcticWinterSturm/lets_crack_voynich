@@ -1,18 +1,18 @@
-# f87r: herbář, ruka 1, arch O1
+# f87r: herbal, hand 1, sheet O1
 
-f87r.1: poalshsal shocphor ypcho cpheo [saiin](Popisek f66r.12, popisek.) oteodal [saiin](Popisek f66r.12, popisek.)
+f87r.1: poalshsal shocphor ypcho cpheo [saiin](Label f66r.12, label.) oteodal [saiin](Label f66r.12, label.)
 f87r.2: dcheeckhos chety cthodal yteodam cphecthy syty
-f87r.3: tchor [oteedy](Popisek f73v.3, u postavy v zodiaku; a 3 dalších.) ykeey cthhody keos sheekchey saiidy
+f87r.3: tchor [oteedy](Label f73v.3, at a figure in the zodiac; and 3 more.) ykeey cthhody keos sheekchey saiidy
 f87r.4: soraiin qockhos cheodor ckheokey chcthody s odar
-f87r.5: [daiin](Popisek f66r.82, popisek; a 4 dalších.) ctheey ckheckhy cthody [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) s al [dar](Popisek f67v1.4, popisek; a 4 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.)
+f87r.5: [daiin](Label f66r.82, label; and 4 more.) ctheey ckheckhy cthody [chor](Label f99v.28, at a piece of a plant; and 1 more.) s al [dar](Label f67v1.4, label; and 4 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.)
 f87r.6: tos she keodaiin pcheos sheo so shkeody soraiin
 f87r.7: y teeodal cho keeody shy koo sols chekol
-f87r.8: solsheor ysaiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cheory kchody
-f87r.9: sor shocthey [oteody](Popisek f73v.2, u postavy v zodiaku; a 1 dalších.) [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) saraiin
+f87r.8: solsheor ysaiin [chor](Label f99v.28, at a piece of a plant; and 1 more.) cheory kchody
+f87r.9: sor shocthey [oteody](Label f73v.2, at a figure in the zodiac; and 1 more.) [dchol](Label f68r2.12, at a star; and 1 more.) saraiin
 f87r.10: sho cthos cheodal ctheody qoty
-f87r.11: psheodshy [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) shee [saldal](Popisek f67r2.54, u hvězdy.) [shol](Popisek f89r2.10, u kusu rostliny.) [aldy](Popisek f67v1.5, popisek.)
+f87r.11: psheodshy [dal](Label f67r2.58, at a star; and 3 more.) shee [saldal](Label f67r2.54, at a star.) [shol](Label f89r2.10, at a piece of a plant.) [aldy](Label f67v1.5, label.)
 f87r.12: ysheeer chetchy teodar otcheol tockhy
-f87r.13: keor ckheey shody qoeeeety s [chody](Popisek f89v2.12, u kusu rostliny.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f87r.14: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) cthey [okeol](Popisek f72v1.32, u postavy v zodiaku.) [cheor](Popisek f102v2.11, u kusu rostliny.) okeeo daiim
-f87r.15: shos cheol cheos ckhey [saiin](Popisek f66r.12, popisek.) qockheo ldaiin
+f87r.13: keor ckheey shody qoeeeety s [chody](Label f89v2.12, at a piece of a plant.) [daiin](Label f66r.82, label; and 4 more.)
+f87r.14: [daiin](Label f66r.82, label; and 4 more.) [shol](Label f89r2.10, at a piece of a plant.) cthey [okeol](Label f72v1.32, at a figure in the zodiac.) [cheor](Label f102v2.11, at a piece of a plant.) okeeo daiim
+f87r.15: shos cheol cheos ckhey [saiin](Label f66r.12, label.) qockheo ldaiin
 f87r.16: yteeor cheol dcheeol

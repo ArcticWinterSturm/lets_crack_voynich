@@ -21,10 +21,10 @@ ARGUMENTS = {"kody", "sekce", "stav", "stazeno"}
 FILTERS = {"sekce": "sekce", "stav": "stav", "stazeno": "stazeno"}
 CODE = "#"
 LAYOUTS = {
-    "": (("#", CODE), ("fakt", "fakt"), ("čísla", "cisla"), ("kontrola / skript", "kontrola")),
-    "O": (("naše fakta", "fakt"), ("stav", "stav"), ("kdo", "kdo")),
-    "P": (("#", CODE), ("pozorování", "fakt"), ("kdo", "kdo"), ("pozn.", "pozn")),
-    "N": (("#", CODE), ("co se tvrdilo", "fakt"), ("proč neplatí", "proc")),
+    "": (("#", CODE), ("fact", "fakt"), ("numbers", "cisla"), ("check / script", "kontrola")),
+    "O": (("our facts", "fakt"), ("state", "stav"), ("who", "kdo")),
+    "P": (("#", CODE), ("observation", "fakt"), ("who", "kdo"), ("note", "pozn")),
+    "N": (("#", CODE), ("what was claimed", "fakt"), ("why it fails", "proc")),
 }
 
 

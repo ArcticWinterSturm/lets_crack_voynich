@@ -1,15 +1,15 @@
-# f96r: herbář, ruka 1, arch Q1
+# f96r: herbal, hand 1, sheet Q1
 
-f96r.1: tor cheeor ckheos olsheeosol cpheol [cpheor](Popisek f88v.3, u kusu rostliny.) [chodar](Popisek f68r2.28, u hvězdy.)
-f96r.2: ytol oteeor [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) [oteey](Popisek f72r3.9, u postavy v zodiaku; a 3 dalších.) qokeody qokeeody cthey
-f96r.3: toaiin cthhodal [chos](Popisek f100v.13, u kusu rostliny.) ckheody keody chodol [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
-f96r.4: or [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chkchol chokchor s or sheockhy choly
-f96r.5: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chodaiin cthey [tol](Popisek f67r2.56, u hvězdy.) sheor qokeol [okol](Popisek f67v1.5, popisek; a 6 dalších.)
-f96r.6: lor ckheey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cholody cheol ctheor sor
-f96r.7: oiir or ckhor chkey ckhocthy or [chockhy](Popisek f73r.2, u postavy v zodiaku.)
-f96r.8: ykeor secheeol [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) qokeeey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f96r.1: tor cheeor ckheos olsheeosol cpheol [cpheor](Label f88v.3, at a piece of a plant.) [chodar](Label f68r2.28, at a star.)
+f96r.2: ytol oteeor [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) [oteey](Label f72r3.9, at a figure in the zodiac; and 3 more.) qokeody qokeeody cthey
+f96r.3: toaiin cthhodal [chos](Label f100v.13, at a piece of a plant.) ckheody keody chodol [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.)
+f96r.4: or [chor](Label f99v.28, at a piece of a plant; and 1 more.) chkchol chokchor s or sheockhy choly
+f96r.5: [daiin](Label f66r.82, label; and 4 more.) chodaiin cthey [tol](Label f67r2.56, at a star.) sheor qokeol [okol](Label f67v1.5, label; and 6 more.)
+f96r.6: lor ckheey [chol](Label f68r2.25, at a star; and 1 more.) cholody cheol ctheor sor
+f96r.7: oiir or ckhor chkey ckhocthy or [chockhy](Label f73r.2, at a figure in the zodiac.)
+f96r.8: ykeor secheeol [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) qokeeey [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.)
 f96r.9: todar sheo cthody shokocfhy chopcho dory
 f96r.10: otchodol shocthody shockhy otchodor chocty
-f96r.11: teol [cheody](Popisek f89r2.19, u kusu rostliny.) shodol qokchod s aiin chokey
+f96r.11: teol [cheody](Label f89r2.19, at a piece of a plant.) shodol qokchod s aiin chokey
 f96r.12: dcheor cheol cheodaiin ol dy d chs archeody
 f96r.13: oteodsho qotchos

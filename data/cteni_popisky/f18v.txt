@@ -1,12 +1,12 @@
-# f18v: herbář, ruka 1, arch C2
+# f18v: herbal, hand 1, sheet C2
 
-f18v.1: told shor ytshy [otchdal](Popisek f72r1.15, u postavy v zodiaku.) dchal dchy ytdg
-f18v.2: qoeees or [oaiin](Popisek f72r1.4, u postavy v zodiaku.) [okshy](Popisek f75v.18, u postavy.) qokchy qokchy s g
+f18v.1: told shor ytshy [otchdal](Label f72r1.15, at a figure in the zodiac.) dchal dchy ytdg
+f18v.2: qoeees or [oaiin](Label f72r1.4, at a figure in the zodiac.) [okshy](Label f75v.18, at a figure.) qokchy qokchy s g
 f18v.3: orshy qoky qoky chkchy qokshy qokam
-f18v.4: qotchy qokay qokchy ykcho ydl [dar](Popisek f67v1.4, popisek; a 4 dalších.)
-f18v.5: ychoees [ykchy](Popisek f67r2.7, popisek.) qol [kchy](Popisek f67r2.10, popisek.) qotchol daiir om
-f18v.6: qotor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) otchy qokeees chy s ar [ykar](Popisek f67r2.9, popisek.)
-f18v.7: ychol [dor](Popisek fRos.146, popisek.) chod qokol [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokol [dar](Popisek f67v1.4, popisek; a 4 dalších.) dy
+f18v.4: qotchy qokay qokchy ykcho ydl [dar](Label f67v1.4, label; and 4 more.)
+f18v.5: ychoees [ykchy](Label f67r2.7, label.) qol [kchy](Label f67r2.10, label.) qotchol daiir om
+f18v.6: qotor [chor](Label f99v.28, at a piece of a plant; and 1 more.) otchy qokeees chy s ar [ykar](Label f67r2.9, label.)
+f18v.7: ychol [dor](Label fRos.146, label.) chod qokol [daiin](Label f66r.82, label; and 4 more.) qokol [dar](Label f67v1.4, label; and 4 more.) dy
 f18v.8: tolol sh cphoy daror ddy ytor ykam
-f18v.9: [okchor](Popisek f68r2.15, u hvězdy.) qotchy qokchy ytol doky dy
-f18v.10: yko dshy [dair](Popisek f69r.14, popisek; a 1 dalších.) ykol dom
+f18v.9: [okchor](Label f68r2.15, at a star.) qotchy qokchy ytol doky dy
+f18v.10: yko dshy [dair](Label f69r.14, label; and 1 more.) ykol dom

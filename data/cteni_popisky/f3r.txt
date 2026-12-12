@@ -1,22 +1,22 @@
-# f3r: herbář, ruka 1, arch A3
+# f3r: herbal, hand 1, sheet A3
 
-f3r.1: tsheos qopal [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthol daimg
-f3r.2: ycheor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.) qotcham cham
-f3r.3: ochor qocheor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthy
-f3r.4: schey [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chal chag cham cho
+f3r.1: tsheos qopal [chol](Label f68r2.25, at a star; and 1 more.) cthol daimg
+f3r.2: ycheor [chor](Label f99v.28, at a piece of a plant; and 1 more.) [dam](Label f65r.1, at a plant; and 1 more.) qotcham cham
+f3r.3: ochor qocheor [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) cthy
+f3r.4: schey [chor](Label f99v.28, at a piece of a plant; and 1 more.) chal chag cham cho
 f3r.5: qokol chololy s cham cthol
-f3r.6: ychtaiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthom otaldam
+f3r.6: ychtaiin [chor](Label f99v.28, at a piece of a plant; and 1 more.) cthom otaldam
 f3r.7: otchol qodaiin chom shom damo
-f3r.8: ysheor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) dago
-f3r.9: sho vor sheoldam [otchody](Popisek f71v.5, u postavy v zodiaku.) ol
+f3r.8: ysheor [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) [oky](Label f68r3.15, at a star; and 7 more.) dago
+f3r.9: sho vor sheoldam [otchody](Label f71v.5, at a figure in the zodiac.) ol
 f3r.10: ydar cholcthom
-f3r.11: pcheol [shol](Popisek f89r2.10, u kusu rostliny.) sols [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) shey
-f3r.12: okadaiin qokchor qo schodam [octhy](Popisek f72v1.3, u postavy v zodiaku.)
-f3r.13: qokeey qot shey qokody qokshey [cheody](Popisek f89r2.19, u kusu rostliny.)
-f3r.14: [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) qodair [okeey](Popisek f69r.8, popisek; a 5 dalších.) qokeey
-f3r.15: tsheoarom shor or [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) olchsy chom otchom oporar
-f3r.16: [oteol](Popisek f100r.20, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) s cheol ekshy qokeom qokol [daiin](Popisek f66r.82, popisek; a 4 dalších.) soleeg
-f3r.17: soeom okeom [yteody](Popisek f72v2.14, u postavy v zodiaku.) qokeeodal sam
+f3r.11: pcheol [shol](Label f89r2.10, at a piece of a plant.) sols [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) shey
+f3r.12: okadaiin qokchor qo schodam [octhy](Label f72v1.3, at a figure in the zodiac.)
+f3r.13: qokeey qot shey qokody qokshey [cheody](Label f89r2.19, at a piece of a plant.)
+f3r.14: [chor](Label f99v.28, at a piece of a plant; and 1 more.) qodair [okeey](Label f69r.8, label; and 5 more.) qokeey
+f3r.15: tsheoarom shor or [chor](Label f99v.28, at a piece of a plant; and 1 more.) olchsy chom otchom oporar
+f3r.16: [oteol](Label f100r.20, at a piece of a plant.) [chol](Label f68r2.25, at a star; and 1 more.) s cheol ekshy qokeom qokol [daiin](Label f66r.82, label; and 4 more.) soleeg
+f3r.17: soeom okeom [yteody](Label f72v2.14, at a figure in the zodiac.) qokeeodal sam
 f3r.18: pcheoldom shodaiin qopchor qopol opchol qoty otolom
-f3r.19: otchor ol [cheor](Popisek f102v2.11, u kusu rostliny.) qoeor [dair](Popisek f69r.14, popisek; a 1 dalších.) qoteol qosaiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthy
-f3r.20: ycheor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [odaiin](Popisek f68r2.9, u hvězdy.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) s aiin [okol](Popisek f67v1.5, popisek; a 6 dalších.) or am
+f3r.19: otchor ol [cheor](Label f102v2.11, at a piece of a plant.) qoeor [dair](Label f69r.14, label; and 1 more.) qoteol qosaiin [chor](Label f99v.28, at a piece of a plant; and 1 more.) cthy
+f3r.20: ycheor [chol](Label f68r2.25, at a star; and 1 more.) [odaiin](Label f68r2.9, at a star.) [chol](Label f68r2.25, at a star; and 1 more.) s aiin [okol](Label f67v1.5, label; and 6 more.) or am

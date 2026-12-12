@@ -25,12 +25,12 @@ SCAN_HEIGHT = "130vh"
 LINE_BOXES = "data/line_boxes"
 LABEL_BOXES = "data/labels"
 LINES_NOT_FOUND = (
-    "U tohoto listu se řádky nepodařilo spolehlivě najít ({why}), proto je jejich přepis jen pod obrázkem."
+    "The lines of this folio could not be located reliably ({why}), so their transcription is only below the picture."
 )
 LINES_NOT_SOUGHT = {
-    "several pages on one scan": "Na snímku je několik stránek vedle sebe. Řádky písma se na takovém snímku hledají jen u stránek, kterým někdo ručně vymezil jejich část snímku; stránka {page} mezi nimi není (její text je otočený nebo psaný do výsečí kruhu), proto je její přepis jen pod obrázkem.",
-    "circular or radial text": "Text je tu psaný do kruhů a paprsků; na takových stránkách se řádky písma nehledaly, proto je jejich přepis jen pod obrázkem.",
-    "text in several columns": "Text tu stojí ve více sloupcích; na takových stránkách se řádky písma nehledaly, proto je jejich přepis jen pod obrázkem.",
+    "several pages on one scan": "Several pages sit side by side on the scan. Lines of writing on such a scan are sought only on pages whose part of the scan someone has delimited by hand; page {page} is not among them (its text is turned or written into sectors of a circle), so its transcription is only below the picture.",
+    "circular or radial text": "The text is written here in circles and rays; lines of writing were not sought on such pages, so their transcription is only below the picture.",
+    "text in several columns": "The text stands here in several columns; lines of writing were not sought on such pages, so their transcription is only below the picture.",
 }
 
 
@@ -102,9 +102,9 @@ class Scans:
         shapes = "".join(render_located_locus(locus, self.locus_texts[locus.name]) for locus in located)
         return (
             f'{notes}<div class="located"><input type="checkbox" id="ui-all-loci">'
-            f'<label for="ui-all-loci">ukázat všechny {name_located(located, "řádky", "popisky")}</label>'
-            '<input type="checkbox" id="ui-full-size"><label for="ui-full-size">skutečná velikost skenu</label>'
-            '<label for="ui-full-size" class="shrink">zmenšit sken</label>'
+            f'<label for="ui-all-loci">show all {name_located(located, "lines", "labels")}</label>'
+            '<input type="checkbox" id="ui-full-size"><label for="ui-full-size">actual size of the scan</label>'
+            '<label for="ui-full-size" class="shrink">shrink the scan</label>'
             f'<div class="scan" style="aspect-ratio: {width} / {height}; --full: {width}px; max-width: min(100%, calc({SCAN_HEIGHT} * {width / height:.4f}))">'
             f'{image}<svg viewBox="0 0 {width} {height}" preserveAspectRatio="none">{shapes}</svg>'
             '<div class="tip" hidden></div></div></div>'
@@ -121,29 +121,29 @@ class Scans:
         located = self.located_loci.get(scan, [])
         notes = []
         if located:
-            what = name_located(located, "řádek písma", "popisek", joined="nebo")
+            what = name_located(located, "line of writing", "label", joined="or")
             notes.append(
-                f"Po najetí myší na {what} v obrázku (na dotykové obrazovce po klepnutí) se u něj ukáže jeho přepis"
-                " a tentýž řádek se zvýrazní v oddílu Přepis pod obrázkem; najetí na řádek přepisu naopak orámuje jeho místo v obrázku."
+                f"Hovering the mouse over a {what} in the picture (on a touch screen, tapping it) shows its transcription"
+                " and the same line is highlighted in the section Transcription below the picture; hovering over a line of the transcription, conversely, frames its place in the picture."
             )
         if any(not locus.is_label for locus in located):
-            notes[0] += " Rámeček ukazuje řádek jako celek, ne hranice slov, a jeho konce jsou jen přibližné."
+            notes[0] += " The frame shows the line as a whole, not the word boundaries, and its ends are only approximate."
         if any(search.get("by_hand") and search["status"] == "ok" for search in self.line_searches.get(scan, [])):
             notes[
                 0
-            ] += " Na tomhle listu hledání řádků opravila ruka (co řádek není, který chybí); kontrolou délek a rozestupů proti přepisu pak prošlo."
+            ] += " On this folio the search for lines was corrected by hand (what is not a line, which is missing); it then passed the check of lengths and spacings against the transcription."
 
         reasons = []
         for search in self.line_searches.get(scan, []):
             if search["status"] == "failed" and search["reason"].startswith("count"):
                 reasons.append(
                     LINES_NOT_FOUND.format(
-                        why=f"v obrázku jich vyšlo {search['found']}, přepis jich má {search['loci']}"
+                        why=f"{search['found']} came out in the picture, the transcription has {search['loci']}"
                     )
                 )
             elif search["status"] == "failed":
                 reasons.append(
-                    LINES_NOT_FOUND.format(why="počet sedí, ale délky nebo rozestupy řádků neodpovídají přepisu")
+                    LINES_NOT_FOUND.format(why="the count fits, but the lengths or spacings of the lines do not match the transcription")
                 )
             elif search["reason"] in LINES_NOT_SOUGHT:
                 reasons.append(LINES_NOT_SOUGHT[search["reason"]].format(page=search["page"]))
@@ -175,11 +175,11 @@ class Scans:
             f'<a href="{self.href_of(page_out, TRANSLITERATION)}">{html.escape(TRANSLITERATION)}</a>'
         )
         guide = (
-            f'<a href="{relative_href(page_out, self.targets[TRANSLITERATION_GUIDE], "prepis")}">jak se přepis čte</a>'
+            f'<a href="{relative_href(page_out, self.targets[TRANSLITERATION_GUIDE], "transcription")}">how the transcription is read</a>'
         )
         return (
-            '<div class="about"><h2>Přepis</h2>'
-            f'<p class="meta">Každý řádek písma zvlášť, před ním jeho označení; tečka je mezera mezi slovy. Zdroj: {source} · {guide}</p>'
+            '<div class="about"><h2>Transcription</h2>'
+            f'<p class="meta">Each line of writing separately, its label before it; a dot is a space between words. Source: {source} · {guide}</p>'
             f"{blocks}</div>"
         )
 

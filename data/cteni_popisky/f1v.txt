@@ -1,12 +1,12 @@
-# f1v: herbář, ruka 1, arch A1
+# f1v: herbal, hand 1, sheet A1
 
-f1v.1: kchsy chydaiin ol o l tchey [char](Popisek f69r.9, popisek; a 3 dalších.) cfhar am
-f1v.2: [yteey](Popisek f69r.14, popisek.) [char](Popisek f69r.9, popisek; a 3 dalších.) or ochy [dcho](Popisek f69r.9, popisek.) lkody [okodar](Popisek f67r2.63, u hvězdy; a 1 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.)
-f1v.3: da ckhy ckhockhy shy dksheey cthy kotchody [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f1v.4: dol chokeo [dair](Popisek f69r.14, popisek; a 1 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.) sochey chokody
-f1v.5: potoy [shol](Popisek f89r2.10, u kusu rostliny.) [dair](Popisek f69r.14, popisek; a 1 dalších.) cphoal [dar](Popisek f67v1.4, popisek; a 4 dalších.) [chey](Popisek f69r.8, popisek.) tody otoaiin shoshy
-f1v.6: [choky](Popisek f99r.23, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ctho l [shol](Popisek f89r2.10, u kusu rostliny.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) dolchey chodo [lol](Popisek f75v.51, u trubky, kádě nebo vody.) chy cthy
+f1v.1: kchsy chydaiin ol o l tchey [char](Label f69r.9, label; and 3 more.) cfhar am
+f1v.2: [yteey](Label f69r.14, label.) [char](Label f69r.9, label; and 3 more.) or ochy [dcho](Label f69r.9, label.) lkody [okodar](Label f67r2.63, at a star; and 1 more.) [chody](Label f89v2.12, at a piece of a plant.)
+f1v.3: da ckhy ckhockhy shy dksheey cthy kotchody [dal](Label f67r2.58, at a star; and 3 more.)
+f1v.4: dol chokeo [dair](Label f69r.14, label; and 1 more.) [dam](Label f65r.1, at a plant; and 1 more.) sochey chokody
+f1v.5: potoy [shol](Label f89r2.10, at a piece of a plant.) [dair](Label f69r.14, label; and 1 more.) cphoal [dar](Label f67v1.4, label; and 4 more.) [chey](Label f69r.8, label.) tody otoaiin shoshy
+f1v.6: [choky](Label f99r.23, at a piece of a plant.) [chol](Label f68r2.25, at a star; and 1 more.) ctho l [shol](Label f89r2.10, at a piece of a plant.) [okal](Label f67r2.22, label; and 6 more.) dolchey chodo [lol](Label f75v.51, at a pipe, a tub or water.) chy cthy
 f1v.7: qo ol choees cheol dol cthey ykol dol dolo ykol do lchiody
-f1v.8: okolshol kol kechy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ky [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthol [chody](Popisek f89v2.12, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f1v.9: shor [okol](Popisek f67v1.5, popisek; a 6 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dol ky [dar](Popisek f67v1.4, popisek; a 4 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) [dchor](Popisek fRos.9, popisek.) o tcho [dar](Popisek f67v1.4, popisek; a 4 dalších.) shody
-f1v.10: taor chotchey [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) schody pol [chodar](Popisek f68r2.28, u hvězdy.)
+f1v.8: okolshol kol kechy [chol](Label f68r2.25, at a star; and 1 more.) ky [chol](Label f68r2.25, at a star; and 1 more.) cthol [chody](Label f89v2.12, at a piece of a plant.) [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.)
+f1v.9: shor [okol](Label f67v1.5, label; and 6 more.) [chol](Label f68r2.25, at a star; and 1 more.) dol ky [dar](Label f67v1.4, label; and 4 more.) [shol](Label f89r2.10, at a piece of a plant.) [dchor](Label fRos.9, label.) o tcho [dar](Label f67v1.4, label; and 4 more.) shody
+f1v.10: taor chotchey [dal](Label f67r2.58, at a star; and 3 more.) [chody](Label f89v2.12, at a piece of a plant.) schody pol [chodar](Label f68r2.28, at a star.)

@@ -1,13 +1,13 @@
-# f34v: herbář, ruka 2, arch E2
+# f34v: herbal, hand 2, sheet E2
 
-f34v.1: kechdy [chdy](Popisek f69r.14, popisek; a 2 dalších.) chefchy [shdy](Popisek fRos.66, popisek.) qopchdy shdydy chdalchdy ypchdy chcthdy spaiin
-f34v.2: [tol](Popisek f67r2.56, u hvězdy.) qokchy dychedy [okchy](Popisek f67r2.5, popisek; a 1 dalších.) chckhdy chdaiin ckhy loees [ykar](Popisek f67r2.9, popisek.) aiin [oldam](Popisek f89r1.3, u kusu rostliny.)
-f34v.3: [ytal](Popisek f69r.10, popisek; a 1 dalších.) shor chdal [olchdy](Popisek f80r.2, u postavy.) [char](Popisek f69r.9, popisek; a 3 dalších.) or ol kedaiiin chcthy [okchdy](Popisek f78r.2, u trubky, kádě nebo vody; a 3 dalších.) chckhy dasam
-f34v.4: tchdaiin chekal [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokedar chdaiin [oldar](Popisek f88r.4, u kusu rostliny.) qoldar chedy [daiin](Popisek f66r.82, popisek; a 4 dalších.) [otam](Popisek f72r2.29, u postavy v zodiaku.)
-f34v.5: lshaiir or [air](Popisek f66r.26, popisek; a 4 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) chechey dykey kair chedy qokar chekaly chalky
+f34v.1: kechdy [chdy](Label f69r.14, label; and 2 more.) chefchy [shdy](Label fRos.66, label.) qopchdy shdydy chdalchdy ypchdy chcthdy spaiin
+f34v.2: [tol](Label f67r2.56, at a star.) qokchy dychedy [okchy](Label f67r2.5, label; and 1 more.) chckhdy chdaiin ckhy loees [ykar](Label f67r2.9, label.) aiin [oldam](Label f89r1.3, at a piece of a plant.)
+f34v.3: [ytal](Label f69r.10, label; and 1 more.) shor chdal [olchdy](Label f80r.2, at a figure.) [char](Label f69r.9, label; and 3 more.) or ol kedaiiin chcthy [okchdy](Label f78r.2, at a pipe, a tub or water; and 3 more.) chckhy dasam
+f34v.4: tchdaiin chekal [shedy](Label f77v.2, at a pipe, a tub or water.) qokedar chdaiin [oldar](Label f88r.4, at a piece of a plant.) qoldar chedy [daiin](Label f66r.82, label; and 4 more.) [otam](Label f72r2.29, at a figure in the zodiac.)
+f34v.5: lshaiir or [air](Label f66r.26, label; and 4 more.) [shedy](Label f77v.2, at a pipe, a tub or water.) chechey dykey kair chedy qokar chekaly chalky
 f34v.6: pchedar shear qokchdy qokees cheol ypchdaiin chedy lr ar chedain
-f34v.7: olchdaiin chedy [chey](Popisek f69r.8, popisek.) keedy chy kedy dy qokedy [okey](Popisek f72v3.5, u postavy v zodiaku.) s [air](Popisek f66r.26, popisek; a 4 dalších.) chkain [otain](Popisek f72r1.9, u postavy v zodiaku; a 1 dalších.)
-f34v.8: ysheos [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) ar choraiin cheky olchdaiin or [oldar](Popisek f88r.4, u kusu rostliny.) chdar [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.)
-f34v.9: lsheody cphy qokeey keedy kchdy chedy qokedy [chdy](Popisek f69r.14, popisek; a 2 dalších.) [kal](Popisek f77v.1, u trubky, kádě nebo vody.) shs oldaiin
-f34v.10: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) tedy kchdy [okeedy](Popisek f73r.11, u postavy v zodiaku.) checkhy [chdy](Popisek f69r.14, popisek; a 2 dalších.) kain chear or [okedy](Popisek f72v1.28, u postavy v zodiaku; a 3 dalších.) [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.)
-f34v.11: yshos [ody](Popisek f70v2.6, u postavy v zodiaku.) s aiin [okey](Popisek f72v3.5, u postavy v zodiaku.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.)
+f34v.7: olchdaiin chedy [chey](Label f69r.8, label.) keedy chy kedy dy qokedy [okey](Label f72v3.5, at a figure in the zodiac.) s [air](Label f66r.26, label; and 4 more.) chkain [otain](Label f72r1.9, at a figure in the zodiac; and 1 more.)
+f34v.8: ysheos [otar](Label f67r2.57, at a star; and 5 more.) ar choraiin cheky olchdaiin or [oldar](Label f88r.4, at a piece of a plant.) chdar [okam](Label f72r2.25, at a figure in the zodiac; and 2 more.)
+f34v.9: lsheody cphy qokeey keedy kchdy chedy qokedy [chdy](Label f69r.14, label; and 2 more.) [kal](Label f77v.1, at a pipe, a tub or water.) shs oldaiin
+f34v.10: [daiin](Label f66r.82, label; and 4 more.) [chdy](Label f69r.14, label; and 2 more.) tedy kchdy [okeedy](Label f73r.11, at a figure in the zodiac.) checkhy [chdy](Label f69r.14, label; and 2 more.) kain chear or [okedy](Label f72v1.28, at a figure in the zodiac; and 3 more.) [okam](Label f72r2.25, at a figure in the zodiac; and 2 more.)
+f34v.11: yshos [ody](Label f70v2.6, at a figure in the zodiac.) s aiin [okey](Label f72v3.5, at a figure in the zodiac.) [okal](Label f67r2.22, label; and 6 more.) [shedy](Label f77v.2, at a pipe, a tub or water.)

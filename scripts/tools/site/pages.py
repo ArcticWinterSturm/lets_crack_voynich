@@ -109,14 +109,14 @@ class Pages:
         ]
 
         extras = [
-            (f"{SITE_DIR}/g/index.html", "Galerie"),
-            (f"{SITE_DIR}/soubory.html", "Soubory"),
+            (f"{SITE_DIR}/g/index.html", "Gallery"),
+            (f"{SITE_DIR}/soubory.html", "Files"),
         ]
         links = "".join(
             f'<a{" class=current" if out == page_out else ""} href="{relative_href(page_out, out)}">{label}</a>'
             for out, label in extras
         )
-        parts.append(f"<details open><summary>Obrázky a soubory</summary>{links}</details>")
+        parts.append(f"<details open><summary>Images and files</summary>{links}</details>")
         return "".join(parts)
 
     def write_text(self, out: str, content: str) -> str:
@@ -165,7 +165,7 @@ def render_toc(document: Document) -> str:
     links = "".join(
         f'<a class="l{heading.level}" href="#{heading.anchor}">{html.escape(heading.text)}</a>' for heading in headings
     )
-    return f'<details class="toc" open><summary>Obsah stránky</summary><nav>{links}</nav></details>'
+    return f'<details class="toc" open><summary>Contents</summary><nav>{links}</nav></details>'
 
 
 def render_menu_folder(page_out: str, folder: MenuFolder, is_open: bool) -> str:
@@ -302,7 +302,7 @@ def collect_outs(folder: MenuFolder) -> set[str]:
 
 
 PAGE_TEMPLATE = """<!doctype html>
-<html lang="cs">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -313,8 +313,8 @@ PAGE_TEMPLATE = """<!doctype html>
 <header class="topbar"><button id="ui-menu" type="button">Menu</button><a href="{root}index.html">Voynich</a></header>
 <div class="layout">
 <aside id="ui-side" class="side">
-<a class="brand" href="{root}index.html">Voynich<small>výzkum rukopisu</small></a>
-<input id="ui-q" type="search" placeholder="Hledat ve všech dokumentech…" autocomplete="off">
+<a class="brand" href="{root}index.html">Voynich<small>manuscript research</small></a>
+<input id="ui-q" type="search" placeholder="Search all documents…" autocomplete="off">
 <nav>{navigation}</nav>
 </aside>
 <main>

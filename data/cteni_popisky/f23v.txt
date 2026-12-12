@@ -1,14 +1,14 @@
-# f23v: herbář, ruka 1, arch C2
+# f23v: herbal, hand 1, sheet C2
 
-f23v.1: podairol odaiiily sho al dy opchol [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) ol chcphy qotchar s
+f23v.1: podairol odaiiily sho al dy opchol [otol](Label f68r1.25, at a star; and 4 more.) ol chcphy qotchar s
 f23v.2: qotcotor chy okchaldy qokchey dol otchol chal otchg
-f23v.3: ycho [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [okeol](Popisek f72v1.32, u postavy v zodiaku.) eees o l [daiin](Popisek f66r.82, popisek; a 4 dalších.) okeeor [daiin](Popisek f66r.82, popisek; a 4 dalších.) qotcholg
-f23v.4: okchey [dair](Popisek f69r.14, popisek; a 1 dalších.) sholol ol [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) otchor [dar](Popisek f67v1.4, popisek; a 4 dalších.)
-f23v.5: [dor](Popisek fRos.146, popisek.) chear shor dol oaldary
-f23v.6: tshol shor shkshy [okol](Popisek f67v1.5, popisek; a 6 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) otshor olsar
-f23v.7: [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) oiin sho [shol](Popisek f89r2.10, u kusu rostliny.) qokol [daiin](Popisek f66r.82, popisek; a 4 dalších.) sol [daiin](Popisek f66r.82, popisek; a 4 dalších.) ylg
-f23v.8: qokaiin dain qokor [okal](Popisek f67r2.22, popisek; a 6 dalších.) g [dam](Popisek f65r.1, u rostliny; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [olol](Popisek f75v.52, u trubky, kádě nebo vody.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f23v.9: otshy [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) [oldar](Popisek f88r.4, u kusu rostliny.) ar or qoto l chees g
-f23v.10: [dor](Popisek fRos.146, popisek.) chy kshol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) oloiir
-f23v.11: y [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) doroiin olols oiin ol cheeb [ols](Popisek f67r2.2, popisek; a 2 dalších.)
+f23v.3: ycho [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [okeol](Label f72v1.32, at a figure in the zodiac.) eees o l [daiin](Label f66r.82, label; and 4 more.) okeeor [daiin](Label f66r.82, label; and 4 more.) qotcholg
+f23v.4: okchey [dair](Label f69r.14, label; and 1 more.) sholol ol [dal](Label f67r2.58, at a star; and 3 more.) otchor [dar](Label f67v1.4, label; and 4 more.)
+f23v.5: [dor](Label fRos.146, label.) chear shor dol oaldary
+f23v.6: tshol shor shkshy [okol](Label f67v1.5, label; and 6 more.) [daiin](Label f66r.82, label; and 4 more.) otshor olsar
+f23v.7: [otor](Label f68r1.26, at a star; and 2 more.) oiin sho [shol](Label f89r2.10, at a piece of a plant.) qokol [daiin](Label f66r.82, label; and 4 more.) sol [daiin](Label f66r.82, label; and 4 more.) ylg
+f23v.8: qokaiin dain qokor [okal](Label f67r2.22, label; and 6 more.) g [dam](Label f65r.1, at a plant; and 1 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) [olol](Label f75v.52, at a pipe, a tub or water.) [dam](Label f65r.1, at a plant; and 1 more.)
+f23v.9: otshy [dal](Label f67r2.58, at a star; and 3 more.) [dar](Label f67v1.4, label; and 4 more.) [oldar](Label f88r.4, at a piece of a plant.) ar or qoto l chees g
+f23v.10: [dor](Label fRos.146, label.) chy kshol [chol](Label f68r2.25, at a star; and 1 more.) [otol](Label f68r1.25, at a star; and 4 more.) oloiir
+f23v.11: y [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) doroiin olols oiin ol cheeb [ols](Label f67r2.2, label; and 2 more.)
 f23v.12: ol aiios oloro eeeoly

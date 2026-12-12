@@ -1,6 +1,6 @@
-# f67r1: astronomie, ruka 4, arch I1
+# f67r1: astronomy, hand 4, sheet I1
 
 f67r1.1: teeodaiin shey epairody osaiin yteeoey shey epaiin o aiin
-f67r1.2: daiir [okeody](Popisek f72v2.15, u postavy v zodiaku; a 4 dalších.) qoekeey [sar](Popisek f100r.5, u kusu rostliny.) oeteody [oteey](Popisek f72r3.9, u postavy v zodiaku; a 3 dalších.) keey keo keeodal
-f67r1.3: ycheo s o iim cheos aiin okesoe ar am shees dalaiin [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f67r1.4: cheodaiin chekeey s ar [air](Popisek f67r2.64, popisek; a 4 dalších.) s o ar cheey [dair](Popisek f69r.14, popisek; a 1 dalších.) cthey
+f67r1.2: daiir [okeody](Label f72v2.15, at a figure in the zodiac; and 4 more.) qoekeey [sar](Label f100r.5, at a piece of a plant.) oeteody [oteey](Label f72r3.9, at a figure in the zodiac; and 3 more.) keey keo keeodal
+f67r1.3: ycheo s o iim cheos aiin okesoe ar am shees dalaiin [dam](Label f65r.1, at a plant; and 1 more.)
+f67r1.4: cheodaiin chekeey s ar [air](Label f67r2.64, label; and 4 more.) s o ar cheey [dair](Label f69r.14, label; and 1 more.) cthey

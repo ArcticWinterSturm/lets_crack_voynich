@@ -39,11 +39,11 @@ CODE = re.compile(r"(?<![\w/.-])(M\d{1,2}b?|[A-PSTW]\d{1,3})(?![\w-])")
 FOLIO = re.compile(r"(?<![\w/.-])(f\d{1,3}[rv]\d?)(?!\w)")
 FACT_CODE = re.compile(r"^[A-P]\d{1,3}$")
 MACHINE_CODE = re.compile(r"\b(M\d{1,2}b?|[FOPWGST]\d{1,2})\b")
-MACHINE_RANGE = re.compile(r"\b([FOPWGSTM])(\d{1,2}) až \1(\d{1,2})\b")
-SHEET_BEFORE = re.compile(r"(arch|archu|archy|archem|archů|sheet|složk[ay])\s*$")
+MACHINE_RANGE = re.compile(r"\b([FOPWGSTM])(\d{1,2}) (?:až|to) \1(\d{1,2})\b")
+SHEET_BEFORE = re.compile(r"(arch|archu|archy|archem|archů|sheet|sheets|složk[ay]|folder|folders)\s*$")
 FACTS_BEFORE = re.compile(r"FAKTA\s*$")
-OWN_NUMBER_BEFORE = re.compile(r"(oddíl|oddílu|oddíly|Hypotéza|hypotéza|hypotézy)\s*„?$")
-MACHINE_TALK = re.compile(r"stroj|Stroj|pomůck|\b(M\d|O\d|W\d|S[123])\b")
+OWN_NUMBER_BEFORE = re.compile(r"(oddíl|oddílu|oddíly|Hypotéza|hypotéza|hypotézy|section|sections|Section|Hypothesis|hypothesis|hypotheses)\s*[„\"]?$")
+MACHINE_TALK = re.compile(r"stroj|Stroj|pomůck|[Mm]achine|\baid\b|\b(M\d|O\d|W\d|S[123])\b")
 
 
 class Links:
@@ -242,7 +242,7 @@ class Links:
             self.rendering.missing_references.append((document.source, reference))
             link.attrs.pop("href")
             link.attrSet("class", "missing")
-            link.attrSet("title", "Cíl odkazu v projektu neexistuje")
+            link.attrSet("title", "The target of the link does not exist in the project")
             return None
 
         link.attrSet("href", self.href_of(document.out, found, fragment))
@@ -263,7 +263,7 @@ class Links:
         if source is None or not is_image(source):
             self.rendering.missing_references.append((document.source, reference))
             image.type = "text"
-            image.content = f"[obrázek chybí: {reference}]"
+            image.content = f"[image missing: {reference}]"
             return None
 
         self.note_image(source, document, caption, embedded=True)

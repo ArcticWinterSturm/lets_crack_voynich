@@ -1,11 +1,11 @@
-# f26v: herbář, ruka 2, arch D2
+# f26v: herbal, hand 2, sheet D2
 
-f26v.1: pchedar qodary daiiin pcheety s [air](Popisek f66r.26, popisek; a 4 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) ypchedy ypchdy qopy [shdy](Popisek fRos.66, popisek.)
-f26v.2: saraiir chekedy qokedy [otedy](Popisek f73r.3, u postavy v zodiaku; a 9 dalších.) [sar](Popisek f100r.5, u kusu rostliny.) y etedy qokedy or aihe alys chedy
-f26v.3: pchdar [opar](Popisek fRos.27, popisek; a 1 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) cheeol ofchdy [otedy](Popisek f73r.3, u postavy v zodiaku; a 9 dalších.) odar chedy [ytedy](Popisek f75v.53, u trubky, kádě nebo vody.) [okchdy](Popisek f78r.2, u trubky, kádě nebo vody; a 3 dalších.) g
-f26v.4: yckheody qokedy deey saldy [okedor](Popisek f82v.43, u trubky, kádě nebo vody.) or cheos [oraiin](Popisek fRos.91, popisek.) okeo chekaiin
-f26v.5: deeol [cheody](Popisek f89r2.19, u kusu rostliny.) qoteedy qokody [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) opchedy ofchy chs ar
-f26v.6: toeedy keody [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) chedy sches or cheeky [dar](Popisek f67v1.4, popisek; a 4 dalších.) [chey](Popisek f69r.8, popisek.) cheky [yteedy](Popisek f72v2.30, u postavy v zodiaku.)
-f26v.7: pchedy [dar](Popisek f67v1.4, popisek; a 4 dalších.) cheoet chy sair chees odaiiin chkeeey [ykey](Popisek f73v.28, u postavy v zodiaku; a 1 dalších.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.)
-f26v.8: tchedy [okeeos](Popisek f73r.32, u postavy v zodiaku; a 1 dalších.) cheeos ysaiin okcheey keody s aiin cheeos qokes [ory](Popisek f72r3.18, u postavy v zodiaku; a 1 dalších.)
+f26v.1: pchedar qodary daiiin pcheety s [air](Label f66r.26, label; and 4 more.) [shedy](Label f77v.2, at a pipe, a tub or water.) ypchedy ypchdy qopy [shdy](Label fRos.66, label.)
+f26v.2: saraiir chekedy qokedy [otedy](Label f73r.3, at a figure in the zodiac; and 9 more.) [sar](Label f100r.5, at a piece of a plant.) y etedy qokedy or aihe alys chedy
+f26v.3: pchdar [opar](Label fRos.27, label; and 1 more.) [dar](Label f67v1.4, label; and 4 more.) cheeol ofchdy [otedy](Label f73r.3, at a figure in the zodiac; and 9 more.) odar chedy [ytedy](Label f75v.53, at a pipe, a tub or water.) [okchdy](Label f78r.2, at a pipe, a tub or water; and 3 more.) g
+f26v.4: yckheody qokedy deey saldy [okedor](Label f82v.43, at a pipe, a tub or water.) or cheos [oraiin](Label fRos.91, label.) okeo chekaiin
+f26v.5: deeol [cheody](Label f89r2.19, at a piece of a plant.) qoteedy qokody [qotedy](Label f75v.56, at a pipe, a tub or water.) [qotedy](Label f75v.56, at a pipe, a tub or water.) opchedy ofchy chs ar
+f26v.6: toeedy keody [shedy](Label f77v.2, at a pipe, a tub or water.) [dar](Label f67v1.4, label; and 4 more.) chedy sches or cheeky [dar](Label f67v1.4, label; and 4 more.) [chey](Label f69r.8, label.) cheky [yteedy](Label f72v2.30, at a figure in the zodiac.)
+f26v.7: pchedy [dar](Label f67v1.4, label; and 4 more.) cheoet chy sair chees odaiiin chkeeey [ykey](Label f73v.28, at a figure in the zodiac; and 1 more.) [sheey](Label f68r2.29, at a star; and 1 more.)
+f26v.8: tchedy [okeeos](Label f73r.32, at a figure in the zodiac; and 1 more.) cheeos ysaiin okcheey keody s aiin cheeos qokes [ory](Label f72r3.18, at a figure in the zodiac; and 1 more.)
 f26v.9: ysheey okeshy shody peshy todydy

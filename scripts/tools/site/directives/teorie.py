@@ -23,7 +23,7 @@ def depends(args: dict) -> list[Path]:
 
 
 def render(args: dict, data: dict[Path, str]) -> str:
-    lines = ["| teorie | kdo | stav | verdikt | FAKTA |", "|---|---|---|---|---|"]
+    lines = ["| theory | who | state | verdict | FAKTA |", "|---|---|---|---|---|"]
     for theory in select_rows(load(data, THEORIES, "teorie"), "id", args, "id", FILTERS, THEORIES):
         lines.append(
             f"| `{theory['id']}` | {theory['kdo']} | {theory['stav']} | {cell(theory.get('verdikt', ''))} "

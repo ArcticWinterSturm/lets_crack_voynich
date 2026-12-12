@@ -1,21 +1,21 @@
-# f56r: herbář, ruka 1, arch G1
+# f56r: herbal, hand 1, sheet G1
 
-f56r.1: [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) esedy chy ychocphy chorchy chy
-f56r.2: chokchey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) choly korchy chykey choty shokaiin
-f56r.3: olchey chokchol [chey](Popisek f69r.8, popisek.) keey qokeey chokeey choksy
-f56r.4: qot [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chokor chkor chy [okar](Popisek f67r2.3, popisek; a 4 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.)
-f56r.5: chochor cho chodaly [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f56r.6: ykcho dy dchey keey [daiin](Popisek f66r.82, popisek; a 4 dalších.) y
-f56r.7: sho kchol otchor [choky](Popisek f99r.23, u kusu rostliny.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f56r.8: schol choy [choky](Popisek f99r.23, u kusu rostliny.) cheeckhody
-f56r.9: tchoky kchol [shol](Popisek f89r2.10, u kusu rostliny.) chotchey tchol
-f56r.10: yt [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) otchy chok y t [chey](Popisek f69r.8, popisek.) r [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.)
-f56r.11: shy kcheey [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthol [chos](Popisek f100v.13, u kusu rostliny.) chokor
-f56r.12: sh cho [kchey](Popisek f67r2.7, popisek.) qokokchy
-f56r.13: [okchy](Popisek f67r2.5, popisek; a 1 dalších.) chokcheo kchal
-f56r.14: s [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chotol qotchy
-f56r.15: tcho tchol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthy
-f56r.16: qotchy [chody](Popisek f89v2.12, u kusu rostliny.) ctho r [chey](Popisek f69r.8, popisek.) kcharg
+f56r.1: [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) esedy chy ychocphy chorchy chy
+f56r.2: chokchey [chol](Label f68r2.25, at a star; and 1 more.) choly korchy chykey choty shokaiin
+f56r.3: olchey chokchol [chey](Label f69r.8, label.) keey qokeey chokeey choksy
+f56r.4: qot [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) chokor chkor chy [okar](Label f67r2.3, label; and 4 more.) [chdy](Label f69r.14, label; and 2 more.)
+f56r.5: chochor cho chodaly [daiin](Label f66r.82, label; and 4 more.)
+f56r.6: ykcho dy dchey keey [daiin](Label f66r.82, label; and 4 more.) y
+f56r.7: sho kchol otchor [choky](Label f99r.23, at a piece of a plant.) [dal](Label f67r2.58, at a star; and 3 more.)
+f56r.8: schol choy [choky](Label f99r.23, at a piece of a plant.) cheeckhody
+f56r.9: tchoky kchol [shol](Label f89r2.10, at a piece of a plant.) chotchey tchol
+f56r.10: yt [chor](Label f99v.28, at a piece of a plant; and 1 more.) otchy chok y t [chey](Label f69r.8, label.) r [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.)
+f56r.11: shy kcheey [daiin](Label f66r.82, label; and 4 more.) cthol [chos](Label f100v.13, at a piece of a plant.) chokor
+f56r.12: sh cho [kchey](Label f67r2.7, label.) qokokchy
+f56r.13: [okchy](Label f67r2.5, label; and 1 more.) chokcheo kchal
+f56r.14: s [chol](Label f68r2.25, at a star; and 1 more.) chotol qotchy
+f56r.15: tcho tchol [chol](Label f68r2.25, at a star; and 1 more.) cthy
+f56r.16: qotchy [chody](Label f89v2.12, at a piece of a plant.) ctho r [chey](Label f69r.8, label.) kcharg
 f56r.17: chokeey qokcheey schey d aiin dy
 f56r.18: sho chokchy kchoar sotodan
-f56r.19: otchey keol [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f56r.19: otchey keol [daiin](Label f66r.82, label; and 4 more.)

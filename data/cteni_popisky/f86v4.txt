@@ -1,7 +1,7 @@
-# f86v4: kosmologie, ruka 2, arch N1
+# f86v4: cosmology, hand 2, sheet N1
 
-f86v4.5: pcheodar [oedy](Popisek fRos.70, popisek.) qokeol qoeol oqokeol [dar](Popisek f69r.7, popisek; a 4 dalších.) ol olair am
-f86v4.6: ycheoltar ol ol [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) qokey or aiin sheeor [sar](Popisek f100r.5, u kusu rostliny.) al ol [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) qockheey
-f86v4.7: [tol](Popisek f67r2.56, u hvězdy.) sh s or aiin ol keeod lcheody [okedy](Popisek fRos.24, popisek; a 3 dalších.) qokeody qoain
-f86v4.8: [daiin](Popisek f69r.19, popisek; a 4 dalších.) ol keedy [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) olshedy [okol](Popisek f67v1.5, popisek; a 6 dalších.) aiin [okal](Popisek f67r2.22, popisek; a 6 dalších.) cheockhy shocthhy [daiin](Popisek f69r.19, popisek; a 4 dalších.)
-f86v4.9: [dar](Popisek f69r.7, popisek; a 4 dalších.) oleey ol yy
+f86v4.5: pcheodar [oedy](Label fRos.70, label.) qokeol qoeol oqokeol [dar](Label f69r.7, label; and 4 more.) ol olair am
+f86v4.6: ycheoltar ol ol [sheey](Label f68r2.29, at a star; and 1 more.) qokey or aiin sheeor [sar](Label f100r.5, at a piece of a plant.) al ol [sheey](Label f68r2.29, at a star; and 1 more.) qockheey
+f86v4.7: [tol](Label f67r2.56, at a star.) sh s or aiin ol keeod lcheody [okedy](Label fRos.24, label; and 3 more.) qokeody qoain
+f86v4.8: [daiin](Label f69r.19, label; and 4 more.) ol keedy [otar](Label f67r2.57, at a star; and 5 more.) olshedy [okol](Label f67v1.5, label; and 6 more.) aiin [okal](Label f67r2.22, label; and 6 more.) cheockhy shocthhy [daiin](Label f69r.19, label; and 4 more.)
+f86v4.9: [dar](Label f69r.7, label; and 4 more.) oleey ol yy

@@ -1,11 +1,11 @@
-# f7v: herbář, ruka 1, arch A2
+# f7v: herbal, hand 1, sheet A2
 
-f7v.1: polyshy shey tchody qopchy otshol dy [daiin](Popisek f66r.82, popisek; a 4 dalších.) tshodody
-f7v.2: chochy cthy [daiin](Popisek f66r.82, popisek; a 4 dalších.) qoky chcphhy [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthol cthy cthd
-f7v.3: qokchy dykchy chkeey kshy ky ty [dor](Popisek fRos.146, popisek.) cheey o l cheol dy
-f7v.4: choteeeb oeear choschy dain sho kshy [shol](Popisek f89r2.10, u kusu rostliny.) deees dol
+f7v.1: polyshy shey tchody qopchy otshol dy [daiin](Label f66r.82, label; and 4 more.) tshodody
+f7v.2: chochy cthy [daiin](Label f66r.82, label; and 4 more.) qoky chcphhy [daiin](Label f66r.82, label; and 4 more.) cthol cthy cthd
+f7v.3: qokchy dykchy chkeey kshy ky ty [dor](Label fRos.146, label.) cheey o l cheol dy
+f7v.4: choteeeb oeear choschy dain sho kshy [shol](Label f89r2.10, at a piece of a plant.) deees dol
 f7v.5: dchodaiin qotchy cheey tcheey
-f7v.6: kchor sheod sheodaiin sho [daiin](Popisek f66r.82, popisek; a 4 dalších.) oksho lshol [dair](Popisek f69r.14, popisek; a 1 dalších.) qos
-f7v.7: okshodeeeb chorcheor [odaiin](Popisek f68r2.9, u hvězdy.) shotcho dol dol [dor](Popisek fRos.146, popisek.) aiin
-f7v.8: qoteeeo r cho cheeody qotchey tey o kcho r [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f7v.9: sho keeo daiir chokchy [dor](Popisek fRos.146, popisek.) deol dy dol [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f7v.6: kchor sheod sheodaiin sho [daiin](Label f66r.82, label; and 4 more.) oksho lshol [dair](Label f69r.14, label; and 1 more.) qos
+f7v.7: okshodeeeb chorcheor [odaiin](Label f68r2.9, at a star.) shotcho dol dol [dor](Label fRos.146, label.) aiin
+f7v.8: qoteeeo r cho cheeody qotchey tey o kcho r [daiin](Label f66r.82, label; and 4 more.)
+f7v.9: sho keeo daiir chokchy [dor](Label fRos.146, label.) deol dy dol [daiin](Label f66r.82, label; and 4 more.)

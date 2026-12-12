@@ -1,11 +1,11 @@
-# f48r: herbář, ruka 5, arch F1
+# f48r: herbal, hand 5, sheet F1
 
-f48r.1: pshdaiin ypchdy [opchey](Popisek f70v1.3, u postavy v zodiaku.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) sheodaiin sheokeol [ykeeody](Popisek f73v.18, u postavy v zodiaku.) [olaiin](Popisek f72r3.24, u postavy v zodiaku; a 2 dalších.) opaldy
-f48r.2: [daiin](Popisek f66r.82, popisek; a 4 dalších.) yteeol [cheody](Popisek f89r2.19, u kusu rostliny.) kechodshey [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) chtaiin [otchdy](Popisek f67v2.1, v diagramu; a 5 dalších.) tedain [okain](Popisek f67r2.28, popisek; a 3 dalších.) ckhy
-f48r.3: sheody she teoteey oteodaiin [ody](Popisek f70v2.6, u postavy v zodiaku.) qoteo l kedy dol [odal](Popisek f72v1.10, u postavy v zodiaku; a 1 dalších.) qotar opchety ldy
-f48r.4: tolkeol dain [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [ykeedy](Popisek f72v1.21, u postavy v zodiaku; a 1 dalších.) chet [ytedy](Popisek f75v.53, u trubky, kádě nebo vody.) tedy qokdy tshdy chetedy ctheety r
-f48r.5: [yteey](Popisek f69r.14, popisek.) teol [okeody](Popisek f72v2.15, u postavy v zodiaku; a 4 dalších.) cheockhy olsheey qoekaiin [octhey](Popisek f68r1.13, u hvězdy.) cholkar aiin cthar od
-f48r.6: alshey lkeedy ytchedy qokedy lotal qotol [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) ched o key ykeey [daldy](Popisek f75v.22, u postavy; a 1 dalších.)
-f48r.7: tocthy qokeol [yteedy](Popisek f72v2.30, u postavy v zodiaku.) lolkeol otolches al ar ykeeodam [okedy](Popisek f72v1.28, u postavy v zodiaku; a 3 dalších.) [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.)
-f48r.8: otchdain [shol](Popisek f89r2.10, u kusu rostliny.) [oteol](Popisek f100r.20, u kusu rostliny.) [oteoly](Popisek f72v1.4, u postavy v zodiaku; a 1 dalších.) ykeey [dam](Popisek f65r.1, u rostliny; a 1 dalších.) dr
+f48r.1: pshdaiin ypchdy [opchey](Label f70v1.3, at a figure in the zodiac.) [dal](Label f67r2.58, at a star; and 3 more.) sheodaiin sheokeol [ykeeody](Label f73v.18, at a figure in the zodiac.) [olaiin](Label f72r3.24, at a figure in the zodiac; and 2 more.) opaldy
+f48r.2: [daiin](Label f66r.82, label; and 4 more.) yteeol [cheody](Label f89r2.19, at a piece of a plant.) kechodshey [qotedy](Label f75v.56, at a pipe, a tub or water.) chtaiin [otchdy](Label f67v2.1, in a diagram; and 5 more.) tedain [okain](Label f67r2.28, label; and 3 more.) ckhy
+f48r.3: sheody she teoteey oteodaiin [ody](Label f70v2.6, at a figure in the zodiac.) qoteo l kedy dol [odal](Label f72v1.10, at a figure in the zodiac; and 1 more.) qotar opchety ldy
+f48r.4: tolkeol dain [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) [ykeedy](Label f72v1.21, at a figure in the zodiac; and 1 more.) chet [ytedy](Label f75v.53, at a pipe, a tub or water.) tedy qokdy tshdy chetedy ctheety r
+f48r.5: [yteey](Label f69r.14, label.) teol [okeody](Label f72v2.15, at a figure in the zodiac; and 4 more.) cheockhy olsheey qoekaiin [octhey](Label f68r1.13, at a star.) cholkar aiin cthar od
+f48r.6: alshey lkeedy ytchedy qokedy lotal qotol [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) ched o key ykeey [daldy](Label f75v.22, at a figure; and 1 more.)
+f48r.7: tocthy qokeol [yteedy](Label f72v2.30, at a figure in the zodiac.) lolkeol otolches al ar ykeeodam [okedy](Label f72v1.28, at a figure in the zodiac; and 3 more.) [okam](Label f72r2.25, at a figure in the zodiac; and 2 more.)
+f48r.8: otchdain [shol](Label f89r2.10, at a piece of a plant.) [oteol](Label f100r.20, at a piece of a plant.) [oteoly](Label f72v1.4, at a figure in the zodiac; and 1 more.) ykeey [dam](Label f65r.1, at a plant; and 1 more.) dr
 f48r.9: yteched ar olkey okeoam

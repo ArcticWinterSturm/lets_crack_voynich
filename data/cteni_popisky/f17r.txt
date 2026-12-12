@@ -1,14 +1,14 @@
-# f17r: herbář, ruka 1, arch C1
+# f17r: herbal, hand 1, sheet C1
 
-f17r.1: fshody daram ydar chog opydy ypod [chop](Popisek f69r.5, popisek.) otchy dody oldckhy
-f17r.2: ydair [choky](Popisek f99r.23, u kusu rostliny.) [okshy](Popisek f75v.18, u postavy.) qodar ckhody [dor](Popisek fRos.146, popisek.) otchol qodcthy ods
-f17r.3: [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) or chy qodam [okor](Popisek f82r.34, u postavy; a 2 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) okchom
-f17r.4: [shol](Popisek f89r2.10, u kusu rostliny.) qokol [qor](Popisek f66r.3, popisek.) [olaiin](Popisek f72r3.24, u postavy v zodiaku; a 2 dalších.) opydg som ypchy [ypaim](Popisek f72v1.29, u postavy v zodiaku.)
-f17r.5: ychekchy cthy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) shor cphor cphaldy [dair](Popisek f69r.14, popisek; a 1 dalších.) cthey qody
+f17r.1: fshody daram ydar chog opydy ypod [chop](Label f69r.5, label.) otchy dody oldckhy
+f17r.2: ydair [choky](Label f99r.23, at a piece of a plant.) [okshy](Label f75v.18, at a figure.) qodar ckhody [dor](Label fRos.146, label.) otchol qodcthy ods
+f17r.3: [chol](Label f68r2.25, at a star; and 1 more.) or chy qodam [okor](Label f82r.34, at a figure; and 2 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) okchom
+f17r.4: [shol](Label f89r2.10, at a piece of a plant.) qokol [qor](Label f66r.3, label.) [olaiin](Label f72r3.24, at a figure in the zodiac; and 2 more.) opydg som ypchy [ypaim](Label f72v1.29, at a figure in the zodiac.)
+f17r.5: ychekchy cthy [chor](Label f99v.28, at a piece of a plant; and 1 more.) shor cphor cphaldy [dair](Label f69r.14, label; and 1 more.) cthey qody
 f17r.6: tsho qof cho qokcheor cheteg
 f17r.7: ksheo qokchy choldshy zepchy dca opchordy
-f17r.8: dchchy dychear schar [ykchy](Popisek f67r2.7, popisek.)
+f17r.8: dchchy dychear schar [ykchy](Label f67r2.7, label.)
 f17r.9: soy chckho o das chypcham
-f17r.10: [dar](Popisek f67v1.4, popisek; a 4 dalších.) chear dcheor sain y mol
-f17r.11: otchol cthar [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) daiiin
+f17r.10: [dar](Label f67v1.4, label; and 4 more.) chear dcheor sain y mol
+f17r.11: otchol cthar [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [chol](Label f68r2.25, at a star; and 1 more.) daiiin
 f17r.12: ychod y chotom

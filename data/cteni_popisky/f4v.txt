@@ -1,16 +1,16 @@
-# f4v: herbář, ruka 1, arch A4
+# f4v: herbal, hand 1, sheet A4
 
 f4v.1: pchooiin ksheo kchoy chopchy dolds dlod
-f4v.2: ol [chey](Popisek f69r.8, popisek.) chy cthy shkchor sheo cheory choldy
-f4v.3: sho sho chaiin shaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) qodaiin o [aram](Popisek f67r2.1, popisek.)
-f4v.4: qokshy qocthy choteol [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthey choaiin
-f4v.5: shor [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) cto otoiin shey qotchoiin chodain
+f4v.2: ol [chey](Label f69r.8, label.) chy cthy shkchor sheo cheory choldy
+f4v.3: sho sho chaiin shaiin [daiin](Label f66r.82, label; and 4 more.) qodaiin o [aram](Label f67r2.1, label.)
+f4v.4: qokshy qocthy choteol [daiin](Label f66r.82, label; and 4 more.) cthey choaiin
+f4v.5: shor [sheey](Label f68r2.29, at a star; and 1 more.) cto otoiin shey qotchoiin chodain
 f4v.6: ytchoy shokchy cphody
-f4v.7: torchy sheeor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chokchy cphydy
-f4v.8: oleeeb [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthol sho [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) cthory
-f4v.9: qooko iiin cheog chcthy shoky [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f4v.10: [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) sheo [okeody](Popisek f72v2.15, u postavy v zodiaku; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chokeody
-f4v.11: sho kcheor shody shtaiin qotol [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f4v.12: qokey sho [okeol](Popisek f72v1.32, u postavy v zodiaku.) s keey [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) [char](Popisek f69r.9, popisek; a 3 dalších.) [ody](Popisek f70v2.6, u postavy v zodiaku.)
-f4v.13: shody s [cheor](Popisek f102v2.11, u kusu rostliny.) chokody shodaiin qoty
+f4v.7: torchy sheeor [chor](Label f99v.28, at a piece of a plant; and 1 more.) chokchy cphydy
+f4v.8: oleeeb [chor](Label f99v.28, at a piece of a plant; and 1 more.) cthol sho [otor](Label f68r1.26, at a star; and 2 more.) cthory
+f4v.9: qooko iiin cheog chcthy shoky [daiin](Label f66r.82, label; and 4 more.)
+f4v.10: [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) sheo [okeody](Label f72v2.15, at a figure in the zodiac; and 4 more.) [chol](Label f68r2.25, at a star; and 1 more.) chokeody
+f4v.11: sho kcheor shody shtaiin qotol [daiin](Label f66r.82, label; and 4 more.)
+f4v.12: qokey sho [okeol](Label f72v1.32, at a figure in the zodiac.) s keey [shar](Label f71v.16, at a figure in the zodiac; and 1 more.) [char](Label f69r.9, label; and 3 more.) [ody](Label f70v2.6, at a figure in the zodiac.)
+f4v.13: shody s [cheor](Label f102v2.11, at a piece of a plant.) chokody shodaiin qoty
 f4v.14: ochody chy key chtody

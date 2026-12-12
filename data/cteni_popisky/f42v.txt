@@ -1,18 +1,18 @@
-# f42v: herbář, ruka 1, arch F2
+# f42v: herbal, hand 1, sheet F2
 
-f42v.1: cto [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) qocho taiin shols [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) dain
-f42v.2: dshey tchey y [kchey](Popisek f67r2.7, popisek.) [chtchy](Popisek f89v2.25, u kusu rostliny.) [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.) dain [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f42v.3: sho chotody chotol [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dl chcthy otoy
-f42v.4: qotchy chkchy [sar](Popisek f100r.5, u kusu rostliny.) dy odaiil [ykchy](Popisek f67r2.7, popisek.) o kol dg
-f42v.5: chokeeo r [chey](Popisek f69r.8, popisek.) chetan s [ary](Popisek f67v1.3, popisek; a 5 dalších.) [okol](Popisek f67v1.5, popisek; a 6 dalších.) chetaiin
-f42v.6: okeokear cheotchar sy [saiin](Popisek f66r.12, popisek.) cthar d am
+f42v.1: cto [sheey](Label f68r2.29, at a star; and 1 more.) qocho taiin shols [chol](Label f68r2.25, at a star; and 1 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) dain
+f42v.2: dshey tchey y [kchey](Label f67r2.7, label.) [chtchy](Label f89v2.25, at a piece of a plant.) [dan](Label f71v.10, at a figure in the zodiac; and 1 more.) dain [otol](Label f68r1.25, at a star; and 4 more.) [daiin](Label f66r.82, label; and 4 more.)
+f42v.3: sho chotody chotol [oky](Label f68r3.15, at a star; and 7 more.) [chol](Label f68r2.25, at a star; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) dl chcthy otoy
+f42v.4: qotchy chkchy [sar](Label f100r.5, at a piece of a plant.) dy odaiil [ykchy](Label f67r2.7, label.) o kol dg
+f42v.5: chokeeo r [chey](Label f69r.8, label.) chetan s [ary](Label f67v1.3, label; and 5 more.) [okol](Label f67v1.5, label; and 6 more.) chetaiin
+f42v.6: okeokear cheotchar sy [saiin](Label f66r.12, label.) cthar d am
 f42v.7: chok sheo key keeeyd chekeesshy
-f42v.8: sodal [saiin](Popisek f66r.12, popisek.)
-f42v.9: posheor sho [char](Popisek f69r.9, popisek; a 3 dalších.) chekchey qokod sho cpheo rchy
-f42v.10: schor okchey chy [shol](Popisek f89r2.10, u kusu rostliny.) [olor](Popisek f68r1.20, u hvězdy.) cheaiin ctchy tcheeb d
+f42v.8: sodal [saiin](Label f66r.12, label.)
+f42v.9: posheor sho [char](Label f69r.9, label; and 3 more.) chekchey qokod sho cpheo rchy
+f42v.10: schor okchey chy [shol](Label f89r2.10, at a piece of a plant.) [olor](Label f68r1.20, at a star.) cheaiin ctchy tcheeb d
 f42v.11: qo aiin qokeey kchol cheal o t eold shey teaiin d
-f42v.12: chotcheey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ol chaiin oteeaiin chkchy taiin y
-f42v.13: sho [chey](Popisek f69r.8, popisek.) teor shey checthhy [daiin](Popisek f66r.82, popisek; a 4 dalších.) chokeey [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f42v.14: qoteey chy [kchy](Popisek f67r2.10, popisek.) cthy ctsees choly sarar [aral](Popisek f72r3.32, u postavy v zodiaku.)
-f42v.15: chokey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [okey](Popisek f72v3.5, u postavy v zodiaku.)
-f42v.16: [okor](Popisek f82r.34, u postavy; a 2 dalších.) odeey
+f42v.12: chotcheey [chol](Label f68r2.25, at a star; and 1 more.) ol chaiin oteeaiin chkchy taiin y
+f42v.13: sho [chey](Label f69r.8, label.) teor shey checthhy [daiin](Label f66r.82, label; and 4 more.) chokeey [daiin](Label f66r.82, label; and 4 more.)
+f42v.14: qoteey chy [kchy](Label f67r2.10, label.) cthy ctsees choly sarar [aral](Label f72r3.32, at a figure in the zodiac.)
+f42v.15: chokey [chol](Label f68r2.25, at a star; and 1 more.) [okey](Label f72v3.5, at a figure in the zodiac.)
+f42v.16: [okor](Label f82r.34, at a figure; and 2 more.) odeey

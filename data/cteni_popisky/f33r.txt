@@ -1,9 +1,9 @@
-# f33r: herbář, ruka 2, arch E1
+# f33r: herbal, hand 2, sheet E1
 
-f33r.1: tshdar shdor shepchdy cphody yfoldy qofoikhdy otchedy lfchdy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f33r.2: ytchedy qokar cheky [okaldy](Popisek f72r2.27, u postavy v zodiaku; a 2 dalších.) qokaldy [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) [oldar](Popisek f88r.4, u kusu rostliny.) qotar [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) otardam
-f33r.3: laiin y cheky qokedy [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) chdal chechdaiin qokchy [ody](Popisek f70v2.6, u postavy v zodiaku.) chekeedy ykam
-f33r.4: taiin chekey or al aiiin [saiin](Popisek f66r.12, popisek.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) cheedy chkeey far aiin s
-f33r.5: pair or aiin [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) ol kor aiin [okal](Popisek f67r2.22, popisek; a 6 dalších.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) chdal [shekal](Popisek f73r.14, u postavy v zodiaku.) qokar [otam](Popisek f72r2.29, u postavy v zodiaku.)
-f33r.6: [yteey](Popisek f69r.14, popisek.) shody kchedy dy chekar [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okal](Popisek f67r2.22, popisek; a 6 dalších.)
-f33r.7: [dar](Popisek f67v1.4, popisek; a 4 dalších.) [chos](Popisek f100v.13, u kusu rostliny.) aiin or aiin cheekaiin [okain](Popisek f67r2.28, popisek; a 3 dalších.) ar okeeey
+f33r.1: tshdar shdor shepchdy cphody yfoldy qofoikhdy otchedy lfchdy [daiin](Label f66r.82, label; and 4 more.)
+f33r.2: ytchedy qokar cheky [okaldy](Label f72r2.27, at a figure in the zodiac; and 2 more.) qokaldy [otor](Label f68r1.26, at a star; and 2 more.) [oldar](Label f88r.4, at a piece of a plant.) qotar [otar](Label f67r2.57, at a star; and 5 more.) otardam
+f33r.3: laiin y cheky qokedy [shedy](Label f77v.2, at a pipe, a tub or water.) chdal chechdaiin qokchy [ody](Label f70v2.6, at a figure in the zodiac.) chekeedy ykam
+f33r.4: taiin chekey or al aiiin [saiin](Label f66r.12, label.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [dar](Label f67v1.4, label; and 4 more.) cheedy chkeey far aiin s
+f33r.5: pair or aiin [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) ol kor aiin [okal](Label f67r2.22, label; and 6 more.) [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) chdal [shekal](Label f73r.14, at a figure in the zodiac.) qokar [otam](Label f72r2.29, at a figure in the zodiac.)
+f33r.6: [yteey](Label f69r.14, label.) shody kchedy dy chekar [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [daiin](Label f66r.82, label; and 4 more.) [okal](Label f67r2.22, label; and 6 more.)
+f33r.7: [dar](Label f67v1.4, label; and 4 more.) [chos](Label f100v.13, at a piece of a plant.) aiin or aiin cheekaiin [okain](Label f67r2.28, label; and 3 more.) ar okeeey

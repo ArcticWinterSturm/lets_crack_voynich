@@ -1,11 +1,11 @@
-# f28v: herbář, ruka 1, arch D4
+# f28v: herbal, hand 1, sheet D4
 
 f28v.1: kshol qooiiin shor pshoiiin shepchy qoty dy shory
-f28v.2: ykcholy qoty chy dy qokchol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) tchy qokchody [cheor](Popisek f102v2.11, u kusu rostliny.) o
-f28v.3: [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chy choiin
-f28v.4: tshoiin [cheor](Popisek f102v2.11, u kusu rostliny.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) o [chty](Popisek f66r.82, popisek.) qotol [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) shor [daiin](Popisek f66r.82, popisek; a 4 dalších.) qoty
-f28v.5: [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) chkaiin shoiin qotchey qotshey daiiin
-f28v.6: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chkaiin
-f28v.7: pchol oiir [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) tsho [daiin](Popisek f66r.82, popisek; a 4 dalších.) sho tco chy chtshy [dair](Popisek f69r.14, popisek; a 1 dalších.) am
-f28v.8: [okain](Popisek f67r2.28, popisek; a 3 dalších.) chan chain cthor dain yk chy [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthol
-f28v.9: sor chear chl c choly [dar](Popisek f67v1.4, popisek; a 4 dalších.)
+f28v.2: ykcholy qoty chy dy qokchol [chor](Label f99v.28, at a piece of a plant; and 1 more.) tchy qokchody [cheor](Label f102v2.11, at a piece of a plant.) o
+f28v.3: [chor](Label f99v.28, at a piece of a plant; and 1 more.) [chol](Label f68r2.25, at a star; and 1 more.) chy choiin
+f28v.4: tshoiin [cheor](Label f102v2.11, at a piece of a plant.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) o [chty](Label f66r.82, label.) qotol [sheol](Label f73v.7, at a figure in the zodiac; and 1 more.) shor [daiin](Label f66r.82, label; and 4 more.) qoty
+f28v.5: [otol](Label f68r1.25, at a star; and 4 more.) [chol](Label f68r2.25, at a star; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) chkaiin shoiin qotchey qotshey daiiin
+f28v.6: [daiin](Label f66r.82, label; and 4 more.) chkaiin
+f28v.7: pchol oiir [chol](Label f68r2.25, at a star; and 1 more.) tsho [daiin](Label f66r.82, label; and 4 more.) sho tco chy chtshy [dair](Label f69r.14, label; and 1 more.) am
+f28v.8: [okain](Label f67r2.28, label; and 3 more.) chan chain cthor dain yk chy [daiin](Label f66r.82, label; and 4 more.) cthol
+f28v.9: sor chear chl c choly [dar](Label f67v1.4, label; and 4 more.)

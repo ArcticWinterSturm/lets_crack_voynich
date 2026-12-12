@@ -1,15 +1,15 @@
-# f95v1: herbář, ruka 3, arch Q2
+# f95v1: herbal, hand 3, sheet Q2
 
-f95v1.1: oekshy qofchdaiin shoyfar [okshy](Popisek f75v.18, u postavy.) [okain](Popisek f67r2.28, popisek; a 3 dalších.) ar alfshed
-f95v1.2: [okshy](Popisek f75v.18, u postavy.) tshor qoksh qokain [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) qokedy [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) ytchdy qokar am
-f95v1.3: tchody qokaiin y [char](Popisek f69r.9, popisek; a 3 dalších.) [okain](Popisek f67r2.28, popisek; a 3 dalších.) sheody chedy chcthykedy ety dain al
-f95v1.4: tchedy [qokal](Popisek f66r.13, popisek; a 2 dalších.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) shekshey [otaldy](Popisek f70v2.17, u postavy v zodiaku; a 2 dalších.) okshey ytshedy okarar [yty](Popisek f72v3.32, u postavy v zodiaku.) [chdy](Popisek f69r.14, popisek; a 2 dalších.)
-f95v1.5: [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) [odaiin](Popisek f68r2.9, u hvězdy.) [chey](Popisek f69r.8, popisek.)
-f95v1.6: tshdal qokshy [dchdy](Popisek f77r.6, u trubky, kádě nebo vody; a 1 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) dkshey chefar [otchdy](Popisek f67v2.1, v diagramu; a 5 dalších.) ol shedar chdam
-f95v1.7: dshey kain qokar [olkar](Popisek f72v2.26, u postavy v zodiaku.) chy [tar](Popisek f70v1.2, u postavy v zodiaku.) [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) kchdy dolkain otardy
-f95v1.8: dchody sheos qodaiin fchodaiin chtal [dar](Popisek f67v1.4, popisek; a 4 dalších.) [okedy](Popisek f72v1.28, u postavy v zodiaku; a 3 dalších.) okchedy
-f95v1.9: tshey taiin ol k [shol](Popisek f89r2.10, u kusu rostliny.) kshed qokeeod raiin qokeey qoko skchdy
-f95v1.10: sain sheyk [chody](Popisek f89v2.12, u kusu rostliny.) k chedain chedaiin [otain](Popisek f72r1.9, u postavy v zodiaku; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f95v1.11: pshedar [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) kshedy qotches or aiin shekaiin [otain](Popisek f72r1.9, u postavy v zodiaku; a 1 dalších.) tshes qokain
-f95v1.12: shotshey s aiin [ody](Popisek f70v2.6, u postavy v zodiaku.) olkchdy qotaiin shcthy dolkchy tchdaiin [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f95v1.13: lshee qodain [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [otody](Popisek f70v2.9, u postavy v zodiaku; a 2 dalších.) chcthy
+f95v1.1: oekshy qofchdaiin shoyfar [okshy](Label f75v.18, at a figure.) [okain](Label f67r2.28, label; and 3 more.) ar alfshed
+f95v1.2: [okshy](Label f75v.18, at a figure.) tshor qoksh qokain [otar](Label f67r2.57, at a star; and 5 more.) [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) qokedy [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) ytchdy qokar am
+f95v1.3: tchody qokaiin y [char](Label f69r.9, label; and 3 more.) [okain](Label f67r2.28, label; and 3 more.) sheody chedy chcthykedy ety dain al
+f95v1.4: tchedy [qokal](Label f66r.13, label; and 2 more.) [oty](Label f70v2.5, at a figure in the zodiac; and 2 more.) shekshey [otaldy](Label f70v2.17, at a figure in the zodiac; and 2 more.) okshey ytshedy okarar [yty](Label f72v3.32, at a figure in the zodiac.) [chdy](Label f69r.14, label; and 2 more.)
+f95v1.5: [otal](Label f70v2.16, at a figure in the zodiac; and 6 more.) [shedy](Label f77v.2, at a pipe, a tub or water.) [odaiin](Label f68r2.9, at a star.) [chey](Label f69r.8, label.)
+f95v1.6: tshdal qokshy [dchdy](Label f77r.6, at a pipe, a tub or water; and 1 more.) [shedy](Label f77v.2, at a pipe, a tub or water.) dkshey chefar [otchdy](Label f67v2.1, in a diagram; and 5 more.) ol shedar chdam
+f95v1.7: dshey kain qokar [olkar](Label f72v2.26, at a figure in the zodiac.) chy [tar](Label f70v1.2, at a figure in the zodiac.) [otar](Label f67r2.57, at a star; and 5 more.) [chdy](Label f69r.14, label; and 2 more.) kchdy dolkain otardy
+f95v1.8: dchody sheos qodaiin fchodaiin chtal [dar](Label f67v1.4, label; and 4 more.) [okedy](Label f72v1.28, at a figure in the zodiac; and 3 more.) okchedy
+f95v1.9: tshey taiin ol k [shol](Label f89r2.10, at a piece of a plant.) kshed qokeeod raiin qokeey qoko skchdy
+f95v1.10: sain sheyk [chody](Label f89v2.12, at a piece of a plant.) k chedain chedaiin [otain](Label f72r1.9, at a figure in the zodiac; and 1 more.) [daiin](Label f66r.82, label; and 4 more.)
+f95v1.11: pshedar [shedy](Label f77v.2, at a pipe, a tub or water.) kshedy qotches or aiin shekaiin [otain](Label f72r1.9, at a figure in the zodiac; and 1 more.) tshes qokain
+f95v1.12: shotshey s aiin [ody](Label f70v2.6, at a figure in the zodiac.) olkchdy qotaiin shcthy dolkchy tchdaiin [dal](Label f67r2.58, at a star; and 3 more.)
+f95v1.13: lshee qodain [okaiin](Label f72r3.12, at a figure in the zodiac; and 4 more.) [otody](Label f70v2.9, at a figure in the zodiac; and 2 more.) chcthy

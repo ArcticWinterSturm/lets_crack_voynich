@@ -1,12 +1,12 @@
-# f9r: herbář, ruka 1, arch B1
+# f9r: herbal, hand 1, sheet B1
 
-f9r.1: tydlo choly cthor [orchey](Popisek f72v3.3, u postavy v zodiaku.) s shy [odaiin](Popisek f68r2.9, u hvězdy.) [sary](Popisek f67v2.20, v diagramu; a 1 dalších.) shor cthy
-f9r.2: oykeey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ytaiin [okchody](Popisek f68r3.21, u hvězdy.) toeoky okoiin dy or chaiin
-f9r.3: toiin cphy qotod [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) cthy [okor](Popisek f82r.34, u postavy; a 2 dalších.) [chey](Popisek f69r.8, popisek.) ctho d ram
-f9r.4: yshy chokcho chcthod shor shaiin [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [dor](Popisek fRos.146, popisek.) ytol dayty
-f9r.5: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) sor cthy chokoiin [shol](Popisek f89r2.10, u kusu rostliny.) dsholdy otchol ot dy
-f9r.6: pshoain cthoaiin okaiir [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) sy shydal [chdy](Popisek f69r.14, popisek; a 2 dalších.)
-f9r.7: or [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chy tchy tchol ytor qotol chyky [chodar](Popisek f68r2.28, u hvězdy.) aiin
-f9r.8: qotcho qokchy cthey koraiin [okain](Popisek f67r2.28, popisek; a 3 dalších.) d [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) s olshocthy
-f9r.9: ocho cthy choctoy chodykchy [saiin](Popisek f66r.12, popisek.) dchy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f9r.10: ytchas [oraiin](Popisek fRos.91, popisek.) chkor
+f9r.1: tydlo choly cthor [orchey](Label f72v3.3, at a figure in the zodiac.) s shy [odaiin](Label f68r2.9, at a star.) [sary](Label f67v2.20, in a diagram; and 1 more.) shor cthy
+f9r.2: oykeey [chol](Label f68r2.25, at a star; and 1 more.) ytaiin [okchody](Label f68r3.21, at a star.) toeoky okoiin dy or chaiin
+f9r.3: toiin cphy qotod [otaiin](Label f71v.7, at a figure in the zodiac; and 1 more.) cthy [okor](Label f82r.34, at a figure; and 2 more.) [chey](Label f69r.8, label.) ctho d ram
+f9r.4: yshy chokcho chcthod shor shaiin [otar](Label f67r2.57, at a star; and 5 more.) [dor](Label fRos.146, label.) ytol dayty
+f9r.5: [daiin](Label f66r.82, label; and 4 more.) [chor](Label f99v.28, at a piece of a plant; and 1 more.) sor cthy chokoiin [shol](Label f89r2.10, at a piece of a plant.) dsholdy otchol ot dy
+f9r.6: pshoain cthoaiin okaiir [shar](Label f71v.16, at a figure in the zodiac; and 1 more.) sy shydal [chdy](Label f69r.14, label; and 2 more.)
+f9r.7: or [chol](Label f68r2.25, at a star; and 1 more.) chy tchy tchol ytor qotol chyky [chodar](Label f68r2.28, at a star.) aiin
+f9r.8: qotcho qokchy cthey koraiin [okain](Label f67r2.28, label; and 3 more.) d [dal](Label f67r2.58, at a star; and 3 more.) s olshocthy
+f9r.9: ocho cthy choctoy chodykchy [saiin](Label f66r.12, label.) dchy [daiin](Label f66r.82, label; and 4 more.)
+f9r.10: ytchas [oraiin](Label fRos.91, label.) chkor

@@ -1,7 +1,7 @@
-# f68v2: astronomie, ruka 4, arch I1
+# f68v2: astronomy, hand 4, sheet I1
 
-f68v2.1: teeody shcthey psheody shocthy [ykeody](Popisek f67r2.5, popisek; a 1 dalších.) [shdy](Popisek fRos.66, popisek.) shot ytchy
-f68v2.2: dchaiin shey dcheedy qokeey shckeey [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) dy sheetey [daldy](Popisek f75v.22, u postavy; a 1 dalších.)
-f68v2.3: qoeeey shekeey shkeey s alchey cthy shteody qoteeody [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
-f68v2.4: [okeey](Popisek f69r.8, popisek; a 5 dalších.) sheoy keol ycheety [okeody](Popisek f72v2.15, u postavy v zodiaku; a 4 dalších.) shey qokey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chekody
-f68v2.5: scheos seekey [okey](Popisek f72v3.5, u postavy v zodiaku.) [chody](Popisek f89v2.12, u kusu rostliny.) [okeos](Popisek f73r.20, u postavy v zodiaku; a 2 dalších.) cheo [sal](Popisek f70v1.3, u postavy v zodiaku.) ar oallchdm
+f68v2.1: teeody shcthey psheody shocthy [ykeody](Label f67r2.5, label; and 1 more.) [shdy](Label fRos.66, label.) shot ytchy
+f68v2.2: dchaiin shey dcheedy qokeey shckeey [dal](Label f67r2.58, at a star; and 3 more.) dy sheetey [daldy](Label f75v.22, at a figure; and 1 more.)
+f68v2.3: qoeeey shekeey shkeey s alchey cthy shteody qoteeody [dam](Label f65r.1, at a plant; and 1 more.)
+f68v2.4: [okeey](Label f69r.8, label; and 5 more.) sheoy keol ycheety [okeody](Label f72v2.15, at a figure in the zodiac; and 4 more.) shey qokey [chol](Label f68r2.25, at a star; and 1 more.) chekody
+f68v2.5: scheos seekey [okey](Label f72v3.5, at a figure in the zodiac.) [chody](Label f89v2.12, at a piece of a plant.) [okeos](Label f73r.20, at a figure in the zodiac; and 2 more.) cheo [sal](Label f70v1.3, at a figure in the zodiac.) ar oallchdm

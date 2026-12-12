@@ -1,15 +1,15 @@
-# f96v: herbář, ruka 1, arch Q1
+# f96v: herbal, hand 1, sheet Q1
 
-f96v.1: psheessheeor qoepsheody odar ocpheeo [opar](Popisek fRos.27, popisek; a 1 dalších.) ysar osoj
+f96v.1: psheessheeor qoepsheody odar ocpheeo [opar](Label fRos.27, label; and 1 more.) ysar osoj
 f96v.2: ytear yteor olcheey dteodoiin saro qoches y cheom
-f96v.3: dcheoteos cpheos sor chcthory cth ytchey [daiin](Popisek f66r.82, popisek; a 4 dalších.)
-f96v.4: dsheos [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) teocthey cteeodody
+f96v.3: dcheoteos cpheos sor chcthory cth ytchey [daiin](Label f66r.82, label; and 4 more.)
+f96v.4: dsheos [sheey](Label f68r2.29, at a star; and 1 more.) teocthey cteeodody
 f96v.5: tockhy cthey ckheeody ar eeeykey
-f96v.6: [yteeody](Popisek f73r.4, u postavy v zodiaku.) teodar alchey sy
+f96v.6: [yteeody](Label f73r.4, at a figure in the zodiac.) teodar alchey sy
 f96v.7: sheodal choraryctol
 f96v.8: ycheey ckheal daiins
 f96v.9: oeol ckheor cheoraiin
-f96v.10: ctheor oral [char](Popisek f69r.9, popisek; a 3 dalších.) ckhey
-f96v.11: [sar](Popisek f100r.5, u kusu rostliny.) os checkhey socthh
+f96v.10: ctheor oral [char](Label f69r.9, label; and 3 more.) ckhey
+f96v.11: [sar](Label f100r.5, at a piece of a plant.) os checkhey socthh
 f96v.12: sosar cheekeo dain
-f96v.13: soysar [cheor](Popisek f102v2.11, u kusu rostliny.)
+f96v.13: soysar [cheor](Label f102v2.11, at a piece of a plant.)

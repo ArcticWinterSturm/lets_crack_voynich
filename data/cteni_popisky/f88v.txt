@@ -1,19 +1,19 @@
-# f88v: farmacie, ruka 1, arch O2
+# f88v: pharmacy, hand 1, sheet O2
 
-f88v.6: teodal lkeo [cheor](Popisek f102v2.11, u kusu rostliny.) roshckhy sorshy aiin cheokal saldaiin
-f88v.7: dshor shor qokeody qokeo lchey chkeor qokeey [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokeom
+f88v.6: teodal lkeo [cheor](Label f102v2.11, at a piece of a plant.) roshckhy sorshy aiin cheokal saldaiin
+f88v.7: dshor shor qokeody qokeo lchey chkeor qokeey [daiin](Label f66r.82, label; and 4 more.) qokeom
 f88v.8: qoaiin cheoy olcheody qoekeol cho chckhy qoeey key cheokam
-f88v.9: choeey keeod y s aiin [chody](Popisek f89v2.12, u kusu rostliny.) okearcheol archeey sairal
-f88v.10: [dar](Popisek f99r.35, u kusu rostliny; a 4 dalších.) [cheorol](Popisek f68r2.8, u hvězdy.) chekol daraly
-f88v.15: kosholdy qotody opykey oldaiin qoteody yfolaiin [oraiin](Popisek fRos.91, popisek.)
-f88v.16: ysheod sheo sheody qokeody qoky chees [cheody](Popisek f89r2.19, u kusu rostliny.) qokeody [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
-f88v.17: qokeey qokeody [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [oteody](Popisek f73v.2, u postavy v zodiaku; a 1 dalších.) qockhol [okol](Popisek f88r.15, u kusu rostliny; a 6 dalších.) cheedy qokody
-f88v.18: [ykeeor](Popisek f72v2.17, u postavy v zodiaku.) [chockhy](Popisek f73r.2, u postavy v zodiaku.) [otol](Popisek f101v.3, u kusu rostliny; a 4 dalších.) cheeol [cheody](Popisek f89r2.19, u kusu rostliny.) qotody soteol chotam
-f88v.19: [odaiin](Popisek f68r2.9, u hvězdy.) sheo ol qokeey [olaiin](Popisek f89v1.23, u kusu rostliny; a 2 dalších.) [cheody](Popisek f89r2.19, u kusu rostliny.) chocthey [oteody](Popisek f73v.2, u postavy v zodiaku; a 1 dalších.) dy
-f88v.20: sqokeodaiin [cheody](Popisek f89r2.19, u kusu rostliny.) [oteol](Popisek f100r.20, u kusu rostliny.) cheockhy [chody](Popisek f89v2.12, u kusu rostliny.)
-f88v.21: toairchy oteeody cpheody ykchey [dam](Popisek f99r.40, u kusu rostliny; a 1 dalších.) [cheor](Popisek f102v2.11, u kusu rostliny.) chaly korain
-f88v.22: dairodain ykeodain dain [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qoteo lchdy qokeo r [ain](Popisek f99r.7, u kusu rostliny; a 1 dalších.)
-f88v.23: [tol](Popisek f67r2.56, u hvězdy.) keeodaiin qoky [sheol](Popisek f89v2.5, u kusu rostliny; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) chees aiin chokar daimd
-f88v.24: [daiin](Popisek f66r.82, popisek; a 4 dalších.) sheor sheedy [daiin](Popisek f66r.82, popisek; a 4 dalších.) shoikhy qokeody doikhy [dair](Popisek f69r.14, popisek; a 1 dalších.)
+f88v.9: choeey keeod y s aiin [chody](Label f89v2.12, at a piece of a plant.) okearcheol archeey sairal
+f88v.10: [dar](Label f99r.35, at a piece of a plant; and 4 more.) [cheorol](Label f68r2.8, at a star.) chekol daraly
+f88v.15: kosholdy qotody opykey oldaiin qoteody yfolaiin [oraiin](Label fRos.91, label.)
+f88v.16: ysheod sheo sheody qokeody qoky chees [cheody](Label f89r2.19, at a piece of a plant.) qokeody [dal](Label f67r2.58, at a star; and 3 more.)
+f88v.17: qokeey qokeody [chor](Label f99v.28, at a piece of a plant; and 1 more.) [oteody](Label f73v.2, at a figure in the zodiac; and 1 more.) qockhol [okol](Label f88r.15, at a piece of a plant; and 6 more.) cheedy qokody
+f88v.18: [ykeeor](Label f72v2.17, at a figure in the zodiac.) [chockhy](Label f73r.2, at a figure in the zodiac.) [otol](Label f101v.3, at a piece of a plant; and 4 more.) cheeol [cheody](Label f89r2.19, at a piece of a plant.) qotody soteol chotam
+f88v.19: [odaiin](Label f68r2.9, at a star.) sheo ol qokeey [olaiin](Label f89v1.23, at a piece of a plant; and 2 more.) [cheody](Label f89r2.19, at a piece of a plant.) chocthey [oteody](Label f73v.2, at a figure in the zodiac; and 1 more.) dy
+f88v.20: sqokeodaiin [cheody](Label f89r2.19, at a piece of a plant.) [oteol](Label f100r.20, at a piece of a plant.) cheockhy [chody](Label f89v2.12, at a piece of a plant.)
+f88v.21: toairchy oteeody cpheody ykchey [dam](Label f99r.40, at a piece of a plant; and 1 more.) [cheor](Label f102v2.11, at a piece of a plant.) chaly korain
+f88v.22: dairodain ykeodain dain [shedy](Label f77v.2, at a pipe, a tub or water.) qoteo lchdy qokeo r [ain](Label f99r.7, at a piece of a plant; and 1 more.)
+f88v.23: [tol](Label f67r2.56, at a star.) keeodaiin qoky [sheol](Label f89v2.5, at a piece of a plant; and 1 more.) [daiin](Label f66r.82, label; and 4 more.) chees aiin chokar daimd
+f88v.24: [daiin](Label f66r.82, label; and 4 more.) sheor sheedy [daiin](Label f66r.82, label; and 4 more.) shoikhy qokeody doikhy [dair](Label f69r.14, label; and 1 more.)
 f88v.25: ykeey sheor tos checkhy dain cheos cheockhy saldy
-f88v.26: [saiin](Popisek f66r.12, popisek.) [choky](Popisek f99r.23, u kusu rostliny.) [cheor](Popisek f102v2.11, u kusu rostliny.) shy
+f88v.26: [saiin](Label f66r.12, label.) [choky](Label f99r.23, at a piece of a plant.) [cheor](Label f102v2.11, at a piece of a plant.) shy
