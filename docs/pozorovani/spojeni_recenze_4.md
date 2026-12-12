@@ -79,7 +79,7 @@
 
 **How to fix.** To "0.6 %" write everywhere "the smallest of fifteen words; after counting about 3 %" and add to the script a row only along the writing direction.
 
-**How much it changes the conclusion.** Little: `sa` `l` `y` holds even so (1.7 to 2.7 %). But it is a crack on the edge of the same order as the others in the section "Cracks on the edge", not a thing of a different kind.
+**How much it changes the conclusion.** Little: `sa` `l` `y` holds even so (1.7 to 2.7 %). But it is a trace on the edge of the same order as the others in the section "Traces on the edge", not a thing of a different kind.
 
 ### 5. The summary: one observation is in it five times under different names
 
@@ -88,12 +88,12 @@ Six of the seven template words are two triples of siblings: `rary`, `dary`, `fa
 1. "What holds", first bullet: "`saly` and `dary` have in the column two siblings each one letter apart".
 2. "What holds", third bullet: "seven words of the column are one template" and "unusual even against other fifteens".
 3. Same place: "and it is a shape of a word from the end of a line" (I86; finding 1).
-4. "Cracks on the edge", third bullet: "seven words with the template each stand at exactly two signs and five of them end with one of their signs".
+4. "Traces on the edge", third bullet: "seven words with the template each stand at exactly two signs and five of them end with one of their signs".
 5. Same place: "four of those five end directly with the sign at which they stand" (I25).
 
-Further: **`saiin` at the end of the first ring** is in "What holds" (three words written whole) and again in the crack "a sign as a count" (`o` falls on `saiin`); both stand on the join `s,aiin`. **The match of the column with the wheel** is in one bullet three times with a number (0.6 % of drawn columns; 0.6 % of shufflings; first of 26), and all three numbers are carried by `saly`. In the section of theories 14 to 18 the same thing is called "a crack on the edge" (1.8 %), in the summary it stands under "What holds".
+Further: **`saiin` at the end of the first ring** is in "What holds" (three words written whole) and again in the trace "a sign as a count" (`o` falls on `saiin`); both stand on the join `s,aiin`. **The match of the column with the wheel** is in one bullet three times with a number (0.6 % of drawn columns; 0.6 % of shufflings; first of 26), and all three numbers are carried by `saly`. In the section of theories 14 to 18 the same thing is called "a trace on the edge" (1.8 %), in the summary it stands under "What holds".
 
-**How to fix.** One bullet "in the column there are two triples of words differing by one glyph (`-ary`, `sal-`)" and under it what ties to it. Move the match with the wheel among the cracks on the edge, or write its power (I84: 1 : 15 to 1 : 170; order about 3 %).
+**How to fix.** One bullet "in the column there are two triples of words differing by one glyph (`-ary`, `sal-`)" and under it what ties to it. Move the match with the wheel among the traces on the edge, or write its power (I84: 1 : 15 to 1 : 170; order about 3 %).
 
 **How much it changes the conclusion.** A reader of the summary counts five things that hold or are on the edge; independent are two (the triples of siblings; `sa` `l` `y` on the wheel) and even those share `saly`.
 
@@ -142,5 +142,5 @@ Two trifles that are not a mismatch of a number with the printout:
 - **By own count:** I86 whole (template by last glyph, against `-ry`/`-ly`, by length, by ending, three nulls with drawing, without the most frequent words, by hands, the column without `dary`, both edges at once, first in the line against words with the same first glyph); the key numbers also in the other five forms (template in `-y` 49.1 to 54.7 %, all words in `-ry`/`-ly` 48.8 to 51.5 %). I85: the order test in both directions and only along the writing direction, the minimum over fifteen words, whole items with `saly` as an item.
 - **By reading code:** `f66r_column_line_edges.py` whole, `f66r_words_from_circles.py` whole, `f57v_ring1_start.py` whole, from `f66r_words_from_wheel.py` only `forms_of` and `likeness`, from `f57v_reading.py` only `JOINED`, `SPLIT`, `READ` and `joined`.
 - **By reading and one look at a picture:** the gaps of the first ring. I did not measure the scan; the judgement about gaps is from the printout and from the crop.
-- **Only by reading against FAKTA:** cracks on the edge (I81, I82, I83), I71, I77, I25.
+- **Only by reading against FAKTA:** traces on the edge (I81, I82, I83), I71, I77, I25.
 - **I did not go through:** the bullets "What failed" and "What the tests do not see"; from "What holds" the pairs of marks (`o d`, `o l`, `a r`, `o k`) and the hooks of the fourth ring; the claim "at none of 116 fifteens of labels, at 0.07 % of random ones" (only looked up that it is attributed to the review); the order of the 26 circular texts I did not run again (ten minutes), only the part about the order of items.

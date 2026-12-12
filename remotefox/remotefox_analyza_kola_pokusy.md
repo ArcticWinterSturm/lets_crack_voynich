@@ -702,9 +702,9 @@ out: dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Files:** `data/results/2026-10-10_kolo_jako_navod/hlavni/x_against_other_signs.py` (printout `x_against_other_signs_run.txt`), `x_in_the_book.py` (printout `x_in_the_book_run.txt`).
 
-## Journal
+## Diary
 
-The journal is in the archive.
+The diary is in the archive.
 
 ## Supporting material
 

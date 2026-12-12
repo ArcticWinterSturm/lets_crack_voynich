@@ -6,7 +6,7 @@ Notes on the night branch of 8 Oct 2026. A search, not a refutation: RemoteFox's
 
 ## Result
 
-**The seam itself (last sign of a word → first sign of the next) does not come out better on the real wheel than on a wheel with signs redealt, neither as a step along a ring nor as two rings against each other; a step along the row would be seen by the search if it drove at least 7 to 13 % of words. The whole search (35 table rows, 1,050 cells) gave no more rare cells than chance gives. Two cracks and one trifle remain, none of them firm after counting the search.**
+**The seam itself (last sign of a word → first sign of the next) does not come out better on the real wheel than on a wheel with signs redealt, neither as a step along a ring nor as two rings against each other; a step along the row would be seen by the search if it drove at least 7 to 13 % of words. The whole search (35 table rows, 1,050 cells) gave no more rare cells than chance gives. Two traces and one trifle remain, none of them firm after counting the search.**
 
 1. **The start of a word read from the row through the difference of the places of the last signs of the two previous words.** The only table row that stands out: the average over 30 texts is matched or beaten by 2 / 3 shuffled wheels of 2,000 (0.10 / 0.15 %), after multiplying by 35 rows 3.5 / 5.3 %. Against the reading "one aid" speaks that the fixed shift comes out different in every hand, and that without the short text of hand 5 there remains 1.55 / 1.85 % (times 35 rows over 50 %).
 2. **The fourth ring read every other place says the seam of hand 1**, i.e. of the hand that wrote the wheel: after `y` → `k` or `t`, after `l` → `d`, after `r` → `a`, after `o` → `l`, after `s` → `o`. 908 hits against 583 expected on 7,396 seams; the same rule wins in all six forms of the text of hand 1. Shuffled wheels are equally good in 1.65 / 2.40 % (average of six forms). Chosen after looking from five groups of hands and 35 rows, so by itself it carries nothing; for hands 2 and 3 it does not stand out (69 %).
@@ -106,11 +106,11 @@ Rows of the seam and the three rarest (six numbers in a cell are six forms of th
 The remaining 29 rows are in the printouts; in the first printout none has the last column under 12 %. In the second (stricter null) the row "first sign of the line → start of the word; two rings, as drawn" has 3.0 % (in the first 12.0 %); times 35 rows that is nothing.
 
 - **The seam as a turn of two rings: nothing** (average 77 %, thus rather worse than a shuffled wheel; but here the check sees only a rule at 37 % of words).
-- **The seam as a step along a ring: over all hands nothing** (44 %), for hand 1 a crack, see below.
+- **The seam as a step along a ring: over all hands nothing** (44 %), for hand 1 a trace, see below.
 - **The literal wording of RemoteFox ("alignment that holds"): nothing** (15.5 and 11.5 % for both parts; the check would see a rule at 1.6 % of words).
 - **The first sign of the line as state: nothing** (12 to 65 % for four rows).
 
-### Crack 1: state two words back, reading by places of the row
+### Trace 1: state two words back, reading by places of the row
 
 Re-measure with 2,000 wheels. The share of shuffled wheels with the best rule at least as good (first printout):
 
@@ -134,7 +134,7 @@ Re-measure with 2,000 wheels. The share of shuffled wheels with the best rule at
 - **It is mainly in the forms after the cut** (hand 3: 0.15 / 0.55 / 0.45 % after cuts against 31 and 37 % in the text as written and the cleaned one). That fits I36: after a cut of fused words the end of a word one word back says something about the next word, and that in both directions, because a piece cut off from a word stays bound to its neighbours. The linkage in the text is thus probably made by the cut; what stays open is only why the order of the row fits it better than a shuffled one.
 - **It stands much on hand 5** (646 seams): without it there remains 1.55 / 1.85 %, which 35 rows cannot bear.
 
-### Crack 2: the fourth ring every other place and the seam of hand 1
+### Trace 2: the fourth ring every other place and the seam of hand 1
 
 | hands | as written | cleaned | careful cut | free cut | separate words | bucket | average of six forms | shuffled wheels with an average equal or smaller (both nulls) |
 |---|---|---|---|---|---|---|---|---|
@@ -171,7 +171,7 @@ The sign before a line as input (→ first word of the line or the words of the 
 | f49v, first word of the line | sign of the column → start of the word | step along a ring | 26 | 4th ring, step +20 | 3.5 / 4.5 % | 7.7 / 4.7 % |
 
 - **Nothing above chance on the folios.** The sign before a line does not say through the wheel how the line begins, nor how its words begin (first word of the line: 32 and 26 places, all rows with both nulls above 5 % except one).
-- On f49v the best came out the same rule as in crack 1 ("place of the read sign − place of the state + 2"), for another relation. The family has 104 rules; I note it as a coincidence on which nothing rests.
+- On f49v the best came out the same rule as in trace 1 ("place of the read sign − place of the state + 2"), for another relation. The family has 104 rules; I note it as a coincidence on which nothing rests.
 
 **The column of words of f66r on the fourth ring** (the word lies at the item at which it came out in I70; the signs of the column belong to the word next to which they stand):
 
@@ -186,21 +186,21 @@ The seven words of the last try: `rary` (signs `y o`), `dary` (`f 169`), `fary` 
 ## How this differs from I43 and I36
 
 - **I43** (the seam as one distribution of starts shifted round a circle) asked without knowing the order: are the starts after each end equally uneven? They are not, and a pure shift of the whole table thereby failed reliably. The limit of that test was "a wheel where only a part of the starts is shifted does not see". Here the order is taken from the wheel and the rule need not drive the whole distribution, a part of the words is enough. The result of I43 is not contradicted and that limit is partly closed: a step along the real row or fourth ring is not in the text even at 7 to 13 % of words (with a caveat for hand 1 and the fourth ring). For two rings turned against each other the limit is still open below 37 % of words.
-- **I36** (a table turned by the last sign of the previous word) measured an abstract table: what the end of the word two back says about the whole next word, when the word between them is known. For hands 2 and 3 nothing, for hand 1 undecided, after cuts it grows in both directions. Here it is the same state (the third relation with a state), but the output is only the first sign, the condition is only the last sign of the word between (not the whole word) and it is read through the order of the row. Crack 1 lies exactly where I36 saw growth after the cut, and for hand 2 there is nothing; they do not contradict each other. Crack 1 may be the same linkage after the cut that I36 subtracted by the condition on the whole word; that will be decided only by a recount with the whole word in the condition.
+- **I36** (a table turned by the last sign of the previous word) measured an abstract table: what the end of the word two back says about the whole next word, when the word between them is known. For hands 2 and 3 nothing, for hand 1 undecided, after cuts it grows in both directions. Here it is the same state (the third relation with a state), but the output is only the first sign, the condition is only the last sign of the word between (not the whole word) and it is read through the order of the row. Trace 1 lies exactly where I36 saw growth after the cut, and for hand 2 there is nothing; they do not contradict each other. Trace 1 may be the same linkage after the cut that I36 subtracted by the condition on the whole word; that will be decided only by a recount with the whole word in the condition.
 
 ## Prediction
 
 Before the first run (the docstring of the script): nothing; the real order of the rings does not catch the seam better than shuffled ones, in no relation and no form of the text; planted rules are found from a fifth of places up and named correctly.
 
-Came out: as a whole yes (61 rare cells against 51.4; 1 row of 35). Did not come out in two things: one row stands out at the level 0.10 to 0.15 % (crack 1), and the check turned out differently from what I expected, on both sides: rules with a state and a step along the row the search finds earlier (from 1.4 and 7 % of words), two rings against each other only from 37 % of words.
+Came out: as a whole yes (61 rare cells against 51.4; 1 row of 35). Did not come out in two things: one row stands out at the level 0.10 to 0.15 % (trace 1), and the check turned out differently from what I expected, on both sides: rules with a state and a step along the row the search finds earlier (from 1.4 and 7 % of words), two rings against each other only from 37 % of words.
 
 ## Limits
 
 - **The wheel is one.** The null is its shufflings; halving the text does not help here, because a chance match of the order with the seam repeats on the other half of the text.
-- **A lot was searched:** 22,594 rules times relations, 35 rows, 1,050 cells, 56 rows on folios, 3 tries of the column of words, 6 pairs of rings without text. Cracks 1 and 2 are chosen after looking. The cuts "without the union of hands" and "without hand 5" for crack 1 I added only after the first result.
+- **A lot was searched:** 22,594 rules times relations, 35 rows, 1,050 cells, 56 rows on folios, 3 tries of the column of words, 6 pairs of rings without text. Traces 1 and 2 are chosen after looking. The cuts "without the union of hands" and "without hand 5" for trace 1 I added only after the first result.
 - **Six forms of the text are not six independent measurements** and the texts "hands 1, 2 and 3" are a union of three other columns.
 - **Two rings against each other:** the negative result is weak (see the check). Turns in steps of 2°; "against" is the cell into which the centre of the sign falls.
-- **The reading of the wheel** is one (RemoteFox); other readings of the transcription for the fourth ring, which changed the result of I70, I did not try. Crack 2 stands entirely on the fourth ring.
+- **The reading of the wheel** is one (RemoteFox); other readings of the transcription for the fourth ring, which changed the result of I70, I did not try. Trace 2 stands entirely on the fourth ring.
 - **Input only single signs.** A word of a ring as input (by its last sign) was not tried.
 - **State only one sign** (first sign of the line, last sign of the word two back, sign of the column). The condition for rules with a state is the last sign of the previous word, not the whole word.
 - **The measure** is simplified (the spread counted by inputs, without pages); against real dealing it fits to a few tenths of a deviation and on both sides of the comparison it is the same.
@@ -209,8 +209,8 @@ Came out: as a whole yes (61 rare cells against 51.4; 1 row of 35). Did not come
 
 ## What I would try next
 
-1. **Crack 1 with the whole word in the condition** (as I36): whether after subtracting what the whole previous word says about the start, anything is left for the order of the row. And whether the shift inside a hand is fixed by pages and sheets, or changes (then it would be a setting, and could be searched as in I50 to I52).
-2. **Crack 2 stated in advance on another text:** labels and circles of hand 1 and hand 4, which were not in the search, and other readings of the fourth ring. The rule is now fixed ("two places further"), so the try has no search.
+1. **Trace 1 with the whole word in the condition** (as I36): whether after subtracting what the whole previous word says about the start, anything is left for the order of the row. And whether the shift inside a hand is fixed by pages and sheets, or changes (then it would be a setting, and could be searched as in I50 to I52).
+2. **Trace 2 stated in advance on another text:** labels and circles of hand 1 and hand 4, which were not in the search, and other readings of the fourth ring. The rule is now fixed ("two places further"), so the try has no search.
 3. **Two rings against each other with a smaller family:** only the row and the fourth ring (360 rules instead of 2,160), so that the test sees a rule below 37 % of words.
 4. **The column of words of f66r:** the try "two signs against each other" with other readings of the signs of the column (169 as 170, 195 as 172) and with the order of signs in a group fixed, not in both directions.
 

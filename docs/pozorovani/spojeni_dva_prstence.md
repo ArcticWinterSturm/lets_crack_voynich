@@ -9,7 +9,7 @@ Notes on the branch from the morning of 8 Oct 2026. It follows the broad search 
 **The row of seventeen marks and the fourth ring turned against each other do not explain the seam of hands 1, 2 and 3 any better than the same wheel with its signs redealt, in none of the five forms of the rule and in none of the six forms of the text: of 90 cells two are under 5 % (4.5 by chance), the smallest 3.0 %, times 90 cells nothing. Weight: for one fixed turn it holds from a fifth of the words (the check sees 7 planted rules out of 7) and with a caveat from a tenth (6 of 7; the broad search saw it only from 37 %); for a turn carried as state it holds from 5 % of the words (state from the first sign of the line) and from 10 % (a step after every word); below a tenth of the words, and for a turn free for every line when the wheel writes only scattered words, it stays open.**
 
 - **The hole of the broad search is closed down to 10 to 20 % of words, not to 5 %.** At 5 % of words the test sees none of the seven planted fixed turns (shuffled wheels equal or better in 0.8 to 26.3 %, and where the number is small it does not name the right rule).
-- **One crack, chosen after looking:** a step after every word in hand 2 in two forms of the text (3.0 and 4.0 % of 300 wheels). The rule is different in every form and hand 2 over six forms gives 10.3 %. See below.
+- **One trace, chosen after looking:** a step after every word in hand 2 in two forms of the text (3.0 and 4.0 % of 300 wheels). The rule is different in every form and hand 2 over six forms gives 10.3 %. See below.
 - **A side finding about the text, not the wheel:** the first sign of a word depends on the place of the word in the line more than its dealing at a held seam gives (7 cells of 54 under 5 %, by chance 2.7). Shuffled wheels see it the same as the real one, so it says nothing about the wheel.
 
 ## What was tried
@@ -86,7 +86,7 @@ The share of wheels with signs redealt that have a statistic equal or greater th
 - **Hand 1, which wrote the wheel, does not stand out** in any part (16.9 to 91.2 % over six forms).
 - **Page, line, state from the first sign of the line: nothing.** The smallest cells 23 %, 14 % and 7 %.
 
-### Crack: a step after a word in hand 2
+### Trace: a step after a word in hand 2
 
 Chosen after looking from 90 cells. Hand 2, careful cut 3.0 % and separate words 4.0 % (of 300 wheels); the second null in both under 1 %. Against its being a rule of the wheel: the best rule is different in every form (as written and cleaned: −2 places, 140°; careful cut: +2 places, 190°; free cut: −1 place, 56°; separate words: +1 place, 32°; bucket: −1 place, 52°; all 4th ring → row, geometry, from the start of the line), the statistic is small (4.04 and 4.35; the planted rule at 10 % of words gives 6.66) and hand 2 over six forms has 10.3 %. Times 90 cells nothing is left of it.
 
@@ -145,7 +145,7 @@ Before the first run (the docstring of the script): manuscript nothing, the smal
 - **The planted rule gives all its outputs equally often** and its words are scattered over the text. A rule that held only at one or two last signs looks like the seam itself and the test does not recognise it.
 - **Only the row and the fourth ring.** The first and the third ring against the fourth I did not try (the family would double).
 - **The rule speaks of at most 35 to 50 % of seams**; `q`, `ch`, `sh` at the start of a word and `n` at the end are missing, they do not stand on the wheel.
-- **A step only ±1 to ±3 places**, counted from the start of the line or page; state only the first sign of the line. The state "the last sign of the word two back" is in the broad search (there crack 1), not here.
+- **A step only ±1 to ±3 places**, counted from the start of the line or page; state only the first sign of the line. The state "the last sign of the word two back" is in the broad search (there trace 1), not here.
 - **The null deals signs among all places of the ring.** The stricter null of the broad search (only among places of the same kind) I did not run.
 - **Line has 80 wheels** (resolution 1.25 %), step 300, second null 100 dealings. Six forms of the text are not six independent measurements.
 - **The reading of the wheel is one** (RemoteFox); other readings of the fourth ring I did not try.
@@ -154,7 +154,7 @@ Before the first run (the docstring of the script): manuscript nothing, the smal
 ## What I would try next
 
 1. **Power below 10 %** the measure no longer raises; it would be raised by a still smaller family (one direction and one source of the angle stated in advance: 180 rules) or a test that does not read the seam table but what the wheel would do in addition (for example that words written round the wheel stay together in the line).
-2. **The crack of hand 2 at the step** with 2,000 wheels and with a question stated in advance: does one rule hold in all six forms? Now it does not.
+2. **The trace of hand 2 at the step** with 2,000 wheels and with a question stated in advance: does one rule hold in all six forms? Now it does not.
 3. **The dependence of the first sign on the place in the line** to measure separately and without the wheel (which place of the line, which signs), so that it is known what exactly the second null sees.
 4. **The check in hands 2 and 3** and a stricter null (`--within` of the broad search).
 

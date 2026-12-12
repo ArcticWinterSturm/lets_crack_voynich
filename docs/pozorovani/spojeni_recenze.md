@@ -8,7 +8,7 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 - **I found no error in the code that would change a result in any of the ten write-ups.** All findings are sentences stronger than the numbers, counting the same thing twice, a check that does not carry the conclusion, and numbers or sentences that do not fit the printout.
 - **One write-up has a title that does not hold:** I71 ("the column of signs takes from the marks of rings 1 and 3, not from the row").
-- **Two conclusions "no" are stronger than their check:** I75 for hand 1 and I74 for the fourth ring. For I75 I found by my own count what the crack for hand 1 stands on; with it I74 and I75 can be reconciled.
+- **Two conclusions "no" are stronger than their check:** I75 for hand 1 and I74 for the fourth ring. For I75 I found by my own count what the trace for hand 1 stands on; with it I74 and I75 can be reconciled.
 - **One "the same for all hands" (I76) stands on a test that did not see a planted rule.**
 - **Two suspicions were not confirmed** (the null of I75 does not favour the real wheel; the template of seven words is not an artefact of choice after looking). They are at the end.
 
@@ -41,11 +41,11 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 **How much it changes the conclusion.** A lot for I71: from "takes from rings 1 and 3" only "`sh` is on the folio and in rings 1 and 3" remains. "`169v` are two signs" is not affected. On the working page the second bullet of "What is given" stands on I71.
 
-### 2. I75: "the seam is not a step along a ring" does not hold for hand 1 by the yardstick of its own check; and the crack for hand 1 stands on one convention of reading (medium to serious)
+### 2. I75: "the seam is not a step along a ring" does not hold for hand 1 by the yardstick of its own check; and the trace for hand 1 stands on one convention of reading (medium to serious)
 
 **Where.** `docs/FAKTA.md:306`; `remotefox_analyza_kola_pokusy.md:2284` (the bold result) and the bullet about the fourth ring under it; `ZMENY.md:15`; `remotefox_analyza_spojeni_dokumentu.md:19` and `:52`.
 
-**What is wrong (by reading).** The check says that a planted step is "found" when shuffled wheels reach the real one in 1.0 % (`data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt:86`, 12.8 % of replaced words) and "at the edge" at 5.0 % (`:85`, 6.6 % of words). The seam of hand 1 has in the same part of the family 1.20 / 2.25 / 11.50 / 27.95 / 0.95 / 0.50 % and the row 1.65 % (`:266`). Hand 1 thus lies exactly where the check reports a find of a step at 7 to 13 % of words. The sentence "for a step along a ring it holds down to 7 to 13 % of words" and the bold "does not come out better … nor as a step along a ring" do not claim that rightly for hand 1; it holds for hands 2 and 3 (52 to 81 %, row 69 %) and for hand 5 (14 to 89 %, row 55 %; `:267` to `:269`). The write-up mentions the crack, but separately from the verdict, and the verdict is without a caveat.
+**What is wrong (by reading).** The check says that a planted step is "found" when shuffled wheels reach the real one in 1.0 % (`data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt:86`, 12.8 % of replaced words) and "at the edge" at 5.0 % (`:85`, 6.6 % of words). The seam of hand 1 has in the same part of the family 1.20 / 2.25 / 11.50 / 27.95 / 0.95 / 0.50 % and the row 1.65 % (`:266`). Hand 1 thus lies exactly where the check reports a find of a step at 7 to 13 % of words. The sentence "for a step along a ring it holds down to 7 to 13 % of words" and the bold "does not come out better … nor as a step along a ring" do not claim that rightly for hand 1; it holds for hands 2 and 3 (52 to 81 %, row 69 %) and for hand 5 (14 to 89 %, row 55 %; `:267` to `:269`). The write-up mentions the trace, but separately from the verdict, and the verdict is without a caveat.
 
 **What my own count adds.** I recounted the same part of the family (seam, step along a ring) for hand 1 with 1,000 shuffled wheels:
 
@@ -55,17 +55,17 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 | only from a single sign | 17.7 / 20.5 / 35.7 / 31.9 / 18.7 / 31.2 % | 25.9 % | 17.0 % |
 
 - **The first row is a repetition of the printout** (there 1.65 and 2.40 %), so the count fits.
-- **The crack "fourth ring, step +2" for hand 1 stands entirely on the convention that a word of a ring gives as output its first glyph** (`y` → `t` through `teodar`, `r` → `a` through `aiin` and `ar`). Without it there is nothing. The script has that convention in its docstring ("an output read off a word of a ring is that word's first glyph"), the write-up does not say it at the crack.
+- **The trace "fourth ring, step +2" for hand 1 stands entirely on the convention that a word of a ring gives as output its first glyph** (`y` → `t` through `teodar`, `r` → `a` through `aiin` and `ar`). Without it there is nothing. The script has that convention in its docstring ("an output read off a word of a ring is that word's first glyph"), the write-up does not say it at the trace.
 - **With it I74 and I75 can be reconciled:** I74 takes only sign against sign and for the same step +2 of hand 1 gives 64.8 % (`data/results/2026-10-08_scribe_transitions/scribe_transitions_run.txt:1866`). The documents do not have the two results side by side.
 
 **Further weaknesses of the check (by reading).**
 
-- **One realization for each share, only hand 3, only text as written, only a step along the row.** The limits "13 %", "37 %" and "1.4 %" are each from one planted text. A step along the fourth ring (35 places, five `l`, three `r`, three `s`) was not planted, and exactly there lies the crack.
+- **One realization for each share, only hand 3, only text as written, only a step along the row.** The limits "13 %", "37 %" and "1.4 %" are each from one planted text. A step along the fourth ring (35 places, five `l`, three `r`, three `s`) was not planted, and exactly there lies the trace.
 - **"The row covers about half of the signs of the text"** (`remotefox_analyza_kola_pokusy.md`, limits of I75): the rule needs both ends of the seam on the row, and that is for hands 1, 2 and 3 only 34 to 39 % of seams, for hand 5 42 to 47 % (`data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt:47` to `:76`, column "both"); half is only the first sign.
 
 **How to fix.** The verdict: "For hands 2, 3 and 5 a step along a ring no (down to 7 to 13 % of words, measured by one planted text of hand 3). For hand 1, which wrote the wheel, the fourth ring with step +2 came out at the level that the check gives a planted step at 7 to 13 % of words (1.7 to 2.4 %); but it stands on a word of a ring giving its first glyph, and only among single signs it is not there (17 %, and I74 65 %). Not predicted, one hand of five groups." Repeat the check on at least ten planted texts and with a step along the fourth ring.
 
-**How much it changes the conclusion.** For hands 2, 3 and 5 nothing. For hand 1 the "no" changes to "a weak crack dependent on a convention"; for theory 2 on the working page it means that a step along the fourth ring for hand 1 stays open too, not only two rings against each other.
+**How much it changes the conclusion.** For hands 2, 3 and 5 nothing. For hand 1 the "no" changes to "a weak trace dependent on a convention"; for theory 2 on the working page it means that a step along the fourth ring for hand 1 stays open too, not only two rings against each other.
 
 ### 3. I76: "the same for all hands" stands on a test that did not see a planted rule for the wheel's pairs; "in written order" the numbers do not carry (medium)
 
@@ -91,7 +91,7 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 - **`remotefox_analyza_spojeni_dokumentu.md:12`, section "What is given":** "Three words of the column are a sign of the fourth ring, a core and a sign standing next to the word", without a caveat. It is counted on the alignment from I70 (the bullet above it declares it chance), comes out in 4.04 % without multiplying (`data/results/2026-10-08_f66r_wheel_match/f66r_wheel_match_run.txt:56`), it was chosen after looking, and `rary` and `salf` are exactly the two words that share one hook, so they cannot both hold at once. The previous review pointed that out to the analysis page (corrected there, `remotefox_analyza_kola.md:937`), the working page stayed.
 - **Theory 4, state "partly … the first place is filled by a sign from the wheel" (`:21` and the bullet under the table of the template):** "four times of seven" are four words that begin with their item, i.e. the row "only begins with an item: 4 of 15, 11.563 %" from the calibration (`data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt:27`); under one reading of the hook three. "Of twelve places where the item is a letter, the word carries it eight times" is the same number 8 of 15 from I70 given as 8 of 12; the null of I70 (shuffling of words) already counts the three impossible places. Theory 4 thereby got nothing new and "partly" for that half has nothing to lean on.
 - **`remotefox_analyza_kola_pokusy.md:1453` (limits of I70):** "A planted check there is not: I do not know how often such a search finds an equally good match on another column of words. No review." Twenty lines above (`:1427` to `:1451`) are the calibration and the review.
-- **`EXPERIMENTY.md:577`:** still "a crack, the best of 388 comparisons".
+- **`EXPERIMENTY.md:577`:** still "a trace, the best of 388 comparisons".
 - **One number in four forms** in one write-up: "under 0.25 %" (`remotefox_analyza_kola_pokusy.md:1336`), 0.026 % (`:1351`), 0.06 % (`:1382`), 0.0307 % (`:1427`); and `r`≡`s` once 0.26 % (`:1383`), once 0.23 % (`:1447`). They are different runs of the same; the previous review pointed it out, it stayed.
 - **`docs/FAKTA.md:301`:** "column of signs against the 4th ring: 8 of 34 (0.8 %)" and "3 of 4 (4.0 %)" stand in a row without multiplying; the first is one of 388 comparisons.
 
@@ -99,7 +99,7 @@ My own check counts (ad hoc, outside the repository, `/home/bystrousak/.claude/j
 
 **How to fix.** The state of I70: "undecided: 4 % under the reading of the transcription, nothing under one reading of the hook; it would be decided by the shape of the hooks measured in advance". Take the three composed words out of "What is given". Split theory 4: the template of seven words holds (see "What was not confirmed"), "the first place is filled by a sign from the wheel" is I70 and has the same state. Delete `remotefox_analyza_kola_pokusy.md:1453` and correct `EXPERIMENTY.md:577`. Leave in the write-up one number (0.0307 % of 400,000 shufflings).
 
-**How much it changes the conclusion.** The direction does not change (I70 is not a finding). The strength of the word changes: "chance" to "undecided", and with it the weight of everything that leans on I70 or is rejected by it (theories 1, 4, 5 and the third crack of I75).
+**How much it changes the conclusion.** The direction does not change (I70 is not a finding). The strength of the word changes: "chance" to "undecided", and with it the weight of everything that leans on I70 or is rejected by it (theories 1, 4, 5 and the third trace of I75).
 
 ### 5. I74: "not even the fourth ring" is a "no" from a test that does not see there even a rule in half of the pairs; the sentence about what the band carries does not fit the printout (minor to medium)
 

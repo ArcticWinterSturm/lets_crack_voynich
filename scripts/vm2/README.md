@@ -1,6 +1,6 @@
 # VM2: the wheel machine, layers 2 to 4
 
-Brief: [wheel_vm2_zadani_2026-10-29.md](../../docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md) (chapter "Requirements of 1 Nov 2026" first), analysis of the old VM: [vm1_rozbor.md](../../docs/distributed/vm/vm1_rozbor.md) (chapter 6, eight instructions, macros and "How to verify"). The old VM (`scripts/wheel_vm.c`, `wheel_vm.py`) is not changed; the new one stands next to it here.
+Brief: [wheel_vm2_zadani_2026-10-29.md](../../docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md) (chapter "Requirements of 1 Nov 2026 (conversation with RemoteFox)" first), analysis of the old VM: [vm1_rozbor.md](../../docs/distributed/vm/vm1_rozbor.md) (chapter 6 "Proposal of a minimal set": eight instructions, macros and "How to verify that the old hypothesis gives the same reading through the macros"). The old VM (`scripts/wheel_vm.c`, `wheel_vm.py`) is not changed; the new one stands next to it here.
 
 **This is how I understood it:** a program with holes is compiled for each assignment of the holes into a finite transducer, a table (state, letter, choice) → (cell of a wheel view, next state); reading backward (Viterbi) and writing both run only over that table, the language weights and the column W are given to the core from outside and it knows nothing about Latin or about the alphabet. **Example on the real wheel** (Program 0 from the brief, [examples/program0.vm2](examples/program0.vm2), test `test_program_0_on_the_drawn_wheel`): a letter at place 2 of the row (`d`, quadrant 1) → the same sign in the next quadrant (place 19) → the thread in the drawing → ring 1 `sh`, ring 3 `dkedar`, ring 4 `x`, i.e. the example from the brief.
 
@@ -17,7 +17,7 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 show --file ../scripts/v
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 show --human 13000                       # the old program as a VM2 program (profile legacy)
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 decode --human 13000 --trace trace.jsonl # f66r read backward, words/s, trace
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 forward --wave1 77 --trace trace.jsonl   # planted text written in the word lengths of f66r
-PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/vm2/gate.py all --workers 12          # gate (chapter Gate)
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/vm2/gate.py all --workers 12          # gate (chapter "Gate")
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 program0 --pages f66r,f58r --gap bench+next --trace program0.jsonl  # Program 0 over his reading
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 program0 --pages f66r,f58r --gap bench+next --search                 # + holes at a turn against null
 ```

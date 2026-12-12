@@ -79,7 +79,7 @@ RemoteFox 29 Oct on synced blocks and data in markdown: "ideal would be somethin
 - The generator and check of the manifest go to `scripts/tools/refaktor/` (today outside the repo); before the move the manifest is recomputed (`data/` grows).
 - **D1 (branch `data_d1`, 29 Oct):** 2,549 files and 18 folders into `data/results/` (694 runs, 45 family envelopes), a README with a header in every folder and the catalog [data/results/README.md](../../../data/results/README.md); out of git 1,516 files (68 MB: lists over 1 MB and caches), static inputs stayed; wave 3d and job lists with readers (even through an f-string and a module constant) stayed in the top level; waste deleted. After the merge, the step `data_move.py main` in the main tree ([README of the tools](../../../scripts/tools/refaktor/README.md)).
 
-## The sources door
+## The sources ratchet
 
 `tests/box/test_sources_only_door.py` (sources are read only through `box.sources`) today scans only `scripts/*.py`; `scripts/tools/site/scans.py` and `scripts/tools/refaktor/` read ZL outside its sight and after phase 3 it would see nothing. In phase 2: a deep scan (outside `archive/`), exceptions for tools as named lines with a reason.
 

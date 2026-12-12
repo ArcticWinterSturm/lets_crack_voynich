@@ -11,7 +11,7 @@ Task: look for what is wrong, mainly at I84. I read the rows I82 to I84 in `docs
 - **`dar` `y` "backwards" is not a reading against the writing direction.** The script reverses the order of items, but reads each along the direction. On the wheel stands `y` `dar`: along the direction `ydar`, against the direction `rady`. Without this choice it comes out 0.8 % (only along the direction) or 0.3 % (along the direction and truly backwards), with the null from labels 3.2 and 1.3 %.
 - **"None of 3,000" is overshot by an order of magnitude.** The construction of families in the drawn columns is programmed correctly, but the derived words are rarer in the book than the real ones (1.36 of 3 against 2 of 3). With fairer constructions 0.07 to 0.33 %. Counted by units (two families, nine words): three with an exact match have 0.6 % of the drawn columns, only along the direction two and 6 %.
 - **The power of I84 is thus between 1 : 15 and 1 : 170, not 1 : 5,000,** and the test was built after all three matches were seen.
-- **I83:** the null deals counts among occurrences of signs, not among signs; with two other nulls it comes out after all measures 0.6 and 4.2 % (write-up 3.6 %), "a crack on the edge" fits. But the three named pairs stand on both joined items of the end of the ring; with a single one of them 37 %.
+- **I83:** the null deals counts among occurrences of signs, not among signs; with two other nulls it comes out after all measures 0.6 and 4.2 % (write-up 3.6 %), "a trace on the edge" fits. But the three named pairs stand on both joined items of the end of the ring; with a single one of them 37 %.
 - **I82:** I found no error; only by reading.
 
 ## Findings, from the most serious
@@ -134,7 +134,7 @@ Task: look for what is wrong, mainly at I84. I read the rows I82 to I84 in `docs
 
 The distinction "dictionary" against "rule" is led correctly in that no rule is claimed. Missing is the third possibility that the numbers carry best: **three exact matches and their siblings,** i.e. the same as theory 18.
 
-**A proposal for the summary.** Do not throw I84 out of "What holds", but rewrite it: "Three words of the column are written whole on the wheel (`saiin` as an item, `saly` as `sa` `l` `y`, `dary` as `y` `dar` with items in reversed order) and `saly` and `dary` have in the column two siblings each, one glyph apart. That many exact matches have 0.6 % of the drawn columns, without `dar` `y` 6 %; no other circular text of the book has it. The other eight words are not closer to the wheel." Merge the bullet of theory 18 in "Cracks on the edge" with it.
+**A proposal for the summary.** Do not throw I84 out of "What holds", but rewrite it: "Three words of the column are written whole on the wheel (`saiin` as an item, `saly` as `sa` `l` `y`, `dary` as `y` `dar` with items in reversed order) and `saly` and `dary` have in the column two siblings each, one glyph apart. That many exact matches have 0.6 % of the drawn columns, without `dar` `y` 6 %; no other circular text of the book has it. The other eight words are not closer to the wheel." Merge the bullet of theory 18 in "Traces on the edge" with it.
 
 ### 7. I83: the null deals counts among occurrences, not among signs; the named pairs stand on two joined items (medium)
 
@@ -148,7 +148,7 @@ The distinction "dictionary" against "rule" is led correctly in that no rule is 
 | counts among 11 different signs | 0.1 % | 3.1 % | 2.13 % | 0.6 % |
 | random order of the whole row of seventeen | 0.3 % | 8.3 % | 2.04 % | 4.2 % |
 
-"A crack on the edge" fits under all three; "at a dealing of counts it comes out in 1 %" (`ZMENY.md:15`) is at both other nulls 2 %.
+"A trace on the edge" fits under all three; "at a dealing of counts it comes out in 1 %" (`ZMENY.md:15`) is at both other nulls 2 %.
 
 **The second thing (own count,** `check3_i.py`, 5,000 dealings, null of the script**).** The count is from the end of the first ring and exactly there lie both items that the reading joins (`s,aiin` → `saiin`, `dy,das` → `dydas`; `scripts/f57v_reading.py:28`).
 
@@ -159,11 +159,11 @@ The distinction "dictionary" against "rule" is led correctly in that no rule is 
 | only `dydas` | 2 (11.4 %) | 2 (4.18 %) | 0.194 (7.8 %) | 38.0 % |
 | none (items of the transcription) | 2 (49.9 %) | 2 (8.0 %) | 0.294 (0.22 %) | 2.5 % |
 
-Without the joining `o`–`saiin`, `r`–`qokar` and `x`–`shkeal` disappear and `o`–`aiin` and `r`–`okal` come in with a different measure. The crack "something at the end of the first ring" holds, the named triples not. The write-up of I83 does not have this in the limits.
+Without the joining `o`–`saiin`, `r`–`qokar` and `x`–`shkeal` disappear and `o`–`aiin` and `r`–`okal` come in with a different measure. The trace "something at the end of the first ring" holds, the named triples not. The write-up of I83 does not have this in the limits.
 
 **How to fix.** Add a null by signs and a row "items according to the transcription"; in the summary (page `:29`) do not name three pairs as a finding, or add "under the reading of `saiin` and `dydas` as one item".
 
-**How much it changes the conclusion.** It does not; "a crack on the edge" stays, only it is more fragile than the write-up says. The family sum over 27 numbers (`:138` to `:144`) is right. The code of theory 21 (angles) and f49v I only read.
+**How much it changes the conclusion.** It does not; "a trace on the edge" stays, only it is more fragile than the write-up says. The family sum over 27 numbers (`:138` to `:144`) is right. The code of theory 21 (angles) and f49v I only read.
 
 ### 8. I82 (by reading)
 

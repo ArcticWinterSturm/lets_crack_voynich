@@ -2,7 +2,7 @@
 
 Task: look for what is wrong. I read the rows I77 to I81 in `docs/FAKTA.md`, their write-ups in `remotefox_analyza_kola_pokusy.md`, the section of 8 Oct 2026 in `ZMENY.md`, the list of links in `EXPERIMENTY.md`, the summary "Where it stands (8 Oct, morning)" and the rest of the page `remotefox_analyza_spojeni_dokumentu.md`, scripts and printouts. I touched no scripts, printouts or documents; this file is the only one that I wrote.
 
-**The line numbers hold for commit `cc014b0`** (7:44). It came during the review: it recounted theories 9 and 10 with a script (I82), added theories 20 and 21 (I83) and in the summary founded the group "Cracks on the edge". Two things that I had until then as findings (numbered signs as second signs of paragraphs without sign 195; the crack of hand 1 listed under "What the tests do not see") were thereby corrected and are not in the findings. I did not review I82 and I83.
+**The line numbers hold for commit `cc014b0`** (7:44). It came during the review: it recounted theories 9 and 10 with a script (I82), added theories 20 and 21 (I83) and in the summary founded the group "Traces on the edge". Two things that I had until then as findings (numbered signs as second signs of paragraphs without sign 195; the trace of hand 1 listed under "What the tests do not see") were thereby corrected and are not in the findings. I did not review I82 and I83.
 
 My own check counts (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check2_*.py`; they import functions of the scripts, they overwrite nothing) are marked **"own count"**. What is only from reading the code and the printout is marked **"by reading"**.
 
@@ -10,7 +10,7 @@ My own check counts (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check2_
 
 - **One wrong null that changes the result:** I77, theory 18 ("words of the column written with items of the wheel are as many as frequency gives"). The expected count is taken from the share of running text, and the fifteen words of the column are almost all rare words. Against equally frequent words of the book it is 3 words against 0.5 to 0.7 expected (0.8 to 1.8 %).
 - **I79 bears "one shape", not "and that is `r`".** The check for a standing `s` is two tiles and one of them has a tail. For I70 the same follows as the write-up claims (7 words of 15 under any uniform reading); for I81, I80 and the summary not.
-- **The crack of I81 stands not on a rule of reading, but on a single item of the ring:** the word `teodar` two places after `y`. Without it 6.7 and 12.2 %. I found no error in the code, the correction of the null is right.
+- **The trace of I81 stands not on a rule of reading, but on a single item of the ring:** the word `teodar` two places after `y`. Without it 6.7 and 12.2 %. I found no error in the code, the correction of the null is right.
 - **In the summary two bullets of "What holds" have more than the write-up carries** (hooks as `r`; the template without "chosen after looking") and three bullets of "What failed" say "nothing" for tests without a check, without a caveat about hand 1 or about signs with a single line.
 - **I80 and I78:** in what I read there is no error; for I80 the power is given a little better than the rules on which the measure was not chosen bear (3 of 4, not 6 of 7). I did not read the code of I80 whole.
 
@@ -29,17 +29,17 @@ My own check counts (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check2_
 | What holds: hooks "are one sign, `r`" | `:17` | I79 | "one shape" yes, "`r`" no; finding 2 |
 | What failed: the column of words on the fourth ring | `:21` | I70, I79 | holds (own count in finding 2) |
 | What failed: the sign before a line as a setting | `:22` | I72 | nine of sixteen signs of f66r have a single line and there the test sees nothing (page `:77`); "failed" holds only for signs with more lines |
-| What failed: the seam as a step along a ring or the row and the fourth ring against each other | `:23` | I75, I80 | without "for hands 2, 3 and 5" and without "from a tenth to a fifth of words"; five lines lower (`:28`) a step along a ring for hand 1 stands as a crack |
+| What failed: the seam as a step along a ring or the row and the fourth ring against each other | `:23` | I75, I80 | without "for hands 2, 3 and 5" and without "from a tenth to a fifth of words"; five lines lower (`:28`) a step along a ring for hand 1 stands as a trace |
 | What failed: lines as variants of a sentence, signs as variants of a word, the column as running text, quadrants, inscriptions of the centre, rays: "nothing" | `:24` | I78, I77, I73; rays only quick counts of theories 6 and 7 | I77 and I78 have no check with a known answer (both write-ups say so and have "weak"); by the rules of the project "failed weakly". Theories 6 and 7 have neither script nor printout. The power of theory 15 I computed (finding 5): about half |
-| Cracks on the edge: a step of two places for hand 1, "only when a word of a ring is read by its first glyph" | `:28` | I81 | stands on one word of a ring, not on a rule of reading; finding 4 |
-| Cracks on the edge: a sign as a count | `:29` | I83 | not reviewed |
-| Cracks on the edge: 169 and 172 at second lines of paragraphs on `t`, 195 not (0.60 %) | `:30` | I82 (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:28`) | fits the printout |
+| Traces on the edge: a step of two places for hand 1, "only when a word of a ring is read by its first glyph" | `:28` | I81 | stands on one word of a ring, not on a rule of reading; finding 4 |
+| Traces on the edge: a sign as a count | `:29` | I83 | not reviewed |
+| Traces on the edge: 169 and 172 at second lines of paragraphs on `t`, 195 not (0.60 %) | `:30` | I82 (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:28`) | fits the printout |
 | What the tests do not see: a turn below a tenth of the words | `:34` | I80 | holds; finding 6 |
 | What the tests do not see: substitution by state | `:35` | I76 | holds |
 | What the tests do not see: a state elsewhere than in the line, page and first sign of the line | `:36` | I80 (limits) | holds |
-| **missing:** words of the column written with items of the wheel | – | I77, theory 18 | after the correction of the null it belongs among "Cracks on the edge"; finding 3 |
+| **missing:** words of the column written with items of the wheel | – | I77, theory 18 | after the correction of the null it belongs among "Traces on the edge"; finding 3 |
 
-**How to fix.** For the hooks "one shape" without "`r`". To the template add "chosen after looking". To "What failed" at the seam add "for hands 2, 3 and 5, from a tenth of words", at the sign before a line "for signs with more lines". Replace "nothing" at I77 and I78 with "nothing, without a check". Add theory 18 to "Cracks on the edge".
+**How to fix.** For the hooks "one shape" without "`r`". To the template add "chosen after looking". To "What failed" at the seam add "for hands 2, 3 and 5, from a tenth of words", at the sign before a line "for signs with more lines". Replace "nothing" at I77 and I78 with "nothing, without a check". Add theory 18 to "Traces on the edge".
 
 **How much it changes the conclusion.** The first sentence of the summary (rule not found) holds. Of the five things of "What holds" two remain without a caveat (peculiar signs; pairs as ordinary writing), `sair` with the caveat of choice after looking.
 
@@ -89,11 +89,11 @@ Times 388 comparisons it is nothing in both uniform readings. **The number "0.48
 
 `saiin` as an item of the first ring is not surprising (a common word). Unusual are `saly` (in the book three times, `sa` `l` `y`) and `dary` (`dar` `y` backwards) at once.
 
-**How to fix.** Take the null from words of the same frequency (or from different words of the book) and rewrite the result of theory 18: "3 words against 0.5 to 0.7 expected (about 1 to 2 %); `saiin` and `sa l y` were seen in advance (an observation of RemoteFox), so a crack, not a finding; fifteen words". Withdraw the sentences "frequency gives that much" in four places.
+**How to fix.** Take the null from words of the same frequency (or from different words of the book) and rewrite the result of theory 18: "3 words against 0.5 to 0.7 expected (about 1 to 2 %); `saiin` and `sa l y` were seen in advance (an observation of RemoteFox), so a trace, not a finding; fifteen words". Withdraw the sentences "frequency gives that much" in four places.
 
-**How much it changes the conclusion.** From "no" to "a crack on the edge, seen in advance". It is the only one of the tries I77 to I81 where the observation of RemoteFox ("in the circle we also have `sa l y`") was rejected by the null, not by the data. The definition of comparable words is mine and chosen after looking; hence two.
+**How much it changes the conclusion.** From "no" to "a trace on the edge, seen in advance". It is the only one of the tries I77 to I81 where the observation of RemoteFox ("in the circle we also have `sa l y`") was rejected by the null, not by the data. The definition of comparable words is mine and chosen after looking; hence two.
 
-### 4. I81: the crack stands on one item of the ring, not on a rule of reading; "corresponds to a twelfth of seams" is a coarse shift (medium)
+### 4. I81: the trace stands on one item of the ring, not on a rule of reading; "corresponds to a twelfth of seams" is a coarse shift (medium)
 
 **Where.** `docs/FAKTA.md:312`; `remotefox_analyza_kola_pokusy.md:2350`, `:2359`, `:2361`, `:2366`; `ZMENY.md:15`; `EXPERIMENTY.md:588`; page `:28` and `:89`.
 
@@ -111,15 +111,15 @@ Times 388 comparisons it is nothing in both uniform readings. **The number "0.48
 
 **What follows.**
 
-- **A crack under 5 % stands on a single item of the ring.** The word `teodar` stands two places after `y` and gives `y`→`t` (126 against 61.3). The other words of the ring (`aiin`, `ar`, `dar`, `otodal`, `sheky`, `oteeody`) read by the first glyph can stay there and the number is still 6.7 %, with hooks as `r` 12.2 %. The write-up says "stands on one rule of reading"; more exactly it stands on one word.
+- **A trace under 5 % stands on a single item of the ring.** The word `teodar` stands two places after `y` and gives `y`→`t` (126 against 61.3). The other words of the ring (`aiin`, `ar`, `dar`, `otodal`, `sheky`, `oteeody`) read by the first glyph can stay there and the number is still 6.7 %, with hooks as `r` 12.2 %. The write-up says "stands on one rule of reading"; more exactly it stands on one word.
 - **Two of the four carrying pairs are one known thing.** `y`→`k` and `y`→`t` is a gallows after `-y` (D18), and `k` with `t` are free forms. The ring has `y` twice, once two places before `k`, once two places before `teodar`. The null counts this (it redeals the same items), so the percentage is fine; but the sentence "the step says the seam of hand 1" means "the ring has `y` twice two places before a gallows and `l` two places before `d`".
 - **"With hooks as `r` it is weaker" the numbers do not carry.** 0.75 and 2.25 % in the printout, 1.05 and 1.40 % for me: with 2,000 dealings the uncertainty of each number is about ±0.4 to 0.6 points and the two readings do not differ. With all six hooks as `s`, which the sheet of I79 does not exclude (finding 2), it is 0.10 %. The reading of the hooks thus moves the number between 0.1 and 2 %; that is another choice that nobody stated in advance.
 - **"Corresponds to a rule that would drive roughly a twelfth of seams" (`remotefox_analyza_kola_pokusy.md:2361`, `ZMENY.md:15`, page `:89`).** The real surplus is 1,046 − 682.2 = 364 seams of 9,004, i.e. 4.0 % (`data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt:46`; the count of seams own count). The check at 4.2 % of shifted seams gives a median 40.7 % and sees 1 wheel of 10 (`:25`). Hand 1 thus has the number that a planted rule gives only at double the shift, because its surplus sits in a few heavy cells of the seam, not evenly. `planted` moreover counts the shift coarsely, including what already stood at the target (`scripts/archive/analysis/wheel_ring4_step.py:168` to `:171`). The check says from when the test sees; it does not say how many seams the rule would drive for hand 1.
 - **"They are the strongest pairs of the seam of hand 1 at all" (`remotefox_analyza_kola_pokusy.md:2359`) fits roughly** (own count): by surplus `l`→`d`, `y`→`k`, `y`→`t` are second, third and fifth; first is `y`→`q` (405 against 256.1), which cannot be on the wheel.
 
-**How to fix.** "The crack stands on the word `teodar` two places after `y` (without it 7 to 12 %) and on the ring having `l` two places before `d`; `y`→`k` and `y`→`t` are D18. The reading of the hooks moves the number between 0.1 and 2 %." Replace the sentence about a twelfth of seams with "the test sees a planted step from 8 % of shifted seams; the surplus for hand 1 is 4 % of seams".
+**How to fix.** "The trace stands on the word `teodar` two places after `y` (without it 7 to 12 %) and on the ring having `l` two places before `d`; `y`→`k` and `y`→`t` are D18. The reading of the hooks moves the number between 0.1 and 2 %." Replace the sentence about a twelfth of seams with "the test sees a planted step from 8 % of shifted seams; the surplus for hand 1 is 4 % of seams".
 
-**How much it changes the conclusion.** Not the direction (a crack on the edge, one cell of the family I75). What it stands on narrows: from a "rule of reading" to one word. The question that would decide is then not "why should a word of a ring give its first glyph", but "why precisely `teodar`".
+**How much it changes the conclusion.** Not the direction (a trace on the edge, one cell of the family I75). What it stands on narrows: from a "rule of reading" to one word. The question that would decide is then not "why should a word of a ring give its first glyph", but "why precisely `teodar`".
 
 ### 5. I77, theories 16 and 17: two things that "hold" are one table seen in advance; one of them is largely I25; "the count of signs = the count of lines" does not fit the printouts (minor to medium)
 
@@ -137,7 +137,7 @@ Times 388 comparisons it is nothing in both uniform readings. **The number "0.48
 
 **How to fix.** In the summary and on the page: "seven words have one template (holds even after review); that they have exactly two signs and that five of them end with one of their signs is chosen after looking and the latter is largely I25". Correct the sentence about the count of lines according to the printouts.
 
-**How much it changes the conclusion.** The template itself (the first review, 7 words in none of 116 fifteens) holds. Of "three things hold about the template" one and two cracks remain.
+**How much it changes the conclusion.** The template itself (the first review, 7 words in none of 116 fifteens) holds. Of "three things hold about the template" one and two traces remain.
 
 ### 6. I80: the power is given including the rules on which the measure was selected; every row of the check is one planted text (minor)
 
