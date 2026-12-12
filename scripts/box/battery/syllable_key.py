@@ -23,6 +23,12 @@ Search    annealed Gibbs: a symbol at a time, the score of EVERY value of it exa
           2 ** (gain / T); T falls from `hot` to `cold`, then climbing to a fixed point. Two stages (the staged
           search of many_to_one_groups): the `top` commonest symbols of every map alone first (a token with another
           symbol breaks the chain), then every symbol from that key, annealed from `warm`.
+          A structured key goes through a catalogue first (through_catalogue): the `top` commonest pairs (stem,
+          edit) as symbols of a catalogue, searched as above; the syllable of every pair votes, by its count, for
+          the onset of its stem and the rhyme of its edit; a symbol with no vote is put where it scores best; then
+          both maps annealed from `warm`. Annealed together from a random start the two maps do not find a
+          planted key, and neither map can be found alone: the order of the rhymes without their onsets (and of
+          the onsets without their rhymes) carries a tenth of a bit a syllable, the two together eight tenths.
 Merged    nothing; the symbols are the caller's.
 """
 
@@ -377,10 +383,40 @@ def search(stream: Stream, model: Model, layout: Layout, budget: Budget, rng: np
     """The best key of `budget.restarts` staged searches (module, Search)."""
     best: Found | None = None
     for _ in range(budget.restarts):
-        found = staged(stream, model, layout, budget, rng)
+        found = (staged if layout.table is None else through_catalogue)(stream, model, layout, budget, rng)
         if best is None or found.score > best.score:
             best = found
     return masked(stream, best)
+
+
+def through_catalogue(stream: Stream, model: Model, layout: Layout, budget: Budget, rng: np.random.Generator) -> Found:
+    """A structured key from the votes of a catalogue of its commonest pairs, then annealed (module, Search)."""
+    pairs, of_token = np.unique(stream.tokens, axis=0, return_inverse=True)
+    cuts = np.cumsum([len(chain) for chain in stream.chains])[:-1]
+    whole = Stream(tuple(np.split(of_token.reshape(-1, 1), cuts)), (len(pairs),))
+    kept = commonest(whole.counts[0], budget.top)
+    flat = Layout((len(model.syllables),))
+    found = staged(whole.only([kept]), model, flat, budget, rng).key[0]
+
+    size = len(model.syllables)
+    votes = [np.zeros((symbols, values)) for symbols, values in zip(stream.sizes, layout.values)]
+    part_of = [np.zeros(size, dtype=np.int64), np.zeros(size, dtype=np.int64)]
+    for onset, row in enumerate(layout.table):
+        named = row < size
+        part_of[0][row[named]] = onset
+        part_of[1][row[named]] = np.flatnonzero(named)
+    for pair in np.flatnonzero(kept):
+        for g in range(2):
+            votes[g][pairs[pair, g], part_of[g][found[pair]]] += whole.counts[0][pair]
+
+    key = [
+        np.where(vote.sum(axis=1) > 0, vote.argmax(axis=1), rng.integers(0, vote.shape[1], len(vote))) for vote in votes
+    ]
+    walk = Walk(stream, model, layout, key)
+    walk.settle([vote.sum(axis=1) == 0 for vote in votes])
+    walk.anneal(budget.warm, budget.cold, budget.warm_heats, rng)
+    walk.climb(budget.sweeps)
+    return Found(tuple(walk.key), score(stream, walk.key, model, layout))
 
 
 def staged(stream: Stream, model: Model, layout: Layout, budget: Budget, rng: np.random.Generator) -> Found:

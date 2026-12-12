@@ -13,7 +13,12 @@ Measure   language: kinds of syllable in the training text, the kinds that cover
           kind (stem, edit) the learning part has at least 1, 3 times;
           key: bits to name a catalogue (kinds x log2 of the syllables that cover 0.99) against the bits the order
           gives over the learning part (words x order bits).
-Null      none: counts.
+          word bits: the entropy of the word (plug-in) of both hands as they are, with the `l`-words cut, without
+          the first lines, with both; beside it the same number of words cut at a RANDOM inner place instead (20
+          draws: what any cut of that many words does to the entropy) and the entropy of as many syllables of the
+          held-out Latin and Italian. The cut looks at one word at a time, so a text with its words in another
+          order gives the same numbers.
+Null      none: counts (the random cut is a reference, not a null of a reading).
 Control   none: counts; the cut of syllables is tested in tests/box/battery/test_syllable_key.py.
 Merged    the first reading of box.sources; `clean` = `ljoint nofirst` of unit_common (a word cut after `l`, the
           first line of a paragraph out).
@@ -42,6 +47,7 @@ def main() -> None:
     print(sources.banner(*[sources.page(name) for name in ("f57r", "f66r", "f88v")]))
     orders = show_languages()
     show_manuscript(orders)
+    show_word_bits()
 
 
 def show_languages() -> dict[str, float]:
@@ -105,6 +111,43 @@ def show_manuscript(orders: dict[str, float]) -> None:
                 f"{np.mean([seen_stems[stems[at]] >= 3 for at in held]):8.2f} {np.mean([seen_edits[edits[at]] >= 3 for at in held]):7.2f} | "
                 f"{len(seen) * np.log2(len(latin.syllables)):14.0f}  {int(learning.sum()) * orders['latin across']:10.0f}"
             )
+
+
+def show_word_bits() -> None:
+    print("\nWORD BITS (plug-in entropy; a syllable sample as long as the cleaned stretch)")
+    print(
+        "stretch | as it is | ljoint | nofirst | ljoint nofirst | random cut of as many words (mean, low, high) | latin syllables | italian syllables"
+    )
+    rng = np.random.default_rng(20261209)
+    for name in ("hand 2", "hand 3", "hand 2 all", "hand 3 all"):
+        texts = {
+            clean: list(syll_text.manuscript(name, clean).units) for clean in ("", "ljoint", "nofirst", syll_text.CLEAN)
+        }
+        cuts = len(texts["ljoint"]) - len(texts[""])
+        long = [at for at, word in enumerate(texts[""]) if len(word) > 1]
+        random_cut = []
+        for _ in range(20):
+            chosen = set(rng.choice(long, size=min(cuts, len(long)), replace=False).tolist())
+            words = []
+            for at, word in enumerate(texts[""]):
+                if at in chosen:
+                    where = int(rng.integers(1, len(word)))
+                    words += [word[:where], word[where:]]
+                else:
+                    words.append(word)
+            random_cut.append(plug_in(words))
+        size = len(texts[syll_text.CLEAN])
+        syllables = [plug_in(syllable_key.plain(language, True, size)) for language in LANGUAGES]
+        print(
+            f"{name} | {plug_in(texts['']):.2f} ({len(texts[''])} words) | {plug_in(texts['ljoint']):.2f} ({cuts} cuts) | "
+            f"{plug_in(texts['nofirst']):.2f} | {plug_in(texts[syll_text.CLEAN]):.2f} ({size} words) | "
+            f"{np.mean(random_cut):.2f}, {min(random_cut):.2f}, {max(random_cut):.2f} | {syllables[0]:.2f} | {syllables[1]:.2f}"
+        )
+
+
+def plug_in(items: list) -> float:
+    share = np.array(list(collections.Counter(items).values()), dtype=float) / len(items)
+    return float(-(share * np.log2(share)).sum())
 
 
 if __name__ == "__main__":
