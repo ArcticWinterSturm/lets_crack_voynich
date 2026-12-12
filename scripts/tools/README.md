@@ -1,17 +1,17 @@
-# Nástroje: `tools/`
+# Tools: `tools/`
 
-Web, údržba a refaktoring. Import `from tools.site.cli import main`; z kořene repa `PYTHONPATH=scripts ~/voynich_venv/bin/python3 -m tools.<…>` nebo `scripts/tools/<skript>.py`.
+Web, maintenance and refactoring. Import `from tools.site.cli import main`; from the repo root `PYTHONPATH=scripts ~/voynich_venv/bin/python3 -m tools.<…>` or `scripts/tools/<script>.py`.
 
-| co | kde |
+| what | where |
 |---|---|
-| stavba webu (`index.html`, `site/`); vstup zůstává `scripts/build_site.py`, protože ho volají skilly | [site/](site/README.md) |
-| nástroje refaktoringu `scripts/` a `data/` (manifesty, přesuny, přepis cest) | [refaktor/](refaktor/README.md) |
+| building the web (`index.html`, `site/`); the entry point stays `scripts/build_site.py`, because skills call it | [site/](site/README.md) |
+| refactoring tools for `scripts/` and `data/` (manifests, moves, path rewriting) | [refaktor/](refaktor/README.md) |
 
-| skript | co dělá |
+| script | what it does |
 |---|---|
-| `cteni_editor.py` | Editor jeho čtení v prohlížeči: sken stránky s textem řádků přes polohy z `data/line_boxes`, text v EVA (`{ch}`, `{sh}`, `{ckh}` …), u řádku převod ZL a zvýrazněné rozdíly, autosave zpět do souboru čtení v zápisu kola (převod `cteni_notation.py`). Jen stdlib: `python3 scripts/tools/cteni_editor.py [stránka]` z kořene repa. |
-| `cteni_notation.py` | Převod zápisu souborů čtení na EVA v závorkách a zpět (bijektivní na lavicích kola) a soubor čtení jako editovatelné řádky, které se bez úpravy vrátí bajt po bajtu. |
-| `clean_sync.py` | Maže konfliktní kopie Syncthingu, jejichž obsah už je v živém souboru nebo v gitu; ostatní vypíše. |
-| `corpus_table.py` | Píše docs/distributed/korpusy/jazyky_skupiny.md: každá jazyková skupina z data/period s velikostí, písmem a odkazem na manifest zdroje. |
+| `cteni_editor.py` | Editor of his reading in the browser: the scan of a page with the text of the lines over the positions from `data/line_boxes`, text in EVA (`{ch}`, `{sh}`, `{ckh}` …), for each line a ZL conversion and highlighted differences, autosave back into the reading file in the wheel notation (conversion `cteni_notation.py`). Stdlib only: `python3 scripts/tools/cteni_editor.py [page]` from the repo root. |
+| `cteni_notation.py` | Conversion of the notation of reading files to EVA in brackets and back (bijective on the wheel benches) and a reading file as editable lines that return byte for byte when unedited. |
+| `clean_sync.py` | Deletes Syncthing conflict copies whose content is already in the live file or in git; lists the others. |
+| `corpus_table.py` | Writes docs/distributed/korpusy/jazyky_skupiny.md: every language group from data/period with its size, script and a link to the source manifest. |
 
-Popisy jsou ze stránek [scripts/INDEX.md](../INDEX.md) (psali je agenti z docstringů, řádek po řádku je nikdo neověřil); co dělá skript přesně, říká jeho docstring.
+The descriptions come from the pages of [scripts/INDEX.md](../INDEX.md) (agents wrote them from the docstrings, and nobody verified them line by line); what a script does exactly is stated by its docstring.

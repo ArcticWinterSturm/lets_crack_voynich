@@ -1,196 +1,196 @@
 ---
 name: voynich
-description: Jak pracovat s repem lets_crack_voynich, když chceš zkusit vlastní hypotézu o Voynichově rukopisu. Obsahuje cíl projektu, jak se čte rukopis (abeceda kola), kolo f57v, standardní komponenty (box.sources, box.wheel, VM2, krátké programy, box.battery), pravidla měření a kontrolu se zasazeným textem, kde je změřené, jak zapsat výsledek a co nepoužívat (pool). Načti před první prací v repu, před prvním řádkem kódu a vždy, když jde o Voynichův rukopis, kolo f57v, list f66r, EVA přepis nebo abecedu kola.
+description: How to work with the repo lets_crack_voynich when you want to try your own hypothesis about the Voynich manuscript. Contains the goal of the project, how the manuscript is read (the wheel alphabet), the wheel f57v, the standard components (box.sources, box.wheel, VM2, short programs, box.battery), the rules of measurement and the check with planted text, where what is measured, how to write down a result and what not to use (the pool). Load before the first work in the repo, before the first line of code and always when the matter is the Voynich manuscript, the wheel f57v, folio f66r, the EVA transcription or the wheel alphabet.
 ---
 
-# Voynich: jak tu zkoušet vlastní hypotézu
+# Voynich: how to try your own hypothesis here
 
-Skill pro lidi a jejich agenty, kteří si naklonovali repo a chtějí pustit vlastní hypotézu. Dokumenty jsou česky, skripty anglicky. Web s výsledky: http://kitakitsune.org/sync/tmp/voynich/
+A skill for people and their agents who have cloned the repo and want to run their own hypothesis. Documents and scripts are in English. Web with the results: http://kitakitsune.org/sync/tmp/voynich/
 
-## Pro člověka: jak to použít s AI
+## For the human: how to use this with an AI
 
-Tenhle soubor je návod pro AI agenta (Claude Code nebo podobného), aby v repu dělal věci stejně jako autoři: četl rukopis správně, používal hotové nástroje a neměřil nesmysly.
+This file is a guide for an AI agent (Claude Code or similar), so that it does things in the repo the same way as the authors: reads the manuscript correctly, uses the ready-made tools and does not measure nonsense.
 
-1. Naklonuj repo a nainstaluj [uv](https://docs.astral.sh/uv/). Pak v kořeni repa spusť `uv sync`.
-2. Spusť v kořeni repa Claude Code (`claude`).
-3. První zpráva: **„Přečti si celý `voynich_skill_external.md` a drž se ho.“** Lepší je dát ho jako skill, pak ho agent načte sám i v dalších sezeních: `mkdir -p ~/.claude/skills/voynich && cp voynich_skill_external.md ~/.claude/skills/voynich/SKILL.md`.
-4. Pak mu řekni hypotézu normálně, vlastními slovy, třeba: „Myslím, že písař po každém slově otočí vnitřní kolo o čtvrtinu. Ověř to na f66r a ukaž mi, která slova to napíše a kde se to láme.“
+1. Clone the repo and install [uv](https://docs.astral.sh/uv/). Then run `uv sync` in the repo root.
+2. Run Claude Code (`claude`) in the repo root.
+3. The first message: **"Read the whole `voynich_skill_external.md` and stick to it."** It is better to give it as a skill, then the agent loads it by itself in later sessions too: `mkdir -p ~/.claude/skills/voynich && cp voynich_skill_external.md ~/.claude/skills/voynich/SKILL.md`.
+4. Then tell it the hypothesis normally, in your own words, for example: "I think that after each word the scribe turns the inner wheel by a quadrant. Check it on f66r and show me which words it writes and where it breaks."
 
-Co od agenta chtít:
-- **Napřed se zeptej, jestli to už nebylo změřené** („podívej se do FAKTA, jestli to už někdo nezkoušel“).
-- **Ať ukáže kontrolu:** zasazený text musí vyjít, jinak výsledek nic neříká.
-- **Ať výsledek ukáže na slovech a polohách kola,** ne jen jedním číslem.
-- Když něčemu nerozumíš, zeptej se ho. Ať ti to vysvětlí na obrázku kola.
+What to ask of the agent:
+- **First ask whether it has not already been measured** ("look into FAKTA whether someone has not tried it already").
+- **Have it show the check:** the planted text must come out, otherwise the result says nothing.
+- **Have it show the result on words and positions of the wheel,** not just with a single number.
+- When you do not understand something, ask it. Have it explain it to you on a picture of the wheel.
 
-- **Ať nepíše nic od nuly,** co už v repu je („použij hotové komponenty z `scripts/box` a VM2, nepiš vlastní načítání kola ani rukopisu“).
+- **Have it write nothing from scratch** that is already in the repo ("use the ready-made components from `scripts/box` and VM2, do not write your own loading of the wheel or the manuscript").
 
-Agent se nesmí pokoušet o pool (oddíl níž). Když tě o něco takového bude žádat (tokeny, přístup, deploy), řekni ne.
+The agent must not try the pool (section below). If it asks you for something like that (tokens, access, deploy), say no.
 
-## Hlavní pravidlo: nevynalézej, použij ověřené komponenty
+## Main rule: do not reinvent, use the verified components
 
-**Nepiš od nuly nic, co repo už umí.** Načtení rukopisu, čtení v abecedě kola, kolo, úhly, nit, rozklad slova na kusy kola, stroj na hypotézy (VM2), nuly i test jazyka jsou hotové komponenty. Mají unittesty a ověřili je autoři na známých odpovědích. Vlastní převod EVA nebo vlastní tabulka kola skoro jistě udělá chybu, kterou komponenty už opravily: prstence nejsou zarovnané, řez jde po glyfech, lavice se čtou jinak než holý EVA. Výsledek pak měří chybu nástroje, ne rukopis.
+**Do not write from scratch anything that the repo can already do.** Loading the manuscript, reading in the wheel alphabet, the wheel, angles, the thread, the decomposition of a word into pieces of the wheel, the machine for hypotheses (VM2), nulls and the language test are ready-made components. They have unit tests and the authors verified them on known answers. Your own EVA conversion or your own table of the wheel almost certainly makes a mistake that the components have already fixed: the rings are not aligned, the cut goes by glyphs, benches are read differently from bare EVA. The result then measures the error of the tool, not the manuscript.
 
-- Než napíšeš třídu, funkci nebo skript, **najdi komponentu** (oddíl „Komponenty“).
-- Analýza = krátký skript, který komponenty importuje a sám drží jen otázku, míru a nulu.
-- Komponentě něco chybí? **Doplň to do ní i s testem**, ne do kopie vedle. Ať na tom může stavět další.
-- Vlastní implementace jen s důvodem, napsaným v README výsledku.
-- `tests/box` hlídá, aby skripty nečetly surová data napřímo a nepsaly vlastní kopie, a takový skript shodí.
+- Before you write a class, a function or a script, **find the component** (section "Components").
+- An analysis = a short script that imports the components and itself holds only the question, the measure and the null.
+- Is something missing in a component? **Add it to it, with a test**, not to a copy beside it. So that others can build on it.
+- Your own implementation only with a reason, written in the README of the result.
+- `tests/box` makes sure that scripts do not read raw data directly and do not write their own copies, and it fails such a script.
 
-## Pointa
+## The point
 
-**Cíl je přečíst text.** Pracovní axiom projektu: kolo na f57v je šifrovací pomůcka a f57v spolu s f66r je návod k ní. Neptej se, *jestli* se kolem šifruje, ptej se, *jak*. Hledá se postup, který zvládne člověk se svíčkou, čtenář se stejným kolem ho přečte jednoznačně a vysvětlí každý znak textu bez výplně.
+**The goal is to read the text.** The project's working axiom: the wheel on f57v is a cipher aid and f57v together with f66r is the manual for it. Do not ask *whether* the wheel is used to encipher, ask *how*. What is sought is a procedure that a person with a candle can manage, a reader with the same wheel reads it unambiguously and it explains every sign of the text without filler.
 
-- **Metoda je reverse engineering po krocích zpátky.** Šifrový text je výstup posledního kroku. Hledá se pravidlo, podle kterého písař bral místa kola. Musí beze změny platit i o řádek níž, ne jen tam, kde se našlo. Kroků bude víc a každý vysvětlí kus. Rozklad slova musí plynout z pravidla, ne se vybírat po slově.
-- **Ukázka, ne statistika.** Výsledek ukaž na skutečných slovech a polohách kola, třeba „kolo nastavené takhle, nit odřízne tohle, písař opíše tohle“. Měř jen to, co zúží prostor nebo něco přečte. Pokrytí je nutná podmínka, ne důkaz.
-- **Anomálie je vodítko.** Místo, kde šifra dělá něco divného, je stopa. Vyvrátit hypotézu nestačí: z toho, co nesedí, udělej novou a zkus ji na jiném kusu textu.
-- **Pravidla jsou lidská.** Spíš po čtvrtinách a půlkách nebo „znak nad tím / pod tím“ než o 32° a jindy o 84°. Písař má na znak pár operací.
-- **Drift** je stav, kdy tvůj krok neodpovídá na otázku „jak tohle přiblíží přečtení textu nebo pochopení, jak písař kolo používá?“. Typicky jde o kalibraci měřidla, statistiku, kterou nikdo nechtěl, nebo přeměřování vyřešeného. Než to začneš dělat, grepni FAKTA (oddíl „Co je změřené“).
+- **The method is reverse engineering step by step backward.** The ciphertext is the output of the last step. What is sought is the rule by which the scribe took places of the wheel. It must hold unchanged also one line lower, not only where it was found. There will be several steps and each explains a piece. The decomposition of a word must follow from the rule, not be chosen word by word.
+- **A demonstration, not statistics.** Show the result on real words and positions of the wheel, for example "the wheel set like this, the thread cuts off this, the scribe copies this". Measure only what narrows the space or reads something. Coverage is a necessary condition, not a proof.
+- **An anomaly is a lead.** A place where the cipher does something odd is a trace. Refuting a hypothesis is not enough: from what does not fit, make a new one and try it on another piece of text.
+- **The rules are human.** Rather by quadrants and halves or "the sign above it / below it" than by 32° and elsewhere by 84°. The scribe has a few operations per sign.
+- **Drift** is the state when your step does not answer the question "how does this bring reading the text closer, or understanding how the scribe uses the wheel?". Typically it is the calibration of a gauge, statistics that nobody wanted, or remeasuring of what is solved. Before you start doing it, grep FAKTA (section "What is measured").
 
-## Než začneš: podívej se na kolo
+## Before you start: look at the wheel
 
-Na kolo se dívej, ne o něm jen čti. Na obrázku se přemýšlí líp.
+Look at the wheel, do not just read about it. One thinks better on a picture.
 
-- `images/teorie/f57v_kolo_sken_s_prepisem.jpg`: sken kola s přepisem nad každou položkou. Čte se po směru hodin, začátek je vlevo nahoře u slova `dairal` vně kruhu.
-- `images/teorie/f57v_strips_q1.jpg` až `q4.jpg`: kolo rozvinuté po úhlu, sloupec je paprsek, nula je 308,55°.
-- `images/teorie/f66r_kresba_dole.jpg`: spodek f66r se dvěma kruhy a válcem, podle autora rozložený nákres dvou kotoučů.
-- Plná analýza kola: `remotefox/remotefox_analyza_kola.md`, velká, čti po oddílech. Úvod do projektu: `UVOD.md` a `README.md`.
+- `images/teorie/f57v_kolo_sken_s_prepisem.jpg`: the scan of the wheel with the transcription above every item. It reads clockwise, the beginning is at the upper left at the word `dairal` outside the circle.
+- `images/teorie/f57v_strips_q1.jpg` to `q4.jpg`: the wheel unrolled by angle, a column is a ray, zero is 308.55°.
+- `images/teorie/f66r_kresba_dole.jpg`: the bottom of f66r with two circles and a cylinder, according to the author an unfolded sketch of two discs.
+- The full analysis of the wheel: `remotefox/remotefox_analyza_kola.md`, large, read it by sections. An introduction to the project: `UVOD.md` and `README.md`.
 
-**Co na kole stojí, zvenku dovnitř:**
-- **Prstenec 1:** 51 položek, slova a skupiny značek. Jediné `q` na kole je `qokar`.
-- **Prstenec 2:** řada sedmnácti čtyřikrát dokola, `o l d r v x k m f/p 169v t s? 170 171 y e 172`. Kopie se liší jen 9. místem (`f f p p`), jedna kopie je jeden kvadrant.
-- **Prstenec 3:** 31 položek.
-- **Prstenec 4:** 36 položek, hlavně znaky řady.
-- **Střed:** osm nápisů.
+**What stands on the wheel, from the outside inward:**
+- **Ring 1:** 51 items, words and groups of marks. The only `q` on the wheel is `qokar`.
+- **Ring 2:** the row of seventeen four times around, `o l d r v x k m f/p 169v t s? 170 171 y e 172`. The copies differ only in the 9th place (`f f p p`), one copy is one quadrant.
+- **Ring 3:** 31 items.
+- **Ring 4:** 36 items, mostly signs of the row.
+- **Centre:** eight inscriptions.
 
-Pracovní model otáčení: prstence 1 a 2 stojí, prstence 3 a 4 se točí spolu (disky `12|34`).
+The working model of turning: rings 1 and 2 stand, rings 3 and 4 turn together (discs `12|34`).
 
-Místa řady se v textu počítají od 1 (`o` = 1), v kódu od 0. Kolo jako tabulku vypíše `python -m box.sources wheel rings`. Co protne nit přes místo řady, ukáže `python -m box.wheel.geometry_vm pointer <místo>`.
+Places of the row are counted in the text from 1 (`o` = 1), in the code from 0. The wheel as a table is printed by `python -m box.sources wheel rings`. What a thread through a place of the row crosses is shown by `python -m box.wheel.geometry_vm pointer <place>`.
 
-## Kanon: jak se čte rukopis
+## Canon: how the manuscript is read
 
-Platí před jakýmkoli kódem. Kód, který čte holý EVA přepis, měří něco jiného než zbytek projektu. Plné znění je v `remotefox/remotefox_abeceda.md`.
+It holds before any code. Code that reads the bare EVA transcription measures something different from the rest of the project. The full wording is in `remotefox/remotefox_abeceda.md`.
 
-1. **Slovo rukopisu se skládá z kroků kola.** Kolo vydává položky a znaky krok po kroku, slovo vzniká jejich řazením. Nežádej, aby část slova byla celá jedna položka.
-2. **Rukopis se čte v abecedě kola, nikdy jako holý EVA:**
-   - `ch` a `sh` jsou znaky kola;
-   - lavice s vysokým znakem (`ckh`, `cth`, `cph`, `cfh`) na kole není, je to `e` + znak + `e`;
-   - rodina `a` (`aiin`, `ain`, `ar`, `al`, `am`, `air`) je jeden znak;
-   - `g` = `m`, holé `h` = `e`, `b` = `in`, `u` = `an`.
+1. **A word of the manuscript is composed of steps of the wheel.** The wheel emits items and signs step by step, a word arises by arranging them. Do not demand that a part of a word be a whole single item.
+2. **The manuscript is read in the wheel alphabet, never as bare EVA:**
+   - `ch` and `sh` are signs of the wheel;
+   - a bench gallows (`ckh`, `cth`, `cph`, `cfh`) is not on the wheel, it is `e` + sign + `e`;
+   - the family `a` (`aiin`, `ain`, `ar`, `al`, `am`, `air`) is one sign;
+   - `g` = `m`, bare `h` = `e`, `b` = `in`, `u` = `an`.
 
-   Alternativy se berou po výskytu: slovo dostane čtení, které kolo složí, ne jedno pevné čtení na celou knihu.
-3. **`k` a `t` se neslučují**, jsou to různá místa řady. `p`/`f` je otevřené, výchozí je bez sloučení.
-4. **Vzácná písmena přepisu ZL jsou opatrnost přepisovatele, ne znaky:** `j` → `d`, `I` → `c`-tah místa 16, holé `c` → `e` nebo načatá lavice.
-5. **Buňka klíče je znak, ne položka.** Každý znak řady stojí na kole aspoň pětkrát a všechny jeho výskyty nesou totéž písmeno. Homofony jsou v kole zabudované.
-6. **`r` a `s` jsou dvě písmena, ale ZL je často plete.** Kde na nich výsledek stojí, uveď ho i s `canon_alphabet.unit_readings(rs_hook=True)`.
+   Alternatives are taken per occurrence: a word gets the reading that the wheel composes, not one fixed reading for the whole book.
+3. **`k` and `t` are not merged**, they are different places of the row. `p`/`f` is open, the default is without merging.
+4. **The rare letters of the ZL transcription are the transcriber's caution, not signs:** `j` → `d`, `I` → the `c` stroke of place 16, bare `c` → `e` or a begun bench.
+5. **A cell of the key is a sign, not an item.** Every sign of the row stands on the wheel at least five times and all its occurrences carry the same letter. Homophones are built into the wheel.
+6. **`r` and `s` are two letters, but ZL often confuses them.** Where a result stands on them, state it also with `canon_alphabet.unit_readings(rs_hook=True)`.
 
-Tohle všechno dělá `box.sources`. Čti rukopis přes něj a nepiš vlastní převod.
+All this is done by `box.sources`. Read the manuscript through it and do not write your own conversion.
 
-## Axiomy
+## Axioms
 
-- **Text nese obsah, kolo je pomůcka, ne generátor.**
-- **Směr příčiny:** rukopis = šifra(otevřený text, nastavení kola, postup). Kolo vytváří slova knihy a kniha nese otisk kola, nikdy obráceně. Vzor v textu je stopa nastavení kola a otevřeného textu, ne „stránka nastavuje“ ani „písař volí“.
-- **Písař do šifrového textu nic nepřidává.** Každý znak je výstup postupu s kolem, výplň neexistuje.
-- **Písař je člověk bez počítače:** málo kroků na znak, malé otočení, rozpoznatelné kusy. Chyby jsou jen lokální, chybný kus, nikdy rozhozený stav pro zbytek řádku. Čistě zapsaný vzácný tvar není chyba písaře, je to chyba teorie.
-- **Slova na sebe nenavazují, šifra to smazala.** Neměř návaznost slov ani klíč v četnostech slov.
-- **Šev (konec slova → začátek dalšího) je otisk stavu kola.** Tabulka švu je hotová v `box.language.seam_table`, nepočítej ji znovu.
+- **The text carries content, the wheel is an aid, not a generator.**
+- **Direction of cause:** manuscript = cipher(plaintext, setting of the wheel, procedure). The wheel creates the words of the book and the book carries the fingerprint of the wheel, never the other way around. A pattern in the text is a trace of the setting of the wheel and of the plaintext, not "the page sets" or "the scribe chooses".
+- **The scribe adds nothing to the ciphertext.** Every sign is an output of the procedure with the wheel, filler does not exist.
+- **The scribe is a human without a computer:** few steps per sign, a small turn, recognizable pieces. Errors are only local, a wrong piece, never a state thrown off for the rest of the line. A cleanly written rare shape is not a scribe's error, it is an error of the theory.
+- **Words do not link to each other, the cipher erased it.** Do not measure word linkage or a key in word frequencies.
+- **The seam (the end of a word → the beginning of the next) is a fingerprint of the state of the wheel.** The seam table is ready in `box.language.seam_table`, do not compute it again.
 
-## Jak pouštět
+## How to run
 
-Potřebuješ [uv](https://docs.astral.sh/uv/). Skripty se pouštějí z `data/`:
+You need [uv](https://docs.astral.sh/uv/). Scripts are run from `data/`:
 
 ```
 cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<skript>.py > results/$(date +%F)_<jmeno>/<jmeno>_run.txt
 ```
 
-Složku výsledku nejdřív založ přes `mkdir -p`. Moduly se pouštějí stejně: `PYTHONPATH=../scripts uv run --project .. python -m vm2 …`. C jádro VM2 je v repu sestavené (`scripts/vm2/vm2_lib.py`). Po změně `vm2.c` ho přestav: `python -m vm2 build`.
+First create the result folder with `mkdir -p`. Modules are run the same way: `PYTHONPATH=../scripts uv run --project .. python -m vm2 …`. The C core of VM2 is built in the repo (`scripts/vm2/vm2_lib.py`). After changing `vm2.c` rebuild it: `python -m vm2 build`.
 
-Testy pouštěj jen pro moduly, na které jsi sáhl, a vždy s tvrdým timeoutem, protože celá sada je velká:
+Run tests only for the modules that you touched, and always with a hard timeout, because the whole suite is large:
 
 ```
 timeout -s KILL 300 uv run pytest -q tests/box tests/<tvoje>.py
 ```
 
-**Paměť:** nic nenačítej celé, ani všechny checkpointy, ani velké seznamy. Pracuj po kusech. Dlouhý výpočet rozsekej na díly.
+**Memory:** load nothing whole, neither all checkpoints nor large lists. Work in pieces. Chop a long computation into parts.
 
-## Pool nepoužívat
+## Do not use the pool
 
-V repu je distribuovaný pool, který autoři používají pro hrubou sílu: `scripts/lamac_api.py`, `lamac_queue.py`, `try`, `deploy`, job soubory `data/*_jobs.txt` a `box.job`. **Nic z toho nevolej.** Je to provoz autorů, bez přístupu stejně nefunguje a kód pro něj nepotřebuješ. Všechno pouštěj lokálně. `box.report.Progress` bez poolu jen tiskne průběh na stderr, ten klidně používej.
+The repo has a distributed pool that the authors use for brute force: `scripts/lamac_api.py`, `lamac_queue.py`, `try`, `deploy`, the job files `data/*_jobs.txt` and `box.job`. **Call none of it.** It is the authors' operation, it does not work without access anyway and you do not need the code for it. Run everything locally. `box.report.Progress` without the pool only prints progress to stderr, that you may use freely.
 
-## Komponenty: napřed hledej, pak programuj
+## Components: search first, then program
 
-Jak najít, co už existuje:
+How to find what already exists:
 
-1. Tabulka „Co chci → co zavolat“ v `scripts/box/sources/README.md`.
-2. `grep -n <téma> scripts/INDEX.md`, kde je každý skript s popisem.
-3. `grep -n <téma> docs/fakta/fakta.toml`, jestli to už někdo neměřil.
-4. Co komponentě chybí, doplň do ní i s testem.
+1. The table "What I want → what to call" in `scripts/box/sources/README.md`.
+2. `grep -n <topic> scripts/INDEX.md`, where every script is with a description.
+3. `grep -n <topic> docs/fakta/fakta.toml`, whether someone has not measured it already.
+4. What a component lacks, add to it, with a test.
 
-Tabulka kola po úhlech postavená mimo komponenty nefunguje: prstence nejsou zarovnané a řez jde po glyfech, ne po položkách.
+A table of the wheel by angles built outside the components does not work: the rings are not aligned and the cut goes by glyphs, not by items.
 
-### Data a kolo
+### Data and the wheel
 
-| chci | kde |
+| I want | where |
 |---|---|
-| rukopis, stránku, slova se všemi čteními | `box.sources.pages()`, `page("f66r")`, `words(page=…)`, `word.readings()`; f66r: `box.sources.f66r`; odkud co je: `python -m box.sources where` |
-| oddělovač před slovem, nejisté mezery | `word.before`, `box.sources.divisions(line)`, `box.sources.joined(words)` |
-| položky prstenců 1–4, řada (68 míst) | `box.sources.wheel.rings()`, `items(k)`, `row()` |
-| úhel každého glyfu | `box.sources.wheel.glyphs(k)`; prstence jako pole po 0,1° `box.wheel.angle_rings.load()` |
-| co čára protne a vyřízne | `box.wheel.cut` (`cross`, `Rule`, `pieces`); přehled ve `scripts/box/wheel/README.md` |
-| co leží pod nití nebo pravítkem | `python -m box.wheel ruler <θ> [--discs "1\|2\|34"] [--turn 1=5.3]`, `thread <θ>` |
-| kde jedna čára složí slovo | `python -m box.wheel word <slovo> --most 3 [--thread]` |
-| rozklad slova na kusy kola (obálka) | `box.wheel.envelope.decompose(word)` |
-| zobáčky, zamíření, natočení, běhy značek | `box.wheel.geometry_vm` |
-| úhel jako lidské nastavení („zobáček na znak“) | `box.wheel.thread.point_at(ring, úhel)`, `row_place_named("170 q4")` |
-| značka jako nůž mezi disky, disk nastavený značkou | `box.wheel.knife`, `box.wheel.dialing` |
-| všechny způsoby, jak kolo o třech discích napíše slovo | `box.wheel.ways` |
-| tabulka švu | `box.language.seam_table` |
+| the manuscript, a page, words with all readings | `box.sources.pages()`, `page("f66r")`, `words(page=…)`, `word.readings()`; f66r: `box.sources.f66r`; where each thing comes from: `python -m box.sources where` |
+| the separator before a word, uncertain spaces | `word.before`, `box.sources.divisions(line)`, `box.sources.joined(words)` |
+| items of rings 1–4, the row (68 places) | `box.sources.wheel.rings()`, `items(k)`, `row()` |
+| the angle of each glyph | `box.sources.wheel.glyphs(k)`; rings as arrays by 0.1° `box.wheel.angle_rings.load()` |
+| what a line crosses and cuts out | `box.wheel.cut` (`cross`, `Rule`, `pieces`); overview in `scripts/box/wheel/README.md` |
+| what lies under the thread or the ruler | `python -m box.wheel ruler <θ> [--discs "1\|2\|34"] [--turn 1=5.3]`, `thread <θ>` |
+| where one line composes a word | `python -m box.wheel word <word> --most 3 [--thread]` |
+| decomposition of a word into pieces of the wheel (envelope) | `box.wheel.envelope.decompose(word)` |
+| beaks, aiming, turns, runs of marks | `box.wheel.geometry_vm` |
+| an angle as a human setting ("the beak on a sign") | `box.wheel.thread.point_at(ring, angle)`, `row_place_named("170 q4")` |
+| a mark as a knife between discs, a disc set by a mark | `box.wheel.knife`, `box.wheel.dialing` |
+| all ways in which a wheel with three discs writes a word | `box.wheel.ways` |
+| the seam table | `box.language.seam_table` |
 
-`data/f57v_prstence.tsv` je surová tabulka bez oprav čtení kola. Needituj ji a nečti ji napřímo, opravené čtení dává jen `box.sources.wheel`.
+`data/f57v_prstence.tsv` is a raw table without corrections of the reading of the wheel. Do not edit it and do not read it directly, the corrected reading is given only by `box.sources.wheel`.
 
-### VM2 (`scripts/vm2/`, C jádro, README tamtéž)
+### VM2 (`scripts/vm2/`, C core, README there)
 
-Stroj na ověřování hypotéz a hrubou sílu. Hypotéza je program, ne nový skript. Model písaře, ze kterého VM vychází, je v `docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md`, oddíly „Požadavky 1. 11.“ a „Požadavky 2. 11.“.
+A machine for verifying hypotheses and for brute force. A hypothesis is a program, not a new script. The model of the scribe from which the VM proceeds is in `docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md`, the sections "Requirements of 1 Nov" and "Requirements of 2 Nov".
 
-| chci | kde |
+| I want | where |
 |---|---|
-| napsat hypotézu jako program | text `.vm2`, vzor `scripts/vm2/examples/program0.vm2`; `vm2.asm.parse`, `asm.compile_program` |
-| číst zpátky, psát dopředu | `vm2.core.sections`, `core.decode`, `core.forward` |
-| zasazený text a nula | `vm2/check.py` |
-| program na stránkách proti nule | `python -m vm2 program0 --pages f66r,f58r --gap bench+next [--trace t.jsonl]` |
-| krok po kroku, co VM dělá | `--trace` (JSONL: písmeno, pohled, úhel čáry, kus z kola, stav) |
-| poslední krok písaře (vnější vrstva) | `vm2.outer`, vzor `scripts/vm2/examples/two_pieces.vm2`, `python -m vm2 outer --file P --pages f66r …` |
+| to write a hypothesis as a program | a `.vm2` text, model `scripts/vm2/examples/program0.vm2`; `vm2.asm.parse`, `asm.compile_program` |
+| to read backward, to write forward | `vm2.core.sections`, `core.decode`, `core.forward` |
+| planted text and null | `vm2/check.py` |
+| a program on pages against null | `python -m vm2 program0 --pages f66r,f58r --gap bench+next [--trace t.jsonl]` |
+| step by step, what the VM does | `--trace` (JSONL: letter, view, angle of the line, a piece from the wheel, state) |
+| the scribe's last step (outer layer) | `vm2.outer`, model `scripts/vm2/examples/two_pieces.vm2`, `python -m vm2 outer --file P --pages f66r …` |
 
-### Krátké programy (`scripts/bruteforcers/short_programs/`)
+### Short programs (`scripts/bruteforcers/short_programs/`)
 
-| chci | kde |
+| I want | where |
 |---|---|
-| program o 1 až 3 krocích písaře | `steps.py`: `INPUTS`, `STEPS`, `OUTPUTS`; `Composer.codebook` |
-| kolik slov stránky program napíše | `reading.Coverage(…).per_setting(book)` |
-| nuly | `reading.py`: `dealt_words`, `dealt_pieces`, `positional_dealt` |
-| stav kola jako operace (otočení, zamíření, autoklíč) | `wheel_rules.py` |
-| síto dopředu bez klíče | `forward_sieve.py` |
-| další rodiny | `ei_step.py`, `instructions.py`, `word_grammar.py`, `two_turns.py`, `spans.py`, `bench_sieve.py` |
+| a program of 1 to 3 scribe steps | `steps.py`: `INPUTS`, `STEPS`, `OUTPUTS`; `Composer.codebook` |
+| how many words of a page the program writes | `reading.Coverage(…).per_setting(book)` |
+| nulls | `reading.py`: `dealt_words`, `dealt_pieces`, `positional_dealt` |
+| the state of the wheel as an operation (turn, aiming, autokey) | `wheel_rules.py` |
+| a forward sieve without a key | `forward_sieve.py` |
+| further families | `ei_step.py`, `instructions.py`, `word_grammar.py`, `two_turns.py`, `spans.py`, `bench_sieve.py` |
 
-### Test jazyka: `box.battery`
+### Language test: `box.battery`
 
-Čtení pozpátku dá na každé slovo posloupnost míst řady. `box.battery.decrypt` se ptá, jestli je za tím evropský jazyk: jazyky ve 17 třídách, volná záměna na latinku, slovník. Každý stupeň porovnává proti nule počítané stejným kódem. Popis je v `scripts/box/battery/README.md`.
+Reading backward gives for each word a sequence of places of the row. `box.battery.decrypt` asks whether a European language is behind it: languages in 17 classes, a free swap into Latin script, a dictionary. Each stage compares against a null computed by the same code. The description is in `scripts/box/battery/README.md`.
 
-### Zasazený text: `box.control`
+### Planted text: `box.control`
 
-Kontrola pro novou rodinu programů, popsaná ve `scripts/box/control/README.md`.
+The check for a new family of programs, described in `scripts/box/control/README.md`.
 
-## Jak napsat analýzu
+## How to write an analysis
 
-Analýza je krátký skript, který komponenty **importuje** a sám drží jen otázku, míru a nulu. Postup:
+An analysis is a short script that **imports** the components and itself holds only the question, the measure and the null. The procedure:
 
-1. **Otázka jednou větou** a předpověď: co vyjde, když hypotéza platí, a co, když ne.
-2. **Najdi komponenty** (oddíl výš) a FAKTA k tématu. Když komponentě něco chybí, doplň to do ní i s testem.
-3. **Míra a nula stejným kódem.** Nula zachová všechno známé (délky slov, stránku, šev) a rozbije jen to, na co se ptáš.
-4. **Kontrola:** text zasazený tvou hypotézou (`vm2/check.py`, `short_programs/plant.py`, `box.control`) musí měrou projít a zamíchaný text ne. Teprve potom rukopis.
-5. **Výpis:** zdroj textu, číslo, nula, a hlavně ukázka na slovech a polohách kola.
-6. Výsledek zapiš (oddíl „Jak zapsat výsledek“).
+1. **The question in one sentence** and a prediction: what comes out if the hypothesis holds, and what if not.
+2. **Find the components** (section above) and the FAKTA on the topic. When something is missing in a component, add it to it, with a test.
+3. **The measure and the null with the same code.** The null keeps everything known (word lengths, the page, the seam) and breaks only what you ask about.
+4. **The check:** text planted by your hypothesis (`vm2/check.py`, `short_programs/plant.py`, `box.control`) must pass the measure and shuffled text must not. Only then the manuscript.
+5. **The printout:** the source of the text, the number, the null, and above all a demonstration on words and positions of the wheel.
+6. Write the result down (section "How to write down a result").
 
-Kostra (běží asi 2 s, ověřeno):
+A skeleton (runs about 2 s, verified):
 
 ```python
 """
@@ -251,42 +251,42 @@ if __name__ == "__main__":
     main()
 ```
 
-Na f66r to vypíše 2,18 kusu na slovo proti nule 3,74. **Tahle nula je ale schválně slabá:** rozdaná písmena rozbijí stavbu slov, takže ji porazí každý text, který nějakou stavbu slov má, i bez kola. Je to „tuhý vnitřek slov“, ne důkaz o kole. Skutečná analýza potřebuje nulu, která stavbu slov drží (`reading.dealt_pieces`, `positional_dealt`, slova přeházená celá), a kontrolu se zasazeným textem. Chyba „nula je moc slabá, takže všechno vyjde“ je nejčastější past projektu.
+On f66r it prints 2.18 pieces per word against a null of 3.74. **This null is deliberately weak, though:** dealt letters break the structure of words, so it is beaten by any text that has some word structure, even without the wheel. It is a "rigid word interior", not a proof about the wheel. A real analysis needs a null that holds the word structure (`reading.dealt_pieces`, `positional_dealt`, whole words shuffled), and a check with planted text. The error "the null is too weak, so everything comes out" is the most common trap of the project.
 
-## Pravidla měření
+## Rules of measurement
 
-- **Kontrola musí projít, jinak čísla nic neříkají.** Má tři kroky: zasazený text, zamíchaný text, rukopis. Předpověď zapiš do výpisu před během na rukopisu.
-- **Zasazený text ve tvaru rukopisu:** délky slov z rukopisu, otevřený text jde přes hranice slov, bez výplně a bez chyb písaře. Zasazený text musí vyjít první, zřetelně nad ostatními, a zamíchaný text nesmí vyhrát. Když neprojde, opravuje se nástroj; o rukopisu to nic neříká.
-- **Verdikt je zisk rukopisu nad nulou spočítanou stejným kódem.** Silnější hledání najde i hlubší nesmysl. Záporný výsledek bez prošlé kontroly je „slabé“, ne „vyloučeno“.
-- **Nula musí držet, co je známé:** šev, stránku, délky slov. Pro kandidáta jsou nuly `dealt` (místa rozdaná mezi slova) a `words` (slova přeházená celá). Jen nad `words` se ukáže otevřený text, který běží přes slova. Vysoké skóre nad `dealt` umí i tuhý vnitřek slov.
-- **Kandidát z velké rodiny je odlehlá hodnota proti celé rodině** (z přes medián a MAD, s počtem programů), ne „prošel pevným prahem“. Nejlepší z tisíců projde vždycky. Ověř ho jinými losy a zamícháním.
-- **Počítej různé programy, ne záznamy.**
-- Kde existuje čtení stránky od autora (`remotefox/cteni/*.txt`), `box.sources` ho bere jako výchozí. Jinak je zdrojem ZL. Zdroj textu uveď.
+- **The check must pass, otherwise the numbers say nothing.** It has three steps: planted text, shuffled text, the manuscript. Write the prediction into the printout before the run on the manuscript.
+- **Planted text in the shape of the manuscript:** word lengths from the manuscript, the plaintext runs across word boundaries, without filler and without scribe errors. The planted text must come out first, clearly above the others, and the shuffled text must not win. When it fails, the tool is fixed; it says nothing about the manuscript.
+- **The verdict is the gain of the manuscript over a null computed by the same code.** A stronger search also finds a deeper nonsense. A negative result without a passed check is "weak", not "ruled out".
+- **The null must hold what is known:** the seam, the page, word lengths. For a candidate the nulls are `dealt` (places dealt among words) and `words` (whole words shuffled). Only above `words` does a plaintext that runs across words show up. A high score above `dealt` is also reached by a rigid word interior.
+- **A candidate from a large family is an outlier against the whole family** (z over the median and MAD, with the number of programs), not "passed a fixed threshold". The best of thousands always passes. Verify it with other draws and shuffling.
+- **Count distinct programs, not records.**
+- Where there is a reading of the page by the author (`remotefox/cteni/*.txt`), `box.sources` takes it as the default. Otherwise the source is ZL. State the source of the text.
 
-## Co je změřené
+## What is measured
 
-- FAKTA: `docs/fakta/fakta.toml` (grep podle slova), čitelně `docs/FAKTA.md`. Značky: ✔ platí, ⚠ slabé / kandidát, ✖ ne.
-- Výsledky: `data/results/<datum>_<jméno>/README.md`, katalog v `data/results/README.md`, přehled pokusů v `docs/POKUSY.md`.
-- Teorie a úkoly: `docs/teorie/teorie.toml`, `docs/todo/todo.toml`, `TODO.md`.
-- Žvatlání, tedy sousední slova lišící se počtem `e` nebo `i`, je změřené, neměř ho znovu: I213, I224, I225, I265, I269, I274, I278, I283.
-- Výsledky se starou VM (před VM2) se neberou jako platné.
+- FAKTA: `docs/fakta/fakta.toml` (grep by a word), readable in `docs/FAKTA.md`. Marks: ✔ holds, ⚠ weak / candidate, ✖ no.
+- Results: `data/results/<date>_<name>/README.md`, the catalogue in `data/results/README.md`, the overview of experiments in `docs/POKUSY.md`.
+- Theories and tasks: `docs/teorie/teorie.toml`, `docs/todo/todo.toml`, `TODO.md`.
+- Babble, i.e. neighbouring words differing in the number of `e` or `i`, is measured, do not measure it again: I213, I224, I225, I265, I269, I274, I278, I283.
+- Results with the old VM (before VM2) are not taken as valid.
 
-## Jak zapsat výsledek
+## How to write down a result
 
-1. Skript do `scripts/`, celý anglicky (identifikátory, docstringy, výpisy). Docstring říká otázku, míru, nulu, kontrolu a „Run from data/: …“. Přidej řádek do `scripts/INDEX.md` a test do `tests/`.
-2. Výstup do `data/results/<datum>_<jméno>/<jméno>_run.txt`.
-3. `README.md` ve složce výsledku, česky:
-   - co to říká lidsky a verdikt slovem (platí / slabé / ne / nerozhodnuto);
-   - kontrolu;
-   - meze;
-   - **přesný příkaz ke každému výpisu**.
+1. A script into `scripts/`, entirely in English (identifiers, docstrings, printouts). The docstring states the question, the measure, the null, the check and "Run from data/: …". Add a line to `scripts/INDEX.md` and a test to `tests/`.
+2. The output into `data/results/<date>_<name>/<name>_run.txt`.
+3. `README.md` in the result folder, in English:
+   - what it says in human terms and the verdict in a word (holds / weak / no / undecided);
+   - the check;
+   - limits;
+   - **the exact command for each printout**.
 
-   **Žádné číslo, které není ve výpisu.**
-4. Když to chceš poslat autorům, pošli fork nebo pull request s výsledkem. Do FAKTA a `remotefox/` nepiš, to zapisují autoři.
+   **No number that is not in a printout.**
+4. When you want to send it to the authors, send a fork or a pull request with the result. Do not write into FAKTA and `remotefox/`, the authors write those.
 
-## Kód a git
+## Code and git
 
-- Data ber jen z `box.sources`. Skript, který otevře surový zdroj napřímo (ZL, `remotefox/cteni`, `f57v_prstence.tsv`), shodí testy v `tests/box`.
-- `remotefox/` je jmenný prostor autora: jeho hypotézy a čtení neměň.
-- Změna čtecí vrstvy (`box/sources`, `corpus.py`) mění otisk čtení. Starší checkpointy se pak nenačtou, a je to záměr.
-- Ve výpisech nejmenuj stroje, jen architekturu (x86, aarch64). Cenu uváděj v jádro-hodinách.
+- Take data only from `box.sources`. A script that opens a raw source directly (ZL, `remotefox/cteni`, `f57v_prstence.tsv`) fails the tests in `tests/box`.
+- `remotefox/` is the author's namespace: do not change his hypotheses and readings.
+- A change of the reading layer (`box/sources`, `corpus.py`) changes the fingerprint of the reading. Older checkpoints are then not loaded, and that is intended.
+- Do not name machines in printouts, only the architecture (x86, aarch64). State cost in core-hours.

@@ -1,24 +1,24 @@
-# Provoz poolu: `pool/`
+# Pool operations: `pool/`
 
-Klient fronty a jejích příkazů, nasazení kódu na stroje, bootstrap stroje, dashboard a přehledy, stahování a úklid výstupů. Runner `lamac_queue.py` zůstává na toplevelu `scripts/` (systemd unity na strojích ho volají touto cestou).
+The client of the queue and its commands, deployment of code to the machines, machine bootstrap, the dashboard and overviews, downloading and cleaning up outputs. The runner `lamac_queue.py` stays at the top level of `scripts/` (the systemd units on the machines call it by that path).
 
-Tenké vstupy na toplevelu `scripts/` (tři řádky, volají `main()` modulu tady) drží cesty, které volá něco mimo repo: `lamac_api.py` (cron controllera, pomocník slotů, který bootstrap píše na stroje, skilly), `lamac_dashboard.py` (timer na vps ze Syncthing kopie repa), `lamac_pull.py` (unit stahovače na rpi5). Ostatní se pouští `PYTHONPATH=scripts ~/voynich_venv/bin/python3 scripts/pool/<skript>.py` z kořene repa; import `from pool.lamac_api import Api`.
+Thin entry points at the top level of `scripts/` (three lines, they call `main()` of the module here) hold the paths that something outside the repo calls: `lamac_api.py` (the controller's cron, the slot helper that bootstrap writes onto the machines, skills), `lamac_dashboard.py` (a timer on the vps from the Syncthing copy of the repo), `lamac_pull.py` (the downloader unit on rpi5). The others are run as `PYTHONPATH=scripts ~/voynich_venv/bin/python3 scripts/pool/<script>.py` from the repo root; the import is `from pool.lamac_api import Api`.
 
-Balík kódu pro stroje (`lamac_api.build_bundle`, `lamac_bootstrap.code_files`) nese soubory toplevelu `scripts/` a složky `BUNDLE_SUBDIRS` (`box`, `analysis`, `bruteforcers`, `pool`: co runner a úlohy importují); `figures/` a `tools/` (web, refaktoring) na stroje nejdou.
+The code bundle for the machines (`lamac_api.build_bundle`, `lamac_bootstrap.code_files`) carries the files of the top level of `scripts/` and the folders `BUNDLE_SUBDIRS` (`box`, `analysis`, `bruteforcers`, `pool`: what the runner and the jobs import); `figures/` and `tools/` (web, refactoring) do not go to the machines.
 
-| skript | co dělá |
+| script | what it does |
 |---|---|
-| `box_bundle_probe.py` | Sonda po deployi: nese balík `scripts/box/` a přečte úloha na stroji data přes `box.sources`? Pouští se jako `try`. |
-| `lamac_api.py` | Provozní nástroj poolu lamačů: zařazení úloh, kontrola stavu, vyzvednutí výsledků a zápis do checkpointů. Provoz se v repu nepopisuje. |
-| `lamac_api_setup.py` | Jednorázové založení přístupu pro lamače; provozní nástroj, popis provozu není v repu. |
-| `lamac_bootstrap.py` | Přidá nový počítač k lamačům jedním příkazem; jen standardní knihovna. Provozní nástroj. |
-| `lamac_dashboard.py` | Přehledová stránka lamačů jako jedna statická HTML stránka, obnova po 30 s: rodiny úloh z rejstříku `docs/distributed/rodiny/rodiny.toml` (titulek, odkaz na stránku rodiny, postup, souhrnná čísla), hotové rodiny nakonec; data bere z `lamac_view`, bez nich ukáže poslední stav z lokálních checkpointů s upozorněním. |
-| `lamac_deploy.py` | Provozní nástroj: nasadí scripty lamače na pracovní počítače lamačů načisto a ověří kopie. Provoz se v repu nepopisuje. |
-| `lamac_metrics.py` | Čas jader pro přehledy lamačů; provozní nástroj. |
-| `lamac_pull.py` | Stáhne výpisy běhů lamačů z počítačů mimo repo do `data/pool/`; provozní nástroj. |
-| `lamac_put_aside.py` | Přečtené a zapsané úlohy odloží: checkpoint a stavové soubory do `zpracovano/`, teprve potom se úloha smaže ze společného úložiště. |
-| `lamac_view.py` | Co čtou přehledy lamačů: checkpointy a jejich souhrny, sdílené `lamac_dashboard.py`, `lamac_hruba_rank.py`, `lamac_hruba_resplit.py` a `lamac_system_figures.py`. |
-| `move_pool_outputs.py` | Přesune netrackované výstupy poolu z `data/` do `data/pool/` (výchozí dry run, `--apply`); trackované nechá, při kolizi jmen, trackovaném souboru v `pool/` nebo symlinkách odmítne. |
-| `pool_outputs.py` | Kde leží výstupy poolu: `data/pool/` pro `lamac_*_run.txt`, `lamac_*.err`, `lamac_*.log` a `collect_*.txt` (netrackovaná složka = jeden symlink ve worktree); čtenáři hledají napřed v `pool/`, pak ve starém místě `data/`. |
+| `box_bundle_probe.py` | Probe after a deploy: does the bundle carry `scripts/box/`, and can a job on the machine read the data through `box.sources`? Run as a `try`. |
+| `lamac_api.py` | Operating tool of the cracker pool: enqueueing jobs, checking status, picking up results and writing into checkpoints. The operation is not described in the repo. |
+| `lamac_api_setup.py` | One-off setup of access for the crackers; an operating tool, the description of the operation is not in the repo. |
+| `lamac_bootstrap.py` | Adds a new computer to the crackers with one command; standard library only. Operating tool. |
+| `lamac_dashboard.py` | The overview page of the crackers as a single static HTML page, refreshed every 30 s: job families from the registry `docs/distributed/rodiny/rodiny.toml` (title, link to the family page, progress, summary numbers), finished families last; takes data from `lamac_view`, without it shows the last state from the local checkpoints with a warning. |
+| `lamac_deploy.py` | Operating tool: deploys the cracker scripts onto the crackers' work computers from scratch and verifies the copies. The operation is not described in the repo. |
+| `lamac_metrics.py` | Core time for the cracker overviews; operating tool. |
+| `lamac_pull.py` | Downloads the printouts of cracker runs from computers outside the repo into `data/pool/`; operating tool. |
+| `lamac_put_aside.py` | Puts aside jobs that were read and recorded: the checkpoint and state files go to `zpracovano/`, and only then is the job deleted from the shared store. |
+| `lamac_view.py` | What the cracker overviews read: checkpoints and their summaries, shared by `lamac_dashboard.py`, `lamac_hruba_rank.py`, `lamac_hruba_resplit.py` and `lamac_system_figures.py`. |
+| `move_pool_outputs.py` | Moves untracked pool outputs from `data/` to `data/pool/` (dry run by default, `--apply`); leaves tracked ones, refuses on a name collision, a tracked file in `pool/` or symlinks. |
+| `pool_outputs.py` | Where the pool outputs live: `data/pool/` for `lamac_*_run.txt`, `lamac_*.err`, `lamac_*.log` and `collect_*.txt` (an untracked folder = one symlink in the worktree); readers look first in `pool/`, then in the old place `data/`. |
 
-Popisy jsou ze stránek [scripts/INDEX.md](../INDEX.md) (psali je agenti z docstringů, řádek po řádku je nikdo neověřil); co dělá skript přesně, říká jeho docstring.
+The descriptions come from the pages of [scripts/INDEX.md](../INDEX.md) (agents wrote them from the docstrings, and nobody verified them line by line); what a script does exactly is stated by its docstring.

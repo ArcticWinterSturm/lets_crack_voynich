@@ -1,68 +1,68 @@
-# Slova po stránkách
+# Words by page
 
-> !! **[Otevřít nástroj](reverse_index/index.html)**
+> !! **[Open the tool](reverse_index/index.html)**
 
-Obrácený rejstřík rukopisu: pro každé slovo ukáže, na kterých stránkách stojí a v jaké roli. Napsal ho Indy 8. 10. 2026.
+A reverse index of the manuscript: for each word it shows on which pages it stands and in what role. Indy wrote it on 8 Oct 2026.
 
-## Co ukazuje
+## What it shows
 
-Vlevo je seznam slov. Dá se v něm hledat podle části slova, řadit abecedně nebo podle počtu stránek a omezit na slova, která stojí aspoň jednou jistě. Šipky doleva a doprava jdou na předchozí a další slovo.
+On the left is a list of words. One can search in it by a part of a word, sort alphabetically or by the number of pages and restrict it to words that stand at least once for certain. The left and right arrows go to the previous and next word.
 
-Vpravo je osm mřížek. Každá má jeden čtvereček na stránku, v pořadí knihy (227 stránek):
+On the right are eight grids. Each has one square per page, in the order of the book (227 pages):
 
-| mřížka | kdy je čtvereček obarvený |
+| grid | when the square is coloured |
 |---|---|
-| celá stránka | slovo stojí kdekoli na stránce |
-| odstavec | v textu odstavce |
-| popisek | v popisku u kresby |
-| text po kruhu | v textu psaném dokola |
-| text po paprsku | v textu psaném od středu |
-| začátek řádku | jako první slovo řádku |
-| konec řádku | jako poslední slovo řádku |
-| začátek odstavce | jako první slovo řádku, kterým začíná odstavec |
+| whole page | the word stands anywhere on the page |
+| paragraph | in the text of a paragraph |
+| label | in a label next to a drawing |
+| text along the circle | in text written around |
+| text along the ray | in text written from the centre |
+| line beginning | as the first word of a line |
+| line end | as the last word of a line |
+| paragraph beginning | as the first word of the line that begins a paragraph |
 
-Řádek je tu jeden lokus přepisu, ať je to řádek odstavce, popisek, nebo prstenec. Mřížky se překrývají: slovo na začátku odstavce je obarvené ve čtyřech.
+A line here is one locus of the transcription, whether it is a line of a paragraph, a label or a ring. The grids overlap: a word at the beginning of a paragraph is coloured in four.
 
-| barva | co znamená |
+| colour | what it means |
 |---|---|
-| bílá | slovo na stránce není |
-| zelená | stojí tam jistě |
-| červená | jen možná |
-| oranžová | jednou jistě a jednou možná |
+| white | the word is not on the page |
+| green | it stands there for certain |
+| red | only possibly |
+| orange | once for certain and once possibly |
 
-Klik na čtvereček otevře sken stránky.
+A click on a square opens the scan of the page.
 
-## Co je „jen možná“
+## What is "only possible"
 
-Slova jsou z přepisu, jak je psán; nic se neřeže ani neslučuje. Nejisté je:
+The words come from the transcription as it is written; nothing is cut or merged. Uncertain are:
 
-- **každé čtení slova s variantami:** `[o:a]` dá obě čtení, dvě taková místa v jednom slově všechny čtyři kombinace;
-- **každé slovo v úseku s nejistou mezerou:** `or,y` dá `or`, `y` i `ory`.
+- **every reading of a word with variants:** `[o:a]` gives both readings, two such places in one word all four combinations;
+- **every word in a stretch with an uncertain space:** `or,y` gives `or`, `y` and `ory`.
 
-Čtení s nečitelným znakem se vynechává. Vzácné znaky drží svůj kód (`@169;`).
+Readings with an illegible sign are left out. Rare signs keep their code (`@169;`).
 
-Příklad z kola na f57v: přepis má na začátku prvního prstence `sal,y`, takže na té stránce jsou jen možná `sal`, `y` i `saly`. [Na kole čteme `saly`](../remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis); v nástroji má `saly` pět stránek, čtyři jistě a f57v možná.
+An example from the wheel on f57v: the transcription has `sal,y` at the beginning of the first ring, so on that page `sal`, `y` and `saly` are only possible. [On the wheel we read `saly`](../remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis); in the tool `saly` has five pages, four for certain and f57v possibly.
 
-## Čísla
+## Numbers
 
-227 stránek a 10 403 různých slov, z toho 7 392 stojí aspoň jednou jistě. Různých slov je víc než v textu, jak je psán, protože se počítají všechna možná čtení.
+227 pages and 10,403 distinct words, of which 7,392 stand at least once for certain. There are more distinct words than in the text as it is written, because all possible readings are counted.
 
-| mřížka | slov, která v ní něco mají |
+| grid | words that have something in it |
 |---|---|
-| celá stránka | 10 403 |
-| odstavec | 9 094 |
-| popisek | 946 |
-| text po kruhu | 1 365 |
-| text po paprsku | 312 |
-| začátek řádku | 3 030 |
-| konec řádku | 3 181 |
-| začátek odstavce | 654 |
+| whole page | 10,403 |
+| paragraph | 9,094 |
+| label | 946 |
+| text along the circle | 1,365 |
+| text along the ray | 312 |
+| line beginning | 3,030 |
+| line end | 3,181 |
+| paragraph beginning | 654 |
 
-Kontrola: s prvním čtením každé závorky, s čárkou čtenou jako mezera a se vzácným znakem jako `?` vyjdou slova slovo od slova stejně jako sloupec `written` v `data/corpus/tokens.tsv`. Když ne, skript spadne.
+Check: with the first reading of every bracket, the comma read as a space and a rare sign as `?`, the words come out word for word the same as the column `written` in `data/corpus/tokens.tsv`. If not, the script fails.
 
-## Meze
+## Limits
 
-- **Počet stránek u slova zahrnuje i „jen možná“.** `dairal` má v nástroji devět stránek, jistě stojí na pěti; na f58v, f106r, f108v a f111r vzniká jen spojením přes nejistou mezeru (`dair,al`; na f108v navíc s nejistým čtením, `da[ir:is],al`).
-- **Nástroj nezná naše čtení ani podoby textu:** žádné rozdělení slitých slov, žádné sloučení volných tvarů. Je to přepis.
+- **The number of pages of a word includes "only possible".** `dairal` has nine pages in the tool, it stands for certain on five; on f58v, f106r, f108v and f111r it arises only by joining across an uncertain space (`dair,al`; on f108v additionally with an uncertain reading, `da[ir:is],al`).
+- **The tool knows neither our reading nor the forms of the text:** no splitting of merged words, no merging of free shapes. It is the transcription.
 
-**Soubory:** `scripts/archive/reverse_index.py`, `data/results/2026-10-08_reverse_index/reverse_index.json`, `tools/reverse_index/index.html`, `tools/reverse_index/data.js`
+**Files:** `scripts/archive/reverse_index.py`, `data/results/2026-10-08_reverse_index/reverse_index.json`, `tools/reverse_index/index.html`, `tools/reverse_index/data.js`
