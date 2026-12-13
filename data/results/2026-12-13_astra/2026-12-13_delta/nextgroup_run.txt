@@ -1,0 +1,45 @@
+key 3528
+matched False positions 9432
+free 9364 9361.07 361
+all copies 8764 8697.79 0
+blind 8668 8604.54 0
+left 8677 8615.22 1
+left minus blind 9 10.68 903
+left minus free -687 -745.85 0
+matched True positions 9214
+free 9151 9146.76 238
+all copies 8575 8542.97 27
+blind 8483 8459.42 82
+left 8492 8470.13 100
+left minus blind 9 10.71 908
+left minus free -659 -676.62 161
+key 3272
+matched False positions 9432
+free 9363 9361.14 408
+all copies 8714 8648.11 0
+blind 8625 8552.06 1
+left 8633 8560.1 1
+left minus blind 8 8.04 655
+left minus free -730 -801.03 0
+matched True positions 9214
+free 9150 9147.77 367
+all copies 8520 8496.81 91
+blind 8436 8412.21 98
+left 8443 8419.75 106
+left minus blind 7 7.54 785
+left minus free -707 -728.03 131
+key 35272
+matched False positions 9448
+free 9357 9365.58 902
+all copies 8558 8477.64 0
+blind 8435 8333.94 0
+left 8452 8352.61 0
+left minus blind 17 18.67 837
+left minus free -905 -1012.96 0
+matched True positions 9230
+free 9142 9153.98 979
+all copies 8357 8342.67 227
+blind 8236 8225.6 309
+left 8252 8243.92 348
+left minus blind 16 18.32 904
+left minus free -890 -910.06 174

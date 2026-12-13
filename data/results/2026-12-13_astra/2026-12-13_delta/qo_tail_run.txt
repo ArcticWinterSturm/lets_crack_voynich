@@ -1,0 +1,37 @@
+all False False ('o',) 120 89 22 16
+all False False ('',) 76 25 26 9
+all False False ('o', '') 196 114 35 14
+all False True ('o',) 15 10 4 6
+all False True ('',) 6 1 5 1
+all False True ('o', '') 21 11 7 6
+all True False ('o',) 22 30 8 11
+all True False ('',) 12 6 9 4
+all True False ('o', '') 34 36 14 11
+all True True ('o',) 5 3 2 2
+all True True ('',) 2 0 2 0
+all True True ('o', '') 7 3 4 2
+eol False False ('o',) 4 0 3 0
+eol False False ('',) 9 0 6 0
+eol False False ('o', '') 13 0 9 0
+eol False True ('o',) 0 0 0 0
+eol False True ('',) 1 0 1 0
+eol False True ('o', '') 1 0 1 0
+eol True False ('o',) 1 0 1 0
+eol True False ('',) 2 0 2 0
+eol True False ('o', '') 3 0 3 0
+eol True True ('o',) 0 0 0 0
+eol True True ('',) 1 0 1 0
+[('f80r.18', 'sheol', 'qokain'), ('f80r.52', 'cheol', 'kain')]
+eol True True ('o', '') 1 0 1 0
+other False False ('o',) 15 6 8 4
+other False False ('',) 6 3 3 1
+other False False ('o', '') 21 9 9 5
+other False True ('o',) 3 0 2 0
+other False True ('',) 0 0 0 0
+other False True ('o', '') 3 0 2 0
+other True False ('o',) 2 1 2 1
+other True False ('',) 1 1 1 1
+other True False ('o', '') 3 2 3 2
+other True True ('o',) 1 0 1 0
+other True True ('',) 0 0 0 0
+other True True ('o', '') 1 0 1 0

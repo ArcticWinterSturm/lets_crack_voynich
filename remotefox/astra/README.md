@@ -84,3 +84,7 @@ The clearest case is [f104r.17](https://simoneresearch.com/research/voynich/expl
 A single movement across two empty slots can get past this point. From (0,52,52), take 37 31 11 30 for qotey. Then take 24. It reads nothing on outer slot 40 or inner slot 65, but changes the pointers. Now 38 23 1 gives qokar and 35 26 13 17 gives chedy. The same central sequence works under all three rules. [Complete replays](../../data/results/2026-12-13_astra/2026-12-13_delta/replay104_run.txt) start from reachable settings and choose the other groups freely.
 
 This does not make 24 a universal space. For table 3528, only five of 52 conflicting windows can be repaired by that step. Two other steps work in sixteen windows each. A predictive account would need to decide when to make an empty move before seeing the desired continuation. [Counts, controls and tests](../../data/results/2026-12-13_astra/2026-12-13_delta/SHARED.md).
+
+## Where the wheel has to change copies
+
+The joined string qokeeyrchedy occurs on f79r.3 and f83r.5. Under each of the three retained tables, every local path writes r with movement 1 and ch with movement 35. These movements encode the same input twice. All four copies are available at both decisions, and the same ring has just moved. A fixed preference order cannot explain the switch. The complete lines fail under these tables, so the result is local. A similar string on f113v.5 has a different reading in IT2a. [Paths, transcription checks and attempted Latin readings](../../data/results/2026-12-13_astra/2026-12-13_delta/FORECAST.md).

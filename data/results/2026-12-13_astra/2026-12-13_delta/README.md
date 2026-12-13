@@ -186,3 +186,7 @@ Run localize.py and rare.py with the environment above. See localize_run.txt and
 ## Cross-page follow-up
 
 [Shared inputs, copy choices and one blank movement on f104r.17](SHARED.md) includes the complete repeated-group screen, matched context controls and absolute replay.
+
+## Choosing among the four physical copies
+
+[Two consecutive inputs and a compulsory change of copy](FORECAST.md) covers the local doublet in qokeeyrchedy, a related loop, alternative transcriptions, the Latin check and the limits of uniform or fixed-order selection.

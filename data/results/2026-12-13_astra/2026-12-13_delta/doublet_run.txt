@@ -1,0 +1,76 @@
+3272
+rch 925 95 False 576
+keeyrche 3 1 False 144
+qokeeyrchedy 11 7 True 0
+11 ((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4))
+qokeeyrchey 3 3 False 144
+skeeyrcheky 8 1 True 0
+qokeeyrcheey 1 1 True 0
+1 ((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4))
+qokeeyrchchy 251 127 False 144
+olkeeyrchs 8638 1108 False 576
+f79r.3 ZL 0 0 False 0
+f80r.36 ZL 0 0 False 0
+f83r.5 ZL 0 0 False 0
+f84r.43 ZL 0 0 False 0
+f113v.5 ZL 4342385970 2237807156 True 0
+crossings [((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4))]
+f113v.5 local IT 37184584357 19144385527 True 0
+crossings [((0, 1, 'r', (7, 52), 4), (1, 35, 'ch', (6, 52), 4)), ((0, 1, 'r', (44, 52), 4), (1, 35, 'ch', (43, 52), 4)), ((0, 1, 'r', (53, 52), 4), (1, 35, 'ch', (52, 52), 4)), ((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4)), ((0, 1, 'r', (64, 52), 4), (1, 35, 'ch', (63, 52), 3))]
+f113v.5 IT 0 0 False 0
+width 0 1099 1099 0
+width 2 1056 910 6
+width 4 836 622 26
+width 6 659 440 26
+width 8 500 292 25
+3528
+rch 980 95 False 576
+keeyrche 3 1 False 144
+qokeeyrchedy 9 5 True 0
+9 ((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4))
+qokeeyrchey 3 3 False 144
+skeeyrcheky 7 1 True 0
+qokeeyrcheey 1 1 True 0
+1 ((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4))
+qokeeyrchchy 207 105 False 144
+olkeeyrchs 9314 1249 False 576
+f79r.3 ZL 0 0 False 0
+f80r.36 ZL 0 0 False 0
+f83r.5 ZL 0 0 False 0
+f84r.43 ZL 0 0 False 0
+f113v.5 ZL 8596154424 4777190000 True 0
+crossings [((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4))]
+f113v.5 local IT 274645944369 152364865701 True 0
+crossings [((0, 1, 'r', (7, 52), 4), (1, 35, 'ch', (6, 52), 4)), ((0, 1, 'r', (44, 52), 4), (1, 35, 'ch', (43, 52), 4)), ((0, 1, 'r', (53, 52), 4), (1, 35, 'ch', (52, 52), 4)), ((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4)), ((0, 1, 'r', (64, 52), 4), (1, 35, 'ch', (63, 52), 3))]
+f113v.5 IT 0 0 False 0
+width 0 1099 1099 0
+width 2 1056 910 4
+width 4 836 623 19
+width 6 659 441 11
+width 8 500 293 7
+35272
+rch 965 97 False 576
+keeyrche 69 36 False 192
+qokeeyrchedy 221 125 True 0
+210 ((0, 1, 'r', (58, 52), 4), (1, 35, 'ch', (57, 52), 4))
+11 ((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4))
+qokeeyrchey 64 63 False 192
+skeeyrcheky 744 124 True 0
+qokeeyrcheey 92 91 True 0
+90 ((0, 1, 'r', (58, 52), 4), (1, 35, 'ch', (57, 52), 4))
+2 ((0, 1, 'r', (56, 52), 4), (1, 35, 'ch', (55, 52), 4))
+qokeeyrchchy 386 254 False 144
+olkeeyrchs 11521 660 False 144
+f79r.3 ZL 0 0 False 0
+f80r.36 ZL 0 0 False 0
+f83r.5 ZL 0 0 False 0
+f84r.43 ZL 0 0 False 0
+f113v.5 ZL 216525021440 84507362082 True 0
+crossings [((0, 1, 'r', (58, 52), 4), (1, 35, 'ch', (57, 52), 4))]
+f113v.5 local IT 501192099819 195644810538 False 144
+f113v.5 IT 0 0 False 0
+width 0 1099 1099 0
+width 2 1056 910 5
+width 4 836 624 24
+width 6 659 447 27
+width 8 500 297 24

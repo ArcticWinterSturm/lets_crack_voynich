@@ -1,0 +1,34 @@
+3272 Counter({'sites': 424, 'evaluated': 424, 'right': 418, 'left': 387, 'blind': 379, 'right enough': 314, 'left enough': 259, 'singleton': 193, 'right unique': 127, 'left unique': 83})
+qokchy f3v.13 shkaiin yty [(38, 35, 24)] 1 2
+qokchy f7r.8 choty  [(38, 35, 24)] 1 2
+qokchy f10v.5 daiin ky [(38, 35, 24)] 1 2
+qokchy f13r.8 shochy torchy [(38, 35, 24)] 1 2
+qokchy f18v.2 okshy qokchy [(38, 35, 24)] 1 2
+qokchy f22r.5 daiin dar [(38, 35, 24)] 1 2
+qokchy f33r.3 chechdaiin ody [(38, 35, 24)] 1 2
+qokchy f39v.8 chek dar [(38, 35, 24)] 1 2
+qokchy f45r.5 otshy dol [(38, 35, 24)] 1 2
+qokchy f49r.7 cheey qotody [(38, 35, 24)] 1 2
+qokchy f75v.66 qoteedy ly [(38, 35, 24)] 1 2
+qokchy f79r.12  qotchey [(38, 35, 7)] 2 1
+qokchy f104v.15 qokeochy qotcheo [(38, 35, 7)] 2 1
+qokchy f104v.28 qokeechy daiin [(38, 35, 24)] 1 2
+qokchy f107r.1 ykeeol otor [(38, 35, 24)] 1 2
+qokchy f112r.9 teedy qokar [(38, 35, 24)] 1 2
+qokchy f112r.41 okchey okchaiin [(38, 35, 24)] 1 2
+qokchy f115v.40 cheos  [(38, 35, 24)] 1 2
+choty f1r.27 chok chotey [(35, 7, 31, 30)] 2 1
+choty f7r.8 deeeese qokchy [(35, 41, 31, 30)] 1 2
+choty f21v.3 tcho chor [(35, 7, 31, 30)] 2 1
+choty f21v.4 chodaiin chol [(35, 7, 31, 30)] 2 1
+choty f28r.4  chtol [(35, 7, 31, 30)] 2 1
+choty f35r.1  char [(35, 7, 31, 30)] 2 1
+choty f35v.3 dchor chyty [(35, 7, 31, 30)] 2 1
+choty f56r.2 chykey shokaiin [(35, 41, 31, 30)] 1 1
+choty f79r.10 qoteery otechys [(35, 41, 31, 30)] 1 1
+choty f86v6.43 qokaiin ytaiin [(35, 41, 31, 30)] 1 2
+choty f106v.28 sheos qotaiin [(35, 41, 31, 30)] 1 2
+choty f114v.3 qotchedy ol [(35, 41, 31, 30)] 1 2
+choty f114v.39 okaiin odaiin [(35, 41, 31, 30)] 1 2
+3528 Counter({'sites': 433, 'evaluated': 433, 'right': 419, 'left': 381, 'blind': 363, 'right enough': 328, 'left enough': 276, 'singleton': 131, 'right unique': 86, 'left unique': 39})
+35272 Counter({'sites': 388, 'evaluated': 388, 'right': 376, 'left': 361, 'blind': 352, 'right enough': 321, 'left enough': 278, 'singleton': 123, 'right unique': 85, 'left unique': 36})

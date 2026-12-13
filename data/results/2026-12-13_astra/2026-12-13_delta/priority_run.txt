@@ -1,0 +1,44 @@
+nchc 157 154 80 0
+yram 13 13 13 12
+keeyrche 5 5 5 0
+f79r.3 ['f79r.40']
+f80r.36 ['f80r.12', 'f80r.20', 'f80r.21']
+f83r.5 ['f83r.39']
+f84r.43 ['f84r.25']
+f113v.5 ['f113v.20', 'f113v.31', 'f113v.34', 'f113v.39']
+3272
+nchc 6 [35] 144
+yram 8 [1, 52] 192
+keeyrche 6 [1] 144
+yar 24 [1, 18, 35, 52] 576
+yral 24 [1, 18, 35, 52] 576
+two orders [('yram', 0), ('keeyrche', 36)]
+dual residue 1 nchc 157 144
+single residue 1 nchc 157 6
+dual residue 1 yram 13 0
+single residue 1 yram 13 0
+remaining single orders by residue [24, 0, 6, 6, 2, 24, 6, 6, 24, 24, 8, 2, 24, 6, 5, 8, 0]
+3528
+nchc 6 [35] 144
+yram 8 [1, 52] 192
+keeyrche 6 [1] 144
+yar 24 [1, 18, 35, 52] 576
+yral 24 [1, 18, 35, 52] 576
+two orders [('yram', 0), ('keeyrche', 36)]
+dual residue 1 nchc 157 144
+single residue 1 nchc 157 6
+dual residue 1 yram 13 0
+single residue 1 yram 13 0
+remaining single orders by residue [24, 0, 6, 6, 2, 24, 6, 5, 24, 24, 8, 2, 24, 6, 5, 8, 2]
+35272
+nchc 6 [35] 144
+yram 6 [1] 144
+keeyrche 8 [1, 52] 192
+yar 24 [1, 18, 35, 52] 576
+yral 24 [1, 18, 35, 52] 576
+two orders [('yram', 0), ('keeyrche', 48)]
+dual residue 1 nchc 157 144
+single residue 1 nchc 157 6
+dual residue 1 yram 13 0
+single residue 1 yram 13 0
+remaining single orders by residue [6, 0, 6, 6, 0, 6, 6, 6, 24, 6, 8, 2, 24, 6, 2, 6, 4]

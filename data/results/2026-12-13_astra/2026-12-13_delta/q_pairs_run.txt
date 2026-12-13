@@ -1,0 +1,71 @@
+chars0 61 61 [45, 91, 25, 203] 29 8 1.35096e-07
+chars1 43 35 [19, 34, 3, 58] 14 2 6.16509e-05
+chars2 27 24 [16, 17, 1, 28] 13 0 0.000195312
+chars3 18 17 [12, 8, 1, 17] 11 0 0.000868056
+chars4 11 10 [9, 3, 1, 10] 8 0 0.00520833
+units0 61 61 [45, 91, 25, 203] 29 8 1.35096e-07
+units1 37 32 [16, 28, 2, 46] 14 1 0.000139853
+units2 19 18 [12, 11, 1, 20] 10 0 0.00173611
+units3 13 12 [9, 6, 1, 12] 8 0 0.00694444
+units4 6 6 [6, 1, 0, 6] 6 0 0.0208333
+whole0 40 40 [33, 45, 13, 82] 24 7 7.53662e-05
+whole2 17 16 [12, 8, 1, 16] 10 0 0.00130208
+space0 53 53 [43, 65, 25, 147] 28 8 1.40971e-06
+space2 20 19 [14, 9, 1, 19] 12 0 0.000325521
+interior0 40 40 [31, 44, 12, 101] 21 4 3.46721e-06
+interior2 13 12 [10, 5, 1, 12] 8 0 0.00390625
+third0 69 50 [38, 67, 15, 122] 26 5 5.30151e-06
+third2 8 8 [3, 7, 0, 8] 3 0 0.222222
+hand - 1 1 [1, 0, 0, 1] 1 0 0.5
+hand 1 8 8 [2, 6, 0, 10] 2 0 0.25
+hand 2 10 8 [7, 6, 1, 9] 5 0 0.0375
+hand 3 8 7 [6, 5, 0, 8] 5 0 0.0416667
+hand 4 0 0 [0, 0, 0, 0] 0 0 1
+hand 5 0 0 [0, 0, 0, 0] 0 0 1
+f76r ol f76r.36:cheol.alshy f76r.38:sheol.qokal
+f80r in f80r.18:sheol.qokai f80r.52:cheol.kain
+f82v in f82v.8:sheol.qotee f82v.15:cheol.tedyr
+f83v dy f83v.14:cheol.qokeo f83v.23:sheol.qokai
+f83v in f83v.15:cheol.sheyq f83v.17:sheol.qokea f83v.21:sheolkains f83v.21:sheol.olkee f83v.32:sheol.qoqok
+f86v6 ol f86v6.9:cheol.otara f86v6.41:sheol.qotai
+f89v1 ol f89v1.6:cheol.cthod f89v1.18:sheol.qokol
+f101v ol f101v.24:sheol.qokeo f101v.28:cheol.etche
+f103r ey f103r.42:sheol.cheol f103r.46:cheol.choro f103r.49:sheol.qokee
+f104v ol f104v.6:sheol.qokch f104v.14:cheolshedy f104v.27:sheol.sheol f104v.27:sheol.qokch
+f107v or f107v.28:cheol.lchee f107v.36:sheol.qokai
+f111v in f111v.16:sheol.qokai f111v.23:cheol.daiin
+f114v in f114v.33:sheol.qotee f114v.40:cheol.oteee
+f115r in f115r.15:cheol.lkara f115r.43:sheol.qotch
+3272 al [(119, 119), (78, 78)]
+3272 ar [(119, 119), (78, 78)]
+3272 dy [(119, 119), (78, 78)]
+3272 ey [(119, 119), (78, 78)]
+3272 in [(119, 119), (78, 78)]
+3272 ls [(83, 83), (62, 62)]
+3272 ol [(119, 119), (78, 78)]
+3272 or [(119, 119), (61, 61)]
+3272 1 {(True, True): 17}
+3272 3 {(True, True): 17}
+3272 6 {(True, True): 15, (False, False): 2}
+3528 al [(118, 118), (82, 82)]
+3528 ar [(118, 118), (82, 82)]
+3528 dy [(118, 118), (82, 82)]
+3528 ey [(118, 118), (82, 82)]
+3528 in [(118, 118), (82, 82)]
+3528 ls [(86, 86), (68, 68)]
+3528 ol [(118, 118), (82, 82)]
+3528 or [(118, 118), (63, 63)]
+3528 1 {(True, True): 17}
+3528 3 {(True, True): 17}
+3528 6 {(True, True): 15, (False, False): 2}
+35272 al [(91, 91), (63, 63)]
+35272 ar [(91, 91), (63, 63)]
+35272 dy [(91, 91), (63, 63)]
+35272 ey [(91, 91), (63, 63)]
+35272 in [(91, 91), (63, 63)]
+35272 ls [(91, 91), (39, 39)]
+35272 ol [(91, 91), (63, 63)]
+35272 or [(91, 91), (39, 39)]
+35272 1 {(True, True): 17}
+35272 3 {(True, True): 17}
+35272 6 {(True, True): 15, (False, False): 2}
