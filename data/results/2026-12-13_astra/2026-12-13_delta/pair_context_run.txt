@@ -1,0 +1,21 @@
+3272 qokal Counter({('qokal', 'qokar'): 146, (): 44, ('qokal',): 1})
+3272 qokar Counter({('qokal', 'qokar'): 121, (): 35, ('qokar',): 1})
+both neighbours individually possible 18192 Counter({('qokal', 'qokar'): 17282, (): 448, ('qokar',): 288, ('qokal',): 174})
+qokal miss 736 left 31 right 197
+previous [('s', 28), ('aiin', 26), ('qokeey', 24), ('cheey', 20), ('okeey', 17), ('qokaiin', 17), ('okaiin', 13), ('oteey', 10)] next [('chedy', 49), ('chey', 41), ('aiin', 36), ('qopchedy', 27), ('cheody', 20), ('cheo', 18), ('cheey', 18), ('qotchedy', 17)]
+qokar miss 622 left 31 right 197
+previous [('s', 35), ('cheey', 18), ('sheey', 17), ('chos', 10), ('chees', 8), ('aiin', 8), ('daiin', 7), ('qo', 7)] next [('qopchedy', 27), ('chey', 26), ('aiin', 18), ('qotchedy', 17), ('chedy', 16), ('qotchey', 13), ('qopchy', 12), ('cheo', 11)]
+3528 qokal Counter({('qokal', 'qokar'): 146, (): 44, ('qokal',): 1})
+3528 qokar Counter({('qokal', 'qokar'): 121, (): 35, ('qokar',): 1})
+both neighbours individually possible 18190 Counter({('qokal', 'qokar'): 17287, (): 455, ('qokar',): 289, ('qokal',): 159})
+qokal miss 744 left 39 right 199
+previous [('s', 29), ('aiin', 26), ('qokeey', 24), ('cheey', 20), ('okeey', 17), ('qokaiin', 17), ('okaiin', 13), ('oteey', 10)] next [('chedy', 53), ('chey', 41), ('aiin', 36), ('qopchedy', 27), ('cheody', 19), ('cheo', 18), ('qotchedy', 17), ('cheey', 16)]
+qokar miss 614 left 39 right 199
+previous [('s', 35), ('cheey', 18), ('sheey', 17), ('chos', 10), ('chees', 9), ('aiin', 9), ('daiin', 7), ('qo', 7)] next [('qopchedy', 27), ('chey', 23), ('aiin', 18), ('qotchedy', 17), ('qotchey', 13), ('chedy', 13), ('qopchy', 12), ('cheo', 11)]
+35272 qokal Counter({('qokal', 'qokar'): 147, (): 44})
+35272 qokar Counter({('qokal', 'qokar'): 122, (): 35})
+both neighbours individually possible 18225 Counter({('qokal', 'qokar'): 17639, (): 302, ('qokar',): 166, ('qokal',): 118})
+qokal miss 468 left 22 right 159
+previous [('aiin', 12), ('saiin', 11), ('otaiin', 11), ('qokaiin', 8), ('kaiin', 6), ('raiin', 6), ('cheey', 6), ('chedaiin', 6)] next [('aiin', 34), ('qopchedy', 27), ('qotchedy', 14), ('qopchy', 12), ('chedy', 12), ('chey', 11), ('qopchdy', 10), ('qotchey', 7)]
+qokar miss 420 left 22 right 159
+previous [('cheey', 17), ('aiin', 13), ('daiin', 7), ('otaiin', 7), ('qokaiin', 7), ('dam', 4), ('shee', 4), ('qokeedy', 4)] next [('qopchedy', 27), ('aiin', 15), ('qopchy', 12), ('qopchdy', 10), ('qopchey', 7), ('chey', 6), ('qokeey', 6), ('am', 5)]

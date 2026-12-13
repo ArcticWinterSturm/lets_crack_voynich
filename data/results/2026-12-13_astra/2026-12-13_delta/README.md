@@ -182,3 +182,7 @@ With the sheeal exemption, nine cases extend to the four fragments with ytas and
 rare.py checks the only two sheeal groups in this reading. Require their immediate neighbours to be writable and the same input for sheeal. Start f108v.40 at zero and the f82r.25 window at any reachable setting. Tables 3272, 3528 and 35272 respectively allow zero, two and one common inputs. This test is mechanical and does not enforce the Latin assignments.
 
 Run localize.py and rare.py with the environment above. See localize_run.txt and rare_run.txt.
+
+## Cross-page follow-up
+
+[Shared inputs, copy choices and one blank movement on f104r.17](SHARED.md) includes the complete repeated-group screen, matched context controls and absolute replay.

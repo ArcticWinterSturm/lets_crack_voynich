@@ -74,3 +74,13 @@ I tested those three settings for a shared Latin alphabet on f108v.40, f75r.38, 
 The first local problem is `sheeal` on f108v.40. Splitting its input into two Latin words lets eight candidates cover three fragments and the beginning of f86v3.3. None finishes that fourth fragment. Letting the group stand for an unknown word permits some four-fragment matches, but none extends to f77r.29.
 
 The same group appears between qoesedy and sheedy on f82r.25. If it must encode the same letters at both sites, table 3272 loses all paths. Tables 3528 and 35272 retain two and one possible input sequences respectively. [Details and assumptions](../../data/results/2026-12-13_astra/2026-12-13_delta/README.md#where-the-folded-dictionary-fails).
+
+## When two locally good inputs meet
+
+I checked all 2,231 repeated spellings. For each occurrence I let the previous and following groups use any legal inputs. A site with an unreadable neighbour cannot tell us whether two copies share an input. After excluding such failures and other impossible windows, 35 spellings have the same unique sequence across the three rules. Nineteen have at least ten eligible sites per rule. These are local results. Two assignments that each work on a passage can fail together.
+
+The clearest case is [f104r.17](https://simoneresearch.com/research/voynich/explorer/f104r/). Even if I leave out f104r and f86v3 when choosing the inputs, the remaining occurrences constrain qotey and qokar enough that the wheel can write `qotey qokar ch` but cannot add the next e. All three transcriptions agree here.
+
+A single movement across two empty slots can get past this point. From (0,52,52), take 37 31 11 30 for qotey. Then take 24. It reads nothing on outer slot 40 or inner slot 65, but changes the pointers. Now 38 23 1 gives qokar and 35 26 13 17 gives chedy. The same central sequence works under all three rules. [Complete replays](../../data/results/2026-12-13_astra/2026-12-13_delta/replay104_run.txt) start from reachable settings and choose the other groups freely.
+
+This does not make 24 a universal space. For table 3528, only five of 52 conflicting windows can be repaired by that step. Two other steps work in sixteen windows each. A predictive account would need to decide when to make an empty move before seeing the desired continuation. [Counts, controls and tests](../../data/results/2026-12-13_astra/2026-12-13_delta/SHARED.md).

@@ -1,0 +1,22 @@
+3272 qotey 19 [(3, 14, 11, 13)]
+3272 qokar 119 [(4, 6, 1), (4, 7)]
+3272 qokal 141 [(4, 6, 9)]
+3272 yteey 17 [(13, 14, 11, 11, 13)]
+['qotey', 'qokar'] ((3, 14, 11, 13), (4, 6, 1)) 68 1 [True, True, True, False, False, False] 0
+['qotey', 'qokar'] ((3, 14, 11, 13), (4, 7)) 68 1 [True, True, True, False, False, False] 0
+['qokal', 'yteey', 'qokar'] ((4, 6, 9), (13, 14, 11, 11, 13), (4, 6, 1)) 2 0 [False, False, False] 0
+['qokal', 'yteey', 'qokar'] ((4, 6, 9), (13, 14, 11, 11, 13), (4, 7)) 2 0 [False, False, False] 0
+3528 qotey 19 [(3, 14, 11, 13)]
+3528 qokar 119 [(4, 6, 1), (4, 7)]
+3528 qokal 141 [(4, 6, 9)]
+3528 yteey 17 [(13, 14, 11, 11, 13)]
+['qotey', 'qokar'] ((3, 14, 11, 13), (4, 6, 1)) 68 1 [True, True, True, False, False, False] 0
+['qotey', 'qokar'] ((3, 14, 11, 13), (4, 7)) 68 1 [True, True, True, False, False, False] 0
+['qokal', 'yteey', 'qokar'] ((4, 6, 9), (13, 14, 11, 11, 13), (4, 6, 1)) 2 0 [False, False, False] 0
+['qokal', 'yteey', 'qokar'] ((4, 6, 9), (13, 14, 11, 11, 13), (4, 7)) 2 0 [False, False, False] 0
+35272 qotey 19 [(3, 14, 11, 13)]
+35272 qokar 119 [(4, 6, 1)]
+35272 qokal 141 [(4, 6, 9)]
+35272 yteey 17 [(13, 14, 11, 11, 13)]
+['qotey', 'qokar'] ((3, 14, 11, 13), (4, 6, 1)) 68 1 [True, True, True, False, False, False] 0
+['qokal', 'yteey', 'qokar'] ((4, 6, 9), (13, 14, 11, 11, 13), (4, 6, 1)) 2 0 [False, False, False] 0

@@ -1,0 +1,80 @@
+# Can each repeating group have one input?
+
+**Verdict — no** for the three [retained rules](README.md#correction-after-comparing-transcriptions) under exact readings, local group boundaries and a nonempty output at every movement. A single genuine empty step repairs a specific conflict on f104r.17. A general rule for taking that step remains unknown.
+
+## Count the failures before intersecting
+
+Start with the unmodified canonical first reading, including dubious gaps, as in the offset search. There are 2,231 distinct repeated groups with 30,150 occurrences. At each occurrence ask for all paths writing the immediately preceding group, the target and the immediately following group. Start in any reachable setting. Complete a movement at each group boundary. A missing neighbour at a fragment edge imposes no constraint. Do not prescribe either neighbour's input.
+
+Exclude sites that fail this test before any equality is imposed. For each spelling with at least two eligible sites intersect the possible target sequences across sites. The first intersection uses movement residues modulo 17, the second requires exactly the same physical movements. Each site has its own setting. This is a local necessary condition for a common reading. The retained sites are a selected subset.
+
+| Table | No standalone path, types | Fewer than two eligible, additional types | Tested types | Common input | Unique common input | Common physical movements | Must vary copies |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 3272 | 426 | 322 | 1483 | 1268 | 142 | 1243 | 25 |
+| 3528 | 426 | 321 | 1484 | 1275 | 135 | 1251 | 24 |
+| 35272 | 421 | 329 | 1481 | 1222 | 133 | 1197 | 25 |
+
+For 3528 the occurrence counts are 4,119 with no standalone reading, 6,262 with an unreadable neighbour, 210 with incompatible neighbours and 19,559 eligible. Of these 19,284 belong to tested types. Even choosing the best common input independently for each such type leaves 628 occurrences uncovered. Only 610 types have every occurrence eligible and 594 of them have a common input. Among the 332 types with at least ten eligible sites, 180 have a common input. In particular chedy has 363 eligible sites and the best input fits 318.
+
+[Full counts](shared_run.txt). Columns of [shared_rows.txt](shared_rows.txt) are table, spelling, frequency, eligible frequency, number of page labels among eligible sites, common residue sequences, common physical sequences, best residue coverage, best physical coverage and lexicographically first common residue sequence or a dash. Counts include spelling matches across rather than within individual hands.
+
+## What survives all three rules?
+
+35 spellings have the same unique common input in each rule. Nineteen have at least ten eligible sites under each. Some routes can be written entirely on one inner ring, so these results can also reflect the available pieces. Examples from [copies_check_run.txt](copies_check_run.txt) follow.
+
+| Group | Common input | One physical sequence | Inner ring |
+|---|---|---|---|
+| qokal | 4 6 9 | 38 23 43 | 3 |
+| qokar | 4 6 1 | 38 23 1 | 3 |
+| qotaiin | 3 14 7 | 37 31 7 | 4 |
+| ytaiin | 13 14 7 | 30 31 7 | 4 |
+| ykeey | 13 0 11 11 13 | 30 17 11 11 30 | 4 |
+| yteey | 13 14 11 11 13 | 30 31 11 11 30 | 4 |
+
+For contrast, at table 3528 the unique input of choty is 1 7 14 13. Six eligible sites force movements 35 7 31 30, seven force 35 41 31 30 and ten allow both. The middle alternatives differ by 34 places. With the same table qokchy has two sites forcing the last movement 7, sixteen forcing 24 and 37 allowing both. Both spellings occur together on f7r.8. The window deeeese choty qokchy fails when both local assignments are imposed simultaneously.
+
+A folded Latin word for ykeey and one for yteey would need the same first and last letter and the same doubled letter, with distinct second letters. The only dictionary forms with this pattern are traat, eduue and iussi. No pair works. The inferred qokeeey sequence would require three consecutive identical letters. No such entry of the required pattern was found. These objections concern one dictionary word per group and an injective alphabet, not Latin in general.
+
+## Controls
+
+In [flanks.py](flanks.py) remove all spaces and look for the spelling even inside longer groups. Keep movement boundaries only around the target. Neighbouring context extends 3, 6 or 9 canonical characters in each direction, clipped at fragment edges. Allow incomplete movements at the two outer ends. Columns give table, spelling, flank length, all occurrences, eligible occurrences, original input coverage, number of common inputs and best coverage. At width 6 and table 3528 the ykeey input covers 65 of 65 eligible sites, but yteey covers 33 of 34. Exact uniqueness is conditional on segmentation.
+
+In [compare_context.py](compare_context.py) resample eligible left and right neighbours as pairs, without replacement within each page and fragment-edge class. Preserve the number of eligible sites by class. The pool includes the observed sites. For each of 199 draws repeat the intersection. Columns are table, spelling, eligible sites, sites in strata where the chosen input can fail, draws retaining it, draws uniquely retaining it, draws with any common input. At 3528 the observed ykeey input survives 157 draws and yteey survives 190. The qokal and qokar inputs survive only 8 and 6 respectively. These are exploratory controls on types selected for observed uniqueness. They are not calibrated significance tests. In a direct ending choice with the exact two routes, 146 of 147 eligible qokal contexts and 121 of 122 qokar contexts admit both endings. [Pair comparison](pair_context_run.txt).
+
+## Two simultaneous tests
+
+coexist.py checks each pair of assigned targets up to five positions apart, including the groups between them and one outer neighbour on each side when present. The same locus can contribute overlapping tests. Of 77 otherwise feasible pairs for the 19 types at 3528, 69 pass jointly, four fail even for at least one individual assignment in the longer context and four have individual but incompatible solutions. The last four involve just two loci. The [f86v3.34 readings](https://simoneresearch.com/research/voynich/explorer/f86v3/) differ on qokar versus qotar. check_pair.py records sensitivity to that substitution. At [f104r.17](https://simoneresearch.com/research/voynich/explorer/f104r/) all three transcriptions agree on qotey qokar chedy. I also checked the scan in the band around y = 1335.
+
+exclude.py removes both entire page labels from the assignment calculation. The three rules were selected earlier and remain fixed. On the other pages 19 eligible qotey sites force 3 14 11 13. Among 119 eligible qokar sites, tables 3272 and 3528 permit 4 6 1 or 4 7, while table 35272 permits only 4 6 1. In every case the joint path can continue with ch but cannot produce the next e. The test allows the last character of the prefix to fall inside an emission.
+
+## A movement through two actual gaps
+
+For this test alone permit one extra movement at a group boundary, only when both pieces are empty. It is not assigned a plaintext letter. At offset 52, starting from (0,52,52), the following movements work in all three rules.
+
+| Group | Physical movements | Pieces |
+|---|---|---|
+| qotey | 37 31 11 30 | qo t e y |
+| gap | 24 | empty |
+| qokar | 38 23 1 | qok a r |
+| chedy | 35 26 13 17 | ch e d y |
+
+Immediately after qotey the state is (0,41,25). Movement 24 selects ring 3 and spoke 65. The outer slot 40 and inner slot 65 are both empty. The new state is (65,41,49). At 3272 and 3528 this is the only one-blank boundary repair for the 4 6 1 reading of qokar. At 35272 other steps can work too. [Absolute replay](replay104_run.txt) includes the rest of the line with freely chosen surrounding inputs. Each table needs a reachable initial setting. None can start ykeeshedy from alignment. The example seed establishes a setting and is not part of the text.
+
+The step is not a universal repair. In 52 distinct locus and window conflicts at table 3528, 39 permit some single blank step. Only five permit 24, compared with sixteen each for 33 and 66. In [before.py](before.py) require an actual preceding group, keep only the target's movements fixed and let the neighbours vary. At 3528 all 112 eligible one-neighbour qokar contexts work without a blank and 105 also allow 24. With up to three neighbouring groups on each side, 69 of 71 work without a blank, 61 allow 24 and it rescues one. This test relaxes the qotey input. Feasibility alone gives no rule for when to insert a blank.
+
+## Reproduction
+
+Use the environment in [the main experiment](README.md). Run from data/. The scripts print to standard output except for the explicit table path passed to shared.py.
+
+~~~sh
+T=$(mktemp -d)
+python3 "$D/shared.py" "$T/rows" 3272 3528 35272
+for name in stable copies_check compare_context flanks coexist silent blank_counts
+do
+    python3 "$D/$name.py" "$T/rows"
+done
+for name in pair_context check_pair exclude before replay104 test_shared
+do
+    python3 "$D/$name.py"
+done
+~~~
