@@ -1,0 +1,32 @@
+escape 0.1 symbols 138577
+free-32 physical top 52 8 3 47 value -3.736564 at 52 -3.736564 rank 1 positive 0
+free-32 reset top 52 3 47 21 value -3.679017 at 52 -3.679017 rank 1 positive 0
+free-32 advantage top 8 52 47 43 value -0.046047 at 52 -0.057547 rank 2 positive 0
+pairs-free physical top 3 8 52 21 value -3.769658 at 52 -3.772591 rank 3 positive 0
+pairs-free reset top 3 52 21 8 value -3.706881 at 52 -3.708752 rank 2 positive 0
+pairs-free advantage top 8 43 21 3 value -0.048677 at 52 -0.063839 rank 8 positive 0
+shuffle-free physical top 59 52 32 43 value -4.935603 at 52 -4.946703 rank 2 positive 0
+shuffle-free reset top 59 52 32 43 value -4.914541 at 52 -4.925503 rank 2 positive 0
+shuffle-free advantage top 13 15 59 21 value -0.01982 at 52 -0.0212 rank 5 positive 0
+real minus paired physical top 41 25 47 32 value 0.046925 at 52 0.036027 rank 11 positive 68
+real minus paired reset top 25 46 41 47 value 0.042183 at 52 0.029735 rank 13 positive 68
+real minus paired advantage top 15 49 32 41 value 0.016387 at 52 0.006293 rank 15 positive 51
+real minus shuffle physical top 3 12 5 47 value 1.271924 at 52 1.210139 rank 17 positive 68
+real minus shuffle reset top 5 3 12 44 value 1.314132 at 52 1.246485 rank 31 positive 68
+real minus shuffle advantage top 8 61 43 47 value -0.02197 at 52 -0.036346 rank 5 positive 0
+escape 0.45 symbols 138577
+free-32 physical top 8 4 3 47 value -3.523488 at 52 -3.529714 rank 5 positive 0
+free-32 reset top 3 4 53 8 value -3.508433 at 52 -3.512308 rank 6 positive 0
+free-32 advantage top 8 44 61 49 value -0.011797 at 52 -0.017406 rank 8 positive 0
+pairs-free physical top 8 3 4 21 value -3.551278 at 52 -3.564504 rank 7 positive 0
+pairs-free reset top 3 8 21 4 value -3.537562 at 52 -3.546362 rank 7 positive 0
+pairs-free advantage top 8 44 61 4 value -0.011904 at 52 -0.018142 rank 10 positive 0
+shuffle-free physical top 59 50 52 43 value -4.226765 at 52 -4.233677 rank 3 positive 0
+shuffle-free reset top 59 50 52 43 value -4.224826 at 52 -4.231433 rank 3 positive 0
+shuffle-free advantage top 44 13 21 3 value -0.001289 at 52 -0.002244 rank 30 positive 0
+real minus paired physical top 25 46 47 41 value 0.042937 at 52 0.034789 rank 12 positive 68
+real minus paired reset top 25 46 9 47 value 0.044146 at 52 0.034054 rank 10 positive 68
+real minus paired advantage top 15 49 32 47 value 0.005792 at 52 0.000736 rank 17 positive 26
+real minus shuffle physical top 44 5 4 53 value 0.731769 at 52 0.703963 rank 14 positive 68
+real minus shuffle reset top 5 44 53 12 value 0.746631 at 52 0.719125 rank 18 positive 68
+real minus shuffle advantage top 8 61 44 49 value -0.00987 at 52 -0.015162 rank 9 positive 0

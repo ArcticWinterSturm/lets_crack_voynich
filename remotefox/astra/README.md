@@ -112,3 +112,7 @@ On continuous Latin encoded by a selected wheel, a blind reader recovers all 17 
 ## A letter on a fixed spoke
 
 Under the alternative where the input is the absolute position modulo 17, the reader recovers the cyclic alphabet on all three hidden Latin examples. One repeated manuscript key permits 119 strings for qokeedy repeated three times. None is a word in the Latin list. [How adjacent differences remove the unknown rotation](../../data/results/2026-12-13_astra/2026-12-13_delta/FIXED.md).
+
+## The line opening and the 68 possible settings
+
+The simulations recover all three planted offsets. If the first glyph selects a setting for the line, the reader matches two initials to their distant blocks on more than 99% of simulated pairs. On the manuscript it gets about half. [Offset scan, line pairs and controls](../../data/results/2026-12-13_astra/2026-12-13_delta/SCAN.md).
