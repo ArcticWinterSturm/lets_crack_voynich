@@ -100,3 +100,7 @@ If ain, aiin and aiiin are forms of one unit, the three wheel models cannot reco
 ## The absolute orientation
 
 Three movements writing ytaiin add to 68 and can restore all three pointers. On f86v5.6 the count of i strokes depends on the transcription. On f86v6.22 the readings agree and the prediction depends on the table and the length of the flank. [Orbit, alternative paths and limits](../../data/results/2026-12-13_astra/2026-12-13_delta/RETURN.md).
+
+## Keeping or forgetting the pointer positions
+
+With independent input weights the three tables predict other folios better when the positions are forgotten after every move. On a simulated manuscript generated with physical feedback the test prefers retaining them. [Exact path probabilities and controls](../../data/results/2026-12-13_astra/2026-12-13_delta/FLOW.md).
