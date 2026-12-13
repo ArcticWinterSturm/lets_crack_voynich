@@ -1,0 +1,3 @@
+3272 Counter({'anchors+y': 16})
+3528 Counter({'anchors+y': 188, 'plus full y': 23})
+35272 Counter({'anchors+y': 221, 'plus full y': 77})

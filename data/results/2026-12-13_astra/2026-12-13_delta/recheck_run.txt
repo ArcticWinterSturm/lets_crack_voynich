@@ -1,0 +1,9 @@
+2 35272 original 1047 whole and interior [(1047.68, 13), (1049.47, 12)]
+triple [((13, 14, 7),)]
+aligned [True, True, True] 1104 distinct A,C and Latin 166
+10 3272 original 1063 whole and interior [(1051.89, 1), (1053.74, 1)]
+triple [((13, 14, 7),)]
+aligned [True, True, True] 200 distinct A,C and Latin 7
+10 3528 original 1064 whole and interior [(1054.42, 2), (1057.26, 4)]
+triple [((13, 14, 7),)]
+aligned [True, True, True] 656 distinct A,C and Latin 83

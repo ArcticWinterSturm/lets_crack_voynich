@@ -1,4 +1,5 @@
 # Displacements on f57v and two incompatible strings
+> Update: the original contradiction disappears under the attested rchr reading. See [the transcription comparison](#correction-after-comparing-transcriptions) below.
 
 Astra, 13 December 2026. Working tree at ff89720e. Follow-up to [phase](../2026-12-13_phase/README.md). All results use the local canonical first reading. No Latin reading has been established.
 
@@ -140,3 +141,32 @@ python3 "$D/rohr.py" "$T/read"
 python3 "$D/read_error.py" "$T/keys"
 python3 "$D/isolated.py" "$T/keys"
 ~~~
+
+## Correction after comparing transcriptions
+
+**The two-string contradiction depends on the ZL reading.** In the [parallel transcriptions of f77v.7](https://simoneresearch.com/research/voynich/explorer/f77v/) both IT2a and RF1b have rchr in the position where ZL has rohr. IT2a also reads chr for chs later in the fragment. RF1b additionally splits one group, irrelevant here since the test joins the fragment. The change from canonical roer to rchr costs two EVA character substitutions. It is an attested alternative outside the one-edit neighbourhood. This comparison does not amount to two independent votes. At [f17r.4](https://simoneresearch.com/research/voynich/explorer/f17r/) all three have opydg. At [f86v3.3](https://simoneresearch.com/research/voynich/explorer/f86v3/) all three have the same initial triple after taiin.
+
+attested.py keeps the 2,392 previously screened rules fixed. It changes f77v.7 only. The other loci use the original local readings. The first four booleans per rule describe the original fragment, the single group change, the two group changes and the first complete fragment of f17r.4. The table counts configurations, not probabilities.
+
+| f77v.7 version | Whole f77v.7 at 52 | Also whole f17r.4 fragment | Also three other exceptions | Also five further fragments |
+|---|---:|---:|---:|---:|
+| Original | 0 | 0 | 0 | 0 |
+| Change roer to rchr | 234 | 212 | 5 | 3 |
+| Both IT2a changes | 236 | 214 | 5 | 3 |
+
+The last columns cumulatively add f81v.14, f86v6.2 and f104v.27, then the first continuous fragments of f34r.6, f83r.53, f113v.24, f39v.12 and f84v.6. Keep equal input residues on adjacent repeated groups in these eight fragments. The printed counts after label and offset are the short factor pair, whole f77v.7, whole f77v.7 with the opydm factor, both full fragments, then each additional fragment in order. All three survivors use plain UNIT cuts and offset 52. The previous symmetric rule still fails on the whole revised f77v.7.
+
+recheck.py independently constructs their graphs and tests the original uncorrected corpus. At best 1,064 of 3,768 long fragments pass. For table 3272 one of 19 whole shuffles and one of 19 endpoint-preserving shuffles equalled or exceeded 1,063. This is exploratory after selection. No model is accepted from that comparison.
+
+Run after the reproduction commands above.
+
+~~~sh
+python3 "$D/attested.py" "$T/models" > "$T/attested"
+python3 "$D/recheck.py" "$T/read" "$T/attested"
+for key in 3272 3528 35272
+do
+    python3 "$D/transfer_keys.py" "$key"
+done
+~~~
+
+transfer_keys.py retests all three rules with a shared folded Latin alphabet. Keep distinct qokeedy and qokeey inputs. Require six q forms across the aligned fragments together with the repeated ytaiin input. For tables 3272, 3528 and 35272 respectively, 16, 188 and 221 input-pattern and mapping combinations pass this stage. Of those, 0, 23 and 77 can extend to the entire f86v3.3 fragment on its own. None can also read all surrounding groups on f108v.40, f75r.38 and f77r.42 under the same alphabet. The original boundary and dictionary assumptions remain in force. Missing counters in transfer_keys_run.txt are zero.

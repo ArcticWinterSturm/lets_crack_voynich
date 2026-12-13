@@ -1,0 +1,16 @@
+True free [False, True, True, True]
+True symmetric [False, False, False, True]
+False free [False, True, True, True]
+False symmetric [False, False, False, True]
+pass rchr 0 52 2 35272
+pass IT2a 0 52 2 35272
+pass rchr 0 52 10 3272
+pass rchr 0 52 10 3528
+pass IT2a 0 52 10 3272
+pass IT2a 0 52 10 3528
+ZL 15 0 420 0 0 0 0 0 0 0 0 0 0
+ZL 52 0 0 0 0 0 0 0 0 0 0 0 0
+rchr 15 0 0 0 0 0 0 0 0 0 0 0 0
+rchr 52 1812 234 216 212 57 11 5 3 3 3 3 3
+IT2a 15 0 0 0 0 0 0 0 0 0 0 0 0
+IT2a 52 1812 236 218 214 57 11 5 3 3 3 3 3

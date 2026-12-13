@@ -19,7 +19,8 @@ LINES = ["f108v.40", "f75r.38", "f77r.42"]
 
 
 class Mirror:
-    def __init__(self, runs=True):
+    def __init__(self, runs=True, select=disc):
+        self.select = select
         self.rings = layout(Discs.drawn(), cut.UNIT, runs)
         self.edges = defaultdict(list)
         self.walk = lru_cache(12000)(self.walk)
@@ -40,7 +41,7 @@ class Mirror:
     def step(self, state, d):
         a, b, l = state
         p = (l - 52 + d) % 68
-        k = disc(d)
+        k = self.select(d)
         h = self.rings[1][(p - l) % 68][0]
         w = h + self.rings[k][(p - (a if k == 3 else b)) % 68][int(bool(h))]
         return (p if k == 3 else a, p if k == 4 else b, (p + 52) % 68), w

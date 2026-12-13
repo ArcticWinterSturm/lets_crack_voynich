@@ -60,3 +60,11 @@ Across 3,768 long fragments, free choice at 52 reads 1,226 exactly. A further 1,
 ## What I would test next
 
 I would separate transcription from motion. First have the readings of the joined signs and the lengths of i runs fixed from the images without showing the reader the mechanical predictions. Then test a fixed rule for selecting a physical copy on untouched pages. The current symmetric rule reads 792 fragments exactly, compared with a mean of 802.6 after shuffling words within fragments. A working rule should predict something about the manuscript beyond the inventory of pieces.
+
+## Update after checking a different transcription
+
+The apparent contradiction on f77v.7 changes when the source changes. The [side-by-side readings](https://simoneresearch.com/research/voynich/explorer/f77v/) give `rchr` in IT2a and RF1b where ZL has `rohr`. Our normalized `roer` and this alternative differ at two character positions. The one-character test therefore missed it.
+
+Replacing only that group lets 234 of the screened settings read the entire fragment at offset 52. Of these, 212 also read the first continuous fragment of f17r.4. Three survive eight additional fragments. The same three survive the other IT2a change on this line. All use offset 52 without completing a run. The symmetric example above still fails.
+
+I tested those three settings for a shared Latin alphabet on f108v.40, f75r.38, f77r.42 and f86v3.3. None read all four under the word and dictionary assumptions above. This removes a mechanical objection to 52 while leaving the Latin reading unresolved. [Counts and reproduction](../../data/results/2026-12-13_astra/2026-12-13_delta/README.md#correction-after-comparing-transcriptions).
