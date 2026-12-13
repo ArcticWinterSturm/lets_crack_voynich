@@ -88,3 +88,7 @@ This does not make 24 a universal space. For table 3528, only five of 52 conflic
 ## Where the wheel has to change copies
 
 The joined string qokeeyrchedy occurs on f79r.3 and f83r.5. Under each of the three retained tables, every local path writes r with movement 1 and ch with movement 35. These movements encode the same input twice. All four copies are available at both decisions, and the same ring has just moved. A fixed preference order cannot explain the switch. The complete lines fail under these tables, so the result is local. A similar string on f113v.5 has a different reading in IT2a. [Paths, transcription checks and attempted Latin readings](../../data/results/2026-12-13_astra/2026-12-13_delta/FORECAST.md).
+
+## If a setting sign shares the first letter
+
+A separate d followed by daiin could be written with one d. The continuation test from zero gives little support for requiring it. In 612 occurrences of the bare groups ain, aiin and aiiin, none begins a line of ZL paragraph text. The shorter ending ain is more often followed by a than aiin in matched contexts. [Counts, scans checked and the half-turn correction](../../data/results/2026-12-13_astra/2026-12-13_delta/INITIAL.md).

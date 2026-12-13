@@ -190,3 +190,5 @@ Run localize.py and rare.py with the environment above. See localize_run.txt and
 ## Choosing among the four physical copies
 
 [Two consecutive inputs and a compulsory change of copy](FORECAST.md) covers the local doublet in qokeeyrchedy, a related loop, alternative transcriptions, the Latin check and the limits of uniform or fixed-order selection.
+
+[Initial markers and the number of strokes](INITIAL.md) tests a shared initial d, separates an extra r from the proposed doublet and checks a compulsory half-turn.

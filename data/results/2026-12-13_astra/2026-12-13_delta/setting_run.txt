@@ -1,0 +1,73 @@
+Counter({'daiin': 159, 'dain': 49, 'ydaiin': 8, 'pdaiin': 2, 'daiiin': 2, 'ddor': 1})
+3272
+[(('aiin', '', 'aiin'), 95), (('daiin', '', 'daiin'), 16), (('daiin', 'd', 'aiin'), 28), (('ddaiin', 'd', 'daiin'), 18), (('ddaiin', 'dd', 'aiin'), 4)]
+components (16,) [('d', 'aiin')]
+components (46,) [('d', 'aiin')]
+components (42, 13) [('d', ''), ('d', 'od')]
+components (21, 34) [('p', ''), ('d', 'aiin')]
+literal [((16,), (36, 52)), ((42, 17), (17, 1)), ((46,), (6, 52))]
+collision [((4, 18, 7), (25, 9)), ((13, 7, 7), (14, 66)), ((13, 12, 33), (33, 17)), ((13, 16, 30), (30, 14)), ((13, 18, 7), (25, 9)), ((24, 18, 7), (25, 9)), ((34, 18, 7), (25, 9)), ((42, 18, 7), (25, 9))]
+p+daiin [((21, 8, 66), (66, 50)), ((21, 8, 67), (67, 51)), ((21, 18, 7), (62, 46)), ((21, 34), (34, 52))]
+1 [34, 0, 84, 41] []
+2 [27, 1, 67, 61] [('f90v1.8', 'okeeey')]
+None [10, 0, 25, 124] []
+f66r.50 [((21, 8, 66), True, False), ((21, 8, 67), True, False), ((21, 18, 7), True, False), ((21, 34), True, False)]
+f86v5.7 [((21, 8, 66), True, False), ((21, 8, 67), True, False), ((21, 18, 7), True, False), ((21, 34), False, False)]
+ydaiin 0
+dain 0
+daiiin 0
+ddor 70
+chedy no r, extra r, common physical 84 7 0 inputs 81 7 0
+qokeeyrchedy opposite rule 0
+qokeeychedy opposite rule 6
+cheey no r, extra r, common physical 13 1 0 inputs 13 1 0
+qokeeyrcheey opposite rule 0
+qokeeycheey opposite rule 0
+3528
+[(('aiin', '', 'aiin'), 95), (('daiin', '', 'daiin'), 16), (('daiin', 'd', 'aiin'), 24), (('ddaiin', 'd', 'daiin'), 12), (('ddaiin', 'dd', 'aiin'), 4)]
+components (16,) [('d', 'aiin')]
+components (46,) [('d', 'aiin')]
+components (42, 13) [('d', ''), ('d', 'aiin')]
+components (21, 34) [('p', ''), ('d', 'aiin')]
+literal [((16,), (36, 52)), ((42, 4), (64, 52)), ((42, 7), (65, 49)), ((46,), (6, 52))]
+collision [((4, 18, 7), (25, 9)), ((13, 7, 7), (14, 66)), ((13, 8, 7), (15, 67)), ((13, 12, 33), (33, 17)), ((13, 16, 30), (30, 14)), ((13, 18, 7), (25, 9)), ((24, 18, 7), (25, 9)), ((24, 42, 7), (49, 33)), ((34, 8, 7), (15, 67)), ((34, 18, 7), (25, 9)), ((42, 8, 7), (5, 57)), ((42, 13), (55, 52)), ((42, 18, 7), (15, 67))]
+p+daiin [((21, 8, 7), (52, 36)), ((21, 18, 7), (62, 46)), ((21, 34), (34, 52))]
+1 [1, 0, 124, 34] []
+2 [2, 0, 98, 56] []
+None [3, 0, 34, 122] []
+f66r.50 [((21, 8, 7), True, False), ((21, 18, 7), True, False), ((21, 34), True, False)]
+f86v5.7 [((21, 8, 7), True, False), ((21, 18, 7), True, False), ((21, 34), False, False)]
+ydaiin 0
+dain 0
+daiiin 0
+ddor 94
+chedy no r, extra r, common physical 82 5 0 inputs 78 5 0
+qokeeyrchedy opposite rule 0
+qokeeychedy opposite rule 6
+cheey no r, extra r, common physical 13 1 0 inputs 13 1 0
+qokeeyrcheey opposite rule 0
+qokeeycheey opposite rule 0
+35272
+[(('aiin', '', 'aiin'), 96), (('daiin', '', 'daiin'), 14), (('daiin', 'd', 'aiin'), 24), (('ddaiin', 'd', 'daiin'), 12), (('ddaiin', 'dd', 'aiin'), 4)]
+components (16,) [('d', 'aiin')]
+components (46,) [('d', 'aiin')]
+components (42, 13) [('d', ''), ('d', 'aiin')]
+components (21, 34) [('p', ''), ('d', 'aiin')]
+literal [((16,), (36, 52)), ((42, 4), (64, 52)), ((42, 7), (65, 49)), ((46,), (6, 52))]
+collision [((4, 18, 7), (25, 9)), ((13, 7, 7), (14, 66)), ((13, 8, 7), (15, 67)), ((13, 12, 33), (33, 17)), ((13, 16, 30), (30, 14)), ((13, 18, 7), (25, 9)), ((24, 18, 7), (25, 9)), ((24, 42, 7), (49, 33)), ((34, 8, 7), (15, 67)), ((34, 18, 7), (25, 9)), ((34, 27, 7), (34, 18)), ((34, 27, 35), (33, 52)), ((42, 8, 7), (5, 57)), ((42, 13), (55, 52)), ((42, 18, 7), (15, 67))]
+p+daiin [((21, 8, 7), (52, 36)), ((21, 18, 7), (62, 46)), ((21, 34), (34, 52))]
+1 [1, 1, 124, 33] [('f99r.43', 'cheeokeey')]
+2 [2, 2, 97, 55] [('f85r2.9', 'qotaiin'), ('f112v.17', 'chear')]
+None [2, 2, 34, 121] [('f104v.44', 'y'), ('f116r.38', 'qokeey')]
+f66r.50 [((21, 8, 7), True, False), ((21, 18, 7), True, False), ((21, 34), True, False)]
+f86v5.7 [((21, 8, 7), True, False), ((21, 18, 7), True, False), ((21, 34), False, False)]
+ydaiin 0
+dain 0
+daiiin 0
+ddor 98
+chedy no r, extra r, common physical 71 37 0 inputs 70 37 0
+qokeeyrchedy opposite rule 49
+qokeeychedy opposite rule 42
+cheey no r, extra r, common physical 16 25 0 inputs 16 25 0
+qokeeyrcheey opposite rule 21
+qokeeycheey opposite rule 0
