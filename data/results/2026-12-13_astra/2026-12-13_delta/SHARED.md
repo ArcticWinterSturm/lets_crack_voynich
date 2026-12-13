@@ -104,3 +104,19 @@ python3 "$D/bench.py"
 python3 "$D/bench_lines.py" "$T/read"
 python3 "$D/bench_controls.py" "$T/read"
 ~~~
+
+## Does the marker choose a ring and a direction?
+
+**Verdict — no** for the first available empty movement. Give each of ckh, cth, cph and cfh a different combination of ring 3 or 4 and clockwise or anticlockwise travel. Test all 24 assignments. Search one through 67 places from the selected inner pointer or the last spoke. A candidate step must read two empty pieces. In the restricted version keep only positions assigned to that ring by the original rule. In the override version the marker selects the ring directly. Ordinary movements remain unchanged.
+
+Fit the assignment maximizing the number of complete fragments on one half of the pages and evaluate on the other half. Swap halves and sum. Ties use the first permutation in lexicographic order. A second fit uses one action for every shape. In 999 controls randomly reassign marker shapes within each page without changing marker locations or page totals. Repeat the full fitting procedure in each draw.
+
+| Table | Idle marker | From pointer | From pointer with override | From last spoke | From last spoke with override |
+|---|---:|---:|---:|---:|---:|
+| 3272 | 770 | 753 | 763 | 745 | 749 |
+| 3528 | 777 | 757 | 767 | 749 | 763 |
+| 35272 | 778 | 751 | 755 | 755 | 749 |
+
+Every version loses fragments against its own idle baseline. The closest is seven below. In 640 of 999 draws the best difference across the same twelve variants equalled or exceeded that. The direction assignments learned in the two halves differed for every variant. This is a feasibility test. A movement that changes the distribution of readings without changing their feasibility could escape it.
+
+Run directions.py with the compiled read binary as its first argument. In directions_run.txt the Boolean denotes override. Training winners are in marker order ckh, cth, cph, cfh. Codes 0 and 1 choose ring 3, 2 and 3 ring 4, even clockwise and odd anticlockwise. test_directions.py checks the packed texts and the restricted search against absolute wheel moves.

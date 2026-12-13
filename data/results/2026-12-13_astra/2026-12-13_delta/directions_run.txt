@@ -1,0 +1,16 @@
+3272 idle 770
+3272 pointer False held 753 single 764 train winners [(2, 3, 0, 1), (2, 0, 3, 1)] null mean 757.7 at least 824
+3272 pointer True held 763 single 767 train winners [(2, 3, 0, 1), (2, 1, 3, 0)] null mean 761.01 at least 409
+3272 last False held 745 single 755 train winners [(3, 2, 0, 1), (2, 0, 3, 1)] null mean 750.84 at least 842
+3272 last True held 749 single 762 train winners [(3, 2, 0, 1), (0, 1, 3, 2)] null mean 754.52 at least 842
+3528 idle 777
+3528 pointer False held 757 single 767 train winners [(3, 2, 0, 1), (2, 0, 3, 1)] null mean 763.51 at least 888
+3528 pointer True held 767 single 773 train winners [(3, 2, 1, 0), (2, 1, 3, 0)] null mean 768.87 at least 688
+3528 last False held 749 single 748 train winners [(3, 2, 0, 1), (2, 0, 3, 1)] null mean 755.44 at least 875
+3528 last True held 763 single 752 train winners [(3, 2, 0, 1), (3, 1, 0, 2)] null mean 760.13 at least 326
+35272 idle 778
+35272 pointer False held 751 single 762 train winners [(3, 2, 0, 1), (2, 1, 3, 0)] null mean 755.12 at least 795
+35272 pointer True held 755 single 764 train winners [(3, 2, 1, 0), (2, 1, 0, 3)] null mean 758.05 at least 788
+35272 last False held 755 single 757 train winners [(2, 3, 1, 0), (2, 0, 3, 1)] null mean 754.46 at least 494
+35272 last True held 749 single 760 train winners [(2, 3, 0, 1), (3, 1, 0, 2)] null mean 750.86 at least 686
+best gain over idle -7 refit draws at least as high 640
