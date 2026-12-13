@@ -1,0 +1,52 @@
+52 unit False qekaiin 47 3 0 [(((2, 17),), 46), (((1, 17),), 1)]
+relative input [(0, 0, 7), (0, 11, 11, 1), (0, 11, 11, 9)]
+example ((25, 52), ((36, 'qe', 4), (53, 'k', 4), (60, 'aiin', 4)))
+52 unit False qokaiin 1071 62 619 [((), 619), (((2, 17),), 316), (((1, 17),), 112), (((1, 0), (2, 17)), 23)]
+example ((22, 6), ((60, 'qokaiin', 3),))
+52 unit False qekain 0 0 0 []
+relative input []
+52 unit False qekaiiin 0 0 0 []
+relative input []
+52 unit True qekaiin 47 3 0 [(((2, 17),), 46), (((1, 17),), 1)]
+relative input [(0, 0, 7), (0, 11, 11, 1), (0, 11, 11, 9)]
+example ((25, 52), ((36, 'qe', 4), (53, 'k', 4), (60, 'aiin', 4)))
+52 unit True qokaiin 1071 62 619 [((), 619), (((2, 17),), 316), (((1, 17),), 112), (((1, 0), (2, 17)), 23)]
+example ((22, 6), ((60, 'qokaiin', 3),))
+52 unit True qekain 0 0 0 []
+relative input []
+52 unit True qekaiiin 0 0 0 []
+relative input []
+52 sign True qekaiin 0 0 0 []
+relative input []
+example None
+52 sign True qokaiin 62 7 34 [((), 34), (((2, 17),), 22), (((1, 17),), 6)]
+relative input [(0, 0, 6), (0, 0, 7), (0, 5, 0), (0, 6), (0, 7), (0, 8, 8, 14), (0, 12)]
+example ((3, 55), ((41, 'qok', 4), (31, 'aiin', 3)))
+52 sign True qekain 0 0 0 []
+relative input []
+52 sign True qekaiiin 0 0 0 []
+relative input []
+8 unit False qokeechy 44 2 0 [(((3, 51), (5, 34)), 22), (((3, 51),), 22)]
+relative input [(0, 7, 1, 1, 15, 14), (0, 7, 1, 1, 15, 15)]
+example ((1, 9), ((61, 'q', 3), (17, 'o', 4), (45, 'ke', 3), (28, 'e', 4), (8, 'ch', 3), (42, 'y', 4)))
+8 unit False qokeey 68 3 23 [(((4, 34),), 23), ((), 23), (((3, 51),), 22)]
+relative input [(0, 4, 9, 15, 15), (0, 4, 9, 15, 16), (0, 7, 1, 1, 8)]
+8 unit False qkeey 0 0 0 []
+relative input []
+example None
+8 unit True qokeechy 44 2 0 [(((3, 51), (5, 34)), 22), (((3, 51),), 22)]
+relative input [(0, 7, 1, 1, 15, 14), (0, 7, 1, 1, 15, 15)]
+example ((1, 9), ((61, 'q', 3), (17, 'o', 4), (45, 'ke', 3), (28, 'e', 4), (8, 'ch', 3), (42, 'y', 4)))
+8 unit True qokeey 68 3 23 [(((4, 34),), 23), ((), 23), (((3, 51),), 22)]
+relative input [(0, 4, 9, 15, 15), (0, 4, 9, 15, 16), (0, 7, 1, 1, 8)]
+8 unit True qkeey 0 0 0 []
+relative input []
+example None
+8 sign True qokeechy 44 2 0 [(((3, 51), (5, 34)), 22), (((3, 51),), 22)]
+relative input [(0, 7, 1, 1, 15, 14), (0, 7, 1, 1, 15, 15)]
+example ((1, 9), ((61, 'q', 3), (17, 'o', 4), (45, 'ke', 3), (28, 'e', 4), (8, 'ch', 3), (42, 'y', 4)))
+8 sign True qokeey 68 3 23 [(((4, 34),), 23), ((), 23), (((3, 51),), 22)]
+relative input [(0, 4, 9, 15, 15), (0, 4, 9, 15, 16), (0, 7, 1, 1, 8)]
+8 sign True qkeey 0 0 0 []
+relative input []
+example None

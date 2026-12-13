@@ -1,0 +1,61 @@
+8 unit 1 1748 954 118 52 [('chokeey', 13), ('chkey', 8), ('okeechy', 7), ('qke', 7), ('qolkeey', 6), ('eekeey', 5)]
+8 unit 2 1553 792 113 48 [('chokeey', 13), ('chkey', 8), ('okeechy', 7), ('qke', 7), ('qolkeey', 6), ('eekeey', 5)]
+8 unit 4 865 581 39 24 [('qke', 7), ('qokeechy', 5), ('qkN', 3), ('eeeyke', 2), ('qyke', 2), ('lkeechey', 2)]
+previous 46 46
+8 unit 8 549 367 41 18 [('qolkeey', 6), ('eekeey', 5), ('chekeey', 5), ('eeeky', 4), ('qoekeey', 3), ('heetey', 3)]
+8 unit 7 686 440 35 20 [('qke', 7), ('qokeechy', 5), ('qkN', 3), ('eeeyke', 2), ('qyke', 2), ('lkeechey', 2)]
+8 runs 4 906 625 39 24 [('qke', 7), ('qokeechy', 5), ('qkN', 3), ('eeeyke', 2), ('qyke', 2), ('lkeechey', 2)]
+previous 46 46
+8 runs 7 717 471 36 21 [('qke', 7), ('qokeechy', 5), ('qkN', 3), ('eeeyke', 2), ('qyke', 2), ('lkeechey', 2)]
+8 sign 4 1241 873 46 29 [('qke', 7), ('qokeechy', 5), ('cheekN', 4), ('oekN', 2), ('eeeyke', 2), ('qyke', 2)]
+previous 46 46
+8 sign 7 934 639 35 22 [('qke', 7), ('qokeechy', 5), ('eeeyke', 2), ('qyke', 2), ('lkeechey', 2), ('chkcheean', 1)]
+8 zl 4 865 581 39 24 [('qke', 7), ('qokeechy', 5), ('qkN', 3), ('eeeyke', 2), ('qyke', 2), ('lkeechey', 2)]
+previous 46 46
+8 zl 7 686 440 35 20 [('qke', 7), ('qokeechy', 5), ('qkN', 3), ('eeeyke', 2), ('qyke', 2), ('lkeechey', 2)]
+15 unit 1 12 12 0 0 []
+15 unit 2 12 12 0 0 []
+15 unit 4 4 4 0 0 []
+15 unit 8 8 8 0 0 []
+15 unit 7 4 4 0 0 []
+32 unit 1 2 2 0 0 []
+32 unit 2 2 2 0 0 []
+32 unit 4 2 2 0 0 []
+32 unit 8 0 0 0 0 []
+32 unit 7 2 2 0 0 []
+52 unit 1 5 4 2 1 [('qekN', 2)]
+52 unit 2 0 0 0 0 []
+52 unit 4 5 4 2 1 [('qekN', 2)]
+52 unit 8 5 4 2 1 [('qekN', 2)]
+52 unit 7 0 0 0 0 []
+forced +51, internal, common 30 17
+f41v.2 qofcheepy qofcheepy
+f67r2.73 qeyke qeykeey
+f86v6.33 eeeyke okeeeykeey
+f90v2.8 qke qkeody
+f90v1.10 qke qkeey
+f93r.1 chkshee oepchksheey
+f93v.7 qkchee qkcheey
+f96v.5 eeeyke eeeykey
+f99v.11 qke qkeoldy
+f99v.23 qokeecho qokeechom
+f100r.25 qke qkeeody
+f101r.1 qke qkeey
+f101r.10 qyke qykeeol
+f101v.20 qyke qykeod
+f102r2.10 qke qkeeey
+f102r2.19 qke qkeody
+f103r.14 qokeechy qokeechy
+f104r.14 lkeechey olkeechey
+f104v.28 qokeechy qokeechy
+f104v.37 efchee shoefcheey
+f105r.19 okeeyte okeeyteedy
+f106r.5 qokeechy qokeechy
+f106r.42 okeeched okeechedy
+f111r.30 qokeechy qokeechy
+f111v.7 okeechey qokeechey
+f111v.14 qokeechy qokeechy
+f112r.44 qokoekee qokoekeeey
+f113r.39 qofshee qofsheeey
+f113r.41 lkeechey lkeechey
+f113v.34 otechee otecheedy

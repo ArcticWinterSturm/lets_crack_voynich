@@ -1,0 +1,36 @@
+52 f50v.5 qekaiin chckhy qodaiin [47, 0, 47, 0] False False
+52 f50v.5 replace by qokaiin chckhy qodaiin [1071, 0, 985, 0] False False
+52 f83r.4 qekaiin shedy chedy [47, 47, 24, 24] True True
+52 f83r.4 replace by qokaiin shedy chedy [1071, 1065, 549, 545] True True
+52 f103r.14 qokeechy chedy qoky [542, 469, 542, 469] True False
+52 f104v.28 qokeechy olcheey qokchy [542, 108, 542, 108] True False
+52 f106r.5 qokeechy okaiin checkhy [542, 537, 0, 0] False False
+52 f111r.30 qokeechy qockhedy qotchey [542, 0, 339, 0] False False
+52 f111v.14 qokeechy qotaiin olkeey [542, 343, 542, 343] True False
+8 f50v.5 qekaiin chckhy qodaiin [0, 0, 0, 0] False False
+8 f50v.5 replace by qokaiin chckhy qodaiin [478, 0, 347, 0] False False
+8 f83r.4 qekaiin shedy chedy [0, 0, 0, 0] False False
+8 f83r.4 replace by qokaiin shedy chedy [478, 218, 232, 97] True True
+8 f103r.14 qokeechy chedy qoky [44, 18, 44, 18] True False
+8 f104v.28 qokeechy olcheey qokchy [44, 0, 44, 0] False False
+8 f106r.5 qokeechy okaiin checkhy [44, 10, 0, 0] False False
+8 f111r.30 qokeechy qockhedy qotchey [44, 0, 0, 0] False False
+8 f111v.14 qokeechy qotaiin olkeey [44, 0, 22, 0] False False
+15 f50v.5 qekaiin chckhy qodaiin [136, 0, 136, 0] False False
+15 f50v.5 replace by qokaiin chckhy qodaiin [1537, 0, 1537, 0] False False
+15 f83r.4 qekaiin shedy chedy [136, 131, 17, 17] True True
+15 f83r.4 replace by qokaiin shedy chedy [1537, 1463, 321, 303] True True
+15 f103r.14 qokeechy chedy qoky [510, 449, 510, 449] True False
+15 f104v.28 qokeechy olcheey qokchy [510, 58, 510, 58] True False
+15 f106r.5 qokeechy okaiin checkhy [510, 372, 0, 0] False False
+15 f111r.30 qokeechy qockhedy qotchey [510, 0, 510, 0] False False
+15 f111v.14 qokeechy qotaiin olkeey [510, 365, 474, 335] True False
+32 f50v.5 qekaiin chckhy qodaiin [368, 0, 368, 0] False False
+32 f50v.5 replace by qokaiin chckhy qodaiin [4771, 0, 4771, 0] False False
+32 f83r.4 qekaiin shedy chedy [368, 368, 129, 129] True True
+32 f83r.4 replace by qokaiin shedy chedy [4771, 4768, 2342, 2342] True True
+32 f103r.14 qokeechy chedy qoky [1621, 1077, 1621, 1077] True False
+32 f104v.28 qokeechy olcheey qokchy [1621, 160, 1621, 160] True False
+32 f106r.5 qokeechy okaiin checkhy [1621, 1090, 0, 0] False False
+32 f111r.30 qokeechy qockhedy qotchey [1621, 0, 1621, 0] False False
+32 f111v.14 qokeechy qotaiin olkeey [1621, 1069, 1621, 1069] True False

@@ -1,0 +1,5 @@
+(1, 2, 3, 4, 6) ['chedy', 'chey', 'daiin', 'lchedy', 'qekaiin', 'qokaiin', 'qotal', 'shedy']
+(0, 0, 7) 4 visits 8
+example [('chedy', (0, 1, 14), 0), ('chey', (0, 7), 6), ('daiin', (0, 16), 8), ('lchedy', (0, 4, 11, 6, 13), 10), ('qekaiin', (0, 0, 7), 4), ('qokaiin', (0, 0, 7), 9), ('qotal', (0, 5, 6, 12, 7), 1), ('shedy', (0, 12, 2), 0)]
+(0, 11, 11, 1) 0 visits 82
+example [('chedy', (0, 6, 13), 0), ('chey', (0, 7), 0), ('daiin', (0, 16), 2), ('lchedy', (0, 1, 7, 5, 12), 5), ('qekaiin', (0, 11, 11, 1), 0), ('qokaiin', (0, 0, 7), 3), ('qotal', (0, 5, 6, 12, 7), 12), ('shedy', (0, 1, 2, 9), 6)]

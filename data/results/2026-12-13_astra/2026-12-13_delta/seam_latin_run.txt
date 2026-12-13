@@ -1,0 +1,11 @@
+patterns [(2, (0, 0, 1, 2, 3)), (3, (0, 0, 1, 2, 3, 0)), (3, (0, 0, 1, 2, 3, 1)), (3, (0, 0, 1, 2, 3, 4))]
+words 646163 AAB before any word 164 [('uue', 58), ('iis', 38), ('uua', 28), ('ssi', 16), ('ssu', 14), ('uum', 3), ('llm', 2), ('uul', 1), ('iin', 1), ('eet', 1), ('cci', 1), ('uus', 1)]
+matching pairs 23 18 [(('ssi', 'de'), 3), (('uue', 'in'), 2), (('iis', 'et'), 2), (('ssi', 'et'), 2), (('uum', 'et'), 1), (('uua', 'et'), 1), (('iin', 'uel'), 1), (('ssu', 'de'), 1), (('iis', 'cui'), 1), (('uua', 'in'), 1), (('uua', 'si'), 1), (('uue', 'si'), 1)]
+witness shape 3
+counts by shape [((2, (0, 0, 1, 2, 3)), 17), ((3, (0, 0, 1, 2, 3, 0)), 1), ((3, (0, 0, 1, 2, 3, 1)), 2), ((3, (0, 0, 1, 2, 3, 4)), 3)]
+witness pair iin uel 1 dictionary extension to repeated sequences False
+witness pair uua est 1 dictionary extension to repeated sequences False
+witness pair uua sit 1 dictionary extension to repeated sequences False
+repeated sequences [(0, 1, 14), (0, 12, 2), (4, 4, 11), (6, 13), (8, 7), (10, 14, 4, 5, 1), (13, 10, 7, 13, 8)] joint dictionary fit True
+ahisdlucortfbemgn []
+abislmehurtcofgdn []

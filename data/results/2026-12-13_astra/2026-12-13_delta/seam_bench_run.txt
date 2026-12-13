@@ -1,0 +1,20 @@
+['dcheey', 'qotaiin', 'checkhy', 'qoty', 'chem', 'shedy', 'qokeey', 'rchedy', 'qoteedy', 'lo']
+substrings [('ck', False), ('kh', False), ('ckh', False), ('checkhy', False)] joined False
+fixed [('shedy', (0, 12, 2)), ('qoteedy', (3, 0, 11, 5, 13, 6))]
+marker '~' success 0 65 52
+dcheey 12/3/d 43/3/ch 8/4/e 19/4/e 67/3/y
+qotaiin 35/4/q 67/4/o 30/4/t 37/4/aiin
+che~y 35/3/che 7/4/~ 37/4/y
+qoty 5/3/q 37/4/o 0/4/t 30/4/y
+chem 41/3/che 34/4/m
+shedy 51/3/she 63/3/d 19/3/y
+qokeey 55/4/q 26/4/o 43/4/k 54/4/e 65/4/e 7/3/y
+rchedy 19/4/r 43/3/che 21/4/d 51/4/y
+qoteedy 20/4/qo 51/4/t 62/4/e 5/4/e 13/3/d 23/4/y
+lo 18/4/l 15/4/o
+marker '' success 15 12 67
+chey 39/3/ch 4/4/e 34/4/y
+marker 'k' success 8 5 60
+cheky 20/3/ch 24/4/e 41/4/k 3/4/y
+marker 'ch' success 2 67 54
+chechy 37/3/che 4/3/ch 37/4/y

@@ -1,0 +1,4 @@
+8 213 ['eeeyke', 'eeyshee', 'heeyke', 'keeyke', 'qeykN', 'qke', 'qokeechy', 'ykNshee']
+15 213 ['dNoram']
+32 213 ['ychNshc']
+52 213 ['lkNchpkche', 'qekN', 'qeykNsheeky']

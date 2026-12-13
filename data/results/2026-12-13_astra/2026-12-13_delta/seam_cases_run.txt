@@ -1,0 +1,18 @@
+fragments 4989 normalized length 158812
+outside motifs yk 1123 489 489
+outside motifs ys 1153 1036 1036
+outside motifs eyk 214 189 187
+outside motifs eys 260 256 256
+outside motifs eyke 68 60 60
+outside motifs eysh 147 145 145
+outside motifs eeyke 15 13 13
+outside motifs eeysh 66 65 65
+outside motifs eeyshe 35 35 35
+6 all 532 346 6686 7845
+6 yk/ys 42 30 570 609
+6 eyk/eys 12 10 172 175
+6 eeyk/eeys 4 3 56 57
+7 all 376 288 5079 5535
+7 yk/ys 21 17 290 309
+7 eyk/eys 1 1 15 15
+7 eeyk/eeys 0 0 0 0

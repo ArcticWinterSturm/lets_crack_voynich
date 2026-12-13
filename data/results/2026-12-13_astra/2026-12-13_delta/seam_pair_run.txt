@@ -1,0 +1,14 @@
+qekaiin (25, 52) ((36, 'qe', 4), (53, 'k', 4), (60, 'aiin', 4)) (60, 44)
+qokaiin (8, 52) ((36, 'qo', 4), (53, 'k', 4), (60, 'aiin', 4)) (60, 44)
+qokaiin (67, 51) ((36, 'qo', 4), (53, 'k', 4), (60, 'aiin', 4)) (60, 44)
+all (1, 2, 3, 4, 6) ['chedy', 'chey', 'daiin', 'lchedy', 'qekaiin', 'qokaiin', 'qotal', 'shedy'] visits 1
+neighbours (1, 2, 3, 4, 6) ['chedy', 'chey', 'daiin', 'lchedy', 'qekaiin', 'qokaiin', 'qotal', 'shedy'] visits 1
+all (3, 4) ['chedy', 'chey', 'daiin', 'qekaiin', 'qokaiin', 'qotal'] visits 1
+all (3, 4) ['chedy', 'qekaiin', 'qokaiin'] visits 2
+[('chedy', (0, 1, 11)), ('qekaiin', (4, 4, 11)), ('qokaiin', (4, 4, 11))]
+all (3, 4) ['chedy', 'daiin', 'qekaiin', 'qokaiin'] visits 1
+all (3, 4) ['chedy', 'chey', 'qekaiin', 'qokaiin'] visits 2
+[('chedy', (0, 1, 11)), ('chey', (8, 15)), ('qekaiin', (4, 4, 11)), ('qokaiin', (4, 4, 11))]
+all (3, 4) ['chedy', 'qekaiin', 'qokaiin', 'qotal'] visits 3
+[('chedy', (0, 1, 11)), ('qekaiin', (4, 4, 11)), ('qokaiin', (4, 4, 11)), ('qotal', (14, 14, 3, 10))]
+all (3, 4) ['chedy', 'chey', 'qekaiin', 'qokaiin', 'qotal'] visits 1
