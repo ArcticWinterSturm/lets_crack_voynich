@@ -1,0 +1,4 @@
+training 24 2221753
+held out latin_bacon_secretum_secretorum 222842 answer btnadugocisfhlrem
+noise percent 0 used 65238
+noise percent 10 used 62430

@@ -1,0 +1,39 @@
+case, source, free bits, Latin bits, escape fractions, keys, matching positions, letter recovery, exact fragments
+first plant-0 2.189335 2.194985 0.0005 0.0004 btnadugocisfhlrem btnadugocisfhlrem 17 0.88663 1856
+first plant-10 2.459249 2.462464 0.1109 0.106 btnadugocisfhlrem btnadugocisfhlrem 17 0.75672 868
+first graph-3272-0 3.40833 3.476083 0.5428 0.5387 gthlsfdeunmcboiar gthcsbfiermnlouad 7
+first graph-3528-0 3.440591 3.508381 0.5648 0.5633 gshcnbfidomrlauet gthmsloednfcbuiar 3
+first graph-35272-0 3.415064 3.491989 0.5774 0.5764 gthcnldifaemroubs hugdrlnemtafcoibs 4
+reset plant-0 2.579388 2.57667 0.0159 0.0153 btnadugocisfhlrem btnadugocisfhlrem 17
+reset plant-10 2.710833 2.708527 0.1221 0.1141 btnadugocisfhlrem btnadugocisfhlrem 17
+reset graph-3272-0 3.408697 3.459183 0.4901 0.4893 gehouldtcfasbmnri gehcilmstfonbdura 7
+reset graph-3528-0 3.427059 3.481297 0.4981 0.4935 gehoulmtbfasdcnri gehctlmrbfaidnuso 9
+reset graph-35272-0 3.404433 3.460176 0.5083 0.5023 hegounftbramdcsli gihctlmsdfraonube 0
+learn plant-0 2.190513 2.196053 0.0006 0.0004 btnadugocisfhlrem btnadugocisfhlrem 17 0.885941 1838
+learn plant-10 2.459437 2.462396 0.1112 0.1053 btnadugocisfhlrem btnadugocisfhlrem 17 0.755951 872
+learn graph-3272-0 3.090766 3.27603 0.3616 0.3663 uehcdmlrnfgsbtaio uehcdmlrnfgsbtaio 17
+learn graph-3528-0 3.112357 3.325412 0.3517 0.3473 fsgmnctehablriuod fsgmnctehublriaod 15
+learn graph-35272-0 3.094418 3.32235 0.3847 0.3768 oagcndftbemlriuhs oagndfcebumlriths 10
+forget plant-0 2.580854 2.577453 0.0209 0.0211 btnadugocisfhlrem btnadugocisfhlrem 17
+forget plant-10 2.710504 2.707571 0.1285 0.1177 btnadugocisfhlrem btnadugocisfhlrem 17
+forget graph-3272-0 3.050232 3.224104 0.2493 0.2518 begoumdtcilshfnra begoumdtcilshfnra 17
+forget graph-3528-0 3.080126 3.255853 0.2496 0.2451 higoubetfrmslcnda dihoubftgrmslcnea 12
+forget graph-35272-0 3.05357 3.237732 0.2484 0.2458 higoumatndlsfcrbe higoubatflmsrcnde 10
+local plant-0 2.222544 2.229407 0.0005 0.0004 btnadugocisfhlrem btnadugocisfhlrem 17 0.874782 1748
+local plant-10 2.481588 2.485567 0.1041 0.0996 btnadugocisfhlrem btnadugocisfhlrem 17 0.743184 831
+local graph-3272-0 2.979178 3.141857 0.3015 0.286 fthsnrdueoglmicab dtgmlroeanfcbusih 2
+local graph-3528-0 2.982576 3.149236 0.2725 0.2658 ftgsnhcedoblmiaur stgmnhfidobcruael 8
+local graph-35272-0 2.978536 3.178265 0.306 0.3037 oegdnbftcumlriahs aigmlbfetodcrunhs 6
+localreset plant-0 2.572578 2.569178 0.0222 0.0229 btnadugocisfhlrem btnadugocisfhlrem 17
+localreset plant-10 2.705324 2.702302 0.1292 0.1179 btnadugocisfhlrem btnadugocisfhlrem 17
+localreset graph-3272-0 2.924861 3.082902 0.1969 0.2001 beghunltcimsdfaro higoubftcrmsldnea 6
+localreset graph-3528-0 2.945683 3.10232 0.2048 0.1984 dihoubgtfrmslcnea dihoubftgrmslcnea 15
+localreset graph-35272-0 2.931013 3.100861 0.2044 0.2075 higoubatflmsrcnde higoumatdlrsfcnbe 12
+backward graph-3272-0 3.090766 3.284111 0.3451 0.3549 tuhfdcnirolsgemab tihfclnurodsgemab 12
+backward plant-10 2.459437 2.525305 0.1269 0.1208 gsfaduhometnblric bsfaduhoretnglmic 13
+single graph-3272-0 3.090766 3.288099 0.3698 0.3709 mihfscdutogebnral oihmrcdutfgebnsal 12
+single plant-10 2.459437 2.543366 0.1128 0.1061 buradtgocisfhlnem bucadtgorisfhlnem 15
+random graph-3272-0 3.841717 3.81876 0.861 0.8563 cubhmosegflintard cubhmosegflintard 17
+random plant-10 3.776199 3.745693 0.7699 0.7664 dethflincbguorsam diahflercbguonstm 11
+paired graph-3272-0 3.155079 3.310625 0.3746 0.3744 iehutdfnrobslcmag cehasdlrnfgubmtio 3
+paired plant-10 3.155642 3.178927 0.3307 0.327 drbalshunoftcgiem ftbogchimanudlser 3

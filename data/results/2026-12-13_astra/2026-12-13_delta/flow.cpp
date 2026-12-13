@@ -192,9 +192,11 @@ struct Model {
     }
 };
 
+#ifndef FLOW_LIBRARY
 int main(int argc,char **argv){
     if(argc!=5){cerr<<"flow test_fold iterations reset_after_each_step classes < graph\n";return 1;}
     cout<<setprecision(12);
     Model model(stoi(argv[3]),stoi(argv[4]));
     model.run(stoi(argv[1]),stoi(argv[2]));
 }
+#endif

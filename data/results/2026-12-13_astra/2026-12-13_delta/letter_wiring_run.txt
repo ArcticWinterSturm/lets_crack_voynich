@@ -1,0 +1,10 @@
+graph-3272-0 local 2.979178 3.141857 0.3015 0.286 fthsnrdueoglmicab dtgmlroeanfcbusih 2
+graph-3272-0 localreset 2.924861 3.082902 0.1969 0.2001 beghunltcimsdfaro higoubftcrmsldnea 6
+graph-3272-0 change1 2.965257 3.146548 0.3218 0.2779 bshanfgierculmtod stgmfhoeandcbuirl 0
+graph-3272-0 change2 2.965599 3.146964 0.3303 0.3 ftgmnbhaersloicud fthcndoeabrlmiusg 5
+graph-3272-0 change3 2.961305 3.147491 0.2889 0.2961 crhsfgoeilbunmtad onhcmgfeirbsltuad 7
+plant-10 local 2.481588 2.485567 0.1041 0.0996 btnadugocisfhlrem btnadugocisfhlrem 17
+plant-10 localreset 2.705324 2.702302 0.1292 0.1179 btnadugocisfhlrem btnadugocisfhlrem 17
+plant-10 change1 2.71642 2.717681 0.2482 0.2441 btnadugocisfhlrem btnadugocisfhlrem 17
+plant-10 change2 2.711086 2.712473 0.2475 0.2423 btnadugocisfhlrem btnadugocisfhlrem 17
+plant-10 change3 2.71583 2.718056 0.2489 0.2443 btnadugocisfhlrem btnadugocisfhlrem 17

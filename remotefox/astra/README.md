@@ -104,3 +104,7 @@ Three movements writing ytaiin add to 68 and can restore all three pointers. On 
 ## Keeping or forgetting the pointer positions
 
 With independent input weights the three tables predict other folios better when the positions are forgotten after every move. On a simulated manuscript generated with physical feedback the test prefers retaining them. [Exact path probabilities and controls](../../data/results/2026-12-13_astra/2026-12-13_delta/FLOW.md).
+
+## A hidden Latin alphabet and a false key
+
+On continuous Latin encoded by a selected wheel, a blind reader recovers all 17 letters and scores 88.7% by edit distance. A real manuscript candidate yields the same alphabet on two halves. So does shuffled text. The proposed reading also fails a check on Latin triples that the reader never used. [Method, positive control, fitted keys and failure analysis](../../data/results/2026-12-13_astra/2026-12-13_delta/LETTERS.md).
