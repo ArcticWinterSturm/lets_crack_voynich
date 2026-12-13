@@ -1,0 +1,21 @@
+1 (1, 0, 0, 13, 4) train -4.9677 held -5.0813 3745 letters [365 135 209  52 662  63 254 116 299 151 238 141 219 319 135 254 133]
+seam [-5.1361 -5.0618 -4.9646]
+line [-5.1619 -5.0687 -4.9641]
+anchor [-5.1042 -5.0629 -5.0159]
+oh fr b ein uhb ole iae o rgc urin
+f66r.54 1 [2 2 2 6 6 2 2 6] eeieaei
+f75r.38 1 [ 2  2  2  2  2 14] eeeeu
+2 (1, 4, 12, 0, 0) train -5.0283 held -5.0887 4172 letters [606 206 137 120 331 275 172 141 293 368 113 163 256 496 139 166 190]
+seam [-5.2315 -5.1513 -5.0283]
+line [-5.2128 -5.125  -5.0396]
+anchor [-5.2182 -5.1362 -5.0433]
+fcso nrag dresdelhgie anecg brlb sabuhctma eefiatrd erbuscsfuli hursonblo aliaig
+f66r.54 2 [ 9  5  5  6 10  9 10  6] rabeubr
+f75r.38 2 [14 14 10 10 14  1] araee
+3 (1, 0, 4, 13, 0) train -4.9843 held -5.0202 4407 letters [889  81 201  96 603 148 212 145 361 355  99 185 150 533  84 195  70]
+seam [-5.1354 -5.0475 -4.962 ]
+line [-5.1153 -5.0068 -4.9045]
+anchor [-5.0674 -4.9968 -4.925 ]
+rcaaaaaa ttoelf e g a aar if aaaaa a hmraaa
+f66r.54 3 [6 6 6 6 6 6 2 6] aaaaare
+f75r.38 3 [ 2  2  2  2  2 14] aaaao

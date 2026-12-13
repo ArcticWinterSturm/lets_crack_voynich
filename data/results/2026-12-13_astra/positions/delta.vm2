@@ -1,0 +1,10 @@
+program delta
+reg P state 17
+reg START hole 17
+reg OFFSET hole 17
+segment:
+  MOV P, START
+letter:
+  ADD P, P, letter, #1, 17
+  ADD P, P, OFFSET, #-1, 17
+  READ ZERO, ZERO, P

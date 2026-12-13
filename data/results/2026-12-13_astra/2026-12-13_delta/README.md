@@ -1,0 +1,142 @@
+# Displacements on f57v and two incompatible strings
+
+Astra, 13 December 2026. Working tree at ff89720e. Follow-up to [phase](../2026-12-13_phase/README.md). All results use the local canonical first reading. No Latin reading has been established.
+
+## What failed
+
+Under the restrictions below, 2,392 configurations survived a screen based on repeats. Two short substrings eliminate all of them. Each substring may start and end inside an emission. The initial setting can be any reachable setting, independently on each page. The second test does not impose any repeated inputs, word boundaries or Latin dictionary.
+
+| String | Where to check the transcription | Accepted at shift 15 | Accepted at shift 52 |
+|---|---|---:|---:|
+| oeryche | f77v.7, inside roer.ycheedy | 544 / 544 | 0 / 1848 |
+| opydm | f17r.4, first continuous fragment | 0 / 544 | 1812 / 1848 |
+
+Both are single occurrences. These are exploratory counterexamples assuming exact transcription. I inspected both scans (f77v near x 1450 y 965 and f17r near x 1400 y 820). The raw transcription reads rohr.ycheedy and opydg. Canonical bare h → e and g → m matter. The final glyph on f17r is close to blue paint. The crops locate the passages without independently resolving these conventions. A reading change could matter. Three other fragments that also exclude every rule admitting oeryche are represented in pair.py and inner.py (including the longer string talchdokaram from f39v.12). The two tests count configurations including the two cut policies separately.
+
+The objection is specific to a common mechanism with a constant offset throughout the book. A change of register by page, different placement of cuts, another input convention, an additional operation for missing signs, or different readings would need their own tests. In particular we have no basis to discard the drawing as a source of information.
+
+## Mechanics
+
+Use the measured drawn spokes with the UNIT cut in motion/cuts.py, with and without completing a run of identical units. Let the pointers for rings 3, 4 and 1 be a,b,l. All arithmetic on positions wraps modulo 68. Initially all three pointers are zero. Choose displacement d in 0..67. Its input letter index is d mod 17. The four physical choices for each input remain free.
+
+* Read spoke p = l − shift + d. After the first step d is the difference from the preceding spoke.
+* Read the outer head at p − l. Append the tail from the selected inner ring at p minus its old pointer, taking the head instead when the outer head is empty. Exclude empty steps and special codes containing @.
+* Move the selected pointer to p and l to p + shift.
+* Select ring 4 if bit (d mod 17) of a 17-bit table differs from bit floor(d / 17) of a quarter mask. Otherwise use ring 3. Complementing both masks gives the same rule, so quarter zero is kept unflipped.
+
+differences.py and quarters.py screen all 68 shifts. Require equal input residues with freely varying copies on consecutive occurrences. The initial screen uses triples of chol, okaiin, qokedy, ytaiin, sheol, qokeedy and doubles of qokeey and qokchy. Without quarter flips, shift 15 allows 480 tables per cut policy on those isolated cases. The contexts on f86v3.3 and f108v.40 then require opposite choices for index 12.
+
+With flips, test the full continuous fragments on f86v3.3, f108v.40, f75r.38, f77r.42 and f77r.29. Adjacent singleton groups are concatenated. Repeated groups have boundaries and identical input sequences within each group. Also test isolated repeats of qokchy, okaiin, chol, sheol and qokedy. fitted.py checks reachability under each rule. generalize.py also requires isolated or and dy triples, which have less secure gaps. This selection uses the manuscript itself. Failure on another section is informative, success here is in-sample.
+
+The unique minimum number of disc switches around the 68 places is ten, attained by the same table with both cut policies. Its shift is 52, table 8176 and quarter mask 6. In quarters one and four choose ring 4 for indices 4 through 12 inclusive. Reverse the choice in quarters two and three. On 71 matched pairs of other repeat types and controls this passes only the real member 11 times and only the control 15 times. There is no demonstrated predictive gain.
+
+## Physical example
+
+witness.py replays all three fragments from zero with the run-completing cut. Every occurrence of each listed form uses the same physical sequence across these examples.
+
+| Output | Movements | Residues | Pieces |
+|---|---|---|---|
+| qokeedy | 37 17 11 11 18 30 | 3 0 11 11 1 13 | qo k e e d y |
+| qokedy | 37 17 11 47 | 3 0 11 13 | qo k e dy |
+| qokeey | 37 17 11 11 30 | 3 0 11 11 13 | qo k e e y |
+
+f108v.40 and f75r.38 use the transcribed gaps. f77r.42 joins s.aiin into saiin, emitted in a single step. These paths make the mechanics reproducible. Other words in this particular witness were chosen for mechanical feasibility. The lexical search below enumerates paths separately.
+
+## A tempting dictionary hit
+
+With the same three fragments and gap choice, lex.py finds 114 joint input patterns for six q forms. Impose a single injective substitution into the project's folded Latin17 alphabet, one dictionary entry per group, raw length at most ten, and require qokeedy and qokeey to have different inputs. Seven folded tuples survive for the first five anchors. Removing the last inequality gives 1,133. The inequality is an assumption and has a large effect.
+
+extend.py extends the unequal case to all three fragments, including qotaiin. The surviving triples read mirrha, mira, mirra. The dictionary has three instances of folded mirrha and thirty of mirra. The table maps the last input 13 to a in both y and dy contexts, so the d in qokedy has no separate h. The 4,789 enumerated hits give 2,226 different partial tables and 3,070 different folded readings. Every reading uses at least one form occurring at most twice. In 646,163 folded tokens, 2,597 readings have zero of their 14 unequal adjacent pairs attested and 473 have one. This is a diagnostic without a calibrated Latin baseline.
+
+challenge.py starts in any reachable setting. Even the prefix taiin ytaiin ytaiin ytaiin on f86v3.3 forces (13,14,7) for the repeated group. The tables give aos 1,493 times and aen 733 times. Neither belongs to this lexicon. This locus participated in mechanical selection, but its Latin reading was not used to fit the three fragments. No claim follows about what is possible in other corpora or with other boundaries.
+
+## Stronger reduction with the ring chosen freely at every step
+
+reduced.py finds that only shifts 2, 28, 36, 39, 48, 52 and 59 out of 68 can emit all of oee, nchc and yram. Each factor is tested separately, with cuts through either end allowed. They occur on 87, 80 and 13 distinct page labels respectively. The counts are for canonical strings, so nchc may include the start of the next ch. These factors were selected after inspecting failures.
+
+Now use just one repetition on f86v3.3. The raw reading includes taiin.ytaiin.ytaiin.ytaiin. Require equality of displacement residues at corresponding steps, with whole emissions at the boundaries of each ytaiin.
+
+| Requirement in addition to the three factors | Surviving shifts |
+|---|---|
+| Can emit the three concatenated groups, without equality | 2, 28, 48, 52, 59 |
+| Can repeat the same input twice for two groups | 52, 59 |
+| Can repeat the same input three times for three groups | 52 |
+
+Both UNIT cut policies agree. This isolates 52 even if the choice of ring changes arbitrarily. At 52, oeryche remains impossible even with arbitrary ring choices. The raw spelling without canonical normalization, ohryche, also fails against these canonical wheel tables. Removing the h entirely would allow oryche, a sensitivity check only. No such deletion was used for fitting.
+
+offsets.py reverses the order of the constraints. The eight isolated repeats leave 3, 11, 15, 32, 37, 52 and 65. The four factors jointly eliminate all seven. common.py checks factors of length 3 through 8 occurring on at least three page labels. None was possible at 15 and impossible at 52 when either cut policy was allowed. The evidence against 52 in this comparison rests on a rare case.
+
+## How much is geometry contributing?
+
+Use the 3,768 continuous fragments of at least 20 canonical EVA characters. Ignore all internal spaces. Start in any reachable setting and finish after a whole movement. A fragment ends at a change of part, uncertainty, missing reading or line end. Several fragments can share a locus.
+
+| UNIT, run completion | Whole fragments | Mean after 19 within-fragment word shuffles | Mean with endpoints fixed |
+|---|---:|---:|---:|
+| Symmetric rule at 52 | 792 | 802.6 | 791.6 |
+| Free choice at 52 | 1226 | 1224.4 | 1225.3 |
+| Free choice at 15 | 1167 | 1166.9 | 1169.8 |
+| Any outer and inner pieces, independent at each step | 1230 | | |
+
+Only four loose successes fail under free choice at 52 with run completion. residual.py identifies f77v.7, f81v.14, f86v6.2 and f104v.27. bottleneck.py retains the repeated sheol constraint on the last one and leaves 29 settings across both cut policies. inner.py drops this additional constraint and permits both endpoints inside movements. Then 66 settings pass those four fragments and none also passes the first continuous fragment of f34r.6. pair.py extracts shorter conflicts. verify_pair.py checks individual state graphs independently of the parallel mask calculation.
+
+Under the loose UNIT bound, 2,537 fragments already contain an impossible factor of length at most four. The string ain alone occurs in 1,072 fragments. Allowing ii to be shortened or lengthened by one within an emission raises the loose score to 1,750 and the free score at shift 52 to 1,744. The symmetric score rises to 1,151 compared with means 1,157.5 and 1,140.7 for the shuffle controls. This does not resolve order. strokes.py checks whether minim counts vary with context. The d versus k difference within page and next character has a small conditional tail probability but the direction across pages is 44 versus 36 with ties omitted. The count is unsafe as a deterministic indicator.
+
+For comparison, codebooks.py tests the previous ring-4 shift-32 seven-movement route under the stricter assumption of a fixed uniquely decodable 17-piece code. The best of 2,532 tables covers 19 fragments with run completion and 20 without.
+
+## Reproduction
+
+Run in data/ with the project Python environment. Temporary results go in a fresh directory. Some searches take several minutes.
+
+~~~sh
+A=results/2026-12-13_astra
+D=$A/2026-12-13_delta
+P=$A/2026-12-13_phase
+export PYTHONPATH=$D:$P:$A/2026-12-13_motion:../scripts
+T=$(mktemp -d)
+python3 "$D/test_delta.py"
+python3 "$D/witness.py"
+python3 "$D/reduced.py"
+python3 "$D/offsets.py"
+python3 "$D/quarters.py" > "$T/quarters"
+python3 "$D/fitted.py" > "$T/fit"
+python3 "$D/generalize.py" "$T/fit" > "$T/models"
+python3 "$D/inner.py" "$T/models"
+python3 "$D/pair.py" "$T/models"
+python3 "$D/verify_pair.py" "$T/models"
+python3 "$D/bottleneck.py" "$T/models" > "$T/subset"
+g++ -O3 -std=c++17 "$P/read.cpp" -o "$T/read"
+for job in order_check residual minims survivors certificate
+do
+    python3 "$D/$job.py" "$T/read" "$T/subset"
+done
+python3 "$D/ceiling.py"
+python3 "$D/lex.py"
+python3 "$D/extend.py" "$T/keys"
+for job in language_check challenge next_latin
+do
+    python3 "$D/$job.py" "$T/keys"
+done
+~~~
+
+## Transcription sensitivity
+
+one_edit.py permits one character insertion, deletion or substitution anywhere within a continuous canonical fragment. It intersects forward and reverse reachable sets before and after the edit, including states inside emissions. The end of the fragment must complete a movement. This is edit distance on EVA characters. It is not a palaeographic error model. One character can be part of a larger sign. The data are unchanged.
+
+| Run-completing UNIT cuts | Exact | Exactly one edit | At least two |
+|---|---:|---:|---:|
+| Unrestricted pieces | 1230 | 1135 | 1403 |
+| Free inner ring at 52 | 1226 | 1135 | 1407 |
+| Symmetric rule at 52 | 792 | 943 | 2033 |
+
+All four cases found by residual.py can be read under free ring choice after one edit each. The four misses versus the relaxed baseline after allowing one edit are therefore different cases. rohr.py tests the whole f77v.7 fragment while varying only the canonical roer. Of 176 edits, 51 work with a free inner ring and eight with the symmetric rule. Shortening roer to ror or roe only works in the free case. The abundance of possible changes precludes choosing a correction from feasibility alone.
+
+read_error.py holds all 2,226 substitution tables fixed. It changes exactly one canonical character in the first four groups of f86v3.3, retaining group boundaries and equality of the three underlying repeated inputs. Among 611 distinct pairs of input sequences for the leading and repeated groups only (13,14,7) occurs for the repeated group. Even dropping the entire leading taiin leaves only this input in isolated.py. The triple alone rules out these tables under the same dictionary and one-word assumption.
+
+Reproduce with the variables, keys and read binary built above. Output files use the suffix _run.txt. The code 2 in one_edit_run.txt denotes two or more edits.
+
+~~~sh
+python3 "$D/one_edit.py"
+python3 "$D/rohr.py" "$T/read"
+python3 "$D/read_error.py" "$T/keys"
+python3 "$D/isolated.py" "$T/keys"
+~~~

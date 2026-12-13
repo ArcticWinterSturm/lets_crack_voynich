@@ -1,0 +1,38 @@
+hand 1 60 {'pairs': 8550, 'windows': 5708, 'strict_pair': 2160, 'strict_windows': 225, 'strict_expected': 178.084, 'inclusive_pair': 2251, 'inclusive_windows': 255, 'inclusive_expected': 202.835, 'qok_pair': 29, 'qok_windows': 0, 'qok_expected': 0.354}
+qok f75r.13 qokedy qokedy qokedy qokedy
+qok f75r.13 qokedy qokedy qokedy qokain
+qok f75r.38 qokeedy qokeedy qokedy qokedy
+qok f75r.38 qokeedy qokedy qokedy qokeedy
+qok f77r.19 qokeedy qokeedy qokar qokeey
+hand 2 60 {'pairs': 8852, 'windows': 6594, 'strict_pair': 1875, 'strict_windows': 144, 'strict_expected': 107.638, 'inclusive_pair': 1968, 'inclusive_windows': 164, 'inclusive_expected': 128.933, 'qok_pair': 169, 'qok_windows': 5, 'qok_expected': 4.922}
+qok f103r.37 qokeey qokeodair qokshy qokeedy
+qok f103r.37 qokeodair qokshy qokeedy qokchdy
+hand 3 60 {'pairs': 8976, 'windows': 6933, 'strict_pair': 1753, 'strict_windows': 112, 'strict_expected': 68.134, 'inclusive_pair': 1830, 'inclusive_windows': 126, 'inclusive_expected': 79.921, 'qok_pair': 153, 'qok_windows': 2, 'qok_expected': 2.326}
+qok f66r.54 qokeeody qokeody qokeody qokar
+inclusive f66r.68 sair ol daiin daiin
+inclusive f66r.68 ol daiin daiin dal
+inclusive f66r.68 daiin daiin dal dol
+f66r 6 {'pairs': 257, 'windows': 193, 'strict_pair': 38, 'strict_windows': 0, 'strict_expected': 2.442, 'inclusive_pair': 41, 'inclusive_windows': 3, 'inclusive_expected': 2.796, 'qok_pair': 6, 'qok_windows': 1, 'qok_expected': 0.405}
+qok f66r.54 qokeeody qokeody qokeody qokar
+inclusive f66r.68 sair ol daiin daiin
+inclusive f66r.68 ol daiin daiin dal
+inclusive f66r.68 daiin daiin dal dol
+qok f75r.13 qokedy qokedy qokedy qokedy
+qok f75r.13 qokedy qokedy qokedy qokain
+qok f75r.38 qokeedy qokeedy qokedy qokedy
+qok f75r.38 qokeedy qokedy qokedy qokeedy
+qok f77r.19 qokeedy qokeedy qokar qokeey
+qok f103r.37 qokeey qokeodair qokshy qokeedy
+qok f103r.37 qokeodair qokshy qokeedy qokchdy
+all 60 {'pairs': 30920, 'windows': 22771, 'strict_pair': 6572, 'strict_windows': 536, 'strict_expected': 391.784, 'inclusive_pair': 6859, 'inclusive_windows': 613, 'inclusive_expected': 453.282, 'qok_pair': 391, 'qok_windows': 8, 'qok_expected': 8.523}
+qok f66r.54 qokeeody qokeody qokeody qokar
+inclusive f66r.68 sair ol daiin daiin
+inclusive f66r.68 ol daiin daiin dal
+inclusive f66r.68 daiin daiin dal dol
+qok f75r.13 qokedy qokedy qokedy qokain
+qok f75r.38 qokeedy qokeedy qokedy qokedy
+qok f75r.38 qokeedy qokedy qokedy qokeedy
+qok f77r.19 qokeedy qokeedy qokar qokeey
+qok f103r.37 qokeey qokeodair qokshy qokeedy
+qok f103r.37 qokeodair qokshy qokeedy qokchdy
+parts 60 {'pairs': 30168, 'windows': 21130, 'strict_pair': 6389, 'strict_windows': 485, 'strict_expected': 345.897, 'inclusive_pair': 6670, 'inclusive_windows': 554, 'inclusive_expected': 401.774, 'qok_pair': 389, 'qok_windows': 7, 'qok_expected': 8.237}

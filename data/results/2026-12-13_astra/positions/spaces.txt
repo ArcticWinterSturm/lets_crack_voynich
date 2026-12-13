@@ -1,0 +1,32 @@
+Counter({' ': 27569, '|': 4086, ',': 2435, '/': 751})
+Counter({0: 10976, 2: 1427, 1: 30})
+20  7  f79v.8  f81r.12  ychedy qotey okedy tedy*ol sheedy qokeey qoteedy lol  ychedy tedy|ol sheedy qokeey loly
+17  8  f75r.33  f81v.17  qokeey l shedy qo l|chedy qokain chcthedy ltedy darom  sshkchdy chedy ol shedy qol*chedy qokain chckhy dl ral
+16  8  f77v.32  f104r.34  ycheey qolshedy qokal*chedy qokaiin checkhy qokal  pchol ksheody qokeshedy qokal|chedy qokaiin otaiin cheody qokal taiin cholxy
+15  7  f83v.6  f108r.18  okeol shedy qokol*chedy qokal  okeedy lkal daiin ykchedy qokol|chedy qokedy lkedy okalo l chedl y
+15  6  f76r.26  f78v.13  shedal shey qokey qol*chedy qolain ain chey qokaiin okain cheedy lchey l oly dy  dchokol chedy qokedy qokey qol|chedy qokeedy lchey
+14  7  f81r.20  f82r.2  qopchedy qol|chedy qokeey odaiin rain daly  dchedy qol*chedy qokain dy
+14  7  f80v.3  f81r.20  schedy qol*chedy qokaiin chcthy otaiin sheeky qol  qopchedy qol|chedy qokeey odaiin rain daly
+14  7  f77r.34  f81r.20  qokaiin shedy chedy qol*chedy qokaiin qokaiin checkhy raiin  qopchedy qol|chedy qokeey odaiin rain daly
+14  6  f75r.33  f83v.14  qokeey l shedy qo l|chedy qokain chcthedy ltedy darom  salched qol shedy qol*chedy qolchdy qol rchedy cheol qokeor sholdy
+14  6  f75r.33  f82r.2  qokeey l shedy qo l|chedy qokain chcthedy ltedy darom  dchedy qol*chedy qokain dy
+14  6  f103v.31  f116r.9  okeey l|chey qokeey o qokeey chedy qekchy daiin chckhy sar olainy  qokeey l*chey qokeedy qokain okeeylkaiin
+13  6  f99v.32  f113r.46  qokeeoy chokol qokeeo|dy qokeeol olpchey daiir okeedy  oaiin cheokeeas lkaiin chkal kar cheeody qokeeo*dy qokeey chos araiinol
+13  6  f81r.20  f81v.17  qopchedy qol|chedy qokeey odaiin rain daly  sshkchdy chedy ol shedy qol*chedy qokain chckhy dl ral
+13  6  f80v.31  f103v.37  qol ol oin olkain ol chedy qokain ol*shey qokain  olshey qokain ol|shey qokeshe lsheok shdy qcphey chetydar
+13  6  f75v.45  f80r.16  yshey qokar ol*chedy qor oin okeedy qokeed qokeey qokeey otey qoky dy  solchedy qokeedy qokar ol|chedy qokain shecthy qokeedy saltar chkain oty
+13  6  f75v.44  f83v.14  olshees ol sheckhy qokain ol chedy qol|chedy qol keey qolchedy chealy  salched qol shedy qol*chedy qolchdy qol rchedy cheol qokeor sholdy
+13  6  f75v.44  f82r.2  olshees ol sheckhy qokain ol chedy qol|chedy qol keey qolchedy chealy  dchedy qol*chedy qokain dy
+13  6  f75v.44  f80v.3  olshees ol sheckhy qokain ol chedy qol|chedy qol keey qolchedy chealy  schedy qol*chedy qokaiin chcthy otaiin sheeky qol
+13  6  f75v.44  f77r.34  olshees ol sheckhy qokain ol chedy qol|chedy qol keey qolchedy chealy  qokaiin shedy chedy qol*chedy qokaiin qokaiin checkhy raiin
+13  6  f75r.33  f80v.3  qokeey l shedy qo l|chedy qokain chcthedy ltedy darom  schedy qol*chedy qokaiin chcthy otaiin sheeky qol
+13  6  f75r.33  f77r.34  qokeey l shedy qo l|chedy qokain chcthedy ltedy darom  qokaiin shedy chedy qol*chedy qokaiin qokaiin checkhy raiin
+12  6  f99v.38  f108r.48  ol cheey qokeo*l okeol okeol shokol  pcheedy qokeo|l okeol keol dain ar otedy qokedy qokeedy qokeedy lchdy
+12  6  f81r.20  f83v.14  qopchedy qol|chedy qokeey odaiin rain daly  salched qol shedy qol*chedy qolchdy qol rchedy cheol qokeor sholdy
+12  6  f77r.23  f81v.17  sheoky qokaiin chedy lchedy ol*shedy qokeedy chedy qokal  sshkchdy chedy ol|shedy qolchedy qokain chckhy dl ral
+12  6  f76v.13  f81r.14  saiin sheedy qol|sheedy okeeedy qoteedy chedy qotedy oleeedy qoteedy lo  qokechedy qol*sheedy or ain arol oeeedy
+12  6  f75v.47  f103v.37  qokain ol*shey qokain dar ol shedy qokedy qokeedy qotar olshedy oldy  olshey qokain ol|shey qokeshe lsheok shdy qcphey chetydar
+12  6  f75v.44  f81v.17  olshees ol sheckhy qokain ol chedy qol|chedy qol keey qolchedy chealy  sshkchdy chedy ol shedy qol*chedy qokain chckhy dl ral
+12  6  f66r.54  f99v.32  qokeeo*dy qokeody qokeody qokar sheky qokeeody okedy kodary  qokeeoy chokol qokeeo|dy qokeeol olpchey daiir okeedy
+12  6  f58v.25  f108r.48  qotain okeor sheey qokeo*l okeoly qokaly qokair or tas ykal  pcheedy qokeo|l okeol keol dain ar otedy qokedy qokeedy qokeedy lchdy
+12  6  f103r.18  f103v.26  polchedy qokeol okain checthy oteey*lshedy okain qokain qokalshedy oteys  yteey qokeey sheety oteey|lshedy oteaiin

@@ -1,0 +1,87 @@
+1 42 [1 6 9 5] coelbrsmahudntfgi 17 3918 -3.698 0.385
+match 0.9109239407861154
+seam 0.258 [-0.88  -0.76  -0.677]
+line 0.258 [-1.057 -0.979 -0.894]
+anchor 0.258 [-1.038 -0.958 -0.877]
+gs co r lbs fug ats cfr a ngi buen tosit atesco
+1 43 [1 1 0 2] miendbogfhlusract 17 3918 -3.65 0.385
+match 0.9045431342521695
+seam 0.214 [-0.834 -0.74  -0.672]
+line 0.214 [-1.035 -0.957 -0.84 ]
+anchor 0.214 [-1.062 -0.978 -0.905]
+eu se u ene nos use tho c def isci ousad lcdoen
+1 44 [ 1  6 12  7] urdieglfusonbacmt 16 3918 -3.694 0.367
+match 0.9124553343542624
+seam 0.172 [-0.803 -0.721 -0.646]
+line 0.172 [-1.032 -0.946 -0.868]
+anchor 0.172 [-1.025 -0.91  -0.823]
+ur il l ecu eic ntd ebi o ism otus immoe ilgant
+1 45 [1 3 4 2] mtbilcdurgsnoehaf 17 3918 -3.626 0.402
+match 0.9144971924451251
+seam 0.201 [-0.796 -0.72  -0.662]
+line 0.201 [-1.065 -0.985 -0.901]
+anchor 0.201 [-1.029 -0.956 -0.894]
+an sg r ess ion hsl ust i cie ilee diffe runtet
+1 None [1 0 0 0] udileminarecasotf 14 3918 -4.387 0.316
+seam -0.382 [-0.461 -0.41  -0.351]
+line -0.382 [-0.474 -0.406 -0.332]
+anchor -0.382 [-0.382 -0.382 -0.382]
+al dr o euc alo ars esu a rit asun cudfi aldfou
+2 42 [ 1 15  6 16] simthcoldubagerfn 17 4566 -3.653 0.37
+match 0.9071397284275077
+seam 0.291 [-1.154 -1.077 -0.98 ]
+line 0.291 [-1.21  -1.099 -1.   ]
+anchor 0.291 [-1.243 -1.142 -1.049]
+smod ebos cmoicetecui tando uelu eambulando ueltalea lillidsbbil efacibmdo cuiaho cm ultu
+2 43 [ 1  1 16  0] itrdlneaocmufsbgh 17 4566 -3.611 0.375
+match 0.9036355672360928
+seam 0.288 [-1.042 -0.97  -0.892]
+line 0.288 [-1.177 -1.087 -0.994]
+anchor 0.288 [-1.081 -0.991 -0.886]
+mari ueli ndulciacual fuhmb terg ocauereabi llisfisc ibuscuisuni ueebesubs taudie du refe
+2 44 [1 6 2 8] cofhratusingdlemb 17 4566 -3.673 0.366
+match 0.9093298291721419
+seam 0.257 [-1.171 -1.064 -0.983]
+line 0.257 [-1.182 -1.116 -1.007]
+anchor 0.257 [-1.223 -1.128 -1.044]
+osis cuon tsbsneissun tcuer cine facientess itimimmo cafianturin iocolongi ncuoab hn moro
+2 45 [ 1  4  6 16] ltercgiobfnumahsd 17 4566 -3.708 0.363
+match 0.9003504161191415
+seam 0.199 [-1.142 -1.04  -0.955]
+line 0.199 [-1.149 -1.08  -1.02 ]
+anchor 0.199 [-1.199 -1.109 -1.034]
+dito rumd eifsoetiudi cbaun tsub ditideifso etfrofri etasitbtici eetcommun itassu nt indi
+2 None [1 0 0 0] ufaoedrlitmaisnca 14 4566 -4.403 0.269
+seam -0.503 [-0.55  -0.482 -0.414]
+line -0.503 [-0.667 -0.595 -0.533]
+anchor -0.503 [-0.503 -0.503 -0.503]
+taro auur iuefossacau uasma nssf tstieacaru siseucuo sidinrrsite aienearui statud ia taia
+3 42 [1 5 3 2] glbmotcusdhnairfe 17 4665 -3.675 0.379
+match 0.9052518756698821
+seam 0.271 [-1.184 -1.064 -0.995]
+line 0.271 [-1.117 -1.036 -0.961]
+anchor 0.271 [-1.187 -1.111 -1.015]
+oresghuto risresi u u o se lb legcd f acitdt gnbnderes uferstoma
+3 43 [ 1  1  8 12] gsiadlecmtrnfuboh 17 4665 -3.659 0.361
+match 0.914898177920686
+seam 0.301 [-1.197 -1.066 -1.005]
+line 0.301 [-1.193 -1.107 -1.016]
+anchor 0.301 [-1.209 -1.13  -1.034]
+afitulumd ecognif i o n ee tn atura s acuaru mscitcacb escuouncu
+3 44 [1 3 7 4] ldaumrbonctseghfi 17 4665 -3.644 0.357
+match 0.9046087888531619
+seam 0.194 [-1.123 -1.044 -0.963]
+line 0.194 [-1.177 -1.087 -1.001]
+anchor 0.194 [-1.194 -1.098 -1.01 ]
+ianturafa rtecafi t i s of si uscua t uordig itietsimi literafar
+3 45 [ 1  8 15 11] tucmingdrebfahsol 17 4665 -3.674 0.344
+match 0.8990353697749196
+seam 0.217 [-1.129 -1.042 -0.959]
+line 0.217 [-1.197 -1.084 -0.974]
+anchor 0.217 [-1.165 -1.072 -0.984]
+srerumetf ormsuen s u r ee te stcol l ectiuu mnomensfe ctangmdcu
+3 None [1 0 2 0] sdreuenetamicilof 14 4665 -4.428 0.219
+seam -0.605 [-0.608 -0.547 -0.478]
+line -0.605 [-0.658 -0.583 -0.509]
+anchor -0.605 [-0.634 -0.604 -0.567]
+irssssssi oocuiei r n s ss te sssss s emisss eroruitos eusciaioc

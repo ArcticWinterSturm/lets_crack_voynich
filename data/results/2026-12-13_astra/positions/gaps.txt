@@ -1,0 +1,3 @@
+fixed Counter({('l', 'ch'): 19, ('l', 'sh'): 4, ('al', 'ch'): 1}) miss Counter({('o', 'd'): 2, ('o', 'l'): 2, ('y', 'o'): 1, ('y', 'l'): 1}) new Counter()
+True 9 [2, 2, 2, 2, 2, 2, 2, 3, 8] 25
+False 4 [2, 2, 3, 3] 10

@@ -1,0 +1,17 @@
+qokol 11 -0.312 v v r r B v r v r r (np.int64(9), np.float64(-0.547))
+qokar 16 -0.126 B r r v B B B B v B (np.int64(7), np.float64(-0.749))
+qokeor 4 -0.12 v r . . . . . . v r (np.int64(9), np.float64(-0.727))
+qokan 4 -0.115 r . . r v r . . . . (np.int64(8), np.float64(-0.714))
+qokechedy 2 -0.07 . . . . . . r v . . (np.int64(9), np.float64(-0.767))
+qokolchedy 2 -0.067 . . . . . . . . v r (np.int64(9), np.float64(-0.778))
+qokaly 5 -0.067 v . r r . . . r v . (np.int64(9), np.float64(-0.79))
+qokchdy 8 -0.059 B r . r r v v . r . (np.int64(9), np.float64(-0.804))
+qoked 3 -0.058 r r v . . . . . . . (np.int64(9), np.float64(-0.776))
+qokeed 6 -0.053 v r r . . . v . v v (np.int64(9), np.float64(-0.809))
+qokeedy 19 -0.035 B B B B B B r B B B (np.int64(9), np.float64(-0.865))
+two or more (np.int64(7), np.float64(-0.497))
+no singletons in corpus (np.int64(9), np.float64(-0.913))
+collapse ee (np.int64(9), np.float64(-0.882))
+1 7 [(np.int64(5), np.float64(0.073), 'sh'), (np.int64(5), np.float64(-0.133), 'q'), (np.int64(5), np.float64(-0.596), 's'), (np.int64(4), np.float64(0.356), 'd'), (np.int64(4), np.float64(-0.302), 'ch'), (np.int64(3), np.float64(0.684), 'o'), (np.int64(3), np.float64(0.107), 'l')]
+2 5 [(np.int64(5), np.float64(0.455), 'ok'), (np.int64(5), np.float64(-0.163), 'qo'), (np.int64(4), np.float64(0.403), 'she'), (np.int64(4), np.float64(0.135), 'ol'), (np.int64(3), np.float64(0.176), 'che')]
+3 2 [(np.int64(9), np.float64(-0.835), 'qok'), (np.int64(3), np.float64(1.154), 'qot')]

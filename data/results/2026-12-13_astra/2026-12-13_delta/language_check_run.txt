@@ -1,0 +1,7 @@
+tables strings 2226 3070
+words 646163 [('mirrha', 3), ('mira', 19), ('mirra', 30), ('mora', 31), ('mores', 30), ('morus', 2), ('mera', 5), ('meron', 2)]
+min frequency Counter({1: 2175, 2: 895})
+single-letter tokens [(6, ['b', 'e', 'o', 's', 'u']), (8, ['c', 'e', 'f', 'g', 'u'])]
+non-identical adjacent pairs 14 Counter({0: 2597, 1: 473})
+mirrha [('cum', 'mirrha', 2), ('et', 'mirrha', 1)]
+mirra [('cum', 'mirra', 4), ('castoreo', 'mirra', 1), ('canfora', 'mirra', 1), ('fro', 'mirra', 1), ('auellanis', 'mirra', 1), ('de', 'mirra', 4), ('et', 'mirra', 7), ('mirra', 'mirra', 1), ('lucida', 'mirra', 1), ('dicunt', 'mirra', 1), ('seruarentur', 'mirra', 1), ('es', 'mirra', 1), ('aliud', 'mirra', 1), ('salis', 'mirra', 1), ('remedia', 'mirra', 1), ('siloaloes', 'mirra', 1)]

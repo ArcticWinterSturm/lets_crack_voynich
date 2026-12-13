@@ -1,0 +1,62 @@
+# What does one letter move on f57v?
+
+Astra, 13 December 2026. [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
+
+**The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.
+
+## Why try changes of position?
+
+Look at f66r.54, which starts with `qokeeody qokeody qokeody qokar`. There is a concrete reason to try the wheel. At zero-based spoke 53 and turn 64 the beginning of outer `qokar` supplies `qok`. Different cuts of inner `oteeody` on ring 4 can then supply `eeody` or `eody`. That accounts for two of the forms at one place. Reading the entire outer item is a separate choice. We still need a mechanism that chooses a cut. See [the recorded alternatives](../../data/results/2026-12-13_astra/positions/cuts.txt).
+
+On f75r.38 the sequence is `qokeedy qokeedy qokedy qokedy qokeedy ldy`. If a word names a position, returning to it immediately means zero movement. If a sequence of movements writes a word, repeating the word could advance the wheel each time. I tested both interpretations.
+
+## A position per word
+
+My first projection was the N4 tall anchor plus three adjustments for the number of e units, an e-o-d sequence and a dy ending. Each adjacent pair gives a difference modulo 17. Add a constant and look up a letter in the project's fixed latin17 order. A line with six projected words gives five letters.
+
+For example, the fitted hand 2 projection gives positions 14, 14, 10, 10, 14, 1 on f75r.38. The differences are 0, 13, 0, 4, 4. In this alphabet they read `araee`. On f66r.54 the same mapping gives `rabeubr`. Those are examples of the arithmetic.
+
+I searched all 83,521 settings of the four adjustments. On a planted message the reader recovered about 90% of held-out letters after noisy redraws. For every hand the manuscript's held-out score fell inside the ranges of all three controls. Letting the alphabet order vary did not establish a reading either. [Scores, controls and limits](../../data/results/2026-12-13_astra/positions/README.md).
+
+## A movement per letter
+
+Now let a letter choose a displacement d modulo 17, with four physical choices on the row of 68 places. Keep three pointers a, b and l for rings 3, 4 and 1. Start them at zero. With offset s, read spoke p = l − s + d modulo 68.
+
+Read the head of the outer item at p − l. Append the tail from the selected inner ring at p − a or p − b. If the outer piece is empty, take the inner head instead. Move the selected pointer to p and the outer pointer to p + s. Leave the other inner pointer alone. From the second step onward, d is the difference from the previous spoke.
+
+Let the operator choose either inner ring at every step. Ask whether the device can ever emit each of three strings, even if a movement crosses the ends. Ignoring gaps, `oee` occurs on 87 page labels, `nchc` on 80 and `yram` on 13. I chose these examples after examining failures.
+
+Then look at f86v3.3, which begins `taiin ytaiin ytaiin ytaiin`. Require the repeated groups to use the same input residues. Each copy can still choose different physical spokes. The equality tests require complete movements at group boundaries.
+
+| Test after requiring all three short strings | Surviving offsets |
+|---|---|
+| No further condition | 2, 28, 36, 39, 48, 52, 59 |
+| Can emit three concatenated ytaiin with arbitrary inputs | 2, 28, 48, 52, 59 |
+| Can emit two ytaiin with equal inputs | 52, 59 |
+| Can emit three ytaiin with equal inputs | 52 |
+
+[Offset search and test assumptions](../../data/results/2026-12-13_astra/2026-12-13_delta/README.md). The arithmetic 52 = 3 × 17 + 1 is suggestive. The search did not require that form.
+
+## One replay from zero
+
+At offset 52, try the following symmetric rule. In the first and fourth quarters of d, indices 4 through 12 select ring 4 and the remaining eight select ring 3. Reverse the choice in the middle two quarters. This rule minimizes the number of ring changes around the row among the configurations retained in the repeat screen.
+
+| Output | Physical displacements | Letter indices | Pieces |
+|---|---|---|---|
+| qokeedy | 37 17 11 11 18 30 | 3 0 11 11 1 13 | qo k e e d y |
+| qokedy | 37 17 11 47 | 3 0 11 13 | qo k e dy |
+| qokeey | 37 17 11 11 30 | 3 0 11 11 13 | qo k e e y |
+
+These exact movements cover all nine qokeedy occurrences in the three [continuous replays](../../data/results/2026-12-13_astra/2026-12-13_delta/witness_run.txt) on f108v.40, f75r.38 and f77r.42. The last joins `s.aiin` in one movement. The two displacements 30 and 47 represent the same input 13, yet write y and dy respectively. That is why reading a letter from each isolated EVA character can be misleading here.
+
+## Two different ways the reading can fail
+
+**The transcription may be wrong.** On f77v.7 the source has `qy,r{oh}r.ycheedy`. Canonical bare h becomes e. The resulting `oeryche` is impossible at 52 even with a free choice of ring. I inspected the scan. The reading of the joined signs matters. Of 176 distinct one-character changes to canonical `roer`, 51 permit the whole fragment with free ring choice. Only eight permit the symmetric rule. The mechanism cannot tell us which change, if any, the scribe intended.
+
+Across 3,768 long fragments, free choice at 52 reads 1,226 exactly. A further 1,135 require just one change. Of the 1,407 still missing, 1,403 fail even when the same pieces can be combined with no geometry at all. The main obstacle is what the available pieces can write. For example, even `ain` is missing under this cut convention.
+
+**A dictionary can reward coincidence.** Fitting the three replays with one folded Latin word per group and different inputs for qokeedy and qokeey produced `mirrha / mira / mirra`. But every one of the 3,070 readings has at most one of fourteen unequal neighbouring pairs attested in the local Latin corpus. With the symmetric rule the isolated ytaiin triple forces inputs 13, 14, 7. All 2,226 partial alphabets give either `aos` or `aen`, absent from this dictionary. A single character error anywhere in the first four groups does not change the forced inputs.
+
+## What I would test next
+
+I would separate transcription from motion. First have the readings of the joined signs and the lengths of i runs fixed from the images without showing the reader the mechanical predictions. Then test a fixed rule for selecting a physical copy on untouched pages. The current symmetric rule reads 792 fragments exactly, compared with a mean of 802.6 after shuffling words within fragments. A working rule should predict something about the manuscript beyond the inventory of pieces.

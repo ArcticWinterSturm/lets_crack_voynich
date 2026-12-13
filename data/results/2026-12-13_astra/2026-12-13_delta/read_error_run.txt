@@ -1,0 +1,2 @@
+paths, repeat keys 611 1
+compatible tables for the repeat alone 0 of 2226 [(13, 14, 7)]

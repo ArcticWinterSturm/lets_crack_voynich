@@ -1,0 +1,28 @@
+True LMR 1 [('r', 1)]
+ol|r|aiin {'R': ('f77r.45', 'ol raiin'), 'M': ('f105r.15', 'ol r aiin'), 'L': ('f105v.17', 'olr aiin')}
+True LR 39 [('l', 11), ('r', 9), ('o', 4), ('y', 3), ('ar', 3), ('t', 2), ('ol', 2), ('k', 1), ('cho', 1), ('d', 1)]
+qoko|l|keedy {'R': ('f55r.9', 'qoko lkeedy'), 'L': ('f66v.8', 'qokol keedy')}
+qokal|ol|chedy {'R': ('f83r.6', 'qokal olchedy'), 'L': ('f83v.7', 'qokalol chedy')}
+shed|ol|chedy {'L': ('f84v.13', 'shedol chedy'), 'R': ('f111r.6', 'shed olchedy')}
+cheo|l|keedy {'R': ('f106r.21', 'cheo lkeedy'), 'L': ('f111v.2', 'cheol keedy')}
+qok|y|keol {'L': ('f36v.7', 'qoky keol'), 'R': ('f101v.23', 'qok ykeol')}
+olcheo|l|kaiin {'R': ('f104r.33', 'olcheo lkaiin'), 'L': ('f107r.26', 'olcheol kaiin')}
+sho|k|chol {'R': ('f8v.7', 'sho kchol'), 'L': ('f101r.8', 'shok chol')}
+True LM 39 [('aiin', 13), ('r', 5), ('kaiin', 3), ('l', 3), ('chor', 2), ('s', 2), ('ol', 2), ('ain', 2), ('cthy', 1), ('daiin', 1)]
+True MR 41 [('ol', 8), ('s', 7), ('chol', 3), ('o', 3), ('al', 3), ('r', 3), ('l', 3), ('or', 2), ('qol', 2), ('sho', 1)]
+ol
+{'R': ('f83r.6', 'qokal olchedy'), 'L': ('f83v.7', 'qokalol chedy')}
+{'L': ('f84v.13', 'shedol chedy'), 'R': ('f111r.6', 'shed olchedy')}
+False LMR 10 [('r', 3), ('al', 2), ('l', 2), ('ty', 1), ('o', 1), ('ar', 1)]
+False LR 114 [('l', 29), ('r', 20), ('o', 11), ('ol', 8), ('ar', 6), ('k', 5), ('cho', 5), ('d', 4), ('t', 3), ('cheo', 3)]
+False LM 135 [('aiin', 33), ('l', 22), ('r', 17), ('kaiin', 8), ('ol', 6), ('s', 5), ('y', 5), ('or', 5), ('ain', 4), ('ar', 4)]
+False MR 124 [('l', 19), ('ol', 18), ('o', 16), ('s', 10), ('r', 9), ('al', 7), ('d', 5), ('y', 4), ('ar', 4), ('cho', 3)]
+ol
+{'R': ('f13r.7', 'd oldy'), 'L': ('f14r.10', 'dol dy')}
+{'L': ('f50r.2', 'alol dy'), 'R': ('f107v.26', 'al oldy')}
+{'R': ('f67r2.73', 'ar olar'), 'L': ('f80v.41', 'arol ar')}
+{'R': ('f75r.34', 's olkedy'), 'L': ('f84v.36', 'sol kedy')}
+{'L': ('f75r.36', 'sol keedy'), 'R': ('f83v.18', 's olkeedy')}
+{'R': ('f83r.6', 'qokal olchedy'), 'L': ('f83v.7', 'qokalol chedy')}
+{'L': ('f84v.13', 'shedol chedy'), 'R': ('f111r.6', 'shed olchedy')}
+{'L': ('f86v6.6', 'sheol keear'), 'R': ('f112r.17', 'she olkeear')}

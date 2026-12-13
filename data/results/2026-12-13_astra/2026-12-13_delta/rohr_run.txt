@@ -1,0 +1,2 @@
+free 177 51 ['roe', 'ror'] ['rker', 'roar', 'rodr', 'roe', 'roea', 'roear', 'roed', 'roedr', 'roee', 'roef']
+fixed 177 8 [] ['rodr', 'roeo', 'roesr', 'roet', 'roetr', 'rolr', 'rosr', 'royr']

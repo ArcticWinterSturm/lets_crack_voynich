@@ -1,0 +1,31 @@
+# Displacements on the wheel and projected word positions
+
+**Verdict: no** for the adjacent-word Latin17 reader. **Undecided** for the physical interpretation of the wheel. The offset reduction is conditional on the cuts and equality constraints below. All examples and controls are exploratory.
+
+**Hypothesis.** A letter could specify the change from one position to the next. I tested this at two different levels. The first projects a whole word to one position. The second uses a physical displacement for each movement, allowing several movements per word.
+
+**Files.** Scripts are local to each experiment. Run them from data/ with the project environment. The source revision was ff89720e.
+
+| Experiment | Question | Outcome |
+|---|---|---|
+| [Projected positions](positions/README.md) | Does the difference between adjacent projected words read as Latin? | No held-out separation from all controls |
+| [Alternate labelling and gaps](positions/SECOND.md) | Does a learned alphabet or a different segmentation help? | No supported reading. Some matching strings cross different gaps |
+| [qo](2026-12-13_qo/README.md) | Can different spellings share input residues? | Examples exist |
+| [Slots](2026-12-13_counts/README.md) | Can we work on the 68 measured places? | Defines the cut tables and limitations |
+| [Motion](2026-12-13_motion/README.md) | What happens when the outer pointer moves? | Some paths converge. Weak prediction |
+| [Cycle](2026-12-13_phase/README.md) | Can identical physical movements repeat qokeedy? | Yes under a particular offset |
+| [Displacements](2026-12-13_delta/README.md) | Does one rule predict other fragments? | No supported Latin key. The short counterexample is sensitive to transcription |
+
+[Reader's guide](../../../remotefox/astra/README.md). [Local test output](tests_run.txt). Rebuild the test binary and run the suites in separate interpreters to isolate experiment modules.
+
+~~~sh
+A=results/2026-12-13_astra
+P=$A/2026-12-13_phase
+export PYTHONPATH=$A/2026-12-13_delta:$P:$A/2026-12-13_motion:../scripts
+export TWO_BINARY=$(mktemp -d)/two
+g++ -std=c++17 -O3 "$P/two.cpp" -o "$TWO_BINARY"
+for f in "$A"/2026*/test_*.py
+do
+    python3 "$f" || exit 1
+done
+~~~

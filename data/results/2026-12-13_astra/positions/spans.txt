@@ -1,0 +1,30 @@
+160
+20 | f84r.22 | f108r.48 | qokedy qokeedy qokeedy | qokedy qokeedy qokeedy
+19 | f76r.52 | f84r.15 | qokedy qokeedy qokedy | qokedy qokeedy qokedy
+19 | f75v.47 | f84r.22 | ol shedy qokedy qokeedy | ol shedy qokedy qokeedy
+19 | f108r.42 | f108v.13 | qokeey qokeedy qokeey | qokeey qokeedy qokeey
+18 | f84r.22 | f108v.52 | qokeedy qokeedy chedy | qokeedy qokeedy chedy
+18 | f75r.13 | f79v.19 | qokedy qokedy qokedy | qokedy qokedy qokedy
+17 | f81r.15 | f108r.38 | cheedy qokeedy otedy | cheedy qokeedy otedy
+17 | f78r.7 | f108r.31 | otedy qokedy qokedy | otedy qokedy qokedy
+17 | f77v.36 | f106r.10 | qokedy lchedy qokedy | qokedy lchedy qokedy
+17 | f77r.21 | f78v.7 | shedy qokeedy qokedy | shedy qokeedy qokedy
+17 | f75v.47 | f84r.15 | shedy qokedy qokeedy | shedy qokedy qokeedy
+17 | f103r.53 | f111r.20 | qokeey qokeey lchedy | qokeey qokeey lchedy
+16 | f78v.7 | f84r.37 | otedy shedy qokeedy | otedy shedy qokeedy
+16 | f31r.10 | f84v.14 | okedy okedy qokedy | okedy okedy qokedy
+17 | f79v.8 | f81r.12 | tedyol sheedy qokeey | tedy ol sheedy qokeey
+15 | f75r.36 | f83v.18 | sol keedy qokeedy | s olkeedy qokeedy
+15 | f75r.33 | f81v.17 | shedy qo l chedy qokain | shedy qolchedy qokain
+14 | f79v.3 | f84v.15 | qokshedy qokeedy | qokshedy qokeed y
+14 | f75r.41 | f83r.30 | sokeedy qokeedy | s okeedy qokeedy
+13 | f79v.18 | f84r.17 | qokeey olkeedy | qokeey ol keedy
+13 | f79v.15 | f108r.46 | yteedy qokeedy | yteedy qokeed y
+13 | f78v.9 | f112v.20 | o lkeedy qokedy | olkeedy qokedy
+13 | f75r.5 | f81r.12 | olsheedy qokeey | ol sheedy qokeey
+13 | f107r.10 | f108r.46 | yteedy qokeedy | yteedy qokeed y
+12 | f84v.36 | f103r.7 | ol shedy qokeey | olshedy qokeey
+12 | f84r.18 | f84v.16 | olshedy qokedy | ol shedy qokedy
+12 | f82r.29 | f111r.26 | lchedy qokeedy | l chedy qokeedy
+12 | f82r.16 | f111r.26 | lchedy qokeedy | l chedy qokeedy
+Counter({('l', 'ch'): 19, ('l', 'sh'): 4, ('o', 'd'): 2, ('o', 'l'): 2, ('y', 'o'): 1, ('y', 'l'): 1, ('al', 'ch'): 1})
