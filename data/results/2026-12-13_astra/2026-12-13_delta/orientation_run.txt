@@ -1,0 +1,95 @@
+3272
+fragments 1324 line starts 1107 aligned 692
+68 relative to first 1997 14 1179
+conflicting positions, min misses 1 1
+example 4 [('f35r.9', 1, 2), ('f107r.33', 1, 1)]
+68 aligned 1234 154 452
+conflicting positions, min misses 13 43
+example 6 [('f2r.6', 0, 2), ('f16r.9', 0, 2), ('f16r.9', 1, 2), ('f26r.5', 0, 2), ('f28v.6', 1, 2), ('f35r.12', 0, 2)]
+68 distance 929 30 256
+same, different lengths 1 1 [('f86v5.6', 2, 3, 2)]
+17 relative to first 1997 17 1529
+conflicting positions, min misses 3 3
+example 11 [('f35r.9', 0, 2), ('f67r2.21', 0, 1)]
+17 aligned 1234 158 611
+conflicting positions, min misses 13 51
+example 6 [('f2r.3', 0, 2), ('f2r.6', 0, 2), ('f16r.9', 0, 2), ('f16r.9', 1, 2), ('f21v.4', 0, 2), ('f26r.5', 0, 2)]
+17 distance 929 32 455
+same, different lengths 1 1 [('f86v5.6', 2, 3, 2)]
+4 relative to first 1997 15 1896
+conflicting positions, min misses 2 2
+example 2 [('f2v.7', 0, 2), ('f35v.11', 0, 2), ('f67r2.21', 0, 1)]
+4 aligned 1234 164 852
+conflicting positions, min misses 4 58
+example 3 [('f2r.3', 0, 2), ('f2r.6', 1, 1), ('f6r.7', 0, 2), ('f8v.17', 0, 1), ('f20r.10', 0, 2), ('f36v.9', 0, 2)]
+4 distance 929 39 788
+same, different lengths 11 2 [('f86v5.6', 2, 3, 2), ('f102v2.39', 1, 2, 1)]
+f77r.36 [1] [[68], [68], [28]]
+f77r.43 [2, 2] [[50, 47], [50, 68], []]
+f107r.33 [2, 1, 2, 3] [[1, 1, 1, 3], [1, 1, 1, 3], []]
+f113r.50 [2, 1, 2] [[24, 4, 68], [24, 38, 68], []]
+f113v.43 [2, 2, 1, 2] [[12, 1, 1, 64], [12, 12, 12, 68], []]
+f114v.32 [2, 2, 1] [[2, 2, 35], [2, 4, 47], []]
+3528
+fragments 1323 line starts 1106 aligned 705
+68 relative to first 2000 15 1240
+conflicting positions, min misses 1 1
+example 4 [('f35r.9', 1, 2), ('f107r.33', 1, 1)]
+68 aligned 1267 141 485
+conflicting positions, min misses 11 38
+example 6 [('f2r.6', 0, 2), ('f16r.9', 0, 2), ('f16r.9', 1, 2), ('f26r.5', 0, 2), ('f35r.12', 0, 2), ('f40v.14', 0, 2)]
+68 distance 933 21 278
+same, different lengths 1 1 [('f86v5.6', 2, 3, 2)]
+17 relative to first 2000 19 1602
+conflicting positions, min misses 4 4
+example 11 [('f35r.9', 0, 2), ('f67r2.21', 0, 1)]
+17 aligned 1267 145 649
+conflicting positions, min misses 12 47
+example 6 [('f2r.3', 0, 2), ('f2r.6', 0, 2), ('f16r.9', 0, 2), ('f16r.9', 1, 2), ('f26r.5', 0, 2), ('f35r.12', 0, 2)]
+17 distance 933 24 494
+same, different lengths 2 1 [('f86v5.6', 2, 3, 2)]
+4 relative to first 2000 17 1914
+conflicting positions, min misses 3 4
+example 2 [('f2v.7', 0, 2), ('f35v.11', 0, 2), ('f67r2.21', 0, 1)]
+4 aligned 1267 151 905
+conflicting positions, min misses 4 54
+example 3 [('f2r.3', 0, 2), ('f2r.10', 0, 2), ('f20r.10', 0, 2), ('f35r.2', 0, 2), ('f36v.9', 0, 2), ('f42r.14', 0, 1)]
+4 distance 933 28 795
+same, different lengths 7 2 [('f86v5.6', 2, 3, 2), ('f104v.38', 4, 2, 1)]
+f77r.36 [1] [[68], [68], [32]]
+f77r.43 [2, 2] [[54, 54], [54, 68], []]
+f107r.33 [2, 1, 2, 3] [[1, 1, 1, 3], [1, 1, 1, 3], []]
+f113r.50 [2, 1, 2] [[27, 4, 68], [27, 54, 68], []]
+f113v.43 [2, 2, 1, 2] [[13, 1, 1, 68], [13, 13, 13, 68], []]
+f114v.32 [2, 2, 1] [[2, 2, 40], [2, 4, 55], []]
+35272
+fragments 1299 line starts 1079 aligned 720
+68 relative to first 1932 14 1160
+conflicting positions, min misses 1 1
+example 6 [('f103r.51', 0, 2), ('f111v.28', 0, 1)]
+68 aligned 1287 96 465
+conflicting positions, min misses 12 26
+example 7 [('f1r.28', 0, 2), ('f35v.12', 0, 2), ('f49v.40', 0, 2), ('f58v.19', 0, 1), ('f82r.19', 0, 1), ('f106r.35', 0, 2)]
+68 distance 893 33 213
+same, different lengths 2 1 [('f86v5.6', 2, 3, 2)]
+17 relative to first 1932 14 1522
+conflicting positions, min misses 2 2
+example 6 [('f103r.51', 0, 2), ('f111v.28', 0, 1)]
+17 aligned 1287 97 667
+conflicting positions, min misses 11 31
+example 7 [('f1r.28', 0, 2), ('f35v.12', 0, 2), ('f49v.40', 0, 2), ('f58v.19', 0, 1), ('f82r.19', 0, 1), ('f106r.35', 0, 2)]
+17 distance 893 37 386
+same, different lengths 5 1 [('f86v5.6', 2, 3, 2)]
+4 relative to first 1932 16 1840
+conflicting positions, min misses 3 4
+example 2 [('f35v.11', 0, 2), ('f90v2.3', 0, 2), ('f103r.51', 0, 2), ('f107r.33', 2, 2), ('f111v.28', 0, 1), ('f111v.31', 4, 1)]
+4 aligned 1287 105 928
+conflicting positions, min misses 4 36
+example 3 [('f1r.28', 0, 2), ('f2r.3', 0, 2), ('f14r.13', 0, 2), ('f22v.2', 1, 2), ('f26r.5', 0, 2), ('f35r.2', 0, 2)]
+4 distance 893 38 712
+same, different lengths 7 2 [('f86v5.6', 2, 3, 2), ('f112v.23', 1, 1, 2)]
+f77r.36 [1] [[66], [66], [10]]
+f77r.43 [2, 2] [[50, 50], [50, 68], [8, 68]]
+f107r.33 [2, 1, 2, 3] [[1, 1, 1, 4], [1, 1, 1, 4], []]
+f113r.50 [2, 1, 2] [[2, 1, 68], [2, 2, 68], []]
+f114v.32 [2, 2, 1] [[9, 2, 28], [9, 16, 66], []]

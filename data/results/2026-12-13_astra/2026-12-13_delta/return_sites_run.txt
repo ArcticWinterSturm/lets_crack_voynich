@@ -1,0 +1,91 @@
+Counter({('group', 'ytaiin', False): 27, ('inside', 'ytaiin', False): 20, ('group', 'ytaiin', True): 12, ('inside', 'ytain', False): 9, ('group', 'ytain', False): 8, ('group', 'ytain', True): 5, ('several', 'ytaiin', False): 3, ('inside', 'ytaiiin', False): 1, ('several', 'ytaiin', True): 1})
+3272 f86v3.2 group cheody[ytain]qykai input,moves,return
+3272 group 52 at least one failure Counter({'input': 1, 'moves': 1, 'return': 1})
+3 50 50 50 50
+6 43 42 42 42
+9 40 40 40 40
+12 37 37 37 37
+10000 24 24 24 24
+3272 several 4 at least one failure Counter()
+3 4 4 4 4
+6 4 4 4 4
+9 2 2 2 2
+12 1 1 1 1
+10000 1 1 1 1
+3272 f8r.5 inside oaiinch[ytaiin] input,moves,return
+3272 f29v.3 inside tch[ytaiin] input,moves,return
+3272 f35r.12 inside haiinch[ytaiin] input,moves,return
+3272 f76v.32 inside kaiinched[ytaiin]chc input,moves,return
+3272 f86v6.33 inside [ytaiin]m input,moves,return
+3272 inside 30 at least one failure Counter({'input': 5, 'moves': 5, 'return': 5})
+3 25 24 24 24
+6 21 20 20 20
+9 20 17 17 17
+12 18 16 16 16
+10000 11 9 9 9
+3272 after n 18 at least one failure Counter()
+3 18 18 18 18
+6 16 16 16 16
+9 14 14 14 14
+12 13 13 13 13
+10000 9 9 9 9
+3528 f86v6.22 group echytshyqokeedykaiin[ytaiin]chee input,moves,return
+3528 group 52 at least one failure Counter({'input': 1, 'moves': 1, 'return': 1})
+3 50 50 50 50
+6 43 43 43 43
+9 40 40 40 40
+12 37 37 37 37
+10000 24 24 24 24
+3528 several 4 at least one failure Counter()
+3 4 4 4 4
+6 4 4 4 4
+9 2 2 2 2
+12 1 1 1 1
+10000 1 1 1 1
+3528 f8r.5 inside oaiinch[ytaiin] input,moves,return
+3528 f29v.3 inside tch[ytaiin] input,moves,return
+3528 f35r.12 inside haiinch[ytaiin] input,moves,return
+3528 f86v6.33 inside [ytaiin]m input,moves,return
+3528 inside 30 at least one failure Counter({'input': 4, 'moves': 4, 'return': 4})
+3 25 24 24 24
+6 21 20 20 20
+9 20 17 17 17
+12 18 16 16 16
+10000 11 9 9 9
+3528 after n 18 at least one failure Counter({'input': 1, 'moves': 1, 'return': 1})
+3 18 18 18 18
+6 16 16 16 16
+9 14 14 14 14
+12 13 13 13 13
+10000 9 9 9 9
+35272 f104v.22 group chdlsaiinqchorsheor[ytaiin]che input,moves,return
+35272 f115v.1 group tees[ytain] input,moves,return
+35272 group 52 at least one failure Counter({'input': 2, 'moves': 2, 'return': 2})
+3 50 50 50 50
+6 43 42 42 42
+9 40 39 39 39
+12 37 36 36 36
+10000 24 22 22 22
+35272 several 4 at least one failure Counter()
+3 4 4 4 4
+6 4 4 4 4
+9 2 2 2 2
+12 1 1 1 1
+10000 1 1 1 1
+35272 f10r.6 inside ch[ytaiin]shy input,moves,return
+35272 f29v.3 inside tch[ytaiin] input,moves,return
+35272 f35r.12 inside nch[ytaiin]kche input,moves,return
+35272 f76v.32 inside heeyqotaiinchedyqokaiinched[ytaiin]chc input,moves,return
+35272 f86v6.33 inside [ytaiin]m input,moves,return
+35272 inside 30 at least one failure Counter({'input': 5, 'moves': 5, 'return': 5})
+3 26 23 23 23
+6 21 18 18 18
+9 19 17 17 17
+12 17 15 15 15
+10000 10 8 8 8
+35272 after n 18 at least one failure Counter()
+3 18 18 18 18
+6 16 16 16 16
+9 14 14 14 14
+12 13 13 13 13
+10000 8 8 8 8

@@ -1,0 +1,13 @@
+pairs 2348
+3272 68 f86v6.22 tshyqokeedyk[ain]ytaiin|che 12 3 [0]
+3272 68 f86v5.6 nshdamar[aiiin]ytaiin| 8 0 [0]
+3272 17 f115r.14 eeorcheeoqolk[ain]cheeysaiin|che 13 3 [17]
+3272 Counter({(True, 'all'): 1510, (False, 'all'): 838, (True, 'one possible distance'): 54, (False, 'one possible distance'): 33, (False, 17): 3, (False, 68): 2, (True, 17): 1})
+3528 68 f86v5.6 nshdamar[aiiin]ytaiin| 8 0 [0]
+3528 17 f115r.14 eeorcheeoqolk[ain]cheeysaiin|che 13 3 [17]
+3528 Counter({(True, 'all'): 1510, (False, 'all'): 838, (True, 'one possible distance'): 41, (False, 'one possible distance'): 30, (True, 17): 2, (False, 17): 2, (False, 68): 1})
+35272 68 f86v6.22 tshyqokeedyk[ain]ytaiin|chee 12 4 [0]
+35272 68 f86v5.6 taiinshdamar[aiiin]ytaiin| 12 0 [0]
+35272 68 f107r.11 heeocheeolqok[aiin]ytain|yke 13 3 [0]
+35272 68 f112r.31 rok[aiin]otain|oteeylched 3 10 [0]
+35272 Counter({(True, 'all'): 1510, (False, 'all'): 838, (True, 'one possible distance'): 74, (False, 'one possible distance'): 38, (True, 17): 6, (False, 68): 4, (False, 17): 4, (True, 68): 2})

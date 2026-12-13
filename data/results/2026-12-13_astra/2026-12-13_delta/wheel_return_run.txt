@@ -1,0 +1,57 @@
+3272
+f86v5.6 298 1 [(((30, 31, 7), True), 298)]
+inputs [(13, 14, 7)]
+extended Counter({((30, 31, 7), True): 1771})
+f86v6.22 13 1 [(((30, 31, 7), True), 13)]
+inputs [(13, 14, 7)]
+extended Counter()
+f115r.14 2 1 [(((48, 31, 61, 6, 7), False), 2)]
+f107r.11 1441 4 [(((30, 31, 7), True), 1123), (((10, 31, 7), False), 215), (((30, 31, 48), False), 94), (((30, 48, 26), False), 9)]
+f112r.31 308883 37 [(((32, 31, 7), False), 70045), (((65, 31, 7), False), 49548), (((14, 17, 7), False), 32784), (((0, 31, 7), False), 30712), (((5, 26, 7), False), 17545)]
+common [(13, 14, 7)]
+clipped start tshyqokeedykain chees Counter({((30, 31, 7), True): 169})
+clipped start tshyqokeedykain cheestairo Counter()
+clipped start lshechytshyqokeedykain chees Counter()
+clipped start lshechytshyqokeedykain cheestairo Counter()
+whole start tshyqokeedykain chees Counter({((30, 31, 7), True): 65})
+whole start tshyqokeedykain cheestairo Counter()
+whole start lshechytshyqokeedykain chees Counter()
+whole start lshechytshyqokeedykain cheestairo Counter()
+3528
+f86v5.6 194 1 [(((30, 31, 7), True), 194)]
+inputs [(13, 14, 7)]
+extended Counter({((30, 31, 7), True): 2629})
+f86v6.22 30 2 [(((30, 31, 4), False), 15), (((30, 31, 7), True), 15)]
+inputs [(13, 14, 4), (13, 14, 7)]
+extended Counter()
+f115r.14 57 1 [(((48, 31, 61, 6, 7), False), 57)]
+f107r.11 1395 4 [(((30, 31, 7), True), 1077), (((10, 31, 7), False), 215), (((30, 31, 48), False), 94), (((30, 48, 26), False), 9)]
+f112r.31 441831 41 [(((32, 31, 7), False), 89442), (((65, 31, 7), False), 69192), (((0, 31, 7), False), 60078), (((25, 17, 7), False), 35256), (((14, 17, 7), False), 28440)]
+common [(13, 14, 7)]
+clipped start tshyqokeedykain chees Counter({((30, 31, 4), False): 210, ((30, 31, 7), True): 192})
+clipped start tshyqokeedykain cheestairo Counter()
+clipped start lshechytshyqokeedykain chees Counter({((30, 31, 4), False): 308})
+clipped start lshechytshyqokeedykain cheestairo Counter()
+whole start tshyqokeedykain chees Counter({((30, 31, 7), True): 89, ((30, 31, 4), False): 70})
+whole start tshyqokeedykain cheestairo Counter()
+whole start lshechytshyqokeedykain chees Counter({((30, 31, 4), False): 56})
+whole start lshechytshyqokeedykain cheestairo Counter()
+35272
+f86v5.6 168 1 [(((30, 31, 7), True), 168)]
+inputs [(13, 14, 7)]
+extended Counter({((30, 31, 7), True): 8306})
+f86v6.22 18 1 [(((30, 31, 7), True), 18)]
+inputs [(13, 14, 7)]
+extended Counter()
+f115r.14 0 0 []
+f107r.11 131 1 [(((30, 31, 7), True), 131)]
+f112r.31 198 1 [(((30, 31, 7), False), 198)]
+common [(13, 14, 7)]
+clipped start tshyqokeedykain chees Counter({((30, 31, 7), True): 243})
+clipped start tshyqokeedykain cheestairo Counter()
+clipped start lshechytshyqokeedykain chees Counter({((30, 31, 7), True): 168})
+clipped start lshechytshyqokeedykain cheestairo Counter()
+whole start tshyqokeedykain chees Counter({((30, 31, 7), True): 93})
+whole start tshyqokeedykain cheestairo Counter()
+whole start lshechytshyqokeedykain chees Counter({((30, 31, 7), True): 28})
+whole start lshechytshyqokeedykain cheestairo Counter()

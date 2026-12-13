@@ -96,3 +96,7 @@ A separate d followed by daiin could be written with one d. The continuation tes
 ## The number of i strokes
 
 If ain, aiin and aiiin are forms of one unit, the three wheel models cannot recover their lengths from the relative pointer positions and the current movement alone. Under table 35272 two short stretches on f107r and f113r even require the same preceding and following movements. [Windows, controls and independent replay](../../data/results/2026-12-13_astra/2026-12-13_delta/MINIM.md).
+
+## The absolute orientation
+
+Three movements writing ytaiin add to 68 and can restore all three pointers. On f86v5.6 the count of i strokes depends on the transcription. On f86v6.22 the readings agree and the prediction depends on the table and the length of the flank. [Orbit, alternative paths and limits](../../data/results/2026-12-13_astra/2026-12-13_delta/RETURN.md).
