@@ -78,3 +78,29 @@ do
     python3 "$D/$name.py"
 done
 ~~~
+
+## Could a benched gallows record an empty movement?
+
+**Verdict — weak** for the location, no consistent gain from four fixed displacements. The f104r.17 example above has no such visible marker at the proposed gap. This follow-up tests a separate suggestion by RemoteFox on 13 December 2026.
+
+Keep ckh, cth, cph and cfh as single units. In this experiment a special movement prints the unit as a record of the movement itself, and the two normal pieces must both be empty. It is the only way to emit that unit. The idle control prints the same marker at a step boundary without changing the state. Both models require the surrounding text to be made of whole movements. The bare control replaces the unit by the corresponding single gallows and processes it normally. Every marker in a fragment must follow the tested policy. Input residues for surrounding material remain free. None of the manuscript readings are changed on disk.
+
+There are 863 ckh, 885 cth, 198 cph and 66 cfh in 1,576 continuous fragments. Include short fragments. At each marker 18 different displacements can give two empty pieces somewhere in the reachable graph. The available subset depends on the state.
+
+| Table | Idle | Bare | Any empty step | Fixed 24 | One fitted step | Four distinct fitted steps |
+|---|---:|---:|---:|---:|---:|---:|
+| 3272 | 770 | 751 | 790 | 315 | 716 | 719 |
+| 3528 | 777 | 753 | 792 | 322 | 725 | 727 |
+| 35272 | 778 | 755 | 789 | 315 | 718 | 715 |
+
+The last two columns fit on alternate page labels and evaluate whole fragments on the other half, swapping halves. The training objective counts feasible local windows up to six EVA characters on each side, stopping at another bench with gallows or a fragment boundary. Allow incomplete movements at the outer edges. Choose the most frequent feasible displacement overall or the maximum-weight one-to-one assignment for the four shapes. The four shapes add 3, 2 and −3 held-out fragments respectively. The test only addresses fixed displacements. A state-dependent rule could behave differently.
+
+In 99 controls move all markers to random positions among the canonical units of the same fragment, preserving marker order and all ordinary units in order. Count fragments accepted with a free blank and rejected with an idle marker. The real counts are 21, 16 and 11. At least that many occur in 7, 22 and 99 of the 99 draws respectively. The small gain does not hold consistently across rules. These are exploratory controls on previously screened machines.
+
+Use the environment and read binary from README.md. bench.py prints the local count, idle, free, gains and losses at each width (zero means within the written group). Each shape row gives eligible windows, successes, most frequent feasible movements and count for 24. bench_lines.py prints the full-fragment counts and fold choices, using A, B, C and D for the four shapes in the order above. bench_controls.py prints the original, control minimum, mean, maximum and number of draws equalling or exceeding the original. It checks the marker encoding against the original canonical units.
+
+~~~sh
+python3 "$D/bench.py"
+python3 "$D/bench_lines.py" "$T/read"
+python3 "$D/bench_controls.py" "$T/read"
+~~~

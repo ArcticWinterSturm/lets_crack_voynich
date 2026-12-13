@@ -1,0 +1,31 @@
+fragments markers 1576 2012
+3272 held out 0 [66, 67, 33, 61] 67
+3272 held out 1 [66, 33, 67, 17] 66
+3272 idle 770 gain/loss vs idle 0 0
+3272 free 790 gain/loss vs idle 21 1
+3272 step24 315 gain/loss vs idle 1 456
+3272 bare 751 gain/loss vs idle 10 29
+3272 distinct 719 gain/loss vs idle 10 61
+3272 common 716 gain/loss vs idle 7 61
+distinct vs common 18 15
+examples [('f16v', 'pchoBychypchyqotchychDeysy'), ('f20v', 'okchyshokcholsholchByqotychytolshyqotchy')]
+3528 held out 0 [66, 67, 33, 61] 67
+3528 held out 1 [66, 33, 67, 17] 66
+3528 idle 777 gain/loss vs idle 0 0
+3528 free 792 gain/loss vs idle 16 1
+3528 step24 322 gain/loss vs idle 1 456
+3528 bare 753 gain/loss vs idle 6 30
+3528 distinct 727 gain/loss vs idle 7 57
+3528 common 725 gain/loss vs idle 4 56
+distinct vs common 17 15
+examples [('f16v', 'pchoBychypchyqotchychDeysy'), ('f20v', 'okchyshokcholsholchByqotychytolshyqotchy')]
+35272 held out 0 [66, 33, 27, 61] 33
+35272 held out 1 [33, 66, 27, 31] 33
+35272 idle 778 gain/loss vs idle 0 0
+35272 free 789 gain/loss vs idle 11 0
+35272 step24 315 gain/loss vs idle 0 463
+35272 bare 755 gain/loss vs idle 8 31
+35272 distinct 715 gain/loss vs idle 2 65
+35272 common 718 gain/loss vs idle 3 63
+distinct vs common 18 21
+examples [('f16r', 'dychokchyshByshtshyshotchokyd'), ('f16v', 'pchoBychypchyqotchychDeysy')]
