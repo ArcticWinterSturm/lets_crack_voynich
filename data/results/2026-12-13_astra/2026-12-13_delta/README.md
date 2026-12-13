@@ -170,3 +170,15 @@ done
 ~~~
 
 transfer_keys.py retests all three rules with a shared folded Latin alphabet. Keep distinct qokeedy and qokeey inputs. Require six q forms across the aligned fragments together with the repeated ytaiin input. For tables 3272, 3528 and 35272 respectively, 16, 188 and 221 input-pattern and mapping combinations pass this stage. Of those, 0, 23 and 77 can extend to the entire f86v3.3 fragment on its own. None can also read all surrounding groups on f108v.40, f75r.38 and f77r.42 under the same alphabet. The original boundary and dictionary assumptions remain in force. Missing counters in transfer_keys_run.txt are zero.
+
+## Where the folded dictionary fails
+
+localize.py keeps the six q forms and ytaiin fixed at each candidate assignment found by transfer_keys.py. The 16 + 188 + 221 cases count paths and partial mappings, not independent samples. None can extend even to f108v.40 alone with all its neighbours in the dictionary. All three [transcriptions of f108v.40](https://simoneresearch.com/research/voynich/explorer/f108v/) agree on the groups.
+
+Keeping all movements, exempt just one neighbouring group from dictionary membership. Exempting daiin or otedy admits zero cases. Exempting sheeal admits 4 + 30 + 46 on that fragment. Allowing two dictionary words within sheeal admits eight under table 3528. Those eight extend to the three aligned fragments plus the prefix of f86v3.3 through or ar. None extend to the complete fourth fragment under either ytas or ytar.
+
+With the sheeal exemption, nine cases extend to the four fragments with ytas and one with ytar. None extends to f77r.29 even with a free reachable start and just qokeedy tied to the previous input. This locus was used in mechanical selection. The printed examples are first witnesses only. Each lists the six q forms, daiin, otedy, ldy, saiin, al and the six groups of the fourth fragment. Question marks represent unassigned letters. Missing counts are zero.
+
+rare.py checks the only two sheeal groups in this reading. Require their immediate neighbours to be writable and the same input for sheeal. Start f108v.40 at zero and the f82r.25 window at any reachable setting. Tables 3272, 3528 and 35272 respectively allow zero, two and one common inputs. This test is mechanical and does not enforce the Latin assignments.
+
+Run localize.py and rare.py with the environment above. See localize_run.txt and rare_run.txt.

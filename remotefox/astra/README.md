@@ -68,3 +68,9 @@ The apparent contradiction on f77v.7 changes when the source changes. The [side-
 Replacing only that group lets 234 of the screened settings read the entire fragment at offset 52. Of these, 212 also read the first continuous fragment of f17r.4. Three survive eight additional fragments. The same three survive the other IT2a change on this line. All use offset 52 without completing a run. The symmetric example above still fails.
 
 I tested those three settings for a shared Latin alphabet on f108v.40, f75r.38, f77r.42 and f86v3.3. None read all four under the word and dictionary assumptions above. This removes a mechanical objection to 52 while leaving the Latin reading unresolved. [Counts and reproduction](../../data/results/2026-12-13_astra/2026-12-13_delta/README.md#correction-after-comparing-transcriptions).
+
+## Which word blocks the reading?
+
+The first local problem is `sheeal` on f108v.40. Splitting its input into two Latin words lets eight candidates cover three fragments and the beginning of f86v3.3. None finishes that fourth fragment. Letting the group stand for an unknown word permits some four-fragment matches, but none extends to f77r.29.
+
+The same group appears between qoesedy and sheedy on f82r.25. If it must encode the same letters at both sites, table 3272 loses all paths. Tables 3528 and 35272 retain two and one possible input sequences respectively. [Details and assumptions](../../data/results/2026-12-13_astra/2026-12-13_delta/README.md#where-the-folded-dictionary-fails).

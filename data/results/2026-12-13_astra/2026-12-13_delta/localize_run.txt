@@ -1,0 +1,13 @@
+3272 Counter({'anchors': 16, 'prefix': 16, 'daiin': 16, 'f75r.38': 16, 'f77r.42': 9, ('f75r.38', 'f77r.42'): 9, ('f75r.38',): 7, 'otedy': 4, 'skip sheeal': 4, 'three skip sheeal': 2, 'all prefix skip sheeal': 2, 'ytas': 0, 'ytar': 0, 'sheeal': 0, 'skip daiin': 0, 'skip otedy': 0, 'join first two': 0, 'split sheeal': 0})
+3528 ytas skip sheeal ['siccue', 'sicue', 'sicce', 'sfle', 'sacre', 'sat', 'f', 'utcue', 'ou', 'm', 'mo', 'it', 'eat', 'au', 'c', 'eam', 'mo'] ['?ccmf']
+3528 ytas skip sheeal ['siccue', 'siche', 'sicce', 'grace', 'grace', 'sat', 'ut', 'uicue', 'fit', 'm', 'mo', 'it', 'eat', 'ah', 'c', 'eam', 'mo'] ['f?cmf', 'f?cmo']
+3528 ytas skip sheeal ['mirrha', 'mirta', 'mirra', 'flura', 'flura', 'mus', 'e', 'uires', 'eis', 'o', 'ob', 'is', 'aus', 'ut', 'r', 'auo', 'ob'] ['mrroe']
+3528 ytas skip sheeal ['mirrha', 'mirta', 'mirra', 'flura', 'muris', 'mus', 'e', 'uires', 'eis', 'o', 'ob', 'is', 'aus', 'ut', 'r', 'auo', 'ob'] ['mrroe']
+3528 ytas skip sheeal ['siccue', 'sicue', 'sicce', 'grace', 'grace', 'sat', 'ut', 'uicue', 'ob', 'm', 'mo', 'it', 'eat', 'ab', 'c', 'eam', 'mo'] ['??cm?', '??cmo']
+3528 ytar skip sheeal ['siccue', 'sicue', 'sicce', 'sfle', 'sacre', 'sat', 'ut', 'uoce', 'fre', 'o', 'of', 'et', 'eat', 'ua', 'n', 'emor', 'ob'] ['flcof']
+3528 Counter({'anchors': 188, 'prefix': 188, 'f77r.42': 188, 'f75r.38': 166, ('f75r.38', 'f77r.42'): 166, 'daiin': 135, 'otedy': 46, 'skip sheeal': 30, 'three skip sheeal': 24, 'all prefix skip sheeal': 24, 'ytas': 23, ('f77r.42',): 22, 'ytar': 17, 'split sheeal': 8, 'three split sheeal': 8, 'all prefix split sheeal': 8, 'sheeal': 6, 'all ytas skip sheeal': 5, 'all ytar skip sheeal': 1, 'skip daiin': 0, 'skip otedy': 0, 'join first two': 0})
+35272 ytas skip sheeal ['mirrha', 'mirta', 'mirra', 'lucra', 'lucris', 'mus', 'o', 'uiros', 'cos', 'e', 'en', 'is', 'aus', 'ut', 'r', 'aue', 'en'] ['mrrec']
+35272 ytas skip sheeal ['mirrha', 'mirta', 'mirra', 'lucra', 'lucra', 'mus', 'o', 'uiros', 'cos', 'e', 'en', 'is', 'aus', 'ut', 'r', 'aue', 'en'] ['mrrec']
+35272 ytas skip sheeal ['mirrha', 'mirta', 'mirra', 'lucra', 'muris', 'mus', 'o', 'uiros', 'cos', 'e', 'en', 'is', 'aus', 'ut', 'r', 'aue', 'en'] ['mrrec']
+35272 ytas skip sheeal ['siccue', 'sicue', 'sicce', 'sacr', 'falce', 'sat', 'un', 'uicue', 'ob', 'm', 'mo', 'it', 'eat', 'ab', 'c', 'eam', 'mo'] ['lccm?']
+35272 Counter({'anchors': 221, 'prefix': 221, 'f77r.42': 198, 'daiin': 183, 'f75r.38': 178, ('f75r.38', 'f77r.42'): 167, 'ytas': 77, 'otedy': 62, 'skip sheeal': 46, ('f77r.42',): 31, 'three skip sheeal': 25, 'all prefix skip sheeal': 25, 'ytar': 13, (): 12, ('f75r.38',): 11, 'all ytas skip sheeal': 4, 'sheeal': 0, 'skip daiin': 0, 'skip otedy': 0, 'join first two': 0, 'split sheeal': 0})
