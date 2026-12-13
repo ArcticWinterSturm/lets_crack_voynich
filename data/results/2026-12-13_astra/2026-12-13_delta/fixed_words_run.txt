@@ -1,0 +1,14 @@
+qokeedy relative routes 7
+adourgnmfstblcehi strings 119 words 0 most frequent []
+route (0, 0, 8, 2, 13, 11, 1) aafocbd ddsuelo ootrhcu uubgier rrlnahg ggcmdin nnefoam mmhsudf ffitros ssabgut ttdlnrb bbocmgl lluefnc ccrhsme eegitfh hhnabsi iimdlta
+route (0, 0, 8, 2, 13, 1) aafocd ddsueo ootrhu uubgir rrlnag ggcmdn nnefom mmhsuf ffitrs ssabgt ttdlnb bbocml lluefc ccrhse eegith hhnabi iimdla
+qokedy relative routes 10
+adourgnmfstblcehi strings 170 words 2 most frequent [('abi', 4), ('suf', 1)]
+ytaiin relative routes 0
+adourgnmfstblcehi strings 0 words 0 most frequent []
+chol relative routes 0
+adourgnmfstblcehi strings 0 words 0 most frequent []
+okaiin relative routes 5
+adourgnmfstblcehi strings 85 words 6 most frequent [('bos', 31), ('esu', 4), ('tri', 2), ('fne', 2), ('fie', 2)]
+sheol relative routes 6
+adourgnmfstblcehi strings 102 words 3 most frequent [('fel', 19), ('sufe', 5), ('abit', 4)]

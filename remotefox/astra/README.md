@@ -108,3 +108,7 @@ With independent input weights the three tables predict other folios better when
 ## A hidden Latin alphabet and a false key
 
 On continuous Latin encoded by a selected wheel, a blind reader recovers all 17 letters and scores 88.7% by edit distance. A real manuscript candidate yields the same alphabet on two halves. So does shuffled text. The proposed reading also fails a check on Latin triples that the reader never used. [Method, positive control, fitted keys and failure analysis](../../data/results/2026-12-13_astra/2026-12-13_delta/LETTERS.md).
+
+## A letter on a fixed spoke
+
+Under the alternative where the input is the absolute position modulo 17, the reader recovers the cyclic alphabet on all three hidden Latin examples. One repeated manuscript key permits 119 strings for qokeedy repeated three times. None is a word in the Latin list. [How adjacent differences remove the unknown rotation](../../data/results/2026-12-13_astra/2026-12-13_delta/FIXED.md).

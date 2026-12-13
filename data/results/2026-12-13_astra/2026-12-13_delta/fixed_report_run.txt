@@ -1,0 +1,19 @@
+plain pair search 15 alhufceimrstongdb 0.167513
+sim-15 alhufceimrstongdb alhufceimrstongdb agreement 17 pair score 0.140115 0.139911 escape 0.028258 0.027998 bits 2.637937 uniform 2.697782
+answer alhufceimrstongdb matches 17 17 recovery 0.64432 exact 949
+first fragment incifitcuidamtracta tibruincnderidurd
+free-15 anhbfetuglrmscodi afrntmgldicuhboes agreement 5 pair score 0.575013 0.568589 escape 0.472885 0.473969 bits 3.534606 uniform 3.556524
+plain pair search 32 atbmosrlcugnfeidh 0.179852
+sim-32 atbmosrlcugnfeidh atbmosrlcugnfeidh agreement 17 pair score 0.147818 0.145782 escape 0.0313545 0.0319057 bits 2.65256 uniform 2.701853
+answer atbmosrlcugnfeidh matches 17 17 recovery 0.572798 exact 649
+first fragment incifitcuidamtract incifitcuidadean
+free-32 adourgnmfstblcehi adourgnmfstblcehi agreement 17 pair score 0.573814 0.594946 escape 0.474143 0.476192 bits 3.546917 uniform 3.563068
+plain pair search 52 anrmicetobglsufdh 0.185652
+sim-52 anrmicetobglsufdh anrmicetobglsufdh agreement 17 pair score 0.149042 0.150002 escape 0.0277789 0.0272183 bits 2.626008 uniform 2.681741
+answer anrmicetobglsufdh matches 17 17 recovery 0.627478 exact 891
+first fragment incifitcuidamtractatu incuerafffaisfritfe
+free-52 ahisdlucortfbemgn abislmehurtcofgdn agreement 6 pair score 0.516812 0.532994 escape 0.455106 0.454332 bits 3.508782 uniform 3.528619
+pairs-free ashurdlmgntfbceoi ahielourgnmfstbdc agreement 6 pair score 0.45891 0.471406 escape 0.488382 0.493247 bits 3.583041 uniform 3.596688
+pairs-sim aehcbrmnfsgutldoi ahcsrblmdoftnugie agreement 5 pair score 0.126419 0.139931 escape 0.187592 0.186106 bits 3.167838 uniform 3.180319
+shuffle-free adboetmglcrnihfsu adgoetmlbcrnihfsu agreement 14 pair score 0.533642 0.566094 escape 0.869323 0.866622 bits 3.863307 uniform 3.863744
+shuffle-sim afrtodblegimhsunc adrmutbnehisgoflc agreement 6 pair score 0.412967 0.420558 escape 0.708198 0.706127 bits 3.835694 uniform 3.838552
