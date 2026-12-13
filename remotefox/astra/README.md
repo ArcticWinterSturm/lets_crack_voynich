@@ -92,3 +92,7 @@ The joined string qokeeyrchedy occurs on f79r.3 and f83r.5. Under each of the th
 ## If a setting sign shares the first letter
 
 A separate d followed by daiin could be written with one d. The continuation test from zero gives little support for requiring it. In 612 occurrences of the bare groups ain, aiin and aiiin, none begins a line of ZL paragraph text. The shorter ending ain is more often followed by a than aiin in matched contexts. [Counts, scans checked and the half-turn correction](../../data/results/2026-12-13_astra/2026-12-13_delta/INITIAL.md).
+
+## The number of i strokes
+
+If ain, aiin and aiiin are forms of one unit, the three wheel models cannot recover their lengths from the relative pointer positions and the current movement alone. Under table 35272 two short stretches on f107r and f113r even require the same preceding and following movements. [Windows, controls and independent replay](../../data/results/2026-12-13_astra/2026-12-13_delta/MINIM.md).

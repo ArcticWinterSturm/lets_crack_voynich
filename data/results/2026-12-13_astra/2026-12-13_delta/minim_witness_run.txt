@@ -1,0 +1,18 @@
+3272 f113v.43 eeesoraiinotaiinchk ain olar 287
+previous, target, next [((28, ((25, 52), 31, 'aiin'), 14), 70), ((28, ((25, 52), 31, 'aiin'), 32), 56), ((28, ((25, 52), 31, 'aiin'), 48), 126), ((28, ((25, 52), 31, 'aiin'), 65), 35)]
+reachable via (0, 27) (25, 52) move 31 ring 4 text aiin end (31, 15)
+3272 f114v.32 eeycheo aiin chetaiinshee 25
+previous, target, next [((39, ((25, 52), 31, 'aiin'), 4), 25)]
+reachable via (0, 27) (25, 52) move 31 ring 4 text aiin end (31, 15)
+3528 f113v.43 eeesoraiinotaiinchk ain olar 371
+previous, target, next [((28, ((25, 52), 31, 'aiin'), 14), 70), ((28, ((25, 52), 31, 'aiin'), 25), 84), ((28, ((25, 52), 31, 'aiin'), 32), 56), ((28, ((25, 52), 31, 'aiin'), 48), 126), ((28, ((25, 52), 31, 'aiin'), 65), 35)]
+reachable via (0, 27) (25, 52) move 31 ring 4 text aiin end (31, 15)
+3528 f114v.32 eeycheo aiin chetaiinshee 20
+previous, target, next [((39, ((25, 52), 31, 'aiin'), 4), 20)]
+reachable via (0, 27) (25, 52) move 31 ring 4 text aiin end (31, 15)
+35272 f107r.33 yaiinchek ain cheokaiinch 12
+previous, target, next [((17, ((48, 32), 7, 'aiin'), 48), 12)]
+reachable via (3, 29) (48, 32) move 7 ring 4 text aiin end (55, 39)
+35272 f113r.50 cheeoslk aiin cheyotainchee 10
+previous, target, next [((17, ((48, 32), 7, 'aiin'), 48), 10)]
+reachable via (3, 29) (48, 32) move 7 ring 4 text aiin end (55, 39)

@@ -1,0 +1,121 @@
+observed Counter({2: 3672, 1: 1644, 3: 114})
+3272 3 5088
+spoke single 31 forced errors 13
+input single 49 forced errors 19
+move single 46 forced errors 17
+joint 5088 5052 254 [1, 1, 1, 1, 1, 3, 2, 2, 1]
+fold 0 2711 2687 1793 [1, 1, 1, 1, 1, 3, 2, 2, 1]
+matched 0 1306 24 1294 1293.559 529
+fold 1 2377 2364 1615 [1, 1, 1, 3, 3, 1, 2, 2, 1]
+matched 1 1068 16 1064 1060.366 34
+3272 6 4262
+spoke single 94 forced errors 32
+by spoke [((3, 32), [0, 1, 0]), ((3, 62), [3, 4, 0]), ((4, 6), [1, 5, 0]), ((4, 7), [28, 52, 0])]
+example 8 [('f8v.15', 'horcheaincharch'), ('f4r.2', 'choraiinchom')]
+input single 107 forced errors 34
+example 7 [('f8v.7', 'archotainry'), ('f4r.2', 'choraiinchom')]
+move single 97 forced errors 28
+example 7 [('f8v.15', 'horcheaincharch'), ('f4r.2', 'choraiinchom')]
+joint 4262 4198 15 [1, 3, 3, 2, 1, 3, 1, 1, 2]
+fold 0 2249 2217 1527 [1, 3, 3, 2, 1, 3, 1, 1, 2]
+matched 0 1010 36 995 992.769 289
+fold 1 2013 1976 1323 [1, 1, 1, 2, 1, 3, 1, 1, 2]
+matched 1 890 23 877 877.064 589
+3272 9 3916
+spoke single 173 forced errors 64
+input single 176 forced errors 63
+move single 167 forced errors 58
+joint 3916 3814 18 [1, 3, 2, 2, 1, 3, 1, 1, 2]
+fold 0 2063 2011 1401 [1, 3, 2, 2, 1, 3, 1, 1, 2]
+matched 0 915 47 886 886.798 646
+fold 1 1853 1799 1218 [1, 1, 1, 2, 1, 3, 1, 1, 2]
+matched 1 814 39 787 785.785 419
+3272 15 3308
+spoke single 221 forced errors 78
+input single 218 forced errors 69
+move single 211 forced errors 65
+joint 3308 3190 9 [1, 3, 2, 2, 1, 3, 1, 1, 2]
+fold 0 1597 1526 1040 [1, 3, 1, 2, 1, 3, 1, 1, 2]
+matched 0 669 38 641 640.467 494
+fold 1 1711 1661 1168 [1, 3, 2, 3, 1, 2, 1, 1, 2]
+matched 1 724 46 699 695.728 199
+3528 3 5088
+spoke single 31 forced errors 13
+input single 51 forced errors 19
+move single 48 forced errors 17
+joint 5088 5052 190 [1, 1, 1, 1, 3, 3, 2, 2, 1]
+fold 0 2711 2686 1793 [1, 1, 1, 1, 1, 3, 2, 2, 1]
+matched 0 1306 24 1293 1292.775 556
+fold 1 2377 2364 1615 [1, 1, 1, 3, 3, 1, 2, 2, 1]
+matched 1 1068 16 1064 1060.366 34
+3528 6 4263
+spoke single 97 forced errors 34
+by spoke [((3, 32), [0, 2, 0]), ((3, 59), [0, 1, 0]), ((3, 60), [0, 1, 0]), ((3, 62), [3, 4, 1]), ((4, 6), [1, 3, 0]), ((4, 7), [29, 52, 0])]
+example 8 [('f8v.15', 'horcheaincharch'), ('f6r.3', 'keorytaiindam')]
+input single 107 forced errors 35
+example 7 [('f8v.7', 'archotainry'), ('f8v.12', 'chchotaiinchalda')]
+move single 98 forced errors 29
+example 7 [('f8v.15', 'horcheaincharch'), ('f9v.2', 'chorqoaiinchkaii')]
+joint 4263 4197 5 [1, 3, 3, 2, 2, 3, 1, 1, 2]
+fold 0 2248 2192 1526 [1, 2, 3, 3, 2, 3, 2, 2, 1]
+matched 0 1010 35 987 987.057 594
+fold 1 2015 1975 1324 [1, 1, 1, 2, 1, 3, 1, 1, 2]
+matched 1 891 24 876 875.515 494
+3528 9 3917
+spoke single 161 forced errors 58
+input single 166 forced errors 60
+move single 156 forced errors 54
+joint 3917 3818 9 [1, 3, 2, 2, 2, 3, 1, 1, 2]
+fold 0 2064 2015 1401 [1, 3, 2, 2, 2, 3, 1, 1, 2]
+matched 0 921 40 894 894.629 626
+fold 1 1853 1801 1217 [1, 3, 1, 2, 1, 3, 1, 1, 2]
+matched 1 815 37 792 789.159 229
+3528 15 3308
+spoke single 204 forced errors 71
+input single 202 forced errors 65
+move single 194 forced errors 61
+joint 3308 3199 3 [1, 3, 2, 2, 2, 3, 1, 1, 2]
+fold 0 1598 1531 1039 [1, 3, 1, 2, 2, 3, 1, 1, 2]
+matched 0 674 38 645 644.826 547
+fold 1 1710 1662 1167 [1, 3, 2, 3, 1, 2, 1, 1, 2]
+matched 1 722 44 699 695.958 222
+35272 3 5092
+spoke single 36 forced errors 12
+input single 36 forced errors 7
+move single 34 forced errors 7
+joint 5092 5058 12 [1, 2, 2, 1, 3, 3, 1, 1, 2]
+fold 0 2714 2693 1796 [1, 2, 1, 1, 1, 3, 1, 1, 2]
+matched 0 1307 20 1295 1294.919 579
+fold 1 2378 2361 1616 [1, 1, 2, 2, 3, 3, 1, 1, 2]
+matched 1 1068 17 1064 1061.04 93
+35272 6 4260
+spoke single 112 forced errors 42
+by spoke [((3, 60), [2, 2, 0]), ((3, 62), [2, 6, 0]), ((4, 6), [4, 6, 0]), ((4, 7), [34, 56, 0])]
+example 8 [('f17r.10', 'cheorsainymol'), ('f24r.10', 'amchotaiindy')]
+input single 103 forced errors 33
+example 7 [('f23r.4', 'fcholdainyfchor'), ('f24r.10', 'amchotaiindy')]
+move single 95 forced errors 30
+example 7 [('f23r.4', 'fcholdainyfchor'), ('f24r.10', 'amchotaiindy')]
+joint 4260 4186 1 [2, 3, 1, 2, 3, 3, 1, 1, 2]
+fold 0 2245 2207 1521 [1, 3, 1, 2, 1, 3, 1, 1, 2]
+matched 0 1001 35 984 980.138 130
+fold 1 2015 1963 1326 [2, 2, 1, 1, 3, 3, 1, 1, 2]
+matched 1 889 27 863 866.057 901
+35272 9 3911
+spoke single 199 forced errors 81
+input single 152 forced errors 57
+move single 144 forced errors 52
+joint 3911 3785 1 [2, 3, 1, 2, 3, 3, 1, 1, 2]
+fold 0 2057 1995 1395 [1, 3, 1, 3, 1, 2, 1, 1, 2]
+matched 0 906 51 873 872.985 555
+fold 1 1854 1777 1217 [2, 2, 1, 1, 3, 3, 1, 1, 2]
+matched 1 817 40 776 780.399 941
+35272 15 3264
+spoke single 237 forced errors 103
+input single 193 forced errors 73
+move single 185 forced errors 67
+joint 3264 3114 4 [2, 3, 3, 2, 3, 3, 1, 1, 2]
+fold 0 1562 1481 1013 [2, 3, 3, 2, 3, 3, 1, 1, 2]
+matched 0 649 41 612 614.002 762
+fold 1 1702 1623 1161 [1, 3, 1, 3, 1, 2, 1, 1, 2]
+matched 1 712 51 674 674.02 565
