@@ -1,0 +1,3 @@
+free-8 aeflrdboghcnmiuts aeflnhbogdcmriuts agreement 12 pair score 0.556207 0.560415 escape 0.464495 0.469649 bits 3.498972 uniform 3.52056
+qokeedy x3 0 []
+same ring ['yk', 'ys'] 2056 1999

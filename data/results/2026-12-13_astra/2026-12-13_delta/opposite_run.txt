@@ -1,0 +1,24 @@
+books 25
+continuous 94377 3654799 0.0258228 minimum (0.0205284, 'latin_aegidius_corboliensis_medicaminum')
+inside words 56296 3008661 0.0187113 minimum (0.0144579, 'latin_viterbo_de_balneis')
+literal lower bound 50806 3010216 0.0168779 minimum (0.013114, 'latin_viterbo_de_balneis')
+corpus 4989 34841 173572
+unit False [(15, 'sh'), (32, 'sal'), (52, 'd')]
+unit True [(15, 'sh'), (32, 'sal'), (52, 'd')]
+sign False [(15, 'sh'), (32, 'sa'), (52, 'd')]
+sign True [(15, 'sh'), (32, 'sa'), (52, 'd')]
+glyph False [(15, 's'), (32, 'sa'), (52, 'd')]
+glyph True [(15, 's'), (32, 'sa'), (52, 'd')]
+unit fragment sal moves, pairs 56534 51545 anywhere 134 internal, extra 109 191 bounds 0.0021147 0.0058202
+reference expectation and shortfall 1331.03 1032
+unit group sal moves, pairs 60795 25954 anywhere 92 internal, extra 19 820 bounds 0.0007321 0.0323264
+sign fragment sa moves, pairs 61673 56684 anywhere 794 internal, extra 585 190 bounds 0.0103204 0.0136723
+sign group sa moves, pairs 64850 30009 anywhere 513 internal, extra 86 818 bounds 0.0028658 0.0301243
+glyph fragment sa moves, pairs 68887 63898 anywhere 794 internal, extra 585 190 bounds 0.0091552 0.0121287
+glyph group sa moves, pairs 72261 37420 anywhere 513 internal, extra 86 818 bounds 0.0022982 0.0241582
+all cut policies sal (54903, 49914, 109, 191)
+all cut policies sa (54903, 49914, 585, 190)
+all cut policies sh (54903, 49914, 3989, 190)
+all cut policies d (54903, 49914, 11089, 0)
+ZL 4991 sal (56532, 51541, 109, 192)
+sal continuations [('salc', 20), ('sal', 19), ('sals', 18), ('salo', 17), ('sald', 15), ('sala', 13), ('saly', 11), ('salk', 8), ('salt', 4), ('sall', 3), ('salq', 2), ('salr', 2)]

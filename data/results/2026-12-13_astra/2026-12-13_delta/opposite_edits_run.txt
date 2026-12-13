@@ -1,0 +1,17 @@
+rates 0.02582276070448744 0.02052837899829017 0.014457929461594852
+joined ('sal',) clipped False 51545 134 1139 888 595
+joined ('sal',) clipped True 51545 327 955 703 407
+joined ('shk', 'shs') clipped False 51545 69 1201 951 658
+joined ('shk', 'shs') clipped True 51545 263 1016 764 469
+joined ('salk', 'sals') clipped False 51545 26 1241 992 700
+joined ('salk', 'sals') clipped True 51545 238 1040 788 493
+joined ('dk', 'ds') clipped False 51545 244 1034 783 488
+joined ('dk', 'ds') clipped True 51545 398 888 635 338
+separate ('sal',) clipped False 25954 92 550 424 276
+separate ('sal',) clipped True 25954 1223 0 0 0
+separate ('shk', 'shs') clipped False 25954 62 579 453 305
+separate ('shk', 'shs') clipped True 25954 1221 0 0 0
+separate ('salk', 'sals') clipped False 25954 10 628 503 355
+separate ('salk', 'sals') clipped True 25954 1196 0 0 0
+separate ('dk', 'ds') clipped False 25954 200 448 320 171
+separate ('dk', 'ds') clipped True 25954 776 0 0 0

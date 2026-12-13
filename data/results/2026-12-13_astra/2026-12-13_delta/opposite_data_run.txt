@@ -1,0 +1,6 @@
+15 blocked settings [18, 20, 22, 47, 48]
+doubles, fallback 1529 73
+32 blocked settings [18, 20, 22, 47, 48]
+doubles, fallback 1563 65
+52 blocked settings [18, 20, 22, 47, 48]
+doubles, fallback 1535 88

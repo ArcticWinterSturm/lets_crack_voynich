@@ -1,0 +1,15 @@
+15 free 2.6385269 2.6714301 2.6751876 2.6771697 folios beating ordinary 4 2 1 switch beats same 58
+15 switch 2.630057 2.6173839 2.6110595 2.6616895 folios beating ordinary 97 98 3 switch beats same 99
+15 real 3.5353119 3.5370912 3.5354681 3.5393199 folios beating ordinary 32 57 2 switch beats same 97
+15 pairs 3.5774375 3.5808006 3.5790601 3.5831198 folios beating ordinary 24 45 1 switch beats same 98
+15 shuffle 4.2136147 4.214356 4.2141703 4.2146024 folios beating ordinary 12 25 7 switch beats same 84
+32 free 2.6522471 2.6732494 2.6769363 2.6800204 folios beating ordinary 1 1 0 switch beats same 61
+32 switch 2.6470704 2.6346118 2.6280465 2.6858835 folios beating ordinary 95 98 0 switch beats same 99
+32 real 3.5475409 3.5530793 3.5529554 3.5534007 folios beating ordinary 2 2 1 switch beats same 30
+52 free 2.6266508 2.6421467 2.6450732 2.6458583 folios beating ordinary 8 4 8 switch beats same 51
+52 switch 2.6087999 2.6005992 2.5959013 2.6292025 folios beating ordinary 93 97 3 switch beats same 98
+52 real 3.5093852 3.5104934 3.5086801 3.512584 folios beating ordinary 15 56 0 switch beats same 99
+52 pairs 3.5450321 3.5461006 3.5442728 3.5481714 folios beating ordinary 12 59 0 switch beats same 99
+52 shuffle 4.2269967 4.2277521 4.2274698 4.2281901 folios beating ordinary 17 24 11 switch beats same 83
+8 real 3.4996541 3.4983412 3.4993027 3.4990022 folios beating ordinary 76 61 66 switch beats same 41
+8 pairs 3.5293811 3.5278766 3.5281746 3.5292269 folios beating ordinary 78 73 58 switch beats same 53

@@ -23,8 +23,8 @@ def mod(value, m):
     return out
 
 
-def corpus():
-    for page in manuscript.pages():
+def corpus(reading="remotefox"):
+    for page in manuscript.pages(reading):
         for line in page.lines():
             start = True
             prev = None

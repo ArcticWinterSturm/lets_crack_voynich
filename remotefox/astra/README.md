@@ -116,3 +116,7 @@ Under the alternative where the input is the absolute position modulo 17, the re
 ## The line opening and the 68 possible settings
 
 The simulations recover all three planted offsets. If the first glyph selects a setting for the line, the reader matches two initials to their distant blocks on more than 99% of simulated pairs. On the manuscript it gets about half. [Offset scan, line pairs and controls](../../data/results/2026-12-13_astra/2026-12-13_delta/SCAN.md).
+
+## Doubled inputs and the opposite copy
+
+At offset 32 with UNIT cuts, a repeated input sent to the opposite copy forces sal, regardless of the alphabet. Even counting clipped endings, at most 0.582% of adjacent inputs could repeat under the continuous reading assumptions. At offset 8, three short conflicts instead force +51, and every observed instance crosses a transcribed gap. [Derivation, edit bounds, gap examples and ring-switch controls](../../data/results/2026-12-13_astra/2026-12-13_delta/OPPOSITE.md).

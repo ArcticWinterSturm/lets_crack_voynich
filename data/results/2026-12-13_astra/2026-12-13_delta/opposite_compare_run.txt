@@ -1,0 +1,6 @@
+52 real actual 3.50868012 others min/mean/max 3.50792322 3.50879761 3.50995456 rank 10 fold ranks 9 11
+52 switch actual 2.59590128 others min/mean/max 2.61726456 2.61847052 2.6195681 rank 1 fold ranks 1 1
+52 pairs actual 3.54427277 others min/mean/max 3.54382577 3.54448996 3.54552954 rank 8 fold ranks 8 7
+15 real actual 3.53546813 others min/mean/max 3.53507853 3.53548466 3.53615561 rank 10 fold ranks 13 10
+15 switch actual 2.61105952 others min/mean/max 2.63899455 2.64119784 2.6424531 rank 1 fold ranks 1 1
+15 pairs actual 3.57906006 others min/mean/max 3.57845334 3.57904346 3.57966841 rank 12 fold ranks 16 4
