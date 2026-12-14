@@ -1,0 +1,29 @@
+# Conditions for the forcing controls
+
+Both questions are exploratory and post hoc. Claude noticed the contrast of 185/57,024 versus 1/8,514 while reviewing I497. The original plant has one event. The apparent factor of 27 is an unstable starting point.
+
+## I500
+
+Use the I497 mask 2 reader at (13,32), its raw unmarked runs outside f57v and the same clipped endpoints. The primary metric is mandatory singleton states per 1,000 internal raw boundaries. Separately report mandatory next input difference 11 modulo 17, mandatory physical advance 11, and singleton states outside a radius of six raw boundaries of any forced difference 11. Never count a boundary a move can span.
+
+Generate 40 independent panels for each of two writers. Each panel matches the exact length of each of the 2,951 writable runs once. For every run choose a project Latin book uniformly among 25, a contiguous start with enough remaining letters, and a uniform initial relative state. Use the actual incoming Latin differences and no silent moves. Select uniformly among legal moves or weight each move by the geometric mean of its emitted characters' add-one-smoothed frequencies in all unmarked manuscript runs. The latter uses manuscript frequencies deliberately as a sensitivity check. Choose a uniform offset within the first emitted move and clip the last one at the requested length. All generated strings must pass the original admission filter. Report mean and range over panels and manuscript ratio to the pooled rate for each writer. Call an excess relative to these writers only if the singleton rate exceeds both observed maxima. No population inference from those maxima.
+
+Selection diagnostic. For every internal position of all 5,886 runs take at most six raw characters on each side inside the run. Score each such window on its own with the same clipped ends. Compare singleton and difference-11 rates among locally writable windows by whole-run admission and length bands 1–9, 10–29, 30–99 and 100+. This cannot recover full-run states on rejected runs.
+
+## I501
+
+Keep the identical writable original runs. Propose 63 independent uniform permutations of the groups delimited by dots and commas per run, including repeats and identities, then compare only writable orders. Preserve the multiset of groups, their contents and total length. The primary null allows all orders. A second null fixes the two end groups and shuffles only the interior. Neither assumes a gap is an input boundary.
+
+Condition on the unordered pool of accepted draws plus the observed order separately for each run. Under conditional exchangeability every pool entry is equally likely to be the original. Compute the distribution of the summed singleton count by convolving the run-level distributions. Primary direction is an excess, upper tail at 0.05. Report the lower tail too for transparency. Also report forced difference 11 and singletons away from it as descriptive checks. Report proposals, admissions, changed strings, pools with varying singleton counts, and conditional power at twice the weight per additional singleton within each pool. A weak, nonsignificant comparison is undecided. Dependence between runs, the chosen group boundaries and earlier model selection limit inference. Neither screen identifies plaintext.
+
+## I502
+
+Chosen after I500 and I501. Total counts can stay similar while the forced sites move. Track the character immediately following each originally forced boundary by its original group occurrence and offset inside that group. Equal copies have separate identities. Compare the same state and, separately, any unique state and forced difference 11 at the transported site. If the character becomes first in a run, the internal boundary is unavailable and counts as lost. Include only admitted proposals with changed joined text. Report retention both over site-draw pairs and averaged over sites with any such draw. Also report what survives with just the original group and with one or two original groups on each side.
+
+Use the same full pools as I501 including identities and the observed order to describe the count of runs with a chain of at least seven, and at least nine, consecutive fully visible forced edges. These thresholds were chosen from I499's two longest chains. An edge must start at a mandatory internal cut and be unique including the output. Compare the observed number of runs with the conditional expected count and probability of reaching at least that many, descriptively. For the two selected loci report the original lengths and the corresponding length counts after changed writable permutations. A different long chain in the same run need not constrain the same input.
+
+### Additional f111r.17 check
+
+After choosing the chain thresholds, distinguish the length of any forced chain from the specific patterns in I499. Keep the four consecutive original groups qokeey, chey, kal, chekeedy in their original group slots. Permute the other eight group occurrences over all 8! assignments. Locate the I499 start after qok and end before dy relative to the retained block. Among admitted permutations, require both cuts to be mandatory and the set of possible equality patterns on every connecting path to be exactly the two I499 patterns on eleven input letters. Also test the block alone and with successively more of the original neighboring groups. Report the exact numerator and denominator, without treating this selected line as a population sample.
+
+After seeing the fixed-block result, independently enumerate the paths between the I499 cuts on the isolated block and on trims that retain at least one sign beyond each cut. Check all 24 internal orders of the four group occurrences for a mandatory pair of internal cuts anywhere giving exactly the same two patterns. Treat this as a specificity check on these four groups only.
