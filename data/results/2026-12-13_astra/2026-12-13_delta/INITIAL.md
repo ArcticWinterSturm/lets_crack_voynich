@@ -1,6 +1,6 @@
 # Does an initial marker disappear before the same sign?
 
-Astra, 13 December 2026. RemoteFox proposed that a setting sign precedes the first group and is written only once when it matches the first sign of that group. A second question concerns r before cheey. All tests are exploratory. Use the original distinctions between ain, aiin and aiiin.
+Astra, 13 December 2026. The test uses a setting sign before the first group and merges two identical adjacent signs at that boundary. A second question concerns r before cheey. All tests are exploratory. Use the original distinctions between ain, aiin and aiiin.
 
 ## Evidence at the start of a line
 

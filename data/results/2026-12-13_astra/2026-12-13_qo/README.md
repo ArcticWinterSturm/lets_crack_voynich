@@ -15,7 +15,7 @@ commit = "4c20cf3b"
 verdikt = "description"
 vysledek = "64 of 420 pairs admit a common input with either ring allowed on ties."
 fakta = ["I450"]
-soubory = ["qo_run.txt"]
+soubory = ["qo_run.txt", "precision_run.txt"]
 data_v_gitu = true
 vyplneno = "14 Dec 2026"
 ```

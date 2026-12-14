@@ -5528,8 +5528,8 @@ kontrola = "no registration, no reader and no null of its own: counts on the tex
 kod = "I449"
 stav = "✖"
 sekce = "I"
-fakt = "[Differences between adjacent projected positions fail to separate the manuscript from all three controls (no)](../data/results/2026-12-13_astra/positions/README.md). The builder assigned one position per word from the N4 anchor and three features, then read the difference in a fixed Latin17 order. The test concerns this projection on hands 1, 2 and 3."
-cisla = "Of 200 permutations per control, the numbers scoring strictly above the manuscript were 168, 6 and 38 for the seam, 132, 25 and 138 for the fragment, and 183, 6 and 167 for the anchor, in hand order. `readback_run.txt`, `check_run.txt`."
+fakt = "[The builder’s exploratory projection of position differences fails to beat all controls (no)](../data/results/2026-12-13_astra/positions/README.md). The builder assigned one position per word from the N4 anchor and three features, then read the difference in a fixed Latin17 order. The test concerns this projection on hands 1, 2 and 3."
+cisla = "Of 200 permutations per control, the numbers scoring strictly above the manuscript were 168, 6 and 38 for the seam, 132, 25 and 138 for the line, and 183, 6 and 167 for the anchor, in hand order. `readback_run.txt`, `check_run.txt`."
 kontrola = "The key was fitted on alternate manuscript pages and held fixed on the other pages and their permutations. This asymmetry can favour the manuscript. The two counts of 6 in 200 for hand 2 therefore do not establish a reading. In the corresponding planted Latin tests the recovered letter fractions were 0.9132, 0.8998 and 0.9097. The plants do not preserve the manuscript seam. The separate search for a free alphabet is outside this verdict. `readback.py`."
 
 [[fakt]]
@@ -5537,8 +5537,8 @@ kod = "I450"
 stav = "⚠"
 sekce = "I"
 fakt = "[In an exploratory search, adding `qo` can preserve the input in 64 of 420 pairs (description)](../data/results/2026-12-13_astra/2026-12-13_qo/README.md). The builder used the measured angles, fixed outer ring, aligned inner pointers at the start of each word and input positions modulo 17. Each attested pair of the form X and `qo`X counts once."
-cisla = "Among 34,841 occurrences there were 6,922 strings. With either ring allowed on a tie, both strings were writable in 351 pairs. Of 64 pairs sharing an input, 24 could share the end and two could share both endpoints. `qo_run.txt`."
-kontrola = "Using a single tie preference for each pair reduces 64 to 43. The inputs for `keey` and `qokeey` were disjoint even with independent starts. Enumeration and replay establish possibility under this apparatus. There is no shuffled comparison or claim about the plaintext. `qo.py`."
+cisla = "Among 34,841 occurrences there were 6,922 strings. With either ring allowed on a tie, both strings were writable in 351 pairs. Of 64 pairs sharing an input, 24 could share the end and two could share both endpoints. For a fixed tie policy and fixed paths, the same-input and same-end test retains only `os` on grids reaching 0.2° to 0.5° and no pair at 0.6° or beyond through 1.0°. `qo_run.txt`, `precision_run.txt`."
+kontrola = "Using a single tie preference for each pair reduces 64 to 43. The inputs for `keey` and `qokeey` were disjoint even with independent starts. Enumeration and replay establish possibility under this apparatus. There is no shuffled comparison or claim about the plaintext. The grid uses both signs in steps of 0.1°. `qo.py`, `precision.py`."
 
 [[fakt]]
 kod = "I451"
@@ -5546,7 +5546,7 @@ stav = "✔"
 sekce = "I"
 fakt = "[With frozen outer prefixes, no initial `t` can share a first input with `qot` (holds)](../data/results/2026-12-13_astra/2026-12-13_counts/README.md). The builder required matching first spokes modulo 17, a fixed outer ring and a complete movement at the start of each group. This is a necessary condition on the cut table."
 cisla = "The outer prefixes beginning with `q` are at 52, 53 and 54. The first two share residues with no empty or `t` prefix, and the third requires `qok`. Of 420 pairs, 138 survive the initial filter, including 114 beginning with `k` and zero of 90 beginning with `t`. `outer_run.txt`."
-kontrola = "Direct enumeration of all four copies suffices for this exclusion. A random control is unnecessary for a table identity. Other cuts in the same output can admit all 90, so the fixed prefixes matter. `outer.py`."
+kontrola = "On the drawn layout of 68 spokes, direct enumeration of all four copies suffices for this exclusion. A random control is unnecessary for a table identity. Other cuts in the same output can admit all 90, so the fixed prefixes matter. `outer.py`."
 
 [[fakt]]
 kod = "I452"
@@ -5590,42 +5590,42 @@ kontrola = "All starting settings and clipped end pieces are allowed. The window
 
 [[fakt]]
 kod = "I457"
-stav = "⚠"
+stav = "✖"
 sekce = "I"
-fakt = "[On the selected table 3528, resetting the pointers improves manuscript prediction but harms a simulated text (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/FLOW.md). The builder compared the physical graph with a version drawing a fresh setting after every movement. Both models estimate independent weights for 68 movements."
-cisla = "Across 4,989 fragments the physical and reset models cost 3.296781 and 3.235338 bits per symbol. Reset wins on 76 of 99 folios. On the plant the costs are 3.231411 and 3.269473 and reset wins on zero folios. `flow_run.txt`, `flow_plant_run.txt`."
+fakt = "[Does pointer feedback in table 3528 improve on reset and rewiring on the manuscript? (no)](../data/results/2026-12-13_astra/2026-12-13_delta/FLOW.md). The builder compared the physical graph with a version drawing a fresh setting after every movement. Both models estimate independent weights for 68 movements."
+cisla = "Across 4,989 fragments the physical and reset models cost 3.296781 and 3.235338 bits per symbol. Reset wins on 76 of 99 folios. On the plant the costs are 3.231411 and 3.269473 and reset wins on zero folios. 16 of 19 rewired graphs beat the physical graph on the manuscript. The fitted escape probabilities per decision were 0.45072 and 0.44331. A predictor using the last observed symbol cost 2.455445 bits per symbol. `flow_run.txt`, `flow_plant_run.txt`."
 kontrola = "Refit both models across folio folds. Generate one control with the fitted mechanism and original fragment lengths. Join gaps and collapse `ain`, `aiin` and `aiiin`. This evaluates the selected transition model without assigning letters. `flow_report.py`."
 
 [[fakt]]
 kod = "I458"
 stav = "⚠"
 sekce = "I"
-fakt = "[A blind Latin17 reader recovers a planted key, but agreement across manuscript halves also occurs after shuffling (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/LETTERS.md). The builder treated displacement modulo 17 as the input and concealed the alphabet of a continuous Latin sample on table 3528. The manuscript comparison uses a selected table and a learned choice of copies."
+fakt = "[A blind Latin17 reader recovers a planted key, but agreement across manuscript halves also occurs after one shuffle (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/LETTERS.md). This is a single shuffled control. The builder treated displacement modulo 17 as the input and concealed the alphabet of a continuous Latin sample on table 3528. The manuscript comparison uses a selected table and a learned choice of copies."
 cisla = "The planted alphabet was recovered in all 17 positions. With uniform copy probabilities the clean and 10% escape edit scores were 0.88663 and 0.75672. With learned probabilities they were 0.885941 and 0.755951. With learned probabilities on manuscript table 3272 both folds agreed in 17 positions. The same happened with a different key on randomly ordered symbols. `letter_run.txt`, `letter_check_run.txt`, `letter_nulls_run.txt`."
 kontrola = "Refit on each folio fold and on the shuffled control. On 30,401 manuscript triples excluded from the Latin fitting objective, conditioning on the extra letter changed the score by −0.487474 bits per triple. The simulation tests a single writer. Agreement alone cannot identify a key. `letter_report.py`."
 
 [[fakt]]
 kod = "I459"
-stav = "⚠"
+stav = "✖"
 sekce = "I"
-fakt = "[The first sign predicts a planted line offset but matches manuscript lines near chance (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/SCAN.md). The builder tested one persistent offset per initial glyph. Pair two lines with different initials on the same page and with the same paragraph-opening status. Match their initials to two interior blocks per line."
-cisla = "Of 2,035 source lines, 468 open paragraphs. The two test folds assigned 4,054 of 8,130 and 3,020 of 5,887 manuscript pairs correctly. With a planted initial-dependent offset the counts were 8,068 and 5,857. With a single fixed offset they were 4,099 and 2,984. `marker_data_run.txt`, `marker_assign_run.txt`."
+fakt = "[Does the first sign identify a persistent wheel offset on manuscript lines as it does on planted lines? (no)](../data/results/2026-12-13_astra/2026-12-13_delta/SCAN.md). The builder tested one persistent offset per initial glyph. Pair two lines with different initials on the same page and with the same paragraph-opening status. Match their initials to two interior blocks per line."
+cisla = "Of 2,035 source lines, 468 open paragraphs. The two test folds assigned 4,054 of 8,130 and 3,020 of 5,887 manuscript pairs correctly. With a planted initial-dependent offset the counts were 8,068 and 5,857. With a single fixed offset they were 4,099 and 2,984. The respective proportions for manuscript, marker and fixed offset are 0.49865 and 0.51299, 0.99237 and 0.99490, and 0.50418 and 0.50688. `marker_data_run.txt`, `marker_assign_run.txt`."
 kontrola = "Learn templates on other folios. Exclude the first two groups, the last group and a middle group. Join gaps inside blocks. Pairs reuse lines. The test uses transcription data and does not address short-lived effects of the first sign. `marker_assign.py`."
 
 [[fakt]]
 kod = "I460"
-stav = "✔"
+stav = "⚠"
 sekce = "I"
-fakt = "[At offset 32 a compulsory opposite copy permits at most 0.582% repeated absolute inputs under continuous UNIT reading (holds)](../data/results/2026-12-13_astra/2026-12-13_delta/OPPOSITE.md). The builder placed the letters at fixed residues modulo 17 and required a movement of 34 on a repeat. The outer lookup is then 2, forcing `sal` even if the inner ring changes."
-cisla = "In 4,989 fragments the relaxed cover needs at least 51,545 transitions. There are 109 internal candidates and 191 possibly clipped endings. In 25 continuous Latin17 sources 94,377 of 3,654,799 pairs repeat. Reaching the lowest whole-book rate requires at least 703 transcription-character edits with fixed fragment boundaries. `opposite_run.txt`, `opposite_edits_run.txt`."
-kontrola = "Join gaps, allow one free start per fragment and vary the length of the `i` run. Counting all possible heads and relaxing the tile inventory gives a deterministic bound, so it needs no random null. It assumes one ordinary movement per input. The reference rates are comparisons and the edit bound does not estimate actual errors. `opposite.py`."
+fakt = "[Under continuous UNIT reading at offset 32, the compulsory opposite copy gives upper bounds of 0.582% on project readings and 0.584% on ZL (holds under these choices)](../data/results/2026-12-13_astra/2026-12-13_delta/OPPOSITE.md). The builder placed the letters at fixed residues modulo 17 and required a movement of 34 on a repeat. The outer lookup is then 2, forcing `sal` even if the inner ring changes."
+cisla = "In 4,989 fragments the relaxed cover needs at least 51,545 transitions. There are 109 internal candidates and 191 possibly clipped endings. The bounds before rounding are 300/51,545 and 301/51,541 respectively. In 25 continuous Latin17 sources 94,377 of 3,654,799 pairs repeat. Reaching the lowest whole-book rate requires at least 703 transcription-character edits with fixed fragment boundaries. `opposite_run.txt`, `opposite_edits_run.txt`."
+kontrola = "Fix offset 32 and UNIT cuts. Join gaps, allow one free start per fragment and vary the length of the `i` run. Counting all possible heads and relaxing the tile inventory gives a deterministic bound, so it needs no random null. It assumes one ordinary movement per input. Restarting at each group with clipped ends raises the bound to 3.23%. The reference rates are comparisons and the edit bound does not estimate actual errors. `opposite.py`."
 
 [[fakt]]
 kod = "I461"
-stav = "⚠"
+stav = "✖"
 sekce = "I"
-fakt = "[Switching inner rings on repeats wins on 99 folios and on all 99 after a shuffle preserving adjacent pairs (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/OPPOSITE.md). The builder tested a compulsory opposite copy at offset 52 with a change of inner ring where legal. The comparison asks whether the previously idle pointer contributes useful information."
-cisla = "Switching beat staying on the same ring on 99 folios in both texts. Permuting which old pointer separation supplies the tail placed the physical lookup tenth of 20 on the manuscript and first on the planted switch control. `opposite_report_run.txt`, `opposite_compare_run.txt`."
+fakt = "[Does the actual pointer geometry predict switching better than permuted lookups? (no)](../data/results/2026-12-13_astra/2026-12-13_delta/OPPOSITE.md). Switching beats staying on 99 of 99 folios in both texts but beats ordinary copy choice on 56 of 99 manuscript folios and 59 of 99 after one pair-preserving shuffle. The builder tested a compulsory opposite copy at offset 52 with a change of inner ring where legal. The comparison asks whether the previously idle pointer contributes useful information."
+cisla = "Permuting which old pointer separation supplies the tail placed the physical lookup tenth of 20 on the manuscript and first on the planted switch control. `opposite_report_run.txt`, `opposite_compare_run.txt`."
 kontrola = "Use the opposite fold to estimate the manuscript key and escape rate. Keep those estimates on the pair-preserving shuffle. Compare with 19 permutations of the lookup. The generated control uses its known key. These tests are conditional on the offset and copy policy. `opposite_compare.py`."
 
 [[fakt]]

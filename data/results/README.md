@@ -9,7 +9,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [astra_counts](2026-12-13_astra/2026-12-13_counts/README.md) | astra | holds | I451 | `data/results/2026-12-13_astra/2026-12-13_counts/outer.py` |
-| [astra_delta](2026-12-13_astra/2026-12-13_delta/README.md) | astra | weak | I454, I455, I456, I457, I458, I459, I460, I461, I462 | `data/results/2026-12-13_astra/2026-12-13_delta/shared.py` |
+| [astra_delta](2026-12-13_astra/2026-12-13_delta/README.md) | astra | mixed results by experiment, see I454 to I462 | I454, I455, I456, I457, I458, I459, I460, I461, I462 | `data/results/2026-12-13_astra/2026-12-13_delta/shared.py` |
 | [astra_motion](2026-12-13_astra/2026-12-13_motion/README.md) | astra | description | I452 | `data/results/2026-12-13_astra/2026-12-13_motion/predict.py` |
 | [astra_phase](2026-12-13_astra/2026-12-13_phase/README.md) | astra | weak | I453 | `data/results/2026-12-13_astra/2026-12-13_phase/null_loops.py` |
 | [astra_qo](2026-12-13_astra/2026-12-13_qo/README.md) | astra | description | I450 | `data/results/2026-12-13_astra/2026-12-13_qo/qo.py` |

@@ -1,6 +1,6 @@
 # Can each repeating group have one input?
 
-**Verdict — no** for the three [retained rules](README.md#correction-after-comparing-transcriptions) under exact readings, local group boundaries and a nonempty output at every movement. A single genuine empty step repairs a specific conflict on f104r.17. A general rule for taking that step remains unknown.
+**Description of local conflicts** for the three [retained rules](README.md#correction-after-comparing-transcriptions) under exact readings, local group boundaries and a nonempty output at every movement. A single genuine empty step repairs a specific conflict on f104r.17. A general rule for taking that step remains unknown.
 
 ## Count the failures before intersecting
 
@@ -81,7 +81,7 @@ done
 
 ## Could a benched gallows record an empty movement?
 
-**Verdict — weak** for the location, no consistent gain from four fixed displacements. The f104r.17 example above has no such visible marker at the proposed gap. This follow-up tests a separate suggestion by RemoteFox on 13 December 2026.
+**Verdict — weak** for the location, no consistent gain from four fixed displacements. The f104r.17 example above has no such visible marker at the proposed gap. Here the builder models a benched gallows as a visible mark of an otherwise empty step.
 
 Keep ckh, cth, cph and cfh as single units. In this experiment a special movement prints the unit as a record of the movement itself, and the two normal pieces must both be empty. It is the only way to emit that unit. The idle control prints the same marker at a step boundary without changing the state. Both models require the surrounding text to be made of whole movements. The bare control replaces the unit by the corresponding single gallows and processes it normally. Every marker in a fragment must follow the tested policy. Input residues for surrounding material remain free. None of the manuscript readings are changed on disk.
 
