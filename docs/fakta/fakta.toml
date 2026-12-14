@@ -5963,3 +5963,27 @@ sekce = "I"
 fakt = "[Of 4,624 offsets, 738 write f111r.17 and only (13,32) forces exactly the two patterns discovered there (exploratory, post hoc after I502)](../data/results/2026-12-14_offsets/README.md)."
 cisla = "`check_offsets_run.txt`. The 18-character observation admits 2,076 settings, with both cuts mandatory in 122. The full 65 admits 738, with both mandatory in 175. Twelve and fourteen settings respectively force exactly two patterns of any kind. Swapping chey and kal gives 28 and 31 such settings. Of the 738 settings for the original line, 655 also admit the swap."
 kontrola = "`offsets.cpp`, `check_offsets.py`. Vary both offsets with the I489 transfer fixed, free input and the same two interior cuts. The absolute-pointer check agrees for 124 of 124 classifications. The original patterns were selected at (13,32). Their uniqueness as a pair identifies no key. The I499 exclusions concern that setting only."
+
+[[fakt]]
+kod = "I504"
+stav = "✖"
+sekce = "I"
+fakt = "[Six offset pairs cover the same 746 of 2,460 long stretches. No pair writes a majority with the I489 reader (exploratory)](../data/results/2026-12-14_intersection/README.md)."
+cisla = "`panel_run.txt`, `intersection_run.txt`. The 186 pages represent 96 numerical folios. Of 4,624 pairs the best cover 30.325%. All six have second offset 52. The previous (13,32) ranks 177 with 721. Allowing one observed character to be dropped per stretch raises its coverage to 1,166 and the maximum to 1,244. The shuffled maximum then reaches 1,246."
+kontrola = "`panel.py`, `grid.cpp`, `check_grid.py`. Include all unmarked stretches of at least 30 characters outside f57v without selecting on admission. Try all input differences with the same mask 2 transfer and clipped ends. The Python check agrees on 314 sampled exact decisions and tries 7,496 individual omissions. The full masks match I500 at (13,32) and I503 on f111r.17."
+
+[[fakt]]
+kod = "I505"
+stav = "⚠"
+sekce = "I"
+fakt = "[Offset coverage transfers across folios, but the paired advantage over shuffled groups does not pass either held-out test (exploratory)](../data/results/2026-12-14_intersection/README.md)."
+cisla = "`controls_run.txt`, `intersection_run.txt`. Even and odd coverage correlates at 0.986751 across settings, paired excess at 0.163727. The best training excesses give +12 and +11 on the other half, one-sided p = 0.1322 and 0.1453. Original and shuffled maxima both reach 746. On 2,460 planted stretches (13,32) alone passes all, followed by 2,456."
+kontrola = "`report_grid.py`, `panel.py`. Keep both sides of each numerical folio together. Shuffle group occurrences once per stretch and test the same offsets. Flip the paired totals by folio in the test half 9,999 times. The control writer uses contiguous folded Latin differences and uniform legal moves. No pair passes the frozen criteria. Small effects remain possible."
+
+[[fakt]]
+kod = "I506"
+stav = "⚠"
+sekce = "I"
+fakt = "[All 1,714 failures persist even with arbitrary concatenation of the reader's emissions. The most frequent blocker is `ain` (exploratory, post hoc after I504–I505)](../data/results/2026-12-14_intersection/README.md)."
+cisla = "`bounds_run.txt`, `audit_run.txt`. Of 4,431 overlapping minimal blockers, 4,422 fall within groups. All 52 emissions containing i use it inside aiin. The form ain occurs within groups in 802 stretches. The 1,139 bench forms account for 2,278 overlapping blockers. In 1,069 rejected stretches all blockers lie inside bench forms or are ain or iii. Adding ir gives 1,381."
+kontrola = "`bounds.py`, `audit.py`. Check nesting for each stretch from (15,52) through any fixed pair, then offsets free per move and finally all 1,116 emissions without pointer continuity. The same 1,714 original stretches fail throughout. Direct substring counts verify all 42 panel forms in the unmarked transcription. These limits apply to the chosen move table."

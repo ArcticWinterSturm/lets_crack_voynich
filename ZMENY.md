@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 23:28 · **Six offset pairs cover the same 746 of 2,460 long stretches.** Even arbitrary concatenation of the current wheel emissions leaves 1,714 failures. The most frequent blockers involve i and bench gallows. → [Offset scan and minimal blockers](data/results/2026-12-14_intersection/README.md), FAKTA I504–I506
+
 - 22:34 · **The full f111r.17 line leaves 738 of 4,624 wheel settings writable.** Only (13,32) forces exactly the pair of patterns found there. The result limits the scope of I499. → [Offset sensitivity](data/results/2026-12-14_offsets/README.md), FAKTA I503
 
 - 22:30 · **Shuffling groups keeps a high count of forced wheel states but moves most of them.** A group alone forces 21 of 185 states and 429 of 531 differences of +11. Eighteen characters suffice for the two f111r.17 patterns. → [Order and forcing](data/results/2026-12-14_forcing/README.md), FAKTA I500–I502

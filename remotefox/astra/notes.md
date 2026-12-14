@@ -443,3 +443,11 @@ The two patterns on f111r.17 survive all 40,320 orders of the eight outside grou
 ### 14 December. The two patterns depend on the offsets
 
 [I503](../../data/results/2026-12-14_offsets/README.md). I tried every pair of offsets for the 18 characters on f111r.17 and for the entire 65-character stretch. The longer observation cuts the grid from 4,624 to 738 possible settings. Only (13,32) forces exactly the two patterns from I499. I found them at those offsets in the first place, so this cannot select a key. Fourteen settings force exactly two patterns of some kind. After I swap `chey` and `kal`, 31 do. The useful test with completely unknown input is whether the entire line can be written at all.
+
+### 14 December 2026 · What a change of offsets cannot fix
+
+[I504–I505](../../data/results/2026-12-14_intersection/README.md). I kept all 2,460 stretches of at least 30 raw characters, including those rejected in earlier experiments. Six settings cover precisely the same 746. The best shuffled coverage is also 746. The known writer is recoverable on simulated data. The original order gives no convincing advantage when the pair is chosen on other folios.
+
+[I506](../../data/results/2026-12-14_intersection/blockers.tsv). I gave the reader a fresh offset at each move, then let it concatenate arbitrary emissions. Neither change recovered a single stretch beyond those 746. Look at f1r.2. The group `ckhar` hits both `ck` and `kh`, `kair` hits `ir`, and `cthar` hits both `ct` and `th`. One bench gallows can therefore look like two errors. On f1r.8 the group `dain` fails because every available `i` belongs to `aiin`.
+
+The useful target for a new rule is the [disjoint count](../../data/results/2026-12-14_intersection/audit_run.txt). There are 400 stretches blocked only by `ain` or `iii`, 417 blocked only inside bench forms and 252 with both. A proposed reading can first be tested on these separate cases. To distinguish two rules that expand the vocabulary equally, ask whether one of them also predicts the surrounding motion.

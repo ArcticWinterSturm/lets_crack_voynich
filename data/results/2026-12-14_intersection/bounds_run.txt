@@ -1,0 +1,8 @@
+dictionary 1116 max length 9 source runs including f57v 5917
+fixed (15, 52)
+original written {'fixed': 746, 'any': 746, 'variable': 746, 'dictionary': 746, 'interior': 1714, 'multiple_occurrences': 1249, 'single_symbol_present': 54}
+blocked [('fixed', 1714), ('any', 1714), ('variable', 1714), ('dictionary', 1714)]
+shuffled written {'fixed': 743, 'any': 746, 'variable': 746, 'dictionary': 746}
+blocked [('fixed', 1717), ('any', 1714), ('variable', 1714), ('dictionary', 1714)]
+panel types 42 occurrences 4431 internal 4422 join 9 all source types 50
+lengths by occurrence [(1, 54), (2, 3087), (3, 1290)]

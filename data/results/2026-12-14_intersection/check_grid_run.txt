@@ -1,0 +1,3 @@
+I500 original at (13,32) 2460 agree 721 exact
+I503 f111r.17.1 4624 agree 738 exact
+Python reference agrees [('deletion candidates', 7496), ('exact checks', 314), ('rejected', 80), ('rescued', 80)]

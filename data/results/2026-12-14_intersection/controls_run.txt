@@ -1,0 +1,30 @@
+settings 4624 plant (13,32) 2460 / 2460 rank 1 ties 1 best other 2456
+exact Pearson coverage 0.986751 excess 0.163727
+training parity 0 n 1313 test n 1147
+coverage training (12,52) score 411 rank 1 ties 9
+test (12,52) original 334 shuffle 335 difference -1 rank 16 ties 11
+excess training (49,64) score 29 rank 1 ties 1
+test (49,64) original 293 shuffle 281 difference 12 rank 754 ties 16
+test excess rank 53 ties 21 folios 49 positive 14 negative 7 one-sided p 0.1322
+training parity 1 n 1147 test n 1313
+coverage training (2,52) score 335 rank 1 ties 15
+test (2,52) original 408 shuffle 408 difference 0 rank 27 ties 7
+excess training (37,30) score 27 rank 1 ties 1
+test (37,30) original 328 shuffle 317 difference 11 rank 990 ties 12
+test excess rank 208 ties 62 folios 47 positive 17 negative 15 one-sided p 0.1453
+shared maxima 6 both excess tests pass False
+distinguished 0
+sensitivity Pearson coverage 0.991829 excess 0.133823
+training parity 0 n 1313 test n 1147
+coverage training (2,52) score 680 rank 1 ties 13
+test (2,52) original 564 shuffle 561 difference 3 rank 1 ties 7
+excess training (20,61) score 34 rank 1 ties 1
+test (20,61) original 352 shuffle 340 difference 12 rank 4067 ties 14
+test excess rank 1306 ties 215 folios 49 positive 15 negative 5 one-sided p 0.0284
+training parity 1 n 1147 test n 1313
+coverage training (2,52) score 564 rank 1 ties 7
+test (2,52) original 680 shuffle 681 difference -1 rank 1 ties 13
+excess training (25,22) score 36 rank 1 ties 1
+test (25,22) original 399 shuffle 400 difference -1 rank 4385 ties 6
+test excess rank 2554 ties 266 folios 47 positive 14 negative 15 one-sided p 0.5830
+shared maxima 5 both excess tests pass False
