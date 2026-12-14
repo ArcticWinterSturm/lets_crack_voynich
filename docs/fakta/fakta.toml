@@ -5891,3 +5891,19 @@ sekce = "I"
 fakt = "[A mandatory or optional half-turn at the second q of adjacent long repeats still leaves too few pairs in every tested Latin book (exploratory, no)](../data/results/2026-12-14_outgoing/README.md)."
 cisla = "`shift_results_run.txt`, `parallel_run.txt`. Either half-turn rule leaves at least six pairs missing, or five using only the 10 and 16 shared across three readings. Of 7,860,800 book, offset and fixed shift combinations, 10 come within one of the original counts and 15 of the reduced counts. None can write the triple qokeedy on f108v.40 with its actual incoming difference. With a free first move one candidate reaches 21 characters and fails on the following q."
 kontrola = "`verify_run.txt`, `excerpts_run.txt`, `consensus_run.txt`, `continuation_run.txt`. Move the inactive pointer at the output join. Check all shifts against planted examples and replay survivors forward. Three transcriptions share sources. The wider shift scan is exploratory. An extra pointer update on doubled input letters, different books and additional resets remain open."
+
+[[fakt]]
+kod = "I495"
+stav = "✖"
+sekce = "I"
+fakt = "[Optional extra half-turns at doubled input letters fit both repeat counts in 0 of 115,600 project Latin settings. I496 rejects the only alternate-order fit (exploratory, no)](../data/results/2026-12-14_double/README.md)."
+cisla = "`report_run.txt`. One setting means a book and two offsets. For 11 adjacent qokeey pairs and 17 qokeedy pairs the smallest deficit is 11, or 9 for the shared targets 10 and 16. Of 115,600 settings per control, the shuffle gives 0 count fits and the other alphabet 1, which cannot make the triple. With arbitrary shifts instead, project, shuffle and alternate give 3,893, 17,127 and 4,078 count fits. Including near fits, 1,811, 8,935 and 1,741 make the triple. None finishes the 38 characters on f108v.40."
+kontrola = "`doubled.cpp`, `double_reader.py`, `plants_run.txt`. At each repeated folded input letter allow the inactive pointer to turn independently before and after the move. Keep all four active choices. Allow one extra pair for an excerpt start, require the actual incoming difference for the internal triple. The alternate alphabet preserves the 94,377 opportunities. Shuffling gives 282,089. All 231,200 baseline counts agree with I493. A constructed input reaches all 38 characters."
+
+[[fakt]]
+kod = "I496"
+stav = "✖"
+sekce = "I"
+fakt = "[In the sole alternate-order half-turn count fit, 0 of 10 observable qokeey-pair continuations match the forced endings in up to 12 moves (exploratory, no)](../data/results/2026-12-14_double/README.md)."
+cisla = "`alternate_run.txt`, `quiactos_run.txt`, `all_tails_run.txt`. At (4,34) on Latin Egerton 747, all 22 of 22 second-q positions have uiacto inside quiactos. Both six-move paths force odal or dy. Across the 22 sites there are 44 paths, all two moves plus four. Of 11 manuscript pairs, 10 have observable continuations and all 10 reject both tails. The marked next group on f111r.20 is excluded. Its common first letter l would reject both too."
+kontrola = "`alternate.py`, `all_tails.py`. Chosen after I495. Count each possible second-q index once. Match the complete first copy and allow the second to end inside the last move. Nonempty output limits each copy to six inputs, each equal-letter step allowing two optional half-turns. Check the raw suffix within the same unmarked stretch of the locus. The fit also fails the triple because the closest two of its 30 qokeedy pair centers are 682 inputs apart, with at most seven allowed."

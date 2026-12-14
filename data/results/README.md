@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-882 runs, 46 family envelopes; result written for 572, "not written" for 310.
+883 runs, 46 family envelopes; result written for 573, "not written" for 310.
 
 ## 2026-12-14
 
@@ -11,6 +11,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [classes](2026-12-14_classes/README.md) | astra | partly | I482, I483 | `data/results/2026-12-14_classes/class_forecast.py` |
 | [clear](2026-12-14_clear/README.md) | astra | no | I484 | `data/results/2026-12-14_clear/plain.py` |
 | [cutstep](2026-12-14_cutstep/README.md) | astra | no | I486, I487 | `data/results/2026-12-14_cutstep/cutstep.py` |
+| [double](2026-12-14_double/README.md) | astra | no | I495, I496 | `data/results/2026-12-14_double/report.py` |
 | [echo](2026-12-14_echo/README.md) | astra | partly | I469, I470, I471 | `data/results/2026-12-14_echo/leaf_report.py` |
 | [entry](2026-12-14_entry/README.md) | astra | no | I468 | `data/results/2026-12-14_entry/entry_fit.py` |
 | [epicycle](2026-12-14_epicycle/README.md) | astra | no | I463, I464, I465 | `data/results/2026-12-14_epicycle/orbit_select.py` |

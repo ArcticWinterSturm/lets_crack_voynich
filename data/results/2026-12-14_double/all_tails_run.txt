@@ -1,0 +1,14 @@
+centers 22 paths by first and second move counts and tail [((2, 4, 'dy'), 22), ((2, 4, 'odal'), 22)]
+f75v 45 otey False
+f76r 19 ched False
+f103r 46 ollo False
+f103r 48 shkc False
+f103r 53 lche False
+f103v 1 daii False
+f108r 6 qoke False
+f108v 40 oted False
+f108v 46 ral False
+f111r 20 ? True
+f112v 16 chda False
+right known and compatible [((False, True), 1), ((True, False), 10)]
+f111r.20 common prefix l of marked next group compatible False

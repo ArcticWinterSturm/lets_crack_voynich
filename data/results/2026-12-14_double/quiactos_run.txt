@@ -1,0 +1,19 @@
+six-move paths 2
+path (state, step, output) [(94, 58, 'qokee'), (117, 30, 'y'), (41, 18, 'q'), (100, 13, 'o'), (74, 48, 'kee'), (97, 60, 'yodal')]
+path (state, step, output) [(94, 58, 'qokee'), (117, 30, 'y'), (41, 18, 'q'), (100, 13, 'o'), (74, 48, 'kee'), (97, 60, 'ydy')]
+output beyond pair [('odal', 1), ('dy', 1)]
+left adefhklnoqrstvy right do combinations 30
+f75v 45 d otey True []
+f76r 19 y ched False []
+f103r 46 y ollo True []
+f103r 48 n shkc False []
+f103r 53 y lche False []
+f103v 1 y daii True []
+f108r 6 o qoke False []
+f108v 40 y oted True []
+f108v 46 y ral False []
+f111r 20 ? ? True ['odal', 'dy']
+f112v 16 y chda False []
+tail check {'excluded': 10, 'unknown': 1}
+left known, right known, admitted [((False, False, True), 1), ((True, True, False), 6), ((True, True, True), 4)]
+total 11 admitted including missing 5

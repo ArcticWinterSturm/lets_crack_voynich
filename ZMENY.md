@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 19:22 · **One Latin token supplies all 22 apparent qokeey pairs in the alternate-order fit.** The last move forces odal or dy, absent at all ten observable continuations. Extra half-turns on doubled input letters leave the project books at least eleven pairs short. → [Double letters and forced continuations](data/results/2026-12-14_double/README.md), FAKTA I495–I496
+
 - 18:00 · **An illustrated overview of f57v as a cipher machine.** Scans, the parts of the wheel, the corner sketch of f66r, a word assembled step by step on `f66r.54`, where plaintext may enter and ciphertext come out, and what the measurements support or rule out. → [f57v as a cipher machine](remotefox/remotefox_f57v_cipher_machine.md)
 
 - 17:59 · **A half-turn between repeated q forms still leaves at least six pairs missing.** The closest of 25 Latin books lacks five even after dropping two disputed readings. No fixed shift passes the triple and its next q on f108v.40 under the tested reader. → [Adjacent repeats and the input](data/results/2026-12-14_outgoing/README.md), FAKTA I491–I494

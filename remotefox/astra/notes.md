@@ -411,3 +411,11 @@ The unique return through `dy` adds moves 41 and 39. The gap returns and both ab
 [I494](../../data/results/2026-12-14_outgoing/README.md). Moving one pointer half a turn between copies helps. Even allowing that choice separately each time, the closest book lacks six pairs. Dropping both pairs disputed by other transcriptions leaves five missing. This is a test of a jump at the second q. For equal consecutive input letters the search already tried advances 0, 17, 34 and 51. Forcing 34 alone can only discard paths. An extra movement of the other pointer on a doubled input remains open.
 
 The best check is still [f108v.40](https://simoneresearch.com/research/voynich/explorer/f108v/). Three `qokeedy` lead straight into `qotey`. I tried every fixed shift at the two repeat joins. Of the fifteen settings and books close enough on the reduced counts, just one could write the triple after I freed the first input difference. It stopped at exactly 21 characters, one sign before the next q. The next reader should have to pass that whole stretch while preserving the Latin input.
+
+### 14 December. What the last move writes after the match
+
+[I495](../../data/results/2026-12-14_double/README.md). I let a doubled Latin letter turn the inactive pointer half a revolution before the move, after it or both. The best deficit still stood at eleven pairs. With any angle allowed at those opportunities, 1,811 book and offset combinations close enough on the counts reached the triple on f108v.40. Seventeen got through the following `qotey`. None reached the end of the next two `qokeey`. Shuffled input got further and also had three times as many repeated letters.
+
+[I496](../../data/results/2026-12-14_double/README.md). The alternate alphabet produced one striking count fit on the Egerton herbal. All 22 possible second-q positions for `qokeeyqokeey` come from the same six letters inside `quiactos`. There are only two paths. Both start `qokee | y | q | o | kee`. The final move is either `yodal` or `ydy`. Ten manuscript occurrences let us check what comes after the y. None has the required `odal` or `dy`. The eleventh touches a marked group.
+
+I would keep the unfinished part of the final move in future searches. Here the last three or five characters of one move settle a candidate that looked convincing by its counts alone.
