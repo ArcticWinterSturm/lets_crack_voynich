@@ -1,0 +1,17 @@
+baseline writable e groups and pairs, distinct and total, then fragment types 2561 11895 10981 13216 7898
+mask, losses among whole groups, paired groups and short fragments
+1 10 12 49 50 14
+2 0 0 0 0 0
+groups []
+pairs []
+3 11 13 50 51 15
+groups [('f26v.9', 'peshy'), ('f67r1.2', 'oeteody'), ('f68r3.1', 'oeteody'), ('f68v2.2', 'sheetey'), ('f69r.3', 'choetey'), ('f69r.12', 'oetear'), ('f69v.2', 'yetey'), ('f76v.20', 'sheetey'), ('f104r.33', 'okchechy'), ('f108v.43', 'rcheetey'), ('f111r.32', 'lchechdy'), ('f113r.2', 'otchechy'), ('f114r.17', 'oeted')]
+pairs [('f1r.22', 'shokcheey.chol'), ('f7v.5', 'qotchy.cheey'), ('f8r.6', 'choety.cheeody'), ('f17v.22', 'keeor.cheeol'), ('f26v.2', 'y,etedy'), ('f26v.9', 'shody.peshy')]
+4 10 14 53 53 16
+5 36 40 168 169 64
+6 16 23 66 66 23
+7 205 293 541 545 567
+8 0 0 0 0 0
+groups []
+pairs []
+16 0 0 0 0 0

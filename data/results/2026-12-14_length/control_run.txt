@@ -1,0 +1,77 @@
+latin_herbarium_egerton747 plain input 484364 mask 3 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [336, 828, 943, 931, 72, 274, 131, 234] 507447 expanded 1818
+rates per reference length [107.97, 266.08, 303.03, 299.17, 23.14, 88.05, 42.1, 75.2]
+largest absolute relative error 0.009092
+first cuts ['4', '9'] 024631250447050727266125307306 shspqotedyoodykodaoqokeyrooqshooldlokoochlooksaiinsooshoshrdqokeedydkldshdqokeyrsldaiinsoo
+latin_herbarium_egerton747 shuffle input 484364 mask 3 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [337, 829, 944, 931, 72, 274, 131, 232] 507591 expanded 1984
+rates per reference length [108.26, 266.32, 303.27, 299.09, 23.13, 88.02, 42.08, 74.53]
+largest absolute relative error 0.011808
+first cuts ['109', '1'] 211103650414567666701773337267 qokeyshooolsdoopdshooddookosddyooldyqokeydooddoodsortkdqshshdshooododdaiindqpooodkkddddyoy
+latin_herbarium_egerton747 plain input 484364 mask 0 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [331, 822, 540, 789, 71, 272, 130, 232] 503034 expanded 0
+rates per reference length [107.3, 266.47, 175.05, 255.77, 23.02, 88.17, 42.14, 75.21]
+largest absolute relative error 0.422277
+first cuts ['4', '9'] 024631250447050727266125307306 shspqotedyoodykodaoqokeyrooqshooldlokoochlooksaiinsooshoshrdqokedydkldshdqokeyrsldaiinsoot
+latin_herbarium_egerton747 plain input 484364 mask 1 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [334, 828, 942, 930, 72, 274, 131, 235] 507088 expanded 1590
+rates per reference length [107.41, 266.26, 302.92, 299.07, 23.15, 88.11, 42.13, 75.57]
+largest absolute relative error 0.007603
+first cuts ['4', '9'] 024631250447050727266125307306 shspqotedyoodykodaoqokeyrooqshooldlokoochlooksaiinsooshoshrdqokedydkldshdqokeyrsldaiinsoot
+latin_herbarium_egerton747 plain input 484364 mask 2 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [335, 831, 942, 935, 73, 275, 131, 234] 509191 expanded 1501
+rates per reference length [107.28, 266.13, 301.67, 299.43, 23.38, 88.07, 41.95, 74.94]
+largest absolute relative error 0.016437
+first cuts ['4', '9'] 024631250447050727266125307306 shspqotedyoodykodaoqokeyrooqshooldlokoochlooksaiinsooshoshrdqokeedydkldshdqokeyrsldaiinsoo
+latin_herbarium_egerton747 plain input 484364 mask 4 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [337, 823, 937, 925, 73, 273, 131, 233] 504405 expanded 2227
+rates per reference length [108.95, 266.06, 302.92, 299.04, 23.6, 88.26, 42.35, 75.33]
+largest absolute relative error 0.026081
+first cuts ['0', '8'] 260663370447050727266125307306 sdsqotedydodykodaoqokeyrooqshooldlokoochlooksaiinsooshoshrdqokedydkldshdqokeyrsldaiinsootq
+latin_herbarium_egerton747 plain input 484364 mask 5 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [333, 829, 943, 931, 73, 274, 132, 233] 506970 expanded 2289
+rates per reference length [107.11, 266.65, 303.32, 299.46, 23.48, 88.13, 42.46, 74.94]
+largest absolute relative error 0.02089
+first cuts ['0', '8'] 260663370447050727266125307306 sdsqotedydodykodaoqokeyrooqshooldlokoochlooksaiinsooshoshrdqokedydkldshdqokeyrsldaiinsootq
+latin_herbarium_egerton747 plain input 484364 mask 6 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [334, 828, 943, 930, 72, 274, 132, 234] 507004 expanded 2240
+rates per reference length [107.42, 266.31, 303.3, 299.11, 23.16, 88.13, 42.45, 75.26]
+largest absolute relative error 0.010833
+first cuts ['0', '8'] 260663370447050727266125307306 sdsqotedydodykodaoqokeyrooqshooldlokoochlooksaiinsooshoshrdqokeedydkldshdqokeyrsldaiinsoot
+latin_herbarium_egerton747 plain input 484364 mask 7 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [338, 823, 941, 928, 72, 274, 131, 233] 506066 expanded 2278
+rates per reference length [108.91, 265.19, 303.21, 299.02, 23.2, 88.29, 42.21, 75.08]
+largest absolute relative error 0.017869
+first cuts ['0', '8'] 260663370447050727266125307306 sdsqotedydodykodaoqokeyrooqshooldlokoochlooksaiinsooshoshrdqokeedydkldshdqokeyrsldaiinsoot
+latin_herbarium_egerton747 plain input 484364 mask 8 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [336, 825, 916, 924, 72, 273, 130, 232] 504889 expanded 917
+rates per reference length [108.52, 266.46, 295.85, 298.43, 23.25, 88.17, 41.99, 74.93]
+largest absolute relative error 0.023611
+first cuts ['4', '9'] 024631250447050727266125307306 shspqotedyoodykodaoqokeyrooqshooldlokoochlooksaiinsooshoshrdqokedydkldshdqokeyrsldaiinsoot
+latin_herbarium_egerton747 plain input 484364 mask 16 window 128
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy', 'qotey', 'qotedy', 'qoteey', 'qoteedy')
+reference [107, 266, 303, 299, 23, 88, 42, 75] 163067
+path [334, 827, 945, 825, 72, 273, 130, 233] 505175 expanded 934
+rates per reference length [107.81, 266.95, 305.04, 266.3, 23.24, 88.12, 41.96, 75.21]
+largest absolute relative error 0.10935
+first cuts ['4', '9'] 024631250447050727266125307306 shspqotedyoodykodaoqokeeyrooqshooldlokoochlooksaiinsooshoshrdqokedydkldshdqokeeyrsldaiinso

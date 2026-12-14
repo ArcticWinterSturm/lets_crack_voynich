@@ -1,0 +1,12 @@
+0 lost 0 counts [23715, 5015, 626, 281] length 613351 both False
+1 lost 0 counts [22572, 3850, 1658, 1152] length 615460 both True
+2 lost 0 counts [23045, 3382, 1432, 1633] length 617047 both True
+3 lost 0 counts [21788, 2266, 2481, 2492] length 618924 both True
+4 lost 0 counts [20581, 3149, 3640, 1093] length 614708 both False
+5 lost 0 counts [19780, 1987, 4458, 2053] length 617015 both True
+6 lost 0 counts [19779, 1628, 4545, 2360] length 618129 both True
+7 lost 10 counts [19134, 515, 5228, 3314] length 620111 both False
+8 lost 0 counts [23360, 4383, 1042, 734] length 613979 both False
+16 lost 0 counts [1551, 3422, 24625, 207] length 643861 both False
+shuffle lost 0 counts [17537, 1877, 2770, 2109] length 602111 both True
+second lost 0 counts [18683, 1931, 4046, 1486] length 613174 both True

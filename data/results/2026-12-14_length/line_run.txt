@@ -1,0 +1,24 @@
+ZL3b-n daiin.sheeal.qokeedy.qokeedy.qokeedy.qotey.qokeey.qokeey.otedy,qotaiin
+previous ey qokee decisions ['0', '1']
+previous eal qokee decisions ['0']
+previous otey qokee decisions ['0']
+previous qotey qokee decisions ['0']
+previous keey qokee decisions ['0']
+previous qokeey qokee decisions ['00', '10']
+previous qokeedy qokee decisions ['00', '01', '10', '11']
+bridge y all 1 returns 0 []
+bridge dy all 15 returns 1 [[(135, 54, 41, 'd', 0), (54, 112, 39, 'y', 0)]]
+spokes [67, 41, 39] 147 relative return, absolute shift 11 input deltas [16, 7, 5]
+absolute 1 [32, 20] qokeedy
+absolute 2 [43, 31] qokeedy
+absolute 3 [54, 42] qokeedy
+2 5 qokeedyqokeedyqokeedy clipped ['000', '001', '010', '011', '100', '101', '110', '111'] aligned ['000', '001', '010', '011', '100', '101', '110', '111']
+6 8 qokeeyqokeey clipped ['00', '10'] aligned ['00', '10']
+1 5 sheealqokeedyqokeedyqokeedy clipped ['000', '001', '010', '011'] aligned ['000', '001', '010', '011']
+0 5 daiinsheealqokeedyqokeedyqokeedy clipped ['000', '001', '010', '011'] aligned ['000', '001', '010', '011']
+2 8 qokeedyqokeedyqokeedyqoteyqokeeyqokeey clipped ['00000', '00100', '01000', '01100', '10000', '10100', '11000', '11100'] aligned ['00000', '00100', '01000', '01100', '10000', '10100', '11000', '11100']
+0 8 daiinsheealqokeedyqokeedyqokeedyqoteyqokeeyqokeey clipped ['00000', '00100', '01000', '01100'] aligned ['00000', '00100', '01000', '01100']
+0 10 daiinsheealqokeedyqokeedyqokeedyqoteyqokeeyqokeeyotedyqotaiin clipped ['00000', '00100', '01000', '01100'] aligned ['00000', '00100', '01000', '01100']
+Latin books 25
+differences [7, 5, 16] positions 312 books 24
+differences [7, 5, 16, 7, 5, 16] positions 0 books 0

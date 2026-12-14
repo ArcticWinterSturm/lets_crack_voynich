@@ -1,0 +1,32 @@
+first sites 518
+informative pages cells sites open observed expected upper tail 27 36 274 203 127 121.0062 0.05278903
+odds, expected open double share, rejection probability 1 0.59609 0.027873
+odds, expected open double share, rejection probability 2 0.635314 0.672067
+odds, expected open double share, rejection probability 3 0.656806 0.963791
+no qok in history sites 657
+informative pages cells sites open observed expected upper tail 28 38 392 302 192 185.0807 0.04242956
+odds, expected open double share, rejection probability 1 0.61285 0.04243
+odds, expected open double share, rejection probability 2 0.644758 0.808764
+odds, expected open double share, rejection probability 3 0.6625 0.991095
+ending y sites 301
+informative pages cells sites open observed expected upper tail 21 21 189 123 87 86.4927 0.49705592
+odds, expected open double share, rejection probability 1 0.703193 0.041731
+odds, expected open double share, rejection probability 2 0.750635 0.615357
+odds, expected open double share, rejection probability 3 0.777248 0.928011
+ending dy sites 442
+informative pages cells sites open observed expected upper tail 26 26 323 259 147 139.6312 0.01815209
+odds, expected open double share, rejection probability 1 0.539117 0.036926
+odds, expected open double share, rejection probability 2 0.567772 0.687576
+odds, expected open double share, rejection probability 3 0.583396 0.963348
+previous sign sites 743
+informative pages cells sites open observed expected upper tail 31 45 432 328 200 195.7494 0.1737544
+odds, expected open double share, rejection probability 1 0.596797 0.045775
+odds, expected open double share, rejection probability 2 0.630629 0.863929
+odds, expected open double share, rejection probability 3 0.649386 0.996558
+previous two sites 743
+informative pages cells sites open observed expected upper tail 18 20 108 44 28 25.0418 0.13997887
+odds, expected open double share, rejection probability 1 0.569131 0.022308
+odds, expected open double share, rejection probability 2 0.645307 0.305046
+odds, expected open double share, rejection probability 3 0.682549 0.62266
+all informative states 136 state 112 sites z (512, 1.7979976977716132) at least as high 8 top [55, 3, 81, 30, 111, 89]
+last 3 informative states 68 state 112 sites z (512, 1.7979976977716132) at least as high 3 top [30, 46, 112, 114, 42, 26]

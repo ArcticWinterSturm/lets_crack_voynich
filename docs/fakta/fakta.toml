@@ -5835,3 +5835,27 @@ sekce = "I"
 fakt = "[Exploratory UNIT reading of fixed Latin reaches the joint qokeey and qokeedy rate in five of 25 books per character and none at the marker-inclusive rate per unit (partly)](../data/results/2026-12-14_cutstep/README.md)."
 cisla = "`plain_run.txt` and `compare_run.txt`. At 602 hits per 190,190 characters, 5 of 25 books pass even with run completion, 0 with shuffled letters and 0 with the earlier candidate alphabet. At 602 per 163,067 units two pass. At 607 none pass. `edge_run.txt` and `edge_runs_run.txt`. Sixteen additional literal matches beside markers bring the count to 618. No book reaches this rate with or without run completion."
 kontrola = "`capacity.py`, `opt.cpp`, `compare.py`. Maximize signed surplus over every initial state, copy and ring sequence, keeping one input letter per move and offsets 13 and 32. Verify against 26 exhaustive short cases per mode. Count ch, sh and aiin as one each in the unit comparison. The targets and sensitivity tests were chosen after inspecting local counts. Complete books only, one shuffle per book, two specific alphabets, no search over keys."
+
+[[fakt]]
+kod = "I488"
+stav = "⚠"
+sekce = "I"
+fakt = "[Doubling e on a transfer reaches four spelling minima on the herbal, as do four of nine other settings, shuffled Latin and a second alphabet (partly)](../data/results/2026-12-14_length/README.md)."
+cisla = "`length_run.txt`, `route_run.txt`, `match_run.txt`. Mask 3 preserves all 903 previously possible frequent fragments out of 1,027. One path on 484,364 Egerton letters gives 21,788 qokey, 2,266 qokedy, 2,481 qokeey and 2,492 qokeedy per 618,924 units, above 107, 266, 303 and 299 per 163,067. Masks 1, 2, 5 and 6 pass too. `control_run.txt` and `audit_run.txt`. Explicitly steering eight rates gives maximum relative errors of 0.91% on the herbal and 1.18% on a shuffle, but only 10 chedy in 507,447 output units on ordered Latin."
+kontrola = "`length.py`, `route.cpp`, `route.py`, `audit.py`, `match.py`, `control.py`. Double the single e at ring 4 position 11 on transfer from ring 3. Require no lost e substrings of length 3 to 7 with at least ten hits and one path reaching all four rates. Weights (1,1,3,1) followed an equal-weight attempt. Replay each input with absolute pointers. A capacity test with unrestricted choices. Extending to rare groups loses 13 occurrences (`windows_run.txt`)."
+
+[[fakt]]
+kod = "I489"
+stav = "⚠"
+sekce = "I"
+fakt = "[One qokee transfer suffices for the combined rate on Egerton under mask 2. On f108v.40 it can serve only two of five sites and is never required (exploratory, partly)](../data/results/2026-12-14_length/README.md)."
+cisla = "`ablate_run.txt`. At 602 hits per 163,067 units, the optimum surplus for qokeey and qokeedy is −44,922,733 with no change, 622,017,794 with 50 changes, 593,552,555 for 112 to 135 alone and −4,312,726 for the other 49. `line_run.txt`. The unique return via dy has advances 67, 41, 39 including the direct start. Both pointers shift by 11. The whole line permits 00000, 00100, 01000 or 01100. Differences 7,5,16 occur 312 times across 24 of 25 Latin books, twice in succession nowhere."
+kontrola = "`ablate.py`, `line.py`. Double e on transfer only after a nonempty outer head. Optimize again over free choices after each alteration. Model the line without resets, check aligned and clipped ends and replay with absolute pointers. These are local possibilities for fixed offsets, with no evidence of a particular reading."
+
+[[fakt]]
+kod = "I490"
+stav = "⚠"
+sekce = "I"
+fakt = "[Double e is slightly more frequent where the prior six characters admit state 112 within page and ending. The difference weakens after matching the preceding character (partly)](../data/results/2026-12-14_length/README.md)."
+cisla = "`prior_e_run.txt`. Of 975 sites, 743 on 90 pages qualify and 512 on 34 pages in 47 cells are informative. Among 382 open sites 234 have doubles against 226.12 expected, upper p = 0.04612. At a hypothetical common odds ratio of 2 the expected open share rises from 59.19% to 62.67%, power 91.30%. `sensitivity_run.txt`. First targets p = 0.0528, y 0.4971, dy 0.0182, matching the preceding character 0.1738. Eight of 136 states do at least as well by standardized excess."
+kontrola = "`prior_e.py`, `sensitivity.py`. Six preceding raw characters, both lengths writable, ignore dots and commas without crossing marked groups or loci. Check state access in both directions. Fix the margins in each page and ending, one-sided exact conditional threshold 0.05 set before measuring this association. Other histories and matching are exploratory. Dependent contexts and prior model selection limit the inference. No odds ratio is predicted by the wheel."

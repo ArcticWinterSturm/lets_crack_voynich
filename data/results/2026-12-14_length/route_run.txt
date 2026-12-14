@@ -1,0 +1,25 @@
+latin_herbarium_egerton747 length 484364 mask 3 weights [1, 1, 1, 1]
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy') targets [107, 266, 303, 299] per 163067
+actual [23872, 2419, 842, 2760] per 616705 raw 731121 expanded 3215
+surpluses [3826747989, 230415543, -49559201, 265670125] weighted 4273274456 all False
+first cuts ['4', '12'] 260671734411230727354163506316 odsqokedyvodshaiinvsaoqokeyrovoshosvddslsdeodlqaiinddvoshshaiinoaiinqokeedydkldshdqokeyshs
+latin_herbarium_egerton747 length 484364 mask 3 weights [1, 1, 3, 1]
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy') targets [107, 266, 303, 299] per 163067
+actual [21788, 2266, 2481, 2492] per 618924 raw 735385 expanded 4478
+surpluses [3486678928, 204876038, 217035255, 221304688] weighted 4563965419 all True
+first cuts ['4', '12'] 260671734411230727354163506316 odsqokedyvodshaiinvsaoqokeyrovoshosvddslsdeodlqaiinddvoshshaiinoaiinqokeedydkldshdqokeyche
+latin_herbarium_egerton747 length 484364 mask 3 weights [0, 1, 2, 1]
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy') targets [107, 266, 303, 299] per 163067
+actual [0, 3201, 2661, 4575] per 547916 raw 668927 expanded 6680
+surpluses [-58627012, 376231811, 267902739, 582204641] weighted 1494241930 all False
+first cuts ['4', '12'] 264631250447055357354163506316 odpqokedyoodykodvlsoovoshosvddslsdeodlqaiinddvoshshaiinoaiinqokeedyoaiinvokdschevlshaiinod
+latin_herbarium_egerton747 length 484364 mask 2 weights [1, 1, 3, 1]
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy') targets [107, 266, 303, 299] per 163067
+actual [23045, 3382, 1432, 1633] per 617047 raw 732488 expanded 2413
+surpluses [3691854986, 387358092, 46546703, 81791358] weighted 4300644545 all True
+first cuts ['4', '12'] 260671734411230727354163506316 odsqokedyvodshaiinvsaoqokeyrovoshosvddslsdeodlqaiinddvoshshaiinoaiinqokeedydkldshdqokeyshs
+latin_herbarium_egerton747 length 484364 mask 8 weights [1, 1, 3, 1]
+order ('qokey', 'qokedy', 'qokeey', 'qokeedy') targets [107, 266, 303, 299] per 163067
+actual [23360, 4383, 1042, 734] per 613979 raw 729430 expanded 895
+surpluses [3743549367, 551404247, -16119823, -63888543] weighted 4182705602 all False
+first cuts ['4', '12'] 260671734411230727354163506316 odsqokedyvodshaiinvsaoqokeyrovoshosvddslsdeodlqaiinddvoshshaiinoaiinqokedydkldshdqokeyshsv

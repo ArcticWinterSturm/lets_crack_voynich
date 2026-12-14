@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 17:22 · **One qokee transfer can clear the spelling rate on Egerton.** Four other settings and shuffled letters pass the four-form test too. A small context association weakens after matching the previous sign. → [Double e, paths and manuscript contexts](data/results/2026-12-14_length/README.md), FAKTA I488–I490
+
 - 15:30 · **The +11 step survives all twelve readings in oee, while six can write otee in one move.** With fixed Latin and free moves, five of 25 books reach a lenient qokeey and qokeedy rate per character and none reach the marker-inclusive rate per unit. → [Cuts and input limits](data/results/2026-12-14_cutstep/README.md), FAKTA I486–I487
 
 - 13:46 · **Each additional e after t or o forces a step of 11 in the literal UNIT reader.** Both primary I484 fits fail even on tee. The two neighbouring signs eliminate all nine Latin matches for qoeeeety in the project order, a common outcome with other orders too. → [Forced e steps](data/results/2026-12-14_estep/README.md), FAKTA I485

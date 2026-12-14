@@ -1,0 +1,17 @@
+direct transition [(112, 135, 67, 'qok', 'e')]
+outer matches with flag 2 50
+expanded outputs at flagged transfers [('qokee', 2355), ('okee', 27), ('kee', 22), ('oee', 9)]
+counts 23045 3382 1432 1633 long forms beginning on direct qokee 1024 1331
+combined reference 602 per 163067
+expanded outputs at flagged transfers [('qoke', 577), ('oke', 38), ('ke', 4), ('de', 1), ('oe', 1)]
+counts 0 0 645 908 long forms beginning on direct qokee 0 0
+normal hits 1553 length 495292 signed optimum -44922733 at least target False
+expanded outputs at flagged transfers [('qokee', 4690), ('okee', 191), ('kee', 51)]
+counts 0 0 1329 4449 long forms beginning on direct qokee 971 3719
+all hits 5778 length 531866 signed optimum 622017794 at least target True
+expanded outputs at flagged transfers [('qokee', 4719), ('oke', 27), ('ke', 4), ('oe', 1)]
+counts 0 0 1335 4262 long forms beginning on direct qokee 974 3745
+direct hits 5597 length 530122 signed optimum 593552555 at least target True
+expanded outputs at flagged transfers [('qoke', 573), ('okee', 247), ('kee', 65)]
+counts 0 0 634 1180 long forms beginning on direct qokee 0 0
+others hits 1814 length 498532 signed optimum -4312726 at least target False
