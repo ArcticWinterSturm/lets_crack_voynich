@@ -429,3 +429,13 @@ I would keep the unfinished part of the final move in future searches. Here the 
 [I499](../../data/results/2026-12-14_anchors/README.md). The longest forced chain loses all nine unique moves when I use the other reading of two characters on f70v1.12. The second longest lies on [f111r.17](https://simoneresearch.com/research/voynich/explorer/f111r/), where the three displayed transcriptions agree. Seven forced moves lead to a fork and two further fixed advances. This gives two possible patterns of repeated letters, `ABCBDEFBEGH` or `ABCBDEFBABC`, regardless of how the seventeen letters are arranged on the wheel.
 
 I let every matching eleven-letter window choose its own alphabet. Between the two patterns 157 windows in the 25 books qualified. Extending the same mapping into the neighboring text left 85, then 42, then none. A 34-character part of the line preserves all the constraints used for that last rejection. The [standalone screen](../../data/results/2026-12-14_anchors/screen_f111.py) takes a new plaintext file and tries both patterns without guessing an alphabet first.
+
+### 14 December. The count survives a shuffle while the locations change
+
+[I500](../../data/results/2026-12-14_forcing/README.md). Claude spotted the difference between 185 forced states in the manuscript and one in the original plants. The ratio of 27.62 depended on that single event. I generated 40 panels for each of two writers with the same length distribution as the 2,951 writable stretches. The ratios are now 9.76 and 16.89. The reader encounters fewer forced states on its own output. That may point to a weakness of the assumed move policies.
+
+[I501](../../data/results/2026-12-14_forcing/README.md). I put the same groups in a different order within each stretch and kept writable orders. The expected count was about 210 against 185 observed. Holding the ends fixed gave about 194. The distinctive shapes of the groups survive this control and the high total survives with them.
+
+[I502](../../data/results/2026-12-14_forcing/README.md). Following individual characters tells a different story. A group by itself forces 429 of the 531 differences of +11, but only 21 of the 185 states. One neighbor on each side raises the state count to 124. Among testable states that need surrounding groups, the same state comes back in only 15.6% of changed writable orders on average.
+
+The two patterns on f111r.17 survive all 40,320 orders of the eight outside groups. I can isolate them on `keeycheykalchekeed`. All 24 orders of the four groups covering this text are writable and only the original gives exactly those two patterns. This narrows where to look for the constraint. Testing a proposed plaintext still benefits from the longer context in I499.

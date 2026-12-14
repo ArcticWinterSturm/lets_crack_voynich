@@ -5931,3 +5931,27 @@ sekce = "I"
 fakt = "[At (13,32) with mask 2, none of 157 core matches in the 25 Latin books survives the flanks on f111r.17, even allowing any fixed alphabet order (exploratory, selected after I497)](../data/results/2026-12-14_anchors/README.md)."
 cisla = "`branch_order_run.txt`, `order_check_run.txt`. Of 52 maximal forced chains in 50 stretches, the nine moves on f70v1.12 lose uniqueness with the IT2a and RF1b variant. The seven on f111r.17 extend to two ten-move paths. In 3,654,574 eleven-letter windows the two equality patterns give 147 and 10 positions, against 111.80 and 2.72 expected after shuffling within books. One shuffle gives 119 and 3. Through cuts 30–51 the books retain 41 and 1, through 27–54 both have zero."
 kontrola = "`branches.tsv`, `trim_run.txt`. Both fixed orders have zero core hits. Grant a different bijection to each candidate and require it to stay consistent within the path. Explicit flank patterns and incremental assignment agree on all 279 project and shuffled candidates at seven extensions. All 20 planted full-line inputs with random bijections survive. A 34-character interval preserves the same viable edges at cuts 27–54. The exclusion concerns these inputs and this reader only."
+
+[[fakt]]
+kod = "I500"
+stav = "⚠"
+sekce = "I"
+fakt = "[The I497 reader forces a single state 9.76 or 16.89 times as often on admitted manuscript text as on two length-matched simulated writers (exploratory)](../data/results/2026-12-14_forcing/README.md)."
+cisla = "`report_forcing_run.txt`. The manuscript has 185 singletons in 57,024 positions, 3.244 per thousand. In 40 panels of 2,951 walks per policy, uniform choices give 0.332 per thousand (0.105–0.754) and frequency weights 0.192 (0–0.368). Of 531 forced differences +11, 526 force the exact step. More than six positions away from any forced +11, 115 singletons remain, ratios 7.60 and 12.89."
+kontrola = "`compare.cpp`. Follow-up to one event in 8,514 planted positions in I497. Match exact raw lengths, clipping and admission. Sample contiguous input from 25 project Latin books and choose among legal moves uniformly or by geometric mean of smoothed character frequencies. Six-character flanks force a state in 99 of 57,024 locally writable windows in admitted stretches and 128 of 61,290 in rejected stretches. The comparison depends on the simulated policy."
+
+[[fakt]]
+kod = "I501"
+stav = "⚠"
+sekce = "I"
+fakt = "[Shuffling groups keeps the high singleton count. The original order gives no excess over 184,898 writable proposals out of 185,913 (exploratory)](../data/results/2026-12-14_forcing/README.md)."
+cisla = "`report_forcing_run.txt`. For all groups, 264 pools vary in singleton count, observed 185 against 209.95 expected, upper p = 0.840. Fixing the end groups leaves 185,194 writable proposals and 184 varying pools, 185 against 194.31, p = 0.668. Expected forced +11 counts are 531.99 and 533.35 against 531 observed."
+kontrola = "`shuffle.cpp`, `report_forcing.py`. Preserve group contents in each of 2,951 stretches. Draw 63 orders independently per stretch, retain writable draws with multiplicity and add the observed order. Convolve the conditional count distributions assuming independent stretches. Both upper-tail tests at 0.05 have over 99.99% conditional power under a large tilt doubling the weight per extra singleton. This does not resolve small effects."
+
+[[fakt]]
+kod = "I502"
+stav = "⚠"
+sekce = "I"
+fakt = "[After shuffling, the same state persists at a mean 23.96% of changed writable orders at 182 sites, compared with 88.08% for +11 at 521 sites (exploratory, post hoc after I500–I501)](../data/results/2026-12-14_forcing/README.md)."
+cisla = "`sites_run.txt`. A group alone accounts for 21 of 185 states and 429 of 531 forced differences +11. Including one neighboring group per side gives 124 and 498. Across changed writable site and draw pairs the same constraint survives in 2,313/10,208 and 27,339/30,987. Two runs have chains of at least seven and one at least nine, against conditional expectations of 2.92 and 1.55."
+kontrola = "`transport.cpp` tracks the following character by group occurrence and offset, averaging rates per testable site. `block_run.txt`, `isolated_run.txt`. With four f111r.17 groups intact all 40,320 outer orders retain exactly both I499 patterns. All 24 internal orders are writable and only the original forces the pair anywhere. The 18 characters keeycheykalchekeed suffice for the patterns. I499's candidate exclusions also need flanks."

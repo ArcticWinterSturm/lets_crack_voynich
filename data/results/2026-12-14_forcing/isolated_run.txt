@@ -1,0 +1,10 @@
+locus f111r.17 groups qokeey chey kal chekeedy
+margins 1 1 keeycheykalchekeed {'ABCBDEFBABC': 1, 'ABCBDEFBEGH': 1}
+margins 1 2 keeycheykalchekeedy {'ABCBDEFBABC': 1, 'ABCBDEFBEGH': 1}
+margins 2 1 okeeycheykalchekeed {'ABCBDEFBABC': 1, 'ABCBDEFBEGH': 1}
+margins 2 2 okeeycheykalchekeedy {'ABCBDEFBABC': 1, 'ABCBDEFBEGH': 1}
+margins 3 1 qokeeycheykalchekeed {'ABCBDEFBABC': 1, 'ABCBDEFBEGH': 1}
+margins 3 2 qokeeycheykalchekeedy {'ABCBDEFBABC': 1, 'ABCBDEFBEGH': 1}
+shortest retaining both with positive margins (18, 'keeycheykalchekeed')
+match qokeey.chey.kal.chekeedy {(3, 19): {'ABCBDEFBABC': 1, 'ABCBDEFBEGH': 1}}
+internal orders 24 writable 24 same two patterns anywhere 1
