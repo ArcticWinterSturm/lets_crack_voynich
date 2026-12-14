@@ -1,0 +1,7 @@
+# The unused outer tail (exploratory, post hoc after I506)
+
+The UNIT split of the outer item at spoke 29 (zero based) is d | aiir. The current reader uses only d. Keep the 161 long original stretches whose only minimal blocker type in I506 is ir, including multiple instances. Retain the paired shuffles made before that selection, with no second filter. The original and shuffle comparison is descriptive because membership uses the original.
+
+Keep the old moves. When the outer head would be read at spoke 29, also allow the tail aiir, or in a separate test the complete item daiir. Each behaves like a nonempty head followed by the usual inner reading on the same move. First test literal spelling, then permit one, two or three i characters in just that added head. Give the dictionary ceiling with the original union dictionary plus all additional emissions, and connected results at the earlier (13,32) and the first exact I504 winner (15,52).
+
+Move just the optional new reading to each of the 68 outer positions in turn. Hold the original heads fixed. Count positions tying or beating 29 and compare the same positions on shuffled groups. A gain in coverage alone is expected from adding options. Call position 29 specifically favored only if it wins uniquely for literal aiir on the originals at both pairs and its original minus shuffled coverage also wins uniquely at both pairs. Provide counts by raw i length and examples. The more flexible variants are descriptive. No offset refit and no alphabet or plaintext score.
