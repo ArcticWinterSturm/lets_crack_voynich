@@ -1,0 +1,25 @@
+moving states 136 edges 16462 spellings 1092
+symbols ['a', 'c', 'd', 'e', 'f', 'h', 'i', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'v', 'x', 'y']
+single groups 16462 with pairs 11172 steps 24497 published 18142 0.74058 better 1 tied 1 best 18328 maxima 1 ['ochany']
+two moves 1992292 steps 7921315 published 5263915 better 3 tied 1 best 5365195 ['ochany']
+physical 0.6645254 shuffled gap median 0.6645604 at least 679 of 999 range 0.6643407345544551 0.664806054191422
+y-class to i-class f67r2 (10, 7, 8)
+y-class to i-class f72v3 (3, 9, 10, 7, 8, 2, 4)
+class pair, within groups outside f57v, one move, two moves
+a q 0 1 930
+ch n 0 0 0
+ch q 0 4 6874
+e q 0 1 6924
+i i 0 0 0
+i q 0 0 0
+k n 0 0 0
+k q 0 7 19309
+n i 0 0 0
+n n 0 0 0
+q i 0 0 0
+q l 0 98 30271
+q n 0 0 0
+q q 0 3 7413
+y i 2 0 0
+y n 0 0 0
+published exclusions without space 16 seen outside f57v 1 seen in one move 6 seen in two 6

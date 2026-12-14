@@ -1,0 +1,10 @@
+class names ['q', 'o', 'k', 'ch', 'e', 'd', 'a', 'i', 'n', 'l', 'y'] partition oeany choices 1023
+ring1 groups 51 with pairs 32 steps 100 published 81 0.81 better 2 tied 6 best 83 maxima 2 ['kdil', 'ocheany']
+ring3 groups 30 with pairs 20 steps 63 published 54 0.857143 better 0 tied 2 best 54 maxima 2 ['oean', 'oeany']
+ring4 groups 34 with pairs 7 steps 22 published 20 0.909091 better 0 tied 2 best 20 maxima 2 ['kchdil', 'oeany']
+wheel groups 115 with pairs 59 steps 185 published 155 0.837838 better 0 tied 1 best 155 maxima 1 ['oeany']
+pages outside f57v 226
+rest groups 38024 with pairs 36714 steps 124528 published 103124 0.828119 better 0 tied 1 best 103124 maxima 1 ['oeany']
+wheel best on rest [('oeany', 103124, 124528)]
+shuffle 999 published median 111.0 at least wheel 0 published wins including ties 60 published wins alone 14
+sample 999 published median 154.0 at least wheel 477 published wins including ties 778 published wins alone 718

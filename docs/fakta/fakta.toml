@@ -5787,3 +5787,19 @@ sekce = "I"
 fakt = "[The same-page comparison leaves open whether the association across a gap differs at switch sites (undecided)](../data/results/2026-12-14_paired/README.md). The even–odd contrast for hand 3 also falls short of the chosen threshold."
 cisla = "`paired_run.txt`. Of 2,678 sites on 194 pages, 1,773 are on the 43 informative pages. Switch sites have 90 paired t signs against 96.64465 expected, two-sided probability 0.0863405. For hand 3 on 19 of 30 pages the even minus odd count is 20 against 16.75913, probability 0.2703128. Restricting this contrast to quire T gives 0.2613054 on 17 of 22 pages. With the first site per locus the pooled probability is 0.5591667 on 28 of 194 pages. At a threshold of 0.05 the rejection probabilities for multipliers 1, 2 and 3 are 0.0477531, 0.6976703 and 0.9778404."
 kontrola = "`paired.py`. Use the masked I479 sample. Keep both margins separately for switch and other sites on each page and keep the total paired t count per page. Convolve exact conditional weights, allowing a different common odds ratio on each page. Choose a two-sided threshold before calculation. The hand 3 contrast was selected after inspecting I480. Check small tables by enumeration and tilt the distribution to test sensitivity. Eligibility is fixed and sites can share later signs."
+
+[[fakt]]
+kod = "I482"
+stav = "⚠"
+sekce = "I"
+fakt = "[Malia’s two groups uniquely maximize alternation on intact f57v items and on the rest of the text. Ordinary groups of matching length often reproduce the result (holds under these choices)](../data/results/2026-12-14_classes/README.md)."
+cisla = "`bipartition_run.txt`, `mechanism_run.txt`. Of 1,023 partitions the same one wins alone with 155 changes in 185 transitions on 115 retained items and 103,124 in 124,528 transitions elsewhere. It wins alone in 718 of 999 length-matched samples. In the reader the same partition gives 18,142 changes in 24,497 transitions inside single moves and 5,263,915 in 7,921,315 transitions on 1,992,292 two-move paths. Of 999 gap permutations 679 do at least as well."
+kontrola = "`bipartition.py`, `mechanism.py`. Use the eleven non-space classes from [Malia’s implementation](https://github.com/AlejoMalia/voynich/blob/main/automaton-engine/python/automaton_engine.py) without discretionary reassignments. Drop unknown codes. Use rings 1, 3 and 4 and compare with local ZL3b-n outside f57v. Shuffle encoded signs within items or sample other groups with replacement. For the I477 reader permute the relative gap at the junction keeping the last ring fixed. This tests a partition of supplied classes. It cannot identify a physical cause."
+
+[[fakt]]
+kod = "I483"
+stav = "⚠"
+sekce = "I"
+fakt = "[Neither two-move reader predicts the full within-group transition table well enough to distinguish the drawn arrangement from redealt rings at the chosen threshold (weak no)](../data/results/2026-12-14_classes/README.md). The UNIT cuts force the i class to be followed by n."
+cisla = "`class_forecast_run.txt`, `repeat_run.txt`. Of 124,528 pairs in the text, 1,531 are missing from the UNIT table and 647 from the whole-outer table. After i, 1,040 of 7,079 go elsewhere than n. At 0.01 uniform mixture the drawn readers score 2.441002 and 2.253738 bits per pair. In the fresh batch 68 and 19 of 199 redeals respectively do at least as well, above the threshold of 9. On synthetic counts the corresponding figures are 0 and 0 of 199."
+kontrola = "`class_forecast.py`, `repeat.py`. Count all legal two-move paths equally and score the I482 text. Shuffle items within rings by equal UNIT length keeping special marks fixed. The threshold was chosen before the second batch on the same text. Plant independent responses at fixed row sizes. Check separate signs, whole outer items and canonical ZL paragraph groups. No space model or fitted move preferences. Related earlier coverage and boundary tests are I328 and I344–I347."

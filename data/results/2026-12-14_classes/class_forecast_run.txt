@@ -1,0 +1,114 @@
+outer cuts containing i []
+inner cuts containing i ['aiin', 'daiin']
+all combinations 1092 contain i 52 i outside aiin 0
+intact items with aiir ['daiir']
+absent o i 297
+absent o n 10
+absent k i 15
+absent ch i 4
+absent e i 10
+absent e n 3
+absent d i 11
+absent d n 1
+absent a n 122
+absent i o 15
+absent i k 28
+absent i ch 11
+absent i e 7
+absent i d 67
+absent i a 7
+absent i l 884
+absent i y 21
+absent l i 15
+absent l n 1
+absent y i 2
+unit local pairs 124528 missing 1531 i to l class 884 model i to l class 0 bits 2.441002
+unit canonical pairs 111127 missing 1414 i to l class 749 model i to l class 0 bits 2.426271
+sign local pairs 124528 missing 0 i to l class 884 model i to l class 919 bits 2.587494
+sign canonical pairs 111127 missing 0 i to l class 749 model i to l class 919 bits 2.57635
+whole outer local pairs 124528 missing 647 i to l class 884 model i to l class 64677 bits 2.253738
+whole outer canonical pairs 111127 missing 665 i to l class 749 model i to l class 64677 bits 2.245736
+pairs after i 7079 other than n 1040 model other than n 0
+order q o k ch e d a i n l y
+manuscript seen cells 104 of 121 missing pair mass 0 of 124528
+manuscript q 0 5310 23 4 69 10 7 0 0 0 11
+manuscript o 21 100 10887 251 626 3044 279 297 10 8525 197
+manuscript k 0 1869 2 3459 5891 79 4988 15 0 50 1346
+manuscript ch 0 3631 353 51 8044 1364 647 4 0 87 1331
+manuscript e 0 3551 828 232 0 5683 517 10 3 34 4644
+manuscript d 2 1194 71 645 469 144 4919 11 1 103 7532
+manuscript a 0 12 58 18 19 154 7 6737 122 7473 67
+manuscript i 0 15 28 11 7 67 7 0 6039 884 21
+manuscript n 1 53 3 34 0 35 19 0 0 3 38
+manuscript l 8 995 1269 1292 76 777 1200 15 1 81 881
+manuscript y 27 126 1452 406 22 354 28 2 0 54 55
+intact seen cells 42 of 121 missing pair mass 5353 of 124528
+intact q 0 2 0 0 0 1 0 0 0 0 0
+intact o 0 0 16 0 2 9 0 0 0 3 0
+intact k 0 3 0 4 13 0 7 0 0 0 4
+intact ch 0 1 1 1 7 1 0 0 0 0 1
+intact e 0 6 4 0 0 7 1 0 0 1 5
+intact d 0 3 2 1 2 1 19 0 0 0 4
+intact a 0 0 0 0 0 2 0 8 0 24 0
+intact i 0 0 0 0 0 0 0 0 7 1 0
+intact n 0 0 0 0 0 0 0 0 0 0 0
+intact l 0 3 2 0 0 1 1 0 0 0 1
+intact y 0 0 2 0 0 1 0 0 0 0 0
+one seen cells 82 of 121 missing pair mass 1717 of 124528
+one q 3 641 27 9 24 63 45 0 0 98 18
+one o 80 428 1280 104 164 1844 180 0 0 406 72
+one k 7 517 63 410 436 283 440 0 0 206 378
+one ch 4 120 235 12 661 356 128 0 0 40 92
+one e 1 439 281 3 0 189 15 0 0 10 428
+one d 14 585 633 42 420 697 2641 0 0 276 655
+one a 1 13 9 3 8 225 83 1084 0 3175 6
+one i 0 0 0 0 0 0 0 0 1084 0 0
+one n 0 0 0 0 0 0 0 0 0 0 0
+one l 6 164 475 18 184 262 90 0 0 128 36
+one y 2 26 18 6 16 42 30 0 0 20 80
+two seen cells 91 of 121 missing pair mass 1531 of 124528
+two q 7413 171796 12950 9648 6153 41508 15600 0 0 30271 5780
+two o 40344 155726 330276 48340 40810 528890 58358 0 0 118043 21781
+two k 19309 169779 32527 118669 106908 137447 119030 0 0 67052 95104
+two ch 6874 43356 62586 9509 160072 109645 35001 0 0 15318 23616
+two e 6924 123468 74321 8161 0 71850 8287 0 0 8863 104760
+two d 41892 237751 190028 52874 103944 319819 666566 0 0 103969 167054
+two a 930 4726 2826 1467 1965 57148 20648 261859 0 769379 1589
+two i 0 0 0 0 0 0 0 0 261859 0 0
+two n 11552 27702 10892 13150 486 45706 7962 0 0 10730 2414
+two l 47767 156528 160100 55579 47617 244089 54736 0 0 76165 18452
+two y 19798 54268 22862 23156 4977 86339 20918 0 0 23407 23547
+empirical conditional entropy 1.786364
+intact noise 0.01 bits 2.223213
+one noise 0.01 pairs 124528 bits 2.395599 control median 2.434543 as good 58 of 199
+two noise 0.01 pairs 124528 bits 2.441002 control median 2.465458 as good 56 of 199
+intact noise 0.001 bits 2.354273
+one noise 0.001 pairs 124528 bits 2.434836 control median 2.485366 as good 56 of 199
+two noise 0.001 pairs 124528 bits 2.478042 control median 2.503855 as good 53 of 199
+intact noise 0.05 bits 2.157613
+one noise 0.05 pairs 124528 bits 2.379807 control median 2.40971 as good 60 of 199
+two noise 0.05 pairs 124528 bits 2.431639 control median 2.452222 as good 60 of 199
+planted noise 0.01 pairs 124528 bits 2.33632 control median 2.429848 as good 0 of 199
+row q largest o 5310 of 5434 predicted 0.56573 model top o loss 0.918689
+row o largest k 10887 of 24237 predicted 0.24445 model top d loss 2.740427
+row k largest e 5891 of 17699 predicted 0.12315 model top o loss 2.898088
+row ch largest e 8044 of 15512 predicted 0.34099 model top e loss 2.429509
+row e largest d 5683 of 15502 predicted 0.17584 model top o loss 2.325661
+row d largest y 7532 of 15091 predicted 0.0887 model top a loss 2.898877
+row a largest l 7473 of 14667 predicted 0.67945 model top l loss 1.485034
+row i largest n 6039 of 7079 predicted 0.99091 model top n loss 1.495548
+row n largest o 53 of 186 predicted 0.21091 model top d loss 3.243679
+row l largest ch 1292 of 6595 predicted 0.06481 model top d loss 3.406678
+row y largest k 1452 of 2526 predicted 0.08195 model top d loss 3.303141
+common o k observed 0.44919 intact 0.52891 one 0.27893 two 0.24445
+common o l observed 0.35173 intact 0.09991 one 0.08909 two 0.08795
+common ch e observed 0.51857 intact 0.57841 one 0.39799 two 0.34099
+common d y observed 0.49911 intact 0.12466 one 0.10965 two 0.0887
+common a l observed 0.50951 intact 0.69973 one 0.68319 two 0.67945
+common a i observed 0.45933 intact 0.23385 one 0.23385 two 0.23185
+common i n observed 0.85309 intact 0.86716 one 0.99091 two 0.99091
+common k e observed 0.33284 intact 0.41607 one 0.15844 two 0.12315
+common e d observed 0.3666 intact 0.28966 one 0.13789 two 0.17584
+common q o observed 0.97718 intact 0.66091 one 0.68473 two 0.56573
+common k a observed 0.28182 intact 0.22446 one 0.15989 two 0.13701
+common d a observed 0.32596 intact 0.58872 one 0.43938 two 0.35119

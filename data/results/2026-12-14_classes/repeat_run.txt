@@ -1,0 +1,5 @@
+threshold at most 9 of 199 per reading, noise 0.01
+unit noise 0.01 pairs 124528 bits 2.441002 control median 2.463951 as good 68 of 199
+planted-unit noise 0.01 pairs 124528 bits 2.335425 control median 2.430333 as good 0 of 199
+whole noise 0.01 pairs 124528 bits 2.253738 control median 2.318837 as good 19 of 199
+planted-whole noise 0.01 pairs 124528 bits 2.108363 control median 2.183187 as good 0 of 199

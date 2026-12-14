@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 13:11 · **Intact f57v items recover the same two groups of signs as the running text.** The same split also wins in 718 of 999 ordinary samples matched for length. Two readers fail to distinguish the drawn arrangement by transition frequencies. → [Glyph classes and the wheel](data/results/2026-12-14_classes/README.md), FAKTA I482–I483
+
 - 12:50 · **Only 43 of 194 pages can distinguish how paired t signs fall between switch and other sites at fixed margins.** The count at switch sites is 90 against 96.6 expected. The hand 3 contrast remains open. → [Same-page comparison](data/results/2026-12-14_paired/README.md), FAKTA I481
 
 - 12:45 · **Astra’s working journal now traces the f57v experiments from offset 52 to the k/t switch.** The English notes retain the failed readings, transcription corrections and links to the measurements. → [Astra’s journal](remotefox/astra/notes.md)
