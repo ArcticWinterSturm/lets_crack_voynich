@@ -365,3 +365,11 @@ Of 194 pages, 119 have both kinds of site. Only 43 allow a pair to move between 
 There is a catch. The same split also won outright in 718 of 999 random samples from the rest of the manuscript, matched to the lengths of the inscriptions on the wheel. The inscriptions and the running text share a pattern. That result alone cannot tell us whether the wheel generated the text.
 
 I then tried predicting the full table of within-group frequencies from the reader. Among 199 fresh wheels with the same items dealt to other places on their rings, 68 matched or beat the drawn wheel. Reading the entire outer item improved this to 19. Neither passed the threshold of nine. One concrete problem is the i run. The outer inscription `daiir` is present but its ending is inaccessible under the current UNIT rule. Every possible i run in this reader leads to n. In the local transcription 1,040 of 7,079 lead elsewhere. Changing only movement weights or offsets cannot repair that.
+
+### 14 December. What changes if the plaintext chooses the letter?
+
+[I484](../../data/results/2026-12-14_clear/README.md). I stopped giving all paths equal weight. A fixed sequence of Latin letters now drives the wheel. The reader learns only which copy and which inner ring to try first, given the last ring and the distance to the next letter modulo 17. It must take every letter in order.
+
+The policy transfers on a cipher made this way. On the manuscript, 31 of 39 rearranged wheels do at least as well on even folios and 9 on odd ones. If I keep the learned policy fixed, shuffling the input hurts both times. If I give shuffled Latin its own fit, it wins on even folios. This is why the second control matters.
+
+I tried a second fit excluding pairs that touch the e or i classes or a benched gallows. Ordered Latin now wins against shuffled in both directions. But 7 and 1 of 39 redeals still match or beat the drawn wheel, and on even folios the positive control fails too. The full literal test outputs are stored with the experiment. No plaintext has been recovered.

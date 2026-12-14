@@ -1,0 +1,26 @@
+order abcdefghilmnorstu train 4096 ['latin_macer_floridus', 'latin_herbarium_egerton747'] test 32768 latin_bacon_secretum_secretorum
+deals 39 budget per restart 600 restarts 2 plant 2021516450617270307521715450425475
+parity 0 pages 116 lines 2646 pairs 81018
+manuscript 0 e 1 2 3 4+, i 1 2 3 4+, benches 5372 2267 217 4 1246 2184 93 0 1060
+parity 1 pages 109 lines 2487 pairs 73983
+manuscript 1 e 1 2 3 4+, i 1 2 3 4+, benches 4731 2142 192 5 1255 2148 85 1 958
+test 0 planted 0 shuffled 0 fit 2.307251906 test 2.355013138 best redeal 2.271715892 median 2.33091163 as good 31 of 39
+fixed policy 0 0 fallback 2673 of 32768 cost on shuffled input 2.36492257
+emitted 0 e 1 2 3 4+, i 1 2 3 4+, benches 6345 119 0 0 0 3752 0 0 0
+input incifitcuidamtractatusbreuiset
+output ky|daiin|dyx|okr|seky|ar|yey|oke|d|karo|o|sal|dy|dy|she|okd|oodal|dor|o|l|vl|shaiin|ok|sh|dy|shy|om|okl|ll|o
+test 0 planted 0 shuffled 1 fit 2.300903157 test 2.328585922 best redeal 2.260323546 median 2.30962804 as good 31 of 39
+test 0 planted 1 shuffled 0 fit 2.347706814 test 2.316306151 best redeal 2.313821417 median 2.34017201 as good 1 of 39
+fixed policy 0 1 fallback 3771 of 32768 cost on shuffled input 2.32059953
+test 0 planted 1 shuffled 1 fit 2.350761469 test 2.320393087 best redeal 2.311990459 median 2.33786512 as good 8 of 39
+absolute checks 0 16 passed
+test 1 planted 0 shuffled 0 fit 2.294477735 test 2.3069501 best redeal 2.250822047 median 2.34079859 as good 9 of 39
+fixed policy 1 0 fallback 3341 of 32768 cost on shuffled input 2.34782478
+emitted 1 e 1 2 3 4+, i 1 2 3 4+, benches 5304 26 0 0 0 2748 0 0 0
+input riscuandoueroestinterminissuir
+output shey|teodar|okr|shy|qteodar|qokl|shes|karedar|oal|she|dy|kars|qok|odal|dy|qok|sho|aod|dd|s|karsh|qaiin|rchor|dy|ql|oky|sool|oody|karo|shy
+test 1 planted 0 shuffled 1 fit 2.311997519 test 2.332541029 best redeal 2.244566826 median 2.31576737 as good 30 of 39
+test 1 planted 1 shuffled 0 fit 2.30306206 test 2.303589549 best redeal 2.30995356 median 2.33601061 as good 0 of 39
+fixed policy 1 1 fallback 2985 of 32768 cost on shuffled input 2.31807196
+test 1 planted 1 shuffled 1 fit 2.317154771 test 2.317266156 best redeal 2.306843779 median 2.32780365 as good 11 of 39
+absolute checks 1 16 passed
