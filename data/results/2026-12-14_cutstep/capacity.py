@@ -3,6 +3,7 @@
 import re
 import subprocess
 import sys
+from pathlib import Path
 from collections import Counter
 
 import numpy as np
@@ -17,6 +18,26 @@ SECOND = "adourgnmfstblcehi"
 
 def compact(w):
     return re.sub("ch|sh|aiin", "X", w)
+
+
+def edge_groups():
+    pages = set()
+    for line in Path("ZL3b-n.txt").read_text().splitlines():
+        p = re.match(r"^<(f\w+)>\s*<!", line)
+        if p:
+            pages.add(p[1])
+        entry = re.match(r"^<(f\d+\w*)\.(\d+)[^>]*>\s+(.+)$", line)
+        if not entry or entry[1] not in pages or entry[1] == "f57v":
+            continue
+        for word in re.split("[.,]",entry[3].strip()):
+            if re.fullmatch("[a-z]+",word):
+                continue
+            # Additional boundaries only. Never concatenate across a marker.
+            for part in re.split(r"<[-%$]>",word):
+                if re.fullmatch("[a-z]+",part):
+                    for x in FORMS:
+                        for _ in range(part.count(x)):
+                            yield entry[1]+"."+entry[2], word, x
 
 
 def inventory(weights):
@@ -48,13 +69,19 @@ def verify(g, rng):
 
 def main():
     exe, mode = sys.argv[1:]
-    assert mode in ("plain", "runs", "shuffle", "units", "second", "ey", "edy")
+    assert mode in ("plain", "runs", "shuffle", "units", "second", "ey", "edy", "edge", "edge_runs")
     weights = {"ey": (1,0), "edy": (0,1)}.get(mode,(1,1))
     num, clean = inventory(weights)
-    transform = compact if mode == "units" else lambda w: w
+    if mode.startswith("edge"):
+        extra = list(edge_groups())
+        for row in extra:
+            print("marker",*row)
+        print("extra",len(extra),Counter(x for ref,w,x in extra))
+        num += len(extra)
+    transform = compact if mode in ("units", "edge", "edge_runs") else lambda w: w
     den = sum(len(transform(w))*n for w,n in clean.items())
     print(mode, "target hits and length", num, den)
-    g = arcs(slots(cut.UNIT, mode == "runs", False))
+    g = arcs(slots(cut.UNIT, mode in ("runs","edge_runs"), False))
     for row in g.values():
         for _, _, _, w, _ in row:
             # ch, sh and aiin cannot straddle two moves here.
