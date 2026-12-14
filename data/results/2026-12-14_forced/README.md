@@ -47,7 +47,7 @@ Anchor the commonest incident letter at the first position of the ordering and t
 
 ### Reference results
 
-Use the project's folded Latin17 text and join consecutive words in each book. For the continuous test set t to zero at the beginning of each book. Every book gets a separate key search. The pooled test shares a key and start, resetting time at each book boundary. For the phase average, each occurrence has weight a−8 for the first kind of edge and 16−a for the second, with denominator 17. The last column below gives the number of books admitting any assignment at the observed rate.
+Use the project's folded Latin17 text and join consecutive words in each book. For the continuous test set t to zero at the beginning of each book. Every book gets a separate key search. The pooled test shares a key and start, resetting time at each book boundary. For the phase average, each occurrence has weight a−8 for the first kind of edge and 16−a for the second, with denominator 17. Each cell counts the books admitting any assignment at the observed rate for the speed in that column.
 
 | Test | Speed 12 | Speed 13 |
 |---|---:|---:|
@@ -63,7 +63,7 @@ To test a reset rule use the manuscript's minimum tile counts in corpus order as
 
 Fix the earlier trial key `adourgnmfstblcehi` from the offset-32 row of [the blind alphabet search](../2026-12-13_astra/2026-12-13_delta/fixed_report_run.txt). Give the writer freedom to examine the entire upcoming plaintext fragment and choose its least costly start from a common subset of residues. At every threshold z a fragment contributes one point if **all** available starts have cost at least z. Count the masks of starts meeting each threshold. A sum over supersets gives the exact total minimum for every one of the 131,071 nonempty subsets.
 
-In all 25 books and both speeds the smallest subset meeting the combined rate has size three. For the Bacon reference the allowance is 83. At speed 12 the best costs with one, two, three and all starts are 982, 156, 40 and 1. One winning triple is 0, 4, 9. At speed 13 the corresponding counts are 980, 210, 68 and 7. A single observed pair forbids at most five consecutive starts, so well-separated options often avoid a costly transition. Matching this one limit can be easy for a writer with advance knowledge.
+In all 25 books and both speeds the smallest subset meeting the combined rate has size three. For the Bacon reference the allowance is 83. At speed 12 the best costs with one, two, three and all starts are 982, 156, 40 and 1. One winning triple is 0, 4, 9. At speed 13 the corresponding counts are 980, 210, 68 and 7. The all-start costs of 1 and 7 are in the independent columns of `cycle_reset_run.txt`. A single observed pair forbids at most five consecutive starts, so well-separated options often avoid a costly transition. Matching this one limit can be easy for a writer with advance knowledge.
 
 Fit the subset on alternate books in source order. Keep the subset fixed on the other books, still permitting a free choice per test fragment. Compare with a table that chooses the cheapest start for each plaintext prefix of length one through four in the training books. Give unseen prefixes the best shared training start. Short fragments are padded with an end symbol. Prefix tables have access to all 17 starts. Their per-book fits in `settings_run.txt` reuse the fitted fragments and can heavily overfit.
 
@@ -74,7 +74,7 @@ Fit the subset on alternate books in source order. Keep the subset fixed on the 
 | 13 | 0 | 1,010 | 2,060 | 532 | 10,189 | 8,161 | 8 |
 | 13 | 1 | 972 | 1,825 | 395 | 9,381 | 7,728 | 8 |
 
-No prefix length tested meets the bound on other books. Two starts fail on all 19 shuffled keys in all four comparisons. With three starts, 3, 2, 2 and 2 shuffled keys respectively have costs as low as the earlier fitted key. The number three is conditional on the reference, the chosen key and the writer's ability to choose after seeing the fragment. This experiment supplies no evidence that a specific manuscript glyph encodes a phase.
+No prefix length tested meets the bound on other books. Two starts fail on all 19 shuffled keys in all four comparisons. With three starts, 3, 2, 2 and 2 shuffled keys respectively have costs as low as the earlier fitted key. With four starts, 19, 19, 18 and 19 of the 19 shuffled keys pass respectively. The number three is conditional on the reference, the chosen key and the writer's ability to choose after seeing the fragment. This experiment supplies no evidence that a specific manuscript glyph encodes a phase.
 
 **Files** `cycle_data.py` and `cycle_reset.py` produce the phase-specific pair counts. `cycle.cpp` and `cycle_report.py` implement the all-key bound. The output gives the number of origins with a witness, one example if found and the number of visited prefixes. A cost of −1 means no witness. `settings.py`, `transfer.py` and `key_controls.py` give the subset and prefix tests. `verify_cycle.py` recovers a known directed graph up to rotation, checks sensitivity to one extra pair, enumerates absolute copies for 4,913 triples per speed and verifies every subset cost on a small random table. Each Python program has a corresponding standard-output file ending in `_run.txt`.
 
