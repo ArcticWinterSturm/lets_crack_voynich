@@ -1,9 +1,13 @@
 """Counterfactual substitutions at qok and qot. Both remote edges can be clipped."""
 
 import re
+import subprocess
+import sys
 from collections import Counter, defaultdict
 from functools import lru_cache
+from pathlib import Path
 
+from joined import corpus
 from qoty_core import arcs, fragments
 
 FULL = (1 << 136) - 1
@@ -51,11 +55,13 @@ def reader(t):
     return left, right
 
 
-def measure(offsets, sites, windows):
+def measure(offsets, sites, windows, path):
     left, right = reader(arcs(offsets))
     for n in windows:
         cnt = Counter()
         ex = []
+        queries = []
+        expected = []
         switches = Counter()
         for loc, a, c, b in sites:
             before = a[::-1][:n]
@@ -64,6 +70,10 @@ def measure(offsets, sites, windows):
             k = bool(src & right("qok" + tail))
             t = bool(src & right("qot" + tail))
             cnt[c, k, t] += 1
+            if offsets == (13, 32) and n is None:
+                for form, expected_hit in [("qok", k), ("qot", t)]:
+                    queries.append(f"{loc} {a}{form}{b}")
+                    expected.append(expected_hit)
             if k != t:
                 ex.append((loc, before[::-1], "qo" + c, tail, "k" if k else "t"))
             if offsets == (13, 32) and src >> 81 & 1 and right(tail) >> 44 & 1:
@@ -79,11 +89,15 @@ def measure(offsets, sites, windows):
             "differ",
             len(ex),
             "switch",
-            dict(switches),
-            sum(switches.values()),
+            *([dict(switches), sum(switches.values())] if offsets == (13, 32) else ["unmeasured"]),
             flush=True,
         )
         print("counts", cnt)
+        if queries:
+            text = (path / "unit00").read_text() + "\n".join(queries) + "\n"
+            raw = subprocess.check_output([path / "qoty_batch"], input=text, text=True)
+            assert [int(r.split()[0]) >= 0 for r in raw.splitlines()] == expected
+            print("separate forward checks passed", len(expected))
         for row in ex[:8]:
             print(*row)
     if offsets == (13, 32):
@@ -97,12 +111,16 @@ def measure(offsets, sites, windows):
             print("replace with", c, ct, flush=True)
 
 
-def main():
+def main(path):
+    for reading in ("remotefox", "zl"):
+        for loc, _, z in corpus(reading):
+            if loc in ("f53v.7", "f82v.8", "f104v.4", "f99v.23"):
+                print(reading, loc, *z)
     sites = [(l, x[: m.start()], m[0][-1], x[m.end() :]) for l, x in fragments() for m in re.finditer("qo[kt]", x)]
     print("sites", len(sites), Counter(c for l, a, c, b in sites), flush=True)
     for offsets in [(13, 32), (19, 32), (32, 32), (15, 15), (52, 52)]:
-        measure(offsets, sites, [3, 8, None] if offsets == (13, 32) else [None])
+        measure(offsets, sites, [3, 8, None] if offsets == (13, 32) else [None], path)
 
 
 if __name__ == "__main__":
-    main()
+    main(Path(sys.argv[1]))
