@@ -91,6 +91,7 @@ PINNED_DOCUMENTS = [
     "DIVNE.md",
     "ZMENY.md",
     "remotefox/INDEX.md",
+    "remotefox/remotefox_f57v_cipher_machine.md",
     "remotefox/remotefox_teorie.md",
     "remotefox/remotefox_analyza_kola.md",
     "remotefox/remotefox_analyza_kola_pokusy.md",
@@ -139,6 +140,7 @@ UNLINKED_SOURCES = (
 # of the agents, manifests) the same shapes are numbers of their own and only "FAKTA D1" is linked.
 CODED_SOURCES = (
     "DIVNE.md",
+    "remotefox/remotefox_f57v_cipher_machine.md",
     "remotefox/remotefox_teorie.md",
     "remotefox/remotefox_analyza_kola.md",
     "remotefox/remotefox_analyza_kola_pokusy.md",
@@ -208,6 +210,7 @@ IMAGE_ORIGINS = [
     ("data/plants/rating/sheet_*", "", ["scripts/plants/rating_sheets.py"]),
     ("docs/distributed/korpusy/system.svg", "", ["scripts/figures/system_diagram.py"]),
     ("images/lamac/*", "", ["scripts/figures/lamac_system_figures.py"]),
+    ("images/teorie/f57v_guide_*", "", ["scripts/figures/f57v_cipher_machine_figures.py"]),
     ("images/loupani/*", "", ["scripts/tools/loupani_obalky.py", "scripts/figures/thread_word_figure.py"]),
     ("images/popisky/*", "", ["scripts/figures/label_images.py"]),
     ("images/popisky_opakovane/*", "", ["scripts/figures/label_crops.py"]),

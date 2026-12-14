@@ -8,6 +8,7 @@ Agents: only a session led by RemoteFox writes to these files, and only on his i
 
 | file | what it is |
 |---|---|
+| [`remotefox_f57v_cipher_machine.md`](remotefox/remotefox_f57v_cipher_machine.md) | **illustrated overview of f57v as a cipher machine**: scans, parts, the f66r corner sketch, step-by-step word assembly on `f66r.54`, input/output hypotheses, and what the numbers support vs. rule out |
 | [`remotefox_teorie.md`](remotefox/remotefox_teorie.md) | the theory in short: what he thinks, what supports it and what does not |
 | [`remotefox_sifra_zjisteni.md`](remotefox/remotefox_sifra_zjisteni.md) | working picture of the machine and a glossary |
 | [`remotefox_abeceda.md`](remotefox/remotefox_abeceda.md) | **the canon of the alphabet**, sign by sign |

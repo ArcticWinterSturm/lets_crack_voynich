@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 18:00 · **An illustrated overview of f57v as a cipher machine.** Scans, the parts of the wheel, the corner sketch of f66r, a word assembled step by step on `f66r.54`, where plaintext may enter and ciphertext come out, and what the measurements support or rule out. → [f57v as a cipher machine](remotefox/remotefox_f57v_cipher_machine.md)
+
 - 17:22 · **One qokee transfer can clear the spelling rate on Egerton.** Four other settings and shuffled letters pass the four-form test too. A small context association weakens after matching the previous sign. → [Double e, paths and manuscript contexts](data/results/2026-12-14_length/README.md), FAKTA I488–I490
 
 - 15:30 · **The +11 step survives all twelve readings in oee, while six can write otee in one move.** With fixed Latin and free moves, five of 25 books reach a lenient qokeey and qokeedy rate per character and none reach the marker-inclusive rate per unit. → [Cuts and input limits](data/results/2026-12-14_cutstep/README.md), FAKTA I486–I487
