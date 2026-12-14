@@ -23,7 +23,7 @@ def compact(seq):
     return [v for i, v in enumerate(seq) if not i or v != seq[i - 1] or v not in (4, 7)]
 
 
-def targets():
+def targets(core=False):
     pages = set()
     for line in Path("ZL3b-n.txt").read_text().splitlines():
         p = re.match(r"^<(f\w+)>\s*<!", line)
@@ -37,7 +37,9 @@ def targets():
         text = re.sub(r"\{[^}]*\}|@\d+;?|[!%*]", "", text)
         words = re.split("[.,]", text.strip())
         # Preserve glyph tokenization at written gaps, count adjacency across them.
-        row = compact([c for w in words for c in encode(w)])
+        # In the reduced score mark all benches as members of a masked class.
+        content = [re.sub("c[ktpf]h", "e", w) for w in words] if core else words
+        row = compact([c for w in content for c in encode(w)])
         if len(row) > 1:
             yield int(entry[2]) % 2, entry[1], row, words
 
@@ -91,7 +93,7 @@ def graph(slots):
                     continue
                 dst = 2 * (p if ring else (g - p) % 68) + ring
                 if w not in lookup:
-                    assert not w.startswith("h") and not w.endswith("c")
+                    assert not w.startswith("h") and not w.endswith("c") and not re.search("c[ktpf]h", w)
                     lookup[w] = letters(encode(w))
                 valid += 1
                 yield f"{dst} {lookup[w]}"
@@ -104,8 +106,9 @@ def planted():
 
 def main():
     fold = int(sys.argv[2])
-    sample = list(targets())
-    lines = [f"{fold} {BUDGET} {DEALS + 1}"]
+    core = "--core" in sys.argv
+    sample = list(targets(core))
+    lines = [f"{fold} {BUDGET} {DEALS + 1} {int(core)}"]
     for pair in inputs(fold):
         for seq in pair:
             lines.append(letters(differences(seq)))

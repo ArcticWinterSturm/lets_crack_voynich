@@ -61,14 +61,19 @@ struct wheel {
         return c;
     }
 };
+bool core = false;
+bool active(int i){return !core || (i!=4 && i!=7);}
 double loss(const counts& actual,const counts& predicted){
     double total=0,bits=0;
     for(int i=0;i<K;++i){
+        if(!active(i))continue;
+        int k=core ? 9 : K;
         double n=0;
-        for(int j=0;j<K;++j)n+=predicted[K*i+j];
+        for(int j=0;j<K;++j)if(active(j))n+=predicted[K*i+j];
         for(int j=0;j<K;++j){
+            if(!active(j))continue;
             int z=K*i+j;
-            double p=n ? 0.99*predicted[z]/n+0.01/K : 1.0/K;
+            double p=n ? 0.99*predicted[z]/n+0.01/k : 1.0/k;
             bits-=actual[z]*log2(p);
             total+=actual[z];
         }
@@ -110,7 +115,7 @@ int main(){
     cout<<fixed<<setprecision(9);
     wheel w;
     int fold,budget,number;
-    if(!(cin>>fold>>budget>>number))return 2;
+    if(!(cin>>fold>>budget>>number>>core))return 2;
     string train[2],test[2];
     for(int m=0;m<2;++m)cin>>train[m]>>test[m];
     counts data[2][2];

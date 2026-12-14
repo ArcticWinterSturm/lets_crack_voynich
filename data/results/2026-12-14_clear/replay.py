@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 from bipartition import encode
-from class_forecast import loss, model, transitions
+from class_forecast import loss, transitions
 from plain import BUDGET, DEALS, LIMIT, TEST, TRAIN, inputs, latin17, planted, rings, targets
 
 
@@ -39,8 +39,19 @@ def write(slots, policy, letters):
     return "".join(out), fallback, out
 
 
-def calc(ref, output):
-    return float(loss(ref, model(transitions([encode(output)]), 0.01)))
+def submatrix(table, core):
+    if not core:
+        return table
+    keep = [j for j in range(11) if j not in (4, 7)]
+    return table[np.ix_(keep, keep)]
+
+
+def calc(ref, output, core):
+    counts = submatrix(transitions([encode(output)]), core)
+    sums = counts.sum(axis=1, keepdims=True)
+    uniform = np.full(counts.shape, 1.0 / len(counts))
+    fitted = np.divide(counts, sums, out=uniform.copy(), where=sums != 0)
+    return float(loss(submatrix(ref, core), 0.99 * fitted + 0.01 * uniform))
 
 
 def histogram(label, blocks):
@@ -59,13 +70,22 @@ def main():
     directory = Path(sys.argv[1])
     print("order", latin17.LETTERS17, "train", LIMIT, TRAIN, "test", TEST, latin17.PLANT_TEXT)
     print("deals", DEALS, "budget per restart", BUDGET, "restarts", 2, "plant", "".join(map(str, planted())))
-    sample = list(targets())
+    core = "--core" in sys.argv
+    prefix = "core_" if core else ""
+    sample = list(targets(core))
     ref = []
     for f in (0, 1):
         rows = [row for parity, page, row, w in sample if parity == f]
         ref.append(transitions(rows))
         print(
-            "parity", f, "pages", len({p for h, p, _, _ in sample if h == f}), "lines", len(rows), "pairs", ref[f].sum()
+            "parity",
+            f,
+            "pages",
+            len({p for h, p, _, _ in sample if h == f}),
+            "lines",
+            len(rows),
+            "pairs",
+            submatrix(ref[f], core).sum(),
         )
         histogram("manuscript " + str(f), (w for h, p, row, words in sample if h == f for w in words))
     wheels = list(rings())
@@ -74,7 +94,7 @@ def main():
         assert all(Counter(x) == Counter(y) for x, y in zip(*text))
         plant = [transitions([encode(write(wheels[0], planted(), v)[0])]) for v in text[0]]
         values = {}
-        records = (directory / f"fit{f}_run.txt").read_text().splitlines()
+        records = (directory / f"{prefix}fit{f}_run.txt").read_text().splitlines()
         for row in records:
             parity, d, c, m, code, tr, te = row.split()
             assert int(parity) == f
@@ -110,7 +130,7 @@ def main():
                     policy, fit, score = values[z, c, m]
                     for letters, target, expected in zip(text[m], (train, test), (fit, score)):
                         raw, fallback, pieces = write(wheels[z], policy, letters)
-                        assert abs(calc(target, raw) - expected) < 1e-8
+                        assert abs(calc(target, raw, core) - expected) < 1e-8
                     if z == 0 and m == 0:
                         print(
                             "fixed policy",
@@ -121,13 +141,13 @@ def main():
                             "of",
                             TEST,
                             "cost on shuffled input",
-                            round(calc(test, write(wheels[z], policy, text[1][1])[0]), 8),
+                            round(calc(test, write(wheels[z], policy, text[1][1])[0], core), 8),
                         )
                         if not c:
                             histogram("emitted " + str(f), [raw])
                             print("input", "".join(latin17.LETTERS17[k] for k in letters[:30]))
                             print("output", "|".join(pieces[:30]))
-                            (directory / f"literal{f}_run.txt").write_text(raw + "\n")
+                            (directory / f"{prefix}literal{f}_run.txt").write_text(raw + "\n")
         print("absolute checks", f, 16, "passed")
 
 
