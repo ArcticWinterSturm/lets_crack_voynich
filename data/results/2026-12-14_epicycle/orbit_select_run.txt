@@ -1,0 +1,26 @@
+offset,train set 52 2 fit U34 (300, 255544) E34_3_25 (300, 252634) train free/total 300 300
+test 300 free 300 uniform (300, 256632) epicycle (300, 252185)
+hit ordered 300 null min median max 300 300 300 at least as high 19
+mass ordered 252185 null min median max 254221 254879 255563 at least as high 19
+true clock U34 (300, 255544) attaining all 9
+offset,train set 52 4 fit U28 (232, 117300) E31_13_75 (300, 171342) train free/total 300 300
+test 300 free 300 uniform (231, 108936) epicycle (300, 165558)
+hit ordered 300 null min median max 282 287 290 at least as high 0
+mass ordered 165558 null min median max 156052 158246 159315 at least as high 0
+true clock E31_13_75 (300, 171342) attaining all 1
+offset,train set 52 0 fit U27 (722, 279140) E22_13_75 (1013, 203483) train free/total 1130 1337
+test 1236 free 1047 uniform (691, 265200) epicycle (914, 191819)
+hit ordered 914 null min median max 956 969 975 at least as high 19
+mass ordered 191819 null min median max 161017 167833 176300 at least as high 0
+offset,train set 15 0 fit U6 (526, 298520) E15_29_75 (835, 183939) train free/total 1129 1337
+test 1236 free 1045 uniform (520, 298996) epicycle (779, 179211)
+hit ordered 779 null min median max 838 863 876 at least as high 19
+mass ordered 179211 null min median max 130322 145206 159694 at least as high 0
+offset,train set 32 0 fit U12 (896, 732020) E11_7_75 (1050, 665265) train free/total 1126 1337
+test 1236 free 1043 uniform (820, 681496) epicycle (959, 622155)
+hit ordered 959 null min median max 976 983 993 at least as high 19
+mass ordered 622155 null min median max 609602 622583 626973 at least as high 11
+offset,train set 8 0 fit U51 (472, 175032) E46_7_75 (637, 60698) train free/total 965 1337
+test 1236 free 917 uniform (459, 155516) epicycle (611, 58814)
+hit ordered 611 null min median max 582 606 730 at least as high 7
+mass ordered 58814 null min median max 59046 60863 63483 at least as high 19

@@ -1,0 +1,24 @@
+set 2 offset 52 episodes 150 free 150
+every U34 150 E34_3_25 149 null min median max 150 150 150 at least as high 19
+joint U34 150 E34_3_25 146 null min median max 149 150 150 at least as high 19
+mass U34 103088 E34_3_25 92769 null min median max 97051 98553 100825 at least as high 19
+set 4 offset 52 episodes 150 free 150
+every U28 56 E31_13_75 150 null min median max 122 132 137 at least as high 0
+joint U28 33 E31_13_75 150 null min median max 88 93 98 at least as high 0
+mass U28 14960 E31_13_75 32670 null min median max 22734 24278 25352 at least as high 0
+set 0 offset 52 episodes 344 free 246
+every U27 102 E22_13_75 183 null min median max 208 213 218 at least as high 19
+joint U27 45 E22_13_75 125 null min median max 124 133 147 at least as high 18
+mass U27 13192 E22_13_75 10132 null min median max 6270 6691 7296 at least as high 0
+set 0 offset 15 episodes 344 free 247
+every U6 54 E15_29_75 127 null min median max 149 164 172 at least as high 19
+joint U6 9 E15_29_75 46 null min median max 52 65 72 at least as high 19
+mass U6 3944 E15_29_75 3540 null min median max 1548 1958 2539 at least as high 0
+set 0 offset 32 episodes 344 free 246
+every U12 143 E11_7_75 213 null min median max 219 224 229 at least as high 19
+joint U12 96 E11_7_75 173 null min median max 186 192 201 at least as high 19
+mass U12 69292 E11_7_75 70990 null min median max 63738 69993 72590 at least as high 4
+set 0 offset 8 episodes 344 free 182
+every U51 38 E46_7_75 79 null min median max 77 83 115 at least as high 16
+joint U51 16 E46_7_75 30 null min median max 35 40 45 at least as high 19
+mass U51 3604 E46_7_75 820 null min median max 871 982 1078 at least as high 19

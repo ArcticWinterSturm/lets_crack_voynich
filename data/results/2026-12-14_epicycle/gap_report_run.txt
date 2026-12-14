@@ -1,0 +1,21 @@
+fragments without q 1044 length 20
+drawn 142 controls min median max 34 105 206 at least as high 2 of 39 32/12 169 52/27 167
+source 1 rule 0 {'types': 254, 'empty': 254, 'omit': 213, 'letter': 212, 'ch': 157, 'chK': 131, 'Kch': 146, 'unique': 26, 'empty_only_vs_omit': 41, 'omit_only_vs_empty': 0, 'any_eligible': 253, 'any_observed': 253, 'any_expected': 174.41286, 'any_variable': 212, 'any_excess': 78.58714, 'matched_eligible': 174, 'matched_observed': 174, 'matched_expected': 139.0452, 'matched_variable': 73, 'matched_excess': 34.9548}
+source 1 rule 40 {'types': 254, 'empty': 217, 'omit': 200, 'letter': 199, 'ch': 150, 'chK': 140, 'Kch': 150, 'unique': 7, 'empty_only_vs_omit': 20, 'omit_only_vs_empty': 3, 'any_eligible': 253, 'any_observed': 216, 'any_expected': 172.89501, 'any_variable': 191, 'any_excess': 43.10499, 'matched_eligible': 174, 'matched_observed': 144, 'matched_expected': 127.92374, 'matched_variable': 48, 'matched_excess': 16.07626}
+source 1 rule 41 {'types': 254, 'empty': 107, 'omit': 98, 'letter': 101, 'ch': 81, 'chK': 78, 'Kch': 89, 'unique': 3, 'empty_only_vs_omit': 11, 'omit_only_vs_empty': 2, 'any_eligible': 253, 'any_observed': 106, 'any_expected': 98.49104, 'any_variable': 98, 'any_excess': 7.50896, 'matched_eligible': 174, 'matched_observed': 63, 'matched_expected': 62.35758, 'matched_variable': 22, 'matched_excess': 0.64242}
+source 1 empty drawn 254 controls min median max 76 119 171 at least as high 0 of 39 32/12 217 52/27 107
+source 1 omit drawn 213 controls min median max 70 114 163 at least as high 0 of 39 32/12 200 52/27 98
+source 1 letter drawn 212 controls min median max 55 111 169 at least as high 0 of 39 32/12 199 52/27 101
+source 1 any_excess drawn 78.58714 controls min median max 3.27388 10.21477 22.53121 at least as high 0 of 39 32/12 43.10499 52/27 7.50896
+source 1 matched_excess drawn 34.9548 controls min median max -3.3869 1.99048 7.42817 at least as high 0 of 39 32/12 16.07626 52/27 0.64242
+qockhey rules [1, 1, 1, 1, 0, 1] positions [1, 1, 1, 1]
+source 0 rule 0 {'types': 254, 'empty': 125, 'omit': 125, 'letter': 115, 'ch': 61, 'chK': 43, 'Kch': 82, 'unique': 5, 'empty_only_vs_omit': 16, 'omit_only_vs_empty': 16, 'any_eligible': 254, 'any_observed': 125, 'any_expected': 115.14245, 'any_variable': 129, 'any_excess': 9.85755, 'matched_eligible': 183, 'matched_observed': 69, 'matched_expected': 66.50952, 'matched_variable': 37, 'matched_excess': 2.49048}
+qockhey rules [1, 1, 1, 1, 1, 1] positions [1, 1, 1, 1]
+source 0 rule 40 {'types': 254, 'empty': 124, 'omit': 121, 'letter': 110, 'ch': 55, 'chK': 43, 'Kch': 69, 'unique': 4, 'empty_only_vs_omit': 16, 'omit_only_vs_empty': 13, 'any_eligible': 254, 'any_observed': 124, 'any_expected': 115.23674, 'any_variable': 131, 'any_excess': 8.76326, 'matched_eligible': 183, 'matched_observed': 67, 'matched_expected': 65.55714, 'matched_variable': 46, 'matched_excess': 1.44286}
+qockhey rules [1, 1, 1, 1, 1, 1] positions [1, 1, 1, 1]
+source 0 rule 41 {'types': 254, 'empty': 117, 'omit': 102, 'letter': 96, 'ch': 85, 'chK': 66, 'Kch': 82, 'unique': 4, 'empty_only_vs_omit': 17, 'omit_only_vs_empty': 2, 'any_eligible': 254, 'any_observed': 117, 'any_expected': 109.8496, 'any_variable': 102, 'any_excess': 7.1504, 'matched_eligible': 183, 'matched_observed': 63, 'matched_expected': 61.93333, 'matched_variable': 27, 'matched_excess': 1.06667}
+source 0 empty drawn 125 controls min median max 80 105 129 at least as high 1 of 39 32/12 124 52/27 117
+source 0 omit drawn 125 controls min median max 67 100 120 at least as high 0 of 39 32/12 121 52/27 102
+source 0 letter drawn 115 controls min median max 57 81 115 at least as high 1 of 39 32/12 110 52/27 96
+source 0 any_excess drawn 9.85755 controls min median max -9.13159 7.16724 21.27867 at least as high 14 of 39 32/12 8.76326 52/27 7.1504
+source 0 matched_excess drawn 2.49048 controls min median max -3.3381 2.8881 9.19286 at least as high 22 of 39 32/12 1.44286 52/27 1.06667

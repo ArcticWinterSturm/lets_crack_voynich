@@ -2,7 +2,13 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-866 runs, 46 family envelopes; result written for 556, "not written" for 310.
+867 runs, 46 family envelopes; result written for 557, "not written" for 310.
+
+## 2026-12-14
+
+| run | family | verdict | FAKTA | script |
+|---|---|---|---|---|
+| [epicycle](2026-12-14_epicycle/README.md) | astra | The clock fails to predict step order consistently. The apparent advantage of speed 12 does not transfer. | I463, I464, I465 | `data/results/2026-12-14_epicycle/orbit_select.py` |
 
 ## 2026-12-13
 

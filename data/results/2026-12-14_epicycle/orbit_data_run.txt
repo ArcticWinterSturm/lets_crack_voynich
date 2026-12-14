@@ -1,0 +1,11 @@
+corpus 4989 158812
+8 q displacements [(60, 267), (61, 267), (62, 267)]
+15 q displacements [(0, 267), (1, 267), (67, 267)]
+32 q displacements [(16, 267), (17, 267), (18, 267)]
+52 q displacements [(36, 267), (37, 267), (38, 267)]
+manuscript 0 1337 944 47
+manuscript 1 1236 833 44
+planted 5710 moves 210033 missing 12809 alphabet [1, 9, 11, 5, 0, 7, 6, 2, 15, 10, 8, 13, 4, 16, 12, 3, 14]
+control 2 26152 16139
+planted 5711 moves 215129 missing 7713 alphabet [14, 10, 8, 5, 13, 9, 0, 4, 7, 16, 1, 15, 3, 11, 12, 2, 6]
+control 4 20068 15395

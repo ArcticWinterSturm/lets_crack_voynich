@@ -1,0 +1,8 @@
+reading 0 types 1661 windows 2573
+reading 1 types 1660 windows 2572
+different counts 3 different frequent types []
+qockhey f54v.9
+qockhey f99v.10
+qockhey f99v.34
+qockhey f106r.17
+qockhey f111r.49

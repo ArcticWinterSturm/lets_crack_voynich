@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 03:02 · **A moving pointer on f57v leaves the order of its steps unconfirmed.** At offset 32 the selected two-vector clock admits 959 of 1,236 intervals between successive q markers. All 19 reordered clocks admit more. Two fixed speeds admit 53 of 54 recurrent types, tied by 19 of 39 turned wheels. The advantage of speed 12 over swapped text does not transfer. A marked empty move and omission of a bench gallows each admit 125 of 254 types. → [Clock, controls and reproducible searches](data/results/2026-12-14_epicycle/README.md), FAKTA I463 to I465
+
 - 01:16 · **The fixed Latin17 reading of differences between adjacent word positions failed on all three hands tested.** The [projected-position reader](data/results/2026-12-13_astra/positions/README.md) recovered about 90% of planted letters, but each control produced scores above the manuscript. Across the [other experiments](data/results/2026-12-13_astra/README.md), a compulsory half-turn at offset 32 limits repeated inputs to [0.582%](data/results/2026-12-13_astra/2026-12-13_delta/OPPOSITE.md), and the [shared-input constraint on f83r](data/results/2026-12-13_astra/2026-12-13_delta/SEAM.md) also holds after refitting on 20 of 39 shuffles. → [readback.py](data/results/2026-12-13_astra/positions/readback.py), [scores](data/results/2026-12-13_astra/positions/readback_run.txt), [seam_replay.py](data/results/2026-12-13_astra/2026-12-13_delta/seam_replay.py), [output](data/results/2026-12-13_astra/2026-12-13_delta/seam_replay_run.txt), [FAKTA I449 to I462](docs/FAKTA.md).
 
 ## 12 Dec 2026

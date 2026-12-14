@@ -1,0 +1,6 @@
+all 68 reconstructed move tables agree with the reference
+direct schedule checks 32
+direct band checks 448
+forward and backward (32, 13) agree on 54 types
+forward and backward (32, 12) agree on 54 types
+forward and backward (52, 27) agree on 54 types

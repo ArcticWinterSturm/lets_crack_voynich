@@ -1,0 +1,47 @@
+fragments 1044 changed 1041
+rule 0 original 142 swapped 115 original only 60 swap only 33
+rule 1 original 105 swapped 89 original only 45 swap only 29
+rule 2 original 131 swapped 100 original only 54 swap only 23
+rule 3 original 82 swapped 81 original only 33 swap only 32
+rule 4 original 108 swapped 75 original only 65 swap only 32
+rule 5 original 114 swapped 93 original only 48 swap only 27
+rule 6 original 83 swapped 62 original only 34 swap only 13
+rule 7 original 114 swapped 94 original only 55 swap only 35
+rule 8 original 135 swapped 105 original only 56 swap only 26
+rule 9 original 89 swapped 79 original only 38 swap only 28
+rule 10 original 74 swapped 67 original only 36 swap only 29
+rule 11 original 110 swapped 85 original only 51 swap only 26
+rule 12 original 160 swapped 113 original only 72 swap only 25
+rule 13 original 112 swapped 87 original only 53 swap only 28
+rule 14 original 105 swapped 89 original only 40 swap only 24
+rule 15 original 132 swapped 109 original only 55 swap only 32
+rule 16 original 120 swapped 99 original only 50 swap only 29
+rule 17 original 34 swapped 30 original only 17 swap only 13
+rule 18 original 126 swapped 104 original only 51 swap only 29
+rule 19 original 206 swapped 170 original only 73 swap only 37
+rule 20 original 100 swapped 72 original only 48 swap only 20
+rule 21 original 68 swapped 45 original only 48 swap only 25
+rule 22 original 102 swapped 66 original only 58 swap only 22
+rule 23 original 104 swapped 71 original only 49 swap only 16
+rule 24 original 128 swapped 99 original only 61 swap only 32
+rule 25 original 75 swapped 60 original only 34 swap only 19
+rule 26 original 91 swapped 56 original only 56 swap only 21
+rule 27 original 51 swapped 42 original only 25 swap only 16
+rule 28 original 122 swapped 85 original only 66 swap only 29
+rule 29 original 123 swapped 84 original only 63 swap only 24
+rule 30 original 125 swapped 103 original only 60 swap only 38
+rule 31 original 133 swapped 109 original only 57 swap only 33
+rule 32 original 84 swapped 67 original only 31 swap only 14
+rule 33 original 56 swapped 33 original only 30 swap only 7
+rule 34 original 94 swapped 69 original only 45 swap only 20
+rule 35 original 66 swapped 46 original only 29 swap only 9
+rule 36 original 115 swapped 80 original only 54 swap only 19
+rule 37 original 98 swapped 71 original only 46 swap only 19
+rule 38 original 112 swapped 75 original only 62 swap only 25
+rule 39 original 96 swapped 72 original only 45 swap only 21
+rule 40 original 169 swapped 114 original only 78 swap only 23
+rule 41 original 167 swapped 162 original only 42 swap only 37
+original drawn 142 controls min median max 34 105 206 at least as high 2 of 39 32/12 169 52/27 167
+swapped drawn 115 controls min median max 30 80 170 at least as high 1 of 39 32/12 114 52/27 162
+excess drawn 27 controls min median max 1 24 47 at least as high 15 of 39 32/12 55 52/27 5
+win share when different drawn 0.645161 controls min median max 0.507692 0.663636 0.810811 at least as high 24 of 39 32/12 0.772277 52/27 0.531646

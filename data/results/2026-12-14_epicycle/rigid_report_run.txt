@@ -1,0 +1,62 @@
+agreement with bandwidth search 4624
+drawn 53 ties [(32, 12), (32, 13)] picked (32, 13)
+max types drawn 53 controls min median max 50 52 53 at least as high 19 of 39
+max events drawn 822 controls min median max 801 817 822 at least as high 19 of 39
+columns per stratum: free types, hit types, hit events, summed start positions
+drawn (32, 12) [53, 53, 822, 659, 84, 77, 189, 909, 1141, 705, 705, 8086]
+drawn (32, 13) [53, 53, 822, 702, 84, 76, 187, 962, 1141, 684, 684, 8250]
+stratum 0 types 54 events 827
+free drawn 53 controls min median max 53 53 53 at least as high 39 of 39
+types drawn 53 controls min median max 50 52 53 at least as high 19 of 39
+events drawn 822 controls min median max 801 817 822 at least as high 19 of 39
+starts drawn 702 controls min median max 248 449 824 at least as high 8 of 39
+stratum 1 types 97 events 236
+free drawn 84 controls min median max 79 84 84 at least as high 36 of 39
+types drawn 76 controls min median max 61 73 81 at least as high 12 of 39
+events drawn 187 controls min median max 148 181 200 at least as high 11 of 39
+starts drawn 962 controls min median max 323 578 1128 at least as high 3 of 39
+stratum 2 types 1510 events 1510
+free drawn 1141 controls min median max 1034 1142 1146 at least as high 24 of 39
+types drawn 684 controls min median max 452 606 687 at least as high 2 of 39
+events drawn 684 controls min median max 452 606 687 at least as high 2 of 39
+starts drawn 8250 controls min median max 2309 4251 8423 at least as high 2 of 39
+turn 0 pick (32, 13) 53 53 822 702 84 76 187 962 1141 684 684 8250
+turn 1 pick (0, 50) 53 51 807 698 84 77 192 908 1144 630 630 7247
+turn 2 pick (39, 13) 53 53 822 332 84 76 186 480 1142 673 673 4035
+turn 3 pick (2, 46) 53 53 822 449 84 71 174 554 1142 618 618 4237
+turn 4 pick (40, 14) 53 53 822 307 84 73 182 370 1138 534 534 2503
+turn 5 pick (38, 14) 53 52 813 377 84 67 161 497 1141 580 580 4027
+turn 6 pick (32, 6) 53 52 815 330 84 73 184 425 1135 554 554 2900
+turn 7 pick (22, 67) 53 53 822 468 84 75 187 621 1146 582 582 4251
+turn 8 pick (2, 44) 53 53 822 343 84 77 190 417 1142 678 678 3457
+turn 9 pick (42, 23) 53 53 822 664 84 68 164 791 1139 577 577 6313
+turn 10 pick (28, 11) 53 52 817 718 84 75 183 959 1145 594 594 7130
+turn 11 pick (48, 27) 53 52 817 560 84 74 182 753 1139 620 620 5909
+turn 12 pick (38, 12) 53 53 822 328 84 76 187 454 1143 685 685 3673
+turn 13 pick (13, 54) 53 53 822 255 84 72 178 337 1144 533 533 2309
+turn 14 pick (66, 48) 53 50 801 691 84 72 177 902 1145 619 619 7134
+turn 15 pick (42, 16) 53 52 816 323 84 76 186 427 1142 642 642 3346
+turn 16 pick (57, 39) 53 53 822 685 84 74 181 914 1144 628 628 7174
+turn 17 pick (52, 34) 53 52 816 646 84 64 158 763 1116 476 476 5172
+turn 18 pick (5, 53) 53 52 809 554 84 70 172 704 1138 561 561 5125
+turn 19 pick (36, 12) 53 53 822 431 84 71 174 578 1146 664 664 5041
+turn 20 pick (23, 7) 53 53 822 817 84 81 200 1128 1141 668 668 8423
+turn 21 pick (45, 29) 53 53 822 784 84 78 194 993 1130 606 606 6844
+turn 22 pick (23, 5) 53 52 817 702 84 75 186 948 1140 655 655 7165
+turn 23 pick (23, 64) 53 52 816 248 84 73 179 323 1142 556 556 2350
+turn 24 pick (17, 59) 53 51 811 310 84 78 192 420 1143 634 634 3119
+turn 25 pick (43, 25) 53 53 822 717 79 70 170 870 1034 539 539 6336
+turn 26 pick (53, 34) 53 53 822 638 84 61 148 713 1142 524 524 5467
+turn 27 pick (50, 33) 53 52 803 630 84 67 165 747 1144 452 452 4588
+turn 28 pick (35, 8) 53 52 815 283 84 78 194 381 1146 614 614 2818
+turn 29 pick (4, 46) 53 53 822 345 84 73 181 423 1139 664 664 3411
+turn 30 pick (5, 47) 53 51 812 283 84 72 179 388 1139 625 625 3011
+turn 31 pick (20, 62) 53 53 822 322 84 76 189 437 1146 644 644 3425
+turn 32 pick (53, 37) 53 53 822 824 84 72 178 1083 1145 621 621 8268
+turn 33 pick (12, 65) 53 52 817 773 83 68 168 921 1076 540 540 6257
+turn 34 pick (19, 61) 53 52 816 327 84 75 184 430 1146 589 589 2970
+turn 35 pick (24, 66) 53 52 816 312 84 76 190 411 1143 572 572 2849
+turn 36 pick (61, 35) 53 53 822 361 84 81 199 501 1138 687 687 3801
+turn 37 pick (21, 4) 53 52 817 724 83 71 175 908 1066 544 544 6456
+turn 38 pick (39, 13) 53 53 822 337 84 71 176 439 1142 574 574 3171
+turn 39 pick (39, 20) 53 52 812 661 84 69 168 858 1137 594 594 6711

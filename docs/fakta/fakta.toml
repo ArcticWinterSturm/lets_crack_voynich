@@ -5635,3 +5635,27 @@ sekce = "I"
 fakt = "[On five selected lines of f83r one input for `qekaiin` and `qokaiin` passes, and so do 20 of 39 shuffles (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/SEAM.md). The builder required identical inputs for every repeated spelling, complete movements at group boundaries and a fresh initial setting for each line. All 46 groups on lines 1, 2, 3, 4 and 6 have an absolute replay at offset 52."
 cisla = "The two spellings share residues 4, 4, 11. The first search gave 19 successful controls and one unresolved. Combining adjacent `qotal` paths resolves the last case positively. Line 5 fails literally at `ckh` in `checkhy`. A marked empty move at spoke 7 permits it, as do omission and replacements by `k` or `ch`. `seam_replay_run.txt`, `seam_shuffle_run.txt`, `seam_adjacent_run.txt`, `seam_bench_run.txt`, `seam_latin_run.txt`."
 kontrola = "Hold line 4 and the positions of `chedy` and `qokaiin` fixed. Shuffle remaining groups within lines and refit the shared inputs. The controls do not require the exact physical path. For line 5 freeze the earlier inputs of `shedy` and `qoteedy`. None of the three attested folded Latin pairs matching this particular replay gives a dictionary fit for all seven repeated inputs. `seam_replay.py`."
+
+[[fakt]]
+kod = "I463"
+stav = "✖"
+sekce = "I"
+fakt = "[A two-vector clock choosing the nearest copy on ring 2 fails to predict step order consistently (negative with a planted control)](../data/results/2026-12-14_epicycle/README.md). At three offsets every shuffled order admits more held-out intervals. At two of these the ordered clock has more possible starts in total."
+cisla = "`orbit_data_run.txt`, `orbit_select_run.txt`, `orbit_span_run.txt`. Fit on 1,337 intervals from one `q` up to the next. Of 1,236 on other folios, the selected clock admits 914 at offset 52 against 956–975 after shuffling, 779 at 15 against 838–876, 959 at 32 against 976–993 and 611 at 8 against 582–730. At 52 and 15 none of 19 permutations reaches the ordered start sum. With a single start per fragment at 32, 173 of 344 pass against 186–201. The planted variable clock alone fits all 300 training intervals and admits 300 test intervals against 282–290, then 150 joint fragments against 88–98."
+kontrola = "`orbit_data.py`, `orbit_grid.py`, `orbit.cpp`, `orbit_select.py`, `orbit_span.py`. Fit constant and two-vector schedules separately. Permute the selected increments without refitting. Each interval can start at any phase and index. Planted Latin restarts at unwritable letters. Feasibility only, with no inference about actual planets or historical inspiration."
+
+[[fakt]]
+kod = "I464"
+stav = "⚠"
+sekce = "I"
+fakt = "[Two fixed speeds cover 53 of the 54 recurrent types between successive q markers, tied by 19 of 39 rotated wheels (weak)](../data/results/2026-12-14_epicycle/README.md). The preference for intact text at speed 12 does not transfer to fresh fragments."
+cisla = "`band_data_run.txt`, `band_report_run.txt`, `rigid_data_run.txt`, `rigid_report_run.txt`, `swap_run.txt`, `ties_run.txt`. Of 4,624 settings only (32,12) and (32,13) attain 822 of 827 occurrences. The five `qockhey` fail even with free copies. Breaking the tie by supported starts gives (32,13), with 76 of 97 less frequent types and 684 of 1,510 singleton types, reached by 12 and 2 controls. Across 104 tied settings, select per wheel by original minus swapped hits on 1,044 fragments without q. At (32,12) the difference is 55, reached by 2 controls. On 803 other fragments it falls to 23 (132 against 109), reached by 22 of 39."
+kontrola = "`band.cpp`, `rigid.cpp`, `rigid_report.py`, `swap.py`, `ties.py`, `verify_run.txt`. All types with at least five occurrences. Both readings agree on their set. Refit after turning each inner ring independently. Exchange the middle quarters of a substring, then transfer the tie choice to one side of the only q in each new fragment. Types and fragments may share folios."
+
+[[fakt]]
+kod = "I465"
+stav = "⚠"
+sekce = "I"
+fakt = "[A bench gallows as a marked empty move ties omission and predicts its location poorly (weak)](../data/results/2026-12-14_epicycle/README.md). Each interpretation accounts for 16 types missed by the other at offset 32 and speed 13."
+cisla = "`gap_data_run.txt`, `gap_report_run.txt`. Among 254 distinct intervals with a single bench gallows, a blank pair with pointer advance admits 125, omission 125, the gallows alone 115 and `ch` alone 61. All four cuts of `qockhey` allow the empty move. For 183 types with alternative cuts before the same next atom, 69 actual placements pass against 66.51 expected. Only 37 types vary across those cuts. The excess of 2.49 is matched by 22 of 39 turns. Planted pairs give 254 against 213 for omission and a matched excess of 34.95 on 174 types, above all 39 turns."
+kontrola = "`gap_data.py`, `gap.cpp`, `gap_report.py`. Keep the wheel choices of I464 frozen at the frequent-type fit with ties decided by start support. Move the marker within the same interval and average over eligible cuts per type. Positive control with a single visible mark for all blank pairs on Latin. The test does not distinguish the four marker identities."
