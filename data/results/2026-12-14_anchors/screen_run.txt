@@ -1,0 +1,5 @@
+folded input letters 191833
+advances 11 11 6 36 56 8 36 41 11 11 residues 0 11 5 11 13 1 9 11 1 12 6 ABCBDEFBEGH
+advances 11 11 6 36 56 8 36 57 11 11 residues 0 11 5 11 13 1 9 11 0 11 5 ABCBDEFBABC
+branch 0 core, 30-49, 30-51, 27-54, entire run 8 4 1 0 0
+branch 1 core, 30-49, 30-51, 27-54, entire run 1 1 0 0 0

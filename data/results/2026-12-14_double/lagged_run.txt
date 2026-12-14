@@ -1,0 +1,5 @@
+latin_herbarium_egerton747 alternate order offsets 4 34, letters 484364
+qokeey trigger counts normal lagged overlap 12860 12860 43
+centers normal lagged shared 22 22 22 gained 0 lost 0
+qokeedy trigger counts normal lagged overlap 12860 12860 43
+centers normal lagged shared 30 30 30 gained 0 lost 0

@@ -1,0 +1,12 @@
+qokeey 49 52 input 0 16 13 11 5 15 15 16 10 3 second q 6
+mode 0 nine counts agree 0 0 0 0 0 0 0 0 0
+mode 34 nine counts agree 1 1 0 0 2 0 0 0 0
+mode 1 nine counts agree 1 1 0 0 2 0 0 0 0
+qokeedy 32 32 input 0 16 16 7 1 12 5 8 8 2 13 11 9 second q 8
+mode 0 nine counts agree 0 0 0 0 0 0 0 0 0
+mode 34 nine counts agree 1 1 0 0 2 0 0 0 0
+mode 1 nine counts agree 1 1 1 0 2 0 0 0 0
+synthetic 38-character target, offsets 13 32, input 0 14 14 5 16 10 3 8 5 8 16 10 4 1 12 9 11 2 13 7 4 16 13 8 1 12 2 16 1 9 3 14 4 3 3 11 5 16 6
+mode 0 both readers reach 38
+mode 34 both readers reach 38
+mode 1 both readers reach 38

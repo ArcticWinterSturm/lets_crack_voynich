@@ -5891,3 +5891,43 @@ sekce = "I"
 fakt = "[A mandatory or optional half-turn at the second q of adjacent long repeats still leaves too few pairs in every tested Latin book (exploratory, no)](../data/results/2026-12-14_outgoing/README.md)."
 cisla = "`shift_results_run.txt`, `parallel_run.txt`. Either half-turn rule leaves at least six pairs missing, or five using only the 10 and 16 shared across three readings. Of 7,860,800 book, offset and fixed shift combinations, 10 come within one of the original counts and 15 of the reduced counts. None can write the triple qokeedy on f108v.40 with its actual incoming difference. With a free first move one candidate reaches 21 characters and fails on the following q."
 kontrola = "`verify_run.txt`, `excerpts_run.txt`, `consensus_run.txt`, `continuation_run.txt`. Move the inactive pointer at the output join. Check all shifts against planted examples and replay survivors forward. Three transcriptions share sources. The wider shift scan is exploratory. An extra pointer update on doubled input letters, different books and additional resets remain open."
+
+[[fakt]]
+kod = "I495"
+stav = "✖"
+sekce = "I"
+fakt = "[Optional extra half-turns at doubled input letters fit both repeat counts in 0 of 115,600 project Latin settings. I496 rejects the only alternate-order fit (exploratory, no)](../data/results/2026-12-14_double/README.md)."
+cisla = "`report_run.txt`. One setting means a book and two offsets. For 11 adjacent qokeey pairs and 17 qokeedy pairs the smallest deficit is 11, or 9 for the shared targets 10 and 16. Of 115,600 settings per control, the shuffle gives 0 count fits and the other alphabet 1, which cannot make the triple. With arbitrary shifts instead, project, shuffle and alternate give 3,893, 17,127 and 4,078 count fits. Including near fits, 1,811, 8,935 and 1,741 make the triple. None finishes the 38 characters on f108v.40."
+kontrola = "`doubled.cpp`, `double_reader.py`, `plants_run.txt`. At each repeated folded input letter allow the inactive pointer to turn independently before and after the move. Keep all four active choices. Allow one extra pair for an excerpt start, require the actual incoming difference for the internal triple. The alternate alphabet preserves the 94,377 opportunities. Shuffling gives 282,089. All 231,200 baseline counts agree with I493. A constructed input reaches all 38 characters."
+
+[[fakt]]
+kod = "I496"
+stav = "✖"
+sekce = "I"
+fakt = "[In the sole alternate-order half-turn count fit, 0 of 10 observable qokeey-pair continuations match the forced endings in up to 12 moves (exploratory, no)](../data/results/2026-12-14_double/README.md)."
+cisla = "`alternate_run.txt`, `quiactos_run.txt`, `all_tails_run.txt`. At (4,34) on Latin Egerton 747, all 22 of 22 second-q positions have uiacto inside quiactos. Both six-move paths force odal or dy. Across the 22 sites there are 44 paths, all two moves plus four. Of 11 manuscript pairs, 10 have observable continuations and all 10 reject both tails. The marked next group on f111r.20 is excluded. Its common first letter l would reject both too."
+kontrola = "`alternate.py`, `all_tails.py`. Chosen after I495. Count each possible second-q index once. Match the complete first copy and allow the second to end inside the last move. Nonempty output limits each copy to six inputs, each equal-letter step allowing two optional half-turns. Check the raw suffix within the same unmarked stretch of the locus. `lagged_run.txt`. Delaying the trigger at this setting retains all 22 and 30 centers despite only 43 shared opportunities out of 12,860. The fit also fails the triple because the closest two of its 30 qokeedy pair centers are 682 inputs apart, with at most seven allowed."
+
+[[fakt]]
+kod = "I497"
+stav = "⚠"
+sekce = "I"
+fakt = "[Under I489 mask 2 at (13,32), 185 of 57,024 internal positions in writable stretches require one state and 932 require one input difference (exploratory, model only)](../data/results/2026-12-14_anchors/README.md)."
+cisla = "`atlas_run.txt`. A connected walk admits 2,951 of 5,886 unmarked stretches, 59,975 of 166,239 raw characters. Of 57,024 internal boundaries 14,815 must be cuts. Six signs on each side force 99 states and 753 differences, the entire stretch 185 and 932. Ignoring moves that span a boundary would add 254 false singleton states. At 132 positions one outgoing edge is forced."
+kontrola = "`cuts_at.cpp`, `independent_run.txt`. Ignore dots and commas within unmarked runs outside f57v, permit clipping at both ends, intersect forward and backward support. A second solver agrees on 100 of 100 admitted and 100 of 100 rejected stretches. On 100 planted walks all 3,100 internal move cuts retain the true state and step. Of 8,514 internal character positions on the plants only 1 forces a state and 11 a difference."
+
+[[fakt]]
+kod = "I498"
+stav = "⚠"
+sekce = "I"
+fakt = "[Full input matching leaves 2,941 of 58,477,184 run and start pairs in a 16-run Latin screen. All hits are in the shortest band, also in both controls (exploratory, selective)](../data/results/2026-12-14_anchors/README.md)."
+cisla = "`panel_run.txt`. Across 25 books and 16 targets, 2,527,289 project starts can write the first six characters. Of those, 1,386,833 remain on paths that can reach the end with some input and 2,941 finish with the actual input. With the same denominator, within-book shuffles give 2,483 and the alternate alphabet 7,172 full matches. None of the twelve targets longer than 14 characters matches in any group."
+kontrola = "`scan_starts.cpp`, `panel_report.py`. Four I497-admissible runs per five-character band from 10 to 29, selected in SHA-256 order of their identifiers. Each starting index counts once per target, with an arbitrary starting state and the actual incoming difference except at book start. All 100 planted starts survive. Independent replay confirms all 12,596 hits. These counts alone do not identify a plaintext."
+
+[[fakt]]
+kod = "I499"
+stav = "✖"
+sekce = "I"
+fakt = "[At (13,32) with mask 2, none of 157 core matches in the 25 Latin books survives the flanks on f111r.17, even allowing any fixed alphabet order (exploratory, selected after I497)](../data/results/2026-12-14_anchors/README.md)."
+cisla = "`branch_order_run.txt`, `order_check_run.txt`. Of 52 maximal forced chains in 50 stretches, the nine moves on f70v1.12 lose uniqueness with the IT2a and RF1b variant. The seven on f111r.17 extend to two ten-move paths. In 3,654,574 eleven-letter windows the two equality patterns give 147 and 10 positions, against 111.80 and 2.72 expected after shuffling within books. One shuffle gives 119 and 3. Through cuts 30–51 the books retain 41 and 1, through 27–54 both have zero."
+kontrola = "`branches.tsv`, `trim_run.txt`. Both fixed orders have zero core hits. Grant a different bijection to each candidate and require it to stay consistent within the path. Explicit flank patterns and incremental assignment agree on all 279 project and shuffled candidates at seven extensions. All 20 planted full-line inputs with random bijections survive. A 34-character interval preserves the same viable edges at cuts 27–54. The exclusion concerns these inputs and this reader only."

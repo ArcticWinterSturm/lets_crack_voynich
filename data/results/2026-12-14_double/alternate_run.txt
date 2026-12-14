@@ -1,0 +1,15 @@
+latin_herbarium_egerton747 order adourgnmfstblcehi offsets 4 34
+qokeey none 22 triples 0 free 0
+qokeey before 22 triples 0 free 0
+qokeey after 22 triples 0 free 0
+qokeey both 22 triples 0 free 0
+nearest centers 77928 78008 gap 80 limit 6
+all shortest witnesses at letters 2 through 7 of quiactos 22
+first four zero-based intervals [(56946, 56952), (57816, 57822), (77243, 77249), (77520, 77526)]
+distinct shortest witnesses 1 most common [('uiacto', 22)]
+qokeedy none 30 triples 0 free 0
+qokeedy before 30 triples 0 free 0
+qokeedy after 30 triples 0 free 0
+qokeedy both 30 triples 0 free 0
+nearest centers 308221 308903 gap 682 limit 7
+distinct shortest witnesses 12 most common [('uames', 7), ('icutde', 5), ('nutafr', 3), ('icutfr', 3), ('ctamo', 3)]

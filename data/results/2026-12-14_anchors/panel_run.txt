@@ -1,0 +1,35 @@
+100 planted starts retained
+unique hits independently replayed 12596
+name length text then full counts project shuffled alternate
+f39r.11.1 12 dshdyaraiiny 2077 1846 5324
+f18r.3.2 13 orcheyqokchol 20 28 11
+f69r.13.1 10 yteycholam 1 1 0
+f76v.23.2 11 sheteysaiin 843 608 1837
+f40v.13.1 17 chedykedyolfchedy 0 0 0
+f80v.40.2 19 olchedyqotalolchedy 0 0 0
+f108v.53.1 17 olcharolchedylshy 0 0 0
+f69v.2.1 16 cholykardalykady 0 0 0
+f37r.9.1 22 ykchodyqotchyykaiinchy 0 0 0
+f43v.2.2 24 okeodyokyokaldykchdyokar 0 0 0
+f90v2.8.1 23 teeasqkeodyqokchyoteeol 0 0 0
+f104r.9.1 24 ycheeoyqokechoqokolcheeo 0 0 0
+f54r.7.1 26 dorssheeyksheodyshoorcheey 0 0 0
+f106r.3.1 26 dsheslchedylkchedyytchdyor 0 0 0
+f68v3.3.1 29 shochokarsorchorchekydaiindar 0 0 0
+f76r.38.1 26 oteeylcheycheyolsheolqokal 0 0 0
+pairs of target and start, prefix six, prefix on live paths, complete
+project pooled 58477184 2527289 1386833 2941
+project length 10 to 14 14619296 622141 316554 2941
+project length 15 to 19 14619296 562303 372175 0
+project length 20 to 24 14619296 284170 231239 0
+project length 25 to 29 14619296 1058675 466865 0
+shuffle pooled 58477184 2348764 1369444 2483
+shuffle length 10 to 14 14619296 494749 288299 2483
+shuffle length 15 to 19 14619296 528791 358894 0
+shuffle length 20 to 24 14619296 283901 233988 0
+shuffle length 25 to 29 14619296 1041323 488263 0
+alternate pooled 58477184 2644472 1460629 7172
+alternate length 10 to 14 14619296 598177 278345 7172
+alternate length 15 to 19 14619296 549527 364873 0
+alternate length 20 to 24 14619296 307566 247332 0
+alternate length 25 to 29 14619296 1189202 570079 0

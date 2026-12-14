@@ -1,0 +1,12 @@
+absolute and relative graphs agree on 16462 edges
+admitted True verified 100 runs 1799 internal sites
+admitted False verified 100 runs 3371 internal sites
+verified planted moves 3200
+uninterrupted forced whole moves by length, nested starts included [(1, 52), (2, 27), (3, 18), (4, 13), (5, 11), (6, 7), (7, 2), (8, 1), (9, 1)]
+9 f70v1.12.1 55 ykeychekeal [(32, 90, 39, 'y'), (90, 125, 62, 'k'), (125, 11, 11, 'e'), (11, 127, 58, 'y'), (127, 54, 41, 'che'), (54, 89, 44, 'k'), (89, 111, 11, 'e'), (111, 130, 3, 'a'), (130, 49, 24, 'l')]
+8 f70v1.12.1 56 keychekeal [(90, 125, 62, 'k'), (125, 11, 11, 'e'), (11, 127, 58, 'y'), (127, 54, 41, 'che'), (54, 89, 44, 'k'), (89, 111, 11, 'e'), (111, 130, 3, 'a'), (130, 49, 24, 'l')]
+7 f70v1.12.1 57 eychekeal [(125, 11, 11, 'e'), (11, 127, 58, 'y'), (127, 54, 41, 'che'), (54, 89, 44, 'k'), (89, 111, 11, 'e'), (111, 130, 3, 'a'), (130, 49, 24, 'l')]
+7 f111r.17.1 33 eeycheykalche [(129, 15, 11, 'e'), (15, 37, 11, 'e'), (37, 124, 6, 'y'), (124, 52, 36, 'che'), (52, 113, 56, 'y'), (113, 120, 8, 'kal'), (120, 48, 36, 'che')]
+6 f95v2.5.1 1 arfcheey [(120, 82, 19, 'ar'), (82, 107, 53, 'f'), (107, 44, 46, 'ch'), (44, 67, 33, 'e'), (67, 89, 11, 'e'), (89, 69, 58, 'y')]
+6 f8r.18.2 8 chealcham [(39, 110, 13, 'che'), (110, 55, 27, 'a'), (55, 95, 20, 'l'), (95, 32, 52, 'ch'), (32, 113, 56, 'a'), (113, 121, 4, 'm')]
+f108v.40 cut 9 daiinshee | alqokeed crossed False possible step and output [(3, 'a'), (3, 'al')]

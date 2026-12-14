@@ -1,0 +1,53 @@
+books 25 sizes 3654824
+project equal consecutive letters 94377
+shuffle equal consecutive letters 282089
+alternate equal consecutive letters 94377
+qokeey.0.grid a6822d5b9e72870b7bd971028b704efcbeb201f2c408515565ba358621d2001d
+qokeedy.0.grid 0844d758ba705164f701cb74d91eb680607e5975459a4ed9fc10b66ee1a4077e
+unchanged counts agree with I493 231200
+qokeey.34.grid 9c075439e1c6d59d8613459ea0db52b698bcc4676f4e567d15257ebeeb49ec2a
+qokeedy.34.grid 00f2cbef654dc48c6ba6cda9e79650712da9911cb96819fd33192fe9565a358f
+mode 34 project gains summed over settings Y D 538 2539 book settings with gain 282 543
+D settings with at least 15 hits and neighboring centers 3
+project book settings 115600
+need 11 17 minimum 11 full 0 within one 0 close 0 triple 0 through qotey 0 through both Y forms 0 best prefix at close sites 0
+first minimum 1 29 latin_herbarium_egerton747 0 21
+need 10 16 minimum 9 full 0 within one 0 close 0 triple 0 through qotey 0 through both Y forms 0 best prefix at close sites 0
+first minimum 46 32 latin_herbarium_egerton747 1 16
+shuffle book settings 115600
+need 11 17 minimum 11 full 0 within one 0 close 0 triple 0 through qotey 0 through both Y forms 0 best prefix at close sites 0
+first minimum 25 39 latin_torrella_imaginibus_astrologicis 0 17
+need 10 16 minimum 10 full 0 within one 0 close 0 triple 0 through qotey 0 through both Y forms 0 best prefix at close sites 0
+first minimum 8 56 latin_torrella_imaginibus_astrologicis 0 16
+alternate book settings 115600
+need 11 17 minimum 0 full 1 within one 1 close 0 triple 0 through qotey 0 through both Y forms 0 best prefix at close sites 0
+first minimum 4 34 latin_herbarium_egerton747 22 30
+need 10 16 minimum 0 full 1 within one 1 close 0 triple 0 through qotey 0 through both Y forms 0 best prefix at close sites 0
+first minimum 4 34 latin_herbarium_egerton747 22 30
+qokeey.1.grid f3c3bc8d5809e231e88308f940afb55ba0c87f7707e0cc79dff94a9919061e20
+qokeedy.1.grid cb235c4bcb768cdfc9d4b4303fefbb217ca8886bd35fd4d7adc4e278e3a82d34
+qokeey.34.grid 9c075439e1c6d59d8613459ea0db52b698bcc4676f4e567d15257ebeeb49ec2a
+qokeedy.34.grid 00f2cbef654dc48c6ba6cda9e79650712da9911cb96819fd33192fe9565a358f
+mode 1 project gains summed over settings Y D 649636 385152 book settings with gain 50113 53060
+D settings with at least 15 hits and neighboring centers 14614
+project book settings 115600
+need 11 17 minimum 0 full 3893 within one 4101 close 2052 triple 1811 through qotey 17 through both Y forms 0 best prefix at close sites 30
+first minimum 0 6 latin_de_bury_philobiblon 12 21
+best close 14 16 latin_bernard_gordon_de_crisi 94 79 qokeedyqokeedyqokeedyqoteyqoke
+need 10 16 minimum 0 full 4107 within one 4390 close 2102 triple 1852 through qotey 17 through both Y forms 0 best prefix at close sites 30
+first minimum 0 1 latin_de_bury_philobiblon 10 20
+best close 14 16 latin_bernard_gordon_de_crisi 94 79 qokeedyqokeedyqokeedyqoteyqoke
+shuffle book settings 115600
+need 11 17 minimum 0 full 17127 within one 18261 close 9614 triple 8935 through qotey 580 through both Y forms 0 best prefix at close sites 34
+first minimum 0 0 latin_herbarium_egerton747 11 29
+best close 14 5 latin_herbarium_egerton747 1755 886 qokeedyqokeedyqokeedyqoteyqokeeyqo
+need 10 16 minimum 0 full 18344 within one 19568 close 9794 triple 9092 through qotey 581 through both Y forms 0 best prefix at close sites 34
+first minimum 0 0 latin_herbarium_egerton747 11 29
+best close 14 5 latin_herbarium_egerton747 1755 886 qokeedyqokeedyqokeedyqoteyqokeeyqo
+alternate book settings 115600
+need 11 17 minimum 0 full 4078 within one 4327 close 2005 triple 1741 through qotey 10 through both Y forms 0 best prefix at close sites 26
+first minimum 1 2 latin_herbarium_egerton747 31 22
+best close 4 56 latin_legenda_aurea 22 16 qokeedyqokeedyqokeedyqotey
+need 10 16 minimum 0 full 4340 within one 4685 close 2065 triple 1785 through qotey 10 through both Y forms 0 best prefix at close sites 26
+first minimum 1 2 latin_herbarium_egerton747 31 22
+best close 4 56 latin_legenda_aurea 22 16 qokeedyqokeedyqokeedyqotey
