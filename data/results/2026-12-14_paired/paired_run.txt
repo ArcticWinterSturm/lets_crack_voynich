@@ -1,0 +1,64 @@
+enumerated 4536 margin and overlap combinations
+page f103r 3 1 switch 36 16 9 3 other 43 16 6 4 range 1 7
+page f103v 3 1 switch 14 7 5 2 other 30 8 6 1 range 0 3
+page f104r 3 0 switch 16 8 2 1 other 35 12 14 5 range 0 2
+page f104v 3 0 switch 18 8 8 4 other 31 16 15 8 range 0 8
+page f106r 3 0 switch 14 3 2 1 other 21 8 7 3 range 0 2
+page f106v 3 0 switch 17 7 5 2 other 20 4 6 3 range 1 5
+page f107r 3 1 switch 11 7 4 2 other 34 13 8 6 range 0 4
+page f107v 3 1 switch 27 9 1 1 other 36 17 5 4 range 0 1
+page f108r 3 0 switch 37 11 7 4 other 30 10 2 1 range 3 5
+page f108v 3 0 switch 39 17 9 6 other 46 9 4 3 range 5 9
+page f111r 3 1 switch 20 7 2 0 other 51 15 4 2 range 0 2
+page f111v 3 1 switch 7 5 1 1 other 51 26 10 7 range 0 1
+page f112r 3 0 switch 17 11 3 2 other 12 5 1 1 range 2 3
+page f113r 3 1 switch 11 1 3 1 other 24 8 5 4 range 0 1
+page f114v 3 0 switch 19 15 13 12 other 27 15 18 11 range 9 13
+page f115r - 1 switch 12 5 1 1 other 39 17 16 8 range 0 1
+page f115v 3 1 switch 20 9 10 4 other 26 13 10 7 range 1 9
+page f116r 3 0 switch 15 6 3 2 other 37 14 7 6 range 1 3
+page f49v 1 1 switch 3 1 1 0 other 4 1 2 1 range 0 1
+page f52r 1 0 switch 3 1 1 0 other 3 1 2 1 range 0 1
+page f58v 3 0 switch 15 6 1 0 other 36 7 8 1 range 0 1
+page f75r 2 1 switch 21 7 1 0 other 16 7 1 1 range 0 1
+page f75v 2 1 switch 17 7 2 1 other 14 7 2 1 range 0 2
+page f76v 2 0 switch 9 5 1 1 other 19 8 6 4 range 0 1
+page f77r 2 1 switch 12 11 5 5 other 15 8 4 3 range 4 5
+page f77v 2 1 switch 12 3 1 0 other 9 2 1 1 range 0 1
+page f78r 2 0 switch 17 6 2 1 other 22 5 2 2 range 1 2
+page f79r 2 1 switch 18 9 8 4 other 19 7 5 2 range 1 6
+page f79v 2 1 switch 33 19 7 5 other 22 8 1 1 range 5 6
+page f80r 2 0 switch 3 1 1 1 other 71 35 19 10 range 0 1
+page f80v 2 0 switch 21 12 9 4 other 29 12 3 1 range 2 5
+page f81r 2 1 switch 9 6 2 2 other 5 4 2 1 range 1 2
+page f81v 2 1 switch 7 2 1 1 other 14 4 1 0 range 0 1
+page f82r 2 0 switch 13 3 1 0 other 17 7 3 2 range 0 1
+page f82v 2 0 switch 21 8 4 3 other 32 16 5 3 range 1 4
+page f83r 2 1 switch 10 7 2 1 other 24 13 4 2 range 0 2
+page f84r 2 0 switch 19 9 2 1 other 28 9 10 5 range 0 2
+page f84v 2 0 switch 23 6 2 1 other 14 4 2 1 range 0 2
+page f85r1 2 1 switch 10 3 4 1 other 12 7 3 3 range 1 3
+page f86v3 2 0 switch 11 5 4 2 other 8 2 3 1 range 1 3
+page f86v5 2 0 switch 9 6 4 4 other 16 11 9 7 range 2 4
+page f86v6 2 0 switch 23 8 7 3 other 30 14 8 4 range 0 7
+page f95v1 3 1 switch 10 4 1 0 other 2 1 1 1 range 0 1
+all sites 2678 pages 194 shared 119 informative 43 sites on informative pages 1773 observed 90 expected 96.64465 two-sided 0.0863405
+multiplier 0.333333 probability of two-sided p <= 0.05 0.9878469
+multiplier 0.5 probability of two-sided p <= 0.05 0.7681617
+multiplier 1.0 probability of two-sided p <= 0.05 0.0477531
+multiplier 2.0 probability of two-sided p <= 0.05 0.6976703
+multiplier 3.0 probability of two-sided p <= 0.05 0.9778404
+hand3-contrast sites 1125 pages 30 shared 28 informative 19 sites on informative pages 955 observed 20 expected 16.75913 two-sided 0.2703128
+hand3-T-contrast sites 1017 pages 22 shared 21 informative 17 sites on informative pages 892 observed 20 expected 16.95158 two-sided 0.2613054
+hand3 0 quire counts [('H', 67), ('Q', 11), ('T', 505)]
+hand3 0 all switch True later k 19 of 131 later t 38 of 101
+hand3 0 all switch False later k 45 of 218 later t 50 of 133
+hand3 0 informative switch True later k 19 of 115 later t 34 of 92
+hand3 0 informative switch False later k 40 of 195 later t 42 of 100
+hand3 1 quire counts [('Q', 30), ('T', 512)]
+hand3 1 all switch True later k 22 of 101 later t 16 of 73
+hand3 1 all switch False later k 28 of 218 later t 46 of 150
+hand3 1 informative switch True later k 22 of 91 later t 14 of 65
+hand3 1 informative switch False later k 19 of 180 later t 36 of 117
+first sites 1693 pages 194 shared 116 informative 28 sites on informative pages 693 observed 41 expected 42.99774 two-sided 0.5591667
+first-hand3-contrast sites 658 pages 30 shared 27 informative 14 sites on informative pages 391 observed 10 expected 7.84134 two-sided 0.2834973
