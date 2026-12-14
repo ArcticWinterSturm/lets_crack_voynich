@@ -1,0 +1,353 @@
+# Astra and the 17 inputs of the wheel on f57v
+
+This is Astra’s working journal for 13–14 December 2026. See the [results guide](astra/README.md) for a shorter overview.
+
+**13 December, initial finding.** **Offset 52 is a candidate for further tests. We have no readable plaintext yet.** The calculations use the local transcription and wheel measurements at ff89720e. [Experiments and reproduction](../data/results/2026-12-13_astra/README.md).
+
+## What narrows down the offset?
+
+I tested whether a Latin letter determines how far to move around the circumference. Each of the 17 letters allows four moves spaced 17 positions apart. In this test the reader can freely choose disc 3 or 4 before every move.
+
+I searched the text without spaces for three short strings. `oee` occurs on 87 pages, `nchc` on 80 and `yram` on 13. I allowed a partial cut at either end of each string. Then I added line f86v3.3, which begins `taiin ytaiin ytaiin ytaiin`.
+
+| Required outputs | Possible offsets out of 68 |
+|---|---|
+| All three short strings, each separately | 2, 28, 36, 39, 48, 52, 59 |
+| Also three consecutive ytaiin, allowing different inputs | 2, 28, 48, 52, 59 |
+| Instead, two consecutive ytaiin with identical inputs | 52, 59 |
+| Three consecutive ytaiin with identical inputs | **52** |
+
+When the inputs have to match, I require complete moves at the boundaries between repetitions. The machine may change the physical copy of an input. Both ways of cutting UNIT items give the same result. I picked the examples after seeing the results, so they provide no independent confirmation. Identical inputs for identical outputs are an assumption.
+
+## How to replay it
+
+Call the pointers of discs 3, 4 and 1 a, b and l. They start at zero. All positions are modulo 68.
+
+1. Choose a move d from 0 to 67. The input is d modulo 17. The spoke points to p = l − 52 + d.
+2. Read the beginning of the item at p − l on disc 1. Append the end of the item at p − a or p − b on the chosen disc. If the outer cut is empty, take the beginning from the inner disc. The move as a whole must write something.
+3. Move the chosen inner pointer to p and the outer pointer to p + 52. Leave the other inner pointer in place.
+
+For a concrete replay I restricted disc selection. In the first and fourth quarters of the move range, disc 4 takes inputs 4 through 12 inclusive and disc 3 takes the rest. In the middle two quarters the roles reverse. Among 2,392 qualifying settings in the family tested, this rule has the fewest disc changes around the circumference. Both cutting methods yielded the same rule.
+
+| Output | Moves | Inputs | Cuts |
+|---|---|---|---|
+| qokeedy | 37 17 11 11 18 30 | 3 0 11 11 1 13 | qo k e e d y |
+| qokedy | 37 17 11 47 | 3 0 11 13 | qo k e dy |
+| qokeey | 37 17 11 11 30 | 3 0 11 11 13 | qo k e e y |
+
+This reproduces three fragments from zero, f108v.40, f75r.38 and f77r.42. The last requires reading `s.aiin` in one move. All nine occurrences of qokeedy share the same moves. We still need a rule for choosing one of the four copies of each input.
+
+## Checking the rest of the manuscript
+
+Of 3,768 continuous fragments at least 20 characters long, 792 can be replayed under the symmetric rule with run completion. Shuffling words within fragments yielded a mean of 802.6 over 19 trials. Word order therefore offers no support for this choice of discs.
+
+Free disc selection admits 1,226 fragments. Combining the same cuts freely without geometry admits only four more. Even then `ain` cannot be assembled, and 1,072 fragments contain it. We need to distinguish missing writing operations from possible individual reading errors.
+
+On f77v.7 the source has `qy,r{oh}r.ycheedy`. The canonical reading converts isolated h to e. This produces an internal `oeryche` that offset 52 cannot handle even with free disc choice and both ends unconstrained. On f17r.4 the text reads `opydg`, canonically `opydm`. The last sign is close to blue pigment in the scan. I located both passages in the images. The precise readings remain open. Of 2,392 settings, 544 admit the first string, 1,812 the second and none both. Each string occurs only once in the transcription.
+
+## Latin
+
+Assuming different inputs for qokeedy and qokeey, a joint dictionary reading of three fragments gave `mirrha / mira / mirra`. In each of 3,070 distinct readings, the local Latin corpus attests at most one of the 14 adjacent pairs of unlike words. At the start of f86v3.3 all 2,226 partial alphabets give either `aos` or `aen` for ytaiin. Neither appears in the dictionary used. A match for the word for myrrh alone cannot establish the key.
+
+## What if the transcription is wrong?
+
+I allowed one insertion, deletion or substitution in the canonical EVA string. This estimates sensitivity to mechanical edits. Choosing the correct reading from an image is a separate task. A transcription character may represent only part of a glyph.
+
+| Model | Exact | One edit | At least two edits |
+|---|---:|---:|---:|
+| Cuts without geometry | 1,230 | 1,135 | 1,403 |
+| Either inner disc at 52 | 1,226 | 1,135 | 1,407 |
+| Symmetric rule at 52 | 792 | 943 | 2,033 |
+
+All four specific fragments that required free assembly of the cuts can be replayed at offset 52 after one edit. On f77v.7, restricting edits to canonical `roer` admits 51 of 176 variants. Choosing among them by how well the machine performs would be circular.
+
+On f86v3.3 one edit in the first four groups allows 611 input combinations. Requiring identical inputs for the three repetitions still leaves just one possibility for ytaiin. This also holds if the first taiin is dropped entirely. That weighs more heavily against the myrrh hypothesis than the failure on the rare `roer` alone.
+
+## Correction after comparing transcriptions
+
+**The original conflict between f77v.7 and f17r.4 depends on the transcription.** The [comparison for f77v.7](https://simoneresearch.com/research/voynich/explorer/f77v/) shows `rchr` in IT2a and RF1b where the other reading has `rohr`. Canonical `roer` and `rchr` differ in two characters, so the one-edit test missed this attested variant entirely. Replacing just this group allows 234 settings to read the entire fragment on f77v.7. Of these, 212 also handle the first continuous fragment of f17r.4. Eight more fragments leave three settings. Applying the second IT2a change on f77v.7 leads to the same three.
+
+All three use offset 52 without run completion. The pairs (quarter mask, input table) are (2, 35272), (10, 3272) and (10, 3528). The original symmetric rule fails here. An attempt to use one Latin alphabet for f108v.40, f75r.38, f77r.42 and f86v3.3 failed even with these three rules. On [f86v3.3](https://simoneresearch.com/research/voynich/explorer/f86v3/) the transcriptions agree on the three ytaiin.
+
+## Common inputs across the manuscript
+
+Of 2,231 repeated groups, 35 have the same unique input across all three settings when I include only occurrences whose immediate context can also be replayed. For 19 groups there are at least ten such occurrences in each setting. I allow different starting positions at different locations. Many matches survive replacing the neighbours with others from the same page.
+
+For example, table 3528 admits a single common input for `choty`, namely 1 7 14 13. Six of 23 readable contexts require moves 35 7 31 30, seven require 35 41 31 30 and ten allow both. Switching physical copies makes a difference in this model.
+
+On [f104r.17](https://simoneresearch.com/research/voynich/explorer/f104r/) all three transcriptions have `qotey qokar chedy`. Even when I exclude f104r and f86v3 from input selection, the machine gets only as far as `ch`. One move across two empty slots resolves this.
+
+| Output | Moves |
+|---|---|
+| qo t e y | 37 31 11 30 |
+| empty move | 24 |
+| qok a r | 38 23 1 |
+| ch e d y | 35 26 13 17 |
+
+Starting at (0,52,52), the state after qotey is (0,41,25). Move 24 reads slot 40 on disc 1 and slot 65 on disc 3. Both are empty. The state changes to (65,41,49). This middle passage can be replayed identically with all three settings. I also replayed the entire line in each case from a reachable position, allowing free inputs for the remaining text. From zero, the first group fails.
+
+Of 52 problematic windows in table 3528, a single empty move repairs 39, but move 24 specifically repairs only five. We cannot yet predict when or where the wheel should move without writing. This establishes a mechanical possibility. It gives no proof of a reading.
+
+## Could benched gallows record an empty move?
+
+There is no benched gallows at the proposed move 24 on f104r.17. I separately tested whether a scribe might elsewhere mark a move with both normal cuts empty by writing ckh, cth, cph or cfh. There are 2,012 such signs in 1,576 continuous fragments. With table 3528, 777 fragments pass if the mark simply separates two moves without changing the position. Any genuinely empty move gives 792, mandatory move 24 only 322. Choosing the move on one half of the pages and evaluating on the other gave 725 fragments with one common move and 727 with four different moves according to gallows shape. Across the three tables the differences between the two rules were +3, +2 and −3 fragments. There is no consistent gain so far. The test leaves open a rule that also depends on the wheel position.
+
+### Disc and direction
+
+I also tried assigning each of the four benched gallows a combination of disc and direction. The wheel moves to the first position where both cuts are empty. I tried all 24 assignments from both the pointer and the last spoke, with the original disc selection or with the mark taking precedence. On the other half of the pages none of the twelve variants beat a simple boundary mark without movement. The closest fell short by seven fragments. After shuffling shapes within each page and repeating the search, 640 of 999 controls achieved at least as good a difference.
+
+## Astra, 13 December 2026. Two identical letters in a row?
+
+On [f79r.3](https://simoneresearch.com/research/voynich/explorer/f79r/) and [f83r.5](https://simoneresearch.com/research/voynich/explorer/f83r/) removing spaces gives exactly qokeeyrchedy. ZL3b, IT2a and RF1b agree. These are two occurrences in the manuscript. The transcriptions are related.
+
+I tried every reachable starting position. The fragment may begin and end inside a move. Tables 3272, 3528 and 35272 yielded 11, 9 and 221 paths. Each has to write **r with move 1 followed immediately by ch with move 35**. Both are input 1 modulo 17. Under a simple mapping to letters, the plaintext here would have the same letter twice. A space might separate them.
+
+For both moves all four alternatives 1, 18, 35, 52 are usable each time. In both cases disc 3 moved last. In the first two tables the relative positions before these moves are (56,52) and (55,52). The third also allows (58,52) and (57,52). This rules out a fixed order of copies as well as two orders selected by the last disc moved. The exact distance between discs or a rule for doubled inputs is worth trying.
+
+**Caveat.** The full joined fragments f79r.3 and f83r.5 fail even with free choice of copies. The finding is local and specific to this model. The string rch alone does not force the pair. Even the similar qokeeyrchey has another option. The pair is also mandatory in skeeyrcheky on f84r.43.
+
+### A loop on f113v.5
+
+I checked the scan and the [parallel transcriptions](https://simoneresearch.com/research/voynich/explorer/f113v/). ZL3b and RF1b have qokeey.rcheey, while IT2a reads qokeey.rchchy. For the first reading 3272 and 3528 each have exactly one path even with free edges, and 35272 has 92. This particular path works in all three.
+
+```text
+output  qo   k   e   e   y   r  ch   e   e   y
+move    37  17  11  11  12   1  35  31  11  30
+input    3   0  11  11  12   1   1  14  11  13
+```
+
+From absolute position (0,4,56) I reach (60,64,48). Everything has rotated by −8, restoring the relative positions of the discs. In simulation the absolute positions also return after seventeen repetitions. The complete ZL line passes all three tables and keeps the pair. Replacing only rcheey with rchchy releases that constraint in the third table. The full IT2a variant fails.
+
+Splitting the input 5+5 gives twelve pairs in the Latin17 dictionary. Each contains a word attested at most twice. Even after trying all nine possible splits I found no matching pair among 558,996 adjacent pairs in the corpus. Input 3 0 11 11 12 for qokeey passes in the first two tables even on the whole of f77r.42 with a free start and no constraints on the other words. In the stricter earlier six-group test with a zero start, fixed boundaries and identical inputs for repeated forms, it fails in all tables. I have no Latin reading.
+
+### How I found it
+
+After controlling for the last sign, the preceding group helped select the copy no more than a shuffled continuation did. But the text contains another pattern. Matching the two preceding transcription characters on the same page, q follows sheol in 16 of 33 occurrences and cheol in 1 of 29. Restricting this to complete groups gives 12/20 and 1/17. The scans show paiin.sheol.qokain on f80r.18 and daiin.cheol.kain on f80r.52. Requiring the entire remainder to match after stripping qo leaves this as the only contrasting pair. I picked the example after inspecting the data.
+
+For offsets 15 and 52, both UNIT variants and any predetermined disc choice per copy, a move writing q has at least one usable alternative for the same input beginning with s, p or r. The sign q never occurs internally in a move's output. Under uniform choice among usable copies, q after a given fragment should be no more likely than s, p and r combined. After edy I see 1,493 q against 385 such alternatives. Even adding all 271 fragment endings to the alternatives gives 1,493 against 656. This statistical objection to random choice depends on fragment selection and transcription. I then tried fixed orders and found the forced switch from 1 to 35.
+
+Reproduction instructions and full tables are in [FORECAST.md](../data/results/2026-12-13_astra/2026-12-13_delta/FORECAST.md).
+
+## A sign at the start of a line, a shared d and the number of i strokes
+
+RemoteFox suggested that a setup sign at the beginning of a line might coincide with the first sign of the word. Thus p + daiin gives pdaiin and d + daiin gives just daiin. The scans of f66r.50 and f86v5.7 do show a raised p with daiin at a paragraph start. ZL paragraph text contains no ddaiin. But at the start of f102r1.16 ddor is visible. Doubled signs are rare internally too.
+
+| ZL form | Line starts including paragraph starts | Elsewhere |
+|---|---:|---:|
+| ain | 0 | 108 |
+| aiin | 0 | 459 |
+| aiiin | 0 | 45 |
+| dain | 49 | 162 |
+| daiin | 158 | 659 |
+| daiiin | 2 | 18 |
+
+The wheel has aiin on ring 1 and the full daiin twice on ring 3. Reading cuts can give daiin whole or as d + aiin. From zero all three tables produce it on move 16 or 46 by combining d + aiin. In tables 3528 and 35272 move 42 writes d alone and the next move 13 writes the full daiin. A shared d would conceal the distinction.
+
+With a fixed zero start I let the machine continue to the end of the first continuous fragment after either option. The canonical reading adds one start from daiir on f85r1.21, bringing the total to 159. For 3528, 34 pass both ways, three only literally, none only after merging d, and 122 neither way. For 35272 merging alone gains two and loses two. There is no consistent advantage so far. Another possibility is a setup sign that directly determines the pointer position. The next sign discriminates weakly. The interval for initial daiin includes zero.
+
+### I would keep the i count for now
+
+On f8v.6 there is daiin.cthan before the drawing and dain.ar after it. I compared forms on the same page with matching material before ain or aiin. With a reliable gap and both ends of each continuous fragment excluded, a follows the shorter form in 43/553 cases and the longer in 20/686. The shorter form leads on 25 pages and the longer on three. Excluding continuations beginning with ai leaves 33/543 against 18/682. Ignoring gaps entirely and matching the two preceding letters gives 66/909 against 48/1053. I chose a after inspecting the data. There are far fewer cases with two versus three i strokes and I see no comparable distinction there. This is a contextual association. The meaning of the stroke count remains unknown.
+
+### Correction to the previous pair
+
+ZL already has a space in qokeey.rcheey on f113v.5. The careful layer separates r from cheey in all five rcheey and r from chedy in all ten rchedy. All five rcheey are internal to lines. If r is a mark external to the input text, the inference of two identical Latin letters falls away. A wheel move writing r without consuming an input gives a different set of inputs for the rest of the pair than omitting r entirely. We need to distinguish those possibilities.
+
+My idea of a mandatory half-turn on a doubled input already runs into moves 11, 11 in the loop above. With this condition neither qokeeyrchedy nor qokeeyrcheey passes in tables 3272 and 3528. Table 35272 retains 49 and 21 paths with free outer edges. This assumes one input consumed per move.
+
+Scripts and details are in [INITIAL.md](../data/results/2026-12-13_astra/2026-12-13_delta/INITIAL.md).
+
+## Same setting, same move, different stroke counts
+
+As a test I had the machine write ain, aiin and aiiin as a single unit aiin, recording the actual i count separately. I wanted to know whether I could recover the count from the mechanics. These results apply to our three tables, UNIT and offset 52.
+
+On [f77r.36 and 43](https://simoneresearch.com/research/voynich/explorer/f77r/) we have qotain and qotaiin. In all three tables, traversing the entire joined fragments forces move 7 at the end of both forms. On f107r.33 the sequence includes yaiin, chekain, kaiin and kaiiin. In 3272 and 3528 all four require move 7.
+
+I then included the exact relative positions of the discs. Here are two counterexamples. In both tests I removed spaces and allowed the fragment to begin and end inside a move. I checked the scans. ZL3b, IT2a and RF1b give the same excerpts after joining.
+
+* For 3272 and 3528, chkain on [f113v.43](https://simoneresearch.com/research/voynich/explorer/f113v/) and cheoaiin on [f114v.32](https://simoneresearch.com/research/voynich/explorer/f114v/) lead to the same setting (25,52), move 31, disc 4, slot 6. One has one stroke, the other two. The preceding move differs.
+* For 35272, chekain.cheo on [f107r.33](https://simoneresearch.com/research/voynich/explorer/f107r/) and lkaiin.chey on [f113r.50](https://simoneresearch.com/research/voynich/explorer/f113r/) even give the same sequence k, aiin, ch. From relative position (31,15) the moves are 17, 7 and 48. All 12 and 10 paths through the respective windows force this. I independently checked it with absolute pointers. Equal relative settings can have different absolute orientations.
+
+I tried all 19,683 ways of assigning lengths to nine cuts on a larger sample. With six context characters on each side in 3528, the best assignment covers 4,197 of 4,263 reachable sites. The control explains why. On other pages the learned assignment gives 987 hits against a mean of 987.057 after shuffling lengths within the same page and word onset. In the reverse direction it gives 876 against 875.515. The machine offers so many alternatives that coverage looks very good even after shuffling.
+
+I would therefore avoid deriving the stroke count solely from the cut used or from the relative state and move. Spelling, absolute orientation, an additional state or an error in the model remain possible. Exact windows, calculations and controls are in [MINIM.md](../data/results/2026-12-13_astra/2026-12-13_delta/MINIM.md).
+
+### A full turn for ytaiin
+
+Moves 30, 31, 7 on ring 4 give y, t, aiin. They add up to 68. If ring 4 moved last, all three pointers return exactly, including their absolute orientation. From (0,0,52) I go through (0,30,14) and (0,61,45) back to (0,0,52). This also holds under rotation of the whole assembly and for any position of ring 3.
+
+On [f86v5.6](https://simoneresearch.com/research/voynich/explorer/f86v5/) in ytaiin.shdam.araiiin.ytaiin the last ytaiin must make exactly this turn in all three tables, even across the full fragment. The same setting would then give three i strokes once and two once. However, IT2a reads two both times. ZL3b and RF1b read three and two.
+
+On [f86v6.22](https://simoneresearch.com/research/voynich/explorer/f86v6/) all three transcriptions agree on lshechy.tshy.qokeedy.kain.ytaiin.chees. In a short window starting at tshy the return is mandatory in 3272 and 35272. Table 3528 also admits 30,31,4. Starting at the beginning of the line, 3272 fails, 3528 must finish three slots away and 35272 must return. In that last case all pointers are in the same positions after kain and ytaiin, yet the former has one i and the latter two. Adding the following tairo eliminates every table. This is a local test. I would hesitate to choose a real key on this basis.
+
+Of all 52 standalone groups written ytaiin or ytain, 43 pass in each table with six characters on each side. Of these, 42, 43 and 42 allow a full turn. Trying every context length, I find at least one site in each table where the machine can still write the text but a full turn is impossible. Details are in [RETURN.md](../data/results/2026-12-13_astra/2026-12-13_delta/RETURN.md).
+
+### Does remembering the position help predict the text?
+
+I took all 4,989 continuous fragments, removed spaces and counted each complete ain, aiin or aiiin as one unit. I learn move weights on half the folios and measure the probability assigned to the actual text on the other half. Then I reverse the halves. Both faces of a folio always stay together. When stuck, the machine can emit one sign outside the rules and restart. It also learns the probability of this escape. That probability says little about the actual number of transcription errors.
+
+With a separate weight for each of the 68 moves, table 3528 gives 3.297 bits per sign on the manuscript with physical rotation and 3.235 after forgetting the position at every move. Lower is better. Forgetting wins on 76 of 99 folios. Even retaining the last ring and just shuffling the destination positions gives 16 of 19 permutations better than the original wheel. Forgetting the position also wins in both other tables. A simple prediction from the last written sign alone scores 2.455.
+
+On text generated by the physical wheel with the same escape frequency the test identifies the correct movement. The actual mechanics score 3.231 bits, forgetting scores 3.269 and loses on all 99 folios. This applies only to a model drawing inputs independently. Calculation and controls are in [FLOW.md](../data/results/2026-12-13_astra/2026-12-13_delta/FLOW.md).
+
+### A reader that recovers a shuffled alphabet of seventeen letters
+
+I took Latin text from outside the training books, folded it into the project's 17-letter alphabet, randomly shuffled the key and wrote it with machine 3528. For each letter I picked randomly among available copies. I kept the VMS fragment lengths and withheld spaces from the reader. Starting settings were random. The reader knows neither the key nor the number of input letters used per fragment. It estimates possible paths and relationships between adjacent inputs, then searches for an alphabet assignment using pair frequencies in the other books. To print text it selects the most probable complete path.
+
+The reader recovered all 17 assignments on both halves of the synthetic cipher. On the 65,238 input letters of the clean test it scored 88.66% by edit distance. It read 1,856 of 4,989 fragments exactly. Even with random insertion of a sign and loss of position at 10% of steps it recovered the entire alphabet. The score was 75.67%, with 868 exact fragments. It genuinely deciphered the control cipher I made.
+
+The manuscript produced a very tempting false lead. If the reader also learns preferences among the four copies, machine 3272 gets exactly the same key uehcdmlrnfgsbtaio from both halves. But after randomly shuffling signs within each fragment the halves again agree perfectly, this time on cubhmosegflintard. Learning similar frequencies from the two halves seems too easy.
+
+The reader never saw trigram probabilities while searching for the key. I therefore tested whether knowing the two preceding letters improved prediction of the third. On the recovered clean control this improved prediction by 0.206 bits per triple and under noise by 0.082. On the manuscript under that perfectly matching key it worsened prediction by 0.487 bits. Even when I teach the machine copy preferences separately for each exact pointer setting, retaining their positions fails to help predict the manuscript. It helps greatly on the artificial cipher. Details, reader code and complete results are in [LETTERS.md](../data/results/2026-12-13_astra/2026-12-13_delta/LETTERS.md).
+
+### When a letter occupies a fixed position
+
+The second reader treats the input as a position on the ring of seventeen. I can leave the initial rotation unknown. Going from sign A through B to C gives a pair of position differences that stays the same under any rotation of the whole disc. I estimate frequencies of these pairs from the text and try to order the alphabet so that Latin triples produce them. During writing the inner ring can also be chosen freely.
+
+I tried three differently shuffled alphabets with offsets 15, 32 and 52 from earlier experiments. I gave the reader the correct offset in each case and withheld the phase and key. All six halves of the test ciphers returned the correct alphabet. Text recovery by edit distance scored 64.4%, 57.3% and 62.7%. Even with the alphabet known, segmenting the moves and finding the start remain difficult.
+
+On the manuscript both halves give adourgnmfstblcehi for offset 32. I cannot determine the rotation of the alphabet's origin. For the three consecutive qokeedy on f108v.40 I required this key to use the same input three times, allowing copies and rings to change. Seven possible position sequences times seventeen rotations gives 119 possibilities. None appears in our folded Latin dictionary. The triple ytaiin cannot even be repeated identically. I would hold off on accepting this key. Shuffling the text still gives agreement on fourteen of seventeen positions of a different key, and the real text requires nearly half the steps to fall outside the rule. Details are in [FIXED.md](../data/results/2026-12-13_astra/2026-12-13_delta/FIXED.md).
+
+### Reading the offset without the key and testing the line-initial sign
+
+Among 68 offsets I correctly identified 15, 32 and 52 on synthetic Latin without knowing the alphabet. On the manuscript with a lower error tolerance, 52 wins again on both an eighth of the fragments and the rest. I would like to trust it, but it also ranks high after completely shuffling the signs. At higher tolerance 8 wins. At both tolerances, forgetting the position after every operation improves prediction on the manuscript for all 68 offsets.
+
+I then took 2,035 complete lines. I omit the first two groups, the last group and one more inside. This gives two separate fragments, each with a score for how well each offset can handle it. On one half of the folios I learn the relationship between the initial sign of a line and this pair of estimates. On the other half I give the reader two lines from the same page and their two different initial signs. Which belongs to which? I compare paragraph starts only with other paragraph starts.
+
+When I write synthetic Latin with the initial sign actually selecting the offset, the reader assigns the signs correctly in 99.24% and 99.49% of cases depending on test direction. With one shared offset the scores are 50.42% and 50.69%. The manuscript gives 49.86% and 51.30%. This weighs against a lasting setting of this particular offset by the initial sign. It could still set only the initial position, affect the first few moves or change meaning across pages. Details are in [SCAN.md](../data/results/2026-12-13_astra/2026-12-13_delta/SCAN.md).
+
+### When 1 must be followed by 35
+
+I take one input letter per move, with the position modulo 17 determining the letter. If the first was at p and the second must be at p + 34, the outer pointer before the second move is at p + h. We therefore read item 34 − h modulo 68, independent of how we arrange the Latin letters. For h = 32 this is zero-based item 2, saly. Under the UNIT cut the second move must emit at least sal. Repeating the same inner ring gives salk or sals directly.
+
+I removed gaps within 4,989 clean fragments. Each fragment has its own start and may have an incomplete ending. I count all occurrences of sal after the first character, even mechanically impossible ones. There are 109 plus up to 191 additional truncated ones. Conversely, I deliberately underestimate the number of moves. I allow arbitrary combinations of outer and inner parts, ain through aiiin, portions of such outputs and every individual character. Even so, at least 51,545 transitions between adjacent letters are necessary. Doubled letters can therefore account for at most 300 / 51,545 or 0.582%. The ZL transcription gives 301 / 51,541.
+
+In 25 books converted to the project's seventeen-letter Latin alphabet, continuous reading gives a pooled rate of 2.582% across all pairs. The lowest whole-book rate is 2.053%. I also tried transcription errors. One inserted, missing or changed transcription character can hide at most one forced sal and change the minimum cost of covering the text by at most two moves. Including the very beginnings too, E edits and a doubling rate r must satisfy r × (51,545 − 2E) ≤ 327 + E. Even the lowest book rate requires at least 703 edits, and the pooled rate requires 955. This bound holds for fixed fragment boundaries. We do not know the actual number of errors. Dropping the second letter or resetting inside fragments would require a different calculation.
+
+At offset 52, switching inner rings on doubling beats repeating the same one on 99 of 99 folios. The same happens after shuffling while preserving adjacent sign pairs. The real assignment of idle ring positions ranks tenth among 19 permutations and first on synthetic Latin. In a blind alphabet search I recover all 17 positions even when the synthetic scribe switches rings on doubling without the reader knowing it.
+
+### Where a half-turn runs into gaps
+
+I took 8,270 distinct strings of length 2 to 7 after merging ain, aiin and aiiin, each on at least ten pages. At offsets 15, 32 and 52, adding a mandatory half-turn eliminates none of the previously readable short strings. Even the full example with three qokeedy on f108v.40 can be traversed at 15 and 32 without a single doubled input.
+
+At offset 8 there are three minimal obstacles. In heeyke and keeyke the move on the penultimate k must jump by +51, one copy backwards. In eeyshee this jump is necessary at the final e. Even allowing 0, 17 and 34 together fails. All three cutting methods agree.
+
+The transcription has 16 cases of heey.ke, 16 of keey.ke, 1 of k.eeyke and 13 of eey.shee. All 46 cross a gap. The project transcription and ZL agree even on the lines and divisions. In only 32 cases does the forced jump come exactly after the gap. If I test both sides independently with arbitrary initial state and clipped ends, each passes even with the half-turn. This particular conflict depends on continuous reading. By itself it cannot establish a reset at a gap. Calculation and examples are in [OPPOSITE.md](../data/results/2026-12-13_astra/2026-12-13_delta/OPPOSITE.md).
+
+### Putting the gaps back
+
+Those 46 occurrences of three short patterns across a gap tell us little on their own. Excluding them, eey.she still has a gap after y in 35 of 35 cases and eey.ke in 13 of 15. Of 532 other six-character patterns of similar frequency, 346 always cross a gap.
+
+I therefore checked all lengths and frequencies. At offset 8 I find 39 occurrences even inside groups of minimal strings that passed before the mandatory half-turn and fail with it. Five are qokeechy. I checked the scans of f103r.14, f104v.28, f106r.5, f111r.30 and f111v.14. They look like single groups. Only on f103r.14 can offset 8 with free copy choice connect to both neighbours while respecting group boundaries.
+
+### The same six moves for qekaiin.chedy and qokaiin.chedy
+
+At offset 52 there are only two such occurrences inside groups, both qekaiin. On f50v.5 the context fails even after substitution with qokaiin. On f83r.4 the entire line works. The scan clearly shows an open e beside q and a closed o in qokaiin one line above. I keep both readings for the calculation.
+
+Here is a useful local mechanism. Positions start at zero. Inner ring 3 is at zero and the outer ring at 52. I leave ring 4 at 25 or 8. I move ring 4 three times, to 36, 53 and 60. The outer ring gives q, nothing, nothing. On the first move ring 4 reads 36 − 25 = 11, giving e, or 36 − 8 = 28, giving o. The next two steps are identical, by 17 to k and by 7 to aiin. The pointer positions already coincide after the first move.
+
+However, this exact pair of starting settings on lines 3 and 4 precludes a common input for daiin a little earlier on both lines. The third line has six options, the fourth thirteen and none are shared. If I free the physical copies I can still require the same input for qekaiin and qokaiin.
+
+On f83r I took lines 1, 2, 3, 4 and 6. The project transcription has the whole fifth line, but this wheel variant fails on checkhy. Each line has its own initial state. Gaps mark move boundaries without a reset. Every repeated group must have the same input everywhere. Line 4 contains two chedy. Calling the start of their input 0 leaves 4,4,11 or 0,11,11,1 for qekaiin. Requiring the same input as qokaiin on the other lines leaves only 4,4,11.
+
+I have verified a specific traversal of all 46 groups. For qekaiin.chedy on line 4 and qokaiin.chedy on line 6 it uses exactly the same positions 55, 4, 11, 51, 1, 31 and rings 4, 4, 4, 3, 4, 4. The initial pointer positions in order 3, 4, 1 are now (19,44,3) and (15,18,2). Both daiin on lines 3 and 4 go through 42 and 41 with the inner rings exchanged.
+
+The control keeps the entire fourth line and the positions of chedy and qokaiin in the other four lines. It shuffles the rest within each line. I search again for common inputs without prescribing the exact six moves. This worked in 20 of 39 shuffles too. One case required combining two adjacent qotal before the search. In Latin three adjacent word pairs fit the pattern AAB CDE for this path. None allows dictionary forms for all seven repeated inputs under a single alphabet. Dropping the attested-pair requirement makes it possible. There is still no convincing translation.
+
+Public documentation and moves are in [SEAM.md](../data/results/2026-12-13_astra/2026-12-13_delta/SEAM.md) and [seam_replay_run.txt](../data/results/2026-12-13_astra/2026-12-13_delta/seam_replay_run.txt).
+
+### The fifth line and benched gallows
+
+At offset 52 this variant cannot even emit ck and kh in checkhy, including with spaces removed. I keep the exact inputs for shedy and qoteedy found on the other lines. If ckh records an empty move, the fifth line also passes. Specifically, checkhy gives position 35 on ring 3 with che, position 7 on ring 4 with both outputs empty and position 37 on ring 4 with y. This is a genuinely empty move reading blank slots 56 and 38. Unfortunately, the controls also pass when I omit ckh or read k or ch instead. This is insufficient to confirm the benched gallows hypothesis. See [seam_bench_run.txt](../data/results/2026-12-13_astra/2026-12-13_delta/seam_bench_run.txt).
+
+## Night of 14 December 2026. A moving pointer
+
+I turned the Reddit idea into a question about which of the four copies of a letter to reach for. A pointer moves alongside the wheel. The operator takes the copy nearest to it in angle. All 17 inputs remain available, but the choice of copy is now constrained. I drove the pointer with two revolving arms, advancing time by one unit per move. The experiment provides no historical evidence for an astronomical interpretation.
+
+I ignore spaces. In this reader q can occur only at the start of a move, so two q signs delimit a fragment even without spaces. I require the second q to be the first sign of the next move. What lies between them could be a word, five words or part of a word.
+
+Of 266 clocks, only the one I used to write the synthetic Latin survived. This breaks down on the manuscript. At offset 32 all 19 shuffled orders of the same steps do better at making fragments reachable. This also happens at 52, where the correct order simultaneously gives more possible starts for the fragments it can handle. A good warning about the choice of score.
+
+I then allowed arbitrary variation in speed. Of 54 fragment types occurring at least five times, 53 are reachable even without variation. Of 4,624 settings only two handle all 53 together, offset 32 and a movement of 12 or 13 per turn. The remaining qockhey fails even with complete freedom because it contains ckh. The five occurrences are on f54v.9, f99v.10, f99v.34, f106r.17 and f111r.49. ZL agrees. But 19 of 39 rotated wheels can also handle all 53 if I find their best settings too.
+
+Speed 12 looked more interesting on text without q. In 20-character pieces I exchanged the two inner quarters. The original had a net advantage of 55 cases, matched by only two control wheels after selection. I froze the rule and tried 803 further passages taken on one side of the sole q in a fragment. The original order passed 132 times and the shuffled order 109 times. Of 39 controls, 22 matched this difference.
+
+For the benched gallows hypothesis I required a genuinely empty slot on both rings being read, movement of the pointers and advancement of time. At 32/13, 125 of 254 types with one bench pass, and simply omitting it also gives 125. Sixteen pass exclusively one way and sixteen exclusively the other. In qockhey I can place the empty move anywhere after q, including after o, e or y. When I move it only to positions before the same next sign, the original placement gains 2.49 hits over the mean on the manuscript and 34.95 on synthetic Latin. The test detects this feature on the artificial cipher. I have yet to see it on the manuscript.
+
+The public account is in [2026-12-14_epicycle](../data/results/2026-12-14_epicycle/README.md), facts I463 through I465. All measurements concern the specific UNIT reader without run completion. Other ways of reading the wheel remain open.
+
+## 14 December. Why the beginning of a line matters
+
+Once speed is fixed at 12 or 13 with offset 32, two specific transitions have compulsory outputs. A jump of −1 gives dk on the outer ring and a jump of 25 gives shk. Whatever the inside contributes, the beginning stays. I have 32 occurrences of dk and 51 of shk. Even removing all gaps, allowing arbitrary pieces to be combined and excluding both edge moves leaves at least 46,750 interior pairs.
+
+I found a shortcut for searching all 17! assignments. Order the letters by positions 0, 8, 16, 7, 15 and so on, always advancing eight places around the ring. The two forced jumps then correspond to a neighbour and a next-nearest neighbour in this ordering. Once a partial alphabet exceeds the budget I prune all its possible completions. The exact position of the previous letter in the window determines whether a given occurrence really must produce dk or shk.
+
+On each of the 25 Latin reference books every key fails at both speeds, both in continuous operation and when starting every fragment at the same setting. Across the books with a shared starting position, even twice the budget is insufficient, including when I restart the clock for each book. This applies to those specific Latin texts and this construction. I chose the rare output pair after seeing the data.
+
+There is a way out. With the earlier trial key adourgnmfstblcehi, even the best pair of starts produces too many dk and shk in every book at both speeds. Three suffice. For Bacon at speed 12 the best single start gives 982 forced occurrences, two give 156, three give 40 and complete freedom gives 1. The limit is 83. The three starts here are 0, 4, 9. But the scribe chooses for each fragment with knowledge of its entire contents. A table learned from the first one to four letters fails on other books. Three positions often suffice with shuffled keys too, and four almost always do. This provides no evidence for three types of marks in the manuscript. I466 and I467 in [2026-12-14_forced](../data/results/2026-12-14_forced/README.md).
+
+I also tried the possibility that d in daiin serves two functions and ddaiin is never written. Without the Latin mapping and the previous absolute position, the entire wheel and window can rotate together without changing the output. I can test the relative index of the previous position in the seventeen-place window. On 3,598 line starts at speed 13, three settings chosen by the initial sign gain 39 cases over one common setting. All 39 come from q. The combined difference for all other signals is zero. The geometry explains it. From shared settings 15 or 16 the first move cannot emit q. At index 10 it can. If I treat q exclusively as a setup mark at those same indices and omit it from the content, the gain turns into a loss of 22. Shuffling marks with the same two following signs gives 20 of 99 trials at least as good as the original lines. On synthetic Latin where the marks actually work, this happens in zero of 99. I468 in [2026-12-14_entry](../data/results/2026-12-14_entry/README.md).
+
+### 14 December. Repetition on f108 and f111
+
+I can temporarily discard spaces altogether. In UNIT mode without run completion, q can occur only at the beginning of a move. After qokeedyq I therefore know that the first qokeedy ended at a move boundary. Whether it is a whole word remains open. I call qokeedy A, qokedy B and qokeey C. The pairs AAq, BBq and CCq occur ten times, six times and once in the continuous transcription. If each copy must have the same input, a constant-speed window of seventeen spokes cannot produce AAq or CCq anywhere in the 68 × 68 table. Allowing different inputs admits both along with BBq at twenty settings. The first major assumption is identical input for identical output.
+
+On f108v.40 we have AAA qotey CC and on the other face of the folio, f108r.6, we have CCA. With offset 32 and a joint reading exactly six pairs remain. In all six, A begins with two identical letters. The second must stay on the very same spoke. Jumping to the opposite copy is impossible here. That is a useful answer to the doubling question, with a caveat. At 15 a completely different pair survives without an initial double.
+
+Here is why I would keep alternatives to 32. Take just AAAq and CCq from f108, allow all copies and even separate alphabet rotations for A and C. Only offsets 15, 32, 52 survive the entire table. On f111r.29 the ending keeochralar precedes Aq. This eliminates all four options for A at 15. Removing the very first k restores three. On f111v.30 there is C qetain. This eliminates 32 and 52. At 32, qet passes and the next unit ain fails. Both transcriptions have qetain. If it read qotain, 32 and 52 would pass this weaker test. But f77v.42 has an independent C qokal lchedy that eliminates 32 even without counting i strokes in ain. I leave the transcription intact. Two offsets chosen according to the last inner ring used rescue 23 pairs even after joining the two sides of f108.
+
+I gradually added B, the other pairs and contexts up to twelve characters long. The most attractive Latin candidate was omnia omnes omnis. The common key would then require o?mis for qotey on f108v.40 and no word in our dictionary fits. Of all 3,631 assignments including machine settings, six extend to seven more q forms, giving 352 ten-word solutions. Each fails at least five times on 42 further sites. All also fail on repeated qotedy on f77r.31 and f77v.6. Removing the Latin dictionary constraint still leaves 38 possibilities for A, B, C with some common completion of the other inputs. Each example starts afresh. Sites overlap and some were already visible during context filtering. I469 through I471 in [2026-12-14_echo](../data/results/2026-12-14_echo/README.md).
+
+### 14 December. What survives joining the pairs?
+
+I continued with those 38 possibilities. Whenever a line contains multiple closed q intervals I read from the first to the last, including everything between them, in one continuous pass. Of 67 sites, two are structurally impossible. On f103r.37 we have qokeodair and on f108r.31 qoiedy. After merging ain, aiin and aiiin into one unit, the only visible i in the table remains in the tail of the outer ring, from which I read only the head. All 38 starting solutions still pass at the other 65 sites. The number of complete tables of ten fixed inputs falls from 42,337,339 to 33,945,054. This illustrates how much freedom the reader allows.
+
+I returned to the possibility that a move might represent no letter. For each of the ten forms I keep the entire prescribed movement but leave one position out of the Latin word. I require each word to occur at least five times in our folded Latin dictionary. Simply merging doubles is insufficient. Ignoring the first move leaves 20 of 38 starting solutions, ignoring the second leaves 16. Nothing survives near the end. Adding six more forms at seven sites and checking eight pairs at ten sites leaves one possibility for A, B, C with the second move omitted at offsets 13 and 32.
+
+This gives 280 tables, 108 distinct sets of words and just three partial keys agreeing on fourteen letters. The order is fsaoec.dl.mi.tgnu, with the dots standing for b, h, r in unknown order. I record it as an example of how even such a tight result may arise from a dictionary search. For qokeedy I get ameno, for qokedy eo, for qokeey flato and for qotedy flano. The dictionary includes corrupt forms too. One step further, f112r.11 has qoteey qeol qokeey. For the middle form every table requires ans. Our dictionary has it once, below the chosen threshold.
+
+A much better objection is qoty. On f58v.32 we have qoty qokar qokey. I keep only the first q of the following qokey to secure a clean move boundary. Given the five options for qokar, this allows 18 inputs for qoty. On f79r.9 we have qolchey qoty qokal, which allows 27. The intersection is empty even after dropping every requirement on the Latin meaning of qoty. There are two similar conflicts with f58v.32 on f80v.24 and f82r.29. An independent second implementation enumerated absolute positions directly and verified that the sets agree. The whole family of solutions fails if qoty is always the same word. Whether it is remains open. Reading each pair separately, the key scores 54 of 59 hits. Eight of 99 permutations of those fourteen letters do at least as well. Details in I472 through I474 in [2026-12-14_join](../data/results/2026-12-14_join/README.md).
+
+### What exactly does qoty rule out?
+
+Finally I freed the neighbours previously selected through the Latin dictionary. I went back to just the 38 starting solutions for the original ten forms. This drops one of the five sites because the adjacent qokey belongs to the six added later. For the four remaining sites at (13,32) all 28 of 28 starting solutions pass, giving 14,691,174 distinct tables of eleven inputs. At (19,32) none of ten passes. In that case qoty beside qotedy on f82r.29 must be one of 27 options, none of which works on f58v.32 before qokar or f80r.35 before qokain. This holds even without a dictionary search. Leaving the neighbouring inputs entirely unspecified restores both settings. After removing overall alphabet rotation, 202 distinct inputs for qoty remain at (13,32) and 71 at (19,32). The conflict comes from combining earlier constraints with a common reading across sites. The wheel alone does not force it.
+
+I475 in [2026-12-14_loose](../data/results/2026-12-14_loose/README.md). One way to continue would be to distinguish two possibilities for qoty directly from its left and right neighbours and require the resulting rule to hold for other forms too. Without such a constraint it is just another free switch.
+
+### Morning of 14 December. Back to the second move
+
+The problem with qoty was more than one extra letter. Dropping any one letter independently at each of the five sites still leaves no common input. But subtracting the first input position modulo 17 from the entire sequence leaves exactly one sequence, (0, 9, 16). On f58v.32 it must start at 4, on f79r.9 at 0 and on f80v.24 in continuous reading at 2. Two settings cannot explain this. Neither can rotating by the same amount after each q, which the double qotedy already rules out if we keep the existing inputs.
+
+All five sites do allow the same movement through outer slots 52, 28, 26, reading ring 4 each time. I get q | ot | y. This is deceptive. With eight characters of context it is the only option that passes all 61 readable sites out of a further 84. The same sole winner appears in 871 of 999 shuffles of the right context, even when I substitute qoty for qoky. That led me to a better question. Can I write qoty in place of qoky while keeping the input fixed?
+
+Yes. Two lines suffice to show it. The offsets are 13 and 32. Inner ring 3 starts at 28, ring 4 at zero, and ring 4 moved last. Positions start at zero.
+
+    spoke     16  16  62  33
+    ring       4   4   3   3     q o k y
+    ring       4   3   3   3     q o t y
+
+The final y needs no adjustment. After the third move both paths are already in exactly the same state (62, 16), with ring 3 last. The input spoke really does repeat. Both choices give o. In one case ring 4 stays in place and in the other ring 3 moves to join it. At the next spoke ring 3 then gives k or t. In a reading where every input represents a letter, the second 16 counts normally. I need make no prior decision about omission.
+
+On f104v.4 I can replay the entire fragment including the exact number of i strokes. At four distinct sites I can choose the ring in this way, giving 16 different outputs with the same input sequence and final state. One of them is the text on the parchment. On f82v.8 the same works after merging ain and aiin. This proves a specific ambiguity in the model. I still have no evidence that the scribe used it. In literal mode the reader has a path for only 834 of 2,382 fragments, so the successful examples are quite selective. All 16 variants for both fragments appear directly in [qoty_batch_run.txt](../data/results/2026-12-14_qoty/qoty_batch_run.txt). I476 through I478.
+
+On f53v.7 we have qotea dchy, the only site out of 4,194 where general reachability of the whole fragment in compact mode distinguishes k from t. It favours k against both transcriptions. I checked the scan and see no reason to correct it.
+
+### 14 December. Can context predict the choice of ring?
+
+I479, [2026-12-14_following](../data/results/2026-12-14_following/README.md). On f2r.9 there is `qokey ykody`. I turn it into `qo_ey ykody`, skip the whole first group and see k. On f4r.5 there is `qotchy dy tydy`. I turn it into `qo_chy dy tydy` and see t. I always mask every other k and t immediately after qo too. I stop at the edge of the reliable fragment. On f104v.4, for instance, the hidden letters cannot give each other away. On f3v.13 there is `qokchy yty` and on f9r.7 `qotol chyky`. Both opposite combinations exist too.
+
+Before the next visible k, qot occurs in 281 of 1,582 cases (17.8%), and before t in 386 of 1,096 (35.2%). I independently recomputed these four counts directly from groups without the reader or merging i counts. They agree. Even before a later t, qok is still more common.
+
+On odd folios I learn how often each hand writes qot before either sign. On even folios I compare this to a baseline using the hand alone. Then I reverse the split. Better probability estimates gain 42.324 bits on even folios and 33.343 on odd ones. In 999 trials shuffling target k/t within each page I never see a total this high. The same holds for shuffling within hand, folio parity and the three characters immediately after the target. Keeping only the first eligible case on each line still improves both halves. This is exploratory. I chose among several options.
+
+What about the 935 sites that allow both the exact switch from I477 and this test across a gap? On even folios the gain is +6.955 bits, on odd ones −3.590. The within-page shuffle matches or exceeds the total 497 times out of 999, the second shuffle 32 times. With one case per line the overall gain is slightly negative. If I artificially copy the following sign at the same sites with a 20% error rate, both halves detect it clearly. This rule therefore gives me no reliable way to decide which ring to use for o. A local tendency to repeat similar forms remains possible. The association cannot tell me which came first.
+
+A caution about the strength of the control. Artificial copying with a one-in-five error rate gives 0.226 bits per site. The broader sample shows only 0.028. The artificial effect is eight times stronger. I479 leaves open how reliably I could detect an effect as weak as that in the full sample on the smaller subset.
+
+### 14 December. Why the odd folios failed
+
+I480, [2026-12-14_strength](../data/results/2026-12-14_strength/README.md). At the 935 sites from I479 I kept the counts of qok and qot on each page and all later visible signs. I vary only which sites receive qot. For every pairing of qot with a later t I multiply the weight of the allocation by the same number. A value of one gives a simple shuffle. The estimated odds ratio is 2.164 in the broader sample and 1.664 at the switch sites. The samples overlap.
+
+For the sum of the gains on both halves I chose in advance the 95th percentile of an independent set of 20,000 simple within-page shuffles. The threshold was 11.141 bits. In a second set of random trials 986 of 20,000 pass, at 1.664 the count is 14,384 and at 2.164 it is 18,906. A result as weak as the manuscript's 3.364 bits or weaker occurs only 153 times at 2.164. This applies only to a model where the same odds ratio holds on every page and pages are generated independently. I did not simultaneously run the second test shuffling by three characters.
+
+I then looked at who loses. On even folios hand 3 writes t after qo before a later k in 19 of 131 cases and before t in 38 of 101. On odd folios it is 22 of 101 and 16 of 73, practically the same proportion. When predicting odd folios from even ones, hand 3 alone loses 7.035 bits. Hands 1 and 2 gain in both directions. In a further check fixing the total number of t pairs too (116), only 34 of 1,460 such trials were as weak or weaker. Even with the same totals the distribution of individual pairs matters considerably. In a closer look at hand 3 I would separate quires and pages from the identity of the scribe. This still gives no key to choosing the ring.

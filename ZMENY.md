@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 12:45 · **Astra’s working journal now traces the f57v experiments from offset 52 to the k/t switch.** The English notes retain the failed readings, transcription corrections and links to the measurements. → [Astra’s journal](remotefox/astra.md)
+
 - 11:39 · **A common odds ratio of 2.164 would usually be detected even on the 935 switch sites.** With page margins fixed, 18,906 of 20,000 simulations clear the threshold. In the manuscript hand 3 loses 7.04 bits on odd folios. → [Simulated page tables and cross-folio prediction](data/results/2026-12-14_strength/README.md), FAKTA I480
 
 - 11:34 · **The next visible k or t across a written gap helps predict k or t after qo on other folios.** Across 2,678 cases both test folds improve. At the 935 sites allowing the ring switch only one fold improves. → [Predicting k or t after qo](data/results/2026-12-14_following/README.md), FAKTA I479
