@@ -1,0 +1,22 @@
+maximal chains 52 whole edges 132 runs 50 lengths [(1, 25), (2, 9), (3, 5), (4, 2), (5, 4), (6, 5), (7, 1), (9, 1)]
+longest [(9, 'f70v1.12.1', 55, 66), (7, 'f111r.17.1', 33, 46), (6, 'f95v2.5.1', 1, 9), (6, 'f8r.18.2', 8, 17)]
+advances 11 11 6 36 56 8 36 41 11 11 residues 0 11 5 11 13 1 9 11 1 12 6 ABCBDEFBEGH
+advances 11 11 6 36 56 8 36 57 11 11 residues 0 11 5 11 13 1 9 11 0 11 5 ABCBDEFBABC
+branch 0 expected windows after within-book shuffling 111.80023
+positive whole-run tests 10
+30 49 left and right signatures 16 1 project 80 shuffle 66 agreements 266
+30 51 left and right signatures 16 9 project 41 shuffle 27 agreements 266
+30 54 left and right signatures 16 67 project 8 shuffle 2 agreements 266
+30 55 left and right signatures 16 67 project 2 shuffle 1 agreements 266
+27 51 left and right signatures 548 9 project 4 shuffle 4 agreements 266
+27 54 left and right signatures 548 67 project 0 shuffle 0 agreements 266
+24 55 left and right signatures 1378 67 project 0 shuffle 0 agreements 266
+branch 1 expected windows after within-book shuffling 2.72225
+positive whole-run tests 10
+30 49 left and right signatures 16 1 project 5 shuffle 2 agreements 13
+30 51 left and right signatures 16 10 project 1 shuffle 2 agreements 13
+30 54 left and right signatures 16 94 project 1 shuffle 0 agreements 13
+30 55 left and right signatures 16 94 project 1 shuffle 0 agreements 13
+27 51 left and right signatures 548 10 project 0 shuffle 0 agreements 13
+27 54 left and right signatures 548 94 project 0 shuffle 0 agreements 13
+24 55 left and right signatures 1378 94 project 0 shuffle 0 agreements 13

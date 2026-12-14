@@ -1,0 +1,41 @@
+runs, loci, pages, raw 5886 4713 225 166239
+admitted runs, loci, pages, raw 2951 2496 224 59975
+length 1 9 admitted of 1039 1295
+length 10 29 admitted of 1191 2131
+length 30 99 admitted of 716 2433
+length 100 99999 admitted of 5 27
+internal positions 57024
+full mandatory 14815 optional 32216 inside only 9993
+unique state, delta, advance, edge 185 932 924 132
+false singleton states if crossing ignored 254
+mandatory by state count 1,2,3-5,6-10,11-25,26-68,69-136 185 154 446 868 3226 5287 4649
+six each side mandatory 14026 optional 33068 inside only 9930
+unique state, delta, advance, edge 99 753 752 66
+false singleton states if crossing ignored 173
+mandatory by state count 1,2,3-5,6-10,11-25,26-68,69-136 99 72 229 549 2978 4982 5117
+new in full, cut state delta 789 86 179
+runs with a forced state or delta 530 top states [(79, 24), (16, 24), (130, 15), (32, 9), (115, 6), (42, 5), (45, 5), (116, 5), (110, 4), (55, 4)]
+forced deltas [(0, 6), (1, 17), (2, 33), (3, 26), (4, 18), (5, 124), (6, 9), (7, 77), (8, 12), (9, 25), (10, 11), (11, 531), (12, 8), (13, 12), (14, 1), (15, 2), (16, 20)]
+candidate panel f39r.11.1 f18r.3.2 f69r.13.1 f76v.23.2 f40v.13.1 f80v.40.2 f108v.53.1 f69v.2.1 f37r.9.1 f43v.2.2 f90v2.8.1 f104r.9.1 f54r.7.1 f106r.3.1 f68v3.3.1 f76r.38.1
+f108v.40.1 text daiinsheealqokeedyqokeedyqokeedyqoteyqokeeyqokeeyotedyqotaiin
+internal positions 60
+full mandatory 21 optional 32 inside only 7
+unique state, delta, advance, edge 0 1 1 0
+false singleton states if crossing ignored 1
+mandatory by state count 1,2,3-5,6-10,11-25,26-68,69-136 0 1 0 0 3 7 10
+six each side mandatory 18 optional 35 inside only 7
+unique state, delta, advance, edge 0 1 1 0
+false singleton states if crossing ignored 1
+mandatory by state count 1,2,3-5,6-10,11-25,26-68,69-136 0 1 0 0 1 8 8
+new in full, cut state delta 3 0 0
+planted walks 100 actual internal cuts retained 3100
+internal positions 8514
+full mandatory 1018 optional 6375 inside only 1121
+unique state, delta, advance, edge 1 11 11 0
+false singleton states if crossing ignored 90
+mandatory by state count 1,2,3-5,6-10,11-25,26-68,69-136 1 5 5 10 88 257 652
+six each side mandatory 990 optional 6403 inside only 1121
+unique state, delta, advance, edge 1 10 10 0
+false singleton states if crossing ignored 85
+mandatory by state count 1,2,3-5,6-10,11-25,26-68,69-136 1 5 5 6 85 211 677
+new in full, cut state delta 28 0 1
