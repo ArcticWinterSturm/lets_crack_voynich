@@ -5806,8 +5806,8 @@ kontrola = "`class_forecast.py`, `repeat.py`. Count all legal two-move paths equ
 
 [[fakt]]
 kod = "I484"
-stav = "⚠"
+stav = "✖"
 sekce = "I"
-fakt = "[A fixed Latin input with learned copy and ring priorities fails the planned transfer test on the manuscript. The planted control passes (no under these choices)](../data/results/2026-12-14_clear/README.md)."
+fakt = "[A fixed Latin input with learned copy and ring priorities fails the planned transfer test on the manuscript. The planted control passes (no)](../data/results/2026-12-14_clear/README.md)."
 cisla = "`replay_run.txt`. On even and odd test folios the drawn wheel scores 2.355013138 and 2.3069501 bits per pair, matched or beaten by 31 and 9 of 39 redeals. Shuffled and refitted Latin gives 2.328585922 and 2.332541029. With a planted policy the corresponding counts are 1 and 0 of 39, and ordered Latin wins both folds. `core_replay_run.txt`. Exploratory masking gives 7 and 1 of 39 on the manuscript and 13 and 0 of 39 on the plant. On the masked manuscript ordered Latin gives 2.180638379 and 2.171960838 against shuffled 2.204597783 and 2.192581687."
 kontrola = "`plain.py`, `search.cpp`, `replay.py`. Use fixed Latin17 order, one letter per move and the I477 reader. Learn priorities on one folio parity and score on the other with new Latin text. Refit on shuffled letters and within-ring length-matched redeals. Require at most one equal or better redeal and lower loss than shuffled on both folds. Verify selected paths with absolute pointers. Masking the e and i classes and benches was chosen after seeing the primary result. One planted policy, fixed fitting budget and no alphabet search."
