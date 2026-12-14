@@ -90,7 +90,7 @@ def main(root,modes):
                 if top:
                     k,b=next(key for key,v in near.items() if v==top)
                     print("best close",k//68,k%68,names[b%25],*a[k,b],CHECK[:top])
-        print(flush=True)
+        sys.stdout.flush()
 
 
 if __name__=="__main__":
