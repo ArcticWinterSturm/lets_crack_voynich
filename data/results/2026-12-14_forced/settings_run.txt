@@ -1,0 +1,61 @@
+key adourgnmfstblcehi prefix costs for 0 to 4, minimum repertoire and costs for sizes 1 to 5
+latin_aegidius_corboliensis_medicaminum 12 83 912 683 327 41 2 3 912 150 34 9 6
+latin_aegidius_corboliensis_medicaminum 13 83 928 744 355 57 9 3 928 173 39 17 9
+latin_alphita 12 83 952 785 348 75 24 3 952 158 33 11 7
+latin_alphita 13 83 956 736 376 81 27 3 956 164 40 21 12
+latin_bacon_secretum_secretorum 12 83 982 780 377 74 12 3 982 156 40 7 5
+bacon starts 12 [0] forced 982
+bacon starts 12 [0, 8] forced 156
+bacon starts 12 [0, 4, 9] forced 40
+bacon starts 12 [0, 4, 8, 12] forced 7
+bacon starts 12 [0, 2, 4, 8, 12] forced 5
+latin_bacon_secretum_secretorum 13 83 980 792 430 100 24 3 980 210 68 45 30
+bacon starts 13 [1] forced 980
+bacon starts 13 [4, 13] forced 210
+bacon starts 13 [2, 8, 13] forced 68
+bacon starts 13 [1, 3, 8, 13] forced 45
+bacon starts 13 [1, 4, 9, 13, 15] forced 30
+latin_baldo_novus_esopus 12 69 773 595 271 32 5 3 773 119 20 3 1
+latin_baldo_novus_esopus 13 69 753 590 252 36 5 3 753 109 24 7 3
+latin_bernard_gordon_de_crisi 12 83 797 611 283 53 7 3 797 112 21 5 3
+latin_bernard_gordon_de_crisi 13 83 825 638 306 70 8 3 825 139 27 16 8
+latin_carpini_historia_mongalorum 12 83 823 625 299 43 8 3 823 127 22 4 2
+latin_carpini_historia_mongalorum 13 83 833 635 293 40 6 3 833 121 13 3 0
+latin_de_bury_philobiblon 12 83 970 753 359 53 6 3 970 166 28 4 2
+latin_de_bury_philobiblon 13 83 920 746 384 63 13 3 920 161 37 19 11
+latin_de_mirabilibus_mundi 12 73 790 601 253 27 4 3 790 116 20 4 2
+latin_de_mirabilibus_mundi 13 73 770 607 255 32 5 3 770 118 26 12 6
+latin_gesta_romanorum 12 83 882 706 323 50 4 3 882 142 25 5 2
+latin_gesta_romanorum 13 83 890 747 353 53 10 3 890 148 25 10 4
+latin_herbarium_egerton747 12 83 890 679 323 44 6 3 890 125 24 2 1
+latin_herbarium_egerton747 13 83 903 736 335 56 6 3 903 139 29 12 5
+latin_kalila_et_dimna 12 83 928 725 356 70 8 3 928 159 34 9 6
+latin_kalila_et_dimna 13 83 918 753 368 75 8 3 918 173 42 21 12
+latin_kempis_imitatio_christi 12 83 841 625 285 43 8 3 841 118 14 5 1
+latin_kempis_imitatio_christi 13 83 893 653 327 50 8 3 893 146 29 15 7
+latin_legenda_aurea 12 83 884 708 334 60 6 3 884 146 26 4 2
+latin_legenda_aurea 13 83 884 683 337 62 10 3 884 138 37 12 6
+latin_libellus_de_ingenio_bonae_nativitatis 12 83 885 652 302 58 16 3 885 135 21 6 4
+latin_libellus_de_ingenio_bonae_nativitatis 13 83 840 702 311 51 8 3 840 136 17 6 2
+latin_macer_floridus 12 83 893 683 313 50 4 3 893 147 22 3 1
+latin_macer_floridus 13 83 850 651 315 57 3 3 850 126 29 11 4
+latin_michael_scot_liber_introductorius 12 83 908 711 343 65 10 3 908 134 28 5 2
+latin_michael_scot_liber_introductorius 13 83 915 721 329 68 19 3 915 152 36 15 9
+latin_oresme_de_monetis 12 82 903 724 357 64 13 3 903 157 39 10 7
+latin_oresme_de_monetis 13 82 976 773 384 81 12 3 976 165 37 18 10
+latin_petrarch_contra_medicum 12 83 877 680 312 61 7 3 877 134 22 2 1
+latin_petrarch_contra_medicum 13 83 897 686 335 53 5 3 897 136 24 11 6
+latin_platearius_practica 12 83 900 720 352 52 8 3 900 136 25 7 3
+latin_platearius_practica 13 83 914 738 356 57 13 3 914 168 27 14 5
+latin_poggio_facetiae 12 83 847 622 290 35 2 3 847 118 20 3 1
+latin_poggio_facetiae 13 83 827 660 286 41 6 3 827 125 22 11 4
+latin_septem_sapientum 12 56 585 450 172 16 1 3 585 91 18 5 4
+latin_septem_sapientum 13 56 604 464 192 26 9 3 604 102 30 19 11
+latin_torrella_imaginibus_astrologicis 12 83 862 695 321 42 6 3 862 136 26 5 1
+latin_torrella_imaginibus_astrologicis 13 83 851 699 351 73 10 3 851 133 27 13 7
+latin_trotula 12 83 887 697 360 53 10 3 887 136 23 3 1
+latin_trotula 13 83 852 672 308 54 9 3 852 134 28 14 8
+latin_vita_caroli_iv 12 83 847 692 311 41 5 3 847 126 25 5 2
+latin_vita_caroli_iv 13 83 900 700 316 56 10 3 900 141 28 13 7
+latin_viterbo_de_balneis 12 41 395 275 81 4 1 3 395 51 8 2 0
+latin_viterbo_de_balneis 13 41 419 295 85 6 1 3 419 58 7 3 1

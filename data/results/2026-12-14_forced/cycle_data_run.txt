@@ -1,0 +1,31 @@
+displacement -1 slot 35 outer head dk
+displacement 25 slot 61 outer head shk
+fragments 4989 minimum moves 56639 interior pairs at least 46750
+dk, shk, both 32 51 83 maximum per 10000 17.754011
+alphabet abcdefghilmnorstu
+latin_aegidius_corboliensis_medicaminum 191832
+latin_alphita 73964
+latin_bacon_secretum_secretorum 222841
+latin_baldo_novus_esopus 47756
+latin_bernard_gordon_de_crisi 197327
+latin_carpini_historia_mongalorum 67069
+latin_de_bury_philobiblon 97316
+latin_de_mirabilibus_mundi 50574
+latin_gesta_romanorum 82372
+latin_herbarium_egerton747 484363
+latin_kalila_et_dimna 160046
+latin_kempis_imitatio_christi 223846
+latin_legenda_aurea 132153
+latin_libellus_de_ingenio_bonae_nativitatis 78891
+latin_macer_floridus 82511
+latin_michael_scot_liber_introductorius 427207
+latin_oresme_de_monetis 56301
+latin_petrarch_contra_medicum 124161
+latin_platearius_practica 234607
+latin_poggio_facetiae 81933
+latin_septem_sapientum 39775
+latin_torrella_imaginibus_astrologicis 295275
+latin_trotula 86960
+latin_vita_caroli_iv 86351
+latin_viterbo_de_balneis 29368
+pooled 3654799 within 3008661

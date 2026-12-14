@@ -1,0 +1,96 @@
+trial 12 0 adourgnmfstblcehi 1010 11309 1907 502 131
+trial 12 0 enrshmligtcafboud 1010 15368 3503 1101 356
+trial 12 0 bocfdsihgarmeunlt 1010 17452 3779 1006 297
+trial 12 0 tmfeuoiladbnshgrc 1010 16589 3632 1235 372
+trial 12 0 uelhrtdomsigcnbfa 1010 16364 3334 1000 334
+trial 12 0 sctrhoamgiluefbnd 1010 15655 3144 904 251
+trial 12 0 blrntuesmgdcfiaoh 1010 10856 1709 408 139
+trial 12 0 nbhcldutaeifgosmr 1010 15098 3123 1052 293
+trial 12 0 anuocbtmselgifhdr 1010 13404 2423 657 174
+trial 12 0 umailhnbdfscgerot 1010 15991 3557 1162 396
+trial 12 0 mfibecrdhangtsulo 1010 16840 3844 1147 441
+trial 12 0 sgcirlftmheunbaod 1010 12911 2396 615 151
+trial 12 0 treudhniolsafcgmb 1010 15028 3240 914 276
+trial 12 0 mhaedscrfunobglit 1010 16018 3486 1123 401
+trial 12 0 crnitmubgeflhsoad 1010 17122 4047 1254 417
+trial 12 0 rncfoidthmbsuealg 1010 9242 1296 247 65
+trial 12 0 ghtbcfsnoealrdumi 1010 12651 2220 544 184
+trial 12 0 grndetbsflhmcaiuo 1010 16050 3485 1134 399
+trial 12 0 iosmhbrclfategndu 1010 12558 2361 614 163
+trial 12 0 lcdogbmnrafuieths 1010 10261 1544 370 87
+summary 12 0 1 cap 1010 fitted 11309 min median max 9242 15368 17452 at most fitted cost 3 pass 0 of 19
+summary 12 0 2 cap 1010 fitted 1907 min median max 1296 3240 4047 at most fitted cost 3 pass 0 of 19
+summary 12 0 3 cap 1010 fitted 502 min median max 247 1000 1254 at most fitted cost 3 pass 11 of 19
+summary 12 0 4 cap 1010 fitted 131 min median max 65 293 441 at most fitted cost 2 pass 19 of 19
+trial 12 1 adourgnmfstblcehi 972 10472 1701 394 100
+trial 12 1 enrshmligtcafboud 972 14946 3529 1058 360
+trial 12 1 bocfdsihgarmeunlt 972 16944 3748 1066 340
+trial 12 1 tmfeuoiladbnshgrc 972 15791 3345 1069 309
+trial 12 1 uelhrtdomsigcnbfa 972 15522 3198 917 305
+trial 12 1 sctrhoamgiluefbnd 972 14781 3144 924 250
+trial 12 1 blrntuesmgdcfiaoh 972 10272 1649 413 123
+trial 12 1 nbhcldutaeifgosmr 972 14669 2942 950 305
+trial 12 1 anuocbtmselgifhdr 972 12925 2275 632 168
+trial 12 1 umailhnbdfscgerot 972 15052 3281 1100 403
+trial 12 1 mfibecrdhangtsulo 972 16400 3818 1171 418
+trial 12 1 sgcirlftmheunbaod 972 12460 2266 580 139
+trial 12 1 treudhniolsafcgmb 972 14795 3169 928 296
+trial 12 1 mhaedscrfunobglit 972 16099 3631 1160 404
+trial 12 1 crnitmubgeflhsoad 972 16665 4036 1278 425
+trial 12 1 rncfoidthmbsuealg 972 8816 1247 219 46
+trial 12 1 ghtbcfsnoealrdumi 972 11956 2072 536 140
+trial 12 1 grndetbsflhmcaiuo 972 14674 3176 1000 367
+trial 12 1 iosmhbrclfategndu 972 11820 2031 546 145
+trial 12 1 lcdogbmnrafuieths 972 9773 1479 305 67
+summary 12 1 1 cap 972 fitted 10472 min median max 8816 14781 16944 at most fitted cost 3 pass 0 of 19
+summary 12 1 2 cap 972 fitted 1701 min median max 1247 3169 4036 at most fitted cost 3 pass 0 of 19
+summary 12 1 3 cap 972 fitted 394 min median max 219 928 1278 at most fitted cost 2 pass 11 of 19
+summary 12 1 4 cap 972 fitted 100 min median max 46 305 425 at most fitted cost 2 pass 19 of 19
+trial 13 0 adourgnmfstblcehi 1010 11037 2060 532 290
+trial 13 0 enrshmligtcafboud 1010 16460 3854 1210 712
+trial 13 0 bocfdsihgarmeunlt 1010 17520 3860 1150 595
+trial 13 0 tmfeuoiladbnshgrc 1010 18188 4242 1349 783
+trial 13 0 uelhrtdomsigcnbfa 1010 16963 3971 1204 704
+trial 13 0 sctrhoamgiluefbnd 1010 15988 3941 1186 676
+trial 13 0 blrntuesmgdcfiaoh 1010 10818 1912 643 351
+trial 13 0 nbhcldutaeifgosmr 1010 15303 3620 1236 809
+trial 13 0 anuocbtmselgifhdr 1010 12786 2469 830 396
+trial 13 0 umailhnbdfscgerot 1010 15627 3773 1131 624
+trial 13 0 mfibecrdhangtsulo 1010 17860 4599 1513 882
+trial 13 0 sgcirlftmheunbaod 1010 13053 2534 613 329
+trial 13 0 treudhniolsafcgmb 1010 14546 3195 857 427
+trial 13 0 mhaedscrfunobglit 1010 16559 3943 1309 789
+trial 13 0 crnitmubgeflhsoad 1010 18107 4437 1411 775
+trial 13 0 rncfoidthmbsuealg 1010 8571 1138 161 68
+trial 13 0 ghtbcfsnoealrdumi 1010 12873 2649 640 356
+trial 13 0 grndetbsflhmcaiuo 1010 16589 4350 1614 1020
+trial 13 0 iosmhbrclfategndu 1010 12117 2404 583 267
+trial 13 0 lcdogbmnrafuieths 1010 10029 1629 340 176
+summary 13 0 1 cap 1010 fitted 11037 min median max 8571 15627 18188 at most fitted cost 3 pass 0 of 19
+summary 13 0 2 cap 1010 fitted 2060 min median max 1138 3773 4599 at most fitted cost 3 pass 0 of 19
+summary 13 0 3 cap 1010 fitted 532 min median max 161 1150 1614 at most fitted cost 2 pass 8 of 19
+summary 13 0 4 cap 1010 fitted 290 min median max 68 624 1020 at most fitted cost 3 pass 18 of 19
+trial 13 1 adourgnmfstblcehi 972 10443 1825 395 218
+trial 13 1 enrshmligtcafboud 972 16235 3833 1197 717
+trial 13 1 bocfdsihgarmeunlt 972 17252 3902 1172 612
+trial 13 1 tmfeuoiladbnshgrc 972 16916 3779 1217 665
+trial 13 1 uelhrtdomsigcnbfa 972 16061 3852 1165 675
+trial 13 1 sctrhoamgiluefbnd 972 15198 3745 1146 662
+trial 13 1 blrntuesmgdcfiaoh 972 10385 1864 568 338
+trial 13 1 nbhcldutaeifgosmr 972 14615 3440 1152 682
+trial 13 1 anuocbtmselgifhdr 972 12233 2350 654 350
+trial 13 1 umailhnbdfscgerot 972 14842 3452 1062 576
+trial 13 1 mfibecrdhangtsulo 972 17308 4437 1446 851
+trial 13 1 sgcirlftmheunbaod 972 12367 2520 600 312
+trial 13 1 treudhniolsafcgmb 972 14163 3087 852 442
+trial 13 1 mhaedscrfunobglit 972 16549 3874 1194 678
+trial 13 1 crnitmubgeflhsoad 972 17502 4276 1298 673
+trial 13 1 rncfoidthmbsuealg 972 8140 1072 162 61
+trial 13 1 ghtbcfsnoealrdumi 972 11978 2507 613 365
+trial 13 1 grndetbsflhmcaiuo 972 14941 3674 1294 756
+trial 13 1 iosmhbrclfategndu 972 11156 2129 518 250
+trial 13 1 lcdogbmnrafuieths 972 9674 1550 324 180
+summary 13 1 1 cap 972 fitted 10443 min median max 8140 14842 17502 at most fitted cost 3 pass 0 of 19
+summary 13 1 2 cap 972 fitted 1825 min median max 1072 3452 4437 at most fitted cost 2 pass 0 of 19
+summary 13 1 3 cap 972 fitted 395 min median max 162 1146 1446 at most fitted cost 2 pass 8 of 19
+summary 13 1 4 cap 972 fitted 218 min median max 61 612 851 at most fitted cost 2 pass 19 of 19

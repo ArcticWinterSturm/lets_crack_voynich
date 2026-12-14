@@ -1,0 +1,9 @@
+zero-cost directed graph recovered up to rotation at both speeds
+perturbed graph speed 12 cap 0 passing phases 13
+perturbed graph speed 13 cap 0 passing phases 12
+perturbed graph speed 12 cap 1 passing phases 17
+perturbed graph speed 13 cap 1 passing phases 17
+perturbation detected at zero phase-averaged cost
+absolute-copy comparisons 12 4913
+absolute-copy comparisons 13 4913
+subset comparisons 131071

@@ -1,0 +1,40 @@
+speed 12 test fold 0 pairs 569177 cap 1010 adaptive 4
+repertoire [12] test adaptive 11309
+repertoire [3, 12] test adaptive 1907
+repertoire [3, 11, 15] test adaptive 502
+repertoire [3, 7, 11, 15] test adaptive 131
+prefix 0 test cost 11309 unseen fragments 0
+prefix 1 test cost 9686 unseen fragments 0
+prefix 2 test cost 8590 unseen fragments 9
+prefix 3 test cost 8011 unseen fragments 336
+prefix 4 test cost 8112 unseen fragments 6546
+speed 12 test fold 1 pairs 547886 cap 972 adaptive 5
+repertoire [12] test adaptive 10472
+repertoire [2, 11] test adaptive 1701
+repertoire [0, 5, 12] test adaptive 394
+repertoire [0, 4, 8, 12] test adaptive 100
+prefix 0 test cost 10472 unseen fragments 0
+prefix 1 test cost 9208 unseen fragments 0
+prefix 2 test cost 8127 unseen fragments 5
+prefix 3 test cost 7673 unseen fragments 410
+prefix 4 test cost 7494 unseen fragments 6371
+speed 13 test fold 0 pairs 569177 cap 1010 adaptive 27
+repertoire [1] test adaptive 11037
+repertoire [1, 11] test adaptive 2060
+repertoire [0, 5, 11] test adaptive 532
+repertoire [1, 5, 10, 15] test adaptive 290
+prefix 0 test cost 11037 unseen fragments 0
+prefix 1 test cost 10189 unseen fragments 0
+prefix 2 test cost 9010 unseen fragments 9
+prefix 3 test cost 8399 unseen fragments 336
+prefix 4 test cost 8161 unseen fragments 6546
+speed 13 test fold 1 pairs 547886 cap 972 adaptive 17
+repertoire [1] test adaptive 10443
+repertoire [1, 9] test adaptive 1825
+repertoire [1, 6, 11] test adaptive 395
+repertoire [1, 6, 10, 13] test adaptive 218
+prefix 0 test cost 10443 unseen fragments 0
+prefix 1 test cost 9381 unseen fragments 0
+prefix 2 test cost 8366 unseen fragments 5
+prefix 3 test cost 7692 unseen fragments 410
+prefix 4 test cost 7728 unseen fragments 6371

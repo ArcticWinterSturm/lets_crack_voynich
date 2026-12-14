@@ -1,0 +1,27 @@
+proxy lengths 4989 56639 key adourgnmfstblcehi
+book fragments pairs cap then independent, common, zero for speeds 12 and 13
+latin_aegidius_corboliensis_medicaminum 4989 46750 83 0 912 1006 2 928 993
+latin_alphita 4989 46750 83 2 952 1006 1 956 1001
+latin_bacon_secretum_secretorum 4989 46750 83 1 982 982 7 980 1029
+latin_baldo_novus_esopus 4441 38947 69 1 773 790 0 753 767
+latin_bernard_gordon_de_crisi 4989 46750 83 2 797 814 0 825 884
+latin_carpini_historia_mongalorum 4989 46750 83 0 823 898 0 833 835
+latin_de_bury_philobiblon 4989 46750 83 0 970 1040 3 920 964
+latin_de_mirabilibus_mundi 4609 41439 73 1 790 810 1 770 774
+latin_gesta_romanorum 4989 46750 83 0 882 963 0 890 924
+latin_herbarium_egerton747 4989 46750 83 0 890 969 1 903 923
+latin_kalila_et_dimna 4989 46750 83 1 928 967 4 918 966
+latin_kempis_imitatio_christi 4989 46750 83 0 841 863 1 893 911
+latin_legenda_aurea 4989 46750 83 0 884 926 0 884 920
+latin_libellus_de_ingenio_bonae_nativitatis 4989 46750 83 1 885 893 0 840 879
+latin_macer_floridus 4989 46750 83 0 893 918 0 850 898
+latin_michael_scot_liber_introductorius 4989 46750 83 0 908 932 3 915 947
+latin_oresme_de_monetis 4966 46440 82 0 903 994 2 976 992
+latin_petrarch_contra_medicum 4989 46750 83 0 877 884 2 897 916
+latin_platearius_practica 4989 46750 83 0 900 920 3 914 952
+latin_poggio_facetiae 4989 46750 83 0 847 860 1 827 860
+latin_septem_sapientum 3952 31953 56 0 585 628 4 604 643
+latin_torrella_imaginibus_astrologicis 4989 46750 83 0 862 868 3 851 962
+latin_trotula 4989 46750 83 0 887 933 1 852 885
+latin_vita_caroli_iv 4989 46750 83 0 847 895 4 900 915
+latin_viterbo_de_balneis 3073 23284 41 0 395 442 1 419 438
