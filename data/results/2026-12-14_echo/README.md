@@ -20,9 +20,9 @@ data_v_gitu = true
 vyplneno = "14 Dec 2026"
 ```
 
-**Result** The two sides of f108 leave a striking prediction at offset 32. If each recurring block has a fixed input, the first two letters of the input for `qokeedy` must coincide and the second must stay on the same spoke. A short passage on f111v rules out even that reading at 32. Another passage on f111r closes the remaining common-offset alternative. Separate offsets for the two inner rings survive. Assigning a single Latin reference word to each of ten spellings then fails on additional pairs.
+**Result** The two sides of f108 jointly constrain the input at offset 32. If each recurring block has a fixed input, the first two letters of the input for `qokeedy` must coincide and the second must stay on the same spoke. A short passage on f111v rules out even that reading at 32. Another passage on f111r closes the remaining common-offset alternative. Separate offsets for the two inner rings survive. Assigning a single Latin reference word to each of ten spellings then fails on additional pairs.
 
-**Limits** This is an exploratory falsification of specific rules. Identical spellings may represent different inputs. Cuts, transcriptions, resets and the choice of alphabet all matter. The local windows overlap, and longer contexts can remove difficult examples from the denominator. The test does not recover plaintext or establish that a wheel was used.
+**Limits** This is an exploratory falsification of specific rules. We chose the three frequent spellings and the four short excerpts after inspecting the data. Identical spellings may represent different inputs. Cuts, transcriptions, resets and the choice of alphabet all matter. The local windows overlap, and longer contexts can remove difficult examples from the denominator. The test does not recover plaintext or establish that a wheel was used.
 
 ## Reading conventions
 
@@ -76,7 +76,7 @@ Context may begin or end inside an emission. The repeated blocks must be exact. 
 | 32 | 7 | 3 | 6 | 0 |
 | 52 | 1 | 1 | 1 | 0 |
 
-All four excerpts are individually writable at each of these offsets when inputs can change across excerpts. At 15 removing just the first k restores three As. At 32 all three Cs allow `qet` but none allows `qetN`. At 52 even `qe` fails after the fixed C. A hypothetical change from `qetain` to `qotain` restores 32 and 52 in this relaxed test. We retain the recorded spelling. The alternate context `C qokallched` on f77v.42 excludes 32 without an n unit.
+All four excerpts are individually writable at each of these offsets when inputs can change across excerpts. At 15 removing just the first k restores three As. At 32 all three Cs allow `qet` but none allows `qetN`. At 52 even `qe` fails after the fixed C. A hypothetical change from `qetain` to `qotain` restores 32 and 52 in this relaxed test. We retain the recorded spelling. The alternate context `C qokallched` on f77v.42 excludes 32 without an n unit under UNIT.
 
 Now keep the relative input positions of A and C fixed across `C C A` and `A A A qotey C C` on f108, allowing the last move to extend past the excerpt. Only 15 and 32 survive, with one and six joint assignments. At 32 all six use A = (0,0,8,2,13,1) or (0,0,8,2,13,11,1) with C starting at zero. Of 72 displacement sequences for `AAAq` at 32, 36 repeat the first letter immediately. Every one uses displacement zero there. This is a local consequence of linking the two sides at 32. The solution at 15 begins differently.
 
@@ -108,7 +108,7 @@ The first two extensions together admit 364 base mappings and 3,014 extensions. 
 
 Four failures are shared by all solutions. These are `qoteedy qoteedy q` at f77r.17, `qotedy qotedy q` at f77r.31 and f77v.6, and `qolchey qotedy q` at f77r.41. See [the full list](latin_pairs_run.txt). Requiring adjacent written groups instead gives 44 pairs at 177 sites and again no complete solution.
 
-[Independent replay](verify_echo_run.txt) in absolute coordinates passes all 3,168 fitted checks and reproduces the failure histogram. [Dropping the dictionary](latin_free_run.txt) while keeping fixed input strings for all ten spellings leaves 120 of 134 base candidates extendible across the seven fitting excerpts. Of these, 38 admit a simultaneous choice across the additional 42 sites. The control counts base candidates, while the dictionary trial counts complete extensions. These are local feasibility checks with fresh starts. The 42 sites test new combinations after freezing the words. They are dependent and may overlap the earlier context screen.
+[Independent replay](verify_echo_run.txt) in absolute coordinates passes all 3,168 fitted checks and reproduces the failure histogram. This checks implementation agreement on nine fitted excerpts per solution. There is no planted control for the ten-word search. [Dropping the dictionary](latin_free_run.txt) while keeping fixed input strings for all ten spellings leaves 120 of 134 base candidates extendible across the seven fitting excerpts. Of the 134 bases, 38 admit a simultaneous choice across the additional 42 sites, all at (13,32) or (19,32). The control counts base candidates, while the dictionary trial counts complete extensions. These are local feasibility checks with fresh starts. The 42 sites test new combinations after freezing the words. They are dependent and may overlap the earlier context screen.
 
 ## Files and reproduction
 

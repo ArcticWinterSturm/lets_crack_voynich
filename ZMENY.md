@@ -6,7 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
-- 03:56 · **Four passages on f108 and f111 exclude a common offset if each repeated q block has a fixed input.** Separate offsets allow 38 base assignments to cover 42 more sites with unrestricted input strings. All 352 ten-word Latin dictionary fits fail at least five sites. On f108 alone at offset 32, every linked reading of qokeedy begins by repeating an input on the same spoke. → [Repeating q intervals](data/results/2026-12-14_echo/README.md), FAKTA I469–I471
+- 03:56 · **Four passages on f108 and f111 exclude a common offset if each repeated q block has a fixed input.** With separate offsets, 38 of 134 base assignments admit fixed inputs for all ten spellings across 42 more sites when the vocabulary restriction is lifted. All 352 ten-word Latin dictionary fits fail at least five sites. On f108 alone at offset 32, every linked reading of qokeedy begins by repeating an input on the same spoke. → [What can repeat between two q signs on f57v?](data/results/2026-12-14_echo/README.md), FAKTA I469–I471
 
 - 03:23 · **An initial sign does not reliably predict a relative starting index in the nearest-copy model at offset 32 and speeds 12 and 13.** At speed 13 initial `q` accounts for all 39 extra hits. Keeping the fitted starts and stripping `q` as a separate instruction loses 22 instead. Matching two following glyphs, 20 of 99 shuffles reach the observed gain. The planted marker table adds 146, reached by none. → [Starting index and coalesced initials](data/results/2026-12-14_entry/README.md), FAKTA I468
 
