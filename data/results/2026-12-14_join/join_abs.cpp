@@ -12,15 +12,18 @@ struct PairSearch:Test {
         if(block==2){
             if(!ends(u,"q"))return;
             Input letters=free;
+            // A dash asks for a free neighbour. Normalize to the first
+            // letter of the target block in this case.
+            if(key.empty())rotation=(17-letters.front())%17;
             for(int& t:letters)t=(t+rotation)%17;
             result.insert(letters);
             return;
         }
         if(at==w[block].size()){
-            if(block!=known||j==key.size())go(u,a,block+1,0,0,rotation,free);
+            if(key.empty()||block!=known||j==key.size())go(u,a,block+1,0,0,rotation,free);
             return;
         }
-        if(block==known&&j==key.size())return;
+        if(block==known&&!key.empty()&&j==key.size())return;
         auto& row=graph[u];
         int c=w[block][at];
         for(int p=row.lo[c];p<row.lo[c+1];p++){
@@ -28,27 +31,27 @@ struct PairSearch:Test {
             if(w[block].compare(at,e.word.size(),e.word))continue;
             int r=rotation,t=(a+e.p)%17;
             if(block==known){
-                if(j==0)r=(key[0]-t+17)%17;
-                if((t+r)%17!=key[j])continue;
+                if(!key.empty()&&j==0)r=(key[0]-t+17)%17;
+                if(!key.empty()&&(t+r)%17!=key[j])continue;
             }else free.push_back(t);
             go(dest(e),(a+e.origin)%17,block,at+e.word.size(),j+1,r,free);
             if(block!=known)free.pop_back();
         }
     }
 };
-int main(){
+int main(int argc,char** argv){
     prepare();
     PairSearch s;
-    s.shift[0]=13;
+    s.shift[0]=argc>1?stoi(argv[1]):13;
     s.shift[1]=32;
     for(int b=0;b<68;b++){
-        s.states.push_back(b*68+13);
+        s.states.push_back(b*68+s.shift[0]);
         s.states.push_back(b*68+(b+32)%68);
     }
     string k;
     while(cin>>s.w[0]>>s.w[1]>>s.known>>k){
         s.key.clear();
-        for(char c:k)s.key.push_back(c-'A');
+        if(k!="-")for(char c:k)s.key.push_back(c-'A');
         s.result.clear();
         Input path;
         for(int u:s.states)s.go(u,0,0,0,0,-1,path);

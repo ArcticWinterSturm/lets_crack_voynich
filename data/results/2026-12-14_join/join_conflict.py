@@ -54,6 +54,7 @@ def main(path):
         )
         if y == "qoty":
             candidates[loc] = allowed
+            print("input set", loc, sorted(allowed))
     conflicts = []
     for n in range(1, len(candidates) + 1):
         for sites in combinations(candidates, n):

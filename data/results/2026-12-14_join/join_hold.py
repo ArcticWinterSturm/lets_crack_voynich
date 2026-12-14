@@ -10,8 +10,8 @@ from join_lex import reduce_key
 from joined import compact, corpus, read_graph
 
 
-def alternatives():
-    arcs = read_graph(13, 32)
+def alternatives(h=13, minimum=2):
+    arcs = read_graph(h, 32)
     rev = defaultdict(list)
     src = set(range(136))
     ends = {u for u in src if arcs[u, "q"]}
@@ -57,7 +57,7 @@ def alternatives():
                         else:
                             t = (j + d) % 17
                             dp[i + len(z)].add((v, t, k + (t,)))
-            return {k for u, j, k in dp[-1] if len(k) >= 2 and (reverse or u in ends)}
+            return {k for u, j, k in dp[-1] if len(k) >= minimum and (reverse or u in ends)}
 
         return search(left, True), search(right, False)
 
