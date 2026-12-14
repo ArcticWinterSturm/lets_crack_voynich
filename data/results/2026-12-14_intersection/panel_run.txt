@@ -1,0 +1,6 @@
+all runs 2460 pages 186 folios 96 hands [('1', 444), ('2', 839), ('3', 1002), ('4', 122), ('5', 53)]
+0 runs 1313 pages 96 folios 47 hands [('1', 202), ('2', 471), ('3', 506), ('4', 85), ('5', 49)]
+1 runs 1147 pages 90 folios 49 hands [('1', 242), ('2', 368), ('3', 496), ('4', 37), ('5', 4)]
+lengths 30 180 unchanged 1
+sha256 f375c375dfdd0dda82c4b6a4f275c965e17744e9f775460a482e8b0ef3b2fd80
+positive input latin_aegidius_corboliensis_medicaminum
