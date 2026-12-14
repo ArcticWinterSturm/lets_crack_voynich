@@ -5530,7 +5530,7 @@ stav = "✖"
 sekce = "I"
 fakt = "[Differences between adjacent projected positions fail to separate the manuscript from all three controls (no)](../data/results/2026-12-13_astra/positions/README.md). The builder assigned one position per word from the N4 anchor and three features, then read the difference in a fixed Latin17 order. The test concerns this projection on hands 1, 2 and 3."
 cisla = "Of 200 permutations per control, the numbers scoring strictly above the manuscript were 168, 6 and 38 for the seam, 132, 25 and 138 for the fragment, and 183, 6 and 167 for the anchor, in hand order. `readback_run.txt`, `check_run.txt`."
-kontrola = "Alternating held-out pages, with the key frozen across permutations. In the corresponding planted Latin tests the recovered letter fractions were 0.9132, 0.8998 and 0.9097. The plants do not preserve the manuscript seam. The separate search for a free alphabet is outside this verdict. `readback.py`."
+kontrola = "The key was fitted on alternate manuscript pages and held fixed on the other pages and their permutations. This asymmetry can favour the manuscript. The two counts of 6 in 200 for hand 2 therefore do not establish a reading. In the corresponding planted Latin tests the recovered letter fractions were 0.9132, 0.8998 and 0.9097. The plants do not preserve the manuscript seam. The separate search for a free alphabet is outside this verdict. `readback.py`."
 
 [[fakt]]
 kod = "I450"
@@ -5601,7 +5601,7 @@ kod = "I458"
 stav = "⚠"
 sekce = "I"
 fakt = "[A blind Latin17 reader recovers a planted key, but agreement across manuscript halves also occurs after shuffling (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/LETTERS.md). The builder treated displacement modulo 17 as the input and concealed the alphabet of a continuous Latin sample on table 3528. The manuscript comparison uses a selected table and a learned choice of copies."
-cisla = "The planted alphabet was recovered in all 17 positions. The edit scores were 0.88663 on the clean text and 0.75672 with a 10% escape probability. On manuscript table 3272 both folds agreed in 17 positions. The same happened with a different key on randomly ordered symbols. `letter_run.txt`, `letter_check_run.txt`, `letter_nulls_run.txt`."
+cisla = "The planted alphabet was recovered in all 17 positions. With uniform copy probabilities the clean and 10% escape edit scores were 0.88663 and 0.75672. With learned probabilities they were 0.885941 and 0.755951. With learned probabilities on manuscript table 3272 both folds agreed in 17 positions. The same happened with a different key on randomly ordered symbols. `letter_run.txt`, `letter_check_run.txt`, `letter_nulls_run.txt`."
 kontrola = "Refit on each folio fold and on the shuffled control. On 30,401 manuscript triples excluded from the Latin fitting objective, conditioning on the extra letter changed the score by −0.487474 bits per triple. The simulation tests a single writer. Agreement alone cannot identify a key. `letter_report.py`."
 
 [[fakt]]
