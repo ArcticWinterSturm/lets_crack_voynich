@@ -1,0 +1,57 @@
+all sites 975
+history 6 following 6 skipped {'short': 282, 'spelling': 123, 'entry': 129} eligible 441 pages 73
+blocked single/double, open single/double 2 5 163 271
+informative pages cells sites open observed expected upper tail 4 4 28 24 16 15.4632 0.46444032
+odds, expected open double share, rejection probability 1 0.6443 0.014842
+odds, expected open double share, rejection probability 2 0.670845 0.069264
+odds, expected open double share, rejection probability 3 0.686453 0.13861
+ending y blocked examples [('f42v.11', 'kcholc'), ('f79v.30', 'tedysk'), ('f104r.44', 'archeo'), ('f108v.52', 'cheall')]
+blocked single/double, open single/double 1 4 40 115
+informative pages cells sites open observed expected upper tail 2 2 14 12 9 8.6061 0.51515152
+odds, expected open double share, rejection probability 1 0.717172 0.0
+odds, expected open double share, rejection probability 2 0.744048 0.0
+odds, expected open double share, rejection probability 3 0.760784 0.0
+ending dy blocked examples [('f83r.4', 'chkedy'), ('f112v.34', 'chkaii')]
+blocked single/double, open single/double 1 1 123 156
+informative pages cells sites open observed expected upper tail 2 2 14 12 7 6.8571 0.69387755
+odds, expected open double share, rejection probability 1 0.571429 0.0
+odds, expected open double share, rejection probability 2 0.597643 0.0
+odds, expected open double share, rejection probability 3 0.612121 0.0
+page and ending only
+blocked single/double, open single/double 2 5 163 271
+informative pages cells sites open observed expected upper tail 4 4 30 26 18 17.3997 0.43530544
+odds, expected open double share, rejection probability 1 0.66922 0.011544
+odds, expected open double share, rejection probability 2 0.693057 0.056671
+odds, expected open double share, rejection probability 3 0.707344 0.117285
+all informative states 132 state 135 sites and z (28, 0.5756555483488611) at least as high 12 top [54, 48, 38, 117, 90, 112]
+last 4 informative states 67 state 135 sites and z (28, 0.5756555483488611) at least as high 2 top [117, 135, 61, 79, 93, 39]
+history 6 following 3 skipped {'entry': 147, 'short': 229, 'spelling': 69} eligible 530 pages 74
+blocked single/double, open single/double 1 0 196 333
+informative pages cells sites open observed expected upper tail 1 1 5 4 4 3.2 0.2
+odds, expected open double share, rejection probability 1 0.8 0.0
+odds, expected open double share, rejection probability 2 0.833333 0.0
+odds, expected open double share, rejection probability 3 0.857143 0.0
+history 6 following 4 skipped {'entry': 142, 'short': 250, 'spelling': 83} eligible 500 pages 74
+blocked single/double, open single/double 2 3 184 311
+informative pages cells sites open observed expected upper tail 3 3 17 14 9 8.0889 0.28888889
+odds, expected open double share, rejection probability 1 0.577778 0.037037
+odds, expected open double share, rejection probability 2 0.610544 0.119048
+odds, expected open double share, rejection probability 3 0.62986 0.203008
+history 6 following 5 skipped {'entry': 135, 'short': 261, 'spelling': 103} eligible 476 pages 73
+blocked single/double, open single/double 2 5 177 292
+informative pages cells sites open observed expected upper tail 4 4 29 25 17 16.4275 0.44805195
+odds, expected open double share, rejection probability 1 0.6571 0.012987
+odds, expected open double share, rejection probability 2 0.682234 0.062338
+odds, expected open double share, rejection probability 3 0.697176 0.127059
+history 6 following 7 skipped {'short': 311, 'spelling': 126, 'entry': 121} eligible 417 pages 70
+blocked single/double, open single/double 2 5 158 252
+informative pages cells sites open observed expected upper tail 4 4 26 22 14 13.5857 0.51904762
+odds, expected open double share, rejection probability 1 0.617532 0.019048
+odds, expected open double share, rejection probability 2 0.645726 0.082051
+odds, expected open double share, rejection probability 3 0.66205 0.157792
+history 6 following 8 skipped {'short': 325, 'spelling': 136, 'entry': 117} eligible 397 pages 68
+blocked single/double, open single/double 2 5 151 239
+informative pages cells sites open observed expected upper tail 4 4 26 21 13 12.8857 0.63703704
+odds, expected open double share, rejection probability 1 0.613605 0.004233
+odds, expected open double share, rejection probability 2 0.648783 0.028444
+odds, expected open double share, rejection probability 3 0.669364 0.068234

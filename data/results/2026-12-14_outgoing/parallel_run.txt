@@ -1,0 +1,9 @@
+difference ('f75r', '39', 'dy') [1, 0, 1]
+difference ('f103r', '48', 'y') [1, 1, 0]
+loci 26 folios 14 occurrences 28 shared 10 16
+first shift and number 0 1 missing 9 full 0 within one 0 pooled settings at rate units raw 0 0
+first shift and number 34 1 missing 5 full 0 within one 0 pooled settings at rate units raw 0 0
+first shift and number 68 1 missing 5 full 0 within one 0 pooled settings at rate units raw 0 0
+first shift and number 0 68 missing 0 full 10 within one 15 pooled settings at rate units raw 0 0
+first shift and number 69 1 missing 0 full 643 within one 732 pooled settings at rate units raw 16 26
+first shift and number 70 1 missing 0 full 1645 within one 1913 pooled settings at rate units raw 41 58

@@ -1,0 +1,43 @@
+mask 66,32 forms ('qokey', 'qokedy', 'qokeey', 'qokeedy') row then column
+pair counts [1, 3, 4, 2, 3, 12, 2, 14, 3, 9, 11, 9, 4, 11, 9, 17] units 163067 raw 190190
+distinct patterns per side and form [((0, 0), 293), ((0, 1), 1569), ((0, 2), 259), ((0, 3), 1063), ((1, 0), 278), ((1, 1), 1523), ((1, 2), 244), ((1, 3), 1019), ((2, 0), 318), ((2, 1), 2026), ((2, 2), 259), ((2, 3), 1473)]
+letters 3654824 books 25
+latin_aegidius_corboliensis_medicaminum 11 17 0 0 36 0 0 4 0 0 0 0 8 1 0 0
+latin_alphita 9 1 0 0 6 0 1 2 0 0 0 0 14 0 1 1
+latin_bacon_secretum_secretorum 22 14 1 4 73 4 0 9 0 0 0 0 62 2 8 21
+latin_baldo_novus_esopus 13 6 0 0 9 0 0 1 0 0 0 0 2 0 0 0
+latin_bernard_gordon_de_crisi 13 9 0 43 22 0 0 3 0 0 0 0 86 2 13 35
+latin_carpini_historia_mongalorum 5 3 0 0 6 1 0 0 0 0 0 0 25 0 0 7
+latin_de_bury_philobiblon 9 4 0 1 15 1 0 0 0 1 0 0 3 0 0 0
+latin_de_mirabilibus_mundi 4 2 1 1 8 1 0 0 1 0 0 0 11 1 1 2
+latin_gesta_romanorum 10 9 0 2 21 0 0 1 0 1 0 0 25 1 5 6
+latin_herbarium_egerton747 63 38 1 3 100 0 3 13 1 0 0 0 120 8 2 21
+latin_kalila_et_dimna 17 13 0 6 36 1 0 1 1 0 0 0 53 4 1 7
+latin_kempis_imitatio_christi 24 30 0 1 77 1 1 5 0 1 0 0 39 1 3 9
+latin_legenda_aurea 16 11 1 0 27 1 0 1 0 0 0 0 14 1 2 4
+latin_libellus_de_ingenio_bonae_nativitatis 40 1 0 8 19 0 1 1 0 0 0 0 31 0 3 7
+latin_macer_floridus 8 17 0 0 14 0 3 0 0 1 0 0 9 1 0 2
+latin_michael_scot_liber_introductorius 34 34 0 10 57 0 3 11 1 2 0 0 98 5 11 18
+latin_oresme_de_monetis 6 1 0 1 9 0 0 1 1 0 0 0 25 0 0 13
+latin_petrarch_contra_medicum 25 17 1 4 17 0 1 3 1 0 0 0 39 3 2 16
+latin_platearius_practica 31 17 1 1 36 0 2 2 0 0 0 0 39 0 3 11
+latin_poggio_facetiae 22 9 0 2 13 1 0 3 0 0 0 0 9 0 0 5
+latin_septem_sapientum 5 4 0 0 24 0 1 0 0 0 0 0 6 0 0 1
+latin_torrella_imaginibus_astrologicis 35 9 1 19 31 0 1 1 0 3 0 0 122 1 13 29
+latin_trotula 9 10 0 0 13 0 0 0 0 0 0 0 8 0 1 2
+latin_vita_caroli_iv 6 13 0 0 19 0 0 4 0 0 0 0 23 1 4 8
+latin_viterbo_de_balneis 5 0 0 3 1 0 0 0 0 0 0 0 19 0 1 0
+books meeting all necessary bounds 0
+separate-states 20879 1734 1504 2955 2232 72 107 244 3463 64 128 419 5172 144 367 847
+free-first 3492 2626 116 1059 9124 228 373 1040 196 287 85 79 3329 653 403 1297
+joined 442 289 7 109 689 11 17 66 6 9 0 0 890 32 74 225
+books-separate-units 25 25 25 25 25 1 21 3 25 1 2 20 25 2 15 21
+books-free-units 25 25 13 25 25 8 23 24 25 18 0 2 25 21 19 24
+books-raw 25 22 0 12 25 0 4 0 2 0 0 0 25 0 2 7
+books-units 25 21 0 12 25 0 4 0 1 0 0 0 25 0 2 4
+random orders 0
+at-least-project 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+positive 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+maximum 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+orders-at-reference 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+orders meeting both long repeats 0 all sixteen 0

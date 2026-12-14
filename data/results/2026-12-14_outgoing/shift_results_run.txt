@@ -1,0 +1,29 @@
+counts [11 17] units 163067 raw 190190 letters 3654824
+after first q interval move inactive pointer by a fixed offset
+unchanged settings and book combinations 115600 full 0 within one 0 minimum missing 11 individual book rate 0 pooled settings at rate units raw 0 0
+nearest 1 29 0 latin_herbarium_egerton747 0 21
+pooled maxima 174 225
+opposite settings and book combinations 115600 full 0 within one 0 minimum missing 6 individual book rate 0 pooled settings at rate units raw 0 0
+nearest 7 26 34 latin_torrella_imaginibus_astrologicis 13 11
+pooled maxima 423 605
+at 13 32 pooled 0 0 at 15 52 pooled 0 0
+optional opposite settings and book combinations 115600 full 0 within one 0 minimum missing 6 individual book rate 0 pooled settings at rate units raw 0 0
+nearest 7 26 68 latin_torrella_imaginibus_astrologicis 13 11
+pooled maxima 423 605
+at 13 32 pooled 0 1 at 15 52 pooled 174 11
+quarter turns settings and book combinations 231200 full 0 within one 0 minimum missing 5 individual book rate 0 pooled settings at rate units raw 0 0
+nearest 50 37 51 latin_michael_scot_liber_introductorius 16 12
+pooled maxima 392 831
+any fixed shift settings and book combinations 7860800 full 8 within one 10 minimum missing 0 individual book rate 1 pooled settings at rate units raw 0 0
+nearest 12 32 14 latin_herbarium_egerton747 11 23
+pooled maxima 1664 1353
+choose a shift per site settings and book combinations 115600 full 553 within one 639 minimum missing 0 individual book rate 409 pooled settings at rate units raw 13 21
+nearest 1 6 69 latin_bacon_secretum_secretorum 19 20
+pooled maxima 1866 1818
+pooled examples [(3, 15, 69, 731, 944), (7, 31, 69, 625, 430), (7, 65, 69, 682, 388), (20, 37, 69, 535, 441), (20, 66, 69, 600, 1131)]
+at 13 32 pooled 76 139 at 15 52 pooled 223 53
+free state per site settings and book combinations 115600 full 1399 within one 1641 minimum missing 0 individual book rate 1116 pooled settings at rate units raw 35 45
+nearest 0 32 70 latin_michael_scot_liber_introductorius 19 21
+pooled maxima 2080 2788
+pooled examples [(1, 6, 70, 567, 465), (3, 15, 70, 799, 997), (7, 31, 70, 627, 439), (7, 48, 70, 902, 448), (7, 65, 70, 732, 390)]
+at 13 32 pooled 130 398 at 15 52 pooled 322 123

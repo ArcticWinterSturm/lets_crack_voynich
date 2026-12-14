@@ -1,0 +1,11 @@
+candidates after one-start allowance 10 unit raw 163067 190190
+12 32 14 latin_herbarium_egerton747 counts [11, 23] span None allow one [None, None] triple dy 0 free first 0
+25 32 27 latin_bernard_gordon_de_crisi counts [11, 29] span 40909 allow one [40763, 28755] triple dy 0 free first 1
+38 19 58 latin_herbarium_egerton747 counts [27, 81] span 109983 allow one [107491, 104198] triple dy 0 free first 0
+38 41 12 latin_herbarium_egerton747 counts [12, 53] span 324356 allow one [291751, 324356] triple dy 0 free first 0
+38 41 12 latin_michael_scot_liber_introductorius counts [18, 35] span 179563 allow one [149353, 157428] triple dy 0 free first 0
+42 32 44 latin_bernard_gordon_de_crisi counts [11, 16] span None allow one [None, 180505] triple dy 0 free first 0
+46 32 48 latin_herbarium_egerton747 counts [11, 17] span None allow one [None, None] triple dy 0 free first 0
+49 45 27 latin_herbarium_egerton747 counts [29, 45] span 120124 allow one [119677, 109435] triple dy 0 free first 0
+57 53 43 latin_herbarium_egerton747 counts [13, 35] span 334151 allow one [281962, 334151] triple dy 0 free first 0
+57 53 43 latin_michael_scot_liber_introductorius counts [10, 81] span None allow one [346238, None] triple dy 0 free first 0

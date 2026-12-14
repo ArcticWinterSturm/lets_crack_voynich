@@ -1,0 +1,7 @@
+plant qokeey deltas [16, 7, 0, 11, 11, 7] results {3: (1, 6, 16)}
+start state 112 absolute (0, 56, 0) steps [(67, 1, 'qokee'), (58, 1, 'y'), (17, 1, 'qok'), (11, 1, 'e'), (11, 1, 'e'), (58, 0, 'yl')]
+plant qokeedy deltas [16, 7, 5, 16, 5] results {4: (1, 5, 16)}
+start state 112 absolute (0, 56, 0) steps [(67, 1, 'qokee'), (41, 0, 'd'), (39, 0, 'y'), (67, 1, 'qokee'), (56, 1, 'dy')]
+book latin_kalila_et_dimna qokeedy input indices 143353 143356 143357 fragment selib
+start state 112 absolute (15, 3, 0) steps [(67, 1, 'qokee'), (41, 0, 'd'), (39, 0, 'y'), (67, 1, 'qokee'), (27, 0, 'dyos')]
+totals {'qokeey': 0, 'qokeedy': 1}

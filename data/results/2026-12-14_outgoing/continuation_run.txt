@@ -1,0 +1,2 @@
+latin_bernard_gordon_de_crisi 25 32 shift 27, free first move, target qokeedyqokeedyqokeedyqoteyqokeeyqokeeyotedyqotaiin
+first best zero-based start 55107 length 21 prefix qokeedyqokeedyqokeedy remaining qoteyqokeeyqokeeyotedyqotaiin
