@@ -134,10 +134,11 @@ def local():
     print("I484 key for last 4 and difference 11", [f[KEY].bit_length() - 1 for f in fixed])
     counts = audit()
     queries = {}
-    print("pattern, group count, all paths, policy paths, possible key digits, I484 paths by fit")
+    print("pattern, group count, all paths, policy paths, possible key digits, I484 paths by fit, minimum changed digits")
     for x in "tee oee kee dee teee oeee keee teeee oeeee oteey oteedy qoteey qoteedy cheey sheey oeeees qoeeeety yqoeeeety qoeeeetys yqoeeeetys".split():
         n = ok = union = 0
         hits = [0] * len(fixed)
+        changes = [35] * len(fixed)
         possible = defaultdict(set)
         witness = None
         for path in paths(g, x):
@@ -172,8 +173,10 @@ def local():
                 if possible:
                     possible["table"].add(item)
                 for i, fit in enumerate(fixed):
-                    hits[i] += int(all(a & b for a, b in zip(masks, fit)))
-        print(x, counts[x], n, ok, "".join(str(i) for i in range(8) if union & (1 << i)) or "-", hits)
+                    cost = sum(not (a & b) for a, b in zip(masks, fit))
+                    hits[i] += int(cost == 0)
+                    changes[i] = min(changes[i], cost)
+        print(x, counts[x], n, ok, "".join(str(i) for i in range(8) if union & (1 << i)) or "-", hits, changes)
         if x == "kee":
             assert witness
             print("kee witness (state, end, step, output, mask)", witness)
