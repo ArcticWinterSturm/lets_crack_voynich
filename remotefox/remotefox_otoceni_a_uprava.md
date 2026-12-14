@@ -45,6 +45,10 @@ If we take a Voynichese word (say `qokeody` or `opchedy`) and split it into a **
 - The prefix and ending alone therefore carry at most about **0.4 letters per word** (`I412`).
 - The whole word as a type has an entropy of about **9 to 10 bits** (`I204`; in the text of `I412` summarized after subtracting the seam as ~6 to 7 bits of content) — that is a capacity of **2 to 3 letters**, not one, with most of that choice carried by the stem / the inner structure of the word (the exact share depends on where the cut between stem and edit is made).
 
+![Six frequent words cut into prefix, stem, run of e, inserted o and ending](../images/clanky/word_anatomy.jpg)
+
+*How this page cuts a word, on six of the most frequent words of language B: a stem (here a single sign of the wheel's row) and the edit around it, which is the prefix, the length of the run of `e`, the inserted `o` and the ending. The words in a column differ only by the edit, or only by the stem.*
+
 > ?? **Open working hypothesis:** Since one fixed key of `K = 48/64` word classes over 12 pages with rare words omitted failed (`I419`) and the edit alone without the stem has only ~1.8 to 1.9 bits (`I412`), what remains naturally for the message is either more letters per word with state carried across the space (`I204`, `I214`), or more words per letter in the edit (section 7 below), or a setting changed by pages or paragraphs.
 
 At the same time, the whole multi-letter words written on rings 1 and 3 (`daiin`, `otey`, `ofchey`, `otar`…) cover in ordinary text only about **30 to 47 %** of words (a recount in the working branch over ZL). The remaining more-than-half majority of ordinary words (`chedy`, `shedy`, `qokeedy`, `qotedy`, `chdy`, `shdy`) rests on a **single sign from the alphabet row of the wheel** (`k`, `t`, `p/f`, `d`, `s`, `l`, `r` or the bench `ch/sh`) wrapped in a prefix, a run of `e` and an ending.
@@ -76,6 +80,10 @@ Across the whole manuscript two things move independently of each other:
 
 The words with `o` themselves (`cheody`, `sheody`, `okeody`, `qokeody`) therefore belong to the **common vocabulary of both languages A and B** (per thousand words `cheody` has 2.4 occurrences in A and 2.2 in B; `sheody` 1.2 and 1.1; `okeody` 0.6 and 0.6, `I418`). The difference in this reading is made by which of the two properties meets at the given place.
 
+![How often a run of e is followed by d, and how often with an o between them](../images/clanky/eod_shares.jpg)
+
+*The two knobs of section A, with the hands of sections B and D added. Left: how often a word has a run of `e` followed by `d` at all. Right: of those words, how many have the `o` between them.*
+
 ### B. Where in the book the inserted `o` is almost absent (`I416`, `I417`)
 
 - **The baths (quire M, hand 2, `f75–f84`):** On ten folios the connection `e … d` has a ratio with `o` to without `o` of **`1 : 1,906`** — the only `o` in the whole quire lies on `f83v` (`I417`). The whole of hand 2 has a share of `o` of only **3.9 %** (`100 : 2,472`), hand 3 (stars, quire T) **12.0 %** (`280 : 2,044`).
@@ -91,6 +99,10 @@ When one searches the whole manuscript (all 488 paragraphs of B and 234 paragrap
 | **`f88v.15–20`** (3rd paragraph at the third apothecary jar, 46 words) | hand 1, A (quire O) | **30.4 %** (14 of 46) | **`13 : 1` (92.9 %)** | Hand 1 in A suddenly raises the density of `e+d` to the level of B and writes the same specific words as `f57r.1–5` (`cheody` 4×, `qokeody` 3×, `oteody` 2×, `sheody`, `qoteody`; `I418`). |
 | **`f105r.14–16`** (a short stretch in the section of stars) | hand 3, B (quire T) | **29.0 %** (9 of 31) | **`6 : 3` (66.7 %)** | A borderline short paragraph in hand 3 (`I418`). |
 
+![The two paragraphs of f57r, words with e o d in red and with e d in blue](../images/clanky/two_paragraphs.jpg)
+
+*The first row of the table on the page itself: f57r, the leaf whose other side carries the wheel. In the first paragraph every word with a run of `e` before `d` has the `o` (red); after the gap the same kind of word comes without it (blue), with two exceptions. The colours follow the transliteration on the right.*
+
 Just below the threshold in A there also lie the whole page `f88v` (131 words, density `19.1 %`, `o` `88.0 %`), `f87r.1–10` (`17.9 %`, `o` `91.7 %`) and `f102v1.19–24` (45 words, `11 : 0` with `o`), and in general the late quires of hand 1 (`G, O, Q, S` have 32 to 81 words with `eod` per thousand words against 1 to 11 in quires `A–F`, `I418`). In B, close below the size threshold (at least 5 signs and ≥ 60 % with `o`) there are seven short stretches: `f104r.36–38` (`5 : 0`), `f113r.10–12` (`5 : 1`), `f104r.12–15` (`4 : 1`), `f86v3.15–17` (`4 : 2`), `f66r.67–69` (`3 : 2`), `f85r1.11–16` (`6 : 4`) and `f105v.32–38` (`6 : 4`, `I417`).
 
 ### D. The special behavior of hand 5 and of the folio `f66r` opposite the wheel (`I416`, `I417`)
@@ -103,6 +115,10 @@ On the instruction folio **`f66r`** itself (`26 : 48` in total in the wider sign
 - **The mixed middle of the page (`.62–.77`):** In the middle blocks (`salf` lines 14–16 `1 : 3`, `fary` `3 : 3`, `qotesy` with the shorter forms `1 : 2` and `2 : 2`, `ykaly` `4 : 3`, `doly` `1 : 4`, `saiin` `2 : 3`, `qokal` `1 : 2`) forms with `-eody` and `-edy` stand side by side on the very same lines, even on the same stem `sh-` (`sheody` on `.69` and `lsheody` on `.73` next to `shedy`). The drawing at the bottom does not reach into the lines `.65–.81` at all.
 
 > ?? **What we know about it today on the wheel and what remains open (`I417`):** On the wheel `f57v` four items in the middle of the quadrants of a row have the connection `e o d` (`okeeod` and `deeodal` on ring 3, `teodar` and the single `oteeody` on ring 4; ring 1 has no `e o d`, only the ending `-ody` in `karody`). A simple copy of two pieces under one thread (`I290`, discs `12|34`) however writes in the 1st paragraph of `f57r` at one turn at most 4 words of 15 (the same as a dealt wheel, `I417`), and a free choice of one of 68 clicks for each block in `disc_offset_unrotator.py` (Phase 2B) also does not distinguish the real inner disc `f57v` from a shuffled one (`90.1 %` against `89.3 %`, `z = +0.54`). The phenomenon itself at `f57r.1–5` versus `f57r.6–11` and its agreement with `f88v.15–20` are hard count facts (`I417`, `I418`); what exact movement or switch on the wheel turns this local mode on remains an open question.
+
+![The four items of the wheel with e o d](../images/clanky/eod_on_wheel.jpg)
+
+*The four items of the wheel with `e o d`: `okeeod` and `deeodal` on ring 3, `teodar` and `oteeody` on ring 4. Ring 1 has only the ending `-ody`, in `karody`.*
 
 ---
 
@@ -138,8 +154,16 @@ We set the pure edit without a stem aside earlier for a single reason: `FAKTA I4
 2. **`qokeeody · qokeody · qokeody · qokar` stops rhyming in plaintext:** The scribe calmly leaves a finger lying on the carrier stem `qok-` (or at the beginning of a paragraph slides down `daiin · otey · ofchey` from the zero of ring 3) and over four words in a row just clicks four small edits (`2e+ody`, `1e+ody`, `1e+ody`, `0e+ar` = four small digits `2, 1, 1, 0` → **two perfectly normal, different letters**). Not even two identical `qokeody · qokeody` in a row (`1, 1`) mean a doubled letter in plaintext — it is either one pair of digits for one letter, or the end of one and the beginning of the next.
 3. **The measuring instrument so far is demonstrably 100 % blind to this in `FAKTA I413`:** In `I413` real Latin was planted exactly like this (1 letter = 3 ternary digits into the edits of three neighboring carrying words of hand 2) and it turned out that both the statistic of neighboring windows (it recognized only 1 text of 20) and the **whole decryption battery on that real planted Latin returned `z = +0.23` (a pure null)** — because it read word by word and nobody **grouped those edits for the solver in pairs `(2 words = 1 letter)` nor in triples `(3 words = 1 letter)`**. At the end of `I413` it remained literally as an unmeasured note (*"the order would not decide about the message, but the readability would"* after grouping the digits).
 
+![Line 5 of f66r read as four small digits](../images/clanky/babble_as_digits.jpg)
+
+*Reason 2 drawn out on line 5 of f66r: the stem `qok` stays under the finger and the four edits are read as the digits 2, 1, 1, 0. This is the proposal; what its test showed is in the next section.*
+
 ### What the direct verification of grouped edits showed (`grouped_edit_decoder.py`, outside `main`)
 
 1. **Grouping before the C solver really removed the blindness of `I413`:** On planted ternary Latin on the stems of hand 2 (5 % errors, where the old ungrouped battery had `z = +0.23`), after grouping triples (`k = 3`) the reader jumped to **`zOrd = +9.98` and `zC = +9.72` (`6/6` above the null of deals of edits within the stem)**. Planted pairs of words (`k = 2`, quaternary: `zOrd = +8.45`, `zE = +3.05`, `6/6`) and quadruples of words (`k = 4`, Bacon's 1 bit per word: `zOrd = +5.51`, `zC = +5.32`, `6/6`) passed just as cleanly.
 2. **The edit after fully discarding the position of the stem on the wheel however does not read in the manuscript:** In 14 grouped variants (`k = 2` pairs with 16, 36 and 64 classes, `k = 3` triples on `S1`, `S2`, the count of `e`, the ending and the sum of knobs `mod 3`, and `k = 4` binary quadruples; reset per line, paragraph and page) across 20 pages of hand 2 and 20 pages of hand 3 and 6 languages the battery measures `C` and `E` stayed within the null of deals of edits over stems (`zC = −3.17` to `+2.43`, `zE = −3.80` to `+1.37`) and a manual listing of the lines of `f66r`, `f57r` and `f76r` gives either runs `iii / uu` (for `k = 2`), or a flat mixture of letters without a language (`tancedlacrccaems` for `k = 3`, `eniedaosdemi` for `k = 4`).
 3. **What exactly this cross cut out and where it points on the wheel:** If the edit `qo + 1e + dy` meant everywhere the same digit *regardless of which stem it sits on*, the reader would not need the wheel `f57v` for decryption at all — it would drop the stem and count only `qo / e / dy`. For the wheel to be necessary for reading and at the same time for *"the wheel gives the carrier stem, the message sits in its edit"* to hold, the carrier stem must give the **starting place on the wheel (`pos(stem)`)** and the edit must say the **relative shift from this stem (`target_place = pos(stem) + shift(edit)`)**: when the next letter lies within ±2–3 places of `k`, the scribe does not have to lift his finger from `qok-` and clicks it only by changing the edit (`qokeeody · qokeody · qokar` → different neighboring letters around `k`, babble arises!), and when it lies elsewhere on the circle, he moves his finger to another carrier stem (`daiin · oteedy · opchedy`).
+
+![One copy of the row of seventeen with the stem k and the steps around it](../images/clanky/stem_shift.jpg)
+
+*The last sentence on the wheel itself: one copy of the row of seventeen straightened from the scan. The stem `k` names place 7 and an edit would say a short step from it. A hypothesis to test, not a finding.*

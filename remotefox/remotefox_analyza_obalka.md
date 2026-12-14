@@ -2,6 +2,10 @@
 
 Conversation of the night of 1 Nov 2026. The concept, how decryption works today, how it could work in reverse, and what is being built for it. Words and items in the wheel alphabet. Nothing here is measured; where there is a number, it is a count on the wheel or in ZL.
 
+![The wheel of f57v with the reading written over every item](../images/teorie/f57v_kolo_sken_s_prepisem.jpg)
+
+*The wheel of f57v with the project's reading written over every item: four rings of writing around a centre. The second ring from the outside is the row of seventeen signs repeated four times; the other rings carry words and single signs.*
+
 ## The concept
 
 > !! (RemoteFox, 1 Nov 2026) "If we take the text as ciphertext, then the tokens that make it up are the envelope of the cleartext -> Latin goes in, some operations, something from the wheel that forms the envelope. Outer layer."
@@ -24,6 +28,10 @@ The token of the manuscript is the outer layer: Latin goes in, passes through a 
 
 The inverse path (Claude's proposal, RemoteFox agrees): without Latin and without a program, decompose every token into pieces that physically stand on the wheel (items, pieces before and after a cut, standalone signs), and for each piece where it stands (ring, place, angle). A bundle of positions per word arises; that is the envelope. The letter of the plaintext is only a function of the position, the program just says how to get from the position of a piece to a place on the row. The search for the key then runs over positions, not over letters.
 
+![The word qokeeody of f66r as two pieces of the wheel](../images/clanky/pieces_of_word.jpg)
+
+*The inverse path on the one worked example (I290): the word `qokeeody` of f66r taken apart into two pieces that physically stand on the wheel, the start of `qokar` on ring 1 and the end of `oteeody` on ring 4. The envelope of the word is this pair of places, not its letters.*
+
 - The decomposition is fixed and is computed once; it is independent of the program.
 - What is not on the wheel even with a cut is visible at once: an error, or a wrapping from an operation.
 - Ambiguity remains (homophones are built into the wheel, `daiin` stands on the wheel several times); a narrow bundle is made only by the state of the wheel.
@@ -34,6 +42,10 @@ Close to this is the wheel atlas of 26 Oct (I197, I198, [experiments v2](remotef
 ## Family `a`: counter, or cut
 
 `daiin` has three readings on the wheel: the whole item (ring 3, places 0 and 26), `d` + `aiin` (`aiin` on ring 3 right next to it, place 27, and on ring 4, place 5), or `d` + the sign of the family `a` with count two (mark `a + c × i + n`).
+
+![daiin and aiin on rings 3 and 4, straightened from the scan](../images/clanky/daiin_readings.jpg)
+
+*`daiin` on the wheel, straightened from the scan: as a whole item of ring 3, and `aiin` standing alone right after the second `daiin` of ring 3 and among the single signs of ring 4. The third reading, `d` plus one sign of the family `a` with a count, needs nothing more from the wheel.*
 
 `ain` is not on the wheel, only `aiin` is there; the book, however, writes `dain`, `rain` and `ain`. Counts in ZL and which forms stand on the wheel as a whole item (computed by the catalog generator):
 

@@ -18,6 +18,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 - 13:11 · **Intact f57v items recover the same two groups of signs as the running text.** The same split also wins in 718 of 999 ordinary samples matched for length. Two readers fail to distinguish the drawn arrangement by transition frequencies. → [Glyph classes and the wheel](data/results/2026-12-14_classes/README.md), FAKTA I482–I483
 
+- 12:59 · **Three pages of RemoteFox's analysis that had no pictures now show what they talk about on the scans.** Thirteen figures: the pieces of a word on the wheel, the start line and a ruler across it, the words of the wheel the text never writes, the two paragraphs of f57r with the inserted `o` coloured, a word cut into stem and edit. → [Envelope](remotefox/remotefox_analyza_obalka.md), [experiments v2](remotefox/remotefox_analyza_kola_pokusy_v2.md), [turn of the disc and edit of the stem](remotefox/remotefox_otoceni_a_uprava.md)
+
 - 12:50 · **Only 43 of 194 pages can distinguish how paired t signs fall between switch and other sites at fixed margins.** The count at switch sites is 90 against 96.6 expected. The hand 3 contrast remains open. → [Same-page comparison](data/results/2026-12-14_paired/README.md), FAKTA I481
 
 - 12:45 · **Astra’s working journal now traces the f57v experiments from offset 52 to the k/t switch.** The English notes retain the failed readings, transcription corrections and links to the measurements. → [Astra’s journal](remotefox/astra/notes.md)
