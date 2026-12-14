@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 11:34 · **The next visible k or t across a written gap helps predict k or t after qo on other folios.** Across 2,678 cases both test folds improve. At the 935 sites allowing the ring switch only one fold improves. → [Predicting k or t after qo](data/results/2026-12-14_following/README.md), FAKTA I479
+
 - 11:26 · **The same three spokes can spell qok or qot and leave both pointers in the same position.** At offsets (13,32) choosing the other ring on the repeated spoke changes the following sign. Four such choices on f104v.4 allow sixteen outputs on one input path even with literal n runs. → [Changing qok to qot with the same input spokes](data/results/2026-12-14_qoty/README.md), FAKTA I476–I478
 
 - 04:16 · **The qoty conflict depends on which neighbouring inputs are fixed.** Returning to ten spellings before fitting Latin words, all 28 bases at (13,32) and none of ten at (19,32) can extend to four qoty contexts. Both offset pairs work if those neighbours are free. → [Which constraint rules out qoty?](data/results/2026-12-14_loose/README.md), FAKTA I475

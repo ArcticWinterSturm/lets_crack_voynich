@@ -1,0 +1,85 @@
+total 4194 excluded Counter({'fRos.140': 2, 'fRos.143': 1})
+features 0 left1 1 right1 2 left3 3 right3 4 prior unmasked k/t 5 next unmasked k/t 6 next beyond group
+all rows 4191 test even 2166 odd 2025 t 1102
+raw all 4 [(('-', 0), 1149), (('-', 1), 397), (('k', 0), 1300), (('k', 1), 355), (('t', 0), 640), (('t', 1), 350)]
+raw all 5 [(('-', 0), 1061), (('-', 1), 425), (('k', 0), 1316), (('k', 1), 282), (('t', 0), 712), (('t', 1), 395)]
+shuffle page mixed sites 4000 of 4191 trials 999
+all page 0 -9.145 2.153 -6.992 median -3.954 at least 610
+all page 1 35.659 33.144 68.802 median 7.92 at least 0
+all page 2 -11.1 -5.785 -16.885 median -10.695 at least 627
+all page 3 21.406 31.199 52.605 median -25.334 at least 0
+all page 4 15.56 24.215 39.775 median -1.946 at least 0
+all page 5 46.561 40.131 86.692 median 3.155 at least 0
+shuffle right3 mixed sites 3396 of 4191 trials 999
+all right3 0 -9.145 2.153 -6.992 median -16.945 at least 160
+all right3 2 -11.1 -5.785 -16.885 median -27.343 at least 262
+all right3 4 15.56 24.215 39.775 median 2.056 at least 0
+all right3 5 46.561 40.131 86.692 median 8.318 at least 0
+switch rows 1624 test even 820 odd 804 t 387
+raw switch 4 [(('-', 0), 543), (('-', 1), 149), (('k', 0), 456), (('k', 1), 119), (('t', 0), 238), (('t', 1), 119)]
+raw switch 5 [(('-', 0), 506), (('-', 1), 176), (('k', 0), 470), (('k', 1), 93), (('t', 0), 261), (('t', 1), 118)]
+shuffle page mixed sites 1472 of 1624 trials 999
+switch page 0 -4.859 -1.526 -6.385 median -9.459 at least 327
+switch page 1 8.692 3.738 12.431 median -9.671 at least 11
+switch page 2 -2.322 -3.596 -5.918 median -11.06 at least 289
+switch page 3 -5.226 -3.62 -8.846 median -16.393 at least 275
+switch page 4 -3.649 0.659 -2.99 median -3.197 at least 489
+switch page 5 7.356 -4.129 3.227 median -0.921 at least 235
+shuffle right3 mixed sites 1118 of 1624 trials 999
+switch right3 0 -4.859 -1.526 -6.385 median -6.432 at least 495
+switch right3 2 -2.322 -3.596 -5.918 median -8.103 at least 398
+switch right3 4 -3.649 0.659 -2.99 median -4.003 at least 436
+switch right3 5 7.356 -4.129 3.227 median -3.975 at least 110
+other rows 2567 test even 1346 odd 1221 t 715
+raw other 4 [(('-', 0), 606), (('-', 1), 248), (('k', 0), 844), (('k', 1), 236), (('t', 0), 402), (('t', 1), 231)]
+raw other 5 [(('-', 0), 555), (('-', 1), 249), (('k', 0), 846), (('k', 1), 189), (('t', 0), 451), (('t', 1), 277)]
+shuffle page mixed sites 2387 of 2567 trials 999
+other page 4 11.379 15.34 26.719 median 1.451 at least 0
+other page 5 22.368 35.694 58.062 median 0.748 at least 0
+shuffle right3 mixed sites 1909 of 2567 trials 999
+other right3 4 11.379 15.34 26.719 median -1.032 at least 0
+other right3 5 22.368 35.694 58.062 median -0.18 at least 0
+across rows 4166 test even 2151 odd 2015 t 1094
+raw across 6 [(('-', 0), 1061), (('-', 1), 427), (('k', 0), 1301), (('k', 1), 281), (('t', 0), 710), (('t', 1), 386)]
+shuffle page mixed sites 3973 of 4166 trials 999
+across page 6 46.789 36.363 83.152 median 2.528 at least 0
+shuffle right3 mixed sites 3376 of 4166 trials 999
+across right3 6 46.789 36.363 83.152 median 6.631 at least 0
+across-switch rows 1616 test even 816 odd 800 t 385
+raw across-switch 6 [(('-', 0), 505), (('-', 1), 176), (('k', 0), 466), (('k', 1), 93), (('t', 0), 260), (('t', 1), 116)]
+shuffle page mixed sites 1467 of 1616 trials 999
+across-switch page 6 5.998 -5.984 0.013 median -0.945 at least 446
+shuffle right3 mixed sites 1116 of 1616 trials 999
+across-switch right3 6 5.998 -5.984 0.013 median -5.123 at least 183
+known-all rows 2678 test even 1437 odd 1241 t 667
+raw known-all 6 [(('k', 0), 1301), (('k', 1), 281), (('t', 0), 710), (('t', 1), 386)]
+shuffle page mixed sites 2484 of 2678 trials 999
+known-all page 6 42.324 33.343 75.667 median 9.975 at least 0
+shuffle right3 mixed sites 2053 of 2678 trials 999
+known-all right3 6 42.324 33.343 75.667 median 10.933 at least 0
+first-all rows 1693 test even 907 odd 786 t 419
+raw first-all 6 [(('k', 0), 856), (('k', 1), 173), (('t', 0), 418), (('t', 1), 246)]
+shuffle page mixed sites 1496 of 1693 trials 999
+first-all page 6 35.549 23.724 59.274 median 10.776 at least 0
+shuffle right3 mixed sites 1176 of 1693 trials 999
+first-all right3 6 35.549 23.724 59.274 median 10.228 at least 0
+all within page odds ratio 2.164 informative sites 2431 pages 117
+known-switch rows 935 test even 501 odd 434 t 209
+raw known-switch 6 [(('k', 0), 466), (('k', 1), 93), (('t', 0), 260), (('t', 1), 116)]
+shuffle page mixed sites 795 of 935 trials 999
+known-switch page 6 6.955 -3.59 3.364 median 3.33 at least 497
+shuffle right3 mixed sites 555 of 935 trials 999
+known-switch right3 6 6.955 -3.59 3.364 median -2.21 at least 32
+first-switch rows 615 test even 330 odd 285 t 137
+raw first-switch 6 [(('k', 0), 319), (('k', 1), 67), (('t', 0), 159), (('t', 1), 70)]
+shuffle page mixed sites 460 of 615 trials 999
+first-switch page 6 3.408 -4.133 -0.726 median 1.411 at least 706
+shuffle right3 mixed sites 304 of 615 trials 999
+first-switch right3 6 3.408 -4.133 -0.726 median -2.912 at least 255
+switch within page odds ratio 1.664 informative sites 753 pages 51
+planted rows 935 test even 501 odd 434 t 407
+raw planted 6 [(('k', 0), 446), (('k', 1), 113), (('t', 0), 82), (('t', 1), 294)]
+shuffle page mixed sites 842 of 935 trials 999
+planted page 6 131.565 79.394 210.959 median 9.662 at least 0
+shuffle right3 mixed sites 690 of 935 trials 999
+planted right3 6 131.565 79.394 210.959 median 32.112 at least 0
