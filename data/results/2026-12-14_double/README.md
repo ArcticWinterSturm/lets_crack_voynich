@@ -10,12 +10,12 @@ mira = "Missing pairs, candidate positions for the second q, continuous prefix l
 nula = "No extra turn, within-book shuffles and a second alphabet with exactly the same repeated-letter positions."
 kontrola = "Compare 231,200 baseline counts with I493, plant two half-turn examples and a 38-character path, replay the sole alternate-order count fit."
 skript = "data/results/2026-12-14_double/report.py"
-skripty = ["data/results/2026-12-14_double/all_tails.py", "data/results/2026-12-14_double/alternate.py", "data/results/2026-12-14_double/batch.py", "data/results/2026-12-14_double/controls.py", "data/results/2026-12-14_double/double_reader.py", "data/results/2026-12-14_double/doubled.cpp", "data/results/2026-12-14_double/plants.py", "data/results/2026-12-14_double/quiactos.py", "data/results/2026-12-14_double/report.py"]
-commit = "7c022032"
+skripty = ["data/results/2026-12-14_double/all_tails.py", "data/results/2026-12-14_double/alternate.py", "data/results/2026-12-14_double/batch.py", "data/results/2026-12-14_double/controls.py", "data/results/2026-12-14_double/double_reader.py", "data/results/2026-12-14_double/doubled.cpp", "data/results/2026-12-14_double/lagged.py", "data/results/2026-12-14_double/plants.py", "data/results/2026-12-14_double/quiactos.py", "data/results/2026-12-14_double/report.py"]
+commit = "8dba1e5a"
 verdikt = "no"
 vysledek = "Optional half-turns at doubled input letters leave at least 11 pairs missing on project Latin. Even arbitrary shifts fail to reach 38 characters. The only alternate-order half-turn count fit forces a continuation absent at all 10 observable sites."
 fakta = ["I495", "I496"]
-soubory = ["all_tails_run.txt", "alternate_run.txt", "plants_run.txt", "quiactos_run.txt", "report_run.txt"]
+soubory = ["all_tails_run.txt", "alternate_run.txt", "lagged_run.txt", "plants_run.txt", "quiactos_run.txt", "report_run.txt"]
 data_v_gitu = true
 vyplneno = "14 Dec 2026"
 ```
@@ -84,6 +84,8 @@ Both paths supply `qokeeyqokeey`. The last move must also write `odal` or `dy`. 
 
 In the 11 manuscript Y pairs, read the raw characters immediately following the second y, ignoring dots and commas and stopping at a marked group or the end of the locus. Ten give enough unmarked text to decide whether either forced suffix fits. All ten reject both. On f108v.40, for example, the continuation starts `oted`. The remaining site f111r.20 is unknown under this rule. If the common initial l of the marked next group `l[ch:a]edy` is retained, it rejects both too.
 
+**Delayed trigger control** After identifying this one setting, I moved the opportunity for optional turns one input later on the same book and alternate alphabet. Only the trigger mask wraps over the real differences. Both versions have 12,860 opportunities, with just 43 in common. All 22 Y centers and all 30 D centers stay at exactly the same indices in [the delayed run](lagged_run.txt). This comparison covers only (4,34) on this herbal. Every one of those centers was already available without extra turns.
+
 This is a failed local match. It supplies no proposed translation of `quiactos`. More generally, a search that accepts a target ending inside a move can overcount compatible sites. The remainder of that move can be checked directly against the manuscript.
 
 ### Scope
@@ -110,6 +112,7 @@ python3 "$D/plants.py" "$W/screen" "$W" > "$W/plants_run.txt"
 python3 "$D/alternate.py" "$W" > "$W/alternate_run.txt"
 python3 "$D/quiactos.py" > "$W/quiactos_run.txt"
 python3 "$D/all_tails.py" "$W" > "$W/all_tails_run.txt"
+python3 "$D/lagged.py" "$W" > "$W/lagged_run.txt"
 python3 "$D/report.py" "$W" 34 1 > "$W/report_run.txt"
 for path in "$D"/*_run.txt; do cmp "$path" "$W/${path##*/}"; done
 ```

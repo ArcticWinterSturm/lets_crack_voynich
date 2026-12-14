@@ -24,7 +24,6 @@ need 11 17 minimum 0 full 1 within one 1 close 0 triple 0 through qotey 0 throug
 first minimum 4 34 latin_herbarium_egerton747 22 30
 need 10 16 minimum 0 full 1 within one 1 close 0 triple 0 through qotey 0 through both Y forms 0 best prefix at close sites 0
 first minimum 4 34 latin_herbarium_egerton747 22 30
-
 qokeey.1.grid f3c3bc8d5809e231e88308f940afb55ba0c87f7707e0cc79dff94a9919061e20
 qokeedy.1.grid cb235c4bcb768cdfc9d4b4303fefbb217ca8886bd35fd4d7adc4e278e3a82d34
 qokeey.34.grid 9c075439e1c6d59d8613459ea0db52b698bcc4676f4e567d15257ebeeb49ec2a
