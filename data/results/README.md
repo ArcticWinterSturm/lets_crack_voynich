@@ -8,7 +8,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 
 | run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [epicycle](2026-12-14_epicycle/README.md) | astra | The clock fails to predict step order consistently. The apparent advantage of speed 12 does not transfer. | I463, I464, I465 | `data/results/2026-12-14_epicycle/orbit_select.py` |
+| [epicycle](2026-12-14_epicycle/README.md) | astra | no | I463, I464, I465 | `data/results/2026-12-14_epicycle/orbit_select.py` |
 
 ## 2026-12-13
 
