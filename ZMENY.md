@@ -6,7 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
-- 04:12 · **The sixteen-spelling fit breaks on qoty even without requiring a Latin word for it.** Leaving the second input out of each Latin word gives 280 input tables sharing 14 letters at offsets (13,32). The 18 possible inputs for qoty on f58v.32 and the 27 on f79r.9 have no overlap. Both excerpts work separately. → [Joining q intervals and testing a second unvoiced move](data/results/2026-12-14_join/README.md), FAKTA I472–I474
+- 04:12 · **Given the fitted anchors, the sixteen-spelling fit breaks without applying a dictionary to qoty.** Leaving the second input out of each Latin word gives 280 input tables sharing 14 letters at offsets (13,32). The 18 possible inputs for qoty on f58v.32 and the 27 on f79r.9 have no overlap. Both excerpts work separately. → [Joining q intervals and testing a second unvoiced move](data/results/2026-12-14_join/README.md), FAKTA I472–I474
 
 - 03:56 · **Four passages on f108 and f111 exclude a common offset if each repeated q block has a fixed input.** With separate offsets, 38 of 134 base assignments admit fixed inputs for all ten spellings across 42 more sites when the vocabulary restriction is lifted. All 352 ten-word Latin dictionary fits fail at least five sites. On f108 alone at offset 32, every linked reading of qokeedy begins by repeating an input on the same spoke. → [What can repeat between two q signs on f57v?](data/results/2026-12-14_echo/README.md), FAKTA I469–I471
 

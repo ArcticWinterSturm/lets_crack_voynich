@@ -11,7 +11,7 @@ nula = "Free inputs, alternate omitted positions and shuffled assignments to the
 kontrola = "Direct counting, replay using absolute spokes and independent enumeration of both sides of the qoty conflict."
 skript = "data/results/2026-12-14_join/joined.py"
 skripty = ["data/results/2026-12-14_join/join_abs.cpp", "data/results/2026-12-14_join/join_check.py", "data/results/2026-12-14_join/join_conflict.py", "data/results/2026-12-14_join/join_extra.py", "data/results/2026-12-14_join/join_follow.py", "data/results/2026-12-14_join/join_hold.py", "data/results/2026-12-14_join/join_lex.py", "data/results/2026-12-14_join/join_score.py", "data/results/2026-12-14_join/join_test.py", "data/results/2026-12-14_join/joined.py"]
-commit = "2e2471fa"
+commit = "cbff7308"
 verdikt = "partly"
 vysledek = "At a five-token vocabulary threshold only omission of the second input leaves a base after sixteen spellings and the additional pairs. Another bridge and incompatible readings of qoty restrict this fitted table."
 fakta = ["I472", "I473", "I474"]
@@ -20,7 +20,7 @@ data_v_gitu = true
 vyplneno = "14 Dec 2026"
 ```
 
-**Result** In the [repeated interval study](../2026-12-14_echo/README.md), 38 choices of three inputs allowed some fixed assignment across ten spellings. All 38 can also keep their settings through the readable longer spans. Leaving the second move of each spelling out of the Latin word yields a family of sixteen-spelling fits sharing 14 of 17 letters. The fits disagree with another short piece of text. On f58v.32 and f79r.9 the sets of possible inputs for `qoty` are disjoint even before consulting a vocabulary.
+**Result** In the [repeated interval study](../2026-12-14_echo/README.md), 38 choices of three inputs allowed some fixed assignment across ten spellings. All 38 can also keep their settings through the readable longer spans. Leaving the second move of each spelling out of the Latin word yields a family of sixteen-spelling fits sharing 14 of 17 letters. The fits disagree with another short piece of text. Given the fitted anchors, the sets of possible inputs for `qoty` on f58v.32 and f79r.9 are disjoint without applying a dictionary to `qoty`.
 
 **Limits** This is an exploratory search after inspection, with many choices of samples, cuts, thresholds and scoring rules. A new combination can reuse a previously inspected line. Overlapping sites and related assignments are dependent. The dictionary contains noise and folded forms. The recorded keys illustrate a failed extension. They do not establish a decipherment. There is no planted control for the entire search.
 
@@ -105,7 +105,7 @@ All five excerpts are writable with free inputs. The first row pools five allowe
 
 ### Does the partial key nevertheless help locally?
 
-For each of the 59 pairs separately, omit the second input of the new spelling and count a success if any remaining string spells a reference word. Use only its fourteen shared letter assignments and test all six completions on the three other slots. Ignore demands that the same new spelling receive a common reading across pairs. This is a deliberately generous score. Randomly permute the fourteen assigned letters over the same slots 99 times. Keep all allowed input strings and try the same six completions per shuffle. Select the best completion for the whole sample in each trial.
+For each of the 59 pairs separately, including the impossible pair on f107r.45, omit the second input of the new spelling and count a success if any remaining string spells a reference word. Use only its fourteen shared letter assignments and test all six completions on the three other slots. Ignore demands that the same new spelling receive a common reading across pairs. This is a deliberately generous score. Randomly permute the fourteen assigned letters over the same slots 99 times. Keep all allowed input strings and try the same six completions per shuffle. Select the best completion for the whole sample in each trial.
 
 | Minimum tokens | Best of six, out of 59 | Shuffled minimum / median / maximum | Shuffles at least as high out of 99 |
 |---:|---:|---|---:|
