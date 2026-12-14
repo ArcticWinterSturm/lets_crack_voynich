@@ -1,0 +1,4 @@
+qokeey 49 52 input indices [0, 16, 16, 16, 10, 4, 0, 3, 1, 14, 7] second q 7 at 0 [] at 34 [7]
+7 samples agree at all 68 shifts and both unions
+qokeedy 32 32 input indices [0, 16, 16, 7, 1, 12, 5, 8, 7, 7, 15, 9, 3, 0, 12] second q 8 at 0 [] at 34 [8]
+7 samples agree at all 68 shifts and both unions

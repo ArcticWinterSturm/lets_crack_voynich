@@ -1,0 +1,40 @@
+books 25 letters 3654824 targets [11 17] units 163067 raw 190190
+at least [247 382] raw [212 327]
+qokeey largest counts for one setting in the pool
+15 52 3063 174 1233 322
+15 32 6215 55 149 174
+15 51 5384 42 514 286
+5 48 1484 39 83 59
+56 65 1668 39 83 81
+top book contributions at best [('latin_bacon_secretum_secretorum', 16), ('latin_bernard_gordon_de_crisi', 19), ('latin_carpini_historia_mongalorum', 6), ('latin_de_bury_philobiblon', 1), ('latin_de_mirabilibus_mundi', 2), ('latin_gesta_romanorum', 3), ('latin_herbarium_egerton747', 25), ('latin_kalila_et_dimna', 3), ('latin_kempis_imitatio_christi', 5), ('latin_legenda_aurea', 2), ('latin_libellus_de_ingenio_bonae_nativitatis', 4), ('latin_macer_floridus', 2), ('latin_michael_scot_liber_introductorius', 15), ('latin_oresme_de_monetis', 13), ('latin_petrarch_contra_medicum', 14), ('latin_platearius_practica', 8), ('latin_poggio_facetiae', 5), ('latin_septem_sapientum', 1), ('latin_torrella_imaginibus_astrologicis', 21), ('latin_trotula', 2), ('latin_vita_caroli_iv', 7)]
+qokeedy largest counts for one setting in the pool
+66 32 31002 225 1297 847
+32 32 44486 175 532 961
+15 15 18975 167 1194 353
+41 32 48191 109 431 405
+41 54 999 99 309 292
+top book contributions at best [('latin_alphita', 1), ('latin_bacon_secretum_secretorum', 21), ('latin_bernard_gordon_de_crisi', 35), ('latin_carpini_historia_mongalorum', 7), ('latin_de_mirabilibus_mundi', 2), ('latin_gesta_romanorum', 6), ('latin_herbarium_egerton747', 21), ('latin_kalila_et_dimna', 7), ('latin_kempis_imitatio_christi', 9), ('latin_legenda_aurea', 4), ('latin_libellus_de_ingenio_bonae_nativitatis', 7), ('latin_macer_floridus', 2), ('latin_michael_scot_liber_introductorius', 18), ('latin_oresme_de_monetis', 13), ('latin_petrarch_contra_medicum', 16), ('latin_platearius_practica', 11), ('latin_poggio_facetiae', 5), ('latin_septem_sapientum', 1), ('latin_torrella_imaginibus_astrologicis', 29), ('latin_trotula', 2), ('latin_vita_caroli_iv', 8)]
+setting 13 32 [0, 1]
+setting 15 52 [174, 11]
+setting 66 32 [0, 225]
+setting 52 52 [0, 3]
+denominator 163067 settings clearing both, joined free-first separate [ 0  0 35]
+example settings for 1 []
+example settings for 2 [(1, 6), (3, 15), (7, 31), (7, 48), (7, 65), (15, 42)]
+denominator 190190 settings clearing both, joined free-first separate [ 0  0 45]
+example settings for 1 []
+example settings for 2 [(1, 6), (3, 15), (5, 52), (6, 51), (7, 31), (7, 48)]
+settings times books 115600
+individual book and setting pairs 163067 each [12 19] both 0
+individual book and setting pairs 190190 each [14 29] both 0
+full counts on one book, or within one 0 0
+fewest missing before letting a segment start freely 11
+nearest 1 29 latin_herbarium_egerton747 [ 0 21]
+nearest 11 32 latin_torrella_imaginibus_astrologicis [ 0 31]
+nearest 15 4 latin_michael_scot_liber_introductorius [ 0 39]
+nearest 15 15 latin_bacon_secretum_secretorum [ 0 18]
+nearest 15 15 latin_bernard_gordon_de_crisi [ 0 19]
+nearest 15 15 latin_herbarium_egerton747 [ 0 24]
+nearest 15 15 latin_torrella_imaginibus_astrologicis [ 0 17]
+nearest 20 67 latin_herbarium_egerton747 [ 0 21]
+pooled minimum shortfall at one setting, raw scale 314

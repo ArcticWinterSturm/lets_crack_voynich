@@ -5859,3 +5859,35 @@ sekce = "I"
 fakt = "[Double e is slightly more frequent where the prior six characters admit state 112 within page and ending. The difference weakens after matching the preceding character (partly)](../data/results/2026-12-14_length/README.md)."
 cisla = "`prior_e_run.txt`. Of 975 sites, 743 on 90 pages qualify and 512 on 34 pages in 47 cells are informative. Among 382 open sites 234 have doubles against 226.12 expected, upper p = 0.04612. At a hypothetical common odds ratio of 2 the expected open share rises from 59.19% to 62.67%, power 91.30%. `sensitivity_run.txt`. First targets p = 0.0528, y 0.4971, dy 0.0182, matching the preceding character 0.1738. Eight of 136 states do at least as well by standardized excess."
 kontrola = "`prior_e.py`, `sensitivity.py`. Six preceding raw characters, both lengths writable, ignore dots and commas without crossing marked groups or loci. Check state access in both directions. Fix the margins in each page and ending, one-sided exact conditional threshold 0.05 set before measuring this association. Other histories and matching are exploratory. Dependent contexts and prior model selection limit the inference. No odds ratio is predicted by the wheel."
+
+[[fakt]]
+kod = "I491"
+stav = "⚠"
+sekce = "I"
+fakt = "[Only 28 sites inform the qokee exit test, with power 0.069 at odds ratio two (undecided)](../data/results/2026-12-14_outgoing/README.md)."
+cisla = "`exits_run.txt`. Six raw characters on each side leave 441 of 975 sites on 73 pages eligible. Seven are blocked. Four cells on four pages are informative. Among 24 open sites there, 16 have doubles against 15.4632 expected, upper p = 0.46444."
+kontrola = "`exits.py`. Require both spellings and access to state 112. Check state 135 against the ending and following context in both directions and with a sentinel. Fix margins by page, ending and preceding character. One-sided threshold 0.05 specified before this test. Overlapping sites and earlier model selection limit inference."
+
+[[fakt]]
+kod = "I492"
+stav = "✖"
+sekce = "I"
+fakt = "[At offsets (13,32) the I489 reader cannot match the rate of adjacent long repeats on the 25 project Latin books (exploratory, no)](../data/results/2026-12-14_outgoing/README.md)."
+cisla = "`join_run.txt`, `summary_pairs_run.txt`. Each pair repeats one form twice. For qokeey, 11 pairs per 163,067 manuscript units imply at least 247 second-q positions over 3,654,824 pooled input letters at that rate. For qokeedy, 17 imply 382. Joined paths allow 0 and 1. Freeing the first input difference gives 13 and 139. Dropping wheel continuity at the second q gives 130 and 398."
+kontrola = "`join.py`, `join.cpp`, `forward.py`. Exploratory. Keep each book continuous and count each possible second-q index once per pair type, allowing incompatible paths elsewhere. The 199 permutations change only the 17-letter alphabet order, with maxima 23 and 190. Replay the sole match with absolute pointers in `forward_run.txt`. This pooled comparison assumes the manuscript rates."
+
+[[fakt]]
+kod = "I493"
+stav = "✖"
+sekce = "I"
+fakt = "[Changing both offsets cannot supply the two adjacent repeat counts from one continuous excerpt of a project Latin book (exploratory, no)](../data/results/2026-12-14_outgoing/README.md)."
+cisla = "`summary_pairs_run.txt`. Across 4,624 settings, pooled maxima are 174 qokeey pairs at (15,52) and 225 qokeedy pairs at (66,32). Among 115,600 book and setting combinations the smallest summed positive deficit against 11 and 17 pairs is 11."
+kontrola = "`turns.cpp`, `summary_pairs.py`. Exploratory. Keep the project alphabet and I489 transfer rule fixed. A single free excerpt start can add at most one pair. Rebuild both maximizing settings with the separate path enumeration in `best_y_run.txt` and `best_dy_run.txt`. The absolute deficit needs no rate assumption. Requiring advance 34 on equal input letters is a subset of the four allowed advances 0, 17, 34 and 51."
+
+[[fakt]]
+kod = "I494"
+stav = "✖"
+sekce = "I"
+fakt = "[A mandatory or optional half-turn at the second q of adjacent long repeats still leaves too few pairs in every tested Latin book (exploratory, no)](../data/results/2026-12-14_outgoing/README.md)."
+cisla = "`shift_results_run.txt`, `parallel_run.txt`. Either half-turn rule leaves at least six pairs missing, or five using only the 10 and 16 shared across three readings. Of 7,860,800 book, offset and fixed shift combinations, 10 come within one of the original counts and 15 of the reduced counts. None can write the triple qokeedy on f108v.40 with its actual incoming difference. With a free first move one candidate reaches 21 characters and fails on the following q."
+kontrola = "`verify_run.txt`, `excerpts_run.txt`, `consensus_run.txt`, `continuation_run.txt`. Move the inactive pointer at the output join. Check all shifts against planted examples and replay survivors forward. Three transcriptions share sources. The wider shift scan is exploratory. An extra pointer update on doubled input letters, different books and additional resets remain open."

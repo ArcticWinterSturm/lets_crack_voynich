@@ -1,0 +1,19 @@
+difference ('f75r', '39', 'dy') [1, 0, 1]
+difference ('f103r', '48', 'y') [1, 1, 0]
+loci 26 folios 14 occurrences 28 shared 10 16
+candidates after one-start allowance 15 unit raw 163067 190190
+12 32 14 latin_herbarium_egerton747 counts [11, 23] span None allow one [None, None] triple dy 0 free first 0
+12 32 15 latin_herbarium_egerton747 counts [9, 20] span None allow one [375990, None] triple dy 0 free first 0
+25 32 27 latin_bernard_gordon_de_crisi counts [11, 29] span 28755 allow one [28755, 26521] triple dy 0 free first 1
+38 19 58 latin_aegidius_corboliensis_medicaminum counts [9, 21] span None allow one [163680, None] triple dy 0 free first 0
+38 19 58 latin_herbarium_egerton747 counts [27, 81] span 101706 allow one [97765, 95028] triple dy 0 free first 0
+38 19 58 latin_platearius_practica counts [9, 34] span None allow one [128080, None] triple dy 0 free first 0
+38 41 12 latin_herbarium_egerton747 counts [12, 53] span 291751 allow one [259718, 291751] triple dy 0 free first 0
+38 41 12 latin_michael_scot_liber_introductorius counts [18, 35] span 146529 allow one [132816, 145323] triple dy 0 free first 0
+42 32 44 latin_bernard_gordon_de_crisi counts [11, 16] span 180359 allow one [180212, 177508] triple dy 0 free first 0
+46 32 48 latin_herbarium_egerton747 counts [11, 17] span None allow one [None, None] triple dy 0 free first 0
+49 32 14 latin_michael_scot_liber_introductorius counts [18, 15] span None allow one [None, 325610] triple dy 0 free first 0
+49 45 27 latin_herbarium_egerton747 counts [29, 45] span 108988 allow one [108888, 108886] triple dy 0 free first 0
+57 53 43 latin_herbarium_egerton747 counts [13, 35] span 281962 allow one [239949, 281962] triple dy 0 free first 0
+57 53 43 latin_michael_scot_liber_introductorius counts [10, 81] span 346238 allow one [315365, 346238] triple dy 0 free first 0
+57 53 43 latin_platearius_practica counts [9, 76] span None allow one [168997, None] triple dy 0 free first 0
