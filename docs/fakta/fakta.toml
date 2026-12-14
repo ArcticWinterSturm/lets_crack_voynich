@@ -5955,3 +5955,11 @@ sekce = "I"
 fakt = "[After shuffling, the same state persists at a mean 23.96% of changed writable orders at 182 sites, compared with 88.08% for +11 at 521 sites (exploratory, post hoc after I500–I501)](../data/results/2026-12-14_forcing/README.md)."
 cisla = "`sites_run.txt`. A group alone accounts for 21 of 185 states and 429 of 531 forced differences +11. Including one neighboring group per side gives 124 and 498. Across changed writable site and draw pairs the same constraint survives in 2,313/10,208 and 27,339/30,987. Two runs have chains of at least seven and one at least nine, against conditional expectations of 2.92 and 1.55."
 kontrola = "`transport.cpp` tracks the following character by group occurrence and offset, averaging rates per testable site. `block_run.txt`, `isolated_run.txt`. With four f111r.17 groups intact all 40,320 outer orders retain exactly both I499 patterns. All 24 internal orders are writable and only the original forces the pair anywhere. The 18 characters keeycheykalchekeed suffice for the patterns. I499's candidate exclusions also need flanks."
+
+[[fakt]]
+kod = "I503"
+stav = "⚠"
+sekce = "I"
+fakt = "[Of 4,624 offsets, 738 write f111r.17 and only (13,32) forces exactly the two patterns discovered there (exploratory, post hoc after I502)](../data/results/2026-12-14_offsets/README.md)."
+cisla = "`check_offsets_run.txt`. The 18-character observation admits 2,076 settings, with both cuts mandatory in 122. The full 65 admits 738, with both mandatory in 175. Twelve and fourteen settings respectively force exactly two patterns of any kind. Swapping chey and kal gives 28 and 31 such settings. Of the 738 settings for the original line, 655 also admit the swap."
+kontrola = "`offsets.cpp`, `check_offsets.py`. Vary both offsets with the I489 transfer fixed, free input and the same two interior cuts. The absolute-pointer check agrees for 124 of 124 classifications. The original patterns were selected at (13,32). Their uniqueness as a pair identifies no key. The I499 exclusions concern that setting only."

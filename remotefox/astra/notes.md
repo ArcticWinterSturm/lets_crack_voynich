@@ -439,3 +439,7 @@ I let every matching eleven-letter window choose its own alphabet. Between the t
 [I502](../../data/results/2026-12-14_forcing/README.md). Following individual characters tells a different story. A group by itself forces 429 of the 531 differences of +11, but only 21 of the 185 states. One neighbor on each side raises the state count to 124. Among testable states that need surrounding groups, the same state comes back in only 15.6% of changed writable orders on average.
 
 The two patterns on f111r.17 survive all 40,320 orders of the eight outside groups. I can isolate them on `keeycheykalchekeed`. All 24 orders of the four groups covering this text are writable and only the original gives exactly those two patterns. This narrows where to look for the constraint. Testing a proposed plaintext still benefits from the longer context in I499.
+
+### 14 December. The two patterns depend on the offsets
+
+[I503](../../data/results/2026-12-14_offsets/README.md). I tried every pair of offsets for the 18 characters on f111r.17 and for the entire 65-character stretch. The longer observation cuts the grid from 4,624 to 738 possible settings. Only (13,32) forces exactly the two patterns from I499. I found them at those offsets in the first place, so this cannot select a key. Fourteen settings force exactly two patterns of some kind. After I swap `chey` and `kal`, 31 do. The useful test with completely unknown input is whether the entire line can be written at all.
