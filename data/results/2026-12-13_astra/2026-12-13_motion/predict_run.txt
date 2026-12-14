@@ -1,0 +1,18 @@
+tie 3
+Counter({'decisions': 373, 'last sign': 235, 'wheel': 228})
+require suffix False 1285 Counter({('qot', '?'): 659, ('t', '?'): 253, ('qot', 'qot'): 138, ('t', 't'): 90, ('t', 'qot'): 80, ('qot', 't'): 65})
+[(('qot', 'qot', 'y'), 107), (('t', 't', 'l'), 81), (('t', 'qot', 'y'), 62), (('qot', 't', 'l'), 59), (('qot', 'qot', 'r'), 20), (('t', 'qot', 'o'), 12), (('qot', 'qot', 'o'), 7), (('t', 'qot', 'r'), 6), (('t', 't', 'o'), 5), (('qot', 't', 'y'), 5)]
+vs y rule Counter({('qot', 'qot'): 112, ('t', 't'): 105, ('qot', 't'): 91, ('t', 'qot'): 65})
+Counter({'decisions': 168, 'last sign': 107, 'wheel': 106})
+require suffix True 510 Counter({('qot', '?'): 240, ('t', '?'): 102, ('qot', 'qot'): 67, ('t', 't'): 39, ('t', 'qot'): 33, ('qot', 't'): 29})
+[(('qot', 'qot', 'y'), 49), (('t', 't', 'l'), 36), (('qot', 't', 'l'), 28), (('t', 'qot', 'y'), 25), (('qot', 'qot', 'r'), 12), (('t', 'qot', 'o'), 5), (('qot', 'qot', 'o'), 4), (('t', 'qot', 'r'), 3), (('t', 't', 'o'), 2), (('qot', 'qot', 'd'), 2)]
+vs y rule Counter({('qot', 'qot'): 49, ('qot', 't'): 47, ('t', 't'): 46, ('t', 'qot'): 26})
+tie 4
+Counter({'decisions': 374, 'last sign': 236, 'wheel': 229})
+require suffix False 1285 Counter({('qot', '?'): 657, ('t', '?'): 254, ('qot', 'qot'): 139, ('t', 't'): 90, ('t', 'qot'): 79, ('qot', 't'): 66})
+[(('qot', 'qot', 'y'), 108), (('t', 't', 'l'), 81), (('t', 'qot', 'y'), 62), (('qot', 't', 'l'), 59), (('qot', 'qot', 'r'), 20), (('t', 'qot', 'o'), 11), (('qot', 'qot', 'o'), 7), (('t', 'qot', 'r'), 6), (('t', 't', 'o'), 5), (('qot', 't', 'y'), 5)]
+vs y rule Counter({('qot', 'qot'): 113, ('t', 't'): 104, ('qot', 't'): 92, ('t', 'qot'): 65})
+Counter({'decisions': 168, 'wheel': 107, 'last sign': 107})
+require suffix True 510 Counter({('qot', '?'): 239, ('t', '?'): 103, ('qot', 'qot'): 68, ('t', 't'): 39, ('t', 'qot'): 32, ('qot', 't'): 29})
+[(('qot', 'qot', 'y'), 50), (('t', 't', 'l'), 36), (('qot', 't', 'l'), 28), (('t', 'qot', 'y'), 25), (('qot', 'qot', 'r'), 12), (('qot', 'qot', 'o'), 4), (('t', 'qot', 'o'), 4), (('t', 'qot', 'r'), 3), (('t', 't', 'o'), 2), (('qot', 'qot', 'd'), 2)]
+vs y rule Counter({('qot', 'qot'): 50, ('qot', 't'): 47, ('t', 't'): 45, ('t', 'qot'): 26})

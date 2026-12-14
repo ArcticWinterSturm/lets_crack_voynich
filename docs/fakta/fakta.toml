@@ -5523,3 +5523,115 @@ sekce = "I"
 fakt = "[A catalogue without a state cannot write the manuscript even if it were read: the same word stands next to itself in 0.8 to 1.8% of the neighbours inside a line in hand 2 and hand 3, whereas a reading \"one word = one symbol of a language\" without a state gives at most as many as the language has of the same neighbouring syllable, Latin 0.38 to 0.48% and Italian 0.58 to 0.62%; and a syllable plant has the number of types and the bits per word of the book but a tenth of its seam: description](../data/results/2026-12-09_syllable_reader/README.md): a description beside the reader of I446, independent of any key; no reader, no registration of its own. Under a catalogue the same word is the same syllable, so the same word can stand next to itself only as often as the language has the same syllable twice in a row; no choice of the key changes it and homophones only lower the number (the plants have 0.1 to 0.3%). The manuscript has 1.6 to 4.8 times the Latin share and 1.3 to 3.2 times the Italian one; the cleaned text alone 1.1 to 1.8%, the lowest is the raw whole hand 3 with 0.78%. The profile of the plant of K against the manuscript (whole hand 2, cleaned, Latin): types of words 1,264 against 1,621 and 8.08 against 8.24 bits per word fit; the seam does not (0.03 against 0.27 bit above shuffled lines; hand 3 0.03 against 0.25), nor the same neighbour (0.3% against 1.4%; hand 3 0.3% against 1.1%). A word of a plant is drawn among the homophones of its syllable by their counts and nothing ties its first unit to the last unit of the word before; to have the seam, the procedure would need a rule that picks the homophone (or sets the beginning of the word) from the end of the word before, a state over the space, which is what the generator of I389 needed too. Related: I387 (a codebook without a state does not give the seam together with the other features) and I389 (the babble of neighbouring words is what its generator lacks); the bound of the repeated neighbour as a number is new here. Caveats: two languages, one text each, one rule of the cut into syllables over 17 letters; against Italian the margin of the raw whole hand 3 is small (0.78% of 10,574 pairs, about 82, against about 66 expected, the write-up's own arithmetic); the stretch f57r + f88v + f66r has 0.67 to 0.75% on some 400 pairs and decides nothing; the bound speaks of the syllable as the unit, a reading with a state or with a catalogue that changes along the line is not touched by it. Whether the bound is taken as a standing condition on any reading \"one word, one symbol of a language\" waits for RemoteFox's decision (README)"
 cisla = "`capacity_run.txt`, section THE SAME NEIGHBOUR (share of the pairs of neighbours that are the same; the manuscript inside lines): Latin syllables cut across the words 0.0048 of 1,293,553, word by word 0.0038 of 1,293,910; Italian 0.0062 of 1,087,851 and 0.0058 of 1,099,887. Manuscript, raw / cleaned (`l`-words cut, first lines out): 12 pages of hand 2 0.0133 of 3,980 / 0.0183 of 3,928; 12 pages of hand 3 0.0105 of 5,028 / 0.0130 of 3,775; whole hand 2 0.0103 of 9,615 / 0.0138 of 9,103; whole hand 3 0.0078 of 10,574 / 0.0111 of 8,451; f57r + f88v + f66r 0.0067 of 447 / 0.0075 of 398. `profiles_run.txt`, manuscript | plant of K with Latin. Whole hand 2 cleaned: types 1,621 | 1,264; bits per word 8.24 | 8.08; seam above shuffled lines 0.270 | 0.027 bit; the same word next to itself 0.0138 | 0.0034; the same stem next to itself 0.036 | 0.017; stems 1,048 | 817, edits 64 | 60; the same class of stem two words apart (I444) 0.372 | 0.340. Whole hand 3 cleaned: types 2,017 | 1,538; bits 8.89 | 8.55; seam 0.253 | 0.028; the same word 0.0111 | 0.0027; classes 0.379 | 0.346. Raw whole hands: the same word 0.0103 | 0.0020 and 0.0078 | 0.0010; seam 0.259 | 0.012 and 0.253 | 0.013. Plant of S with Latin, whole hand 2 cleaned: types 1,252, 8.81 bits, seam 0.011, the same word 0.0010, `types_off` 0.55 (plant of K 0.11)"
 kontrola = "no registration, no reader and no null of its own: counts on the text and on the plants of I446, which the reader of I446 gives back in 20 of 20 cells of its gate; the seam is measured above shuffled lines by the same code for the manuscript and the plant (`profiles_run.txt`: `seam_bits` minus `seam_shuffled`). The language shares are counted on the training texts of about 3,000,000 letters folded to 17 letters, syllables cut by the rule of `box.battery.syllable_key`. Limits: Latin and Italian only; one rule of the cut; the fold to 17 letters and another cut may move the language's share; pairs only inside a line; first reading of the word from `box.sources`; no interval is given for the shares, the smallest margin (raw whole hand 3 against Italian) is about two standard deviations of the count by the write-up's own arithmetic; it is a description, not a verdict on a reading"
+
+[[fakt]]
+kod = "I449"
+stav = "✖"
+sekce = "I"
+fakt = "[Differences between adjacent projected positions fail to separate the manuscript from all three controls (no)](../data/results/2026-12-13_astra/positions/README.md). The builder assigned one position per word from the N4 anchor and three features, then read the difference in a fixed Latin17 order. The test concerns this projection on hands 1, 2 and 3."
+cisla = "Of 200 permutations per control, the numbers scoring strictly above the manuscript were 168, 6 and 38 for the seam, 132, 25 and 138 for the fragment, and 183, 6 and 167 for the anchor, in hand order. `readback_run.txt`, `check_run.txt`."
+kontrola = "Alternating held-out pages, with the key frozen across permutations. In the corresponding planted Latin tests the recovered letter fractions were 0.9132, 0.8998 and 0.9097. The plants do not preserve the manuscript seam. The separate search for a free alphabet is outside this verdict. `readback.py`."
+
+[[fakt]]
+kod = "I450"
+stav = "⚠"
+sekce = "I"
+fakt = "[In an exploratory search, adding `qo` can preserve the input in 64 of 420 pairs (description)](../data/results/2026-12-13_astra/2026-12-13_qo/README.md). The builder used the measured angles, fixed outer ring, aligned inner pointers at the start of each word and input positions modulo 17. Each attested pair of the form X and `qo`X counts once."
+cisla = "Among 34,841 occurrences there were 6,922 strings. With either ring allowed on a tie, both strings were writable in 351 pairs. Of 64 pairs sharing an input, 24 could share the end and two could share both endpoints. `qo_run.txt`."
+kontrola = "Using a single tie preference for each pair reduces 64 to 43. The inputs for `keey` and `qokeey` were disjoint even with independent starts. Enumeration and replay establish possibility under this apparatus. There is no shuffled comparison or claim about the plaintext. `qo.py`."
+
+[[fakt]]
+kod = "I451"
+stav = "✔"
+sekce = "I"
+fakt = "[With frozen outer prefixes, no initial `t` can share a first input with `qot` (holds)](../data/results/2026-12-13_astra/2026-12-13_counts/README.md). The builder required matching first spokes modulo 17, a fixed outer ring and a complete movement at the start of each group. This is a necessary condition on the cut table."
+cisla = "The outer prefixes beginning with `q` are at 52, 53 and 54. The first two share residues with no empty or `t` prefix, and the third requires `qok`. Of 420 pairs, 138 survive the initial filter, including 114 beginning with `k` and zero of 90 beginning with `t`. `outer_run.txt`."
+kontrola = "Direct enumeration of all four copies suffices for this exclusion. A random control is unnecessary for a table identity. Other cuts in the same output can admit all 90, so the fixed prefixes matter. `outer.py`."
+
+[[fakt]]
+kod = "I452"
+stav = "⚠"
+sekce = "I"
+fakt = "[A retrospectively selected moving-pointer route for `t` and `qot` does no better than the previous final sign (description)](../data/results/2026-12-13_astra/2026-12-13_motion/README.md). The builder compared the two possible starts of a shared route after excluding `tol` and `qotol`. The selection of the route and tie policies used this corpus."
+cisla = "The suffix filter retained 510 of 1,285 cases. Each tie policy made 168 decisions. The wheel agreed with 106 for ties to ring 3 and 107 for ties to ring 4. The final-sign baseline agreed with 107 on each respective subset. `predict_run.txt`."
+kontrola = "The baseline learns a majority on other pages under the same suffix filter. This is an exploratory comparison with selective coverage. No independent page set was reserved for choosing the route, and there is no planted reading test. `predict.py`."
+
+[[fakt]]
+kod = "I453"
+stav = "⚠"
+sekce = "I"
+fakt = "[A `qokeedy` cycle exists on the drawn wheel and on 157 of 199 matched deals (weak)](../data/results/2026-12-13_astra/2026-12-13_phase/README.md). The builder repeated one sequence of physical displacements on one moving inner ring. A cycle must return the input to the same residue modulo 17."
+cisla = "On ring 4 at offset 32 the successive input residues are 16, 16, 7, 1, 12, 10, 0. Starting at (0,0,32), one pass ends at (0,34,66) and the next at (0,0,32). In 84 of 199 deals a setting cycles both `qokeedy` and at least 21 repeated types. `loops_run.txt`, `null_loops_run.txt`."
+kontrola = "Deal whole items within matched length classes and search the settings again on every deal. The route allows two consecutive reads at the same spoke. The comparison measures feasibility after selection, with no Latin decoding. `null_loops.py`."
+
+[[fakt]]
+kod = "I454"
+stav = "⚠"
+sekce = "I"
+fakt = "[On a table selected using a variant reading, 1,275 of 1,484 eligible repeated spellings admit a common input (description)](../data/results/2026-12-13_astra/2026-12-13_delta/SHARED.md). The builder intersected the possible inputs of a spelling across its eligible sites on table 3528. Each site must admit its immediate neighbours and complete movements at group boundaries."
+cisla = "Of 2,231 repeated types, 426 failed even in isolation and 321 more lacked two eligible sites. Of the 1,275 common inputs by type, 135 were unique. Among 332 types with at least ten eligible sites, only 180 had a common input. `shared_run.txt`, `attested_run.txt`."
+kontrola = "These are local intersections with a free starting state at each site. At offset 52 the original f77v.7 reading admits no screened rule for the whole fragment. The attested `rchr` variant admits 234 and leaves three after further constraints. Selection is transcription dependent. Counts use the original corpus. `shared.py`."
+
+[[fakt]]
+kod = "I455"
+stav = "✔"
+sekce = "I"
+fakt = "[None of the complete groups `ain`, `aiin` and `aiiin` starts a paragraph-text line in the ZL3b count (description)](../data/results/2026-12-13_astra/2026-12-13_delta/INITIAL.md). The builder counted the written column of the local paragraph text before filtering uncertain groups. Paragraph openings and later line openings are separate."
+cisla = "Later in the line there are 108, 459 and 45 occurrences respectively. For `daiin` the counts are 1 paragraph opening, 157 other line openings and 659 later occurrences. For `ddaiin` all three counts are zero. `initial_units_run.txt`."
+kontrola = "A direct transcription count needs no random baseline. The forms and stroke counts remain separate. The result depends on the recorded gaps and does not determine whether an initial sign merges with an identical following sign. `initial_units.py`."
+
+[[fakt]]
+kod = "I456"
+stav = "⚠"
+sekce = "I"
+fakt = "[In selected windows the same relative setting and movement require different numbers of `i` strokes (description)](../data/results/2026-12-13_astra/2026-12-13_delta/MINIM.md). The builder allowed `ain`, `aiin` and `aiiin` as renderings of one unit, kept the observed lengths for testing and joined the gaps inside each fragment."
+cisla = "On table 3272 all 287 paths through the f113v.43 window with `ain` and all 25 through the f114v.32 window with `aiin` use relative state (25,52) and displacement 31. On table 3528 the corresponding path counts are 371 and 20. `minim_witness_run.txt`."
+kontrola = "All starting settings and clipped end pieces are allowed. The windows were found by searching for conflicts. This counterexample excludes a deterministic length rule using just that state and movement on these tables. It does not test a rule with extra memory. `minim_witness.py`."
+
+[[fakt]]
+kod = "I457"
+stav = "⚠"
+sekce = "I"
+fakt = "[On the selected table 3528, resetting the pointers improves manuscript prediction but harms a simulated text (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/FLOW.md). The builder compared the physical graph with a version drawing a fresh setting after every movement. Both models estimate independent weights for 68 movements."
+cisla = "Across 4,989 fragments the physical and reset models cost 3.296781 and 3.235338 bits per symbol. Reset wins on 76 of 99 folios. On the plant the costs are 3.231411 and 3.269473 and reset wins on zero folios. `flow_run.txt`, `flow_plant_run.txt`."
+kontrola = "Refit both models across folio folds. Generate one control with the fitted mechanism and original fragment lengths. Join gaps and collapse `ain`, `aiin` and `aiiin`. This evaluates the selected transition model without assigning letters. `flow_report.py`."
+
+[[fakt]]
+kod = "I458"
+stav = "⚠"
+sekce = "I"
+fakt = "[A blind Latin17 reader recovers a planted key, but agreement across manuscript halves also occurs after shuffling (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/LETTERS.md). The builder treated displacement modulo 17 as the input and concealed the alphabet of a continuous Latin sample on table 3528. The manuscript comparison uses a selected table and a learned choice of copies."
+cisla = "The planted alphabet was recovered in all 17 positions. The edit scores were 0.88663 on the clean text and 0.75672 with a 10% escape probability. On manuscript table 3272 both folds agreed in 17 positions. The same happened with a different key on randomly ordered symbols. `letter_run.txt`, `letter_check_run.txt`, `letter_nulls_run.txt`."
+kontrola = "Refit on each folio fold and on the shuffled control. On 30,401 manuscript triples excluded from the Latin fitting objective, conditioning on the extra letter changed the score by −0.487474 bits per triple. The simulation tests a single writer. Agreement alone cannot identify a key. `letter_report.py`."
+
+[[fakt]]
+kod = "I459"
+stav = "⚠"
+sekce = "I"
+fakt = "[The first sign predicts a planted line offset but matches manuscript lines near chance (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/SCAN.md). The builder tested one persistent offset per initial glyph. Pair two lines with different initials on the same page and with the same paragraph-opening status. Match their initials to two interior blocks per line."
+cisla = "Of 2,035 source lines, 468 open paragraphs. The two test folds assigned 4,054 of 8,130 and 3,020 of 5,887 manuscript pairs correctly. With a planted initial-dependent offset the counts were 8,068 and 5,857. With a single fixed offset they were 4,099 and 2,984. `marker_data_run.txt`, `marker_assign_run.txt`."
+kontrola = "Learn templates on other folios. Exclude the first two groups, the last group and a middle group. Join gaps inside blocks. Pairs reuse lines. The test uses transcription data and does not address short-lived effects of the first sign. `marker_assign.py`."
+
+[[fakt]]
+kod = "I460"
+stav = "✔"
+sekce = "I"
+fakt = "[At offset 32 a compulsory opposite copy permits at most 0.582% repeated absolute inputs under continuous UNIT reading (holds)](../data/results/2026-12-13_astra/2026-12-13_delta/OPPOSITE.md). The builder placed the letters at fixed residues modulo 17 and required a movement of 34 on a repeat. The outer lookup is then 2, forcing `sal` even if the inner ring changes."
+cisla = "In 4,989 fragments the relaxed cover needs at least 51,545 transitions. There are 109 internal candidates and 191 possibly clipped endings. In 25 continuous Latin17 sources 94,377 of 3,654,799 pairs repeat. Reaching the lowest whole-book rate requires at least 703 transcription-character edits with fixed fragment boundaries. `opposite_run.txt`, `opposite_edits_run.txt`."
+kontrola = "Join gaps, allow one free start per fragment and vary the length of the `i` run. Counting all possible heads and relaxing the tile inventory gives a deterministic bound, so it needs no random null. It assumes one ordinary movement per input. The reference rates are comparisons and the edit bound does not estimate actual errors. `opposite.py`."
+
+[[fakt]]
+kod = "I461"
+stav = "⚠"
+sekce = "I"
+fakt = "[Switching inner rings on repeats wins on 99 folios and on all 99 after a shuffle preserving adjacent pairs (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/OPPOSITE.md). The builder tested a compulsory opposite copy at offset 52 with a change of inner ring where legal. The comparison asks whether the previously idle pointer contributes useful information."
+cisla = "Switching beat staying on the same ring on 99 folios in both texts. Permuting which old pointer separation supplies the tail placed the physical lookup tenth of 20 on the manuscript and first on the planted switch control. `opposite_report_run.txt`, `opposite_compare_run.txt`."
+kontrola = "Use the opposite fold to estimate the manuscript key and escape rate. Keep those estimates on the pair-preserving shuffle. Compare with 19 permutations of the lookup. The generated control uses its known key. These tests are conditional on the offset and copy policy. `opposite_compare.py`."
+
+[[fakt]]
+kod = "I462"
+stav = "⚠"
+sekce = "I"
+fakt = "[On five selected lines of f83r one input for `qekaiin` and `qokaiin` passes, and so do 20 of 39 shuffles (weak)](../data/results/2026-12-13_astra/2026-12-13_delta/SEAM.md). The builder required identical inputs for every repeated spelling, complete movements at group boundaries and a fresh initial setting for each line. All 46 groups on lines 1, 2, 3, 4 and 6 have an absolute replay at offset 52."
+cisla = "The two spellings share residues 4, 4, 11. The first search gave 19 successful controls and one unresolved. Combining adjacent `qotal` paths resolves the last case positively. Line 5 fails literally at `ckh` in `checkhy`. A marked empty move at spoke 7 permits it, as do omission and replacements by `k` or `ch`. `seam_replay_run.txt`, `seam_shuffle_run.txt`, `seam_adjacent_run.txt`, `seam_bench_run.txt`, `seam_latin_run.txt`."
+kontrola = "Hold line 4 and the positions of `chedy` and `qokaiin` fixed. Shuffle remaining groups within lines and refit the shared inputs. The controls do not require the exact physical path. For line 5 freeze the earlier inputs of `shedy` and `qoteedy`. None of the three attested folded Latin pairs matching this particular replay gives a dictionary fit for all seven repeated inputs. `seam_replay.py`."

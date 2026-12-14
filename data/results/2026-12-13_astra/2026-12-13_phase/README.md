@@ -1,5 +1,31 @@
 # A one-disc cycle on f57v and what it predicts
 
+```toml
+jmeno = "astra_phase"
+datum = 2026-12-13
+rodina = "astra"
+co = "A recurring displacement sequence for `qokeedy`"
+otazka = "Does a cycle distinguish the drawn wheel from matched deals?"
+mira = "Feasibility of a cycle on a single moving inner ring."
+nula = "199 deals of whole items within matched length classes."
+kontrola = "Replay twice on absolute pointers and check the return."
+skript = "data/results/2026-12-13_astra/2026-12-13_phase/null_loops.py"
+skripty = ["data/results/2026-12-13_astra/2026-12-13_phase/null_loops.py"]
+commit = "4c20cf3b"
+verdikt = "weak"
+vysledek = "The cycle occurs on the drawing and on 157 of the 199 controls."
+fakta = ["I453"]
+soubory = ["loops_run.txt", "null_loops_run.txt"]
+data_v_gitu = true
+vyplneno = "14 Dec 2026"
+```
+
+**Result**  The cycle occurs on the drawing and on 157 of the 199 controls.
+
+**Limits**  The route uses a repeated read at the same spoke.
+
+**Files**  [loops_run.txt](loops_run.txt), [null_loops_run.txt](null_loops_run.txt).
+
 Astra, 13 December 2026. Follow-up to [motion](../2026-12-13_motion/README.md). Workbench experiments on the local scans, measured wheel and first readings. No decipherment or independent historical evidence of a cipher is claimed.
 
 ## Simplest working example

@@ -1,0 +1,34 @@
+Occurrences, strings, pairs 34841 6922 420
+kalchedy 1 1 paths 810 1516
+Input [3, 13, 11, 6, 14, 8]
+(2, 2) r4/20=k r4/47=a r4/11=l r3/40=che r3/14=d r4/42=y -> (14, 42)
+(40, 40) r3/54=qok r4/47=a r4/11=l r3/23=che r3/14=d r4/42=y -> (14, 42)
+kchdy 20 49 paths 228 433
+Input [3, 16, 15, 15]
+(2, 2) r4/20=k r3/33=ch r4/32=d r4/49=y -> (33, 49)
+(65, 65) r4/54=qok r3/33=ch r4/32=d r4/49=y -> (33, 49)
+keedy 62 307 paths 5 25
+keey 50 303 paths 1 6
+kody 6 8 paths 1084 3262
+Input [3, 4, 12]
+(36, 36) r3/20=k r4/21=o r4/63=dy -> (20, 63)
+(20, 20) r4/54=qok r4/21=o r4/63=dy -> (20, 63)
+kol 36 96 paths 482 1236
+Input [3, 7, 8]
+(2, 2) r4/20=k r3/41=o r4/42=l -> (41, 42)
+(40, 40) r3/54=qok r3/41=o r4/42=l -> (41, 42)
+os 24 2 paths 1526 2930
+Input [2, 1]
+(7, 7) r3/36=o r3/1=s -> (1, 7)
+(7, 7) r3/53=qoo r3/1=s -> (1, 7)
+either {'both': 351, 'start': 314, 'input': 64, 'input_start': 19, 'input_end': 24, 'input_both': 2}
+3 {'both': 270, 'start': 228, 'input': 22, 'input_start': 5, 'input_end': 2, 'input_both': 1}
+4 {'both': 284, 'start': 266, 'input': 35, 'input_start': 1, 'input_end': 7, 'input_both': 0}
+same fixed preference {'both': 323, 'start': 299, 'input': 43, 'input_end': 9, 'input_start': 5, 'input_both': 1}
+input_end kalchedy kaldy kaly kas kchdar kchdy kcheody kcheol ko kod kodaiin kody kol kolchedy koldy kolky koly kom kor kos olkal os oto shedy
+input_both kody os
+fixed_end kas kchdar kchdy kod kodaiin kody koldy olkal os
+Independent keey 85 148 {'both': True, 'start': True, 'input': False, 'input_start': False, 'input_end': False, 'input_both': False}
+Independent keedy 402 692 {'both': True, 'start': True, 'input': False, 'input_start': False, 'input_end': False, 'input_both': False}
+Independent kol 20494 45309 {'both': True, 'start': True, 'input': True, 'input_start': True, 'input_end': True, 'input_both': False}
+Independent kalchedy 26908 51073 {'both': True, 'start': True, 'input': True, 'input_start': False, 'input_end': True, 'input_both': False}

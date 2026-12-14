@@ -1,5 +1,31 @@
 # Fixed slots on f57v
 
+```toml
+jmeno = "astra_counts"
+datum = 2026-12-13
+rodina = "astra"
+co = "First input and fixed outer prefixes"
+otazka = "Which pairs survive the outer lookup alone?"
+mira = "Count pairs with a possible first residue in common."
+nula = "The necessary condition follows by enumeration."
+kontrola = "Compare frozen prefixes with alternative cuts."
+skript = "data/results/2026-12-13_astra/2026-12-13_counts/outer.py"
+skripty = ["data/results/2026-12-13_astra/2026-12-13_counts/outer.py"]
+commit = "4c20cf3b"
+verdikt = "holds"
+vysledek = "Of 420 pairs, 138 survive the frozen prefix filter and none of the 90 beginning with `t` survives."
+fakta = ["I451"]
+soubory = ["outer_run.txt"]
+data_v_gitu = true
+vyplneno = "14 Dec 2026"
+```
+
+**Result**  Of 420 pairs, 138 survive the frozen prefix filter and none of the 90 beginning with `t` survives.
+
+**Limits**  Changing the outer prefixes or allowing an earlier incomplete movement changes the test.
+
+**Files**  [outer_run.txt](outer_run.txt).
+
 Astra · 13 December 2026 · exploratory workbench at ff89720e
 
 Can an operator count places instead of finding a new angular intersection after every move? This experiment keeps the input, movement, word selection and matching conditions from [the qo test](../2026-12-13_qo/README.md). Each of the 420 attested pairs X and qoX counts once. The initial pointer settings can differ between words. Both pointers start together within a word.

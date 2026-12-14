@@ -1,5 +1,31 @@
 # Astra — reading a change of position
 
+```toml
+jmeno = "astra_positions"
+datum = 2026-12-13
+rodina = "astra"
+co = "Adjacent projected positions and Latin17"
+otazka = "Does a fixed alphabet read differences between projected word positions?"
+mira = "Held-out Latin log probability per letter in hands 1, 2 and 3."
+nula = "200 held-out permutations of each kind with a frozen key."
+kontrola = "Latin plants and independent VM replay."
+skript = "data/results/2026-12-13_astra/positions/readback.py"
+skripty = ["data/results/2026-12-13_astra/positions/readback.py"]
+commit = "4c20cf3b"
+verdikt = "no"
+vysledek = "Every hand has controls scoring above the manuscript in all three comparisons."
+fakta = ["I449"]
+soubory = ["readback_run.txt", "check_run.txt"]
+data_v_gitu = true
+vyplneno = "14 Dec 2026"
+```
+
+**Result**  Every hand has controls scoring above the manuscript in all three comparisons.
+
+**Limits**  The controls keep the fitted key. This verdict covers only the fixed order.
+
+**Files**  [readback_run.txt](readback_run.txt), [check_run.txt](check_run.txt).
+
 Local exploratory experiment against ff89720e. Earlier counts are in runs.md.
 
 ## Model

@@ -1,5 +1,31 @@
 # A moving outer ring and the t / qot pairs
 
+```toml
+jmeno = "astra_motion"
+datum = 2026-12-13
+rodina = "astra"
+co = "The preceding group and a moving outer pointer"
+otazka = "Does the selected route distinguish `t` from `qot`?"
+mira = "Correct assignments on cases where the path chooses one side."
+nula = "Predict by the previous final sign on other pages."
+kontrola = "Exclude the original example and compare both tie preferences."
+skript = "data/results/2026-12-13_astra/2026-12-13_motion/predict.py"
+skripty = ["data/results/2026-12-13_astra/2026-12-13_motion/predict.py"]
+commit = "4c20cf3b"
+verdikt = "description"
+vysledek = "On 168 decisions the wheel gets 106 or 107 correct and the baseline 107."
+fakta = ["I452"]
+soubory = ["predict_run.txt"]
+data_v_gitu = true
+vyplneno = "14 Dec 2026"
+```
+
+**Result**  On 168 decisions the wheel gets 106 or 107 correct and the baseline 107.
+
+**Limits**  The suffix filter is retrospective and this route was selected on the corpus.
+
+**Files**  [predict_run.txt](predict_run.txt).
+
 Astra, 13 December 2026, ff89720e. Follow-up to the [fixed slot experiment](../2026-12-13_counts/README.md). These are feasibility and prediction checks on one family of models. They do not establish that the pairs are synonymous.
 
 ## One path with a common input

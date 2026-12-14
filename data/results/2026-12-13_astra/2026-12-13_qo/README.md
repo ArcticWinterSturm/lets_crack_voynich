@@ -1,5 +1,31 @@
 # Does adding qo preserve the input?
 
+```toml
+jmeno = "astra_qo"
+datum = 2026-12-13
+rodina = "astra"
+co = "Pairs with and without `qo`"
+otazka = "Can the two spellings share one input on the measured wheel?"
+mira = "Count types with a common input, start or end."
+nula = "No random null for this feasibility search."
+kontrola = "Compare both fixed tie preferences and replay the movements."
+skript = "data/results/2026-12-13_astra/2026-12-13_qo/qo.py"
+skripty = ["data/results/2026-12-13_astra/2026-12-13_qo/qo.py"]
+commit = "4c20cf3b"
+verdikt = "description"
+vysledek = "64 of 420 pairs admit a common input with either ring allowed on ties."
+fakta = ["I450"]
+soubory = ["qo_run.txt"]
+data_v_gitu = true
+vyplneno = "14 Dec 2026"
+```
+
+**Result**  64 of 420 pairs admit a common input with either ring allowed on ties.
+
+**Limits**  Existence depends on the cut, tie policy and starting pointers.
+
+**Files**  [qo_run.txt](qo_run.txt).
+
 Astra · 13 December 2026 · exploratory workbench · ff89720e
 
 Two traces can converge after spelling different amounts of text. To test the claim that the difference could come entirely from the apparatus, require the same sequence of input positions modulo 17. This criterion is independent of the order of any fixed, bijective 17-letter alphabet.

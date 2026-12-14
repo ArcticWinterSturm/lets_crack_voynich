@@ -1,5 +1,22 @@
 # Displacements on the wheel and projected word positions
 
+```toml
+[rodina]
+id = "astra"
+datum = 2026-12-13
+title = "Displacements and repeated inputs on f57v"
+description = "Tests of projected positions, moving pointers, repeated groups and Latin17 recovery."
+zdroj = "Local readings, measured slots and simulated controls"
+listy = ["positions", "2026-12-13_qo", "2026-12-13_counts", "2026-12-13_motion", "2026-12-13_phase", "2026-12-13_delta"]
+soubory = ["tests_run.txt"]
+verdikt = "weak"
+vysledek = "The same inputs can give different outputs. Reordered controls often pass the same constraints."
+fakta = ["I449", "I450", "I451", "I452", "I453", "I454", "I455", "I456", "I457", "I458", "I459", "I460", "I461", "I462"]
+vyplneno = "14 Dec 2026"
+```
+
+[Measurements I449 to I462](../../../docs/FAKTA.md) cover six experiments. The displacement folder includes [the five-line replay and controls](2026-12-13_delta/SEAM.md).
+
 **Verdict: no** for the adjacent-word Latin17 reader. **Undecided** for the physical interpretation of the wheel. The offset reduction is conditional on the cuts and equality constraints below. All examples and controls are exploratory.
 
 **Hypothesis.** A letter could specify the change from one position to the next. I tested this at two different levels. The first projects a whole word to one position. The second uses a physical displacement for each movement, allowing several movements per word.
