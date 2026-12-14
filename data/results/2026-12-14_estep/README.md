@@ -10,12 +10,12 @@ mira = "Forced spoke advances, compatible local paths and aligned Latin matches.
 nula = "A counterexample after k, separate checks of both neighbouring signs and 199 shuffled letter orders."
 kontrola = "Replay every candidate with absolute pointers. Compare unmarked transcription groups with cleaned groups and all four I484 fits."
 skript = "data/results/2026-12-14_estep/estep.py"
-skripty = ["data/results/2026-12-14_estep/estep.py"]
-commit = "4ac6a1d0"
+skripty = ["data/results/2026-12-14_estep/estep.py", "data/results/2026-12-14_estep/repair.py"]
+commit = "596af4c3"
 verdikt = "partly"
 vysledek = "After t or o, every e after the first forces +11. Neither primary I484 fit can write tee. No Latin match to qoeeeety extends through both neighbours, a common result under shuffled orders."
 fakta = ["I485"]
-soubory = ["estep_run.txt"]
+soubory = ["estep_run.txt", "repair_run.txt"]
 data_v_gitu = true
 vyplneno = "14 Dec 2026"
 ```
@@ -60,6 +60,21 @@ For last ring 4 and difference 11 modulo 17, only priorities 0 and 1 allow `tee`
 
 Thus repairing the e choice alone cannot recover even the frequent `qoteedy` in the primary fits. The optimization in I484 scored class transitions with repeated e collapsed. These spelling checks supply constraints that score did not enforce.
 
+## Can one small edit set recover the common spellings?
+
+This follow-up uses the same two 32,768-letter Bacon samples and the same zero start as I484. For each of the four fits, enumerate every minimum change that admits `qoteedy`. Retain the tables also admitting `qoteey`, `oteey`, `oteedy`, `tee` and `oee` from independently chosen states. The minimum for the first form alone suffices in each fit. One shared example sets digit 6 at entry 14 (last ring 3, difference 14) and digit 0 at entry 28 (last ring 4, difference 11) in either primary table. The masked tables need only the former change.
+
+| Starting fit | Joint minimum repairs | Candidate starts for qoteedy per repair, incoming state free |
+|---|---:|---|
+| Primary 0 | 6 | 1, 2, 0, 0, 0, 0 |
+| Primary 1 | 5 | 0, 1, 0, 0, 0 |
+| Masked 0 | 4 | 1, 0, 0, 0 |
+| Masked 1 | 6 | 1, 0, 0, 0, 0, 0 |
+
+All 136 states are reachable from the zero start in each repaired table with freely chosen input letters. To isolate the requirement on the input, take every path for `qoteedy` in each repaired table. Include the difference from the preceding input letter to the first move, using position zero before the first letter. Count distinct matching starts in that fit’s Bacon sample, allowing the incoming relative state to vary. Only five repairs have any candidates.
+
+Finally replay the continuous input with the actual evolving state. None of the 21 repairs produces even one of the four longer common spellings. The shorter `tee` and `oee` do occur. These are exploratory checks of specific minimal changes on reused text. Other priority tables remain open.
+
 ## What survives in Latin
 
 With one fixed 17-letter row, four e signs after o imply four consecutive input letters at positions x, x+11, x+22 and x+33 modulo 17. They are distinct in every ordering. The first e can share its move with earlier signs. In the project order `abcdefghilmnorstu`, 4,259 of the 4,701 matching four-letter windows in 25 books are `umet`. This includes word boundaries.
@@ -78,10 +93,12 @@ The local line on f87r.13 reads `keor.ckheey.shody.qoeeeety.s,chody.daiin`. Only
 
 **Limits** The two longer searches assume continuous operation across written gaps. A reset, a silent move, a different cut or a separate rule for expanding e can change the constraint. Most shuffled orders also give no two-sided match. The books are examples of Latin and the extension test is exploratory. None of the fragments is a proposed decipherment.
 
-**Files** [Search and checks](estep.py) and [full log](estep_run.txt). Reproduce from `data/` in the project environment. Site indices are zero-based in the folded book.
+**Files** [Search and checks](estep.py) and [full log](estep_run.txt). The [repair enumeration](repair.py) has a [separate log](repair_run.txt). Reproduce from `data/` in the project environment. Site indices are zero-based in the folded book.
 
 ```bash
 Z="$PWD/results/2026-12-13_astra"
 export PYTHONPATH="$PWD/results/2026-12-14_clear:$PWD/results/2026-12-14_classes:$PWD/results/2026-12-14_qoty:$PWD/results/2026-12-14_join:$PWD/results/2026-12-14_echo:$PWD/results/2026-12-14_epicycle:$Z/2026-12-13_delta:$Z/2026-12-13_phase:$Z/2026-12-13_motion:$PWD/../scripts"
-OPENBLAS_NUM_THREADS=1 python3 results/2026-12-14_estep/estep.py
+export OPENBLAS_NUM_THREADS=1
+python3 results/2026-12-14_estep/estep.py
+python3 results/2026-12-14_estep/repair.py
 ```

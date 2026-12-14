@@ -1,0 +1,33 @@
+order qoteedy qoteey oteey oteedy tee oee and rare qoeeeety
+fit 0 minimum 2 joint repairs 6 first ((14, 6), (28, 0))
+input length 32768
+original 0 0 0 0 0 0 0
+first 0 0 0 0 0 1 0
+reachable states [136, 136, 136, 136, 136, 136]
+qoteedy candidate input starts if the incoming state is free [1, 2, 0, 0, 0, 0]
+joint repairs allowing from reachable states 6 6 6 6 6 6
+joint repairs producing at least one 0 0 0 0 5 6 0
+fit 1 minimum 2 joint repairs 5 first ((14, 6), (28, 0))
+input length 32768
+original 0 0 0 0 0 0 0
+first 0 0 0 0 2 0 0
+reachable states [136, 136, 136, 136, 136]
+qoteedy candidate input starts if the incoming state is free [0, 1, 0, 0, 0]
+joint repairs allowing from reachable states 5 5 5 5 5 5
+joint repairs producing at least one 0 0 0 0 5 4 0
+fit 2 minimum 1 joint repairs 4 first ((14, 6),)
+input length 32768
+original 0 0 0 0 10 29 0
+first 0 0 0 0 11 25 0
+reachable states [136, 136, 136, 136]
+qoteedy candidate input starts if the incoming state is free [1, 0, 0, 0]
+joint repairs allowing from reachable states 4 4 4 4 4 4
+joint repairs producing at least one 0 0 0 0 4 4 0
+fit 3 minimum 1 joint repairs 6 first ((14, 6),)
+input length 32768
+original 0 0 0 0 2 20 0
+first 0 0 0 0 1 20 0
+reachable states [136, 136, 136, 136, 136, 136]
+qoteedy candidate input starts if the incoming state is free [1, 0, 0, 0, 0, 0]
+joint repairs allowing from reachable states 6 6 6 6 6 6
+joint repairs producing at least one 0 0 0 0 6 6 0
