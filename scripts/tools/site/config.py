@@ -88,6 +88,7 @@ MENU_PLACEMENTS = {"docs/FAKTA.md": (".", "VLASTNOSTI.md"), "docs/smer.md": ("."
 PINNED_DOCUMENTS = [
     "UVOD.md",
     "RUKOPIS.md",
+    "NOT_A_HOAX.md",
     "DIVNE.md",
     "ZMENY.md",
     "remotefox/INDEX.md",
@@ -119,7 +120,12 @@ PINNED_DOCUMENTS = [
 ]
 HOME_CARDS = [
     ("RUKOPIS.md", "The Manuscript", "what it is, where it came from, the script and the transcription"),
-    ("DIVNE.md", "What is odd about the manuscript", "it looks like a language, a cipher and nonsense, and it is none of them"),
+    ("NOT_A_HOAX.md", "Why it is not a random hoax", "why nobody mashed a medieval keyboard, in plain numbers"),
+    (
+        "DIVNE.md",
+        "What is odd about the manuscript",
+        "it looks like a language, a cipher and nonsense, and it is none of them",
+    ),
     ("VLASTNOSTI.md", "Properties", "what the text does and does not do, in human terms on one page"),
     ("docs/FAKTA.md", "Facts", "measured results with numbers and checks"),
     ("docs/HYPOTEZY.md", "Hypotheses", "what it is not, what it may be and why"),
@@ -139,6 +145,7 @@ UNLINKED_SOURCES = (
 # Documents where A1, M11 or T5 are the codes of the project. Elsewhere (surveys, grammars by hand, proposals
 # of the agents, manifests) the same shapes are numbers of their own and only "FAKTA D1" is linked.
 CODED_SOURCES = (
+    "NOT_A_HOAX.md",
     "DIVNE.md",
     "remotefox/remotefox_f57v_cipher_machine.md",
     "remotefox/remotefox_teorie.md",
@@ -192,7 +199,11 @@ DERIVED_FROM = {
 # code was found in the script are here; a picture that fits none has no origin written down in the project.
 IMAGE_ORIGINS = [
     ("data/scans/hires/*", "scan downloaded in a higher resolution", ["scripts/plants/hires.py"]),
-    ("data/scans/gothic/*", "downloaded scan of another manuscript (Leipzig, UB, Ms 758)", ["scripts/glyphs/gothic.py"]),
+    (
+        "data/scans/gothic/*",
+        "downloaded scan of another manuscript (Leipzig, UB, Ms 758)",
+        ["scripts/glyphs/gothic.py"],
+    ),
     (
         "data/scans/*",
         "downloaded scan of the manuscript",
@@ -211,6 +222,7 @@ IMAGE_ORIGINS = [
     ("docs/distributed/korpusy/system.svg", "", ["scripts/figures/system_diagram.py"]),
     ("images/clanky/*", "", ["scripts/figures/article_figures.py"]),
     ("images/lamac/*", "", ["scripts/figures/lamac_system_figures.py"]),
+    ("images/teorie/not_a_hoax_*", "", ["scripts/figures/not_a_hoax_figures.py"]),
     ("images/teorie/f57v_guide_*", "", ["scripts/figures/f57v_cipher_machine_figures.py"]),
     ("images/loupani/*", "", ["scripts/tools/loupani_obalky.py", "scripts/figures/thread_word_figure.py"]),
     ("images/popisky/*", "", ["scripts/figures/label_images.py"]),
