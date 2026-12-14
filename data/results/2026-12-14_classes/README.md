@@ -52,6 +52,8 @@ Use the [I477 reader](../2026-12-14_qoty/README.md) with offsets (13,32), UNIT c
 | 16,462 single moves | 18,142 | 24,497 | 74.06% | o ch a n y |
 | 1,992,292 paths of two moves | 5,263,915 | 7,921,315 | 66.45% | o ch a n y |
 
+The unique win is for the pooled inscriptions. On ring 1 alone two other partitions score 83 of 100 against 81 for the published split. Inside single moves one partition scores higher (18,328). On two-move paths three score higher (best 5,365,195).
+
 To separate motion from inscription content, permute the relative gap at the junction between moves, keeping the last ring fixed. Each permutation reuses the same single moves. Of 999 permutations, 679 match or exceed the physical ordering, with a median share of 0.6645604 against 0.6645254. This statistic detects little advantage for the physical continuation.
 
 The published list of absent transitions contains 16 pairs without a space. Our sample has one of those pair types, the y class followed by i, twice. The first reading of `[g:d]iin` on f67r2.35 maps g to the y class, and f72v3.20 contains `chlyiintee`. The current reader allows six of the 16 pair types even in a single move. A transition in the q class may involve v. These checks refer to the local file and class mapping.
