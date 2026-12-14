@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 13:46 · **Each additional e after t or o forces a step of 11 in the literal UNIT reader.** Both primary I484 fits fail even on tee. The two neighbouring signs eliminate all nine Latin matches for qoeeeety in the project order, a common outcome with other orders too. → [Forced e steps](data/results/2026-12-14_estep/README.md), FAKTA I485
+
 - 13:37 · **A reader driven by fixed Latin input passes the planted comparison but fails on the manuscript.** With learned copy and ring priorities, 31 and 9 of 39 rearranged wheels match or beat the drawn one on the two folds. → [Latin input and ring priorities](data/results/2026-12-14_clear/README.md), FAKTA I484
 
 - 13:11 · **Intact f57v items recover the same two groups of signs as the running text.** The same split also wins in 718 of 999 ordinary samples matched for length. Two readers fail to distinguish the drawn arrangement by transition frequencies. → [Glyph classes and the wheel](data/results/2026-12-14_classes/README.md), FAKTA I482–I483

@@ -373,3 +373,11 @@ I then tried predicting the full table of within-group frequencies from the read
 The policy transfers on a cipher made this way. On the manuscript, 31 of 39 rearranged wheels do at least as well on even folios and 9 on odd ones. If I keep the learned policy fixed, shuffling the input hurts both times. If I give shuffled Latin its own fit, it wins on even folios. This is why the second control matters.
 
 I tried a second fit excluding pairs that touch the e or i classes or a benched gallows. Ordered Latin now wins against shuffled in both directions. But 7 and 1 of 39 redeals still match or beat the drawn wheel, and on even folios the positive control fails too. The full literal test outputs are stored with the experiment. No plaintext has been recovered.
+
+### 14 December. Repeated e gives a constraint on the input
+
+[I485](../../data/results/2026-12-14_estep/README.md). In the literal UNIT reader every e after the first in a run following t or o requires a step of 11. I can start in any state and cut through the first and last moves. For `kee` the second e can instead be 27 spokes away. The difference matters because it gives a way to reject a proposed rule before guessing any Latin.
+
+The two primary I484 fits cannot write `tee` at all. Fixing the relevant priority alone still leaves `qoteedy` impossible in both. The spelling occurs in 75 whole unmarked groups. I count runs only within intact groups here. The four e signs after t on f86v3.11 in the cleaned sample came from removing the middle of `ytee{ch'}eey`.
+
+I followed the unusually long run in `qoeeeety` on f87r.13 into 25 Latin books. Nine folded positions fit with free choices. Two extend through the preceding y, seven through the following s, and none through both. Six come from variants of a single phrase in one herbal. The same two-sided failure occurs in 182 of 199 shuffled alphabets. I would keep the forced step as a test for future readers and discard these fragments as evidence for a translation.
