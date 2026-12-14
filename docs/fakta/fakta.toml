@@ -5987,3 +5987,11 @@ sekce = "I"
 fakt = "[All 1,714 failures persist even with arbitrary concatenation of the reader's emissions. The most frequent blocker is `ain` (exploratory, post hoc after I504–I505)](../data/results/2026-12-14_intersection/README.md)."
 cisla = "`bounds_run.txt`, `audit_run.txt`. Of 4,431 overlapping minimal blockers, 4,422 fall within groups. All 52 emissions containing i use it inside aiin. The form ain occurs within groups in 802 stretches. The 1,139 bench forms account for 2,278 overlapping blockers. In 1,069 rejected stretches all blockers lie inside bench forms or are ain or iii. Adding ir gives 1,381."
 kontrola = "`bounds.py`, `audit.py`. Check nesting for each stretch from (15,52) through any fixed pair, then offsets free per move and finally all 1,116 emissions without pointer continuity. The same 1,714 original stretches fail throughout. Direct substring counts verify all 42 panel forms in the unmarked transcription. These limits apply to the chosen move table."
+
+[[fakt]]
+kod = "I507"
+stav = "✖"
+sekce = "I"
+fakt = "[Under an added reading of one outer item, the drawn position of daiir ranks 50th and 56th of 68 for the literal tail aiir (exploratory, post hoc after I506)](../data/results/2026-12-14_outer/README.md)."
+cisla = "`outer_run.txt`, `verify_outer_run.txt`. Of 161 stretches blocked only by ir, the tail restores 21 at (13,32) and 21 at (15,52). With variable i the counts rise to 137 and 146 versus 139 and 148 shuffled. Only aiir occurs in 26 stretches, only air in 122 and both in 13. No rule at the drawn position restores any of the remaining 1,553 failures."
+kontrola = "`read_tail.py`, `verify_outer.py`. Keep the old head d and move just the optional tail or whole item through all positions. Rank the original, shuffled and paired difference separately. Recheck all original stretches at spoke 29 using the earlier path solver. No old paths are lost. The length variants do not predict when to use a single i."

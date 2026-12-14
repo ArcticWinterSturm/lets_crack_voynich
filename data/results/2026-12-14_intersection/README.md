@@ -50,7 +50,7 @@ Select on all pages of one numerical folio parity, then score the fixed pair on 
 | Even | Excess | (49,64) | 293/1,147 | 281 | +12 | 0.1322 |
 | Odd | Excess | (37,30) | 328/1,313 | 317 | +11 | 0.1453 |
 
-Coverage correlates at 0.986751 across the halves, paired excess at 0.163727. The training coverage maxima include nine and fifteen ties. Report the first pair lexicographically. Six pairs maximize coverage in both halves. No pair passes the [predefined conditions](criteria.md). The sign tests flip all paired differences on a folio together. They assume independent symmetric folio contrasts and use one shuffle per stretch. Neither direction clears 0.05. This comparison has limited sensitivity to small order effects. See [controls including deletion sensitivity](controls_run.txt).
+Coverage correlates at 0.986751 across the halves, paired excess at 0.163727. The training coverage maxima include nine and fifteen ties. Report the first pair lexicographically. Six pairs maximize coverage in both halves. No pair passes the [predefined conditions](criteria.md). The sign tests flip all paired differences on a folio together. They assume independent symmetric folio contrasts and use one shuffle per stretch. Neither direction clears 0.05. With one deletion allowed, the corresponding exploratory p values are 0.0284 and 0.5830. The effect fails to repeat in the opposite direction. This comparison has limited sensitivity to small order effects. See [controls including deletion sensitivity](controls_run.txt).
 
 ## I506. What survives unrestricted motion? (exploratory, post hoc after I504–I505)
 

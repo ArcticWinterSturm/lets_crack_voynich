@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 23:33 · **Adding the unused part of daiir restores 21 of 161 stretches at either tested offset pair.** Its drawn position ranks 50th and 56th of 68. Allowing variable i also helps shuffled text. → [Outer item test](data/results/2026-12-14_outer/README.md), FAKTA I507
+
 - 23:28 · **Six offset pairs cover the same 746 of 2,460 long stretches.** Even arbitrary concatenation of the current wheel emissions leaves 1,714 failures. The most frequent blockers involve i and bench gallows. → [Offset scan and minimal blockers](data/results/2026-12-14_intersection/README.md), FAKTA I504–I506
 
 - 22:34 · **The full f111r.17 line leaves 738 of 4,624 wheel settings writable.** Only (13,32) forces exactly the pair of patterns found there. The result limits the scope of I499. → [Offset sensitivity](data/results/2026-12-14_offsets/README.md), FAKTA I503

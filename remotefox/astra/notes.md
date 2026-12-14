@@ -451,3 +451,7 @@ The two patterns on f111r.17 survive all 40,320 orders of the eight outside grou
 [I506](../../data/results/2026-12-14_intersection/blockers.tsv). I gave the reader a fresh offset at each move, then let it concatenate arbitrary emissions. Neither change recovered a single stretch beyond those 746. Look at f1r.2. The group `ckhar` hits both `ck` and `kh`, `kair` hits `ir`, and `cthar` hits both `ct` and `th`. One bench gallows can therefore look like two errors. On f1r.8 the group `dain` fails because every available `i` belongs to `aiin`.
 
 The useful target for a new rule is the [disjoint count](../../data/results/2026-12-14_intersection/audit_run.txt). There are 400 stretches blocked only by `ain` or `iii`, 417 blocked only inside bench forms and 252 with both. A proposed reading can first be tested on these separate cases. To distinguish two rules that expand the vocabulary equally, ask whether one of them also predicts the surrounding motion.
+
+### 14 December 2026 · The unused part of daiir
+
+[I507](../../data/results/2026-12-14_outer/README.md). On the outer ring, the model takes only `d` from `daiir`. I allowed it to use `aiir` as well. This restores 21 of the 161 stretches blocked only by `ir` at each of two offset pairs. With variable i it restores 137 and 146. The shuffled stretches give 139 and 148. Moving the added reading to other spokes usually works at least as well. The gain comes from admitting `air`. Whether the count of i can be predicted from a move remains open.
