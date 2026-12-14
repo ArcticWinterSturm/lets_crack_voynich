@@ -24,11 +24,12 @@ The text has not been read yet. But in a month of work a number of paths were ru
 Recommended order:
 
 1. [The Manuscript](RUKOPIS.md): what it is, where it came from, the script and the transcription.
-2. [What is odd about the manuscript](DIVNE.md): why it fits neither a language nor the known ciphers.
-3. [Properties](VLASTNOSTI.md): what the text does and does not do, in human terms on one page.
-4. [Facts](docs/FAKTA.md): measured results with numbers and checks.
-5. [Hypotheses](docs/HYPOTEZY.md) and [RemoteFox's theory](remotefox/remotefox_teorie.md): what it may be and what it can no longer be.
-6. [Analysis of the wheel](remotefox/remotefox_analyza_kola.md): the wheel on f57v sign by sign.
-7. [What is new](ZMENY.md): results by date.
+2. [Why the Voynich Manuscript Isn't Random Medieval Gibberish](NOT_A_HOAX.md): why nobody "winged" 35,000 words out of their head, in plain numbers and pictures.
+3. [What is odd about the manuscript](DIVNE.md): why it fits neither a language nor the known ciphers.
+4. [Properties](VLASTNOSTI.md): what the text does and does not do, in human terms on one page.
+5. [Facts](docs/FAKTA.md): measured results with numbers and checks.
+6. [Hypotheses](docs/HYPOTEZY.md) and [RemoteFox's theory](remotefox/remotefox_teorie.md): what it may be and what it can no longer be.
+7. [Folio f57v as a Cipher Machine](remotefox/remotefox_f57v_cipher_machine.md) and [Analysis of the wheel](remotefox/remotefox_analyza_kola.md): the wheel on f57v as a practical encryption aid and sign by sign.
+8. [What is new](ZMENY.md): results by date.
 
 In the menu on the left, the group "Distributed analysis" holds how we measure and how the computations run, including the families of experiments. The group "RemoteFox analysis" holds his own work: the theory, the analysis of the wheel, the alphabet and the reading of pages. The code and data are in the [repository on GitHub](https://github.com/Bystroushaak/lets_crack_voynich).
