@@ -1,0 +1,136 @@
+speed 12 mode 1 match 1 combined True
+shared 3448 by sign 3595 gain 147 folds [[1660, 1739], [1788, 1856]] movable 3576
+plans [(8, [0, 5, 12, 0, 5, 12, 0, 5, 12, 0, 5, 0]), (8, [0, 5, 12, 0, 5, 12, 0, 5, 12, 0, 5, 12])]
+gain by sign [40, 24, 2, 3, 16, 30, 11, 6, 10, 5, 1, -1]
+shuffled min median max 42 75 113 at least as high 0 of 99
+speed 12 mode 1 match 2 combined True
+shared 3448 by sign 3595 gain 147 folds [[1660, 1739], [1788, 1856]] movable 3242
+plans [(8, [0, 5, 12, 0, 5, 12, 0, 5, 12, 0, 5, 0]), (8, [0, 5, 12, 0, 5, 12, 0, 5, 12, 0, 5, 12])]
+shuffled min median max 64 96 123 at least as high 0 of 99
+speed 12 mode 1 match 4 combined True
+shared 3448 by sign 3595 gain 147 folds [[1660, 1739], [1788, 1856]] movable 1254
+plans [(8, [0, 5, 12, 0, 5, 12, 0, 5, 12, 0, 5, 0]), (8, [0, 5, 12, 0, 5, 12, 0, 5, 12, 0, 5, 12])]
+shuffled min median max 133 138 153 at least as high 1 of 99
+speed 12 mode 1 match 1 combined False
+shared 3279 by sign 3526 gain 247 folds [[1586, 1700], [1693, 1826]] movable 3576
+plans [(12, [0, 5, 12, 0, 5, 12, 0, 5, 12, 0, 5, 12]), (12, [0, 5, 12, 0, 5, 12, 0, 5, 12, 0, 5, 12])]
+shuffled min median max 55 92 127 at least as high 0 of 99
+speed 12 mode 2 match 1 combined True
+shared 3453 by sign 3450 gain -3 folds [[1674, 1673], [1779, 1777]] movable 3589
+plans [(12, [2, 12, 10, 12, 12, 12, 10, 12, 10, 10, 2, 2]), (12, [7, 10, 10, 7, 10, 12, 12, 12, 10, 12, 7, 7])]
+gain by sign [-1, -5, 6, 0, -3, 0, -3, 0, 3, -1, 3, -2]
+shuffled min median max -37 -9 11 at least as high 27 of 99
+speed 12 mode 2 match 2 combined True
+shared 3453 by sign 3450 gain -3 folds [[1674, 1673], [1779, 1777]] movable 3278
+plans [(12, [2, 12, 10, 12, 12, 12, 10, 12, 10, 10, 2, 2]), (12, [7, 10, 10, 7, 10, 12, 12, 12, 10, 12, 7, 7])]
+shuffled min median max -39 -4 16 at least as high 42 of 99
+speed 12 mode 2 match 4 combined True
+shared 3453 by sign 3450 gain -3 folds [[1674, 1673], [1779, 1777]] movable 1248
+plans [(12, [2, 12, 10, 12, 12, 12, 10, 12, 10, 10, 2, 2]), (12, [7, 10, 10, 7, 10, 12, 12, 12, 10, 12, 7, 7])]
+shuffled min median max -25 -7 13 at least as high 28 of 99
+speed 12 mode 2 match 1 combined False
+shared 3334 by sign 3323 gain -11 folds [[1623, 1619], [1711, 1704]] movable 3589
+plans [(12, [11, 12, 12, 11, 12, 8, 11, 12, 11, 11, 8, 11]), (12, [12, 12, 14, 12, 12, 5, 12, 12, 12, 12, 5, 5])]
+shuffled min median max -39 -17 6 at least as high 31 of 99
+speed 12 mode 3 match 1 combined True
+shared 3415 by sign 3471 gain 56 folds [[1655, 1681], [1760, 1790]] movable 3587
+plans [(6, [2, 2, 7, 7, 11, 11, 11, 2, 7, 11, 2, 2]), (12, [14, 2, 7, 7, 14, 14, 7, 2, 2, 14, 7, 2])]
+gain by sign [4, 0, 16, 12, -4, 16, 0, 18, -1, -2, -3, 0]
+shuffled min median max 18 43 76 at least as high 21 of 99
+speed 12 mode 3 match 2 combined True
+shared 3415 by sign 3471 gain 56 folds [[1655, 1681], [1760, 1790]] movable 3113
+plans [(6, [2, 2, 7, 7, 11, 11, 11, 2, 7, 11, 2, 2]), (12, [14, 2, 7, 7, 14, 14, 7, 2, 2, 14, 7, 2])]
+shuffled min median max 10 47 84 at least as high 21 of 99
+speed 12 mode 3 match 4 combined True
+shared 3415 by sign 3471 gain 56 folds [[1655, 1681], [1760, 1790]] movable 788
+plans [(6, [2, 2, 7, 7, 11, 11, 11, 2, 7, 11, 2, 2]), (12, [14, 2, 7, 7, 14, 14, 7, 2, 2, 14, 7, 2])]
+shuffled min median max 33 52 61 at least as high 16 of 99
+speed 12 mode 3 match 1 combined False
+shared 3183 by sign 3192 gain 9 folds [[1541, 1548], [1642, 1644]] movable 3587
+plans [(12, [12, 12, 7, 6, 12, 6, 6, 12, 12, 12, 12, 6]), (12, [11, 7, 7, 8, 7, 7, 11, 11, 11, 11, 11, 7])]
+shuffled min median max -34 -6 29 at least as high 15 of 99
+speed 12 mode 0 match 1 combined True
+shared 1567 by sign 1584 gain 17 folds [[737, 755], [830, 829]] movable 3561
+plans [(14, [14, 14, 10, 7, 14, 14, 7, 10, 7, 10, 7, 10]), (14, [14, 14, 10, 8, 8, 14, 10, 8, 14, 8, 8, 8])]
+gain by sign [0, 0, 20, -5, -9, 0, 5, 2, -1, 1, 4, 0]
+shuffled min median max -33 5 35 at least as high 11 of 99
+speed 12 mode 0 match 2 combined True
+shared 1567 by sign 1584 gain 17 folds [[737, 755], [830, 829]] movable 3298
+plans [(14, [14, 14, 10, 7, 14, 14, 7, 10, 7, 10, 7, 10]), (14, [14, 14, 10, 8, 8, 14, 10, 8, 14, 8, 8, 8])]
+shuffled min median max -25 5 28 at least as high 12 of 99
+speed 12 mode 0 match 4 combined True
+shared 1567 by sign 1584 gain 17 folds [[737, 755], [830, 829]] movable 1867
+plans [(14, [14, 14, 10, 7, 14, 14, 7, 10, 7, 10, 7, 10]), (14, [14, 14, 10, 8, 8, 14, 10, 8, 14, 8, 8, 8])]
+shuffled min median max -16 11 36 at least as high 24 of 99
+speed 12 mode 0 match 1 combined False
+shared 1442 by sign 1462 gain 20 folds [[687, 699], [755, 763]] movable 3561
+plans [(14, [14, 14, 14, 7, 15, 14, 7, 15, 14, 15, 7, 7]), (14, [14, 14, 16, 12, 12, 16, 16, 12, 12, 14, 16, 12])]
+shuffled min median max -28 5 29 at least as high 7 of 99
+speed 13 mode 1 match 1 combined True
+shared 3451 by sign 3597 gain 146 folds [[1675, 1742], [1776, 1855]] movable 3572
+plans [(9, [1, 6, 11, 1, 6, 11, 1, 6, 11, 1, 6, 11]), (11, [1, 6, 11, 1, 6, 11, 1, 6, 11, 1, 1, 11])]
+gain by sign [31, 29, 3, 11, 17, 13, 25, 5, 4, 7, 0, 1]
+shuffled min median max 2 48 75 at least as high 0 of 99
+speed 13 mode 1 match 2 combined True
+shared 3451 by sign 3597 gain 146 folds [[1675, 1742], [1776, 1855]] movable 3270
+plans [(9, [1, 6, 11, 1, 6, 11, 1, 6, 11, 1, 6, 11]), (11, [1, 6, 11, 1, 6, 11, 1, 6, 11, 1, 1, 11])]
+shuffled min median max 61 90 112 at least as high 0 of 99
+speed 13 mode 1 match 4 combined True
+shared 3451 by sign 3597 gain 146 folds [[1675, 1742], [1776, 1855]] movable 1225
+plans [(9, [1, 6, 11, 1, 6, 11, 1, 6, 11, 1, 6, 11]), (11, [1, 6, 11, 1, 6, 11, 1, 6, 11, 1, 1, 11])]
+shuffled min median max 122 134 144 at least as high 0 of 99
+speed 13 mode 1 match 1 combined False
+shared 3273 by sign 3517 gain 244 folds [[1577, 1689], [1696, 1828]] movable 3572
+plans [(6, [1, 6, 11, 1, 6, 11, 1, 6, 11, 1, 11, 11]), (8, [1, 6, 11, 1, 6, 11, 1, 6, 11, 1, 11, 11])]
+shuffled min median max 38 85 120 at least as high 0 of 99
+speed 13 mode 2 match 1 combined True
+shared 3402 by sign 3404 gain 2 folds [[1640, 1647], [1762, 1757]] movable 3590
+plans [(12, [5, 9, 9, 13, 9, 13, 5, 13, 13, 13, 5, 9]), (13, [9, 9, 11, 9, 11, 14, 14, 14, 11, 11, 9, 9])]
+gain by sign [6, 4, -1, -4, 0, 6, -8, -2, -2, 0, 1, 2]
+shuffled min median max -34 -6 49 at least as high 25 of 99
+speed 13 mode 2 match 2 combined True
+shared 3402 by sign 3404 gain 2 folds [[1640, 1647], [1762, 1757]] movable 3310
+plans [(12, [5, 9, 9, 13, 9, 13, 5, 13, 13, 13, 5, 9]), (13, [9, 9, 11, 9, 11, 14, 14, 14, 11, 11, 9, 9])]
+shuffled min median max -35 -6 47 at least as high 23 of 99
+speed 13 mode 2 match 4 combined True
+shared 3402 by sign 3404 gain 2 folds [[1640, 1647], [1762, 1757]] movable 1183
+plans [(12, [5, 9, 9, 13, 9, 13, 5, 13, 13, 13, 5, 9]), (13, [9, 9, 11, 9, 11, 14, 14, 14, 11, 11, 9, 9])]
+shuffled min median max -35 0 19 at least as high 40 of 99
+speed 13 mode 2 match 1 combined False
+shared 3270 by sign 3238 gain -32 folds [[1570, 1555], [1700, 1683]] movable 3590
+plans [(12, [13, 12, 12, 13, 5, 5, 5, 13, 13, 5, 12, 12]), (13, [12, 7, 7, 12, 12, 7, 12, 13, 12, 7, 12, 13])]
+shuffled min median max -41 -10 14 at least as high 97 of 99
+speed 13 mode 3 match 1 combined True
+shared 3423 by sign 3464 gain 41 folds [[1660, 1682], [1763, 1782]] movable 3597
+plans [(9, [2, 2, 9, 13, 13, 13, 9, 2, 9, 9, 9, 2]), (9, [3, 13, 6, 13, 6, 13, 6, 3, 13, 6, 6, 3])]
+gain by sign [9, -1, -3, 5, -2, 28, 0, 20, 0, -15, 0, 0]
+shuffled min median max -6 26 62 at least as high 12 of 99
+speed 13 mode 3 match 2 combined True
+shared 3423 by sign 3464 gain 41 folds [[1660, 1682], [1763, 1782]] movable 3129
+plans [(9, [2, 2, 9, 13, 13, 13, 9, 2, 9, 9, 9, 2]), (9, [3, 13, 6, 13, 6, 13, 6, 3, 13, 6, 6, 3])]
+shuffled min median max -2 30 67 at least as high 22 of 99
+speed 13 mode 3 match 4 combined True
+shared 3423 by sign 3464 gain 41 folds [[1660, 1682], [1763, 1782]] movable 863
+plans [(9, [2, 2, 9, 13, 13, 13, 9, 2, 9, 9, 9, 2]), (9, [3, 13, 6, 13, 6, 13, 6, 3, 13, 6, 6, 3])]
+shuffled min median max 31 45 57 at least as high 72 of 99
+speed 13 mode 3 match 1 combined False
+shared 3148 by sign 3153 gain 5 folds [[1520, 1525], [1628, 1628]] movable 3597
+plans [(12, [13, 7, 8, 7, 13, 7, 13, 13, 7, 13, 13, 7]), (12, [10, 12, 8, 12, 8, 8, 8, 12, 10, 10, 12, 8])]
+shuffled min median max -39 -7 21 at least as high 14 of 99
+speed 13 mode 0 match 1 combined True
+shared 1475 by sign 1514 gain 39 folds [[684, 710], [791, 804]] movable 3561
+plans [(16, [16, 16, 10, 1, 16, 16, 10, 16, 16, 10, 1, 1]), (16, [15, 16, 10, 10, 10, 16, 10, 10, 16, 15, 10, 15])]
+gain by sign [3, 0, 39, -9, -5, 0, 10, -2, 0, -2, 4, 1]
+shuffled min median max -17 13 64 at least as high 6 of 99
+speed 13 mode 0 match 2 combined True
+shared 1475 by sign 1514 gain 39 folds [[684, 710], [791, 804]] movable 3298
+plans [(16, [16, 16, 10, 1, 16, 16, 10, 16, 16, 10, 1, 1]), (16, [15, 16, 10, 10, 10, 16, 10, 10, 16, 15, 10, 15])]
+shuffled min median max -13 26 83 at least as high 20 of 99
+speed 13 mode 0 match 4 combined True
+shared 1475 by sign 1514 gain 39 folds [[684, 710], [791, 804]] movable 1867
+plans [(16, [16, 16, 10, 1, 16, 16, 10, 16, 16, 10, 1, 1]), (16, [15, 16, 10, 10, 10, 16, 10, 10, 16, 15, 10, 15])]
+shuffled min median max -2 25 51 at least as high 11 of 99
+speed 13 mode 0 match 1 combined False
+shared 1328 by sign 1381 gain 53 folds [[628, 643], [700, 738]] movable 3561
+plans [(16, [16, 16, 7, 9, 16, 7, 9, 16, 16, 7, 9, 7]), (15, [15, 15, 1, 9, 15, 9, 9, 15, 15, 15, 9, 15])]
+shuffled min median max -2 34 77 at least as high 18 of 99

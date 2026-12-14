@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 03:23 · **An initial sign does not reliably predict a relative starting index.** At speed 13 initial `q` accounts for all 39 extra hits. Keeping the fitted starts and stripping `q` as a separate instruction loses 22 instead. Matching two following glyphs, 20 of 99 shuffles reach the observed gain. The planted marker table adds 146, reached by none. → [Starting index and coalesced initials](data/results/2026-12-14_entry/README.md), FAKTA I468
+
 - 03:17 · **Two mandatory heads rule out a common start for the tested Latin books at offset 32 and speeds 12 and 13.** Every Latin17 key forces too many `dk` and `shk` in each of 25 books. These two heads were selected after inspecting the inscriptions and counts. At an earlier fitted key a choice of three starts can meet the rate if the writer sees the entire fragment. Shuffled keys often pass too. Choosing the start by a learned prefix fails on other books. → [Cyclic search and resets](data/results/2026-12-14_forced/README.md), FAKTA I466 and I467
 
 - 03:02 · **A moving pointer on f57v leaves the order of its steps unconfirmed.** At offset 32 the selected two-vector clock admits 959 of 1,236 intervals between successive q markers. All 19 reordered clocks admit more. Two fixed speeds admit 53 of 54 recurrent types, tied by 19 of 39 turned wheels. The advantage of speed 12 over swapped text does not transfer. A marked empty move and omission of a bench gallows each admit 125 of 254 types. → [Clock, controls and reproducible searches](data/results/2026-12-14_epicycle/README.md), FAKTA I463 to I465

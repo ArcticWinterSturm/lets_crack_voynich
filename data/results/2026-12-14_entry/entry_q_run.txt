@@ -1,0 +1,8 @@
+speed 12 test fold 0 shared 14 q 10 lines shared strip combined [232, 122, 99, 131]
+speed 12 test fold 1 shared 14 q 10 lines shared strip combined [252, 120, 94, 131]
+speed 12 maximum previous index for an emitted q 12 lines shared strip combined [484, 242, 193, 262]
+gain all 17 q 20 others -3 q strip difference -49 retained only at q pick 69
+speed 13 test fold 0 shared 16 q 10 lines shared strip combined [232, 111, 95, 124]
+speed 13 test fold 1 shared 16 q 10 lines shared strip combined [252, 103, 97, 129]
+speed 13 maximum previous index for an emitted q 13 lines shared strip combined [484, 214, 192, 253]
+gain all 39 q 39 others 0 q strip difference -22 retained only at q pick 61

@@ -1,0 +1,10 @@
+eligible 3598 width 12 markers ['d', 'y', 'q', 'o', 's', 'p', 't', 'sh', 'ch', 'k', 'l', 'f']
+counts [(0, 551), (1, 538), (2, 484), (3, 470), (4, 369), (5, 360), (6, 357), (7, 169), (8, 108), (9, 94), (10, 66), (11, 32)]
+speed 12 mode 0 strip 1786 combined 1819 at most eight possible 316 coalesced or natural 0
+speed 12 mode 1 strip 3582 combined 3598 at most eight possible 169 coalesced or natural 382
+speed 12 mode 2 strip 3593 combined 3598 at most eight possible 171 coalesced or natural 321
+speed 12 mode 3 strip 3488 combined 3598 at most eight possible 162 coalesced or natural 3598
+speed 13 mode 0 strip 1714 combined 1755 at most eight possible 332 coalesced or natural 0
+speed 13 mode 1 strip 3577 combined 3598 at most eight possible 151 coalesced or natural 410
+speed 13 mode 2 strip 3591 combined 3598 at most eight possible 204 coalesced or natural 359
+speed 13 mode 3 strip 3477 combined 3598 at most eight possible 172 coalesced or natural 3598

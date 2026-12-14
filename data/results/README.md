@@ -2,12 +2,13 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-868 runs, 46 family envelopes; result written for 558, "not written" for 310.
+869 runs, 46 family envelopes; result written for 559, "not written" for 310.
 
 ## 2026-12-14
 
 | run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
+| [entry](2026-12-14_entry/README.md) | astra | no | I468 | `data/results/2026-12-14_entry/entry_fit.py` |
 | [epicycle](2026-12-14_epicycle/README.md) | astra | no | I463, I464, I465 | `data/results/2026-12-14_epicycle/orbit_select.py` |
 | [forced](2026-12-14_forced/README.md) | astra | partly | I466, I467 | `data/results/2026-12-14_forced/cycle_report.py` |
 
