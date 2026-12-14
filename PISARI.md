@@ -18,7 +18,7 @@ The table retains the earlier page-based counts (including [labels](VLASTNOSTI.m
 
 The three large hands have about eleven thousand words each, so each can be measured separately. Hand 4 has only 540 words in paragraphs (the rest are texts in circles and labels) and hand 5 under a thousand; for them the numbers are rough.
 
-Under these ZL3b assignments, 49 of the 52 [parchment sheets](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) with text have one hand. Three have two: H1 (hands 1 and 5), N1 (2 and 4), and T2 (2 and 3, on f115r). Run `scripts/pages.py` from `data/` for the paragraph and sheet counts.
+Under these ZL3b assignments, 49 of the 52 [parchment sheets](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) with text have one hand. Three have two: `H1` (hands 1 and 5), `N1` (2 and 4), and `T2` (2 and 3, on f115r). Run `scripts/pages.py` from `data/` for the paragraph and sheet counts.
 
 ## What all have in common
 
