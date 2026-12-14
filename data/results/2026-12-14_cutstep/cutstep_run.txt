@@ -1,0 +1,75 @@
+outer q heads, no inner q [(52, 'q'), (53, 'qo'), (54, 'qok')]
+glyph 0 0 graph 0 edges 16462
+tee 322 0 None
+oee 1160 0 None
+kee 534 28 [(1, 32, 52, 'ke'), (32, 55, 27, 'e')]
+free paths qokeey qokeedy 4806 35390
+outer q heads, no inner q [(52, 'qokar'), (53, 'qokar'), (54, 'qokar')]
+glyph 0 1 graph 1 edges 16462
+tee 322 0 None
+oee 436 0 None
+kee 192 829 [(0, 96, 20, 'okeesdar')]
+free paths qokeey qokeedy 0 0
+outer q heads, no inner q [(52, 'q'), (53, 'qo'), (54, 'qok')]
+glyph 1 0 graph 2 edges 16462
+tee 304 18 [(2, 125, 62, 'otee')]
+oee 1160 0 None
+kee 534 28 [(1, 32, 52, 'ke'), (32, 55, 27, 'e')]
+free paths qokeey qokeedy 4806 31587
+outer q heads, no inner q [(52, 'qokar'), (53, 'qokar'), (54, 'qokar')]
+glyph 1 1 graph 3 edges 16462
+tee 304 18 [(2, 125, 62, 'otee')]
+oee 436 0 None
+kee 192 829 [(0, 96, 20, 'okeesdar')]
+free paths qokeey qokeedy 0 0
+outer q heads, no inner q [(52, 'q'), (53, 'qo'), (54, 'qok')]
+sign 0 0 graph 4 edges 16462
+tee 327 0 None
+oee 1165 0 None
+kee 576 28 [(1, 32, 52, 'ke'), (32, 55, 27, 'e')]
+free paths qokeey qokeedy 4806 35390
+outer q heads, no inner q [(52, 'qokar'), (53, 'qokar'), (54, 'qokar')]
+sign 0 1 graph 5 edges 16462
+tee 327 0 None
+oee 441 0 None
+kee 210 829 [(0, 96, 20, 'okeesdar')]
+free paths qokeey qokeedy 0 0
+outer q heads, no inner q [(52, 'q'), (53, 'qo'), (54, 'qok')]
+sign 1 0 graph 6 edges 16462
+tee 309 18 [(2, 125, 62, 'otee')]
+oee 1165 0 None
+kee 576 28 [(1, 32, 52, 'ke'), (32, 55, 27, 'e')]
+free paths qokeey qokeedy 4806 31587
+outer q heads, no inner q [(52, 'qokar'), (53, 'qokar'), (54, 'qokar')]
+sign 1 1 graph 7 edges 16462
+tee 309 18 [(2, 125, 62, 'otee')]
+oee 441 0 None
+kee 210 829 [(0, 96, 20, 'okeesdar')]
+free paths qokeey qokeedy 0 0
+outer q heads, no inner q [(52, 'q'), (53, 'qo'), (54, 'qok')]
+unit 0 0 graph 8 edges 16462
+tee 327 0 None
+oee 1188 0 None
+kee 576 28 [(1, 32, 52, 'ke'), (32, 55, 27, 'e')]
+free paths qokeey qokeedy 4806 35390
+outer q heads, no inner q [(52, 'qokar'), (53, 'qokar'), (54, 'qokar')]
+unit 0 1 graph 9 edges 16462
+tee 327 0 None
+oee 464 0 None
+kee 210 829 [(0, 96, 20, 'okeesedar')]
+free paths qokeey qokeedy 0 0
+outer q heads, no inner q [(52, 'q'), (53, 'qo'), (54, 'qok')]
+unit 1 0 graph 10 edges 16462
+tee 309 18 [(2, 125, 62, 'otee')]
+oee 1188 0 None
+kee 576 28 [(1, 32, 52, 'ke'), (32, 55, 27, 'e')]
+free paths qokeey qokeedy 4806 31587
+outer q heads, no inner q [(52, 'qokar'), (53, 'qokar'), (54, 'qokar')]
+unit 1 1 graph 11 edges 16462
+tee 309 18 [(2, 125, 62, 'otee')]
+oee 464 0 None
+kee 210 829 [(0, 96, 20, 'okeesedar')]
+free paths qokeey qokeedy 0 0
+allowed ring 4 offsets and passing offset pairs out of 4624 ((2, 15, 23, 28, 30, 32, 33, 36, 37, 39, 46, 48, 51, 52, 56, 59, 64, 65), 1224)
+robust steps [('o', 234), ('released', 597), ('t after known non-o', 138), ('unknown or o before t', 40)] total 412
+different graphs 12 conventions passing 6 of 12

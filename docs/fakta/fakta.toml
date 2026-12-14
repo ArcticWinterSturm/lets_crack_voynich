@@ -5819,3 +5819,19 @@ sekce = "I"
 fakt = "[After t or o, each e beyond the first forces an advance of 11 in the literal UNIT reader. Neither primary I484 fit can write tee (partly)](../data/results/2026-12-14_estep/README.md)."
 cisla = "`estep_run.txt`. All 327 paths for tee and 1,188 for oee require +11. A kee path uses +27 instead. In 33,575 literal groups the t and o runs require 1,009 such steps, 99 adjacent pairs and 2 triples. The primary I484 tables each need at least 2 changes to write qoteedy, present in 75 whole groups. `repair_run.txt`. The 6, 5, 4 and 6 minimal joint repairs allow all 136 states yet none emits qoteedy on its 32,768-letter Latin test. `estep_run.txt`. Among 3,654,824 folded letters in 25 Latin books, 9 sites can give qoeeeety with free choices, 2 extend left, 7 extend right and 0 extend both ways. In 182 of 199 shuffled orders none extend both ways either."
 kontrola = "`estep.py`, `repair.py`. Allow every initial state and cut at either end. Verify the paths with absolute pointers, intersect admissible priorities within each path and align the Latin windows on the input letter giving the first e. Compare literal and cleaned groups. Assumes fixed offsets, one input letter per move and unchanged output. The exploratory extension across gaps assumes no reset and supplies no reading."
+
+[[fakt]]
+kod = "I486"
+stav = "✖"
+sekce = "I"
+fakt = "[The joint +11 claim fails across twelve cuts. All twelve require it for oee, only the six without run completion require it for tee (no)](../data/results/2026-12-14_cutstep/README.md)."
+cisla = "`cutstep_run.txt`. With completion each convention admits 18 exceptional paths through otee. At least 412 of the 1,009 I485 steps remain forced. Exactly 18 offsets after ring 4 allow oee, giving 1,224 of 4,624 pairs. All six whole-outer readings force every q to begin qokar and admit zero paths for qokeey and qokeedy."
+kontrola = "`cutstep.py`. Require both spellings and the forced final +11 in every GLYPH, SIGN and UNIT combination with and without run completion and whole outer items at offsets 13 and 32. Allow every starting state and cut at either end. Explore offsets separately by overapproximating all combinations of heads and inner pieces, then constructing witnesses. No silent moves or spelling changes."
+
+[[fakt]]
+kod = "I487"
+stav = "⚠"
+sekce = "I"
+fakt = "[Exploratory UNIT reading of fixed Latin reaches the joint qokeey and qokeedy rate in five of 25 books per character and none at the marker-inclusive rate per unit (partly)](../data/results/2026-12-14_cutstep/README.md)."
+cisla = "`plain_run.txt` and `compare_run.txt`. At 602 hits per 190,190 characters, 5 of 25 books pass even with run completion, 0 with shuffled letters and 0 with the earlier candidate alphabet. At 602 per 163,067 units two pass. At 607 none pass. `edge_run.txt` and `edge_runs_run.txt`. Sixteen additional literal matches beside markers bring the count to 618. No book reaches this rate with or without run completion."
+kontrola = "`capacity.py`, `opt.cpp`, `compare.py`. Maximize signed surplus over every initial state, copy and ring sequence, keeping one input letter per move and offsets 13 and 32. Verify against 26 exhaustive short cases per mode. Count ch, sh and aiin as one each in the unit comparison. The targets and sensitivity tests were chosen after inspecting local counts. Complete books only, one shuffle per book, two specific alphabets, no search over keys."

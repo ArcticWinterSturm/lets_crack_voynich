@@ -1,0 +1,50 @@
+literal groups 33575 characters 166239 units 142168 hits [303, 299]
+cleaned groups 37449 characters 190190 units 163067 hits [312, 307]
+marker f3r.14 qokeey<$> qokeey
+marker f26r.5 cthedy<->qokeedy qokeedy
+marker f75r.11 oly<->qokeedy qokeedy
+marker f75r.25 dy<->qokeedy qokeedy
+marker f79r.38 qokeey<$> qokeey
+marker f82r.2 dy<->qokeedy qokeedy
+marker f83r.25 <%>qokeedy qokeedy
+marker f84v.6 qokeey<$> qokeey
+marker f103r.33 <%>qokeey qokeey
+marker f103r.36 qokeey<$> qokeey
+marker f103r.40 <%>qokeey qokeey
+marker f103r.45 <%>qokeedy qokeedy
+marker f103v.17 <%>qokeedy qokeedy
+marker f103v.29 qokeey<$> qokeey
+marker f107v.44 qokeey<$> qokeey
+marker f112r.14 qokeey<$> qokeey
+extra 16 Counter({'qokeey': 9, 'qokeedy': 7})
+edge target hits and length 618 163067
+order abcdefghilmnorstu
+exhaustive checks including both spellings 26
+book input surplus output hits
+latin_aegidius_corboliensis_medicaminum 191833 -45303977 194948 461
+latin_alphita 73965 -14322294 75420 198
+latin_bacon_secretum_secretorum 222842 -35955341 227316 641
+latin_baldo_novus_esopus 47757 -8332142 48840 134
+latin_bernard_gordon_de_crisi 197328 -7102244 202001 722
+latin_carpini_historia_mongalorum 67070 -13484355 68523 177
+latin_de_bury_philobiblon 97317 -24070086 99109 228
+latin_de_mirabilibus_mundi 50575 -2541769 51872 181
+latin_gesta_romanorum 82373 -15890261 84026 221
+latin_herbarium_egerton747 484364 -52847405 495292 1553
+latin_kalila_et_dimna 160047 -19306796 163172 500
+latin_kempis_imitatio_christi 223847 -40535153 228394 617
+latin_legenda_aurea 132154 -26237979 135072 351
+latin_libellus_de_ingenio_bonae_nativitatis 78892 -1270515 80423 297
+latin_macer_floridus 82512 -20497458 83829 192
+latin_michael_scot_liber_introductorius 427208 -80292049 435739 1159
+latin_oresme_de_monetis 56302 -688187 57844 215
+latin_petrarch_contra_medicum 124162 -19358017 126578 361
+latin_platearius_practica 234608 -39038173 240748 673
+latin_poggio_facetiae 81934 -21674601 83359 183
+latin_septem_sapientum 39776 -4512222 40548 126
+latin_torrella_imaginibus_astrologicis 295276 -34678398 301506 930
+latin_trotula 86961 -9247002 89372 282
+latin_vita_caroli_iv 86352 -18189306 88010 222
+latin_viterbo_de_balneis 29369 -1711345 29947 103
+total 3654824 -557087075 3731888 10727
+at least target 0 below 25 of 25

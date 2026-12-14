@@ -1,0 +1,30 @@
+order comparisons, number of books with higher surplus under the project order
+shuffle 25
+second 24
+plain books reaching target 5
+runs books reaching target 5
+ey books reaching target 11
+edy books reaching target 19
+shuffle books reaching target 0
+second books reaching target 0
+units books reaching target 2
+edge books reaching target 0
+edge_runs books reaching target 0
+plain passes, surpluses in plain, ey, edy, units, edge
+latin_bernard_gordon_de_crisi 15314054 15973568 23278073 -3870228 -7102244
+latin_de_mirabilibus_mundi 3096310 5302462 3995797 -1711817 -2541769
+latin_libellus_de_ingenio_bonae_nativitatis 7945966 6938643 11978967 16253 -1270515
+latin_oresme_de_monetis 5934516 1974759 11282180 237317 -688187
+latin_viterbo_de_balneis 1524152 3013682 1760174 -1232193 -1711345
+input, surplus at 602, length, hits, attained numerator, upper bound at denominator 163067
+latin_libellus_de_ingenio_bonae_nativitatis 78892 16253 80423 297 602 602
+latin_oresme_de_monetis 56302 237317 57844 215 606 606
+602 verified lower and upper book counts 2 2
+603 verified lower and upper book counts 1 1
+606 verified lower and upper book counts 1 1
+607 verified lower and upper book counts 0 0
+618 verified lower and upper book counts 0 0
+619 verified lower and upper book counts 0 0
+closest books below target at 618, name and surplus
+edge [('latin_oresme_de_monetis', -688187), ('latin_libellus_de_ingenio_bonae_nativitatis', -1270515)]
+edge_runs [('latin_viterbo_de_balneis', -1711345), ('latin_oresme_de_monetis', -2768506)]

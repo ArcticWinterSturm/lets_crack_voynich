@@ -1,0 +1,33 @@
+literal groups 33575 characters 166239 units 142168 hits [303, 299]
+cleaned groups 37449 characters 190190 units 163067 hits [312, 307]
+edy target hits and length 299 190190
+order abcdefghilmnorstu
+exhaustive checks including both spellings 26
+book input surplus output hits
+latin_aegidius_corboliensis_medicaminum 191833 -2943291 194309 290
+latin_alphita 73965 4703699 75229 143
+latin_bacon_secretum_secretorum 222842 4821414 226224 381
+latin_baldo_novus_esopus 47757 2356939 48729 89
+latin_bernard_gordon_de_crisi 197328 23278073 200753 438
+latin_carpini_historia_mongalorum 67070 -724191 67939 103
+latin_de_bury_philobiblon 97317 1902043 98593 165
+latin_de_mirabilibus_mundi 50575 3995797 51517 102
+latin_gesta_romanorum 82373 -1404169 83571 124
+latin_herbarium_egerton747 484364 35797372 492192 962
+latin_kalila_et_dimna 160047 9490117 162267 305
+latin_kempis_imitatio_christi 223847 6358534 227444 391
+latin_legenda_aurea 132154 2373605 134545 224
+latin_libellus_de_ingenio_bonae_nativitatis 78892 11978967 80157 189
+latin_macer_floridus 82512 -5739370 83440 101
+latin_michael_scot_liber_introductorius 427208 5886712 433842 713
+latin_oresme_de_monetis 56302 11282180 57680 150
+latin_petrarch_contra_medicum 124162 8907899 126049 245
+latin_platearius_practica 234608 16121508 239318 461
+latin_poggio_facetiae 81934 -2362919 82961 118
+latin_septem_sapientum 39776 449618 40478 66
+latin_torrella_imaginibus_astrologicis 295276 29925922 300012 629
+latin_trotula 86961 6086730 89050 172
+latin_vita_caroli_iv 86352 -132782 87588 137
+latin_viterbo_de_balneis 29369 1760174 29734 56
+total 3654824 174170581 3713621 6754
+at least target 19 below 6 of 25
