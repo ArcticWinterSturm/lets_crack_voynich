@@ -20,6 +20,10 @@ RemoteFox: "a thread to the centre of the wheel, or a ruler, and copy what is on
 
 **Result:** 476 glyphs in 195 items, cuts inside ring items with a median of ±0.10 to 0.15°, centre ±0.4°. What came out of it: zero position 308 to 309.5° (a thread at 309° crosses `v` on ring 1, place 1 of the row `o`, `daiin` on ring 3 and `v` on ring 4; `dairal` starts at 309.5°); the ruler at 202.3° crosses `okeey` and opposite it at 22.3° `okey` (ring 1, 178.5° apart); the only `q` of rings 1 to 4 is in `qokar` (ring 1, 226.9°, quadrant 4).
 
+![The start line and a ruler across the wheel drawn into the scan](../images/clanky/zero_and_ruler.jpg)
+
+*The straight lines of this paragraph drawn into the scan. Blue: the start line at 309°, which crosses the `v` of ring 1, the first `o` of the row, `daiin` of ring 3 and the `v` of ring 4. Red: a ruler from `okeey` through the centre comes out at `okey`. Green: `qokar`, the only item of rings 1 to 4 with a `q`. On the right the three items straightened from the scan.*
+
 **Limits:** at the joint of glyphs (bench, gallows with a loop) a shift of up to ~0.5°; a unit on the line goes entirely into one half. The demonstration on f76r.3 is without a null: `qokey` one line composes from two pieces 4×, `qokeey` not once.
 
 **Files:** `scripts/f57v_glyph_angles.py`, `data/results/2026-10-26_f57v_glyph_angles/f57v_glyph_angles_run.txt`, `scripts/box/wheel/README.md`, `scripts/analysis/kolo/f76r_ruler_line.py`, `data/results/2026-10-26_f76r_ruler_line/f76r_ruler_line_run.txt`.
@@ -38,6 +42,10 @@ Does the hidden state "from which part of the wheel the scribe copies" (output r
 
 RemoteFox: "`qokeey qokey qokeed okedy` … very artificial words". Are small changes between almost identical neighbouring words of a line steps on the wheel (neighbouring or opposite item) more than a shuffled wheel gives?
 
+![The start of line 3 of f76r with its reading](../images/clanky/babble_line.jpg)
+
+*The line the quote comes from, the start of f76r line 3, with the reading written over the words.*
+
 **Result:** **weak**, check failed (plant 2 of 5). The babble is real and local: 17 to 21 % of neighbouring pairs are almost identical (hands 0.21 / 0.19 / 0.18, f66r 0.17), words shuffled within a page 0.11 to 0.17 (from z 3.4 to 11.1), Latin 0.25 %. The geometry of the wheel is not in them (z −0.7 to −1.5 against the shuffled wheel); a swap of gallows `k t p f` is frequent against arbitrary changes (z 19 / 27 / 30). `qokeey` → `qokey` takes `okeey` and `okey`, which stand opposite each other; outside this pair nothing (z −0.2 to +0.4).
 
 **Limits:** the checks of both named hypotheses (opposite, `qo` in the quadrant of `qokar`) also failed (34 and 35 of 40). `qo` in the quadrant of `qokar`: z −0.2 / −0.1 / −1.6.
@@ -47,6 +55,10 @@ RemoteFox: "`qokeey qokey qokeed okedy` … very artificial words". Are small ch
 ### Sign before the line and labels from the start line (I210)
 
 Pretests 1 and 2 of wave 1. Does the extra sign before the line carry information about the words from the second on, when we know the first word? Do labels continue after `o` by the places of the row `l d r k t` more than text?
+
+![The top of f66r: a column of words, a column of signs and the lines of text](../images/clanky/sign_before_line.jpg)
+
+*What "the sign before the line" is: the top of f66r. On the left a column of words, next to it a column of single signs, one beside every line, and then the lines of text themselves.*
 
 **Result:** the sign before the line **indistinguishable behind the seam** (⚠): under the null page × last unit of the first word S +3.5 sd, only the first unit of the 2nd word carries it (+3.2 sd); from the 3rd word +1.4 sd. It can be the path sign → start of the 1st word → start of the 2nd word (babble), which the null does not hold. Labels **not supported, weak**: after `o` 0.765, words in `o` in the middle of a line 0.767, null 0.838.
 
@@ -67,6 +79,10 @@ RemoteFox's theory, key from the column of f66r, 10,368 machines (thread / ruler
 RemoteFox: is there a word on the wheel that is not used, or its parts? Words of rings 1, 3, 4 against the text (his reading where it is, EVA, without f57v).
 
 **Result:** 11 of 55 words the text does not write either whole or as a part: `soeos`, `soefchees`, `defo`, `rkedam`, `dkals`, `pchchy`, `shkeal`, `dydas`, `sher` (ring 1), `dkedar`, `deeodal` (ring 3); ring 4 the text writes whole. Each of them can be cut into a start and an end that the text knows (`rke|dam`, `dke|dar`, `pch|chy`, `dee|odal` …): the right halves are common word endings (`dar` 731, `chy` 942, `al` 2,097), the left ones rare starts (`rke` 1, `dk` 19). For long words shuffled letters hardly give that (`soefchees` 1 %, `rkedam` 13 %).
+
+![The eleven words of the wheel that the text does not write](../images/clanky/unwritten_words.jpg)
+
+*The eleven words of rings 1 and 3 that the book never writes, numbered on the wheel and straightened from the scan on the right. Four of them are captioned with the cut into a start and an end that the text does know.*
 
 **Limits:** description without registration and without a null of words; the direction (the book composes from the wheel, or the wheel from the book) it does not decide, only reading back in wave 1 can do that. It supports the piece "half behind the thread".
 

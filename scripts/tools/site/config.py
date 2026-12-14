@@ -207,6 +207,7 @@ IMAGE_ORIGINS = [
     ("data/plants/montage_*", "", ["scripts/plants/report.py"]),
     ("data/plants/rating/sheet_*", "", ["scripts/plants/rating_sheets.py"]),
     ("docs/distributed/korpusy/system.svg", "", ["scripts/figures/system_diagram.py"]),
+    ("images/clanky/*", "", ["scripts/figures/article_figures.py"]),
     ("images/lamac/*", "", ["scripts/figures/lamac_system_figures.py"]),
     ("images/loupani/*", "", ["scripts/tools/loupani_obalky.py", "scripts/figures/thread_word_figure.py"]),
     ("images/popisky/*", "", ["scripts/figures/label_images.py"]),
