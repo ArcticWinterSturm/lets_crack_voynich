@@ -1,12 +1,12 @@
 # Scribes
 
-The manuscript was written by five people. Lisa Fagin Davis (2020) distinguished them by the shape of the script, and the ZL3b transcription has a hand number for every page. This page says who wrote what, what the hands have in common, how they differ and what we measured on them. The numbers are in `docs/FAKTA.md` (rows H11, H12, B3, B4, D8, F18, A18 to A20, A33 to A35) and in `docs/archiv/log_08.md`; all the measures by hand in five forms of the text are in `docs/distributed/korpusy/tabulky.md`.
+The manuscript was written by five people. Lisa Fagin Davis (2020) distinguished them by the shape of the script, and the ZL3b transcription gives hand assignments by page or, on f115r, by line. This page says who wrote what, what the hands have in common, how they differ and what we measured on them. The numbers are in `docs/FAKTA.md` (rows H11, H12, B3, B4, D8, F18, A18 to A20, A33 to A35) and in `docs/archiv/log_08.md`; all the measures by hand in five forms of the text are in `docs/distributed/korpusy/tabulky.md`.
 
 The measures of signs and words have been, since 23 Oct, in the [wheel alphabet](remotefox_abeceda.md) (bench `ch` = `ee`, a sign in a bench `e`+sign+`e`, `k` and `t` two letters, family `a` one sign; `scripts/archive/analysis/canon_recount.py`, output `data/results/2026-10-23_canon_recount/canon_recount_run.txt`, FAKTA I169 to I171). A range is over the four fixed readings of the bench and of `sh`; in brackets is the number from EVA with free variants merged (5 and 6 Oct). What concerns the splitting of glued words and the comparison with languages remains from EVA.
 
 ## Who wrote what
 
-The word counts include [labels](VLASTNOSTI.md#labels-and-pictures) and texts in circles; in the paragraphs alone hand 1 has 10,481 words, hand 2 10,806, hand 3 11,703, hand 4 540 and hand 5 873.
+The table retains the earlier page-based counts (including [labels](VLASTNOSTI.md#labels-and-pictures) and texts in circles), which exclude f115r from the counts by hand. In the paragraphs alone, counting the line-level assignments on f115r, hand 1 has 10,481 words, hand 2 10,935, hand 3 12,034, hand 4 540 and hand 5 873. The two inline tags in ZL3b assign 129 of those words to hand 2 (lines 1–12) and 331 to hand 3 (lines 13–45).
 
 | hand | pages | words | what | form of the text |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ The word counts include [labels](VLASTNOSTI.md#labels-and-pictures) and texts in
 
 The three large hands have about eleven thousand words each, so each can be measured separately. Hand 4 has only 540 words in paragraphs (the rest are texts in circles and labels) and hand 5 under a thousand; for them the numbers are rough.
 
-Of the 52 [parchment sheets](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) with text, 50 are written by one hand from beginning to end. Two hands meet only on two sheets (hands 1 and 5, hands 2 and 4).
+Under these ZL3b assignments, 49 of the 52 [parchment sheets](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) with text have one hand. Three have two: H1 (hands 1 and 5), N1 (2 and 4), and T2 (2 and 3, on f115r). Run `scripts/pages.py` from `data/` for the paragraph and sheet counts.
 
 ## What all have in common
 
