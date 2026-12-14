@@ -79,7 +79,9 @@ OVERVIEW_FOLDERS = {"docs/distributed/rodiny"}
 OVERVIEW_LABEL = "overview"
 # The documents of these folders go from the newest to the oldest: by the day git first saw the file, across moves
 # (a file not committed yet is new now).
-NEWEST_FIRST_FOLDERS = {"docs/distributed/rodiny"}
+NEWEST_FIRST_FOLDERS = {"docs/distributed/rodiny", "remotefox"}
+# These documents lead their folder of NEWEST_FIRST_FOLDERS whatever their age.
+FOLDER_LEADS = {"remotefox/INDEX.md"}
 # A document shown in the menu of another folder, right after a document there, and no longer in its own. The file
 # stays where it is (relative links lead from there).
 MENU_PLACEMENTS = {"docs/FAKTA.md": (".", "VLASTNOSTI.md"), "docs/smer.md": (".", "TODO.md")}

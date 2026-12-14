@@ -208,7 +208,7 @@ def build_menu(documents: list[Document], created: dict[str, datetime]) -> list[
     """
     The tree of the menu from the documents in their order: every folder that holds a document, and every titled
     folder above one, sits in the nearest such folder above it; the roots of the menu and the top folders are roots.
-    The documents of `NEWEST_FIRST_FOLDERS` go by when they were created, the newest first; a document of
+    The documents of `NEWEST_FIRST_FOLDERS` go by when they were created, the newest first, after `FOLDER_LEADS`; a document of
     `MENU_PLACEMENTS` goes to its place in another folder.
 
     Args:
@@ -245,6 +245,7 @@ def build_menu(documents: list[Document], created: dict[str, datetime]) -> list[
         folder.folders.sort(key=folder_rank)
         if folder.path in config.NEWEST_FIRST_FOLDERS:
             folder.documents.sort(key=lambda document: created[document.source], reverse=True)
+            folder.documents.sort(key=lambda document: document.source not in config.FOLDER_LEADS)
     for document in placed:
         path, previous = config.MENU_PLACEMENTS[document.source]
         neighbours = folders[path].documents

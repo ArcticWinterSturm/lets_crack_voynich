@@ -102,6 +102,17 @@ def test_newest_first_folder_goes_by_creation_in_git_with_overview_first(dated_f
     assert navigation.count(">overview<") == 1
 
 
+def test_folder_lead_goes_first_in_a_newest_first_folder(dated_families: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(config, "FOLDER_LEADS", {"docs/distributed/families/sieve.md"})
+    cli.build(jobs=1)
+
+    navigation = navigation_of(dated_families, "site/d/docs/distributed/families/gear.html")
+    families = navigation[navigation.index('<summary><a href="README.html">Families</a></summary>') :]
+    labels = (">overview<small>All families<", ">sieve<", ">dial<", ">gear<", ">rack<")
+    order = [families.index(label) for label in labels]
+    assert order == sorted(order)
+
+
 def test_creation_times_are_kept_in_the_cache(dated_families: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     built = cli.build(jobs=1)
     assert sorted(built.next_cache.created) == [
