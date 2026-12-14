@@ -10,7 +10,7 @@ mira = "Lost substrings, joint lower bounds on four rates, replayed paths and an
 nula = "Nine alternative settings, a shuffled input, a second alphabet and fixed margins within folio and ending."
 kontrola = "Reconstruct absolute pointers for every letter. Remove a single transfer and reoptimize. Reverse the context search and vary the history length."
 skript = "data/results/2026-12-14_length/length.py"
-skripty = ["data/results/2026-12-14_length/ablate.py", "data/results/2026-12-14_length/audit.py", "data/results/2026-12-14_length/control.py", "data/results/2026-12-14_length/length.py", "data/results/2026-12-14_length/line.py", "data/results/2026-12-14_length/match.py", "data/results/2026-12-14_length/prior_e.py", "data/results/2026-12-14_length/records.py", "data/results/2026-12-14_length/reproduce.sh", "data/results/2026-12-14_length/route.cpp", "data/results/2026-12-14_length/route.py", "data/results/2026-12-14_length/sensitivity.py", "data/results/2026-12-14_length/windows.py"]
+skripty = ["data/results/2026-12-14_length/ablate.py", "data/results/2026-12-14_length/audit.py", "data/results/2026-12-14_length/control.py", "data/results/2026-12-14_length/length.py", "data/results/2026-12-14_length/line.py", "data/results/2026-12-14_length/match.py", "data/results/2026-12-14_length/prior_e.py", "data/results/2026-12-14_length/records.py", "data/results/2026-12-14_length/route.cpp", "data/results/2026-12-14_length/route.py", "data/results/2026-12-14_length/sensitivity.py", "data/results/2026-12-14_length/windows.py"]
 commit = "5bc3465e"
 verdikt = "partly"
 vysledek = "The transfer rule meets the four minimum rates, as do four of nine other settings, shuffled Latin and another alphabet. The six-character context test gives p = 0.0461 and weakens when matching the preceding sign."
@@ -29,7 +29,7 @@ Keep the UNIT cuts, 13 and 32 offsets, project alphabet `abcdefghilmnorstu` and 
 Before running this test I required both of the following.
 
 1. Preserve every previously writable substring containing e, three to seven characters long and present at least ten times within untouched lowercase groups outside f57v. Either end can cut through a move.
-2. Exhibit one continuous path on all 484,364 folded letters of the Egerton 747 herbal reaching each of the four minimum rates below. The reference uses the deliberately lenient I487 convention of unmarked occurrences per 163,067 units of the larger cleaned sample. Here the numerator omits the additional marker sites. Count ch, sh and aiin as single units in the length on both sides.
+2. Exhibit one continuous path on all 484,364 folded letters of the Latin Egerton 747 herbal reaching each of the four minimum rates below. The reference uses the deliberately lenient I487 convention of unmarked occurrences per 163,067 units of the larger cleaned sample. Here the numerator omits the additional marker sites. Count ch, sh and aiin as single units in the length on both sides.
 
 Of 1,027 frequent substrings, 903 were writable before the change. All 903 remain writable. On the input test optimize a weighted sum of the four surpluses. For each form its surplus equals 163,067 times the hit count minus the reference count times output length. At every input step keep the highest score per wheel state and unfinished target prefix. Backtrack with stored checkpoints and verify the resulting route letter by letter with absolute pointers. The first difference and initial state are free. Later differences are fixed by the input.
 
@@ -54,7 +54,7 @@ A mask is the sum of the following flags. Each condition doubles only the e in t
 | 8 | Ring 3 position 52 gives `ke` with an empty outer head |
 | 16 | Ring 3 position 4 or 7 gives the ending `ey` after an outer head |
 
-The primary rule is mask 3. The [matched comparison](match_run.txt) uses exactly the successful weights for each alternative. Masks 1, 2, 5 and 6 pass both gates. Masks 0, 4, 7, 8 and 16 do not pass with this search. Mask 3 also passes on a shuffle of the herbal and on the earlier order `adourgnmfstblcehi`. A failed weighted search alone cannot exclude a different path. The [local scan](length_run.txt) checks all 32 masks separately.
+The primary rule is mask 3. The [matched comparison](match_run.txt) uses exactly the successful weights for each alternative. Masks 1, 2, 5 and 6 pass both gates. Masks 0, 4, 7, 8 and 16 do not pass with this search. Mask 3 also passes on a shuffle of the Latin Egerton 747 herbal and on the earlier order `adourgnmfstblcehi`. A failed weighted search alone cannot exclude a different path. The [local scan](length_run.txt) checks all 32 masks separately.
 
 An exploratory check on rarer material exposes losses. Of 11,895 previously writable occurrences of whole unmarked e groups, mask 3 loses 13 including both `sheetey` and both `oeteody` sites. Of 13,216 writable adjacent pairs containing e, it loses 51 when operating continuously across the gap. Mask 2 loses none in either sample. These are local existence tests with a new starting state allowed at each site.
 
@@ -64,14 +64,14 @@ In a separate experiment I excluded moves emitting v or x and actively targeted 
 
 | Input under mask 3 | Largest relative error across eight rates |
 |---|---:|
-| Egerton 747 in order | 0.91% |
+| Latin Egerton 747 in order | 0.91% |
 | Same letters shuffled | 1.18% |
 
 Even the ordered output gives only 10 copies of `chedy` in 507,447 units against 1,162 reference hits per 163,067. It gives no `qokeeey` at all against 27 reference hits. The eight targeted frequencies are easy to imitate with enough freedom. The output outside those targets is poor.
 
 ## I489. Where the extra capacity comes from
 
-The following checks are exploratory and use **mask 2**. It doubles an e on a transfer only if the same move already copies an outer head. Of its 50 affected moves, one takes relative state 112 to 135. The state number is twice the ring 4 minus ring 3 gap modulo 68, plus one if ring 4 moved last. In state 112 the gap is 56 and ring 3 moved last. Advancing 67 selects outer position 54 (67 − 13) with head `qok` and inner position 11 (67 − 56) with `e`. The output is `qokee`. The next input position is one place back modulo 17.
+The following checks use the Latin Egerton 747 herbal and **mask 2**. They are exploratory. It doubles an e on a transfer only if the same move already copies an outer head. Of its 50 affected moves, one takes relative state 112 to 135. The state number is twice the ring 4 minus ring 3 gap modulo 68, plus one if ring 4 moved last. In state 112 the gap is 56 and ring 3 moved last. Advancing 67 selects outer position 54 (67 − 13) with head `qok` and inner position 11 (67 − 56) with `e`. The output is `qokee`. The next input position is one place back modulo 17.
 
 In the mask 2 witness for the four minimum rates, 2,355 of 2,413 expansions occur on this move. I then optimized each version again from scratch for the earlier combined rate of 602 `qokeey` or `qokeedy` hits per 163,067 units. All choices of starting angle, copies and rings remain free. Each row gives the optimum signed surplus on this specific book, with no ban on v or x.
 
@@ -125,4 +125,45 @@ For history lengths 3, 4, 5, 6, 7 and 8 the values are 0.0153, 0.0741, 0.0761, 0
 
 **Files** [Local spellings](length_run.txt), [rare contexts](windows_run.txt), [path search](route_run.txt), [matched controls](match_run.txt), [eight rates](control_run.txt), [absolute replays](audit_run.txt), [ablation](ablate_run.txt), [f108v.40](line_run.txt), [main association](prior_e_run.txt) and [sensitivity](sensitivity_run.txt). The [saved paths](records_run.txt) have one header per route with its name, score (zero for window control), unit count, starting state and first difference. Each subsequent digit chooses twice the copy number plus the ring bit. The routes are the weighted mask 3 witness, the eight-rate mask 3 control and the weighted mask 2 witness.
 
-Run [reproduce.sh](reproduce.sh) from `data/` in the project environment to build the solver, repeat the searches and compare the logs. The script writes into a new temporary directory. To check just the three saved paths, use the same PYTHONPATH as the script and run `python3 results/2026-12-14_length/audit.py results/2026-12-14_length/records_run.txt`.
+From `data/` in the project environment, use the commands below to repeat the searches and compare the logs. To check just the three saved paths, set D, Z and PYTHONPATH as below and run `python3 "$D/audit.py" "$D/records_run.txt"`.
+
+```bash
+D="$PWD/results/2026-12-14_length"
+Z="$PWD/results/2026-12-13_astra"
+export PYTHONPATH="$PWD/results/2026-12-14_cutstep:$PWD/results/2026-12-14_estep:$PWD/results/2026-12-14_clear:$PWD/results/2026-12-14_classes:$PWD/results/2026-12-14_qoty:$PWD/results/2026-12-14_join:$PWD/results/2026-12-14_echo:$PWD/results/2026-12-14_epicycle:$Z/2026-12-13_delta:$Z/2026-12-13_phase:$Z/2026-12-13_motion:$PWD/../scripts"
+export OPENBLAS_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1
+W=$(mktemp -d)
+echo "Output directory $W"
+g++ -std=c++17 -Wall -Wextra -O3 "$D/route.cpp" -o "$W/route"
+for code in length windows line prior_e sensitivity; do
+    python3 "$D/$code.py" > "$W/${code}_run.txt"
+done
+herb=latin_herbarium_egerton747
+run_astra_length_route(){
+    python3 "$D/route.py" "$W/route" "$1" "$herb" "$2" "$W/$3.path"
+}
+{
+    run_astra_length_route 3 1,1,1,1 first
+    run_astra_length_route 3 1,1,3,1 high
+    run_astra_length_route 3 0,1,2,1 zero
+    run_astra_length_route 2 1,1,3,1 narrow2
+    run_astra_length_route 8 1,1,3,1 narrow8
+} > "$W/route_run.txt"
+{
+    for mode in plain shuffle; do
+        python3 "$D/control.py" "$W/route" 3 "$mode" 128 "$W/$mode.path"
+    done
+    for mask in 0 1 2 4 5 6 7 8 16; do
+        python3 "$D/control.py" "$W/route" "$mask" plain 128 "$W/control$mask.path"
+    done
+} > "$W/control_run.txt"
+python3 "$D/records.py" "$W" > "$W/records_run.txt"
+python3 "$D/audit.py" "$W/records_run.txt" > "$W/audit_run.txt"
+python3 "$D/ablate.py" "$W/route" "$W/records_run.txt" > "$W/ablate_run.txt"
+{
+    python3 "$D/match.py" "$W/route" 0 1 2 3 4 5
+    python3 "$D/match.py" "$W/route" 6 7 8 16 shuffle second
+} > "$W/match_run.txt"
+for path in "$D"/*_run.txt; do cmp "$path" "$W/${path##*/}"; done
+```
