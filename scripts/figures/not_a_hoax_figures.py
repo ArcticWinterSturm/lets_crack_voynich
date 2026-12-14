@@ -78,8 +78,8 @@ def draw_gibberish_figure(out: Path) -> Path:
     right_ax = figure.add_subplot(grid[0, 1], facecolor=PAPER)
 
     figure.suptitle(
-        '1. Why Humans Can\'t "Wing" 35,000 Words of Voynichese: Vocabulary Discipline & Zero Hesitation',
-        fontsize=13.2,
+        "1. Vocabulary Discipline & Scribal Fluency: Human Gibberish vs. 481 Texts vs. Voynich",
+        fontsize=13.1,
         fontweight="bold",
         color=INK,
         x=0.02,
@@ -89,8 +89,8 @@ def draw_gibberish_figure(out: Path) -> Path:
     figure.text(
         0.02,
         0.902,
-        "Left: unique word share in 150-word windows (FAKTA C9, Gaskell & Bowern 2022 human experiment vs. 481 books).   Right: five scribes, 3 certain corrections in ~38,000 words (P35).",
-        fontsize=8.9,
+        "Left: unique word share in 150-word windows (FAKTA C9, Gaskell & Bowern 2022 data vs. 481 texts).   Right: 5 scribes, 3 certain + 13 possible corrections in 5,225 loci (P35).",
+        fontsize=8.75,
         color=MUTED,
     )
 
@@ -126,7 +126,16 @@ def draw_gibberish_figure(out: Path) -> Path:
         left_ax.text(xx, 1.88, f"{pct}%", fontsize=8.0, color=MUTED, ha="center", va="center")
 
     bands = (
-        ("36 humans inventing gibberish", 47.0, 98.0, 81.0, RED, "#fdecef", 7.35, "Wild scatter: 47%–98% (median 81%)"),
+        (
+            "36 humans inventing gibberish",
+            47.0,
+            98.0,
+            81.0,
+            RED,
+            "#fdecef",
+            7.35,
+            "47%–98% (median 81%; 16/36 in text band)",
+        ),
         (
             "481 real historical texts",
             57.0,
@@ -135,23 +144,23 @@ def draw_gibberish_figure(out: Path) -> Path:
             BLUE,
             "#eaf2ff",
             5.35,
-            "Natural language band: 57%–82% (median 67%)",
+            "Natural text band: 57%–82% (median 67%)",
         ),
         (
-            "Voynich manuscript (Hands 1–3)",
+            "Voynich manuscript (C9)",
             57.0,
             72.0,
-            64.5,
+            None,
             TEAL,
             "#e6f7f5",
             3.35,
-            "Voynich: 57%–72% (sits dead inside real books)",
+            "Voynich range: 57%–72% (inside text band)",
         ),
     )
     for label, lo, hi, med, colour, tint, yy, note in bands:
-        x0, x1, xm = scale_x(lo), scale_x(hi), scale_x(med)
-        left_ax.text(0.75, yy + 0.66, label, fontsize=8.8, fontweight="bold", color=colour)
-        left_ax.text(9.25, yy + 0.66, note, fontsize=8.0, color=MUTED, ha="right")
+        x0, x1 = scale_x(lo), scale_x(hi)
+        left_ax.text(0.75, yy + 0.66, label, fontsize=8.7, fontweight="bold", color=colour)
+        left_ax.text(9.25, yy + 0.66, note, fontsize=7.85, color=MUTED, ha="right")
         left_ax.add_patch(
             FancyBboxPatch(
                 (x0, yy - 0.25),
@@ -164,8 +173,10 @@ def draw_gibberish_figure(out: Path) -> Path:
                 zorder=2,
             )
         )
-        left_ax.plot([xm, xm], [yy - 0.33, yy + 0.37], color=colour, linewidth=2.6, zorder=3)
-        left_ax.scatter([xm], [yy + 0.02], color=colour, s=38, zorder=4)
+        if med is not None:
+            xm = scale_x(med)
+            left_ax.plot([xm, xm], [yy - 0.33, yy + 0.37], color=colour, linewidth=2.6, zorder=3)
+            left_ax.scatter([xm], [yy + 0.02], color=colour, s=38, zorder=4)
 
     left_ax.add_patch(
         FancyBboxPatch(
@@ -208,8 +219,8 @@ def draw_gibberish_figure(out: Path) -> Path:
 
     stats = (
         ("5", "distinct scribes\n(Hands 1–5, Davis 2020)", BLUE, "#eef4ff", 0.50),
-        ("~38k", "words across\n5,225 manuscript lines", TEAL, "#e6f7f5", 3.68),
-        ("3", "certain scribal corrections\nin the entire book (P35)", RED, "#fdecef", 6.86),
+        ("~38k", "words across\n5,225 manuscript loci", TEAL, "#e6f7f5", 3.68),
+        ("3 (+13)", "certain (+possible)\ncorrections (P35)", RED, "#fdecef", 6.86),
     )
     for big, desc, colour, tint, sx in stats:
         right_ax.add_patch(
@@ -239,16 +250,16 @@ def draw_gibberish_figure(out: Path) -> Path:
     right_ax.text(
         0.46,
         1.58,
-        "Above: f81v.13 — one of only 3 certain corrections in 5,225 lines (sign added above).",
-        fontsize=7.45,
+        "Above: f81v.13 — 1 of 3 certain corrections (+13 possible) in 5,225 loci (opravy.md).",
+        fontsize=7.35,
         fontweight="bold",
         color=MUTED,
     )
     right_ax.text(
         0.46,
         0.84,
-        "People inventing meaningless strings make frequent mistakes. Five scribes keeping\nthe same hidden statistical constraints across 240 pages with ~0 cross-outs need an aid.",
-        fontsize=7.45,
+        "Gaskell & Bowern volunteers also fail Voynich B's cross-word seam (volunteer median 73 mbit\nvs. Voynich B 207 mbit; only 3 of 35 people reach B's level, FAKTA.md).",
+        fontsize=7.35,
         color=INK,
         va="center",
     )
@@ -265,7 +276,7 @@ def draw_word_lock_figure(out: Path) -> Path:
     axes.set_ylim(0, 12)
 
     figure.suptitle(
-        "2. Inside Every Word: A Rigid Three-Slot Combination Lock (Shared Across All Five Scribes)",
+        "2. Inside Every Word: A Rigid Three-Slot Combination Lock Across the Corpus",
         fontsize=13.2,
         fontweight="bold",
         color=INK,
@@ -392,16 +403,16 @@ def draw_word_lock_figure(out: Path) -> Path:
             VIOLET,
             "#f8f2ff",
             "One Gallows & Strict Neighbors",
-            "98.5%",
-            "of words have ≤ 1 gallows (A7). After k, e follows 39%;\nafter p, ~0% (A12). i-runs close 95.4% in n or r (I225).",
+            "~99%",
+            "have ≤ 1 gallows (2× is 1%, A7). After k, e is 39%;\nafter p, <1% (A12). i-runs: 95.4% in n/r (I225).",
         ),
         (
             19.60,
             AMBER,
             "#fff9ec",
             "Overall Positional Rigidity",
-            "0.80 vs 0.64",
-            "Voynich slot-fixity is 0.80; ordinary European texts\nsit at 0.58–0.71 (FAKTA A3). Held by all 5 hands.",
+            "0.80",
+            "Stiffer than European prose (0.58–0.71); matched\nby Vietnamese 0.80 & Sanskrit 0.81 (FAKTA A3).",
         ),
     )
     for x0, colour, tint, title, metric, detail in rules:
@@ -428,7 +439,7 @@ def draw_word_lock_figure(out: Path) -> Path:
         )
         axes.text(x0 + 0.32, 5.12, title, fontsize=8.8, fontweight="bold", color=colour, va="center")
         axes.text(x0 + 3.07, 3.35, metric, fontsize=16.5, fontweight="bold", color=colour, ha="center", va="center")
-        axes.text(x0 + 0.30, 1.48, detail, fontsize=7.4, color=INK, va="center")
+        axes.text(x0 + 0.28, 1.48, detail, fontsize=7.0, color=INK, va="center")
 
     return save_figure(figure, out)
 
@@ -453,7 +464,7 @@ def draw_seam_paradox_figure(out: Path) -> Path:
     bot_right = figure.add_subplot(grid[1, 1], facecolor=PAPER)
 
     figure.suptitle(
-        "3. The Seam Paradox: Words Never Predict Each Other — Yet the Last Letter Reshapes the Next Word",
+        "3. The Seam Paradox: Near-Zero Word Prediction Paired With a Strong Last-Letter Seam",
         fontsize=13.0,
         fontweight="bold",
         color=INK,
@@ -464,8 +475,8 @@ def draw_seam_paradox_figure(out: Path) -> Path:
     figure.text(
         0.02,
         0.903,
-        "No natural language—and no human improvising from memory—combines zero word-to-word meaning with a razor-sharp character seam that shuts off at every newline.",
-        fontsize=8.9,
+        "Across 84 language groups, no text combines Voynich's near-zero word gain with a large last-sign seam that collapses to 4–5 mbit at every line break.",
+        fontsize=8.85,
         color=MUTED,
     )
 
@@ -583,8 +594,8 @@ def draw_seam_paradox_figure(out: Path) -> Path:
     top_ax.text(
         9.2,
         5.28,
-        "Whole Word 1  →  Whole Word 2:   0.002–0.005 bits  (DEAD ZERO)",
-        fontsize=9.2,
+        "Whole Word 1  →  Whole Word 2:   0.003–0.005 bits  (NEAR ZERO)",
+        fontsize=9.1,
         fontweight="bold",
         color=SLATE,
         ha="center",
@@ -592,8 +603,8 @@ def draw_seam_paradox_figure(out: Path) -> Path:
     top_ax.text(
         9.2,
         4.76,
-        "503 real books: median 0.250 bits, 0 of 83 languages reach Voynich's floor (FAKTA F1, C14)",
-        fontsize=7.9,
+        "503 texts in 84 language groups: median 0.250, lowest 0.020 (0.012 in C14; 0 of 84 reach Voynich, F1)",
+        fontsize=7.75,
         color=MUTED,
         ha="center",
     )
@@ -601,12 +612,12 @@ def draw_seam_paradox_figure(out: Path) -> Path:
     top_ax.add_patch(
         FancyArrowPatch((6.65, 2.65), (11.08, 2.65), arrowstyle="-|>", mutation_scale=16, color=RED, linewidth=2.5)
     )
-    top_ax.text(8.86, 3.12, "SEAM: ~0.25 bits", fontsize=8.8, fontweight="bold", color=RED, ha="center")
+    top_ax.text(8.86, 3.12, "SEAM: 0.24–0.26 bits (B)", fontsize=8.5, fontweight="bold", color=RED, ha="center")
     top_ax.text(
         8.86,
         2.08,
-        "Last letter → first letter\n1.5–1.6× stronger than\nthe whole word! (D5)",
-        fontsize=7.6,
+        "Last sign / word = 1.38 in B\n(1.54–1.61 in I171; Greek\nmovable ν = 1.37, FAKTA D5)",
+        fontsize=7.3,
         color=RED,
         ha="center",
         va="top",
@@ -623,12 +634,12 @@ def draw_seam_paradox_figure(out: Path) -> Path:
             linewidth=1.2,
         )
     )
-    top_ax.text(20.92, 4.35, "Why humans miss this", fontsize=8.8, fontweight="bold", color=AMBER, ha="center")
+    top_ax.text(20.92, 4.35, "Three constraints at once", fontsize=8.6, fontweight="bold", color=AMBER, ha="center")
     top_ax.text(
-        18.72,
-        2.62,
-        "• You must make neighboring\n  words uncorrelated (±20 words)\n• WHILE bending every new\n  word's prefix to the previous\n  word's final letter\n• AND resetting on every newline.",
-        fontsize=7.8,
+        18.68,
+        2.58,
+        "• Word gain 0.003–0.005 bits;\n  lags 2–24 ≤ 0.0164 bits (F26)\n• Last sign steers next prefix\n  (0 of 83 languages in C14)\n• Collapses to 4–5 mbit across\n  every line break (E1).",
+        fontsize=7.45,
         color=INK,
         va="center",
     )
@@ -650,27 +661,27 @@ def draw_seam_paradox_figure(out: Path) -> Path:
     bot_left.text(
         0.45,
         5.45,
-        "One core ('k') takes 3 prefixes by previous ending (D2, I171)",
-        fontsize=9.3,
+        "Core 'k' prefixes in wheel alphabet (I171; EVA merged in D2)",
+        fontsize=9.0,
         fontweight="bold",
         color=INK,
     )
 
     morph_rows = (
-        ("After  …-y   (shedy)", "qok…   (qokeedy)", 68.0, RED, 3.95),
-        ("After  …-n   (daiin)", "ok…    (okeedy)", 66.5, BLUE, 2.45),
-        ("After  …-o   (cheo)", "k…     (keedy)", 56.0, TEAL, 0.95),
+        ("After  …-y  (shedy)", "qok…  (EVA 59%)", 68.0, "68%", RED, 3.95),
+        ("After  …-n  (daiin)", "ok…   (EVA 74%)", 66.5, "66–67%", BLUE, 2.45),
+        ("After  …-o  (cheo)", "k…    (EVA 53%)", 56.0, "54–58%", TEAL, 0.95),
     )
-    for cond, form, pct, colour, yy in morph_rows:
-        bot_left.text(0.45, yy + 0.42, cond, fontsize=8.3, fontweight="bold", color=INK, family="DejaVu Sans Mono")
+    for cond, form, pct, pct_label, colour, yy in morph_rows:
+        bot_left.text(0.45, yy + 0.42, cond, fontsize=8.1, fontweight="bold", color=INK, family="DejaVu Sans Mono")
         bot_left.text(
-            4.35, yy + 0.42, f"→  {form}", fontsize=8.5, fontweight="bold", color=colour, family="DejaVu Sans Mono"
+            4.25, yy + 0.42, f"→ {form}", fontsize=8.1, fontweight="bold", color=colour, family="DejaVu Sans Mono"
         )
-        bot_left.add_patch(Rectangle((0.45, yy - 0.25), 8.2, 0.40, facecolor="#f1efe9", edgecolor="none"))
+        bot_left.add_patch(Rectangle((0.45, yy - 0.25), 7.65, 0.40, facecolor="#f1efe9", edgecolor="none"))
         bot_left.add_patch(
-            Rectangle((0.45, yy - 0.25), 8.2 * (pct / 100.0), 0.40, facecolor=colour, alpha=0.85, edgecolor="none")
+            Rectangle((0.45, yy - 0.25), 7.65 * (pct / 100.0), 0.40, facecolor=colour, alpha=0.85, edgecolor="none")
         )
-        bot_left.text(8.85, yy - 0.05, f"{pct:.0f}%", fontsize=8.6, fontweight="bold", color=colour, va="center")
+        bot_left.text(8.25, yy - 0.05, pct_label, fontsize=8.2, fontweight="bold", color=colour, va="center")
 
     bot_right.axis("off")
     bot_right.set_xlim(0, 10)
@@ -689,32 +700,32 @@ def draw_seam_paradox_figure(out: Path) -> Path:
     bot_right.text(
         0.45,
         5.45,
-        "At the end of every line, the seam shuts off (FAKTA E1)",
-        fontsize=9.3,
+        "Across every line end, the seam collapses (FAKTA E1)",
+        fontsize=9.2,
         fontweight="bold",
         color=INK,
     )
     bot_right.text(
         0.45,
         4.88,
-        "Seam strength in millibits (wrapped prose keeps its link; Voynich drops to zero):",
-        fontsize=7.9,
+        "Sign → sign linkage in millibits (inside line vs. across line break):",
+        fontsize=7.85,
         color=MUTED,
     )
 
     bars = (
-        ("Voynich: inside a line", 250.0, RED, 3.70, "242–259 mbit"),
-        ("Voynich: across line break", 2.0, RED, 2.70, "1–2 mbit  (ZERO!)"),
+        ("Voynich B: inside a line", 247.0, RED, 3.70, "247 mbit  (A: 138 mbit)"),
+        ("Voynich B: across line break", 5.0, RED, 2.70, "5 mbit  (A: 4 mbit)"),
         ("Wrapped Italian: inside line", 67.0, BLUE, 1.55, "67 mbit"),
         ("Wrapped Italian: across break", 44.0, BLUE, 0.65, "44 mbit  (continues)"),
     )
     for label, val, colour, yy, tag in bars:
         bot_right.text(
-            0.45, yy + 0.16, label, fontsize=8.0, fontweight="bold" if "ZERO" in tag else "normal", color=INK
+            0.45, yy + 0.16, label, fontsize=8.0, fontweight="bold" if "5 mbit" in tag else "normal", color=INK
         )
-        bar_w = max(0.08, 3.25 * (val / 260.0))
-        bot_right.add_patch(Rectangle((4.40, yy - 0.05), bar_w, 0.42, facecolor=colour, alpha=0.85))
-        bot_right.text(4.40 + bar_w + 0.16, yy + 0.16, tag, fontsize=8.0, fontweight="bold", color=colour, va="center")
+        bar_w = max(0.08, 2.70 * (val / 260.0))
+        bot_right.add_patch(Rectangle((4.35, yy - 0.05), bar_w, 0.42, facecolor=colour, alpha=0.85))
+        bot_right.text(4.35 + bar_w + 0.14, yy + 0.16, tag, fontsize=7.85, fontweight="bold", color=colour, va="center")
 
     return save_figure(figure, out)
 
@@ -729,8 +740,8 @@ def draw_drift_and_cipher_figure(out: Path) -> Path:
     right_ax = figure.add_subplot(grid[0, 1], facecolor=PAPER)
 
     figure.suptitle(
-        "4. Line Drift, Page Drift, and Why Leaked Structure Points to a 15th-Century Cipher Mechanism",
-        fontsize=12.9,
+        "4. Line-Position Shift, Page Drift, and Why Leaked Structure Points to a Period Mechanism",
+        fontsize=12.8,
         fontweight="bold",
         color=INK,
         x=0.02,
@@ -740,8 +751,8 @@ def draw_drift_and_cipher_figure(out: Path) -> Path:
     figure.text(
         0.02,
         0.903,
-        "Left: every line drifts left-to-right in the exact order drawn on the f57v wheel (FAKTA I95, I96).   Right: modern ciphers hide all structure; period ciphers leak their mechanism.",
-        fontsize=8.8,
+        "Left: measured start-vs-end shift across Hands 1–3 (FAKTA I95 ⚠, I96 ⚠).   Right: page-level state (I202, I219, I220) and cipher structure regimes.",
+        fontsize=8.75,
         color=MUTED,
     )
 
@@ -751,44 +762,52 @@ def draw_drift_and_cipher_figure(out: Path) -> Path:
     for spine in ("left", "bottom"):
         left_ax.spines[spine].set_color(BORDER)
 
-    positions = [1, 2, 3, 4, 5]
-    pos_labels = ["Word 2\n(line start)", "Quarter 2", "Middle", "Quarter 4", "2nd-to-last\n(line end)"]
-    a_share = [33.0, 37.5, 42.5, 47.5, 52.0]
-    t_share = [27.0, 29.5, 32.5, 35.5, 38.0]
+    positions = [1, 2]
+    pos_labels = ["Line start\n(Word 1 in I95 / Word 2 in I96)", "Near line end\n(2nd-to-last word)"]
+    a_share = [33.0, 52.0]
+    t_share = [27.0, 38.0]
 
     left_ax.plot(
         positions,
         a_share,
         marker="o",
+        markersize=7,
         linewidth=2.6,
         color=RED,
-        label="Words with 'a'-family (aiin, ar, al): 33% → 52% (I95)",
+        label="Words with 'a'-family (aiin, ar, al): 33% → 52% (I95 ⚠)",
     )
     left_ax.plot(
-        positions, t_share, marker="s", linewidth=2.6, color=BLUE, label="Share of 't' vs 'k' gallows: 27% → 38% (I96)"
+        positions,
+        t_share,
+        marker="s",
+        markersize=7,
+        linewidth=2.6,
+        color=BLUE,
+        label="Share of 't' vs 'k' gallows: 27% → 38% (I96 ⚠)",
     )
+    left_ax.set_xlim(0.75, 2.25)
     left_ax.set_xticks(positions)
     left_ax.set_xticklabels(pos_labels, fontsize=8.0, color=INK)
     left_ax.set_ylim(20, 62)
-    left_ax.set_ylabel("Share across all 3 major hands (%)", fontsize=8.6, color=INK)
+    left_ax.set_ylabel("Measured endpoint share across Hands 1–3 (%)", fontsize=8.4, color=INK)
     left_ax.set_title(
-        "Every line walks forward & resets on newline — matching f57v's layout",
-        fontsize=9.4,
+        "Measured line-start vs. line-end endpoints (resets on newline)",
+        fontsize=9.2,
         fontweight="bold",
         color=INK,
         loc="left",
         pad=10,
     )
     left_ax.grid(axis="y", color="#eee9df", linewidth=0.8)
-    left_ax.legend(loc="upper left", fontsize=8.0, frameon=True, facecolor="#fffdf9", edgecolor=BORDER)
+    left_ax.legend(loc="upper left", fontsize=7.75, frameon=True, facecolor="#fffdf9", edgecolor=BORDER)
     left_ax.annotate(
-        "New line:\nsnaps back to 33% & 27%!",
-        xy=(1.05, 33.0),
-        xytext=(2.15, 23.2),
-        fontsize=8.0,
+        "New line: back to 33% & 27%\n(I95 ⚠: tied to place in line,\nnot cumulative state from prior words)",
+        xy=(1.03, 32.6),
+        xytext=(1.23, 22.3),
+        fontsize=7.35,
         fontweight="bold",
         color=TEAL,
-        bbox={"boxstyle": "round,pad=0.2", "facecolor": "#e6f7f5", "edgecolor": TEAL},
+        bbox={"boxstyle": "round,pad=0.22", "facecolor": "#e6f7f5", "edgecolor": TEAL},
         arrowprops={"arrowstyle": "->", "color": TEAL, "lw": 1.3},
     )
 
@@ -826,12 +845,14 @@ def draw_drift_and_cipher_figure(out: Path) -> Path:
             linewidth=1.2,
         )
     )
-    right_ax.text(0.65, 8.45, "Slow Page Dial (FAKTA I202, I219, I220):", fontsize=8.5, fontweight="bold", color=VIOLET)
+    right_ax.text(
+        0.65, 8.48, "Page-Level State Shift (FAKTA I202, I219, I220):", fontsize=8.4, fontweight="bold", color=VIOLET
+    )
     right_ax.text(
         0.65,
-        7.72,
-        "Counts of 'e' (10–11σ) and 'i' in aiin (32–49σ) shift page by page even on identical word skeletons.\nAdjacent pages correlate (r = +0.38); 16 pages apart r ≈ 0 — like nudging a page wheel 1–2 clicks.",
-        fontsize=7.8,
+        7.70,
+        "Counts of 'e' (z = 10–11, Hands 1–3, I219) and 'i' in a-family (z = 32–49 in Hands 2–3; Hand 1 z = 3.1\nundecided, I220) shift by page. Post hoc r(1) = +0.31 to +0.40, r(16) ≈ 0 (I202).",
+        fontsize=7.45,
         color=INK,
         va="center",
     )
@@ -842,7 +863,7 @@ def draw_drift_and_cipher_figure(out: Path) -> Path:
             BLUE,
             "#eef4ff",
             "Natural Language (plain prose)",
-            "Word grammar: YES   ·   Word-to-word prediction: STRONG (0.25 bits)\nResult: directly readable as sentences.",
+            "Word grammar: YES   ·   Word-to-word prediction: STRONG (median 0.25 bits, F1)\nResult: directly readable as sentences.",
         ),
         (
             2.65,
@@ -855,8 +876,8 @@ def draw_drift_and_cipher_figure(out: Path) -> Path:
             0.35,
             GREEN,
             "#ecf9f0",
-            "15th-Century Mechanical Cipher (Voynich hypothesis)",
-            "Word-to-word prediction: ZERO (0.003 bits — kills sentence order, as a cipher should!)\nInternal structure: HUGE (slot lock, seam, line reset, page dial = reverse-engineering handle).",
+            "15th-Century Mechanical Cipher (working hypothesis — no tested rule reads it yet)",
+            "Word-to-word gain: NEAR ZERO (0.003–0.005 bits, F1 — hides sentence order, as a cipher should)\nInternal structure: HIGH (slot lock, last-sign seam, line reset, page shift = reverse-engineering handle).",
         ),
     )
     for y0, colour, tint, head, desc in tiers:
@@ -873,7 +894,7 @@ def draw_drift_and_cipher_figure(out: Path) -> Path:
             )
         )
         right_ax.text(0.65, y0 + h - 0.38, head, fontsize=8.5, fontweight="bold", color=colour)
-        right_ax.text(0.65, y0 + (h - 0.42) / 2, desc, fontsize=7.7, color=INK, va="center")
+        right_ax.text(0.65, y0 + (h - 0.42) / 2, desc, fontsize=7.3, color=INK, va="center")
 
     return save_figure(figure, out)
 
@@ -941,7 +962,7 @@ def draw_grammar_rails_figure(out: Path) -> Path:
     figure.text(
         0.02,
         0.908,
-        "Actual parchment signs (from the manuscript alphabet) mapped onto the left-to-right positional state machine obeyed by all five scribes.",
+        "Actual parchment signs (from the manuscript alphabet) mapped onto the left-to-right positional word grammar across the corpus.",
         fontsize=8.9,
         color=MUTED,
     )
@@ -987,7 +1008,7 @@ def draw_grammar_rails_figure(out: Path) -> Path:
             VIOLET,
             "#f6effe",
             "2 · CORE / GALLOWS",
-            "At most 1 gallows per word (98.5%)",
+            "2× gallows in a word: ~1% (A7)",
             (
                 (("k", "t", "p", "f"), "k, t, p, f · tall free gallows"),
                 (("ch", "sh"), "ch, sh · bench (bans qo-!)"),
@@ -1001,10 +1022,10 @@ def draw_grammar_rails_figure(out: Path) -> Path:
             AMBER,
             "#fff8eb",
             "3 · VOWEL / STROKES",
-            "Counts drift page-by-page (page dial)",
+            "e (Hands 1–3) & i (Hands 2–3) shift by page",
             (
-                (("e", "e"), "e / ee / eo · 10–11σ page dial"),
-                (("a", "ii"), "a + i / ii / iii · stroke cage"),
+                (("e", "e"), "e / ee / eo · z = 10–11 by page"),
+                (("a", "ii"), "a + 1–3 i · 95.4% in n/r (I225)"),
                 (("d",), "-d- link · che-d-y, che-d-ar"),
             ),
             "Ø direct to tail → okal, chor",
@@ -1078,7 +1099,7 @@ def draw_grammar_rails_figure(out: Path) -> Path:
             ("k", "e"),
             "k + e  →  keedy (39%)",
             ("p", "e"),
-            "p + e  →  *peedy (~0% BANNED)",
+            "p + e  →  *peedy (<1% in EVA)",
             "Both k and p are tall gallows in Station 2, yet k loves e while p demands a bench (pchedy) or o/a.",
         ),
         (
@@ -1089,7 +1110,7 @@ def draw_grammar_rails_figure(out: Path) -> Path:
             ("q", "o", "k"),
             "qo + k  →  qokeedy (standard)",
             ("q", "o", "ch"),
-            "qo + ch  →  *qochedy (~0% BANNED)",
+            "qo + ch  →  *qochedy (0–1%, D3)",
             "Plain ch/sh cores stand 99–100% without qo-. To take qo-, a tall gallows must sit in the core.",
         ),
         (
@@ -1309,7 +1330,7 @@ def draw_line_xray_figure(out: Path) -> Path:
     seams = (
         (0, 1, "-y → o- seam", RED),
         (2, 3, "-n → sh- (1.6×)", BLUE),
-        (3, 4, "-y → qo- (68%!)", RED),
+        (3, 4, "-y → qo- (68%, I171)", RED),
         (4, 5, "-y → o- seam", RED),
     )
     for i_from, i_to, label, col in seams:
@@ -1368,9 +1389,9 @@ def draw_line_xray_figure(out: Path) -> Path:
     )
 
     variants = (
-        (2.2, "After -y (68%):", "qo", BLUE, "#eef4ff", "k + eedy = qokeedy"),
-        (35.0, "After -n / label (66–92%):", "o", BLUE, "#eef4ff", "k + eedy = okeedy"),
-        (69.2, "After -o (56%):", "Ø", SLATE, "#f1f5f9", "k + eedy = keedy"),
+        (2.2, "After -y (68% I171 / 59% D2):", "qo", BLUE, "#eef4ff", "k + eedy = qokeedy"),
+        (35.0, "After -n (66–67% I171; label 92% D9):", "o", BLUE, "#eef4ff", "k + eedy = okeedy"),
+        (69.2, "After -o (54–58% I171 / 53% D2):", "Ø", SLATE, "#f1f5f9", "k + eedy = keedy"),
     )
     for vx, vhead, vpref, vcol, vtint, vrest in variants:
         ax.text(vx, 10.1, vhead, fontsize=7.7, fontweight="bold", color=MUTED)
@@ -1422,8 +1443,8 @@ def draw_line_xray_figure(out: Path) -> Path:
     ax.text(
         2.2,
         2.7,
-        "If qo- and o- were prepositions or articles in a language, the whole previous word would trigger them. Instead, ONLY the previous word's final letter\ndecides (even on 1x hapax words, D5)—while whole words predict each other at 0.003 bits (dead zero) across ±20 words!",
-        fontsize=7.55,
+        "If qo- and o- were prepositions or articles in a language, the whole previous word would trigger them. Instead, ONLY the previous word's final letter\ndecides (even on 1x hapax words, D5)—while whole words have near-zero gain (0.003–0.005 bits, F1; ≤ 0.0164 bits across distances 2–24, F26)!",
+        fontsize=7.45,
         color=INK,
         va="center",
     )
