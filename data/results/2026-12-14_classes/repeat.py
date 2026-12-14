@@ -2,8 +2,8 @@
 
 import numpy as np
 from bipartition import words
+from class_forecast import RINGS, TRIALS, model, report, shuffle, tables, transitions
 from mirror import Discs, cut
-from predict import RINGS, TRIALS, model, report, shuffle, tables, transitions
 
 
 def main():
