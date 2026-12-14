@@ -95,7 +95,7 @@ How informative is the common plan? Set aside all six occurrences on the five fi
 | 12 | 56 | 56 | 1 | 825 |
 | Entire fragment | 48 | 48 | 1 | 848 |
 
-Each shuffle permutes the right contexts over the same left contexts and recomputes eligibility. At width eight, inserting `qoty` in place of `qoky` also gives this one plan on all 130 eligible sites out of 154. The [controls](qoty_controls_run.txt) show how easily uniqueness can arise from the geometry. The stronger observation in I477 is an explicit reversible change of output on the same input path.
+Each shuffle permutes the right contexts over the same left contexts and recomputes eligibility. At width eight, inserting `qoty` in place of `qoky` also gives this one plan on all 130 eligible sites out of 154. The [controls](qoty_controls_run.txt) show how easily uniqueness can arise from the geometry. A separate observation in I477 is an explicit reversible change of output on the same input path.
 
 ## Reproduction
 
