@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 14 Dec 2026
 
+- 11:26 · **The same three spokes can spell qok or qot and leave both pointers in the same position.** At offsets (13,32) choosing the other ring on the repeated spoke changes the following sign. Four such choices on f104v.4 allow sixteen outputs on one input path even with literal n runs. → [Changing qok to qot with the same input spokes](data/results/2026-12-14_qoty/README.md), FAKTA I476–I478
+
 - 04:16 · **The qoty conflict depends on which neighbouring inputs are fixed.** Returning to ten spellings before fitting Latin words, all 28 bases at (13,32) and none of ten at (19,32) can extend to four qoty contexts. Both offset pairs work if those neighbours are free. → [Which constraint rules out qoty?](data/results/2026-12-14_loose/README.md), FAKTA I475
 
 - 04:12 · **Given the fitted anchors, the sixteen-spelling fit breaks without applying a dictionary to qoty.** Leaving the second input out of each Latin word gives 280 input tables sharing 14 letters at offsets (13,32). The 18 possible inputs for qoty on f58v.32 and the 27 on f79r.9 have no overlap. Both excerpts work separately. → [Joining q intervals and testing a second unvoiced move](data/results/2026-12-14_join/README.md), FAKTA I472–I474

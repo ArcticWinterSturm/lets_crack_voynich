@@ -1,0 +1,14 @@
+normalized paths 127 selected program 91
+f10r.11 other free True indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] program [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] qoty
+f10v.6 other free False indices [] program [] qoty qotoin
+f58v.32 fitting free True indices [4] program [4] qoty qokar
+f79r.7 other free True indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] program [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] qokarshey qoklolcheey qokNchey qoty
+f79r.9 fitting free True indices [0] program [0] qokarsheol qolchey qoty qokal
+f80r.35 fitting free True indices [4, 6] program [4] qokeeyshedy qolshedy qokNshey qoty qokN
+f80v.24 fitting free True indices [2] program [2] qokeey qokey qoty qotolotNolchedy
+f82r.29 fitting free True indices [0, 2] program [0, 2] qokeedylchedyrchedyokchey qotedy qoty
+f82v.7 other free True indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] program [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] qotedy qotedychsdy qotal qoty qokal
+f84r.25 other free False indices [] program [] qotchedyotNchcthyshedyotedy qoty
+f86v5.4 other free True indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] program [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] qoty
+f104r.41 other free False indices [] program [] qoteey qokeorsoir qoty qokllkNyteedy qokNo
+f115v.1 other free True indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] program [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] qoteesytN qoty qotaropolN

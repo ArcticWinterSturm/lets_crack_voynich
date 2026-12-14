@@ -1,0 +1,54 @@
+table unit00
+total fragments 2382 sites 4194
+clipped {'readable': 1207, 'sites': 2205, 'switches': 1321, 'one or more': 959, 'all': 530} maximum 4
+exact {'readable': 1207, 'sites': 2205, 'switches': 1313, 'one or more': 953, 'all': 525} maximum 4
+tied {'readable': 1173, 'sites': 2157, 'switches': 1036, 'one or more': 781, 'all': 340} maximum 3
+original qokNsheolqoteedychedyqokeyqokedyqokolchedychedylchy final pointers (39, 40) 3
+f82v.8 start state 81 final 2 zero-based switch moves [1, 8, 17, 27]
+steps and rings 16,4 0,4 46,3 28,4 55,4 48,3 40,4 16,4 0,3 46,3 33,4 11,4 61,4 63,3 63,3 40,4 16,4 0,4 46,3 33,4 59,3 65,3 61,3 36,4 11,4 61,4 16,4 0,4 46,3 20,4 20,4 60,3 45,4 58,4 65,3 45,3 56,4 15,4 28,3 39,3
+spokes 16 16 62 22 9 57 29 45 45 23 56 67 60 55 50 22 38 38 16 49 40 37 30 66 9 2 18 18 64 16 36 28 5 63 60 37 25 40 0 39
+residues 16 16 11 5 9 6 12 11 11 6 5 16 9 4 16 5 4 4 16 15 6 3 13 15 9 2 1 1 13 16 2 11 5 12 9 3 8 6 0 5
+0 qokNsheolqoteedychedyqokeyqokedyqokolchedychedylchy
+1 qotNsheolqoteedychedyqokeyqokedyqokolchedychedylchy
+2 qokNsheolqokeedychedyqokeyqokedyqokolchedychedylchy
+3 qotNsheolqokeedychedyqokeyqokedyqokolchedychedylchy
+4 qokNsheolqoteedychedyqoteyqokedyqokolchedychedylchy
+5 qotNsheolqoteedychedyqoteyqokedyqokolchedychedylchy
+6 qokNsheolqokeedychedyqoteyqokedyqokolchedychedylchy
+7 qotNsheolqokeedychedyqoteyqokedyqokolchedychedylchy
+8 qokNsheolqoteedychedyqokeyqokedyqotolchedychedylchy
+9 qotNsheolqoteedychedyqokeyqokedyqotolchedychedylchy
+10 qokNsheolqokeedychedyqokeyqokedyqotolchedychedylchy
+11 qotNsheolqokeedychedyqokeyqokedyqotolchedychedylchy
+12 qokNsheolqoteedychedyqoteyqokedyqotolchedychedylchy
+13 qotNsheolqoteedychedyqoteyqokedyqotolchedychedylchy
+14 qokNsheolqokeedychedyqoteyqokedyqotolchedychedylchy
+15 qotNsheolqokeedychedyqoteyqokedyqotolchedychedylchy
+distinct outputs 16
+table unit01
+total fragments 2382 sites 4194
+clipped {'readable': 834, 'sites': 1479, 'switches': 866, 'one or more': 636, 'all': 366} maximum 4
+exact {'readable': 834, 'sites': 1479, 'switches': 861, 'one or more': 632, 'all': 362} maximum 4
+tied {'readable': 808, 'sites': 1440, 'switches': 663, 'one or more': 508, 'all': 232} maximum 3
+original qoteedychedaiinchokarqotolqotchedcholcheyqolchedyqoeeeyqokeedy final pointers (19, 22) 4
+f104v.4 start state 81 final 7 zero-based switch moves [1, 14, 19, 40]
+steps and rings 16,4 0,3 46,3 33,4 11,4 61,4 63,3 37,4 6,4 60,3 29,4 8,4 3,4 16,4 0,3 46,3 20,4 20,4 16,4 0,3 46,3 36,3 7,4 28,3 54,3 4,4 28,3 39,3 65,3 20,4 63,3 36,3 37,3 65,3 54,3 28,4 11,4 11,4 58,4 16,4 0,4 46,3 33,4 11,4 27,4
+spokes 16 16 62 27 38 31 26 63 1 61 22 30 33 49 49 27 47 67 15 15 61 29 36 64 50 54 14 53 50 2 65 33 2 67 53 13 24 35 25 41 41 19 52 63 22
+residues 16 16 11 10 4 14 9 12 1 10 5 13 16 15 15 10 13 16 15 15 10 12 2 13 16 3 14 2 16 2 14 16 2 16 2 13 7 1 8 7 7 2 1 12 5
+0 qoteedychedaiinchokarqotolqotchedcholcheyqolchedyqoeeeyqokeedy
+1 qokeedychedaiinchokarqotolqotchedcholcheyqolchedyqoeeeyqokeedy
+2 qoteedychedaiinchokarqokolqotchedcholcheyqolchedyqoeeeyqokeedy
+3 qokeedychedaiinchokarqokolqotchedcholcheyqolchedyqoeeeyqokeedy
+4 qoteedychedaiinchokarqotolqokchedcholcheyqolchedyqoeeeyqokeedy
+5 qokeedychedaiinchokarqotolqokchedcholcheyqolchedyqoeeeyqokeedy
+6 qoteedychedaiinchokarqokolqokchedcholcheyqolchedyqoeeeyqokeedy
+7 qokeedychedaiinchokarqokolqokchedcholcheyqolchedyqoeeeyqokeedy
+8 qoteedychedaiinchokarqotolqotchedcholcheyqolchedyqoeeeyqoteedy
+9 qokeedychedaiinchokarqotolqotchedcholcheyqolchedyqoeeeyqoteedy
+10 qoteedychedaiinchokarqokolqotchedcholcheyqolchedyqoeeeyqoteedy
+11 qokeedychedaiinchokarqokolqotchedcholcheyqolchedyqoeeeyqoteedy
+12 qoteedychedaiinchokarqotolqokchedcholcheyqolchedyqoeeeyqoteedy
+13 qokeedychedaiinchokarqotolqokchedcholcheyqolchedyqoeeeyqoteedy
+14 qoteedychedaiinchokarqokolqokchedcholcheyqolchedyqoeeeyqoteedy
+15 qokeedychedaiinchokarqokolqokchedcholcheyqolchedyqoeeeyqoteedy
+distinct outputs 16

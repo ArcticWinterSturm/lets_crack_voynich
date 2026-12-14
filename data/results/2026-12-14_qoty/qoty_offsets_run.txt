@@ -1,0 +1,5 @@
+o at zero, starting pointers 12 0 last 4 next spoke 46 ring 3 routes t k preceded by q 1
+13 32 switches 1 after q 1 also zero step 1
+19 32 switches 1 after q 1 also zero step 1
+ordered 4624 any 234 after q 137 after q and zero step 81
+common 68 any 10 after q 5

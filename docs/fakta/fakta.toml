@@ -5739,3 +5739,27 @@ sekce = "I"
 fakt = "[Before applying the Latin word list, four qoty contexts extend all 28 bases at (13,32) and none of ten at (19,32) from I472 (holds under these choices)](../data/results/2026-12-14_loose/README.md). Freeing the neighbouring inputs restores both settings. The conflict at (13,32) in I474 used neighbours from the later sixteen-spelling fit."
 cisla = "`loose_run.txt`. Among 14 repeated new groups at 38 sites, only qoty has an empty intersection with pooled neighbour choices at (19,32). Its four contexts give 201, 60, 198 and 27 possible inputs there. The 27 on f82r.29 are disjoint from the 201 on f58v.32 and the 198 on f80r.35. At (13,32) the sets have sizes 1,138, 160, 639 and 74, with 10 in common. Reimposing the joint constraints of I472 and adding qoty gives 14,691,174 eleven-spelling tables over 28 of 28 bases at (13,32) and no tables on any of the 10 bases at (19,32). Free neighbours allow 202 and 71 common normalized qoty inputs respectively."
 kontrola = "`loose.py`, `join_hold.py`, `join_abs.cpp`, `joined.py`. Chosen after inspection. Use the original ten spellings as neighbours and require a closing q. Compare each set in absolute and relative coordinates, retaining all input moves. With free neighbours normalize the first input to zero. Only qoty is added jointly. The fifth context from I474 uses qokey outside the ten. No planted control."
+
+[[fakt]]
+kod = "I476"
+stav = "⚠"
+sekce = "I"
+fakt = "[Given the fitted neighbours of I474, one outer slot and ring sequence for qoty passes all five sites (holds under these choices)](../data/results/2026-12-14_qoty/README.md). The same sequence usually wins after shuffling the surrounding text."
+cisla = "`qoty_five_run.txt`, `qoty_spans_run.txt`, `qoty_controls_run.txt`. A common input remains impossible after deleting any one index per site. Normalizing the first index leaves (0,9,16). The other closed pairs require zero constant rotation in all 280 earlier tables. Among 520 plans fitting at least one of the five sites, only outer slots 52, 28, 26 on ring 4 pass all five. Among 492 displacement sequences none does. Three continuous spans require first indices 4, 0 and 2. Set aside six occurrences. At width 8 the plan alone covers all 61 eligible sites out of 84, but also wins alone in 871 of 999 right-context shuffles. Inserting qoty for qoky gives the same unique plan on 130 eligible sites out of 154."
+kontrola = "`qoty_five.py`, `qoty_spans.py`, `qoty_controls.py`. Selected after inspection. Use offsets (13,32), compact UNIT and fixed inputs for the neighbours from the earlier Latin fit. Recompute eligible contexts after each shuffle, allowing arbitrary initial states. Widths 2, 3, 4, 8, 12 and whole fragments. No planted control."
+
+[[fakt]]
+kod = "I477"
+stav = "⚠"
+sekce = "I"
+fakt = "[A choice of inner ring on a repeated spoke changes qok into qot and restores the entire state (holds under these choices)](../data/results/2026-12-14_qoty/README.md). This requires freedom to choose the ring. It does not establish how a scribe chose it."
+cisla = "`qoty_switch_run.txt`, `qoty_offsets_run.txt`. At (13,32) use spokes 16, 16, 62 and choose rings 4, 4, 3 for qok or 4, 3, 3 for qot. Both paths arrive at pointers 62 and 16 with ring 3 last. Of 2,153 two-step alternatives with equal first output, different second output and the same final state, one changes k into t. Of 4,624 ordered offset pairs, 234 allow this kind of ok / ot switch, 137 allow a preceding q move and 81 also permit zero displacement on o. Of 68 common offsets, 10 allow the switch and 5 allow q before it."
+kontrola = "`qoty_switch.py`, `qoty_offsets.cpp`. Exploratory search. Start at pointers 28 and 0, ring 4 last, for the explicit example. Hold absolute spokes fixed and change the ring while emitting o. Enumerate relative states and independently normalize the o spoke to zero in absolute coordinates. Require distinct intermediate states, a common final ring and both pointers identical afterwards. Exclude empty or unknown emissions."
+
+[[fakt]]
+kod = "I478"
+stav = "⚠"
+sekce = "I"
+fakt = "[Four independent k/t choices on one path produce sixteen outputs for f104v.4 even with literal n runs (holds under these choices)](../data/results/2026-12-14_qoty/README.md). These are alternative model outputs. They supply no evidence that the switches carried a second message."
+cisla = "`qoty_swap_run.txt`, `qoty_batch_run.txt`. In 2,382 fragments there are 4,194 sites. With cropped edges and compact n units, both qok and qot are possible at 2,205 sites. Only f53v.7 distinguishes them and favours k against the recorded t. The exact switch works locally at 1,625 sites. On one path per fragment 1,321 switches coexist across 1,207 readable fragments, including 959 with a switch. Exact boundaries give 1,313. With literal n runs and exact boundaries, 834 fragments containing 1,479 sites allow 861 switches. All 16 variants replay at f82v.8 in compact form and f104v.4 in literal form. At f104v.4 zero-based moves 1, 14, 19 and 40 control the choices."
+kontrola = "`qoty_swap.py`, `qoty_batch.cpp`, `qoty_batch.py`. At (13,32) ignore spaces within reliable fragments. Independent forward traversal agrees in 8,388 checks. Compare fixed spokes with arbitrary paths, exact ends with cropped ones and arbitrary starts with tied pointers. Select examples after maximizing disjoint switches. Replay the variants from absolute slot tables and the relative graph. No planted message."

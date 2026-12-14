@@ -1,0 +1,23 @@
+programs 597 set aside 6 remaining 84
+width 2 eligible hits common (83, 83, 132) crossed eligible hits 6972 6972
+999 permutations {'all': 999, 'unique': 0}
+width 3 eligible hits common (77, 77, 1) crossed eligible hits 6474 6474
+999 permutations {'all': 999, 'unique': 999}
+insert qoty at qody 18 17 17 55
+insert qoty at qoky 154 146 146 1
+insert qoty at qoly 8 6 6 418
+insert qoty at qopy 7 7 6 0
+insert qoty at qoty 84 77 77 1
+width 4 eligible hits common (74, 74, 1) crossed eligible hits 6237 6237
+999 permutations {'all': 999, 'unique': 999}
+width 8 eligible hits common (61, 61, 1) crossed eligible hits 5184 5174
+999 permutations {'all': 871, 'unique': 871}
+insert qoty at qody 18 12 12 34
+insert qoty at qoky 154 130 130 1
+insert qoty at qoly 8 4 4 418
+insert qoty at qopy 7 7 6 0
+insert qoty at qoty 84 61 61 1
+width 12 eligible hits common (56, 56, 1) crossed eligible hits 4830 4814
+999 permutations {'all': 825, 'unique': 825}
+width None eligible hits common (48, 48, 1) crossed eligible hits 4095 4080
+999 permutations {'all': 849, 'unique': 848}

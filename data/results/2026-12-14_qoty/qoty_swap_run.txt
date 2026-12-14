@@ -1,0 +1,40 @@
+remotefox f53v.7 todaiin shodaiin qotea dchy qotod odaiin
+remotefox f82v.8 qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy
+remotefox f99v.23 qokeey chol okeoldy qokol qokeolo lchol okeol sheodol qokeechom
+remotefox f104v.4 qoteedy chedaiin chokar qotol qotched chol chey qol chedy qoeeey qokeedy
+zl f53v.7 todaiin shodaiin qotea dchy qotod odaiin
+zl f82v.8 qokain sheol qoteedy chedy qokey qokedy qokol chedy chedy lchy
+zl f99v.23 qokeey chol okeoldy qokol qokeolo lchol okeol sheodol qokeechom
+zl f104v.4 qoteedy chedaiin chokar qotol qotched chol chey qol chedy qoeeey qokeedy
+sites 4194 Counter({'k': 3092, 't': 1102})
+offsets (13, 32) width 3 both 3941 differ 0 switch {'t': 869, 'k': 2660} 3529
+counts Counter({('k', True, True): 2912, ('t', True, True): 1029, ('k', False, False): 180, ('t', False, False): 73})
+offsets (13, 32) width 8 both 3412 differ 1 switch {'t': 621, 'k': 1946} 2567
+counts Counter({('k', True, True): 2530, ('t', True, True): 882, ('k', False, False): 562, ('t', False, False): 219, ('t', True, False): 1})
+f53v.7 odNshodN qot eadchyqo k
+offsets (13, 32) width None both 2205 differ 1 switch {'t': 387, 'k': 1238} 1625
+counts Counter({('k', True, True): 1638, ('k', False, False): 1454, ('t', True, True): 567, ('t', False, False): 534, ('t', True, False): 1})
+separate forward checks passed 8388
+f53v.7 todNshodN qot eadchyqotododN k
+right extension ef [('qok', True), ('qot', False)]
+right extension eadch [('qok', True), ('qot', True)]
+right extension eadchy [('qok', True), ('qot', False)]
+replace with d Counter({(True, True): 2205, (False, False): 1987, (False, True): 2})
+replace with s Counter({(True, True): 2205, (False, False): 1989})
+replace with l Counter({(True, True): 2204, (False, False): 1989, (True, False): 1})
+replace with p Counter({(True, True): 2201, (False, False): 1985, (True, False): 4, (False, True): 4})
+replace with f Counter({(True, True): 2204, (False, False): 1989, (True, False): 1})
+offsets (19, 32) width None both 2199 differ 2 switch unmeasured
+counts Counter({('k', True, True): 1632, ('k', False, False): 1459, ('t', True, True): 567, ('t', False, False): 534, ('t', True, False): 1, ('k', True, False): 1})
+f53v.7 todNshodN qot eadchyqotododN k
+f112r.17 qoeeearsheolkeearcheeyqorcheoralcheey qok eyteeyam k
+offsets (32, 32) width None both 2186 differ 3 switch unmeasured
+counts Counter({('k', True, True): 1626, ('k', False, False): 1465, ('t', True, True): 560, ('t', False, False): 540, ('t', False, True): 1, ('t', True, False): 1, ('k', True, False): 1})
+f7v.5 dchodN qot chycheeytcheey t
+f53v.7 todNshodN qot eadchyqotododN k
+f112r.17 qoeeearsheolkeearcheeyqorcheoralcheey qok eyteeyam k
+offsets (15, 15) width None both 2190 differ 1 switch unmeasured
+counts Counter({('k', True, True): 1626, ('k', False, False): 1465, ('t', True, True): 564, ('t', False, False): 538, ('k', True, False): 1})
+f41r.10 ykedyqokeedyqokedy qok em k
+offsets (52, 52) width None both 2249 differ 0 switch unmeasured
+counts Counter({('k', True, True): 1669, ('k', False, False): 1423, ('t', True, True): 580, ('t', False, False): 522})

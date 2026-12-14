@@ -1,0 +1,15 @@
+two-step alternatives 2153 output types 1440 most common [(('o', ('d', 'o')), 29), (('o', ('o', 'ov')), 26), (('o', ('d', 'ok')), 13), (('o', ('odN', 'pch')), 12), (('o', ('lf', 'sh')), 11)]
+k and t [(113, 0, 0, 113, 46, 44, 'o', 't', 'k')]
+q entry states and steps [(81, 16)]
+spoke ring outer inner output 16 4 52 16 q
+spoke ring outer inner output 16 3 36 56 o
+spoke ring outer inner output 62 3 33 46 t
+after third [62, 16] 3 44
+spoke ring outer inner output 33 3 26 39 y
+four moves qoty final [33, 16] 3 102
+spoke ring outer inner output 16 4 52 16 q
+spoke ring outer inner output 16 4 36 0 o
+spoke ring outer inner output 62 3 14 34 k
+after third [62, 16] 3 44
+spoke ring outer inner output 33 3 26 39 y
+four moves qoky final [33, 16] 3 102
