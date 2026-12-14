@@ -46,7 +46,9 @@ For `qoty` alone, impose all four constraints simultaneously on each original ba
 
 For each allowed neighbour input compare the full set of possible `qoty` inputs from forward and backward traversal to a second calculation using absolute spoke positions. All sets agree. Finally release the neighbouring inputs entirely. Rotation is now free, so subtract the first target letter from the other letters modulo 17 before intersecting. There are 202 normalized inputs common to the four sites at (13,32) and 71 at (19,32). The failure at (19,32) depends on the earlier fitted input restrictions even in the absence of a word list.
 
-**Files** Use the [previous reproduction commands](../2026-12-14_join/README.md) through `joined.py`, including compilation of the updated `join_abs.cpp`. From the same `data/` directory and environment run the following command. The only required intermediate files are `unit00`, `join_abs` and `joined.json`.
+**Files** The shared programs retain their previous defaults for I474. Without an argument `join_abs` uses offset 13 on the first inner ring, and `alternatives()` in `join_hold.py` retains a two-move minimum. This study passes the offset explicitly and allows one-move inputs. A dash in the absolute reader releases the neighbour.
+
+Use the [previous reproduction commands](../2026-12-14_join/README.md) through `joined.py`, including compilation of the updated `join_abs.cpp`. From the same `data/` directory and environment run the following command. The only required intermediate files are `unit00`, `join_abs` and `joined.json`.
 
 ```bash
 python3 results/2026-12-14_loose/loose.py "$Q"
