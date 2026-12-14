@@ -1,0 +1,21 @@
+closed pairs 22 sites 42
+solutions by failed sites Counter({7: 347, 5: 5}) all sites 0
+qoteedy qoteedy failed solutions 352 locations f77r.17
+qotedy qotedy failed solutions 352 locations f77r.31 f77v.6
+qolchey qotedy failed solutions 352 locations f77r.41
+qokN qokar failed solutions 347 locations f80r.13
+qoteedy qokeey failed solutions 347 locations f83r.20
+qokN qokedy failed solutions 347 locations f107v.9
+qokeey qotedy failed solutions 5 locations f77r.31
+groups pairs 44 sites 177
+solutions by failed sites Counter({34: 249, 30: 71, 33: 15, 31: 12, 52: 3, 45: 1, 48: 1}) all sites 0
+qotedy qotedy failed solutions 352 locations f26v.5 f77r.31 f77v.6 f82v.7
+qoteedy qoteedy failed solutions 352 locations f77r.17 f83r.7 f108v.4
+qotey qokN failed solutions 352 locations f77r.28
+qokN qokN failed solutions 352 locations f77r.34 f77v.35 f80r.42 f104v.18 f115r.42
+qolchey qotedy failed solutions 352 locations f77r.41
+qoteedy qotedy failed solutions 352 locations f77r.43
+qolchey qokar failed solutions 351 locations f82v.28
+qokar qokN failed solutions 350 locations f80r.13 f80v.4 f86v6.16
+qotey qokar failed solutions 350 locations f104r.17
+qokN qokar failed solutions 347 locations f80r.13 f86v6.28 f107r.8

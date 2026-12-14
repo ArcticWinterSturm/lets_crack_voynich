@@ -1,0 +1,21 @@
+remotefox f75r.13 qokedy qokedy qokedy qokain olshedy
+remotefox f75r.38 qokeedy qokeedy qokedy qokedy qokeedy ldy
+remotefox f77r.42 qokeedy qotedy qokeedy qokeedy qokeey s aiin al
+remotefox f77v.42 tcheey qokeey qokal lchedy cheolkaiin okol
+remotefox f108r.6 ol cheol qo qokeey qokeey qokeedy sheoky otedy qotey qokchey chdar aiin y
+remotefox f108v.40 daiin sheeal qokeedy qokeedy qokeedy qotey qokeey qokeey otedy qotaiin
+remotefox f111r.29 salkeedy lkeedy chckhy rky chey okeeo chr al ar qokeedy qokedy qoteedy qod
+remotefox f111v.30 shokar okeokain sheekain qokain chechey qokeey qetain otain ar lkain lky
+zl f75r.13 qokedy qokedy qokedy qokain olshedy
+zl f75r.38 qokeedy qokeedy qokedy qokedy qokeedy ldy
+zl f77r.42 qokeedy qotedy qokeedy qokeedy qokeey s aiin al
+zl f77v.42 tcheey qokeey qokal lchedy cheolkaiin okol
+zl f108r.6 ol cheol qo qokeey qokeey qokeedy sheoky otedy qotey qokchey chdar aiin y
+zl f108v.40 daiin sheeal qokeedy qokeedy qokeedy qotey qokeey qokeey otedy qotaiin
+zl f111r.29 salkeedy lkeedy chckhy rky chey okeeo chr al ar qokeedy qokedy qoteedy qod
+zl f111v.30 shokar okeokain sheekain qokain chechey qokeey qetain otain ar lkain lky
+intervals 295 counts [('qokeedy', 128), ('qokeey', 84), ('qokedy', 83)]
+qokeedy adjacent 18 closing q 10 locations f75r.38 f77r.19 f77r.29 f77r.42 f79v.4 f108r.49 f108v.40 f108v.40 f108v.45 f115v.22
+qokedy adjacent 15 closing q 6 locations f75r.13 f75r.13 f75r.38 f75v.14 f79v.19 f108r.31
+qokeey adjacent 12 closing q 1 locations f108r.6
+pairs with clipped end [('qokeedy-qokeedy', 18), ('qokedy-qokeedy', 15), ('qokedy-qokedy', 15), ('qokeedy-qokedy', 12), ('qokeey-qokeey', 12), ('qokeey-qokedy', 9), ('qokeedy-qokeey', 9), ('qokeey-qokeedy', 9), ('qokedy-qokeey', 2)]

@@ -1,0 +1,2 @@
+solutions 352 fitted checks passed 3168 distinct queries 231
+failed sites Counter({7: 347, 5: 5})

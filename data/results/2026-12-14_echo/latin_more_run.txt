@@ -1,0 +1,21 @@
+f77r.19 qokeedy qokar qokeey
+f77r.42 qokeedy qotedy qokeedy
+f77v.8 qokeedy qodykey qokedy
+f79v.12 qokedy qoteedy qokedy
+f83r.25 qokeedy qolchey qokeey
+f108v.40 qokeedy qotey qokeey
+f116r.35 qokeey qokN qokeey
+first joint extension (13, 32) ['uulfina', 'fia', 'uulfis', 'uuas', 'uires', 'bruna', 'uents', 'uoces', 'uana', 'foma']
+extension count 5
+first joint extension (19, 32) ['uulfis', 'fias', 'tuas', 'uehe', 'uadens', 'uligo', 'uulfis', 'uacue', 'umbre', 'uit']
+extension count 6
+first joint extension (19, 32) ['uulfis', 'fis', 'tuas', 'uehe', 'uadens', 'uligo', 'uulfis', 'uacue', 'umbre', 'uit']
+extension count 6
+first joint extension (19, 32) ['uulfes', 'fes', 'ouis', 'ulmo', 'uitans', 'utaris', 'uulfes', 'uicta', 'uarro', 'uio']
+extension count 308
+first joint extension (19, 32) ['uulnera', 'nera', 'dura', 'd', 'uirga', 'uersura', 'uulnera', 'urbis', 'uicos', 'utd']
+extension count 3
+first joint extension (19, 32) ['uulnera', 'nera', 'tura', 't', 'uirga', 'uersura', 'uulnera', 'urbis', 'uicos', 'uult']
+extension count 24
+full solutions 352
+Counter({'extended two': 3014, 'two': 364, ('one more', 'f77r.19'): 193, ('one more', 'f77v.8'): 171, ('one more', 'f79v.12'): 151, ('mechanical', 'f77r.42'): 134, ('mechanical', 'f77v.8'): 134, ('mechanical', 'f79v.12'): 134, ('mechanical', 'f83r.25'): 134, ('mechanical', 'f108v.40'): 134, ('mechanical', 'f77r.19'): 133, ('mechanical', 'f116r.35'): 120, 'mechanical all': 120, ('individually', 1): 105, ('one more', 'f83r.25'): 92, ('individually', 0): 79, ('individually', 2): 72, ('individually', 3): 51, ('individually', 4): 45, ('one more', 'f116r.35'): 35, ('individually', 5): 12, 'joint all': 6})

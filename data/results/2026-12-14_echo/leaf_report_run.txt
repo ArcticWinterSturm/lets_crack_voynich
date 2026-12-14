@@ -1,0 +1,106 @@
+unit00 qetN h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 0 1 1 1 1 0 0 0 1 1 1 3 1 1
+32 32 7 3 6 0 0 0 6 0 0 0 1 1 1 6 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0 0
+repeat 3 main 0 linked 2 0 0 0
+linked with both right contexts []
+unit01 qetain h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 0 0 1 0 1 0 0 0 1 0 1 3 1 1
+32 32 7 3 6 0 0 0 6 0 0 0 1 0 1 6 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 0 0
+linked with both right contexts []
+unit10 qetN h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 0 1 1 1 1 0 0 0 1 1 1 3 1 1
+32 32 6 3 5 0 0 0 3 0 0 0 1 1 1 5 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0 0
+repeat 3 main 0 linked 2 0 0 0
+linked with both right contexts []
+unit11 qetain h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 0 0 1 0 1 0 0 0 1 0 1 3 1 1
+32 32 6 3 5 0 0 0 3 0 0 0 1 0 1 5 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 0 0
+linked with both right contexts []
+sign00 qetN h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 4 0 1 0 1 0 1 0 1 0 1 4 1 1
+32 32 7 3 7 0 3 0 6 0 6 0 1 0 1 7 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 2 0
+linked with both right contexts []
+sign01 qetain h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 4 0 1 0 1 0 1 0 1 1 1 4 1 1
+32 32 7 3 7 0 3 0 6 0 6 0 1 0 1 7 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 2 0
+linked with both right contexts []
+sign10 qetN h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 4 0 1 0 1 0 1 0 1 0 1 4 1 1
+32 32 6 3 6 0 3 0 3 0 3 0 1 0 1 6 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 2 0
+linked with both right contexts []
+sign11 qetain h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 4 0 1 0 1 0 1 0 1 0 1 4 1 1
+32 32 6 3 6 0 3 0 3 0 3 0 1 0 1 6 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 2 0
+linked with both right contexts []
+glyph00 qetN h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 4 0 1 0 1 0 1 0 1 0 1 4 1 1
+32 32 7 3 7 0 3 0 6 0 6 0 1 0 1 7 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 2 0
+linked with both right contexts []
+glyph01 qetain h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 4 0 1 0 1 0 1 0 1 1 1 4 1 1
+32 32 7 3 7 0 3 0 6 0 6 0 1 0 1 7 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 2 0
+linked with both right contexts []
+glyph10 qetN h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 4 0 1 0 1 0 1 0 1 0 1 4 1 1
+32 32 6 3 6 0 3 0 3 0 3 0 1 0 1 6 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 2 0
+linked with both right contexts []
+glyph11 qetain h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 4 0 1 0 1 0 1 0 1 0 1 4 1 1
+32 32 6 3 6 0 3 0 3 0 3 0 1 0 1 6 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 0 1 1 0 0
+repeat 3 main 0 linked 2 0 2 0
+linked with both right contexts []
+sensitivity qotN allow alignment False
+h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 0 1 1 1 1 0 0 0 1 1 1 3 1 1
+32 32 7 3 6 3 0 0 6 6 0 0 1 1 1 6 3 3
+52 52 1 1 1 1 1 1 0 0 0 0 1 1 1 1 0 0
+repeat 3 main 2 linked 2 1 0 0
+linked with both right contexts []
+sensitivity qetN allow alignment True
+h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 0 1 1 1 1 0 0 0 1 1 1 3 1 1
+32 32 7 3 6 0 0 0 6 0 0 0 1 1 1 6 3 3
+52 52 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0 0
+repeat 3 main 0 linked 2 0 0 0
+linked with both right contexts []
+linked f108 keys at common offsets, first C input normalized to zero
+15 15 [0 12 3 14 8 5 1 ] [0 11 1 5 1 ]
+32 32 [0 0 8 2 13 1 ] [0 4 5 11 1 ]
+32 32 [0 0 8 2 13 11 1 ] [0 4 5 11 1 ]
+32 32 [0 0 8 2 13 1 ] [0 12 13 11 1 ]
+32 32 [0 0 8 2 13 11 1 ] [0 12 13 11 1 ]
+32 32 [0 0 8 2 13 1 ] [0 14 15 11 1 ]
+32 32 [0 0 8 2 13 11 1 ] [0 14 15 11 1 ]
+split offsets
+h3 h4 A3 C2 A-left C-right C-alt C-both joint joint-main joint-alt joint-both separate-left separate-right separate-alt shorter-left qet qe
+15 15 4 1 0 1 1 1 1 0 0 0 1 1 1 3 1 1
+32 32 7 3 6 0 0 0 6 0 0 0 1 1 1 6 3 3
+43 52 5 1 5 0 1 0 0 0 0 0 1 1 1 5 0 0
+46 52 3 1 3 0 1 0 0 0 0 0 1 1 1 3 0 0
+52 52 1 1 1 0 1 0 0 0 0 0 1 1 1 1 0 0
+repeat 288 main 102 linked 68 23 63 23
+linked with both right contexts [(1, 32), (2, 32), (4, 52), (5, 32), (6, 15), (10, 32), (13, 32), (15, 32), (17, 56), (18, 37), (19, 32), (25, 32), (26, 32), (32, 15), (34, 32), (39, 37), (39, 56), (41, 32), (47, 32), (53, 32), (59, 32), (61, 56), (64, 32)]
+f75 offset pairs 20 assignments 373
+also f77 offset pairs 18 assignments 308
+also all nine pairs offset pairs 18 assignments 195
