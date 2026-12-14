@@ -219,7 +219,7 @@ def draw_gibberish_figure(out: Path) -> Path:
 
     stats = (
         ("5", "distinct scribes\n(Hands 1–5, Davis 2020)", BLUE, "#eef4ff", 0.50),
-        ("~38k", "words across\n5,225 manuscript loci", TEAL, "#e6f7f5", 3.68),
+        ("35k–39k", "35,057 paragraph words\n(39,008 all loci, I235)", TEAL, "#e6f7f5", 3.68),
         ("3 (+13)", "certain (+possible)\ncorrections (P35)", RED, "#fdecef", 6.86),
     )
     for big, desc, colour, tint, sx in stats:
@@ -318,18 +318,18 @@ def draw_word_lock_figure(out: Path) -> Path:
             7.15,
             BLUE,
             "#eef4ff",
-            "SLOT 1 · PREFIX (7 choices)",
+            "SLOT 1 · PREFIX (A4)",
             "qo",
-            "Allowed:  ∅ (49%),  o- (20%),  qo- (15%),\n                d- (9%),  y- (4%),  s- (2.5%),  q-",
+            "Allowed: ∅, o-, qo-, q-, d-, y-, s- (FAKTA A4)\nq stands at position 1 in 99.4% of q-words (A1)",
         ),
         (
             8.95,
             7.15,
             VIOLET,
             "#f5edff",
-            "SLOT 2 · CORE (4 cores = ~50% of book)",
+            "SLOT 2 · CORE (4 cores = 45–54%)",
             "k",
-            "Gallows (k, t, p, f) or bench (ch, sh, ckh, cth)\n4 cores (k, t, empty, e/ch) cover half of all words",
+            "Gallows (k, t, p, f) or bench (ch, sh, ckh, cth)\n4 cores: 46–49% wheel B (I171; EVA 54% B / 45% A, G11)",
         ),
         (
             17.15,
@@ -412,7 +412,7 @@ def draw_word_lock_figure(out: Path) -> Path:
             "#fff9ec",
             "Overall Positional Rigidity",
             "0.80",
-            "Stiffer than European prose (0.58–0.71); matched\nby Vietnamese 0.80 & Sanskrit 0.81 (FAKTA A3).",
+            "Above European prose (0.58–0.71); matched by Viet.\n0.80 & Sanskrit 0.81; Chinese syllables 0.96 (A3).",
         ),
     )
     for x0, colour, tint, title, metric, detail in rules:
@@ -981,7 +981,7 @@ def draw_grammar_rails_figure(out: Path) -> Path:
     ax.text(
         2.0,
         59.0,
-        "Every Voynich Word Rides Four Stations Left → Right (Never Backward):",
+        "Every Voynich Word Rides Four Positional Stations Left → Right (A1, A4):",
         fontsize=9.8,
         fontweight="bold",
         color=INK,
@@ -996,11 +996,11 @@ def draw_grammar_rails_figure(out: Path) -> Path:
             "1 · PREFIX BUMPER",
             "Steered by previous word's tail",
             (
-                (("o",), "o- (20%) · default on labels"),
-                (("q", "o"), "qo- (15%) · q = 99.4% here!"),
-                (("d", "y", "s"), "d- / y- / s- · line openers"),
+                (("o",), "o- · default on labels (92%, D9)"),
+                (("q", "o"), "qo- · q = 99.4% initial (A1)"),
+                (("d", "y", "s"), "d- / y- / s- · line openers (E3)"),
             ),
-            "Ø bare start (49% of words)",
+            "Ø bare start (A4)",
         ),
         (
             26.4,
@@ -1328,10 +1328,8 @@ def draw_line_xray_figure(out: Path) -> Path:
             bx += brick_w + gap
 
     seams = (
-        (0, 1, "-y → o- seam", RED),
-        (2, 3, "-n → sh- (1.6×)", BLUE),
-        (3, 4, "-y → qo- (68%, I171)", RED),
-        (4, 5, "-y → o- seam", RED),
+        (3, 4, "-y → qok- (68% tendency, I171)", RED),
+        (4, 5, "-y → ok- (minority, 1 of 2 here; D2: 29%)", BLUE),
     )
     for i_from, i_to, label, col in seams:
         x_start = right_edges[i_from]
@@ -1346,7 +1344,18 @@ def draw_line_xray_figure(out: Path) -> Path:
                 color=col,
             )
         )
-        ax.text((x_start + x_end) / 2, 25.8, label, fontsize=7.45, fontweight="bold", color=col, ha="center")
+        ax.text((x_start + x_end) / 2, 25.8, label, fontsize=7.3, fontweight="bold", color=col, ha="center")
+
+    ax.text(
+        centers_x[1],
+        26.3,
+        "ochedy: rare <1%\no+ch exception (D3)",
+        fontsize=7.1,
+        fontweight="bold",
+        color=VIOLET,
+        ha="center",
+        va="center",
+    )
 
     legend_items = (
         (2.4, BLUE, "#eef4ff", "Station 1: Prefix (qo-, o-)"),
@@ -1443,8 +1452,8 @@ def draw_line_xray_figure(out: Path) -> Path:
     ax.text(
         2.2,
         2.7,
-        "If qo- and o- were prepositions or articles in a language, the whole previous word would trigger them. Instead, ONLY the previous word's final letter\ndecides (even on 1x hapax words, D5)—while whole words have near-zero gain (0.003–0.005 bits, F1; ≤ 0.0164 bits across distances 2–24, F26)!",
-        fontsize=7.45,
+        "If qo- and o- were prepositions or articles in a language, the whole previous word would trigger them. Instead, the previous word's final letter\ndecides (qo- after -y holds even on 1x hapaxes: 14% vs 7%, D7)—while whole words have near-zero gain (0.003–0.005 bits, F1; lags 2–24 ≤ 0.0164, F26)!",
+        fontsize=7.35,
         color=INK,
         va="center",
     )
