@@ -1,0 +1,4 @@
+count by direct product 33945054
+i in table at 30 d aiir
+i available False
+absolute replays 3724 Counter({('span', 1): 2470, ('pair', 1): 836, ('fit', 1): 342, ('span', 0): 76})

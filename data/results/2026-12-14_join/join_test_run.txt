@@ -1,0 +1,14 @@
+closed spans 84 eligible 82
+closed failed sites per input table Counter({0: 240, 1: 40})
+40 f3r.13 qokeey qotshey qokody
+written pair types 80 sites 254
+written failed sites per input table Counter({9: 216, 11: 54, 10: 8, 12: 2})
+280 qoked qokedy f75r.31
+280 qotey qokN f77r.28
+280 qokar qokN f80r.13 f80v.4 f86v6.16
+280 qolchey qokar f82v.28
+280 qotey qokar f104r.17
+280 qoteey qokar f107r.4
+280 qokN qoteey f116r.7
+56 qokar qokey f58v.32 f115v.16
+10 qokeedy qokody f43r.12

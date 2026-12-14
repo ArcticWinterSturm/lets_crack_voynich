@@ -1,0 +1,96 @@
+('f26v.5', 'qoteedy', 'qokody', 'qotedy')
+('f75r.42', 'qokeedy', 'qoteey', 'qoteedy')
+('f77r.20', 'qokeedy', 'qoteey', 'qokN')
+('f79v.12', 'qokedy', 'qoltedy', 'qotedy')
+('f105r.28', 'qoteedy', 'qoeey', 'qokeedy')
+('f108r.24', 'qotedy', 'qoked', 'qotedy')
+('f111v.9', 'qokeey', 'qokey', 'qokN')
+additional pairs 8 sites 10 {('qokeey', 'qokey'): ['f76r.3', 'f80v.24'], ('qokey', 'qolchey'): ['f76r.20'], ('qokedy', 'qokey'): ['f78v.13', 'f84v.30'], ('qokey', 'qokedy'): ['f82v.8'], ('qoeey', 'qokedy'): ['f105r.21'], ('qokey', 'qokey'): ['f107v.47'], ('qokey', 'qokeedy'): ['f108v.42'], ('qokey', 'qokeey'): ['f112r.19']}
+first eligible [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 17, 20, 21, 26, 27, 30, 31, 32, 36]
+first 5 1 0
+first 5 4 0
+first 5 5 0
+first 5 6 1
+first 5 7 1
+first 5 8 0
+first 5 9 0
+first 5 10 0
+first 5 11 0
+first 5 12 0
+first 5 13 0
+first 5 17 0
+first 5 20 1
+first 5 21 0
+first 5 26 0
+first 5 27 0
+first 5 30 0
+first 5 31 0
+first 5 32 0
+first 5 36 0
+first minimum 5 passes 3 0 0 0
+first 1 1 0
+first 1 4 0
+first 1 5 0
+first 1 6 1
+first 1 7 1
+first 1 8 0
+first 1 9 0
+first 1 10 0
+first 1 11 0
+first 1 12 0
+first 1 13 2
+first 1 17 0
+sample first 1 20 2 {'qokeedy': 'uerbis', 'qokedy': 'bis', 'qokeey': 'uerba', 'qotedy': 'terna', 'qoteedy': 'datis', 'qokN': 'mos', 'qoteey': 'ocuis', 'qoked': 'na', 'qoeey': 'erba', 'qotey': 'sis', 'qolchey': 'uana', 'qokar': 'sa', 'qokey': 'fna', 'qoltedy': 'latis', 'qodykey': 'acuis', 'qokody': 'uatis'}
+failures [('qokey', 'qolchey', ['f76r.20']), ('qokedy', 'qokey', ['f78v.13', 'f84v.30']), ('qokey', 'qokedy', ['f82v.8']), ('qokey', 'qokey', ['f107v.47'])]
+first 1 20 3
+first 1 21 0
+first 1 26 0
+first 1 27 0
+first 1 30 0
+first 1 31 0
+first 1 32 0
+first 1 36 0
+first minimum 1 passes 4 2 1 0
+second eligible [3, 5, 6, 7, 12, 13, 18, 19, 20, 21, 26, 29, 31, 32, 35, 37]
+second 5 3 0
+second 5 5 0
+second 5 6 0
+second 5 7 0
+second 5 12 0
+sample second 5 13 2 {'qokeedy': 'ameno', 'qokedy': 'eo', 'qokeey': 'flato', 'qotedy': 'flano', 'qoteedy': 'acuto', 'qokN': 'ago', 'qoteey': 'flato', 'qoked': 'fumo', 'qoeey': 'fato', 'qotey': 'ais', 'qolchey': 'ano', 'qokar': 'aus', 'qokey': 'fato', 'qoltedy': 'actis', 'qodykey': 'adeo', 'qokody': 'flano'}
+failures []
+sample second 5 13 3 {'qokeedy': 'ameno', 'qokedy': 'eo', 'qokeey': 'flato', 'qotedy': 'flano', 'qoteedy': 'acuto', 'qokN': 'ago', 'qoteey': 'flato', 'qoked': 'fumo', 'qoeey': 'fato', 'qotey': 'ais', 'qolchey': 'ano', 'qokar': 'aus', 'qokey': 'fato', 'qoltedy': 'actis', 'qodykey': 'adeo', 'qokody': 'flano'}
+failures []
+second 5 13 4
+second 5 18 0
+second 5 19 0
+second 5 20 0
+second 5 21 0
+second 5 26 0
+second 5 29 1
+second 5 31 0
+second 5 32 1
+second 5 35 0
+second 5 37 0
+second minimum 5 passes 3 1 1 1
+second 1 3 0
+second 1 5 0
+second 1 6 0
+second 1 7 0
+second 1 12 0
+sample second 1 13 2 {'qokeedy': 'ameno', 'qokedy': 'eo', 'qokeey': 'flato', 'qotedy': 'flano', 'qoteedy': 'acuto', 'qokN': 'ago', 'qoteey': 'flato', 'qoked': 'fumo', 'qoeey': 'fato', 'qotey': 'ais', 'qolchey': 'ano', 'qokar': 'aus', 'qokey': 'foto', 'qoltedy': 'actis', 'qodykey': 'adeo', 'qokody': 'fois'}
+failures [('qokey', 'qolchey', ['f76r.20']), ('qokey', 'qokey', ['f107v.47']), ('qokey', 'qokeey', ['f112r.19'])]
+sample second 1 13 3 {'qokeedy': 'ameno', 'qokedy': 'eo', 'qokeey': 'flato', 'qotedy': 'flano', 'qoteedy': 'acuto', 'qokN': 'ago', 'qoteey': 'flato', 'qoked': 'fumo', 'qoeey': 'fato', 'qotey': 'ais', 'qolchey': 'ano', 'qokar': 'aus', 'qokey': 'fato', 'qoltedy': 'actis', 'qodykey': 'adeo', 'qokody': 'fois'}
+failures []
+second 1 13 4
+second 1 18 0
+second 1 19 0
+second 1 20 1
+second 1 21 0
+second 1 26 0
+second 1 29 1
+second 1 31 0
+second 1 32 1
+second 1 35 0
+second 1 37 0
+second minimum 1 passes 4 1 1 1

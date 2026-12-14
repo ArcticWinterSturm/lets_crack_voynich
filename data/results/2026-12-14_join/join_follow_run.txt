@@ -1,0 +1,25 @@
+seed 13 offsets [13, 32]
+next [('f112r.11', 'qoteey', 'qeol', 'qokeey')]
+counts Counter({'solutions': 280, 'all': 280}) possible next inputs Counter({1: 280})
+distinct partial keys 3 sizes Counter({15: 2, 14: 1})
+distinct input tables 280 folded word tables 108
+shared [(0, 'f'), (1, 's'), (2, 'a'), (3, 'o'), (4, 'e'), (5, 'c'), (7, 'd'), (8, 'l'), (10, 'm'), (11, 'i'), (13, 't'), (14, 'g'), (15, 'n'), (16, 'u')]
+next word counts [('ans', 1)]
+next above threshold 0
+qokeedy 1 ['ameno']
+qokedy 1 ['eo']
+qokeey 1 ['flato']
+qotedy 1 ['flano']
+qoteedy 1 ['acuto']
+qokN 1 ['ago']
+qoteey 1 ['flato']
+qoked 2 ['eo', 'fumo']
+qoeey 1 ['fato']
+qotey 1 ['ais']
+qolchey 1 ['ano']
+qokar 3 ['ago', 'as', 'aus']
+qokey 1 ['fato']
+qoltedy 1 ['actis']
+qodykey 1 ['adeo']
+qokody 18 ['agis', 'ais', 'ameno', 'annis', 'anno', 'ano', 'artis', 'as', 'asino', 'eis', 'eo', 'ero', 'es', 'flano', 'fons', 'furno', 'oro', 'os']
+qeol 1 ['ans']

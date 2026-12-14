@@ -1,0 +1,28 @@
+1 literal 0 {} None
+1 repeat 9 {(13, 32): 8, (19, 32): 1} {'qokeedy': 'fderis', 'qokedy': 'eris', 'qokeey': 'filis', 'qotedy': 'fidens', 'qokN': 'fals', 'qoteedy': 'futans', 'qotey': 'figis', 'qolchey': 'fons', 'qokar': 'fecus', 'qodykey': 'feris'}
+1 initial 9 {(13, 32): 8, (19, 32): 1} {'qokeedy': 'fderis', 'qokedy': 'eris', 'qokeey': 'filis', 'qotedy': 'fidens', 'qokN': 'fals', 'qoteedy': 'futans', 'qotey': 'figis', 'qolchey': 'fons', 'qokar': 'fecus', 'qodykey': 'figis'}
+1 first 38 {(13, 32): 28, (19, 32): 10} {'qokeedy': 'sancti', 'qokedy': 'ci', 'qokeey': 'tuti', 'qotedy': 'tangi', 'qokN': 'lui', 'qoteedy': 'freti', 'qotey': 'lti', 'qolchey': 'nodi', 'qokar': 'de', 'qodykey': 'soni'}
+1 second 36 {(13, 32): 26, (19, 32): 10} {'qokeedy': 'flegma', 'qokedy': 'ea', 'qokeey': 'fima', 'qotedy': 'flena', 'qokN': 'fia', 'qoteedy': 'forma', 'qotey': 'fima', 'qolchey': 'futa', 'qokar': 'fra', 'qodykey': 'futa'}
+1 penultimate 2 {(19, 32): 2} {'qokeedy': 'cclui', 'qokedy': 'ui', 'qokeey': 'cogi', 'qotedy': 'colui', 'qokN': 'cai', 'qoteedy': 'credi', 'qotey': 'cai', 'qolchey': 'cuti', 'qokar': 'cui', 'qodykey': 'cures'}
+1 last 7 {(13, 32): 5, (19, 32): 2} {'qokeedy': 'cclui', 'qokedy': 'ui', 'qokeey': 'cefe', 'qotedy': 'celum', 'qokN': 'caf', 'qoteedy': 'codre', 'qotey': 'cae', 'qolchey': 'cunt', 'qokar': 'cuos', 'qodykey': 'cuid'}
+5 literal 0 {} None
+5 repeat 0 {} None
+5 initial 0 {} None
+5 first 20 {(13, 32): 16, (19, 32): 4} {'qokeedy': 'doctus', 'qokedy': 'tus', 'qokeey': 'unus', 'qotedy': 'uocis', 'qokN': 'ens', 'qoteedy': 'albus', 'qotey': 'deus', 'qolchey': 'ouis', 'qokar': 'ars', 'qodykey': 'missus'}
+5 second 16 {(13, 32): 11, (19, 32): 5} {'qokeedy': 'flenus', 'qokedy': 'es', 'qokeey': 'fius', 'qotedy': 'flebs', 'qokN': 'fis', 'qoteedy': 'fotus', 'qotey': 'fius', 'qolchey': 'fars', 'qokar': 's', 'qodykey': 'fars'}
+5 penultimate 0 {} None
+5 last 0 {} None
+20 literal 0 {} None
+20 repeat 0 {} None
+20 initial 0 {} None
+20 first 3 {(13, 32): 3} {'qokeedy': 'fartum', 'qokedy': 'tum', 'qokeey': 'farte', 'qotedy': 'carne', 'qoteedy': 'secum', 'qokN': 'eum', 'qotey': 'arte', 'qolchey': 'fene', 'qokar': 'age', 'qodykey': 'ofium'}
+20 second 1 {(13, 32): 1} {'qokeedy': 'fleno', 'qokedy': 'eo', 'qokeey': 'flena', 'qotedy': 'flema', 'qoteedy': 'facto', 'qokN': 'fro', 'qotey': 'futo', 'qolchey': 'fama', 'qokar': 'o', 'qodykey': 'firma'}
+20 penultimate 0 {} None
+20 last 0 {} None
+100 literal 0 {} None
+100 repeat 0 {} None
+100 initial 0 {} None
+100 first 0 {} None
+100 second 0 {} None
+100 penultimate 0 {} None
+100 last 0 {} None

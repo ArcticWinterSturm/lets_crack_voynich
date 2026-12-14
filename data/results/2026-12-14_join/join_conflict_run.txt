@@ -1,0 +1,21 @@
+remotefox f58v.32 qoty qokar qokey
+remotefox f79r.9 qolchey qoty qokal
+remotefox f80r.35 qoty qokN qokady
+remotefox f80v.24 qokey qoty qotol
+remotefox f82r.29 qotedy qoty qoty
+remotefox f107r.45 qockhy qokeedy qokokil
+zl f58v.32 qoty qokar qokey
+zl f79r.9 qolchey qoty qokal
+zl f80r.35 qoty qokN qokady
+zl f80v.24 qokey qoty qotol
+zl f82r.29 qotedy qoty qoty
+zl f107r.45 qockhy qokeedy qokokil
+f58v.32 free True anchors 5 inputs 18 lengths [3, 4]
+f79r.9 free True anchors 1 inputs 27 lengths [2, 3, 4]
+f80r.35 free True anchors 1 inputs 236 lengths [1, 2, 3, 4]
+f80v.24 free True anchors 1 inputs 210 lengths [1, 2, 3, 4]
+f82r.29 free True anchors 1 inputs 29 lengths [2, 3, 4]
+f107r.45 free False anchors 1 inputs 0 lengths []
+minimal conflict f58v.32 f79r.9
+minimal conflict f58v.32 f80v.24
+minimal conflict f58v.32 f82r.29

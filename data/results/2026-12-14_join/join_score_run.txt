@@ -1,0 +1,22 @@
+rows 59 unreadable 1 partial key size 14
+5 fsaoecbdlhmirtgnu 54
+5 fsaoecbdlrmihtgnu 54
+5 fsaoechdlbmirtgnu 54
+5 fsaoechdlrmibtgnu 54
+5 fsaoecrdlbmihtgnu 54
+5 fsaoecrdlhmibtgnu 54
+minimum 5 best 54 controls 99 min median max 40 50 56 at least 8
+20 fsaoecbdlhmirtgnu 50
+20 fsaoecbdlrmihtgnu 49
+20 fsaoechdlbmirtgnu 50
+20 fsaoechdlrmibtgnu 49
+20 fsaoecrdlbmihtgnu 50
+20 fsaoecrdlhmibtgnu 50
+minimum 20 best 50 controls 99 min median max 35 45 53 at least 11
+100 fsaoecbdlhmirtgnu 41
+100 fsaoecbdlrmihtgnu 41
+100 fsaoechdlbmirtgnu 42
+100 fsaoechdlrmibtgnu 41
+100 fsaoecrdlbmihtgnu 40
+100 fsaoecrdlhmibtgnu 39
+minimum 100 best 42 controls 99 min median max 31 39 49 at least 24

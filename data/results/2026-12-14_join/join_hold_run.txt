@@ -1,0 +1,73 @@
+pairs 59 sites 60 distinct new 44
+row qokN qokal 0 1 182 f58v.4
+row qokar qoty 0 5 18 f58v.32
+row qokeey qokeed 0 1 598 f75v.45
+row qokeedy qopchedy 1 1 1046 f76r.6 f78r.34
+row qokey qolchedy 1 1 3519 f76r.26
+row qokeedy qotchy 1 1 51 f76v.23
+row qotedy qotN 0 1 120 f77r.10
+row qokN qolchedy 0 1 2845 f77r.34
+row qoteedy qotN 0 1 195 f77r.43
+row qotedy qopshedy 0 1 1188 f77v.6
+row qolchey qoty 1 1 22 f79r.9
+row qoteedy qokchey 1 1 293 f79v.2
+row qokedy qolkeedy 0 1 3915 f79v.5
+row qokeedy qokshey 0 1 643 f79v.7
+row qokeedy qokechey 1 1 252 f79v.9
+row qokN qotchy 1 1 46 f80r.14
+row qokN qoty 0 1 141 f80r.35
+row qoteedy qopshedy 0 1 2720 f80v.23
+row qokey qoty 1 1 92 f80v.24
+row qotedy qoteesy 0 1 418 f81r.9
+row qokedy qopol 1 1 1271 f82r.11
+row qotedy qoty 1 1 23 f82r.29
+row qokeey qsN 0 1 35 f82v.35
+row qokeedy qolteedy 0 1 2281 f83v.19
+row qotedy qolkeey 0 1 183 f84r.19
+row qokar qotedar 0 5 116 f85r2.10
+row qokar qotchd 1 5 103 f85r2.10
+row qokeedy qoedy 1 1 460 f86v3.1
+row qokeey qotchedy 0 1 2055 f86v3.10
+row qokeey qodar 1 1 433 f90r1.8
+row qoteey qokeody 1 1 1168 f100r.14
+row qokeey qoeeol 1 1 1207 f102v1.20
+row qokeedy qokshy 0 1 437 f103r.37
+row qokeey qotolN 0 1 5166 f103r.48
+row qotedy qopchdy 0 1 192 f103v.5
+row qokeey qochey 1 1 105 f104v.20
+row qokeey qokeedal 1 1 1076 f106v.38
+row qokeedy qockhy 0 1 0 f107r.45
+row qokar qokal 1 5 35 f107v.14
+row qokN qokchey 1 1 259 f107v.18
+row qokeey qokchedy 1 1 2621 f107v.29
+row qokeey qo 0 1 16 f108r.6
+row qokeedy qokoy 1 1 1519 f108r.31
+row qoteedy qokeed 0 1 467 f108v.4
+row qokedy qopchedy 1 1 1046 f111v.2
+row qoteey qeol 1 1 31 f112r.11
+row qokeey qokeeey 1 1 222 f112r.16
+row qokey qeey 0 1 18 f112r.19
+row qokeedy qokeeey 1 1 219 f112v.18
+row qokey qokchal 0 1 257 f112v.44
+row qotey qoedN 1 1 186 f114r.40
+row qotey qoeedy 0 1 89 f114v.8
+row qoteey qolcheey 0 1 96 f114v.30
+row qoteedy qodN 0 1 307 f115r.5
+row qokedy qotchdy 0 1 1757 f115r.6
+row qokeedy qoteeedy 0 1 2035 f115r.9
+row qokN qorshy 0 1 336 f115r.42
+row qokey qokchey 1 1 293 f115v.44
+row qokN qo 0 1 16 f116r.7
+intersection qo 2 12
+intersection qockhy 1 0
+intersection qokal 2 2
+intersection qokchey 3 349
+intersection qokeed 2 66
+intersection qokeeey 2 234
+intersection qolchedy 2 223
+intersection qopchedy 2 1227
+intersection qopshedy 2 316
+intersection qotN 2 20
+intersection qotchy 2 122
+intersection qoty 5 0
+shared input possible 42 of 44
