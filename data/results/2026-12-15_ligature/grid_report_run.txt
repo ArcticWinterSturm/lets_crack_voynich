@@ -1,0 +1,25 @@
+checked probes 13 32 counts 405 400 375 350 400 398 375 348
+checked probes 15 52 counts 415 414 415 414 417 416 417 417
+real_X max 417 ties 9 417 416+ 414+ 9 15 33
+real_Xe max 417 ties 7 417 416+ 414+ 7 14 28
+real_eX max 417 ties 7 417 416+ 414+ 7 13 25
+real_eXe max 417 ties 4 417 416+ 414+ 4 11 28
+mixed_X max 417 ties 8 417 416+ 414+ 8 14 25
+mixed_Xe max 417 ties 7 417 416+ 414+ 7 14 26
+mixed_eX max 417 ties 10 417 416+ 414+ 10 13 23
+mixed_eXe max 417 ties 9 417 416+ 414+ 9 14 23
+all f31v.6.1 1 possible 637 forced 234 union [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+all f87r.2.1 4 possible 1472 forced 1472 union [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+all f31v.6.1 2 possible 637 forced 241 union [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+all f31v.6.1 3 possible 637 forced 637 union [12]
+I504 f31v.6.1 1 possible 6 forced 3 union [0, 2, 6, 9, 10, 12, 13, 16]
+I504 f87r.2.1 4 possible 6 forced 6 union [4]
+I504 f31v.6.1 2 possible 6 forced 3 union [0, 2, 3, 5, 8, 12, 14, 15, 16]
+I504 f31v.6.1 3 possible 6 forced 6 union [12]
+I504 totals by rule
+15 52 415 414 415 414 417 416 417 417
+16 52 416 416 417 415 415 415 415 414
+17 52 417 417 417 416 417 417 417 417
+52 52 417 416 415 416 416 414 415 414
+59 52 417 417 416 417 417 417 417 417
+61 52 417 417 417 417 417 417 417 417

@@ -1,0 +1,16 @@
+verified labels 5113 eligible targets 414 source pairs 23062
+both endings folio 70
+both endings page 117
+common with e 405
+train 0 gain +0.006469
+shuffle median -0.000008 upper p 0.001
+n common test 199 beta 0.484852 gain +0.007199
+e common test 199 beta -0.176224 gain -0.000413
+plant slope 1 positive coefficient and p <= .05 23 of 200
+plant slope 4 positive coefficient and p <= .05 146 of 200
+train 1 gain +0.004393
+shuffle median -0.000007 upper p 0.001
+n common test 206 beta 1.074370 gain +0.005059
+e common test 206 beta 0.177405 gain -0.000347
+plant slope 1 positive coefficient and p <= .05 16 of 200
+plant slope 4 positive coefficient and p <= .05 117 of 200

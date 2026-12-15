@@ -1,0 +1,17 @@
+short flank 257 neighbor bench 270 isolated 1276
+13_32 runs 285 sites 634 possible 229 all sequences 222 conditional survivors 2 unconditional 0 best 229 ties 2 three [228, 229, 229] zero 226
+hand conditional survivors [(0, 365), (1, 134), (2, 292), (3, 39), (4, 98), (5, 18), (6, 39), (7, 5), (8, 6), (9, 3)] null best range 228 229.0 229 p 0.635 top three p 0.635
+within conditional survivors [(0, 603), (2, 308), (4, 88)] null best range 228 228.0 229 p 0.397 top three p 0.397
+planted ties [(1, 27), (2, 69), (3, 24), (4, 33), (5, 13), (6, 14), (7, 14), (8, 5), (9, 1)] unique 27
+separate runs 108 sites 237 possible 91 all sequences 87 conditional survivors 2 unconditional 0 best 91 ties 2 three [90, 91, 91] zero 90
+hand conditional survivors [(0, 134), (1, 31), (2, 131), (4, 281), (6, 206), (7, 57), (8, 129), (9, 30)] null best range 90 91.0 91 p 0.866 top three p 0.866
+within conditional survivors [(2, 513), (4, 486)] null best range 91 91.0 91 p 1.000 top three p 1.000
+planted ties [(1, 2), (2, 3), (4, 44), (6, 61), (7, 49), (8, 19), (9, 22)] unique 2
+15_52 runs 285 sites 634 possible 230 all sequences 229 conditional survivors 24 unconditional 0 best 230 ties 24 three [230, 230, 230] zero 230
+16_52 runs 285 sites 634 possible 229 all sequences 225 conditional survivors 10 unconditional 0 best 229 ties 10 three [229, 228, 228] zero 229
+17_52 runs 285 sites 634 possible 230 all sequences 230 conditional survivors 24 unconditional 0 best 230 ties 24 three [230, 230, 230] zero 230
+52_52 runs 285 sites 634 possible 230 all sequences 229 conditional survivors 18 unconditional 0 best 230 ties 18 three [230, 230, 230] zero 229
+59_52 runs 285 sites 634 possible 230 all sequences 230 conditional survivors 24 unconditional 0 best 230 ties 24 three [230, 230, 230] zero 230
+61_52 runs 285 sites 634 possible 230 all sequences 230 conditional survivors 24 unconditional 0 best 230 ties 24 three [230, 230, 230] zero 230
+dealt runs 285 sites 634 possible 196 all sequences 195 conditional survivors 18 unconditional 0 best 196 ties 18 three [196, 196, 196] zero 196
+primary rank by fewest conditional survivors 1 of 7 ties 1

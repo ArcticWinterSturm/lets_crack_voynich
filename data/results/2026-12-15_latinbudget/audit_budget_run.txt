@@ -1,0 +1,3 @@
+verified states 5512 transitions 659868 trigger edges 1165
+two-step log moment 97.160877087
+boundary 26108 / 26109 verified by integer comparison

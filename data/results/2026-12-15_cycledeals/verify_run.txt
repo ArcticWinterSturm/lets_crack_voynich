@@ -1,0 +1,3 @@
+Verified 1005 rows including per-cycle counts from 3332 types
+Primary rank numerator 38 of 200
+Common site W/T/L 140 22 37

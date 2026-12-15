@@ -1,0 +1,47 @@
+real baseline 746 any pair 746 disagree 0
+I507 permissive readings agree at all 161 loci
+shuffle baseline 743 any pair 746 disagree 3
+plant Q0022 own 40 same-spellings range 37 40
+plant Q0123 own 40 same-spellings range 29 40
+plant R0022 own 40 same-spellings range 0 40
+plant R0123 own 40 same-spellings range 0 40
+real literal minimum visits, capped at 2 [(-1, 1693), (0, 746), (1, 21)]
+real literal all n 2460 ceiling 767 zero 746 one 21 repeat 0
+Q best 767 of 767 ties 15 rep 2000 gain/loss 21 0 constant d 746
+R best 767 of 767 ties 8 rep 0020 gain/loss 21 0 constant d 746
+real literal ir n 161 ceiling 21 zero 0 one 21 repeat 0
+Q best 21 of 21 ties 15 rep 2000 gain/loss 21 0 constant d 0
+R best 21 of 21 ties 8 rep 0020 gain/loss 21 0 constant d 0
+real literal bench n 871 ceiling 0 zero 0 one 0 repeat 0
+Q best 0 of 0 ties 16 rep 0000 gain/loss 0 0 constant d 0
+R best 0 of 0 ties 16 rep 0000 gain/loss 0 0 constant d 0
+real flex minimum visits, capped at 2 [(-1, 1568), (0, 746), (1, 113), (2, 33)]
+real flex all n 2460 ceiling 892 zero 746 one 113 repeat 33
+Q best 892 of 892 ties 26 rep 2110 gain/loss 146 0 constant d 746
+R best 877 of 892 ties 16 rep 0210 gain/loss 131 0 constant d 746
+real flex ir n 161 ceiling 146 zero 0 one 113 repeat 33
+Q best 146 of 146 ties 26 rep 2110 gain/loss 146 0 constant d 0
+R best 131 of 146 ties 16 rep 0210 gain/loss 131 0 constant d 0
+real flex bench n 871 ceiling 0 zero 0 one 0 repeat 0
+Q best 0 of 0 ties 256 rep 0000 gain/loss 0 0 constant d 0
+R best 0 of 0 ties 256 rep 0000 gain/loss 0 0 constant d 0
+shuffle literal minimum visits, capped at 2 [(-1, 1692), (0, 743), (1, 25)]
+shuffle literal all n 2460 ceiling 768 zero 743 one 25 repeat 0
+Q best 768 of 768 ties 15 rep 2000 gain/loss 25 0 constant d 743
+R best 768 of 768 ties 8 rep 0020 gain/loss 25 0 constant d 743
+shuffle literal ir n 161 ceiling 25 zero 0 one 25 repeat 0
+Q best 25 of 25 ties 15 rep 2000 gain/loss 25 0 constant d 0
+R best 25 of 25 ties 8 rep 0020 gain/loss 25 0 constant d 0
+shuffle literal bench n 871 ceiling 0 zero 0 one 0 repeat 0
+Q best 0 of 0 ties 16 rep 0000 gain/loss 0 0 constant d 0
+R best 0 of 0 ties 16 rep 0000 gain/loss 0 0 constant d 0
+shuffle flex minimum visits, capped at 2 [(-1, 1569), (0, 743), (1, 114), (2, 34)]
+shuffle flex all n 2460 ceiling 891 zero 743 one 114 repeat 34
+Q best 891 of 891 ties 34 rep 2110 gain/loss 148 0 constant d 743
+R best 880 of 891 ties 4 rep 1210 gain/loss 137 0 constant d 743
+shuffle flex ir n 161 ceiling 148 zero 0 one 114 repeat 34
+Q best 148 of 148 ties 34 rep 2110 gain/loss 148 0 constant d 0
+R best 137 of 148 ties 4 rep 1210 gain/loss 137 0 constant d 0
+shuffle flex bench n 871 ceiling 0 zero 0 one 0 repeat 0
+Q best 0 of 0 ties 256 rep 0000 gain/loss 0 0 constant d 0
+R best 0 of 0 ties 256 rep 0000 gain/loss 0 0 constant d 0

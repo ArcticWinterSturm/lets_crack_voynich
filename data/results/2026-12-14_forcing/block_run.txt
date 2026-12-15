@@ -1,0 +1,66 @@
+Codes -2 rejected, -1 optional endpoint, 1 or 2 one pattern, 3 both only, 4 other
+original left 0 by right 0 to 3 3 3 3 3
+original left 1 by right 0 to 3 3 3 3 3
+original left 2 by right 0 to 3 3 3 3 3
+original left 3 by right 0 to 3 3 3 3 3
+original left 4 by right 0 to 3 3 3 3 3
+original left 5 by right 0 to 3 3 3 3 3
+orders 40320 writable 40320 both only 40320
+code -2 count 0
+code 3 count 40320
+neighbors otes lchey total writable both 720 720 720
+neighbors otes lshedy total writable both 720 720 720
+neighbors otes qoteedy total writable both 720 720 720
+neighbors otes olcheody total writable both 720 720 720
+neighbors otes oteed total writable both 720 720 720
+neighbors otes keedy total writable both 720 720 720
+neighbors otes otam total writable both 720 720 720
+neighbors lchey otes total writable both 720 720 720
+neighbors lchey lshedy total writable both 720 720 720
+neighbors lchey qoteedy total writable both 720 720 720
+neighbors lchey olcheody total writable both 720 720 720
+neighbors lchey oteed total writable both 720 720 720
+neighbors lchey keedy total writable both 720 720 720
+neighbors lchey otam total writable both 720 720 720
+neighbors lshedy otes total writable both 720 720 720
+neighbors lshedy lchey total writable both 720 720 720
+neighbors lshedy qoteedy total writable both 720 720 720
+neighbors lshedy olcheody total writable both 720 720 720
+neighbors lshedy oteed total writable both 720 720 720
+neighbors lshedy keedy total writable both 720 720 720
+neighbors lshedy otam total writable both 720 720 720
+neighbors qoteedy otes total writable both 720 720 720
+neighbors qoteedy lchey total writable both 720 720 720
+neighbors qoteedy lshedy total writable both 720 720 720
+neighbors qoteedy olcheody total writable both 720 720 720
+neighbors qoteedy oteed total writable both 720 720 720
+neighbors qoteedy keedy total writable both 720 720 720
+neighbors qoteedy otam total writable both 720 720 720
+neighbors olcheody otes total writable both 720 720 720
+neighbors olcheody lchey total writable both 720 720 720
+neighbors olcheody lshedy total writable both 720 720 720
+neighbors olcheody qoteedy total writable both 720 720 720
+neighbors olcheody oteed total writable both 720 720 720
+neighbors olcheody keedy total writable both 720 720 720
+neighbors olcheody otam total writable both 720 720 720
+neighbors oteed otes total writable both 720 720 720
+neighbors oteed lchey total writable both 720 720 720
+neighbors oteed lshedy total writable both 720 720 720
+neighbors oteed qoteedy total writable both 720 720 720
+neighbors oteed olcheody total writable both 720 720 720
+neighbors oteed keedy total writable both 720 720 720
+neighbors oteed otam total writable both 720 720 720
+neighbors keedy otes total writable both 720 720 720
+neighbors keedy lchey total writable both 720 720 720
+neighbors keedy lshedy total writable both 720 720 720
+neighbors keedy qoteedy total writable both 720 720 720
+neighbors keedy olcheody total writable both 720 720 720
+neighbors keedy oteed total writable both 720 720 720
+neighbors keedy otam total writable both 720 720 720
+neighbors otam otes total writable both 720 720 720
+neighbors otam lchey total writable both 720 720 720
+neighbors otam lshedy total writable both 720 720 720
+neighbors otam qoteedy total writable both 720 720 720
+neighbors otam olcheody total writable both 720 720 720
+neighbors otam oteed total writable both 720 720 720
+neighbors otam keedy total writable both 720 720 720

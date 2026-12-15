@@ -1,0 +1,11 @@
+hand 1 checked scalar, reversal, translation 40
+trimmed 3 0.174862 null 0.150464 upper 0.0998
+delete one folio, maximum upper 0.3135 omitting f8
+hand 2 checked scalar, reversal, translation 37
+trimmed 3 0.440975 null 0.306552 upper 0.0006
+delete one folio, maximum upper 0.0026 omitting f80
+AR rho 0.8 scale 0.2 detections 89 78 of 100
+hand 3 checked scalar, reversal, translation 27
+trimmed 3 0.534191 null 0.351096 upper 0.0002
+delete one folio, maximum upper 0.0028 omitting f114
+AR rho 0.8 scale 0.2 detections 99 95 of 100

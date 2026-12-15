@@ -1,0 +1,24 @@
+hand 1 pages 5 lines 84 tokens 129
+train_even 63 observed -0.179029 -0.064292 -0.114737 null mean -0.063008 -0.019468 -0.043540 upper 0.9419 0.8616 0.9236
+train_odd 66 observed -0.067839 -0.007018 -0.060821 null mean -0.055369 -0.012989 -0.042380 upper 0.6042 0.4830 0.6836
+pooled 129 observed -0.122141 -0.034989 -0.087152 null mean -0.059069 -0.016142 -0.042927 upper 0.8595 0.7388 0.8822
+hand 2 pages 24 lines 629 tokens 1096
+train_even 536 observed -0.048745 -0.004337 -0.044408 null mean -0.066758 -0.018666 -0.048091 upper 0.2473 0.1586 0.4405
+train_odd 560 observed -0.094345 -0.004031 -0.090314 null mean -0.068858 -0.022910 -0.045948 upper 0.8440 0.1055 0.9852
+pooled 1096 observed -0.072044 -0.004181 -0.067863 null mean -0.067849 -0.020832 -0.047017 upper 0.5974 0.0975 0.9233
+hand 3 pages 25 lines 913 tokens 1945
+train_even 979 observed -0.027895 -0.002080 -0.025815 null mean -0.052197 -0.016376 -0.035822 upper 0.0741 0.0467 0.2334
+train_odd 966 observed -0.051300 -0.007254 -0.044046 null mean -0.055051 -0.017516 -0.037535 upper 0.4373 0.1543 0.6997
+pooled 1945 observed -0.039519 -0.004649 -0.034870 null mean -0.053659 -0.016959 -0.036700 upper 0.1625 0.0663 0.4463
+plant 2
+dose 0.289855
+constant mean -0.065779 -0.020421 -0.045359 positive 0 tail passes 4 both 0 step-trend q95 -0.023744
+step mean -0.003135 +0.029949 -0.033085 positive 47 tail passes 93 both 47 step-trend q95 -0.008355
+small mean -0.020137 +0.016731 -0.036867 positive 21 tail passes 83 both 21 step-trend q95 -0.018343
+slope mean +0.014464 +0.084194 -0.069730 positive 73 tail passes 98 both 73 step-trend q95 -0.038330
+plant 3
+dose 0.234540
+constant mean -0.045500 -0.013630 -0.031870 positive 0 tail passes 8 both 0 step-trend q95 -0.015758
+step mean -0.010626 +0.013755 -0.024381 positive 19 tail passes 93 both 19 step-trend q95 -0.007017
+small mean -0.007924 +0.016791 -0.024714 positive 27 tail passes 97 both 27 step-trend q95 -0.005196
+slope mean +0.007305 +0.058560 -0.051255 positive 74 tail passes 100 both 74 step-trend q95 -0.034066

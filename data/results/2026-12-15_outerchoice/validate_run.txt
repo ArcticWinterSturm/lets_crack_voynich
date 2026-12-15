@@ -1,0 +1,9 @@
+f105r.20.1 confirmed zero of 256 R rules. Q rules 62
+Rule 2110
+f105r.20.1 2110 special (15, 18, 105, 110, 6, 19, 2, 'air', 'air', 'air')
+f105r.20.1 2110 special (19, 23, 105, 110, 3, 16, 1, 'aiir', 'aiir', 'aiir')
+f105r.20.1 2110 special (43, 46, 7, 110, 31, 44, 3, 'air', 'air', 'air')
+Rule 1212
+f105r.20.1 1212 special (15, 18, 87, 110, 21, 34, 3, 'air', 'air', 'air')
+f105r.20.1 1212 special (19, 23, 105, 110, 18, 31, 2, 'aiir', 'aiir', 'aiir')
+f105r.20.1 1212 special (43, 46, 31, 110, 1, 14, 1, 'air', 'air', 'air')

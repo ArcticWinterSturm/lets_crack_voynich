@@ -1,0 +1,35 @@
+verified blocker counts for 42 forms
+emissions with i 52 with i outside aiin 0
+ain within groups 1168 runs 802 dictionary 0
+aiin within groups 2475 runs 1464 dictionary 1
+aiiin within groups 83 runs 77 dictionary 0
+ir within groups 475 runs 395 dictionary 0
+ckh within groups 559 runs 467 dictionary 0
+cth within groups 444 runs 390 dictionary 0
+cph within groups 103 runs 90 dictionary 0
+cfh within groups 33 runs 33 dictionary 0
+bench forms 1139
+obstructions [('ain/iii', 1290), ('bench', 2278), ('ir', 475), ('other', 388)]
+affected bench 871
+affected ain/iii 890
+affected ir 395
+affected other 333
+all obstructions inside benches or ain/iii 1069
+all obstructions inside benches or ain/iii or ir 1381
+mutually exclusive run counts
+ain/iii 400
+ain/iii+bench 252
+ain/iii+bench+ir 23
+ain/iii+bench+ir+other 11
+ain/iii+bench+other 42
+ain/iii+ir 62
+ain/iii+ir+other 19
+ain/iii+other 81
+bench 417
+bench+ir 66
+bench+ir+other 16
+bench+other 44
+ir 161
+ir+other 37
+none 746
+other 83

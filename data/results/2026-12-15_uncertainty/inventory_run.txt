@@ -1,0 +1,12 @@
+pages f49v f66r f58r f85r1 P lines 134 P groups 1137
+braces 49 word question marks 0
+defined alternatives 47 multiple matches 0
+origin Counter({'new': 44, 'shared': 5})
+sets Counter({'r/s': 16, 'a/o': 11, 'd/m': 2, 'k/t': 2, 'n/r': 2, 'ch/ee': 2, 'a/y': 2, '_/i': 2, 'a/sa/so': 1, 'a/ch': 1, 'f/p': 1, '_/el/k/ol': 1, 'ai/eee': 1, 'l/x': 1, 'a/o/y': 1, 'ae/ch': 1, 'es/sh': 1, 'e/i': 1})
+r/s Counter({'new': 13, 'shared': 3})
+unchanged templates ['f111r', 'f76r', 'f80r', 'f85r2']
+f49v.20 0 qsaksho
+f66r.53 42 qoteyko
+f66r.60 25 qopchyq
+f85r1.13 8 qocthyk
+Counter({'included groups': 1137, 'q': 125, 'alternatives': 47, 'marked': 4})

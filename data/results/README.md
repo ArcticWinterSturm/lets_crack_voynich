@@ -2,13 +2,34 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-885 runs, 46 family envelopes; result written for 575, "not written" for 310.
+910 runs, 46 family envelopes; result written for 600, "not written" for 310.
 
 ## 2026-12-15
 
 | run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
+| [benchchain](2026-12-15_benchchain/README.md) | astra | partly | I510 | `data/results/2026-12-15_benchchain/chains.py` |
+| [benchturn](2026-12-15_benchturn/README.md) | astra | no | I509 | `data/results/2026-12-15_benchturn/benchturn.py` |
+| [crossending](2026-12-15_crossending/README.md) | astra | partly | I512 | `data/results/2026-12-15_crossending/crossending.py` |
+| [cycledeals](2026-12-15_cycledeals/README.md) | astra | partly | I527 | `data/results/2026-12-15_cycledeals/count527.py` |
 | [g9control](2026-12-15_g9control/README.md) | astra | partly | I529 | `data/results/2026-12-15_g9control/report529.py` |
+| [headfilter](2026-12-15_headfilter/README.md) | astra | partly | I520 | `data/results/2026-12-15_headfilter/witnesses.py` |
+| [icount](2026-12-15_icount/README.md) | astra | no | I508 | `data/results/2026-12-15_icount/score_icount.py` |
+| [inputbound](2026-12-15_inputbound/README.md) | astra | partly | I523 | `data/results/2026-12-15_inputbound/compare_bound.py` |
+| [latinbudget](2026-12-15_latinbudget/README.md) | astra | partly | I524 | `data/results/2026-12-15_latinbudget/limits.py` |
+| [laws](2026-12-15_laws/README.md) | astra | partly | I519 | `data/results/2026-12-15_laws/application.py` |
+| [leaf](2026-12-15_leaf/README.md) | astra | partly | I513 | `data/results/2026-12-15_leaf/leaf.py` |
+| [ligature](2026-12-15_ligature/README.md) | astra | partly | I518 | `data/results/2026-12-15_ligature/report.py` |
+| [localbench](2026-12-15_localbench/README.md) | astra | partly | I516 | `data/results/2026-12-15_localbench/localbench.py` |
+| [localcount](2026-12-15_localcount/README.md) | astra | partly | I514 | `data/results/2026-12-15_localcount/localcount.py` |
+| [nearby](2026-12-15_nearby/README.md) | astra | partly | I517 | `data/results/2026-12-15_nearby/nearby.py` |
+| [nomb](2026-12-15_nomb/README.md) | astra | partly | I521 | `data/results/2026-12-15_nomb/compare.py` |
+| [outerchoice](2026-12-15_outerchoice/README.md) | astra | partly | I528 | `data/results/2026-12-15_outerchoice/report528.py` |
+| [quadrants](2026-12-15_quadrants/README.md) | astra | partly | I525 | `data/results/2026-12-15_quadrants/report.py` |
+| [singlebench](2026-12-15_singlebench/README.md) | astra | partly | I511 | `data/results/2026-12-15_singlebench/single.py` |
+| [split](2026-12-15_split/README.md) | astra | partly | I515 | `data/results/2026-12-15_split/line_prediction.py` |
+| [suffixes](2026-12-15_suffixes/README.md) | astra | partly | I522 | `data/results/2026-12-15_suffixes/endpoints.py` |
+| [uncertainty](2026-12-15_uncertainty/README.md) | astra | partly | I526 | `data/results/2026-12-15_uncertainty/compare.py` |
 
 ## 2026-12-14
 
@@ -25,9 +46,13 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [estep](2026-12-14_estep/README.md) | astra | partly | I485 | `data/results/2026-12-14_estep/estep.py` |
 | [following](2026-12-14_following/README.md) | astra | partly | I479 | `data/results/2026-12-14_following/following.py` |
 | [forced](2026-12-14_forced/README.md) | astra | partly | I466, I467 | `data/results/2026-12-14_forced/cycle_report.py` |
+| [forcing](2026-12-14_forcing/README.md) | astra | partly | I500, I501, I502 | `data/results/2026-12-14_forcing/report_forcing.py` |
+| [intersection](2026-12-14_intersection/README.md) | astra | no | I504, I505, I506 | `data/results/2026-12-14_intersection/report_grid.py` |
 | [join](2026-12-14_join/README.md) | astra | partly | I472, I473, I474 | `data/results/2026-12-14_join/joined.py` |
 | [length](2026-12-14_length/README.md) | astra | partly | I488, I489, I490 | `data/results/2026-12-14_length/length.py` |
 | [loose](2026-12-14_loose/README.md) | astra | partly | I475 | `data/results/2026-12-14_loose/loose.py` |
+| [offsets](2026-12-14_offsets/README.md) | astra | partly | I503 | `data/results/2026-12-14_offsets/check_offsets.py` |
+| [outer](2026-12-14_outer/README.md) | astra | no | I507 | `data/results/2026-12-14_outer/read_tail.py` |
 | [outgoing](2026-12-14_outgoing/README.md) | astra | partly | I491, I492, I493, I494 | `data/results/2026-12-14_outgoing/exits.py` |
 | [paired](2026-12-14_paired/README.md) | astra | partly | I481 | `data/results/2026-12-14_paired/paired.py` |
 | [qoty](2026-12-14_qoty/README.md) | astra | partly | I476, I477, I478 | `data/results/2026-12-14_qoty/qoty_batch.py` |

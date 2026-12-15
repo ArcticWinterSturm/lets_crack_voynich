@@ -1,0 +1,6 @@
+hand 2 checked lines 692 all rotations
+e observed +0.0006442 null -0.0014169 upper 0.2000
+source pages observed -0.0009192 null -0.0012689 upper 0.4540
+hand 3 checked lines 784 all rotations
+e observed -0.0045488 null -0.0014459 upper 0.9548
+source pages observed -0.0006652 null -0.0015406 upper 0.2893

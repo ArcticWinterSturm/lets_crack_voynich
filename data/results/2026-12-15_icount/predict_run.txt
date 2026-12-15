@@ -1,0 +1,44 @@
+original n 3804 short 1165 spans group boundary 0
+train 0 test n 1859 test short 595
+mean losses H HC HM HCM 0.867370 0.937809 0.873295 0.951682
+HC-H gain -0.070440 bits/site positive folios 17 / 52 p 0.9973
+HM-H gain -0.005925 bits/site positive folios 27 / 52 p 0.7318
+HCM-HC gain -0.013873 bits/site positive folios 21 / 52 p 0.9822
+train 1 test n 1945 test short 570
+mean losses H HC HM HCM 0.845250 0.898085 0.850740 0.910054
+HC-H gain -0.052836 bits/site positive folios 17 / 50 p 0.9971
+HM-H gain -0.005491 bits/site positive folios 22 / 50 p 0.9376
+HCM-HC gain -0.011968 bits/site positive folios 24 / 50 p 0.9558
+plant n 3804 short 1741 spans group boundary 0
+train 0 test n 1859 test short 826
+mean losses H HC HM HCM 0.991485 0.925983 0.752800 0.838458
+HC-H gain +0.065502 bits/site positive folios 35 / 52 p 0.0005
+HM-H gain +0.238685 bits/site positive folios 49 / 52 p 0.0001
+HCM-HC gain +0.087525 bits/site positive folios 40 / 52 p 0.0001
+train 1 test n 1945 test short 915
+mean losses H HC HM HCM 1.001040 0.910289 0.748487 0.819652
+HC-H gain +0.090751 bits/site positive folios 41 / 50 p 0.0001
+HM-H gain +0.252553 bits/site positive folios 47 / 50 p 0.0001
+HCM-HC gain +0.090637 bits/site positive folios 37 / 50 p 0.0001
+common_13_32 n 3803 short 1165 spans group boundary 0
+train 0 test n 1858 test short 595
+mean losses H HC HM HCM 0.867534 0.938125 0.873425 0.951942
+HC-H gain -0.070591 bits/site positive folios 17 / 52 p 0.9973
+HM-H gain -0.005891 bits/site positive folios 27 / 52 p 0.7317
+HCM-HC gain -0.013818 bits/site positive folios 21 / 52 p 0.9822
+train 1 test n 1945 test short 570
+mean losses H HC HM HCM 0.845319 0.898108 0.850889 0.910021
+HC-H gain -0.052790 bits/site positive folios 17 / 50 p 0.9971
+HM-H gain -0.005570 bits/site positive folios 23 / 50 p 0.9398
+HCM-HC gain -0.011913 bits/site positive folios 24 / 50 p 0.9549
+common_15_52 n 3803 short 1165 spans group boundary 0
+train 0 test n 1858 test short 595
+mean losses H HC HM HCM 0.867534 0.938125 0.868301 0.942907
+HC-H gain -0.070591 bits/site positive folios 17 / 52 p 0.9973
+HM-H gain -0.000767 bits/site positive folios 22 / 52 p 0.5543
+HCM-HC gain -0.004782 bits/site positive folios 26 / 52 p 0.8371
+train 1 test n 1945 test short 570
+mean losses H HC HM HCM 0.845319 0.898108 0.852562 0.911685
+HC-H gain -0.052790 bits/site positive folios 17 / 50 p 0.9971
+HM-H gain -0.007244 bits/site positive folios 20 / 50 p 0.8329
+HCM-HC gain -0.013576 bits/site positive folios 21 / 50 p 0.9978

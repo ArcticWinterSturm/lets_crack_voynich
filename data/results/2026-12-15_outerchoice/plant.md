@@ -1,0 +1,3 @@
+# Calibration plan before path scoring
+
+For each of Q and R plant two rules 0022 and 0123 with digits 0,1,2,3 denoting d, air, aiir, aiiir. Generate 40 paths per case from seed 528. Start from uniformly chosen state and input position, then alternate one legal visit to spoke 29 with one legal ordinary move for 12 repetitions. Use the actual spelling and update of each move, no clipping when generating. If a state lacks a 29 edge restart the path. Require survival of all 40 under their own rule and failure of at least one path under another rule of the same family with the same set of spellings. Do not select the planted rule by recoverability. These deliberately concentrated visits are a check on sensitivity, not a model of their frequency in the manuscript.

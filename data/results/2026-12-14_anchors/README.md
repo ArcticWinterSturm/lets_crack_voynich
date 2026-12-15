@@ -99,7 +99,7 @@ Expected values use each book's folded letter histogram. For each distinct patte
 
 [Two checks](order_check_run.txt) agree on each candidate at seven extensions. The first binds a letter when a move first encounters it and refuses collisions. The second enumerates possible left and right difference sequences and tests equality patterns of their concatenations. Both preserve ten deliberately planted full-line inputs per branch under random bijections. The [trim check](trim_run.txt) shows that the 34-character interval from 21 to 55 retains the same 1,289 live edges between cuts 27 and 54 as the entire 65-character line. This is the shortest such interval with at least one character on either side. The middle 27 characters alone were not assumed to impose those edges.
 
-The exclusion is for these 25 continuous inputs, the Latin17 fold, one fixed bijection per path and this reader. It leaves other plaintexts, a different wheel rule, resets, silent moves and transcription changes open.
+[I503](../2026-12-14_offsets/README.md) later found that 738 offset pairs admit the line and only (13,32) forces exactly this pair of patterns. The exclusion is for these 25 continuous inputs, the Latin17 fold, one fixed bijection per path and this reader. It leaves other plaintexts, a different wheel rule, resets, silent moves and transcription changes open.
 
 ## Files
 

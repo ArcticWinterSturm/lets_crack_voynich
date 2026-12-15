@@ -1,0 +1,7 @@
+L range 19316 153703 H 573 one-step c 7288 two-step c 26108
+L 19316 required D 9085 rate 0.470335
+L 50000 required D 15222 rate 0.304440
+L 60000 required D 17222 rate 0.287033
+L 70000 required D 19222 rate 0.274600
+L 100000 required D 25222 rate 0.252220
+L 153703 required D 35963 rate 0.233977

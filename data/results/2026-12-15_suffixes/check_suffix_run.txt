@@ -1,0 +1,4 @@
+drawn distinct disputed prefixes 0
+drawn prefixes verified at all four settings 2551
+deal distinct disputed prefixes 0
+deal prefixes verified at all four settings 2551

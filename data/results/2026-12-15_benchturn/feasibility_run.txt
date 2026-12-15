@@ -1,0 +1,36 @@
+short flank 257 neighbor bench 270 isolated 1276
+offsets 13 32 failed flanks 98
+k failed flanks 40 n 554 any command 554 quarters [554, 552, 552, 552] all admitted by one shift 14 with toggle 34
+best fixed 554 best allowing toggle 554 fully unrestricted sites 507
+witness f111r.48.1@4.2 remaining 78
+witness f66v.12.1@5.2 remaining 71
+witness f72r3.1.2@12.5 remaining 65
+witness f111v.1.1@1.2 remaining 60
+witness f46r.8.1@2.2 remaining 56
+witness f76r.33.1@9.2 remaining 53
+witness f94r.6.1@7.2 remaining 51
+witness f95r2.1.1@4.2 remaining 49
+witness f101r.6.2@4.4 remaining 48
+t failed flanks 42 n 485 any command 485 quarters [483, 485, 485, 483] all admitted by one shift 3 with toggle 31
+best fixed 485 best allowing toggle 485 fully unrestricted sites 469
+witness f115v.33.1@2.2 remaining 60
+witness f111v.8.1@4.2 remaining 36
+witness f16r.11.1@4.0 remaining 34
+p failed flanks 12 n 101 any command 101 quarters [101, 101, 100, 101] all admitted by one shift 59 with toggle 68
+best fixed 101 best allowing toggle 101 fully unrestricted sites 94
+witness f66r.53.1@5.2 remaining 127
+f failed flanks 4 n 38 any command 38 quarters [38, 38, 38, 38] all admitted by one shift 66 with toggle 68
+best fixed 38 best allowing toggle 38 fully unrestricted sites 37
+witness f111v.29.1@6.2 remaining 134
+offsets 15 52 failed flanks 95
+k failed flanks 39 n 555 any command 555 quarters [555, 555, 555, 555] all admitted by one shift 54 with toggle 68
+best fixed 555 best allowing toggle 555 fully unrestricted sites 552
+witness f78v.15.1@5.2 remaining 123
+witness f104r.22.1@8.2 remaining 122
+t failed flanks 41 n 486 any command 486 quarters [486, 486, 486, 486] all admitted by one shift 68 with toggle 68
+best fixed 486 best allowing toggle 486 fully unrestricted sites 486
+p failed flanks 11 n 102 any command 102 quarters [102, 102, 102, 102] all admitted by one shift 68 with toggle 68
+best fixed 102 best allowing toggle 102 fully unrestricted sites 102
+f failed flanks 4 n 38 any command 38 quarters [38, 38, 38, 38] all admitted by one shift 65 with toggle 66
+best fixed 38 best allowing toggle 38 fully unrestricted sites 37
+witness f31v.6.1@2.3 remaining 131

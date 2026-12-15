@@ -1,0 +1,15 @@
+short flank 257 neighbor bench 270 isolated 1276
+f8v.14.2 allowed kt 00 01 02 03 10 11 13 20 21 23 30 31 33
+f21r.9.1 allowed kt 00 02 03 10 12 13 20 22 23 30 32 33
+f49v.6.1 allowed kt 01 02 11 12 21 22 31 32
+f57r.6.1 allowed kt 00 01 02 03 10 11 12 13 20 21 22 23
+f76r.13.1 allowed kt 01 02 03 10 11 12 13 20 21 22 23 30 32 33
+f84r.34.1 allowed kt 00 01 02 03 20 21 22 23 30 31 32 33
+f111v.8.1 allowed kt 01 02 11 12 21 22 31 32
+distinct False intersection [(0, 2)]
+remove f8v.14.2 adds [(2, 2)]
+remove f21r.9.1 adds [(0, 1), (2, 1)]
+minimum 3 sets 2 example f8v.14.2 f21r.9.1 f49v.6.1
+distinct True intersection [(0, 2)]
+remove f21r.9.1 adds [(0, 1), (2, 1)]
+minimum 3 sets 2 example f8v.14.2 f21r.9.1 f49v.6.1

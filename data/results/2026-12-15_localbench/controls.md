@@ -1,0 +1,3 @@
+# Secondary checks after the I516 results
+
+Repeat the local calculation replacing ch and sh by double and single e runs in the same groups. Rotate in the same way. Also permute the complete local ch excess profiles among pages within each panel, mapping to the nearest relative position within the same parity. This tests matching the source page while holding the broad vertical position. It is descriptive because pages can differ in length and quire position. Use 9,999 draws. Check every original and rotated prediction against a scalar implementation and reconstruct counts directly from raw loci.

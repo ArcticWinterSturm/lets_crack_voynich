@@ -1,0 +1,5 @@
+drawn heads 27 emissions 1116 reachable 80673 forced starts 29024 singletons 2627 explicit checks 80673
+by residue 0 0 0 0 924 0 0 0 0 0 0 779 924 0 0 0 0
+deal heads 26 emissions 1000 reachable 63272 forced starts 19872 singletons 333 explicit checks 63272
+by residue 0 0 0 0 0 0 0 0 0 0 0 333 0 0 0 0 0
+trigger overlap 316 same law 316 drawn only laws 2311

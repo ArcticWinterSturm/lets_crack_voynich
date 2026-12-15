@@ -8,7 +8,43 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 - 17:11 · **G9 passes the word-boundary information test without a plaintext in all 16 draws.** The 1234 cycle gains 0.62 percentage points over shuffled words on held-out B. One synthetic draw gains more. → [Six wheel tests on G9](data/results/2026-12-15_g9control/README.md), FAKTA I529
 
+- 15:50 · **Choosing air or aiir by quadrant reaches 892 stretches and the shuffled ceiling too.** → [Outer choices](data/results/2026-12-15_outerchoice/README.md), FAKTA I528
+
+- 15:43 · **37 of 199 fresh wheels beat the drawn cycle loss.** The old control exaggerated the contrast. → [Matched wheels](data/results/2026-12-15_cycledeals/README.md), FAKTA I527
+
+- 15:24 · **At 16 recorded r/s marks, the reader admits both choices nine times and neither seven times.** It detects just one of 1,000 synthetic swaps. → [Transcription alternatives](data/results/2026-12-15_uncertainty/README.md), FAKTA I526
+
+- 15:05 · **A fixed order through four quadrants loses at least 61 of 4,088 readable q windows.** Two short loops lose one, but shuffled groups also fit well. → [Pointing at the letters](data/results/2026-12-15_quadrants/README.md), FAKTA I525
+
+- 14:34 · **Uniform moves at (15,52) gave only 55 hits in the all-eleven run. All 25 Latin sources fall short under this rule.** The bound assumes one continuous input interval and applies to the selected tee count. → [Input requirement and Latin capacity](data/results/2026-12-15_latinbudget/README.md), FAKTA I524
+
+- 14:23 · **The input bound leaves uniform edge choice undecided.** The 855 forced +11 hits fall short of a conservative 1,813-hit threshold. → [Input and edge choice](data/results/2026-12-15_inputbound/README.md), FAKTA I523
+
+- 04:06 · **Without m the four candidate offsets tie at all 152,921 endpoints.** The reader allows a fresh first offset on each move. All 40 planted panels tie too. → [Four-character windows](data/results/2026-12-15_nomb/README.md), [All lengths](data/results/2026-12-15_suffixes/README.md), FAKTA I521–I522
+
+- 03:59 · **The reader forces three input differences from short windows.** A common second offset of 52 fits all 875 local P hits, but two keem readings decide the difference from three alternatives and one is disputed. → [Local laws](data/results/2026-12-15_laws/README.md), [Offset filter](data/results/2026-12-15_headfilter/README.md), FAKTA I519–I520
+
+- 03:49 · **Four bench readings can cover all 417 stretches even shuffled.** The reader still forces two local input relations. A separate local i predictor misses its two-hand criterion. → [Nearby endings](data/results/2026-12-15_nearby/README.md), [Bench readings](data/results/2026-12-15_ligature/README.md), FAKTA I517–I518
+
+- 03:35 · **The local share of ch among ch and sh fails to improve i length predictions on other lines of the same page.** Weak effects remain open. → [Local prediction in M and T](data/results/2026-12-15_localbench/README.md), FAKTA I516
+
+- 03:31 · **Line order within pages carries information about i length in hands 2 and 3. A cut fitted on alternate lines hurts prediction on the rest.** Simulated steps are often missed. → [Line order](data/results/2026-12-15_localcount/README.md), [Held-out lines](data/results/2026-12-15_split/README.md), FAKTA I514–I515
+
+- 03:23 · **Other lines’ n endings fall short of the prediction criterion for air versus aiir.** The page and leaf comparisons cannot locate a reset. The descriptive gains across n endings in hands 2 and 3 are consistent with I220. → [Cross-ending test](data/results/2026-12-15_crossending/README.md), [Opening test](data/results/2026-12-15_leaf/README.md), FAKTA I512–I513
+
+- 03:14 · **Six of 1,169 single-bench stretches distinguish quarter turns.** All 24 mappings score 940 to 943. Excluding labels leaves the ranking unchanged. → [Single benches](data/results/2026-12-15_singlebench/README.md), FAKTA I511
+
+- 02:24 · **Three stretches restrict hidden bench shifts at (13,32), but shuffled identities often fit as well.** Only seven stretches distinguish commands. Adding move probabilities does not improve the held-out prediction of i counts, bench identity or position. → [Hidden i](data/results/2026-12-15_icount/README.md), [Bench predictions](data/results/2026-12-15_benchturn/README.md), [Joint commands](data/results/2026-12-15_benchchain/README.md), FAKTA I508–I510
+
 ## 14 Dec 2026
+
+- 23:33 · **Adding the unused part of daiir restores 21 of 161 stretches at either tested offset pair.** Its drawn position ranks 50th and 56th of 68. Allowing variable i also helps shuffled text. → [Outer item test](data/results/2026-12-14_outer/README.md), FAKTA I507
+
+- 23:28 · **Six offset pairs cover the same 746 of 2,460 long stretches.** Even arbitrary concatenation of the current wheel emissions leaves 1,714 failures. The most frequent blockers involve i and bench gallows. → [Offset scan and minimal blockers](data/results/2026-12-14_intersection/README.md), FAKTA I504–I506
+
+- 22:34 · **The full f111r.17 line leaves 738 of 4,624 wheel settings writable.** Only (13,32) forces exactly the pair of patterns found there. The result limits the scope of I499. → [Offset sensitivity](data/results/2026-12-14_offsets/README.md), FAKTA I503
+
+- 22:30 · **Shuffling groups keeps a high count of forced wheel states but moves most of them.** A group alone forces 21 of 185 states and 429 of 531 differences of +11. Eighteen characters suffice for the two f111r.17 patterns. → [Order and forcing](data/results/2026-12-14_forcing/README.md), FAKTA I500–I502
 
 - 21:36 · **Two input patterns on f111r.17 can be tested without choosing the alphabet order.** Under the selected reader, the 25 Latin books supply 157 candidate windows and none fits the surrounding moves. Includes the state map, a replay tool and a plaintext screen. → [Which wheel states survive the whole line?](data/results/2026-12-14_anchors/README.md), FAKTA I497–I499
 

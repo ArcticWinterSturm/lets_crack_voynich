@@ -1,0 +1,19 @@
+verified 2 16 target pages 64 gains
+omit leaf None target pages 16 late n 334 source range 9 16
+first gains +0.061086 -0.200226 +0.070631 -0.194897 reverse minus facing -0.270857
+last gains +0.063633 -0.090477 +0.096658 -0.105100 reverse minus facing -0.187134
+sample gains +0.072005 -0.130331 +0.083829 -0.138162 reverse minus facing -0.214160
+omit leaf 76 target pages 12 late n 223 source range 9 16
+first gains -0.047225 -0.083265 -0.034694 -0.144642 reverse minus facing -0.048571
+last gains -0.040384 -0.052013 +0.001991 -0.155806 reverse minus facing -0.054004
+sample gains -0.029452 -0.063755 -0.016020 -0.140062 reverse minus facing -0.047735
+verified 3 18 target pages 72 gains
+omit leaf None target pages 18 late n 741 source range 16 16
+first gains +0.076840 +0.058091 +0.036582 -0.069276 reverse minus facing +0.021508
+last gains +0.111246 +0.128630 +0.001550 +0.021587 reverse minus facing +0.127080
+sample gains +0.094082 +0.091395 +0.017011 -0.027795 reverse minus facing +0.074385
+omit leaf 111 target pages 16 late n 649 source range 16 16
+first gains +0.034116 +0.082124 +0.023294 -0.059133 reverse minus facing +0.058831
+last gains +0.070866 +0.086091 +0.010566 -0.011396 reverse minus facing +0.075525
+sample gains +0.053440 +0.083613 +0.020475 -0.037213 reverse minus facing +0.063138
+verified 1 38 target pages 152 gains

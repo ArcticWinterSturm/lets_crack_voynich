@@ -1,0 +1,22 @@
+2 omitted [('starts', 90), ('unpaired', 10), ('unpaired_targets', 6)]
+hand 2 pages 20 lines 692 targets 794 source presences 2076
+gain observed -0.0009192 null -0.0017172 upper 0.4011
+derivative observed +0.0008897 null -0.0000376 upper 0.3836
+spelling observed +0.0000462 null -0.0000467 upper 0.4919
+detrended observed +0.0015405 null -0.0013656 upper 0.1318
+omit folio min -0.0048218 max +0.0012403 worst upper 0.8553
+plant 0 mean -0.0016042 positive 54 tail 13 both 13 of 200
+plant 1 mean +0.0016697 positive 150 tail 83 both 83 of 200
+plant 2 mean +0.0055790 positive 195 tail 167 both 167 of 200
+plant 4 mean +0.0120564 positive 200 tail 200 both 200 of 200
+3 omitted [('starts', 281), ('unpaired', 7), ('unpaired_targets', 15)]
+hand 3 pages 23 lines 784 targets 1495 source presences 2672
+gain observed -0.0006652 null -0.0009145 upper 0.4544
+derivative observed +0.0004148 null +0.0001125 upper 0.4449
+spelling observed +0.0000342 null +0.0001174 upper 0.5172
+detrended observed -0.0002167 null -0.0007401 upper 0.3757
+omit folio min -0.0013747 max +0.0012100 worst upper 0.5890
+plant 0 mean -0.0008686 positive 65 tail 14 both 14 of 200
+plant 1 mean +0.0010273 positive 150 tail 82 both 82 of 200
+plant 2 mean +0.0035213 positive 197 tail 184 both 184 of 200
+plant 4 mean +0.0075867 positive 200 tail 200 both 200 of 200
