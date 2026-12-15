@@ -34,28 +34,32 @@ def sites():
             yield (f"{name}@{t.start()}",folio,hand,left,right,len(t[0])-2,int(inside))
 
 
-def features(s,t,d,head):
+def features(s,t,d,head,sources):
     g,last = divmod(s,2)
     k = t%2
     slot = (d+(last-k)*g)%68
-    return (SOURCES.index((3+k,slot)),2*last+k,int(bool(head)),d%17,d//17,g%17)
+    return (sources.index((3+k,slot)),2*last+k,int(bool(head)),d%17,d//17,g%17)
 
 
 class Reader:
-    def __init__(self,a,b):
-        r = next(rings())
+    def __init__(self,a,b,control=None):
+        if control is None:
+            r,table,sources = next(rings()),shifted(a,b),SOURCES
+        else:
+            assert (a,b)==(13,32)
+            r,table,sources = control
         left = defaultdict(list)
         whole = defaultdict(list)
         self.start = defaultdict(lambda:np.zeros(136))
         self.end = defaultdict(lambda:np.zeros(136))
-        for s,row in shifted(a,b).items():
+        for s,row in table.items():
             counts = Counter(e[2]%17 for e in row)
             assert len(counts)==17
             for _,t,d,w,_ in row:
                 assert len(w)<10 and ("i" not in w or (w.endswith("aiin") and w.count("i")==2))
                 mass = 1/(17*counts[d%17])
                 head = r[1][(d-(a,b)[s%2])%68][0]
-                z = features(s,t,d,head) if "i" in w else ()
+                z = features(s,t,d,head,sources) if "i" in w else ()
                 whole[w].append((s,t,mass,z))
                 p = mass/(136*len(w))
                 for i in range(len(w)):
