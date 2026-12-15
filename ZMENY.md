@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 21:42 · **A single direct key for the centre of f57v was not found in 24 dictionary checks.** Eight of nine entries match Latin repetition patterns individually. Six missing Castilian comparisons in the I98 archive were rerun. → [Centre key audit](data/results/2026-12-15_centrekey/README.md), FAKTA I532
+
 - 20:24 · **Fixing the written edges of words leaves no detected advantage for their interiors before q.** Held-out losses are 4.19% against a shuffle mean of 4.61%. Only 56 of 209 sites can change loss status. → [Word interiors](data/results/2026-12-15_qinterior/README.md), FAKTA I531
 
 - 20:20 · **1234 ranks fifth of six quadrant orders in B and all 16 G9 draws.** Its largest benefit from the original word order comes at a boundary before q in a post hoc split. → [Six quadrant orders](data/results/2026-12-15_sixorders/README.md), FAKTA I530

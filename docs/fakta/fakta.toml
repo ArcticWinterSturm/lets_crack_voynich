@@ -6187,3 +6187,11 @@ sekce = "I"
 fakt = "[No additional ordering of word interiors detected at fixed raw boundaries before q (exploratory follow-up to I530)](../data/results/2026-12-15_qinterior/README.md)."
 cisla = "`scores.tsv`, `draws.tsv`. Preserve page, length, first and last character, all q offsets and segment edge flags. On held-out B the loss under 1234 is 8/191 (4.19%) against 4.61% over 999 permutations, p = 0.322. All B gives 26/381 (6.82%) against 6.94%, p = 0.442. Held-out G9 passes in 1/8 base and 2/8 extra-seam draws."
 kontrola = "`sites.tsv`, `positive_run.txt`. Spelling can change at 185/209 held-out opportunities, the loss decision at 56. A post hoc deliberately selected arrangement loses 0/194 and is detected at p = 0.001. No minimum number of changeable sites was fixed. Sensitivity to modest effects remains unresolved. Equal raw character edges can give different wheel units."
+
+[[fakt]]
+kod = "I532"
+stav = "⚠"
+sekce = "I"
+fakt = "[No shared direct key found for the f57v centre in 24 combinations of canonical units, dictionaries and folds (exploratory audit of I97 and I98)](../data/results/2026-12-15_centrekey/README.md)."
+cisla = "`centre_run.txt`. Each of three subsets contains 14 distinct units. Under either 17-letter fold of the battery Latin forms or the October Latin, medieval Italian and Italian lexicons, no injective key fits six of eight or seven of nine entries. The search detects 240/240 matching-length dictionary plants. None of the three dealt subsets passes in any of eight settings."
+kontrola = "`shuffled_run.txt`. Eight of nine entries individually have a battery Latin pattern. The I98 logs document 74 of the 80 checks for ring 3 and ring 4 with centre. Three Castilian readings on both sets were absent. Six new searches on the archived strings found no mapping at 14/17. These checks do not determine the language or distinguish a working layout from a worked example."

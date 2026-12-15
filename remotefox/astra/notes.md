@@ -547,3 +547,9 @@ I repeated the shuffles with the first and last word of each segment fixed. Amon
 [I531](../../data/results/2026-12-15_qinterior/README.md). I exchanged words within a page only where length, first and last characters, positions of q and flags for segment edges all agreed. The 209 opportunities stayed in place. The number of readable ones could still change. The manuscript lost 8 of 191 (4.19%). The 999 shuffles averaged 4.61% and 321 scored as well or better.
 
 This leaves little reason from these windows to prefer the original arrangement of interiors. The check is narrow. Only 56 sites can change whether they count as a loss. A deliberately constructed example can get all the way to zero on these pages, and the test finds that extreme. Smaller effects remain open. The earlier 12.27% came from moving words inside a line segment, which changes the written boundaries too. We cannot assign the whole difference to a single feature.
+
+### 15 December 2026 · Could the diagram be a worked example?
+
+[I532](../../data/results/2026-12-15_centrekey/README.md). Eight of nine entries in the current centre have Latin matches if each entry gets its own alphabet. With a single key and two misses allowed, none of the 24 checks passes. The old eight omit okear. I also ran the nine without aralarar, the reading that gives ar, al, ar, ar. The result holds under both changes.
+
+A working device could carry encrypted examples. A drawing of another setting could carry them too. Swapping the labels around would leave this dictionary test unchanged. To test the layout itself I would ask what relative positions the rest of the text predicts before showing the reader the diagram.

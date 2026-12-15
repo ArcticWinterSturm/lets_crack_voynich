@@ -1,0 +1,41 @@
+I97 archive: 60 failures at six of eight
+I98 archive: 74 failures at fourteen of seventeen
+latin 20270 forms, negative reruns without cutoff 14
+italianmed 6764 forms, negative reruns without cutoff 14
+italian 22860 forms, negative reruns without cutoff 14
+castilian 51439 forms, negative reruns without cutoff 8
+Battery Latin forms 29847
+otodaram o t o d ar am 100
+oparairdly o p ar air d l y 1281
+olkeedal o l k e e d al 35
+otardaly o t ar d al y 1589
+aralarar ar al ar ar 0
+okeely o k e e l y 124
+ocfhor o cfh o r 60
+okear o k e ar 741
+arkaldy ar k al d y 1529
+lexicon fold forms items symbols hits_required key_found cutoff positives_out_of_10 subset
+battery latin17 29638 8 14 6 0 0 10 legacy8
+battery latin17 29638 9 14 7 0 0 10 nine
+battery latin17 29638 8 14 6 0 0 10 omit_uncertain
+battery folded17 29537 8 14 6 0 0 10 legacy8
+battery folded17 29537 9 14 7 0 0 10 nine
+battery folded17 29537 8 14 6 0 0 10 omit_uncertain
+latin latin17 20037 8 14 6 0 0 10 legacy8
+latin latin17 20037 9 14 7 0 0 10 nine
+latin latin17 20037 8 14 6 0 0 10 omit_uncertain
+latin folded17 19981 8 14 6 0 0 10 legacy8
+latin folded17 19981 9 14 7 0 0 10 nine
+latin folded17 19981 8 14 6 0 0 10 omit_uncertain
+italianmed latin17 6464 8 14 6 0 0 10 legacy8
+italianmed latin17 6464 9 14 7 0 0 10 nine
+italianmed latin17 6464 8 14 6 0 0 10 omit_uncertain
+italianmed folded17 6416 8 14 6 0 0 10 legacy8
+italianmed folded17 6416 9 14 7 0 0 10 nine
+italianmed folded17 6416 8 14 6 0 0 10 omit_uncertain
+italian latin17 21819 8 14 6 0 0 10 legacy8
+italian latin17 21819 9 14 7 0 0 10 nine
+italian latin17 21819 8 14 6 0 0 10 omit_uncertain
+italian folded17 21860 8 14 6 0 0 10 legacy8
+italian folded17 21860 9 14 7 0 0 10 nine
+italian folded17 21860 8 14 6 0 0 10 omit_uncertain
