@@ -6083,3 +6083,19 @@ sekce = "I"
 fakt = "[Bench expansions admit many complete paths but coverage cannot reliably identify the reading. Two local input constraints follow from the table (exploratory, post hoc after I506 and I510)](../data/results/2026-12-15_ligature/README.md)."
 cisla = "`report_run.txt`, `verify_masks_run.txt`, `grid_report_run.txt`. At (13,32), X, Xe, eX and eXe admit 405, 400, 375 and 350 of 417. At (61,52) all admit 417 even shuffled. Over two initial settings only 2 of 565 benches force a residue across readings. Both widen to all 17 over the full grid."
 kontrola = "`verify_masks.py` checks 17,408 masks. Only one of four known rules wins uniquely in `calibrate.py`. Post hoc `all_offsets.cpp` and `verify_laws.py` give d = b + 3 modulo 17 for the expanded p on f87r.2 in all 1,472 writable pairs and d = 12 for the bare f of cheef on f31v.6 in all 637. These are implications of the reader."
+
+[[fakt]]
+kod = "I519"
+stav = "⚠"
+sekce = "I"
+fakt = "[Under arbitrary offsets, 2,627 four-character windows force one input difference in the reader. Adjacent forced starts in the manuscript do not exceed group shuffles (exploratory, post hoc after I518)](../data/results/2026-12-15_laws/README.md)."
+cisla = "`laws_run.txt`, `application_run.txt`. Over 31,804 positions in 746 stretches, 299 force +11, eight +12 and none +4. All 15 adjacent pairs are (+11,+11). Mean in 999 shuffles 15.854855, upper p = 0.824."
+kontrola = "`laws.py` checks all 80,673 readable windows at 136 states. The matched deal shares 316 laws. `plant.py` recovers 3,622 of 3,622 known differences. With +11 forced half the time, 47 of 50 panels beat the uniform 95th percentile."
+
+[[fakt]]
+kod = "I520"
+stav = "⚠"
+sekce = "I"
+fakt = "[A common second offset of 52 misses none of 875 local constraints. The deciding keem readings fall short of the support criterion (exploratory, post hoc after I519)](../data/results/2026-12-15_headfilter/README.md)."
+cisla = "`geometry_run.txt`, `witnesses_run.txt`. Slots 11 and 12 leave 33, 37, 52 and 65. In 138,490 P windows there are 855 forced elevens, 18 twelves and two fours. The other three offsets miss just the two fours, on f24r.11 and f30r.3."
+kontrola = "`transcription_run.txt`, `reference_run.txt`. IT2a reads okeer on f24r.11. Only f30r.3 keeps keem across all three readings. Three folios were required. No page tests all three slots. With two misses all four candidates return. Uniform inputs at (15,52) produce far fewer elevens."

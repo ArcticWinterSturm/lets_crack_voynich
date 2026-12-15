@@ -1,0 +1,9 @@
+order 4 11 12
+prior 706 stretches 29669 windows
+shuffled 199 means 0.0000 252.9196 7.3668 min 0 247 5 max 0 259 10
+additional 4365 stretches 108821 windows
+shuffled 199 means 2.1357 605.2211 11.3819 min 2 596 10 max 3 616 14
+(13, 32, 'prior') 50 means 2.8400 2.4200 0.0000 min 0 0 0 max 7 8 0
+(13, 32, 'additional') 50 means 11.1400 10.3200 0.0000 min 5 4 0 max 21 19 0
+(15, 52, 'prior') 50 means 2.9200 2.8800 3.5000 min 0 0 0 max 8 8 9
+(15, 52, 'additional') 50 means 13.0000 10.8600 11.8600 min 6 5 5 max 20 18 20
