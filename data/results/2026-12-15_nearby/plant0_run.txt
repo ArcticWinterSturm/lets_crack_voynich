@@ -1,0 +1,2 @@
+hand 2 plant 0 mean -0.0012080 positive 19 tails 1 1 full 1 of 100
+hand 3 plant 0 mean -0.0006301 positive 33 tails 2 1 full 1 of 100

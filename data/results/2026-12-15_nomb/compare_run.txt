@@ -1,0 +1,32 @@
+different among four 0 types
+require b change [('mefx', 0), ('mexf', 0), ('mfex', 0), ('mfxe', 0), ('mxef', 0), ('mxfe', 0), ('xefx', 0), ('xexf', 0), ('xfex', 0), ('xfxe', 0), ('xxef', 0), ('xxfe', 0)]
+1 windows 34950 dropped 504 internal 16286
+drawn discriminating 183 never 4357 best 4357 b 33,37,52,65 rank52 1 ties 4 four 4357 4357 4357 4357
+advantage 0 null 0.0000 p 1.000 rank tail 1.000 unique shuffled 0 of 199
+internal best 2642 b 33,37,52,65 rank52 1 ties 4 four 2642 2642 2642 2642
+deal discriminating 86 never 4357 best 4357 b 2,15,23,28,30,32,33,36,37,39,46,48,51,52,56,59,64,65 rank52 1 ties 18 four 4357 4357 4357 4357
+advantage 0 null 0.0000 p 1.000 rank tail 1.000 unique shuffled 0 of 199
+internal best 2642 b 2,15,23,28,30,32,33,36,37,39,46,48,51,52,56,59,64,65 rank52 1 ties 18 four 2642 2642 2642 2642
+2 windows 44438 dropped 298 internal 20361
+drawn discriminating 408 never 3526 best 3526 b 33,37,52,65 rank52 1 ties 4 four 3526 3526 3526 3526
+advantage 0 null 0.0000 p 1.000 rank tail 1.000 unique shuffled 0 of 199
+internal best 2340 b 33,37,52,65 rank52 1 ties 4 four 2340 2340 2340 2340
+deal discriminating 89 never 3526 best 3526 b 2,15,23,28,30,32,33,36,37,39,46,48,51,52,56,59,64,65 rank52 1 ties 18 four 3526 3526 3526 3526
+advantage 0 null 0.0000 p 1.000 rank tail 1.000 unique shuffled 0 of 199
+internal best 2340 b 2,15,23,28,30,32,33,36,37,39,46,48,51,52,56,59,64,65 rank52 1 ties 18 four 2340 2340 2340 2340
+3 windows 52614 dropped 562 internal 25007
+drawn discriminating 780 never 4251 best 4251 b 33,37,52,65 rank52 1 ties 4 four 4251 4251 4251 4251
+advantage 0 null 0.0000 p 1.000 rank tail 1.000 unique shuffled 0 of 199
+internal best 2521 b 33,37,52,65 rank52 1 ties 4 four 2521 2521 2521 2521
+deal discriminating 219 never 4251 best 4251 b 2,15,23,28,30,32,33,36,37,39,46,48,51,52,56,59,64,65 rank52 1 ties 18 four 4251 4251 4251 4251
+advantage 0 null 0.0000 p 1.000 rank tail 1.000 unique shuffled 0 of 199
+internal best 2521 b 2,15,23,28,30,32,33,36,37,39,46,48,51,52,56,59,64,65 rank52 1 ties 18 four 2521 2521 2521 2521
+all windows 137055 dropped 1435 internal 64132
+drawn discriminating 1424 never 12522 best 12522 b 33,37,52,65 rank52 1 ties 4 four 12522 12522 12522 12522
+advantage 0 null 0.0000 p 1.000 rank tail 1.000 unique shuffled 0 of 199
+internal best 7740 b 33,37,52,65 rank52 1 ties 4 four 7740 7740 7740 7740
+deal discriminating 407 never 12522 best 12522 b 2,15,23,28,30,32,33,36,37,39,46,48,51,52,56,59,64,65 rank52 1 ties 18 four 12522 12522 12522 12522
+advantage 0 null 0.0000 p 1.000 rank tail 1.000 unique shuffled 0 of 199
+internal best 7740 b 2,15,23,28,30,32,33,36,37,39,46,48,51,52,56,59,64,65 rank52 1 ties 18 four 7740 7740 7740 7740
+planted 52 ties [(4, 50)] unique 0 of 50
+planted 33 ties [(4, 50)] unique 0 of 50

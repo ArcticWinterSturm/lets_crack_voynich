@@ -1,0 +1,17 @@
+# I504 and I505, exploratory criteria frozen before the grid
+
+These follow I503. Keep the same mask 2 move rule and clipping on both ends. Test all 68 × 68 offset pairs (a,b). The first offset applies after ring 3 and the second after ring 4. Every stretch starts independently. Allow all input differences at each move, without a Latin score or a fixed book. This is a feasibility test of a particular reader. It cannot recognize a decryption.
+
+## I504. Shared offsets (exploratory)
+
+Keep every I497 raw stretch outside f57v with at least 30 characters. Concatenate consecutive unmarked lowercase groups within a locus. Ignore dots and commas for reading. Include all lengths above the threshold and all hands regardless of I497 admission. Earlier results informed the choice of threshold and reader. See panel_run.txt for the ordered input digest. There are 2,460 stretches from 186 pages and 96 numerical folios. The five hands contribute 444, 839, 1,002, 122 and 53. Even folios supply 1,313 and odd folios 1,147. Freeze membership now.
+
+Count settings writing all stretches, settings writing a strict majority (at least 1,231), and stretches written by no setting. Also report coverage relative to stretches possible anywhere, but retain every stretch in the primary denominator. Give the best coverage, the rank of (13,32) and the number tied. Rank is one plus the number strictly better. Report per-hand maxima and coverage at the global winner. Break reporting ties lexicographically. Repeat as transcription sensitivity allowing zero or one dropped observed character anywhere per stretch, keeping the path connected. Count flips. This check cannot substitute for the exact result.
+
+## I505. Controls and transfer (exploratory)
+
+Use one uniform shuffle of group occurrences per stretch in panel order (Python Random seed 141500, identities retained). Scan the same grid on it. For each setting record observed minus shuffled coverage. Also generate one positive per length in panel order at (13,32) using contiguous differences in the first folded Latin book, a random valid start, uniform state, uniform legal edge given the difference, a uniform start within the first emission and a clipped end (seed 141501). Require rank one and full exact coverage of these positives at their true setting. Report ties. Failure makes the manuscript result undecided.
+
+Split by parity of the numerical folio, keeping all its panels together. In each direction select the maximum original count, then separately the maximum paired excess in the training half. Report original and shuffled coverage at these choices on the other half. Compute Pearson correlations across settings between half counts and between half excesses. For each excess winner compare its held-out excess to 9,999 random sign flips of the paired totals by numerical folio (NumPy default_rng seed 141502 plus training parity). Use the upper tail including ties with add-one correction. Require p ≤ 0.05 in both directions for evidence of an order advantage. This assumes symmetric independent folio contrasts. The split reuses a studied corpus and does not provide external confirmation.
+
+Call an offset pair distinguished only if the positive passes, the pair is a shared exact maximum on both halves, it writes a strict majority overall, it beats the largest shuffled count anywhere, and the order advantage passes. Report ties even if these gates pass. All decisions use exact reading. Deletion results and hand breakdowns are descriptive.

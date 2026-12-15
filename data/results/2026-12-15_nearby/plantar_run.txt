@@ -1,0 +1,2 @@
+hand 2 plant ar mean +0.0076735 positive 100 tails 96 93 full 91 of 100
+hand 3 plant ar mean +0.0122352 positive 100 tails 100 100 full 100 of 100

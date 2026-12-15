@@ -1,0 +1,30 @@
+I525 and plant checks passed
+site denominators, complete bench baselines, cycle winners
+real B=0 22 bench baseline range 0 0 winners [('1234', 11), ('1234,1243,1324,1342,1423,1432', 22), ('1243,1324,1342,1423', 166)]
+real loss drawn first 0.014921722113502935 0.171555336455509 fresh better tie 37 0 plus-one 0.19 first >=controls 165
+  fresh order 1 10 50 100 150 190 199 0.0059113 0.0097236 0.017427 0.0393158 0.114363 1.0 1.0
+shuffle B=0 22 bench baseline range 0 0 winners [('1234', 9), ('1234,1243,1324,1342,1423', 1), ('1234,1243,1324,1342,1423,1432', 22), ('1243,1324,1342,1423', 167)]
+shuffle loss drawn first 0.013075182298214735 0.16564573762123533 fresh better tie 26 0 plus-one 0.135 first >=controls 165
+  fresh order 1 10 50 100 150 190 199 0.0058729 0.0101989 0.0176012 0.0376358 0.1133316 1.0 1.0
+free B=0 22 bench baseline range 0 0 winners [('1234,1243,1324,1342,1423,1432', 22), ('1243,1324,1342,1423', 177)]
+free loss drawn first 0.002 0.08504098360655737 fresh better tie 0 0 plus-one 0.005 first >=controls 175
+  fresh order 1 10 50 100 150 190 199 0.0032362 0.0075431 0.0131579 0.0204741 0.0390782 1.0 1.0
+clock B=0 22 bench baseline range 0 0 winners [('1234,1243,1324,1342,1423,1432', 22), ('1243,1324,1342,1423', 177)]
+clock loss drawn first 0.0 0.07747196738022426 fresh better tie 0 0 plus-one 0.005 first >=controls 174
+  fresh order 1 10 50 100 150 190 199 0.0033333 0.0061162 0.014014 0.022 0.0416667 1.0 1.0
+types B=0 22 bench baseline range 0 0 winners [('1234,1243,1324,1342,1423,1432', 22), ('1243,1324,1342,1423', 177)]
+types loss drawn first 0.03434739941118744 0.15191146881287726 fresh better tie 21 1 plus-one 0.115 first >=controls 163
+  fresh order 1 10 50 100 150 190 199 0.0210843 0.0296443 0.0421687 0.06 0.1137725 1.0 1.0
+1234 loss drawn first 0.034735812133072405 0.2977569632733547 fresh better tie 4 1 plus-one 0.03 first >=controls 170
+  fresh order 1 10 50 100 150 190 199 0.0235236 0.0406404 0.0671422 0.1059908 0.2083641 1.0 1.0
+map_kept loss drawn first 0.005870841487279843 0.049543998028099584 fresh better tie 20 0 plus-one 0.105 first >=controls 155
+  fresh order 1 10 50 100 150 190 199 0.0033368 0.0049273 0.0086801 0.0149254 0.042574 1.0 1.0
+4667 minus B drawn first 579.0 610.0 fresh better tie 0 36 plus-one 0.185 first >=controls 152
+  fresh order 1 10 50 100 150 190 199 579.0 579.0 580.0 599.0 609.0 4667.0 4667.0
+4667 minus C drawn first 640.0 1306.0 fresh better tie 21 1 plus-one 0.115 first >=controls 165
+  fresh order 1 10 50 100 150 190 199 613.0 628.0 672.0 795.0 1066.0 4667.0 4667.0
+loss(real) minus loss(shuffle) drawn first 0.0018465398152882008 0.005909598834273673 fresh better tie 127 0 plus-one 0.64 first >=controls 178
+  fresh order 1 10 50 100 150 190 199 -0.015941 -0.0063427 -0.0010162 0.0003451 0.0029933 0.0072108 0.0106252
+common B range 0 4088
+common W/T/L 140 22 37 median gain 50
+deal 1 reference 0.23618090452261306 calibration passed True

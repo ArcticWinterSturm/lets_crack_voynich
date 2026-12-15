@@ -1,0 +1,2 @@
+25 sources, 10 panels each, mean ranges all and tee, single-panel maxima
+16.70 3.90 26.90 7.30 37.00 13.00

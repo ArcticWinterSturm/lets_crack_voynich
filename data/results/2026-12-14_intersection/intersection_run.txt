@@ -1,0 +1,28 @@
+exact n 2460 settings 4624 all 0 majority 0 possible anywhere 746 none 1714 all possible 6
+min median max 189 434.0 746 best 30.325% of all, 100.000% of possible
+best (15,52) original 746 shuffle 743 difference 3 rank 1 ties 6
+all maxima (15,52) (16,52) (17,52) (52,52) (59,52) (61,52)
+reference (13,32) original 721 shuffle 723 difference -2 rank 177 ties 16
+shuffle maximum 746 (12,52) original above 0
+paired excess min median max -44 -1.0 51 positive settings 1969
+hand 1 n 444 at best 140 at reference 133 maximum 140 (3,33) ties 31
+hand 2 n 839 at best 275 at reference 271 maximum 275 (2,52) ties 15
+hand 3 n 1002 at best 264 at reference 257 maximum 264 (3,52) ties 26
+hand 4 n 122 at best 48 at reference 44 maximum 48 (0,2) ties 84
+hand 5 n 53 at best 19 at reference 16 maximum 19 (0,37) ties 100
+sensitivity n 2460 settings 4624 all 0 majority 114 possible anywhere 1244 none 1216 all possible 5
+min median max 496 918.0 1244 best 50.569% of all, 100.000% of possible
+best (2,52) original 1244 shuffle 1242 difference 2 rank 1 ties 5
+all maxima (2,52) (12,52) (17,52) (53,52) (61,52)
+reference (13,32) original 1166 shuffle 1171 difference -5 rank 482 ties 5
+shuffle maximum 1246 (12,52) original above 0
+paired excess min median max -37 9.0 55 positive settings 3666
+newly possible anywhere 498
+flips (2,52) 501 shuffled 499
+flips (13,32) 445 shuffled 448
+flips (15,52) 497 shuffled 503
+hand 1 n 444 at best 247 at reference 232 maximum 247 (2,52) ties 38
+hand 2 n 839 at best 441 at reference 406 maximum 441 (2,52) ties 10
+hand 3 n 1002 at best 442 at reference 420 maximum 442 (2,52) ties 24
+hand 4 n 122 at best 77 at reference 75 maximum 77 (0,32) ties 107
+hand 5 n 53 at best 37 at reference 33 maximum 37 (0,2) ties 219

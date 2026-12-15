@@ -1,0 +1,6 @@
+readable relaxed connected 746
+drawn 746 stretches [('cross', 26), ('cross_pair', 3), ('forced_start', 4364), ('one_or_more', 216), ('pair_positions', 31058), ('paired_runs', 14), ('readable', 31804), ('singleton', 307), ('sites', 31804), ('two_or_more', 63)]
+by residue [(11, 299), (12, 8)] adjacent 15 [((11, 11), 15)]
+deal 746 stretches [('cross', 15), ('cross_pair', 3), ('forced_start', 6698), ('one_or_more', 91), ('pair_positions', 31058), ('paired_runs', 8), ('readable', 31515), ('singleton', 114), ('sites', 31804), ('two_or_more', 16)]
+by residue [(11, 114)] adjacent 9 [((11, 11), 9)]
+shuffles 999 min 12 mean 15.854855 max 21 upper 0.824

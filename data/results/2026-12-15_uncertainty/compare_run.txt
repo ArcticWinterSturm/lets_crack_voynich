@@ -1,0 +1,22 @@
+table panel graph n bench base defined hook extra-eligible marked markedfail benchgain
+15 manual 65535 125 6 115 115 115 28 4 1 0
+15 manual 4426 115 0 115 115 115 26 3 0 0
+15 manual 6210 115 0 108 108 108 26 3 0 0
+15 I525 65535 4667 108 4088 4088 4088 691 0 0 0
+15 I525 4426 4088 0 4087 4087 4087 619 0 0 0
+15 I525 6210 4088 0 3946 3946 3954 619 0 0 0
+15 local all n failures recovered lost-if-changed 47 13 1 2
+15 local rs n failures recovered lost-if-changed 16 7 0 0
+15 local bench n failures recovered lost-if-changed 2 2 0 0
+15 r/s anchors 361 marked 16 failures 65 marked failures 7 expected 2.5995 matched marks 16 varying marks 15 varying strata 7 upper tail 0.0057026098
+plant anchors 2000 marked 1000 failures 1 marked failures 1 expected 0.5 matched marks 1000 varying marks 1 varying strata 1 upper tail 0.5
+0 manual 65535 125 6 114 114 114 28 4 1 0
+0 manual 4426 114 0 113 113 113 26 3 0 0
+0 manual 6210 114 0 84 86 87 26 3 2 0
+0 I525 65535 4667 108 4057 4057 4057 691 0 0 0
+0 I525 4426 4057 0 3914 3914 3921 611 0 0 0
+0 I525 6210 4057 0 2849 2849 2885 611 0 0 0
+0 local all n failures recovered lost-if-changed 47 16 3 2
+0 local rs n failures recovered lost-if-changed 16 8 0 0
+0 local bench n failures recovered lost-if-changed 2 2 0 0
+0 r/s anchors 361 marked 16 failures 73 marked failures 8 expected 3.0922 matched marks 16 varying marks 16 varying strata 8 upper tail 0.0038622108

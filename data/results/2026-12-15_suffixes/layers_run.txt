@@ -1,0 +1,12 @@
+drawn length readable separating
+1 19 0
+2 276 0
+3 4132 0
+4 61990 1
+5 929930 401
+deal length readable separating
+1 19 0
+2 276 0
+3 4137 0
+4 62133 7
+5 933087 787

@@ -1,0 +1,14 @@
+# Does a local i tendency persist inside a page? (exploratory follow-up to I512–513)
+
+Keep I512 n targets in P loci (one or two i, terminal n, unmarked lowercase groups outside f57v). Use each hand separately. Group by page panel and hand, order by numbered locus, retain groups with at least twelve tokens on at least eight distinct eligible loci. Use only a locus containing at least one target as a time step. No claim of equal physical distance. Fit the I512 spelling baseline using opposite numerical folio parity. For each token take double indicator minus predicted probability. At each locus take the mean residual. The primary panel consists of hands 2 and 3 separately. Report hand 1 for comparison.
+
+## Two preselected statistics
+
+1. Local continuity. Take the mean squared difference between consecutive eligible line means. Subtract this from the mean squared difference across all distinct line pairs on that page. Positive values indicate more similar neighbors. Pool by weighting each page by the number of consecutive pairs.
+2. A single change anywhere. On each page consider every cut with at least three eligible lines on each side. Take the largest squared difference between mean residuals of the two parts, weighted by the product of their line counts divided by their sum. Average this maximum equally across pages. Choosing the cut anew in each null draw is essential. A change statistic need not imply a discontinuity.
+
+Permute whole eligible lines within each page and hand, preserving whether the raw line contains a paragraph start marker. Thus local word composition, missing labels, all line rates and the page total are fixed. Use 9,999 independent draws per panel, NumPy default_rng seed 151590 plus hand. Upper tails with ties and add one. Require upper p <= 0.025 for a statistic in both hands 2 and 3 for a shared effect. Treat any single-hand result as a lead. Report page maxima descriptively with familywise calibration from the largest page maximum over both hands in each draw. Also report unadjusted line means (double proportion) and a second null shuffling lengths among tokens within page, hand, masked stem and paragraph-start status while keeping all covariates in place.
+
+## Sensitivity
+
+For each retained page take a middle cut in eligible lines. Plant an increase of 0.25 or 0.50 in the probability of double i on one side of the cut, with random orientation per page and baseline centered at the observed page rate, clipping probabilities into [0,1]. Simulate independent binary labels with actual tokens per line. Use a fixed baseline as in the main test. For each of 100 panels per level per hand compare to 199 whole-line shuffles preserving paragraph-start status, upper p <= 0.025. Report the detection proportion for each statistic. No equivalence conclusion from weak power. Check scores independently and show the eligible panel and influential pages.

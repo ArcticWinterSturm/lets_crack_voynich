@@ -1,0 +1,15 @@
+Both exact baseline panels match I504 at (15,52), separately for even and odd folios.
+f66r.58.1 Q passing rules 110
+Q repeated sites with no rule 0
+f66r.58.1 R passing rules 16
+R repeated sites with no rule 1 f105r.20.1
+f66r.58.1 special (6, 10, 87, 110, 1, 14, 1, 'aiir', 'aiir', 'aiir')
+f66r.58.1 special (27, 30, 81, 110, 19, 32, 2, 'air', 'air', 'air')
+Independent Q 2110 on repeated visits 33 of 33
+Independent R 0210 on repeated visits 25 of 33
+literal Q shared winners 15
+Winning rotation classes ['0002', '0022', '0202', '0222', '2222']
+literal R shared winners 8
+flex Q shared winners 26
+Winning rotation classes ['0121', '0211', '1112', '1122', '1132', '1212', '1213']
+flex R shared winners 4

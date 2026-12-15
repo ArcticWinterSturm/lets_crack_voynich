@@ -1,0 +1,4 @@
+15 52 all exact agreement at lengths 1 to 6
+15 52 tee exact agreement at lengths 1 to 6
+13 32 all exact agreement at lengths 1 to 6
+13 32 tee exact agreement at lengths 1 to 6

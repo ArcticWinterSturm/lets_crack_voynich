@@ -1,0 +1,17 @@
+f24r.11.1 other obstructions [(6, 8, 'oi'), (7, 9, 'ie'), (24, 27, 'ain')]
+f24r.11.1 ZL [('keem', 4)]
+f24r.11.1 r variant []
+f30r.3.1 other obstructions [(18, 20, 'oi'), (23, 26, 'ain'), (30, 33, 'ain')]
+f30r.3.1 ZL [('keem', 4)]
+retained m witnesses 2 best [(0, 52), (2, 33), (2, 37), (2, 65), (18, 23)]
+retained m witnesses 1 best [(0, 52), (1, 33), (1, 37), (1, 65), (18, 23)]
+retained m witnesses 0 best [(0, 33), (0, 37), (0, 52), (0, 65), (18, 2)]
+(13, 32) local 1 1 1 1 whole 0 0
+(15, 52) local 1 1 1 1 whole 0 0
+(16, 52) local 1 1 1 1 whole 0 0
+(17, 52) local 1 1 1 1 whole 0 0
+(52, 52) local 1 1 1 1 whole 0 0
+(59, 52) local 1 1 1 1 whole 0 0
+(61, 52) local 1 1 1 1 whole 0 0
+f66r.70 shekeefy keef manual internal
+f111r.36 cheefy heef manual internal

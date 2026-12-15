@@ -1,0 +1,35 @@
+4426 qekeeey seven-character sites 1
+qekeeey first impossible prefix qekeeey
+qekeeeyqoparaiin first impossible prefix qekeeey
+qekeeeyqopasaiin first impossible prefix qekeeey
+4426 qokeeey seven-character sites 27
+qokeeey end state 0 2.1=q 3.12=o 1.2=ke 4.6=e 1.0=e 2.9=y
+qokeeeyqoparaiin first impossible prefix qokeeeyqopar
+qokeeeyqopasaiin end state 0 4.2=q 1.0=ok 4.13=e 1.7=e 2.1=e 3.14=y 1.16=q 2.1=o 3.5=p 1.11=a 2.0=saiin
+4426 qoparaiin following group
+qoparaiin end state 0 2.6=qo 3.10=p 1.2=ar 2.0=aiin
+4426 qopasaiin following group
+qopasaiin end state 0 2.0=qo 3.4=p 1.10=a 4.12=s 1.2=aiin
+65535 qekeeey seven-character sites 1
+qekeeey end state 0 1.0=q 1.11=e 2.11=k 3.5=e 3.16=e 4.10=e 2.6=y
+qekeeeyqoparaiin end state 0 1.0=q 1.11=e 2.11=k 3.5=e 3.16=e 4.10=e 2.6=y 4.8=q 4.10=o 1.14=p 1.0=a 2.15=raiin
+qekeeeyqopasaiin end state 0 1.0=q 1.11=e 2.11=k 3.5=e 3.16=e 4.10=e 2.6=y 4.8=q 4.10=o 1.14=p 1.0=a 1.14=s 2.4=aiin
+65535 qokeeey seven-character sites 27
+qokeeey end state 0 1.0=qo 2.0=k 2.11=e 3.5=e 3.16=e 1.12=y
+qokeeeyqoparaiin end state 0 1.0=qo 2.0=k 2.11=e 3.5=e 3.16=e 1.12=y 3.15=qo 1.2=p 2.8=a 4.6=raiin
+qokeeeyqopasaiin end state 0 1.0=qo 2.0=k 2.11=e 3.5=e 3.16=e 1.12=y 3.15=qo 1.2=p 2.8=a 3.2=s 3.9=aiin
+65535 qoparaiin following group
+qoparaiin end state 0 1.0=qo 2.4=p 3.13=ar 4.3=aiin
+65535 qopasaiin following group
+qopasaiin end state 0 1.0=qo 2.4=p 4.10=a 4.16=s 4.10=aiin
+spoke 53 q (state, displacement, ring, slot) [(2, 67, 3, 67), (135, 67, 4, 67)]
+spoke 0 ok (state, displacement, ring, slot) [(106, 15, 3, 14)]
+spoke 64 e (state, displacement, ring, slot) [(129, 64, 4, 11)]
+spoke 7 e (state, displacement, ring, slot) [(15, 11, 4, 11)]
+spoke 18 e (state, displacement, ring, slot) [(37, 11, 4, 11)]
+spoke 48 y (state, displacement, ring, slot) [(97, 30, 4, 30)]
+spoke 16 q (state, displacement, ring, slot) [(64, 36, 3, 16)]
+spoke 18 o (state, displacement, ring, slot) [(5, 2, 4, 38)]
+spoke 39 p (state, displacement, ring, slot) [(94, 21, 3, 23), (47, 21, 4, 21)]
+spoke 11 a (state, displacement, ring, slot) [(127, 40, 4, 40)]
+spoke 17 saiin (state, displacement, ring, slot) [(3, 6, 4, 6)]

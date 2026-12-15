@@ -1,0 +1,3 @@
+threshold 1813
+edge weight 1 min 218 mean 255.940 max 293 passes 0 of 50 tee mean 23.300
+edge weight 64 min 6189 mean 6452.400 max 6691 passes 50 of 50 tee mean 341.300

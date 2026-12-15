@@ -5931,3 +5931,235 @@ sekce = "I"
 fakt = "[At (13,32) with mask 2, none of 157 core matches in the 25 Latin books survives the flanks on f111r.17, even allowing any fixed alphabet order (exploratory, selected after I497)](../data/results/2026-12-14_anchors/README.md)."
 cisla = "`branch_order_run.txt`, `order_check_run.txt`. Of 52 maximal forced chains in 50 stretches, the nine moves on f70v1.12 lose uniqueness with the IT2a and RF1b variant. The seven on f111r.17 extend to two ten-move paths. In 3,654,574 eleven-letter windows the two equality patterns give 147 and 10 positions, against 111.80 and 2.72 expected after shuffling within books. One shuffle gives 119 and 3. Through cuts 30–51 the books retain 41 and 1, through 27–54 both have zero."
 kontrola = "`branches.tsv`, `trim_run.txt`. Both fixed orders have zero core hits. Grant a different bijection to each candidate and require it to stay consistent within the path. Explicit flank patterns and incremental assignment agree on all 279 project and shuffled candidates at seven extensions. All 20 planted full-line inputs with random bijections survive. A 34-character interval preserves the same viable edges at cuts 27–54. The exclusion concerns these inputs and this reader only."
+
+[[fakt]]
+kod = "I500"
+stav = "⚠"
+sekce = "I"
+fakt = "[The I497 reader forces a single state 9.76 or 16.89 times as often on admitted manuscript text as on two length-matched simulated writers (exploratory)](../data/results/2026-12-14_forcing/README.md)."
+cisla = "`report_forcing_run.txt`. The manuscript has 185 singletons in 57,024 positions, 3.244 per thousand. In 40 panels of 2,951 walks per policy, uniform choices give 0.332 per thousand (0.105–0.754) and frequency weights 0.192 (0–0.368). Of 531 forced differences +11, 526 force the exact step. More than six positions away from any forced +11, 115 singletons remain, ratios 7.60 and 12.89."
+kontrola = "`compare.cpp`. Follow-up to one event in 8,514 planted positions in I497. Match exact raw lengths, clipping and admission. Sample contiguous input from 25 project Latin books and choose among legal moves uniformly or by geometric mean of smoothed character frequencies. Six-character flanks force a state in 99 of 57,024 locally writable windows in admitted stretches and 128 of 61,290 in rejected stretches. The comparison depends on the simulated policy."
+
+[[fakt]]
+kod = "I501"
+stav = "⚠"
+sekce = "I"
+fakt = "[Shuffling groups keeps the high singleton count. The original order gives no excess over 184,898 writable proposals out of 185,913 (exploratory)](../data/results/2026-12-14_forcing/README.md)."
+cisla = "`report_forcing_run.txt`. For all groups, 264 pools vary in singleton count, observed 185 against 209.95 expected, upper p = 0.840. Fixing the end groups leaves 185,194 writable proposals and 184 varying pools, 185 against 194.31, p = 0.668. Expected forced +11 counts are 531.99 and 533.35 against 531 observed."
+kontrola = "`shuffle.cpp`, `report_forcing.py`. Preserve group contents in each of 2,951 stretches. Draw 63 orders independently per stretch, retain writable draws with multiplicity and add the observed order. Convolve the conditional count distributions assuming independent stretches. Both upper-tail tests at 0.05 have over 99.99% conditional power under a large tilt doubling the weight per extra singleton. This does not resolve small effects."
+
+[[fakt]]
+kod = "I502"
+stav = "⚠"
+sekce = "I"
+fakt = "[After shuffling, the same state persists at a mean 23.96% of changed writable orders at 182 sites, compared with 88.08% for +11 at 521 sites (exploratory, post hoc after I500–I501)](../data/results/2026-12-14_forcing/README.md)."
+cisla = "`sites_run.txt`. A group alone accounts for 21 of 185 states and 429 of 531 forced differences +11. Including one neighboring group per side gives 124 and 498. Across changed writable site and draw pairs the same constraint survives in 2,313/10,208 and 27,339/30,987. Two runs have chains of at least seven and one at least nine, against conditional expectations of 2.92 and 1.55."
+kontrola = "`transport.cpp` tracks the following character by group occurrence and offset, averaging rates per testable site. `block_run.txt`, `isolated_run.txt`. With four f111r.17 groups intact all 40,320 outer orders retain exactly both I499 patterns. All 24 internal orders are writable and only the original forces the pair anywhere. The 18 characters keeycheykalchekeed suffice for the patterns. I499's candidate exclusions also need flanks."
+
+[[fakt]]
+kod = "I503"
+stav = "⚠"
+sekce = "I"
+fakt = "[Of 4,624 offsets, 738 write f111r.17 and only (13,32) forces exactly the two patterns discovered there (exploratory, post hoc after I502)](../data/results/2026-12-14_offsets/README.md)."
+cisla = "`check_offsets_run.txt`. The 18-character observation admits 2,076 settings, with both cuts mandatory in 122. The full 65 admits 738, with both mandatory in 175. Twelve and fourteen settings respectively force exactly two patterns of any kind. Swapping chey and kal gives 28 and 31 such settings. Of the 738 settings for the original line, 655 also admit the swap."
+kontrola = "`offsets.cpp`, `check_offsets.py`. Vary both offsets with the I489 transfer fixed, free input and the same two interior cuts. The absolute-pointer check agrees for 124 of 124 classifications. The original patterns were selected at (13,32). Their uniqueness as a pair identifies no key. The I499 exclusions concern that setting only."
+
+[[fakt]]
+kod = "I504"
+stav = "✖"
+sekce = "I"
+fakt = "[Six offset pairs cover the same 746 of 2,460 long stretches. No pair writes a majority with the I489 reader (exploratory)](../data/results/2026-12-14_intersection/README.md)."
+cisla = "`panel_run.txt`, `intersection_run.txt`. The 186 pages represent 96 numerical folios. Of 4,624 pairs the best cover 30.325%. All six have second offset 52. The previous (13,32) ranks 177 with 721. Allowing one observed character to be dropped per stretch raises its coverage to 1,166 and the maximum to 1,244. The shuffled maximum then reaches 1,246."
+kontrola = "`panel.py`, `grid.cpp`, `check_grid.py`. Include all unmarked stretches of at least 30 characters outside f57v without selecting on admission. Try all input differences with the same mask 2 transfer and clipped ends. The Python check agrees on 314 sampled exact decisions and tries 7,496 individual omissions. The full masks match I500 at (13,32) and I503 on f111r.17."
+
+[[fakt]]
+kod = "I505"
+stav = "⚠"
+sekce = "I"
+fakt = "[Offset coverage transfers across folios, but the paired advantage over shuffled groups does not pass either held-out test (exploratory)](../data/results/2026-12-14_intersection/README.md)."
+cisla = "`controls_run.txt`, `intersection_run.txt`. Even and odd coverage correlates at 0.986751 across settings, paired excess at 0.163727. The best training excesses give +12 and +11 on the other half, one-sided p = 0.1322 and 0.1453. Original and shuffled maxima both reach 746. On 2,460 planted stretches (13,32) alone passes all, followed by 2,456."
+kontrola = "`report_grid.py`, `panel.py`. Keep both sides of each numerical folio together. Shuffle group occurrences once per stretch and test the same offsets. Flip the paired totals by folio in the test half 9,999 times. The control writer uses contiguous folded Latin differences and uniform legal moves. No pair passes the frozen criteria. Small effects remain possible."
+
+[[fakt]]
+kod = "I506"
+stav = "⚠"
+sekce = "I"
+fakt = "[All 1,714 failures persist even with arbitrary concatenation of the reader's emissions. The most frequent blocker is `ain` (exploratory, post hoc after I504–I505)](../data/results/2026-12-14_intersection/README.md)."
+cisla = "`bounds_run.txt`, `audit_run.txt`. Of 4,431 overlapping minimal blockers, 4,422 fall within groups. All 52 emissions containing i use it inside aiin. The form ain occurs within groups in 802 stretches. The 1,139 bench forms account for 2,278 overlapping blockers. In 1,069 rejected stretches all blockers lie inside bench forms or are ain or iii. Adding ir gives 1,381."
+kontrola = "`bounds.py`, `audit.py`. Check nesting for each stretch from (15,52) through any fixed pair, then offsets free per move and finally all 1,116 emissions without pointer continuity. The same 1,714 original stretches fail throughout. Direct substring counts verify all 42 panel forms in the unmarked transcription. These limits apply to the chosen move table."
+
+[[fakt]]
+kod = "I507"
+stav = "✖"
+sekce = "I"
+fakt = "[Under an added reading of one outer item, the drawn position of daiir ranks 50th and 56th of 68 for the literal tail aiir (exploratory, post hoc after I506)](../data/results/2026-12-14_outer/README.md)."
+cisla = "`outer_run.txt`, `verify_outer_run.txt`. Of 161 stretches blocked only by ir, the tail restores 21 at (13,32) and 21 at (15,52). With variable i the counts rise to 137 and 146 versus 139 and 148 shuffled. Only aiir occurs in 26 stretches, only air in 122 and both in 13. No rule at the drawn position restores any of the remaining 1,553 failures."
+kontrola = "`read_tail.py`, `verify_outer.py`. Keep the old head d and move just the optional tail or whole item through all positions. Rank the original, shuffled and paired difference separately. Recheck all original stretches at spoke 29 using the earlier path solver. No old paths are lost. The length variants do not predict when to use a single i."
+
+[[fakt]]
+kod = "I508"
+stav = "✖"
+sekce = "I"
+fakt = "[Move probabilities do not improve held-out prediction of ain versus aiin beyond hand and masked spelling under the tested reader (exploratory)](../data/results/2026-12-15_icount/README.md)."
+cisla = "`moves_run.txt`, `predict_run.txt`, `icontrols_run.txt`. Of 4,849 eligible sites, 3,804 admit a local path at (13,32). Eleven force one source. Adding move masses costs 0.013873 and 0.011968 bits per site. The ring-dependent plant gains 0.087525 and 0.090637, both p = 0.0001. With stronger regularization and extra context, the move gains are −0.001341 and −0.001519."
+kontrola = "`moves.py`, `score_icount.py`, `check_moves.py`, `icontrols.py`. Mask all n-family i counts first. Sum paths with uniform input differences and legal edge choices. Train and test across numerical folio parity. Check scalar path sums, a matched deal, shuffled groups and an outside-group probe. The positive control tests one strong rule."
+
+[[fakt]]
+kod = "I509"
+stav = "✖"
+sekce = "I"
+fakt = "[Four silent gap shifts do not improve held-out prediction of bench identity or position beyond spelling and metadata (exploratory)](../data/results/2026-12-15_benchturn/README.md)."
+cisla = "`benchturn_run.txt`, `check_bench_run.txt`, `feasibility_run.txt`. On 1,429 benches identity loses 0.001775 and 0.001106 bits per site. On 13,727 gallows position loses 0.000481 and 0.000387. Both synthetic controls pass in both directions at p = 0.0001. One bench forces a unique local quarter turn, zero in chckhy on f111r.48."
+kontrola = "`benchturn.py`, `check_bench.py`, `feasibility.py`. Hide the target and connect two flanks of up to eight characters with gap shifts of 0, 17, 34 or 51 places. Compare on opposite folio parity. Synthetic labels use command weights and have different frequencies. A post hoc isolated-site screen leaves three bijections at (13,32) and all 24 at (15,52)."
+
+[[fakt]]
+kod = "I510"
+stav = "⚠"
+sekce = "I"
+fakt = "[At (13,32) joint bench constraints leave zero gap shift for ckh and a half-turn for cth on the feasible stretches. Key identification is undecided (exploratory, post hoc after I509)](../data/results/2026-12-15_benchchain/README.md)."
+cisla = "`chains_run.txt`, `audit_chains_run.txt`, `restrictions_run.txt`. Among 285 stretches with 634 commands, 229 permit a path and 222 permit every sequence. Of 24 mappings, 0213 and 0231 fit all 229. Within-hand and within-stretch shuffles match the best coverage with upper p = 0.635 and 0.397. At most two mappings survive in 791 and 911 of 999 draws respectively. All 24 fit at least 226 of the 229 feasible stretches. Unique planted recovery is 27 of 200."
+kontrola = "`chains.py`, `audit_chains.py`, `restrictions.py`, `readings.py`. Verify all 9,360 sequences. Compare seven offset pairs and a matched deal. Three stretches suffice even without requiring different shifts. The f49v.6 restriction disappears under the owner's reading. The witness on f111v.8 still works. Only seven stretches restrict the commands at the primary offsets."
+
+[[fakt]]
+kod = "I511"
+stav = "⚠"
+sekce = "I"
+fakt = "[Only six of 1,169 single-bench stretches distinguish commands. All 24 mappings score 940 to 943 and both I510 candidates tie at rank four (exploratory, post hoc after I510)](../data/results/2026-12-15_singlebench/README.md)."
+cisla = "`single_run.txt`, `locus_check_run.txt`. Of 1,169 stretches, 226 admit no command and 937 admit all four. The two candidates tie at rank four. Within-hand permutation p = 0.3260. Each planted mapping is recovered alone in 5 of 200 panels. On 150 p and f benches both admit exactly the same 115. Excluding non-P loci leaves 1,120 single-bench and 280 multiple-bench stretches with the same two pooled winners."
+kontrola = "`single.py`, `locus_check.py`. Check all 4,676 decisions at (13,32) with an independent reader. The 55 aligned project readings improve both candidates by two points. Five pooled mappings score within one of the maximum. All 13 informative stretches across both panels are tagged P, which does not guarantee accurate transcription."
+
+[[fakt]]
+kod = "I512"
+stav = "⚠"
+sekce = "I"
+fakt = "[Other lines' n endings improve predictions of air versus aiir slightly but miss the folio criterion in both directions (exploratory)](../data/results/2026-12-15_crossending/README.md)."
+cisla = "`crossending_run.txt`, `check_endings_run.txt`. On 414 targets across 68 folios the gains are 0.006469 and 0.004393 bits per site, upper p = 0.0869 and 0.1187. Predicting n from n on different lines and stems gives descriptive gains of 0.074258 and 0.057865 on 4,592 sites."
+kontrola = "`crossending.py`, `check_endings.py`, `page_control.py`. Fit hand and spelling outside the test folios. A residual shuffle within hand and parity gives p = 0.001 in each direction but moving complete pages gives mixed results. A single versus double e predictor loses in both. At slope 1 only 23 and 16 of 200 plants yield a positive slope and p at most 0.05. At slope 4 the counts are 146 and 117."
+
+[[fakt]]
+kod = "I513"
+stav = "⚠"
+sekce = "I"
+fakt = "[Comparing the same side, reverse and facing page cannot locate a reset of i length in hands 2 and 3. Same-side gains are descriptive (exploratory, post hoc after I512)](../data/results/2026-12-15_leaf/README.md)."
+cisla = "`leaf_run.txt`, `leaf_check_run.txt`. On 508 and 1,310 late n endings the same side gains 0.132144 and 0.044333 bits per target. Swapping sources within leaf gives p = 0.1711 and 0.4531 for own versus reverse. Reverse minus facing is −0.180190 and −0.017132. A post hoc first-half resampling gives −0.214160 and +0.074385 on different target sets."
+kontrola = "`leaf.py`, `leaf_check.py`. Equal source sizes at 8 and 9 openings, different double leaves and both leaves held out. Shuffling complete profiles within quire under a quire-excluded fit gives p = 0.7733 and 0.4934. Independent side plants are recognized in 157 and 165 of 200 trials, shared leaf plants in 193 and 191."
+
+[[fakt]]
+kod = "I514"
+stav = "⚠"
+sekce = "I"
+fakt = "[Line order within pages carries information about terminal i length in hands 2 and 3. The maximum over cuts exceeds shuffles, smooth variation also passes, and the neighbor contrast falls short (exploratory, post hoc after I512–513)](../data/results/2026-12-15_localcount/README.md)."
+cisla = "`localcount_run.txt`, `line_cuts.tsv`. On 37 and 27 pages with 1,341 and 1,998 n endings, mean maximum scores are 0.543955 and 0.648145 versus 0.372865 and 0.436375, p = 0.0003 and 0.0004. Neighbor p = 0.1752 and 0.0973. No page passes the joint maximum test."
+kontrola = "`localcount.py` reselects cuts in 9,999 shuffles within page, hand and paragraph-start status. Fixed-stem token shuffle p = 0.0106 and 0.0001. Post hoc `diagnostics.py` drops the strongest three pages per draw, p = 0.0006 and 0.0002. Continuous AR plants also pass in 78 and 95 of 100 panels."
+
+[[fakt]]
+kod = "I515"
+stav = "⚠"
+sekce = "I"
+fakt = "[A division selected on alternating lines fails to predict i length on the other lines better than one page rate (exploratory, post hoc after I514)](../data/results/2026-12-15_split/README.md)."
+cisla = "`split_run.txt`, `folds.tsv`. Hands 2 and 3 supply 1,096 and 1,945 sites on 24 and 25 pages. The cut loses 0.072044 and 0.039519 bits per site, upper p = 0.5974 and 0.1625. A linear trend loses 0.004181 and 0.004649."
+kontrola = "`line_prediction.py` refits on every shuffle. `verify_prediction.py` checks all 108 folds including hand 1. Random steps at selected sizes 0.289855 and 0.234540 pass the tail in 93 of 100 panels each, but only 47 and 19 also give positive gains. Constant panels never pass both. No exclusion of real changes."
+
+[[fakt]]
+kod = "I516"
+stav = "⚠"
+sekce = "I"
+fakt = "[A local excess of ch over its page share among ch and sh on nearby disjoint lines fails to improve terminal i length predictions in M and T (exploratory, post hoc after I409 and I512–I515)](../data/results/2026-12-15_localbench/README.md)."
+cisla = "`localbench_run.txt`, `alignment.tsv`. On 794 and 1,495 targets in M hand 2 and T hand 3, gains over the other-line rate are −0.0009192 and −0.0006652 bits per token. Rotation p = 0.4011 and 0.4544."
+kontrola = "`localbench.py` rotates source lines in pairs, preserving runs. Positive gain and p at most 0.05 occur in 83 and 82 of 200 plants at unit slope, 167 and 184 at slope 2 and all at slope 4. Post hoc `check_bench.py` verifies every rotation and compares e runs and other pages in the same quire."
+
+[[fakt]]
+kod = "I517"
+stav = "⚠"
+sekce = "I"
+fakt = "[A smooth local rate from other lines and stems improves terminal i length forecasts slightly but fails the shared two-hand rule (exploratory, post hoc after I514–I515)](../data/results/2026-12-15_nearby/README.md)."
+cisla = "`nearby_run.txt`, `nearby.tsv`. Hands 2 and 3 gain 0.003045 and 0.005603 bits per site over the same-source page rate on 1,341 and 1,998 n endings. Line shuffle p = 0.0055 and 0.0005. Within-stem p = 0.1805 and 0.0005."
+kontrola = "`nearby.py`, `fast.cpp`, `verify_nearby.py`. Each hand has 1 of 100 full passes for constant plants, 100 for both midpoint steps and 91 and 100 for AR plants. Reversal and independent direct calculations agree. At least six overlapping questions used this family of targets."
+
+[[fakt]]
+kod = "I518"
+stav = "⚠"
+sekce = "I"
+fakt = "[Bench expansions admit many complete paths but coverage cannot reliably identify the reading. Two local input constraints follow from the table (exploratory, post hoc after I506 and I510)](../data/results/2026-12-15_ligature/README.md)."
+cisla = "`report_run.txt`, `verify_masks_run.txt`, `grid_report_run.txt`. At (13,32), X, Xe, eX and eXe admit 405, 400, 375 and 350 of 417. At (61,52) all admit 417 even shuffled. Over two initial settings only 2 of 565 benches force a residue across readings. Both widen to all 17 over the full grid."
+kontrola = "`verify_masks.py` checks 17,408 masks. Only one of four known rules wins uniquely in `calibrate.py`. Post hoc `all_offsets.cpp` and `verify_laws.py` give d = b + 3 modulo 17 for the expanded p on f87r.2 in all 1,472 writable pairs and d = 12 for the bare f of cheef on f31v.6 in all 637. These are implications of the reader."
+
+[[fakt]]
+kod = "I519"
+stav = "⚠"
+sekce = "I"
+fakt = "[Under arbitrary offsets, 2,627 four-character windows force one input difference in the reader. Adjacent forced starts in the manuscript do not exceed group shuffles (exploratory, post hoc after I518)](../data/results/2026-12-15_laws/README.md)."
+cisla = "`laws_run.txt`, `application_run.txt`. Over 31,804 positions in 746 stretches, 299 force +11, eight +12 and none +4. All 15 adjacent pairs are (+11,+11). Mean in 999 shuffles 15.854855, upper p = 0.824."
+kontrola = "`laws.py` checks all 80,673 readable windows at 136 states. The matched deal shares 316 laws. `plant.py` recovers 3,622 of 3,622 known differences. With +11 forced half the time, 47 of 50 panels beat the uniform 95th percentile."
+
+[[fakt]]
+kod = "I520"
+stav = "⚠"
+sekce = "I"
+fakt = "[Only two keem sites, one disputed, distinguish second offset 52 from 33, 37 and 65 among 875 local constraints. The three-folio criterion fails (exploratory, post hoc after I519)](../data/results/2026-12-15_headfilter/README.md)."
+cisla = "`geometry_run.txt`, `witnesses_run.txt`. Slots 11 and 12 leave 33, 37, 52 and 65. In 138,490 P windows there are 855 forced elevens, 18 twelves and two fours. The other three offsets miss just the two fours, on f24r.11 and f30r.3."
+kontrola = "`transcription_run.txt`, `reference_run.txt`. IT2a reads okeer on f24r.11. Only f30r.3 keeps keem across all three readings. Three folios were required. No page tests all three slots. With two misses all four candidates return. Uniform inputs at (15,52) produce far fewer elevens."
+
+[[fakt]]
+kod = "I521"
+stav = "⚠"
+sekce = "I"
+fakt = "[Without m the four leading second offsets tie on every measured four-character window under the free first offset reader (exploratory, post hoc after I519–I520)](../data/results/2026-12-15_nomb/README.md)."
+cisla = "`compare_run.txt`, `counts.tsv`. Of 137,055 P windows, 1,424 distinguish some offsets. 33, 37, 52 and 65 each miss the same 12,522. Hands 1, 2 and 3 tie separately. Margin and rank tails equal 1."
+kontrola = "`compare.py`, `audit.py`, `all_four.py`. No unique recovery in 100 planted panels. Post hoc enumeration finds only xpec among 390,625 possible m-free strings of length four distinguishes the shortlist. It is absent from the sample."
+
+[[fakt]]
+kod = "I522"
+stav = "⚠"
+sekce = "I"
+fakt = "[No m-free substring in the P panel separates 33, 37, 52 and 65 when the first offset can vary by move (exploratory, post hoc after I519–I521)](../data/results/2026-12-15_suffixes/README.md)."
+cisla = "`layers_run.txt`, `endpoints_run.txt`. At length five the table has 401 distinguishing strings. At every length in the manuscript panel, zero of 152,921 endpoints across 5,071 stretches on 99 folios differ. Adding m back after scoring gives 12 differences, all carried by the two keem sites."
+kontrola = "`suffix.cpp`, `check_suffix.py`. Direct checks at 2,551 prefixes per table. Mean 1.102 differing endpoints after shuffling. All four settings tie on all 40 planted panels. The relaxed reader cannot identify the second offset from this evidence."
+
+[[fakt]]
+kod = "I523"
+stav = "⚠"
+sekce = "I"
+fakt = "[The arbitrary-input bound leaves uniform edge choice undecided. The manuscript falls short of the conservative threshold (exploratory, post hoc after I519/I520)](../data/results/2026-12-15_inputbound/README.md)."
+cisla = "`compare_bound_run.txt`, `bounds.tsv`. At (15,52), 855 forced +11 hits among 138,490 windows against a threshold of 1,813 with one move of notice. No tested offset passes. The 573 tee hits fall short of 833."
+kontrola = "`envelope.cpp` uses upward rounding. `validate.py` checks the first six lengths. Ten panels from each of 25 Latin books give at most 37 hits. On +11-biased input, 0 of 50 uniform and 50 of 50 strongly e-weighted panels cross the threshold. Neither simulation identifies the manuscript policy."
+
+[[fakt]]
+kod = "I524"
+stav = "⚠"
+sekce = "I"
+fakt = "[Under uniform compatible moves at (15,52), no continuous interval of the 25 Latin sources clears the nominal input test for 573 tee hits under any fixed alphabet order (exploratory, post hoc after I519/I520/I523)](../data/results/2026-12-15_latinbudget/README.md)."
+cisla = "`limits_run.txt`, `capacities.tsv`. Let D count input differences of +11 among L moves. For H ≥ 573 and 5D − L ≤ 26,108 the conditional moment bound gives probability at most .01. The largest certified interval ceiling on 5D − L is −208. Exact whole-book maximum shares range from 15.42310% to 18.07231%."
+kontrola = "`budget.cpp`, `key_budget.py`, `independent.py`. Independent prefix ranges give a looser ceiling of 23,911. All 41 known paths retain their exposure. Even the all-eleven run gives only 55 hits in 72,778 differences. No calibration approaches 573. The input must be fixed before random draws, with no gaps or restarts. This is a post hoc test of one writer, not a language identification."
+
+[[fakt]]
+kod = "I525"
+stav = "⚠"
+sekce = "I"
+fakt = "[The best four-quadrant cycle misses 61 of 4,088 readable q windows at (15,52) and 52 of 3,977 on shuffled groups (exploratory, post hoc after I524)](../data/results/2026-12-15_quadrants/README.md)."
+cisla = "`scores.tsv`. Of 4,667 sites the unrestricted reader admits 4,088. Order 1234 loses 142, reverse 705, best of six 61. The best of 256 single-successor maps loses 24. A post hoc connected five-arrow graph loses only qekeeey at f104r.27."
+kontrola = "`spoke_walk_run.txt`, `report_run.txt`. Direct check of 26 types under eight graphs. Only 1234 retains its entire 1,000-site plant among cycles. Best cycles lose 52 on shuffled groups, 696 on the matched deal and two on free synthetic output. Free starts at every site. No complete bench window survives baseline. Separate post hoc check at f104r.27 in reading_run.txt. Of four readings only qokeeey qopasaiin works continuously on graph 24/3/1/1. All four work unrestricted."
+
+[[fakt]]
+kod = "I526"
+stav = "⚠"
+sekce = "I"
+fakt = "[At 16 recorded r/s marks the reader accepts both choices nine times and neither seven times. It detects only one of 1,000 planted swaps (exploratory, post hoc after I525)](../data/results/2026-12-15_uncertainty/README.md)."
+cisla = "`inventory.tsv`, `compare_run.txt`. Four read pages, 47 groups with defined alternatives. Four of 125 q windows touch a mark. At (15,52) coverage stays 115/125. Free r/s on the original I525 sites leaves 4,088/4,667 and restores eight 1234 cycle misses, versus 36 on the single deal."
+kontrola = "`audit_run.txt`. The current reader emits neither ir nor is. All seven marked failures contain one of those pairs. Matching also on a followed by one or more i then r or s gives 7.19 expected failures instead of 2.60 (post hoc). Synthetic calibration fails. No readings selected."
+
+[[fakt]]
+kod = "I527"
+stav = "⚠"
+sekce = "I"
+fakt = "[37 of 199 fresh matched layouts beat the drawn wheel on loss under a refitted quadrant cycle (exploratory, post hoc after I525 and I526)](../data/results/2026-12-15_cycledeals/README.md)."
+cisla = "`scores.tsv`. At (15,52) the best cycle loses 61/4,088. The old deal lost 696/4,057. Fresh median loss 3.93%, primary rank 38/200 including the drawn layout. Fixed 1234 is secondary with four better and one tie."
+kontrola = "`count_run.txt`, `verify_run.txt`. On common sites 140 wins, 37 losses, 22 empty comparisons. No baseline reads the 108 bench sites. Both free and planted synthetic panels give the drawn wheel first place, so this cannot establish use of a cycle."
+
+[[fakt]]
+kod = "I528"
+stav = "⚠"
+sekce = "I"
+fakt = "[A fixed quadrant rule at daiir reaches the free-choice ceiling on original and shuffled stretches (exploratory, post hoc after I507, I525 and I526)](../data/results/2026-12-15_outerchoice/README.md)."
+cisla = "`rules.tsv`. Literal aiir adds 21 to 746/2,460. With variable i the best quadrant choice reaches 892 (26 ties), the best ring-pair rule 877. Of 33 stretches needing repeated visits f105r.20.1 alone admits no ring-pair rule. Alternating air and aiir works there."
+kontrola = "`report_run.txt`, `validate_run.txt`. All 26 quadrant winners also reach 891 on shuffled groups. All 160 planted paths survive their own rules. Original and shuffled baselines and 161 prior tail cases checked. The comparison does not identify a unique rule or the position of daiir."

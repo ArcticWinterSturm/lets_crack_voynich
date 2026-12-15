@@ -1,0 +1,22 @@
+all f70v1.12.1 longest 9 changed 61 ge7 ge9 8 7
+all f111r.17.1 longest 7 changed 63 ge7 ge9 1 0
+all state original 185 group initial 53 group alone, radius 1, 2 21 124 169
+testable 182 site-draw pairs 10208 same 2313 mean rate 0.239575 never 32 always 18
+outside group-alone protection 164 same of site-draw pairs 1391 9286 mean rate 0.156114
+any singleton 2494 mean rate 0.258304
+all delta11 original 531 group initial 2 group alone, radius 1, 2 429 498 524
+testable 521 site-draw pairs 30987 same 27339 mean rate 0.880819 never 5 always 419
+outside group-alone protection 102 same of site-draw pairs 2403 6051 mean rate 0.391244
+all chain threshold 7 observed 2 conditional expected 2.91683 upper 0.8063622
+all chain threshold 9 observed 1 conditional expected 1.545927 upper 0.8042599
+middle f70v1.12.1 longest 9 changed 59 ge7 ge9 9 8
+middle f111r.17.1 longest 7 changed 63 ge7 ge9 0 0
+middle state original 185 group initial 53 group alone, radius 1, 2 21 124 169
+testable 162 site-draw pairs 8487 same 2313 mean rate 0.293249 never 31 always 31
+outside group-alone protection 146 same of site-draw pairs 1490 7664 mean rate 0.215797
+any singleton 2430 mean rate 0.311136
+middle delta11 original 531 group initial 2 group alone, radius 1, 2 429 498 524
+testable 454 site-draw pairs 26827 same 23976 mean rate 0.892345 never 3 always 389
+outside group-alone protection 93 same of site-draw pairs 2512 5363 mean rate 0.474457
+middle chain threshold 7 observed 2 conditional expected 1.936435 upper 0.5879543
+middle chain threshold 9 observed 1 conditional expected 0.879275 upper 0.598395

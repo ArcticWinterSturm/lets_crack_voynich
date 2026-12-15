@@ -1,0 +1,10 @@
+short flank 257 neighbor bench 270 isolated 1276
+f8v.14.2 separate 1 tk sequences 13 / 16 keys 20 reject 1203 1230 3201 3210
+f21r.9.1 separate 1 ttt sequences 48 / 64 keys 18 reject 0123 0132 2103 2130 3102 3120
+f49v.6.1 separate 1 tt sequences 8 / 16 keys 12 reject 0312 0321 1023 1032 1302 1320 2013 2031 2301 2310 3012 3021
+f57r.6.1 separate 0 kt sequences 12 / 16 keys 18 reject 3012 3021 3102 3120 3201 3210
+f76r.13.1 separate 0 tkk sequences 56 / 64 keys 22 reject 3102 3120
+f84r.34.1 separate 1 kk sequences 12 / 16 keys 18 reject 1023 1032 1203 1230 1302 1320
+f111v.8.1 separate 0 tk sequences 8 / 16 keys 12 reject 0312 0321 1023 1032 1302 1320 2013 2031 2301 2310 3012 3021
+verified 9360 sequences runs with empty segment 18
+intersection 0213 0231

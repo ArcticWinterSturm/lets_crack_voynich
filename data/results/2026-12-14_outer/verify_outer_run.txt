@@ -1,0 +1,14 @@
+ir-only, other failures, possible at some pair [161, 1553, 746]
+class ('aiir',) 26 tail literal/variable counts, dictionary then both pairs [(26, 26), (21, 21), (21, 21)] example f18v.5.1
+class ('aiir', 'air') 13 tail literal/variable counts, dictionary then both pairs [(0, 13), (0, 10), (0, 10)] example f34v.5.1
+class ('air',) 122 tail literal/variable counts, dictionary then both pairs [(0, 122), (0, 106), (0, 115)] example f7v.6.1
+pair 13 32 old successes 721
+tail_literal passed [21, 0, 721] lost 0 ranks [50, 47, 36] ties [5, 18, 18]
+tail_variable passed [137, 0, 721] lost 0 ranks [51, 51, 45] ties [1, 5, 8]
+whole_literal passed [5, 0, 721] lost 0 ranks [45, 1, 45] ties [24, 67, 24]
+whole_variable passed [32, 0, 721] lost 0 ranks [55, 52, 52] ties [7, 10, 16]
+pair 15 52 old successes 746
+tail_literal passed [21, 0, 746] lost 0 ranks [56, 57, 61] ties [13, 7, 5]
+tail_variable passed [146, 0, 746] lost 0 ranks [59, 62, 39] ties [1, 4, 5]
+whole_literal passed [5, 0, 746] lost 0 ranks [55, 1, 55] ties [14, 68, 14]
+whole_variable passed [35, 0, 746] lost 0 ranks [56, 61, 4] ties [13, 5, 9]

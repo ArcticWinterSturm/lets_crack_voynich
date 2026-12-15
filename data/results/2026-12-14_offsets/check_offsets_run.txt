@@ -1,0 +1,17 @@
+scan 13 32 ABCBDEFBABC,ABCBDEFBEGH ABCBDEFBABC,ABCBDEFBEGH
+scan 18 of 4624 blocked crossed pair subset other 2548 1954 1 0 121
+writable 2076 one two three-or-more 13 12 97
+exact pair offsets [(13, 32)]
+scan 65 of 4624 blocked crossed pair subset other 3886 563 1 0 174
+writable 738 one two three-or-more 18 14 143
+exact pair offsets [(13, 32)]
+swap 13 32 crossed crossed
+swap 18 of 4624 blocked crossed pair subset other 2837 1651 0 0 136
+writable 1787 one two three-or-more 32 28 76
+exact pair offsets []
+swap 65 of 4624 blocked crossed pair subset other 3908 550 0 0 166
+writable 716 one two three-or-more 25 31 110
+exact pair offsets []
+18 writable both, original only, swap only 1512 564 275
+65 writable both, original only, swap only 655 83 61
+absolute-pointer audit 31 settings 124 classifications agree

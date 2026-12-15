@@ -1,0 +1,21 @@
+# Which side carries the i count? (exploratory follow-up to I512)
+
+The I512 descriptive within-n test improved strongly for hands 2 and 3. P29 and I220 already describe page variation. I408–410 warn about quire position. Ask whether two equidistant neighbors are equally useful. Compare the reverse of the same leaf to the facing side of a different sheet. This uses the order encoded in ZL. The present order need not be the original one.
+
+## Frozen panel
+
+Use the I512 n sites only (P loci, one or two i before terminal n). Main strata are hand 2 in quire M and hand 3 in T. Report hand 1 separately as a low-density check. No pooled decision. Require a simple numbered leaf with recto and verso, no foldout suffix, matching hand and quire. Read the one-letter page order from $P. Require four consecutive entries r,v,r,v on two different leaves and different double leaves ($B). A target can be either inside page of the resulting opening. Its own reverse is one position away. The facing page is also one position away. The fourth side is two positions away. Exclude the center of the quire if it would pair conjugate leaves. Report unmatched pages.
+
+On each of the four pages take the first eight eligible tokens (two for hand 1). The target consists of all tokens after the last source locus on the inside page, with no reuse of any source line. Require at least one target for every page before using it as a source or target. Keep the four sources identical in sample size and the scored targets identical within comparisons.
+
+## Scores
+
+Use the I512 hand and spelling baseline fitted leaving out both complete numerical leaves for each opening. Freeze the slope at +4, close to the earlier within-n coefficients, for all predictors. Add 4 times the sum of (double indicator minus baseline probability) on the source page divided by the source count plus four to the target log odds. Score in bits per held-out token. Report opening-level differences as well as token-weighted gains. Compare same side against reverse, then reverse against facing. Report facing against the fourth side as a check for gradual drift.
+
+For same minus reverse, under exchangeability of side-specific source profiles within leaf, swap the early source between the two sides independently by numerical leaf. Include ties and add one with 9,999 draws (seed 151550 plus hand). For reverse minus facing, permute complete side profiles within hand and quire, keeping each page's early information with its late outcomes, and score the same directed pairs of positions. For this test use the baseline residuals and target predictions of a single common fit leaving out the whole stratum's quire, so permuting its pages never moves a page into its training set. Report the observed statistic under that fit as well. Use seed 151560 plus hand and 9,999 draws. This permutation assumes page exchangeability within quire and by itself cannot separate a trend from a reset.
+
+Call evidence for extra same-side information only with positive same-minus-reverse and upper p <= 0.025 in both main strata. Call evidence of leaf-specific information only with positive reverse-minus-facing in both fits, upper p <= 0.025 in both main strata and reverse also beating the fourth source. A decline to the fourth side alone is compatible with drift. A persistent reverse advantage over an equally distant facing page warrants a leaf interpretation conditional on ordering, section and hand. No discontinuity is inferred from a nonsignificant contrast alone.
+
+## Power and limits
+
+For each main stratum estimate the raw between-page rate variance after subtracting the mean binomial sampling variance. Simulate 200 panels each with a common probability per leaf or independent probabilities per side using a beta law matching the empirical mean and excess variance, with the actual numbers of source and target trials. Use the same slope and shrinkage and the known common mean as baseline. Classify side versus leaf by whether same-minus-reverse exceeds reverse-minus-facing. Report correct classifications under each model, seed 151570 plus hand. Below 180/200 in either model treat separation as weak. These are optimistic controls without local spelling effects. Inspect influence of individual leaves if a positive result appears. All analyses are exploratory.

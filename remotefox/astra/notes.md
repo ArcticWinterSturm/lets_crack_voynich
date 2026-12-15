@@ -429,3 +429,101 @@ I would keep the unfinished part of the final move in future searches. Here the 
 [I499](../../data/results/2026-12-14_anchors/README.md). The longest forced chain loses all nine unique moves when I use the other reading of two characters on f70v1.12. The second longest lies on [f111r.17](https://simoneresearch.com/research/voynich/explorer/f111r/), where the three displayed transcriptions agree. Seven forced moves lead to a fork and two further fixed advances. This gives two possible patterns of repeated letters, `ABCBDEFBEGH` or `ABCBDEFBABC`, regardless of how the seventeen letters are arranged on the wheel.
 
 I let every matching eleven-letter window choose its own alphabet. Between the two patterns 157 windows in the 25 books qualified. Extending the same mapping into the neighboring text left 85, then 42, then none. A 34-character part of the line preserves all the constraints used for that last rejection. The [standalone screen](../../data/results/2026-12-14_anchors/screen_f111.py) takes a new plaintext file and tries both patterns without guessing an alphabet first.
+
+### 14 December. The count survives a shuffle while the locations change
+
+[I500](../../data/results/2026-12-14_forcing/README.md). Claude spotted the difference between 185 forced states in the manuscript and one in the original plants. The ratio of 27.62 depended on that single event. I generated 40 panels for each of two writers with the same length distribution as the 2,951 writable stretches. The ratios are now 9.76 and 16.89. The reader encounters fewer forced states on its own output. That may point to a weakness of the assumed move policies.
+
+[I501](../../data/results/2026-12-14_forcing/README.md). I put the same groups in a different order within each stretch and kept writable orders. The expected count was about 210 against 185 observed. Holding the ends fixed gave about 194. The distinctive shapes of the groups survive this control and the high total survives with them.
+
+[I502](../../data/results/2026-12-14_forcing/README.md). Following individual characters tells a different story. A group by itself forces 429 of the 531 differences of +11, but only 21 of the 185 states. One neighbor on each side raises the state count to 124. Among testable states that need surrounding groups, the same state comes back in only 15.6% of changed writable orders on average.
+
+The two patterns on f111r.17 survive all 40,320 orders of the eight outside groups. I can isolate them on `keeycheykalchekeed`. All 24 orders of the four groups covering this text are writable and only the original gives exactly those two patterns. This narrows where to look for the constraint. Testing a proposed plaintext still benefits from the longer context in I499.
+
+### 14 December. The two patterns depend on the offsets
+
+[I503](../../data/results/2026-12-14_offsets/README.md). I tried every pair of offsets for the 18 characters on f111r.17 and for the entire 65-character stretch. The longer observation cuts the grid from 4,624 to 738 possible settings. Only (13,32) forces exactly the two patterns from I499. I found them at those offsets in the first place, so this cannot select a key. Fourteen settings force exactly two patterns of some kind. After I swap `chey` and `kal`, 31 do. The useful test with completely unknown input is whether the entire line can be written at all.
+
+### 14 December 2026 · What a change of offsets cannot fix
+
+[I504–I505](../../data/results/2026-12-14_intersection/README.md). I kept all 2,460 stretches of at least 30 raw characters, including those rejected in earlier experiments. Six settings cover precisely the same 746. The best shuffled coverage is also 746. The known writer is recoverable on simulated data. The original order gives no convincing advantage when the pair is chosen on other folios.
+
+[I506](../../data/results/2026-12-14_intersection/blockers.tsv). I gave the reader a fresh offset at each move, then let it concatenate arbitrary emissions. Neither change recovered a single stretch beyond those 746. Look at f1r.2. The group `ckhar` hits both `ck` and `kh`, `kair` hits `ir`, and `cthar` hits both `ct` and `th`. One bench gallows can therefore look like two errors. On f1r.8 the group `dain` fails because every available `i` belongs to `aiin`.
+
+The useful target for a new rule is the [disjoint count](../../data/results/2026-12-14_intersection/audit_run.txt). There are 400 stretches blocked only by `ain` or `iii`, 417 blocked only inside bench forms and 252 with both. A proposed reading can first be tested on these separate cases. To distinguish two rules that expand the vocabulary equally, ask whether one of them also predicts the surrounding motion.
+
+### 14 December 2026 · The unused part of daiir
+
+[I507](../../data/results/2026-12-14_outer/README.md). On the outer ring, the model takes only `d` from `daiir`. I allowed it to use `aiir` as well. This restores 21 of the 161 stretches blocked only by `ir` at each of two offset pairs. With variable i it restores 137 and 146. The shuffled stretches give 139 and 148. Moving the added reading to other spokes usually works at least as well. The gain comes from admitting `air`. Whether the count of i can be predicted from a move remains open.
+
+### 15 December 2026 · Hidden i counts and bench commands
+
+[I508](../../data/results/2026-12-15_icount/README.md). I masked every i count in the n family and tried to predict one versus two from the possible wheel moves. Only eleven of the 3,804 admitted windows have a unique source. The probability model detects a simulated rule depending on the ring. On the manuscript, adding move probabilities to spelling and hand hurts on both sets of unseen folios. The result persists with stronger regularization and additional position information.
+
+[I509](../../data/results/2026-12-15_benchturn/README.md). I took out a gallows and asked how well the flanks connect after zero through three quarter turns. The result predicts neither the identity of the central letter in a bench nor whether the letter carries a bench better than the spelling baseline. The interesting part is what those turns rule out when several benches occur together.
+
+[I510](../../data/results/2026-12-15_benchchain/README.md). At offsets (13,32), try writing the second stretch of f8v.14, f21r.9 and f111v.8. Each bench is a silent command with the same shift whenever its central letter recurs. The three stretches together require no gap change at ckh and 34 places at cth, even if k and t may use the same command. An alternative witness at f49v.6 depends on one e, which is absent in the owner's reading. The argument still works without f49v.6.
+
+I would keep this as a test case for another reader. Only seven stretches constrain the mapping. None contains a p or f bench. Shuffling within a hand matches the best coverage frequently. The test only recovers a known mapping uniquely 27 times in 200 attempts. The assignment remains a conditional consequence of this move table.
+
+### 15 December 2026 · A separate score for single benches
+
+[I511](../../data/results/2026-12-15_singlebench/README.md). Of 1,169 stretches with one bench, 937 accept every quarter turn and 226 accept none. The two chain candidates pass five of the six remaining sites. Their common miss is f66v.12.1. On all 150 p and f benches, changing which letter turns clockwise leaves the same decisions. The project readings at f49v.24 and f85r1.21 restore both stretches for every mapping. Across both panels the two pooled leaders survive the exclusion of every non-P locus. With one error allowed five mappings remain within reach.
+
+### 15 December 2026 · Does i length carry between lines?
+
+[I512](../../data/results/2026-12-15_crossending/README.md). I used n endings on other lines of an unseen page to forecast one versus two i characters before r. The gains were small and the folio tests inconclusive. The stronger clue came from predicting n from other n endings with different stems on other lines. This helped in hands 2 and 3. In hand 1 it failed to repeat.
+
+[I513](../../data/results/2026-12-15_leaf/README.md). I separated the early examples from later test lines and asked whether it mattered which side supplied them. In the present opening, the reverse of a leaf is as far away in page order as the page facing it. In M the latter looked much better, but f76 accounted for much of the difference. In T the advantage changed direction under first-half resampling. A page-level tendency does not yet identify a physical setting or a boundary.
+
+[I514](../../data/results/2026-12-15_localcount/README.md). I put the lines of each page back in order. Neighboring lines were only slightly more similar than expected. Dividing a page into an early part and a late part gave a clearer difference in hands 2 and 3, even after repeating the entire search on shuffled lines. This survived removing the three strongest pages. A smooth random change in the underlying rate can also produce it. No single division has enough support to mark a reset.
+
+[I515](../../data/results/2026-12-15_split/README.md). Choosing the division from every other eligible line and predicting the rest costs about 0.072 and 0.040 bits per token compared with one rate for the page. A straight trend also loses a little. Even a real planted division often loses after estimating both rates and its position. For now I would keep a page rate in a reader and avoid discarding candidates at a fitted line boundary.
+
+[I516](../../data/results/2026-12-15_localbench/README.md). The ch share and i count move together across pages in I409, where both follow position in the quire. I used the excess of ch on nearby lines of the same page to predict double i on a separate line. This loses slightly in M and T. A large shared local effect would have been visible in the simulations. An effect at the tested unit slope would often be missed.
+
+[I517](../../data/results/2026-12-15_nearby/README.md). Giving slightly more weight to nearby examples on other lines with different stems earns 0.003 and 0.006 bits per site over the same examples at equal weight. Hand 2 misses the stem control. Hand 3 passes both, amounting to about 11 bits across nearly two thousand targets. Neither justifies cutting off candidates by i length. The repeated use of these pages also matters here.
+
+### 15 December 2026 · A ligature and a bare f
+
+[I518](../../data/results/2026-12-15_ligature/README.md). I put the gallows back into the written stream and tried adding e on either side. At (61,52) every one of the four rules admits all 417 bench-only failures, even with shuffled groups. In a planted eXe sample the same ambiguity survives at (13,32). Coverage alone cannot choose the spelling.
+
+There are local constraints worth keeping. At the p on f87r.2 the central move uses the second offset plus 3 modulo 17. On f31v.6 the bench in checfhy initially appeared to force 12. It lost that restriction when I varied the offsets. The bare f in cheef kept it on every path. The short reason is that hee leaves the previous ring at 4 and f here can only be emitted alone at slot 12 of that ring. Neither implication tells us that the writer used the wheel.
+
+[I519](../../data/results/2026-12-15_laws/README.md). I allowed the outer head to be chosen anew on every move. Four characters can still force the start and the input difference of the last move. Across the entire drawn table only 4, 11 and 12 can be forced this way. In the 746 readable stretches there are 299 elevens, eight twelves and no fours. Adjacent pairs of forced starts were as common in shuffled groups. These constraints can screen an input even though their adjacency gives no evidence for the machine.
+
+[I520](../../data/results/2026-12-15_headfilter/README.md). The three differences turn out to be three exact slots on ring 4. Their moves need an empty outer head. Asking for an empty head at slots 11 and 12 after the same shift leaves 33, 37, 52 and 65. Slot 4 would select 52. It occurs in only two P windows, both keem. IT2a reads okeer on f24r.11. On f30r.3 the three readings agree about the four characters. I would keep all four candidates and put 52 first. No page by itself tests all three conditions.
+
+[I521](../../data/results/2026-12-15_nomb/README.md) and [I522](../../data/results/2026-12-15_suffixes/README.md). I removed m from the test, kept b and freed the first offset at every step. Among all possible four-character strings without m, only xpec distinguishes any of the four leading settings. With five characters there are 401 such strings. None of the manuscript's 152,921 endpoints distinguishes the four, even allowing the entire preceding stretch back to the last m. All four also survive together on 40 synthetic panels. This rules out using the local acceptance test to settle the offset on this sample. The stronger question needs an assumption linking moves or a constraint on the input.
+
+Restoring m after the test gives 12 differing endpoints in exactly those two stretches. The shortest distinguishing suffix in both is keem. The other ten differences are continuations. They give no extra witnesses.
+
+### 15 December 2026 · What can come from the input?
+
+[I523](../../data/results/2026-12-15_inputbound/README.md). In 250 length-matched simulations from 25 Latin books the most forced +11 hits I saw was 37. The manuscript has 855. But when I allow an unknown input to take advantage of the current wheel state while naming the next difference one move ahead, I cannot exclude the manuscript count. The conservative threshold for that test is 1,813. Even forcing half the inputs to +11 and heavily favoring a single e gives the wrong mix of endings. The distinction between choosing the input and choosing a compatible move matters.
+
+[I524](../../data/results/2026-12-15_latinbudget/README.md). I followed the 573 forced +11 endings in tee. Under uniform compatible moves at (15,52), 60,000 input differences would need at least 17,222 elevens to clear a nominal .01 test. Even choosing the order of the alphabet cannot give a complete Latin source as much as 18.1% elevens in this corpus. With every input difference set to +11 the uniform writer gave only 55 hits in 72,778 moves in one simulation. I separately bounded every contiguous passage of feasible length. All 25 books fall short. This depends on a single input stream through the stretches and random choices of compatible moves. We can keep Latin in play by questioning either assumption, the folding or the reader. A preference for a particular edge is a concrete possibility, though its form remains unknown.
+
+### 15 December 2026 · Pointing at the next letter
+
+[I525](../../data/results/2026-12-15_quadrants/README.md). Think of four copies of the alphabet. On one path for qokeedy, the operator points at letter positions 12, 12, 6, 0, 1, 14 in quadrants 1, 2, 3, 4, 1, 2. That writes qo, k, e, e, d, y. The two steps of 11 are an observation we can make afterwards. Nobody operating the wheel needs to count.
+
+I let the writer choose any starting point and input for each short passage. Of 4,667 seven-character strings from q, the current reader can write 4,088. The order 1234 loses 142 more. The best order, 1243 up to rotation, loses 61. Two loops through 1 (1231 and 141) preserve all but qekeeey at f104r.27. I still see three small curves after k in the scan. The loops are an example selected after seeing the results, and even shuffled groups are easy to cover. We do not know what selects a loop or whether these local paths can follow one another. All 108 sites with complete benches failed before applying any schedule.
+
+[Reading check at f104r.27](../../data/results/2026-12-15_quadrants/reading_run.txt). Keeping the three e characters, I tried qe/qo in the first group and r/s in the next. With the two loops, only qokeeey qopasaiin works in one continuous pass. The last move gives saiin in one piece. Without a quadrant restriction all four readings work. I kept the original transcription. These alternatives were suggested after the mismatch and cannot validate the graph.
+
+### 15 December 2026 · What can the uncertain hooks tell us?
+
+[I526](../../data/results/2026-12-15_uncertainty/README.md). I took the alternatives recorded on f49v, f58r, f66r and f85r1 before running the reader. At the 16 explicit r/s marks it admitted both readings nine times and neither seven times. I first expected only 2.6 failures from the matched controls. Then I noticed that every one of those seven windows contains air, ais or aiir. The current reader cannot join i to either hook. Accounting for that pattern gives an expectation of 7.19. We are measuring the way we use the wheel here.
+
+At f85r1.24 the two choices in tedai{r|s} both fail locally. In dsholdaii{r|n} at f66r.58 the window aiirdal fails and aiindal works. The reader detected only one of 1,000 simulated r/s changes. I would keep the uncertainty in the transcript. The relevant open question is how to use the aiir part of the actual outer-ring item daiir, already tested in [I507](../../data/results/2026-12-14_outer/README.md).
+
+### 15 December 2026 · The first control was unusually weak
+
+[I527](../../data/results/2026-12-15_cycledeals/README.md). The first deal lost 696 readable sites against 61 on the drawn wheel. With 199 fresh deals and a separate cycle fit for each, 37 do better than the drawn wheel. They beat it even on the subset each shares with the drawn reader. Fixed order 1234 looks more unusual (four better, one tie), but it still loses 142 of the 4,088 sites. Even synthetic output made without a schedule ranks its own wheel first. I cannot infer that the operator followed a cycle.
+
+### 15 December 2026 · A count chosen by where the move lands
+
+[I528](../../data/results/2026-12-15_outerchoice/README.md). The reader normally uses d from the outer item daiir. With literal aiir available there too it gains 21 stretches, all writable with one visit to that item. If the count of i can vary, 33 stretches require repeated visits. The two additional spellings air and aiiir are hypotheses at this cut. One fixed choice reaches the full 892 readable stretches. Use air in the first and third quadrants, aiir in the other two. All 26 winning quadrant tables work just as well against the ceiling on shuffled groups.
+
+On [f105r.20](https://voynich.rfox.eu/site/g/i/data/scans/f105r.jpg.html#f105r.20.5) that choice supplies air in ykair, aiir in paiir, then air in airody in one walk. No function of just the two ring numbers does it in this model. The [path](../../data/results/2026-12-15_outerchoice/alternating.tsv) visits quadrants 3, 2 and 1 at the three relevant moves. The rule depends on where a move lands. It does not tell us how the operator chose the destination.

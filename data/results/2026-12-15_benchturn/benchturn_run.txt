@@ -1,0 +1,37 @@
+control deal 9
+identity total 1803 two flanks 1546 admitted 1429 common 1105
+identity n 1429 observed [666, 592, 128, 43] plant [369, 356, 332, 372] unique command 1 mean max mass 0.423409
+primary train 0 test 679 loss 1.366856
+drawn gain -0.001775 bits/site positive folios 22 / 50 p 0.6123
+primary train 1 test 750 loss 1.398370
+drawn gain -0.001106 bits/site positive folios 31 / 50 p 0.5719
+plant train 0 test 679 loss 2.033854
+drawn gain +0.155019 bits/site positive folios 37 / 50 p 0.0001
+plant train 1 test 750 loss 2.035323
+drawn gain +0.169260 bits/site positive folios 41 / 50 p 0.0001
+common train 0 test 530 loss 1.372116
+drawn gain -0.009425 bits/site positive folios 24 / 50 p 0.8857
+dealt gain -0.006168 bits/site positive folios 26 / 50 p 0.7694
+shuffled gain -0.010545 bits/site positive folios 22 / 50 p 0.9082
+common train 1 test 575 loss 1.412060
+drawn gain -0.004365 bits/site positive folios 26 / 49 p 0.6996
+dealt gain -0.018941 bits/site positive folios 24 / 49 p 0.9933
+shuffled gain -0.011113 bits/site positive folios 20 / 49 p 0.8900
+position total 17043 two flanks 15034 admitted 13727 common 11407
+position n 13727 observed [12298, 1429] plant [9993, 3734] unique command 9 mean max mass 0.411282
+primary train 0 test 6454 loss 0.214651
+drawn gain -0.000481 bits/site positive folios 26 / 52 p 0.7807
+primary train 1 test 7273 loss 0.227423
+drawn gain -0.000387 bits/site positive folios 22 / 50 p 0.9238
+plant train 0 test 6454 loss 0.856344
+drawn gain +0.050155 bits/site positive folios 42 / 52 p 0.0001
+plant train 1 test 7273 loss 0.853151
+drawn gain +0.052157 bits/site positive folios 48 / 50 p 0.0001
+common train 0 test 5371 loss 0.206086
+drawn gain -0.000929 bits/site positive folios 25 / 52 p 0.8973
+dealt gain -0.001000 bits/site positive folios 20 / 52 p 0.9708
+shuffled gain -0.000697 bits/site positive folios 27 / 52 p 0.7201
+common train 1 test 6036 loss 0.220650
+drawn gain -0.000794 bits/site positive folios 23 / 50 p 0.9442
+dealt gain -0.002147 bits/site positive folios 16 / 50 p 0.9960
+shuffled gain -0.000378 bits/site positive folios 27 / 50 p 0.7106

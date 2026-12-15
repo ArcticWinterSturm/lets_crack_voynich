@@ -1,0 +1,24 @@
+short flank 257 neighbor bench 270 isolated 1276
+f8v.14.2 [1, 0] ['kolchar', 'eytchy', 'am']
+f8v.14.2 unchanged locally 13 joint [(0, 2)]
+f8v.14.2 toggle_e_after_1 locally 16 joint [(0, 2), (1, 2), (2, 2), (3, 2)]
+f8v.14.2 toggle_e_after_2 locally 9 joint [(0, 2), (1, 2)]
+f21r.9.1 [1, 1, 1] ['okaiinshotshaiinchkaiinsh', 'ey', 'ody', 'ys']
+f21r.9.1 unchanged locally 12 joint [(0, 2)]
+f21r.9.1 toggle_e_after_1 locally 16 joint [(0, 1), (0, 2), (1, 1), (2, 1), (3, 1)]
+f21r.9.1 toggle_e_after_2 locally 12 joint [(0, 2)]
+f21r.9.1 toggle_e_after_3 locally 12 joint [(0, 2)]
+f111v.8.1 [1, 0] ['shootcheycheolkechych', 'eyokaiinollkeeyqokaiinche', 'ychedaram']
+f111v.8.1 unchanged locally 8 joint [(0, 2)]
+f111v.8.1 toggle_e_after_1 locally 16 joint [(0, 0), (0, 2), (0, 3), (1, 0), (1, 3), (2, 0), (2, 3), (3, 0), (3, 3)]
+f111v.8.1 toggle_e_after_2 locally 8 joint [(0, 2)]
+f8v.14.2 after_stem locally 13 joint [(0, 2)]
+f8v.14.2 through_stem locally 13 joint [(0, 2)]
+hand at most two 791 nonempty 634
+within at most two 911 nonempty 396
+hand at most two 296 nonempty 865
+within at most two 513 nonempty 999
+seven with local f49v.6, drop first e after cth on None all [(0, 2)] distinct [(0, 2)]
+seven with local f49v.6, drop first e after cth on f8v.14.2 all [(0, 2), (2, 2)] distinct [(0, 2)]
+seven with local f49v.6, drop first e after cth on f21r.9.1 all [(0, 1), (0, 2), (2, 1)] distinct [(0, 1), (0, 2), (2, 1)]
+seven with local f49v.6, drop first e after cth on f111v.8.1 all [(0, 2), (0, 3), (2, 0), (2, 3)] distinct [(0, 2), (0, 3), (2, 0), (2, 3)]

@@ -1,0 +1,6 @@
+sampled walk 430183 bank [('X', 42804), ('Xe', 4323), ('eX', 3267), ('eXe', 76)]
+100 targets, total length 4780 hidden 150
+X [100, 99, 89, 80] unique True
+Xe [100, 100, 98, 99] unique False
+eX [100, 100, 100, 97] unique False
+eXe [100, 100, 100, 100] unique False

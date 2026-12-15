@@ -1,0 +1,6 @@
+32 exact comparisons to brute force through 9 symbols
+six small panels checked against every interval and its assignment bound
+known +11 panel 72778 capacity 72778 key ABCDEFGHIJKLMNOPQ ceiling 291112
+whole rates 0.1542310 to 0.1807231
+I523 tee share 0.151163 to 0.296610
+c 26108 classification [('below', 25), ('open', 0), ('clears', 0), ('short', 0)]

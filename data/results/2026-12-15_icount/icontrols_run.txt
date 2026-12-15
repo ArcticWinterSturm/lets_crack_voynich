@@ -1,0 +1,28 @@
+first matching deal 9 sources ((3, 2), (3, 3), (3, 46), (3, 47), (3, 48), (3, 59), (3, 60), (3, 62), (4, 28))
+drawn sites 3804
+train 0
+context gain +0.031085 bits/site positive folios 25 / 52 p 0.0119
+original gain -0.001341 bits/site positive folios 25 / 52 p 0.8333
+train 1
+context gain +0.033593 bits/site positive folios 34 / 50 p 0.0061
+original gain -0.001519 bits/site positive folios 22 / 50 p 0.9076
+common sites 3237
+train 0
+context gain +0.030168 bits/site positive folios 30 / 51 p 0.0140
+original gain -0.000527 bits/site positive folios 28 / 51 p 0.6753
+dealt gain +0.001725 bits/site positive folios 27 / 51 p 0.0562
+shuffle gain +0.000474 bits/site positive folios 24 / 51 p 0.1017
+train 1
+context gain +0.029542 bits/site positive folios 33 / 50 p 0.0161
+original gain -0.000930 bits/site positive folios 24 / 50 p 0.7567
+dealt gain +0.000206 bits/site positive folios 26 / 50 p 0.4456
+shuffle gain -0.000821 bits/site positive folios 26 / 50 p 0.7242
+probe sites 3644
+train 0
+context gain +0.031639 bits/site positive folios 26 / 52 p 0.0104
+original gain -0.001323 bits/site positive folios 29 / 52 p 0.8364
+probe gain +0.000445 bits/site positive folios 29 / 52 p 0.2800
+train 1
+context gain +0.033546 bits/site positive folios 34 / 50 p 0.0071
+original gain -0.001374 bits/site positive folios 25 / 50 p 0.8955
+probe gain +0.000189 bits/site positive folios 22 / 50 p 0.4039
