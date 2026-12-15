@@ -6139,3 +6139,11 @@ sekce = "I"
 fakt = "[The best four-quadrant cycle misses 61 of 4,088 readable q windows at (15,52) and 52 of 3,977 on shuffled groups (exploratory, post hoc after I524)](../data/results/2026-12-15_quadrants/README.md)."
 cisla = "`scores.tsv`. Of 4,667 sites the unrestricted reader admits 4,088. Order 1234 loses 142, reverse 705, best of six 61. The best of 256 single-successor maps loses 24. A post hoc connected five-arrow graph loses only qekeeey at f104r.27."
 kontrola = "`spoke_walk_run.txt`, `report_run.txt`. Direct check of 26 types under eight graphs. Only 1234 retains its entire 1,000-site plant among cycles. Best cycles lose 52 on shuffled groups, 696 on the matched deal and two on free synthetic output. Free starts at every site. No complete bench window survives baseline. Separate post hoc check at f104r.27 in reading_run.txt. Of four readings only qokeeey qopasaiin works continuously on graph 24/3/1/1. All four work unrestricted."
+
+[[fakt]]
+kod = "I526"
+stav = "⚠"
+sekce = "I"
+fakt = "[At 16 recorded r/s marks the reader accepts both choices nine times and neither seven times. It detects only one of 1,000 planted swaps (exploratory, post hoc after I525)](../data/results/2026-12-15_uncertainty/README.md)."
+cisla = "`inventory.tsv`, `compare_run.txt`. Four read pages, 47 groups with defined alternatives. Four of 125 q windows touch a mark. At (15,52) coverage stays 115/125. Free r/s on the original I525 sites leaves 4,088/4,667 and restores eight 1234 cycle misses, versus 36 on the single deal."
+kontrola = "`audit_run.txt`. The current reader emits neither ir nor is. All seven marked failures contain one of those pairs. Matching also on a followed by one or more i then r or s gives 7.19 expected failures instead of 2.60 (post hoc). Synthetic calibration fails. No readings selected."

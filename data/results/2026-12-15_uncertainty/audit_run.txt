@@ -1,0 +1,23 @@
+f58r.5 mark at group 2 runs into air at group 2 marked terminal True
+f58r.28 mark at group 5 runs into ais at group 6 marked terminal False
+f58r.28 mark at group 6 runs into ais at group 6 marked terminal True
+f66r.67 mark at group 9 runs into air at group 9 marked terminal True
+f66r.71 mark at group 1 runs into aiir at group 1 marked terminal False
+f85r1.17 mark at group 6 runs into air at group 6 marked terminal True
+f85r1.24 mark at group 1 runs into air at group 1 marked terminal True
+different terminal positions 6 standalone anchors 361
+15 distinct outputs 1095 end i 0 contain ir or is 0
+15 direct agreement 393 distinct local windows
+15 marked True has ai+[rs] True fail/total 7 7
+15 marked True has ai+[rs] False fail/total 0 9
+15 marked False has ai+[rs] True fail/total 42 42
+15 marked False has ai+[rs] False fail/total 16 303
+15 diagnostic only, matched also on ai+[rs] anchors 361 marked 16 failures 65 marked failures 7 expected 7.1942 matched marks 16 varying marks 5 varying strata 3 upper tail 1
+failed plant otesale oterale paired with karrkpc
+0 distinct outputs 979 end i 0 contain ir or is 0
+0 direct agreement 393 distinct local windows
+0 marked True has ai+[rs] True fail/total 7 7
+0 marked True has ai+[rs] False fail/total 1 9
+0 marked False has ai+[rs] True fail/total 42 42
+0 marked False has ai+[rs] False fail/total 23 303
+0 diagnostic only, matched also on ai+[rs] anchors 361 marked 16 failures 73 marked failures 8 expected 7.5862 matched marks 16 varying marks 9 varying strata 7 upper tail 0.46358286
