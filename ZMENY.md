@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 15:43 · **37 of 199 fresh wheels beat the drawn cycle loss.** The old control exaggerated the contrast. → [I527](data/results/2026-12-15_cycledeals/README.md)
+
 - 15:24 · **At 16 recorded r/s marks, the reader admits both choices nine times and neither seven times.** It detects just one of 1,000 synthetic swaps. → [Transcription alternatives](data/results/2026-12-15_uncertainty/README.md), FAKTA I526
 
 - 15:05 · **A fixed order through four quadrants loses at least 61 of 4,088 readable q windows.** Two short loops lose one, but shuffled groups also fit well. → [Pointing at the letters](data/results/2026-12-15_quadrants/README.md), FAKTA I525

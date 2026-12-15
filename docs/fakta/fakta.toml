@@ -6147,3 +6147,11 @@ sekce = "I"
 fakt = "[At 16 recorded r/s marks the reader accepts both choices nine times and neither seven times. It detects only one of 1,000 planted swaps (exploratory, post hoc after I525)](../data/results/2026-12-15_uncertainty/README.md)."
 cisla = "`inventory.tsv`, `compare_run.txt`. Four read pages, 47 groups with defined alternatives. Four of 125 q windows touch a mark. At (15,52) coverage stays 115/125. Free r/s on the original I525 sites leaves 4,088/4,667 and restores eight 1234 cycle misses, versus 36 on the single deal."
 kontrola = "`audit_run.txt`. The current reader emits neither ir nor is. All seven marked failures contain one of those pairs. Matching also on a followed by one or more i then r or s gives 7.19 expected failures instead of 2.60 (post hoc). Synthetic calibration fails. No readings selected."
+
+[[fakt]]
+kod = "I527"
+stav = "⚠"
+sekce = "I"
+fakt = "[37 of 199 fresh matched layouts beat the drawn wheel on loss under a refitted quadrant cycle (exploratory, post hoc after I525 and I526)](../data/results/2026-12-15_cycledeals/README.md)."
+cisla = "`scores.tsv`. At (15,52) the best cycle loses 61/4,088. The old deal lost 696/4,057. Fresh median loss 3.93%, primary rank 38/200 including the drawn layout. Fixed 1234 is secondary with four better and one tie."
+kontrola = "`count_run.txt`, `verify_run.txt`. On common sites 140 wins, 37 losses, 22 empty comparisons. No baseline reads the 108 bench sites. Both free and planted synthetic panels give the drawn wheel first place, so this cannot establish use of a cycle."

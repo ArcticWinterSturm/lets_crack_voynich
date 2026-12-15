@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-907 runs, 46 family envelopes; result written for 597, "not written" for 310.
+908 runs, 46 family envelopes; result written for 598, "not written" for 310.
 
 ## 2026-12-15
 
@@ -11,6 +11,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [benchchain](2026-12-15_benchchain/README.md) | astra | partly | I510 | `data/results/2026-12-15_benchchain/chains.py` |
 | [benchturn](2026-12-15_benchturn/README.md) | astra | no | I509 | `data/results/2026-12-15_benchturn/benchturn.py` |
 | [crossending](2026-12-15_crossending/README.md) | astra | partly | I512 | `data/results/2026-12-15_crossending/crossending.py` |
+| [cycledeals](2026-12-15_cycledeals/README.md) | astra | partly | I527 | `data/results/2026-12-15_cycledeals/count527.py` |
 | [headfilter](2026-12-15_headfilter/README.md) | astra | partly | I520 | `data/results/2026-12-15_headfilter/witnesses.py` |
 | [icount](2026-12-15_icount/README.md) | astra | no | I508 | `data/results/2026-12-15_icount/score_icount.py` |
 | [inputbound](2026-12-15_inputbound/README.md) | astra | partly | I523 | `data/results/2026-12-15_inputbound/compare_bound.py` |

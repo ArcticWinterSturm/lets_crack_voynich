@@ -106,7 +106,7 @@ def score(root):
         for w,line in zip(words,bits):
             print(w,line.tobytes().hex(),file=out,sep='\t')
     with (root/'scores.tsv').open('w') as out:
-        writer=csv.DictWriter(out,fieldnames=list(rows[0]),delimiter='\t',lineterminator='\n')
+        writer=csv.DictWriter(out,restval="-",fieldnames=list(rows[0]),delimiter='\t',lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
     return rows
