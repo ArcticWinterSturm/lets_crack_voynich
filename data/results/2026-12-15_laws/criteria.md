@@ -1,0 +1,15 @@
+# Four-character constraints under arbitrary offsets (exploratory, post hoc after I518)
+
+## A. Table implications before corpus measurement
+
+The f31v and f87r observations are post hoc. Search the table exhaustively for readable windows of exactly four raw characters where the fourth must begin a move and all readings of that move share one d modulo 17. Allow independent offsets on every move, including outer heads from any of the 68 slots (27 distinct strings on the drawn ring). Keep both inner rings, the I504 extra e, the same cuts and gap propagation. Clip the first and last moves freely. Report the reachable windows, forced starts and singleton laws on the drawn table and I510's matched deal, including the intersection. Independently verify all laws by explicit gap propagation. No manuscript quantities or significance tests enter these derivations.
+
+## B. Application to the manuscript
+
+Use I506's 746 unmarked stretches of length at least 30 admitted by free concatenation. Keep characters untouched, join groups, exclude f57v. State how many are also readable under the relaxed connected model. Use every eligible stretch for comparisons. Count hits as local implications, not full paths for permuted text. Report windows, readable windows, forced starts, singleton sites, counts by d, stretches with at least two such sites and adjacent pairs of singleton starts. Adjacent starts necessarily refer to consecutive moves. Also report the matched table on the same strings. Site lists must include group boundary information.
+
+Primary: are there MORE adjacent singleton pairs in the drawn manuscript than with group order shuffled within each stretch? Use their total count, a fixed denominator of eligible window pairs, 999 draws, seed 152300 and an upper tail with ties and add one. Other summaries are descriptive. Inspect how many pairs cross a group boundary in their combined five characters. Require positive excess and p <= .01 plus passing the sensitivity test below for a lead. Selection, reuse of text and absence of a plaintext model limit any interpretation. Even a pass could reflect word order alone.
+
+## C. Positive and negative controls
+
+Generate 50 independent length-matched panels from the I504 writer at (13,32) with uniform independent d modulo 17, uniform compatible edge conditional on the difference, uniform initial state and random left crop of the first edge, keeping all other moves complete up to right clipping. Generate 50 more at the same lengths with d = 11 forced independently half the time, uniform otherwise. This dose targets the frequent +11 in I497 and repeated e on ring 4. Check the actual move start and residue at every singleton for all generated text. Each biased panel passes if its adjacent singleton count exceeds the 95th percentile of uniform counts. Require 40 of 50. Report frequencies per length and the full residue histogram. A correct table implication is not evidence that the author used this table. The different site definitions overlap I497 and I502 and are not additive.
