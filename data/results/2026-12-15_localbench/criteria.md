@@ -1,0 +1,15 @@
+# Does the page link in I409 appear locally? (exploratory, post hoc after I409 and I514–515)
+
+## Scope and direction
+
+I409 found positive page-level correspondence in M and T, much of it also following position in a quire. Test those two quires separately, hand 2 in M and hand 3 in T. Require both to pass. Use ZL3b-n, unmarked lowercase groups as in I512, P loci outside f57v and excluding any line marked <%>. Order by numbered locus within page and hand. A line step here counts a P locus even without any target. Drop the last remaining locus if necessary for complete adjacent pairs. Keep pages with at least 12 retained lines, 12 terminal ain or aiin targets and 12 ch/sh presences. A group counts once per distinct ch or sh string present, including both if applicable. A c-gallows-h sequence alone contributes neither. Report omissions. This is a new local question with a narrower data definition than I409.
+
+## Prediction and comparison
+
+Predict each token's double indicator with the rate estimated from all other lines of that page (Jeffreys, plus 0.5 over plus 1). The alternative adds one logit unit times the local excess ch fraction. For each target line use only the opposite line parity, within four positions on either side, with no wrap. Subtract the ch fraction of the full opposite parity and shrink the local rate toward it with weight four. Use zero excess when the opposite source is empty. Source lines never include the target, even under the null. Positive slope is motivated by I409. Report both the bit gain per token and the derivative of that gain at slope zero. No choice of slope on these data.
+
+Rotate all source lines by a random even distance independently on each page. This preserves the complete source sequence up to its origin, including its runs and both parity totals. It is a test of relative alignment under exchangeability of those origins, not of a causal relation. Use 9,999 draws (seed 151700 plus hand). Require positive held-out gain and upper p <= 0.05 in both quires for the main conclusion. Treat other scores as descriptive. Check a fixed-stem spelling residual from I512 in place of the binary response centered on its page mean, centering the spelling residual within page. Compare an orientation reversal of source and target together, omit each folio in turn and show results by page. Check whether a shared vertical trend could explain alignment by subtracting a least-squares line from the local predictor within each page with target-count weights, repeating for every rotation.
+
+## Calibration
+
+Keep the manuscript source lines and target positions fixed. Simulate independent binary labels with each page's smoothed probability and the source excess multiplied by slopes 0, 1, 2 and 4 in log odds. Refit the leave-line-out rate. Run the same unit-slope test for 200 panels each and 999 rotations per panel, recording positive gains, upper-tail passes and their intersection. The zero-dose plants address constant page rates. Real clusters, common writing or transcription habits, and plaintext variation could also align the series.
