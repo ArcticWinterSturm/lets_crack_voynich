@@ -1,7 +1,7 @@
 """Read recorded alternatives without importing the wheel reader."""
 import re
 import sys
-import csv
+
 from collections import Counter
 from pathlib import Path
 from box.sources import manuscript as ms
