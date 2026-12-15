@@ -6,6 +6,14 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 22:08 · **Blind reconstruction placed five of 51 word labels within one place of f57v, equal to the matched median.** Four of eight hidden layouts passed the recovery test. → [Blind reconstruction](data/results/2026-12-15_blindrings/README.md), FAKTA I533
+
+- 21:42 · **A single direct key for the centre of f57v was not found in 24 dictionary checks.** Eight of nine entries match Latin repetition patterns individually. Six missing Castilian comparisons in the I98 archive were rerun. → [Centre key audit](data/results/2026-12-15_centrekey/README.md), FAKTA I532
+
+- 20:24 · **Fixing the written edges of words leaves no detected advantage for their interiors before q.** Held-out losses are 4.19% against a shuffle mean of 4.61%. Only 56 of 209 sites can change loss status. → [Word interiors](data/results/2026-12-15_qinterior/README.md), FAKTA I531
+
+- 20:20 · **1234 ranks fifth of six quadrant orders in B and all 16 G9 draws.** Its largest benefit from the original word order comes at a boundary before q in a post hoc split. → [Six quadrant orders](data/results/2026-12-15_sixorders/README.md), FAKTA I530
+
 - 17:11 · **G9 passes the word-boundary information test without a plaintext in all 16 draws.** The 1234 cycle gains 0.62 percentage points over shuffled words on held-out B. One synthetic draw gains more. → [Six wheel tests on G9](data/results/2026-12-15_g9control/README.md), FAKTA I529
 
 - 15:50 · **Choosing air or aiir by quadrant reaches 892 stretches and the shuffled ceiling too.** → [Outer choices](data/results/2026-12-15_outerchoice/README.md), FAKTA I528

@@ -1,0 +1,14 @@
+odd observed and mean with both ends fixed
+lost 52 66.641
+next_q 209 260.282
+next_q_free 191 216.744
+next_q_lost 8 26.641
+lost gain 0.7343
+next_q_lost gain 0.9301
+all observed and mean with both ends fixed
+lost 101 135.513
+next_q 414 518.821
+next_q_free 381 436.513
+next_q_lost 26 61.179
+lost gain 0.8799
+next_q_lost gain 0.8941

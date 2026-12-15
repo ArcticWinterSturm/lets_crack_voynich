@@ -1,0 +1,2 @@
+41 fits checked by direct cut arithmetic and all 272 joint transformations at three radii
+New on odd pages ['pchdal', 'ssheky']

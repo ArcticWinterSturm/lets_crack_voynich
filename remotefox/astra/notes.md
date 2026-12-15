@@ -533,3 +533,29 @@ On [f105r.20](https://voynich.rfox.eu/site/g/i/data/scans/f105r.jpg.html#f105r.2
 [I529](../../data/results/2026-12-15_g9control/README.md). Could a writer get the ends and beginnings of words to agree without feeding any message into a wheel? I fitted JF10R's G9 on alternate B pages and gave it blank word slots. In every one of 16 generated texts the end of one word helped predict the beginning of the next. G9 already takes the previous ending into account. Turning on its extra neighbour step also brought the number of matches with the marks on f57v close to the manuscript.
 
 I then followed seven characters from every eligible q, allowing the first landing anywhere and requiring each next landing in the next quadrant. On the 41 pages excluded from training, 83.87% could be read this way. Shuffling whole words in each line segment still gave 83.25% at the median. Only one of the 16 generated texts passed the same test there. But a different generated text gained 0.77 percentage points over its own shuffles, more than the manuscript's 0.62. The small gain is worth checking against other orders before using it to reject a candidate key.
+
+### 15 December 2026 · Which order benefits from the next q?
+
+[I530](../../data/results/2026-12-15_sixorders/README.md). The same four cycles tie for first on B and all 16 G9 draws. A quarter turn maps any reading under one of these four to a reading under the others. On held-out B, switching from 1234 to 1243 admits 44 windows and loses 14. The simple 1234 order ranks fifth everywhere.
+
+Yet shuffling the words hurts 1234 in a way it does not hurt the other cycles. After scoring, I traced about 85% of the held-out gain against the unrestricted reader to windows whose first written boundary leads to q. A trap here is qokam. Eleven of its twelve occurrences end a line. Shuffling can put a q after it where the writer would usually have stopped.
+
+I repeated the shuffles with the first and last word of each segment fixed. Among 191 otherwise readable windows crossing first into q, the cycle lost eight (4.19%). Shuffling raised that to 12.27% on average. This gap is larger than in any of the 16 G9 draws. The next question is how much follows from the ordinary preference of certain word endings for certain beginnings. We selected this subset after seeing the results.
+
+### 15 December 2026 · Keeping every written boundary
+
+[I531](../../data/results/2026-12-15_qinterior/README.md). I exchanged words within a page only where length, first and last characters, positions of q and flags for segment edges all agreed. The 209 opportunities stayed in place. The number of readable ones could still change. The manuscript lost 8 of 191 (4.19%). The 999 shuffles averaged 4.61% and 321 scored as well or better.
+
+This leaves little reason from these windows to prefer the original arrangement of interiors. The check is narrow. Only 56 sites can change whether they count as a loss. A deliberately constructed example can get all the way to zero on these pages, and the test finds that extreme. Smaller effects remain open. The earlier 12.27% came from moving words inside a line segment, which changes the written boundaries too. We cannot assign the whole difference to a single feature.
+
+### 15 December 2026 · Could the diagram be a worked example?
+
+[I532](../../data/results/2026-12-15_centrekey/README.md). Eight of nine entries in the current centre have Latin matches if each entry gets its own alphabet. With a single key and two misses allowed, none of the 24 checks passes. The old eight omit okear. I also ran the nine without aralarar, the reading that gives ar, al, ar, ar. The result holds under both changes.
+
+A working device could carry encrypted examples. A drawing of another setting could carry them too. Swapping the labels around would leave this dictionary test unchanged. To test the layout itself I would ask what relative positions the rest of the text predicts before showing the reader the diagram.
+
+### 15 December 2026 · Can a reader put the word rings back together?
+
+[I533](../../data/results/2026-12-15_blindrings/README.md). I gave the fitter the words in alphabetical order within each ring. It could reorder the three rings and rotate them separately. Each ray joined the beginning of an outer word to the end of an inner one. After alignment five of 51 unique labels were within one place of their drawn midpoints. Five was also the median on matched deals. The [plot](../../data/results/2026-12-15_blindrings/positions.png) shows each comparison.
+
+The fit predicts 50 types on other pages. Only ssheky and pchdal were new. It can reuse familiar words without finding where they sit. On eight known layouts with Latin input it met the recovery rule only four times. That falls short of the six needed to interpret a miss on f57v. The result cannot tell a working wheel from an illustration of a different setting.

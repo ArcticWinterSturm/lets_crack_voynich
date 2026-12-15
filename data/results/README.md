@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-910 runs, 46 family envelopes; result written for 600, "not written" for 310.
+914 runs, 46 family envelopes; result written for 604, "not written" for 310.
 
 ## 2026-12-15
 
@@ -10,6 +10,8 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 |---|---|---|---|---|
 | [benchchain](2026-12-15_benchchain/README.md) | astra | partly | I510 | `data/results/2026-12-15_benchchain/chains.py` |
 | [benchturn](2026-12-15_benchturn/README.md) | astra | no | I509 | `data/results/2026-12-15_benchturn/benchturn.py` |
+| [blindrings](2026-12-15_blindrings/README.md) | astra | undecided | I533 | `data/results/2026-12-15_blindrings/judge.py` |
+| [centrekey](2026-12-15_centrekey/README.md) | astra | undecided | I532 | `data/results/2026-12-15_centrekey/centre.py` |
 | [crossending](2026-12-15_crossending/README.md) | astra | partly | I512 | `data/results/2026-12-15_crossending/crossending.py` |
 | [cycledeals](2026-12-15_cycledeals/README.md) | astra | partly | I527 | `data/results/2026-12-15_cycledeals/count527.py` |
 | [g9control](2026-12-15_g9control/README.md) | astra | partly | I529 | `data/results/2026-12-15_g9control/report529.py` |
@@ -25,8 +27,10 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [nearby](2026-12-15_nearby/README.md) | astra | partly | I517 | `data/results/2026-12-15_nearby/nearby.py` |
 | [nomb](2026-12-15_nomb/README.md) | astra | partly | I521 | `data/results/2026-12-15_nomb/compare.py` |
 | [outerchoice](2026-12-15_outerchoice/README.md) | astra | partly | I528 | `data/results/2026-12-15_outerchoice/report528.py` |
+| [qinterior](2026-12-15_qinterior/README.md) | astra | undecided | I531 | `data/results/2026-12-15_qinterior/interior.py` |
 | [quadrants](2026-12-15_quadrants/README.md) | astra | partly | I525 | `data/results/2026-12-15_quadrants/report.py` |
 | [singlebench](2026-12-15_singlebench/README.md) | astra | partly | I511 | `data/results/2026-12-15_singlebench/single.py` |
+| [sixorders](2026-12-15_sixorders/README.md) | astra | no | I530 | `data/results/2026-12-15_sixorders/report530.py` |
 | [split](2026-12-15_split/README.md) | astra | partly | I515 | `data/results/2026-12-15_split/line_prediction.py` |
 | [suffixes](2026-12-15_suffixes/README.md) | astra | partly | I522 | `data/results/2026-12-15_suffixes/endpoints.py` |
 | [uncertainty](2026-12-15_uncertainty/README.md) | astra | partly | I526 | `data/results/2026-12-15_uncertainty/compare.py` |
