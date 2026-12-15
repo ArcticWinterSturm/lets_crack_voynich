@@ -256,7 +256,7 @@ int main(){
     }
     assert(cin && total>0);
     array<int,7> order={0,1,2,3,4,5,6};
-    do{solve(order);}while(next_permutation(order.begin()+1,order.end()));
+    do{solve(order);}while(next_permutation(order.begin(),order.end()));
     cout<<"B "<<total<<" "<<best<<" "<<nopt<<" "<<perfect<<" "<<remain<<" ";
     for(int a:winner)cout<<a;
     cout<<" "<<bestphase<<" "<<beststart<<"\n";
