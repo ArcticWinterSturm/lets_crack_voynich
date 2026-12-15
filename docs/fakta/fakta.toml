@@ -6027,3 +6027,19 @@ sekce = "I"
 fakt = "[Only six of 1,169 single-bench stretches distinguish commands. All 24 mappings score 940 to 943 and both I510 candidates tie at rank four (exploratory, post hoc after I510)](../data/results/2026-12-15_singlebench/README.md)."
 cisla = "`single_run.txt`, `locus_check_run.txt`. Of 1,169 stretches, 226 admit no command and 937 admit all four. The two candidates tie at rank four. Within-hand permutation p = 0.3260. Each planted mapping is recovered alone in 5 of 200 panels. On 150 p and f benches both admit exactly the same 115. Excluding non-P loci leaves 1,120 single-bench and 280 multiple-bench stretches with the same two pooled winners."
 kontrola = "`single.py`, `locus_check.py`. Check all 4,676 decisions at (13,32) with an independent reader. The 55 aligned project readings improve both candidates by two points. Five pooled mappings score within one of the maximum. All 13 informative stretches across both panels are tagged P, which does not guarantee accurate transcription."
+
+[[fakt]]
+kod = "I512"
+stav = "⚠"
+sekce = "I"
+fakt = "[Other lines' n endings improve predictions of air versus aiir slightly but miss the folio criterion in both directions (exploratory)](../data/results/2026-12-15_crossending/README.md)."
+cisla = "`crossending_run.txt`, `check_endings_run.txt`. On 414 targets across 68 folios the gains are 0.006469 and 0.004393 bits per site, upper p = 0.0869 and 0.1187. Predicting n from n on different lines and stems gives descriptive gains of 0.074258 and 0.057865 on 4,592 sites."
+kontrola = "`crossending.py`, `check_endings.py`, `page_control.py`. Fit hand and spelling outside the test folios. A residual shuffle within hand and parity gives p = 0.001 in each direction but moving complete pages gives mixed results. A single versus double e predictor loses in both. At slope 1 only 23 and 16 of 200 plants yield a positive slope and p at most 0.05."
+
+[[fakt]]
+kod = "I513"
+stav = "⚠"
+sekce = "I"
+fakt = "[An early i count on the same side helps on average in M and T. The comparison with the reverse and facing page cannot locate a reset (exploratory)](../data/results/2026-12-15_leaf/README.md)."
+cisla = "`leaf_run.txt`, `leaf_check_run.txt`. On 508 and 1,310 late n endings the same side gains 0.132144 and 0.044333 bits per target. Swapping sources within leaf gives p = 0.1711 and 0.4531 for own versus reverse. Reverse minus facing is −0.180190 and −0.017132. A post hoc first-half resampling gives −0.214160 and +0.074385 on different target sets."
+kontrola = "`leaf.py`, `leaf_check.py`. Equal source sizes at 8 and 9 openings, different double leaves and both leaves held out. Shuffling complete profiles within quire under a quire-excluded fit gives p = 0.7733 and 0.4934. Independent side plants are recognized in 157 and 165 of 200 trials, shared leaf plants in 193 and 191."

@@ -1,0 +1,30 @@
+hand 2 sites per source 8 pages with tokens 20 with split 20 targets 16 without target match 4 leaves 10 openings 8
+late targets 508
+mean gains own reverse facing fourth 0.132144 -0.101063 0.079127 -0.068695
+contrasts +0.233207 -0.180190 +0.147822
+positive target pages [10, 10, 11] of 16
+own vs reverse swap p 0.1711
+reverse vs facing leave-quire-out -0.105983 permutation p 0.7733
+omit leaf and all touching openings, positive contrasts [10, 1, 10] of 10
+plant pages 20 rate 0.471526 excess variance 0.037867
+plant side correct 157 of 200
+plant leaf correct 193 of 200
+hand 3 sites per source 8 pages with tokens 23 with split 23 targets 18 without target match 5 leaves 11 openings 9
+late targets 1310
+mean gains own reverse facing fourth 0.044333 -0.005548 0.011584 -0.059119
+contrasts +0.049880 -0.017132 +0.070704
+positive target pages [9, 12, 12] of 18
+own vs reverse swap p 0.4531
+reverse vs facing leave-quire-out +0.001113 permutation p 0.4934
+omit leaf and all touching openings, positive contrasts [9, 3, 11] of 11
+plant pages 22 rate 0.671060 excess variance 0.028968
+plant side correct 165 of 200
+plant leaf correct 191 of 200
+hand 1 sites per source 2 pages with tokens 111 with split 94 targets 38 without target match 73 leaves 31 openings 19
+late targets 309
+mean gains own reverse facing fourth -0.015938 0.001478 -0.011426 -0.009722
+contrasts -0.017417 +0.012905 -0.001704
+positive target pages [16, 21, 15] of 38
+own vs reverse swap p 0.9421
+reverse vs facing leave-quire-out +0.014068 permutation p 0.1785
+omit leaf and all touching openings, positive contrasts [0, 31, 7] of 31

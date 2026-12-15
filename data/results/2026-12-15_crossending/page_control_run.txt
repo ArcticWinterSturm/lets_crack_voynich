@@ -1,0 +1,4 @@
+train 0 source line parity 0 targets 79 pages 29 gain +0.008421 null median +0.000558 upper p 0.0965
+train 0 source line parity 1 targets 93 pages 35 gain +0.007228 null median +0.001688 upper p 0.0482
+train 1 source line parity 0 targets 83 pages 31 gain +0.003586 null median +0.003374 upper p 0.4827
+train 1 source line parity 1 targets 108 pages 35 gain +0.004198 null median -0.000225 upper p 0.2116

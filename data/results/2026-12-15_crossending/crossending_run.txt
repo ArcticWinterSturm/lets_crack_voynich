@@ -1,0 +1,39 @@
+n by hand and double [(('1', 0), 174), (('1', 1), 1040), (('2', 0), 564), (('2', 1), 865), (('3', 0), 729), (('3', 1), 1319)]
+r by hand and double [(('1', 0), 61), (('1', 1), 18), (('2', 0), 82), (('2', 1), 17), (('3', 0), 207), (('3', 1), 37)]
+contrast n r different stem False eligible 414 of 422 double 71 pages 111 folios 68
+train 0 test n 203 beta 0.460753 baseline loss 0.687421 gain +0.006469 positive folios 20 / 33 p 0.0869
+hand 1 50 gain +0.001305
+hand 2 42 gain +0.000403
+hand 3 111 gain +0.011090
+plant beta positive 198 gain positive 198 both 198 of 200 median gain +0.018526
+train 1 test n 211 beta 1.016258 baseline loss 0.635434 gain +0.004393 positive folios 24 / 35 p 0.1187
+hand 1 22 gain +0.008370
+hand 2 57 gain +0.001703
+hand 3 132 gain +0.004892
+plant beta positive 200 gain positive 195 both 195 of 200 median gain +0.023216
+contrast n r different stem True eligible 406 of 422 double 71 pages 103 folios 63
+train 0 test n 197 beta 0.543623 baseline loss 0.700527 gain +0.008914 positive folios 14 / 30 p 0.0556
+hand 1 44 gain +0.005963
+hand 2 42 gain -0.000991
+hand 3 111 gain +0.013832
+train 1 test n 209 beta 1.128795 baseline loss 0.637489 gain +0.005738 positive folios 20 / 33 p 0.0857
+hand 1 20 gain +0.009113
+hand 2 57 gain +0.002470
+hand 3 132 gain +0.006638
+contrast r n different stem False eligible 2387 of 4691 double 1648 pages 44 folios 28
+train 0 test n 1107 beta 0.195159 baseline loss 0.870842 gain +0.002147 positive folios 5 / 12 p 0.1792
+hand 1 130 gain -0.002101
+hand 2 116 gain -0.000953
+hand 3 861 gain +0.003206
+train 1 test n 1280 beta 3.348696 baseline loss 0.845291 gain -0.003604 positive folios 10 / 16 p 0.5316
+hand 2 510 gain -0.028195
+hand 3 770 gain +0.012684
+contrast n n different stem True eligible 4592 of 4691 double 3141 pages 172 folios 89
+train 0 test n 2330 beta 3.266586 baseline loss 0.816504 gain +0.074258 positive folios 27 / 44 p 0.0005
+hand 1 640 gain +0.001147
+hand 2 616 gain +0.081239
+hand 3 1074 gain +0.113822
+train 1 test n 2262 beta 4.017792 baseline loss 0.828709 gain +0.057865 positive folios 21 / 45 p 0.0233
+hand 1 483 gain -0.031394
+hand 2 806 gain +0.069653
+hand 3 973 gain +0.092408

@@ -469,3 +469,9 @@ I would keep this as a test case for another reader. Only seven stretches constr
 ### 15 December 2026 · A separate score for single benches
 
 [I511](../../data/results/2026-12-15_singlebench/README.md). Of 1,169 stretches with one bench, 937 accept every quarter turn and 226 accept none. The two chain candidates pass five of the six remaining sites. Their common miss is f66v.12.1. On all 150 p and f benches, changing which letter turns clockwise leaves the same decisions. The project readings at f49v.24 and f85r1.21 restore both stretches for every mapping. Across both panels the two pooled leaders survive the exclusion of every non-P locus. With one error allowed five mappings remain within reach.
+
+### 15 December 2026 · Does i length carry between lines?
+
+[I512](../../data/results/2026-12-15_crossending/README.md). I used n endings on other lines of an unseen page to forecast one versus two i characters before r. The gains were small and the folio tests inconclusive. The stronger clue came from predicting n from other n endings with different stems on other lines. This helped in hands 2 and 3. In hand 1 it failed to repeat.
+
+[I513](../../data/results/2026-12-15_leaf/README.md). I separated the early examples from later test lines and asked whether it mattered which side supplied them. In the present opening, the reverse of a leaf is as far away in page order as the page facing it. In M the latter looked much better, but f76 accounted for much of the difference. In T the advantage changed direction under first-half resampling. A page-level tendency does not yet identify a physical setting or a boundary.
