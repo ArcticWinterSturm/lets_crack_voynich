@@ -1,0 +1,3 @@
+# Post hoc offset sensitivity
+
+After seeing two singleton bench residues in the eight-model union, both depending on (15,52), scan all 4,624 pairs. Report how many original and shuffled stretches each constant reading accepts. Count perfect settings and settings within one or three failures of complete coverage. Recompute the residues for the selected two sites over this grid, including the bare f sites of the same stretch as the selected F. Test whether any singleton remains with offsets unconstrained. Inspect I504's previously selected six offsets separately. Check against the original Python masks and totals at both initial settings. Selection on these data is descriptive only.
