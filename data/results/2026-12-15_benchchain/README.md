@@ -13,9 +13,9 @@ skript = "data/results/2026-12-15_benchchain/chains.py"
 verdikt = "partly"
 vysledek = "Two mappings survive on the 229 possible stretches. Only seven stretches constrain the mapping. Shuffles commonly match the best coverage and planted recovery is only 27 of 200."
 fakta = ["I510"]
-skripty = ["data/results/2026-12-15_benchchain/audit_chains.py", "data/results/2026-12-15_benchchain/chains.py", "data/results/2026-12-15_benchchain/readings.py", "data/results/2026-12-15_benchchain/restrictions.py"]
-commit = "76c0739b"
-soubory = ["audit_chains_run.txt", "chains_run.txt", "keys.tsv", "readings_run.txt", "restrictions_run.txt"]
+skripty = ["data/results/2026-12-15_benchchain/audit_chains.py", "data/results/2026-12-15_benchchain/chains.py", "data/results/2026-12-15_benchchain/readings.py", "data/results/2026-12-15_benchchain/restrictions.py", "data/results/2026-12-15_benchchain/scan_check.py"]
+commit = "69a24bf8"
+soubory = ["audit_chains_run.txt", "chains_run.txt", "keys.tsv", "readings_run.txt", "restrictions_run.txt", "scan_check_run.txt"]
 data_v_gitu = true
 vyplneno = "15 Dec 2026"
 ```
@@ -51,7 +51,17 @@ Of the three local candidates `0132`, `0213`, `0231`, only the last two cover th
 
 The [f8v.14](https://simoneresearch.com/research/voynich/explorer/f8v/) suffix and [f21r.9](https://simoneresearch.com/research/voynich/explorer/f21r/) agree in the three displayed transliterations once separators are ignored. On [f111v.8](https://simoneresearch.com/research/voynich/explorer/f111v/), substituting RF1b's `al` for `ol` leaves the condition unchanged. A second witness for step 2 is [f49v.6](https://simoneresearch.com/research/voynich/explorer/f49v/) in ZL3b. Its second `cthey` is `cthy` in the [project owner's reading](../../../remotefox/cteni/f49v.txt) and IT2a. Without that e the line admits all four t values. The [six checks](readings_run.txt) include omitting f49v.6 entirely. These comparisons concern the witness stretches only, with the original ZL boundaries. The transcriptions share source material.
 
+### How much depends on the transcription?
+
+The local scans show the stem dividing f8v.14 and three benched forms near the right of f21r.9. I could not verify every adjacent stroke by eye. The [sensitivity check](scan_check_run.txt) restores the group immediately after the stem and separately joins both sides. Both versions give the same restriction. The three witnesses all contain a first `cthey`. Removing its e at one site at a time weakens the three-stretch argument in every case. These are hypothetical edits. None is a proposed correction to the source.
+
+Using the owner's f49v.6 and all seven informative stretches, the unchanged pair is (0,2). Removing that e on f21r.9 permits three pairs and on f111v.8 permits four. Removing it on f8v.14 permits two if equal commands are allowed and one if they must differ. A single disagreement is a reason to compare scores with an error allowance before excluding a candidate.
+
 ### Why these constraints cannot identify the key
+
+Allowing disagreements changes the number of viable mappings. The [key table](keys.tsv) gives two exact fits, six with at most one disagreement, sixteen with at most two and all 24 with at most three. All 24 mappings fit a majority of those seven and at least 226 of the 229 feasible stretches. The other 222 feasible stretches cannot discriminate among commands.
+
+Of 999 shuffles within hand, 365 leave no conditional survivor, 134 leave one and 292 leave two. Thus 791 leave at most two and 634 leave at least one. Within stretches, 603 leave none, 308 leave two and 88 leave four. Thus 911 leave at most two and 396 leave at least one. On the separate panel, the corresponding at-most-two counts are 296 and 513. The [log](chains_run.txt) gives the full distributions. The count of two is common under both controls.
 
 The best original coverage is 229, against 226 for assigning zero everywhere. After refitting all keys on each of 999 draws, the upper tail is 0.635 for identity shuffles within hand and 0.397 for shuffles within stretch. The latter preserve every stretch's mix of bench types. The separate panel excludes all stretches with a candidate isolated site. Of 108 stretches, 91 admit some path, 87 admit every sequence and the same two keys cover all 91. Corresponding tails are 0.866 and 1.000.
 
@@ -73,5 +83,6 @@ python3 "$D/chains.py" "$W" > "$W/chains_run.txt"
 python3 "$D/audit_chains.py" "$W" > "$W/audit_chains_run.txt"
 python3 "$D/restrictions.py" "$W" > "$W/restrictions_run.txt"
 python3 "$D/readings.py" "$W" > "$W/readings_run.txt"
+python3 "$D/scan_check.py" > "$W/scan_check_run.txt"
 for path in "$D"/*_run.txt "$D"/*.tsv; do cmp "$path" "$W/${path##*/}"; done
 ```
