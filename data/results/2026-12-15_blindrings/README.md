@@ -1,4 +1,4 @@
-# Five of 51 positions recovered, equal to the matched median (I533)
+# Five of 51 words land within one place of f57v, equal to the matched median (I533)
 
 ```toml
 datum = 2026-12-15
@@ -26,7 +26,7 @@ vyplneno = "15 Dec 2026"
 
 ## What the estimator knew
 
-[Criteria](criteria.md) fixed in `624c418`, code in `86dcfdfe` before the positive fits. This is a new exploratory model after [I532](../2026-12-15_centrekey/README.md). The analyst has seen f57v. Only the fitting program is blind. It receives the item spellings in canonical units, sorted alphabetically within rings, and training word counts. The drawing supplies the inventory and the ring identities. The project reading itself reflects earlier work on the manuscript.
+[Criteria](criteria.md) fixed in `6248c418`, code in `86dcfdfe` before the positive fits. This is a new exploratory model after [I532](../2026-12-15_centrekey/README.md). The analyst has seen f57v. Only the fitting program is blind. It receives the item spellings in canonical units, sorted alphabetically within rings, and training word counts. The drawing supplies the inventory and the ring identities. The project reading itself reflects earlier work on the manuscript.
 
 The [standalone C++ search](fit.cpp) reads standard input and has no access in its code to the order, angles, spacing or test words. The [exporter](design.py) gives it 30, 18 and 7 words on rings 1, 3 and 4. In the [input inventory](target_inventory.tsv) IDs identify sorted words. The two copies of okal on ring 1 and two of daiin on ring 3 participate in fitting. Exclude both copies of each when scoring positions and neighbours. We do not infer the alphabet ring, marks, gaps, absolute orientation or moving states.
 
