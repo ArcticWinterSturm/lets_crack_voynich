@@ -1,0 +1,25 @@
+hand 1 pages 40 lines 438 sites 695
+whole observed -0.004468 +0.228891 null mean +0.003078 +0.200802 upper 0.7665 0.1457
+raw observed -0.004841 +0.218960 null mean +0.003054 +0.196433 upper 0.7814 0.1900
+stem observed -0.004468 +0.228891 null mean +0.009473 +0.234379 upper 0.9501 0.5737
+hand 2 pages 37 lines 759 sites 1341
+whole observed +0.010370 +0.543955 null mean +0.001337 +0.372865 upper 0.1752 0.0003
+raw observed +0.008055 +0.558906 null mean +0.001198 +0.381804 upper 0.2504 0.0003
+stem observed +0.010370 +0.543955 null mean +0.009540 +0.442756 upper 0.4552 0.0106
+plant 0.25 detections 73 100 of 100
+plant 0.5 detections 100 100 of 100
+hand 3 pages 27 lines 935 sites 1998
+whole observed +0.011216 +0.648145 null mean +0.000285 +0.436375 upper 0.0973 0.0004
+raw observed +0.012857 +0.642501 null mean +0.000155 +0.448600 upper 0.0727 0.0013
+stem observed +0.011216 +0.648145 null mean +0.000805 +0.437403 upper 0.0526 0.0001
+plant 0.25 detections 90 100 of 100
+plant 0.5 detections 100 100 of 100
+largest 1 f1r f1r.8 max 1.093191 adjusted -
+largest 1 f8r f8r.9 max 0.848534 adjusted -
+largest 1 f88v f88v.21 max 0.744025 adjusted -
+largest 2 f78r f78r.33 max 1.816945 adjusted 0.2230
+largest 2 f76r f76r.49 max 1.732550 adjusted 0.2817
+largest 2 f80r f80r.47 max 1.583676 adjusted 0.4188
+largest 3 f115r f115r.39 max 1.858218 adjusted 0.1797
+largest 3 f58v f58v.19 max 1.489957 adjusted 0.5497
+largest 3 f104v f104v.37 max 1.331164 adjusted 0.7348

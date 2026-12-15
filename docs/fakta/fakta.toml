@@ -6043,3 +6043,19 @@ sekce = "I"
 fakt = "[Comparing the same side, reverse and facing page cannot locate a reset of i length in hands 2 and 3. Same-side gains are descriptive (exploratory, post hoc after I512)](../data/results/2026-12-15_leaf/README.md)."
 cisla = "`leaf_run.txt`, `leaf_check_run.txt`. On 508 and 1,310 late n endings the same side gains 0.132144 and 0.044333 bits per target. Swapping sources within leaf gives p = 0.1711 and 0.4531 for own versus reverse. Reverse minus facing is −0.180190 and −0.017132. A post hoc first-half resampling gives −0.214160 and +0.074385 on different target sets."
 kontrola = "`leaf.py`, `leaf_check.py`. Equal source sizes at 8 and 9 openings, different double leaves and both leaves held out. Shuffling complete profiles within quire under a quire-excluded fit gives p = 0.7733 and 0.4934. Independent side plants are recognized in 157 and 165 of 200 trials, shared leaf plants in 193 and 191."
+
+[[fakt]]
+kod = "I514"
+stav = "⚠"
+sekce = "I"
+fakt = "[The strongest within-page division of terminal i length exceeds whole-line shuffles in hands 2 and 3. The nearest-line contrast does not (exploratory, post hoc after I512–513)](../data/results/2026-12-15_localcount/README.md)."
+cisla = "`localcount_run.txt`, `line_cuts.tsv`. On 37 and 27 pages with 1,341 and 1,998 n endings, mean maximum scores are 0.543955 and 0.648145 versus 0.372865 and 0.436375, p = 0.0003 and 0.0004. Neighbor p = 0.1752 and 0.0973. No page passes the joint maximum test."
+kontrola = "`localcount.py` reselects cuts in 9,999 shuffles within page, hand and paragraph-start status. Fixed-stem token shuffle p = 0.0106 and 0.0001. Post hoc `diagnostics.py` drops the strongest three pages per draw, p = 0.0006 and 0.0002. Continuous AR plants also pass in 78 and 95 of 100 panels."
+
+[[fakt]]
+kod = "I515"
+stav = "⚠"
+sekce = "I"
+fakt = "[A division selected on alternating lines fails to predict i length on the other lines better than one page rate (exploratory, post hoc after I514)](../data/results/2026-12-15_split/README.md)."
+cisla = "`split_run.txt`, `folds.tsv`. Hands 2 and 3 supply 1,096 and 1,945 sites on 24 and 25 pages. The cut loses 0.072044 and 0.039519 bits per site, upper p = 0.5974 and 0.1625. A linear trend loses 0.004181 and 0.004649."
+kontrola = "`line_prediction.py` refits on every shuffle. `verify_prediction.py` checks all 108 folds including hand 1. Random steps at selected sizes 0.289855 and 0.234540 pass the tail in 93 of 100 panels each, but only 47 and 19 also give positive gains. Constant panels never pass both. No exclusion of real changes."
