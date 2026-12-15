@@ -1,0 +1,30 @@
+drawn hand stretches folios endpoints different affected_stretches affected_folios losses
+1 1934 53 41032 0 0 0 0 0 0 0
+2 1500 23 49047 0 0 0 0 0 0 0
+3 1404 16 57057 0 0 0 0 0 0 0
+4 98 4 2002 0 0 0 0 0 0 0
+5 135 4 3783 0 0 0 0 0 0 0
+all 5071 99 152921 0 0 0 0 0 0 0
+b types minimal_types folios internal_folios
+33 0 0 0 0 []
+37 0 0 0 0 []
+52 0 0 0 0 []
+65 0 0 0 0 []
+shuffled min 0 0 0 0 0 means 0.9796 0.0000 0.0000 0.1224 1.1020 max 35 0 0 2 35
+planted 33 ties [(4, 10)]
+planted 37 ties [(4, 10)]
+planted 52 ties [(4, 10)]
+planted 65 ties [(4, 10)]
+deal hand stretches folios endpoints different affected_stretches affected_folios losses
+1 1934 53 41032 0 0 0 0 0 0 0
+2 1500 23 49047 0 0 0 0 0 0 0
+3 1404 16 57057 0 0 0 0 0 0 0
+4 98 4 2002 0 0 0 0 0 0 0
+5 135 4 3783 0 0 0 0 0 0 0
+all 5071 99 152921 0 0 0 0 0 0 0
+b types minimal_types folios internal_folios
+33 0 0 0 0 []
+37 0 0 0 0 []
+52 0 0 0 0 []
+65 0 0 0 0 []
+shuffled min 0 0 0 0 0 means 0.0000 0.0000 0.0000 0.0000 0.0000 max 0 0 0 0 0

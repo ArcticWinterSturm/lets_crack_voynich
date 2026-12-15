@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 04:06 · **Without m the four candidate offsets tie at all 152,921 endpoints.** The reader allows a fresh first offset on each move. All 40 planted panels tie too. → [Four-character windows](data/results/2026-12-15_nomb/README.md), [All lengths](data/results/2026-12-15_suffixes/README.md), FAKTA I521–I522
+
 - 03:59 · **The reader forces three input differences from short windows.** A common second offset of 52 fits all 875 local P hits, but two keem readings decide the difference from three alternatives and one is disputed. → [Local laws](data/results/2026-12-15_laws/README.md), [Offset filter](data/results/2026-12-15_headfilter/README.md), FAKTA I519–I520
 
 - 03:49 · **Four bench readings can cover all 417 stretches even shuffled.** The reader still forces two local input relations. A separate local i predictor misses its two-hand criterion. → [Nearby endings](data/results/2026-12-15_nearby/README.md), [Bench readings](data/results/2026-12-15_ligature/README.md), FAKTA I517–I518

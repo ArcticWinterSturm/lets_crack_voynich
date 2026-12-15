@@ -1,0 +1,6 @@
+checked 33 456976
+checked 37 456976
+checked 52 456976
+checked 65 456976
+different 2136 without m 1 of 390625
+xpec 1 0 1 0
