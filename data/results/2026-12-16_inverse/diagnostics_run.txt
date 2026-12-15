@@ -1,0 +1,2 @@
+Stress maximum reached at true setting 7 first maximum cyclic match 8
+Ambiguous ring-4 cases narrowed to one 55

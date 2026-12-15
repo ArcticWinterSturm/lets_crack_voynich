@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 16 Dec 2026
+
+- 00:11 · **Ordered constraints recovered ring 4 on eight known wheels.** With one word per step the manuscript reaches at most 10.14% coverage on the training pages. → [Inverting the ring order](data/results/2026-12-16_inverse/README.md), FAKTA I534
+
 ## 15 Dec 2026
 
 - 22:08 · **Blind reconstruction placed five of 51 word labels within one place of f57v, equal to the matched median.** Four of eight hidden layouts passed the recovery test. → [Blind reconstruction](data/results/2026-12-15_blindrings/README.md), FAKTA I533

@@ -6203,3 +6203,11 @@ sekce = "I"
 fakt = "[Blind fitting of three static word tracks places 5 of 51 words within one place of f57v, equal to the matched median (exploratory, inconclusive)](../data/results/2026-12-15_blindrings/README.md)."
 cisla = "`target_scores.tsv`, `target_deals.tsv`. The estimator sees the sorted word inventory per ring and training counts. A ray copies the outer prefix and inner suffix. Of 199 length-matched target permutations, 186 match or beat five hits after joint rotation and reflection. Seven correct neighbours against median seven. Of 50 predictions present on odd pages, two were absent from training. Thirty of 32 negative controls match or beat five hits."
 kontrola = "`plant_scores.tsv`, `check_run.txt`. Only four of eight hidden layouts driven by Latin clear the frozen threshold of 13 hits and both rank checks. Six were required to interpret a miss. All 41 fits agree with direct cut arithmetic and exhaustive scoring of 272 transformations. Marks, gaps, alphabet positions, moving states and alternative word boundaries were outside this model."
+
+[[fakt]]
+kod = "I534"
+stav = "⚠"
+sekce = "I"
+fakt = "[Ordered constraints recover ring 4 on eight known wheels. The rigid one-token model covers at most 10.14% of B training tokens (exploratory)](../data/results/2026-12-16_inverse/README.md)."
+cisla = "`plant_scores.tsv`, `target_scores.tsv`. Enumerate 7! orders, 68 shifts and eight starts. Matching leaves 20 perfect registrations across the clean Latin controls, outer propagation leaves nine and one directed cycle per plant. Each plant forces 24 to 30 distinct outer and ring 4 pairs. B reaches at most 1,150/11,346 and retains 977/11,436 against shuffled 943–1,011."
+kontrola = "`correction.md`, `initial_run.txt`. The first calibration excluded seven true settings by anchoring a word at an integer shift. The corrected search keeps all seven origins. Known schedule, training counts by phase. All 57 relaxed optima agree with independent assignment. Ten percent training replacements preserve the first maximizing cycle eight times, the true registration maximizes seven times. No complete solution on B, so no forced contacts there."
