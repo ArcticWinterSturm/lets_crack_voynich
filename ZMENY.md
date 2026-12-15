@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 20:20 · **1234 ranks fifth of six quadrant orders in B and all 16 G9 draws.** Its largest benefit from the original word order comes at a boundary before q in a post hoc split. → [Six quadrant orders](data/results/2026-12-15_sixorders/README.md), FAKTA I530
+
 - 17:11 · **G9 passes the word-boundary information test without a plaintext in all 16 draws.** The 1234 cycle gains 0.62 percentage points over shuffled words on held-out B. One synthetic draw gains more. → [Six wheel tests on G9](data/results/2026-12-15_g9control/README.md), FAKTA I529
 
 - 15:50 · **Choosing air or aiir by quadrant reaches 892 stretches and the shuffled ceiling too.** → [Outer choices](data/results/2026-12-15_outerchoice/README.md), FAKTA I528

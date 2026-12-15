@@ -533,3 +533,11 @@ On [f105r.20](https://voynich.rfox.eu/site/g/i/data/scans/f105r.jpg.html#f105r.2
 [I529](../../data/results/2026-12-15_g9control/README.md). Could a writer get the ends and beginnings of words to agree without feeding any message into a wheel? I fitted JF10R's G9 on alternate B pages and gave it blank word slots. In every one of 16 generated texts the end of one word helped predict the beginning of the next. G9 already takes the previous ending into account. Turning on its extra neighbour step also brought the number of matches with the marks on f57v close to the manuscript.
 
 I then followed seven characters from every eligible q, allowing the first landing anywhere and requiring each next landing in the next quadrant. On the 41 pages excluded from training, 83.87% could be read this way. Shuffling whole words in each line segment still gave 83.25% at the median. Only one of the 16 generated texts passed the same test there. But a different generated text gained 0.77 percentage points over its own shuffles, more than the manuscript's 0.62. The small gain is worth checking against other orders before using it to reject a candidate key.
+
+### 15 December 2026 · Which order benefits from the next q?
+
+[I530](../../data/results/2026-12-15_sixorders/README.md). The same four cycles tie for first on B and all 16 G9 draws. A quarter turn maps any reading under one of these four to a reading under the others. On held-out B, switching from 1234 to 1243 admits 44 windows and loses 14. The simple 1234 order ranks fifth everywhere.
+
+Yet shuffling the words hurts 1234 in a way it does not hurt the other cycles. After scoring, I traced about 85% of the held-out gain against the unrestricted reader to windows whose first written boundary leads to q. A trap here is qokam. Eleven of its twelve occurrences end a line. Shuffling can put a q after it where the writer would usually have stopped.
+
+I repeated the shuffles with the first and last word of each segment fixed. Among 191 otherwise readable windows crossing first into q, the cycle lost eight (4.19%). Shuffling raised that to 12.27% on average. This gap is larger than in any of the 16 G9 draws. The next question is how much follows from the ordinary preference of certain word endings for certain beginnings. We selected this subset after seeing the results.

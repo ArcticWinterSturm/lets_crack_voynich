@@ -6171,3 +6171,11 @@ sekce = "I"
 fakt = "[G9 without plaintext passes the boundary information test in all 16 draws. The 1234 cycle barely passes on held-out B (T167, exploratory)](../data/results/2026-12-15_g9control/README.md)."
 cisla = "`observed.tsv`, `summary.tsv`. On 23,076 Currier B words, last-to-first information is 0.2697 bits against 0.0337 after shuffling. Base and extra-seam G9 medians are 0.1351 and 0.2992. The mark count passes in the manuscript and in 1/8 and 7/8 draws, respectively. Fixed 1234 accepts 3,331/3,945 q windows, 0.857 percentage points over shuffled order. It passes in 0/8 and 3/8 draws. Envelope coverage, oee frequency and row step +1 show no high-side excess."
 kontrola = "`criteria.md`, `nulls.tsv`, `verify_run.txt`. On 41 pages excluded from fitting, boundary information still passes in 16/16 draws. The mark count passes in 0/8 and 5/8. Fixed 1234 accepts 1,685/2,009 manuscript windows against a shuffle median of 83.25% (gain 0.624 points, p = 0.050) and passes in 1/8 and 0/8 draws. Extra-seam seed 52905 gains 0.767 points at p = 0.075. Each score uses 39 shuffles of its own stream. The two panels overlap. No adjustment for multiple tests or claim of a unique order."
+
+[[fakt]]
+kod = "I530"
+stav = "⚠"
+sekce = "I"
+fakt = "[1234 ranks fifth of six cycles on B and all 16 G9 draws, despite benefiting most from the manuscript word order (exploratory after I529)](../data/results/2026-12-15_sixorders/README.md)."
+cisla = "`counts.tsv`, `statistics.tsv`. On 2,009 held-out q windows, 1,737 allow an unrestricted path, 1,685 allow 1234, 1,715 allow 1243 and each rotation, 1,434 allow 1432. All 34 panels share this ranking. The loss from requiring 1234 falls by 1.253 percentage points of all windows against the mean of 39 paired word shuffles. The other cycles show no positive gain on the manuscript. Seven of 16 held-out G9 draws pass the paired threshold."
+kontrola = "`check_run.txt`, `boundary.tsv`, `fixed_summary.tsv`. Both directions agree on all 977 manuscript types. Four conjugate orders agree on 37,452 types including shuffles. Post hoc, 1.065 of 1.253 points arise at a first written boundary followed by q. Holding both segment ends fixed, 1234 loses 8/191 readable windows in this subset, against 12.27% after shuffling. The subset was selected after scoring. It does not identify a historical schedule."

@@ -1,0 +1,29 @@
+All contributions sum to the original paired differences
+odd largest absolute contributions in points
+q 8 28.795 1.0646
+p 1 4.974 0.2032
+c 13 9.821 -0.1482
+s 0 2.487 0.1264
+o 0 2.154 0.1094
+l 1 1.974 0.0506
+odd largest absolute contributions in points
+qokam|qo 0 3.154 0.1602
+qol|chee 4 1.0 -0.1482
+qotal|qo 1 3.795 0.1431
+qol|qoke 0 2.718 0.138
+qokeey|p 0 2.256 0.1147
+qoky|qot 0 1.41 0.0716
+all largest absolute contributions in points
+q 26 65.974 1.0448
+p 1 7.564 0.17
+c 25 20.154 -0.1132
+s 1 5.205 0.109
+o 3 5.41 0.0637
+l 1 2.718 0.0449
+all largest absolute contributions in points
+qol|qoke 0 8.282 0.2139
+qotal|qo 2 8.051 0.1573
+qol|chee 9 2.974 -0.1513
+qokam|qo 0 3.667 0.0947
+qokeey|p 0 3.436 0.0888
+qoky|qot 0 3.385 0.0874

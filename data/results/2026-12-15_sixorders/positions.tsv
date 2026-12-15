@@ -1,0 +1,11 @@
+panel	word	tokens	line_end	break_after	next_q
+odd	qokam	12	11	0	0
+odd	qotal	25	2	0	1
+odd	qol	53	2	4	0
+odd	qokeey	130	7	0	36
+odd	qoky	50	13	1	2
+all	qokam	22	19	0	0
+all	qotal	53	4	0	2
+all	qol	136	9	4	5
+all	qokeey	262	10	0	74
+all	qoky	112	25	4	7
