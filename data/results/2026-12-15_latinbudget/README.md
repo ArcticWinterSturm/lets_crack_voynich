@@ -1,4 +1,4 @@
-# I524. All 25 Latin sources fall short under the uniform writer at (15,52) for any fixed alphabet order (exploratory, post hoc after I519/I520/I523)
+# I524. Uniform moves at (15,52) yield few tee hits and fail the input test on all 25 Latin sources (exploratory, post hoc after I519/I520/I523)
 
 ```toml
 datum = 2026-12-15
@@ -20,7 +20,7 @@ data_v_gitu = true
 vyplneno = "15 Dec 2026"
 ```
 
-**None of the 25 books reaches the input requirement of this particular random writer.** Even giving each book its best fixed ordering of the 17 folded letters and allowing a free contiguous starting point, the chance of at least 573 scored endings is bounded by .01 under the specified model. This is a conditional calculation about a statistic chosen after looking at the manuscript. It is not a probability that the writer used Latin or that f57v was a cipher.
+**Uniform choice among compatible moves produces few of the selected endings even in simulations with abundant +11 inputs.** Even giving each book its best fixed ordering of the 17 folded letters and allowing a free contiguous starting point, the chance of at least 573 scored endings is bounded by .01 under the specified model. This is a conditional calculation about a statistic chosen after looking at the manuscript. It is not a probability that the writer used Latin or that f57v was a cipher.
 
 [Criteria](criteria.md) at a43455b8 and [secondary display](secondary.md). This is the fourth question in this immediate series after [I519](../2026-12-15_laws/README.md), [I520](../2026-12-15_headfilter/README.md) and [I523](../2026-12-15_inputbound/README.md). I523 tested an unpenalized hit count and remains inconclusive. The present test adds a constraint on the supply of input differences. It uses the previously reported 573 hits among 138,490 windows. It is exploratory, without a new manuscript sample or a correction for the sequence of questions.
 
@@ -73,6 +73,10 @@ The exact whole-book maxima range from 15.42310% to 18.07231%. For example, Alph
 For intervals, round both boundaries outward to multiples of 256 differences, capped by book end. At most 510 added differences can lower S by at most 510. For each of 3,905,201 enlarged intervals, bound D by the independent row and column maxima, then refine potentially maximal values with an assignment allowing multiple disjoint cycles. This permits more freedom than a single alphabet. The upper bound includes the worst possible boundary loss. The attained column instead uses a concrete feasible interval and key, with zero-based half-open indices into the differences. No claim of an exact interval maximum is needed.
 
 [Summary](capacity_run.txt). The strongest ceiling across all books is **−208** for Alphita. A concrete interval there reaches −828. All 25 ceilings lie below 26,108. With this strongest ceiling, 456 hits would already give the nominal .01 bound, 117 fewer than observed if the lengths stay fixed. Counts of overlapping windows are not counts of independent transcription errors.
+
+## What the simulations show
+
+A descriptive check after seeing the [calibration](calibration.tsv) gives at most 7, 19, 33, 38 and 55 hits per panel at the five increasing doses. Even the run with all 72,778 differences set to +11 produced only 55 hits, compared with 573 in the manuscript. This illustrates how much the choice among compatible moves can matter. No planted path approaches 573, so these simulations do not demonstrate recovery of a source capable of producing that many hits. Nor do they prove that every possible input fails. The comparison with 25 books tests the uniform choice rule on one family of inputs and cannot distinguish Latin from other languages.
 
 ## Verification
 
