@@ -6,7 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
-- 03:14 · **Six of 1,169 single-bench stretches distinguish quarter turns.** Both earlier candidates miss the same one of those six. Excluding labels leaves the ranking unchanged. → [Single benches](data/results/2026-12-15_singlebench/README.md), FAKTA I511
+- 03:14 · **Six of 1,169 single-bench stretches distinguish quarter turns.** All 24 mappings score 940 to 943. Excluding labels leaves the ranking unchanged. → [Single benches](data/results/2026-12-15_singlebench/README.md), FAKTA I511
 
 - 02:24 · **Three stretches restrict hidden bench shifts at (13,32), but shuffled identities often fit as well.** Only seven stretches distinguish commands. Adding move probabilities does not improve the held-out prediction of i counts, bench identity or position. → [Hidden i](data/results/2026-12-15_icount/README.md), [Bench predictions](data/results/2026-12-15_benchturn/README.md), [Joint commands](data/results/2026-12-15_benchchain/README.md), FAKTA I508–I510
 
