@@ -1,0 +1,2 @@
+Forward and backward paths agree on 10425 distinct observed q windows
+All 34 panels verified including mark counts and 204 permutation ranks

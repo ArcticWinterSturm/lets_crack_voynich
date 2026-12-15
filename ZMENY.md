@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 15 Dec 2026
+
+- 17:11 · **G9 passes the word-boundary information test without a plaintext in all 16 draws.** The 1234 cycle gains 0.62 percentage points over shuffled words on held-out B. One synthetic draw gains more. → [Six wheel tests on G9](data/results/2026-12-15_g9control/README.md), FAKTA I529
+
 ## 14 Dec 2026
 
 - 21:36 · **Two input patterns on f111r.17 can be tested without choosing the alphabet order.** Under the selected reader, the 25 Latin books supply 157 candidate windows and none fits the surrounding moves. Includes the state map, a replay tool and a plaintext screen. → [Which wheel states survive the whole line?](data/results/2026-12-14_anchors/README.md), FAKTA I497–I499
