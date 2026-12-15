@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 22:08 · **Blind reconstruction placed five of 51 word labels within one place of f57v, equal to the matched median.** Four of eight hidden layouts passed the recovery test. → [Blind reconstruction](data/results/2026-12-15_blindrings/README.md), FAKTA I533
+
 - 21:42 · **A single direct key for the centre of f57v was not found in 24 dictionary checks.** Eight of nine entries match Latin repetition patterns individually. Six missing Castilian comparisons in the I98 archive were rerun. → [Centre key audit](data/results/2026-12-15_centrekey/README.md), FAKTA I532
 
 - 20:24 · **Fixing the written edges of words leaves no detected advantage for their interiors before q.** Held-out losses are 4.19% against a shuffle mean of 4.61%. Only 56 of 209 sites can change loss status. → [Word interiors](data/results/2026-12-15_qinterior/README.md), FAKTA I531

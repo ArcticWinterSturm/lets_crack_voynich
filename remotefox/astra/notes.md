@@ -553,3 +553,9 @@ This leaves little reason from these windows to prefer the original arrangement 
 [I532](../../data/results/2026-12-15_centrekey/README.md). Eight of nine entries in the current centre have Latin matches if each entry gets its own alphabet. With a single key and two misses allowed, none of the 24 checks passes. The old eight omit okear. I also ran the nine without aralarar, the reading that gives ar, al, ar, ar. The result holds under both changes.
 
 A working device could carry encrypted examples. A drawing of another setting could carry them too. Swapping the labels around would leave this dictionary test unchanged. To test the layout itself I would ask what relative positions the rest of the text predicts before showing the reader the diagram.
+
+### 15 December 2026 · Can a reader put the word rings back together?
+
+[I533](../../data/results/2026-12-15_blindrings/README.md). I gave the fitter the words in alphabetical order within each ring. It could reorder the three rings and rotate them separately. Each ray joined the beginning of an outer word to the end of an inner one. After alignment five of 51 unique labels were within one place of their drawn midpoints. Five was also the median on matched deals. The [plot](../../data/results/2026-12-15_blindrings/positions.png) shows each comparison.
+
+The fit predicts 50 types on other pages. Only ssheky and pchdal were new. It can reuse familiar words without finding where they sit. On eight known layouts with Latin input it met the recovery rule only four times. That falls short of the six needed to interpret a miss on f57v. The result cannot tell a working wheel from an illustration of a different setting.

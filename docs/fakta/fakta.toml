@@ -6195,3 +6195,11 @@ sekce = "I"
 fakt = "[No shared direct key found for the f57v centre in 24 combinations of canonical units, dictionaries and folds (exploratory audit of I97 and I98)](../data/results/2026-12-15_centrekey/README.md)."
 cisla = "`centre_run.txt`. Each of three subsets contains 14 distinct units. Under either 17-letter fold of the battery Latin forms or the October Latin, medieval Italian and Italian lexicons, no injective key fits six of eight or seven of nine entries. The search detects 240/240 matching-length dictionary plants. None of the three dealt subsets passes in any of eight settings."
 kontrola = "`shuffled_run.txt`. Eight of nine entries individually have a battery Latin pattern. The I98 logs document 74 of the 80 checks for ring 3 and ring 4 with centre. Three Castilian readings on both sets were absent. Six new searches on the archived strings found no mapping at 14/17. These checks do not determine the language or distinguish a working layout from a worked example."
+
+[[fakt]]
+kod = "I533"
+stav = "⚠"
+sekce = "I"
+fakt = "[Blind fitting of three static word tracks places 5 of 51 words within one place of f57v, equal to the matched median (exploratory, inconclusive)](../data/results/2026-12-15_blindrings/README.md)."
+cisla = "`target_scores.tsv`, `target_deals.tsv`. The estimator sees the sorted word inventory per ring and training counts. A ray copies the outer prefix and inner suffix. Of 199 length-matched target permutations, 186 match or beat five hits after joint rotation and reflection. Seven correct neighbours against median seven. Of 50 predictions present on odd pages, two were absent from training. Thirty of 32 negative controls match or beat five hits."
+kontrola = "`plant_scores.tsv`, `check_run.txt`. Only four of eight hidden layouts driven by Latin clear the frozen threshold of 13 hits and both rank checks. Six were required to interpret a miss. All 41 fits agree with direct cut arithmetic and exhaustive scoring of 272 transformations. Marks, gaps, alphabet positions, moving states and alternative word boundaries were outside this model."
