@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 17:11 · **G9 passes the word-boundary information test without a plaintext in all 16 draws.** The 1234 cycle gains 0.62 percentage points over shuffled words on held-out B. One synthetic draw gains more. → [Six wheel tests on G9](data/results/2026-12-15_g9control/README.md), FAKTA I529
+
 - 15:50 · **Choosing air or aiir by quadrant reaches 892 stretches and the shuffled ceiling too.** → [Outer choices](data/results/2026-12-15_outerchoice/README.md), FAKTA I528
 
 - 15:43 · **37 of 199 fresh wheels beat the drawn cycle loss.** The old control exaggerated the contrast. → [Matched wheels](data/results/2026-12-15_cycledeals/README.md), FAKTA I527

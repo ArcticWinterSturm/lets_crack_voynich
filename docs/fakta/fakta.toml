@@ -6163,3 +6163,11 @@ sekce = "I"
 fakt = "[A fixed quadrant rule at daiir reaches the free-choice ceiling on original and shuffled stretches (exploratory, post hoc after I507, I525 and I526)](../data/results/2026-12-15_outerchoice/README.md)."
 cisla = "`rules.tsv`. Literal aiir adds 21 to 746/2,460. With variable i the best quadrant choice reaches 892 (26 ties), the best ring-pair rule 877. Of 33 stretches needing repeated visits f105r.20.1 alone admits no ring-pair rule. Alternating air and aiir works there."
 kontrola = "`report_run.txt`, `validate_run.txt`. All 26 quadrant winners also reach 891 on shuffled groups. All 160 planted paths survive their own rules. Original and shuffled baselines and 161 prior tail cases checked. The comparison does not identify a unique rule or the position of daiir."
+
+[[fakt]]
+kod = "I529"
+stav = "⚠"
+sekce = "I"
+fakt = "[G9 without plaintext passes the boundary information test in all 16 draws. The 1234 cycle barely passes on held-out B (T167, exploratory)](../data/results/2026-12-15_g9control/README.md)."
+cisla = "`observed.tsv`, `summary.tsv`. On 23,076 Currier B words, last-to-first information is 0.2697 bits against 0.0337 after shuffling. Base and extra-seam G9 medians are 0.1351 and 0.2992. The mark count passes in the manuscript and in 1/8 and 7/8 draws, respectively. Fixed 1234 accepts 3,331/3,945 q windows, 0.857 percentage points over shuffled order. It passes in 0/8 and 3/8 draws. Envelope coverage, oee frequency and row step +1 show no high-side excess."
+kontrola = "`criteria.md`, `nulls.tsv`, `verify_run.txt`. On 41 pages excluded from fitting, boundary information still passes in 16/16 draws. The mark count passes in 0/8 and 5/8. Fixed 1234 accepts 1,685/2,009 manuscript windows against a shuffle median of 83.25% (gain 0.624 points, p = 0.050) and passes in 1/8 and 0/8 draws. Extra-seam seed 52905 gains 0.767 points at p = 0.075. Each score uses 39 shuffles of its own stream. The two panels overlap. No adjustment for multiple tests or claim of a unique order."
