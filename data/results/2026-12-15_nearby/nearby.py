@@ -2,10 +2,27 @@
 from collections import defaultdict
 from pathlib import Path
 import re
+import ctypes
+import os
 import sys
 import numpy as np
 from crossending import read
 from localcount import panels, rearrange, tail
+
+
+def accelerated():
+    if "NEARBY_LIB" not in os.environ:
+        return None
+    f = ctypes.CDLL(os.environ["NEARBY_LIB"]).scores
+    i = ctypes.c_int
+    d = np.ctypeslib.ndpointer(np.float64,flags="C_CONTIGUOUS")
+    l = np.ctypeslib.ndpointer(np.int64,flags="C_CONTIGUOUS")
+    f.argtypes = [i,i,i,d,l,i,l,l,d,d,d]
+    f.restype = None
+    return f
+
+
+fast = accelerated()
 
 
 class Predictor:
@@ -41,7 +58,15 @@ class Predictor:
             which = np.arange(a,b)//draws
             pos = np.broadcast_to(np.arange(self.q.n),(b-a,self.q.n)).copy()
             rearrange(pos,self.q.divisions,first)
-            values[a:b,0] = self.score(y[which],pos)
+            if fast is None:
+                values[a:b,0] = self.score(y[which],pos)
+            else:
+                out = np.empty(b-a)
+                fast(b-a,self.q.count,len(self.ids),y[which],pos,self.q.n,self.line,self.ids,
+                     self.S,np.exp(-np.arange(self.q.n)/4),out)
+                if a==0:
+                    np.testing.assert_allclose(out[:8],self.score(y[which[:8]],pos[:8]),atol=1e-10)
+                values[a:b,0] = out
             labels = rearrange(y[which],self.q.stems,second)
             values[a:b,1] = self.score(labels)
         return values.reshape(k,draws,2)
