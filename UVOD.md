@@ -32,4 +32,4 @@ Recommended order:
 7. [Folio f57v as a Cipher Machine](remotefox/remotefox_f57v_cipher_machine.md) and [Analysis of the wheel](remotefox/remotefox_analyza_kola.md): the wheel on f57v as a practical encryption aid and sign by sign.
 8. [What is new](ZMENY.md): results by date.
 
-In the menu on the left, the group "Distributed analysis" holds how we measure and how the computations run, including the families of experiments. The group "RemoteFox analysis" holds his own work: the theory, the analysis of the wheel, the alphabet and the reading of pages. The code and data are in the [repository on GitHub](https://github.com/Bystroushaak/lets_crack_voynich).
+In the menu on the left, the group "Distributed analysis" holds how we measure and how the computations run, including the families of experiments. The group "RemoteFox analysis" holds his own work: the theory, the analysis of the wheel, the alphabet and the reading of pages. The code and data are in the [repository on GitHub](https://github.com/Bystroushaak/lets_crack_voynich). Discussion is on Reddit in [r/LetsCrackVoynich](https://www.reddit.com/r/LetsCrackVoynich/).

@@ -6,6 +6,8 @@ A hobby study of the Voynich manuscript. We take the wheel on f57v as an enciphe
 
 **Read here: http://kitakitsune.org/sync/tmp/voynich/**
 
+**Discuss on Reddit: https://www.reddit.com/r/LetsCrackVoynich/**
+
 ## Where to start
 
 - [`docs/archiv/KARTA_2026-10-29.md`](docs/archiv/KARTA_2026-10-29.md): the state on one page
