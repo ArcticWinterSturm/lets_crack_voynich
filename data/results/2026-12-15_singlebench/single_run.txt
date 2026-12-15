@@ -1,0 +1,32 @@
+runs 1169 hands [('1', 491), ('2', 332), ('3', 262), ('4', 54), ('5', 30)]
+13_32 support 0..4 [226, 0, 1, 5, 937] min 940 max 943 zero shift 941 within 0..2 [3, 10, 17]
+fixed [('0213', 942, 4, 7), ('0231', 942, 4, 7)]
+verified command decisions 4676 owner paired 55 normalized changes 3 letter or support changes 2
+k n 503 admit 0..3 [403, 403, 402, 404] informative 4
+t n 516 admit 0..3 [423, 424, 424, 423] informative 1
+p n 105 admit 0..3 [81, 81, 80, 81] informative 1
+f n 45 admit 0..3 [34, 34, 34, 34] informative 0
+pf sites 150 possible 115 fixed scores [115, 115] disagreements 0
+kt sites 1019 possible 828 fixed scores [827, 827] disagreements 0
+fixed misses among possible ['f66v.12.1']
+local_replacements support 0..4 [224, 0, 1, 5, 939] min 942 max 945 zero shift 943 within 0..2 [3, 10, 17]
+fixed [('0213', 944, 4, 7), ('0231', 944, 4, 7)]
+fixed target 942 null min median max 938 941.0 943 upper p 0.3260
+refit target 942 null min median max 942 943.0 943 upper p 1.0000
+plant 0213 unique 5 kt alone 5 of 200
+plant 0231 unique 5 kt alone 5 of 200
+pooled 1454 best 1171 best keys ['0213', '0231'] fixed [1171, 1171] within 0..2 [2, 5, 11]
+15_52 support 0..4 [218, 0, 0, 1, 950] min 950 max 951 zero shift 951 within 0..2 [18, 24, 24]
+fixed [('0213', 951, 1, 18), ('0231', 951, 1, 18)]
+16_52 support 0..4 [218, 0, 2, 2, 947] min 947 max 951 zero shift 951 within 0..2 [5, 11, 21]
+fixed [('0213', 949, 12, 10), ('0231', 951, 1, 5)]
+17_52 support 0..4 [217, 1, 0, 0, 951] min 951 max 952 zero shift 951 within 0..2 [6, 24, 24]
+fixed [('0213', 951, 7, 18), ('0231', 951, 7, 18)]
+52_52 support 0..4 [217, 0, 1, 2, 949] min 950 max 952 zero shift 952 within 0..2 [8, 16, 24]
+fixed [('0213', 952, 1, 8), ('0231', 951, 9, 8)]
+59_52 support 0..4 [217, 0, 1, 1, 950] min 950 max 952 zero shift 951 within 0..2 [12, 18, 24]
+fixed [('0213', 951, 13, 6), ('0231', 951, 13, 6)]
+61_52 support 0..4 [217, 0, 0, 1, 951] min 951 max 952 zero shift 952 within 0..2 [18, 24, 24]
+fixed [('0213', 952, 1, 18), ('0231', 952, 1, 18)]
+dealt support 0..4 [350, 0, 1, 1, 817] min 817 max 819 zero shift 818 within 0..2 [8, 22, 24]
+fixed [('0213', 819, 1, 8), ('0231', 819, 1, 8)]

@@ -465,3 +465,7 @@ The useful target for a new rule is the [disjoint count](../../data/results/2026
 [I510](../../data/results/2026-12-15_benchchain/README.md). At offsets (13,32), try writing the second stretch of f8v.14, f21r.9 and f111v.8. Each bench is a silent command with the same shift whenever its central letter recurs. The three stretches together require no gap change at ckh and 34 places at cth, even if k and t may use the same command. An alternative witness at f49v.6 depends on one e, which is absent in the owner's reading. The argument still works without f49v.6.
 
 I would keep this as a test case for another reader. Only seven stretches constrain the mapping. None contains a p or f bench. Shuffling within a hand matches the best coverage frequently. The test only recovers a known mapping uniquely 27 times in 200 attempts. The assignment remains a conditional consequence of this move table.
+
+### 15 December 2026 · A separate score for single benches
+
+[I511](../../data/results/2026-12-15_singlebench/README.md). Of 1,169 stretches with one bench, 937 accept every quarter turn and 226 accept none. The two chain candidates pass five of the six remaining sites. Their common miss is f66v.12.1. On all 150 p and f benches, changing which letter turns clockwise leaves the same decisions. The project readings at f49v.24 and f85r1.21 restore both stretches for every mapping. Across both panels the two pooled leaders survive the exclusion of every non-P locus. With one error allowed five mappings remain within reach.

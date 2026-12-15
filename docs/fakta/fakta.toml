@@ -6019,3 +6019,11 @@ sekce = "I"
 fakt = "[At (13,32) joint bench constraints leave zero gap shift for ckh and a half-turn for cth on the feasible stretches. Key identification is undecided (exploratory, post hoc after I509)](../data/results/2026-12-15_benchchain/README.md)."
 cisla = "`chains_run.txt`, `audit_chains_run.txt`, `restrictions_run.txt`. Among 285 stretches with 634 commands, 229 permit a path and 222 permit every sequence. Of 24 mappings, 0213 and 0231 fit all 229. Within-hand and within-stretch shuffles match the best coverage with upper p = 0.635 and 0.397. At most two mappings survive in 791 and 911 of 999 draws respectively. All 24 fit at least 226 of the 229 feasible stretches. Unique planted recovery is 27 of 200."
 kontrola = "`chains.py`, `audit_chains.py`, `restrictions.py`, `readings.py`. Verify all 9,360 sequences. Compare seven offset pairs and a matched deal. Three stretches suffice even without requiring different shifts. The f49v.6 restriction disappears under the owner's reading. The witness on f111v.8 still works. Only seven stretches restrict the commands at the primary offsets."
+
+[[fakt]]
+kod = "I511"
+stav = "⚠"
+sekce = "I"
+fakt = "[Both bench mappings from I510 pass 942 of 943 feasible single-bench stretches. Only six distinguish commands and identification remains undecided (exploratory)](../data/results/2026-12-15_singlebench/README.md)."
+cisla = "`single_run.txt`, `locus_check_run.txt`. Of 1,169 stretches, 226 admit no command and 937 admit all four. The two candidates tie at rank four. Within-hand permutation p = 0.3260. Each planted mapping is recovered alone in 5 of 200 panels. On 150 p and f benches both admit exactly the same 115. Excluding non-P loci leaves 1,120 single-bench and 280 multiple-bench stretches with the same two pooled winners."
+kontrola = "`single.py`, `locus_check.py`. Check all 4,676 decisions at (13,32) with an independent reader. The 55 aligned project readings improve both candidates by two points. Five pooled mappings score within one of the maximum. All 13 informative stretches across both panels are tagged P, which does not guarantee accurate transcription."
