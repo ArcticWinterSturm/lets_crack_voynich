@@ -1,0 +1,3 @@
+# Display addendum, 15 December 2026
+
+After launching the path enumeration and before reading any scores. For each family and spelling range show all ties by coverage on the real sample. Give the gained and lost loci, original separated groups and i endings for one deterministic representative (smallest numeric rule among ties). The characters in those groups locate the spelling, not a reconstruction of its word boundaries. A rule reaching the ceiling on both original and shuffled groups cannot establish any special relationship with the order of the manuscript. A rule below the ceiling is more restrictive, not necessarily false. A failure of calibration or too few required repeated visits leaves discrimination undecided.
