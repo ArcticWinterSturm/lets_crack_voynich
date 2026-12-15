@@ -1,0 +1,11 @@
+14 matches 1472
+22 matches 637
+m previous rings [4]
+me previous rings [4]
+ee previous rings [3, 4]
+hee previous rings [4]
+mp emissions 84 positions [0] incoming [4]
+mep emissions 84 positions [0] incoming [4]
+heef emissions 1 positions [0] incoming [4]
+heads containing p [(37, 'p'), (38, 'pch')]
+bare f [(4, 12)]

@@ -6067,3 +6067,19 @@ sekce = "I"
 fakt = "[A local excess of ch over its page share among ch and sh on nearby disjoint lines fails to improve terminal i length predictions in M and T (exploratory, post hoc after I409 and I512–I515)](../data/results/2026-12-15_localbench/README.md)."
 cisla = "`localbench_run.txt`, `alignment.tsv`. On 794 and 1,495 targets in M hand 2 and T hand 3, gains over the other-line rate are −0.0009192 and −0.0006652 bits per token. Rotation p = 0.4011 and 0.4544."
 kontrola = "`localbench.py` rotates source lines in pairs, preserving runs. Positive gain and p at most 0.05 occur in 83 and 82 of 200 plants at unit slope, 167 and 184 at slope 2 and all at slope 4. Post hoc `check_bench.py` verifies every rotation and compares e runs and other pages in the same quire."
+
+[[fakt]]
+kod = "I517"
+stav = "⚠"
+sekce = "I"
+fakt = "[A smooth local rate from other lines and stems improves terminal i length forecasts slightly but fails the shared two-hand rule (exploratory, post hoc after I514–I515)](../data/results/2026-12-15_nearby/README.md)."
+cisla = "`nearby_run.txt`, `nearby.tsv`. Hands 2 and 3 gain 0.003045 and 0.005603 bits per site over the same-source page rate on 1,341 and 1,998 n endings. Line shuffle p = 0.0055 and 0.0005. Within-stem p = 0.1805 and 0.0005."
+kontrola = "`nearby.py`, `fast.cpp`, `verify_nearby.py`. Each hand has 1 of 100 full passes for constant plants, 100 for both midpoint steps and 91 and 100 for AR plants. Reversal and independent direct calculations agree. At least six overlapping questions used this family of targets."
+
+[[fakt]]
+kod = "I518"
+stav = "⚠"
+sekce = "I"
+fakt = "[Bench expansions admit many complete paths but coverage cannot reliably identify the reading. Two local input constraints follow from the table (exploratory, post hoc after I506 and I510)](../data/results/2026-12-15_ligature/README.md)."
+cisla = "`report_run.txt`, `verify_masks_run.txt`, `grid_report_run.txt`. At (13,32), X, Xe, eX and eXe admit 405, 400, 375 and 350 of 417. At (61,52) all admit 417 even shuffled. Over two initial settings only 2 of 565 benches force a residue across readings. Both widen to all 17 over the full grid."
+kontrola = "`verify_masks.py` checks 17,408 masks. Only one of four known rules wins uniquely in `calibrate.py`. Post hoc `all_offsets.cpp` and `verify_laws.py` give d = b + 3 modulo 17 for the expanded p on f87r.2 in all 1,472 writable pairs and d = 12 for the bare f of cheef on f31v.6 in all 637. These are implications of the reader."

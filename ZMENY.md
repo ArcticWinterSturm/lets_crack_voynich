@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 03:49 · **Four bench readings can cover all 417 stretches even shuffled.** The reader still forces two local input relations. A separate local i predictor misses its two-hand criterion. → [Nearby endings](data/results/2026-12-15_nearby/README.md), [Bench readings](data/results/2026-12-15_ligature/README.md), FAKTA I517–I518
+
 - 03:35 · **The local share of ch among ch and sh fails to improve i length predictions on other lines of the same page.** Weak effects remain open. → [Local prediction in M and T](data/results/2026-12-15_localbench/README.md), FAKTA I516
 
 - 03:31 · **Line order within pages carries information about i length in hands 2 and 3. A cut fitted on alternate lines hurts prediction on the rest.** Simulated steps are often missed. → [Line order](data/results/2026-12-15_localcount/README.md), [Held-out lines](data/results/2026-12-15_split/README.md), FAKTA I514–I515

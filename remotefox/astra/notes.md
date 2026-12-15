@@ -481,3 +481,11 @@ I would keep this as a test case for another reader. Only seven stretches constr
 [I515](../../data/results/2026-12-15_split/README.md). Choosing the division from every other eligible line and predicting the rest costs about 0.072 and 0.040 bits per token compared with one rate for the page. A straight trend also loses a little. Even a real planted division often loses after estimating both rates and its position. For now I would keep a page rate in a reader and avoid discarding candidates at a fitted line boundary.
 
 [I516](../../data/results/2026-12-15_localbench/README.md). The ch share and i count move together across pages in I409, where both follow position in the quire. I used the excess of ch on nearby lines of the same page to predict double i on a separate line. This loses slightly in M and T. A large shared local effect would have been visible in the simulations. An effect at the tested unit slope would often be missed.
+
+[I517](../../data/results/2026-12-15_nearby/README.md). Giving slightly more weight to nearby examples on other lines with different stems earns 0.003 and 0.006 bits per site over the same examples at equal weight. Hand 2 misses the stem control. Hand 3 passes both, amounting to about 11 bits across nearly two thousand targets. Neither justifies cutting off candidates by i length. The repeated use of these pages also matters here.
+
+### 15 December 2026 · A ligature and a bare f
+
+[I518](../../data/results/2026-12-15_ligature/README.md). I put the gallows back into the written stream and tried adding e on either side. At (61,52) every one of the four rules admits all 417 bench-only failures, even with shuffled groups. In a planted eXe sample the same ambiguity survives at (13,32). Coverage alone cannot choose the spelling.
+
+There are local constraints worth keeping. At the p on f87r.2 the central move uses the second offset plus 3 modulo 17. On f31v.6 the bench in checfhy initially appeared to force 12. It lost that restriction when I varied the offsets. The bare f in cheef kept it on every path. The short reason is that hee leaves the previous ring at 4 and f here can only be emitted alone at slot 12 of that ring. Neither implication tells us that the writer used the wheel.

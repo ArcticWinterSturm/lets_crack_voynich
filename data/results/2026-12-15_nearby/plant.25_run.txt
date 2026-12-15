@@ -1,0 +1,2 @@
+hand 2 plant .25 mean +0.0116009 positive 100 tails 100 100 full 100 of 100
+hand 3 plant .25 mean +0.0151334 positive 100 tails 100 100 full 100 of 100
