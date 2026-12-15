@@ -6059,3 +6059,11 @@ sekce = "I"
 fakt = "[A division selected on alternating lines fails to predict i length on the other lines better than one page rate (exploratory, post hoc after I514)](../data/results/2026-12-15_split/README.md)."
 cisla = "`split_run.txt`, `folds.tsv`. Hands 2 and 3 supply 1,096 and 1,945 sites on 24 and 25 pages. The cut loses 0.072044 and 0.039519 bits per site, upper p = 0.5974 and 0.1625. A linear trend loses 0.004181 and 0.004649."
 kontrola = "`line_prediction.py` refits on every shuffle. `verify_prediction.py` checks all 108 folds including hand 1. Random steps at selected sizes 0.289855 and 0.234540 pass the tail in 93 of 100 panels each, but only 47 and 19 also give positive gains. Constant panels never pass both. No exclusion of real changes."
+
+[[fakt]]
+kod = "I516"
+stav = "⚠"
+sekce = "I"
+fakt = "[A local excess of ch over its page share among ch and sh on nearby disjoint lines fails to improve terminal i length predictions in M and T (exploratory, post hoc after I409 and I512–I515)](../data/results/2026-12-15_localbench/README.md)."
+cisla = "`localbench_run.txt`, `alignment.tsv`. On 794 and 1,495 targets in M hand 2 and T hand 3, gains over the other-line rate are −0.0009192 and −0.0006652 bits per token. Rotation p = 0.4011 and 0.4544."
+kontrola = "`localbench.py` rotates source lines in pairs, preserving runs. Positive gain and p at most 0.05 occur in 83 and 82 of 200 plants at unit slope, 167 and 184 at slope 2 and all at slope 4. Post hoc `check_bench.py` verifies every rotation and compares e runs and other pages in the same quire."
