@@ -13,9 +13,9 @@ skript = "data/results/2026-12-16_inverse/solve.cpp"
 verdikt = "partly"
 vysledek = "All eight known cycles recovered after a registration correction. The manuscript reaches at most 1150/11346 and retains 977/11436, within the shuffle range."
 fakta = ["I534"]
-skripty = ["data/results/2026-12-16_inverse/assess.py", "data/results/2026-12-16_inverse/diagnostics.py", "data/results/2026-12-16_inverse/export.py", "data/results/2026-12-16_inverse/solve.cpp", "data/results/2026-12-16_inverse/verify.py"]
+skripty = ["data/results/2026-12-16_inverse/assess.py", "data/results/2026-12-16_inverse/diagnostics.py", "data/results/2026-12-16_inverse/export.py", "data/results/2026-12-16_inverse/fresh.py", "data/results/2026-12-16_inverse/solve.cpp", "data/results/2026-12-16_inverse/verify.py"]
 commit = "64da40c4"
-soubory = ["clean_run.txt", "diagnostics_run.txt", "initial_run.txt", "narrow.tsv", "plant_contacts.tsv", "plant_inventory.tsv", "plant_roles.tsv", "plant_run.txt", "plant_scores.tsv", "plant_survivors.tsv", "stress_check.tsv", "target_inventory.tsv", "target_roles.tsv", "target_run.txt", "target_scores.tsv", "truth.tsv", "verify_false_run.txt", "verify_plant_run.txt", "verify_target_run.txt"]
+soubory = ["clean_run.txt", "diagnostics_run.txt", "fresh_contacts.tsv", "fresh_initial_run.txt", "fresh_inventory.tsv", "fresh_roles.tsv", "fresh_run.txt", "fresh_scores.tsv", "fresh_survivors.tsv", "fresh_truth.tsv", "fresh_verify_run.txt", "initial_run.txt", "narrow.tsv", "plant_contacts.tsv", "plant_inventory.tsv", "plant_roles.tsv", "plant_run.txt", "plant_scores.tsv", "plant_survivors.tsv", "stress_check.tsv", "target_inventory.tsv", "target_roles.tsv", "target_run.txt", "target_scores.tsv", "truth.tsv", "verify_false_run.txt", "verify_plant_run.txt", "verify_target_run.txt"]
 data_v_gitu = true
 vyplneno = "16 Dec 2026"
 ```
@@ -117,3 +117,29 @@ Plan recorded before drawing new layouts. Run the corrected solver and evaluator
 Require all seven undirected ring 4 edges to be forced in at least six of eight layouts, up to rotation and reflection. Report directed uniqueness and surviving registrations separately. Check every true setting and the actual contacts as before. If any true setting or actual contact is excluded, report a failure and stop. No retries, changes of seed, solver edits or parameter adjustments. Report all eight results including misses.
 
 **The one-shot check failed procedurally.** After freezing this plan at `f393fced` I mistakenly invoked the old, restricted executable on the new layouts. It left only one surviving registration across eight wheels. The evaluator stopped at the first missing true setting (plant 0). The [first outputs](fresh_initial_run.txt) and [input hashes](fresh_inventory.tsv) are preserved. I saw these results before running the intended executable. Treat the planned validation as invalid. The following diagnostic runs the exact frozen corrected executable once on the same inputs to measure the effect of this mistake. No new draws, changes to the solver, or independent validation claim.
+
+I reused a scratch executable called `solve` where the corrected build was called `solve_full`. I verified both files byte for byte against fresh builds from `d921a229` and `145edf86` with matching source paths. The corrected source is unchanged since `ba22142f`. I committed the unintended run at `112cff51` before using the intended binary.
+
+**Diagnostic result.** The [corrected search](fresh_scores.tsv) began with 12 perfect registrations and left [one per wheel](fresh_survivors.tsv), each with a unique directed cycle. All eight [true settings](fresh_truth.tsv) survived. All actual contacts were among the [allowed pairs](fresh_contacts.tsv), with 25 to 30 distinct pairs forced on each wheel. Each fit retained all 11,436 held-out tokens. [Independent assignment](fresh_verify_run.txt) agreed on all eight relaxed maxima and ties. This is a check on eight more layouts under the same known schedule. It supplies no calibrated recovery rate.
+
+To audit the diagnostic from the repository root, build both versions in a new directory under distinct names. The seed substitution is the sole change to I533 generation. Input hashes are checked before either executable is used.
+
+```bash
+set -eo pipefail
+F=$(mktemp -d)
+cd data
+D="$PWD/results/2026-12-16_inverse"
+export PYTHONPATH="$F:$PWD/results/2026-12-15_blindrings:$PWD/../scripts" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+git show d921a229:data/results/2026-12-16_inverse/solve.cpp > "$F/restricted.cpp"
+g++ -std=c++17 -O3 "$F/restricted.cpp" -o "$F/restricted"
+g++ -std=c++17 -O3 "$D/solve.cpp" -o "$F/all_origins"
+sed 's/533100 + rep/534400 + rep/' "$PWD/results/2026-12-15_blindrings/design.py" > "$F/design.py"
+python3 "$D/fresh.py" "$F"
+cmp "$D/fresh_inventory.tsv" "$F/fresh_inventory.tsv"
+for n in plant{0..7}; do echo "$n"; "$F/restricted" < "$F/$n.in"; done > "$F/fresh_initial_run.txt"
+for n in plant{0..7}; do "$F/all_origins" < "$F/$n.in" > "$F/$n.full"; done
+python3 "$D/assess.py" "$F" fresh > "$F/fresh_run.txt"
+python3 "$D/verify.py" "$F" plant{0..7} > "$F/fresh_verify_run.txt"
+cp "$F/truth.tsv" "$F/fresh_truth.tsv"
+for f in "$D"/fresh_*.tsv "$D"/fresh_*run.txt; do cmp "$f" "$F/${f##*/}"; done
+```
