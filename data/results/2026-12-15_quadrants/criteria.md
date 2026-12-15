@@ -1,6 +1,6 @@
 # I525. Following the letters around four quadrants
 
-User suggestion after I524. The operator points at the desired letter in the next quadrant. The displacement is recorded by the analyst. This test assumes no preferred key, input language, frequency model or random choice among compatible moves.
+Absolute pointing after I524. The operator points at the desired letter in the next quadrant. The displacement is recorded by the analyst. This test assumes no preferred key, input language, frequency model or random choice among compatible moves.
 
 Use all seven-character windows starting at q in the I520 joined P stretches. Count sites, types and sites within one transcribed group. The first move starts at q (verify), and the last output can be truncated. Use the I504 reader at (15,52), then the other five I504 tied pairs as sensitivity checks. Score only the sites that the corresponding unrestricted reader can already write. Report the original denominator and the excluded sites separately.
 

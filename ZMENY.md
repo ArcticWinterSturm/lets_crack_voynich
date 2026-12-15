@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 15:05 · **A fixed order through four quadrants loses at least 61 of 4,088 readable q windows.** Two short loops lose one, but shuffled groups also fit well. → [Pointing at the letters](data/results/2026-12-15_quadrants/README.md), FAKTA I525
+
 - 14:34 · **Uniform moves at (15,52) gave only 55 hits in the all-eleven run. All 25 Latin sources fall short under this rule.** The bound assumes one continuous input interval and applies to the selected tee count. → [Input requirement and Latin capacity](data/results/2026-12-15_latinbudget/README.md), FAKTA I524
 
 - 14:23 · **The input bound leaves uniform edge choice undecided.** The 855 forced +11 hits fall short of a conservative 1,813-hit threshold. → [Input and edge choice](data/results/2026-12-15_inputbound/README.md), FAKTA I523
