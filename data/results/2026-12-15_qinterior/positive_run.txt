@@ -1,0 +1,2 @@
+odd selected 0 of 194 fresh shuffle mean % 4.5868 p 0.001
+all selected 10 of 389 fresh shuffle mean % 6.9621 p 0.001

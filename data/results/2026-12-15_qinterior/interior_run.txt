@@ -1,0 +1,7 @@
+All 34 original panels match I530 and every sampled window is in its exact support
+odd manuscript {'name': 'real', 'panel': 'odd', 'q': 209, 'free': 191, 'lost': 8, 'mutable': 185, 'decisions': 84, 'loss_mutable': 56, 'observed': 4.18848167539267, 'minimum': 0.5347593582887701, 'mean': 4.613728173599523, 'maximum': 8.51063829787234, 'gain': 0.4252464982068531, 'ties': 18, 'p': 0.322, 'passed': 0, 'all_observed': 3.827751196172249, 'all_mean': 4.178341020446283, 'all_gain': 0.3505898242740346, 'all_p': 0.464}
+odd b0 passes 1 gain min median max -3.4802 -0.4046 2.5278
+odd b5 passes 2 gain min median max -1.0332 0.1408 2.4146
+all manuscript {'name': 'real', 'panel': 'all', 'q': 414, 'free': 381, 'lost': 26, 'mutable': 352, 'decisions': 148, 'loss_mutable': 102, 'observed': 6.824146981627297, 'minimum': 4.25531914893617, 'mean': 6.943431231939075, 'maximum': 10.666666666666666, 'gain': 0.1192842503117788, 'ties': 17, 'p': 0.442, 'passed': 0, 'all_observed': 6.280193236714976, 'all_mean': 6.358290657807566, 'all_gain': 0.07809742109258977, 'all_p': 0.532}
+all b0 passes 0 gain min median max -1.6328 -0.2375 1.508
+all b5 passes 2 gain min median max -1.5884 0.6006 2.2494

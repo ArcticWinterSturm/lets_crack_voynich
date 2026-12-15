@@ -541,3 +541,9 @@ I then followed seven characters from every eligible q, allowing the first landi
 Yet shuffling the words hurts 1234 in a way it does not hurt the other cycles. After scoring, I traced about 85% of the held-out gain against the unrestricted reader to windows whose first written boundary leads to q. A trap here is qokam. Eleven of its twelve occurrences end a line. Shuffling can put a q after it where the writer would usually have stopped.
 
 I repeated the shuffles with the first and last word of each segment fixed. Among 191 otherwise readable windows crossing first into q, the cycle lost eight (4.19%). Shuffling raised that to 12.27% on average. This gap is larger than in any of the 16 G9 draws. The next question is how much follows from the ordinary preference of certain word endings for certain beginnings. We selected this subset after seeing the results.
+
+### 15 December 2026 · Keeping every written boundary
+
+[I531](../../data/results/2026-12-15_qinterior/README.md). I exchanged words within a page only where length, first and last characters, positions of q and flags for segment edges all agreed. The 209 opportunities stayed in place. The number of readable ones could still change. The manuscript lost 8 of 191 (4.19%). The 999 shuffles averaged 4.61% and 321 scored as well or better.
+
+This leaves little reason from these windows to prefer the original arrangement of interiors. The check is narrow. Only 56 sites can change whether they count as a loss. A deliberately constructed example can get all the way to zero on these pages, and the test finds that extreme. Smaller effects remain open. The earlier 12.27% came from moving words inside a line segment, which changes the written boundaries too. We cannot assign the whole difference to a single feature.

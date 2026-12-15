@@ -6179,3 +6179,11 @@ sekce = "I"
 fakt = "[1234 ranks fifth of six cycles on B and all 16 G9 draws, despite benefiting most from the manuscript word order (exploratory after I529)](../data/results/2026-12-15_sixorders/README.md)."
 cisla = "`counts.tsv`, `statistics.tsv`. On 2,009 held-out q windows, 1,737 allow an unrestricted path, 1,685 allow 1234, 1,715 allow 1243 and each rotation, 1,434 allow 1432. All 34 panels share this ranking. The loss from requiring 1234 falls by 1.253 percentage points of all windows against the mean of 39 paired word shuffles. The other cycles show no positive gain on the manuscript. Seven of 16 held-out G9 draws pass the paired threshold."
 kontrola = "`check_run.txt`, `boundary.tsv`, `fixed_summary.tsv`. Both directions agree on all 977 manuscript types. Four conjugate orders agree on 37,452 types including shuffles. Post hoc, 1.065 of 1.253 points arise at a first written boundary followed by q. Holding both segment ends fixed, 1234 loses 8/191 readable windows in this subset, against 12.27% after shuffling. The subset was selected after scoring. It does not identify a historical schedule."
+
+[[fakt]]
+kod = "I531"
+stav = "⚠"
+sekce = "I"
+fakt = "[No additional ordering of word interiors detected at fixed raw boundaries before q (exploratory follow-up to I530)](../data/results/2026-12-15_qinterior/README.md)."
+cisla = "`scores.tsv`, `draws.tsv`. Preserve page, length, first and last character, all q offsets and segment edge flags. On held-out B the loss under 1234 is 8/191 (4.19%) against 4.61% over 999 permutations, p = 0.322. All B gives 26/381 (6.82%) against 6.94%, p = 0.442. Held-out G9 passes in 1/8 base and 2/8 extra-seam draws."
+kontrola = "`sites.tsv`, `positive_run.txt`. Spelling can change at 185/209 held-out opportunities, the loss decision at 56. A post hoc deliberately selected arrangement loses 0/194 and is detected at p = 0.001. No minimum number of changeable sites was fixed. Sensitivity to modest effects remains unresolved. Equal raw character edges can give different wheel units."
