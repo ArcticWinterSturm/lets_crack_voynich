@@ -1,4 +1,4 @@
-# I513. Which side carries the i count? (exploratory)
+# I513. Which side carries the i count? (exploratory, post hoc after I512)
 
 ```toml
 datum = 2026-12-15

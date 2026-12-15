@@ -6,7 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
-- 03:23 · **The length of i carries between n endings on different lines in hands 2 and 3.** Prediction before r is weak. Early samples from opposite and facing pages cannot locate a reset. → [Cross-ending test](data/results/2026-12-15_crossending/README.md), [Opening test](data/results/2026-12-15_leaf/README.md), FAKTA I512–I513
+- 03:23 · **Other lines’ n endings fall short of the prediction criterion for air versus aiir.** The page and leaf comparisons cannot locate a reset. The descriptive gains across n endings in hands 2 and 3 are consistent with I220. → [Cross-ending test](data/results/2026-12-15_crossending/README.md), [Opening test](data/results/2026-12-15_leaf/README.md), FAKTA I512–I513
 
 - 03:14 · **Six of 1,169 single-bench stretches distinguish quarter turns.** All 24 mappings score 940 to 943. Excluding labels leaves the ranking unchanged. → [Single benches](data/results/2026-12-15_singlebench/README.md), FAKTA I511
 
