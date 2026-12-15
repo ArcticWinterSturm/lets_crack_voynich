@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 14:23 · **The input bound leaves uniform edge choice undecided.** The 855 forced +11 hits fall short of a conservative 1,813-hit threshold. → [Input and edge choice](data/results/2026-12-15_inputbound/README.md), FAKTA I523
+
 - 04:06 · **Without m the four candidate offsets tie at all 152,921 endpoints.** The reader allows a fresh first offset on each move. All 40 planted panels tie too. → [Four-character windows](data/results/2026-12-15_nomb/README.md), [All lengths](data/results/2026-12-15_suffixes/README.md), FAKTA I521–I522
 
 - 03:59 · **The reader forces three input differences from short windows.** A common second offset of 52 fits all 875 local P hits, but two keem readings decide the difference from three alternatives and one is disputed. → [Local laws](data/results/2026-12-15_laws/README.md), [Offset filter](data/results/2026-12-15_headfilter/README.md), FAKTA I519–I520

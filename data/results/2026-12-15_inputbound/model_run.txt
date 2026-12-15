@@ -1,0 +1,14 @@
+15_52_all windows 779 memory 19 words 1095
+15_52_tee windows 18 memory 4 words 1095
+16_52_all windows 779 memory 19 words 1095
+16_52_tee windows 18 memory 4 words 1095
+17_52_all windows 779 memory 19 words 1095
+17_52_tee windows 18 memory 4 words 1095
+52_52_all windows 779 memory 19 words 1095
+52_52_tee windows 18 memory 4 words 1095
+59_52_all windows 779 memory 19 words 1095
+59_52_tee windows 18 memory 4 words 1095
+61_52_all windows 779 memory 19 words 1095
+61_52_tee windows 18 memory 4 words 1095
+13_32_all windows 779 memory 19 words 1095
+13_32_tee windows 18 memory 4 words 1095
