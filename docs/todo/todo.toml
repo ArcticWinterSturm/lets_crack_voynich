@@ -599,3 +599,23 @@ co = "`box.sources.wheel.centre()` gives for the inscriptions of the center one 
 stav = "wheel agent, 24 Nov: found by a subagent of the line \"gap\" (`data/results/2026-11-24_column_state/fp_centre_run.txt`); not fixed."
 pohled = "24 Nov"
 fakta = ["I392"]
+
+[[ukol]]
+id = "T166"
+priorita = "P1"
+oddil = "1. Korpusy a systém měření"
+nazev = "A Markov chain over word cores as a mandatory null for every language judge"
+co = "In the independent benchmark [JF10R/voynich](https://github.com/JF10R/voynich/blob/695b2a4/docs/FINDINGS_EN.md) (exp08, exp11) a 1st-order Markov chain over Voynich B word cores, carrying no plaintext, scores above every real Voynich stream under a language-model judge, and a zero-plaintext generator reaches 58.81% character coverage by Latin words of 4+ letters under a lexicon judge. Every judge that decides \"reads as a language\" (language model, dictionary, syllable alignment) gets this null computed by the same code next to the shuffled one; a result counts only above both."
+stav = "nobody is working on it"
+pohled = "15 Dec"
+fakta = []
+
+[[ukol]]
+id = "T167"
+priorita = "P1"
+oddil = "1. Korpusy a systém měření"
+nazev = "A slot grammar with a line reset and no plaintext (G9) as a negative control for tests of the wheel"
+co = "[JF10R/voynich](https://github.com/JF10R/voynich) builds G9 (`G9_PseudoLing_HPYP_Automaton`, with a neighbour-seam step since exp23): a zero-plaintext generator with the slot structure of the word, the seam and the reset at the line end. A property of the text that G9 reproduces does not support the wheel. Generate a G9 stream of the size of the Voynich B text, read it through the same wheel alphabet, and run the wheel tests (envelope, steps of the row, the seam as a transition table) on it next to the manuscript; report what passes on both."
+stav = "nobody is working on it"
+pohled = "15 Dec"
+fakta = []
