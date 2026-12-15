@@ -5,7 +5,7 @@ description: How to work with the repo lets_crack_voynich when you want to try y
 
 # Voynich: how to try your own hypothesis here
 
-A skill for people and their agents who have cloned the repo and want to run their own hypothesis. Documents and scripts are in English. Web with the results: http://kitakitsune.org/sync/tmp/voynich/
+A skill for people and their agents who have cloned the repo and want to run their own hypothesis. Documents and scripts are in English. Web with the results: https://voynich.rfox.eu/
 
 ## For the human: how to use this with an AI
 

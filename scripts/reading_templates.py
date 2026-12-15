@@ -49,7 +49,7 @@ CLOCK = re.compile(r"\d\d:\d\d")
 KINDS = {"L": "popisek (v ZL mimo odstavec)", "C": "text v kruhu"}
 PAGE_KINDS = {("f49v", "L"): "znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)"}
 
-GALLERY = "http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/"
+GALLERY = "https://voynich.rfox.eu/site/g/i/data/scans/"
 SCANS = {
     "f49v": ["f49v.jpg", "f49v_full.jpg"],
     "f58r": ["f58r.jpg"],

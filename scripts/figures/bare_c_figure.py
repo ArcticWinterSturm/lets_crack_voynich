@@ -33,7 +33,7 @@ from q_marker import read_lines
 from figures import alphabet_sheet as sheet
 
 PICTURE = Path("../images/teorie/c_v_textu.jpg")
-GALLERY = "http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans"
+GALLERY = "https://voynich.rfox.eu/site/g/i/data/scans"
 BARE = re.compile(r"c(?!h)(?![ktpf]h)")
 WANTED = 10
 SEED = 20261011

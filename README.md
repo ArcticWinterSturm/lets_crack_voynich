@@ -4,7 +4,7 @@ A hobby study of the Voynich manuscript. We take the wheel on f57v as an enciphe
 
 *A hobby study of the Voynich manuscript.*
 
-**Read here: http://kitakitsune.org/sync/tmp/voynich/**
+**Read here: https://voynich.rfox.eu/**
 
 **Discuss on Reddit: https://www.reddit.com/r/LetsCrackVoynich/**
 

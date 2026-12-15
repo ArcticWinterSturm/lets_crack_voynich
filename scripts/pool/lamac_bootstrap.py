@@ -351,7 +351,7 @@ def owner_readme(tree: Path, host: str, slots: int, root: bool) -> str:
 
 Tenhle stroj (`{host}`) je jedním z počítačů, které hrubou silou zkoušejí postupy šifrování Voynichova
 rukopisu (projekt RemoteFoxe, https://github.com/Bystroushaak/lets_crack_voynich). Co se právě počítá a jak
-je na tom tenhle stroj, ukazuje stránka http://kitakitsune.org/sync/tmp/voynich/data/lamac_dashboard.html.
+je na tom tenhle stroj, ukazuje stránka https://voynich.rfox.eu/data/lamac_dashboard.html.
 
 Všechno běží pod jednou systemd službou `{UNIT}`. Ta si z fronty bere úlohy a pouští je jako podprocesy,
 nejvýš {slots} naráz (jedna úloha = jedno jádro). Kód a data jsou v `{tree}`, log v `{log}`.
