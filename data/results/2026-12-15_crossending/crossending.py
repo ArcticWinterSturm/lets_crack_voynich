@@ -98,7 +98,7 @@ def support(source,target,different):
 
 def slope(offset,x,y):
     # Strictly convex with coefficient penalty. Use vectorized Newton steps for plants.
-    result = np.zeros(y.shape[1:])
+    result = np.zeros(np.broadcast_shapes(y.shape,x.shape,offset.shape)[1:])
     for _ in range(60):
         prob = expit(offset+result*x)
         step = (result + (x*(prob-y)).sum(0))/(1+(x*x*prob*(1-prob)).sum(0))
