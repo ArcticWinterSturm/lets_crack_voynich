@@ -6096,6 +6096,6 @@ kontrola = "`laws.py` checks all 80,673 readable windows at 136 states. The matc
 kod = "I520"
 stav = "⚠"
 sekce = "I"
-fakt = "[A common second offset of 52 misses none of 875 local constraints. The deciding keem readings fall short of the support criterion (exploratory, post hoc after I519)](../data/results/2026-12-15_headfilter/README.md)."
+fakt = "[Only two keem sites, one disputed, distinguish second offset 52 from 33, 37 and 65 among 875 local constraints. The three-folio criterion fails (exploratory, post hoc after I519)](../data/results/2026-12-15_headfilter/README.md)."
 cisla = "`geometry_run.txt`, `witnesses_run.txt`. Slots 11 and 12 leave 33, 37, 52 and 65. In 138,490 P windows there are 855 forced elevens, 18 twelves and two fours. The other three offsets miss just the two fours, on f24r.11 and f30r.3."
 kontrola = "`transcription_run.txt`, `reference_run.txt`. IT2a reads okeer on f24r.11. Only f30r.3 keeps keem across all three readings. Three folios were required. No page tests all three slots. With two misses all four candidates return. Uniform inputs at (15,52) produce far fewer elevens."
