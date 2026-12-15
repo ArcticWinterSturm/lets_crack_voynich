@@ -6,7 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
-- 00:11 · **Ordered constraints recovered ring 4 on eight known wheels.** With one word per step the manuscript reaches at most 10.14% coverage on the training pages. → [Inverting the ring order](data/results/2026-12-16_inverse/README.md), FAKTA I534
+- 00:11 · **Ring 4 recovered on eight known wheels after a correction on the same examples.** With one word per step the manuscript reaches at most 10.14% coverage on the training pages. → [Inverting the ring order](data/results/2026-12-16_inverse/README.md), FAKTA I534
 
 ## 15 Dec 2026
 

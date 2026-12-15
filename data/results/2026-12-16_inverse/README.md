@@ -1,4 +1,4 @@
-# All eight hidden ring 4 cycles recovered, at most 10.14% covered on the manuscript (I534)
+# One word per step covers at most 10.14% of B training tokens. Eight ring 4 cycles recovered after a correction on the same wheels (I534)
 
 ```toml
 datum = 2026-12-16
@@ -20,7 +20,7 @@ data_v_gitu = true
 vyplneno = "16 Dec 2026"
 ```
 
-**The ordered constraints recover the seven-word ring on all eight hidden wheels. On the manuscript even the relaxed model covers at most 1,150 of 11,346 training tokens (10.14%).** It retains 977/11,436 (8.54%) on held-out pages, inside the range for shuffled order. There is no consistent layout here from which to infer a forced manuscript contact.
+**After correcting a failed calibration, the ordered constraints recover the seven-word ring on all eight of the same wheels. On the manuscript even the relaxed model covers at most 1,150 of 11,346 training tokens (10.14%).** It retains 977/11,436 (8.54%) on held-out pages, inside the range for shuffled order. There is no consistent layout here from which to infer a forced manuscript contact.
 
 ## What order buys
 
@@ -32,7 +32,7 @@ The schedule, canonical cuts, inventory and ring membership are supplied. There 
 
 ## Search and correction
 
-[Criteria](criteria.md) fixed at `1de7eef2` before fitting. [Correction](correction.md) at `ba22142f` after the [initial failed calibration](initial_run.txt). The initial implementation anchored the alphabetically first item at an integer phase and missed seven true settings. A shift of one ring 4 unit is 68/25 places, generally fractional. We retained the original generators and expanded the representation to all seven first items. This correction was made on the same plants. The calibration is therefore an implementation check on familiar examples. It does not estimate performance on fresh generators.
+[Criteria](criteria.md) fixed at `1de7eef2` before fitting. [Correction](correction.md) at `ba22142f` after the [initial failed calibration](initial_run.txt). The initial implementation anchored the alphabetically first item at an integer phase and missed seven true settings. A shift of one ring 4 unit is 68/25 places, generally fractional. We retained the original generators and expanded the representation to all seven first items. The original rule forbade a second attempt on these plants. We deviated from that rule and passed the gate on the second attempt, then ran the manuscript comparison as an exploratory analysis. The calibration is therefore an implementation check on familiar examples. It does not estimate performance on fresh generators.
 
 [The solver](solve.cpp) now enumerates 7! orders × 68 integer shifts × 8 starting phases = **2,741,760 settings per stream**. Ring 4 uses 25 equal units around the circle. Each ray takes the outer prefix through its intersected unit and the inner suffix from the intersected unit. The rings have no gaps. No extra marks, silent moves, substitutions in the text, altered boundaries or changes of setting are allowed.
 
@@ -109,3 +109,9 @@ python3 "$D/verify.py" "$W" real shuf{0..7} b0_5290{1..8} b5_5290{1..8} > "$W/ve
 python3 "$D/verify.py" "$W" false{0..7} > "$W/verify_false_run.txt"
 for f in "$D"/*.tsv "$D"/*_run.txt; do cmp "$f" "$W/${f##*/}"; done
 ```
+
+## Post hoc check on new layouts
+
+Plan recorded before drawing new layouts. Run the corrected solver and evaluator at `145edf86` once on eight new clean I533 wheels. Change only the generator seeds to 534400 through 534407. Keep the same Latin stream, words, cuts, schedule, split and inventory. No further fitting on manuscript data or changes to the earlier criteria. This checks generalization to fresh layouts within this one generator. It does not test a different language, rhythm or segmentation.
+
+Require all seven undirected ring 4 edges to be forced in at least six of eight layouts, up to rotation and reflection. Report directed uniqueness and surviving registrations separately. Check every true setting and the actual contacts as before. If any true setting or actual contact is excluded, report a failure and stop. No retries, changes of seed, solver edits or parameter adjustments. Report all eight results including misses.
