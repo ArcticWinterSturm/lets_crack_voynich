@@ -41,7 +41,7 @@ The [score log](single_run.txt) includes the six alternative settings, a matched
 
 Replace a ZL stretch only when it represents a complete unmarked locus, its identifier and groups match the raw line, and the matching [local reading](../../../remotefox/cteni/) is unambiguous lowercase text with exactly one bench. Of 55 aligned readings, three change after normalization and two change admissibility. In f49v.24 the local ending is `chokam` in place of `chokag`. In f85r1.21 the opening is `daiin` in place of `daiir`. Both changes admit all four commands. Both candidates gain two points and keep the same ranks.
 
-After the primary test the project owner cautioned that many labels have unreliable transcriptions. The [locus check](locus_check_run.txt) excludes all 54 stretches outside the P category across both panels, including 16 marked L. Each excluded stretch gave the same score to every key. The 1,400 P stretches retain all 13 informative cases and the same two pooled winners at 1,129. P is a transcription category. It does not certify continuous prose or the reliability of a reading.
+I checked whether potentially unreliable label readings could alter the ranking after the primary test. The [locus check](locus_check_run.txt) excludes all 54 stretches outside the P category across both panels, including 16 marked L. Each excluded stretch gave the same score to every key. The 1,400 P stretches retain all 13 informative cases and the same two pooled winners at 1,129. P is a transcription category. It does not certify continuous prose or the reliability of a reading.
 
 ## Reproduction
 

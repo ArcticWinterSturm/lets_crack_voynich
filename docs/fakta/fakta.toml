@@ -6024,6 +6024,6 @@ kontrola = "`chains.py`, `audit_chains.py`, `restrictions.py`, `readings.py`. Ve
 kod = "I511"
 stav = "⚠"
 sekce = "I"
-fakt = "[Both bench mappings from I510 pass 942 of 943 feasible single-bench stretches. Only six distinguish commands and identification remains undecided (exploratory)](../data/results/2026-12-15_singlebench/README.md)."
+fakt = "[Only six of 1,169 single-bench stretches distinguish commands. All 24 mappings score 940 to 943 and both I510 candidates tie at rank four (exploratory, post hoc after I510)](../data/results/2026-12-15_singlebench/README.md)."
 cisla = "`single_run.txt`, `locus_check_run.txt`. Of 1,169 stretches, 226 admit no command and 937 admit all four. The two candidates tie at rank four. Within-hand permutation p = 0.3260. Each planted mapping is recovered alone in 5 of 200 panels. On 150 p and f benches both admit exactly the same 115. Excluding non-P loci leaves 1,120 single-bench and 280 multiple-bench stretches with the same two pooled winners."
 kontrola = "`single.py`, `locus_check.py`. Check all 4,676 decisions at (13,32) with an independent reader. The 55 aligned project readings improve both candidates by two points. Five pooled mappings score within one of the maximum. All 13 informative stretches across both panels are tagged P, which does not guarantee accurate transcription."
