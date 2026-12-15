@@ -20,7 +20,9 @@ data_v_gitu = true
 vyplneno = "15 Dec 2026"
 ```
 
-**One fixed rule can supply both air and aiir without counting strokes anew at every visit.** At the outer position occupied by daiir, let quadrants 1 and 3 supply air and quadrants 2 and 4 supply aiir. That rule reaches all 892 stretches admitted by free choice among the four tested spellings. It also reaches the ceiling of 891 on shuffled groups. This demonstrates feasibility. It does not identify a rule in use.
+**A fixed quadrant rule reaches the free-choice ceiling of 892 original stretches and 891 on shuffled groups.** The literal cut of daiir supplies only d and aiir, which together reach 767 original stretches. The larger test adds air and aiiir by hypothesis. For example, quadrants 1 and 3 can supply air and quadrants 2 and 4 can supply aiir, without having to count strokes anew at each visit. This shows feasibility and leaves the historical procedure unresolved.
+
+The [project transcription](../../../scripts/box/sources/data/f57v_glyph_angles.tsv) records only double i runs on the active rings 1, 3 and 4. It does contain air in [dairal outside ring 1](../../../images/teorie/f57v_dairal_vsuvka.jpg) and in [oparairdly in the centre](../../../images/teorie/f57v_stred_sken.jpg). Neither inscription supplies a second literal reading at spoke 29 in this model.
 
 ## A discriminating row
 
