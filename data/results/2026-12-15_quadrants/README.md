@@ -13,14 +13,16 @@ skript = "data/results/2026-12-15_quadrants/report.py"
 verdikt = "partly"
 vysledek = "Of 4,088 readable sites the best cycle loses 61. The best connected five-arrow graph loses one. Shuffled groups also fit well."
 fakta = ["I525"]
-skripty = ["data/results/2026-12-15_quadrants/report.py", "data/results/2026-12-15_quadrants/spoke_walk.py", "data/results/2026-12-15_quadrants/windows.py"]
-commit = "2c40f485"
-soubory = ["misses.tsv", "report_run.txt", "scores.tsv", "spoke_walk_run.txt"]
+skripty = ["data/results/2026-12-15_quadrants/reading.py", "data/results/2026-12-15_quadrants/report.py", "data/results/2026-12-15_quadrants/spoke_walk.py", "data/results/2026-12-15_quadrants/windows.py"]
+commit = "66977da4"
+soubory = ["reading_run.txt", "misses.tsv", "report_run.txt", "scores.tsv", "spoke_walk_run.txt"]
 data_v_gitu = true
 vyplneno = "15 Dec 2026"
 ```
 
-**A person could point straight at the next letter.** The analyst can measure the distance afterwards. These two descriptions of a move agree. The open question is which of the four physical copies to choose.
+**The best four-quadrant cycle loses 61 of 4,088 readable sites at (15,52). On shuffled groups it loses 52 of 3,977.**
+
+A person could point straight at the next letter. The analyst can measure the distance afterwards. These two descriptions of a move agree. The open question is which of the four physical copies to choose.
 
 One possible path for `qokeedy` under the repeating order 1 → 2 → 3 → 4 starts at reader state 0. Positions inside a quadrant are numbered from zero. The initial letter and starting phase are free.
 
@@ -70,7 +72,7 @@ It loses only `qekeeey`, at f104r.27.1 index 39. In the [scan](../../scans/f104r
 
 ## Checks and limits
 
-[Comparison](report_run.txt). Refit the same families under each control. Losses below are conditional on the respective unrestricted reader.
+[Comparison](report_run.txt). Refit the same families under each control. Losses below are conditional on the respective unrestricted reader. The matched deal is one draw. Refitting on it gives the same four winning cycles and 696 misses.
 
 | Panel | Readable / supplied | Best cycle loss | Best single-successor loss | Best connected five-arrow loss |
 | --- | ---: | ---: | ---: | ---: |
@@ -83,6 +85,20 @@ It loses only `qekeeey`, at f104r.27.1 index 39. In the [scan](../../scans/f104r
 Only 1234 among the six cycles recovered the entire planted panel. The fixed deal is the earlier matched control, with equal UNIT counts and protected items. Its scores differ substantially, but a single deal gives no significance estimate. The shuffle preserves within-group strings and changes which windows fit before a stretch ends. High coverage also occurs without a schedule. The best cycles miss more sites on real text than on the shuffle. A universal error-free four-cycle fails here. Occasional exceptions, changes of procedure and transcription errors remain unresolved.
 
 [Enumeration](arrows.cpp) stores minimal arrow sets for each possible suffix, state and position within a quadrant. Rotate each continuation back to its actual destination quadrant. A superset of an already sufficient set can be discarded because it cannot admit another graph. [Scoring](report.py) then checks all graphs by inclusion. [Direct replay](spoke_walk.py) agrees on 26 types under eight graphs, using all absolute positions without pruning by arrow sets. The physical starts, paths, letters and rings need not agree across overlapping windows. This closes the short-window test.
+
+## Separate reading note for f104r.27
+
+This is a post hoc sensitivity check after the short-window test. No transcripts, graphs or scores above have changed. The [first group](https://voynich.rfox.eu/site/g/i/data/scans/f104r.jpg.html#f104r.27.10) may have an open o or an e after q. The [following group](https://voynich.rfox.eu/site/g/i/data/scans/f104r.jpg.html#f104r.27.11) has a possible r/s ambiguity. Retain all three e characters after k. The seven-character sample has 27 occurrences of qokeeey (including [f104v.44](https://voynich.rfox.eu/site/g/i/data/scans/f104v.jpg.html#f104v.44.6)) and one of qekeeey.
+
+[Reading check](reading_run.txt). At (15,52), start freely once and require the complete pair without a gap, reset or final clip. The unrestricted reader admits all four alternatives. On graph 24/3/1/1 both second groups work alone. In sequence, both pairs starting with qekeeey fail at its final y. With qokeeey the reader reaches qopa but cannot append r. With s there is a complete path.
+
+```text
+output       q  ok  e  e  e  y | q  o  p  a  saiin
+quadrant     4   1  4  1  2  3 | 1  2  3  1      2
+spoke       53   0 64  7 18 48 |16 18 39 11     17
+```
+
+[Replay](reading.py) verifies the path from state zero against the original edge table. The last move emits saiin at ring 4, slot 6. The bar only marks the transcribed space. The readings were proposed after seeing the mismatch. Choosing a transcription because it fits the graph would be circular. An independent comparison with the same hand would be needed to decide the two characters.
 
 ## Reproduction
 
@@ -103,5 +119,6 @@ for a in 15 16 17 52 59 61 0; do
 done
 python3 "$D/report.py" "$W" > "$W/report_run.txt"
 python3 "$D/spoke_walk.py" "$W" > "$W/spoke_walk_run.txt"
+python3 "$D/reading.py" "$W" > "$W/reading_run.txt"
 for path in "$D"/*_run.txt "$D"/*.tsv; do cmp "$path" "$W/${path##*/}"; done
 ```
