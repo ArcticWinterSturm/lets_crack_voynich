@@ -15,7 +15,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [leaf](2026-12-15_leaf/README.md) | astra | partly | I513 | `data/results/2026-12-15_leaf/leaf.py` |
 | [localcount](2026-12-15_localcount/README.md) | astra | partly | I514 | `data/results/2026-12-15_localcount/localcount.py` |
 | [singlebench](2026-12-15_singlebench/README.md) | astra | partly | I511 | `data/results/2026-12-15_singlebench/single.py` |
-| [split](2026-12-15_split/README.md) | astra | no | I515 | `data/results/2026-12-15_split/line_prediction.py` |
+| [split](2026-12-15_split/README.md) | astra | partly | I515 | `data/results/2026-12-15_split/line_prediction.py` |
 
 ## 2026-12-14
 

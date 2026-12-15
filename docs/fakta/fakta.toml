@@ -6048,7 +6048,7 @@ kontrola = "`leaf.py`, `leaf_check.py`. Equal source sizes at 8 and 9 openings, 
 kod = "I514"
 stav = "⚠"
 sekce = "I"
-fakt = "[The strongest within-page division of terminal i length exceeds whole-line shuffles in hands 2 and 3. The nearest-line contrast does not (exploratory, post hoc after I512–513)](../data/results/2026-12-15_localcount/README.md)."
+fakt = "[Line order within pages carries information about terminal i length in hands 2 and 3. The maximum over cuts exceeds shuffles, smooth variation also passes, and the neighbor contrast falls short (exploratory, post hoc after I512–513)](../data/results/2026-12-15_localcount/README.md)."
 cisla = "`localcount_run.txt`, `line_cuts.tsv`. On 37 and 27 pages with 1,341 and 1,998 n endings, mean maximum scores are 0.543955 and 0.648145 versus 0.372865 and 0.436375, p = 0.0003 and 0.0004. Neighbor p = 0.1752 and 0.0973. No page passes the joint maximum test."
 kontrola = "`localcount.py` reselects cuts in 9,999 shuffles within page, hand and paragraph-start status. Fixed-stem token shuffle p = 0.0106 and 0.0001. Post hoc `diagnostics.py` drops the strongest three pages per draw, p = 0.0006 and 0.0002. Continuous AR plants also pass in 78 and 95 of 100 panels."
 
