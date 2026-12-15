@@ -1,0 +1,5 @@
+f24r.11.1 15 keem 3 3 8 3
+f30r.3.1 41 keem 3 3 11 3
+four-character windows with m 1435 disagreements [(('keem', (0, 0, 1, 0)), 2)]
+all endpoints 153703 affected stretches ['f24r.11.1', 'f30r.3.1']
+endpoint disagreements by longest settings [((0, 0, 1, 0), 12)]

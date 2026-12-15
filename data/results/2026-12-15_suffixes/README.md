@@ -13,9 +13,9 @@ skript = "data/results/2026-12-15_suffixes/endpoints.py"
 verdikt = "partly"
 vysledek = "All 152,921 endpoints agree across the four offsets. No calibration panel singles out its planted offset."
 fakta = ["I522"]
-skripty = ["data/results/2026-12-15_suffixes/check_suffix.py", "data/results/2026-12-15_suffixes/endpoints.py", "data/results/2026-12-15_suffixes/layers.py", "data/results/2026-12-15_suffixes/suffix.cpp"]
-commit = "7b40920f"
-soubory = ["check_suffix_run.txt", "endpoints_run.txt", "layers_run.txt", "losses.tsv"]
+skripty = ["data/results/2026-12-15_suffixes/check_suffix.py", "data/results/2026-12-15_suffixes/endpoints.py", "data/results/2026-12-15_suffixes/layers.py", "data/results/2026-12-15_suffixes/suffix.cpp", "data/results/2026-12-15_suffixes/addback.py"]
+commit = "40e155ec"
+soubory = ["check_suffix_run.txt", "endpoints_run.txt", "layers_run.txt", "losses.tsv", "addback_run.txt"]
 data_v_gitu = true
 vyplneno = "15 Dec 2026"
 ```
@@ -42,6 +42,10 @@ Within every I520 P stretch of at least four characters, split at each m without
 
 The 49 group shuffles on the drawn table give a mean of 1.102 differing endpoints, range 0 to 35. The matched deal has zero in every shuffle. All ten uniform input panels written at each of the four b values keep all four candidates tied, including the true one. Thus planted coverage is correct but discrimination fails. Under the stopping rule this closes the local search. Keep all four when allowing transcription errors at the [two keem witnesses](../2026-12-15_headfilter/README.md). This is a limitation of the relaxed reader on these data.
 
+## Adding m back after scoring
+
+[Post hoc check](addback_run.txt). Reinstating the 1,435 excluded four-character windows gives two disagreements, both keem. Joining back across m without dropping it gives 12 differing endpoints in the 153,703-character panel. All twelve are in the same two stretches. At f24r.11.1 position 15, the longest suffix lengths for 33, 37, 52 and 65 are 3, 3, 8 and 3. At f30r.3.1 position 41 they are 3, 3, 11 and 3. Indices start at zero. The only minimal separating suffix is keem at those two positions. Longer suffixes repeat the same exclusions. This check is descriptive and leaves the original verdict unchanged.
+
 ## Reproduction
 
 From the repository root in the project Python environment.
@@ -61,5 +65,6 @@ g++ -std=c++17 -O3 -shared -fPIC "$D/suffix.cpp" -o "$W/suffix.so"
 python3 "$D/layers.py" "$W" > "$W/layers_run.txt"
 python3 "$D/endpoints.py" "$W" > "$W/endpoints_run.txt"
 python3 "$D/check_suffix.py" "$W" > "$W/check_suffix_run.txt"
+python3 "$D/addback.py" "$W" > "$W/addback_run.txt"
 for path in "$D"/*_run.txt "$D"/*.tsv; do cmp "$path" "$W/${path##*/}"; done
 ```
