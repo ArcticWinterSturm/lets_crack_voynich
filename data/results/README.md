@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-908 runs, 46 family envelopes; result written for 598, "not written" for 310.
+909 runs, 46 family envelopes; result written for 599, "not written" for 310.
 
 ## 2026-12-15
 
@@ -23,6 +23,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [localcount](2026-12-15_localcount/README.md) | astra | partly | I514 | `data/results/2026-12-15_localcount/localcount.py` |
 | [nearby](2026-12-15_nearby/README.md) | astra | partly | I517 | `data/results/2026-12-15_nearby/nearby.py` |
 | [nomb](2026-12-15_nomb/README.md) | astra | partly | I521 | `data/results/2026-12-15_nomb/compare.py` |
+| [outerchoice](2026-12-15_outerchoice/README.md) | astra | partly | I528 | `data/results/2026-12-15_outerchoice/report528.py` |
 | [quadrants](2026-12-15_quadrants/README.md) | astra | partly | I525 | `data/results/2026-12-15_quadrants/report.py` |
 | [singlebench](2026-12-15_singlebench/README.md) | astra | partly | I511 | `data/results/2026-12-15_singlebench/single.py` |
 | [split](2026-12-15_split/README.md) | astra | partly | I515 | `data/results/2026-12-15_split/line_prediction.py` |

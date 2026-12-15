@@ -6,7 +6,9 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
-- 15:43 · **37 of 199 fresh wheels beat the drawn cycle loss.** The old control exaggerated the contrast. → [I527](data/results/2026-12-15_cycledeals/README.md)
+- 15:50 · **Choosing air or aiir by quadrant reaches 892 stretches and the shuffled ceiling too.** → [Outer choices](data/results/2026-12-15_outerchoice/README.md), FAKTA I528
+
+- 15:43 · **37 of 199 fresh wheels beat the drawn cycle loss.** The old control exaggerated the contrast. → [Matched wheels](data/results/2026-12-15_cycledeals/README.md), FAKTA I527
 
 - 15:24 · **At 16 recorded r/s marks, the reader admits both choices nine times and neither seven times.** It detects just one of 1,000 synthetic swaps. → [Transcription alternatives](data/results/2026-12-15_uncertainty/README.md), FAKTA I526
 

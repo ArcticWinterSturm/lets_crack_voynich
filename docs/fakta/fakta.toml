@@ -6155,3 +6155,11 @@ sekce = "I"
 fakt = "[37 of 199 fresh matched layouts beat the drawn wheel on loss under a refitted quadrant cycle (exploratory, post hoc after I525 and I526)](../data/results/2026-12-15_cycledeals/README.md)."
 cisla = "`scores.tsv`. At (15,52) the best cycle loses 61/4,088. The old deal lost 696/4,057. Fresh median loss 3.93%, primary rank 38/200 including the drawn layout. Fixed 1234 is secondary with four better and one tie."
 kontrola = "`count_run.txt`, `verify_run.txt`. On common sites 140 wins, 37 losses, 22 empty comparisons. No baseline reads the 108 bench sites. Both free and planted synthetic panels give the drawn wheel first place, so this cannot establish use of a cycle."
+
+[[fakt]]
+kod = "I528"
+stav = "⚠"
+sekce = "I"
+fakt = "[A fixed quadrant rule at daiir reaches the free-choice ceiling on original and shuffled stretches (exploratory, post hoc after I507, I525 and I526)](../data/results/2026-12-15_outerchoice/README.md)."
+cisla = "`rules.tsv`. Literal aiir adds 21 to 746/2,460. With variable i the best quadrant choice reaches 892 (26 ties), the best ring-pair rule 877. Of 33 stretches needing repeated visits f105r.20.1 alone admits no ring-pair rule. Alternating air and aiir works there."
+kontrola = "`report_run.txt`, `validate_run.txt`. All 26 quadrant winners also reach 891 on shuffled groups. All 160 planted paths survive their own rules. Original and shuffled baselines and 161 prior tail cases checked. The comparison does not identify a unique rule or the position of daiir."
