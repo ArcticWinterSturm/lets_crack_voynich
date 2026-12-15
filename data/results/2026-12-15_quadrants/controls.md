@@ -1,0 +1,7 @@
+# I525. Control specification
+
+After counting 4,667 sites of 1,198 types and before scoring any schedules. This is my formalization of pointing to successive copies. No inference about the historical use of the figures.
+
+Primary measure at (15,52) is loss of readable sites under the best of six globally fixed cyclic orders (start anywhere per site). In order of increasing flexibility report all 4^4 deterministic maps, all 10^4 maps with one or two arrows per row and all 15^4 nonempty-row graphs. A graph is fixed across all sites. Report exact retention or the number missed. A single failure is sufficient to contradict universal error-free reproduction within this model. Sparse misses or a preserved sample leave usefulness in the presence of errors undecided. No statistical rejection of noisy use. Do not select among offsets.
+
+Apply the same searches to one seeded within-stretch group shuffle, the fixed I510 matched deal, and 1,000 unrestricted reader windows starting at q. For a positive control require all 1,000 windows from a known clockwise writer to survive under its generating order. Generate both synthetic sets by sampling a legal initial q edge, a free first destination and then legal edges with or without the restriction, stopping at seven characters. For a failure of the plant withhold any negative verdict. Use a single fixed seed 525. These are diagnostic examples, not a significance test. Report bench-containing strings separately where present. Inspect concrete starts and paths for common windows.
