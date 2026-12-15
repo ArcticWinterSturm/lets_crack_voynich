@@ -1,0 +1,13 @@
+short flank 257 neighbor bench 270 isolated 1276
+f8v.14.2 ZL kt 00 01 02 03 10 11 13 20 21 23 30 31 33
+f21r.9.1 ZL kt 00 02 03 10 12 13 20 22 23 30 32 33
+f49v.6.1 ZL kt 01 02 11 12 21 22 31 32
+f49v.6.1 local_IT kt 00 01 02 03 10 11 12 13 20 21 22 23 30 31 32 33
+f111v.8.1 ZL kt 01 02 11 12 21 22 31 32
+f111v.8.1 RF kt 01 02 11 12 21 22 31 32
+f49v ZL f111v ZL intersection [(0, 2)]
+f49v ZL f111v RF intersection [(0, 2)]
+f49v local_IT f111v ZL intersection [(0, 2)]
+f49v local_IT f111v RF intersection [(0, 2)]
+f49v omit f111v ZL intersection [(0, 2)]
+f49v omit f111v RF intersection [(0, 2)]

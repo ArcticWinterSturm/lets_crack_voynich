@@ -1,0 +1,4 @@
+all sites 5151 length counts [(1, 1532), (2, 3512), (3, 107)]
+eligible 4849 across joins 1
+13 32 admitted 3804 blocked 1045 unique source 11
+15 52 admitted 3813 blocked 1036 unique source 6

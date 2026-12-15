@@ -5995,3 +5995,27 @@ sekce = "I"
 fakt = "[Under an added reading of one outer item, the drawn position of daiir ranks 50th and 56th of 68 for the literal tail aiir (exploratory, post hoc after I506)](../data/results/2026-12-14_outer/README.md)."
 cisla = "`outer_run.txt`, `verify_outer_run.txt`. Of 161 stretches blocked only by ir, the tail restores 21 at (13,32) and 21 at (15,52). With variable i the counts rise to 137 and 146 versus 139 and 148 shuffled. Only aiir occurs in 26 stretches, only air in 122 and both in 13. No rule at the drawn position restores any of the remaining 1,553 failures."
 kontrola = "`read_tail.py`, `verify_outer.py`. Keep the old head d and move just the optional tail or whole item through all positions. Rank the original, shuffled and paired difference separately. Recheck all original stretches at spoke 29 using the earlier path solver. No old paths are lost. The length variants do not predict when to use a single i."
+
+[[fakt]]
+kod = "I508"
+stav = "✖"
+sekce = "I"
+fakt = "[Move probabilities do not improve held-out prediction of ain versus aiin beyond hand and masked spelling under the tested reader (exploratory)](../data/results/2026-12-15_icount/README.md)."
+cisla = "`moves_run.txt`, `predict_run.txt`, `icontrols_run.txt`. Of 4,849 eligible sites, 3,804 admit a local path at (13,32). Eleven force one source. Adding move masses costs 0.013873 and 0.011968 bits per site. The ring-dependent plant gains 0.087525 and 0.090637, both p = 0.0001. With stronger regularization and extra context, the move gains are −0.001341 and −0.001519."
+kontrola = "`moves.py`, `score_icount.py`, `check_moves.py`, `icontrols.py`. Mask all n-family i counts first. Sum paths with uniform input differences and legal edge choices. Train and test across numerical folio parity. Check scalar path sums, a matched deal, shuffled groups and an outside-group probe. The positive control tests one strong rule."
+
+[[fakt]]
+kod = "I509"
+stav = "✖"
+sekce = "I"
+fakt = "[Four silent gap shifts do not improve held-out prediction of bench identity or position beyond spelling and metadata (exploratory)](../data/results/2026-12-15_benchturn/README.md)."
+cisla = "`benchturn_run.txt`, `check_bench_run.txt`, `feasibility_run.txt`. On 1,429 benches identity loses 0.001775 and 0.001106 bits per site. On 13,727 gallows position loses 0.000481 and 0.000387. Both synthetic controls pass in both directions at p = 0.0001. One bench forces a unique local quarter turn, zero in chckhy on f111r.48."
+kontrola = "`benchturn.py`, `check_bench.py`, `feasibility.py`. Hide the target and connect two flanks of up to eight characters with gap shifts of 0, 17, 34 or 51 places. Compare on opposite folio parity. Synthetic labels use command weights and have different frequencies. A post hoc isolated-site screen leaves three bijections at (13,32) and all 24 at (15,52)."
+
+[[fakt]]
+kod = "I510"
+stav = "⚠"
+sekce = "I"
+fakt = "[At (13,32) joint bench constraints leave zero gap shift for ckh and a half-turn for cth on the feasible stretches. Key identification is undecided (exploratory, post hoc after I509)](../data/results/2026-12-15_benchchain/README.md)."
+cisla = "`chains_run.txt`, `audit_chains_run.txt`, `restrictions_run.txt`. Among 285 stretches with 634 commands, 229 permit a path and 222 permit every sequence. Of 24 mappings, 0213 and 0231 fit all 229. Within-hand and within-stretch shuffles match the best coverage with upper p = 0.635 and 0.397. Unique planted recovery is 27 of 200."
+kontrola = "`chains.py`, `audit_chains.py`, `restrictions.py`, `readings.py`. Verify all 9,360 sequences. Compare seven offset pairs and a matched deal. Three stretches suffice even without requiring different shifts. The f49v.6 restriction disappears under the owner's reading. The witness on f111v.8 still works. Only seven stretches restrict the commands at the primary offsets."

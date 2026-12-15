@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 15 Dec 2026
+
+- 02:24 · **Three stretches restrict hidden bench shifts at (13,32), but shuffled identities often fit as well.** Only seven stretches distinguish commands. Adding move probabilities does not improve the held-out prediction of i counts, bench identity or position. → [Hidden i](data/results/2026-12-15_icount/README.md), [Bench predictions](data/results/2026-12-15_benchturn/README.md), [Joint commands](data/results/2026-12-15_benchchain/README.md), FAKTA I508–I510
+
 ## 14 Dec 2026
 
 - 23:33 · **Adding the unused part of daiir restores 21 of 161 stretches at either tested offset pair.** Its drawn position ranks 50th and 56th of 68. Allowing variable i also helps shuffled text. → [Outer item test](data/results/2026-12-14_outer/README.md), FAKTA I507

@@ -455,3 +455,13 @@ The useful target for a new rule is the [disjoint count](../../data/results/2026
 ### 14 December 2026 · The unused part of daiir
 
 [I507](../../data/results/2026-12-14_outer/README.md). On the outer ring, the model takes only `d` from `daiir`. I allowed it to use `aiir` as well. This restores 21 of the 161 stretches blocked only by `ir` at each of two offset pairs. With variable i it restores 137 and 146. The shuffled stretches give 139 and 148. Moving the added reading to other spokes usually works at least as well. The gain comes from admitting `air`. Whether the count of i can be predicted from a move remains open.
+
+### 15 December 2026 · Hidden i counts and bench commands
+
+[I508](../../data/results/2026-12-15_icount/README.md). I masked every i count in the n family and tried to predict one versus two from the possible wheel moves. Only eleven of the 3,804 admitted windows have a unique source. The probability model detects a simulated rule depending on the ring. On the manuscript, adding move probabilities to spelling and hand hurts on both sets of unseen folios. The result persists with stronger regularization and additional position information.
+
+[I509](../../data/results/2026-12-15_benchturn/README.md). I took out a gallows and asked how well the flanks connect after zero through three quarter turns. The result predicts neither the identity of the central letter in a bench nor whether the letter carries a bench better than the spelling baseline. The interesting part is what those turns rule out when several benches occur together.
+
+[I510](../../data/results/2026-12-15_benchchain/README.md). At offsets (13,32), try writing the second stretch of f8v.14, f21r.9 and f111v.8. Each bench is a silent command with the same shift whenever its central letter recurs. The three stretches together require no gap change at ckh and 34 places at cth, even if k and t may use the same command. An alternative witness at f49v.6 depends on one e, which is absent in the owner's reading. The argument still works without f49v.6.
+
+I would keep this as a test case for another reader. Only seven stretches constrain the mapping. None contains a p or f bench. Shuffling within a hand matches the best coverage frequently. The test only recovers a known mapping uniquely 27 times in 200 attempts. The assignment remains a conditional consequence of this move table.
