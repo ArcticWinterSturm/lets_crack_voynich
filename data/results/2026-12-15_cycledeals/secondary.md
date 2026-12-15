@@ -1,0 +1,5 @@
+# Secondary checks fixed before generating controls
+
+For each table also report the fixed order 1234 and refit the 256 single-successor maps on the original sites. Use the same loss denominator and lower tail. Compare the upper tail of the unrestricted baseline. These are descriptive. No search over more families. Use the exact I510 method from deal.py in the 2026-12-15_icount directory, matching UNIT counts on fixed cuts. The separate box.wheel.dealt_items.dealt_rings uses SIGN counts and remaps angles. It would change the reference population.
+
+As a calibration require the drawn wheel on the planted I525 1234 sample to rank in the best .05 by conditional loss. For a null reference hold out fresh deal 1 and compare it to fresh deals 2 through 199 on real sites, without redrawing an extreme result. Declare the calibration inconclusive if either check fails (null reference in the best .05 counts as a failure). A primary fraction above .05 is undecided. All bench occurrences stay in the starting panel with their baseline exclusions tabulated, as for I525.
