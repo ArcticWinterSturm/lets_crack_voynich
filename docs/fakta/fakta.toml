@@ -6123,3 +6123,11 @@ sekce = "I"
 fakt = "[The arbitrary-input bound leaves uniform edge choice undecided. The manuscript falls short of the conservative threshold (exploratory, post hoc after I519/I520)](../data/results/2026-12-15_inputbound/README.md)."
 cisla = "`compare_bound_run.txt`, `bounds.tsv`. At (15,52), 855 forced +11 hits among 138,490 windows against a threshold of 1,813 with one move of notice. No tested offset passes. The 573 tee hits fall short of 833."
 kontrola = "`envelope.cpp` uses upward rounding. `validate.py` checks the first six lengths. Ten panels from each of 25 Latin books give at most 37 hits. On +11-biased input, 0 of 50 uniform and 50 of 50 strongly e-weighted panels cross the threshold. Neither simulation identifies the manuscript policy."
+
+[[fakt]]
+kod = "I524"
+stav = "⚠"
+sekce = "I"
+fakt = "[Under uniform compatible moves at (15,52), no continuous interval of the 25 Latin sources clears the nominal input test for 573 tee hits under any fixed alphabet order (exploratory, post hoc after I519/I520/I523)](../data/results/2026-12-15_latinbudget/README.md)."
+cisla = "`limits_run.txt`, `capacities.tsv`. Let D count input differences of +11 among L moves. For H ≥ 573 and 5D − L ≤ 26,108 the conditional moment bound gives probability at most .01. The largest certified interval ceiling on 5D − L is −208. Exact whole-book maximum shares range from 15.42310% to 18.07231%."
+kontrola = "`budget.cpp`, `key_budget.py`, `independent.py`. Independent prefix ranges give a looser ceiling of 23,911. All 41 known paths retain their exposure. The input must be fixed before random draws, with no gaps or restarts. This is a post hoc test of one writer, not a language identification."

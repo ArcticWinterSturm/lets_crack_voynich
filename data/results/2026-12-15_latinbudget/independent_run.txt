@@ -1,0 +1,3 @@
+prefix-range upper, any length 1484 23911 books 25
+limit -208 threshold 456 hits above 117 nominal tail 3.7731772e-14
+limit 23911 threshold 564 hits above 9 nominal tail 0.0011123

@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 15 Dec 2026
 
+- 14:34 · **The uniform writer at (15,52) falls short on the 25 Latin sources, even with a free fixed alphabet order.** The bound assumes one continuous input interval and applies to the selected tee count. → [Input requirement and Latin capacity](data/results/2026-12-15_latinbudget/README.md), FAKTA I524
+
 - 14:23 · **The input bound leaves uniform edge choice undecided.** The 855 forced +11 hits fall short of a conservative 1,813-hit threshold. → [Input and edge choice](data/results/2026-12-15_inputbound/README.md), FAKTA I523
 
 - 04:06 · **Without m the four candidate offsets tie at all 152,921 endpoints.** The reader allows a fresh first offset on each move. All 40 planted panels tie too. → [Four-character windows](data/results/2026-12-15_nomb/README.md), [All lengths](data/results/2026-12-15_suffixes/README.md), FAKTA I521–I522

@@ -1,0 +1,7 @@
+short check 1 through 6, error under 2e-11
+short check 2 through 6, error under 2e-11
+dose 0 panels 10 mean H D L 3.0 3524.6 60140.4 excluded 0
+dose 0.25 panels 10 mean H D L 15.7 18253.0 61976.6 excluded 0
+dose 0.5 panels 10 mean H D L 23.3 34240.9 64684.6 excluded 0
+dose 0.75 panels 10 mean H D L 29.7 52107.2 68066.5 excluded 0
+dose 1 panels 1 mean H D L 55.0 72778.0 72778.0 excluded 0
