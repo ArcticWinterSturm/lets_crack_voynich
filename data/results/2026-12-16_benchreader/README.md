@@ -181,8 +181,9 @@ after seeing the mark. Different cuts or transcription errors also remain possib
 
 Run from `data` with `PYTHONPATH=../scripts` and single-thread BLAS.
 Run `invert.py` first. Run `plant.py` once for each argument 0 through 3,
-saving stdout separately. Pass those four paths in order to `check.py` to
-create the calibration ledger. Without arguments it uses the archived ledger.
+saving stdout separately. Run `check.py OUTPUT_DIR` to write the word ledger
+using archived calibration. Append the four paths in order to regenerate
+calibration in that output directory too.
 Then run `conflicts.py`. All four scripts are in this directory.
 The [unit tests](../../../tests/box/wheel/test_bench_reader.py) include a
 second crossing that distinguishes the modes.

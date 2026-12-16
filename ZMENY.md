@@ -6,22 +6,15 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 14:54 · **Two bench spelling pairs give too few comparisons for a reliable test of earlier writing.** Only seven of 32 strong controls were detected. → [I545](data/results/2026-12-16_benchchoice/README.md)
 - 13:52 · **A hand-built 17-place reader passes eight Latin controls but only about half the B groups.** One local spelling distinguishes resetting after a bench from carrying on. Both fail at `sheky` on f66r.54. → [I544](data/results/2026-12-16_benchreader/README.md)
-
 - 13:24 · **Continuity across benches with both endings matched remains undecided.** Only 16 of 32 planted resets were detected on the smaller panel. → [I543](data/results/2026-12-16_endingreset/README.md)
-
 - 13:20 · **Ending composition accounts for most of the excess qo after a bench.** Matching the focal ending leaves 51 versus 47 of 211, with no detectable excess. → [I542](data/results/2026-12-16_benchqo/README.md)
-
 - 12:54 · **In B, sign repetition pairs continuations more often across bare gallows than across benches.** Weighted wins 66.3% versus 48.5%. Sensitive to matching, no physical reset identified. → [I541](data/results/2026-12-16_benchreset/README.md)
-
 - 12:16 · **The sign mix shifts across benched gallows, also in G9.** Among 309 matched pairs the order test finds no common change. → [I540](data/results/2026-12-16_benchshift/README.md)
-
 - 11:37 · **The load-bearing results hold on Takahashi's transcription; Naibbe has none of them; a word Markov chain gives about half of the line effect.** I394, I395, I396 / I534, I412, I441, I448 within their nulls on IT; -y then qo- lives on certain spaces and on lines read alike; Naibbe: I394 z −1.5, -y qo- 0.95×; Markov: I394 held +0.039 of +0.071. New reading "it" in `box.sources`; `scripts/page_readings.json` regenerated (stale sha256 since 15 Dec). → [Transcription check](data/results/2026-12-16_transcription_check/README.md), FAKTA I535, I536, I537
-
 - 10:50 · **The room above raises p / f in a paragraph's first line in B (hand 3), not in A, and does not explain I396.** Under the text of the line above the first line still writes p / f 0.187 against 0.026 of the ordinary lines; free 0.378, z +6.3 against dealt lengths. Prompted by alxbouchard/voynich-research study 146. → [Room above](data/results/2026-12-16_space_above/README.md), FAKTA I534
-
 - 10:46 · **A fixed reversible table of 17 pieces covers at most 73.99% of B training tokens.** With two to four letters per word at least 2,951 of 11,346 remain unexplained. → [I539](data/results/2026-12-16_pieces17/README.md)
-
 - 00:11 · **Ring 4 recovered on eight known wheels after a correction on the same examples.** With one word per step the manuscript reaches at most 10.14% coverage on the training pages. → [Inverting the ring order](data/results/2026-12-16_inverse/README.md), FAKTA I538
 
 ## 15 Dec 2026
