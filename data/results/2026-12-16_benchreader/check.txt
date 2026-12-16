@@ -1,0 +1,68 @@
+54401 RESET 9 1.0 -3.2166576642335762 -4.287004796663191 -4.267907716371221 True
+54401 CARRY 15 1.0 -3.2166576642335762 -4.010785610010426 -4.267907716371221 True
+54402 RESET 11 1.0 -3.299431770833332 -3.8447707291666666 -4.205221041666667 True
+54402 CARRY 9 1.0 -3.299431770833332 -3.9059929166666674 -4.205221041666667 True
+54403 RESET 11 1.0 -3.185723721881392 -4.215462781186091 -3.8820436605316964 True
+54403 CARRY 10 1.0 -3.185723721881392 -3.7822920245398777 -3.8820436605316964 True
+54404 RESET 7 1.0 -3.1914201041666663 -3.7782865625000004 -3.9730307291666644 True
+54404 CARRY 6 1.0 -3.1914201041666663 -4.213485104166667 -3.9730307291666644 True
+gate {'RESET': 4, 'CARRY': 4} True
+0 ain/air diagnostic 819 571 527
+0 {'segments': 1307, 'words': 11346, 'RESET': 5800, 'RESET_break_shape': 1116, 'RESET_prefix': 1224, 'CARRY': 5800, 'CARRY_break_shape': 1116, 'CARRY_prefix': 1224, 'shape': 6506, 'unknown_start': 2230, 'both': 5800, 'impossible_marks_any_start': 548, 'RESET_segments': 35, 'RESET_whole_words': 131, 'CARRY_segments': 35, 'CARRY_whole_words': 131, 'neither': 706, 'contains_ain_air': 819, 'shape_if_doubled': 571, 'local_if_doubled_both': 527, 'RESET_break_mark': 156, 'CARRY_break_mark': 156, 'both_with_bench': 167}
+shape [('ol', 210), ('aiin', 184), ('ar', 127), ('qokain', 120), ('or', 111), ('al', 100), ('qol', 83), ('y', 74), ('l', 63), ('okain', 59), ('s', 55), ('dain', 54)]
+marks [('chckhy', 62), ('cheky', 23), ('ytedy', 18), ('chcthy', 18), ('ykaiin', 16), ('yteedy', 16), ('sheky', 16), ('ykeedy', 15), ('ykar', 14), ('ykeey', 13), ('chckhey', 13), ('tedy', 12)]
+1 ain/air diagnostic 929 634 591
+1 {'segments': 1352, 'words': 11436, 'RESET': 5901, 'RESET_break_shape': 1129, 'RESET_prefix': 1371, 'CARRY': 5900, 'CARRY_break_shape': 1129, 'CARRY_prefix': 1371, 'contains_ain_air': 929, 'shape_if_doubled': 634, 'local_if_doubled_both': 591, 'shape': 6584, 'unknown_start': 2249, 'both': 5900, 'impossible_marks_any_start': 495, 'neither': 683, 'RESET_segments': 49, 'RESET_whole_words': 215, 'CARRY_segments': 49, 'CARRY_whole_words': 215, 'both_with_bench': 194, 'RESET_break_mark': 174, 'CARRY_break_mark': 174, 'RESET_only': 1}
+shape [('ol', 206), ('aiin', 182), ('qokain', 155), ('or', 147), ('ar', 134), ('y', 89), ('al', 84), ('l', 72), ('okain', 69), ('dain', 57), ('cheol', 54), ('qol', 53)]
+marks [('chckhy', 57), ('chcthy', 39), ('cheky', 19), ('ykaiin', 19), ('ykeey', 17), ('ytaiin', 15), ('keedy', 14), ('kar', 14), ('ykeedy', 14), ('kedy', 13), ('chckhey', 13), ('ykar', 12)]
+plant RESET yal y+al 0>14>1 (14, 4) in
+plant RESET shcphledy sh+cph+l+edy 1>12>9*>home>1>15 (11, 14, 1, 14) cifi
+plant RESET ycfhchdy y+cfh+ch+dy 15>14>8*>home>5>2 (16, 11, 5, 14) tcui
+plant RESET aiineeody aiin+eeody 0>13>6 (13, 10) da
+plant RESET yechor y+ech+or 6>14>13>8 (8, 16, 12) mtr
+plant RESET lshaiir l+sh+aiir 8>1>12>11 (10, 11, 16) act
+plant RESET qorfedy qo+r+f+edy 11>4>3>8>15 (10, 16, 5, 7) atus
+plant RESET desheeody d+esh+eeody 0>2>14>6 (2, 12, 9) bre
+plant RESET scfham s+cfh+am 6>11>8*>home>7 (5, 14, 7) uis
+plant RESET por p+or 0>9>8 (9, 16) et
+plant CARRY yal y+al 0>14>1 (14, 4) in
+plant CARRY shcphtam sh+cph+t+am 1>12>9*>10>7 (11, 14, 1, 14) cifi
+plant CARRY ckhecfhchdy ckh+ecfh+ch+dy 7>6*>0*>5>2 (16, 11, 5, 14) tcui
+plant CARRY aiineeody aiin+eeody 0>13>6 (13, 10) da
+plant CARRY yechor y+ech+or 6>14>13>8 (8, 16, 12) mtr
+plant CARRY lshaiir l+sh+aiir 8>1>12>11 (10, 11, 16) act
+plant CARRY qorfedy qo+r+f+edy 11>4>3>8>15 (10, 16, 5, 7) atus
+plant CARRY desheeody d+esh+eeody 0>2>14>6 (2, 12, 9) bre
+plant CARRY scfhedy s+cfh+edy 6>11>8*>15 (5, 14, 7) uis
+plant CARRY por p+or 0>9>8 (9, 16) et
+f26r.5 RESET qokeedy qo+k+eedy 0>4>6>16 (4, 2, 10)
+f26r.5 RESET qokedy qo+k+edy 16>4>6>15 (5, 2, 9)
+f26r.5 RESET cthey cth+ey 15>10*>home>12 (12, 12)
+f26r.5 CARRY qokeedy qo+k+eedy 0>4>6>16 (4, 2, 10)
+f26r.5 CARRY qokedy qo+k+edy 16>4>6>15 (5, 2, 9)
+f26r.5 CARRY cthey cth+ey 15>10*>12 (12, 2)
+f75r.38 RESET qokeedy qo+k+eedy 0>4>6>16 (4, 2, 10)
+f75r.38 RESET qokeedy qo+k+eedy 16>4>6>16 (5, 2, 10)
+f75r.38 RESET qokedy qo+k+edy 16>4>6>15 (5, 2, 9)
+f75r.38 RESET qokedy qo+k+edy 15>4>6>15 (6, 2, 9)
+f75r.38 RESET qokeedy qo+k+eedy 15>4>6>16 (6, 2, 10)
+f75r.38 RESET ldy l+dy 16>1>2 (2, 1)
+f75r.38 CARRY qokeedy qo+k+eedy 0>4>6>16 (4, 2, 10)
+f75r.38 CARRY qokeedy qo+k+eedy 16>4>6>16 (5, 2, 10)
+f75r.38 CARRY qokedy qo+k+edy 16>4>6>15 (5, 2, 9)
+f75r.38 CARRY qokedy qo+k+edy 15>4>6>15 (6, 2, 9)
+f75r.38 CARRY qokeedy qo+k+eedy 15>4>6>16 (6, 2, 10)
+f75r.38 CARRY ldy l+dy 16>1>2 (2, 1)
+f103r.13 RESET podar from 0 STOP shape
+f103r.13 CARRY podar from 0 STOP shape
+<f66r.54,+P0>     qokeeody.qokeody.qokeody.qokar.sheky.qokeeody.okedy.kodary
+f66r.54 RESET qokeeody qo+k+eeody 0>4>6>6 (4, 2, 0)
+f66r.54 RESET qokeody qo+k+eody 6>4>6>5 (15, 2, 16)
+f66r.54 RESET qokeody qo+k+eody 5>4>6>5 (16, 2, 16)
+f66r.54 RESET qokar qo+k+ar 5>4>6>3 (16, 2, 14)
+f66r.54 RESET sheky from 3 STOP mark
+f66r.54 CARRY qokeeody qo+k+eeody 0>4>6>6 (4, 2, 0)
+f66r.54 CARRY qokeody qo+k+eody 6>4>6>5 (15, 2, 16)
+f66r.54 CARRY qokeody qo+k+eody 5>4>6>5 (16, 2, 16)
+f66r.54 CARRY qokar qo+k+ar 5>4>6>3 (16, 2, 14)
+f66r.54 CARRY sheky from 3 STOP mark
