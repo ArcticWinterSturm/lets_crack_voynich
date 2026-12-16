@@ -1,0 +1,11 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+{'sample': 'zl', 'rule': 'through', 'lines': 750, 'tokens': 5660, 'anywhere': 2360, 'line': 1114, 'complete': 1, 'held0': 307.0, 'best0': 327, 'held1': 165.0, 'best1': 187, 'held2': 231.0, 'best2': 231}
+{'sample': 'it', 'rule': 'through', 'lines': 785, 'tokens': 5849, 'anywhere': 2458, 'line': 1156, 'complete': 1, 'held0': 359.0, 'best0': 359, 'held1': 196.0, 'best1': 212, 'held2': 243.0, 'best2': 243}
+{'sample': 'plain', 'rule': 'through', 'lines': 747, 'tokens': 4696, 'anywhere': 1866, 'line': 944, 'complete': 6, 'held0': 264.0, 'best0': 264, 'held1': 126.0, 'best1': 147, 'held2': 168.0, 'best2': 168}
+{'sample': 'zl', 'rule': 'row', 'lines': 750, 'tokens': 5660, 'anywhere': 2208, 'line': 1200, 'complete': 2, 'held0': 446.0, 'best0': 446, 'held1': 304.0, 'best1': 319, 'held2': 288.0, 'best2': 288}
+{'sample': 'it', 'rule': 'row', 'lines': 785, 'tokens': 5849, 'anywhere': 2292, 'line': 1240, 'complete': 1, 'held0': 442.0, 'best0': 442, 'held1': 315.0, 'best1': 315, 'held2': 248.5, 'best2': 284}
+{'sample': 'plain', 'rule': 'row', 'lines': 747, 'tokens': 4696, 'anywhere': 1720, 'line': 974, 'complete': 5, 'held0': 347.0, 'best0': 347, 'held1': 233.0, 'best1': 233, 'held2': 178.5, 'best2': 195}
+{'sample': 'zl', 'rule': 'free', 'lines': 750, 'tokens': 5660, 'anywhere': 3644, 'line': 2744, 'complete': 16, 'held0': 1759.0, 'best0': 1759, 'held1': 1617.0, 'best1': 1636, 'held2': 1514.0, 'best2': 1533}
+{'sample': 'it', 'rule': 'free', 'lines': 785, 'tokens': 5849, 'anywhere': 3800, 'line': 2847, 'complete': 20, 'held0': 1793.0, 'best0': 1793, 'held1': 1654.5, 'best1': 1675, 'held2': 1520.0, 'best2': 1546}
+{'sample': 'plain', 'rule': 'free', 'lines': 747, 'tokens': 4696, 'anywhere': 2987, 'line': 2251, 'complete': 32, 'held0': 1358.0, 'best0': 1358, 'held1': 1234.0, 'best1': 1242, 'held2': 1150.0, 'best2': 1170}
