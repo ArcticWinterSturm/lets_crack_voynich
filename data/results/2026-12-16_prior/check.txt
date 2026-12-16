@@ -1,0 +1,6 @@
+zl y observed 22 exact p 0.61595998
+zl other observed 43 exact p 0.47726131
+zl ratio observed 22 exact p 0.4013974
+it y observed 22 exact p 0.25942603
+it other observed 41 exact p 0.67767233
+it ratio observed 22 exact p 0.25188317
