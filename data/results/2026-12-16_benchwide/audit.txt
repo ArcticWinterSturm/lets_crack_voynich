@@ -1,0 +1,10 @@
+page, base spelling and occurrence index 260 260 shared 260
+actual different 0
+before different 0
+pos different 0
+start different 0
+end different 3
+ending different 0
+previous different 0
+quarter different 0
+Both sets of guesses preserve all quotas. All 130 test records match the input in order.

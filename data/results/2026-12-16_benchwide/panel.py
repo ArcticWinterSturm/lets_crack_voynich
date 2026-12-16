@@ -48,14 +48,14 @@ def example_table(root, sites, y, cells, scores, records):
     for g in cells:
         order = {j: sorted(g, key=lambda i: -round(scores[i, j], 10)) for j in (0, best)}
         for i in g:
-            guesses = {records[j]["test"]: benched(sites[i]["form"]) if i in ranks[:sum(y[g])]
+            guesses = {"guess_"+records[j]["test"]: benched(sites[i]["form"]) if i in ranks[:sum(y[g])]
                        else sites[i]["form"] for j, ranks in order.items()}
             audit.append({"order": int(i), **guesses, **sites[i]})
     audit.sort(key=lambda r: r["order"])
     write(root/"choices.tsv", audit)
     print("page line before position", records[best]["test"], "actual")
     for row in audit[:10]:
-        print(*(row[k] for k in ("page", "line", "before", "position", records[best]["test"], "actual")))
+        print(*(row[k] for k in ("page", "line", "before", "guess_position", "guess_"+records[best]["test"], "actual")))
 
 
 def report(root):
