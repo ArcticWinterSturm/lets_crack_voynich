@@ -137,3 +137,14 @@ favour keeping both windows fixed over turning either or both. The
 small gain of two moving over one in ZL reverses in IT. Even the fixed
 windows score below the mean on shuffled spoke layouts.
 What happens if the discs move again while spelling a word remains open.
+
+### Moving in opposite directions
+
+Moving two discs equal distances in opposite directions preserves
+the sum of their positions. Try a new plaintext input per word and
+any two nonempty fragments of the items under the pointers. Even
+allowing a separate setting per line, only 13 of 745 continuations
+fit. [The examples](../../data/results/2026-12-16_opposed/README.md)
+show why `qokeey` and `qokeedy` pose different problems. Two pieces of
+`qokeey` can come from the same ring. The spelling `qokeedy` becomes
+available if the writer skips the internal `o` of `eeody`.
