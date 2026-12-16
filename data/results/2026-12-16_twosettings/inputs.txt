@@ -1,0 +1,8 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+{'sample': 'zl', 'sign': 'y', 'merge_rs': 0, 'lines': 234, 'pairs': 93, 'top17': 119, 'top68': 209, 'need90': 70, 'qq': 7}
+{'sample': 'zl', 'sign': 'y', 'merge_rs': 1, 'lines': 234, 'pairs': 92, 'top17': 119, 'top68': 210, 'need90': 69, 'qq': 7}
+{'sample': 'it', 'sign': 'y', 'merge_rs': 0, 'lines': 251, 'pairs': 100, 'top17': 122, 'top68': 219, 'need90': 75, 'qq': 8}
+{'sample': 'it', 'sign': 'y', 'merge_rs': 1, 'lines': 251, 'pairs': 99, 'top17': 122, 'top68': 220, 'need90': 74, 'qq': 8}
+{'sample': 'both', 'sign': 'y', 'merge_rs': 0, 'lines': 185, 'pairs': 78, 'top17': 101, 'top68': 175, 'need90': 60, 'qq': 7}
+{'sample': 'both', 'sign': 'y', 'merge_rs': 1, 'lines': 185, 'pairs': 77, 'top17': 101, 'top68': 176, 'need90': 59, 'qq': 7}
