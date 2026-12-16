@@ -654,3 +654,21 @@ word three no longer passed. Nothing comparable appeared at
 paragraph starts. On other openings outside A21 the prediction missed.
 We still need to distinguish a property of the text from one of the
 way we selected and divided these words.
+
+### 16 December 2026 · Does the opening sign set a disc?
+
+RemoteFox suggested that the same opening sign could put one or more
+discs back in the same position. See `nastav_znakem` in the
+[theory register](../../docs/teorie/teorie.toml).
+
+Imagine the disc ends two lines in different positions. If the next two
+lines both start with `y`, a reset brings that disc to the same place
+both times. A fixed turn preserves the difference. A useful test on a
+candidate machine would hold the plaintext and other settings constant
+and vary only the previous position. Different plaintext can produce
+different words even with an identical starting position.
+
+[I549](../../data/results/2026-12-16_signs/README.md) compares written
+words. We do not know their plaintext. The opening sign could favour
+some outputs, but the proposed reset alone makes no prediction about
+why the third word would stand out. A two-word cycle was my conjecture.
