@@ -1,8 +1,8 @@
 rule	mode	metric	observed	mean	sd	ge	trials
 spokes	one17	best	45	40.5477	3.8939	35	199
 spokes	one17	held	40.0	35.1371	6.7438	51	199
-spokes	one68	best	56	60.9397	4.0594	185	199
-spokes	one68	held	46.0	54.9719	7.6778	182	199
+spokes	one68	best	64	60.4121	4.3446	42	199
+spokes	one68	held	64.0	54.1403	8.2319	30	199
 spokes	one_free_copies	best	107	109.608	6.9779	129	199
 spokes	one_free_copies	held	97.0	103.389	10.0556	151	199
 spokes	two17	best	126	128.995	11.9881	111	199
@@ -11,8 +11,8 @@ spokes	two68	best	158	158.0	0.0	199	199
 spokes	two68	held	158.0	158.0	0.0	199	199
 quarters	one17	best	45	42.7186	2.3663	50	199
 quarters	one17	held	40.0	38.9519	5.2744	108	199
-quarters	one68	best	56	59.9598	3.0553	189	199
-quarters	one68	held	46.0	53.1583	6.7472	172	199
+quarters	one68	best	64	59.0452	3.4237	21	199
+quarters	one68	held	64.0	51.6281	6.6006	18	199
 quarters	one_free_copies	best	107	107.0	0.0	199	199
 quarters	one_free_copies	held	97.0	97.0	0.0	199	199
 quarters	two17	best	126	130.3266	9.9268	106	199

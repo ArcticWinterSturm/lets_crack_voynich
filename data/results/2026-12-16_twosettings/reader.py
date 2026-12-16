@@ -45,7 +45,8 @@ def supports(grid: np.ndarray) -> dict:
     two = window(window(grid, (1,)), (2,))
     reverse = window(grid[:, :, ::-1], (1, 2))[:, :, ::-1]
     one = np.concatenate([same, reverse])
-    together = copies(one, (1, 2))
+    # Keep the second movement reversed across quarter boundaries as well.
+    together = np.concatenate([copies(same, (1, 2)), copies(reverse[:, :, ::-1], (1, 2))[:, :, ::-1]])
     free = copies(together, (2,))
     # With all 68 places in a shared move, the first offset can be fixed to zero.
     # Free copies reduce the difference of the two offsets modulo seventeen.
