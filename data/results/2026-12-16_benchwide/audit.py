@@ -29,8 +29,8 @@ for name in ("actual", "before", "pos", "start", "end", "ending", "previous", "q
     print(name, "different", sum(primary[key][name] != other[key][name] for key in keys))
 for key in sorted(keys):
     a, b = primary[key], other[key]
-    if a["previous"] != b["previous"]:
-        print(*key, a["line"], a["before"], a["previous"], b["line"], b["before"], b["previous"])
+    if a["end"] != b["end"]:
+        print(*key, "panel", a["panel"], "I529 line", a["line"], "end", a["end"], "ZL line", b["line"], "end", b["end"], a["text"])
 
 with Path(__file__).with_name("choices.tsv").open() as stream:
     audit = list(csv.DictReader(stream, delimiter="\t"))
