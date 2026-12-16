@@ -1,0 +1,32 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+outer one-sided and all stroke strings (289, 26528)
+outer 0 f41r.7.7 - breaks 1
+outer 0 f75r.38.1 53 54 55 breaks 0
+outer 0 f66r.54.1 52 breaks 0
+outer 1 f41r.7.7 - breaks 1
+outer 1 f75r.38.1 54 breaks 0
+outer 1 f66r.54.1 52 breaks 0
+inner one-sided and all stroke strings (289, 26528)
+inner 0 f41r.7.7 - breaks 1
+inner 0 f75r.38.1 60 61 62 breaks 0
+inner 0 f66r.54.1 63 breaks 0
+inner 1 f41r.7.7 - breaks 1
+inner 1 f75r.38.1 61 breaks 0
+inner 1 f66r.54.1 63 breaks 0
+{'returns': 'inner', 'moving': 0, 'length': 'all', 'runs': 1529, 'failed': 353, 'breaks': 381, 'most': 3}
+{'returns': 'inner', 'moving': 1, 'length': 'all', 'runs': 1529, 'failed': 369, 'breaks': 403, 'most': 3}
+{'returns': 'outer', 'moving': 0, 'length': 'all', 'runs': 1529, 'failed': 346, 'breaks': 375, 'most': 3}
+{'returns': 'outer', 'moving': 1, 'length': 'all', 'runs': 1529, 'failed': 353, 'breaks': 382, 'most': 3}
+moving 0 length >= 3 both fail 236 of 1529 breaks 254
+moving 0 length >= 4 both fail 205 of 709 breaks 223
+moving 0 length >= 5 both fail 143 of 299 breaks 161
+moving 0 length >= 6 both fail 92 of 143 breaks 110
+moving 0 length >= 7 both fail 49 of 55 breaks 62
+moving 0 length >= 8 both fail 21 of 22 breaks 30
+moving 1 length >= 3 both fail 245 of 1529 breaks 264
+moving 1 length >= 4 both fail 212 of 709 breaks 231
+moving 1 length >= 5 both fail 149 of 299 breaks 168
+moving 1 length >= 6 both fail 96 of 143 breaks 115
+moving 1 length >= 7 both fail 49 of 55 breaks 62
+moving 1 length >= 8 both fail 21 of 22 breaks 30
