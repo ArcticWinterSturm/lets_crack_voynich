@@ -1,0 +1,131 @@
+order	guess_position	guess_previous	page	line	index	panel	form	letter	mark	pos	pos2	start	end	actual	before	text	ending	previous	quarter
+2	ockhey	ockhey	f31v	2	2	1	okey	k	1	0.1111111111111111	0.012345679012345678	0	0	ockhey	ytchos	ytchos ockhey okeeo s cheody okeey keeody daiin cheody keedy	s	bare	1
+3	ockhedy	ockhedy	f31v	3	4	1	okedy	k	0	0.2727272727272727	0.07438016528925619	0	0	okedy	shedal	ykeeo daiin shedal okedy okey keo dy okchey sair okees o lkedy	l	none	1
+4	okey	okey	f31v	3	5	1	okey	k	0	0.36363636363636365	0.1322314049586777	0	0	okey	okedy	ykeeo daiin shedal okedy okey keo dy okchey sair okees o lkedy	y	bare	2
+5	okedy	okedy	f31v	4	8	1	okedy	k	1	0.7777777777777778	0.6049382716049383	0	0	ockhedy	al	dair cthedy qokedy okeody chedar oked al ockhedy okeedy otas	l	none	0
+6	checkhy	checkhy	f34v	8	5	1	cheky	k	0	0.4444444444444444	0.19753086419753085	0	0	cheky	choraiin	ysheos otar ar choraiin cheky olchdaiin or oldar chdar okam	n	none	1
+7	cheky	cheky	f34v	10	6	1	cheky	k	1	0.45454545454545453	0.20661157024793386	0	0	checkhy	okeedy	daiin chdy tedy kchdy okeedy checkhy chdy kain chear or okedy okam	y	bare	3
+14	chocthy	choty	f43v	3	4	1	choty	t	1	0.2727272727272727	0.07438016528925619	0	0	chocthy	qot	tody teedy qot chocthy chky oky chdy okedy ykaiin chey ody dary	t	bare	3
+15	chckhy	chky	f43v	3	5	1	chky	k	0	0.36363636363636365	0.1322314049586777	0	0	chky	chocthy	tody teedy qot chocthy chky oky chdy okedy ykaiin chey ody dary	y	bare	0
+16	qotedy	qotedy	f43v	4	6	1	qotedy	t	1	0.5555555555555556	0.308641975308642	0	0	qocthedy	shy	dchhey ykeedy chees ain shy qocthedy chey qokar checkhy okam	y	none	1
+17	cheky	checkhy	f43v	4	9	1	cheky	k	1	0.8888888888888888	0.7901234567901234	0	0	checkhy	qokar	dchhey ykeedy chees ain shy qocthedy chey qokar checkhy okam	r	bare	3
+18	chky	chckhy	f43v	11	9	1	chky	k	1	0.7272727272727273	0.5289256198347108	0	0	chckhy	qody	ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy	y	none	1
+19	choty	chocthy	f43v	11	11	1	choty	t	0	0.9090909090909091	0.8264462809917354	0	0	choty	chdy	ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy	y	none	2
+20	ckhedy	ckhedy	f43v	12	2	1	kedy	k	0	0.09090909090909091	0.008264462809917356	0	0	kedy	yshee	yshee kedy dar chey qotedy etaiin chedy cthey oteol or aiin odain	e	none	0
+21	qocthedy	qocthedy	f43v	12	5	1	qotedy	t	0	0.36363636363636365	0.1322314049586777	0	0	qotedy	chey	yshee kedy dar chey qotedy etaiin chedy cthey oteol or aiin odain	y	none	1
+22	kedy	kedy	f43v	13	3	1	kedy	k	1	0.2222222222222222	0.04938271604938271	0	0	ckhedy	tedy	dshedy tedy ckhedy chekcheey dy keody otedy cheetam okedar amam	y	bare	1
+23	checkhy	cheky	f43v	14	6	1	cheky	k	0	0.625	0.390625	0	0	cheky	olkey	dykeedain chedy okeedy chedal olkey cheky choal chedy oteorom	y	bare	3
+36	cheky	cheky	f75r	9	6	1	cheky	k	1	0.625	0.390625	0	0	checkhy	qokan	qokchdy chcthy lo qokedy qokan checkhy qokar olchedy sal	n	bare	2
+37	checkhy	checkhy	f75r	30	6	1	cheky	k	0	0.38461538461538464	0.14792899408284024	0	0	cheky	qokain	qo dain cheeky qokey qokain cheky qokal dain chedy o kalol shedy okar olom	n	bare	3
+49	qokey	qokey	f76r	3	3	1	qokey	k	0	0.16666666666666666	0.027777777777777776	0	0	qokey	qokeey	yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny	y	bare	1
+50	shckhy	shckhy	f76r	3	6	1	shky	k	0	0.4166666666666667	0.17361111111111113	0	0	shky	okedy	yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny	y	bare	0
+51	shckhy	shckhy	f76r	7	3	1	shky	k	1	0.14285714285714285	0.02040816326530612	0	0	shckhy	al	shed al shckhy r ain chcphedy ain olkeey lkar ain otchy lkain chedy dar daly	l	none	0
+52	shckhy	shckhy	f76r	12	3	1	shky	k	1	0.2	0.04000000000000001	0	0	shckhy	chedy	qotes chedy shckhy qokeey okeey kain checkhy qokeedy qotey qotain chekair	y	none	1
+53	qokey	qokey	f76r	15	5	1	qokey	k	0	0.36363636363636365	0.1322314049586777	0	0	qokey	lchedy	dshedy qo chedy lchedy qokey qolchey qotain chckhy shckhy lchar okar alchdy	y	none	0
+54	shky	shckhy	f76r	15	9	1	shky	k	1	0.7272727272727273	0.5289256198347108	0	0	shckhy	chckhy	dshedy qo chedy lchedy qokey qolchey qotain chckhy shckhy lchar okar alchdy	y	bench	3
+55	qokey	qokey	f76r	18	11	1	qokey	k	0	0.9090909090909091	0.8264462809917354	0	0	qokey	shecthy	dalshedy qol sheedy qokaldy chepy dain alolor olain chedy shecthy qokey lor	y	bench	3
+56	qokey	qokey	f76r	20	3	1	qokey	k	0	0.15384615384615385	0.02366863905325444	0	0	qokey	shey	shedal shey qokey qolchedy qolain ain chey qokaiin okain cheedy lchey l oly dy	y	none	0
+57	qokey	qokey	f76r	23	6	1	qokey	k	0	0.45454545454545453	0.20661157024793386	0	0	qokey	qo	darchey cheolchey shcthy chedy qo qokey dalaiin sheeky qokain olky sain chy	o	none	1
+58	shckhy	shckhy	f76r	31	2	1	shky	k	1	0.08333333333333333	0.006944444444444444	0	0	shckhy	qolchey	qolchey shckhy qokey lchy opchey dain shdy qokedar olchdy sor oty dy lchedy	y	none	0
+59	qokey	qokey	f76r	31	3	1	qokey	k	0	0.16666666666666666	0.027777777777777776	0	0	qokey	shckhy	qolchey shckhy qokey lchy opchey dain shdy qokedar olchdy sor oty dy lchedy	y	bare	1
+60	qokey	qokey	f76r	32	5	1	qokey	k	0	0.3333333333333333	0.1111111111111111	0	0	qokey	lcheey	sain ar okedy lcheey qokey shckhy otedy qokal shey qoky dain chedy qokchdyl	y	none	1
+61	shckhy	shky	f76r	32	6	1	shky	k	1	0.4166666666666667	0.17361111111111113	0	0	shckhy	qokey	sain ar okedy lcheey qokey shckhy otedy qokal shey qoky dain chedy qokchdyl	y	bare	2
+62	qockhey	qockhey	f76r	34	3	1	qokey	k	0	0.2222222222222222	0.04938271604938271	0	1	qokey	shey	sor shey qokey qokar sheeoldy chol oly chaly lol chdy	y	none	0
+63	shckhy	shckhy	f76r	35	2	1	shky	k	1	0.09090909090909091	0.008264462809917356	1	0	shckhy	poleedaran	poleedaran shckhy qoty ykar alol lkaiin ol shedy otain okar opar kolpy	n	bare	1
+64	qokey	qokey	f76r	38	6	1	qokey	k	1	0.5	0.25	0	0	qockhey	sheey	dain chckhy or aiin sheey qockhey olchdar sheey otedy olain oky	y	none	1
+65	shckhy	shckhy	f76r	39	2	1	shky	k	1	0.1111111111111111	0.012345679012345678	0	0	shckhy	saiin	saiin shckhy lkeedy qoky okain ytain oteedy okedor shedy qokal	n	none	0
+87	checkhy	cheky	f78r	3	2	1	cheky	k	0	0.16666666666666666	0.027777777777777776	0	0	cheky	qckhedy	qckhedy cheky dol chedy qokedy qokain olkedy	y	bench	1
+88	checkhy	checkhy	f78r	12	2	1	cheky	k	1	0.125	0.015625	0	0	checkhy	sor	sor checkhy or chckhdy dol kedy qokededy qokan ol	r	none	0
+89	cheky	checkhy	f78r	33	3	1	cheky	k	1	0.2	0.04000000000000001	0	0	checkhy	sain	y sain checkhy qokain cheeky daiin daiin y tees ol y	n	none	0
+90	checkhy	checkhy	f80r	5	3	1	cheky	k	1	0.2222222222222222	0.04938271604938271	0	0	checkhy	qokeedy	qokedy qokeedy checkhy olchedy qokain chey qokechckhy otar cheoltain sy	y	bare	2
+91	shety	shety	f80r	6	7	1	shety	t	1	0.6	0.36	0	0	shecthy	qokain	solchedy qokeedy qokar ol chedy qokain shecthy qokeedy saltar chkain oty	n	bare	3
+92	sheckhy	sheckhy	f80r	7	2	1	sheky	k	1	0.09090909090909091	0.008264462809917356	0	0	sheckhy	solky	solky sheckhy sheky shkeol qokar sheky chetain ol olkar okain sheky qokal	y	bare	1
+93	sheckhy	sheckhy	f80r	7	3	1	sheky	k	0	0.18181818181818182	0.03305785123966942	0	0	sheky	sheckhy	solky sheckhy sheky shkeol qokar sheky chetain ol olkar okain sheky qokal	y	bare	2
+94	sheckhy	sheky	f80r	7	6	1	sheky	k	0	0.45454545454545453	0.20661157024793386	0	0	sheky	qokar	solky sheckhy sheky shkeol qokar sheky chetain ol olkar okain sheky qokal	r	bare	1
+95	sheky	sheckhy	f80r	7	11	1	sheky	k	0	0.9090909090909091	0.8264462809917354	0	0	sheky	okain	solky sheckhy sheky shkeol qokar sheky chetain ol olkar okain sheky qokal	n	bare	1
+96	checthy	checthy	f80r	8	4	1	chety	t	0	0.3	0.09	0	0	chety	qokain	paiin sheol qokain chety qokeedy qokar shcthy qotol shecthy qokain olkam	n	bare	2
+97	shety	shecthy	f80r	8	9	1	shety	t	1	0.8	0.6400000000000001	0	0	shecthy	qotol	paiin sheol qokain chety qokeedy qokar shcthy qotol shecthy qokain olkam	l	bare	3
+98	qokey	qokey	f80r	11	2	1	qokey	k	0	0.1	0.010000000000000002	0	0	qokey	shedy	shedy qokey shckhey qotar chckhy otol teol sheol qotal oltain chcthy	y	none	0
+99	shecthy	shecthy	f80r	12	3	1	shety	t	1	0.2	0.04000000000000001	0	0	shecthy	qol	qokeedy qol shecthy qokalkeol qoky qokal shedy sal olkain shey qokl	l	none	1
+100	sheky	sheckhy	f80r	14	10	1	sheky	k	1	0.75	0.5625	0	0	sheckhy	otalor	lol chey rchy r ol dain oty qoty otalor sheckhy olkeey ral chedyor	r	bare	3
+101	checthy	checthy	f80r	15	8	1	chety	t	1	0.5833333333333334	0.34027777777777785	0	0	checthy	dol	dar sheal cheeky okain sol lshedy dol checthy orol eeesal olo teol ory	l	none	2
+102	shecthy	shecthy	f80r	16	3	1	shety	t	1	0.2	0.04000000000000001	0	0	shecthy	dar	lchol dar shecthy otedy qol olcheedy opcheeky qotchy qokaiin otair olky	r	none	0
+103	checthy	checthy	f80r	17	9	1	chety	t	1	0.8888888888888888	0.7901234567901234	0	1	checthy	olor	lol shar otaiin olkaiin ol olkain oraiin olor checthy olor	r	none	3
+104	checthy	checthy	f80r	21	2	1	chety	t	1	0.14285714285714285	0.02040816326530612	0	0	checthy	qokal	qokal checthy sol chey okalol okaly qokeedy oly	l	bare	1
+105	sheckhy	sheky	f80r	22	5	1	sheky	k	1	0.5714285714285714	0.32653061224489793	0	0	sheckhy	cheykain	solchey qoky r cheykain sheckhy qokain okain ol	n	bare	2
+106	shecthy	shecthy	f80r	23	7	1	shety	t	1	0.8571428571428571	0.7346938775510203	0	1	shecthy	okain	solchey qokeey lkar otal olkeey okain shecthy ol	n	bare	1
+107	qockhey	qockhey	f80r	24	5	1	qokey	k	1	0.5	0.25	1	0	qockhey	ol	rcheky shepchedy qokar ol qockhey olchey qokedy koroiin y	l	none	3
+108	sheckhy	sheky	f80r	26	7	1	sheky	k	1	0.6	0.36	0	0	sheckhy	shekaiin	qokeey rchey tain oteey qokain shekaiin sheckhy qolshey qokain ol lom	n	bare	1
+109	sheky	sheckhy	f80r	28	11	1	sheky	k	0	0.8333333333333334	0.6944444444444445	0	0	sheky	qokain	sor olky qoty ty tor sheyky t otol opchedy qokain sheky qokain ol	n	bare	1
+110	cheky	checkhy	f80r	31	7	1	cheky	k	1	0.75	0.5625	0	0	checkhy	shedy	tolkain otal chedy qokar ol shedy checkhy or oly	y	none	0
+111	checthy	checthy	f80r	32	3	1	chety	t	1	0.2857142857142857	0.08163265306122448	0	0	checthy	cheeytal	y cheeytal checthy qokain qokain checthy qokain ol	l	bare	1
+112	checthy	chety	f80r	32	6	1	chety	t	1	0.7142857142857143	0.5102040816326531	0	0	checthy	qokain	y cheeytal checthy qokain qokain checthy qokain ol	n	bare	0
+113	sheckhy	sheckhy	f80r	33	2	1	sheky	k	1	0.14285714285714285	0.02040816326530612	0	0	sheckhy	sor	sor sheckhy qokar checkhy okain sheckhy qokeey ly	r	none	0
+114	checkhy	cheky	f80r	33	4	1	cheky	k	1	0.42857142857142855	0.18367346938775508	0	0	checkhy	qokar	sor sheckhy qokar checkhy okain sheckhy qokeey ly	r	bare	2
+115	sheky	sheky	f80r	33	6	1	sheky	k	1	0.7142857142857143	0.5102040816326531	0	0	sheckhy	okain	sor sheckhy qokar checkhy okain sheckhy qokeey ly	n	bare	0
+116	chety	checthy	f80r	34	6	1	chety	t	1	0.8333333333333334	0.6944444444444445	0	0	checthy	qokain	qokain shckhy qokolkain chedy qokain checthy lor	n	bare	1
+117	checkhy	checkhy	f80r	35	6	1	cheky	k	0	0.7142857142857143	0.5102040816326531	0	0	cheky	qotain	okain shedy qokan chedy qotain cheky lteey lolom	n	bare	3
+118	shecthy	shety	f80r	38	6	1	shety	t	0	0.5555555555555556	0.308641975308642	0	0	shety	qotl	sal shy loiin cheey qotl shety sheoky qokaiin cheey ram	l	bare	1
+119	shecthy	shecthy	f80r	40	4	1	shety	t	0	0.375	0.140625	0	0	shety	saiin	lol chey saiin shety okaiiin sheor tchey lkaiin okainy	n	none	0
+130	sheky	sheckhy	f82r	4	7	1	sheky	k	1	0.8571428571428571	0.7346938775510203	0	0	sheckhy	qokal	qokaiin octheol chkeey ldy oteey qokal sheckhy qoky	l	bare	2
+131	sheckhy	sheckhy	f82r	6	5	1	sheky	k	1	0.5	0.25	0	0	sheckhy	shedaiin	sar shedy qol shedaiin sheckhy okal sheky qotaiin chedol	n	none	0
+132	sheckhy	sheky	f82r	6	7	1	sheky	k	0	0.75	0.5625	0	0	sheky	okal	sar shedy qol shedaiin sheckhy okal sheky qotaiin chedol	l	bare	2
+133	qokey	qockhey	f82r	8	7	1	qokey	k	0	0.6666666666666666	0.4444444444444444	0	0	qokey	cheey	qekeey sheedy qokedy lcho r cheey qokey qotal chedy qoteor	y	none	2
+134	qockhey	qokey	f82r	24	6	1	qokey	k	1	0.5555555555555556	0.308641975308642	0	0	qockhey	lshed	dol qoesedy sheeal sheedy lshed qockhey lchedy lar sheey ry	d	none	0
+138	checkhy	cheky	f83r	5	3	1	cheky	k	1	0.2222222222222222	0.04938271604938271	0	0	checkhy	qotaiin	dcheey qotaiin checkhy qoty cheg shedy qokeey rchedy qoteedy lo	n	bare	1
+139	tal	cthal	f83r	10	8	1	tal	t	1	0.5833333333333334	0.34027777777777785	0	0	cthal	dain	olkeey rchs cheeb ols aiin skal dain cthal s aiin chky lal sam	n	none	2
+140	cthal	tal	f83r	15	5	1	tal	t	0	0.5	0.25	0	0	tal	chey	saiin shedal shecthy chey tal shcthy dalchdy qotchedy lchedy	y	none	1
+141	chety	chety	f83r	16	7	1	chety	t	1	0.8571428571428571	0.7346938775510203	0	0	checthy	qokain	tchedy qokchdy cheedar chldaiin chedy qokain checthy chealror	n	bare	3
+142	checthy	checthy	f83r	24	2	1	chety	t	1	0.2	0.04000000000000001	0	1	checthy	soiiin	soiiin checthy chety otaiin olsaly shedy	n	none	0
+143	checthy	checthy	f83r	24	3	1	chety	t	0	0.4	0.16000000000000003	0	1	chety	checthy	soiiin checthy chety otaiin olsaly shedy	y	bare	1
+144	qokey	qokey	f83r	33	5	1	qokey	k	0	0.8	0.6400000000000001	0	0	qokey	sheekchy	sy s aiin sheekchy qokey sain	y	bare	1
+145	cheky	checkhy	f83r	35	2	1	cheky	k	0	0.25	0.0625	0	0	cheky	saiin	saiin cheky okeeol okain chdy	n	none	0
+146	qockhey	qockhey	f83r	38	3	1	qokey	k	1	0.6666666666666666	0.4444444444444444	0	0	qockhey	chey	or chey qockhey dairydy	y	none	0
+147	checkhy	checkhy	f84r	9	3	1	cheky	k	0	0.15384615384615385	0.02366863905325444	0	1	cheky	chol	qokaiin chol cheky okal y chey okal chedy tor y otshedy qokey l shedy	l	none	1
+148	ckhedy	kedy	f84r	16	9	1	kedy	k	1	0.6153846153846154	0.37869822485207105	0	0	ckhedy	or	sar ol olaiin y qol y qor or ckhedy chkedy okain shedy qokolchedy olain	r	none	0
+149	cheky	cheky	f84r	17	7	1	cheky	k	1	0.6	0.36	0	0	checkhy	rar	qokeedy okeey dar olchedy qsolkeedy rar checkhy otar chedy olchcthy lor	r	none	3
+150	kedy	ckhedy	f84r	21	10	1	kedy	k	0	0.6428571428571429	0.41326530612244905	0	0	kedy	ol	shol tchdy tedy ykain shey cheol y tedy ol kedy okedar ol keed ol ary	l	none	0
+151	choty	choty	f86v6	24	3	1	choty	t	0	0.16666666666666666	0.027777777777777776	0	0	choty	keody	chey keody choty dal ody qokeedy pchedy ytshy tody dal tchedy qokar oly	y	bare	1
+152	chocthy	chocthy	f86v6	43	2	1	choty	t	0	0.125	0.015625	0	0	choty	qokaiin	qokaiin choty ytaiin chokain chocthy chy taiin okaiin okan	n	bare	1
+153	choty	choty	f86v6	43	5	1	choty	t	1	0.5	0.25	0	0	chocthy	chokain	qokaiin choty ytaiin chokain chocthy chy taiin okaiin okan	n	bare	0
+163	checkhy	checkhy	f103v	5	3	1	cheky	k	0	0.2222222222222222	0.04938271604938271	1	0	cheky	olkeey	pcheor olkeey cheky qokshdy qokaiin okechdy qopchdy qotedy qokaiin oly	y	bare	2
+164	checkhy	checkhy	f103v	28	2	1	cheky	k	1	0.1	0.010000000000000002	0	0	checkhy	daiin	daiin checkhy ykeey shckhy otealshey okain chey oteedy por aiin y	n	none	0
+165	cheky	cheky	f103v	34	8	1	cheky	k	1	0.7	0.48999999999999994	0	0	checkhy	qokaiin	daiin sheey ol chey qok shey qokaiin checkhy otedy lshey lchdy	n	bare	2
+172	qokeey	qockheey	f104v	16	2	1	qokeey	k	1	0.09090909090909091	0.008264462809917356	0	0	qockheey	dcheedy	dcheedy qockheey chdor as aiin chcthhy dchdar chdy qokchedy olkchy qokain dadam	y	none	0
+173	qokeey	qokeey	f104v	20	4	1	qokeey	k	0	0.2727272727272727	0.07438016528925619	0	0	qokeey	lcheedy	or sheeo lcheedy qokeey qochey qotcheedy qotchedy qokol chor chorol chdar otam	y	none	0
+174	qockheey	qokeey	f104v	21	5	1	qokeey	k	0	0.8	0.6400000000000001	0	1	qokeey	shokchey	yshor sheedy qokaiin shokchey qokeey chodain	y	bare	2
+175	qokeey	qockheey	f104v	29	3	1	qokeey	k	0	0.16666666666666666	0.027777777777777776	1	0	qokeey	shodaiin	kche shodaiin qokeey cheokcheo lol kaiin qotchdy lcheo l chedy l cheed chaim	n	none	1
+176	qockheey	qokeey	f104v	40	3	1	qokeey	k	0	0.3333333333333333	0.1111111111111111	0	1	qokeey	okchedy	qokeeey okchedy qokeey aiin odain orchedy qoky	y	bare	2
+177	qokeey	qokeey	f104v	43	3	1	qokeey	k	1	0.2222222222222222	0.04938271604938271	0	0	qockheey	keeey	chey keeey qockheey lkeey o keeedy qokeey okchey okain orom	y	bare	1
+178	qokeey	qokeey	f104v	43	7	1	qokeey	k	0	0.6666666666666666	0.4444444444444444	0	0	qokeey	keeedy	chey keeey qockheey lkeey o keeedy qokeey okchey okain orom	y	bare	0
+181	ckhy	ky	f105v	10	2	1	ky	k	0	0.06666666666666667	0.0044444444444444444	0	0	ky	ykeey	ykeey ky che oiiin dal kaiin okairo l kair chedy s odar air al oral odam	y	bare	1
+182	ky	ckhy	f105v	37	2	1	ky	k	1	0.09090909090909091	0.008264462809917356	0	0	ckhy	yshey	yshey ckhy sheo qoeeo lkaiin chs okol tchdy sheeey okaiin ar aildy	y	none	0
+183	octhy	octhy	f106v	5	10	1	oty	t	1	0.8181818181818182	0.6694214876033059	1	0	octhy	aiin	tshoar oeey qokain shypchedy opched qopchedy otaiin chepar aiin octhy dair ry	n	none	3
+184	oty	oty	f106v	45	7	1	oty	t	0	0.6	0.36	0	0	oty	oqotaiin	ysair okeey cheodain chey tchar oqotaiin oty rasal oteey sar aildy	n	bare	3
+197	chckhy	chckhy	f107v	11	5	1	chky	k	0	0.4444444444444444	0.19753086419753085	1	0	chky	qokchey	tshedy okal shedy qokchey chky qokeey qotaiin otol qoteedy qopchcfhy	y	bare	3
+198	okeody	okeody	f107v	13	3	1	okeody	k	1	0.2222222222222222	0.04938271604938271	0	0	ockheody	qokain	ycheey qokain ockheody qokair otal qokaiin otal shocky qokaiin dalam	n	bare	1
+199	chky	chky	f107v	17	4	1	chky	k	1	0.3	0.09	0	0	chckhy	ykeear	saiin or ykeear chckhy okaiin okal qoklaiin cheol qokar chey lkam	r	bare	1
+200	ockheody	ockheody	f107v	31	6	1	okeody	k	0	0.7142857142857143	0.5102040816326531	0	1	okeody	qe	sokod chey lkaiin chedy qe okeody qokeedy rary	e	none	2
+201	chckhy	chckhy	f107v	43	5	1	chky	k	1	0.4	0.16000000000000003	1	0	chckhy	qokeey	pol keeeo kaiisr qokeey chckhy lkchaly lkeey opchey rar aiin cheokaly	y	bare	0
+214	chckhal	chckhal	f111v	17	6	1	chkal	k	0	0.45454545454545453	0.20661157024793386	0	0	chkal	qokain	solkain shey okaiin sheey qokain chkal chckhy saiin ar lchal she otain	n	bare	3
+215	chkal	chkal	f111v	40	5	1	chkal	k	1	0.5	0.25	0	0	chckhal	chokain	ykeeey lkain chckhy chokain chckhal sheckhedy qokeey qokeedy lchsl	n	bare	0
+219	kedy	kedy	f112v	8	8	1	kedy	k	0	0.875	0.765625	0	0	kedy	otal	ocheor okar aiiin otaiin okal okar otal kedy chekaiiin	l	bare	1
+220	ckhedy	kedy	f112v	24	7	1	kedy	k	1	0.75	0.5625	0	0	ckhedy	eeedeeg	soiin or okain otchedy qokeedy eeedeeg ckhedy cheedaiin cheedy	g	none	3
+221	checkhy	checkhy	f112v	26	3	1	cheky	k	1	0.3333333333333333	0.1111111111111111	0	1	checkhy	checkhey	ychedal checkhey checkhy cheeol qokeedy qoteosam chos	y	bench	1
+222	cheky	cheky	f112v	34	3	1	cheky	k	1	0.2857142857142857	0.08163265306122448	0	0	checkhy	chedaiin	saiin chedaiin checkhy lkeedy qokeedy chkaiin checkhol chdam	n	none	0
+223	checkhy	cheky	f112v	36	7	1	cheky	k	0	0.6666666666666666	0.4444444444444444	1	0	cheky	qokeedy	tchede okeey lky shedaiiin chdy qokeedy cheky lkedy qotedy raram	y	bare	0
+224	kedy	ckhedy	f112v	37	10	1	kedy	k	0	0.9	0.81	0	0	kedy	chol	teedal sain ar otaiin shedy qokedaiin ar qokaiin chol kedy qokam	l	none	0
+225	cheky	checkhy	f112v	46	4	1	cheky	k	0	0.2727272727272727	0.07438016528925619	0	0	cheky	chaiin	ykeey lor chaiin cheky chokain char am chey kain chdal okaiin daldy	n	none	1
+228	choky	choky	f114v	16	10	1	choky	k	0	0.8181818181818182	0.6694214876033059	0	0	choky	qokaiin	ytchedy qool chey ol aiin chedar chdaiin chdal qokaiin choky chol dam	n	bare	2
+229	chockhy	chockhy	f114v	22	5	1	choky	k	1	0.5714285714285714	0.32653061224489793	0	1	chockhy	qotchey	ychedar shod qokaiin qotchey chockhy olkedy otechy ykedckhy	y	bare	2
+230	teey	teey	f114v	30	10	1	teey	t	0	0.9	0.81	0	0	teey	oteeo	y cheey qooeey qolcheey qoteey qotaiin otal otaiin oteeo teey rain	o	bare	1
+231	ctheey	ctheey	f114v	33	8	1	teey	t	1	0.7777777777777778	0.6049382716049383	1	0	ctheey	cheo	kaiin sheey oaiin sheol qoteey qokeeedy cheo ctheey qokeeo lkealy	o	none	3
+234	qockheedy	qokeedy	f115v	2	2	1	qokeedy	k	0	0.1111111111111111	0.012345679012345678	0	0	qokeedy	ykeeochody	ykeeochody qokeedy yteedy qokar qor chodaiin qokchdy chdar okchdy qokam	y	bare	1
+235	choky	chockhy	f115v	14	6	1	choky	k	1	0.5555555555555556	0.308641975308642	0	0	chockhy	sheedy	okeeo kaiin lkeeey lkor sheedy chockhy qockheedy qokechy lkeey ldaiin	y	none	0
+236	qokeedy	qokeedy	f115v	14	7	1	qokeedy	k	1	0.6666666666666666	0.4444444444444444	0	0	qockheedy	chockhy	okeeo kaiin lkeeey lkor sheedy chockhy qockheedy qokechy lkeey ldaiin	y	bare	1
+237	chockhy	choky	f115v	18	3	1	choky	k	0	0.2857142857142857	0.08163265306122448	1	0	choky	chotain	pchodain chotain choky lchain lpchdain dalchedy qotolchedy qopchedy	n	bare	2
+238	qokeedy	qockheedy	f115v	19	2	1	qokeedy	k	0	0.1111111111111111	0.012345679012345678	0	0	qokeedy	yshedy	yshedy qokeedy lxor xoiin choto keeody qoteody dain qokchedy ralom	y	none	0
+239	qokeedy	qokeedy	f115v	22	3	1	qokeedy	k	0	0.25	0.0625	0	0	qokeedy	shedain	soiin shedain qokeedy chodain otedain qokeedy qokeedy qotedy rosy	n	none	0
+240	qokeedy	qokeedy	f115v	22	6	1	qokeedy	k	0	0.625	0.390625	0	0	qokeedy	otedain	soiin shedain qokeedy chodain otedain qokeedy qokeedy qotedy rosy	n	bare	2
+241	qokeedy	qokeedy	f115v	22	7	1	qokeedy	k	0	0.75	0.5625	0	0	qokeedy	qokeedy	soiin shedain qokeedy chodain otedain qokeedy qokeedy qotedy rosy	y	bare	3
+242	qokeedy	qokeedy	f115v	25	9	1	qokeedy	k	0	0.8888888888888888	0.7901234567901234	0	0	qokeedy	tchedy	ykees aiin olkeeody qos ain cheodain chcthy tchedy qokeedy lkeedas	y	bare	0

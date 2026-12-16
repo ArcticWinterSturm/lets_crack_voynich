@@ -1,0 +1,35 @@
+All 260 flips preserve inputs.
+real 40 39 1 []
+{'test': 'position', 'accuracy': 0.4507020757020757, 'contrast': -0.04929792429792429, 'p': 0.999, 'hit': 0, 'accuracy_k': 0.4325793650793651, 'accuracy_t': 0.5111111111111111, 'accuracy_p': '-', 'accuracy_f': '-'}
+{'test': 'ending', 'accuracy': 0.5148046398046398, 'contrast': 0.06410256410256404, 'p': 0.594, 'hit': 0, 'accuracy_k': 0.4603571428571429, 'accuracy_t': 0.6962962962962963, 'accuracy_p': '-', 'accuracy_f': '-'}
+{'test': 'previous', 'accuracy': 0.5214590964590966, 'contrast': 0.0707570207570209, 'p': 0.534, 'hit': 0, 'accuracy_k': 0.5101190476190476, 'accuracy_t': 0.5592592592592592, 'accuracy_p': '-', 'accuracy_f': '-'}
+{'test': 'quarter', 'accuracy': 0.4264346764346764, 'contrast': -0.024267399267399292, 'p': 0.999, 'hit': 0, 'accuracy_k': 0.4788095238095238, 'accuracy_t': 0.2518518518518518, 'accuracy_p': '-', 'accuracy_f': '-'}
+page line before position previous actual
+f31v 2 ytchos ockhey ockhey ockhey
+f31v 3 shedal ockhedy ockhedy okedy
+f31v 3 okedy okey okey okey
+f31v 4 al okedy okedy ockhedy
+f34v 8 choraiin checkhy checkhy cheky
+f34v 10 okeedy cheky cheky checkhy
+f43v 3 qot chocthy choty chocthy
+f43v 3 chocthy chckhy chky chky
+f43v 4 shy qotedy qotedy qocthedy
+f43v 4 qokar cheky checkhy checkhy
+b0_52901 22 27 1 ['ending']
+b0_52902 28 22 1 []
+b0_52903 19 18 1 ['position']
+b0_52904 19 20 1 []
+b0_52905 25 25 1 []
+b0_52906 19 24 1 []
+b0_52907 19 18 1 []
+b0_52908 22 17 1 []
+b5_52901 26 19 1 []
+b5_52902 13 16 1 []
+b5_52903 31 20 1 []
+b5_52904 18 17 1 []
+b5_52905 17 30 1 []
+b5_52906 14 24 1 []
+b5_52907 23 24 1 []
+b5_52908 20 25 1 []
+zl 40 39 1 []
+it 42 36 1 []
