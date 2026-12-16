@@ -1,0 +1,4 @@
+{'sample': 'zl', 'n': 745, 'movable': 337, 'best0': 369, 'best1': 351, 'best2': 346, 'held0': 364.0, 'held1': 338.809524, 'held2': 345.5, 'gain': 6.690476, 'mean': np.float64(-1.868419), 'sd': np.float64(12.275267), 'ge': 59, 'trials': 199}
+Writer gains [0.0, 81.0, 27.0, 40.0, 18.0, 33.0, 37.0, 18.0, 43.0, 0.0, 18.0, 36.0, 60.0, 30.0, 35.0, 37.0]
+{'sample': 'it', 'n': 780, 'movable': 377, 'best0': 387, 'best1': 370, 'best2': 362, 'held0': 387.0, 'held1': 369.5, 'held2': 361.5, 'gain': -8.0, 'mean': np.float64(-1.896865), 'sd': np.float64(8.089454), 'ge': 157, 'trials': 199}
+{'sample': 'both', 'n': 565, 'movable': 242, 'best0': 269, 'best1': 259, 'best2': 254, 'held0': 269.0, 'held1': 258.545455, 'held2': 254.0, 'gain': -4.545455, 'mean': np.float64(1.22503), 'sd': np.float64(4.133398), 'ge': 177, 'trials': 199}
