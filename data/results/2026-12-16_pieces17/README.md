@@ -51,6 +51,8 @@ Ranges below give medians [minimum, maximum] over eight runs per control. Each t
 | G9 base | 8853 [8803, 8926] | 7669.5 [7636, 7817] | 7653.5 [7609, 7794] | 5041.5 [4859, 5112] | 5150 [4800, 5272] |
 | G9 extra seam | 8837.5 [8746, 8936] | 7696 [7658, 7828] | 7675 [7624, 7782] | 5086.5 [4900, 5163] | 5153.5 [5044, 5249] |
 
+The last line of [the control report](report_run.txt) counts one case with a proven cost of requiring unique reading. On dealt inventory `deal5` the unrestricted witness covers 6,792 training tokens and the reversible ceiling is 6,590. This comparison concerns that control alone.
+
 All 40 controls also fail the exact-coverage condition. Seven of the eight length-matched false inventories from training words have higher free coverage than the wheel, six have a higher reversible ceiling, and five score higher with their chosen reversible table on test. This comparison cannot establish that the wheel's inventory is special. For the deals, shuffle the UNITs among unique items within each ring, preserving item lengths and repeated slots. For within-word glyph shuffles, false inventories and G9 reuse the I533 inputs, including the [G9 source and license](../2026-12-15_g9control/README.md).
 
 [Bench counts](target_benches.tsv) retain the EVA spelling. All 448 training and 492 test tokens containing cth, ckh, cph or cfh miss even under free choice. Of the 3,960 other words containing ch or sh on each panel, 3,761 and 3,751 pass the free check. For other tokens the counts are 5,447/6,938 and 5,410/6,984.
