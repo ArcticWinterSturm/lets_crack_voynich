@@ -1,0 +1,4 @@
+0 I545 pages 9 spellings 2 cells 9 sites 29 disjoint pairs at most 11
+0 all pages 23 spellings 24 cells 40 sites 130 disjoint pairs at most 43
+1 I545 pages 10 spellings 2 cells 11 sites 37 disjoint pairs at most 15
+1 all pages 20 spellings 21 cells 39 sites 130 disjoint pairs at most 45

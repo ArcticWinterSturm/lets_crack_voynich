@@ -1,0 +1,31 @@
+{'name': 'real', 'pages0': 9, 'cells0': 9, 'slots0': 29, 'pages1': 10, 'cells1': 11, 'slots1': 37, 'enough': 1, 'feature': 'ending', 'baseline': np.float64(0.6060606060606061), 'accuracy': np.float64(0.5643939393939394), 'gain': np.float64(-0.04166666666666663), 'p': np.float64(0.851), 'cheky': np.float64(0.5925925925925927), 'sheky': np.float64(0.4375), 'hit': 0}
+{'name': 'real', 'pages0': 9, 'cells0': 9, 'slots0': 29, 'pages1': 10, 'cells1': 11, 'slots1': 37, 'enough': 1, 'feature': 'previous', 'baseline': np.float64(0.6060606060606061), 'accuracy': np.float64(0.5984848484848485), 'gain': np.float64(-0.007575757575757569), 'p': np.float64(0.754), 'cheky': np.float64(0.5648148148148149), 'sheky': np.float64(0.75), 'hit': 0}
+{'name': 'real', 'pages0': 9, 'cells0': 9, 'slots0': 29, 'pages1': 10, 'cells1': 11, 'slots1': 37, 'enough': 1, 'feature': 'quarter', 'baseline': np.float64(0.6060606060606061), 'accuracy': np.float64(0.5909090909090909), 'gain': np.float64(-0.015151515151515138), 'p': np.float64(0.777), 'cheky': np.float64(0.6388888888888888), 'sheky': np.float64(0.375), 'hit': 0}
+f34v 8 choraiin checkhy cheky 0
+f34v 10 okeedy cheky checkhy 0
+f43v 4 qokar checkhy checkhy 1
+f43v 14 olkey cheky cheky 1
+f75r 9 qokan checkhy checkhy 1
+f75r 30 qokain cheky cheky 1
+f78r 3 qckhedy cheky cheky 1
+f78r 12 sor checkhy checkhy 1
+f78r 33 sain checkhy checkhy 1
+f80r 5 qokeedy cheky checkhy 0
+b0_52901 eligible 99 mixed 2 23 enough 0 hits 0
+b0_52902 eligible 128 mixed 23 7 enough 0 hits 0
+b0_52903 eligible 113 mixed 8 9 enough 0 hits 0
+b0_52904 eligible 122 mixed 16 11 enough 0 hits 0
+b0_52905 eligible 134 mixed 15 16 enough 0 hits 0
+b0_52906 eligible 128 mixed 23 4 enough 0 hits 0
+b0_52907 eligible 156 mixed 20 10 enough 0 hits 0
+b0_52908 eligible 95 mixed 23 5 enough 0 hits 0
+b5_52901 eligible 122 mixed 20 10 enough 0 hits 0
+b5_52902 eligible 110 mixed 4 9 enough 0 hits 0
+b5_52903 eligible 149 mixed 19 20 enough 1 hits 0
+b5_52904 eligible 115 mixed 6 25 enough 0 hits 1
+b5_52905 eligible 107 mixed 11 33 enough 1 hits 0
+b5_52906 eligible 132 mixed 11 34 enough 0 hits 0
+b5_52907 eligible 110 mixed 20 9 enough 0 hits 0
+b5_52908 eligible 114 mixed 9 11 enough 0 hits 0
+zl eligible 137 mixed 29 37 enough 1 hits 0
+it eligible 140 mixed 29 39 enough 1 hits 0
