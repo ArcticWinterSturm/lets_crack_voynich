@@ -1,7 +1,7 @@
 """Evaluate the frozen gate, illustrate the two paths and report compatibility."""
+import argparse
 import csv
 import re
-import sys
 from collections import Counter
 from pathlib import Path
 
@@ -11,9 +11,9 @@ from layout import HERE, TUTORIAL, segments
 FIELDS = ["seed", "writer", "reader", "segments", "letters", "errors", "recovered", "score", "null1", "null2", "null3", "key", "solution", "sample"]
 
 
-def gate():
+def gate(ledger):
     passed = Counter()
-    with (HERE / "calibration.tsv").open() as stream:
+    with ledger.open() as stream:
         fits = list(csv.DictReader(stream, delimiter="\t"))
     assert len(fits) == 16
     for seed in range(54401, 54405):
@@ -57,8 +57,8 @@ def trace(words, mode, key, tag):
               *(["".join(key[x] for x in letters)] if key else []))
 
 
-def examples():
-    with (HERE / "calibration.tsv").open() as stream:
+def examples(ledger):
+    with ledger.open() as stream:
         for r in csv.DictReader(stream, delimiter="\t"):
             if r["seed"] == "54401" and r["reader"] == r["writer"]:
                 trace(r["sample"].split(), r["writer"], r["key"], "plant")
@@ -82,10 +82,10 @@ def accepted(word, start, mode):
                (range(17) if start is None else [start]))
 
 
-def report():
+def report(output):
     counts = [Counter(), Counter()]
     failures = [Counter(), Counter()]
-    with (HERE / "words.tsv").open("w") as out:
+    with (output / "words.tsv").open("w") as out:
         table = csv.writer(out, delimiter="\t", lineterminator="\n")
         table.writerow(["page", "line", "index", "split", "word", "incoming", "shape", "RESET", "CARRY"])
         for row, start, words in segments():
@@ -136,11 +136,20 @@ def report():
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1:
-        with (HERE / "calibration.tsv").open("w") as out:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path, help="directory for regenerated ledgers")
+    parser.add_argument("pairs", type=Path, nargs="*", help="optional four plant files in seed order")
+    args = parser.parse_args()
+    if args.pairs and len(args.pairs) != 4:
+        parser.error("supply either zero or four plant files")
+    args.output.mkdir(parents=True, exist_ok=True)
+    ledger = HERE / "calibration.tsv"
+    if args.pairs:
+        ledger = args.output / "calibration.tsv"
+        with ledger.open("w") as out:
             out.write("\t".join(FIELDS)+"\n")
-            for path in sys.argv[1:]:
-                out.write(Path(path).read_text())
-    calibrated = gate()
-    counts = report()
-    examples()
+            for path in args.pairs:
+                out.write(path.read_text())
+    gate(ledger)
+    report(args.output)
+    examples(ledger)
