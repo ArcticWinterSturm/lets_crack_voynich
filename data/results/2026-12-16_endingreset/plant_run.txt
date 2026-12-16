@@ -1,0 +1,2 @@
+clear 0 baseline 26 joint 3 of 32 means 0.56176 0.61653 -0.05477
+clear 1 baseline 26 joint 16 of 32 means 0.56176 -0.01856 0.58032

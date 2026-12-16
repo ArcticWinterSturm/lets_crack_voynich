@@ -595,3 +595,7 @@ Control selection matters. All 128 alternative matches gave a positive pooled di
 ### 16 December 2026 · Does a bench send the reader to qokar?
 
 [I542](../../data/results/2026-12-16_benchqo/README.md). In the I540 pairs the next word starts with qo 80 times after a marked word and 49 times after a bare one. The marked words also end in y much more often (273 to 149). At the observed rates for each ending this alone predicts about 20 of the 31 additional occurrences. Requiring the same ending leaves 51 to 47 on new pairs. Holding the previous ending class too leaves 26 to 26. This weakens my reason to read the extra qo as a pointer destination. The separate question of continuity across the marked word still needs a check with the same endings.
+
+### 16 December 2026 · The smaller panel cannot settle the reset
+
+[I543](../../data/results/2026-12-16_endingreset/README.md). Matching both endings leaves 113 pairs, of which 63 can enter the I541 reading task on different lines. A full reset in a Latin rotation model with the same qo seams was detected only 16 times in 32 draws. I required 24 in advance. Even though the observed margins differ on both halves, this is undecided. The G9 controls have too little data. In IT the bare win rate falls to 57.0% and the bench rate is 49.5%, with only 25 sites in the odd half.

@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 13:24 · **Continuity across benches with both endings matched remains undecided.** Only 16 of 32 planted resets were detected on the smaller panel. → [I543](data/results/2026-12-16_endingreset/README.md)
+
 - 13:20 · **Ending composition accounts for most of the excess qo after a bench.** Matching the focal ending leaves 51 versus 47 of 211, with no detectable excess. → [I542](data/results/2026-12-16_benchqo/README.md)
 
 - 12:54 · **In B, sign repetition pairs continuations more often across bare gallows than across benches.** Weighted wins 66.3% versus 48.5%. Sensitive to matching, no physical reset identified. → [I541](data/results/2026-12-16_benchreset/README.md)

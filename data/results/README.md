@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-922 runs, 46 family envelopes; result written for 612, "not written" for 310.
+923 runs, 46 family envelopes; result written for 613, "not written" for 310.
 
 ## 2026-12-16
 
@@ -11,6 +11,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [benchqo](2026-12-16_benchqo/README.md) | astra | no | I542 | `data/results/2026-12-16_benchqo/conditional.py` |
 | [benchreset](2026-12-16_benchreset/README.md) | astra | partly | I541 | `data/results/2026-12-16_benchreset/reset.py` |
 | [benchshift](2026-12-16_benchshift/README.md) | astra | partly | I540 | `data/results/2026-12-16_benchshift/paired.py` |
+| [endingreset](2026-12-16_endingreset/README.md) | astra | undecided | I543 | `data/results/2026-12-16_endingreset/fixed.py` |
 | [inverse](2026-12-16_inverse/README.md) | astra | partly | I538 | `data/results/2026-12-16_inverse/solve.cpp` |
 | [origin_slot_controls](2026-12-16_origin_slot_controls/README.md) | — | exploratory | — | `` |
 | [pieces17](2026-12-16_pieces17/README.md) | astra | no | I539 | `data/results/2026-12-16_pieces17/bounds.py` |
