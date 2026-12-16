@@ -617,3 +617,9 @@ The controls change the interpretation. I told a simulated writer to spend each 
 The larger test could detect a strong planted preference after `y` on 25 of 32 runs, up from 7 of 32 on the small sample. It detected a strong position rule every time. On 130 held-out manuscript sites the best accuracy was 52.1%. See [the examples and controls](../../data/results/2026-12-16_benchwide/README.md).
 
 On [f75v](../../data/scans/f75v.jpg), three paragraph end flags in training account for the only differences in fitted inputs between the two ZL layouts. The words agree. Accuracy with the preceding gallows changes by ten percentage points. Neither reading clears the test. The marks beside the right ends of the first lines deserve caution when deriving paragraph boundaries from the sequence of text and label records.
+
+### 16 December 2026 · A check on f49v, I547
+
+One detail from the October K2 review survives. The three lines it singled out each contain `cth` in all three readings. The [26 rows side by side](../../data/results/2026-12-16_column49/README.md) keep special signs and disagreements visible.
+
+After looking, I noticed the margin gives another way to locate these lines. The first three `y` signs are on rows 4, 12 and 19. Look one row up each time. This stops working on the fourth `y` where `cth` is on the same row, and fails on the last `y` where neither row has one. IT also has `cth` on row 2. A useful way to find the marks on the page, still no key.

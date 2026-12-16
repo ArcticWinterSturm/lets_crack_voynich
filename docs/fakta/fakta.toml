@@ -6307,3 +6307,11 @@ sekce = "I"
 fakt = "[Neither position nor three memories of previous writing reliably predict the bench in 260 matched B sites](../data/results/2026-12-16_benchwide/README.md)."
 cisla = "I529 B. Train on 130 sites across 40 page and spelling cells. On 130 sites in 39 other cells, position scores 45.1% against 50% chance. Adding the preceding ending, previous gallows class or a quarter step per earlier gallows gives 51.5%, 52.1% and 42.6%. Adjusted p for the largest gain is .534. Only k and t have mixed cells."
 kontrola = "Frozen dcb69121. Ending detected in 25/32 controls, position 32/32, coin 1/32. Two G9 hits in 16 adequate samples. No ZL or IT hit. Post hoc, three training paragraph end flags on f75v distinguish I529 and project ZL inputs. Previous gallows accuracy changes to 62.3% on ZL, adjusted p .079. Includes I545 sites."
+
+[[fakt]]
+kod = "I547"
+stav = "✔"
+sekce = "I"
+fakt = "[The three f49v rows identified by the October K2 review contain cth in each of RemoteFox, ZL and IT](../data/results/2026-12-16_column49/README.md)."
+cisla = "Number text rows 1–26, alternating margin and text loci. Rows 3, 11 and 18 contain 2, 1 and 1 cth respectively in all three readings. Each reading also has one on row 23. IT alone has another at row 2 where RemoteFox and ZL read ckh."
+kontrola = "Raw files agree with the 78 recorded margin values and 312 per-line counts of ckh, cth, cph and cfh. All 24 combinations of the explicit RemoteFox alternatives preserve the locations. This is a transcription check on one folio. No independent cipher evidence."
