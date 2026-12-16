@@ -44,6 +44,8 @@ GITHUB_FILE = "https://github.com/Bystroushaak/lets_crack_voynich/blob/main/"
 GITHUB_FOLDER = "https://github.com/Bystroushaak/lets_crack_voynich/tree/main/"
 # Files in git but not on the site: no page, and a link to one leads to GitHub the way a link to data does.
 GIT_ONLY_FILES = {"docs/teorie/README.md"}
+# Workspaces of the people and agents: in git yes, on the website no, pictures included; links lead to GitHub.
+GIT_ONLY_DIRS = ("workbench",)
 # Pages written from registers before every build: page -> the module whose generate(root) writes it and its pictures
 # (scripts/tools/loupani_obalky.py: remotefox/loupani_obalky.md and images/loupani/ from its two toml registers).
 GENERATED_PAGES = {"remotefox/loupani_obalky.md": "tools.loupani_obalky"}

@@ -22,6 +22,7 @@ def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     monkeypatch.setattr(config, "GENERATED_PAGES", {})
     monkeypatch.setattr(config, "MENU_PLACEMENTS", {})
     monkeypatch.setattr(config, "GIT_ONLY_FILES", set())
+    monkeypatch.setattr(config, "GIT_ONLY_DIRS", ())
     (tmp_path / "data").mkdir()
     (tmp_path / "data" / "ZL3b-n.txt").write_text(TRANSLITERATION, encoding="latin-1")
     (tmp_path / "images").mkdir()
