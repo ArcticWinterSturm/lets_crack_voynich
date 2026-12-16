@@ -611,3 +611,9 @@ The useful counterexample is on [f39r](../../data/scans/f39r.jpg). Look at word 
 Take two sites on the same page with the same spelling except for a bench. Which has it? For `cheky/checkhy` and `sheky/sheckhy`, position alone picked the right one 60.6% of the time on held-out pages, weighting each page and spelling equally. Three simple memories of earlier writing all scored lower. The [examples](../../data/results/2026-12-16_benchchoice/README.md) include the first ten predictions and their errors.
 
 The controls change the interpretation. I told a simulated writer to spend each page’s marks first on sites after `y`. The test caught this only 7 times out of 32. It cannot settle the question. With one gallows anywhere and no other spelling difference there are up to 88 disjoint comparisons on the same pages instead of 26. This is a count for planning, with no prediction tried on the expanded set.
+
+### 16 December 2026 · Closing the same-page bench comparison, I546
+
+The larger test could detect a strong planted preference after `y` on 25 of 32 runs, up from 7 of 32 on the small sample. It detected a strong position rule every time. On 130 held-out manuscript sites the best accuracy was 52.1%. See [the examples and controls](../../data/results/2026-12-16_benchwide/README.md).
+
+On [f75v](../../data/scans/f75v.jpg), three paragraph end flags in training account for the only differences in fitted inputs between the two ZL layouts. The words agree. Accuracy with the preceding gallows changes by ten percentage points. Neither reading clears the test. The marks beside the right ends of the first lines deserve caution when deriving paragraph boundaries from the sequence of text and label records.

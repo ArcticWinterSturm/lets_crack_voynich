@@ -6299,3 +6299,11 @@ sekce = "I"
 fakt = "[Earlier writing and the bench in cheky and sheky pairs, undecided](../data/results/2026-12-16_benchchoice/README.md)."
 cisla = "I529 B. Of 145 occurrences, 137 are interior and 66 compare both forms on the same page. Fit on 29, rank on 37. Equal weight per page and spelling gives 60.6% for position and 56.4%, 59.8% and 59.1% after adding the previous ending, previous gallows class or gallows count modulo four respectively."
 kontrola = "I545 criteria c79e9a97. Only 7/32 strong ending controls detected against 24 required. Uniform placements 0/32. Two of 16 G9 runs had enough sites. Neither ZL nor IT adds a hit. Post hoc, dropping the bands and accepting single-gallows pairs gives 260 matched sites without scoring them."
+
+[[fakt]]
+kod = "I546"
+stav = "✖"
+sekce = "I"
+fakt = "[Neither position nor three memories of previous writing reliably predict the bench in 260 matched B sites](../data/results/2026-12-16_benchwide/README.md)."
+cisla = "I529 B. Train on 130 sites across 40 page and spelling cells. On 130 sites in 39 other cells, position scores 45.1% against 50% chance. Adding the preceding ending, previous gallows class or a quarter step per earlier gallows gives 51.5%, 52.1% and 42.6%. Adjusted p for the largest gain is .534. Only k and t have mixed cells."
+kontrola = "Frozen dcb69121. Ending detected in 25/32 controls, position 32/32, coin 1/32. Two G9 hits in 16 adequate samples. No ZL or IT hit. Post hoc, three training paragraph end flags on f75v distinguish I529 and project ZL inputs. Previous gallows accuracy changes to 62.3% on ZL, adjusted p .079. Includes I545 sites."

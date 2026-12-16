@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 15:08 · **No reliable bench prediction in 260 matched B sites.** After positive controls passed, position and three simple memories scored 42.6% to 52.1%. Three training flags on f75v matter for the ZL comparison. → [I546](data/results/2026-12-16_benchwide/README.md)
 - 14:54 · **Two bench spelling pairs give too few comparisons for a reliable test of earlier writing.** Only seven of 32 strong controls were detected. → [I545](data/results/2026-12-16_benchchoice/README.md)
 - 13:52 · **A hand-built 17-place reader passes eight Latin controls but only about half the B groups.** One local spelling distinguishes resetting after a bench from carrying on. Both fail at `sheky` on f66r.54. → [I544](data/results/2026-12-16_benchreader/README.md)
 - 13:24 · **Continuity across benches with both endings matched remains undecided.** Only 16 of 32 planted resets were detected on the smaller panel. → [I543](data/results/2026-12-16_endingreset/README.md)
