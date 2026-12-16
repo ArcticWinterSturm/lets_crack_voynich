@@ -1,0 +1,3 @@
+remotefox all 26 margin readings and 104 text counts match the individual source records
+zl all 26 margin readings and 104 text counts match the individual source records
+it all 26 margin readings and 104 text counts match the individual source records

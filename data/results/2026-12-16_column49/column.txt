@@ -1,0 +1,23 @@
+remotefox margin f o r y e @140; k s p o @192; y e @140; @164; p o r y e o d y e k y
+y rows [4, 12, 19, 23, 26]
+y e starts [4, 12, 19, 23]
+ckh [2, 10, 12]
+cth [3, 3, 11, 18, 23]
+cph [1]
+cfh [1]
+defined variant words 4 combinations 24 unchanged
+wildcard variant words 4 combinations 24 unchanged
+zl margin f o r y e @140; k s p o @192; y e @140; @164; p o @192; y e @140; d y e k y
+y rows [4, 12, 19, 23, 26]
+y e starts [4, 12, 19, 23]
+ckh [2, 10, 12]
+cth [3, 3, 11, 18, 23]
+cph [1]
+cfh [1]
+it margin f o r y e ? k s p o ? y e ? ? p o ? y e ? d y s k y
+y rows [4, 12, 19, 23, 26]
+y e starts [4, 12, 19]
+ckh [10, 12]
+cth [2, 3, 3, 11, 18, 23]
+cph [1]
+cfh [1]
