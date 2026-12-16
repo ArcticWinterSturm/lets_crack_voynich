@@ -1,0 +1,3 @@
+All 4130 line starts and 44 shifted E14 positions verified.
+A21 exact token identities and splits verified for all 1125, including 324 paragraph starts.
+E14 decisions, gallery word anchors and standalone examples verified for every record.
