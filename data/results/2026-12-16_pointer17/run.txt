@@ -1,0 +1,4 @@
+{'system': 'full_canon', 'gaps': 38, 'columns': 34, 'rank': 33, 'checks': 5, 'events': 3, 'random_0_1_2_3_over': '0 0 37 162 0', 'as_close_plus_one': 1.0, 'plant0': '32 0 0', 'plant1': '3 29 0', 'plant2': '0 2 30'}
+{'system': 'full_eva', 'gaps': 38, 'columns': 25, 'rank': 25, 'checks': 13, 'events': '>3', 'random_0_1_2_3_over': '0 0 0 0 199', 'as_close_plus_one': 1.0, 'plant0': '32 0 0', 'plant1': '0 32 0', 'plant2': '0 2 30'}
+{'system': 'fixed_canon', 'gaps': 29, 'columns': 34, 'rank': 29, 'checks': 0, 'events': 0, 'random_0_1_2_3_over': '199 0 0 0 0', 'as_close_plus_one': 1.0, 'plant0': '32 0 0', 'plant1': '32 0 0', 'plant2': '32 0 0'}
+{'system': 'fixed_eva', 'gaps': 29, 'columns': 25, 'rank': 25, 'checks': 4, 'events': 2, 'random_0_1_2_3_over': '0 1 180 18 0', 'as_close_plus_one': 0.91, 'plant0': '32 0 0', 'plant1': '5 27 0', 'plant2': '0 2 30'}

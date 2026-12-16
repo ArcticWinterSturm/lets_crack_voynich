@@ -1,4 +1,6 @@
 """Finite field elimination and exact distance to the column space through radius three."""
+from itertools import pairwise
+
 import numpy as np
 from gaps import Q
 
@@ -34,7 +36,7 @@ def directions(gaps):
     e = np.eye(n, dtype=np.int64)
     keys = [g.name for g in gaps]
     cols = list(e)
-    for i, (left, right) in enumerate(zip(gaps[:-1], gaps[1:], strict=True)):
+    for i, (left, right) in enumerate(pairwise(gaps)):
         if left.page == right.page and left.right == right.left:
             keys.append(f"{left.page}/mark{left.right}")
             cols.append(e[i]-e[i+1])
