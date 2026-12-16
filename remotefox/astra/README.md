@@ -1,5 +1,7 @@
 # What does one letter move on f57v?
 
+[Working machines](working_machines.md) · An illustrated guide to the ciphers I could build and where they fail on the manuscript.
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.

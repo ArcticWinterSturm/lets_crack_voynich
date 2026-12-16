@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="1008" viewBox="0 0 860 1008" role="img" aria-labelledby="title description">
+<title id="title">One letter on a proposed two-disc cipher</title>
+<desc id="description">Three views under a fixed red pointer. Start at outer 1 and inner 32. Turn both clockwise to outer 46 and inner 9 to write karodyshes for i. Bring the inner disc back to 32. Outer 46 stays under the pointer. The two dots track the original positions.</desc>
+<defs>
+<g id="outer">
+<circle cx="0" cy="0" r="114" fill="#125956" stroke="#0B4845" stroke-width="2"/>
+<g id="blue-quarter">
+<path transform="rotate(0.0000)" d="M0 -111 V-97" stroke="#BCD5CF" stroke-width="2.8"/>
+<path transform="rotate(5.2941)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(10.5882)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(15.8824)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(21.1765)" d="M0 -111 V-102" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(26.4706)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(31.7647)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(37.0588)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(42.3529)" d="M0 -111 V-102" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(47.6471)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(52.9412)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(58.2353)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(63.5294)" d="M0 -111 V-102" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(68.8235)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(74.1176)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(79.4118)" d="M0 -111 V-106" stroke="#BCD5CF" stroke-width="1.35"/>
+<path transform="rotate(84.7059)" d="M0 -111 V-102" stroke="#BCD5CF" stroke-width="1.35"/>
+</g>
+<use xlink:href="#blue-quarter" transform="rotate(90)"/>
+<use xlink:href="#blue-quarter" transform="rotate(180)"/>
+<use xlink:href="#blue-quarter" transform="rotate(270)"/>
+<circle cx="0" cy="-90" r="7" fill="#FFFFFF" stroke="#125956" stroke-width="1.5"/>
+</g>
+<g id="inner">
+<circle cx="0" cy="0" r="76" fill="#F4BB61" stroke="#FAF8F1" stroke-width="2"/>
+<g id="gold-quarter">
+<path transform="rotate(0.0000)" d="M0 -73 V-59" stroke="#995213" stroke-width="2.8"/>
+<path transform="rotate(5.2941)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(10.5882)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(15.8824)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(21.1765)" d="M0 -73 V-64" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(26.4706)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(31.7647)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(37.0588)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(42.3529)" d="M0 -73 V-64" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(47.6471)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(52.9412)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(58.2353)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(63.5294)" d="M0 -73 V-64" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(68.8235)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(74.1176)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(79.4118)" d="M0 -73 V-68" stroke="#995213" stroke-width="1.35"/>
+<path transform="rotate(84.7059)" d="M0 -73 V-64" stroke="#995213" stroke-width="1.35"/>
+</g>
+<use xlink:href="#gold-quarter" transform="rotate(90)"/>
+<use xlink:href="#gold-quarter" transform="rotate(180)"/>
+<use xlink:href="#gold-quarter" transform="rotate(270)"/>
+<circle cx="0" cy="-52" r="7" fill="#142F35" stroke="#F4BB61" stroke-width="1.5"/>
+</g>
+<g id="pin"><path d="M-12 -136 H12 L0 -115 Z" fill="#C44029"/><path d="M0 -115 V-41" stroke="white" stroke-width="4" opacity="0.8"/><path d="M0 -115 V-41" stroke="#C44029" stroke-width="2"/></g>
+<g id="hub">
+<circle cx="0" cy="0" r="39" fill="#FAF8F1" stroke="#142F35" stroke-width="1.4"/>
+<circle cx="0" cy="0" r="12" fill="#142F35" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="6" fill="#EFD3A0" stroke="none" stroke-width="1"/>
+<path d="M-4 0 L4 0" stroke="#142F35" stroke-width="2"/>
+</g><g id="forward"><path d="M-23 13 A27 27 0 1 1 26 5" fill="none" stroke="#125956" stroke-width="4"/><path d="M17 1 L22 16 L34 5 Z" fill="#125956"/></g></defs>
+<rect x="0" y="0" width="860" height="1008" rx="0" fill="#FAF8F1"/>
+<text x="36" y="47" font-family="DejaVu Serif, serif" font-size="34" font-weight="700" text-anchor="start" fill="#142F35">One letter, two discs</text>
+<text x="825" y="43" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#125956">I555   /   PROPOSED MODEL</text>
+<text x="37" y="84" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#243D43">The pointer stays fixed. The dots mark the starting positions.</text>
+<path d="M34 109 L826 109" stroke="#CACDC3" stroke-width="1.5"/>
+<g transform="translate(166 260)">
+<use xlink:href="#outer" transform="rotate(0)"/>
+<use xlink:href="#inner" transform="rotate(0)"/>
+<use xlink:href="#hub" transform="rotate(0)"/>
+<use xlink:href="#pin" transform="rotate(0)"/>
+</g>
+<circle cx="340" cy="170" r="18" fill="#142F35" stroke="none" stroke-width="1"/>
+<text x="340" y="177" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">1</text>
+<text x="374" y="179" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#142F35">Set the starting marks</text>
+<rect x="324" y="205" width="218" height="49" rx="7" fill="#125956"/>
+<rect x="553" y="205" width="218" height="49" rx="7" fill="#F4BB61"/>
+<text x="340" y="237" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#FFFFFF">OUTER</text>
+<text x="521" y="239" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#FFFFFF">1</text>
+<text x="569" y="237" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#142F35">INNER</text>
+<text x="750" y="239" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#142F35">32</text>
+<text x="324" y="296" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142F35">Put the outer disc at 1 and the inner</text>
+<text x="324" y="327" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142F35">disc at 32, the second y on the wheel.</text>
+<text x="324" y="361" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142F35">Choose i as the first input letter.</text>
+<path d="M34 402 L826 402" stroke="#CACDC3" stroke-width="1.5"/>
+<g transform="translate(166 553)">
+<use xlink:href="#outer" transform="rotate(121.764706)"/>
+<use xlink:href="#inner" transform="rotate(121.764706)"/>
+<use xlink:href="#hub" transform="rotate(0)"/>
+<use xlink:href="#pin" transform="rotate(0)"/>
+<use xlink:href="#forward" transform="rotate(0)"/>
+</g>
+<circle cx="340" cy="463" r="18" fill="#142F35" stroke="none" stroke-width="1"/>
+<text x="340" y="470" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">2</text>
+<text x="374" y="472" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#142F35">Turn both discs to i</text>
+<rect x="324" y="498" width="218" height="49" rx="7" fill="#125956"/>
+<rect x="553" y="498" width="218" height="49" rx="7" fill="#F4BB61"/>
+<text x="340" y="530" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#FFFFFF">OUTER</text>
+<text x="521" y="532" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#FFFFFF">46</text>
+<text x="569" y="530" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#142F35">INNER</text>
+<text x="750" y="532" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#142F35">9</text>
+<text x="324" y="585" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142F35">At the pointer, read ring 1 then ring 3.</text>
+<text x="324" y="624" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" text-anchor="start" fill="#125956">karody</text>
+<text x="432" y="624" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142F35">+</text>
+<text x="464" y="624" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" text-anchor="start" fill="#924611">shes</text>
+<text x="543" y="624" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#142F35">=</text>
+<text x="575" y="624" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" text-anchor="start" fill="#142F35">karodyshes</text>
+<text x="324" y="662" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142F35">Ring 4 is empty at this copy of i.</text>
+<path d="M34 695 L826 695" stroke="#CACDC3" stroke-width="1.5"/>
+<g transform="translate(166 846)">
+<use xlink:href="#outer" transform="rotate(121.764706)"/>
+<use xlink:href="#inner" transform="rotate(0)"/>
+<use xlink:href="#hub" transform="rotate(0)"/>
+<use xlink:href="#pin" transform="rotate(0)"/>
+<use xlink:href="#forward" transform="scale(-1 1)"/>
+</g>
+<circle cx="340" cy="756" r="18" fill="#142F35" stroke="none" stroke-width="1"/>
+<text x="340" y="763" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+<text x="374" y="765" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#142F35">Return only the inner disc</text>
+<rect x="324" y="791" width="218" height="49" rx="7" fill="#125956"/>
+<rect x="553" y="791" width="218" height="49" rx="7" fill="#F4BB61"/>
+<text x="340" y="823" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#FFFFFF">OUTER</text>
+<text x="521" y="825" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#FFFFFF">46</text>
+<text x="569" y="823" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#142F35">INNER</text>
+<text x="750" y="825" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#142F35">32</text>
+<text x="324" y="882" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142F35">Bring 32 back to the pointer.</text>
+<text x="324" y="914" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#125956">Leave the outer disc at 46.</text>
+<text x="324" y="947" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142F35">The next letter starts here.</text>
+</svg>
