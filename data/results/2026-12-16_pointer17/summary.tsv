@@ -1,0 +1,5 @@
+system	gaps	columns	rank	checks	events	random_0_1_2_3_over	as_close_plus_one	plant0	plant1	plant2
+full_canon	38	34	33	5	3	0 0 37 162 0	1.0	32 0 0	3 29 0	0 2 30
+full_eva	38	25	25	13	>3	0 0 0 0 199	1.0	32 0 0	0 32 0	0 2 30
+fixed_canon	29	34	29	0	0	199 0 0 0 0	1.0	32 0 0	32 0 0	32 0 0
+fixed_eva	29	25	25	4	2	0 1 180 18 0	0.91	32 0 0	5 27 0	0 2 30

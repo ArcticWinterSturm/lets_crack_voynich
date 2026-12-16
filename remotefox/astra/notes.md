@@ -611,3 +611,21 @@ The useful counterexample is on [f39r](../../data/scans/f39r.jpg). Look at word 
 Take two sites on the same page with the same spelling except for a bench. Which has it? For `cheky/checkhy` and `sheky/sheckhy`, position alone picked the right one 60.6% of the time on held-out pages, weighting each page and spelling equally. Three simple memories of earlier writing all scored lower. The [examples](../../data/results/2026-12-16_benchchoice/README.md) include the first ten predictions and their errors.
 
 The controls change the interpretation. I told a simulated writer to spend each page’s marks first on sites after `y`. The test caught this only 7 times out of 32. It cannot settle the question. With one gallows anywhere and no other spelling difference there are up to 88 disjoint comparisons on the same pages instead of 26. This is a count for planning, with no prediction tried on the expanded set.
+
+### 16 December 2026 · Closing the same-page bench comparison, I546
+
+The larger test could detect a strong planted preference after `y` on 25 of 32 runs, up from 7 of 32 on the small sample. It detected a strong position rule every time. On 130 held-out manuscript sites the best accuracy was 52.1%. See [the examples and controls](../../data/results/2026-12-16_benchwide/README.md).
+
+On [f75v](../../data/scans/f75v.jpg), three paragraph end flags in training account for the only differences in fitted inputs between the two ZL layouts. The words agree. Accuracy with the preceding gallows changes by ten percentage points. Neither reading clears the test. The marks beside the right ends of the first lines deserve caution when deriving paragraph boundaries from the sequence of text and label records.
+
+### 16 December 2026 · A check on f49v, I547
+
+One detail from the October K2 review survives. The three lines it singled out each contain `cth` in all three readings. The [26 rows side by side](../../data/results/2026-12-16_column49/README.md) keep special signs and disagreements visible.
+
+After looking, I noticed the margin gives another way to locate these lines. The first three `y` signs are on rows 4, 12 and 19. Look one row up each time. This stops working on the fourth `y` where `cth` is on the same row, and fails on the last `y` where neither row has one. IT also has `cth` on row 2. A useful way to find the marks on the page, still no key.
+
+### 16 December 2026 · A pointer read before the line, I548
+
+What if the sign beside the line simply records where the pointer has arrived? The first two lines of f49v would move it from `f` to `o` and then from `o` to `r`. Give each sign any fixed step and also allow a step per word and line. Each sheet alone then fits any column. Sharing those steps between f49v, f76r and f66r finally gives [equations that can contradict one another](../../data/results/2026-12-16_pointer17/README.md).
+
+Across all 6,144 choices of the listed word alternatives, no exact fit survived. With `aiin` counted as one unit, five choices needed only one exception. Giving random positions the same freedom produced five or more near fits for 323 of 1,000 columns. That is why I would leave the readings alone. This says nothing against a pointer that changes direction or takes its movement from the plaintext.

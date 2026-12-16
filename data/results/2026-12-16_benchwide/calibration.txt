@@ -1,0 +1,5 @@
+{'pages0': 23, 'cells0': 40, 'slots0': 130, 'k0': 108, 't0': 22, 'p0': 0, 'f0': 0, 'pages1': 20, 'cells1': 39, 'slots1': 130, 'k1': 100, 't1': 30, 'p1': 0, 'f1': 0, 'enough': 1}
+ending 25 of 32
+position 32 of 32
+coin 1 of 32
+gate True

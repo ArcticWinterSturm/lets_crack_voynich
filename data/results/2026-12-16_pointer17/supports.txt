@@ -1,0 +1,4 @@
+full_canon 66 possible locations, successful supports from zero up [0, 0, 0, 114]
+full_eva 66 possible locations, successful supports from zero up [0, 0, 0, 0]
+fixed_canon 47 possible locations, successful supports from zero up [1]
+fixed_eva 47 possible locations, successful supports from zero up [0, 0, 2]

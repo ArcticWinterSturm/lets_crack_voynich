@@ -1,0 +1,17 @@
+system	page	gaps	units	rank	checks	fits	uniform_denominator
+full_canon	f49v	19	29	19	0	1	1
+full_canon	f76r	7	29	7	0	1	1
+full_canon	f66r	12	27	12	0	1	1
+full_canon	all	38	34	33	5	0	1419857
+full_eva	f49v	19	22	19	0	1	1
+full_eva	f76r	7	22	7	0	1	1
+full_eva	f66r	12	24	12	0	1	1
+full_eva	all	38	25	25	13	0	9904578032905937
+fixed_canon	f49v	15	28	15	0	1	1
+fixed_canon	f76r	7	29	7	0	1	1
+fixed_canon	f66r	7	26	7	0	1	1
+fixed_canon	all	29	34	29	0	1	1
+fixed_eva	f49v	15	22	15	0	1	1
+fixed_eva	f76r	7	22	7	0	1	1
+fixed_eva	f66r	7	24	7	0	1	1
+fixed_eva	all	29	25	25	4	0	83521

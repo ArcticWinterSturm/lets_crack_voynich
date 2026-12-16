@@ -1,0 +1,13 @@
+page, base spelling and occurrence index 260 260 shared 260
+actual different 0
+before different 0
+pos different 0
+start different 0
+end different 3
+ending different 0
+previous different 0
+quarter different 0
+f75v ky 1 panel 0 I529 line 5 end 0 ZL line 5 end 1 qokeed chedy ky okedy lchedy dar ody dchedy dar olchedy otedy qoky
+f75v sheky 1 panel 0 I529 line 2 end 0 ZL line 2 end 1 sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+f75v tedy 1 panel 0 I529 line 3 end 0 ZL line 3 end 1 dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+Both sets of guesses preserve all quotas. All 130 test records match the input in order.

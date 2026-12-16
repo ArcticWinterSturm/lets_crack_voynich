@@ -6299,3 +6299,27 @@ sekce = "I"
 fakt = "[Earlier writing and the bench in cheky and sheky pairs, undecided](../data/results/2026-12-16_benchchoice/README.md)."
 cisla = "I529 B. Of 145 occurrences, 137 are interior and 66 compare both forms on the same page. Fit on 29, rank on 37. Equal weight per page and spelling gives 60.6% for position and 56.4%, 59.8% and 59.1% after adding the previous ending, previous gallows class or gallows count modulo four respectively."
 kontrola = "I545 criteria c79e9a97. Only 7/32 strong ending controls detected against 24 required. Uniform placements 0/32. Two of 16 G9 runs had enough sites. Neither ZL nor IT adds a hit. Post hoc, dropping the bands and accepting single-gallows pairs gives 260 matched sites without scoring them."
+
+[[fakt]]
+kod = "I546"
+stav = "✖"
+sekce = "I"
+fakt = "[Neither position nor three memories of previous writing reliably predict the bench in 260 matched B sites](../data/results/2026-12-16_benchwide/README.md)."
+cisla = "I529 B. Train on 130 sites across 40 page and spelling cells. On 130 sites in 39 other cells, position scores 45.1% against 50% chance. Adding the preceding ending, previous gallows class or a quarter step per earlier gallows gives 51.5%, 52.1% and 42.6%. Adjusted p for the largest gain is .534. Only k and t have mixed cells."
+kontrola = "Frozen dcb69121. Ending detected in 25/32 controls, position 32/32, coin 1/32. Two G9 hits in 16 adequate samples. No ZL or IT hit. Post hoc, three training paragraph end flags on f75v distinguish I529 and project ZL inputs. Previous gallows accuracy changes to 62.3% on ZL, adjusted p .079. Includes I545 sites."
+
+[[fakt]]
+kod = "I547"
+stav = "✔"
+sekce = "I"
+fakt = "[The three f49v rows identified by the October K2 review contain cth in each of RemoteFox, ZL and IT](../data/results/2026-12-16_column49/README.md)."
+cisla = "Number text rows 1–26, alternating margin and text loci. Rows 3, 11 and 18 contain 2, 1 and 1 cth respectively in all three readings. Each reading also has one on row 23. IT alone has another at row 2 where RemoteFox and ZL read ckh."
+kontrola = "Raw files agree with the 78 recorded margin values and 312 per-line counts of ckh, cth, cph and cfh. All 24 combinations of the explicit RemoteFox alternatives preserve the locations. This is a transcription check on one folio. No independent cipher evidence."
+
+[[fakt]]
+kod = "I548"
+stav = "✖"
+sekce = "I"
+fakt = "[No exact common additive pointer fits the retained margin positions on f49v, f76r and f66r in either counting scheme](../data/results/2026-12-16_pointer17/README.md)."
+cisla = "One pre-line position on the 17-place row, arbitrary fixed steps per visible unit, word and line. Separately every page fits any positions. Together 38 gaps with first readings give rank 33 of 34 unknowns in CANON and 25 of 25 in EVA. Minimum events are three and at least four. Dropping nine variant gaps leaves 29 gaps, zero checks in CANON and four in EVA. EVA still needs two events."
+kontrola = "Frozen b34abfab. All 128 clean plants fit. Independent arithmetic and support enumeration agree. Post hoc, none of 6144 explicit reading combinations fits exactly. Five CANON choices need one exception, but 323 of 1000 independent columns also have at least five such choices. The result concerns additive motion and the chosen alignment only."

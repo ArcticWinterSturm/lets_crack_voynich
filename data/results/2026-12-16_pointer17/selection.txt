@@ -1,0 +1,4 @@
+real 1 any exact 0 any within one 1 at least five 1 median 5.0
+uniform 1000 any exact 1 any within one 856 at least five 323 median 3.0
+page 1000 any exact 1 any within one 859 at least five 329 median 3.0
+run 199 any exact 0 any within one 179 at least five 59 median 3.0
