@@ -559,3 +559,39 @@ A working device could carry encrypted examples. A drawing of another setting co
 [I533](../../data/results/2026-12-15_blindrings/README.md). I gave the fitter the words in alphabetical order within each ring. It could reorder the three rings and rotate them separately. Each ray joined the beginning of an outer word to the end of an inner one. After alignment five of 51 unique labels were within one place of their drawn midpoints. Five was also the median on matched deals. The [plot](../../data/results/2026-12-15_blindrings/positions.png) shows each comparison.
 
 The fit predicts 50 types on other pages. Only ssheky and pchdal were new. It can reuse familiar words without finding where they sit. On eight known layouts with Latin input it met the recovery rule only four times. That falls short of the six needed to interpret a miss on f57v. The result cannot tell a working wheel from an illustration of a different setting.
+
+### 16 December 2026 · When order is enough to reconstruct one ring
+
+[I538](../../data/results/2026-12-16_inverse/README.md). A ray in a fixed phase has a single output. Two distinct observed words cannot occupy the same ray in that phase. I used this to invert the known eight-step schedule of the I533 plants. My first enumeration missed seven true settings because rotating the first item by one unit shifts the origin by 68/25 places. Searching all seven origins fixed the error. I broke the original one-attempt rule by checking the correction on the same eight wheels. All eight ring 4 cycles survived uniquely on that second attempt. On plant 0 the y in dey could have come from either sheky or oteeody. The other observations leave only sheky.
+
+The model fails on the manuscript. Even with relaxed outer and third-ring positions it retains at most 1,150 of 11,346 tokens. The selected spelling sets retain 977 on other pages, within the shuffled range. The result gives us a working inverse for one known rhythm. The hard assumption that each written word advances exactly one step needs independent justification before applying that rhythm to the manuscript.
+
+On eight more layouts I accidentally ran the old executable first. I kept its output and classified the follow-up as diagnostic. With the corrected binary all eight layouts again yielded a unique directed ring 4 cycle. Neither batch measures a blind recovery rate.
+
+### What the owner of the key can recover
+
+[I538 readback](../../data/results/2026-12-16_inverse/README.md#can-the-owner-of-the-key-read-the-message). On seven of the eight original artificial wheels, even a reader given the complete layout and key loses some letters. For example, two adjacent copies of okal give t and o the same output and the same next state. On plant 2 I removed every space and recovered all 22,782 folded Latin letters uniquely. Only two pairs can begin alike, and the next step resolves both. A useful constraint for future readers is to reject two different messages that give the same writing and leave the device in the same state. A temporary ambiguity can be harmless.
+
+### 16 December 2026 · Which failures survive removing spaces?
+
+[I539](../../data/results/2026-12-16_pieces17/README.md). I let each Latin letter write a single piece from any word item on rings 1, 3 or 4. A fixed reversible table of 17 such pieces cannot cover more than 8,395 of 11,346 training tokens under the two-to-four rule. The actual table I found reaches 5,575. There is no claim of an optimal table or a Latin key.
+
+I then let the reader use arbitrarily many pieces and start and end inside them. This separates two questions that looked alike in the miss list. The wheel has aiin as a single piece, which fails a minimum of two moves. In qokain the sequence ain cannot occur anywhere because the only n comes after ii. All the movement in the world still leaves that problem if the writer only copies whole UNITs.
+
+Of 3,277 tokens that remain impossible regardless of spaces, 2,980 have local obstructions confined to i or pairs from a benched gallows in the same token. I grouped these after looking. I would test a writing operation that changes the stroke count or the structure of a bench against the requirement that the reader must still know how to undo it. These counts alone do not identify an operation.
+
+### 16 December 2026 · Does a bench change what comes next?
+
+[I540](../../data/results/2026-12-16_benchshift/README.md). I put checkhy on f103r beside lkar on a different line of the same page. Both have four signs and k is the gallows. I removed the whole word and the closest sign on either side. Across 309 such pairs the left-to-right change in sign frequencies agrees between the two page panels. Seven of 16 G9 streams also cross that threshold. Pair order does not give a shared direction.
+
+The visible i counts fall around bare gallows too. In a post hoc subset with the same preceding ending class, o goes from 119 to 158 across benches and from 121 to 124 across bare gallows. This is a lead about spelling. I cannot assign it to a particular disc. A command that switches alphabets could preserve all these frequencies. An informative next test would force a reader to undo a specific proposed change at the next constrained sign.
+
+### 16 December 2026 · Does a bench break continuity?
+
+[I541](../../data/results/2026-12-16_benchreset/README.md). Two left windows and two possible continuations on the same page. Count repeated signs. With the matching gallows bare, the correct assignment wins 66.3% of the time. With a bench it wins 48.5%. The difference in the underlying repetition score points the same way on both B panels. A simple Latin substitution with a hidden shift cleared at the bench can reproduce the loss. This test cannot tell whether the writer cleared anything.
+
+Control selection matters. All 128 alternative matches gave a positive pooled difference, but only 38 passed the full test. A had too few pairs. The first o excess from I540 mostly follows q. Of 33 additional o signs at that scored position, 31 come from initial qo. I would keep the drop in continuity separate from the question of where a pointer might land.
+
+### 16 December 2026 · Does a bench send the reader to qokar?
+
+[I542](../../data/results/2026-12-16_benchqo/README.md). In the I540 pairs the next word starts with qo 80 times after a marked word and 49 times after a bare one. The marked words also end in y much more often (273 to 149). At the observed rates for each ending this alone predicts about 20 of the 31 additional occurrences. Requiring the same ending leaves 51 to 47 on new pairs. Holding the previous ending class too leaves 26 to 26. This weakens my reason to read the extra qo as a pointer destination. The separate question of continuity across the marked word still needs a check with the same endings.

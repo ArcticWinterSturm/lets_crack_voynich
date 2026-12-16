@@ -1,0 +1,20 @@
+A {'name': 'CurrierA', 'sites': 40, 'pages': 16, 'tests': 30, 'sites_0': 16, 'pages_0': 7, 'bench_0': -0.125, 'bare_0': 1.03125, 'loss_margin_0': 1.15625, 'bench_win_0': 0.59375, 'bare_win_0': 0.75, 'sites_1': 24, 'pages_1': 9, 'bench_1': 0.3472222222222222, 'bare_1': -0.5277777777777778, 'loss_margin_1': -0.875, 'bench_win_1': 0.5277777777777778, 'bare_win_1': 0.3888888888888889, 'sites_all': 40, 'pages_all': 16, 'bench_all': 0.15833333333333333, 'bare_all': 0.09583333333333334, 'loss_margin_all': -0.0625, 'bench_win_all': 0.5541666666666667, 'bare_win_all': 0.5333333333333333, 'enough': 0, 'p_bare': np.float64(0.4173), 'p_loss': np.float64(0.5471), 'baseline': 0, 'loss': 0, 'hit': 0}
+A chockh 40 -0.0625
+A chockhy 40 -0.0625
+same previous ending {'name': 'same_end', 'sites': 119, 'pages': 29, 'tests': 158, 'sites_0': 63, 'pages_0': 15, 'bench_0': -0.0291005291005291, 'bare_0': 0.58994708994709, 'loss_margin_0': 0.6190476190476191, 'bench_win_0': 0.578042328042328, 'bare_win_0': 0.6732804232804233, 'sites_1': 56, 'pages_1': 14, 'bench_1': -0.12380952380952381, 'bare_1': 0.21636904761904763, 'loss_margin_1': 0.34017857142857144, 'bench_win_1': 0.3580357142857143, 'bare_win_1': 0.5607142857142857, 'sites_all': 119, 'pages_all': 29, 'bench_all': -0.07366946778711485, 'bare_all': 0.41414565826330535, 'loss_margin_all': 0.48781512605042016, 'bench_win_all': 0.4745098039215686, 'bare_win_all': 0.6203081232492997, 'enough': 1, 'p_bare': np.float64(0.0201), 'p_loss': np.float64(0.0736), 'baseline': 1, 'loss': 0, 'hit': 0}
+rematch 128
+sites median 203.0 range 194 213
+bare_all median 0.37496 range 0.08643 0.64728
+bench_all median 0.03473 range -0.10783 0.17463
+loss_margin_all median 0.33922 range 0.04046 0.62773
+bare_win_all median 0.58791 range 0.51967 0.64385
+bench_win_all median 0.49582 range 0.46719 0.52877
+positive 128 both halves 119 baseline 101 joint 38
+omit one page 45
+sites median 199.0 range 190 200
+bare_all median 0.59682 range 0.53299 0.63266
+bench_all median -0.05025 range -0.10327 0.00838
+loss_margin_all median 0.64732 range 0.5405 0.71265
+bare_win_all median 0.6633 range 0.65137 0.67685
+bench_win_all median 0.48508 range 0.47359 0.50268
+positive 45 both halves 45 baseline 45 joint 45

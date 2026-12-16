@@ -1,0 +1,44 @@
+plant0 distinct phase/output pairs 135 of 136 ambiguous tokens 450 of 22782
+ phase 4 okalteeody o ray 13, outer 24 okal, ring 4 item 2 teeody (171) | t ray 11, outer 23 okal, ring 4 item 2 teeody (279)
+plant1 distinct phase/output pairs 132 of 136 ambiguous tokens 1659 of 22782
+ phase 0 shedaiin e ray 6, outer 26 sh, ring 3 item 4 edaiin (352) | g ray 7, outer 26 she, ring 3 item 4 daiin (14)
+ phase 0 oaiin i ray 11, outer 28 o, ring 3 item 6 aiin (357) | l ray 8, outer 27 o, ring 3 item 4 aiin (108)
+ phase 5 dotodal g ray 24, outer 3 d, ring 4 item 0 otodal (18) | t ray 26, outer 4 d, ring 4 item 0 otodal (248)
+ phase 5 ytodal i ray 28, outer 5 y, ring 4 item 0 todal (372) | n ray 29, outer 5 yt, ring 4 item 0 odal (190)
+plant2 distinct phase/output pairs 136 of 136 ambiguous tokens 0 of 22782
+ start 0 outputs 88723 excess inputs 0
+ start 1 outputs 88723 excess inputs 0
+ start 2 outputs 88723 excess inputs 0
+ start 3 outputs 88723 excess inputs 0
+ start 4 outputs 88723 excess inputs 0
+ start 5 outputs 88723 excess inputs 0
+ start 6 outputs 88723 excess inputs 0
+ start 7 outputs 88723 excess inputs 0
+ first difference 0 prefix pairs 0 residual states 0 equal finite outputs False
+ first difference 1 prefix pairs 0 residual states 0 equal finite outputs False
+ first difference 2 prefix pairs 0 residual states 0 equal finite outputs False
+ prefix saiin saiinaiin tail aiin
+ first difference 3 prefix pairs 1 residual states 1 equal finite outputs False
+ prefix shkeal shkealal tail al
+ first difference 4 prefix pairs 1 residual states 1 equal finite outputs False
+ first difference 5 prefix pairs 0 residual states 0 equal finite outputs False
+ first difference 6 prefix pairs 0 residual states 0 equal finite outputs False
+ first difference 7 prefix pairs 0 residual states 0 equal finite outputs False
+ unique full reading 151863 EVA characters to 22782 Latin17 letters
+plant3 distinct phase/output pairs 132 of 136 ambiguous tokens 1004 of 22782
+ phase 1 sos g ray 33, outer 17 so, ring 3 item 2 s (21) | s ray 17, outer 10 so, ring 3 item 15 s (243)
+ phase 2 soefcheol c ray 49, outer 23 soefche, ring 3 item 6 ol (191) | f ray 48, outer 23 soefch, ring 3 item 6 eol (102)
+ phase 4 deodar m ray 12, outer 7 de, ring 4 item 3 odar (157) | o ray 9, outer 6 d, ring 4 item 3 eodar (171)
+ phase 5 oky h ray 28, outer 15 ok, ring 4 item 4 y (33) | l ray 25, outer 14 o, ring 4 item 4 ky (86)
+plant4 distinct phase/output pairs 134 of 136 ambiguous tokens 558 of 22782
+ phase 0 okeeodal a ray 1, outer 12 oke, ring 3 item 11 eodal (210) | b ray 2, outer 12 okee, ring 3 item 11 odal (38)
+ phase 2 okedaiin c ray 38, outer 28 oke, ring 3 item 2 daiin (191) | m ray 37, outer 28 ok, ring 3 item 2 edaiin (119)
+plant5 distinct phase/output pairs 135 of 136 ambiguous tokens 238 of 22782
+ phase 4 oteeody d ray 11, outer 22 o, ring 4 item 4 teeody (81) | m ray 13, outer 23 o, ring 4 item 4 teeody (157)
+plant6 distinct phase/output pairs 132 of 136 ambiguous tokens 1248 of 22782
+ phase 0 defotal a ray 1, outer 6 def, ring 3 item 12 otal (210) | e ray 2, outer 6 defo, ring 3 item 12 tal (352)
+ phase 4 okeody b ray 7, outer 9 ok, ring 4 item 4 eody (30) | l ray 9, outer 10 ok, ring 4 item 4 eody (97)
+ phase 6 qodar c ray 45, outer 25 qo, ring 4 item 1 dar (182) | g ray 44, outer 25 q, ring 4 item 1 odar (29)
+ phase 7 dshdal n ray 63, outer 3 dsh, ring 4 item 3 dal (176) | r ray 64, outer 3 dshd, ring 4 item 3 al (172)
+plant7 distinct phase/output pairs 135 of 136 ambiguous tokens 404 of 22782
+ phase 5 das n ray 19, outer 9 d, ring 4 item 4 as (190) | u ray 18, outer 8 d, ring 4 item 4 as (214)

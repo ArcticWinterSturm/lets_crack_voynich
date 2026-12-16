@@ -1,0 +1,4 @@
+0 92 bare, bench, loss 0.395383 0.002469 0.392915
+1 110 bare, bench, loss 0.420502 -0.15065 0.571153
+all 202 bare, bench, loss 0.409062 -0.080913 0.489975
+one-sided p, bare and loss 0.0038 0.0043

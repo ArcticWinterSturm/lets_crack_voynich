@@ -1,0 +1,10 @@
+signs dot 0.0023736099429959817 at least observed 42 of 1999
+order dot 0.0006963835155592936 at least observed 375 of 1999
+shuffle moves 3421 3541
+x_prev [('n', 104), ('other', 89), ('y', 116)]
+y_prev [('n', 75), ('other', 85), ('y', 149)]
+post hoc counts in x_left x_right y_left y_right order
+all pairs 309 i [223, 109, 200, 141] runs [146, 78, 128, 94] i per visible run [1.527, 1.397, 1.562, 1.5] o [216, 274, 220, 220]
+0 pairs 145 i [103, 53, 95, 71] runs [66, 37, 57, 44] i per visible run [1.561, 1.432, 1.667, 1.614] o [103, 124, 93, 101]
+1 pairs 164 i [120, 56, 105, 70] runs [80, 41, 71, 50] i per visible run [1.5, 1.366, 1.479, 1.4] o [113, 150, 127, 119]
+matching_previous_end_class pairs 175 i [111, 52, 122, 80] runs [70, 39, 79, 54] i per visible run [1.586, 1.333, 1.544, 1.481] o [119, 158, 121, 124]

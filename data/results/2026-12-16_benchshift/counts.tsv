@@ -1,0 +1,17 @@
+group	field	pairs	total	i	i_runs	o	l	ch	sh
+all	x_left	309	1854	223	146	216	83	100	49
+all	x_right	309	1854	109	78	274	138	79	35
+all	y_left	309	1854	200	128	220	90	115	38
+all	y_right	309	1854	141	94	220	104	96	29
+0	x_left	145	870	103	66	103	45	52	15
+0	x_right	145	870	53	37	124	68	31	19
+0	y_left	145	870	95	57	93	38	56	17
+0	y_right	145	870	71	44	101	40	51	12
+1	x_left	164	984	120	80	113	38	48	34
+1	x_right	164	984	56	41	150	70	48	16
+1	y_left	164	984	105	71	127	52	59	21
+1	y_right	164	984	70	50	119	64	45	17
+matching_previous_end_class	x_left	175	1050	111	70	119	52	61	29
+matching_previous_end_class	x_right	175	1050	52	39	158	83	45	24
+matching_previous_end_class	y_left	175	1050	122	79	121	49	63	23
+matching_previous_end_class	y_right	175	1050	80	54	124	59	55	11

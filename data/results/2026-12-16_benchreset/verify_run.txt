@@ -1,0 +1,12 @@
+real 202 bare and bench margins 902/1515 -201/4040 win rates 8041/12120 5881/12120
+p_bare 12 of 9999 at least as large
+p_loss 61 of 9999 at least as large
+ckh 142 bare and bench margins 199/284 221/4260 win rates 2849/4260 297/568
+p_bare 3 of 9999 at least as large
+p_loss 93 of 9999 at least as large
+cth 54 bare and bench margins 653/1620 -245/648 win rates 721/1080 593/1620
+p_bare 1049 of 9999 at least as large
+p_loss 438 of 9999 at least as large
+cph 6 bare and bench margins -1/6 1/2 win rates 1/2 2/3
+p_bare 7538 of 9999 at least as large
+p_loss 7545 of 9999 at least as large

@@ -1,0 +1,9 @@
+name	bound	truth_score	truth_tied	first_same_cycle	ties
+stress0	10217	10217	1	1	1
+stress1	10227	10227	1	1	1
+stress2	10219	10219	1	1	2
+stress3	10225	10225	1	1	1
+stress4	10228	10228	1	1	1
+stress5	10213	10213	1	1	2
+stress6	10230	10228	0	1	1
+stress7	10221	10221	1	1	1

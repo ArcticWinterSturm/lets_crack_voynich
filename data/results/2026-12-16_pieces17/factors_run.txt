@@ -1,0 +1,17 @@
+UNIT spellings a aiin aiir al am ar ch d e f k l o p q r s sh t y
+train aiin 184 paths 0 [] forbidden []
+train chedy 254 paths 6 ['ch+e+d+y', 'ch+e+dy'] forbidden []
+train cthedy 10 paths 0 [] forbidden ['ct', 'th']
+train daiin 155 paths 1 ['d+aiin'] forbidden []
+train qokain 120 paths 0 [] forbidden ['ain']
+train qokeedy 141 paths 15 ['q+o+kee+dy', 'q+ok+ee+dy'] forbidden []
+train 11346 outside the factor language {'bench': 142, 'contains_i': 1017, 'gallows': 448, 'gallows_or_i': 1462, 'impossible': 1574, 'multiple': 505, 'only_bench_pairs': 419, 'only_i': 989, 'only_i_or_bench_pairs': 1410, 'other': 984}
+shortest local obstructions [('ain', 636), ('kh', 273), ('ck', 263), ('air', 184), ('th', 147), ('ct', 143), ('oi', 74), ('iii', 61), ('ph', 43), ('cp', 40), ('om', 27), ('g', 25)]
+test aiin 182 paths 0 [] forbidden []
+test chedy 234 paths 6 ['ch+e+d+y', 'ch+e+dy'] forbidden []
+test cthedy 2 paths 0 [] forbidden ['ct', 'th']
+test daiin 143 paths 1 ['d+aiin'] forbidden []
+test qokain 155 paths 0 [] forbidden ['ain']
+test qokeedy 165 paths 15 ['q+o+kee+dy', 'q+ok+ee+dy'] forbidden []
+test 11436 outside the factor language {'bench': 173, 'contains_i': 1119, 'gallows': 492, 'gallows_or_i': 1609, 'impossible': 1703, 'multiple': 538, 'only_bench_pairs': 475, 'only_i': 1093, 'only_i_or_bench_pairs': 1570, 'other': 1038}
+shortest local obstructions [('ain', 748), ('kh', 276), ('ck', 273), ('air', 181), ('th', 178), ('ct', 175), ('iii', 65), ('oi', 56), ('ph', 43), ('cp', 40), ('an', 23), ('g', 22)]

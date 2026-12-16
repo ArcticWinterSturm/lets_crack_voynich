@@ -1,0 +1,3 @@
+original sizes 309 word qo 80 49 earlier joined signs 80 49
+composition 19.824739675555115 remaining 11.175260324444883
+{'moved': 0, 'name': 'primary', 'pairs': 211, 'pages': 61, 'bench_qo': 51, 'bare_qo': 47, 'bench_only': 35, 'bare_only': 31, 'discordant': 66, 'even': 96, 'odd': 115, 'even_excess': 5, 'odd_excess': -1, 'gap': 0.018957345971563982, 'se': 0.029958141300369952, 'upper': 0.06823848841067255, 'p': 0.3219, 'enough': 1, 'hit': 0}

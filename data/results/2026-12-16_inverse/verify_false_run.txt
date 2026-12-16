@@ -1,0 +1,8 @@
+false0 8725 sector signatures, bound 1364 ties 1
+false1 8620 sector signatures, bound 1133 ties 1
+false2 9215 sector signatures, bound 1064 ties 6
+false3 9215 sector signatures, bound 1228 ties 1
+false4 9744 sector signatures, bound 1255 ties 1
+false5 9009 sector signatures, bound 1367 ties 4
+false6 9288 sector signatures, bound 1347 ties 2
+false7 8203 sector signatures, bound 925 ties 1

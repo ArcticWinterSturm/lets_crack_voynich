@@ -1,0 +1,4 @@
+real {'name': 'real', 'sites': 202, 'pages': 45, 'tests': 305, 'sites_0': 92, 'pages_0': 19, 'bench_0': -0.07083333333333333, 'bare_0': 0.5864130434782608, 'loss_margin_0': 0.6572463768115943, 'bench_win_0': 0.4983695652173913, 'bare_win_0': 0.6929347826086957, 'sites_1': 110, 'pages_1': 26, 'bench_1': -0.03212121212121212, 'bare_1': 0.6028787878787879, 'loss_margin_1': 0.635, 'bench_win_1': 0.47424242424242424, 'bare_win_1': 0.6387878787878788, 'sites_all': 202, 'pages_all': 45, 'bench_all': -0.049752475247524755, 'bare_all': 0.5953795379537954, 'loss_margin_all': 0.6451320132013202, 'bench_win_all': 0.48523102310231025, 'bare_win_all': 0.6634488448844884, 'enough': 1, 'p_bare': np.float64(0.0013), 'p_loss': np.float64(0.0062), 'baseline': 1, 'loss': 1, 'hit': 1}
+shuffle 16 sufficient 16 baseline 4 clean 15
+b0_ 8 sufficient 8 baseline 0 clean 8
+b5_ 8 sufficient 8 baseline 0 clean 8

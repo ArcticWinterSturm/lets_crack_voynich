@@ -1,0 +1,16 @@
+any certificate 84280000009 / 10000000 upper count 8428 rows 10914 nonzero 1085
+any ['o', 'y', 'e', 'd', 'k', 'l', 'ch', 'a', 'qo', 'ee', 'r', 't', 'sh', 'aiin', 's', 'p', 'am'] distinct outputs 86992
+train 6000
+test 6167
+rev certificate 83950000000 / 10000000 upper count 8395 rows 15777 nonzero 1167
+rev ['o', 'y', 'e', 'd', 'k', 'l', 'ch', 'a', 'qo', 'r', 't', 'sh', 'aiin', 's', 'p', 'am', 'okee'] distinct outputs 88723
+train 5575
+test 5679
+train covered 9208 [('chedy', 254), ('ol', 210), ('shedy', 190), ('daiin', 155), ('qokedy', 155), ('qokeedy', 141), ('qokeey', 132), ('ar', 127)]
+train impossible 1579 [('qokain', 120), ('chckhy', 62), ('okain', 59), ('dain', 54), ('ain', 44), ('otain', 43), ('shckhy', 28), ('olkain', 27)]
+train long_only 55 [('araryteop', 1), ('ashyteed', 1), ('chdykchedy', 1), ('checholtar', 1), ('cheolkeepchy', 1), ('chepakeo', 1), ('kchdpy', 1), ('kcholchdar', 1)]
+train one_only 504 [('aiin', 184), ('y', 74), ('l', 63), ('s', 55), ('r', 42), ('o', 40), ('am', 17), ('aiir', 13)]
+test covered 9161 [('chedy', 234), ('shedy', 223), ('ol', 206), ('qokeedy', 165), ('or', 147), ('daiin', 143), ('chey', 139), ('ar', 134)]
+test impossible 1708 [('qokain', 155), ('okain', 69), ('chckhy', 57), ('dain', 57), ('ain', 51), ('otain', 48), ('chcthy', 39), ('sain', 38)]
+test long_only 38 [('chkalykedy', 1), ('chlchpsheey', 1), ('choypshedy', 1), ('chpsheedy', 1), ('dalkeeeyry', 1), ('dorkcheky', 1), ('epalchdy', 1), ('kchedykary', 1)]
+test one_only 529 [('aiin', 182), ('y', 89), ('l', 72), ('s', 47), ('r', 39), ('o', 38), ('am', 37), ('aiir', 7)]

@@ -6236,3 +6236,42 @@ fakt = "[Naibbe has none of I394, I395, I441 and I448; a word Markov chain over 
 cisla = "`naibbe_facts_run.txt`, texts poured into the lines of ZL. Manuscript / Naibbe / Markov: I394 gallows z +17.5 / −1.5 / +10.6 (held +0.071 / −0.006 / +0.039), run of e +15.1 / −2.7 / +11.6 (held +0.081 / −0.011 / +0.058); I395 +0.0385 / −0.0056 / −0.0011; I441 1.78 / 0.95 / 1.76; I448 0.0093 / 0.0015 / 0.0089. The line effect of I394 stands above a first-order chain, but a part of it is the dependence of neighbouring words inside a line, not a setting of the line. Naibbe: Greshko 2025, `data/controls/naibbe/`, from alxbouchard/voynich-research."
 kontrola = "The original probes' functions and nulls. One Naibbe run (Latin, its own generator); the chain is first-order over whole words and copies the manuscript's pairs; I412 not measured on either."
 
+[[fakt]]
+kod = "I538"
+stav = "⚠"
+sekce = "I"
+fakt = "[Ring 4 recovered on eight known wheels after a correction on the same examples. The rigid one-token model covers at most 10.14% of B training tokens (exploratory)](../data/results/2026-12-16_inverse/README.md)."
+cisla = "`plant_scores.tsv`, `target_scores.tsv`. Enumerate 7! orders, 68 shifts and eight starts. Matching leaves 20 perfect registrations across the clean Latin controls, outer propagation leaves nine and one directed cycle per plant. Each plant forces 24 to 30 distinct outer and ring 4 pairs. B reaches at most 1,150/11,346 and retains 977/11,436 against shuffled 943–1,011."
+kontrola = "`correction.md`, `initial_run.txt`. The first calibration excluded seven true settings by anchoring a word at an integer shift. The corrected search keeps all seven origins. Known schedule, training counts by phase. All 57 relaxed optima agree with independent assignment. Ten percent training replacements preserve the first maximizing cycle eight times, the true registration maximizes seven times. No complete solution on B, so no forced contacts there. The calibration broke the one-attempt rule. On eight additional layouts I mistakenly ran the restricted executable first. All eight cycles recovered in the corrected diagnostic (fresh_scores.tsv). No independent success rate. Post hoc known-key audit (readback_run.txt): seven original wheels lose letters even with boundaries. Plant 2 uniquely decodes all 22,782 Latin17 letters without spaces. This assumes the complete layout, key and starting phase."
+
+[[fakt]]
+kod = "I539"
+stav = "✖"
+sekce = "I"
+fakt = "[A fixed reversible table of 17 wheel pieces covers at most 73.99% of B training tokens with two to four letters per written word (exact fit excluded)](../data/results/2026-12-16_pieces17/README.md)."
+cisla = "`target_scores.tsv`, `verify_run.txt`. Full inventory 9,208/11,346. Integer upper counts 8,428 without and 8,395 with necessary uniqueness constraints. One reversible table reaches 5,575 and 5,679/11,436 held out. The gap leaves the actual cost of reversibility open."
+kontrola = "`keys.tsv`, `report_run.txt`. Eight easy equal-width controls read, eight supplied ambiguous keys rejected. All 40 controls fail full coverage. Post hoc `factors_run.txt`: even inside any continuous string of these UNITs, 3,277 of 22,782 token occurrences are impossible. In 2,980, all minimal obstructions involve i or pairs from a benched gallows in the token. Transcription and UNIT definition matter."
+
+[[fakt]]
+kod = "I540"
+stav = "⚠"
+sekce = "I"
+fakt = "[The shift in sign mix across benched gallows also occurs in G9. No shared change in signed pair order was detected (exploratory)](../data/results/2026-12-16_benchshift/README.md)."
+cisla = "`scores.tsv`, `pairs.tsv`. 309 matched pairs on 64 B pages. Omit the focal word plus one sign per side, compare the next six on each side. Sign mix p = 0.0215 at 0.025, signed pairs p = 0.188. Seven of 16 G9 streams also pass for sign mix, failing specificity."
+kontrola = "`calibration.tsv`, `check_run.txt`. Strong planted shifts detected 16/16 each, 0/16 without. All page swaps keep word seams. Descriptive i and o counts cannot identify a command. Changes confined to a single word, hidden state permutations and cancelling effects remain open."
+
+[[fakt]]
+kod = "I541"
+stav = "⚠"
+sekce = "I"
+fakt = "[In Currier B, sign repetition pairs continuations more often across bare gallows than across benches. The physical mechanism remains open (exploratory)](../data/results/2026-12-16_benchreset/README.md)."
+cisla = "`scores.tsv`, `choices.tsv`. On 202 retained matched sites, 45 pages and 305 overlapping choices, weighted wins 66.3% bare and 48.5% marked. Correct minus crossed sign agreements +0.595 and −0.050. Page flips p = 0.0013 for bare dependence and 0.0062 for loss. Both B panels agree."
+kontrola = "`calibration.tsv`, `checks.tsv`. Latin rotations 32/32 full resets and 2/32 no resets detected. One of 16 shuffles passes, G9 0/16 with no bare baseline. Post hoc 128/128 rematches positive, 38/128 full passes. Same prior ending p = 0.0736. A insufficient. At the first scored position qo accounts for 31 of 33 excess o."
+
+[[fakt]]
+kod = "I542"
+stav = "⚠"
+sekce = "I"
+fakt = "[Ending composition accounts for most of the excess qo after a benched gallows. No residual increase detected with matched endings (exploratory)](../data/results/2026-12-16_benchqo/README.md)."
+cisla = "`composition.tsv`, `scores.tsv`. Focal -y 273 versus 149 of 309. At pooled rates the ending mix contributes 19.82 of the original 31 excess qo starts. Matched endings 51 versus 47 of 211, gap +1.90 percentage points, upper 6.82, p = 0.3219. Also matching the previous ending gives 26 versus 26 of 113. IT 52 versus 50 of 206."
+kontrola = "`calibration.tsv`, `check_run.txt`. Detect 54/64 added effects of 15 points and 5/64 nulls. Shuffles 13/16 clean, below the 14 required for positive specificity. G9 7/8 and 8/8 clean. Conditioning on an ending could hide a mediated effect. No jump to qokar established."

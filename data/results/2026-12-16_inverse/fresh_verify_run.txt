@@ -1,0 +1,8 @@
+plant0 9116 sector signatures, bound 11346 ties 1
+plant1 9116 sector signatures, bound 11346 ties 1
+plant2 9116 sector signatures, bound 11346 ties 1
+plant3 9116 sector signatures, bound 11346 ties 2
+plant4 9116 sector signatures, bound 11346 ties 2
+plant5 9116 sector signatures, bound 11346 ties 2
+plant6 9116 sector signatures, bound 11346 ties 2
+plant7 9116 sector signatures, bound 11346 ties 1

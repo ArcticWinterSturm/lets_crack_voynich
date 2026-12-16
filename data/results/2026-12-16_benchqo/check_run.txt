@@ -1,0 +1,9 @@
+y 273 149 77 32
+n 3 21 0 4
+r 10 64 0 7
+l 11 53 0 4
+other 12 22 3 2
+raw excess 31 pooled ending component 19.82473967555512 share 0.63950773146952
+primary 4/211 flip exceedances 3218 of 9999 upper 0.06823848841067257
+extra 0 hits 5
+extra 0.15 hits 54

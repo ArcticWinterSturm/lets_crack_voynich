@@ -1,0 +1,9 @@
+name	order	phase	start	outer_phases
+plant0	5106324	36	0	16384
+plant1	4160235	49	0	1
+plant2	6135204	8	0	16
+plant3	6203415	20	0	512
+plant4	4206531	27	0	16
+plant5	1634502	36	0	1024
+plant6	0362415	0	0	2
+plant7	5134062	10	0	16
