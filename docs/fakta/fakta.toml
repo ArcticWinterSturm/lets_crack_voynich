@@ -166,7 +166,7 @@ kod = "A21"
 sekce = "A"
 fakt = "Before the first word of a line and of a paragraph stands an extra sign, after which a common word remains"
 cisla = "line: removed from 24.1% of first words (801 of 3,319), from second words of the line 2.1%; `y` 237, `d` 214, `t` 157, `s` 156, `p` 37. Paragraph: 45.5% (324 of 712); `p` 182, `t` 94, `k` 34, `f` 14 According to the review: the check of 2.1% is summed over signs; for `t` and `p` the rule hardly distinguishes the line start from the interior (it hits in 72 and 84% against 53 and 77%), it is reliable for `y`, `d`, `s`; the figure for the paragraph has no check of its own (53% against 40% inside the line)"
-kontrola = "`corpus.py build`, `pozorovani/recenze_2026-10-05_b.md`"
+kontrola = "`corpus.py build`, `pozorovani/recenze_2026-10-05_b.md`. [A21 candidates by location](../data/results/2026-12-16_attached/attached.csv) and [field guide](../data/results/2026-12-16_attached/README.md)."
 
 [[fakt]]
 kod = "A22"
@@ -846,7 +846,7 @@ stav = "✔"
 sekce = "E"
 fakt = "The extra letter before the first word of a line is chosen by the word it sticks to"
 cisla = "\"letter + base\" in 54–57% of first words of lines (inside the line 30–38% arises by itself); before `t` it is `y` in 93%, before `k` `y` 75%, before `l` `o` 84%, before `a` `s` 50%, before `sh` `d` 44%; the first sign of the base gives 0.63–0.80 bits about the letter, the line above it ≤ 0.09. The vertical avoidance concerns what is visible at the line start"
-kontrola = "`extra_letter.py`"
+kontrola = "`extra_letter.py`. [All openings and E14 decisions](../data/results/2026-12-16_attached/starts.tsv) and [field guide](../data/results/2026-12-16_attached/README.md)."
 
 [[fakt]]
 kod = "E15"
