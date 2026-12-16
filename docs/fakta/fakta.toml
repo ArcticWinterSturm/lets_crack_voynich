@@ -6323,3 +6323,11 @@ sekce = "I"
 fakt = "[No exact common additive pointer fits the retained margin positions on f49v, f76r and f66r in either counting scheme](../data/results/2026-12-16_pointer17/README.md)."
 cisla = "One pre-line position on the 17-place row, arbitrary fixed steps per visible unit, word and line. Separately every page fits any positions. Together 38 gaps with first readings give rank 33 of 34 unknowns in CANON and 25 of 25 in EVA. Minimum events are three and at least four. Dropping nine variant gaps leaves 29 gaps, zero checks in CANON and four in EVA. EVA still needs two events."
 kontrola = "Frozen b34abfab. All 128 clean plants fit. Independent arithmetic and support enumeration agree. Post hoc, none of 6144 explicit reading combinations fits exactly. Five CANON choices need one exception, but 323 of 1000 independent columns also have at least five such choices. The result concerns additive motion and the chosen alignment only."
+
+[[fakt]]
+kod = "I549"
+stav = "⚠"
+sekce = "I"
+fakt = "[A21 signs on non-paragraph lines are associated with the start of the third word when hand, language and the whole remaining base match](../data/results/2026-12-16_signs/README.md). The largest residual pairs opening `y` with `o`. No paragraph or gallows test passes."
+cisla = "532 movable ordinary openings and 147 paragraph openings. Only the ordinary word-three table passes the maximum across five outcomes with two scopes (adjusted p 0.0025). Exploratory `y` with `o` gives 45 of 147 against 25.76 expected. On the same 113 longer `y` lines, words two to four give 18 / 34 / 19 against 17.57 / 18.93 / 16.68. Exact page and base together leave 10 against 8.83 with low power. A joint margin check with the middle ending varies between ZL and IT."
+kontrola = "Plan c99f2b58. Primary 50% writer detected 32/32 per target, one false alarm in 32 per scope. The direction chosen afterwards does not extend reliably to other lines (ec885451, 59 against 53.67 within pages, exact p 0.154). The IT reading covers the same manuscript. No instruction identified. See A21, I210 and the [site table](../data/results/2026-12-16_signs/sites.tsv)."

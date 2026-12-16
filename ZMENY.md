@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 16:59 · **A possible extra sign and word three.** Matching the rest of the opening word picks out the third word on ordinary A21 lines. The largest excess pairs `y` with `o`. Other openings do not confirm it. → [I549](data/results/2026-12-16_signs/README.md)
 - 16:11 · **Look up possible attached signs by location.** The [occurrence index](data/results/2026-12-16_attached/README.md) lists the 324 A21 paragraph openings, 801 other line openings, E14 decisions and links to examples of each base in the gallery.
 - 15:29 · **No exact common fixed steps connect the retained margins on f49v, f76r and f66r.** Each page alone fits any column. Allowing one exception and choosing readings often fits unrelated columns too. → [I548](data/results/2026-12-16_pointer17/README.md)
 - 15:22 · **I249 recomputed after a correction of its null: similar neighbours still do not sit on a fixed step of the row.** z of κ −2.61 under today's canon and −2.38 in the alphabet of 31 Oct (published −2.12); the correction alone moves it by at most 0.04, the row, the readings and the canon changed since 31 Oct do the rest. The quarter-strength plant drops from +4.9 to under +3. → [neighbour_swap_steps](data/results/2026-10-31_neighbour_swap_steps/README.md), FAKTA I249
