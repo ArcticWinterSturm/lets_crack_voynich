@@ -129,9 +129,11 @@ The six movements for qekaiin.chedy on line 4 can also give qokaiin.chedy on lin
 
 On f1r.25 and f53v.12 the first and third words agree in ZL. One
 counter-rotating pair of discs can give both middle initials. The
-two places add to 44 modulo 68 in that fit. Only 64 of 234 ordinary
+two places add to 44 modulo 68 in that fit. Outside f57v and f66r only 63 of 233 ordinary
 `y` lines fit this rule. Allow a new input for each initial and set two
 17-place windows on the opening sign. The [held-out comparison and
 individual spokes](../../data/results/2026-12-16_twosettings/README.md)
-favour keeping both windows fixed over turning either or both.
+favour keeping both windows fixed over turning either or both. The
+small gain of two moving over one in ZL reverses in IT. Even the fixed
+windows score below the mean on shuffled spoke layouts.
 What happens if the discs move again while spelling a word remains open.

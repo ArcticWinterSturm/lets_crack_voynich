@@ -1,0 +1,234 @@
+locus	first	second	third	a	b	shared	any_a	any_b
+f1r.8	yshey	shody	okchoy	sh	o	66/46	20 33 61 66	5 10 13 17 26 40 46
+f1r.17	ycho	tchey	chekain	t	ch	-	37	6 30 34 45
+f1r.25	ycheey	okeey	oky	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f2r.11	ychain	dal	chy	d	ch	-	25 30 46 59	6 30 34 45
+f3r.2	ycheor	chor	dam	ch	d	-	11 38 39	11 19 39 50 58
+f3r.8	ysheor	chor	chol	ch	ch	38/6	11 38 39	6 30 34 45
+f3r.20	ycheor	chol	odaiin	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f3v.5	ychear	otchal	cho	o	ch	-	17 22 31	6 30 34 45
+f6r.8	ychol	ckhor	pchar	ckh	p	-	-	-
+f6r.11	ychar	olchaj	ol	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f6r.14	ysho	taiin	y	t	y	37/7	37	4 7 36
+f6v.7	ychos	ychol	daiin	y	d	-	3 27 63	11 19 39 50 58
+f6v.8	ychor	chor	okchey	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f6v.13	yodaiin	cthy	s	cth	s	-	-	-
+f6v.21	ycheor	chor	octham	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f8r.16	ychey	kchekchy	chsey	k	ch	14/30	8 14 18 35 56	6 30 34 45
+f9r.4	yshy	chokcho	chcthod	ch	ch	38/6	11 38 39	6 30 34 45
+f9v.11	ychor	chshoty	oky	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f11v.7	ycheor	ksho	dor	k	d	-	8 14 18 35 56	11 19 39 50 58
+f14r.3	ydaiin	olchy	kchor	o	k	-	17 22 31	12 16 33
+f14r.6	ychol	oir	okor	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f14v.3	ychy	dy	daiin	d	d	25/19	25 30 46 59	11 19 39 50 58
+f15r.10	ychain	chckhhy	okshy	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f16r.3	ydor	sheal	okchy	sh	o	66/46	20 33 61 66	5 10 13 17 26 40 46
+f17r.2	ydair	choky	okshy	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f17r.12	ychod	y	chotom	y	ch	-	3 27 63	6 30 34 45
+f17v.2	ycheey	keeor	cthodal	k	cth	-	8 14 18 35 56	-
+f17v.5	ychol	chol	dolcheey	ch	d	-	11 38 39	11 19 39 50 58
+f17v.9	ycheol	shol	kchol	sh	k	-	20 33 61 66	12 16 33
+f17v.15	ychor	cthy	cheeky	cth	ch	-	-	6 30 34 45
+f18r.6	ychy	kchor	dair	k	d	-	8 14 18 35 56	11 19 39 50 58
+f18v.7	ychol	dor	chod	d	ch	-	25 30 46 59	6 30 34 45
+f19r.6	yshor	shy	daiin	sh	d	33/11	20 33 61 66	11 19 39 50 58
+f19v.6	ychoy	kchor	cthol	k	cth	-	8 14 18 35 56	-
+f19v.7	ycho	r	chaiin	r	ch	67/45	67	6 30 34 45
+f19v.9	ychor	oky	chor	o	ch	-	17 22 31	6 30 34 45
+f22v.7	ychor	chor	qokchol	ch	q	-	11 38 39	-
+f22v.12	ychky	daiin	cthy	d	cth	-	25 30 46 59	-
+f23r.5	ychor	qokchol	ytym	q	y	-	53	4 7 36
+f23v.3	ycho	okaiin	okeol	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f24r.3	ycthar	cthal	okol	cth	o	-	-	5 10 13 17 26 40 46
+f24r.8	ychor	s	om	s	o	4/40	4 5 6 9 13 23 36 64 68	5 10 13 17 26 40 46
+f24r.18	ycheol	chol	daiin	ch	d	-	11 38 39	11 19 39 50 58
+f24r.19	yol	kol	chol	k	ch	14/30	8 14 18 35 56	6 30 34 45
+f24v.2	ydals	ckhor	shy	ckh	sh	-	-	8 48
+f24v.4	ydal	sh	okol	sh	o	66/46	20 33 61 66	5 10 13 17 26 40 46
+f24v.7	ycheol	daid	dar	d	d	25/19	25 30 46 59	11 19 39 50 58
+f24v.9	ychol	chol	or	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f24v.11	ydaiin	chear	qodom	ch	q	-	11 38 39	-
+f26v.4	yckheody	qokedy	deey	q	d	-	53	11 19 39 50 58
+f26v.9	ysheey	okeshy	shody	o	sh	-	17 22 31	8 48
+f29v.4	ysho	otshy	okaiin	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f30r.2	ychody	chey	chkeey	ch	ch	38/6	11 38 39	6 30 34 45
+f33v.6	ycheo	dar	olaiin	d	o	-	25 30 46 59	5 10 13 17 26 40 46
+f34v.8	ysheos	otar	ar	o	ar	-	17 22 31	20 21 25 51 65
+f34v.11	yshos	ody	s	o	s	-	17 22 31	-
+f35v.16	ydaiin	okeey	d	o	d	-	17 22 31	11 19 39 50 58
+f37v.6	yokor	ytchor	saiin	y	s	-	3 27 63	-
+f38r.6	ysho	sho	kos	sh	k	-	20 33 61 66	12 16 33
+f40r.7	yaiin	chekaiin	oky	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f41v.5	ycheos	olchey	daiin	o	d	-	17 22 31	11 19 39 50 58
+f42r.8	yshol	chees	cthol	ch	cth	-	11 38 39	-
+f43v.11	ysheey	or	air	o	air	-	17 22 31	-
+f43v.12	yshee	kedy	dar	k	d	-	8 14 18 35 56	11 19 39 50 58
+f44r.4	ychor	ykchey	ykchy	y	y	-	3 27 63	4 7 36
+f44v.12	ychey	teol	chaiin	t	ch	-	37	6 30 34 45
+f45v.9	ychor	cthy	chol	cth	ch	-	-	6 30 34 45
+f46v.4	ydaiin	chckhy	chdal	ch	ch	38/6	11 38 39	6 30 34 45
+f51r.6	ycho	daiin	chokaiin	d	ch	-	25 30 46 59	6 30 34 45
+f51r.7	ychos	ar	eeckhy	ar	e	-	7 45 54 55	9
+f52v.10	yokeey	qokody	chol	q	ch	-	53	6 30 34 45
+f53v.3	ydaiin	cphom	chol	cph	ch	-	-	6 30 34 45
+f53v.5	ysheey	ckhol	chckhey	ckh	ch	-	-	6 30 34 45
+f53v.10	ychocthy	qodal	shodaiin	q	sh	-	53	8 48
+f53v.12	ycheey	kchy	oky	k	o	18/26	8 14 18 35 56	5 10 13 17 26 40 46
+f54r.12	yor	shodal	o	sh	o	66/46	20 33 61 66	5 10 13 17 26 40 46
+f54v.3	yair	ykar	oky	y	o	27/17	3 27 63	5 10 13 17 26 40 46
+f54v.9	ydaiin	qockhey	qodal	q	q	-	53	-
+f56r.10	yt	chor	otchy	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f58v.28	ycheockhy	okey	okal	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f67r1.3	ycheo	s	o	s	o	4/40	4 5 6 9 13 23 36 64 68	5 10 13 17 26 40 46
+f67r2.45	ycheody	es	odaiiin	e	o	-	49	5 10 13 17 26 40 46
+f67r2.74	yshey	qokeeody	cheos	q	ch	-	53	6 30 34 45
+f75r.39	yshedy	qokeedy	qokeedy	q	q	-	53	-
+f75r.43	yshedy	chekar	oldy	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f75v.45	yshey	qokar	olchedy	q	o	-	53	5 10 13 17 26 40 46
+f75v.46	ychey	qotain	sheckhy	q	sh	-	53	8 48
+f76r.3	yshey	qokeey	qokey	q	q	-	53	-
+f76v.35	ychees	alchedy	qokeedy	al	q	-	2 26 58 62	-
+f77r.47	ysheey	dal	saiisol	d	s	-	25 30 46 59	-
+f77v.28	ychedy	qokedy	qoked	q	q	-	53	-
+f77v.32	ycheey	qolshedy	qokalchedy	q	q	-	53	-
+f78r.22	yched	qokain	daiin	q	d	-	53	11 19 39 50 58
+f79v.6	ycheckhey	r	ain	r	ain	-	67	-
+f79v.8	ychedy	qotey	okedy	q	o	-	53	5 10 13 17 26 40 46
+f79v.31	yshees	aiin	o	aiin	o	-	42	5 10 13 17 26 40 46
+f79v.36	ysheey	ol	shey	o	sh	-	17 22 31	8 48
+f79v.41	yshedy	qokeey	okain	q	o	-	53	5 10 13 17 26 40 46
+f80r.23	yshey	l	shey	l	sh	-	12 60	8 48
+f80v.12	ycheol	kain	shey	k	sh	-	8 14 18 35 56	8 48
+f80v.18	ychedy	qol	okaiin	q	o	-	53	5 10 13 17 26 40 46
+f80v.24	yshedy	qokeey	qokey	q	q	-	53	-
+f81r.12	ychedy	tedy	ol	t	o	-	37	5 10 13 17 26 40 46
+f81v.9	yar	olchey	kaiin	o	k	-	17 22 31	12 16 33
+f81v.11	yshey	qokeey	okeey	q	o	-	53	5 10 13 17 26 40 46
+f82v.23	yshedy	qolchey	qolaiin	q	q	-	53	-
+f82v.34	yckhey	qokain	cheky	q	ch	-	53	6 30 34 45
+f85r1.2	yoiin	cheey	qocthdy	ch	q	-	11 38 39	-
+f85r1.22	ydair	tar	chedy	t	ch	-	37	6 30 34 45
+f85r1.27	ychedy	shetshdy	qotar	sh	q	-	20 33 61 66	-
+f85r1.34	ysheedy	ksheey	qokor	k	q	-	8 14 18 35 56	-
+f86v5.20	ychor	ar	aiin	ar	aiin	-	7 45 54 55	1 2 31 59 61
+f86v5.35	ychey	or	aiin	o	aiin	-	17 22 31	1 2 31 59 61
+f86v3.5	ycheey	qotaiin	chdy	q	ch	-	53	6 30 34 45
+f86v3.10	ychey	olkeeey	qotchedy	o	q	-	17 22 31	-
+f86v3.28	ycheeody	daiis	oteey	d	o	-	25 30 46 59	5 10 13 17 26 40 46
+f87v.5	ycheey	keeo	salckhy	k	s	-	8 14 18 35 56	-
+f87v.15	yksho	qos	arolor	q	ar	-	53	20 21 25 51 65
+f88r.11	yokeody	cheom	qoor	ch	q	-	11 38 39	-
+f88r.22	ychey	okaiin	chol	o	ch	-	17 22 31	6 30 34 45
+f88v.16	ysheod	sheo	sheody	sh	sh	-	20 33 61 66	8 48
+f89r1.9	yshor	s	oiiin	s	o	4/40	4 5 6 9 13 23 36 64 68	5 10 13 17 26 40 46
+f89r1.22	ycheeo	r	sheol	r	sh	-	67	8 48
+f89r2.15	ycheo	keeo	ckho	k	ckh	-	8 14 18 35 56	-
+f89r2.24	yokeeol	cheol	qokeey	ch	q	-	11 38 39	-
+f89v2.9	ychey	okeey	qoeol	o	q	-	17 22 31	-
+f89v2.18	yokor	chor	cthy	ch	cth	-	11 38 39	-
+f90r1.2	yshol	tor	sheor	t	sh	-	37	8 48
+f90r2.5	ychor	ckhor	qoeeor	ckh	q	-	-	-
+f93r.2	ycham	s	chol	s	ch	-	4 5 6 9 13 23 36 64 68	6 30 34 45
+f93r.10	ychos	chey	keol	ch	k	11/33	11 38 39	12 16 33
+f93r.14	ychey	ckhos	okcheod	ckh	o	-	-	5 10 13 17 26 40 46
+f93r.20	ychockhy	cthol	osos	cth	o	-	-	5 10 13 17 26 40 46
+f93r.24	ychocthy	chotey	teey	ch	t	-	11 38 39	3 35
+f93r.25	ysaiin	chotar	shody	ch	sh	-	11 38 39	8 48
+f93r.28	ychor	odol	chodaiin	o	ch	-	17 22 31	6 30 34 45
+f93v.10	ychol	chs	ckhy	ch	ckh	-	11 38 39	-
+f94v.3	yshedy	chdaiin	otedy	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f94v.6	ycheeo	lkeol	otor	l	o	-	12 60	5 10 13 17 26 40 46
+f95r1.4	ycheey	ky	olkain	k	o	18/26	8 14 18 35 56	5 10 13 17 26 40 46
+f96v.8	ycheey	ckheal	daiins	ckh	d	-	-	11 19 39 50 58
+f99r.51	yshaiin	ykhey	octhey	y	o	27/17	3 27 63	5 10 13 17 26 40 46
+f99r.52	ychor	ols	or	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f99v.34	yoiin	ol	ol	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f100r.26	yaiin	chekeey	chol	ch	ch	38/6	11 38 39	6 30 34 45
+f101r.4	ycheeo	or	sheeol	o	sh	-	17 22 31	8 48
+f101r.10	ysho	qykeeol	chol	q	ch	-	53	6 30 34 45
+f101v.21	ycheor	o?o	dain	o	d	-	17 22 31	11 19 39 50 58
+f101v.23	yaiin	ol	olor	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f102r1.10	ycheol	sholdy	chol	sh	ch	-	20 33 61 66	6 30 34 45
+f102r1.17	ydar	arody	oldaiin	ar	o	-	7 45 54 55	5 10 13 17 26 40 46
+f102r2.3	ycheor	olaiin	olsho	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f102v2.21	ycheey	s	od	s	o	4/40	4 5 6 9 13 23 36 64 68	5 10 13 17 26 40 46
+f102v2.35	ychor	sheol	por	sh	p	-	20 33 61 66	-
+f102v2.39	yotaiin	cheor	cheekey	ch	ch	38/6	11 38 39	6 30 34 45
+f102v1.24	ysaiin	ckhey	qoor	ckh	q	-	-	-
+f103r.4	ychedy	qokedy	okedy	q	o	-	53	5 10 13 17 26 40 46
+f103r.20	ychain	shckhy	qokaiin	sh	q	-	20 33 61 66	-
+f103v.18	yshear	ol	oqaiin	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f103v.23	ycheody	l	ar	l	ar	-	12 60	20 21 25 51 65
+f103v.42	yshey	sheykain	chey	sh	ch	-	20 33 61 66	6 30 34 45
+f104v.2	ychedaiin	qoteed	chockhy	q	ch	-	53	6 30 34 45
+f104v.9	ycheo	lcheod	otaiin	l	o	-	12 60	5 10 13 17 26 40 46
+f104v.11	ycheedy	qocthhy	ykchedor	q	y	-	53	4 7 36
+f104v.13	ycheol	cheody	qoeechdy	ch	q	-	11 38 39	-
+f104v.21	yshor	sheedy	qokaiin	sh	q	-	20 33 61 66	-
+f104v.26	ysheor	sheey	qodaiin	sh	q	-	20 33 61 66	-
+f104v.30	ycheol	kaiin	cheody	k	ch	14/30	8 14 18 35 56	6 30 34 45
+f104v.34	ycheo	lkeed	qotain	l	q	-	12 60	-
+f104v.39	yshey	?ar	a	?	a	-	-	-
+f105r.12	yaiir	yteeo	dy	y	d	-	3 27 63	11 19 39 50 58
+f105r.21	ycheo	lkedy	qoeey	l	q	-	12 60	-
+f105v.2	ysheod	ykeeedy	keshed	y	k	-	3 27 63	12 16 33
+f105v.7	ycheeo	lkaiin	otair	l	o	-	12 60	5 10 13 17 26 40 46
+f105v.12	ysheedy	aiin	okeol	aiin	o	-	42	5 10 13 17 26 40 46
+f105v.15	ycheey	kar	ykeey	k	y	8/36	8 14 18 35 56	4 7 36
+f105v.19	ycheey	aiin	otleey	aiin	o	-	42	5 10 13 17 26 40 46
+f105v.37	yshey	ckhy	sheo	ckh	sh	-	-	8 48
+f106r.5	ysheor	aiin	char	aiin	ch	-	42	6 30 34 45
+f106r.9	ychor	chol	qokain	ch	q	-	11 38 39	-
+f106r.14	ychol	okaiin	olcheey	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f106r.23	ychedy	qckhedy	dair	q	d	-	53	11 19 39 50 58
+f106r.30	ycheeo	lkaiin	cho	l	ch	-	12 60	6 30 34 45
+f106r.31	yshar	chkar	aiiiky	ch	a	-	11 38 39	-
+f106r.33	ycheol	chokaiin	sheody	ch	sh	-	11 38 39	8 48
+f106v.3	yshedaiin	shckhy	cheokchy	sh	ch	-	20 33 61 66	6 30 34 45
+f106v.10	ysheody	cheol	oteey	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f106v.12	ycheey	qoeeda	chodain	q	ch	-	53	6 30 34 45
+f106v.21	ycheo	lkaiin	cheo	l	ch	-	12 60	6 30 34 45
+f106v.29	ycheey	olchey	chedy	o	ch	-	17 22 31	6 30 34 45
+f106v.45	ysair	okeey	cheodain	o	ch	-	17 22 31	6 30 34 45
+f107r.15	ychol	oiin	chey	o	ch	-	17 22 31	6 30 34 45
+f107r.33	yaiin	chekain	cheo	ch	ch	38/6	11 38 39	6 30 34 45
+f107r.44	ycheodain	okeey	qokeeody	o	q	-	17 22 31	-
+f107v.13	ycheey	qokain	ockheody	q	o	-	53	5 10 13 17 26 40 46
+f108r.4	ychedaiin	shky	chdy	sh	ch	-	20 33 61 66	6 30 34 45
+f108r.27	ychedain	orcheory	qoaiin	o	q	-	17 22 31	-
+f108r.34	ycheol	chckhy	qokedy	ch	q	-	11 38 39	-
+f108r.44	ychey	chey	okar	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f108r.47	yched	chockhey	dain	ch	d	-	11 38 39	11 19 39 50 58
+f108v.8	ysheedy	okeedy	oteedy	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f108v.47	ycheey	qokeeey	shedain	q	sh	-	53	8 48
+f111r.41	ycheey	raiin	cheody	r	ch	67/45	67	6 30 34 45
+f111r.53	yshe	aiin	okshdy	aiin	o	-	42	5 10 13 17 26 40 46
+f111v.38	ycheey	o	aiin	o	aiin	-	17 22 31	1 2 31 59 61
+f111v.43	ycheo	daiin	sheeky	d	sh	-	25 30 46 59	8 48
+f112r.28	ysheedy	sheokeedy	qokeedy	sh	q	-	20 33 61 66	-
+f112r.45	yor	aiin	o	aiin	o	-	42	5 10 13 17 26 40 46
+f112v.26	ychedal	checkhey	checkhy	ch	ch	38/6	11 38 39	6 30 34 45
+f113r.14	ycheo	lkchey	l	l	l	-	12 60	14
+f113r.18	ycheod	cheoaiin	chal	ch	ch	38/6	11 38 39	6 30 34 45
+f113v.8	ycheody	qokeeor	choltar	q	ch	-	53	6 30 34 45
+f113v.30	ysheey	qoeey	or	q	o	-	53	5 10 13 17 26 40 46
+f113v.43	ycheo	l	keey	l	k	-	12 60	12 16 33
+f113v.49	yshey	teeo	oteedy	t	o	-	37	5 10 13 17 26 40 46
+f114r.36	ychedar	aikhdy	otar	a	o	-	40	5 10 13 17 26 40 46
+f114r.43	ycheedy	qoodaiin	daiiral	q	d	-	53	11 19 39 50 58
+f114r.44	ydaiin	chedy	qoal	ch	q	-	11 38 39	-
+f114v.22	ychedar	shod	qokaiin	sh	q	-	20 33 61 66	-
+f114v.35	yshey	kair	yteeey	k	y	8/36	8 14 18 35 56	4 7 36
+f114v.41	yaiin	o?oy	okeey	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f115r.5	ycheedy	chedar	olkees	ch	o	39/5	11 38 39	5 10 13 17 26 40 46
+f115r.14	ycheeo	rcheeo	qo	r	q	-	67	-
+f115r.21	yches	oaiin	or	o	o	31/13	17 22 31	5 10 13 17 26 40 46
+f115r.27	ysheeo	los	ar	l	ar	-	12 60	20 21 25 51 65
+f115v.9	ychees	chdaiin	chotain	ch	ch	38/6	11 38 39	6 30 34 45
+f115v.12	ysheed	lchedy	lkchedy	l	l	-	12 60	14
+f115v.19	yshedy	qokeedy	lxor	q	l	-	53	14
+f115v.20	ysheey	qoteey	lkeey	q	l	-	53	14
+f115v.30	ycheedaiin	ol	chlor	o	ch	-	17 22 31	6 30 34 45
+f115v.33	ychedal	qotchy	chcthy	q	ch	-	53	6 30 34 45
+f115v.40	ycheeol	kaiin	shedain	k	sh	-	8 14 18 35 56	8 48
+f115v.42	yair	al	sheey	al	sh	-	2 26 58 62	8 48

@@ -40,7 +40,8 @@ def evidence(root: Path, data: list, rings: np.ndarray) -> None:
                 )
             )
     assert sum(r["shared"] != "-" for r in rows) == int(fit["best"])
-    assert sum("-" not in (r["any_a"], r["any_b"]) for r in rows) == 158
+    free = next(r for r in read(root, "fits.tsv") if (r["sample"], r["sign"], r["mode"]) == ("zl", "y", "two68"))
+    assert sum("-" not in (r["any_a"], r["any_b"]) for r in rows) <= int(free["best"])
     save(root / "paths.tsv", rows)
 
 
@@ -91,7 +92,8 @@ def turns(root: Path, data: list, rings: np.ndarray) -> None:
                     view[part + "_place"] = start + 1
                     view[part + "_window"] = " ".join(letters)
                 windows.append(dict(model=len(models), sign=sign, **view))
-    assert {r["total"] for r in models} == {366, 344, 333}
+    target = next(r for r in read(root, "settings.tsv") if r["sample"] == "zl")
+    assert {r["total"] for r in models} == {int(target[f"best{k}"]) for k in range(3)}
     save(root / "models.tsv", models)
     save(root / "windows.tsv", windows)
 

@@ -39,7 +39,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [space_above](2026-12-16_space_above/README.md) | — | holds in B and hand 3, no in A and hand 1, weak in hand 2: the room above raises p / f in the first line; I396 stands: under the text alone the first line still writes p / f 5 to 13 times more than the ordinary lines and its mapped words stay foreign to the page | I534 | `workbench/b0/2026-12-16_misto/misto_space_above.py` |
 | [spacing_markov_controls](2026-12-16_spacing_markov_controls/README.md) | — | exploratory | — | `` |
 | [transcription_check](2026-12-16_transcription_check/README.md) | — | all six hold on IT; -y then qo- lives on certain spaces and on lines read alike; Naibbe has none of I394, I395, I441, I448; a word Markov chain over ZL has the pair statistics by construction and about half of I394, not I395 | I535, I536, I537 | `workbench/b0/2026-12-16_prepis/transcription_check.py, it_edit_capacity.py, q_seam_spaces.py, naibbe_facts.py; reading "it" in box.sources (corpus.py build it)` |
-| [twosettings](2026-12-16_twosettings/README.md) | astra | no | I552 | `data/results/2026-12-16_twosettings/setting.py` |
+| [twosettings](2026-12-16_twosettings/README.md) | astra | open | I552 | `data/results/2026-12-16_twosettings/setting.py` |
 
 ## 2026-12-15
 
