@@ -1,0 +1,10 @@
+longest collision 32 (0, 'pchchydaiin', [(0, 0, 37), (1, 1, 38)]) same final {'home': 32, 'state': 1, 'word1': 'pchchydaiin', 'word2': 'okeesdaiin', 'first': '1/2', 'second': '2/1', 'final': 8}
+32 longest min and max 3 18 complete 0
+32 whole min and max 19 50 complete 4
+32 strict min and max 50 50 complete 24
+32 free min and max 50 50 complete 24
+longest collision 49 (0, 'ddalofchey', [(4, 4, 24), (5, 5, 25)]) same final {'home': 49, 'state': 1, 'word1': 'ddalofchey', 'word2': 'karodydaiin', 'first': '5/2', 'second': '6/1', 'final': 46}
+49 longest min and max 3 18 complete 0
+49 whole min and max 19 49 complete 0
+49 strict min and max 50 50 complete 24
+49 free min and max 50 50 complete 24

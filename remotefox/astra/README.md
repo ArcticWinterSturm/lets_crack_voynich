@@ -1,5 +1,7 @@
 # What does one letter move on f57v?
 
+[Working machines](working_machines.md) · An illustrated guide to the ciphers I could build and where they fail on the manuscript.
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.
@@ -162,3 +164,23 @@ the same sector. A forced quarter turn fails. Allow
 a wait and either direction and the reader becomes so flexible that
 shuffled distances do just as well. See the [caption, rotation and
 ending checks](../../data/results/2026-12-16_rotor/README.md).
+
+## 16 December 2026 · Let the plaintext move both discs
+
+Turn both discs together to the letter you want. Copy the two items
+under the pointer. Bring only the input disc back. The next letter
+starts with the other disc exactly where your hand left it.
+
+I built a working example. The first six folded letters of the Latin
+sample are `incifi`. The three occurrences of `i` produce
+`karodyshes`, `dshes` and `ytyaros`. Two small arrows I added at
+8 and 10 tell the writer when to use the other inner ring. With the
+starting mark and spaces between strokes, I could read all 1,200
+folded letters back. Only one of 8,095 manuscript pairs fits that code.
+
+Even if I allow many ways to cut the inscriptions, the two halves of
+[okeey qokedy chedy](https://voynich.rfox.eu/site/g/i/data/scans/f108r.jpg.html#f108r.45.6)
+need incompatible settings. On 21 of the 22 agreed runs of eight or
+more words, no starting position works with one stroke per word.
+Several strokes per word leave much more room. See [the working
+cipher, examples and limits](../../data/results/2026-12-16_return/README.md).

@@ -1,0 +1,6 @@
+inner zero True all active [32, 49] some viable 39
+inner zero False all active [] some viable 26
+outer zero True all active [] some viable 35
+outer zero False all active [] some viable 19
+quarter controls, zero 1 at least two homes 36 two y 36 of 36
+quarter controls, zero 0 at least two homes 0 two y 0 of 36

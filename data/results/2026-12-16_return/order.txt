@@ -1,0 +1,6 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+held 5319.0 mean 5337.958 ge 20 of 36
+held 5319.0 mean 6109.059 ge 199 of 199
+excess 76.1300505 mean 23.355 ge 4 of 36
+excess 76.1300505 mean 37.943 ge 32 of 199

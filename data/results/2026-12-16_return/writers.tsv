@@ -1,0 +1,7 @@
+returns	home	missing	examples	complete	stopped	n_pairs	held	best	shuffled
+outer	1	3	9/g 18/s 53/r	195	5	975	975.0	1	413.605
+outer	19	3	3/r 27/g 36/s	199	1	995	995.0	19	423.211
+outer	52	3	1/s 36/r 60/g	197	3	985	985.0	52	421.737
+inner	1	3	17/s 52/s 61/s	193	7	965	965.0	1	332.053
+inner	19	3	2/s 11/s 35/s	196	4	980	980.0	19	351.316
+inner	52	3	35/s 44/s 68/s	199	1	995	995.0	52	347.316

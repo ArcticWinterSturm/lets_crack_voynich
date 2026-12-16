@@ -1,0 +1,5 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+{'returns': 'outer', 'mode': 'silent', 'group': 'triples', 'n': 3726, 'held': 3726, 'some': 3726, 'every': 3726}
+{'returns': 'outer', 'mode': 'silent', 'group': 'strips', 'n': 4946, 'held': 2059, 'some': '-', 'every': '-'}
+{'returns': 'inner', 'mode': 'silent', 'group': 'triples', 'n': 3726, 'held': 3726, 'some': 3726, 'every': 3726}
+{'returns': 'inner', 'mode': 'silent', 'group': 'strips', 'n': 4946, 'held': 2059, 'some': '-', 'every': '-'}

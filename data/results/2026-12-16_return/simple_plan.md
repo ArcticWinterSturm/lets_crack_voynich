@@ -1,0 +1,3 @@
+# Can the writer work without a state table?
+
+After policies.tsv and the two Latin traces, keep home 32, whole items and the four complete copy orders. Use only geometry to select a simpler code. First try a fixed inner ring preference per selected spoke, independent of the retained disc. Minimize deviations from a uniform ring preference where both items exist. Test all 50 x 17 cells for unique decoding. If necessary try preferences per retained destination or a minimum number of cell exceptions. Select by simplicity with 1234 first on ties, before scoring manuscript pairs. Repeat the Latin round trip and report the manuscript score separately. This is a feasibility demonstration.

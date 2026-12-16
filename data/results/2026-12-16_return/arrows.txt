@@ -1,0 +1,2 @@
+cells 850 letters recovered 1200 arrow uses 10
+pairs 8095 exact 1 gapless 22

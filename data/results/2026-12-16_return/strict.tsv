@@ -1,0 +1,5 @@
+returns	mode	group	n	held	some	every
+outer	strict	triples	3726	154	978	3
+outer	strict	strips	4946	10	-	-
+inner	strict	triples	3726	124	894	2
+inner	strict	strips	4946	9	-	-
