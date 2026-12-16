@@ -1,6 +1,6 @@
 # Let's crack Voynich
 
-An open, measurement-first attempt to read the Voynich manuscript. We take the wheel on folio f57v as an enciphering aid drawn in the book itself and look for the procedure by which a scribe enciphered with it, by hand, without a computer. Everything is a script with a recorded output and a check that had to pass, including the many paths that turned out wrong.
+An open, measurement-first attempt to read the Voynich manuscript. Several approaches run side by side. The one we have gone furthest with takes the wheel on folio f57v as an enciphering aid drawn in the book itself and looks for the procedure by which a scribe enciphered with it, by hand, without a computer. Others measure what the text does on its own, or test it against period languages and known ciphers. Whatever the approach, everything is a script with a recorded output and a check that had to pass, including the many paths that turned out wrong.
 
 **Read here: https://voynich.rfox.eu/**
 
@@ -10,7 +10,7 @@ Pull requests are welcome: new measurements, attempts to break existing ones, fi
 
 ## Where to start
 
-- [Folio f57v as a Cipher Machine](remotefox/remotefox_f57v_cipher_machine.md): the idea, illustrated
+- [Folio f57v as a Cipher Machine](https://voynich.rfox.eu/site/d/remotefox/remotefox_f57v_cipher_machine.html): the wheel approach, illustrated
 - [`docs/FAKTA.md`](docs/FAKTA.md): every measured result, each linked to its script and output
 - [`ZMENY.md`](ZMENY.md): what is new
 - [`remotefox/remotefox_abeceda.md`](remotefox/remotefox_abeceda.md): the wheel alphabet, how the manuscript is read
