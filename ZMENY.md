@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 22:43 · **Turn both discs to a letter and return one.** Two added arrows suffice to recover 1,200 folded letters. Only one of 8,095 manuscript pairs fits this code. With flexible cuts and either disc returning, one stroke per word still fails on 236 of 1,529 agreed runs. → [I555 and working cipher](data/results/2026-12-16_return/README.md)
 - 21:29 · **A quarter turn per word fails the centre test.** Only 73 of 714 repeated actions fit the spacing. On changes, 43 of 499 shuffles reach 231 of 727. In a later check on agreed readings, at least 150 of 250 adjacent pairs require the same sector. → [I554 and examples](data/results/2026-12-16_rotor/README.md)
 - 20:38 · **Opposite turns with one piece from each ring fit only 13 of 745 line continuations.** Even before choosing the turns, the two-piece inventory misses common `qok` forms. → [I553 and examples](data/results/2026-12-16_opposed/README.md)
 - 20:27 · **Two windows set by the opening sign fall short of fixed windows.** Using whole CANON units outside f57v and f66r, moving both gains 6.69 lines over one moving in ZL and loses eight in IT. → [I552 and the possible spokes per line](data/results/2026-12-16_twosettings/README.md)
