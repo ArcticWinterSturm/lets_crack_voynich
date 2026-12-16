@@ -38,7 +38,9 @@ def lines(name: str) -> dict:
             third=line[2].written,
             a=pair[0],
             b=pair[1],
-            plain=int(all(w.before == " " for w in line[1:3]) and not any(w.uncertain for w in line[:3])),
+            plain=int(
+                all(w.before == " " for w in line[1:3]) and not any(w.uncertain or "?" in w.written for w in line[:3])
+            ),
             fold=0 if first.page == "fRos" else int(re.match(r"f(\d+)", first.page).group(1)) % 5,
         )
     return rows
