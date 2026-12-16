@@ -1,0 +1,7 @@
+through 2111 word types checked at all 408 settings, planted hits 655.0
+row 2111 word types checked at all 408 settings, planted hits 655.0
+free 2111 word types checked at all 408 settings, planted hits 655.0
+Additional ZL types with access to all items 0
+held0 1428.0 null mean 1386.399 at least drawn 52 of 199
+held1 1227.0 null mean 1223.681 at least drawn 99 of 199
+held2 1240.0 null mean 1230.942 at least drawn 84 of 199

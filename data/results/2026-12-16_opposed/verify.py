@@ -7,7 +7,7 @@ import csv
 from pathlib import Path
 
 import numpy as np
-from opposed import Corpus, Inventory, ORDER, RULES, SIGNS, two_discs, save
+from opposed import Corpus, Inventory, ORDER, RULES, SIGNS, discs, save
 
 
 def chunks(hit, rule: str, head: bool) -> set:
@@ -15,7 +15,11 @@ def chunks(hit, rule: str, head: bool) -> set:
         return set()
     letters = hit.signs
     if rule == "free":
-        return {"".join(letters[i:j]) for i in range(len(letters)) for j in range(i + 1, len(letters) + 1)}
+        return {
+            "".join(letters[i:j])
+            for i in range(len(letters))
+            for j in range(i + 1, len(letters) + 1)
+        }
     if head:
         n = hit.under + 1 if rule == "through" else max(1, hit.row_before)
         return {"".join(letters[:n])}
@@ -23,8 +27,8 @@ def chunks(hit, rule: str, head: bool) -> set:
     return {"".join(letters[-n:])}
 
 
-def direct(words: list, rule: str) -> np.ndarray:
-    drawn = two_discs.Discs.drawn().standing(0)
+def direct(words: list, rule: str, atom: str) -> np.ndarray:
+    drawn = discs(atom).standing(0)
     positions = [drawn.on_spoke(i) for i in range(68)]
     ids = {word: i for i, word in enumerate(words)}
     result = np.zeros((len(words), 6, 68), bool)
@@ -43,8 +47,8 @@ def direct(words: list, rule: str) -> np.ndarray:
     return result
 
 
-def writer(rule: str) -> dict:
-    wheel = two_discs.Discs.drawn().standing(0)
+def writer(rule: str, atom: str) -> dict:
+    wheel = discs(atom).standing(0)
     starts = {"d": -12, "s": -3, "t": -4, "y": 0}
     rows = []
     for fold in range(5):
@@ -57,9 +61,11 @@ def writer(rule: str) -> dict:
                     continue
                 left = sorted(chunks(a, rule, True))[0]
                 right = sorted(chunks(b, rule, False))[0]
-                rows.append(dict(word=left + right, locus=(fold, sign), sign=sign, fold=fold))
+                rows.append(
+                    dict(word=left + right, locus=(fold, sign), sign=sign, fold=fold)
+                )
     vocab = sorted({r["word"] for r in rows})
-    grid = Inventory(vocab, rule).grid()
+    grid = Inventory(vocab, rule, atom).grid()
     corpus = Corpus(rows, vocab)
     for r, idx in zip(rows, corpus.indices):
         assert grid[idx, ORDER.index((1, 4)), (52 + 2 * starts[r["sign"]]) % 68]
@@ -68,7 +74,7 @@ def writer(rule: str) -> dict:
     return dict(rule=rule, tokens=len(rows), **result)
 
 
-def main(root: Path) -> None:
+def main(root: Path, atom: str) -> None:
     def read(name: str) -> list:
         with (root / name).open(encoding="utf-8") as handle:
             return list(csv.DictReader(handle, delimiter="\t"))
@@ -77,16 +83,24 @@ def main(root: Path) -> None:
     words = sorted({r["word"] for r in rows})
     reports = []
     for rule in RULES:
-        matrix = direct(words, rule)
-        assert np.array_equal(matrix, Inventory(words, rule).grid())
-        reports.append(writer(rule))
-        print(rule, len(words), "word types checked at all 408 settings, planted hits", reports[-1]["held2"])
+        matrix = direct(words, rule, atom)
+        assert np.array_equal(matrix, Inventory(words, rule, atom).grid())
+        reports.append(writer(rule, atom))
+        print(
+            rule,
+            len(words),
+            "word types checked at all 408 settings, planted hits",
+            reports[-1]["held2"],
+        )
     save(root / "writers.tsv", reports)
     full = {r["word"] for r in read("parts.tsv") if r["two"] != "-"}
-    assert full == {r["word"] for r in rows if r["sample"] == "zl" and r["free"] == "1"}
-    print("All-item and spoke inventories agree on two-fragment ZL coverage")
+    touched = {r["word"] for r in rows if r["sample"] == "zl" and r["free"] == "1"}
+    assert touched <= full
+    print("Additional ZL types with access to all items", len(full - touched))
     controls = read("controls.tsv")
-    scores = next(r for r in read("scores.tsv") if r["sample"] == "zl" and r["rule"] == "free")
+    scores = next(
+        r for r in read("scores.tsv") if r["sample"] == "zl" and r["rule"] == "free"
+    )
     for k in ("held0", "held1", "held2"):
         values = np.array([float(r[k]) for r in controls])
         print(
@@ -104,4 +118,6 @@ def main(root: Path) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
-    main(parser.parse_args().out)
+    parser.add_argument("--atom", choices=("unit", "sign"), default="unit")
+    args = parser.parse_args()
+    main(args.out, args.atom)

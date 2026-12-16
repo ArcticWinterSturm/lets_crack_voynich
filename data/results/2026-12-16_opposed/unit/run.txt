@@ -1,0 +1,14 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+{'sample': 'zl', 'rule': 'through', 'lines': 750, 'tokens': 5660, 'anywhere': 2076, 'line': 1055, 'complete': 1, 'held0': 260.0, 'best0': 260, 'held1': 153.0, 'best1': 169, 'held2': 204.0, 'best2': 204}
+{'sample': 'it', 'rule': 'through', 'lines': 785, 'tokens': 5849, 'anywhere': 2152, 'line': 1090, 'complete': 2, 'held0': 246.0, 'best0': 273, 'held1': 186.0, 'best1': 186, 'held2': 214.0, 'best2': 214}
+{'sample': 'plain', 'rule': 'through', 'lines': 747, 'tokens': 4696, 'anywhere': 1645, 'line': 903, 'complete': 6, 'held0': 201.0, 'best0': 207, 'held1': 136.0, 'best1': 139, 'held2': 134.0, 'best2': 155}
+{'sample': 'outside', 'rule': 'through', 'lines': 745, 'tokens': 5621, 'anywhere': 2059, 'line': 1046, 'complete': 1, 'held0': 256.0, 'best0': 256, 'held1': 164.5, 'best1': 168, 'held2': 202.0, 'best2': 202}
+{'sample': 'zl', 'rule': 'row', 'lines': 750, 'tokens': 5660, 'anywhere': 2437, 'line': 1309, 'complete': 1, 'held0': 394.0, 'best0': 421, 'held1': 266.0, 'best1': 300, 'held2': 299.0, 'best2': 299}
+{'sample': 'it', 'rule': 'row', 'lines': 785, 'tokens': 5849, 'anywhere': 2536, 'line': 1364, 'complete': 1, 'held0': 401.0, 'best0': 427, 'held1': 327.0, 'best1': 327, 'held2': 296.0, 'best2': 307}
+{'sample': 'plain', 'rule': 'row', 'lines': 747, 'tokens': 4696, 'anywhere': 1972, 'line': 1115, 'complete': 5, 'held0': 284.0, 'best0': 328, 'held1': 211.0, 'best1': 240, 'held2': 226.0, 'best2': 232}
+{'sample': 'outside', 'rule': 'row', 'lines': 745, 'tokens': 5621, 'anywhere': 2419, 'line': 1298, 'complete': 1, 'held0': 389.0, 'best0': 416, 'held1': 262.0, 'best1': 298, 'held2': 297.0, 'best2': 297}
+{'sample': 'zl', 'rule': 'free', 'lines': 750, 'tokens': 5660, 'anywhere': 3303, 'line': 2356, 'complete': 13, 'held0': 1428.0, 'best0': 1428, 'held1': 1227.0, 'best1': 1258, 'held2': 1240.0, 'best2': 1240}
+{'sample': 'it', 'rule': 'free', 'lines': 785, 'tokens': 5849, 'anywhere': 3434, 'line': 2435, 'complete': 16, 'held0': 1460.0, 'best0': 1460, 'held1': 1285.0, 'best1': 1285, 'held2': 1256.0, 'best2': 1256}
+{'sample': 'plain', 'rule': 'free', 'lines': 747, 'tokens': 4696, 'anywhere': 2729, 'line': 1963, 'complete': 29, 'held0': 1143.0, 'best0': 1143, 'held1': 950.0, 'best1': 975, 'held2': 971.0, 'best2': 971}
+{'sample': 'outside', 'rule': 'free', 'lines': 745, 'tokens': 5621, 'anywhere': 3278, 'line': 2339, 'complete': 13, 'held0': 1414.0, 'best0': 1414, 'held1': 1220.0, 'best1': 1251, 'held2': 1231.0, 'best2': 1231}

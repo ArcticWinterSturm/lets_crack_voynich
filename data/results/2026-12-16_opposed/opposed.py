@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 from box import sources
-from box.wheel import two_discs
+from box.wheel import cut, two_discs
 
 RINGS = (1, 3, 4)
 ORDER = list(permutations(RINGS, 2))
@@ -22,7 +22,9 @@ RULES = ("through", "row", "free")
 
 def save(path: Path, rows: list[dict]) -> None:
     with path.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=rows[0].keys(), delimiter="\t", lineterminator="\n")
+        writer = csv.DictWriter(
+            stream, fieldnames=rows[0].keys(), delimiter="\t", lineterminator="\n"
+        )
         writer.writeheader()
         writer.writerows(rows)
 
@@ -44,13 +46,26 @@ def sites(name: str) -> list:
                 and not word.uncertain
             )
             rows.append(
-                dict(locus=w.locus, position=i + 1, word=word.written, sign=w.sign, fold=fold, plain=int(plain))
+                dict(
+                    locus=w.locus,
+                    position=i + 1,
+                    word=word.written,
+                    sign=w.sign,
+                    fold=fold,
+                    plain=int(plain),
+                )
             )
     return rows
 
 
-def fragments(rule: str) -> dict:
-    wheel = two_discs.Discs.drawn().standing(0)
+def discs(atom: str) -> two_discs.Discs:
+    return two_discs.Discs(
+        {r: cut.ring_atoms(r, cut.SIGN if r == 2 else atom) for r in cut.ROUND_RINGS}
+    )
+
+
+def fragments(rule: str, atom: str) -> dict:
+    wheel = discs(atom).standing(0)
     index = defaultdict(set)
     for i in range(68):
         for ring, h in wheel.on_spoke(i).items():
@@ -69,9 +84,9 @@ def fragments(rule: str) -> dict:
 
 
 class Inventory:
-    def __init__(self, words: list, rule: str) -> None:
+    def __init__(self, words: list, rule: str, atom: str) -> None:
         self.words = words
-        index = fragments(rule)
+        index = fragments(rule, atom)
         paths = []
         self.examples = []
         for n, word in enumerate(words):
@@ -123,18 +138,31 @@ class Corpus:
         self.hist = counts.reshape(20, -1)
 
     def transfer(self, grid: np.ndarray) -> dict:
-        raw = (self.hist @ grid.reshape(len(grid), -1).astype(float)).reshape(5, 4, 6, 68).astype(int)
+        raw = (
+            (self.hist @ grid.reshape(len(grid), -1).astype(float))
+            .reshape(5, 4, 6, 68)
+            .astype(int)
+        )
         result = {}
         for speed in (0, 1, 2):
             settings = []
             for step in ([-speed, speed] if speed else [0]):
-                score = sum(np.roll(raw[:, s], -step * offset, axis=2) for s, offset in enumerate(MOVES))
+                score = sum(
+                    np.roll(raw[:, s], -step * offset, axis=2)
+                    for s, offset in enumerate(MOVES)
+                )
                 settings.append(score.reshape(5, -1))
             held = np.concatenate(settings, axis=1)
             total = held.sum(0)
             fit = total - held
             result[f"held{speed}"] = round(
-                float(sum(row[trained == trained.max()].mean() for row, trained in zip(held, fit))), 6
+                float(
+                    sum(
+                        row[trained == trained.max()].mean()
+                        for row, trained in zip(held, fit)
+                    )
+                ),
+                6,
             )
             result[f"best{speed}"] = int(total.max())
         return result
@@ -173,17 +201,21 @@ class Corpus:
         return result, records
 
 
-def main(root: Path) -> None:
+def main(root: Path, atom: str) -> None:
     root.mkdir(exist_ok=True, parents=True)
     data = {name: sites(name) for name in ("zl", "it")}
     words = sorted({r["word"] for batch in data.values() for r in batch})
     corpora = {name: Corpus(rows, words) for name, rows in data.items()}
     corpora["plain"] = Corpus([r for r in data["zl"] if r["plain"]], words)
+    corpora["outside"] = Corpus(
+        [r for r in data["zl"] if r["locus"].split(".")[0] not in ("f57v", "f66r")],
+        words,
+    )
     assert len(corpora["zl"].lines) == 750 and len(corpora["it"].lines) == 785
     totals, examples, detail, controls = [], [], [], []
     table = [dict(sample=name, **r) for name, batch in data.items() for r in batch]
     for rule in RULES:
-        model = Inventory(words, rule)
+        model = Inventory(words, rule, atom)
         examples.extend(model.examples)
         grid = model.grid()
         possible = grid.any((1, 2))
@@ -200,7 +232,16 @@ def main(root: Path) -> None:
             for i in range(199):
                 dealt = model.grid(rng)
                 assert np.array_equal(dealt.any((1, 2)), possible)
-                controls.append(dict(trial=i, **corpora["zl"].transfer(dealt)))
+                controls.append(
+                    dict(
+                        trial=i,
+                        **corpora["zl"].transfer(dealt),
+                        **{
+                            "outside_" + k: v
+                            for k, v in corpora["outside"].transfer(dealt).items()
+                        },
+                    )
+                )
     save(root / "sites.tsv", table)
     save(root / "examples.tsv", examples)
     save(root / "lines.tsv", detail)
@@ -211,4 +252,6 @@ def main(root: Path) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
-    main(parser.parse_args().out)
+    parser.add_argument("--atom", choices=("unit", "sign"), default="unit")
+    args = parser.parse_args()
+    main(args.out, args.atom)

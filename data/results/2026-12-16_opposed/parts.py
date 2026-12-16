@@ -7,11 +7,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import csv
-from opposed import RINGS, ORDER, save, two_discs
+from opposed import RINGS, ORDER, save, discs
 
 
-def inventory() -> tuple:
-    book = two_discs.Discs.drawn()
+def inventory(atom: str) -> tuple:
+    book = discs(atom)
     parts = defaultdict(dict)
     skips = set()
     for ring in RINGS:
@@ -46,11 +46,11 @@ def options(word: str, parts: dict) -> dict:
     return result
 
 
-def main(root: Path) -> None:
+def main(root: Path, atom: str) -> None:
     with (root / "sites.tsv").open(encoding="utf-8") as f:
         rows = [r for r in csv.DictReader(f, delimiter="\t") if r["sample"] == "zl"]
     counts = Counter(r["word"] for r in rows)
-    parts, skips = inventory()
+    parts, skips = inventory(atom)
     results = {word: options(word, parts) for word in counts}
     assert all(r["free"] == "0" or "two" in results[r["word"]] for r in rows)
     by_word = []
@@ -68,29 +68,39 @@ def main(root: Path) -> None:
             )
         )
     save(root / "parts.tsv", by_word)
-    totals = []
-    for subset in ("all", "without_qok"):
-        pool = {w for w in counts if subset == "all" or not w.startswith("qok")}
-        base = {w for w in pool if "two" in results[w]}
-        for key in ["two", "alone", "same", "any"] + skips:
-            keys = set(skips if key == "any" else [key])
-            extra = {w for w in pool - base if keys.intersection(results[w])}
-            totals.append(
-                dict(
-                    subset=subset,
-                    allow=key,
-                    tokens=sum(counts[w] for w in pool),
-                    types=len(pool),
-                    covered=sum(counts[w] for w in base | extra),
-                    covered_types=len(base | extra),
-                    gain=sum(counts[w] for w in extra),
-                    extra_types=len(extra),
+    for filename, sample in [
+        ("inventory.tsv", rows),
+        (
+            "outside.tsv",
+            [r for r in rows if r["locus"].split(".")[0] not in ("f57v", "f66r")],
+        ),
+    ]:
+        counts = Counter(r["word"] for r in sample)
+        totals = []
+        for subset in ("all", "without_qok"):
+            pool = {w for w in counts if subset == "all" or not w.startswith("qok")}
+            base = {w for w in pool if "two" in results[w]}
+            for key in ["two", "alone", "same", "any"] + skips:
+                keys = set(skips if key == "any" else [key])
+                extra = {w for w in pool - base if keys.intersection(results[w])}
+                totals.append(
+                    dict(
+                        subset=subset,
+                        allow=key,
+                        tokens=sum(counts[w] for w in pool),
+                        types=len(pool),
+                        covered=sum(counts[w] for w in base | extra),
+                        covered_types=len(base | extra),
+                        gain=sum(counts[w] for w in extra),
+                        extra_types=len(extra),
+                    )
                 )
-            )
-    save(root / "inventory.tsv", totals)
+        save(root / filename, totals)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
-    main(parser.parse_args().out)
+    parser.add_argument("--atom", choices=("unit", "sign"), default="unit")
+    args = parser.parse_args()
+    main(args.out, args.atom)

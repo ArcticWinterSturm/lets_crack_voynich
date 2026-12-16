@@ -1,7 +1,7 @@
 through 2111 word types checked at all 408 settings, planted hits 655.0
 row 2111 word types checked at all 408 settings, planted hits 655.0
 free 2111 word types checked at all 408 settings, planted hits 655.0
-All-item and spoke inventories agree on two-fragment ZL coverage
+Additional ZL types with access to all items 0
 held0 1759.0 null mean 1755.791 at least drawn 94 of 199
 held1 1617.0 null mean 1585.789 at least drawn 57 of 199
 held2 1514.0 null mean 1584.796 at least drawn 180 of 199
