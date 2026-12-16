@@ -106,6 +106,6 @@ def test_ranks(sites, y, panels):
                   "hit": int(accuracy >= .60-TOL and gap > TOL and p <= .05)}
         for letter in "ktpf":
             subset = [acc[0, j] for tag, acc in zip(letters, pooled, strict=True) if tag == letter]
-            result[letter] = float(np.mean(subset)) if subset else "-"
+            result["accuracy_"+letter] = float(np.mean(subset)) if subset else "-"
         results.append(result)
     return results, scores
