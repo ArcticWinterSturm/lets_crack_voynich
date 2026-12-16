@@ -95,7 +95,10 @@ by only three of 1,999 sign shuffles (mean 324.41). Of the [24 sign
 assignments](outside/places.tsv) the drawn layout and an exchange of
 neighbouring `s` and `t` tie for first. However 86 of 199 [shuffled
 spoke layouts](outside/layout.tsv) reach the same coverage or better.
-This distinction matters. A link between the sign and subsequent words
+Only one shuffled layout reaches the drawn gain of 6.69. Most of the
+difference in gains comes from the one-moving reference. Its mean on
+shuffled layouts is 371.02 against 338.81 on f57v, while both moving
+averages 339.78 against 345.50 on f57v. This distinction matters. A link between the sign and subsequent words
 can help even if a different wheel would work just as well.
 
 The [extra comparisons](diagnostic_plan.md) were chosen after seeing
