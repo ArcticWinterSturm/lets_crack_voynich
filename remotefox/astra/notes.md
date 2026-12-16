@@ -599,3 +599,9 @@ Control selection matters. All 128 alternative matches gave a positive pooled di
 ### 16 December 2026 · The smaller panel cannot settle the reset
 
 [I543](../../data/results/2026-12-16_endingreset/README.md). Matching both endings leaves 113 pairs, of which 63 can enter the I541 reading task on different lines. A full reset in a Latin rotation model with the same qo seams was detected only 16 times in 32 draws. I required 24 in advance. Even though the observed margins differ on both halves, this is undecided. The G9 controls have too little data. In IT the bare win rate falls to 57.0% and the bench rate is 49.5%, with only 25 sites in the odd half.
+
+### 16 December 2026 · A bench at home, I544
+
+I gave the writer three hand-built bands and made crossing home put a gallows on a bench. In one version the bench sends the pointer home. In the other it stays where it landed. The [full procedure and traces](../../data/results/2026-12-16_benchreader/README.md) include a key, folded Latin going in and the written groups coming out. Blind recovery worked on all eight controls. On the book even ignoring the marks leaves 9,692 of 22,782 groups without a split. The two versions differ on legality just once because the next visible piece fixes the pointer again.
+
+The useful counterexample is on [f39r](../../data/scans/f39r.jpg). Look at word two of line two and word three of line three. In this reading `cheky` and `checkhy` both go from `ch` to `ek`. Once the head fixes the pointer, no reordering makes the same trip cross home sometimes and sometimes miss it. The sample has 42 of one form and 45 of the other. A second setting would need to survive the head and make a prediction before the marked letter arrives. No plaintext recovered.

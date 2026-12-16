@@ -6283,3 +6283,11 @@ sekce = "I"
 fakt = "[Continuity across benches after matching both endings is undecided. The test detected only half the planted resets](../data/results/2026-12-16_endingreset/README.md)."
 cisla = "`calibration.tsv`, `scores.tsv`. After matching the final sign classes of both the focal and preceding words, 63 sites remain across 19 B pages. Bare wins 63.6%, bench 46.3%. Margin difference 0.873, page flips p = 0.0142. Descriptive only because the sensitivity gate failed."
 kontrola = "`fixed.py`, `check_run.txt`. Joint detections 16/32 with full reset (24 required), 3/32 without. Only 8/16 order shuffles qualified as clean. IT 57.0% versus 49.5% with one half below the sample limit. The earlier I541 result remains exploratory."
+
+[[fakt]]
+kod = "I544"
+stav = "✖"
+sekce = "I"
+fakt = "[A mandatory bench on crossing home in three hand-built 17-place bands fails the B coverage screen in both pointer modes](../data/results/2026-12-16_benchreader/README.md)."
+cisla = "RESET and CARRY invert all 1,508,291 inputs and starts each. B panel 0 gives 5,800 of 11,346 local groups for both. Panel 1 gives 5,901 of 11,436 for RESET and 5,900 for CARRY. Only `shckhefy` at f46v.4 differs in legality, transcription uncertain. Ignoring marks gives 13,090 of 22,782. Both stop at `sheky` on f66r.54"
+kontrola = "Frozen I544 criteria 773a53c4. Eight of eight paired Bacon controls recover all folded letters without the key and beat the other fit and six word shuffles each. No manuscript fit. Post hoc, fixed cuts force at least 355 mark errors in 6,499 head and middle cases under any fixed ordering. This rejects the proposed bands as a general reader, leaving a bench command open"
