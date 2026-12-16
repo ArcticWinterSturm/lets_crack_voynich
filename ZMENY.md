@@ -4,6 +4,10 @@ Results and changes in the order in which they accumulated, newest on top. Each 
 
 Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bullets up to 12 Oct it is the time of the commit that last changed the line (with the date when it differs from the day in the heading). Form: ``- 14:05 · **What came out, in one sentence.** Numbers and limits. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. It holds only fresh days; older ones continue in the same form in the [archive](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 17 Dec 2026
+
+- 00:22 · **Which disc returns after a bench?** With the I555 copy order, each of 800 nonzero changes has a blocking input of at most four further letters. Adaptive copies admit 396 immediately decodable starts. No advantage at matched bench sites. → [I556](data/results/2026-12-17_return_switch/README.md) and [machine search map](remotefox/astra/searches.md)
+
 ## 16 Dec 2026
 
 - 22:43 · **Turn both discs to a letter and return one.** Two added arrows suffice to recover 1,200 folded letters. Only one of 8,095 manuscript pairs fits this code. With flexible cuts and either disc returning, one stroke per word still fails on 236 of 1,529 agreed runs. → [I555 and working cipher](data/results/2026-12-16_return/README.md)

@@ -1,0 +1,49 @@
+# Read this first. Selected searches, not a list of all possible machines.
+# Each value gives the operation, evidence and limit. Look up I-codes in facts.
+# Compare the input, motion, readout, carried state and control before rerunning.
+as_of = 2026-12-17
+facts = "docs/fakta/fakta.toml"
+theories = "docs/teorie/teorie.toml"
+proposals = "docs/hypotezy_agenti/mechanismus.md"
+results = "data/results/README.md"
+pool_registry = "docs/distributed/rodiny/rodiny.toml"
+pool_receipts = "remotefox/astra/pool.tsv"
+guide = "remotefox/astra/working_machines.md"
+
+[limits]
+pool = "125/197 registered families seen in receipts through 2026-12-12. Jobs are not machines. Absence does not mean untried."
+withdrawn = "I120 key control failed. I299/I300 old VM, see I299 bug note. I331 jumped from gaps, I332 depends on it."
+control = "A Latin round trip tests a known key. Blind recovery tests a search. Coverage alone gives neither."
+
+[letter_input]
+alternate = "I314–319 dial_sieve, dial_sweep. Rings 1+2 fixed, 3 and 4 take turns aiming at letters. 67,174,400 settings. The line screen frees state at benches."
+alphabet = "I324–326 dial_alphabets. One knife gives at most 12/17 distinct letters. Two allow a full static table."
+lag = "I339, I341 disc_reader, reader_sweep. Alternating discs, letter differences two steps apart. Chain controls mimic the gain."
+common_turn = "I555 return. Both turn to the letter, inner returns to 32. Two invented arrows give 17 distinct outputs in 50 states. Only 1/8095 manuscript pairs, 22 gapless."
+other_turn = "I556 return_switch. Swap the undo once. Fixed priority fails universal continuation. Adaptive copies admit 396/800 decodable starts. No matched bench gain."
+opposed = "I553 opposed. Opposite turns with two pieces per word pass 13/745 line continuations."
+double = "I495–496 double. Half-turn to the opposite copy on a repeated input misses required pairs."
+copies = "I525, I530 quadrants, sixorders. Cycling copies 1234 loses to alternatives even in controls."
+
+[bench]
+jump = "I241, I251–252 bench_switch, bench_flag. No excess switch or quadrant jump against matched controls."
+ring = "I287 instructions. Bench as output-ring toggle or a copy of the row sign. Below planted coverage."
+first_disc = "I322 dial_quarters. 1159 procedures. Next quarter, reset quarters or swap starting disc. 20/200 draws match or beat the swap."
+visible_letter = "I323 bench_letter. Gallows as visible input to the next piece. No strong match."
+seam = "I330–332 bench_sieve. Initial benches depend on preceding ending in A. 298995 variants including controls. Candidate withdrawn."
+command = "I509–511 benchturn, benchchain, singlebench. Quarter commands poorly identified. Planted mapping recovered 27/200 in I510."
+expansion = "I465, I518 epicycle, ligature. Omission competes with an empty move and X, Xe, eX, eXe."
+context = "I540–546 benchshift through benchwide. Endings matter. Crossing home in a 17-place codebook reads about half of B. See also 2026-12-17_bench_incoming."
+return = "I556. Undo outer instead of inner after cXh read as X. Compare matched bare X. Does not test an instruction inside a word."
+
+[other_searches]
+cuts = "I270 short_programs_statecuts. Alternate two cuts or switch after first piece. 12/12 favourable plants ranked first by screen."
+angles = "I276 short_programs_tworot. Two angles per paragraph or mark-driven turns. Mixed plant recovery."
+latin = "I361–362 round_trip, round_trip_prefix. Short programs with state and prefix. Latin recovery alone did not identify a manuscript reader."
+feedback = "I358–360, I366–369 state_sweep, untwist_sweep, autokey_orders, last_orders. Previous output or word properties drive the next setting."
+pieces = "I377–379, I538–539 reader_table, inverse, pieces17. Unique word readings and fixed 17-piece alphabets have low coverage."
+pointer = "I449–487 delta, epicycle, join, cutstep. Position feedback, q intervals, silent moves and e cuts. I457 loses to reset on 76/99 folios."
+chains = "I488–507 outgoing, anchors, forcing, intersection. Sharing a state across windows is stricter than isolated word coverage."
+runs = "I512–517 crossending, leaf, localcount, split, localbench, nearby. Terminal i counts not explained by a single cut."
+centre = "I532–533, I554 centrekey, blindrings, rotor. No direct dictionary key. Forced quarter turn per word fails."
+openers = "A21, E14, I547–552 attached, signs, aim, twosettings. Possible attached signs, fixed diameter and separately set discs. No established command."
