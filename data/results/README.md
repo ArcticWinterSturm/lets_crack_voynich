@@ -406,7 +406,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 |---|---|---|---|---|
 | [analysis_remotefox_canon](2026-10-31_analysis_remotefox_canon/README.md) | — | description | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
 | [analysis_zl_canon](2026-10-31_analysis_zl_canon/README.md) | — | description | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
-| [neighbour_swap_steps](2026-10-31_neighbour_swap_steps/README.md) | — | no | — | `scripts/analysis/slovo/neighbour_swap_steps.py` |
+| [neighbour_swap_steps](2026-10-31_neighbour_swap_steps/README.md) | — | no | I249 | `scripts/analysis/slovo/neighbour_swap_steps.py` |
 
 ## 2026-10-30
 

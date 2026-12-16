@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 15:22 · **I249 recomputed after a correction of its null: similar neighbours still do not sit on a fixed step of the row.** z of κ −2.61 under today's canon and −2.38 in the alphabet of 31 Oct (published −2.12); the correction alone moves it by at most 0.04, the row, the readings and the canon changed since 31 Oct do the rest. The quarter-strength plant drops from +4.9 to under +3. → [neighbour_swap_steps](data/results/2026-10-31_neighbour_swap_steps/README.md), FAKTA I249
+
 - 14:54 · **Two bench spelling pairs give too few comparisons for a reliable test of earlier writing.** Only seven of 32 strong controls were detected. → [I545](data/results/2026-12-16_benchchoice/README.md)
 - 13:52 · **A hand-built 17-place reader passes eight Latin controls but only about half the B groups.** One local spelling distinguishes resetting after a bench from carrying on. Both fail at `sheky` on f66r.54. → [I544](data/results/2026-12-16_benchreader/README.md)
 - 13:24 · **Continuity across benches with both endings matched remains undecided.** Only 16 of 32 planted resets were detected on the smaller panel. → [I543](data/results/2026-12-16_endingreset/README.md)
