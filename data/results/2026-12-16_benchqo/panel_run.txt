@@ -1,0 +1,10 @@
+original sizes 309 word qo 80 49 earlier joined signs 80 49
+composition 19.824739675555115 remaining 11.175260324444883
+{'moved': 0, 'name': 'primary', 'pairs': 211, 'pages': 61, 'bench_qo': 51, 'bare_qo': 47, 'bench_only': 35, 'bare_only': 31, 'discordant': 66, 'even': 96, 'odd': 115, 'even_excess': 5, 'odd_excess': -1, 'gap': 0.018957345971563982, 'se': 0.029958141300369952, 'upper': 0.06823848841067255, 'p': 0.3219, 'enough': 1, 'hit': 0}
+{'moved': 0, 'name': 'previous', 'pairs': 113, 'pages': 48, 'bench_qo': 26, 'bare_qo': 26, 'bench_only': 15, 'bare_only': 15, 'discordant': 30, 'even': 53, 'odd': 60, 'even_excess': 4, 'odd_excess': -4, 'gap': 0.0, 'se': 0.04381258391187794, 'upper': 0.07207170053503922, 'p': 0.5726, 'enough': 1, 'hit': 0}
+shuffle 16 enough 16 clean 13
+b0_ 8 enough 8 clean 7
+b5_ 8 enough 8 clean 8
+{'moved': 0, 'name': 'zl', 'pairs': 209, 'pages': 61, 'bench_qo': 51, 'bare_qo': 46, 'bench_only': 35, 'bare_only': 30, 'discordant': 65, 'even': 94, 'odd': 115, 'even_excess': 6, 'odd_excess': -1, 'gap': 0.023923444976076555, 'se': 0.030357994203096494, 'upper': 0.07386234544017029, 'p': 0.2721, 'enough': 1, 'hit': 0}
+{'moved': 0, 'name': 'zl_certain', 'pairs': 150, 'pages': 52, 'bench_qo': 40, 'bare_qo': 34, 'bench_only': 28, 'bare_only': 22, 'discordant': 50, 'even': 68, 'odd': 82, 'even_excess': 5, 'odd_excess': 1, 'gap': 0.04, 'se': 0.03989899229374904, 'upper': 0.10563384232321718, 'p': 0.2111, 'enough': 1, 'hit': 0}
+{'moved': 0, 'name': 'it', 'pairs': 206, 'pages': 58, 'bench_qo': 52, 'bare_qo': 50, 'bench_only': 36, 'bare_only': 34, 'discordant': 70, 'even': 96, 'odd': 110, 'even_excess': 5, 'odd_excess': -3, 'gap': 0.009708737864077669, 'se': 0.0329585825188939, 'upper': 0.06392560610765814, 'p': 0.4425, 'enough': 1, 'hit': 0}

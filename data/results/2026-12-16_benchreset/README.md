@@ -71,10 +71,12 @@ One of 16 constrained within-page order shuffles met the joint decision. None of
 
 The [follow-up plan](followup.md) records timing and the extraction exception. [Check table](checks.tsv) and [summary](sensitivity_run.txt).
 
-* **Choice of controls matters.** Random matching inside the original eligible cells gave a positive pooled difference in 128/128 perturbations, both halves positive in 119/128, and a full joint pass in 38/128. The median difference fell to 0.339. Matching the preceding ending class exactly left 119 sites, 62.0% versus 47.5% wins, with p = 0.0736 for the difference. These are overlapping checks. Leaving out one page at a time kept all 45 decisions positive.
+* **Choice of controls matters.** Random matching inside the original eligible cells gave a positive pooled difference in 128/128 perturbations, both halves positive in 119/128, a bare baseline in 101/128, and a full joint pass in 38/128. The median difference fell to 0.339. Matching the preceding ending class exactly left 119 sites, 62.0% versus 47.5% wins, with p = 0.0736 for the difference. These are overlapping checks. Leaving out one page at a time kept all 45 decisions positive.
 * **Currier A is undecided.** Applying the same procedure to [separate A pages](A.tsv) left 16 and 24 sites, both below the minimum of 30 per half. The two halves disagreed in direction. The complete B extraction matched before transfer. One A line contained the unsupported spelling `chockh[:y]`. Omitting the line or using either reading gave the same pooled difference of −0.0625. See [A choices](A_choices.tsv).
 * **The extra o mostly belongs to qo at the first scored position.** On all 309 original pairs that position has 100 o after a bench and 67 after a bare gallows. Of these, 80 and 49 follow a skipped q. Therefore 31 of the excess 33 are accounted for by word-initial qo. Directly after the gallows, including any remaining signs in its word, literal ol occurs four times after a bench and twelve after a bare gallows. A reset of a hidden pointer need not copy ol. The [six positions](positions.tsv) and [edge inspection](edge_run.txt) offer no clear literal home marker.
 * **Local spelling accounts for part of the contrast.** Predict each window's sign counts from its adjacent two-sign seam on the other page panel. Subtract those expectations before pairing. The [remaining margins](seams_run.txt) are 0.409 bare and −0.081 marked, difference 0.490, descriptive p = 0.0043. This controls only two local predictors. The adjustment was chosen after inspection.
+
+[Follow-up I542](../2026-12-16_benchqo/README.md) finds that focal endings account for most of the excess qo. Matching the ending leaves 51 versus 47 of 211 pairs.
 
 ## Reproduction
 

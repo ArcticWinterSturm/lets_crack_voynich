@@ -69,6 +69,8 @@ Each pooled column covers 1,854 sign positions. [Counts](counts.tsv) show what c
 
 The drop in i reflects fewer visible runs as well as a difference in their mean visible lengths. A run can be truncated by a window. The previous word ends in n at 104 marked sites and 75 bare ones. Restricting to the 175 pairs with matching previous ending classes gives i counts 111 to 52 versus 122 to 80, and o counts 119 to 158 versus 121 to 124. That restriction changes which pairs are represented. Neither these numbers nor the first two examples isolate a mechanical action.
 
+[Follow-up I542](../2026-12-16_benchqo/README.md) finds that focal endings account for most of the excess qo. Matching the ending leaves 51 versus 47 of 211 pairs.
+
 ## Reproduction
 
 From the repository root in the project Python environment with NumPy and SciPy.

@@ -1,0 +1,2 @@
+extra 0 sufficient 64 detections 5 of 64
+extra 0.15 sufficient 64 detections 54 of 64
