@@ -1,0 +1,8 @@
+Source forms 41939 missing types 1088 tokens 2343
+edit split turns [(0, 0, 0), (1, 1, 1), (2, 2, 1), (3, 0, 0)] best 2
+edit joined turns [(0, 0, 0), (1, 1, 1), (2, 2, 1), (3, 0, 0)] best 2
+edit without_aralarar turns [(0, 0, 0), (1, 1, 1), (2, 0, 0), (3, 0, 0)] best 1
+local split turns [(0, 0, 0), (1, 0, 0), (2, 0, 0), (3, 0, 0)] best 0
+local joined turns [(0, 0, 0), (1, 0, 0), (2, 0, 0), (3, 0, 0)] best 0
+local without_aralarar turns [(0, 0, 0), (1, 0, 0), (2, 0, 0), (3, 0, 0)] best 0
+Planted deletion transfer passed
