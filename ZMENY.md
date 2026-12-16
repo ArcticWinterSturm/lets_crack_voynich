@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 10:46 · **A fixed reversible table of 17 pieces covers at most 73.99% of B training tokens.** With two to four letters per word at least 2,951 of 11,346 remain unexplained. → [I535](data/results/2026-12-16_pieces17/README.md)
+
 - 00:11 · **Ring 4 recovered on eight known wheels after a correction on the same examples.** With one word per step the manuscript reaches at most 10.14% coverage on the training pages. → [Inverting the ring order](data/results/2026-12-16_inverse/README.md), FAKTA I534
 
 ## 15 Dec 2026

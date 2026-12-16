@@ -571,3 +571,11 @@ On eight more layouts I accidentally ran the old executable first. I kept its ou
 ### What the owner of the key can recover
 
 [I534 readback](../../data/results/2026-12-16_inverse/README.md#can-the-owner-of-the-key-read-the-message). On seven of the eight original artificial wheels, even a reader given the complete layout and key loses some letters. For example, two adjacent copies of okal give t and o the same output and the same next state. On plant 2 I removed every space and recovered all 22,782 folded Latin letters uniquely. Only two pairs can begin alike, and the next step resolves both. A useful constraint for future readers is to reject two different messages that give the same writing and leave the device in the same state. A temporary ambiguity can be harmless.
+
+### 16 December 2026 · Which failures survive removing spaces?
+
+[I535](../../data/results/2026-12-16_pieces17/README.md). I let each Latin letter write a single piece from any word item on rings 1, 3 or 4. A fixed reversible table of 17 such pieces cannot cover more than 8,395 of 11,346 training tokens under the two-to-four rule. The actual table I found reaches 5,575. There is no claim of an optimal table or a Latin key.
+
+I then let the reader use arbitrarily many pieces and start and end inside them. This separates two questions that looked alike in the miss list. The wheel has aiin as a single piece, which fails a minimum of two moves. In qokain the sequence ain cannot occur anywhere because the only n comes after ii. All the movement in the world still leaves that problem if the writer only copies whole UNITs.
+
+Of 3,277 tokens that remain impossible regardless of spaces, 2,980 have local obstructions confined to i or pairs from a benched gallows in the same token. I grouped these after looking. I would test a writing operation that changes the stroke count or the structure of a bench against the requirement that the reader must still know how to undo it. These counts alone do not identify an operation.
