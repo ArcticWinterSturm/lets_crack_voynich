@@ -22,3 +22,13 @@ assignments. No new empirical mechanism or layout.
    one exception for every alternative. Verify by the same enumeration.
    These are existential checks. If a repair exists, the selected readings
    do not gain any evidentiary weight.
+
+## Selection audit added after seeing five one-event CANON choices
+
+Repeat the entire 6,144-way CANON search on the same 1,000 independent
+uniform columns and 1,000 page permutations as the rank audit, and the
+199 within-run shuffles used on the full input. Count exact solutions,
+solutions with at most one event and columns having at least one or at
+least five such choices. One column is the unit of comparison. The five
+observed choices are dependent. Report all three references without
+selecting among them. This diagnostic is not part of the frozen test.
