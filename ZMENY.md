@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 14:54 · **Two bench spelling pairs give too few comparisons for a reliable test of earlier writing.** Only seven of 32 strong controls were detected. → [I545](data/results/2026-12-16_benchchoice/README.md)
 - 13:52 · **A hand-built 17-place reader passes eight Latin controls but only about half the B groups.** One local spelling distinguishes resetting after a bench from carrying on. Both fail at `sheky` on f66r.54. → [I544](data/results/2026-12-16_benchreader/README.md)
 - 13:24 · **Continuity across benches with both endings matched remains undecided.** Only 16 of 32 planted resets were detected on the smaller panel. → [I543](data/results/2026-12-16_endingreset/README.md)
 - 13:20 · **Ending composition accounts for most of the excess qo after a bench.** Matching the focal ending leaves 51 versus 47 of 211, with no detectable excess. → [I542](data/results/2026-12-16_benchqo/README.md)
