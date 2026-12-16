@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-925 runs, 46 family envelopes; result written for 615, "not written" for 310.
+927 runs, 46 family envelopes; result written for 617, "not written" for 310.
 
 ## 2026-12-16
 
@@ -14,10 +14,12 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [benchreset](2026-12-16_benchreset/README.md) | astra | partly | I541 | `data/results/2026-12-16_benchreset/reset.py` |
 | [benchshift](2026-12-16_benchshift/README.md) | astra | partly | I540 | `data/results/2026-12-16_benchshift/paired.py` |
 | [endingreset](2026-12-16_endingreset/README.md) | astra | undecided | I543 | `data/results/2026-12-16_endingreset/fixed.py` |
+| [explorer_projection](2026-12-16_explorer_projection/README.md) | — | exploratory | — | `` |
 | [inverse](2026-12-16_inverse/README.md) | astra | partly | I538 | `data/results/2026-12-16_inverse/solve.cpp` |
 | [origin_slot_controls](2026-12-16_origin_slot_controls/README.md) | — | exploratory | — | `` |
 | [pieces17](2026-12-16_pieces17/README.md) | astra | no | I539 | `data/results/2026-12-16_pieces17/bounds.py` |
 | [space_above](2026-12-16_space_above/README.md) | — | holds in B and hand 3, no in A and hand 1, weak in hand 2: the room above raises p / f in the first line; I396 stands: under the text alone the first line still writes p / f 5 to 13 times more than the ordinary lines and its mapped words stay foreign to the page | I534 | `workbench/b0/2026-12-16_misto/misto_space_above.py` |
+| [spacing_markov_controls](2026-12-16_spacing_markov_controls/README.md) | — | exploratory | — | `` |
 | [transcription_check](2026-12-16_transcription_check/README.md) | — | all six hold on IT; -y then qo- lives on certain spaces and on lines read alike; Naibbe has none of I394, I395, I441, I448; a word Markov chain over ZL has the pair statistics by construction and about half of I394, not I395 | I535, I536, I537 | `workbench/b0/2026-12-16_prepis/transcription_check.py, it_edit_capacity.py, q_seam_spaces.py, naibbe_facts.py; reading "it" in box.sources (corpus.py build it)` |
 
 ## 2026-12-15
@@ -406,7 +408,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 |---|---|---|---|---|
 | [analysis_remotefox_canon](2026-10-31_analysis_remotefox_canon/README.md) | — | description | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
 | [analysis_zl_canon](2026-10-31_analysis_zl_canon/README.md) | — | description | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
-| [neighbour_swap_steps](2026-10-31_neighbour_swap_steps/README.md) | — | no | — | `scripts/analysis/slovo/neighbour_swap_steps.py` |
+| [neighbour_swap_steps](2026-10-31_neighbour_swap_steps/README.md) | — | no | I249 | `scripts/analysis/slovo/neighbour_swap_steps.py` |
 
 ## 2026-10-30
 
