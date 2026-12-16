@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 21:29 · **A quarter turn per word fails the centre test.** At least 150 of 250 agreed adjacent pairs would require the same sector at both ends under a proposed eight-action reading. → [I554 and examples](data/results/2026-12-16_rotor/README.md)
 - 20:38 · **Opposite turns with one piece from each ring fit only 13 of 745 line continuations.** Even before choosing the turns, the two-piece inventory misses common `qok` forms. → [I553 and examples](data/results/2026-12-16_opposed/README.md)
 - 20:27 · **Two windows set by the opening sign fall short of fixed windows.** Using whole CANON units outside f57v and f66r, moving both gains 6.69 lines over one moving in ZL and loses eight in IT. → [I552 and the possible spokes per line](data/results/2026-12-16_twosettings/README.md)
 - 19:12 · **A fixed diameter fails to predict word three.** The selected `y` to `o` alignment on f57v misses the other signs and depends on the drawn angles. → [I551 and diagram](data/results/2026-12-16_aim/README.md)

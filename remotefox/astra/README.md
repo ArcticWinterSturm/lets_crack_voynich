@@ -148,3 +148,14 @@ fit. [The examples](../../data/results/2026-12-16_opposed/README.md)
 show why `qokeey` and `qokeedy` pose different problems. Two pieces of
 `qokeey` can come from the same ring. The spelling `qokeedy` becomes
 available if the writer skips the internal `o` of `eeody`.
+
+### Could a turning centre select the edit?
+
+On [f31r.10](https://voynich.rfox.eu/site/g/i/data/scans/f31r.jpg.html#f31r.10.5)
+both transcriptions give `qokedy qokeedy`. Both require skipping an
+internal `o` in the I553 repair inventory. If each action belongs to
+one of four sectors, at least 150 of 250 agreed adjacent pairs of
+markers require the same sector. A forced quarter turn fails. Allow
+a wait and either direction and the reader becomes so flexible that
+shuffled distances do just as well. See the [caption, rotation and
+ending checks](../../data/results/2026-12-16_rotor/README.md).
