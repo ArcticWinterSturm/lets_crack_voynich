@@ -1,4 +1,4 @@
-"""I536 paired windows. Run from data with a separate output directory."""
+"""I540 paired windows. Run from data with a separate output directory."""
 from collections import defaultdict, Counter
 from itertools import chain
 from pathlib import Path

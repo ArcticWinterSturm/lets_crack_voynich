@@ -1,6 +1,8 @@
-# I535 · Can a single reversible alphabet of 17 wheel pieces carry B?
+On 16 December 2026 this study was renumbered after a code collision. Only the fact identifiers changed.
 
-Exploratory necessary conditions fixed before running on B. One model. Unlike I348 the same dictionary must serve every token. Unlike I534 one letter writes just one piece. This deliberately tests the cheapest reader with no moving state.
+# I539 · Can a single reversible alphabet of 17 wheel pieces carry B?
+
+Exploratory necessary conditions fixed before running on B. One model. Unlike I348 the same dictionary must serve every token. Unlike I538 one letter writes just one piece. This deliberately tests the cheapest reader with no moving state.
 
 ## Encoding and decoding
 

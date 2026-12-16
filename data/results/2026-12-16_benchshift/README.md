@@ -1,4 +1,4 @@
-# The change in sign mix across benched gallows also occurs in G9. No common change in pair order detected (I536)
+# The change in sign mix across benched gallows also occurs in G9. No common change in pair order detected (I540)
 
 ```toml
 datum = 2026-12-16
@@ -12,7 +12,7 @@ kontrola = "Two strong planted changes, no-switch controls and independent repla
 skript = "data/results/2026-12-16_benchshift/paired.py"
 verdikt = "partly"
 vysledek = "Sign mix p = 0.0215, also detected in 7/16 G9 streams. Signed pair order p = 0.188. No command identified."
-fakta = ["I536"]
+fakta = ["I540"]
 skripty = ["data/results/2026-12-16_benchshift/paired.py", "data/results/2026-12-16_benchshift/check.py"]
 commit = "307930b0"
 soubory = ["calibration.tsv", "calibration_run.txt", "check_run.txt", "counts.tsv", "pairs.tsv", "panel_run.txt", "scores.tsv"]

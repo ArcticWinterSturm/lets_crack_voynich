@@ -1,4 +1,4 @@
-"""Summarise the frozen I535 fits. No parameter selection."""
+"""Summarise the frozen I539 fits. No parameter selection."""
 import sys
 import statistics
 from pathlib import Path

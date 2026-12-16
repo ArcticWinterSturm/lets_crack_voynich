@@ -1,4 +1,6 @@
-# I536 · Does a bench leave a change beyond the marked group?
+On 16 December 2026 this study was renumbered after a code collision. Only the fact identifiers changed.
+
+# I540 · Does a bench leave a change beyond the marked group?
 
 Exploratory paired diagnostic on I529 Currier B paragraph lines and its 16 G9 streams. Two consequences of a persistent command, tested before attaching a physical reading. No angle search, learned encryption key, spelling corrections or horizon scan.
 

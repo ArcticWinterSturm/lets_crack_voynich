@@ -1,4 +1,6 @@
-# I534. Inverting the order grammar of the I533 controls
+On 16 December 2026 this study was renumbered after a code collision. Only the fact identifiers changed.
+
+# I538. Inverting the order grammar of the I533 controls
 
 Exploratory calibration. Fix before any fit. I533 discarded sequence order. Here the project Latin controls have a known schedule but an unknown starting phase. One written token per plaintext letter. Four successive quadrants use ring 3, then the same four use ring 4. Repeat without resetting at lines or pages, exactly as I533. Each phase has 17 rays, each with a single possible output on a given wheel. Two different observed spellings in one phase require distinct rays. Every occurrence of one spelling can reuse its witness ray. We require possible observations only. An unseen transition is not a hard prohibition in a finite sample.
 

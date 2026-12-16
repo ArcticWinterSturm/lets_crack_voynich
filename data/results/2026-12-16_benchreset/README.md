@@ -1,4 +1,4 @@
-# Continuations match across bare gallows more often than across benches in B (I537)
+# Continuations match across bare gallows more often than across benches in B (I541)
 
 ```toml
 datum = 2026-12-16
@@ -12,7 +12,7 @@ kontrola = "Paired Latin rotations, no reset, half reset and full reset. Indepen
 skript = "data/results/2026-12-16_benchreset/reset.py"
 verdikt = "partly"
 vysledek = "B wins 66.3% bare and 48.5% marked. Loss p = 0.0062. Control selection matters. A is undecided. No physical command identified."
-fakta = ["I537"]
+fakta = ["I541"]
 skripty = ["data/results/2026-12-16_benchreset/edge.py", "data/results/2026-12-16_benchreset/extract.py", "data/results/2026-12-16_benchreset/reset.py", "data/results/2026-12-16_benchreset/seams.py", "data/results/2026-12-16_benchreset/sensitivity.py", "data/results/2026-12-16_benchreset/verify.py"]
 commit = "423b3d7d"
 soubory = ["A.tsv", "A_choices.tsv", "calibration.tsv", "calibration_run.txt", "checks.tsv", "choices.tsv", "edge_run.txt", "extract_run.txt", "panel_run.txt", "positions.tsv", "scores.tsv", "seams_run.txt", "sensitivity_run.txt", "verify_run.txt"]
@@ -26,7 +26,7 @@ vyplneno = "16 Dec 2026"
 
 [Criteria](criteria.md) fixed in `6e793d25`, [reader](reset.py) in `68b34184`. This was requested by the project owner. [I251](../2026-11-01_bench_flag/README.md) found no excess change in inferred quadrant profiles. Here no wheel layout enters. If two sides of an ordinary gallows share a setting and repeat more signs, clearing that setting at a bench might make the correct continuation harder to recognise. Plaintext, local spelling and repetition of whole words can also link the two sides. A cipher can carry state without repeating signs.
 
-We reused [I536](../2026-12-16_benchshift/README.md), including the exclusions of f57v and f66r, and the original [I529](../2026-12-15_g9control/README.md) paragraph layout and even/odd split. These B pages and their sign distributions had been seen. The test is exploratory. Each marked word has a matched control with the same central gallows, sign length, page, line half and paragraph flags on a different line. Omit the word and one sign on each side. Read the next six signs in either direction, without going past a segment edge. Each occurrence of ch, sh, ckh, cth, cph and cfh counts as one sign.
+We reused [I540](../2026-12-16_benchshift/README.md), including the exclusions of f57v and f66r, and the original [I529](../2026-12-15_g9control/README.md) paragraph layout and even/odd split. These B pages and their sign distributions had been seen. The test is exploratory. Each marked word has a matched control with the same central gallows, sign length, page, line half and paragraph flags on a different line. Omit the word and one sign on each side. Read the next six signs in either direction, without going past a segment edge. Each occurrence of ch, sh, ckh, cth, cph and cfh counts as one sign.
 
 The first [choice](choices.tsv) uses four different lines of f103r. These are extraction line indices. Spaces below separate signs.
 

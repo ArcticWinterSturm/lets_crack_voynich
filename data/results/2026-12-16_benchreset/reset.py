@@ -1,4 +1,4 @@
-"""Repetition-based two-way continuation task. Reuse the frozen I536 matcher."""
+"""Repetition-based two-way continuation task. Reuse the frozen I540 matcher."""
 from collections import Counter, defaultdict
 from dataclasses import replace
 from itertools import combinations

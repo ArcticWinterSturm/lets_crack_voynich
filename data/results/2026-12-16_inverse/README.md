@@ -1,4 +1,4 @@
-# One word per step covers at most 10.14% of B training tokens. Eight ring 4 cycles recovered after a correction on the same wheels (I534)
+# One word per step covers at most 10.14% of B training tokens. Eight ring 4 cycles recovered after a correction on the same wheels (I538)
 
 ```toml
 datum = 2026-12-16
@@ -12,7 +12,7 @@ kontrola = "Eight Latin-driven wheels, stress intervention, independent verifica
 skript = "data/results/2026-12-16_inverse/solve.cpp"
 verdikt = "partly"
 vysledek = "All eight known cycles recovered after a registration correction. The manuscript reaches at most 1150/11346 and retains 977/11436, within the shuffle range."
-fakta = ["I534"]
+fakta = ["I538"]
 skripty = ["data/results/2026-12-16_inverse/assess.py", "data/results/2026-12-16_inverse/diagnostics.py", "data/results/2026-12-16_inverse/export.py", "data/results/2026-12-16_inverse/fresh.py", "data/results/2026-12-16_inverse/readback.py", "data/results/2026-12-16_inverse/solve.cpp", "data/results/2026-12-16_inverse/verify.py"]
 commit = "64da40c4"
 soubory = ["clean_run.txt", "diagnostics_run.txt", "fresh_contacts.tsv", "fresh_initial_run.txt", "fresh_inventory.tsv", "fresh_roles.tsv", "fresh_run.txt", "fresh_scores.tsv", "fresh_survivors.tsv", "fresh_truth.tsv", "fresh_verify_run.txt", "initial_run.txt", "narrow.tsv", "plant_contacts.tsv", "plant_inventory.tsv", "plant_roles.tsv", "plant_run.txt", "plant_scores.tsv", "plant_survivors.tsv", "readback_run.txt", "stress_check.tsv", "target_inventory.tsv", "target_roles.tsv", "target_run.txt", "target_scores.tsv", "truth.tsv", "verify_false_run.txt", "verify_plant_run.txt", "verify_target_run.txt"]
@@ -150,7 +150,7 @@ for f in "$D"/fresh_*.tsv "$D"/fresh_*run.txt; do cmp "$f" "$F/${f##*/}"; done
 
 ## Can the owner of the key read the message?
 
-[Post hoc audit](readback.py) of the original eight I533 controls, with [all collisions and counts](readback_run.txt). The reader is given the **entire** wheel, the Latin17 key and starting phase. This isolates loss of information in the code itself. I534 inferred only the order of ring 4. These synthetic outputs are also much longer than typical manuscript words.
+[Post hoc audit](readback.py) of the original eight I533 controls, with [all collisions and counts](readback_run.txt). The reader is given the **entire** wheel, the Latin17 key and starting phase. This isolates loss of information in the code itself. I538 inferred only the order of ring 4. These synthetic outputs are also much longer than typical manuscript words.
 
 On seven of eight wheels different input letters can give the same output in the same phase. Every one of the 136 phase and letter combinations occurred in the source. On plant 0 in phase 4 (counting from zero), Latin17 `t` selects ray 11 and `o` selects ray 13. They reach consecutive copies of `okal` and the same cut of `oteeody`. Both write `okalteeody` (279 and 171 occurrences respectively). The next phase is independent of the letter. Swapping the two inputs at this position leaves the entire output unchanged. Another collision on plant 1 is `sh + edaiin` versus `she + daiin`. Even a single copy of each inscription can allow two cuts that spell the same word.
 

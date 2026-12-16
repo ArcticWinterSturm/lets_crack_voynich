@@ -6205,7 +6205,7 @@ cisla = "`target_scores.tsv`, `target_deals.tsv`. The estimator sees the sorted 
 kontrola = "`plant_scores.tsv`, `check_run.txt`. Only four of eight hidden layouts driven by Latin clear the frozen threshold of 13 hits and both rank checks. Six were required to interpret a miss. All 41 fits agree with direct cut arithmetic and exhaustive scoring of 272 transformations. Marks, gaps, alphabet positions, moving states and alternative word boundaries were outside this model."
 
 [[fakt]]
-kod = "I534"
+kod = "I538"
 stav = "⚠"
 sekce = "I"
 fakt = "[Ring 4 recovered on eight known wheels after a correction on the same examples. The rigid one-token model covers at most 10.14% of B training tokens (exploratory)](../data/results/2026-12-16_inverse/README.md)."
@@ -6213,7 +6213,7 @@ cisla = "`plant_scores.tsv`, `target_scores.tsv`. Enumerate 7! orders, 68 shifts
 kontrola = "`correction.md`, `initial_run.txt`. The first calibration excluded seven true settings by anchoring a word at an integer shift. The corrected search keeps all seven origins. Known schedule, training counts by phase. All 57 relaxed optima agree with independent assignment. Ten percent training replacements preserve the first maximizing cycle eight times, the true registration maximizes seven times. No complete solution on B, so no forced contacts there. The calibration broke the one-attempt rule. On eight additional layouts I mistakenly ran the restricted executable first. All eight cycles recovered in the corrected diagnostic (fresh_scores.tsv). No independent success rate. Post hoc known-key audit (readback_run.txt): seven original wheels lose letters even with boundaries. Plant 2 uniquely decodes all 22,782 Latin17 letters without spaces. This assumes the complete layout, key and starting phase."
 
 [[fakt]]
-kod = "I535"
+kod = "I539"
 stav = "✖"
 sekce = "I"
 fakt = "[A fixed reversible table of 17 wheel pieces covers at most 73.99% of B training tokens with two to four letters per written word (exact fit excluded)](../data/results/2026-12-16_pieces17/README.md)."
@@ -6221,7 +6221,7 @@ cisla = "`target_scores.tsv`, `verify_run.txt`. Full inventory 9,208/11,346. Int
 kontrola = "`keys.tsv`, `report_run.txt`. Eight easy equal-width controls read, eight supplied ambiguous keys rejected. All 40 controls fail full coverage. Post hoc `factors_run.txt`: even inside any continuous string of these UNITs, 3,277 of 22,782 token occurrences are impossible. In 2,980, all minimal obstructions involve i or pairs from a benched gallows in the token. Transcription and UNIT definition matter."
 
 [[fakt]]
-kod = "I536"
+kod = "I540"
 stav = "⚠"
 sekce = "I"
 fakt = "[The shift in sign mix across benched gallows also occurs in G9. No shared change in signed pair order was detected (exploratory)](../data/results/2026-12-16_benchshift/README.md)."
@@ -6229,7 +6229,7 @@ cisla = "`scores.tsv`, `pairs.tsv`. 309 matched pairs on 64 B pages. Omit the fo
 kontrola = "`calibration.tsv`, `check_run.txt`. Strong planted shifts detected 16/16 each, 0/16 without. All page swaps keep word seams. Descriptive i and o counts cannot identify a command. Changes confined to a single word, hidden state permutations and cancelling effects remain open."
 
 [[fakt]]
-kod = "I537"
+kod = "I541"
 stav = "⚠"
 sekce = "I"
 fakt = "[In Currier B, sign repetition pairs continuations more often across bare gallows than across benches. The physical mechanism remains open (exploratory)](../data/results/2026-12-16_benchreset/README.md)."

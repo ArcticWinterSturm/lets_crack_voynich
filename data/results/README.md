@@ -8,11 +8,11 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 
 | run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [benchreset](2026-12-16_benchreset/README.md) | astra | partly | I537 | `data/results/2026-12-16_benchreset/reset.py` |
-| [benchshift](2026-12-16_benchshift/README.md) | astra | partly | I536 | `data/results/2026-12-16_benchshift/paired.py` |
-| [inverse](2026-12-16_inverse/README.md) | astra | partly | I534 | `data/results/2026-12-16_inverse/solve.cpp` |
+| [benchreset](2026-12-16_benchreset/README.md) | astra | partly | I541 | `data/results/2026-12-16_benchreset/reset.py` |
+| [benchshift](2026-12-16_benchshift/README.md) | astra | partly | I540 | `data/results/2026-12-16_benchshift/paired.py` |
+| [inverse](2026-12-16_inverse/README.md) | astra | partly | I538 | `data/results/2026-12-16_inverse/solve.cpp` |
 | [origin_slot_controls](2026-12-16_origin_slot_controls/README.md) | — | exploratory | — | `` |
-| [pieces17](2026-12-16_pieces17/README.md) | astra | no | I535 | `data/results/2026-12-16_pieces17/bounds.py` |
+| [pieces17](2026-12-16_pieces17/README.md) | astra | no | I539 | `data/results/2026-12-16_pieces17/bounds.py` |
 
 ## 2026-12-15
 

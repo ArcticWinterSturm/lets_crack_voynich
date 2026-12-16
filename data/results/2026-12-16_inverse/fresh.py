@@ -1,4 +1,4 @@
-"""Supply the frozen I534 fitter with clean streams from a newly seeded I533 generator."""
+"""Supply the frozen I538 fitter with clean streams from a newly seeded I533 generator."""
 from collections import Counter
 import hashlib
 import json

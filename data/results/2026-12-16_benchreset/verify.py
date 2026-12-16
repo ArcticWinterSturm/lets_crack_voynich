@@ -1,4 +1,4 @@
-"""Recompute all manuscript margins from I536 strings and archived assignment identities."""
+"""Recompute all manuscript margins from I540 strings and archived assignment identities."""
 from pathlib import Path
 from collections import defaultdict, Counter
 from fractions import Fraction as F

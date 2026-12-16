@@ -1,4 +1,4 @@
-# I534 representation correction
+# I538 representation correction
 
 The first clean run (d921a229) returned no perfect match on the first six planted layouts. Stop before any manuscript fit. The frozen representation chose one first word and 68 integer shifts as though moving the first word only changed the shift by an integer. In I533 a ring 4 unit spans 68/25 row places. Moving the first word by m units requires a shift of 68m/25, which need not be an integer. A generator beginning at a different word can therefore fall outside that representation.
 

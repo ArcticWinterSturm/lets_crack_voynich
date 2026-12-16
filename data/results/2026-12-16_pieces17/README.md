@@ -1,4 +1,4 @@
-# A fixed reversible alphabet of 17 wheel pieces covers at most 73.99% of B training tokens (I535)
+# A fixed reversible alphabet of 17 wheel pieces covers at most 73.99% of B training tokens (I539)
 
 ```toml
 datum = 2026-12-16
@@ -12,7 +12,7 @@ kontrola = "Eight planted equal-width codes, eight irreversible keys, two order 
 skript = "data/results/2026-12-16_pieces17/bounds.py"
 verdikt = "no"
 vysledek = "At most 8395 of 11346 training tokens. A reversible witness covers 5575 and retains 5679 of 11436 on test."
-fakta = ["I535"]
+fakta = ["I539"]
 skripty = ["data/results/2026-12-16_pieces17/batch.py", "data/results/2026-12-16_pieces17/bounds.py", "data/results/2026-12-16_pieces17/certificate.py", "data/results/2026-12-16_pieces17/factors.py", "data/results/2026-12-16_pieces17/report.py", "data/results/2026-12-16_pieces17/verify.py"]
 commit = "dc1bc802"
 soubory = ["dual_any.tsv", "dual_rev.tsv", "factors_run.txt", "keys.tsv", "obstructions.tsv", "plant_benches.tsv", "plant_run.txt", "plant_scores.tsv", "report_run.txt", "target_benches.tsv", "target_run.txt", "target_scores.tsv", "timeout_run.txt", "verify_run.txt"]
@@ -24,7 +24,7 @@ vyplneno = "16 Dec 2026"
 
 ## The reader
 
-[Criteria](criteria.md) fixed in `cfe315c8` before the [estimator](bounds.py) at `4a0844e8`. [I348](../2026-11-19_joint_pieces/README.md) counted short cuts from the wheel. [I534](../2026-12-16_inverse/README.md) explored a known eight-step rhythm. Here an input letter always writes one of 17 distinct pieces. Each piece is a contiguous run of canonical UNITs from one word item on ring 1, 3 or 4. Every angle and quadrant is available. There are 238 spellings. One state, no switches or added signs. Preserve written word boundaries and concatenate two, three or four outputs inside each word. Any permutation of the key gives the same set of spellings.
+[Criteria](criteria.md) fixed in `cfe315c8` before the [estimator](bounds.py) at `4a0844e8`. [I348](../2026-11-19_joint_pieces/README.md) counted short cuts from the wheel. [I538](../2026-12-16_inverse/README.md) explored a known eight-step rhythm. Here an input letter always writes one of 17 distinct pieces. Each piece is a contiguous run of canonical UNITs from one word item on ring 1, 3 or 4. Every angle and quadrant is available. There are 238 spellings. One state, no switches or added signs. Preserve written word boundaries and concatenate two, three or four outputs inside each word. Any permutation of the key gives the same set of spellings.
 
 Read by listing the 88,723 inputs and their spellings. Reject a table on any duplicate spelling, even if the group lengths differ. With a valid table the inverse map gives the group of piece identities for each covered word. Their Latin names remain unknown. For example, selecting `d`, `aiin` and `daiin` would let `d + aiin + d` and `daiin + d` write exactly the same thing.
 
