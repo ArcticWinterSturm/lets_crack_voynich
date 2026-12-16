@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 15:22 · **I249 recomputed after a correction of its null: similar neighbours still do not sit on a fixed step of the row.** z of κ −2.61 under today's canon and −2.38 in the alphabet of 31 Oct (published −2.12); the correction alone moves it by at most 0.04, the row, the readings and the canon changed since 31 Oct do the rest. The quarter-strength plant drops from +4.9 to under +3. → [neighbour_swap_steps](data/results/2026-10-31_neighbour_swap_steps/README.md), FAKTA I249
 - 15:17 · **Three f49v rows from the October K2 review carry cth in all three readings.** The line-by-line table also preserves the exceptions and margin disagreements. → [I547](data/results/2026-12-16_column49/README.md)
 - 15:08 · **No reliable bench prediction in 260 matched B sites.** After positive controls passed, position and three simple memories scored 42.6% to 52.1%. Three training flags on f75v matter for the ZL comparison. → [I546](data/results/2026-12-16_benchwide/README.md)
 - 14:54 · **Two bench spelling pairs give too few comparisons for a reliable test of earlier writing.** Only seven of 32 strong controls were detected. → [I545](data/results/2026-12-16_benchchoice/README.md)

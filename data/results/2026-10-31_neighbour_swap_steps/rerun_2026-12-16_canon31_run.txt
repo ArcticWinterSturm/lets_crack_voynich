@@ -1,0 +1,161 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 0839bdaeb18e (remotefox), remotefox/cteni/f58r.txt d7ba9ca0ccb8 (remotefox), remotefox/cteni/f66r.txt e170831fef5e (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows split tee/ete/eet, sh bench s|r|d|y, ch e e
+Are two similar neighbours of a line one piece of open text enciphered under a wheel turned a little between the
+words? Then the swaps of units between them sit on fixed steps along the row of seventeen (o = place 1, l d r k t =
+2, 3, 4, 7, 11; t <-> k is a step of 4); the alternative (Timm and Schinner, self-citation) is a scribe copying the
+word beside him with a change that knows nothing of the row.
+
+reading: box.sources, transcription remotefox, alphabet sh_bench+ch_bench+bench=split (sha256 9b66168a6aa0), paragraph text, every reading of a word
+
+row places: o=1 l=2 d=3 r=4 v=5 x=6 k=7 m=8 f=9 p=9 t=11 s=12 y=15 e=16
+pages 207, words 35050
+
+Prediction (written before the manuscript was measured):
+  POS plant: the largest excess is shift 4, z step well over 2 (4 or more).
+  NEG plant: no shift stands out, z step under 2.
+  manuscript: similar neighbours above both nulls (b), as the controller's rough count; the shifts concentrated
+  (t <-> k = 4 / 13 among the commonest) in the neighbours and in null (a) alike, because qot- / qok- and ot- /
+  ok- are the same families of words all over a page: z step under 2 against null (a), "no".
+Prediction for kappa (written before kappa was measured on anything; the shift table of the manuscript was known):
+  POS z kappa 4 or more, NEG under 2; manuscript under 2 (its excesses over null (a) are scattered over shifts 1,
+  11 and 0 made of different letters, t -> k under null (a)): "no".
+
+== check POS: 209 planted pairs ==
+similar pairs 1552 (no null pool on their page: 1); swaps on the row 1259, off the row 235
+H 3.532 bits against null (a) 3.727 (z of the deficit +8.19); top shift 4 share 0.277 against 0.164
+largest excess: shift 4, z +12.10 (null's largest, 95 %: +2.78); z step +18.35 (not deciding)
+coherence kappa +0.1233 against null (a) +0.0395: z kappa +10.80
+pairs with 2+ swaps on the row 258, all shifts equal 0.190 against null (a) 0.083
+t->k 47 against null (a) 57.6
+shift   seen   null a      z
+    0      1      0.7  +0.31
+    1     41     46.5  -0.82
+    2     88    102.4  -1.64
+    3     59     59.0  -0.00
+    4    349    193.7 +12.10   e->d 141 vs 82.0, k->t 69 vs 45.1, y->l 45 vs 19.9, o->v 33 vs 1.5, d->k 24 vs 16.0
+    5     53     69.8  -2.31   t->e 29 vs 39.2, k->s 8 vs 12.1, l->k 6 vs 6.0, y->d 6 vs 9.6, e->r 2 vs 2.3
+    6     28     36.1  -1.51
+    7     25     33.5  -1.63
+    8     81     94.9  -1.60
+    9     85     79.0  +0.70
+   10     28     28.6  -0.12
+   11     31     26.6  +0.92
+   12     56     77.0  -2.72   e->t 30 vs 48.4, s->k 13 vs 17.7, k->l 6 vs 7.0, d->y 5 vs 2.1, r->e 2 vs 1.7
+   13    154    181.0  -2.06   d->e 62 vs 72.1, t->k 47 vs 57.6, l->y 15 vs 9.8, e->s 13 vs 24.5, k->d 13 vs 13.2
+   14     37     38.9  -0.33
+   15    100     94.0  +0.63
+   16     43     38.5  +0.82
+
+== check NEG: 209 planted pairs ==
+similar pairs 1558 (no null pool on their page: 0); swaps on the row 1200, off the row 297
+H 3.783 bits against null (a) 3.708 (z of the deficit -2.86); top shift 4 share 0.140 against 0.164
+largest excess: shift 11, z +2.34 (null's largest, 95 %: +2.92); z step +0.80 (not deciding)
+coherence kappa +0.0169 against null (a) +0.0390: z kappa -2.91
+pairs with 2+ swaps on the row 241, all shifts equal 0.071 against null (a) 0.081
+t->k 40 against null (a) 59.6
+shift   seen   null a      z
+    0      1      0.6  +0.39
+    1     52     45.9  +0.93
+    2    121    104.8  +1.71
+    3     49     59.3  -1.34
+    4    168    192.0  -1.77
+    5     67     69.8  -0.30
+    6     38     34.4  +0.66
+    7     28     31.1  -0.57
+    8     95    100.2  -0.54
+    9     89     80.9  +0.98
+   10     28     27.2  +0.15
+   11     37     25.9  +2.34   o->s 14 vs 10.4, k->o 11 vs 9.9, r->y 10 vs 2.7, m->l 2 vs 0.6
+   12     67     75.3  -0.94
+   13    159    187.3  -2.23   d->e 63 vs 75.7, t->k 40 vs 59.6, e->s 20 vs 22.9, k->d 14 vs 15.7, l->y 13 vs 9.0
+   14     43     37.1  +1.03
+   15    110     96.8  +1.46
+   16     48     36.3  +2.08   e->y 19 vs 7.7, s->t 12 vs 10.7, l->o 11 vs 14.8, d->l 5 vs 2.0, r->d 1 vs 1.0
+
+== resolution (printout only) POS/4: 46 planted pairs ==
+similar pairs 1437 (no null pool on their page: 0); swaps on the row 1103, off the row 240
+H 3.708 bits against null (a) 3.724 (z of the deficit +0.62); top shift 4 share 0.187 against 0.161
+largest excess: shift 4, z +3.04 (null's largest, 95 %: +2.89); z step +2.20 (not deciding)
+coherence kappa +0.0609 against null (a) +0.0380: z kappa +2.96
+pairs with 2+ swaps on the row 234, all shifts equal 0.120 against null (a) 0.080
+t->k 44 against null (a) 54.4
+
+== manuscript ==
+similar pairs 1899 (no null pool on their page: 0); swaps on the row 1251, off the row 330
+H 3.760 bits against null (a) 3.694 (z of the deficit -3.08); top shift 4 share 0.156 against 0.177
+largest excess: shift 0, z +2.02 (null's largest, 95 %: +2.84); z step +0.37 (not deciding)
+coherence kappa +0.0293 against null (a) +0.0475: z kappa -2.38
+pairs with 2+ swaps on the row 232, all shifts equal 0.056 against null (a) 0.090
+t->k 71 against null (a) 89.0
+shift   seen   null a      z
+    0      4      1.6  +2.02   f->p 2 vs 0.4, p->f 2 vs 1.2
+    1     60     48.8  +1.80
+    2    105    117.2  -1.15
+    3     74     70.4  +0.44
+    4    195    214.3  -1.40
+    5     54     79.3  -2.91   t->e 28 vs 47.9, k->s 13 vs 15.2, l->k 5 vs 6.8, y->d 4 vs 6.0, e->r 3 vs 3.2
+    6     27     37.1  -1.93
+    7     17     43.2  -4.16   s->l 4 vs 21.6, t->o 3 vs 5.4, p->e 3 vs 10.8, l->p 3 vs 1.9, m->y 2 vs 0.0
+    8    105    121.5  -1.59
+    9     77     87.0  -1.12
+   10     28     30.2  -0.43
+   11     37     28.6  +1.98
+   12     85     85.1  -0.01
+   13    167    252.5  -6.06   t->k 71 vs 89.0, d->e 48 vs 103.1, l->y 17 vs 13.6, k->d 15 vs 18.1, e->s 13 vs 24.7
+   14     57     49.1  +1.20
+   15    112    120.0  -0.85
+   16     47     43.2  +0.61
+
+commonest swaps between similar neighbours (unit -> unit, places on the row, shift; neighbours against null (a); examples):
+       k -> t        7->11   4    84 vs   59.1  okeeoy oteeol (f1r.8); keeoy teeey (f5r.2); eekeey seeteey (f11v.2)
+       e -> k        16->7   8    82 vs  100.3  eeey keey (f1r.26); eeol keol (f2v.6); eey key (f4v.14)
+       t -> k        11->7  13    71 vs   89.0  eeety eeyky (f2r.12); dyteey ykeey (f14v.3); eetol eekor (f17v.13)
+       o -> e        1->16  15    65 vs   57.6  seeol seees (f3v.3); keeoy teeey (f5r.2); deeol deees (f7v.4)
+       k -> e        7->16   9    59 vs   67.0  kesey eesey (f8r.20); okeol teeol (f17v.16); okeeos eeeeos (f26v.8)
+       e -> o        16->1   2    58 vs   70.4  oteey oteos (f1r.4); eeeor qoeor (f3r.19); seee[aiin] seeor (f8v.2)
+       e -> t       16->11  12    56 vs   53.6  keeey oteey (f7r.2); eeey teey (f24r.5); eeeor teeol (f24r.7)
+       e -> d        16->3   4    56 vs   83.2  teeey teeody (f21r.9); seeteey eetedy (f26r.3); eeey deey (f31r.11)
+       d -> e        3->16  13    48 vs  103.1  dykeey eekeey (f7v.3); eeeedy eekeey (f33r.4); ytedy eteey (f41r.4)
+       o -> l         1->2   1    33 vs   25.4  qokeedy olkeedy (f75r.39); qokedy lkedy (f76r.5); qokedy lkedy (f76r.52)
+       y -> o        15->1   3    32 vs   34.1  yteedy oteed[al] (f18v.1); okeeey okeeo (f31v.2); yt[am] ot[am] (f33v.2)
+       r -> l         4->2  15    28 vs   25.0  eeor eeol (f2v.6); eeor eeol (f3r.8); eeor eeol (f16v.5)
+
+== nulls (b): similar neighbours of shuffled texts ==
+seam_shuffle                 similar   1607.8 ±  29.5 (manuscript 1899, z +9.9); H 3.730; top share 0.162; t->k 59.6 (manuscript 71)
+line shuffle (controller)    similar   1849.0 ±  29.6 (manuscript 1899, z +1.7); H 3.743; top share 0.162; t->k 67.8 (manuscript 71)
+
+== his read pages ==
+f49v: 2 similar neighbour pairs, shifts {16: 1}
+   f49v.28    seeol        teeol        s->t +16
+   f49v.36    eeeol        eeols        indels only
+f58r: 11 similar neighbour pairs, shifts {7: 1, 14: 1, 11: 1, 5: 1}
+   f58r.2     yt[al]       yt[ar]       [al]->[ar] off row
+   f58r.4     see[al]om    see[al]y     m->y +7
+   f58r.4     dee[al]y     d[al]eey     e->[al] off row, [al]->e off row
+   f58r.8     oteodeey     yteoeey      o->y +14
+   f58r.13    ee[al]       ee[aiin]     [al]->[aiin] off row
+   f58r.16    peedy        deed[al]y    p->d +11
+   f58r.20    oleeey       oleesey      indels only
+   f58r.21    yeeeor       yeee[ain]    r->[ain] off row
+f66r: 20 similar neighbour pairs, shifts {15: 2, 13: 2, 5: 1, 12: 1, 4: 1}
+   f66r.50    oteedy       opeeedy      t->e +5
+   f66r.51    okedy        qokeedy      indels only
+   f66r.52    eeady        eetdy        a->t off row
+   f66r.53    eedy         eeedy        indels only
+   f66r.57    qokeody      qokeedy      o->e +15
+   f66r.60    eeed[aiir]   eeees        d->e +13, [aiir]->s off row
+   f66r.63    feeedys      eeedy        indels only
+   f66r.64    yeeed        ykeeedo      indels only
+
+Changes after a look at the manuscript (31 Oct 2026):
+  1. The verdict rule. The first code said "holds" from z step 2; the manuscript came out at 2.1 to 2.6 (shift 11,
+     not 4). The rule takes the battery's margin for the manuscript's deciding number as for a control's: "holds"
+     from 2 + 2 sigma = 4, "weak" from 2 to 4, "no" under 2.
+  2. The deciding number. z step passed NEG in the registered draw (1.0 to 1.4) but failed it in all five salts of
+     the battery's repeat (2.15 to 8.37: random swaps weighted by the units' counts pile on a few pairs of letters,
+     o -> y, l -> e, and any change of which letters are swapped shows as the excess of some shift). The control
+     failed, so the tool changed, not the reading: kappa against permuted rows (Measures), z kappa against null
+     (a). z step stays in the printout.
+  3. Added to the printout only: the composition of every shift with |z| >= 2, the POS plant at a quarter of its
+     strength (the resolution of the measure). The similarity, the nulls and the plants are as before the look.
+
+seconds 54

@@ -1,0 +1,5 @@
+1 POS step 4 z 18.06 NEG step 14 z 5.21 POS kappa 12.63 NEG kappa -1.72 book kappa -1.99 book step z -0.08 zH -2.68
+2 POS step 4 z 13.83 NEG step 16 z 1.81 POS kappa 10.38 NEG kappa -1.41 book kappa -1.78 book step z 0.72 zH -2.41
+3 POS step 4 z 18.3 NEG step 8 z 0.09 POS kappa 11.48 NEG kappa -3.05 book kappa -2.11 book step z 0.02 zH -2.67
+4 POS step 4 z 16.11 NEG step 16 z -0.3 POS kappa 10.2 NEG kappa -2.1 book kappa -1.91 book step z 0.1 zH -2.56
+5 POS step 4 z 20.82 NEG step 2 z 2.48 POS kappa 12.46 NEG kappa -2.41 book kappa -1.88 book step z 0.39 zH -2.69
