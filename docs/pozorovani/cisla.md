@@ -139,8 +139,10 @@ Is it numbering? **For:** it looks like a table: a word, a sign, a line of text.
 
 ![f76r, the left margin: nine signs at the first long paragraph](../../images/cisla/f76r_okraj.jpg)
 
-- **f76r:** nine signs at the margin of the first paragraph: `s d q s o l k r s`, at 2, 2, 3, 3, 3, 4, 3 and 5 lines. `s` is there three times, so they are not ordinal numbers. The spacings are irregular. It looks like marks of sections of a long paragraph.
-- **f75v:** according to a note in the transcription these are the last signs of the first five lines aligned under one another (`s l l o r s`), so line ends, not a separate column.
+The signs face the gutter on both pages. Their placement relative to the writing differs. The readings below follow the individual records in [ZL](../../data/ZL3b-n.txt).
+
+- **f76r** has nine marks to the left of the first long paragraph. The records at .4, .7, .10, .14, .18, .22, .27, .31 and .37 give `s d q s o l k r s`. The gaps between marked text lines are 2, 2, 3, 3, 3, 4, 3 and 5 lines. The three occurrences of `s` rule out a distinct ordinal for each marked line. Section markers remain a possibility.
+- **f75v** has [six signs at the right ends of the first five lines](../../images/znacky/f75v_znaky_za_radky.jpg). The transcription note above the page reads `slors`. The individual records at .2, .4, .6, .8, .9 and .11 give `s l l o r s`. The crop shows two similar signs on successive lines and the `o` and `r` side by side near the fourth line. Their alignment alone does not establish a separate vertical reading.
 - **f69r:** six signs around the star in the middle of the diagram (`y d o l s` and `ed`), one at each ray. Each different, no repetition. It may be a marking of six parts, but it is a single occurrence.
 
 ![f69r, the centre of the diagram: six separate signs around the star](../../images/znacky/f69r_stred_znaky.jpg)

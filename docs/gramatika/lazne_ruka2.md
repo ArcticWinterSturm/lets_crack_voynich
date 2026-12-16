@@ -485,7 +485,7 @@ This is [the strongest structure above the word](../archiv/EXPERIMENTY_do_2026-1
 - **Against:** labels are from the same small stock for all drawings. Twelve figures on f82r get `okor`, `darol`, `okal`, `okaldy`, `darary`… — if these are names, they are names differing by one ending.
 
 ![Page f82r with labels of figures in the baths](../../images/popisky/f82r.jpg)
-- **[Single-letter labels](../../remotefox_analyza_kola_pokusy.md#columns-of-letters-at-the-page-margins)** in the column at f75v and f76r (`s l l o r s`; `s d q o l k r s`) are exactly the letters that serve as prefixes (`s-`, `d-`, `l-`, `r-`, `o-`, `q-`, `k-`). They stand at the left edge beside the lines. A possible reading: they are detached line prefixes.
+- **[Signs beside the lines on f75v and f76r](../pozorovani/cisla.md#f76r-f75v-f69r)** appear on the two inner margins of this opening. On f75v the six signs `s l l o r s` follow the first five lines on the **right**. On f76r nine signs `s d q s o l k r s` precede selected lines on the **left**. All seven distinct signs also occur as prefixes. The placement on f76r suggests detached line prefixes as one possibility. [I104](../../remotefox/remotefox_analyza_kola_pokusy.md#does-the-sign-before-a-line-on-f49v-f76r-and-f66r-say-anything-about-the-whole-line) found no clear relation between these marks and the line features it tested on f76r.
 
 ![Column of single-letter marks behind the lines on f75v](../../images/znacky/f75v_znaky_za_radky.jpg)
 
