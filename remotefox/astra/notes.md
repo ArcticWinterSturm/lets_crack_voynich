@@ -567,3 +567,7 @@ The fit predicts 50 types on other pages. Only ssheky and pchdal were new. It ca
 The model fails on the manuscript. Even with relaxed outer and third-ring positions it retains at most 1,150 of 11,346 tokens. The selected spelling sets retain 977 on other pages, within the shuffled range. The result gives us a working inverse for one known rhythm. The hard assumption that each written word advances exactly one step needs independent justification before applying that rhythm to the manuscript.
 
 On eight more layouts I accidentally ran the old executable first. I kept its output and classified the follow-up as diagnostic. With the corrected binary all eight layouts again yielded a unique directed ring 4 cycle. Neither batch measures a blind recovery rate.
+
+### What the owner of the key can recover
+
+[I534 readback](../../data/results/2026-12-16_inverse/README.md#can-the-owner-of-the-key-read-the-message). On seven of the eight original artificial wheels, even a reader given the complete layout and key loses some letters. For example, two adjacent copies of okal give t and o the same output and the same next state. On plant 2 I removed every space and recovered all 22,782 folded Latin letters uniquely. Only two pairs can begin alike, and the next step resolves both. A useful constraint for future readers is to reject two different messages that give the same writing and leave the device in the same state. A temporary ambiguity can be harmless.

@@ -13,9 +13,9 @@ skript = "data/results/2026-12-16_inverse/solve.cpp"
 verdikt = "partly"
 vysledek = "All eight known cycles recovered after a registration correction. The manuscript reaches at most 1150/11346 and retains 977/11436, within the shuffle range."
 fakta = ["I534"]
-skripty = ["data/results/2026-12-16_inverse/assess.py", "data/results/2026-12-16_inverse/diagnostics.py", "data/results/2026-12-16_inverse/export.py", "data/results/2026-12-16_inverse/fresh.py", "data/results/2026-12-16_inverse/solve.cpp", "data/results/2026-12-16_inverse/verify.py"]
+skripty = ["data/results/2026-12-16_inverse/assess.py", "data/results/2026-12-16_inverse/diagnostics.py", "data/results/2026-12-16_inverse/export.py", "data/results/2026-12-16_inverse/fresh.py", "data/results/2026-12-16_inverse/readback.py", "data/results/2026-12-16_inverse/solve.cpp", "data/results/2026-12-16_inverse/verify.py"]
 commit = "64da40c4"
-soubory = ["clean_run.txt", "diagnostics_run.txt", "fresh_contacts.tsv", "fresh_initial_run.txt", "fresh_inventory.tsv", "fresh_roles.tsv", "fresh_run.txt", "fresh_scores.tsv", "fresh_survivors.tsv", "fresh_truth.tsv", "fresh_verify_run.txt", "initial_run.txt", "narrow.tsv", "plant_contacts.tsv", "plant_inventory.tsv", "plant_roles.tsv", "plant_run.txt", "plant_scores.tsv", "plant_survivors.tsv", "stress_check.tsv", "target_inventory.tsv", "target_roles.tsv", "target_run.txt", "target_scores.tsv", "truth.tsv", "verify_false_run.txt", "verify_plant_run.txt", "verify_target_run.txt"]
+soubory = ["clean_run.txt", "diagnostics_run.txt", "fresh_contacts.tsv", "fresh_initial_run.txt", "fresh_inventory.tsv", "fresh_roles.tsv", "fresh_run.txt", "fresh_scores.tsv", "fresh_survivors.tsv", "fresh_truth.tsv", "fresh_verify_run.txt", "initial_run.txt", "narrow.tsv", "plant_contacts.tsv", "plant_inventory.tsv", "plant_roles.tsv", "plant_run.txt", "plant_scores.tsv", "plant_survivors.tsv", "readback_run.txt", "stress_check.tsv", "target_inventory.tsv", "target_roles.tsv", "target_run.txt", "target_scores.tsv", "truth.tsv", "verify_false_run.txt", "verify_plant_run.txt", "verify_target_run.txt"]
 data_v_gitu = true
 vyplneno = "16 Dec 2026"
 ```
@@ -107,7 +107,11 @@ for n in real shuf{0..7} b0_5290{1..8} b5_5290{1..8} false{0..7}; do "$W/solve" 
 python3 "$D/assess.py" "$W" target > "$W/target_run.txt"
 python3 "$D/verify.py" "$W" real shuf{0..7} b0_5290{1..8} b5_5290{1..8} > "$W/verify_target_run.txt"
 python3 "$D/verify.py" "$W" false{0..7} > "$W/verify_false_run.txt"
-for f in "$D"/*.tsv "$D"/*_run.txt; do cmp "$f" "$W/${f##*/}"; done
+python3 "$D/readback.py" > "$W/readback_run.txt"
+for f in "$D"/*.tsv "$D"/*_run.txt; do
+    case "${f##*/}" in fresh_*) continue ;; esac
+    cmp "$f" "$W/${f##*/}"
+done
 ```
 
 ## Post hoc check on new layouts
@@ -143,3 +147,13 @@ python3 "$D/verify.py" "$F" plant{0..7} > "$F/fresh_verify_run.txt"
 cp "$F/truth.tsv" "$F/fresh_truth.tsv"
 for f in "$D"/fresh_*.tsv "$D"/fresh_*run.txt; do cmp "$f" "$F/${f##*/}"; done
 ```
+
+## Can the owner of the key read the message?
+
+[Post hoc audit](readback.py) of the original eight I533 controls, with [all collisions and counts](readback_run.txt). The reader is given the **entire** wheel, the Latin17 key and starting phase. This isolates loss of information in the code itself. I534 inferred only the order of ring 4. These synthetic outputs are also much longer than typical manuscript words.
+
+On seven of eight wheels different input letters can give the same output in the same phase. Every one of the 136 phase and letter combinations occurred in the source. On plant 0 in phase 4 (counting from zero), Latin17 `t` selects ray 11 and `o` selects ray 13. They reach consecutive copies of `okal` and the same cut of `oteeody`. Both write `okalteeody` (279 and 171 occurrences respectively). The next phase is independent of the letter. Swapping the two inputs at this position leaves the entire output unchanged. Another collision on plant 1 is `sh + edaiin` versus `she + daiin`. Even a single copy of each inscription can allow two cuts that spell the same word.
+
+**Plant 2 is uniquely readable without spaces.** For each of eight known starting phases, concatenating the outputs of all two-, three- and four-letter inputs produces 88,723 distinct spellings for 88,723 inputs. The result extends to arbitrary finite messages. At the first differing letter of two candidate readings, either the spellings differ immediately or one spelling is a prefix of the other. The only proper prefix pairs in a shared phase are `saiin` / `saiinaiin` (phase 3) and `shkeal` / `shkealal` (phase 4). After the shorter choice the remaining `aiin` or `al` is incompatible with every next output in the required phase, in both prefix directions. No two readings can finish with the same string.
+
+As a separate check, dynamic programming counted paths from the known start through the original 151,863 EVA characters with all token boundaries removed. Without access to plaintext, its length or the ending phase the reader returned one path. All 22,782 folded Latin17 letters agree with the source. The tests use exact strings and a fixed input-independent phase schedule. A reader whose next state depends on the letter may resolve an immediate collision later. This check neither estimates how common reversible wheels are nor identifies the mechanism used in the manuscript.
