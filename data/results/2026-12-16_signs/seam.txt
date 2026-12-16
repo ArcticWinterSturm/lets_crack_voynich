@@ -1,0 +1,4 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+zl 787 y 234
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it)
+it 817 y 251

@@ -1,0 +1,8 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+Outside A21, all eligible 980 directional test {'cells': 113, 'n': 753, 'y': 263, 'o': 155, 'both': 59, 'expected': 53.6651, 'upper': 0.15394954, 'power': 0.997}
+A21 lines on pages with a third-word reference 801
+A21 base word three minus neighbours (17.8764, 0.0001)
+A21 adjusted for non-A21 third positions on the page (15.2083, 0.0001)
+A21 page word three minus neighbours (16.037, 0.0003)
+A21 strict word three minus neighbours (1.0417, 0.3463)
+outside page word three minus neighbours (6.7336, 0.1253)

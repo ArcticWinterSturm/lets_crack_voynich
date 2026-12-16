@@ -633,3 +633,24 @@ Across all 6,144 choices of the listed word alternatives, no exact fit survived.
 ### 16 December 2026 · Where the extra sign occurs
 
 The [paragraph CSV](../../data/results/2026-12-16_attached/paragraphs.csv) puts the word, proposed extra sign and base beside each other. The [full A21 CSV](../../data/results/2026-12-16_attached/attached.csv) includes other lines. For example, on f66r compare [pdaiin](https://voynich.rfox.eu/site/g/i/data/scans/f66r.jpg.html#f66r.50.1), [ydaiin](https://voynich.rfox.eu/site/g/i/data/scans/f66r.jpg.html#f66r.74.1) and the separate [daiin](https://voynich.rfox.eu/site/g/i/data/scans/f66r.jpg.html#f66r.61.5). The [field guide](../../data/results/2026-12-16_attached/README.md) explains the broader E14 filter and how to keep literal first words separate from the first readable word.
+
+### 16 December 2026 · A clue two words away, I549
+
+On [f79v.8](https://voynich.rfox.eu/site/g/i/data/scans/f79v.jpg.html#f79v.8.1)
+the line starts `ychedy qotey okedy`. On [f79v.20](https://voynich.rfox.eu/site/g/i/data/scans/f79v.jpg.html#f79v.20.1)
+it starts `dchedy lchey qety`. Set the first sign aside. The remaining
+`chedy` is the same. The second words both end in `y`.
+
+I expected to learn something about the next gallows. Instead, the
+[matched comparison](../../data/results/2026-12-16_signs/README.md)
+picked out the start of word three on ordinary A21 lines. After looking,
+I found the largest excess on `y` followed two words later by `o`.
+On the same 113 longer lines starting with `y`, the next three words
+start in `o` 18, 34 and 19 times. The [45 examples in the full
+comparison](../../data/results/2026-12-16_signs/examples.tsv) span 39
+pages. When I matched page and the last unit of the base instead,
+the selected pair still leaned the same way, but the full test of
+word three no longer passed. Nothing comparable appeared at
+paragraph starts. On other openings outside A21 the prediction missed.
+We still need to distinguish a property of the text from one of the
+way we selected and divided these words.
