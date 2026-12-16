@@ -1,4 +1,4 @@
-# The y at place 32 points across f57v to o (I551)
+# A fixed diameter from the opening sign fails to predict word three (I551)
 
 ```toml
 datum = "2026-12-16"
@@ -10,15 +10,29 @@ mira = "Measured angular spans, ring 4 unit matches at word three and compatible
 nula = "Uniform rotation of ring 4. In the text, 3999 shuffles of the other signs within page and base ending."
 kontrola = "Grid and arc checks, imposed 10% and 30% targets, IT, audit of all 34 pairs and all intermediate paths."
 skript = "data/results/2026-12-16_aim/diameter.py"
-verdikt = "partly"
-vysledek = "The whole y at place 32 projects inside o. The same diameter rule fails on d, s and t. At most 13 of the selected 45 lines admit the intermediate step."
+verdikt = "no"
+vysledek = "The fixed ray fails on d, s and t. At most 13 of 45 lines admit the intermediate step. The y to o alignment was selected after looking."
 fakta = ["I551"]
 skripty = ["data/results/2026-12-16_aim/diameter.py", "data/results/2026-12-16_aim/transfer.py", "data/results/2026-12-16_aim/middle.py", "data/results/2026-12-16_aim/excess.py", "data/results/2026-12-16_aim/figure.py", "data/results/2026-12-16_aim/check.py", "data/results/2026-12-16_aim/centres.py"]
-commit = "a07d8daf"
+commit = "645abb85"
 soubory = ["plan.md", "middle_plan.md", "diameter.png", "diameters.tsv", "pairs.tsv", "rotations.tsv", "paths.tsv", "sites.tsv", "scores.tsv", "middle.tsv", "excess.tsv", "geometry.txt", "transfer.txt", "middle.txt", "check.txt", "centres.tsv", "centres.txt"]
 data_v_gitu = true
 vyplneno = "16 Dec 2026"
 ```
+
+**The prediction failed.** A fixed diameter gave only one correct
+third-word initial in 177 matched lines starting with an attached
+`d`, `s` or `t` (p = 0.337). On the selected `y` lines, two equal
+quarter turns can cover at most 13 of 45 intermediate initials. Most
+of the excess in I549 is on lines the path cannot explain.
+
+**The alignment was selected after looking.** At the drawn relative
+angle of rings 2 and 4, one of the four `y` centres points across the
+wheel to an isolated `o`. This occurs at 7.89% of relative rotations
+for that particular choice of signs, rings and move. Counting 34 places
+instead lands in a gap. A working copy made by counting signs could
+preserve the order and lose this angle. Turning the inner disc relative
+to the row also changes the alignment.
 
 On the [annotated scan](../../../images/teorie/f57v_kolo_sken_s_prepisem.jpg)
 find the second ring from the outside. At about four o'clock, take the
@@ -27,7 +41,7 @@ On the innermost of the four rings near ten o'clock, it crosses the
 isolated `o` just before `v`. The angles below come from the measured
 glyph table under the project's centre, clockwise from the top.
 
-![The diameter from y 32 hits o while the direction to y 66 passes through a gap](diameter.png)
+![Selected after looking. The diameter from y 32 hits o while the direction to y 66 passes through a gap](diameter.png)
 
 **Two different instructions.** Add 180° to the middle of place 32 at
 120.95°. The result is 300.95°. Even the whole projected span of `y`,
@@ -64,7 +78,10 @@ on isolated `o` marks simultaneously. Allow any `o` unit in an item and
 the figures become 22.99% for at least one and 1.84% for at least two.
 These fractions integrate the union of angles exactly. The sign, target
 and ring were selected after looking, so these fractions cannot measure
-evidence of intent.
+evidence of intent. Even fixing the target to `o` leaves five A21
+opening signs, three inscription rings and at least three simple moves
+(+90°, −90°, 180°). Those choices overlap and were never a fixed search
+family.
 
 ## Can this read the text?
 

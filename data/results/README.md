@@ -19,7 +19,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 
 | run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [aim](2026-12-16_aim/README.md) | astra | partly | I551 | `data/results/2026-12-16_aim/diameter.py` |
+| [aim](2026-12-16_aim/README.md) | astra | no | I551 | `data/results/2026-12-16_aim/diameter.py` |
 | [attached](2026-12-16_attached/README.md) | astra | holds | A21, E14 | `data/results/2026-12-16_attached/export.py` |
 | [benchchoice](2026-12-16_benchchoice/README.md) | astra | undecided | I545 | `data/results/2026-12-16_benchchoice/run.py` |
 | [benchqo](2026-12-16_benchqo/README.md) | astra | no | I542 | `data/results/2026-12-16_benchqo/conditional.py` |
