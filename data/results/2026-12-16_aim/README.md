@@ -13,9 +13,9 @@ skript = "data/results/2026-12-16_aim/diameter.py"
 verdikt = "partly"
 vysledek = "The whole y at place 32 projects inside o. The same diameter rule fails on d, s and t. At most 13 of the selected 45 lines admit the intermediate step."
 fakta = ["I551"]
-skripty = ["data/results/2026-12-16_aim/diameter.py", "data/results/2026-12-16_aim/transfer.py", "data/results/2026-12-16_aim/middle.py", "data/results/2026-12-16_aim/excess.py", "data/results/2026-12-16_aim/figure.py", "data/results/2026-12-16_aim/check.py"]
-commit = "82878a7c"
-soubory = ["plan.md", "middle_plan.md", "diameter.png", "diameters.tsv", "pairs.tsv", "rotations.tsv", "paths.tsv", "sites.tsv", "scores.tsv", "middle.tsv", "excess.tsv", "geometry.txt", "transfer.txt", "middle.txt", "check.txt"]
+skripty = ["data/results/2026-12-16_aim/diameter.py", "data/results/2026-12-16_aim/transfer.py", "data/results/2026-12-16_aim/middle.py", "data/results/2026-12-16_aim/excess.py", "data/results/2026-12-16_aim/figure.py", "data/results/2026-12-16_aim/check.py", "data/results/2026-12-16_aim/centres.py"]
+commit = "a07d8daf"
+soubory = ["plan.md", "middle_plan.md", "diameter.png", "diameters.tsv", "pairs.tsv", "rotations.tsv", "paths.tsv", "sites.tsv", "scores.tsv", "middle.tsv", "excess.tsv", "geometry.txt", "transfer.txt", "middle.txt", "check.txt", "centres.tsv", "centres.txt"]
 data_v_gitu = true
 vyplneno = "16 Dec 2026"
 ```
@@ -35,6 +35,15 @@ glyph table under the project's centre, clockwise from the top.
 places instead and the direction to place 66 is 290.95°, in a gap on
 ring 4. The indicated precision describes the table. The choice of
 centre, imperfect circles and a possible different working copy matter.
+
+**Sensitivity to the centre.** I also used the [eight circle fits](centres.tsv)
+from the project's scan analysis. For each centre, project from the
+inner, middle and outer radii of the ring 2 ink band to the three
+corresponding radius choices on ring 4. All nine centre rays from
+`y` at 32 hit `o` in every fit. Both edges stay inside it at all nine
+radius combinations in six fits. The direction to place 66 always
+meets a gap. These checks hold the measured ink coordinates fixed.
+The eight fits describe one wheel.
 
 Across [all 34 pairs](pairs.tsv), the median absolute departure from
 180° is 6.85°. Eight pairs differ by at least 10°. Places 1 and 35,
@@ -69,7 +78,10 @@ and ring 4. Remove all `y` openings and use the other A21 signs literally
 available there. The second quarter has `f` in place of `p`. The
 [diameters](diameters.tsv) predict `d → e`, `s → s`, `t → x` at word
 three. Of [516 ZL lines](sites.tsv), just two match, both after `s`.
-No third word in that sample starts with `e` or `x`.
+No third word in that sample starts with `e` or `x`. These predictions
+use the registered centre. In the later sensitivity check, `s` meets
+a gap in three fits, and `d` reaches either `e` or `k` depending on
+the radius in one fit. I did not refit the text test on those choices.
 
 Within page and last CANON unit of the opening base, 53 groups allow
 signs to move. The [test](scores.tsv) gives one hit in 177 lines against
@@ -121,3 +133,6 @@ NumPy, the plot also needs Matplotlib.
 4. `figure.py` draws the chart. `check.py` writes all opposite pairs,
    verifies intermediate paths on a 0.01° grid and independently
    [counts matches and exact expected totals](check.txt).
+5. `centres.py` requires the original f57v scan and uses the existing
+   `f57v_glyph_angles.fitted_circle` routine. Fit zero in the table
+   denotes the project centre. Other rows are labelled by circle radius.
