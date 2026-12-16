@@ -1,0 +1,10 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl outer 8095 {'trial': 0, 'held': 5417.0, 'best': 5459, 'reset': 6467} null 5440.69706 402
+zl inner 8095 {'trial': 0, 'held': 5319.0, 'best': 5319, 'reset': 6467} null 5197.38477 4
+it outer 8977 {'trial': 0, 'held': 5989.0, 'best': 6046, 'reset': 7224} null 6044.19339 427
+it inner 8977 {'trial': 0, 'held': 5975.0, 'best': 5975, 'reset': 7224} null 5847.51904 3
+agree outer 6227 {'trial': 0, 'held': 4125.0, 'best': 4157, 'reset': 4927} null 4147.52505 376
+agree inner 6227 {'trial': 0, 'held': 3991.0, 'best': 4035, 'reset': 4927} null 3949.96025 88
+no_skip outer 7074 {'trial': 0, 'held': 4729.0, 'best': 4758, 'reset': 5625} null 4784.63527 439
+no_skip inner 7074 {'trial': 0, 'held': 4579.0, 'best': 4579, 'reset': 5625} null 4474.73747 1
