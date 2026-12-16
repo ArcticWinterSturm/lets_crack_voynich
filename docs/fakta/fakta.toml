@@ -6219,3 +6219,11 @@ sekce = "I"
 fakt = "[A fixed reversible table of 17 wheel pieces covers at most 73.99% of B training tokens with two to four letters per written word (exact fit excluded)](../data/results/2026-12-16_pieces17/README.md)."
 cisla = "`target_scores.tsv`, `verify_run.txt`. Full inventory 9,208/11,346. Integer upper counts 8,428 without and 8,395 with necessary uniqueness constraints. One reversible table reaches 5,575 and 5,679/11,436 held out. The gap leaves the actual cost of reversibility open."
 kontrola = "`keys.tsv`, `report_run.txt`. Eight easy equal-width controls read, eight supplied ambiguous keys rejected. All 40 controls fail full coverage. Post hoc `factors_run.txt`: even inside any continuous string of these UNITs, 3,277 of 22,782 token occurrences are impossible. In 2,980, all minimal obstructions involve i or pairs from a benched gallows in the token. Transcription and UNIT definition matter."
+
+[[fakt]]
+kod = "I536"
+stav = "⚠"
+sekce = "I"
+fakt = "[The shift in sign mix across benched gallows also occurs in G9. No shared change in signed pair order was detected (exploratory)](../data/results/2026-12-16_benchshift/README.md)."
+cisla = "`scores.tsv`, `pairs.tsv`. 309 matched pairs on 64 B pages. Omit the focal word plus one sign per side, compare the next six on each side. Sign mix p = 0.0215 at 0.025, signed pairs p = 0.188. Seven of 16 G9 streams also pass for sign mix, failing specificity."
+kontrola = "`calibration.tsv`, `check_run.txt`. Strong planted shifts detected 16/16 each, 0/16 without. All page swaps keep word seams. Descriptive i and o counts cannot identify a command. Changes confined to a single word, hidden state permutations and cancelling effects remain open."

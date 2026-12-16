@@ -579,3 +579,9 @@ On eight more layouts I accidentally ran the old executable first. I kept its ou
 I then let the reader use arbitrarily many pieces and start and end inside them. This separates two questions that looked alike in the miss list. The wheel has aiin as a single piece, which fails a minimum of two moves. In qokain the sequence ain cannot occur anywhere because the only n comes after ii. All the movement in the world still leaves that problem if the writer only copies whole UNITs.
 
 Of 3,277 tokens that remain impossible regardless of spaces, 2,980 have local obstructions confined to i or pairs from a benched gallows in the same token. I grouped these after looking. I would test a writing operation that changes the stroke count or the structure of a bench against the requirement that the reader must still know how to undo it. These counts alone do not identify an operation.
+
+### 16 December 2026 · Does a bench change what comes next?
+
+[I536](../../data/results/2026-12-16_benchshift/README.md). I put checkhy on f103r beside lkar on a different line of the same page. Both have four signs and k is the gallows. I removed the whole word and the closest sign on either side. Across 309 such pairs the left-to-right change in sign frequencies agrees between the two page panels. Seven of 16 G9 streams also cross that threshold. Pair order does not give a shared direction.
+
+The visible i counts fall around bare gallows too. In a post hoc subset with the same preceding ending class, o goes from 119 to 158 across benches and from 121 to 124 across bare gallows. This is a lead about spelling. I cannot assign it to a particular disc. A command that switches alphabets could preserve all these frequencies. An informative next test would force a reader to undo a specific proposed change at the next constrained sign.
