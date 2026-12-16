@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-938 runs, 46 family envelopes; result written for 628, "not written" for 310.
+939 runs, 46 family envelopes; result written for 629, "not written" for 310.
 
 ## 2026-12-17
 
@@ -33,6 +33,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [origin_slot_controls](2026-12-16_origin_slot_controls/README.md) | — | exploratory | — | `` |
 | [pieces17](2026-12-16_pieces17/README.md) | astra | no | I539 | `data/results/2026-12-16_pieces17/bounds.py` |
 | [pointer17](2026-12-16_pointer17/README.md) | astra | no | I548 | `data/results/2026-12-16_pointer17/run.py` |
+| [prior](2026-12-16_prior/README.md) | astra | open | I550 | `data/results/2026-12-16_prior/run.py` |
 | [signs](2026-12-16_signs/README.md) | astra | open | I549 | `data/results/2026-12-16_signs/run.py` |
 | [space_above](2026-12-16_space_above/README.md) | — | holds in B and hand 3, no in A and hand 1, weak in hand 2: the room above raises p / f in the first line; I396 stands: under the text alone the first line still writes p / f 5 to 13 times more than the ordinary lines and its mapped words stay foreign to the page | I534 | `workbench/b0/2026-12-16_misto/misto_space_above.py` |
 | [spacing_markov_controls](2026-12-16_spacing_markov_controls/README.md) | — | exploratory | — | `` |

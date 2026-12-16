@@ -1,0 +1,12 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl {'eligible': 787, 'unknown': 6, 'no_adjacent': 4} kept 777
+all endings {'pages': 55, 'sites': 172, 'false_hits': 2, 'forced60': 32, 'energy': 15.725412, 'p': 0.69625}
+zl y {'cells': 109, 'informative': 23, 'sites': 92, 'observed': 22, 'expected': 23.7333, 'odds': 0.74355, 'lower': 0.25806, 'upper': 2.02534, 'p': 0.61595998, 'power_0.25': 0.68086, 'power_0.5': 0.1532, 'power_1': 0.01314, 'power_2': 0.25042, 'power_4': 0.83055}
+zl other {'cells': 309, 'informative': 33, 'sites': 141, 'observed': 43, 'expected': 40.444, 'odds': 1.36291, 'lower': 0.59029, 'upper': 3.25166, 'p': 0.47726131, 'power_0.25': 0.92258, 'power_0.5': 0.32811, 'power_1': 0.01432, 'power_2': 0.29503, 'power_4': 0.8977}
+zl ratio {'cells': 418, 'informative': 56, 'sites': 233, 'observed': 22, 'expected': 24.0618, 'odds': 0.55211, 'lower': 0.13881, 'upper': 2.091, 'p': 0.4013974, 'power_0.25': 0.52462, 'power_0.5': 0.11608, 'power_1': 0.01499, 'power_2': 0.14213, 'power_4': 0.59122}
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+it {'eligible': 817, 'no_adjacent': 5, 'unknown': 1} kept 811
+all endings {'pages': 51, 'sites': 178, 'false_hits': 4, 'forced60': 32, 'energy': 24.544717, 'p': 0.3255}
+it y {'cells': 113, 'informative': 19, 'sites': 89, 'observed': 22, 'expected': 25.0286, 'odds': 0.53647, 'lower': 0.15806, 'upper': 1.63323, 'p': 0.25942603, 'power_0.25': 0.63665, 'power_0.5': 0.1499, 'power_1': 0.01309, 'power_2': 0.19064, 'power_4': 0.73325}
+it other {'cells': 311, 'informative': 33, 'sites': 150, 'observed': 41, 'expected': 39.2821, 'odds': 1.22631, 'lower': 0.53618, 'upper': 2.87881, 'p': 0.67767233, 'power_0.25': 0.94233, 'power_0.5': 0.36928, 'power_1': 0.01553, 'power_2': 0.28368, 'power_4': 0.89261}
+it ratio {'cells': 424, 'informative': 52, 'sites': 239, 'observed': 22, 'expected': 24.5256, 'odds': 0.44408, 'lower': 0.09907, 'upper': 1.8307, 'p': 0.25188317, 'power_0.25': 0.5436, 'power_0.5': 0.13999, 'power_1': 0.01309, 'power_2': 0.06113, 'power_4': 0.38161}
