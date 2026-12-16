@@ -132,6 +132,7 @@ A table of the wheel by angles built outside the components does not work: the r
 | I want | where |
 |---|---|
 | the manuscript, a page, words with all readings | `box.sources.pages()`, `page("f66r")`, `words(page=…)`, `word.readings()`; f66r: `box.sources.f66r`; where each thing comes from: `python -m box.sources where` |
+| possible extra letters at paragraph and line starts, e.g. `pdaiin` → `p` + `daiin` | `from box.language import attached`, then `attached.candidates(scope="paragraph")` or `attached.candidates(base="daiin")` (A21, ZL only). `attached.evidence()` in the full repo includes E14, non-matches and gallery links. See `scripts/box/language/README.md`. |
 | the separator before a word, uncertain spaces | `word.before`, `box.sources.divisions(line)`, `box.sources.joined(words)` |
 | items of rings 1–4, the row (68 places) | `box.sources.wheel.rings()`, `items(k)`, `row()` |
 | the angle of each glyph | `box.sources.wheel.glyphs(k)`; rings as arrays by 0.1° `box.wheel.angle_rings.load()` |
