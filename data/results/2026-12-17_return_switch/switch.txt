@@ -1,0 +1,7 @@
+normal zero 0 cells 800 next 800 distinct 800 sustainable 800 instant decode forever 800
+normal zero 1 cells 50 next 50 distinct 50 sustainable 50 instant decode forever 50
+both zero 0 cells 800 next 800 distinct 800 sustainable 800 instant decode forever 800
+both zero 1 cells 50 next 50 distinct 50 sustainable 50 instant decode forever 50
+other zero 0 cells 800 next 765 distinct 728 sustainable 0 instant decode forever 0
+other zero 1 cells 50 next 50 distinct 50 sustainable 50 instant decode forever 50
+known home true 6400 wrong 1313 unknown positive 32 of 32
