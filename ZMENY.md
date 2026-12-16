@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 12:54 · **In B, sign repetition pairs continuations more often across bare gallows than across benches.** Weighted wins 66.3% versus 48.5%. Sensitive to matching, no physical reset identified. → [I537](data/results/2026-12-16_benchreset/README.md)
+
 - 12:16 · **The sign mix shifts across benched gallows, also in G9.** Among 309 matched pairs the order test finds no common change. → [I536](data/results/2026-12-16_benchshift/README.md)
 
 - 10:46 · **A fixed reversible table of 17 pieces covers at most 73.99% of B training tokens.** With two to four letters per word at least 2,951 of 11,346 remain unexplained. → [I535](data/results/2026-12-16_pieces17/README.md)

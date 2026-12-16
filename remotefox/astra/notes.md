@@ -585,3 +585,9 @@ Of 3,277 tokens that remain impossible regardless of spaces, 2,980 have local ob
 [I536](../../data/results/2026-12-16_benchshift/README.md). I put checkhy on f103r beside lkar on a different line of the same page. Both have four signs and k is the gallows. I removed the whole word and the closest sign on either side. Across 309 such pairs the left-to-right change in sign frequencies agrees between the two page panels. Seven of 16 G9 streams also cross that threshold. Pair order does not give a shared direction.
 
 The visible i counts fall around bare gallows too. In a post hoc subset with the same preceding ending class, o goes from 119 to 158 across benches and from 121 to 124 across bare gallows. This is a lead about spelling. I cannot assign it to a particular disc. A command that switches alphabets could preserve all these frequencies. An informative next test would force a reader to undo a specific proposed change at the next constrained sign.
+
+### 16 December 2026 · Does a bench break continuity?
+
+[I537](../../data/results/2026-12-16_benchreset/README.md). Two left windows and two possible continuations on the same page. Count repeated signs. With the matching gallows bare, the correct assignment wins 66.3% of the time. With a bench it wins 48.5%. The difference in the underlying repetition score points the same way on both B panels. A simple Latin substitution with a hidden shift cleared at the bench can reproduce the loss. This test cannot tell whether the writer cleared anything.
+
+Control selection matters. All 128 alternative matches gave a positive pooled difference, but only 38 passed the full test. A had too few pairs. The first o excess from I536 mostly follows q. Of 33 additional o signs at that scored position, 31 come from initial qo. I would keep the drop in continuity separate from the question of where a pointer might land.

@@ -6227,3 +6227,11 @@ sekce = "I"
 fakt = "[The shift in sign mix across benched gallows also occurs in G9. No shared change in signed pair order was detected (exploratory)](../data/results/2026-12-16_benchshift/README.md)."
 cisla = "`scores.tsv`, `pairs.tsv`. 309 matched pairs on 64 B pages. Omit the focal word plus one sign per side, compare the next six on each side. Sign mix p = 0.0215 at 0.025, signed pairs p = 0.188. Seven of 16 G9 streams also pass for sign mix, failing specificity."
 kontrola = "`calibration.tsv`, `check_run.txt`. Strong planted shifts detected 16/16 each, 0/16 without. All page swaps keep word seams. Descriptive i and o counts cannot identify a command. Changes confined to a single word, hidden state permutations and cancelling effects remain open."
+
+[[fakt]]
+kod = "I537"
+stav = "⚠"
+sekce = "I"
+fakt = "[In Currier B, sign repetition pairs continuations more often across bare gallows than across benches. The physical mechanism remains open (exploratory)](../data/results/2026-12-16_benchreset/README.md)."
+cisla = "`scores.tsv`, `choices.tsv`. On 202 retained matched sites, 45 pages and 305 overlapping choices, weighted wins 66.3% bare and 48.5% marked. Correct minus crossed sign agreements +0.595 and −0.050. Page flips p = 0.0013 for bare dependence and 0.0062 for loss. Both B panels agree."
+kontrola = "`calibration.tsv`, `checks.tsv`. Latin rotations 32/32 full resets and 2/32 no resets detected. One of 16 shuffles passes, G9 0/16 with no bare baseline. Post hoc 128/128 rematches positive, 38/128 full passes. Same prior ending p = 0.0736. A insufficient. At the first scored position qo accounts for 31 of 33 excess o."

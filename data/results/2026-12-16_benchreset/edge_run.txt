@@ -1,0 +1,14 @@
+bench 309 immediate o, l and ordered ol by start
+after_gallows 14 0 4
+after_word 81 26 19
+scored 100 20 14
+before first scored o [('ch', 8), ('d', 3), ('l', 3), ('q', 80), ('s', 1), ('sh', 5)]
+most common two after the gallows [(('e', 'y'), 54), (('y', 'q'), 40), (('y', 'o'), 39), (('e', 'd'), 39), (('y', 'ch'), 20)]
+most common two after the word [(('q', 'o'), 80), (('o', 'k'), 28), (('o', 't'), 26), (('o', 'l'), 19), (('ch', 'e'), 18)]
+bare 309 immediate o, l and ordered ol by start
+after_gallows 23 6 12
+after_word 70 22 16
+scored 67 22 9
+before first scored o [('ch', 10), ('d', 1), ('l', 3), ('q', 49), ('s', 1), ('sh', 2), ('y', 1)]
+most common two after the gallows [(('a', 'r'), 51), (('a', 'l'), 34), (('a', 'i'), 24), (('e', 'e'), 22), (('e', 'y'), 19)]
+most common two after the word [(('q', 'o'), 49), (('ch', 'e'), 36), (('sh', 'e'), 31), (('o', 'k'), 22), (('o', 't'), 20)]
