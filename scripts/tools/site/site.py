@@ -97,7 +97,8 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
         """
         Find every file of the project and what its link leads to: a document to its page, a picture to its page in
         the gallery, a small text file to its page, another file to itself. Files under `DATA_DIR` other than
-        pictures and the files of `config.GIT_ONLY_FILES` get no page; a link to them leads to GitHub.
+        pictures, the files of `config.GIT_ONLY_FILES` and everything under `config.GIT_ONLY_DIRS` get no page;
+        a link to them leads to GitHub.
 
         Raises:
             ValueError: `config.GIT_ONLY_FILES` names a file that does not exist.
@@ -183,14 +184,14 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
         `DATA_DIR`; a file git would not show (ignored, a cache or a big output) leads nowhere, so a link to it is
         a link to a missing target.
         """
-        shown = find_repository_files(DATA_DIR, *sorted(config.GIT_ONLY_FILES))
+        shown = find_repository_files(DATA_DIR, *config.GIT_ONLY_DIRS, *sorted(config.GIT_ONLY_FILES))
         for path in off_site:
             if path not in shown:
                 continue
 
             self.github_targets[path] = GITHUB_FILE + path
             self.paths_by_name.setdefault(posixpath.basename(path), []).append(path)
-            if not is_data(path):
+            if not (is_data(path) or is_git_only_dir(path)):
                 continue
 
             folder = parent_of(path)
@@ -206,7 +207,13 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
 
 
 def is_off_site(path: str) -> bool:
-    return path in config.GIT_ONLY_FILES or (is_data(path) and suffix_of(path) not in IMAGE_SUFFIXES)
+    if path in config.GIT_ONLY_FILES or is_git_only_dir(path):
+        return True
+    return is_data(path) and suffix_of(path) not in IMAGE_SUFFIXES
+
+
+def is_git_only_dir(path: str) -> bool:
+    return any(path.startswith(folder + "/") for folder in config.GIT_ONLY_DIRS)
 
 
 def is_data(path: str) -> bool:

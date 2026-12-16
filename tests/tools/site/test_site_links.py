@@ -1,6 +1,7 @@
 from pathlib import Path
 
 import pytest
+from PIL import Image
 from tools.site import cli
 from tools.site import config
 
@@ -106,6 +107,27 @@ def test_git_only_file_has_no_page_and_its_link_leads_to_github(project: Path, m
     assert f'href="{github}/blob/main/docs/notes/README.md#fields"' in page
     assert f'<a class="path" href="{github}/blob/main/docs/notes/README.md"><code>' in page
     assert f"{github}/tree/main/docs" not in page
+
+
+def test_git_only_dir_has_no_pages_and_its_links_lead_to_github(project: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(config, "GIT_ONLY_DIRS", ("workbench",))
+    (project / "workbench" / "agent").mkdir(parents=True)
+    (project / "workbench" / "agent" / "notes.md").write_text("# Notes\n", encoding="utf-8")
+    Image.new("RGB", (10, 10), "white").save(project / "workbench" / "agent" / "plot.png")
+    (project / "docs" / "c.md").write_text(
+        "# Page C\n\n[notes](../workbench/agent/notes.md) [folder](../workbench/agent/)\n", encoding="utf-8"
+    )
+
+    site = cli.build(jobs=1)
+
+    assert not any(document.source.startswith("workbench/") for document in site.documents)
+    assert not (project / "site" / "d" / "workbench").exists()
+    assert not list((project / "site").rglob("plot.png*"))
+    page = (project / "site" / "d" / "docs" / "c.html").read_text(encoding="utf-8")
+    github = "https://github.com/Bystroushaak/lets_crack_voynich"
+    assert f'href="{github}/blob/main/workbench/agent/notes.md"' in page
+    assert f'href="{github}/tree/main/workbench/agent"' in page
+    assert site.missing_references == []
 
 
 def test_git_only_file_that_does_not_exist_fails(project: Path, monkeypatch: pytest.MonkeyPatch) -> None:
