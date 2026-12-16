@@ -132,8 +132,8 @@ ZL hits under within-run shuffling are 5,242.87, a surplus of 76.13.
 Reversal gives 5,060. First pairs account for 59.67 of the surplus.
 Removing the ten largest positive pair contributions after looking
 leaves 12.07. Fix both endpoints and only 2,646 slots can move, with
-35 of 499 refits reaching the score. Preserving dy and qok status gives
-3 of 499. In the [layout comparison](layouts.tsv), 4 of 36 independent
+35 of 499 refits reaching the score. Keeping dy status fixed gives 0 of 499. Preserving both
+dy and qok status gives 3 of 499. In the [layout comparison](layouts.tsv), 4 of 36 independent
 quarter orders including the drawing and 32 of 199 independent spoke
 shuffles reach the surplus over their own expected counts. All 199
 spoke shuffles reach raw coverage. The ordering effect does not uniquely
@@ -216,19 +216,20 @@ The [simplification](simple_plan.md) then produced the two arrows.
 
 ## Reproduce
 
-From the repository root with the project environment, use a fresh
-directory and compare every generated TSV and text log. The reader
-imports the neighbouring I553 inventory. Use the same corpus snapshots
-listed in [the log](pairs.txt).
+From the repository root set PYTHONPATH to the absolute path of
+`scripts`, and OPENBLAS_NUM_THREADS and OMP_NUM_THREADS to 1. Use
+the project Python environment in this result directory, the corpus
+snapshots in [the log](pairs.txt) and the neighbouring I553 inventory.
+Pass `--out DIR` to each script, using the same initially empty
+directory throughout.
 
-```bash
-set -eo pipefail
-export PYTHONPATH="$PWD/scripts" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-cd data/results/2026-12-16_return
-out=$(mktemp -d)
-for name in pairs order; do python "$name.py" --out "$out" >"$out/$name.txt"; done
-for mode in free strict silent; do python stream.py --mode "$mode" --out "$out" >"$out/$mode.txt"; done
-for name in writer safe; do python "$name.py" --out "$out"; done
-for name in geometry policy simple arrows check chain; do python "$name.py" --out "$out" >"$out/$name.txt"; done
-for file in *.tsv *.txt; do cmp "$file" "$out/$file"; done
-```
+1. Run `pairs.py` and then `order.py`. Save their printed output as
+   `pairs.txt` and `order.txt` in DIR.
+2. Run `stream.py` with `--mode free`, then `--mode strict`, then
+   `--mode silent`. Save the output in `free.txt`, `strict.txt` and
+   `silent.txt` respectively.
+3. Run `writer.py` and `safe.py`. Only their TSV files are archived.
+4. Run `geometry.py`, `policy.py`, `simple.py`, `arrows.py`, `check.py`
+   and `chain.py` in order. Save each printout under the script name
+   with the extension changed to `.txt`.
+5. Compare the 47 TSV and TXT files in DIR with the files here.
