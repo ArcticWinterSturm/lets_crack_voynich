@@ -20,14 +20,21 @@ data_v_gitu = true
 vyplneno = "16 Dec 2026"
 ```
 
-**A compulsory quarter turn at every word fails.** On
+**A compulsory quarter turn at every word fails.** In the [planned
+comparison](plan.md) the second action was compatible on 231 of
+727 different-action pairs on held-out folios. Of 499 within-page
+shuffles, 43 reached this score. Only 73 of 714 repeated-action pairs
+had spacing compatible with that movement.
+
+On
 [f31r.10](https://voynich.rfox.eu/site/g/i/data/scans/f31r.jpg.html#f31r.10.5)
 both transcriptions read `qokedy qokeedy`. Under the [I553](../2026-12-16_opposed/README.md)
 inventory, each word requires omitting an internal `o`. If that action
 occurs in only one sector, a pointer that steps once between the words
 cannot reach it twice. It can if it waits.
 
-Consider only adjacent candidate pairs where the readings agree on both
+**I chose the agreement check after seeing conflicting readings.**
+Keep only adjacent candidate pairs where the readings agree on both
 words, positions and plain boundaries. In **every** assignment of eight
 actions to four sectors, at least 150 of these 250 pairs require the same
 sector at both ends. Of these, 149 repeat the same action. The particular
@@ -142,7 +149,8 @@ and refitting. With only waits and forward steps the counts are
 bounds. The data do not identify which move the input chose.
 
 **Check the readings.** ZL and IT disagree on both f26r.8.9
-(`qokeedy` or `qokchdy`) and f87r.6.4 (`pcheos` or `fcheos`).
+(`qokeedy` or `qokchdy`) and the second word of the pair at f87r.6.3,
+f87r.6.4 (`pcheos` or `fcheos`).
 After seeing those examples I required matching plain words and
 positions in both readings. At least five of the [250 agreed adjacent
 pairs](agreed_pairs.tsv) still fail even with a free step in either
@@ -173,6 +181,9 @@ ending. The number of shuffles reaching the ZL rate changes from
 also reduces how many pairs can change between a match and a miss
 from 236 to 96. The ending could itself be an output of a mechanism.
 The clustering adds little independent evidence for a rotating centre.
+In this inventory, “skip o” may simply name a frequent way to spell
+words ending in `dy`. The match does not establish that the scribe
+actually skipped a written sign.
 [Counts and exact expectations](endings.tsv) and the [two-reading
 check](agreement.tsv) include the changing denominators.
 
