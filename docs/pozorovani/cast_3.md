@@ -104,7 +104,7 @@ Read by eye, in sections of about 150 lines, in order. No counting; frequencies 
 - The end of the page .47–.53: a column of short lines `sal okeedy / daly ychey / sols dara / ychty / saino / saldy / dainy`: beginnings only `s-/d-/y-`, no `qo-`.
 - Odd: `ajy` (.26), `qey` (.3), `qckhsy` (.21), `oqokain` (.21), `ithey` (.19), `keishy` (.14), `qolchhdy` (.2).
 
-**f75v** — [a column of one-letter labels](../popisky/f75v.md) `s l l o r s` (.2–.11) next to separate lines of text.
+**f75v** — [Six signs](cisla.md#f76r-f75v-f69r) `s l l o r s` (.2–.11) stand at the right ends of the first five lines. See also the [page labels](../popisky/f75v.md).
 
 ![A column of marks after the lines on f75v](../../images/znacky/f75v_znaky_za_radky.jpg)
 - The first line `.1 pchedar opchedy qokedy opchedy qopdy`: `p` in four words of five.
@@ -120,7 +120,7 @@ Read by eye, in sections of about 150 lines, in order. No counting; frequencies 
 - `saino` (.48) returns from f75r.51.
 
 **f76r** (header "text", otherwise the same hand/language; in the text no visible change against f75v)
-- A column of one-letter labels `s d q o l k r s` (.4–.37).
+- Nine one-letter marks `s d q s o l k r s` (.4–.37) stand at the left of the text. The fourth mark is `s` at f76r.14.
 
 ![A column of marks before the lines on f76r](../../images/znacky/f76r_sloupec_pred_radky.jpg)
 - The first lines of paragraphs have `p`/`f` inside words: `.1 potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy`; `.39 polalchdy pshedy opchedy … chpsheedy`; `.44 poleedaran … opar kolpy`; `.50 pchedy`, `.51 opchdy … qopchedy`.
@@ -193,7 +193,7 @@ Read by eye, in sections of about 150 lines, in order. No counting; frequencies 
 4. **Labels in chains of twins** (f69v.10–.12, f70v2.22–.25, f72v1.4–.5, .13–.14, f72v2.13–.15, f75v.53–.56) and the same labels on different pages (`otaly`, `okaly`, `otaraldy`, `okeey ary`, `cheoldy`, `oeedy`, `ocfhhy`, `otedy`).
 5. **[Label = word from the text](../popisky/PREHLED.md)**: `otedy` (label f73r.3, f73v.23, f75v.54, f77r.3; text f75r.44, f76r.46 …), `daldy` (label f75v.22, .32; text f68v2.2, f75r.31, f79v.41), `qokal` (label f75v.25; text everywhere), `otol` (f77r.5; text f75r.46, f79v.26), `okchdy` (f78r.2; text f75r.15), `otchdy` (f77r.49; ray f68v2.14; text f75v.61), `oteodar` (f72v2.11; circles f72r1.12), `sheoeky` (f72v2.10; circle f72v2.1 `sheeoeky`), `opaiin` (label f73r.19; circle f73r.22 of the same page and f73v.5).
 6. **Pairs of words**: `qokain chckhy` (f75r.8, .10, .14; f76r.23; f77r.31), `qokal chedy` (f77v.10–.13), `qol shedy`/`qol chedy` (f75r.18, f75v.44, f78v.11, .13, .23), `ol shedy`/`ol chedy` (f76r.56, f78v.22, .26, f79v.6), `okar ar` (f69r.30, .33; f70r2.15), `otar ar` (f70r2.16, f72v1.22, f71v.9), `r aiin`/`r ain` (f72v1.33, f76r.9, f76v.27, f79r.15, f79v.6), `s aiin` (f71r.1, f77r.42, f78r.37), `okar otar` (f75r.34, .36).
-7. **[One-letter labels in a column](cisla.md#f76r-f75v-f69r)**: `y d o l s ed` (f69r.44–.49), `s l l o r s` (f75v), `s d q o l k r s` (f76r): in different hands, a similar set (`s`, `l`, `o`, `d`, `r`).
+7. **[Isolated signs](cisla.md#f76r-f75v-f69r)** occur around a star on f69r.44–.49 (`y d o l s ed`), at the right ends of lines on f75v (`s l l o r s`) and to the left of lines on f76r (`s d q s o l k r s`). The hands differ, but several signs recur.
 
 ## What changes and when
 
