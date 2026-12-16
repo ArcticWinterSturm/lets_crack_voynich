@@ -6347,3 +6347,19 @@ sekce = "I"
 fakt = "[A fixed ray after two quarter turns fails as a general source of third-word initials. The selected `y` to `o` alignment on f57v holds for the drawn angles and disappears when counting 34 places](../data/results/2026-12-16_aim/README.md)."
 cisla = "Place 32 projects to 299.90°–302.00° inside 298.85°–302.35°. Place 66 centres on 290.95°. The 34 opposite pairs depart from 180° by a median absolute 6.85°. Of 177 other A21 openings matched by page and base ending, one predicted initial matches against 0.33 expected. Only 13 of 45 selected I549 lines admit an intermediate unit on any inscription ring, accounting for 5.37 of the 19.24 excess."
 kontrola = "Selected alignment. The centre ray hits o under all eight circle fits, both edges stay inside in six. Under uniform relative rotation, 7.89% place at least one of the four `y` centres opposite a standalone `o`. No rotation places two. Plans d51b08f0 and e8ae8dde. Transfer to `d`, `s`, `t` gives ZL p 0.337, IT p 0.114. Both recover a forced 10% channel 32/32. This tests literal initials with no intervening plaintext move."
+
+[[fakt]]
+kod = "I552"
+stav = "⚠"
+sekce = "I"
+fakt = "[Setting both 17-place windows by the opening sign falls short of fixed windows. The gain over one moving window changes sign across readings](../data/results/2026-12-16_twosettings/README.md)."
+cisla = "CANON, excluding f57v and f66r, 745 ordinary ZL A21 lines opening with d, s, t or y. Free plaintext letter for each of the next two initials. Five whole-folio folds. Fixed 364, one moving 338.81, both moving 345.50. IT gain −8, agreement −4.55. Among 233 y openings 17 arbitrary output pairs cover at most 118 regardless of wheel cut. The shared letter with four matched copies covers at most 63 on f57v."
+kontrola = "Plans ece866c6 and 668f7846. Corrected 16 December after finding the first run used SIGN instead of UNIT. Including f66r, CANON gain +8.38 against SIGN −1.33. Of 1,999 sign shuffles, 591 reach the corrected gain outside f66r and three reach the absolute score for both moving. Drawn sign assignment ties first with s and t exchanged. Of 199 shuffled layouts 86 reach the two-moving score and 125 beat fixed (mean 387.85). Extended controls after looking. Fourteen of 16 planted writers favour both and two tie."
+
+[[fakt]]
+kod = "I553"
+stav = "⚠"
+sekce = "I"
+fakt = "[A word made in one opposed turn from two nonempty contiguous CANON fragments on different inscription rings fits only 13 of 745 complete line continuations, even with a setting per line](../data/results/2026-12-16_opposed/README.md)."
+cisla = "Outside f57v and f66r, 5,621 ZL words after ordinary A21 openings d, s, t or y. Free positions cover 3,278, one ring pair and sum per line cover 2,339. Held-out coverage 1,414 with fixed sum, 1,220 with one disc set by the opener and 1,231 with both set. Of 199 shuffled layouts 58, 96 and 84 respectively reach the drawn scores. Individual wheel signs allow 16 complete continuations."
+kontrola = "Plan df61a26f. Whole CANON units on the three inscriptions and exclusion of reserved pages reported after first running SIGN on all pages. All 408 settings checked directly for each of 2,111 ZL and IT word types. Artificial writers recover 655/655. Inventory follow-up d8b186e5. Omitting an internal o adds 162 tokens, 108 starting qok. Two pieces on one ring add 130 tokens. No test of several plaintext inputs per word."

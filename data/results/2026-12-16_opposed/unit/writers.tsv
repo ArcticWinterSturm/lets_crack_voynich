@@ -1,0 +1,4 @@
+rule	tokens	held0	best0	held1	best1	held2	best2
+through	655	180.0	180	200.0	200	655.0	655
+row	655	250.0	250	240.0	240	655.0	655
+free	655	410.0	410	430.0	430	655.0	655
