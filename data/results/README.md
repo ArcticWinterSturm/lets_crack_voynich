@@ -2,7 +2,14 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-914 runs, 46 family envelopes; result written for 604, "not written" for 310.
+916 runs, 46 family envelopes; result written for 606, "not written" for 310.
+
+## 2026-12-16
+
+| run | family | verdict | FAKTA | script |
+|---|---|---|---|---|
+| [origin_slot_controls](2026-12-16_origin_slot_controls/README.md) | — | exploratory | — | `` |
+| [space_above](2026-12-16_space_above/README.md) | — | holds in B and hand 3, no in A and hand 1, weak in hand 2: the room above raises p / f in the first line; I396 stands: under the text alone the first line still writes p / f 5 to 13 times more than the ordinary lines and its mapped words stay foreign to the page | I534 | `workbench/b0/2026-12-16_misto/misto_space_above.py` |
 
 ## 2026-12-15
 

@@ -1,0 +1,93 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: space_above
+registered 2026-12-16T09:45:49Z before any measurement; rule sha256 5362e123472158affa3427ceb48c3e65231e6ab1e411faebdca84fe1bcd85fcf
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.free_minus_under",
+ "measure sha256": "4972e45b191398a9899f408e4ddecee14e3dd2169d1104ffec0a89d526609541",
+ "name": "space_above",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": [
+     "plant room"
+    ],
+    "condition": "z >= 3",
+    "name": "plant, room raises p / f",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": [
+     "plant flat"
+    ],
+    "condition": "z < 3",
+    "name": "no room effect, nothing seen",
+    "summary": "at least 0.8"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "(1) if study 146 holds in ZL as a whole: free minus under clearly positive in the paragraph first lines, z >= 3.\n(2) strongest in hand 3 (where 146 measured), present in B.\n(3) the page's first lines (all free) near the free share; the ordinary lines' p / f share low in both zones.\n(4) I396 stands if, under the text alone, the first line still writes p / f far above the ordinary lines and its\n    mapped words stay foreign to the page; it falls if the p / f surplus lives in the free zone only.",
+  "show": [
+   "value",
+   "z"
+  ]
+ },
+ "script": "misto_space_above.py",
+ "script sha256": "d6ac9f9dfea6199e57a018a18a77fbcffdd00b16262b805a6d33f98b29b2f313",
+ "seed": 20261216,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "c9e3a7dd9ce2cd1a293d17a54df4b3a7dcf3d1785e297120e0ce6cef827a7481"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (1) if study 146 holds in ZL as a whole: free minus under clearly positive in the paragraph first lines, z >= 3.
+  (2) strongest in hand 3 (where 146 measured), present in B.
+  (3) the page's first lines (all free) near the free share; the ordinary lines' p / f share low in both zones.
+  (4) I396 stands if, under the text alone, the first line still writes p / f far above the ordinary lines and its
+      mapped words stay foreign to the page; it falls if the p / f surplus lives in the free zone only.
+changes of the tool after an earlier look (known before this run):
+  none
+margin 3 characters, null draws 2000, plant draws 20, plant ratio 2.25
+
+(0) controls first, on the first lines of ZL
+  plant room: p / f under 0.187, free 0.422; z >= 3 in 20 of 20 (median z +7.4)
+  plant flat: p / f under 0.187, free 0.187; z >= 3 in 0 of 20 (median z -0.5)
+
+(1) and (2) paragraph first lines with a paragraph above on the same page: share of p / f among gallows
+  ZL all: 527 lines with a gallows; p / f free 0.378 (1054 gallows), under 0.187 (1467); free minus under +0.190; null +0.111 ± 0.012, z +6.3, draws at or above 0.0000
+  ZL A: 114 lines with a gallows; p / f free 0.343 (143 gallows), under 0.333 (213); free minus under +0.009; null +0.014 ± 0.021, z -0.2, draws at or above 0.5915
+  ZL B: 402 lines with a gallows; p / f free 0.384 (901 gallows), under 0.164 (1246); free minus under +0.220; null +0.127 ± 0.014, z +6.5, draws at or above 0.0000
+  ZL hand 1: 109 lines with a gallows; p / f free 0.328 (131 gallows), under 0.337 (202); free minus under -0.008; null +0.006 ± 0.018, z -0.8, draws at or above 0.7645
+  ZL hand 2: 120 lines with a gallows; p / f free 0.415 (183 gallows), under 0.242 (343); free minus under +0.173; null +0.147 ± 0.023, z +1.1, draws at or above 0.1260
+  ZL hand 3: 263 lines with a gallows; p / f free 0.370 (697 gallows), under 0.124 (848); free minus under +0.246; null +0.129 ± 0.018, z +6.5, draws at or above 0.0000
+  ZL quire 20 (f103r to f116r), hand 3: 250 lines with a gallows; p / f free 0.367 (667 gallows), under 0.123 (818); free minus under +0.244; null +0.128 ± 0.018, z +6.3, draws at or above 0.0000
+
+(3) beside
+  other lines of a paragraph (line above in the same paragraph): 3180 lines with a gallows; p / f free 0.043 (46 gallows), under 0.026 (11541); free minus under +0.018; null +0.006 ± 0.007, z +1.7, draws at or above 0.0485
+  page's first lines (no line above): p / f 0.443 of 910 gallows
+  ordinary lines, all positions: p / f 0.026 of 12022 gallows
+
+(4) I396 by the zone (first lines with a paragraph above), mapping p>k f>t
+  ZL all: ordinary lines p / f 0.026
+    under: p / f 0.187 of 1467 gallows; of its 274 words with p / f, words of the rest of the page 0.026 before, 0.120 after p>k f>t
+    free : p / f 0.378 of 1054 gallows; of its 391 words with p / f, words of the rest of the page 0.013 before, 0.141 after p>k f>t
+  ZL A: ordinary lines p / f 0.026
+    under: p / f 0.333 of 213 gallows; of its 70 words with p / f, words of the rest of the page 0.014 before, 0.086 after p>k f>t
+    free : p / f 0.343 of 143 gallows; of its 49 words with p / f, words of the rest of the page 0.000 before, 0.143 after p>k f>t
+  ZL B: ordinary lines p / f 0.026
+    under: p / f 0.164 of 1246 gallows; of its 204 words with p / f, words of the rest of the page 0.029 before, 0.132 after p>k f>t
+    free : p / f 0.384 of 901 gallows; of its 339 words with p / f, words of the rest of the page 0.015 before, 0.139 after p>k f>t
+  ZL hand 3: ordinary lines p / f 0.026
+    under: p / f 0.124 of 848 gallows; of its 105 words with p / f, words of the rest of the page 0.038 before, 0.162 after p>k f>t
+    free : p / f 0.370 of 697 gallows; of its 252 words with p / f, words of the rest of the page 0.008 before, 0.139 after p>k f>t
