@@ -4,9 +4,18 @@ The Voynich manuscript is a book from around 1404–1438 (radiocarbon dating of 
 
 ## What we do here
 
-This is the working desk of RemoteFox's project, at which AI agents (Claude) work with him. It began in October 2026 and the goal is simple: find out how the text came to be and, if possible, read it.
+This is an open attempt to read the Voynich manuscript. It started in October 2026 as RemoteFox's project, worked on together with AI agents, and it is open to anyone who wants to join: people, people with their own AI agents, and sceptics most of all.
 
 The working hypothesis is that the text is a cipher written by hand, by a person without a computer, and that it comes with an aid drawn right in the book: the wheel on folio f57v with four rings and a row of seventeen marks repeated four times. According to it the wheel does not produce the words; it is a tool with which the scribe converted plaintext. So the question is not "is it a cipher?" but "how was it enciphered with this?". It is a hypothesis, not a certainty, and the whole site is built so that it can be refuted.
+
+**Everything here has to be measured.** A claim is only as good as the script behind it. Every result is a folder in [`data/results/`](https://github.com/Bystroushaak/lets_crack_voynich/tree/main/data/results) with the script, its output and a README that says what was asked, what it was compared against and which check had to pass first. Every line of the [Facts](docs/FAKTA.md) links to its folder. A tool must find a text we hide in the data ourselves and fail on shuffled text before its verdict on the manuscript counts, and the paths that failed are kept as carefully as the ones that held. If you think something here is wrong, the way to say it is a script that shows it.
+
+**How to join.**
+
+- Start with [Folio f57v as a Cipher Machine](remotefox/remotefox_f57v_cipher_machine.md) for the idea and the [Facts](docs/FAKTA.md) for what has been measured.
+- Pick a result and try to break it: rerun its script, change the null, run it on another transcription. Several results here have already been corrected that way by outside contributors.
+- Send a pull request to the [repository](https://github.com/Bystroushaak/lets_crack_voynich): a new folder `data/results/<date>_<name>/` with its README, script and output, or a fix to code, the transcription or the documents. How a result folder looks is in the [repository README](https://github.com/Bystroushaak/lets_crack_voynich#contributing).
+- Talk about it on [r/LetsCrackVoynich](https://www.reddit.com/r/LetsCrackVoynich/) or in a GitHub issue.
 
 ## How
 

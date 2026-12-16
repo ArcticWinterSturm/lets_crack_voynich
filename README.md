@@ -1,29 +1,61 @@
 # Let's crack Voynich
 
-A hobby study of the Voynich manuscript. We take the wheel on f57v as an enciphering aid and look for how it is used to encipher: wheel machines read the manuscript in the wheel alphabet, and brute force on the machines of the pool searches for the one that reads it as a language. What the text does, we measure as a narrowing of the search. The documents and scripts are in English; the archive in `docs/archiv/` stays in Czech.
-
-*A hobby study of the Voynich manuscript.*
+An open, measurement-first attempt to read the Voynich manuscript. We take the wheel on folio f57v as an enciphering aid drawn in the book itself and look for the procedure by which a scribe enciphered with it, by hand, without a computer. Everything is a script with a recorded output and a check that had to pass, including the many paths that turned out wrong.
 
 **Read here: https://voynich.rfox.eu/**
 
 **Discuss on Reddit: https://www.reddit.com/r/LetsCrackVoynich/**
 
+Pull requests are welcome: new measurements, attempts to break existing ones, fixes. See [Contributing](#contributing).
+
 ## Where to start
 
-- [`docs/archiv/KARTA_2026-10-29.md`](docs/archiv/KARTA_2026-10-29.md): the state on one page
+- [Folio f57v as a Cipher Machine](remotefox/remotefox_f57v_cipher_machine.md): the idea, illustrated
+- [`docs/FAKTA.md`](docs/FAKTA.md): every measured result, each linked to its script and output
 - [`ZMENY.md`](ZMENY.md): what is new
-- [`docs/distributed/system.md`](docs/distributed/system.md): how we measure and crack
 - [`remotefox/remotefox_abeceda.md`](remotefox/remotefox_abeceda.md): the wheel alphabet, how the manuscript is read
-- [`remotefox/remotefox_teorie.md`](remotefox/remotefox_teorie.md): the working theory, what supports it and what does not
-- [`remotefox/remotefox_analyza_kola.md`](remotefox/remotefox_analyza_kola.md): the wheel on f57v and folio f66r
-- [`docs/FAKTA.md`](docs/FAKTA.md): tables of measurements
+- [`docs/distributed/system.md`](docs/distributed/system.md): how we measure and how the computations run
+
+## What is in the repository
+
+About a thousand Python scripts with C cores where speed matters, built so that we do not fool ourselves:
+
+- **Sources** (`scripts/box/sources/`): the manuscript by folio, hand, Currier language and locus type; the ZL transcription with our own scan-checked readings; ambiguous signs carry all their readings in the wheel alphabet; the measured angular position of every sign on the f57v wheel; reference texts in dozens of period languages.
+- **Wheel** (`scripts/box/wheel/`): f57v as measured on the parchment, not an idealized grid: rings turning together or apart, threads, rulers, and the decomposition of every word into pieces of the wheel.
+- **VM** (`scripts/vm2/`): a small virtual machine in C that compiles a hand procedure with the wheel into a transducer, runs it forward to encipher and backward to decode, over millions of configurations.
+- **Battery** (`scripts/box/battery/`): does a language sit under a reading? Fast n-gram screens across period languages, then key search for simple, homophonic and structured keys, and word segmentation against a Latin lexicon.
+- **Controls** (`scripts/box/control/`): every test must first recover a planted text with realistic scribal errors and fail on nulls that keep the structure of the text (shuffles that hold the seam between words, Markov chains, shuffled wheels). A result whose control failed does not count.
+- **Tools** (`tools/`): an interactive f57v turntable in the browser, figure generators and the static site.
+
+## Contributing
+
+1. Fork, branch, and add a folder `data/results/<YYYY-MM-DD>_<name>/` with your script, its output and a `README.md`.
+2. The README starts with the title and a `toml` header; the site build needs it:
+
+   ```toml
+   datum = 2026-12-17
+   jmeno = "my_check"
+   rodina = ""
+   co = "What was done, in one sentence."
+   otazka = "The question."
+   mira = "What is measured."
+   nula = "What it is compared against."
+   kontrola = "Which check had to pass first (planted text, negative control)."
+   skript = "data/results/2026-12-17_my_check/my_check.py"
+   verdikt = "exploratory"   # or yes / no / partly / undecided
+   vysledek = "The result in one sentence."
+   fakta = []                # fact codes are assigned on our side
+   ```
+
+3. Say what you ran and what came out, and what would show that it was done wrong. Reproducible from the repository is best; if a runner or data cannot be published, say so in the README.
+4. Open a pull request. Small fixes to code, readings or documents are just as welcome.
 
 ## How to run it
 
 You need [uv](https://docs.astral.sh/uv/).
 
 ```
-cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<skript>.py
+cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<script>.py
 uv run python scripts/build_site.py
 uv run pytest tests
 ```
@@ -32,3 +64,9 @@ uv run pytest tests
 
 - Transcription: ZL3b (René Zandbergen, Gabriel Landini), [voynich.nu](https://www.voynich.nu/)
 - Scans: Beinecke MS 408, Yale University Library
+
+The documents and scripts are in English; the archive in `docs/archiv/` stays in Czech.
+
+## License
+
+[MIT](LICENSE). The transcriptions and scans keep their own terms.
