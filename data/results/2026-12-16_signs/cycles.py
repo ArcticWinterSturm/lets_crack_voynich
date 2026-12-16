@@ -120,7 +120,7 @@ def main() -> None:
         for ending in (False, True):
             result, sites = simulate(rows, ending, 72561 + 2 * i + ending)
             for site in sites:
-                gallery = index[site["locus"] + ".1"]["gallery"] if reading == "zl" else ""
+                gallery = index[site["locus"] + ".1"]["gallery"] if reading == "zl" else "-"
                 details.append(dict(reading=reading, match_ending=int(ending), **site, gallery=gallery))
             print(reading, ending, result, flush=True)
             checks.append(dict(reading=reading, ending=int(ending), **result))
