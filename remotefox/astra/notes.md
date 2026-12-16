@@ -646,7 +646,11 @@ I expected to learn something about the next gallows. Instead, the
 picked out the start of word three on ordinary A21 lines. After looking,
 I found the largest excess on `y` followed two words later by `o`.
 On the same 113 longer lines starting with `y`, the next three words
-start in `o` 18, 34 and 19 times. Nothing comparable appeared at
+start in `o` 18, 34 and 19 times. The [45 examples in the full
+comparison](../../data/results/2026-12-16_signs/examples.tsv) span 39
+pages. When I matched page and the last unit of the base instead,
+the selected pair still leaned the same way, but the full test of
+word three no longer passed. Nothing comparable appeared at
 paragraph starts. On other openings outside A21 the prediction missed.
 We still need to distinguish a property of the text from one of the
 way we selected and divided these words.

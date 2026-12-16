@@ -11,11 +11,11 @@ nula = "3,999 sign permutations within hand, language and written base. Maximum 
 kontrola = "Artificial channels and null assignments, exact overlap enumeration, IT, unmarked openings and joint margins."
 skript = "data/results/2026-12-16_signs/run.py"
 verdikt = "open"
-vysledek = "Only the start of word three on non-paragraph A21 lines passes. The largest residual pairs y with o. It does not generalize to unmarked openings."
+vysledek = "Word three on ordinary A21 lines passes when the page is free. No detection when page and ending are matched. The selected y/o pair does not generalize reliably."
 fakta = ["I549"]
-skripty = ["data/results/2026-12-16_signs/signs.py", "data/results/2026-12-16_signs/run.py", "data/results/2026-12-16_signs/follow.py", "data/results/2026-12-16_signs/seam.py", "data/results/2026-12-16_signs/cycles.py", "data/results/2026-12-16_signs/audit.py"]
-commit = "b099b83e"
-soubory = ["criteria.md", "followup.md", "cycle_plan.md", "run.txt", "power.tsv", "scores.tsv", "sites.tsv", "follow.txt", "outside.tsv", "checks.tsv", "seam.txt", "seams.tsv", "cycles.txt", "cycles.tsv", "movable.tsv", "audit.txt"]
+skripty = ["data/results/2026-12-16_signs/signs.py", "data/results/2026-12-16_signs/run.py", "data/results/2026-12-16_signs/follow.py", "data/results/2026-12-16_signs/seam.py", "data/results/2026-12-16_signs/cycles.py", "data/results/2026-12-16_signs/audit.py", "data/results/2026-12-16_signs/examples.py"]
+commit = "9422a9aa"
+soubory = ["criteria.md", "followup.md", "cycle_plan.md", "run.txt", "power.tsv", "scores.tsv", "sites.tsv", "follow.txt", "outside.tsv", "checks.tsv", "seam.txt", "seams.tsv", "cycles.txt", "cycles.tsv", "movable.tsv", "audit.txt", "examples.tsv"]
 data_v_gitu = true
 vyplneno = "16 Dec 2026"
 ```
@@ -51,10 +51,18 @@ five outcomes and doubling for two scopes. Missing outcomes have their
 own category. No normal approximation is used.
 
 Only the first CANON unit of **word three on ordinary lines** passed
-(adjusted p = 0.0025). No test passed on paragraph starts. Neither
+(adjusted p = 0.0025). The primary test leaves page differences free.
+**Matching page and the last unit of the base instead** gives 383 sites
+in 115 groups, z = 1.61, raw p = 0.06725 and adjusted p = 0.516.
+This comparison detected the 30% writer for word three in 32 of 32
+trials. The selected `y` and `o` direction persists here (34 against
+24.83), but the full third-word table falls below the threshold.
+Changing this match also relaxes the exact-base requirement.
+
+No test passed on paragraph starts. Neither
 the start of word two suggested by I210, the next gallows, its family
-(`p/k` or `f/t`, I396), nor its distance passed. The weaker or stricter
-page-based diagnostic tables did not pass the five-target screen either.
+(`p/k` or `f/t`, I396), nor its distance passed. No page-based
+diagnostic table passed the five-target screen.
 In [controls](power.tsv) a 50% forced channel was detected in 32 of 32
 runs per primary outcome and scope. The 30% writer was detected in 29–31
 of 32 on ordinary lines and 15–28 on paragraph openings. Each scope
@@ -64,6 +72,12 @@ gave one false alarm in 32 null runs. These are strong artificial effects.
 
 The largest residual pairs initial `y` with `o` at word three. Of 147
 comparable `y` openings, 45 have that outcome against 25.76 expected.
+The [45 lines with gallery links](examples.tsv) span 39 pages. Of these,
+34 have one hit, four have two and f79v has three. Hands 1, 2 and 3
+contribute 22, 9 and 14 hits. The denominators in `y_page` and `y_picture`
+count eligible `y` openings, including misses, for the page and ZL picture
+category respectively. The spread alone cannot rule out page effects.
+
 For a fair comparison of positions, take only lines long enough to show
 all five positions and require variation in `y` versus other signs. This
 leaves 322 lines in 49 groups. The same 113 `y` lines enter each column.
@@ -110,7 +124,7 @@ instruction nor the origin of the spacing follows from it.
 ## Reproduce
 
 From `data/`, set `PYTHONPATH=../scripts` and run each script with
-Python 3.13 and NumPy. Each writes tables beside the script.
+Python 3.13 and NumPy. Steps 1 to 5 write their files beside the script.
 Redirect its standard output to the matching `.txt` file.
 
 1. `run.py` uses `signs.py`, `box.language.attached` and `box.sources`.
@@ -125,3 +139,4 @@ Redirect its standard output to the matching `.txt` file.
    `y_draws` counts assignments out of 1,999. IT rows have no gallery link.
 5. `audit.py` [checks](audit.txt) the transition probabilities, small
    exact distributions, sample separation and all 40 observed scores.
+6. Redirect the standard output of `examples.py` to `examples.tsv`.
