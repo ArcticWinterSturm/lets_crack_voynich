@@ -1,0 +1,11 @@
+box.sources: data/f57v_prstence.tsv 088b918df8a0 (remotefox; read by f57v_reading.joined), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py)
+15 y 29.575 209.575 t otodal 207.125 t
+20 d 56.825 236.825 e sheky 226.65 -
+26 f 84.95 264.95 d oteeody 254.9 t
+28 t 95.275 275.275 x x 266.825 d
+29 s 100.125 280.125 s s 273.375 x
+32 y 120.95 300.95 o o 290.95 -
+49 y 207.125 27.125 - - 29.575 -
+66 y 290.95 110.95 - - 120.95 t
+{'target': 'standalone', 'arcs': 2, 'degrees': 7.1, 'at_least_one': 0.0788889, 'at_least_two': 0.0, 'maximum': 1}
+{'target': 'any', 'arcs': 7, 'degrees': 22.35, 'at_least_one': 0.2299306, 'at_least_two': 0.0184028, 'maximum': 2}

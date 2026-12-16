@@ -1,0 +1,9 @@
+{'d': 'e', 't': 'x', 's': 's'}
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl all 516 starts Counter({'q': 113, 'ch': 102, 'o': 86, 'd': 46, 'sh': 43, 'k': 23, 'y': 23, 'l': 16, 's': 12, 't': 9, 'r': 7, 'cth': 6, 'ckh': 6, 'aiin': 6, 'ar': 5, 'al': 5, 'cph': 4, 'p': 2, 'a': 2}) hits Counter({'s': 2})
+{'reading': 'zl', 'match': 'page+ending', 'null': 0, 'plant10': 32, 'plant30': 32, 'cells': 53, 'sites': 177, 'hits': 1, 'expected': 0.3368, 'p': 0.337}
+{'reading': 'zl', 'match': 'hand+language+base', 'null': 1, 'plant10': 32, 'plant30': 32, 'cells': 42, 'sites': 288, 'hits': 2, 'expected': 1.5766, 'p': 0.50875}
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+it all 534 starts Counter({'q': 120, 'ch': 109, 'o': 86, 'd': 49, 'sh': 44, 'y': 24, 'l': 19, 'k': 18, 's': 13, 't': 8, 'ckh': 7, 'cph': 6, 'cth': 5, 'r': 5, 'ar': 5, 'aiin': 4, 'al': 3, 'p': 2, 'a': 2, 'e': 2, 'm': 1, 'am': 1, 'i': 1}) hits Counter({'d': 2, 's': 2})
+{'reading': 'it', 'match': 'page+ending', 'null': 0, 'plant10': 32, 'plant30': 32, 'cells': 55, 'sites': 190, 'hits': 3, 'expected': 1.4411, 'p': 0.1135}
+{'reading': 'it', 'match': 'hand+language+base', 'null': 1, 'plant10': 32, 'plant30': 32, 'cells': 41, 'sites': 298, 'hits': 4, 'expected': 3.4546, 'p': 0.47275}

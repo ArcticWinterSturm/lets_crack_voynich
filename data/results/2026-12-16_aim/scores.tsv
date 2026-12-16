@@ -1,0 +1,5 @@
+reading	match	null	plant10	plant30	cells	sites	hits	expected	p
+zl	page+ending	0	32	32	53	177	1	0.3368	0.337
+zl	hand+language+base	1	32	32	42	288	2	1.5766	0.50875
+it	page+ending	0	32	32	55	190	3	1.4411	0.1135
+it	hand+language+base	1	32	32	41	298	4	3.4546	0.47275
