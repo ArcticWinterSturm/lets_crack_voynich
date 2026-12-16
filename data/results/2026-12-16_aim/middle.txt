@@ -1,0 +1,5 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+45 Counter({'o': 11, 'ch': 9, 'q': 8, 'aiin': 4, 'sh': 3, 's': 3, 'k': 2, 't': 2, 'ckh': 1, 'l': 1, 'a': 1})
+{'cw': 11, 'ccw': 0, 'full_width': 13, 'any_ring': 13}
+68 Counter({'o': 15, 'ch': 14, 'q': 8, 'sh': 5, 'aiin': 5, 's': 4, 'l': 3, 'cth': 2, 'd': 2, 'k': 2, 'y': 2, 't': 2, 'e': 1, 'ckh': 1, 'ar': 1, 'a': 1})
+{'cw': 15, 'ccw': 2, 'full_width': 19, 'any_ring': 22}

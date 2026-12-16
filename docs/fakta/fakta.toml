@@ -6339,3 +6339,11 @@ sekce = "I"
 fakt = "[After an attached opening `y`, a third word starting in `o` is about as frequent after a final `y` above as after other endings. Whether the opening erases a previous state remains unresolved](../data/results/2026-12-16_prior/README.md)."
 cisla = "ZL 22/76 versus 45/156. Only 23 pages inform the within-page contrast (conditional odds ratio 0.74, 97.5% interval 0.26–2.03, p 0.616). Direct comparison with the other four signs, holding page and sign margins and the total overlaps fixed, gives ratio 0.55 (0.14–2.09, p 0.401). Power for a twofold interaction is 12–14%."
 kontrola = "Plan 557764a6 after selecting the y/o pair in I549. Consecutive loci within a paragraph. Exact conditional laws checked by integer counts. IT 22/82 versus 46/167 on the same manuscript. All-ending permutation test p 0.696 in ZL. The previous visible ending is only a proxy for disc position."
+
+[[fakt]]
+kod = "I551"
+stav = "⚠"
+sekce = "I"
+fakt = "[A fixed ray after two quarter turns fails as a general source of third-word initials. The selected `y` to `o` alignment on f57v holds for the drawn angles and disappears when counting 34 places](../data/results/2026-12-16_aim/README.md)."
+cisla = "Place 32 projects to 299.90°–302.00° inside 298.85°–302.35°. Place 66 centres on 290.95°. The 34 opposite pairs depart from 180° by a median absolute 6.85°. Of 177 other A21 openings matched by page and base ending, one predicted initial matches against 0.33 expected. Only 13 of 45 selected I549 lines admit an intermediate unit on any inscription ring, accounting for 5.37 of the 19.24 excess."
+kontrola = "Selected alignment. The centre ray hits o under all eight circle fits, both edges stay inside in six. Under uniform relative rotation, 7.89% place at least one of the four `y` centres opposite a standalone `o`. No rotation places two. Plans d51b08f0 and e8ae8dde. Transfer to `d`, `s`, `t` gives ZL p 0.337, IT p 0.114. Both recover a forced 10% channel 32/32. This tests literal initials with no intervening plaintext move."

@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 19:12 · **A fixed diameter fails to predict word three.** The selected `y` to `o` alignment on f57v misses the other signs and depends on the drawn angles. → [I551 and diagram](data/results/2026-12-16_aim/README.md)
 - 18:04 · **Does an opening `y` erase the effect of the previous line?** The two observed rates are almost identical, but only 23 pages inform the comparison. → [I550](data/results/2026-12-16_prior/README.md)
 - 16:59 · **A possible extra sign and word three.** The third-word test passes for ordinary A21 lines matched on the base, then misses when matched on page and ending. The largest excess pairs `y` with `o`. Other openings do not confirm it. → [I549](data/results/2026-12-16_signs/README.md)
 - 16:11 · **Look up possible attached signs by location.** The [occurrence index](data/results/2026-12-16_attached/README.md) lists the 324 A21 paragraph openings, 801 other line openings, E14 decisions and links to examples of each base in the gallery.

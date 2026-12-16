@@ -1,0 +1,9 @@
+Absolute offset in degrees, min / median / max 0.45 6.85 12.775
+Offsets at least ten degrees 8 of 34
+Places 1 to 35 and 32 to 66 186.95 170.0
+All six intermediate paths verified at 0.01 degree spacing
+zl page+ending exact expected 0.3333
+zl hand+language+base exact expected 1.5619
+it page+ending exact expected 1.4444
+it hand+language+base exact expected 3.4584
+Y excluded in all transfer samples. Compatibility counts agree with the available paths.

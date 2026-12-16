@@ -1,0 +1,9 @@
+step	ring	item	unit	start	end	centre
+90	4	otodal	t	119.9	120.8	0
+90	4	otodal	o	120.8	122.0	1
+90	3	kedar	e	119.9	120.35	0
+90	3	kedar	d	120.35	122.0	1
+90	1	daram	d	121.55	122.0	0
+-90	4	y	y	120.2	122.0	1
+-90	1	defo	d	120.2	121.45	1
+-90	1	defo	e	121.45	122.0	0
