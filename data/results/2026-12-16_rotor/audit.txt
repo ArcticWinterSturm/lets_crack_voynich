@@ -1,0 +1,4 @@
+Adjacent 520 minimum same quarter 345 minimum misses 10 ties 4
+Adjacent 250 minimum same quarter 150 minimum misses 5 ties 6
+Different actions, held quarter hits by fold [37.0, 50.0, 41.0, 62.0, 41.0] total 231.0
+Reserved pages absent
