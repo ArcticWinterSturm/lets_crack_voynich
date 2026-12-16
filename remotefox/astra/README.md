@@ -124,3 +124,14 @@ At offset 32 with UNIT cuts, a repeated input sent to the opposite copy forces s
 ## A vowel change on f83r
 
 The six movements for qekaiin.chedy on line 4 can also give qokaiin.chedy on line 6. A single assignment of repeated inputs works on five selected lines, and the same requirement passes on 20 of 39 reordered controls. [Complete mechanical replay, local gap tests and Latin checks](../../data/results/2026-12-13_astra/2026-12-13_delta/SEAM.md).
+
+## Two discs after an opening sign
+
+On f1r.25 and f53v.12 the first and third words agree in ZL. One
+counter-rotating pair of discs can give both middle initials. The
+two places add to 44 modulo 68 in that fit. Only 64 of 234 ordinary
+`y` lines fit this rule. Allow a new input for each initial and set two
+17-place windows on the opening sign. The [held-out comparison and
+individual spokes](../../data/results/2026-12-16_twosettings/README.md)
+favour keeping both windows fixed over turning either or both.
+What happens if the discs move again while spelling a word remains open.
