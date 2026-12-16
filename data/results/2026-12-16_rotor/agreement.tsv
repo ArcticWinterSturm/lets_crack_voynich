@@ -1,0 +1,3 @@
+sample	dy	adjacent	distinct	hits	omit_o	both_dy	rate	match_can_vary	expected_n	expected_hits	mean	ge	trials
+agree	0	189	152	75	69	64	0.493421	186	154.20939	62.20029	0.403184	9	1999
+agree	1	189	152	75	69	64	0.493421	59	151.24043	71.15084	0.470001	310	1999

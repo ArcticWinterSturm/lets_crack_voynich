@@ -1,0 +1,139 @@
+kind	arc	ray	source	target	before	after	witnesses
+edit	1	1	otodaram	arkaldy	o t o * ar am	ar k al * y	0
+edit	1	1	arkaldy	otodaram	ar k al * y	o t o * ar am	0
+edit	1	2	otodaram	aralarar	o t o d * am	ar al * ar	0
+edit	1	2	otodaram	aralarar	o t o d * am	ar al ar *	0
+edit	1	2	aralarar	otodaram	ar al * ar	o t o d * am	0
+edit	1	2	aralarar	otodaram	ar al ar *	o t o d * am	0
+edit	1	3	otodaram	okeely	* t o d ar am	* k e e l y	0
+edit	1	3	okeely	otodaram	* k e e l y	* t o d ar am	0
+edit	1	4	otodaram	ocfhor	* t * d ar am	* cfh * r	0
+edit	1	4	ocfhor	otodaram	* cfh * r	* t * d ar am	0
+edit	1	4	otodaram	okear	* t o d * am	* k e *	0
+edit	1	4	okear	otodaram	* k e *	* t o d * am	0
+edit	1	4	otodaram	ocfhorokear	* t * d * am	* cfh * r o k e *	0
+edit	1	4	otodaram	ocfhorokear	* t * d * am	* cfh o r * k e *	0
+edit	1	4	otodaram	ocfhorokear	* t * d * am	o cfh * r * k e *	0
+edit	1	4	otodaram	ocfhorokear	* t * d ar am	* cfh * r o k e ar	0
+edit	1	4	otodaram	ocfhorokear	* t * d ar am	* cfh o r * k e ar	0
+edit	1	4	otodaram	ocfhorokear	* t * d ar am	o cfh * r * k e ar	0
+edit	1	4	ocfhorokear	otodaram	* cfh * r o k e *	* t * d * am	0
+edit	1	4	ocfhorokear	otodaram	* cfh * r o k e ar	* t * d ar am	0
+edit	1	4	ocfhorokear	otodaram	* cfh o r * k e *	* t * d * am	0
+edit	1	4	ocfhorokear	otodaram	* cfh o r * k e ar	* t * d ar am	0
+edit	1	4	ocfhorokear	otodaram	o cfh * r * k e *	* t * d * am	0
+edit	1	4	ocfhorokear	otodaram	o cfh * r * k e ar	* t * d ar am	0
+edit	2	1	oparairdly	arkaldy	o p * air * l *	* k al * *	0
+edit	2	1	oparairdly	arkaldy	o p * air d l *	* k al d *	0
+edit	2	1	oparairdly	arkaldy	o p ar air * l *	ar k al * *	0
+edit	2	1	arkaldy	oparairdly	* k al * *	o p * air * l *	0
+edit	2	1	arkaldy	oparairdly	* k al d *	o p * air d l *	0
+edit	2	1	arkaldy	oparairdly	ar k al * *	o p ar air * l *	0
+edit	2	2	oparairdly	aralarar	o p * air d l y	* al ar ar	0
+edit	2	2	oparairdly	aralarar	o p * air d l y	ar al * ar	0
+edit	2	2	aralarar	oparairdly	* al ar ar	o p * air d l y	0
+edit	2	2	aralarar	oparairdly	ar al * ar	o p * air d l y	0
+edit	2	3	oparairdly	okeely	* p ar air d * *	* k e e * *	0
+edit	2	3	okeely	oparairdly	* k e e * *	* p ar air d * *	0
+edit	2	4	oparairdly	ocfhor	* p ar air d l y	* cfh o r	0
+edit	2	4	ocfhor	oparairdly	* cfh o r	* p ar air d l y	0
+edit	2	4	oparairdly	okear	* p * air d l y	* k e *	0
+edit	2	4	oparairdly	okear	* p ar air d l y	* k e ar	0
+edit	2	4	okear	oparairdly	* k e *	* p * air d l y	0
+edit	2	4	okear	oparairdly	* k e ar	* p ar air d l y	0
+edit	2	4	oparairdly	ocfhorokear	* p ar air d l y	* cfh o r o k e ar	0
+edit	2	4	ocfhorokear	oparairdly	* cfh o r o k e ar	* p ar air d l y	0
+edit	3	1	olkeedal	arkaldy	o l * e e * al	ar * al * y	0
+edit	3	1	arkaldy	olkeedal	ar * al * y	o l * e e * al	0
+edit	3	3	olkeedal	okeely	* l * * * d al	* * * * l y	0
+edit	3	3	okeely	olkeedal	* * * * l y	* l * * * d al	0
+edit	3	4	olkeedal	ocfhor	* l k e e d al	* cfh o r	0
+edit	3	4	ocfhor	olkeedal	* cfh o r	* l k e e d al	0
+edit	3	4	olkeedal	okear	* l * * e d al	* * * ar	0
+edit	3	4	olkeedal	okear	* l * e * d al	* * * ar	0
+edit	3	4	okear	olkeedal	* * * ar	* l * * e d al	0
+edit	3	4	okear	olkeedal	* * * ar	* l * e * d al	0
+edit	3	4	olkeedal	ocfhorokear	* l * * e d al	* cfh o r o * * ar	0
+edit	3	4	olkeedal	ocfhorokear	* l * * e d al	o cfh * r o * * ar	0
+edit	3	4	olkeedal	ocfhorokear	* l * e * d al	* cfh o r o * * ar	0
+edit	3	4	olkeedal	ocfhorokear	* l * e * d al	o cfh * r o * * ar	0
+edit	3	4	olkeedal	ocfhorokear	* l k e * d al	* cfh o r o k * ar	0
+edit	3	4	olkeedal	ocfhorokear	* l k e * d al	o cfh * r o k * ar	0
+edit	3	4	olkeedal	ocfhorokear	* l k e e d al	* cfh o r o k e ar	0
+edit	3	4	ocfhorokear	olkeedal	* cfh o r o * * ar	* l * * e d al	0
+edit	3	4	ocfhorokear	olkeedal	* cfh o r o * * ar	* l * e * d al	0
+edit	3	4	ocfhorokear	olkeedal	* cfh o r o k * ar	* l k e * d al	0
+edit	3	4	ocfhorokear	olkeedal	* cfh o r o k e ar	* l k e e d al	0
+edit	3	4	ocfhorokear	olkeedal	o cfh * r o * * ar	* l * * e d al	0
+edit	3	4	ocfhorokear	olkeedal	o cfh * r o * * ar	* l * e * d al	0
+edit	3	4	ocfhorokear	olkeedal	o cfh * r o k * ar	* l k e * d al	0
+edit	4	1	otardaly	arkaldy	o t * d * *	* k * d *	1
+edit	4	1	otardaly	arkaldy	o t ar * al *	ar k al * *	0
+edit	4	1	arkaldy	otardaly	* k * d *	o t * d * *	0
+edit	4	1	arkaldy	otardaly	ar k al * *	o t ar * al *	0
+edit	4	2	otardaly	aralarar	o t * d * y	* * ar ar	1
+edit	4	2	otardaly	aralarar	o t * d al y	* al ar ar	0
+edit	4	2	otardaly	aralarar	o t * d al y	ar al * ar	0
+edit	4	2	aralarar	otardaly	* * ar ar	o t * d * y	0
+edit	4	2	aralarar	otardaly	* al ar ar	o t * d al y	0
+edit	4	2	aralarar	otardaly	ar al * ar	o t * d al y	0
+edit	4	3	otardaly	okeely	* t ar d al *	* k e e l *	0
+edit	4	3	okeely	otardaly	* k e e l *	* t ar d al *	0
+edit	4	4	otardaly	ocfhor	* t ar d al y	* cfh o r	0
+edit	4	4	ocfhor	otardaly	* cfh o r	* t ar d al y	0
+edit	4	4	otardaly	okear	* t * d al y	* k e *	0
+edit	4	4	otardaly	okear	* t ar d al y	* k e ar	0
+edit	4	4	okear	otardaly	* k e *	* t * d al y	0
+edit	4	4	okear	otardaly	* k e ar	* t ar d al y	0
+edit	4	4	otardaly	ocfhorokear	* t ar d al y	* cfh o r o k e ar	0
+edit	4	4	otardaly	ocfhorokear	* t ar d al y	o cfh * r o k e ar	0
+edit	4	4	ocfhorokear	otardaly	* cfh o r o k e ar	* t ar d al y	0
+edit	4	4	ocfhorokear	otardaly	o cfh * r o k e ar	* t ar d al y	0
+local	1	1	otodaram	arkaldy	o t o d ar am	ar k al d y	0
+local	1	1	arkaldy	otodaram	ar k al d y	o t o d ar am	0
+local	1	2	otodaram	aralarar	o t o d ar am	ar al ar ar	0
+local	1	2	aralarar	otodaram	ar al ar ar	o t o d ar am	0
+local	1	3	otodaram	okeely	t o d ar am	k e e l y	0
+local	1	3	okeely	otodaram	k e e l y	t o d ar am	0
+local	1	4	otodaram	ocfhor	t o d ar am	cfh o r	0
+local	1	4	ocfhor	otodaram	cfh o r	t o d ar am	0
+local	1	4	otodaram	okear	t o d ar am	k e ar	0
+local	1	4	okear	otodaram	k e ar	t o d ar am	0
+local	1	4	otodaram	ocfhorokear	t o d ar am	cfh o r o k e ar	0
+local	1	4	ocfhorokear	otodaram	cfh o r o k e ar	t o d ar am	0
+local	2	1	oparairdly	arkaldy	o p ar air d l	ar k al d	0
+local	2	1	arkaldy	oparairdly	ar k al d	o p ar air d l	0
+local	2	2	oparairdly	aralarar	o p ar air d l y	ar al ar ar	0
+local	2	2	aralarar	oparairdly	ar al ar ar	o p ar air d l y	0
+local	2	3	oparairdly	okeely	p ar air d	k e e	0
+local	2	3	okeely	oparairdly	k e e	p ar air d	0
+local	2	4	oparairdly	ocfhor	p ar air d l y	cfh o r	0
+local	2	4	ocfhor	oparairdly	cfh o r	p ar air d l y	0
+local	2	4	oparairdly	okear	p ar air d l y	k e ar	0
+local	2	4	okear	oparairdly	k e ar	p ar air d l y	0
+local	2	4	oparairdly	ocfhorokear	p ar air d l y	cfh o r o k e ar	0
+local	2	4	ocfhorokear	oparairdly	cfh o r o k e ar	p ar air d l y	0
+local	3	1	olkeedal	arkaldy	o l k e e d al	ar k al d y	0
+local	3	1	arkaldy	olkeedal	ar k al d y	o l k e e d al	0
+local	3	2	olkeedal	aralarar	o l k e e d al	ar al ar ar	0
+local	3	2	aralarar	olkeedal	ar al ar ar	o l k e e d al	0
+local	3	3	olkeedal	okeely	l k e e d al	k e e l y	0
+local	3	3	okeely	olkeedal	k e e l y	l k e e d al	0
+local	3	4	olkeedal	ocfhor	l k e e d al	cfh o r	0
+local	3	4	ocfhor	olkeedal	cfh o r	l k e e d al	0
+local	3	4	olkeedal	okear	l k e e d al	k e ar	0
+local	3	4	okear	olkeedal	k e ar	l k e e d al	0
+local	3	4	olkeedal	ocfhorokear	l k e e d al	cfh o r o k e ar	0
+local	3	4	ocfhorokear	olkeedal	cfh o r o k e ar	l k e e d al	0
+local	4	1	otardaly	arkaldy	o t ar d al	ar k al d	0
+local	4	1	arkaldy	otardaly	ar k al d	o t ar d al	0
+local	4	2	otardaly	aralarar	o t ar d al y	ar al ar ar	0
+local	4	2	aralarar	otardaly	ar al ar ar	o t ar d al y	0
+local	4	3	otardaly	okeely	t ar d al	k e e l	0
+local	4	3	okeely	otardaly	k e e l	t ar d al	0
+local	4	4	otardaly	ocfhor	t ar d al y	cfh o r	0
+local	4	4	ocfhor	otardaly	cfh o r	t ar d al y	0
+local	4	4	otardaly	okear	t ar d al y	k e ar	0
+local	4	4	okear	otardaly	k e ar	t ar d al y	0
+local	4	4	otardaly	ocfhorokear	t ar d al y	cfh o r o k e ar	0
+local	4	4	ocfhorokear	otardaly	cfh o r o k e ar	t ar d al y	0

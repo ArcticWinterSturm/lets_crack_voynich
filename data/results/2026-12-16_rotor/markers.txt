@@ -1,0 +1,6 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl 34781 tokens 3714 markers Counter({'alone': 1595, 'o': 1041, 'same': 634, 'e': 174, 'k': 127, 'd': 92, 'ch': 51})
+zl 1441 pairs 727 different 738 plain
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+it 34194 tokens 3120 markers Counter({'o': 1032, 'alone': 1000, 'same': 633, 'e': 179, 'k': 128, 'd': 93, 'ch': 55})
+it 1071 pairs 572 different 977 plain
