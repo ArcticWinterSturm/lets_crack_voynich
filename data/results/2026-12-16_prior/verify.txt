@@ -1,0 +1,2 @@
+36 assignments, conditional overlap and interaction verified
+Symmetry and interval endpoints verified
