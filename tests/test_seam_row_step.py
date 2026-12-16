@@ -140,6 +140,6 @@ def old_pieces(form: str, hand: str) -> list[tuple[str, str | None, list[str]]]:
 def test_pieces_under_zl_are_the_old_pieces(form):
     table = srs.Table(srs.Reading(False, False, False), OLD)
     new = table.pieces(form, "2")
-    with paths.in_data(), manuscript.zl_corpus():
+    with paths.in_data(), manuscript.transcription_corpus("zl"):
         old = old_pieces(form, "2")
     assert [(piece.page, piece.letter, piece.words) for piece in new] == [(page, table.symbols(letter) if letter else None, [table.word(word_of(w)) for w in words]) for page, letter, words in old]

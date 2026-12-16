@@ -109,7 +109,7 @@ def test_the_marked_lines_under_zl_are_the_old_ones():
 
     text = sources.pages("zl")
     for hands, a23 in (("123", True), ("", False)):
-        with paths.in_data(), manuscript.zl_corpus():
+        with paths.in_data(), manuscript.transcription_corpus("zl"):
             old = [(f"{t.page}.{t.locus}", t.letter[2:]) for t in old_marked_tokens(hands, a23)]
         new = [(line[0].locus, line[0].sign) for line in cc.marked_lines(text, hands, a23)]
         assert new == old

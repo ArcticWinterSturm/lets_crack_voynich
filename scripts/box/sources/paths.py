@@ -27,6 +27,8 @@ BUNDLED = Path(__file__).resolve().parent / "data"
 
 ZL = DATA / "ZL3b-n.txt"
 TOKENS = DATA / "corpus" / "tokens.tsv"
+IT = DATA / "IT2a-n.txt"
+TOKENS_IT = DATA / "corpus" / "tokens_it.tsv"
 READINGS = ROOT / "remotefox" / "cteni"
 READINGS_BUNDLE = SCRIPTS / "page_readings.json"
 PAPER = ROOT / "papir_prepis.txt"

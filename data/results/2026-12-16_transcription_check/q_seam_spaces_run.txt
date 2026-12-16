@@ -1,0 +1,48 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+lines of the text of paragraphs: ZL 4130, IT 4118, the same words in both 1810
+
+zl: -y then qo- above the product of shares (pairs with the pair / all pairs)
+  hand 1:
+    all pairs                      1.62x (393 / 8585)
+    after a space                  1.56x (391 / 7838)
+    after an uncertain space       2.77x (2 / 747)
+    lines read alike in ZL and IT  1.64x (161 / 3290)
+    lines without ?                1.62x (361 / 7853)
+    with 0 glued yqo as pairs      1.62x (393 / 8585)
+  hand 2:
+    all pairs                      1.69x (1523 / 9452)
+    after a space                  1.62x (1507 / 8714)
+    after an uncertain space       2.91x (16 / 738)
+    lines read alike in ZL and IT  1.62x (756 / 3958)
+    lines without ?                1.70x (1470 / 9118)
+    with 7 glued yqo as pairs      1.69x (1530 / 9459)
+  hand 3:
+    all pairs                      1.78x (1315 / 10556)
+    after a space                  1.69x (1300 / 9686)
+    after an uncertain space       4.60x (15 / 870)
+    lines read alike in ZL and IT  1.73x (563 / 3950)
+    lines without ?                1.77x (1264 / 10040)
+    with 4 glued yqo as pairs      1.78x (1319 / 10560)
+
+it: -y then qo- above the product of shares (pairs with the pair / all pairs)
+  hand 1:
+    all pairs                      1.59x (388 / 8368)
+    after a space                  1.59x (388 / 8368)
+    after an uncertain space       -
+    lines read alike in ZL and IT  1.64x (162 / 3289)
+    lines without ?                1.60x (375 / 7964)
+    with 1 glued yqo as pairs      1.60x (389 / 8369)
+  hand 2:
+    all pairs                      1.68x (1522 / 9332)
+    after a space                  1.68x (1522 / 9332)
+    after an uncertain space       -
+    lines read alike in ZL and IT  1.62x (756 / 3962)
+    lines without ?                1.68x (1513 / 9223)
+    with 4 glued yqo as pairs      1.68x (1526 / 9336)
+  hand 3:
+    all pairs                      1.76x (1309 / 10351)
+    after a space                  1.76x (1309 / 10351)
+    after an uncertain space       -
+    lines read alike in ZL and IT  1.73x (563 / 3948)
+    lines without ?                1.75x (1299 / 10243)
+    with 2 glued yqo as pairs      1.76x (1311 / 10353)

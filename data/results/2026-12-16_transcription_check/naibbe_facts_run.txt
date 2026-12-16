@@ -1,0 +1,38 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+naibbe: controls/naibbe/naibbe_ciphertext.txt sha256 0a513353388a; seed 20261216
+  manuscript ZL: 35075 words, 7095 types
+  Naibbe in the lines of ZL: 34803 words, 5570 types
+  Markov over ZL words: 35075 words, 5175 types
+
+I394 the places a line holds, above its page (manuscript registered: gallows z +18.7, erun z +15.7)
+  manuscript ZL: 35075 words, 4130 lines
+    start    line 0.1447, page 0.1374 +- 0.0009 (z   +8.5), held +0.0085
+    prefix   line 0.2434, page 0.2262 +- 0.0022 (z   +7.6), held +0.0222
+    gallows  line 0.4302, page 0.3864 +- 0.0025 (z  +17.5), held +0.0714
+    erun     line 0.5866, page 0.5503 +- 0.0024 (z  +15.1), held +0.0807
+    chsh     line 0.4851, page 0.4742 +- 0.0011 (z  +10.3), held +0.0208
+    ending   line 0.2361, page 0.2286 +- 0.0010 (z   +7.5), held +0.0097
+  Naibbe in the lines of ZL: 34803 words, 4105 lines
+    start    line 0.1276, page 0.1295 +- 0.0008 (z   -2.5), held -0.0022
+    prefix   line 0.2195, page 0.2223 +- 0.0022 (z   -1.3), held -0.0036
+    gallows  line 0.3533, page 0.3569 +- 0.0023 (z   -1.5), held -0.0056
+    erun     line 0.4630, page 0.4685 +- 0.0021 (z   -2.7), held -0.0105
+    chsh     line 0.4874, page 0.4883 +- 0.0010 (z   -0.8), held -0.0017
+    ending   line 0.1796, page 0.1810 +- 0.0009 (z   -1.6), held -0.0017
+  Markov over ZL words: 35075 words, 4130 lines
+    start    line 0.1241, page 0.1149 +- 0.0008 (z  +11.7), held +0.0105
+    prefix   line 0.2124, page 0.1939 +- 0.0020 (z   +9.4), held +0.0229
+    gallows  line 0.3737, page 0.3484 +- 0.0024 (z  +10.6), held +0.0387
+    erun     line 0.5442, page 0.5162 +- 0.0024 (z  +11.6), held +0.0578
+    chsh     line 0.4550, page 0.4489 +- 0.0012 (z   +5.2), held +0.0110
+    ending   line 0.2113, page 0.2006 +- 0.0008 (z  +13.3), held +0.0134
+
+I395 the border of the gallows at a paragraph: all words / without the first line (manuscript +0.0385 / +0.0004)
+  manuscript ZL                +0.0385 (z +15.1) / +0.0004 (z +0.1)
+  Naibbe in the lines of ZL    -0.0056 (z -2.2) / -0.0063 (z -1.7)
+  Markov over ZL words         -0.0011 (z -0.4) / +0.0015 (z +0.4)
+
+I441 and I448 inside lines: -y then qo- above the product of shares; the same word next to itself
+  manuscript ZL                -y qo- 1.78x (3407 of 30945); same neighbour 0.0093 of 30945
+  Naibbe in the lines of ZL    -y qo- 0.95x (1993 of 30698); same neighbour 0.0015 of 30698
+  Markov over ZL words         -y qo- 1.76x (3227 of 30945); same neighbour 0.0089 of 30945

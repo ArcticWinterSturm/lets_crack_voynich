@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-916 runs, 46 family envelopes; result written for 606, "not written" for 310.
+917 runs, 46 family envelopes; result written for 607, "not written" for 310.
 
 ## 2026-12-16
 
@@ -10,6 +10,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 |---|---|---|---|---|
 | [origin_slot_controls](2026-12-16_origin_slot_controls/README.md) | — | exploratory | — | `` |
 | [space_above](2026-12-16_space_above/README.md) | — | holds in B and hand 3, no in A and hand 1, weak in hand 2: the room above raises p / f in the first line; I396 stands: under the text alone the first line still writes p / f 5 to 13 times more than the ordinary lines and its mapped words stay foreign to the page | I534 | `workbench/b0/2026-12-16_misto/misto_space_above.py` |
+| [transcription_check](2026-12-16_transcription_check/README.md) | — | all six hold on IT; -y then qo- lives on certain spaces and on lines read alike; Naibbe has none of I394, I395, I441, I448; a word Markov chain over ZL has the pair statistics by construction and about half of I394, not I395 | I535, I536, I537 | `workbench/b0/2026-12-16_prepis/transcription_check.py, it_edit_capacity.py, q_seam_spaces.py, naibbe_facts.py; reading "it" in box.sources (corpus.py build it)` |
 
 ## 2026-12-15
 

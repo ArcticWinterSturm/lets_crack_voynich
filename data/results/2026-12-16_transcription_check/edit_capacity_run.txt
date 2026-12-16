@@ -1,0 +1,9 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 47f86aa7e780 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+reference latin suffix from results/2026-12-04_stem_edit_capacity: mean share 1.000, sd 0.000
+unit: words; upper bits, after the surroundings, after all; share; z against the language; letters of 23 per word
+  B hand 2  remotefox  10843 words; 1.911 / 1.846 / 1.812; share 0.966 (sd 0.010); z -3.45; letters 0.41
+  B hand 2  zl         10847 words; 1.911 / 1.847 / 1.813; share 0.966 (sd 0.009); z -3.70; letters 0.41
+  B hand 2  it         10718 words; 1.934 / 1.867 / 1.839; share 0.965 (sd 0.011); z -3.21; letters 0.41
+  B hand 3  remotefox  10967 words; 2.001 / 1.931 / 1.886; share 0.965 (sd 0.018); z -1.96; letters 0.43
+  B hand 3  zl         10967 words; 2.001 / 1.931 / 1.886; share 0.965 (sd 0.018); z -1.96; letters 0.43
+  B hand 3  it         10784 words; 2.049 / 1.967 / 1.930; share 0.960 (sd 0.017); z -2.32; letters 0.43

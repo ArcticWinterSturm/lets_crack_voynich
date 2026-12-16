@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 16 Dec 2026
 
+- 11:37 · **The load-bearing results hold on Takahashi's transcription; Naibbe has none of them; a word Markov chain gives about half of the line effect.** I394, I395, I396 / I534, I412, I441, I448 within their nulls on IT; -y then qo- lives on certain spaces and on lines read alike; Naibbe: I394 z −1.5, -y qo- 0.95×; Markov: I394 held +0.039 of +0.071. New reading "it" in `box.sources`; `scripts/page_readings.json` regenerated (stale sha256 since 15 Dec). → [Transcription check](data/results/2026-12-16_transcription_check/README.md), FAKTA I535, I536, I537
+
 - 10:50 · **The room above raises p / f in a paragraph's first line in B (hand 3), not in A, and does not explain I396.** Under the text of the line above the first line still writes p / f 0.187 against 0.026 of the ordinary lines; free 0.378, z +6.3 against dealt lengths. Prompted by alxbouchard/voynich-research study 146. → [Room above](data/results/2026-12-16_space_above/README.md), FAKTA I534
 
 ## 15 Dec 2026

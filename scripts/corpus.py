@@ -77,10 +77,13 @@ Source of the text (one place for every script that reads through this module): 
 the table as built from ZL) or use_reading("remotefox"): the pages RemoteFox has read from the scan
 (page_readings.READ_BY_REMOTEFOX, today f49v) replace their ZL loci, the layers are learned again on the whole
 text in memory (~5 s; on ZL the same code gives the table row for row), and only the rows of the read pages are
-taken from it, every other page keeps its row of the table. A script takes the switch from its command line with
-reading_from_argv() (--reading zl|remotefox). An alternative of his ({a|b}) enters as its first, as a ZL [a:b] does.
+taken from it, every other page keeps its row of the table. use_reading("it"): the table built the same way from
+Takahashi's transcription IT2a-n.txt (corpus/tokens_it.tsv), a second witness of the text for checking a result
+against the transcription. A script takes the switch from its command line with reading_from_argv() (--reading
+zl|remotefox|it). An alternative of his ({a|b}) enters as its first, as a ZL [a:b] does.
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus.py build > corpus/build_run.txt
+            PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus.py build it > corpus/build_it_run.txt
 """
 
 from __future__ import annotations
@@ -118,7 +121,8 @@ from box.sources.glue import manuscript_cutter
 
 SOURCE = Path("ZL3b-n.txt")
 TABLE = Path("corpus/tokens.tsv")
-READINGS = ("zl", "remotefox")
+TRANSCRIPTIONS = {"zl": (SOURCE, TABLE), "it": (Path("IT2a-n.txt"), Path("corpus/tokens_it.tsv"))}
+READINGS = ("zl", "remotefox", "it")
 READING = "zl"
 LAYERS = ("unreadable", "noise", "letters", "careful", "loose", "pieces", "standing", "bucket", "ends", "merged")
 CUTS = ("careful", "loose", "pieces", "standing", "bucket")
@@ -159,21 +163,23 @@ Word = tuple[str, ...]
 def main() -> None:
     mode = sys.argv[1] if len(sys.argv) > 1 else "build"
     if mode == "build":
-        build()
+        build(sys.argv[2] if len(sys.argv) > 2 else "zl")
     elif mode == "table":
         table()
     else:
         raise ValueError(f"unknown mode {mode}")
 
 
-def build() -> None:
-    rows = read_source()
+def build(transcription: str = "zl") -> None:
+    """The table of a transcription (TRANSCRIPTIONS): `corpus.py build` for ZL, `corpus.py build it` for IT."""
+    source, table = TRANSCRIPTIONS[transcription]
+    rows = read_source(source=source)
     glued_pieces = layered(rows)
-    TABLE.parent.mkdir(exist_ok=True)
+    table.parent.mkdir(exist_ok=True)
     names = [f.name for f in fields(Token)]
-    TABLE.write_text("\t".join(names) + "\n" + "".join("\t".join(str(getattr(row, name)) for name in names) + "\n" for row in rows))
+    table.write_text("\t".join(names) + "\n" + "".join("\t".join(str(getattr(row, name)) for name in names) + "\n" for row in rows))
     seen = Counter(row.noise for row in rows)
-    print(f"{len(rows)} words written to {TABLE}; unreadable {seen['unreadable']}, rare glyph {seen['rare']}")
+    print(f"{len(rows)} words written to {table}; unreadable {seen['unreadable']}, rare glyph {seen['rare']}")
     print(f"cut carefully {sum(' ' in row.careful for row in rows)}, loosely {sum(' ' in row.loose for row in rows)}")
     print(f"cut to the end {sum(' ' in row.pieces_stem for row in rows)} (in two {sum(row.pieces_stem.count(' ') == 1 for row in rows)}, in three {sum(row.pieces_stem.count(' ') == 2 for row in rows)}, in more {sum(row.pieces_stem.count(' ') > 2 for row in rows)}), into words standing {COMMON} times and more ({len(alone_of(rows))} words) {sum(' ' in row.standing_stem for row in rows)}")
     lines_of_text = {(row.page, row.locus): row.broken for row in rows if row.kind == "P"}
@@ -210,10 +216,10 @@ def alone_of(rows: list[Token]) -> frozenset[Word]:
     return standing_alone([glyphs_of(row.stem, True) for row in rows if row.kind == "P" and row.noise == "-"])
 
 
-def read_source(replaced: dict[str, str] | None = None) -> list[Token]:
-    """The rows of ZL; a locus named in `replaced` (f49v.12 -> text in ZL notation) takes that text, its paragraph marks kept."""
+def read_source(replaced: dict[str, str] | None = None, source: Path = SOURCE) -> list[Token]:
+    """The rows of a transcription (ZL by default); a locus named in `replaced` (f49v.12 -> text in ZL notation) takes that text, its paragraph marks kept."""
     out, page, name = [], {}, ""
-    for raw in SOURCE.read_text(encoding="latin-1").splitlines():
+    for raw in source.read_text(encoding="latin-1").splitlines():
         header = PAGE_HEADER.match(raw)
         if header:
             name, page = header.group(1), dict(PAGE_VAR.findall(header.group(2)))
@@ -741,7 +747,7 @@ def vocabulary(words: list[Word]) -> str:
 
 
 def use_reading(name: str) -> None:
-    """The source of the text for tokens() and everything built on it (see the module): "zl" or "remotefox"."""
+    """The source of the text for tokens() and everything built on it (see the module): "zl", "remotefox" or "it"."""
     global READING
     if name not in READINGS:
         raise ValueError(f"unknown reading {name!r}: one of {', '.join(READINGS)}")
@@ -758,7 +764,9 @@ def reading_from_argv(argv: list[str] | None = None) -> str:
             del argv[k : k + (1 if "=" in arg else 2)]
             use_reading(name)
             break
-    if READING != "zl":
+    if READING == "it":
+        print("reading: it (Takahashi's transcription, corpus/tokens_it.tsv; corpus.use_reading)", flush=True)
+    elif READING != "zl":
         import page_readings
 
         print(f"reading: {READING} (pages read by RemoteFox from the scan replace ZL: {', '.join(page_readings.READ_BY_REMOTEFOX)}; corpus.use_reading)", flush=True)
@@ -767,10 +775,10 @@ def reading_from_argv(argv: list[str] | None = None) -> str:
 
 @functools.lru_cache
 def tokens() -> tuple[Token, ...]:
-    lines = TABLE.read_text().splitlines()
+    lines = TRANSCRIPTIONS["it" if READING == "it" else "zl"][1].read_text().splitlines()
     kinds = [f.type for f in fields(Token)]
     table = tuple(Token(*(int(value) if kind == "int" else sys.intern(value) for kind, value in zip(kinds, line.split("\t")))) for line in lines[1:])
-    if READING == "zl":
+    if READING != "remotefox":
         return table
     return with_readings(table)
 

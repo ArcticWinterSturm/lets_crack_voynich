@@ -5,7 +5,9 @@ occurrence (canon point 2) and with its source.
 Reading   "remotefox" (the default): the pages RemoteFox has read himself from the scan (remotefox/cteni/*.txt,
           page_readings.READ_BY_REMOTEFOX, today f49v and f66r) as he reads them, with every alternative {a|b} he
           wrote, not only the first; every other page as ZL. "zl": ZL everywhere (data/corpus/tokens.tsv, the
-          table corpus.py builds from data/ZL3b-n.txt). A ZL alternative [a:b] enters as its first, as in corpus.
+          table corpus.py builds from data/ZL3b-n.txt). "it": Takahashi's transcription everywhere
+          (data/corpus/tokens_it.tsv from data/IT2a-n.txt, corpus.py build it), a second witness to check a result
+          against the transcription. A ZL alternative [a:b] enters as its first, as in corpus.
 Layers    The layers of corpus.py (noise, letters, careful ... merged) apply to ZL words exactly as corpus.words_of
           gives them. On his pages only the layers that leave a word out (unreadable, noise) apply for now: the
           others are learned on the whole text, and corpus learns them on the first variant of his words, which
@@ -56,10 +58,11 @@ from box.sources.provenance import Source
 from box.sources.provenance import file_source
 from box.sources.provenance import text_source
 
-Reading = Literal["remotefox", "zl"]
-READINGS = ("remotefox", "zl")
+Reading = Literal["remotefox", "zl", "it"]
+READINGS = ("remotefox", "zl", "it")
 DROPPING = frozenset({"unreadable", "noise"})
 ZL_NOTE = "built from data/ZL3b-n.txt by corpus.py"
+IT_NOTE = "built from data/IT2a-n.txt (Takahashi) by corpus.py build it"
 EDGE = "|"
 SPACE = " "
 UNSURE_SPACE = ","
@@ -82,7 +85,8 @@ def pages(reading: Reading = "remotefox", *, hands: str | None = None, language:
     The manuscript as pages of paragraphs of lines of words.
 
     Args:
-        reading: "remotefox" (his reading where he has read the page, ZL elsewhere) or "zl" (ZL everywhere).
+        reading: "remotefox" (his reading where he has read the page, ZL elsewhere), "zl" (ZL everywhere) or "it"
+            (Takahashi's transcription everywhere, a second witness of the text).
         hands: the hands to keep ("23" keeps hands 2 and 3), as corpus filters them.
         language: "A" or "B".
         kind: the kind of locus, "P" the text of paragraphs, "L" labels, "C" "R" circles and radii.
@@ -101,7 +105,7 @@ def pages(reading: Reading = "remotefox", *, hands: str | None = None, language:
         raise ValueError(f"unknown reading {reading!r}: one of {', '.join(READINGS)}")
 
     out: dict[str, Page] = {}
-    with paths.in_data(), zl_corpus():
+    with paths.in_data(), transcription_corpus("it" if reading == "it" else "zl"):
         found = token_paragraphs(kind, hands, language, only, broken, pictures)
         present = {paragraph[0][0].page for paragraph in found}
         his = {page: {line.locus: line for line in page_readings.load(page, "remotefox", unsure)} for page in read_pages() if reading == "remotefox" and page in present}
@@ -207,10 +211,10 @@ def locus_notes(page: str) -> dict[str, str]:
 
 
 @functools.cache
-def locus_types() -> dict[str, str]:
-    """The type of every locus of ZL (f66r.12 -> P0, f67r1.3 -> Lz): the kind and the letter after it in the locus tag."""
+def locus_types(it: bool = False) -> dict[str, str]:
+    """The type of every locus of ZL (or IT) (f66r.12 -> P0, f67r1.3 -> Lz): the kind and the letter after it in the locus tag."""
     out: dict[str, str] = {}
-    for line in paths.ZL.read_text(encoding="latin-1").splitlines():
+    for line in (paths.IT if it else paths.ZL).read_text(encoding="latin-1").splitlines():
         found = LOCUS.match(line)
         if found:
             out[f"{found.group(1)}.{found.group(2)}"] = found.group(4) + found.group(5)
@@ -230,18 +234,18 @@ def diff(page: str) -> list[Change]:
 
 
 @contextlib.contextmanager
-def zl_corpus() -> Iterator[None]:
+def transcription_corpus(name: str) -> Iterator[None]:
     """
-    corpus.tokens() as the table of ZL whatever reading a script switched corpus to (corpus.use_reading); the
-    switch is put back after.
+    corpus.tokens() as the table of the transcription `name` ("zl" or "it") whatever reading a script switched
+    corpus to (corpus.use_reading); the switch is put back after.
     """
     before = corpus.READING
-    if before != "zl":
-        corpus.use_reading("zl")
+    if before != name:
+        corpus.use_reading(name)
     try:
         yield
     finally:
-        if before != "zl":
+        if before != name:
             corpus.use_reading(before)
 
 
@@ -268,6 +272,8 @@ def page_source(page: str, by_him: bool, reading: str, unsure: str = "defined") 
             note = "; ".join(x for x in (note, f"his _ in braces read as {unsure}") if x)
         return text_source(paths.relative(local), page_readings.read_text(page), "remotefox", note)
 
+    if reading == "it":
+        return file_source(paths.TOKENS_IT, "it", IT_NOTE)
     if reading == "remotefox" and page in page_readings.TEMPLATE_PAGES:
         return file_source(paths.TOKENS, "zl", f"{ZL_NOTE}; remotefox/cteni/{page}.txt not filled yet (= ZL)")
     return file_source(paths.TOKENS, "zl", ZL_NOTE)
@@ -276,7 +282,7 @@ def page_source(page: str, by_him: bool, reading: str, unsure: str = "defined") 
 def zl_words(tokens: list[corpus.Token], source: Source, alphabet: Alphabet, layers: tuple[str, ...]) -> list[Word]:
     out: list[Word] = []
     locus = f"{tokens[0].page}.{tokens[0].locus}"
-    locus_type = locus_types().get(locus, "")
+    locus_type = locus_types(source.reading == "it").get(locus, "")
     gave = True
     for token in tokens:
         sign, kind = line_sign(token)

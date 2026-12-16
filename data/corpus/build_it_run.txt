@@ -1,0 +1,109 @@
+letters: a glyph is taken off when the rest stands inside lines 5 times and more and 10 times as often as the whole word
+
+  paragraph: 759 words, glyphs p x86.4 f x16.6 t x13.2 k x3.0
+    taken off 341 (44.9%): p 191, t 98, k 39, f 13
+    kydain -> ydain (5), kchor -> chor (207), tsheos -> sheos (15), pcheol -> cheol (155), koaiin -> oaiin (15), tchor -> chor (207), pydaiin -> ydaiin (12), kshody -> shody (50), tshy -> shy (96), koar -> oar (8), tchody -> chody (88), fchodaiin -> chodaiin (39)
+
+  line: 3286 words, glyphs y x4.9 s x4.8 t x3.7 p x2.4 d x2.1
+    taken off 828 (25.2%): y 254, d 218, s 173, t 151, p 32
+    sory -> ory (15), yshey -> shey (267), ycho -> cho (58), dchar -> char (63), ycheey -> cheey (164), ychain -> chain (17), ycheor -> cheor (89), schey -> chey (325), ysheor -> sheor (45), ycheor -> cheor (89), dchor -> chor (207), dchol -> chol (366)
+
+  second word (control): 4045 words, glyphs y x4.9 s x4.8 t x3.7 p x2.4 d x2.1
+    taken off 93 (2.3%): t 36, d 25, y 12, s 12, p 8
+    ydain -> dain (160), tchey -> chey (325), taiin -> aiin (425), ychol -> chol (366), ychear -> chear (48), dykchy -> ykchy (17), ds -> s (212), schol -> chol (366), tol -> ol (491), ydain -> dain (160), dshy -> shy (96), tchey -> chey (325)
+
+ends: a last word in m is marked when its forms in r and l stand before the last two words of lines 5 times and more and 10 times as often as the word itself
+      the glyph is decided when one form is 10 times as common as the other
+
+  last word: 3988 words, 670 end in m (16.8%)
+    marked 430 (10.8% of the words, 64% of those in m); decided 19: m>r 17, m>l 2
+    kchom m>lr (16 14), am m>rl (242 158), cham m>rl (55 35), dam m>rl (205 137), cthom m>lr (41 34), sam m>rl (51 28), am m>rl (242 158), chom m>lr (355 230), chom m>lr (355 230), chom m>lr (355 230), cthom m>lr (41 34), am m>rl (242 158)
+
+  word before the last (control): 3980 words, 75 end in m (1.9%)
+    marked 59 (1.5% of the words, 79% of those in m); decided 3: m>r 3
+    cham m>rl (55 35), cham m>rl (55 35), shom m>lr (176 103), otchom m>lr (27 13), sheam m>rl (17 15), cthom m>lr (41 34), cthom m>lr (41 34), qokam m>lr (152 132), dam m>rl (205 137), cthom m>lr (41 34), shom m>lr (176 103), okchom m>rl (15 9)
+37919 words written to corpus/tokens_it.tsv; unreadable 160, rare glyph 476
+cut carefully 6887, loosely 9284
+cut to the end 10566 (in two 9319, in three 1077, in more 170), into words standing 10 times and more (413 words) 4166
+lines of the text of paragraphs 4118, broken by a drawing 636; pieces of writing 4897
+
+pieces, standing: neighbours of the pattern glued and cut again (known answer)
+  glued     chains   still one word of the pattern   to the end: right  other cut   standing: right  other cut  left whole
+  2           9088                            2.2%               96.0%       1.7%             76.1%       8.4%       13.3%
+  3           4412                            0.0%               92.4%       7.6%             66.6%      19.9%       13.4%
+  words outside the pattern in the text of paragraphs: 8878 of 34033 (26.1%); the layer pieces cuts all of them, the layer standing 3498
+
+bucket: a piece is a word without a core met in front of a word of the pattern 20 times and more and written together with it in more than 50% of them; learned on the text of paragraphs (34033 words)
+  the words without a core met 20 times and more: 29, of them pieces 11 (together / apart / share together; beginning, core, ending as word_parts reads the word)
+    l         1130    30   97%   - - l       piece
+    d           64     2   97%   - d -       piece
+    o          235     9   96%   - o -       piece
+    qo         112    14   89%   q o -       piece
+    r          307    57   84%   - - r       piece
+    s           42    11   79%   - s -       piece
+    ol         940   420   69%   o - l       piece
+    y           44    27   62%   - - y       piece
+    al         157   126   55%   - - al      piece
+    sol         26    22   54%   s - ol      piece
+    sor         14    13   52%   s - or      piece
+    sal         20    24   45%   s - al      stays a word
+    dal        105   126   45%   d - al      stays a word
+    qol         89   120   43%   qo - l      stays a word
+    qor          9    14   39%   qo - r      stays a word
+    or         181   283   39%   o - r       stays a word
+    dy          51    81   39%   d - y       stays a word
+    ar         107   198   35%   - - ar      stays a word
+    dol         36    78   32%   d - ol      stays a word
+    sar         14    46   23%   s - ar      stays a word
+    dor         14    55   20%   d - or      stays a word
+    dam          4    18   18%   d - am      stays a word
+    dar         33   176   16%   d - ar      stays a word
+    ody          2    19   10%   o - dy      stays a word
+    sain         4   142    3%   s - ain     stays a word
+    dain         9   668    1%   d - ain     stays a word
+    ain          2   388    1%   - - ain     stays a word
+    oain         0    32    0%   o - ain     stays a word
+    qoain        0    25    0%   qo - ain    stays a word
+  the pieces of docs/FAKTA.md A17, text of paragraphs / hands 2 and 3: l 97% / 98%, r 84% / 91%, ol 69% / 71%, al 55% / 56%, or 39% / 43%, ar 35% / 36%, dy 39% / 41%, dain 1% / 1%
+
+  what the choices do: pieces, units of the text of paragraphs, units of two pieces and more, the longest unit in glyphs (cut into standing words: 37941 units, as written 34033)
+    more than 40%                                                  14 pieces  33975 units   434  16   al d dal l o ol qo qol r s sal sol sor y
+    more than 50%                                                  11 pieces  34636 units   334  14   al d l o ol qo r s sol sor y
+    more than 60%                                                   8 pieces  35196 units   229  12   d l o ol qo r s y
+    learned on hands 2 and 3 only                                   9 pieces  35044 units   261  14   al d l o ol qo r sol y
+    without the condition of no core (every word of the pattern)   64 pieces  32710 units   789  18   
+
+  what the layer does to the text of paragraphs: 34636 units; 3318 pieces glued into 2935 units
+    units glued inside one written word (the cut into standing words taken back): 1255
+    units glued across a space: 1680; pieces glued to the unit before them (end of the line, a drawing): 504
+    pieces of writing of nothing but pieces, left as one unit that is no bucket: 13
+    units outside the pattern: 7945 (22.9%); cut into standing words 15.3%, as written 26.1%
+
+  empty hits: a word in front of the next written word, the two glued; how often the manuscript writes the same two as one word, and how often the space between them is uncertain in the transliteration
+    pieces                                             11 types, in front of a word  1211; written as one word somewhere 59.0%, never   496; never and the word behind stands 10 times and more   299; uncertain space  0.0%
+    words without a core that stay (control)           18 types, in front of a word  3280; written as one word somewhere 20.7%, never  2602; never and the word behind stands 10 times and more  1913; uncertain space  0.0%
+    words with a core, mostly together (not taken)     53 types, in front of a word   786; written as one word somewhere 35.1%, never   510; never and the word behind stands 10 times and more   334; uncertain space  0.0%
+    the other words (control)                         109 types, in front of a word 13031; written as one word somewhere  6.4%, never 12200; never and the word behind stands 10 times and more  9546; uncertain space  0.0%
+      ol     in front of a word   550; written as one word somewhere 63.3%, never   202; uncertain space  0.0%
+      l      in front of a word    40; written as one word somewhere 77.5%, never     9; uncertain space  0.0%
+      r      in front of a word    65; written as one word somewhere 69.2%, never    20; uncertain space  0.0%
+      al     in front of a word   178; written as one word somewhere 38.8%, never   109; uncertain space  0.0%
+      o      in front of a word    50; written as one word somewhere 72.0%, never    14; uncertain space  0.0%
+      qo     in front of a word    29; written as one word somewhere 34.5%, never    19; uncertain space  0.0%
+      y      in front of a word    96; written as one word somewhere 54.2%, never    44; uncertain space  0.0%
+      d      in front of a word     9; written as one word somewhere 77.8%, never     2; uncertain space  0.0%
+      s      in front of a word   149; written as one word somewhere 72.5%, never    41; uncertain space  0.0%
+      sol    in front of a word    28; written as one word somewhere 25.0%, never    21; uncertain space  0.0%
+      sor    in front of a word    17; written as one word somewhere 11.8%, never    15; uncertain space  0.0%
+    all spaces inside pieces of writing: uncertain 0.0%
+
+bucket: a text with known boundaries (hands 2 and 3, the words of the pattern glued with the shares of the manuscript; the layer learned on the glued text)
+  true words 15843, written words 14772, true units 15265, units of the layer 14960; true units given back whole 94.8%, units of the layer that are true units 96.8%
+  pieces: true 6 types (579 words), learned 2 types; true and learned 1 (472 words); learned and not true 1 (184 words): al
+    true and not learned: d l o qo r
+  boundaries of units written together (the cut must find them): found 505 of 778 (64.9%)
+  boundaries of units written with a space (must stay): kept 11982 of 12091 (99.1%)
+  pieces written apart from their word (must be glued): glued 231 of 285 (81.1%)
+  pieces written together with their word (must stay): kept 293 of 293 (100.0%)
+  cuts inside a true word: 23 (0.15% of the true words)
+  true pieces: 579; in the right unit 86.0%, left standing alone 2.4%, in another unit 11.6%

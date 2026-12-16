@@ -6211,3 +6211,28 @@ sekce = "I"
 fakt = "[The room left by the line above raises p / f in a paragraph's first line in language B (hand 3), not in A; I396 stands under the text alone](../data/results/2026-12-16_space_above/README.md)."
 cisla = "`space_above_run.txt`. Width in EVA characters, gallows outside the line's first word. First lines with a paragraph above: p / f free 0.378 (1054 gallows), under the text 0.187 (1467), +0.190 against the null +0.111 ± 0.012, z +6.3. B +0.220 (z +6.5), hand 3 +0.246 (z +6.5), hand 2 +0.173 (z +1.1), A +0.009 (z −0.2), hand 1 −0.008 (z −0.8). Under the text alone the first line writes p / f 0.187 against 0.026 of the ordinary lines (hand 3 0.124, A 0.333); its words with p / f mapped p>k f>t are words of their page in 0.120 under and 0.141 free (I396: 0.10). Replicates alxbouchard/voynich-research study 146 (quire 20, hand 3, pixels) on the whole of B."
 kontrola = "Null: the lengths of the lines above dealt among the first lines of the same page, x kept (2000 draws); it is itself +0.111, p / f depend on the position in the line. Plant with 2.25 times the under share in the free zone z >= 3 in 20 of 20, the same share in both zones 0 of 20. Characters, not pixels; I395 (the border of the gallows) not recomputed by zone."
+
+[[fakt]]
+kod = "I535"
+stav = "✔"
+sekce = "I"
+fakt = "[I394, I395, I396 / I534, I412, I441 and I448 hold on a second transcription (Takahashi's IT)](../data/results/2026-12-16_transcription_check/README.md)."
+cisla = "`transcription_check_run.txt`, `edit_capacity_run.txt`. ZL here / IT: I394 gallows z +17.5 / +18.8, run of e +15.1 / +14.9; I395 +0.0385 (z +15.1) / +0.0395 (z +15.8), without the first line +0.0004 / +0.0078 (z +1.9); I534 p / f free 0.378 / 0.374, under 0.187 / 0.187, z +6.1 / +6.0; I396 words of the page after p>k f>t under 0.120 / 0.126, free 0.141 / 0.158; I412 0.41 / 0.41 letters in hand 2, 0.43 / 0.43 in hand 3; I441 -y then qo- 1.59 / 1.56, 1.68 / 1.67, 1.78 / 1.76 in hands 1 to 3; I448 0.0103 / 0.0105 and 0.0078 / 0.0080. New reading \"it\" in `box.sources` (`corpus.py build it`, 37,919 words). Prompted by alxbouchard/voynich-research, which measures everything on ZL and IT."
+kontrola = "The original probes' own functions and nulls, imported. ZL gives the registered numbers again (I412 to the third decimal; I394's z differs from +18.7 only by the order of draws). I395 without the first line keeps +0.0078 (z +1.9) on IT, at the edge like its own limit in A. I412 is a check of the number, not a new verdict: its registration of 4 Dec cannot be resumed and the reference of the language comes from its stored rows."
+
+[[fakt]]
+kod = "I536"
+stav = "✔"
+sekce = "I"
+fakt = "[The pair -y then qo- (I266, I439, I441) is not made by uncertain spaces, lost spaces or the choice of lines](../data/results/2026-12-16_transcription_check/README.md)."
+cisla = "`q_seam_spaces_run.txt`, above the product of shares, hands 1 / 2 / 3: ZL all pairs 1.62 / 1.69 / 1.78; after a certain space 1.56 / 1.62 / 1.69; after an uncertain space only 2 / 16 / 15 pairs; lines read alike in ZL and IT (1,810 of 4,130) 1.64 / 1.62 / 1.73; lines without `?` 1.62 / 1.70 / 1.77; glued `yqo` inside a word 0 / 7 / 4, counted as pairs 1.62 / 1.69 / 1.78. IT 1.59 / 1.68 / 1.76. Prompted by alxbouchard/voynich-research study 108 (an effect at `q` made by keeping readable lines)."
+kontrola = "A description, the ratio is I441's measure; no null of its own. Pairs across a drawing left out."
+
+[[fakt]]
+kod = "I537"
+stav = "⚠"
+sekce = "I"
+fakt = "[Naibbe has none of I394, I395, I441 and I448; a word Markov chain over ZL has the pair statistics by construction and about half of I394, not I395](../data/results/2026-12-16_transcription_check/README.md)."
+cisla = "`naibbe_facts_run.txt`, texts poured into the lines of ZL. Manuscript / Naibbe / Markov: I394 gallows z +17.5 / −1.5 / +10.6 (held +0.071 / −0.006 / +0.039), run of e +15.1 / −2.7 / +11.6 (held +0.081 / −0.011 / +0.058); I395 +0.0385 / −0.0056 / −0.0011; I441 1.78 / 0.95 / 1.76; I448 0.0093 / 0.0015 / 0.0089. The line effect of I394 stands above a first-order chain, but a part of it is the dependence of neighbouring words inside a line, not a setting of the line. Naibbe: Greshko 2025, `data/controls/naibbe/`, from alxbouchard/voynich-research."
+kontrola = "The original probes' functions and nulls. One Naibbe run (Latin, its own generator); the chain is first-order over whole words and copies the manuscript's pairs; I412 not measured on either."
+

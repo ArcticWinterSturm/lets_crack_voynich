@@ -1,0 +1,45 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+I394 the places a line holds, above its page (ZL all registered: gallows z +18.7, erun z +15.7)
+  zl all: 35075 words, 4130 lines
+    start    line 0.1447, page 0.1374 +- 0.0009 (z   +8.5), held +0.0085; lines broken elsewhere 0.1459 (held +0.0100)
+    prefix   line 0.2434, page 0.2262 +- 0.0022 (z   +7.6), held +0.0222; lines broken elsewhere 0.2422 (held +0.0206)
+    gallows  line 0.4302, page 0.3864 +- 0.0025 (z  +17.5), held +0.0714; lines broken elsewhere 0.4238 (held +0.0610)
+    erun     line 0.5866, page 0.5503 +- 0.0024 (z  +15.1), held +0.0807; lines broken elsewhere 0.5803 (held +0.0667)
+    chsh     line 0.4851, page 0.4742 +- 0.0011 (z  +10.3), held +0.0208; lines broken elsewhere 0.4808 (held +0.0125)
+    ending   line 0.2361, page 0.2286 +- 0.0010 (z   +7.5), held +0.0097; lines broken elsewhere 0.2389 (held +0.0134)
+  it all: 34491 words, 4118 lines
+    start    line 0.1477, page 0.1400 +- 0.0009 (z   +8.7), held +0.0090; lines broken elsewhere 0.1482 (held +0.0096)
+    prefix   line 0.2423, page 0.2252 +- 0.0021 (z   +8.1), held +0.0221; lines broken elsewhere 0.2398 (held +0.0188)
+    gallows  line 0.4277, page 0.3849 +- 0.0023 (z  +18.8), held +0.0696; lines broken elsewhere 0.4206 (held +0.0581)
+    erun     line 0.5881, page 0.5512 +- 0.0025 (z  +14.9), held +0.0822; lines broken elsewhere 0.5805 (held +0.0654)
+    chsh     line 0.4800, page 0.4705 +- 0.0011 (z   +8.8), held +0.0178; lines broken elsewhere 0.4761 (held +0.0105)
+    ending   line 0.2401, page 0.2325 +- 0.0009 (z   +8.5), held +0.0099; lines broken elsewhere 0.2419 (held +0.0122)
+
+I395 the border of the gallows at a paragraph (ZL registered: +0.0385 z +15.1; without the first line +0.0004 z +0.1)
+  zl all words              +0.0385 (z +15.1; 60440 pairs across)
+  zl without the first line +0.0004 (z +0.1; 20412 pairs across)
+  it all words              +0.0395 (z +15.8; 63342 pairs across)
+  it without the first line +0.0078 (z +1.9; 21141 pairs across)
+
+I396 / I534 p / f of a paragraph's first line against the room above (ZL registered: free 0.378, under 0.187, z +6.3)
+  zl all: 527 lines with a gallows; p / f free 0.378 (1054 gallows), under 0.187 (1467); free minus under +0.190; null +0.111 ± 0.013, z +6.1, draws at or above 0.0000
+  zl B: 402 lines with a gallows; p / f free 0.384 (901 gallows), under 0.164 (1246); free minus under +0.220; null +0.128 ± 0.014, z +6.4, draws at or above 0.0000
+  zl all, by the zone: ordinary lines p / f 0.026
+    under: p / f 0.187 of 1467 gallows; of its 274 words with p / f, words of the rest of the page 0.026 before, 0.120 after p>k f>t
+    free : p / f 0.378 of 1054 gallows; of its 391 words with p / f, words of the rest of the page 0.013 before, 0.141 after p>k f>t
+  it all: 552 lines with a gallows; p / f free 0.374 (1052 gallows), under 0.187 (1549); free minus under +0.187; null +0.112 ± 0.013, z +6.0, draws at or above 0.0000
+  it B: 412 lines with a gallows; p / f free 0.381 (894 gallows), under 0.163 (1295); free minus under +0.218; null +0.125 ± 0.015, z +6.3, draws at or above 0.0000
+  it all, by the zone: ordinary lines p / f 0.027
+    under: p / f 0.187 of 1549 gallows; of its 286 words with p / f, words of the rest of the page 0.024 before, 0.126 after p>k f>t
+    free : p / f 0.374 of 1052 gallows; of its 385 words with p / f, words of the rest of the page 0.016 before, 0.158 after p>k f>t
+
+I441 -y then qo- inside lines, raw words, above the product of shares (default reading registered: hands 1 / 2 / 3 1.60 / 1.68 / 1.78)
+  remotefox hand 1 396 pairs, 1.59x; hand 2 1531 pairs, 1.68x; hand 3 1315 pairs, 1.78x
+  zl        hand 1 396 pairs, 1.59x; hand 2 1531 pairs, 1.68x; hand 3 1315 pairs, 1.78x
+  it        hand 1 391 pairs, 1.56x; hand 2 1531 pairs, 1.67x; hand 3 1309 pairs, 1.76x
+
+I448 the same word next to itself inside a line, raw words (default reading registered: hand 2 0.0103 of 9,615, hand 3 0.0078 of 10,574)
+  remotefox hand 2 0.0103 of 9615; hand 3 0.0078 of 10574
+  zl        hand 2 0.0103 of 9619; hand 3 0.0078 of 10579
+  it        hand 2 0.0105 of 9490; hand 3 0.0080 of 10376
