@@ -78,6 +78,8 @@ The [follow-up plan](followup.md) records timing and the extraction exception. [
 
 [Follow-up I542](../2026-12-16_benchqo/README.md) finds that focal endings account for most of the excess qo. Matching the ending leaves 51 versus 47 of 211 pairs.
 
+[I543](../2026-12-16_endingreset/README.md) matched both focal and preceding endings. Only 63 sites remained and 16 of 32 full resets were detected, below the required 24. The stricter comparison is undecided.
+
 ## Reproduction
 
 Run from the repository root in the project Python environment with NumPy and SciPy. The archived A table is sufficient. To regenerate it, set G9_SOURCE to a local checkout of [JF10R/voynich at 695b2a4](https://github.com/JF10R/voynich/tree/695b2a4eb6bd04c2026e54ae8028bcd301228eb8) with its dependencies. The [MIT notice](../2026-12-15_g9control/LICENSE-JF10R.txt) is archived with I529.

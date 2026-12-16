@@ -1,0 +1,6 @@
+bench -5/252
+bare 215/252
+bench_win 25/54
+bare_win 481/756
+p_bare 27 of 9999 at least as large
+p_loss 141 of 9999 at least as large

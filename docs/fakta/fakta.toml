@@ -6275,3 +6275,11 @@ sekce = "I"
 fakt = "[Ending composition accounts for most of the excess qo after a benched gallows. No residual increase detected with matched endings (exploratory)](../data/results/2026-12-16_benchqo/README.md)."
 cisla = "`composition.tsv`, `scores.tsv`. Focal -y 273 versus 149 of 309. At pooled rates the ending mix contributes 19.82 of the original 31 excess qo starts. Matched endings 51 versus 47 of 211, gap +1.90 percentage points, upper 6.82, p = 0.3219. Also matching the previous ending gives 26 versus 26 of 113. IT 52 versus 50 of 206."
 kontrola = "`calibration.tsv`, `check_run.txt`. Detect 54/64 added effects of 15 points and 5/64 nulls. Shuffles 13/16 clean, below the 14 required for positive specificity. G9 7/8 and 8/8 clean. Conditioning on an ending could hide a mediated effect. No jump to qokar established."
+
+[[fakt]]
+kod = "I543"
+stav = "⚠"
+sekce = "I"
+fakt = "[Continuity across benches after matching both endings is undecided. The test detected only half the planted resets](../data/results/2026-12-16_endingreset/README.md)."
+cisla = "`calibration.tsv`, `scores.tsv`. After matching the final sign classes of both the focal and preceding words, 63 sites remain across 19 B pages. Bare wins 63.6%, bench 46.3%. Margin difference 0.873, page flips p = 0.0142. Descriptive only because the sensitivity gate failed."
+kontrola = "`fixed.py`, `check_run.txt`. Joint detections 16/32 with full reset (24 required), 3/32 without. Only 8/16 order shuffles qualified as clean. IT 57.0% versus 49.5% with one half below the sample limit. The earlier I541 result remains exploratory."
