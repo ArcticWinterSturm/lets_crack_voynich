@@ -1,0 +1,6 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+zl False {'n': 787, 'moved': 222, 'median_changes': 58.0, 'observed': 31, 'mean': 25.436, 'sd': 2.311, 'upper': 0.0085}
+zl True {'n': 787, 'moved': 71, 'median_changes': 24.0, 'observed': 9, 'mean': 5.498, 'sd': 1.088, 'upper': 0.004}
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it)
+it False {'n': 817, 'moved': 253, 'median_changes': 70.0, 'observed': 35, 'mean': 28.932, 'sd': 2.465, 'upper': 0.0075}
+it True {'n': 817, 'moved': 74, 'median_changes': 18.0, 'observed': 8, 'mean': 7.337, 'sd': 1.091, 'upper': 0.4475}

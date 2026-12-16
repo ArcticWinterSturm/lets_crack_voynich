@@ -1,0 +1,5 @@
+Exact symmetric transition matrix on 128 orientations including parallel edges and sinks
+Overlap probabilities checked by direct enumeration up to eight sites
+A21 membership and disjoint comparisons checked against the published index
+Largest third-position residual, y and o 19.242694
+All 40 energies agree with direct counts including constant cells
