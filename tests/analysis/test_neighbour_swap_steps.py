@@ -72,6 +72,17 @@ def test_null_a_keeps_the_seam_and_leaves_out_neighbours():
     assert nss.null_a_pool(page, nss.similar_types(page)) == []
 
 
+def test_null_a_does_not_use_a_seam_across_a_drawing():
+    a, before, b, edge = (token(r) for r in (("o", "t", "ar"), ("e", "d", "ar"), ("o", "k", "ar"), ("y", "y", "y")))
+    split_b = nss.Token(b.readings, 2, b.locus)
+    split_edge = nss.Token(edge.readings, 2, edge.locus)
+    split = nss.PageText("f1r", [[edge, a, edge], [edge, before, split_b, split_edge]])
+    assert nss.null_a_pool(split, nss.similar_types(split)) == []
+
+    same_part = nss.PageText("f1r", [[edge, a, edge], [edge, before, b, edge]])
+    assert [p.swaps for p in nss.null_a_pool(same_part, nss.similar_types(same_part))] == [(("t", "k"),)]
+
+
 def test_the_planted_step_moves_units_by_four_along_the_row():
     places, letters = nss.row_places()
     rng = random.Random(1)
