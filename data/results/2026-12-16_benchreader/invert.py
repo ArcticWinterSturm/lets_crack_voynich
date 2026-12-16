@@ -1,5 +1,6 @@
 """Full domain check before any fit."""
 from itertools import product
+
 from box.wheel import bench_reader as b
 
 for row in b.bands():

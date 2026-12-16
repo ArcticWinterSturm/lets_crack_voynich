@@ -1,0 +1,21 @@
+marked 753 adjacent [('f26r', '2', 'ykecthey', '0', '0'), ('f41v', '1', 'cfhekchdy', '0', '0'), ('f46v', '4', 'shckhefy', '1', '0'), ('f57r', '10', 'tcfhy', '1', '1')]
+head and middle groups 6499 minimum errors 355
+('ch', 'k') 31 91 26 89
+('ch', 'ek') 54 23 31 35
+('sh', 'ek') 29 21 19 24
+('ch', 't') 13 26 13 53
+('ch', 'et') 18 16 12 21
+('qo', 'k') 965 12 937 9
+('o', 'k') 511 7 466 9
+('sh', 't') 6 12 5 18
+entire unmarked group groups 6499 minimum errors 227
+cheky 23 19 19 26
+sheky 16 16 9 17
+chety 9 11 4 18
+shky 6 28 4 26
+okedy 65 3 40 3
+chky 8 62 3 57
+qokey 45 3 43 5
+oty 29 3 31 4
+cheky and checkhy ('page',) 14 [('f103v',), ('f112v',), ('f34v',), ('f39r',), ('f43r',), ('f43v',), ('f75r',), ('f77v',), ('f78r',), ('f80r',), ('f81v',), ('f82v',), ('f83r',), ('f84r',)]
+cheky and checkhy ('page', 'line') 0 []
