@@ -21,10 +21,11 @@ ALLOWLIST = Path(__file__).with_name("door_allowlist.txt")
 NOT_SCANNED = ("archive/", "box/sources/")
 RAW = {
     "ZL3b": re.compile(r"ZL3b"),
+    "IT2a": re.compile(r"IT2a"),
     "cteni": re.compile(r"remotefox/cteni|[\"']cteni[\"']"),
     "papir_prepis": re.compile(r"papir_prepis"),
     "alt_prepis": re.compile(r"alt_prepis"),
-    "tokens.tsv": re.compile(r"tokens\.tsv"),
+    "tokens.tsv": re.compile(r"tokens(_it)?\.tsv"),
     "f57v_prstence": re.compile(r"f57v_prstence"),
     "f57v_polozky": re.compile(r"f57v_polozky"),
     "f66r_sloupce": re.compile(r"f66r_sloupce"),

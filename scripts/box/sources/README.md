@@ -30,6 +30,7 @@ for word in text.words():
 | one page | `sources.page("f66r")` | the same | his reading where there is one |
 | lines / words | `sources.lines(...)`, `sources.words(page="f66r", hand="1")` | the same | the same |
 | only ZL | `sources.pages(reading="zl")` | `data/corpus/tokens.tsv` (built by `corpus.py build` from `data/ZL3b-n.txt`) | – |
+| Takahashi's transcription (a second witness, to check a result against the transcriber) | `sources.pages(reading="it")` | `data/corpus/tokens_it.tsv` (built by `corpus.py build it` from `data/IT2a-n.txt`) | – |
 | layers of `corpus.py` | `sources.pages(reading="zl", layers=metrics.LAYERS["careful"])` | the same | without layers |
 | which pages he read | `sources.read_pages()` | `page_readings.READ_BY_REMOTEFOX` | – |
 | his reading against ZL | `sources.diff("f66r")` | `page_readings.line_changes` | – |

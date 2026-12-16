@@ -24,6 +24,7 @@ box/wheel/atlas.py	f57v_prstence	known debt of the box: the atlas reads the whee
 cipher_units.py	period
 cipher_units_slots.py	period
 core_vocabulary.py	period
+corpus.py	IT2a
 corpus.py	ZL3b
 corpus.py	tokens.tsv
 endings.py	ZL3b

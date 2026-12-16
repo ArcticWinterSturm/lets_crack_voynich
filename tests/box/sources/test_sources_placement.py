@@ -20,7 +20,7 @@ def zl_words():
 
 @pytest.fixture(scope="module")
 def zl_tokens():
-    with paths.in_data(), manuscript.zl_corpus():
+    with paths.in_data(), manuscript.transcription_corpus("zl"):
         return {(f"{t.page}.{t.locus}", t.place): t for t in corpus.tokens()}
 
 

@@ -37,7 +37,7 @@ def test_his_separators_are_those_parse_line_gives(page):
 
 
 def test_under_zl_every_word_has_the_separator_of_its_token():
-    with paths.in_data(), manuscript.zl_corpus():
+    with paths.in_data(), manuscript.transcription_corpus("zl"):
         tokens = {(f"{t.page}.{t.locus}", t.place): t for t in corpus.tokens()}
     words = sources.pages("zl", kind=KINDS).words()
     assert len(words) == len(tokens)
