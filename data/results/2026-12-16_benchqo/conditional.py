@@ -170,7 +170,7 @@ def report(root,source,events,context,raw,pairs):
         for k,arm in zip(("bench","bare"),zip(*ps)):
             prev = [context[s.loc][0] for s in arm]
             c = Counter(map(ending,prev))
-            reverse.append(dict(name=name,arm=k,n=len(arm),previous_qo=sum(w.startswith("qo") for w in prev),
+            reverse.append(dict(name=name,arm=k,size=len(arm),previous_qo=sum(w.startswith("qo") for w in prev),
                                 **{e:c[e] for e in ENDINGS}))
     add("primary",pairs,context)
     trace("raw",raw)
