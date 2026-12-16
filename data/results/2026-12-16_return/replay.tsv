@@ -1,0 +1,19 @@
+locus	words	returns	mode	n	homes	example	path
+f41r.7.7	qokedy chedy qokedy	outer	words	0	-	-	-
+f41r.7.7	qokedy chedy qokedy	outer	free	68	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68	1	19/53/3=qo 3/14/16=ke 16/59/6=dy 6/11/16=che 16/59/6=dy 6/55/60=qo 60/14/5=ke 5/19/23=dy
+f41r.7.7	qokedy chedy qokedy	outer	strict	0	-	-	-
+f75r.38.1	qokeedy qokeedy qokedy qokedy qokeedy	outer	words	3	53 54 55	53	60/53/60=qokeedy 60/53/60=qokeedy 60/53/60=qokedy 60/53/60=qokedy 60/53/60=qokeedy
+f75r.38.1	qokeedy qokeedy qokedy qokedy qokeedy	outer	free	68	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68	1	19/53/3=qo 3/14/16=ke 16/19/34=edy 34/53/18=qok 18/67/16=ee 16/59/6=dy 6/55/60=qo 60/14/5=ke 5/19/23=dy 23/53/7=qo 7/14/20=ke 20/36/55=dy 55/53/39=qo 39/35/5=ke 5/19/23=edy
+f75r.38.1	qokeedy qokeedy qokedy qokedy qokeedy	outer	strict	0	-	-	-
+f66r.54.1	qokeeody qokeody qokeody qokar	outer	words	1	52	52	59/53/60=qokeeody 60/53/61=qokeody 61/53/62=qokeody 62/55/65=qokar
+f66r.54.1	qokeeody qokeody qokeody qokar	outer	free	68	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68	1	19/53/3=qo 3/14/16=ke 16/66/13=eo 13/59/3=dy 3/53/55=qok 55/18/4=eo 4/33/36=dy 36/53/20=qok 20/61/12=eo 12/63/6=dy 6/55/60=qo 60/35/26=kar
+f66r.54.1	qokeeody qokeody qokeody qokar	outer	strict	0	-	-	-
+f41r.7.7	qokedy chedy qokedy	inner	words	0	-	-	-
+f41r.7.7	qokedy chedy qokedy	inner	free	68	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68	1	1/53/53=qo 53/30/14=ke 14/5/18=dy 18/62/11=che 11/23/33=dy 33/21/53=qok 53/34/18=edy
+f41r.7.7	qokedy chedy qokedy	inner	strict	0	-	-	-
+f75r.38.1	qokeedy qokeedy qokedy qokedy qokeedy	inner	words	3	60 61 62	60	53/60/53=qokeedy 53/60/53=qokeedy 53/60/53=qokedy 53/60/53=qokedy 53/60/53=qokeedy
+f75r.38.1	qokeedy qokeedy qokedy qokedy qokeedy	inner	free	68	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68	1	1/53/53=qo 53/30/14=ke 14/60/5=edy 5/49/53=qo 53/30/14=ke 14/60/5=edy 5/49/53=qo 53/30/14=ke 14/5/18=dy 18/36/53=qoke 53/34/18=dy 18/36/53=qoke 53/34/18=edy
+f75r.38.1	qokeedy qokeedy qokedy qokedy qokeedy	inner	strict	0	-	-	-
+f66r.54.1	qokeeody qokeody qokeody qokar	inner	words	1	63	63	58/60/55=qokeeody 55/62/54=qokeody 54/62/53=qokeody 53/65/55=qokar
+f66r.54.1	qokeeody qokeody qokeody qokar	inner	free	68	1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68	1	1/53/53=qo 53/30/14=ke 14/60/5=eo 5/31/35=dy 35/19/53=qok 53/25/9=eo 9/55/63=dy 63/60/54=qo 54/34/19=ke 19/61/11=ody 11/43/53=qo 53/25/9=kar
+f66r.54.1	qokeeody qokeody qokeody qokar	inner	strict	0	-	-	-
