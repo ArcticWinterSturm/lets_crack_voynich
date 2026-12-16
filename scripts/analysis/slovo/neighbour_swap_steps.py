@@ -486,7 +486,8 @@ def neighbour_pairs(page: PageText, sims: dict) -> list[Pair]:
 def null_a_pool(page: PageText, sims: dict) -> list[Alignment]:
     """
     Every similar ordered pair (earlier word -> later word) of the page that is not a pair of neighbours, both words
-    inside their lines, the word before the second ending with the same unit as the first (the seam kept).
+    inside their lines, the word before the second in the same part of its line and ending with the same unit
+    as the first (the seam kept).
     """
     positions = defaultdict(list)
     for n, line in enumerate(page.lines):
@@ -500,7 +501,10 @@ def null_a_pool(page: PageText, sims: dict) -> list[Alignment]:
             for q in positions.get(kb, ()):
                 if q <= p or (q[0] == p[0] and q[1] == p[1] + 1):
                     continue
-                before = page.lines[q[0]][q[1] - 1]
+                line = page.lines[q[0]]
+                before, target = line[q[1] - 1], line[q[1]]
+                if before.part != target.part:
+                    continue
                 if before.readings and before.readings[0][-1] == ka[0][-1]:
                     pool.append(alignment)
     return pool
