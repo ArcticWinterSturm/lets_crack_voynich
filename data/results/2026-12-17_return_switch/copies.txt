@@ -1,0 +1,6 @@
+Blocked active state-letter cells 150 input places [15]
+starting_cells range 800 835
+same_order range 0 35
+same_unique range 0 0
+original range 0 0
+original_unique range 0 0
