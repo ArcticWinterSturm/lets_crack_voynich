@@ -84,7 +84,9 @@ against 313.26, with 310 of 1,999 shuffles reaching that score. Of the
 [24 assignments](places.tsv) of the signs to their four places, the drawn
 one ranked **last** for one moving disc, fourth for two and second for
 the difference. On 107 of 199 [shuffled spoke layouts](layout.tsv)
-two moving discs did at least as well as on f57v. A favourable relative
+two moving discs did at least as well as on f57v. The fixed reference
+also falls below the shuffled mean, 361.67 against 375.33, with 114
+of 199 layouts scoring higher. A favourable relative
 contrast alone does not establish a working reader. The strict subset
 does reverse the sign of the difference, still below the fixed score.
 
