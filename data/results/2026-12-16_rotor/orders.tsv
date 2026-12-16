@@ -1,0 +1,29 @@
+sample	clock	period	order	best
+zl	words	4	alone+ch / d+t / o+k / same+e	253
+zl	words	8	alone / t / k / e / ch / d / o / same	147
+zl	words	8	alone / t / d / e / ch / k / o / same	147
+zl	events	4	alone+d / same+t / k+ch / o+e	273
+zl	events	8	alone / same / e / ch / d / t / k / o	218
+zl	events	8	alone / same / e / ch / t / d / k / o	218
+zl	units	4	alone+e / o+k / d+t / same+ch	228
+zl	units	8	alone / same / d / ch / e / k / t / o	128
+it	words	4	alone+t / o+d / same+ch / e+k	193
+it	words	8	alone / o / same / e / t / d / k / ch	115
+it	words	8	alone / o / same / e / ch / d / k / t	115
+it	events	4	alone+same / e+t / k+ch / o+d	221
+it	events	4	alone+same / e+t / d+ch / o+k	221
+it	events	8	alone / e / d / ch / t / k / same / o	179
+it	units	4	alone+e / same+ch / d+t / o+k	185
+it	units	8	alone / same / d / ch / e / k / t / o	110
+it	units	8	alone / ch / d / k / e / o / t / same	110
+plain	words	4	alone+e / k+ch / o+d / same+t	135
+plain	words	8	alone / t / k / e / ch / d / o / same	86
+plain	words	8	alone / ch / k / t / e / d / o / same	86
+plain	words	8	alone / t / d / k / e / ch / o / same	86
+plain	words	8	alone / ch / d / k / e / t / o / same	86
+plain	events	4	alone+same / e+t / k+ch / o+d	153
+plain	events	4	alone+o / e+ch / d+t / same+k	153
+plain	events	8	alone / e / ch / d / t / k / o / same	128
+plain	units	4	alone+e / same+t / d+ch / o+k	125
+plain	units	4	alone+e / o+k / d+ch / same+t	125
+plain	units	8	alone / ch / d / k / e / o / t / same	79
