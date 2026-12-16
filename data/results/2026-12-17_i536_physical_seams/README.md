@@ -9,8 +9,8 @@ otazka = "Does the -y to qo- association survive independent gap selection?"
 mira = "Observed joint counts divided by the expected count from local marginals."
 nula = "Independent left and right features within page/panel and line-position quartile."
 kontrola = "Choose gap thresholds on separate bifolia without the target glyph features."
-skript = "workbench/b0/2026-12-17_i536_physical_seams/physical_seams.py"
-skripty = ["workbench/b0/2026-12-17_i536_physical_seams/physical_seams.py"]
+skript = "data/results/2026-12-17_i536_physical_seams/physical_seams.py"
+skripty = ["data/results/2026-12-17_i536_physical_seams/physical_seams.py"]
 verdikt = "holds"
 vysledek = "Observed over local expected: 1.4619, 1.5340 and 1.5531 for hands 1–3."
 fakta = []
@@ -18,7 +18,7 @@ soubory = ["physical_seam_counts.tsv"]
 data_v_gitu = true
 ```
 
-[RemoteFox I536](https://github.com/Bystroushaak/lets_crack_voynich/blob/b0c400f85d60f945ccb71a2ba5439a18acf0af2f/data/results/2026-12-16_transcription_check/README.md) reports that a word ending in EVA `y` is followed by a word beginning `qo` more often than expected. Its six ZL3b and IT2a per-hand raw counts reproduce exactly. This follow-up tests whether the association persists when held-out gaps are selected from published glyph-box geometry, without using the separator marks at those sites to select gaps.
+[I536](https://github.com/Bystroushaak/lets_crack_voynich/blob/b0c400f85d60f945ccb71a2ba5439a18acf0af2f/data/results/2026-12-16_transcription_check/README.md) reports that a word ending in EVA `y` is followed by a word beginning `qo` more often than expected. Its six ZL3b and IT2a per-hand raw counts reproduce exactly. This follow-up tests whether the association persists when held-out gaps are selected from published glyph-box geometry, without using the separator marks at those sites to select gaps.
 
 | Hand | Optical and agreed transcribed gaps | Observed `-y` → `qo-` | Expected within page/panel and position quartile | Observed / expected |
 |---|---:|---:|---:|---:|
@@ -41,11 +41,11 @@ Glyph tiers describe annotation geometry, not blind independent transcriptions. 
 From the repository root, with Python 3 and the standard library:
 
 ```sh
-python3 workbench/b0/2026-12-17_i536_physical_seams/physical_seams.py > /tmp/i536-counts.tsv
+python3 data/results/2026-12-17_i536_physical_seams/physical_seams.py > /tmp/i536-counts.tsv
 diff -u data/results/2026-12-17_i536_physical_seams/physical_seam_counts.tsv /tmp/i536-counts.tsv
 ```
 
-The script checks SHA-256 for the two pinned RemoteFox TSVs and the public Explorer ZIP. To run offline against the same bytes, pass `--zl`, `--it` and `--explorer-zip`. The six archive counts, all held summaries and the three local ratios are in [the replay table](physical_seam_counts.tsv).
+The script checks SHA-256 for the two pinned corpus TSVs and the public Explorer ZIP. To run offline against the same bytes, pass `--zl`, `--it` and `--explorer-zip`. The six archive counts, all held summaries and the three local ratios are in [the replay table](physical_seam_counts.tsv).
 
 Sources: René Zandbergen and Gabriel Landini (ZL3b), Takeshi Takahashi (IT2a), Ryan Allen ([Voynich glyph map](https://ryanallen.com/voynich/glyph-map.html), CC BY 4.0), and Jonathan Simone ([Voynich Explorer data v1](https://simoneresearch.com/research/voynich/explorer/data/), decomposition 1.3.1, CC BY 4.0). Images remain with Beinecke Rare Book and Manuscript Library, Yale University, MS 408. No source data or image bytes are included.
 
