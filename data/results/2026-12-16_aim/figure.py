@@ -132,7 +132,7 @@ def main() -> None:
     fig.text(
         0.043,
         0.047,
-        "Measured angular spans on the drawn wheel. Ring spacing is schematic. The diameter shows one possible alignment.",
+        "Selected after looking at f57v. The fixed diameter did not predict word three on other signs. Ring spacing is schematic.",
         fontsize=9.6,
         color=GREY,
     )
