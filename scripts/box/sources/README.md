@@ -29,6 +29,7 @@ for word in text.words():
 | the manuscript by pages, hands, languages | `sources.pages(hands="23", language="B", kind="P")` | his reading + `data/corpus/tokens.tsv` (ZL) | his reading where there is one |
 | one page | `sources.page("f66r")` | the same | his reading where there is one |
 | lines / words | `sources.lines(...)`, `sources.words(page="f66r", hand="1")` | the same | the same |
+| possible extra letters on the first word of a paragraph or line | [`box.language.attached`](../language/README.md#possible-extra-letters-at-paragraph-and-line-starts) → `attached.candidates(scope="paragraph")`, `attached.evidence()` | A21 uses ZL `word.sign` and `word.sign_kind`. The table also includes E14 and gallery links. | both kinds of opening |
 | only ZL | `sources.pages(reading="zl")` | `data/corpus/tokens.tsv` (built by `corpus.py build` from `data/ZL3b-n.txt`) | – |
 | Takahashi's transcription (a second witness, to check a result against the transcriber) | `sources.pages(reading="it")` | `data/corpus/tokens_it.tsv` (built by `corpus.py build it` from `data/IT2a-n.txt`) | – |
 | layers of `corpus.py` | `sources.pages(reading="zl", layers=metrics.LAYERS["careful"])` | the same | without layers |
@@ -68,6 +69,8 @@ Data about the place of a word, not the reading (the reading does not change by 
 | `word.sign`, `word.sign_kind` | an extra sign before a line, which the layer `letters` of the corpus takes away from the first word (FAKTA A23): `"L"` in a line, `"P"` on the first line of a paragraph; only on the first word, which gives the first token of the line, elsewhere `""` | `corpus` `letter` (`L:y`) | the sign that the layer gives the same locus in ZL (his first word need not start with it) |
 | `word.locus_type` | the type of the locus in ZL: the kind and the letter after it (`P0`, `Pb`, `Lz`, `Cc` …); subtypes of labels `Lz` `Ln` figure, `Lt` water, `Ls` star, `Lf` `Lp` plant, `Lc` vessel, `L0` `La` `Lx` other | the mark of the locus in `data/ZL3b-n.txt` (`manuscript.locus_types()`) | the same locus in ZL |
 | `page.picture` | the picture of the page (`$I`: `H`, `A`, `Z`, `B` …) | `corpus` `picture` | ZL |
+
+For possible attached signs (A21), use `from box.language import attached` and `attached.candidates(page="f66r", base="daiin")`. This keeps the original ZL word beside its proposed split. A sign from ZL can disagree with the RemoteFox spelling at the same locus.
 
 The word itself (`written`, `units`) does not change by the layers: under the layer `letters` the sign is already taken away on ZL pages (stem), on his pages not (the learned layers do not touch them, `setting.py`). Tests `tests/box/sources/test_sources_placement.py` (every ZL word against its token `corpus`, his `/`, the sign of his locus, the picture).
 
