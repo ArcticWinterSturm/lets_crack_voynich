@@ -24,7 +24,7 @@ def details(h,g,o,p,arms=PINK):
 
 def raw_cells(cells,mode):
     j=NEAR[cells]
-    clip=BETWEEN[cells] if mode!='pair' else np.zeros(len(j),dtype=bool)
+    clip=BETWEEN[cells] if mode!='pair' else np.zeros_like(j,dtype=bool)
     start=(j+clip)%N
     lengths=2-clip.astype(int)
     if mode=='skip':
