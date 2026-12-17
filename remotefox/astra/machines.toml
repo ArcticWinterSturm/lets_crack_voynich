@@ -42,6 +42,7 @@ double = "I495–496 double. Half-turn to the opposite copy on a repeated input 
 copies = "I525, I530 quadrants, sixorders. Cycling copies 1234 loses to alternatives even in controls."
 
 [bench]
+e_run = "I580 bench_e. Keep o at 31, take exceptional e from inner spoke 9. Homes 7/24/41/58 alternate after k or t. One more unit ends the word in 21/48/71% for e/ee/eee with matched beginnings. No joint qok/qot fit including d and y in 43 book profiles."
 echo = "I579 bench_echo. I578 o repair at homes 14/31/48/65 forces equal inputs after the first stroke in qokee and chopkk. Gap for k after qo versus p after cho 60.3 points, up to 4.44 in 48 reference runs at 31. Across all homes the best k-only reference rate falls short by 139/2211. Arbitrary plaintext remains possible."
 intervening_o = "I578 bench_o. Same frame and side, add o after ch/sh. 15 cXh to Xch, 0 reverse, 16 ties. Keeping I575 resets with o=31 and e=49 fails at offset 8 mod 17. Repair with outer o=17 or inner e=9. First repair separates qo and cho in 8 homes. Held errors 223 vs 171."
 literal = "I577 bench_literal. Current written windows cXh Xch chX Xee eXe eeX, no reader. After ch/sh ZL 69.5–80.0% cXh vs 10.4–10.5% after o. Unique cXh/Xch suffix pairs on agreement 171 forward, 0 reverse, 74 ties. See I218 and I221 for older prefix work."

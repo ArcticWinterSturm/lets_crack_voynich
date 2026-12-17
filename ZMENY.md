@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 18:40 · **Longer e runs after k or t put the next unit closer to the word end.** With matched beginnings, that unit ends the word in 21%, 48% and 71% of cases after e, ee and eee. Four wheel settings alternate, but the interior cases give little evidence for a return. [I580](data/results/2026-12-17_bench_e/README.md)
+
 - 18:08 · **The home-31 reader gives qokee and chopkk the same last four inputs.** The gap between k after qo and p after cho is 60.3 percentage points in ZL and at most 4.44 in 48 encrypted reference runs. [I579](data/results/2026-12-17_bench_echo/README.md)
 
 - 17:43 · **One o movement can keep two readings 14 positions apart.** In exact same-side pairs with o after ch or sh, 15 change from cXh to Xch, none reverse and 16 tie. The example reader still makes more spelling errors on held folios. [I578](data/results/2026-12-17_bench_o/README.md) · [Walkthrough](remotefox/astra/working_machines.md#8-keep-two-readings-apart-through-o)
