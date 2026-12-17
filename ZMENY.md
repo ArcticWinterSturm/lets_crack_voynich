@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 04:23 · **No start avoids the m and qo collision for every input.** At home 32, positions 12, 29, 46 and 63 require the same letter for both. One fixed alphabet reads 1,613 of 2,215 intervals and accepts any order of its units. [I565](data/results/2026-12-17_qo_coverage/README.md)
+
 - 04:14 · **Write an extra e in the same number of turns.** Two constructed keys read six selected intervals uniquely through the next qo. Home 32 gives a single reading on 504 of 1,842 other ZL sites. [I564](data/results/2026-12-17_q_repeat/README.md) · [Two paths](remotefox/astra/working_machines.md)
 
 - 03:55 · **When q fixes the reader’s position.** On a one-unit wheel all starts agree after q. Even allowing free relabelling, at least 406 of 3,541 sites fail in every tested equal-length excerpt. The best full book misses 13. [I563](data/results/2026-12-17_unit_reset/README.md) · [Illustrated key](remotefox/astra/working_machines.md)
