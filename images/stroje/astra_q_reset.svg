@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468" role="img" aria-labelledby="title description">
+<title id="title">Three readings of qotkks on a demonstration key</title>
+<desc id="description">Start at outer 1, 2 or 56. The first q decodes to t, s or n. Each route lands at 53. From there otkks always gives astra. The two consecutive k units land on 6 and 56 and represent t and r.</desc>
+<style>
+text { font-family: 'DejaVu Sans',sans-serif; fill:#183b3a; text-anchor:middle }
+.title {font-size:27px;font-weight:bold}
+.head {font-size:19px;font-weight:bold}
+.note {font-size:16px;fill:#485d59}
+.tag {font-size:14px;letter-spacing:1.2px;font-weight:bold}
+.mono {font-family:'DejaVu Sans Mono',monospace;font-size:26px}
+.accent {fill:#a33822;font-weight:bold}
+.light {fill:#fffefa}
+</style>
+<rect width="960" height="468" rx="18" fill="#f8f4e9"/>
+<text class="title" x="480" y="46">One q brings every reader to outer 53</text>
+<text class="note" x="480" y="78">Demonstration key 999 • inner home 32 • read qotkks from left to right</text>
+<path d="M296 109V386" stroke="#cbc5b6" stroke-dasharray="4 5"/>
+<text class="tag" x="79" y="130">START</text>
+<text class="tag" x="188" y="130">FIRST UNIT</text>
+<text class="tag" x="603" y="130">THE SAME FIVE STEPS FROM HERE</text>
+<g fill="none" stroke="#67827a" stroke-width="2.5">
+<path d="M79 180H195Q225 180 260 263M79 263H855M79 346H195Q225 346 260 263"/>
+</g>
+<g fill="#e1e9df">
+<circle cx="79" cy="180" r="26"/><circle cx="79" cy="263" r="26"/><circle cx="79" cy="346" r="26"/>
+<circle cx="442" cy="263" r="26"/><circle cx="548" cy="263" r="26"/><circle cx="654" cy="263" r="26"/><circle cx="760" cy="263" r="26"/><circle cx="866" cy="263" r="26"/>
+</g>
+<circle cx="336" cy="263" r="30" fill="#a33822"/>
+<g class="head">
+<text x="79" y="187">1</text><text x="79" y="270">2</text><text x="79" y="353">56</text>
+<text class="light" x="336" y="270">53</text><text x="442" y="270">22</text><text x="548" y="270">22</text>
+<text x="654" y="270">6</text><text x="760" y="270">56</text><text x="866" y="270">59</text>
+</g>
+<g class="mono">
+<text x="159" y="171">q</text><text x="159" y="254">q</text><text x="159" y="337">q</text>
+<text x="389" y="233">o</text><text x="495" y="233">t</text><text x="601" y="233">k</text><text x="707" y="233">k</text><text x="813" y="233">s</text>
+<g class="accent">
+<text x="159" y="207">t</text><text x="159" y="290">s</text><text x="159" y="373">n</text>
+<text x="389" y="310">a</text><text x="495" y="310">s</text><text x="601" y="310">t</text><text x="707" y="310">r</text><text x="813" y="310">a</text>
+</g></g>
+<text class="note" x="603" y="363">The first k starts at 22. The next starts at 6.</text>
+<path d="M49 396H911" stroke="#cbc5b6"/>
+<text class="note" x="480" y="434">Circles show outer positions. Read the unit above each line and the input letter below it.</text>
+</svg>

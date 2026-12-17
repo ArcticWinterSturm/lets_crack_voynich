@@ -1,0 +1,32 @@
+tree enumeration checks 90 plant depths 3 4
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+done latin_aegidius_corboliensis_medicaminum
+done latin_bacon_secretum_secretorum
+done latin_bernard_gordon_de_crisi
+done latin_herbarium_egerton747
+done latin_kalila_et_dimna
+done latin_kempis_imitatio_christi
+done latin_legenda_aurea
+done latin_michael_scot_liber_introductorius
+done latin_platearius_practica
+done latin_torrella_imaginibus_astrologicis
+done italian_anonimo_romano_cronica
+done italian_boccaccio_comento_inferno
+done italian_caterina_da_siena_dialogo
+done italian_cecco_dascoli_acerba
+done italian_cennini_libro_dellarte
+done italian_frezzi_quadriregio
+done italian_jacopone_da_todi_laude_1490
+done italian_libro_di_sidrach
+done italian_matteo_villani_cronica_vol1
+done italian_rusio_mascalcia_siciliano
+done italian_sacchetti_trecentonovelle
+whole zl [(52, 'italian_boccaccio_comento_inferno'), (48, 'italian_boccaccio_comento_inferno')]
+whole agreement [(30, 'italian_boccaccio_comento_inferno'), (29, 'italian_boccaccio_comento_inferno')]
+whole zl_collapsed [(26, 'italian_boccaccio_comento_inferno'), (24, 'italian_boccaccio_comento_inferno')]
+whole agreement_collapsed [(12, 'italian_boccaccio_comento_inferno'), (12, 'italian_boccaccio_comento_inferno')]
+equal zl [(650, 'italian_jacopone_da_todi_laude_1490'), (957, 'italian_caterina_da_siena_dialogo')]
+equal agreement [(256, 'latin_michael_scot_liber_introductorius'), (522, 'italian_caterina_da_siena_dialogo')]
+equal zl_collapsed [(750, 'italian_caterina_da_siena_dialogo'), (957, 'italian_libro_di_sidrach')]
+equal agreement_collapsed [(285, 'latin_bernard_gordon_de_crisi'), (531, 'italian_libro_di_sidrach')]
