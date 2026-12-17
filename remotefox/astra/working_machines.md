@@ -299,3 +299,54 @@ distinguish two colliding inputs allows qokeedy inside the sequence
 **mq | ok | ee | dy**. The m is compulsory and is absent at all
 277 ZL sites with a visible predecessor.
 [Follow the checks and the alternative settings in I583](../../data/results/2026-12-17_pointer_turn/README.md).
+
+## 10. Let the pointer set the minimum copy length
+
+[Use the annotated wheel](../../images/teorie/f57v_v_sipky.jpg).
+Number the pink pointers clockwise from the upper left as drawn.
+Keep these labels when rotating ring 2. Try the five words from
+f108v.40 at positions 2 to 6.
+
+1. Choose an input slot in the **second quarter**. Align its centre
+   with the fixed outer mark at 131.4° clockwise from the top.
+2. Start with pointer 2. Take the nearest outer sign and copy
+   clockwise. Pointers 1 and 2 start with one sign, 3 and 4 with
+   two. If another input at this pointer starts the same way, keep
+   going until the two readings separate. The longest copy is three
+   signs. You can mark the lengths on the [table](../../data/results/2026-12-17_pointer_gap/dial.tsv)
+   before starting.
+3. Move to the next pointer counterclockwise. Aim the next letter.
+   Continue through the spaces.
+
+| Pointers | Input slots | Pieces | Written |
+|---|---|---|---|
+| 2 1 4 | 6 14 2 | sh · ee · al | sheeal |
+| 3 2 1 4 | 5 4 14 11 | qo · k · ee · dy | qokeedy |
+| 3 2 1 4 | 5 4 14 11 | qo · k · ee · dy | qokeedy |
+| 3 2 1 4 | 5 4 14 11 | qo · k · ee · dy | qokeedy |
+| 3 2 1 | 5 8 7 | qo · t · ey | qotey |
+
+Save [recipe.py](../../data/results/2026-12-17_pointer_gap/recipe.py).
+Run these commands in its directory. Python alone is enough.
+
+- Read with `python3 recipe.py --read sheealqokeedyqokeedyqokeedyqotey`.
+- Write with `python3 recipe.py --write 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7`.
+- Try the other key with `python3 recipe.py --key 2264`.
+
+This example was fitted to the passage. Three of the eight distinct
+contacts used require the nearest-centre rule. The next q of qokeey
+already fails. The entire five-word sample forces a four-input
+repetition that is absent from 43 folded books. See the [limits
+and controls in I584](../../data/results/2026-12-17_pointer_gap/README.md).
+
+### Add the preceding daiin
+
+Try `python3 recipe.py --collapse`. When a pair consists of identical
+signs and its first sign alone distinguishes the slot, write it
+once. This shortens ii at pointer 4, slot 5. The ee at pointer 1
+remains necessary because ey, es and ef are possible there too.
+Start with slots 10, 2, 5 and 14 for **d · a · i · in**.
+You are back at pointer 2 and can continue through the five
+words above. This addition was fitted to the preceding word.
+The first six words now work, but iin followed by q remains
+impossible at all 279 observed ZL boundaries.
