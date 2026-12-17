@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 12:51 · **Random page groups pass the 17-input test too.** First contacts after qo recur across lines on a side. On agreement the difference weakens when exchanging lines only between recto and verso. [I572](data/results/2026-12-17_page_capacity/README.md)
+
 - 05:21 · **One fixed reset has 17 inputs for 28 first contacts.** Separate e steps leave 32 exceptions in 4,220 tails. Two free starts suffice, but splitting by the preceding sign leaves 24. [I571](data/results/2026-12-17_contact_budget/README.md)
 
 - 05:10 · **Two rows on f75r need five starts if e length only records the setting.** One count edit would allow four. Across the book a common rule for e, i and bench marks needs at least 14 starts. [I570](data/results/2026-12-17_copy_memory/README.md)

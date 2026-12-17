@@ -6605,3 +6605,11 @@ sekce = "I"
 fakt = "[With one e per input and separate i and bench forms, 17 choices exclude 32 of 4220 agreement tails after a fixed qo reset](../data/results/2026-12-17_contact_budget/README.md)."
 cisla = "28 first contacts and 19 after k. Two free starts or a new tree on each side suffice in this relaxation. The best binary split by preceding unit misses 24, matched by 272/999 boundary deals."
 kontrola = "One unrestricted response tree per preceding unit misses 13, matched by 3/999 boundary deals. Raw ZL misses 55/5154 with one tree. Refit each control. 120 subset and 120 binary exhaustive checks. Contact boundaries assumed known."
+
+[[fakt]]
+kod = "I572"
+stav = "⚠"
+sekce = "I"
+fakt = "[A separate I571 response tree per side needs 13 choices, and all 999 random groups of matching sizes within hand also fit at 17 on agreement](../data/results/2026-12-17_page_capacity/README.md)."
+cisla = "4220 starts on 200 sides. The sum of distinct first contacts per side is 800. Whole-line deals within hand and quire give a median of 826, with 0/999 at most 800."
+kontrola = "Same-hand recto-verso deals give 172/999 at most 800 on agreement and 7/999 at most the observed 898 in raw ZL. Local reuse need not mean a page-specific setting."
