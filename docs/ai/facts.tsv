@@ -843,3 +843,5 @@ I581	⚠	I	Turning four pink v directions together against ring 1 and taking one
 I582	⚠	I	If four pink pointers write to separate streams the sign inventory fits, but lining up four consecutive prose lines gives about as many compatible columns as shifting them	2026-12-17_pointer_streams
 I583	⚠	I	Turn ring 2 to a letter, then read the next pink arrow on ring 1. Five settings distinguish all 17 input slots with two signs per turn. None admits qokee	2026-12-17_pointer_turn
 I584	⚠	I	A reversible fitted reader at 131.4 degrees on f57v writes the first six words of f108v.40 in 22 turns. The following q fails even under broader length choices	2026-12-17_pointer_gap
+I585	⚠	I	A fitted 107.9 degree table writes all ten words of f108v.40 in 36 turns with three pointer resets. The original I584 table stops inside word seven even with free resets	2026-12-17_pointer_reset
+I586	⚠	I	A fitted 17.5 degree reader can write qokain and qokaiin by changing the second input and looking ahead at q. The last two turns stay the same	2026-12-17_pointer_cost

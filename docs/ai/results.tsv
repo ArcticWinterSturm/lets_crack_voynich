@@ -666,7 +666,9 @@ folder	date	verdict	question	result	facts
 2026-12-17_inner_shift	2026-12-17	open	Does the arrangement on the project grid allow unusually many keys or predict which intervals are readable?	Six usable keys at zero.	I569
 2026-12-17_page_capacity	2026-12-17	open	Does a perfect fit at 17 inputs distinguish real pages from shuffled ones?	13 choices suffice per node on the original pages.	I572
 2026-12-17_pieces17_full	2026-12-17	no	How much can any one reversible 17-piece table cover under the original rules?	At most 7101/11346 training tokens.	
+2026-12-17_pointer_cost	2026-12-17	open	How often would a second operation need to intervene and which contact most benefits from a choice of lengths?	17.5 degrees wins both ZL halves with word resets.	I586
 2026-12-17_pointer_gap	2026-12-17	open	Can the I583 reader write qokeedy without a preceding m and keep going through its actual neighbours?	A fitted length rule writes the first six words of f108v.40 in 22 turns.	I584
+2026-12-17_pointer_reset	2026-12-17	open	Can occasional resets extend the six-word reading through the whole line?	A new fitted table writes all ten words in 36 turns with three resets.	I585
 2026-12-17_pointer_streams	2026-12-17	open	Can simultaneous outputs supply the inventory and the aligned columns of the prose?	38,411 whole turns use all but one in-alphabet sign in ZL.	I582
 2026-12-17_pointer_turn	2026-12-17	open	Can it transmit 17 distinguishable inputs and carry a reading through real prose?	Five settings distinguish all 17 inputs with pairs but none can contain qokee.	I583
 2026-12-17_q_repeat	2026-12-17	open	Can an extra e belong to the preceding gallows while both spellings take the same number of turns?	At fixed lengths the qo and left-tag model beats the central tag in 20/21 books.	I564
