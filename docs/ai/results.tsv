@@ -656,12 +656,14 @@ folder	date	verdict	question	result	facts
 2026-12-17_i536_physical_seams	2026-12-17	holds	Does the -y to qo- association survive independent gap selection?	Observed over local expected: 1.4619, 1.5340 and 1.5531 for hands 1–3.	
 2026-12-17_inner_key	2026-12-17	open	Can the parity construction dispense with a different table at each state and read joined EVA?	Six simple keys and six extended keys read joined EVA.	I567
 2026-12-17_inner_shift	2026-12-17	open	Does the arrangement on the project grid allow unusually many keys or predict which intervals are readable?	Six usable keys at zero.	I569
+2026-12-17_page_capacity	2026-12-17	open	Does a perfect fit at 17 inputs distinguish real pages from shuffled ones?	13 choices suffice per node on the original pages.	I572
 2026-12-17_pieces17_full	2026-12-17	no	How much can any one reversible 17-piece table cover under the original rules?	At most 7101/11346 training tokens.	
 2026-12-17_q_repeat	2026-12-17	open	Can an extra e belong to the preceding gallows while both spellings take the same number of turns?	At fixed lengths the qo and left-tag model beats the central tag in 20/21 books.	I564
 2026-12-17_qo_coverage	2026-12-17	open	Which qo intervals are impossible because of the grid, even if the table can be changed?	With a new table per spelling all 858 inventory-eligible types work.	I565
 2026-12-17_qo_switch	2026-12-17	open	Does suppressing the override fix the home-19 qokeedy failure on other manuscript spellings too?	At home 19 the selected exceptions rescue qokeedy but leave 165/379 other held sites, exactly the baseline count.	I568
 2026-12-17_return_switch	2026-12-17	partly	Can the writer continue indefinitely and does the change favour real bench locations?	With the fixed I555 order a single change always has a counterexample of at most four further inputs.	I556
 2026-12-17_short_returns	2026-12-17	open	How often could a single qo contact recur, and how much can changing the initial phase affect that?	Whole-book pooled short returns are at least 1.76 percent.	I566
+2026-12-17_snap	2026-12-17	open	Does a common destination repair joins more than expected from the available contacts?	Training selects a return to 13 at home 19.	I573
 2026-12-17_start_groups	2026-12-17	open	Does a proposed opening sign help identify a compatible initial position beyond the same base word, hand and language?	Three words give p = 0.306.	I562
 2026-12-17_start_marks	2026-12-17	partly	How many opening symbols suffice if the sender may choose any starting position?	Five labels are necessary and sufficient for all 48 starts of writer 57.	I561
 2026-12-17_twospokes	2026-12-17	partly	Can an operator decode an unspaced message, and do the same rules distinguish manuscript i counts?	24 arrow-free tables encode all 17 letters and uniquely decode joined messages from a known start.	I560
