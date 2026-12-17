@@ -1,0 +1,6 @@
+held continuous rate min (0.008968609865470852, 'italian_rusio_mascalcia_siciliano') median 0.01364877161055505 at most 56/4535 9
+held continuous held_rate min (0.015678449258836945, 'latin_bernard_gordon_de_crisi') median 0.02307470435535045 at most 56/4535 0
+held restart rate min (0.00897112419400056, 'italian_cecco_dascoli_acerba') median 0.013619854721549637 at most 56/4535 9
+held restart held_rate min (0.016304347826086956, 'italian_rusio_mascalcia_siciliano') median 0.021863897239682975 at most 56/4535 0
+all continuous rate min (0.012006364819904528, 'latin_bernard_gordon_de_crisi') median 0.016371681415929203 at most 56/4535 3
+all restart rate min (0.011987381703470032, 'italian_rusio_mascalcia_siciliano') median 0.016156953260242354 at most 56/4535 4

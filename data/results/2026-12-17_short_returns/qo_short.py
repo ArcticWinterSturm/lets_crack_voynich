@@ -69,6 +69,7 @@ def manuscript(out, groups):
 
 
 def optimize(seq, k=K):
+    seq = np.asarray(seq, dtype=np.int64)  # 17 squared exceeds the byte range.
     assert k % 2
     c = np.bincount(seq[:-1] * k + seq[1:], minlength=k * k).reshape(k, k)
     first = c.sum(axis=1).tolist()
