@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 20:04 · **Four f57v arrows can spell dy qol and dy qoky in adjacent settings with a fitted window on one arm.** Mandatory copies of one to three signs at every pink pointer cover 40.8% of ZL prose. Silent gaps help perturbed crosses just as much. [I581](data/results/2026-12-17_all_pointers/README.md)
+
 - 18:40 · **Longer e runs after k or t put the next unit closer to the word end.** With matched beginnings, that unit ends the word in 21%, 48% and 71% of cases after e, ee and eee. Four wheel settings alternate, but the interior cases give little evidence for a return. [I580](data/results/2026-12-17_bench_e/README.md)
 
 - 18:08 · **The home-31 reader gives qokee and chopkk the same last four inputs.** The gap between k after qo and p after cho is 60.3 percentage points in ZL and at most 4.44 in 48 encrypted reference runs. [I579](data/results/2026-12-17_bench_echo/README.md)

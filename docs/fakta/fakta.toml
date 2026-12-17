@@ -6677,3 +6677,11 @@ sekce = "I"
 fakt = "[After k or t, longer e runs are increasingly likely to leave exactly one more unit before a recorded space. The second I578 repair can alternate between two positions](../data/results/2026-12-17_bench_e/README.md)."
 cisla = "Agreement gives 384/1743, 908/1891 and 99/139 with one unit left after e, ee and eee. Matching the entire beginning through k or t on other folios gives 21.0%, 47.9% and 70.7% across 133 triples. Homes 7, 24, 41 and 58 alternate. Of 21 book and input pairs passing both branches through ee, none supply the required d and y rates."
 kontrola = "VM2, both k locations, 68 homes and starts, ZL, IT, spelling deduplication, 43 reference books and planted keys. Fully segmented words with a visible continuation. The interior comparison has just 40 triples. Word length, transcription and unknown plaintext constrain interpretation."
+
+[[fakt]]
+kod = "I581"
+stav = "⚠"
+sekce = "I"
+fakt = "[Turning four pink v directions together against ring 1 and taking one to three signs around every nearest contact covers 40.8% of ZL prose in disjoint blocks. Taking all seven gives 0.43%](../data/results/2026-12-17_all_pointers/README.md)."
+cisla = "64,446 and 678 of 158,121 signs. At least two of four arms on ink with gaps silent cover 90.4%. Of 39 perturbed controls, 30 tie or beat that rule on a sample. At the drawn spacing, 467/5298 q sites admit a four-arm block, versus 469/5303 in IT."
+kontrola = "All 3600 angle cells, arbitrary starts and directions per block, joined readable words within lines, planted copies and independent matchers. A 2.2 degree extension on the first arm gives dy qol and dy qoky on adjacent cells, selected after inspection. Other rings and separate streams are open."

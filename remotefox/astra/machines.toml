@@ -58,6 +58,9 @@ expansion = "I465, I518 epicycle, ligature. Omission competes with an empty move
 context = "I540–546 benchshift through benchwide. Endings matter. Crossing home in a 17-place codebook reads about half of B. See also 2026-12-17_bench_incoming."
 return = "I556. Undo outer instead of inner after cXh read as X. Compare matched bare X. Does not test an instruction inside a word."
 
+[simultaneous]
+arrows = "I581 all_pointers. Rotate four pink or all seven v directions together against ring 1. Copy 1–3 signs per arm in circular order. Disjoint ZL coverage 40.8% or 0.43%. Silent gaps with at least two of four active reach 90.4%, matched by 30/39 perturbed crosses on a sample. Fitted 2.2 degree extension on one pointer gives dy qol and dy qoky."
+
 [other_searches]
 signs = "I278 wheel_rules and I287 instructions. Prior output-triggered moves and instruction tests. See I558 for input flags and literal copying."
 cuts = "I270 short_programs_statecuts. Alternate two cuts or switch after first piece. 12/12 favourable plants ranked first by screen."
