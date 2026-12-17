@@ -172,7 +172,7 @@ def run(out):
         for tag in range(1, 8):
             sel = masks[:, k] == tag
             counts[k][f"mask{tag}"] = int(sel.sum())
-            counts[k][f"short{tag}"] = int(labels[sel].sum())
+            counts[k][f"short_mask{tag}"] = int(labels[sel].sum())
         counts[k]["forced_in_mixed_groups"] = sum(int((current[g] != 0).sum()) for g in mixed)
         counts[k]["informative_groups"] = len(mixed)
     save(out / "strips.tsv", panel)
