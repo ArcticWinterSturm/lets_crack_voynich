@@ -6,7 +6,7 @@ from functools import lru_cache
 from pathlib import Path
 from canon_alphabet import BENCH_GALLOWS, UNIT
 from continuous import ROOT, LETTERS17, compile_graph, contacts, corpus, edges, index, match, save, steps, strips
-from commands import combined
+from commands import combined, parts
 
 
 def family(unit):
@@ -83,19 +83,37 @@ def run(out):
         hits = match(graph, keep)
         lost = [i for i, (before, after) in enumerate(zip(full, hits)) if before and not after]
         assert sum(hits) + len(lost) == sum(full)
-        table.append(dict(family=group, contains=sum(group in row for row in tags), real=sum(hits), lost=len(lost)))
+        table.append(
+            dict(
+                family=group,
+                contains=sum(group in row for row in tags),
+                accepted_with=sum(group in row and ok for row, ok in zip(tags, full)),
+                real=sum(hits),
+                lost=len(lost),
+            )
+        )
         if lost:
             i = min(lost, key=lambda x: len(tags[x]))
             traces.extend(trace(groups[i], tags[i], group))
     separate = []
-    for unit in sorted({u for seq in units for u in seq if len(u) > 1 and family(u) == "other_a"}):
+    for unit in sorted({u for seq in units for u in seq if len(u) > 1 and family(u) in ("other_a", "aiin")}):
         keep = [
             [[(j, k) for j, k in words if j > i + 1] if label[i] == unit else words for i, words in enumerate(row)]
             for row, label in zip(rows, units)
         ]
         hits = match(graph, keep)
         separate.append(
-            dict(unit=unit, contains=sum(unit in row for row in units), real=sum(hits), lost=sum(full) - sum(hits))
+            dict(
+                unit=unit,
+                contains=sum(unit in row for row in units),
+                accepted_with=sum(unit in row and ok for row, ok in zip(units, full)),
+                contacts=" ".join(
+                    f"{r}/{i+1}" for r in (1, 3, 4) for i in range(68) if any(w == unit for w, x in parts(r, i))
+                )
+                or "-",
+                real=sum(hits),
+                lost=sum(full) - sum(hits),
+            )
         )
     save(out / "individual.tsv", separate)
     save(out / "audit.tsv", table)
