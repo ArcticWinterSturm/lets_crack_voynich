@@ -1,0 +1,9 @@
+cuts [{'ring': 1, 'spoke': 8, 'unit': 'ke'}, {'ring': 1, 'spoke': 14, 'unit': 'ke'}, {'ring': 1, 'spoke': 18, 'unit': 'ke'}, {'ring': 1, 'spoke': 53, 'unit': 'qo'}, {'ring': 3, 'spoke': 3, 'unit': 'te'}, {'ring': 3, 'spoke': 12, 'unit': 'ke'}, {'ring': 3, 'spoke': 16, 'unit': 'ke'}, {'ring': 4, 'spoke': 43, 'unit': 'te'}, {'ring': 4, 'spoke': 60, 'unit': 'te'}]
+normalized residues ('icual', 'ellad') {'i': 0, 'c': 1, 'u': 2, 'a': 3, 'l': 11, 'e': 4, 'd': 5}
+normalized residues ('icual', 'entem') {'i': 0, 'c': 1, 'u': 2, 'a': 3, 'l': 11, 'e': 4, 'n': 5, 't': 6, 'm': 15}
+home 19 six feasible True
+home 19 ellad feasible True
+home 19 entem feasible True
+home 32 six feasible True
+home 32 ellad feasible True
+home 32 entem feasible True
