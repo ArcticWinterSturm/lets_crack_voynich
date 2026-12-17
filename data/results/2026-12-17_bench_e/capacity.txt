@@ -1,0 +1,14 @@
+10 independent exhaustive shortfall checks
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+f49v 128 0839bdaeb18efaa651e299ff53afcd1751f20c2df86702434e2172966d22f8c7
+f66r 279 e170831fef5ef64510dd3cf08216af66d98d4580447d8cfe4b1cb200b9211df8
+f58r 360 d7ba9ca0ccb81a4b75b5e12cbde341b40ed5bd755d46a8350c75f84eaa9e5caa
+f85r1 323 47f86aa7e78043b2e89dee70ea1de3ec78a7ed01dbd4f82688eee0eee6f6a6d5
+173513 [2211 1140  647  262   88  295  260]
+43 one {'book': 'italianmed_pronostichi_ippocrate_volgarizzati', 'letters': 26750, 'one': 139.056, 'two': 122.358, 'loose': 122.358, 'example': 'fermcioia'} pass 0
+43 two {'book': 'italianmed_lvii_ricette_libro_cucina_riccardiano', 'letters': 38966, 'one': 327.735, 'two': 113.053, 'loose': 113.053, 'example': 'fersafoia'} pass 0
+43 loose {'book': 'italianmed_aldobrandino_libro_segrete_cose_donne', 'letters': 19567, 'one': 343.971, 'two': 297.575, 'loose': 75.884, 'example': 'cuanledtb'} pass 0
+28 one {'book': 'latin_torrella_imaginibus_astrologicis', 'letters': 294867, 'one': 293.73, 'two': 260.189, 'loose': 260.189, 'example': 'entieaasb'} pass 0
+28 two {'book': 'latin_oresme_de_monetis', 'letters': 56302, 'one': 361.472, 'two': 247.717, 'loose': 178.5, 'example': 'onetsmaib'} pass 0
+28 loose {'book': 'latin_oresme_de_monetis', 'letters': 56302, 'one': 361.472, 'two': 247.717, 'loose': 178.5, 'example': 'onetsmaib'} pass 0

@@ -74,6 +74,16 @@ in the clean ZL sample and the second never appears. Different
 frequencies are possible. [I579 compares the gap to reference texts
 and counts what every alphabet assignment would need](../../data/results/2026-12-17_bench_echo/README.md).
 
+### Does a third e bring the wheel back?
+
+At home 7 the four e in qokeeee visit 49, 51, 49, 51.
+Try counting how often just one more unit ends the word. With
+matching beginnings, the rate climbs from 21% after e to 48%
+after ee and 71% after eee. Proximity to the word end makes it
+hard to identify a return from what follows.
+[I580 traces the path](../../data/results/2026-12-17_bench_e/README.md)
+and [lists the 139 triples](../../data/results/2026-12-17_bench_e/sites.tsv).
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.
