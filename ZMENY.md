@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 15:11 · **The previous sign predicts whether a gallows sits inside a bench.** Among cXh and Xch, 92% use cXh after ch or sh versus 20% after o. On the same side with the same gallows and suffix, 289 pairs differ in this direction and two in reverse. [I576](data/results/2026-12-17_bench_order/README.md)
+
 - 14:48 · **One rule lets all four gallows restore a wheel setting.** Allow the gallows immediately before an outer ch. All six placements of p and f beside ch work equally well. A two-step bench would force the same second input whenever its shape repeats under a fixed key and order. [I575](data/results/2026-12-17_bench_contact/README.md)
 
 - 13:51 · **Two wheel readers can meet again at p after one misses a unit.** With p allowed just left of the pointer, 68 starts narrow to at most two. The next d in pdaiin merges them at home 19 but only one of 128 alternative keys repeats this. [I574](data/results/2026-12-17_sync/README.md) · [Walkthrough](remotefox/astra/working_machines.md#7-recover-after-missing-a-unit)

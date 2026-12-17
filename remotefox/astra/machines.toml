@@ -42,6 +42,7 @@ double = "I495–496 double. Half-turn to the opposite copy on a repeated input 
 copies = "I525, I530 quadrants, sixorders. Cycling copies 1234 loses to alternatives even in controls."
 
 [bench]
+order = "I576 bench_order. X then ch beats ch then X on flanks but signs are not unique. Among cXh vs Xch after ch/sh 522/568 use cXh, after o 338/1683. Exact suffix pairs 289 to 2 with 131 ties. Literal return in I575 impossible after sh."
 contact = "I575 bench_contact. Allow a gallows immediately before outer ch. Two sets of joint resets for k t p f ch q. All six placements tie. Either two-step order of cXh would force a fixed second input per shape."
 jump = "I241, I251–252 bench_switch, bench_flag. No excess switch or quadrant jump against matched controls."
 ring = "I287 instructions. Bench as output-ring toggle or a copy of the row sign. Below planted coverage."

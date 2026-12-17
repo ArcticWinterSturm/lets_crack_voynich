@@ -6637,3 +6637,11 @@ sekce = "I"
 fakt = "[A gallows immediately left of outer ch lets k, t, p, f, ch and q each reset a single reader, with little specificity to the drawn placement](../data/results/2026-12-17_bench_contact/README.md)."
 cisla = "Two joint target sets. k lands at 18 or 35, t at 37, p at 38, f at 11, ch at 39 and q at 53. All six pair placements on ch tie. 48/68 rotations tie or beat."
 kontrola = "Two matching algorithms, VM2, 68 starts. Removing outer ch at 39 leaves both gallows and q solutions when ch need not reset. The two-step interpretation of cXh predicts a fixed second input per form under a fixed key and order. No plaintext confirmation."
+
+[[fakt]]
+kod = "I576"
+stav = "⚠"
+sekce = "I"
+fakt = "[Among cXh and Xch, the preceding unit strongly predicts whether the gallows sits inside the bench](../data/results/2026-12-17_bench_order/README.md)."
+cisla = "After ch or sh 522/568 use cXh against 338/1683 after o. Matched by side, X and entire suffix, 289 pairs differ in this direction, 2 in reverse and 131 tie. On IT agreement 171, 1 and 84."
+kontrola = "Exploratory contrast after inspecting held spelling scores. Raw strings, one spelling per side, both language groups and 192 known-order controls. Pairs can reuse words. I575 permits a literal return after ch but rules it out after sh. No established plaintext mapping."

@@ -50,6 +50,15 @@ at home 19 and leaves them apart at home 32. Across keys, manuscript
 openings have no consistent advantage over similar words inside a line.
 [Follow all 68 readings in I574](../../data/results/2026-12-17_sync/README.md).
 
+### Why does k sit inside the bench here?
+
+Look at [okchy](https://voynich.rfox.eu/site/g/i/data/scans/f13r.jpg.html#f13r.6.5)
+and [chckhy](https://voynich.rfox.eu/site/g/i/data/scans/f13r.jpg.html#f13r.6.8)
+on the same line. When comparing cXh with Xch, the gallows sits
+inside the bench 92% of the time after ch or sh and 20% after o.
+A return trip on the I575 reader misses the sh cases.
+[Compare the sites and both reversals in I576](../../data/results/2026-12-17_bench_order/README.md).
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.
