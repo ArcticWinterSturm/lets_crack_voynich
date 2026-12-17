@@ -1,0 +1,57 @@
+home	case	joined	n	readings
+19	six	ke	2	ae h
+19	six	kedyqo	1	aebaa
+19	six	keedyqo	1	hebam
+19	six	keyqo	2	aeaa hdm
+19	six	keeyqo	1	heam
+19	six	tedyqo	1	cebdo
+19	six	teedyqo	2	cemmem iebdg
+19	completed	ke	2	ae h
+19	completed	kedyqo	1	aebaa
+19	completed	keedyqo	1	hebam
+19	completed	keyqo	1	aeaa
+19	completed	keeyqo	1	heam
+19	completed	tedyqo	1	cebdo
+19	completed	teedyqo	1	iebdg
+19	ellad	ke	2	ic e
+19	ellad	kedyqo	1	icual
+19	ellad	keedyqo	1	ellad
+19	ellad	keyqo	2	icii egh
+19	ellad	keeyqo	0	-
+19	ellad	tedyqo	1	fhlmm
+19	ellad	teedyqo	1	fhumcm
+19	entem	ke	2	ic e
+19	entem	kedyqo	1	icual
+19	entem	keedyqo	1	entem
+19	entem	keyqo	2	ical ete
+19	entem	keeyqo	1	engg
+19	entem	tedyqo	1	bmfgg
+19	entem	teedyqo	1	bmtgcg
+32	six	ke	2	ae d
+32	six	kedyqo	1	aebbr
+32	six	keedyqo	2	aeabbm debbm
+32	six	keyqo	1	aedt
+32	six	keeyqo	2	aeacr decr
+32	six	tedyqo	1	cebbn
+32	six	teedyqo	1	iebag
+32	completed	ke	2	ae d
+32	completed	kedyqo	1	aebbr
+32	completed	keedyqo	1	debbm
+32	completed	keyqo	1	aedt
+32	completed	keeyqo	1	decr
+32	completed	tedyqo	1	cebbn
+32	completed	teedyqo	1	iebag
+32	ellad	ke	2	ic e
+32	ellad	kedyqo	2	icual ehad
+32	ellad	keedyqo	1	ellad
+32	ellad	keyqo	0	-
+32	ellad	keeyqo	0	-
+32	ellad	tedyqo	1	shhad
+32	ellad	teedyqo	1	shllad
+32	entem	ke	2	ic e
+32	entem	kedyqo	1	icual
+32	entem	keedyqo	1	entem
+32	entem	keyqo	0	-
+32	entem	keeyqo	1	enem
+32	entem	tedyqo	0	-
+32	entem	teedyqo	1	rnntem
