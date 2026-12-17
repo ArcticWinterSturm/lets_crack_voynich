@@ -1,0 +1,11 @@
+999 independent maxima 6 5
+left_p independent maxima 19 6
+actual resets dict_keys(['d', 'k', 'p', 'q', 's', 'y'])
+constructed paragraph 299 194 254 342355 223852 307840
+constructed line 746 603 668 854170 692723 783387
+permutation paragraph 299 0 0 345644 0 0
+permutation line 746 0 0 862376 0 0
+frozen19 paragraph 299 0 12 343551 108632 146621
+frozen19 line 746 0 0 857154 80364 236359
+frozen32 paragraph 299 0 50 331890 106281 153760
+frozen32 line 746 0 6 828060 58011 171015
