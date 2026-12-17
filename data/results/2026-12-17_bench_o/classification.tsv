@@ -1,0 +1,11 @@
+sample	distinct	n	minimum_errors	held_errors	held_bits
+zl	0	846	171	171	0.719933
+zl	1	846	170	223	0.666521
+it	0	863	169	169	0.708027
+it	1	863	167	199	0.652224
+agreement	0	707	142	142	0.719009
+agreement	1	707	142	184	0.672958
+ordinary	0	704	139	139	0.713424
+ordinary	1	704	139	170	0.667567
+manual	0	35	6	7	0.947025
+manual	1	35	6	11	1.104979
