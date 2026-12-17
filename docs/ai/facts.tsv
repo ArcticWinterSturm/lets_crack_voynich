@@ -821,3 +821,12 @@ I559	✖	I	Distinct outer turns after ain and aiin add at most nine of 4503 pair
 I560	⚠	I	An i stroke and a numbered copy command can replace both arrows in I555. The resulting cipher works without spaces but fails on complete manuscript strips	2026-12-17_twospokes
 I561	⚠	I	Five external opening labels suffice and are necessary to decode the constructed I560 writer 57 from an unknown start. A fixed pair of input letters can replace the labels	2026-12-17_start_marks
 I562	⚠	I	A21 candidate opening signs do not reliably predict groups of starting positions in the flexible two-disc reader. Four lines drive a favourable t/y comparison	2026-12-17_start_groups
+I563	⚠	I	A one-unit shared turn can encode every input, but q fixes the outer position at 53 and forces repeated input prefixes	2026-12-17_unit_reset
+I564	⚠	I	Shared turns with qo, ke and te can write kee and ke in two turns and distinguish six selected intervals up to the next qo	2026-12-17_q_repeat
+I565	⚠	I	A fixed shared-turn alphabet cannot offer both m and qo for all inputs. One 17-unit set uniquely reads 1613 of 2215 qo intervals	2026-12-17_qo_coverage
+I566	⚠	I	A fixed opposite pair preserves displacement modulo 34. Even turns keep outer 53 accessible on a closed half of the wheel with 17 distinct emissions per state	2026-12-17_short_returns
+I567	⚠	I	A fixed inner contact per letter plus a half turn at outer 19 gives a reversible writer. Home 19 blocks qokeedy, home 7 admits it	2026-12-17_inner_key
+I568	⚠	I	Disabling qo by letter repairs qokeedy at home 19 but leaves the same number of other held sites readable	2026-12-17_qo_switch
+I569	⚠	I	The I567 single-unit key works at four relative alignments of rings 3 and 4, all with the same 17 ordinary signs	2026-12-17_inner_shift
+I570	⚠	I	If e length is determined by the current setting and basic contact, f75r.13 and f75r.38 together require five starts after qo	2026-12-17_copy_memory
+I571	⚠	I	With one e per input and separate i and bench forms, 17 choices exclude 32 of 4220 agreement tails after a fixed qo reset	2026-12-17_contact_budget
