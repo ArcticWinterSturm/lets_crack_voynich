@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 21:49 · **Three pointer resets let a new table write all ten words of f108v.40 in 36 turns.** Six consecutive q words need no intervention. Only 10 of 3,861 complete ZL lines outside f108v pass with resets between words. [I585](data/results/2026-12-17_pointer_reset/README.md) · [Walkthrough](remotefox/astra/working_machines.md#11-reset-the-pointer-three-times-on-f108v)
+
 - 21:17 · **A fitted pointer reader writes the first six words of f108v.40 in 22 turns.** The next q fails and the four-letter input repetition is absent in 43 reference books. [I584](data/results/2026-12-17_pointer_gap/README.md) · [Walkthrough](remotefox/astra/working_machines.md#10-let-the-pointer-set-the-minimum-copy-length)
 
 - 20:43 · **Five reversible two-sign settings give 17 distinct pairs at each pointer, but none admits qokee.** The third-sign repair that permits qokeedy forces m before it, seen at 0/277 known ZL sites. [I583](data/results/2026-12-17_pointer_turn/README.md) · [Walkthrough](remotefox/astra/working_machines.md#9-turn-to-a-letter-then-change-the-reading-pointer)

@@ -109,6 +109,14 @@ It makes qokeedy a four-input loop. The very next q fails, and
 so does iin followed by q anywhere. [I584](../../data/results/2026-12-17_pointer_gap/README.md)
 checks the neighbours and the required input repetition.
 
+### Can a reset carry the reader through the whole line?
+
+[Write all ten words in 36 turns](working_machines.md#11-reset-the-pointer-three-times-on-f108v).
+A different setting needs three pointer changes. The middle six words
+run by themselves. [I585](../../data/results/2026-12-17_pointer_reset/README.md)
+checks how often the same table works elsewhere and why a writer
+would still need instructions.
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.

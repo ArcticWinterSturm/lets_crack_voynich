@@ -350,3 +350,85 @@ You are back at pointer 2 and can continue through the five
 words above. This addition was fitted to the preceding word.
 The first six words now work, but iin followed by q remains
 impossible at all 279 observed ZL boundaries.
+
+## 11. Reset the pointer three times on f108v
+
+**One fitted table writes all ten words of f108v.40 in 36 turns.**
+Watch the middle six words. Each takes exactly four turns, so the
+same pointer is ready for the next q. The operator intervenes only
+before words 2, 3 and 9.
+
+This uses a **different setting from section 10**. With the previous
+table, even free pointer changes only get through qokee in word 7.
+Shortening an unused entry from ys to y and switching from the expected pointer 4 to pointer 3
+before word 7 extends the old example to eight words.
+
+### Set the wheel
+
+[Use the same four pink arrows on f57v](../../images/teorie/f57v_v_sipky.jpg).
+Label them 1 to 4 clockwise from the upper left. Keep the labels
+attached to the moving ring. Mark **107.9° clockwise from the top**
+on the fixed outer ring. This mark was chosen by searching the drawing.
+
+1. Start on pointer 4. For pointers 1, 2, 3 and 4 use input quarters
+   4, 1, 2 and 3 respectively. Turn ring 2 until the chosen slot in
+   that quarter meets the mark.
+2. Copy the piece in the [table](../../data/results/2026-12-17_pointer_reset/key.tsv)
+   for that pointer and slot. For instance, pointer 4 and slot 7 give
+   **da**. Move clockwise to the next pointer, wrapping from 4 to 1.
+   Pointer 1 and slot 11 now give **iin**. Together they write daiin.
+3. Continue in order. At a reset, replace the expected pointer with
+   the one indicated. Keep the mark, alphabet and table unchanged.
+
+The pieces start at the nearest outer sign. If the arrow falls in
+the gap just after that sign and before the next inscription, start
+at the next sign. Copy clockwise until the piece identifies one of
+the 17 slots at that pointer. Mark three longer copies in advance.
+Use **ee** and **iin** at pointer 1, slots 4 and 11, and **oke** at
+pointer 3, slot 4. The example uses only 12 of the 68 entries.
+
+| Word | Reset | Pointers | Input slots | Copy | Written |
+|---:|---|---|---|---|---|
+| 1 | Start at 4 | 4 1 | 7 11 | da · iin | daiin |
+| 2 | **2 → 4** | 4 1 2 | 17 4 16 | sh · ee · al | sheeal |
+| 3 | **3 → 2** | 2 3 4 1 | 1 4 1 8 | q · oke · e · dy | qokeedy |
+| 4 | | 2 3 4 1 | 1 4 1 8 | q · oke · e · dy | qokeedy |
+| 5 | | 2 3 4 1 | 1 4 1 8 | q · oke · e · dy | qokeedy |
+| 6 | | 2 3 4 1 | 1 15 1 15 | q · ot · e · y | qotey |
+| 7 | | 2 3 4 1 | 1 4 1 15 | q · oke · e · y | qokeey |
+| 8 | | 2 3 4 1 | 1 4 1 15 | q · oke · e · y | qokeey |
+| 9 | **2 → 3** | 3 4 1 | 15 1 8 | ot · e · dy | otedy |
+| 10 | | 2 3 4 1 | 1 15 11 11 | q · ot · a · iin | qotaiin |
+
+Save [line.py](../../data/results/2026-12-17_pointer_reset/line.py).
+Run `python3 line.py` to read the words back. The reader tries the
+expected pointer first. If it cannot finish a word it tries the
+others. Each word here has just one possible start. To write the
+line, use @ for a pointer selection and / for a space.
+
+`python3 line.py --write @4 7 11 / @4 17 4 16 / @2 1 4 1 8 / 1 4 1 8 / 1 4 1 8 / 1 15 1 15 / 1 4 1 15 / 1 4 1 15 / @3 15 1 8 / 1 15 11 11`
+
+### Try another page
+
+Run `python3 line.py --read "qokeedy qotedy qokeedy qokeedy qokeey"`.
+Both transcriptions of **f77r.42** begin this way. The same table
+reads the five words without a reset. The second word takes slots
+1 15 1 8, combining the **ot** of qotey with the **dy** of qokeedy.
+
+Then ZL has **s aiin al**. The table cannot supply the standalone s.
+IT has **raiin al**. Two resets suffice, but the last word has three
+possible readings. This disagreement gives no basis for choosing
+between the transcriptions.
+
+### What the operator still needs to know
+
+The reader can spot a failed word after seeing the writing. A writer
+still needs a reason to switch pointers at those three places.
+With spaces ignored, six equally short reset paths fit f108v.40.
+Even keeping whole words intact, over half of their distinct orders
+need at most three resets. The original order is easy to fit.
+
+Outside f108v, only **10 of 3,861** complete ZL prose lines pass
+with resets between words. All ten are four words or shorter.
+The repeated input 1 4 1 8 three times in a row also needs explaining.
+[See the search, neighbouring lines and controls in I585](../../data/results/2026-12-17_pointer_reset/README.md).
