@@ -1,0 +1,103 @@
+sample	scope	gallows	folios	n1	n2	n3	scored	bits	low	high	positive	after1	after2	after3
+agreement	plain	k	37	1154	1446	111	111	-0.71515	-0.85913	-0.57833	4	aiin=4 al=16 ar=10 ch=55 d=508 o=326 r=1 s=9 sh=18 y=207	aiin=3 al=3 ar=8 ch=16 d=579 k=1 o=186 p=1 s=23 sh=11 y=615	ar=1 d=23 o=10 s=4 y=73
+agreement	plain	t	18	589	445	28	28	-0.60688	-0.98298	-0.19539	6	aiin=2 al=6 ar=3 ch=20 d=297 o=168 s=4 sh=1 y=88	aiin=1 al=2 ar=1 ch=1 d=197 o=61 s=8 y=174	d=9 o=3 s=3 y=13
+agreement	plain	kt	42	1743	1891	139	139	-0.69334	-0.83739	-0.55905	5	aiin=6 al=22 ar=13 ch=75 d=805 o=494 r=1 s=13 sh=19 y=295	aiin=4 al=5 ar=9 ch=17 d=776 k=1 o=247 p=1 s=31 sh=11 y=789	ar=1 d=32 o=13 s=7 y=86
+agreement	unique	k	37	690	692	91	91	-0.66027	-0.77947	-0.54947	2	aiin=4 al=15 ar=9 ch=53 d=201 o=260 r=1 s=9 sh=18 y=120	aiin=3 al=3 ar=7 ch=15 d=213 k=1 o=163 p=1 s=22 sh=11 y=253	ar=1 d=19 o=10 s=4 y=57
+agreement	unique	t	18	403	262	27	27	-0.55812	-0.85491	-0.24116	2	aiin=2 al=6 ar=3 ch=19 d=150 o=152 s=4 sh=1 y=66	aiin=1 al=2 ar=1 ch=1 d=100 o=60 s=8 y=89	d=9 o=3 s=3 y=12
+agreement	unique	kt	42	1093	954	118	118	-0.6369	-0.76211	-0.52196	3	aiin=6 al=21 ar=12 ch=72 d=351 o=412 r=1 s=13 sh=19 y=186	aiin=4 al=5 ar=8 ch=16 d=313 k=1 o=223 p=1 s=30 sh=11 y=342	ar=1 d=28 o=13 s=7 y=69
+agreement	end	k	37	1155	1447	112	112	-0.70624	-0.84645	-0.57239	4	#=1 aiin=4 al=16 ar=10 ch=55 d=508 o=326 r=1 s=9 sh=18 y=207	#=1 aiin=3 al=3 ar=8 ch=16 d=579 k=1 o=186 p=1 s=23 sh=11 y=615	#=1 ar=1 d=23 o=10 s=4 y=73
+agreement	end	t	18	590	445	28	28	-0.60893	-0.98502	-0.19744	6	#=1 aiin=2 al=6 ar=3 ch=20 d=297 o=168 s=4 sh=1 y=88	aiin=1 al=2 ar=1 ch=1 d=197 o=61 s=8 y=174	d=9 o=3 s=3 y=13
+agreement	end	kt	42	1745	1892	140	140	-0.68678	-0.82864	-0.55367	5	#=2 aiin=6 al=22 ar=13 ch=75 d=805 o=494 r=1 s=13 sh=19 y=295	#=1 aiin=4 al=5 ar=9 ch=17 d=776 k=1 o=247 p=1 s=31 sh=11 y=789	#=1 ar=1 d=32 o=13 s=7 y=86
+agreement	qo	k	19	493	617	29	29	-0.96122	-1.20495	-0.63443	3	aiin=1 al=5 ar=5 ch=20 d=262 o=104 r=1 s=2 sh=5 y=88	aiin=1 al=1 ar=1 ch=6 d=295 o=45 s=7 sh=1 y=260	d=4 o=1 s=2 y=22
+agreement	qo	t	8	139	120	9	9	-0.43861	-0.8575	0.07556	2	al=2 ch=4 d=82 o=26 s=2 y=23	d=70 o=12 s=5 y=33	d=3 o=1 s=2 y=3
+agreement	qo	kt	23	632	737	38	38	-0.83744	-1.09543	-0.5364	4	aiin=1 al=7 ar=5 ch=24 d=344 o=130 r=1 s=4 sh=5 y=111	aiin=1 al=1 ar=1 ch=6 d=365 o=57 s=12 sh=1 y=293	d=7 o=2 s=4 y=25
+agreement	last	k	34	268	707	81	81	-0.23554	-0.34039	-0.16229	1	aiin=4 al=14 ar=10 d=10 o=21 r=1 s=2 y=206	aiin=3 al=2 ar=8 d=21 k=1 o=41 s=19 y=612	d=2 o=2 s=4 y=73
+agreement	last	t	13	116	201	18	18	-0.10521	-0.19714	0.01853	3	aiin=2 al=6 ar=3 d=6 o=8 s=4 y=87	aiin=1 al=2 ar=1 d=9 o=9 s=6 y=173	d=1 o=1 s=3 y=13
+agreement	last	kt	39	384	908	99	99	-0.21185	-0.29919	-0.14738	4	aiin=6 al=20 ar=13 d=16 o=29 r=1 s=6 y=293	aiin=4 al=4 ar=9 d=30 k=1 o=50 s=25 y=785	d=3 o=3 s=7 y=86
+agreement	inside	k	17	886	739	30	30	-0.08636	-0.25511	0.12801	6	al=2 ch=55 d=498 o=305 s=7 sh=18 y=1	al=1 ch=16 d=558 o=145 p=1 s=4 sh=11 y=3	ar=1 d=21 o=8
+agreement	inside	t	8	473	244	10	10	-0.11646	-0.31059	0.20601	1	ch=20 d=291 o=160 sh=1 y=1	ch=1 d=188 o=52 s=2 y=1	d=8 o=2
+agreement	inside	kt	18	1359	983	40	40	-0.09389	-0.23042	0.0627	7	al=2 ch=75 d=789 o=465 s=7 sh=19 y=2	al=1 ch=17 d=746 o=197 p=1 s=6 sh=11 y=4	ar=1 d=29 o=10
+agreement	no_y	k	20	947	831	38	38	-0.21248	-0.40642	-0.03089	4	aiin=4 al=16 ar=10 ch=55 d=508 o=326 r=1 s=9 sh=18	aiin=3 al=3 ar=8 ch=16 d=579 k=1 o=186 p=1 s=23 sh=11	ar=1 d=23 o=10 s=4
+agreement	no_y	t	12	501	271	15	15	-0.41301	-0.8881	-0.01551	2	aiin=2 al=6 ar=3 ch=20 d=297 o=168 s=4 sh=1	aiin=1 al=2 ar=1 ch=1 d=197 o=61 s=8	d=9 o=3 s=3
+agreement	no_y	kt	25	1448	1102	53	53	-0.26924	-0.46966	-0.10052	6	aiin=6 al=22 ar=13 ch=75 d=805 o=494 r=1 s=13 sh=19	aiin=4 al=5 ar=9 ch=17 d=776 k=1 o=247 p=1 s=31 sh=11	ar=1 d=32 o=13 s=7
+zl	plain	k	45	1466	1799	158	158	-0.70126	-0.81332	-0.59394	4	aiin=6 al=24 ar=17 ch=69 d=618 l=1 o=437 r=1 s=11 sh=24 y=258	aiin=4 al=7 ar=12 ch=24 d=700 k=2 l=2 o=258 p=1 s=27 sh=12 y=750	ar=1 ch=1 d=34 o=14 s=8 y=100
+zl	plain	t	20	748	568	39	39	-0.4651	-0.75152	-0.17488	7	aiin=3 al=10 ar=4 ch=23 d=377 o=212 r=1 s=4 sh=2 y=112	aiin=1 al=2 ar=1 ch=2 d=247 o=85 s=11 y=219	d=14 o=6 s=3 y=16
+zl	plain	kt	49	2214	2367	197	197	-0.65451	-0.76825	-0.54894	5	aiin=9 al=34 ar=21 ch=92 d=995 l=1 o=649 r=2 s=15 sh=26 y=370	aiin=5 al=9 ar=13 ch=26 d=947 k=2 l=2 o=343 p=1 s=38 sh=12 y=969	ar=1 ch=1 d=48 o=20 s=11 y=116
+zl	unique	k	45	865	863	126	126	-0.61792	-0.7132	-0.53863	3	aiin=6 al=21 ar=16 ch=64 d=250 l=1 o=326 r=1 s=11 sh=24 y=145	aiin=4 al=7 ar=10 ch=23 d=254 k=2 l=2 o=224 p=1 s=25 sh=12 y=299	ar=1 ch=1 d=28 o=14 s=8 y=74
+zl	unique	t	20	492	333	38	38	-0.43055	-0.68144	-0.19319	7	aiin=3 al=9 ar=4 ch=22 d=178 o=184 r=1 s=4 sh=2 y=85	aiin=1 al=2 ar=1 ch=2 d=119 o=81 s=11 y=116	d=14 o=6 s=3 y=15
+zl	unique	kt	49	1357	1196	164	164	-0.57451	-0.67703	-0.49128	4	aiin=9 al=30 ar=20 ch=86 d=428 l=1 o=510 r=2 s=15 sh=26 y=230	aiin=5 al=9 ar=11 ch=25 d=373 k=2 l=2 o=305 p=1 s=36 sh=12 y=415	ar=1 ch=1 d=42 o=20 s=11 y=89
+zl	end	k	45	1467	1800	159	159	-0.69526	-0.8052	-0.5889	4	#=1 aiin=6 al=24 ar=17 ch=69 d=618 l=1 o=437 r=1 s=11 sh=24 y=258	#=1 aiin=4 al=7 ar=12 ch=24 d=700 k=2 l=2 o=258 p=1 s=27 sh=12 y=750	#=1 ar=1 ch=1 d=34 o=14 s=8 y=100
+zl	end	t	20	749	568	39	39	-0.46673	-0.75315	-0.1765	7	#=1 aiin=3 al=10 ar=4 ch=23 d=377 o=212 r=1 s=4 sh=2 y=112	aiin=1 al=2 ar=1 ch=2 d=247 o=85 s=11 y=219	d=14 o=6 s=3 y=16
+zl	end	kt	49	2216	2368	198	198	-0.65025	-0.76094	-0.54501	5	#=2 aiin=9 al=34 ar=21 ch=92 d=995 l=1 o=649 r=2 s=15 sh=26 y=370	#=1 aiin=5 al=9 ar=13 ch=26 d=947 k=2 l=2 o=343 p=1 s=38 sh=12 y=969	#=1 ar=1 ch=1 d=48 o=20 s=11 y=116
+zl	qo	k	20	583	722	39	39	-0.766	-1.00924	-0.48026	4	aiin=1 al=5 ar=7 ch=22 d=298 o=131 r=1 s=3 sh=6 y=109	aiin=2 al=2 ar=2 ch=6 d=335 l=1 o=62 s=7 sh=1 y=304	ch=1 d=5 o=2 s=3 y=28
+zl	qo	t	8	168	149	9	9	-0.51048	-0.96936	0.04338	4	al=2 ch=4 d=102 o=35 s=2 y=23	d=85 o=18 s=5 y=41	d=3 o=1 s=2 y=3
+zl	qo	kt	24	751	871	48	48	-0.71809	-0.95347	-0.46422	5	aiin=1 al=7 ar=7 ch=26 d=400 o=166 r=1 s=5 sh=6 y=132	aiin=2 al=2 ar=2 ch=6 d=420 l=1 o=80 s=12 sh=1 y=345	ch=1 d=8 o=3 s=5 y=31
+zl	last	k	41	352	877	111	111	-0.28074	-0.3744	-0.20643	1	aiin=6 al=20 ar=16 d=14 l=1 o=36 r=1 s=3 sh=1 y=254	aiin=4 al=4 ar=12 d=29 k=1 l=2 o=60 s=23 y=742	d=4 o=3 s=7 y=97
+zl	last	t	14	153	255	22	22	-0.1882	-0.29174	-0.05829	2	aiin=3 al=9 ar=4 ch=1 d=8 o=15 s=4 y=109	aiin=1 al=2 ar=1 d=10 o=15 s=9 y=217	d=1 o=2 s=3 y=16
+zl	last	kt	45	505	1132	133	133	-0.26543	-0.34571	-0.2005	2	aiin=9 al=29 ar=20 ch=1 d=22 l=1 o=51 r=1 s=7 sh=1 y=363	aiin=5 al=6 ar=13 d=39 k=1 l=2 o=75 s=32 y=959	d=5 o=5 s=10 y=113
+zl	inside	k	22	1114	922	47	47	-0.09916	-0.26843	0.09464	8	al=4 ar=1 ch=69 d=604 o=401 s=8 sh=23 y=4	al=3 ch=24 d=671 k=1 o=198 p=1 s=4 sh=12 y=8	ar=1 ch=1 d=30 o=11 s=1 y=3
+zl	inside	t	12	595	313	17	17	-0.07041	-0.26383	0.16473	3	al=1 ch=22 d=369 o=197 r=1 sh=2 y=3	ch=2 d=237 o=70 s=2 y=2	d=13 o=4
+zl	inside	kt	24	1709	1235	64	64	-0.09152	-0.2383	0.06712	9	al=5 ar=1 ch=91 d=973 o=598 r=1 s=8 sh=25 y=7	al=3 ch=26 d=908 k=1 o=268 p=1 s=6 sh=12 y=10	ar=1 ch=1 d=43 o=15 s=1 y=3
+zl	no_y	k	25	1208	1049	58	58	-0.26067	-0.4233	-0.07662	7	aiin=6 al=24 ar=17 ch=69 d=618 l=1 o=437 r=1 s=11 sh=24	aiin=4 al=7 ar=12 ch=24 d=700 k=2 l=2 o=258 p=1 s=27 sh=12	ar=1 ch=1 d=34 o=14 s=8
+zl	no_y	t	17	636	349	23	23	-0.31209	-0.70236	-0.00365	5	aiin=3 al=10 ar=4 ch=23 d=377 o=212 r=1 s=4 sh=2	aiin=1 al=2 ar=1 ch=2 d=247 o=85 s=11	d=14 o=6 s=3
+zl	no_y	kt	31	1844	1398	81	81	-0.27527	-0.45021	-0.12302	8	aiin=9 al=34 ar=21 ch=92 d=995 l=1 o=649 r=2 s=15 sh=26	aiin=5 al=9 ar=13 ch=26 d=947 k=2 l=2 o=343 p=1 s=38 sh=12	ar=1 ch=1 d=48 o=20 s=11
+it	plain	k	42	1467	1776	156	156	-0.67269	-0.79339	-0.56323	5	aiin=4 al=22 ar=15 ch=74 d=620 k=1 l=1 o=437 r=1 s=13 sh=22 y=257	aiin=4 al=7 ar=11 ch=22 d=689 k=1 l=2 o=262 p=1 r=1 s=26 sh=12 y=738	ar=1 d=36 o=15 s=8 y=96
+it	plain	t	20	755	563	39	39	-0.53184	-0.80983	-0.22485	8	aiin=3 al=10 ar=6 ch=23 d=375 o=220 s=5 sh=2 y=111	aiin=1 al=3 ar=1 ch=2 d=243 o=87 s=11 y=215	d=15 o=4 s=3 y=17
+it	plain	kt	46	2222	2339	195	195	-0.64452	-0.75784	-0.54007	6	aiin=7 al=32 ar=21 ch=97 d=995 k=1 l=1 o=657 r=1 s=18 sh=24 y=368	aiin=5 al=10 ar=12 ch=24 d=932 k=1 l=2 o=349 p=1 r=1 s=37 sh=12 y=953	ar=1 d=51 o=19 s=11 y=113
+it	unique	k	42	874	835	124	124	-0.58701	-0.68045	-0.51051	3	aiin=4 al=19 ar=14 ch=70 d=251 k=1 l=1 o=332 r=1 s=13 sh=22 y=146	aiin=4 al=7 ar=9 ch=21 d=251 k=1 l=2 o=217 p=1 r=1 s=24 sh=12 y=285	ar=1 d=30 o=15 s=8 y=70
+it	unique	t	20	498	325	37	37	-0.4655	-0.70446	-0.22634	3	aiin=3 al=8 ar=6 ch=22 d=171 o=196 s=5 sh=2 y=85	aiin=1 al=3 ar=1 ch=2 d=114 o=83 s=11 y=110	d=15 o=4 s=3 y=15
+it	unique	kt	46	1372	1160	161	161	-0.55909	-0.65509	-0.48024	4	aiin=7 al=27 ar=20 ch=92 d=422 k=1 l=1 o=528 r=1 s=18 sh=24 y=231	aiin=5 al=10 ar=10 ch=23 d=365 k=1 l=2 o=300 p=1 r=1 s=35 sh=12 y=395	ar=1 d=45 o=19 s=11 y=85
+it	end	k	42	1468	1777	157	157	-0.6669	-0.78496	-0.55884	5	#=1 aiin=4 al=22 ar=15 ch=74 d=620 k=1 l=1 o=437 r=1 s=13 sh=22 y=257	#=1 aiin=4 al=7 ar=11 ch=22 d=689 k=1 l=2 o=262 p=1 r=1 s=26 sh=12 y=738	#=1 ar=1 d=36 o=15 s=8 y=96
+it	end	t	21	758	563	40	40	-0.46393	-0.75919	-0.10753	9	#=3 aiin=3 al=10 ar=6 ch=23 d=375 o=220 s=5 sh=2 y=111	aiin=1 al=3 ar=1 ch=2 d=243 o=87 s=11 y=215	#=1 d=15 o=4 s=3 y=17
+it	end	kt	46	2226	2340	197	197	-0.62569	-0.74258	-0.51332	6	#=4 aiin=7 al=32 ar=21 ch=97 d=995 k=1 l=1 o=657 r=1 s=18 sh=24 y=368	#=1 aiin=5 al=10 ar=12 ch=24 d=932 k=1 l=2 o=349 p=1 r=1 s=37 sh=12 y=953	#=2 ar=1 d=51 o=19 s=11 y=113
+it	qo	k	20	574	716	36	36	-0.83488	-1.05581	-0.56398	4	aiin=1 al=5 ar=6 ch=23 d=295 o=127 r=1 s=3 sh=6 y=107	aiin=2 al=1 ar=2 ch=6 d=329 l=1 o=64 s=7 sh=1 y=303	d=5 o=2 s=3 y=26
+it	qo	t	9	177	146	10	10	-0.62068	-1.08002	-0.07443	4	al=2 ar=2 ch=4 d=105 o=38 s=2 y=24	d=82 o=18 s=6 y=40	d=3 o=1 s=2 y=4
+it	qo	kt	24	751	862	46	46	-0.78831	-1.01701	-0.5244	5	aiin=1 al=7 ar=8 ch=27 d=400 o=165 r=1 s=5 sh=6 y=131	aiin=2 al=1 ar=2 ch=6 d=411 l=1 o=82 s=13 sh=1 y=343	d=8 o=3 s=5 y=30
+it	last	k	39	343	866	109	109	-0.19364	-0.2482	-0.13813	3	aiin=4 al=19 ar=14 d=17 l=1 o=28 r=1 s=5 y=254	aiin=4 al=5 ar=11 d=24 k=1 l=2 o=64 r=1 s=21 y=733	d=4 o=3 s=7 y=95
+it	last	t	13	154	252	22	22	-0.2241	-0.31815	-0.08015	1	aiin=3 al=10 ar=6 ch=1 d=6 o=16 s=4 y=108	aiin=1 al=3 ar=1 d=13 o=15 s=7 y=212	d=1 o=1 s=3 y=17
+it	last	kt	43	497	1118	131	131	-0.19875	-0.24375	-0.14878	3	aiin=7 al=29 ar=20 ch=1 d=23 l=1 o=44 r=1 s=9 y=362	aiin=5 al=8 ar=12 d=37 k=1 l=2 o=79 r=1 s=28 y=945	d=5 o=4 s=10 y=112
+it	inside	k	19	1124	910	47	47	-0.09636	-0.24612	0.06703	7	al=3 ar=1 ch=74 d=603 k=1 o=409 s=8 sh=22 y=3	al=2 ch=22 d=665 o=198 p=1 s=5 sh=12 y=5	ar=1 d=32 o=12 s=1 y=1
+it	inside	t	12	601	311	17	17	-0.10813	-0.25324	0.09835	2	ch=22 d=369 o=204 s=1 sh=2 y=3	ch=2 d=230 o=72 s=4 y=3	d=14 o=3
+it	inside	kt	22	1725	1221	64	64	-0.09948	-0.21692	0.02571	7	al=3 ar=1 ch=96 d=972 k=1 o=613 s=9 sh=24 y=6	al=2 ch=24 d=895 o=270 p=1 s=9 sh=12 y=8	ar=1 d=46 o=15 s=1 y=1
+it	no_y	k	23	1210	1038	60	60	-0.24969	-0.37648	-0.09813	6	aiin=4 al=22 ar=15 ch=74 d=620 k=1 l=1 o=437 r=1 s=13 sh=22	aiin=4 al=7 ar=11 ch=22 d=689 k=1 l=2 o=262 p=1 r=1 s=26 sh=12	ar=1 d=36 o=15 s=8
+it	no_y	t	16	644	348	22	22	-0.35016	-0.70804	-0.07238	3	aiin=3 al=10 ar=6 ch=23 d=375 o=220 s=5 sh=2	aiin=1 al=3 ar=1 ch=2 d=243 o=87 s=11	d=15 o=4 s=3
+it	no_y	kt	30	1854	1386	82	82	-0.27665	-0.41386	-0.15492	7	aiin=7 al=32 ar=21 ch=97 d=995 k=1 l=1 o=657 r=1 s=18 sh=24	aiin=5 al=10 ar=12 ch=24 d=932 k=1 l=2 o=349 p=1 r=1 s=37 sh=12	ar=1 d=51 o=19 s=11
+ordinary	plain	k	37	1154	1446	111	111	-0.71515	-0.85913	-0.57833	4	aiin=4 al=16 ar=10 ch=55 d=508 o=326 r=1 s=9 sh=18 y=207	aiin=3 al=3 ar=8 ch=16 d=579 k=1 o=186 p=1 s=23 sh=11 y=615	ar=1 d=23 o=10 s=4 y=73
+ordinary	plain	t	18	589	445	28	28	-0.60688	-0.98298	-0.19539	6	aiin=2 al=6 ar=3 ch=20 d=297 o=168 s=4 sh=1 y=88	aiin=1 al=2 ar=1 ch=1 d=197 o=61 s=8 y=174	d=9 o=3 s=3 y=13
+ordinary	plain	kt	42	1743	1891	139	139	-0.69334	-0.83739	-0.55905	5	aiin=6 al=22 ar=13 ch=75 d=805 o=494 r=1 s=13 sh=19 y=295	aiin=4 al=5 ar=9 ch=17 d=776 k=1 o=247 p=1 s=31 sh=11 y=789	ar=1 d=32 o=13 s=7 y=86
+ordinary	unique	k	37	690	692	91	91	-0.66027	-0.77947	-0.54947	2	aiin=4 al=15 ar=9 ch=53 d=201 o=260 r=1 s=9 sh=18 y=120	aiin=3 al=3 ar=7 ch=15 d=213 k=1 o=163 p=1 s=22 sh=11 y=253	ar=1 d=19 o=10 s=4 y=57
+ordinary	unique	t	18	403	262	27	27	-0.55812	-0.85491	-0.24116	2	aiin=2 al=6 ar=3 ch=19 d=150 o=152 s=4 sh=1 y=66	aiin=1 al=2 ar=1 ch=1 d=100 o=60 s=8 y=89	d=9 o=3 s=3 y=12
+ordinary	unique	kt	42	1093	954	118	118	-0.6369	-0.76211	-0.52196	3	aiin=6 al=21 ar=12 ch=72 d=351 o=412 r=1 s=13 sh=19 y=186	aiin=4 al=5 ar=8 ch=16 d=313 k=1 o=223 p=1 s=30 sh=11 y=342	ar=1 d=28 o=13 s=7 y=69
+ordinary	end	k	37	1155	1447	112	112	-0.70624	-0.84645	-0.57239	4	#=1 aiin=4 al=16 ar=10 ch=55 d=508 o=326 r=1 s=9 sh=18 y=207	#=1 aiin=3 al=3 ar=8 ch=16 d=579 k=1 o=186 p=1 s=23 sh=11 y=615	#=1 ar=1 d=23 o=10 s=4 y=73
+ordinary	end	t	18	590	445	28	28	-0.60893	-0.98502	-0.19744	6	#=1 aiin=2 al=6 ar=3 ch=20 d=297 o=168 s=4 sh=1 y=88	aiin=1 al=2 ar=1 ch=1 d=197 o=61 s=8 y=174	d=9 o=3 s=3 y=13
+ordinary	end	kt	42	1745	1892	140	140	-0.68678	-0.82864	-0.55367	5	#=2 aiin=6 al=22 ar=13 ch=75 d=805 o=494 r=1 s=13 sh=19 y=295	#=1 aiin=4 al=5 ar=9 ch=17 d=776 k=1 o=247 p=1 s=31 sh=11 y=789	#=1 ar=1 d=32 o=13 s=7 y=86
+ordinary	qo	k	19	493	617	29	29	-0.96122	-1.20495	-0.63443	3	aiin=1 al=5 ar=5 ch=20 d=262 o=104 r=1 s=2 sh=5 y=88	aiin=1 al=1 ar=1 ch=6 d=295 o=45 s=7 sh=1 y=260	d=4 o=1 s=2 y=22
+ordinary	qo	t	8	139	120	9	9	-0.43861	-0.8575	0.07556	2	al=2 ch=4 d=82 o=26 s=2 y=23	d=70 o=12 s=5 y=33	d=3 o=1 s=2 y=3
+ordinary	qo	kt	23	632	737	38	38	-0.83744	-1.09543	-0.5364	4	aiin=1 al=7 ar=5 ch=24 d=344 o=130 r=1 s=4 sh=5 y=111	aiin=1 al=1 ar=1 ch=6 d=365 o=57 s=12 sh=1 y=293	d=7 o=2 s=4 y=25
+ordinary	last	k	34	268	707	81	81	-0.23554	-0.34039	-0.16229	1	aiin=4 al=14 ar=10 d=10 o=21 r=1 s=2 y=206	aiin=3 al=2 ar=8 d=21 k=1 o=41 s=19 y=612	d=2 o=2 s=4 y=73
+ordinary	last	t	13	116	201	18	18	-0.10521	-0.19714	0.01853	3	aiin=2 al=6 ar=3 d=6 o=8 s=4 y=87	aiin=1 al=2 ar=1 d=9 o=9 s=6 y=173	d=1 o=1 s=3 y=13
+ordinary	last	kt	39	384	908	99	99	-0.21185	-0.29919	-0.14738	4	aiin=6 al=20 ar=13 d=16 o=29 r=1 s=6 y=293	aiin=4 al=4 ar=9 d=30 k=1 o=50 s=25 y=785	d=3 o=3 s=7 y=86
+ordinary	inside	k	17	886	739	30	30	-0.08636	-0.25511	0.12801	6	al=2 ch=55 d=498 o=305 s=7 sh=18 y=1	al=1 ch=16 d=558 o=145 p=1 s=4 sh=11 y=3	ar=1 d=21 o=8
+ordinary	inside	t	8	473	244	10	10	-0.11646	-0.31059	0.20601	1	ch=20 d=291 o=160 sh=1 y=1	ch=1 d=188 o=52 s=2 y=1	d=8 o=2
+ordinary	inside	kt	18	1359	983	40	40	-0.09389	-0.23042	0.0627	7	al=2 ch=75 d=789 o=465 s=7 sh=19 y=2	al=1 ch=17 d=746 o=197 p=1 s=6 sh=11 y=4	ar=1 d=29 o=10
+ordinary	no_y	k	20	947	831	38	38	-0.21248	-0.40642	-0.03089	4	aiin=4 al=16 ar=10 ch=55 d=508 o=326 r=1 s=9 sh=18	aiin=3 al=3 ar=8 ch=16 d=579 k=1 o=186 p=1 s=23 sh=11	ar=1 d=23 o=10 s=4
+ordinary	no_y	t	12	501	271	15	15	-0.41301	-0.8881	-0.01551	2	aiin=2 al=6 ar=3 ch=20 d=297 o=168 s=4 sh=1	aiin=1 al=2 ar=1 ch=1 d=197 o=61 s=8	d=9 o=3 s=3
+ordinary	no_y	kt	25	1448	1102	53	53	-0.26924	-0.46966	-0.10052	6	aiin=6 al=22 ar=13 ch=75 d=805 o=494 r=1 s=13 sh=19	aiin=4 al=5 ar=9 ch=17 d=776 k=1 o=247 p=1 s=31 sh=11	ar=1 d=32 o=13 s=7
+manual	plain	k	1	55	27	1	1	0.75489	0.75489	0.75489	1	aiin=1 al=3 ch=3 d=16 o=21 sh=3 y=8	d=7 f=1 o=8 s=2 sh=1 y=8	o=1
+manual	plain	t	1	30	8	1	1	-1.34104	-1.34104	-1.34104	0	ch=1 d=10 o=13 y=6	d=2 o=3 y=3	s=1
+manual	plain	kt	2	85	35	2	2	-0.29307	-1.34104	0.75489	1	aiin=1 al=3 ch=4 d=26 o=34 sh=3 y=14	d=9 f=1 o=11 s=2 sh=1 y=11	o=1 s=1
+manual	unique	k	1	42	24	1	1	1.04651	1.04651	1.04651	1	aiin=1 al=2 ch=3 d=9 o=16 sh=3 y=8	d=6 f=1 o=6 s=2 sh=1 y=8	o=1
+manual	unique	t	1	23	7	1	1	-1.14684	-1.14684	-1.14684	0	ch=1 d=5 o=12 y=5	d=1 o=3 y=3	s=1
+manual	unique	kt	2	65	31	2	2	-0.05017	-1.14684	1.04651	1	aiin=1 al=2 ch=4 d=14 o=28 sh=3 y=13	d=7 f=1 o=9 s=2 sh=1 y=11	o=1 s=1
+manual	end	k	1	55	27	1	1	0.76641	0.76641	0.76641	1	aiin=1 al=3 ch=3 d=16 o=21 sh=3 y=8	d=7 f=1 o=8 s=2 sh=1 y=8	o=1
+manual	end	t	1	31	8	1	1	-1.34958	-1.34958	-1.34958	0	#=1 ch=1 d=10 o=13 y=6	d=2 o=3 y=3	s=1
+manual	end	kt	2	86	35	2	2	-0.29159	-1.34958	0.76641	1	#=1 aiin=1 al=3 ch=4 d=26 o=34 sh=3 y=14	d=9 f=1 o=11 s=2 sh=1 y=11	o=1 s=1
+manual	qo	t	1	6	1	1	1	-0.63743	-0.63743	-0.63743	0	d=3 o=1 y=2	o=1	s=1
+manual	qo	kt	1	19	9	1	1	-0.63743	-0.63743	-0.63743	0	aiin=1 ch=1 d=7 o=6 sh=1 y=3	d=3 o=3 s=1 y=2	s=1
+manual	last	t	1	5	3	1	1	-0.37851	-0.37851	-0.37851	0	y=5	y=3	s=1
+manual	last	kt	1	19	14	1	1	-0.37851	-0.37851	-0.37851	0	aiin=1 al=3 o=2 y=13	o=1 s=2 y=11	s=1
+manual	inside	k	1	41	16	1	1	0.54749	0.54749	0.54749	1	ch=3 d=16 o=19 sh=3	d=7 f=1 o=7 sh=1	o=1
+manual	inside	kt	1	66	21	1	1	0.54749	0.54749	0.54749	1	ch=4 d=26 o=32 sh=3 y=1	d=9 f=1 o=10 sh=1	o=1
+manual	no_y	k	1	47	19	1	1	0.60266	0.60266	0.60266	1	aiin=1 al=3 ch=3 d=16 o=21 sh=3	d=7 f=1 o=8 s=2 sh=1	o=1
+manual	no_y	t	1	24	5	1	1	-1.33342	-1.33342	-1.33342	0	ch=1 d=10 o=13	d=2 o=3	s=1
+manual	no_y	kt	2	71	24	2	2	-0.36538	-1.33342	0.60266	1	aiin=1 al=3 ch=4 d=26 o=34 sh=3	d=9 f=1 o=11 s=2 sh=1	o=1 s=1

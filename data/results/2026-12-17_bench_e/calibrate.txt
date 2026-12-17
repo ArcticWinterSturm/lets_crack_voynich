@@ -1,0 +1,8 @@
+normal 1 218 positive 38 median -1.13633 below manuscript 146
+normal 139 118 positive 4 median -1.38676 below manuscript 102
+cycle 1 236 positive 200 median 1.25866 below manuscript 18
+cycle 139 146 positive 122 median 1.11341 below manuscript 10
+k 1 238 positive 84 median -0.69911 below manuscript 119
+k 139 150 positive 41 median -0.96338 below manuscript 86
+t 1 226 positive 58 median -0.9546 below manuscript 128
+t 139 146 positive 32 median -1.2178 below manuscript 92
