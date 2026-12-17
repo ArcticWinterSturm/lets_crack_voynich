@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 03:10 · **How much must the first sign tell us?** Five labels distinguish 48 starts with the text in a constructed writer. Candidate manuscript initials give no reliable setting. → [I561](data/results/2026-12-17_start_marks/README.md) and [I562](data/results/2026-12-17_start_groups/README.md)
+- 02:54 · **A cipher without the added arrows or word spaces.** Two spokes under one aiin can distinguish letters. No complete strip fits the writer. → [Working machines](remotefox/astra/working_machines.md), [I559](data/results/2026-12-17_after_i/README.md) and [I560](data/results/2026-12-17_twospokes/README.md)
 - 02:35 · **What if the unwritten signs are commands?** The best short-window turn at home 32 ranks 14/17 on whole strips. Partial transcription units account for 951 of 1,133 gains from copying Latin letters. → [I558](data/results/2026-12-17_unwritten/README.md)
 - 02:09 · **Four offsets and seven pairs replace the I556 table.** All 751 eligible starts recover folded Latin, but the original setting never changes the return. → [I557](data/results/2026-12-17_copy_rule/README.md) and [the five-letter loop](remotefox/astra/working_machines.md)
 - 00:22 · **Which disc returns after a bench?** With the I555 copy order, each of 800 nonzero changes has a blocking input of at most four further letters. Adaptive copies admit 396 immediately decodable starts. No advantage at matched bench sites. → [I556](data/results/2026-12-17_return_switch/README.md) and [machine search map](remotefox/astra/searches.md)

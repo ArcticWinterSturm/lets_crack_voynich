@@ -73,3 +73,54 @@ the rule. These restrictions are additions to the model.
 
 The loop is a chosen example. In the 1,200-letter Latin test the outer
 disc returned at most four times. [Try the encoder and decoder](../../data/results/2026-12-17_copy_rule/compact.py).
+
+## 3. Distinguish two spokes without adding arrows
+
+**Where this fails.** This machine writes just one of 8,095 tested
+manuscript pairs with spaces, four with spaces removed and none of
+4,946 complete strips. It illustrates how a stroke count and a mark
+on the wheel *could* make a code reversible. I chose the rules after
+looking at the ambiguous outputs of machine 1.
+
+![Four single-letter trials. Spokes 7 and 8 touch the same aiin. Spokes 10 and 11 give d on different rings, but the numbered mark at 11 triggers a copy of the input.](../../images/stroje/astra_two_spokes.svg)
+
+1. Use the same alphabet and turn as machine 1. Start at outer 2,
+   inner 32. Try the four copies of the input in order. Skip an
+   unusable outer inscription. Exclude items with v. Prefer ring 4
+   inside and fall back to ring 3. If neither works, try the next
+   copy. A numbered item on ring 4 counts as usable.
+2. Write the outer item. For an inner item ending in `aiin` that
+   covers two neighbouring spokes, write `ain` at the first and
+   `aiin` at the second. Try `g` and `h` separately from outer 2.
+   They give `karodyain` and `karodyaiin`.
+3. On a numbered mark on ring 4, write the input letter itself
+   after the outer item. Try `l` and `m` separately from outer 7.
+   They give `qokard` and `qokarm`.
+4. Keep the new outer position and return the inner disc to 32 after
+   every stroke. From outer 2 the input `ghlm` now gives
+   `karodyainpchchyhdshdyarlm`.
+
+**To read it back**, start at the known outer position. Compare the
+remaining text with the 17 outputs for that position. If both a
+shorter and longer output fit so far, check the beginning of the next
+stroke from the shorter output's new state. At most two more EVA
+characters or the end of the message resolve the choice. Continue
+from the chosen position. No spaces are needed for this machine.
+
+[Try the encoder and decoder or inspect all 816 settings](../../data/results/2026-12-17_twospokes/README.md).
+
+### What if the starting position is hidden?
+
+From position 2, b gives `al`. From 56, t gives the same `al`.
+Both finish at 40. Continuing the message cannot settle the difference.
+
+One solution is to paint one of **five labels** at each eligible
+outer position. Copy the label before writing. In this example
+`2al` gives b and `4al` gives t. The label alone leaves several
+possible starts. The text picks out the right one. Another solution
+is always to encode the known input `do` first. Its 48 possible outputs
+can be told apart even without spaces.
+
+[Try both decoders and see why four labels fail](../../data/results/2026-12-17_start_marks/README.md).
+The [separate manuscript test](../../data/results/2026-12-17_start_groups/README.md)
+did not establish an equivalent rule for the signs at line starts.

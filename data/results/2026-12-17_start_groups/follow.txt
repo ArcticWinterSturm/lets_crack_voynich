@@ -1,0 +1,14 @@
+page False words 2 max p 0.031
+page False words 3 max p 0.306
+page False both max p 0.065
+page True words 2 max p 0.087
+page True words 3 max p 0.065
+page True both max p 0.103
+fold rows 668 readable 506 movable 279 score 0.747036 deal 0.730157
+excess 8.581 leading page f75v 1.4167 positive pages 31 negative 13 by sign {'d': np.float64(0.197), 'p': np.float64(-0.583), 's': np.float64(0.818), 't': np.float64(3.994), 'y': np.float64(4.156)}
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+additional rows 56 readable 27 movable 6 score 0.703704 deal 0.684203
+additional conditional p 0.474
+excess 0.5 leading page f76v 0.5 positive pages 1 negative 0 by sign {'d': np.float64(0.0), 'p': np.float64(0.0), 's': np.float64(0.0), 't': np.float64(0.5), 'y': np.float64(0.0)}
+page rows 668 readable 567 movable 101 score 0.242686 deal 0.241732
+excess 0.5219 leading page f35r 0.2222 positive pages 15 negative 13 by sign {'d': np.float64(2.342), 'p': np.float64(-0.721), 's': np.float64(-1.228), 't': np.float64(0.92), 'y': np.float64(-0.791)}

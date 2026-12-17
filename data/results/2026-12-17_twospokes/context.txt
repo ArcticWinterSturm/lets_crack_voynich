@@ -1,0 +1,3 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+sites 5116 best gain 411 null mean 403.362 p 0.1985
+best favourable deal 614 p 0.0005

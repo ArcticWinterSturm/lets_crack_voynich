@@ -1,0 +1,2 @@
+{'writer': 57, 'split': 0, 'goal': 'start', 'n': 48, 'edges': 191, 'clique': 5, 'colours': 5, 'search_calls': 0, 'states': 1622, 'viable': 1191}
+{'writer': 57, 'split': 0, 'goal': 'message', 'n': 48, 'edges': 175, 'clique': 5, 'colours': 5, 'search_calls': 0, 'states': 1622, 'viable': 1191}

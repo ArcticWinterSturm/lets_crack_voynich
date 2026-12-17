@@ -1,0 +1,29 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+configurations 81 different tables 63
+0 50 1 1 22 0 -
+1 50 1 1 8 0 -
+2 50 1 1 22 0 -
+18 50 1 1 4 0 -
+19 50 1 1 5 0 -
+24 50 1 1 4 0 -
+25 50 1 1 5 0 -
+27 50 1 1 4 0 -
+28 50 1 1 5 0 -
+31 50 1 1 18 0 -
+32 50 1 1 19 0 -
+37 50 1 1 18 0 -
+38 50 1 1 19 0 -
+40 50 1 1 18 0 -
+41 50 1 1 19 0 -
+57 48 1 1 4 0 -
+58 48 1 1 5 0 -
+63 48 1 1 4 0 -
+64 48 1 1 5 0 -
+66 48 1 1 4 0 -
+67 48 1 1 5 0 -
+70 48 1 1 18 0 -
+71 48 1 1 19 0 -
+76 48 1 1 18 0 -
+77 48 1 1 19 0 -
+79 48 1 1 18 0 -
+80 48 1 1 19 0 -

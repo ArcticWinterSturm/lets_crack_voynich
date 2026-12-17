@@ -1,0 +1,7 @@
+after n 4503 short 1401 movable 1924 in 334 groups
+gain across readers [0, 0, 1, 9] max, null mean, p95, p (9, 6.473, 14, 0.2755)
+favourable deal, assigned +17 / 0 2685 vs shared 2661 max, null mean, p95, p (24, 6.473, 14, 0.0005)
+after+first n 4503 short 1401 movable 899 in 268 groups
+gain across readers [0, 0, 1, 9] max, null mean, p95, p (9, 5.81, 11, 0.182)
+before n 3955 short 1262 movable 1660 in 302 groups
+gain across readers [0, 0, 0, 10] max, null mean, p95, p (10, 10.23, 15, 0.6005)

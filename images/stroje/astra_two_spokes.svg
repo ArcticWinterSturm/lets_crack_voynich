@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="624" viewBox="0 0 960 624" role="img" aria-labelledby="title description">
+<title id="title">Two ways to tell neighbouring inputs apart</title>
+<desc id="description">At outer start 2, inner spokes 7 and 8 touch one aiin. Write ain for g and aiin for h. At outer start 7, spokes 10 and 11 would both give d. On 11 the numbered mark on ring 4 tells this proposed cipher to copy m. Both examples begin with inner 32.</desc>
+<style>
+text { font-family: 'DejaVu Sans', sans-serif; fill:#183b3a; text-anchor:middle }
+.title {font-size:27px;font-weight:bold}
+.head {font-size:20px;font-weight:bold}
+.note {font-size:15px;fill:#485d59}
+.tag {font-size:14px;letter-spacing:1.2px;font-weight:bold}
+.mono {font-family:'DejaVu Sans Mono',monospace;font-size:23px}
+.accent {fill:#a33822;font-weight:bold}
+.light {fill:#fffefa}
+</style>
+<rect width="960" height="624" rx="18" fill="#f8f4e9"/>
+<text class="title" x="480" y="46">Two neighbouring inputs, one possible ambiguity</text>
+<text class="note" x="480" y="77">Proposed reading rules  ·  Inner home 32  ·  Each column shows a separate choice</text>
+<g fill="#fffdf8" stroke="#d7d2c3" stroke-width="1.5">
+<rect x="22" y="102" width="447" height="458" rx="12"/><rect x="491" y="102" width="447" height="458" rx="12"/>
+</g>
+<text class="head" x="245" y="140">Count the strokes</text>
+<text class="head" x="714" y="140">Copy a letter</text>
+<text class="note" x="245" y="167">Outer start 2</text>
+<text class="note" x="714" y="167">Outer start 7</text>
+<g fill="#dbe9df">
+<rect x="53" y="195" width="385" height="53" rx="8"/><rect x="522" y="195" width="385" height="53" rx="8"/>
+</g>
+<g class="mono">
+<text x="245" y="229">karody</text><text x="714" y="229">qokar</text>
+</g>
+<g class="note">
+<text x="145" y="270">outer 45</text><text x="345" y="270">outer 46</text>
+<text x="614" y="270">outer 53</text><text x="814" y="270">outer 54</text>
+</g>
+<g stroke="#879b91" stroke-width="2" stroke-dasharray="4 5">
+<path d="M145 278V419 M145 445V466 M345 278V419 M345 445V466 M614 278V419 M614 445V466 M814 278V419 M814 445V466"/>
+</g>
+<g fill="#1e5651">
+<rect x="53" y="294" width="185" height="42" rx="8"/><rect x="253" y="294" width="185" height="42" rx="8"/>
+<rect x="522" y="294" width="185" height="42" rx="8"/><rect x="722" y="294" width="185" height="42" rx="8"/>
+</g>
+<g class="head">
+<text class="light" x="145" y="322">7 · g</text><text class="light" x="345" y="322">8 · h</text>
+<text class="light" x="614" y="322">10 · l</text><text class="light" x="814" y="322">11 · m</text>
+</g>
+<g fill="#f4e5c4" stroke="#d9bd82">
+<rect x="53" y="362" width="385" height="48" rx="7"/><rect x="522" y="362" width="185" height="48" rx="7"/>
+<rect x="722" y="362" width="185" height="48" rx="7"/>
+</g>
+<g class="mono">
+<text x="245" y="394">aiin</text><text x="614" y="394">d</text><text class="accent" x="814" y="394">@170;</text>
+</g>
+<g class="note">
+<text x="145" y="437">First spoke</text><text x="345" y="437">Second spoke</text>
+<text x="614" y="437">Read ring 4</text><text x="814" y="437">Bypass ring 3's d</text>
+</g>
+<g fill="#f2f1e9">
+<rect x="53" y="464" width="185" height="65" rx="8"/><rect x="253" y="464" width="185" height="65" rx="8"/>
+<rect x="522" y="464" width="185" height="65" rx="8"/><rect x="722" y="464" width="185" height="65" rx="8"/>
+</g>
+<g class="mono">
+<text class="accent" x="145" y="505">karodyain</text><text class="accent" x="345" y="505">karodyaiin</text>
+<text class="accent" x="614" y="505">qokard</text><text class="accent" x="814" y="505">qokarm</text>
+</g>
+<text class="note" x="480" y="597">In each case keep the reached outer position and return the inner disc to 32.</text>
+</svg>

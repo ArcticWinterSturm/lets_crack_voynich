@@ -1,0 +1,7 @@
+f51v.5.1 todaiin ytady IT todaiin ytody 0
+f79v.22.1 tshey ykeey IT tshey ykeey 1
+f80v.18.1 ychedy qol IT ychedy qol 1
+f103v.42.1 yshey sheykain IT yshey shey 0
+line observed 0 2 667 426 bound19_group 2.1481 0.074
+line observed 0 2 664 423 bound19_group 2.242 0.079
+line observed 0 2 588 366 bound19_group 2.0976 0.123
