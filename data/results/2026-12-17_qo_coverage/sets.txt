@@ -1,0 +1,10 @@
+sets 20349 six unique 1456 both cuts and six unique 0 literal checks 4134
+zl_all_read_types 858 856 9811 - a aiin am ch d e f k l o qo r s sh t x y
+zl_all_read_sites 1615 1613 9811 - a aiin am ch d e f k l o qo r s sh t x y
+zl_other_read_types 852 850 9811 - a aiin am ch d e f k l o qo r s sh t x y
+zl_other_read_sites 1242 1240 9811 - a aiin am ch d e f k l o qo r s sh t x y
+zl_all_unique_types 858 856 9811 - a aiin am ch d e f k l o qo r s sh t x y
+zl_all_unique_sites 1615 1613 9811 - a aiin am ch d e f k l o qo r s sh t x y
+zl_other_unique_types 852 850 9811 - a aiin am ch d e f k l o qo r s sh t x y
+zl_other_unique_sites 1242 1240 9811 - a aiin am ch d e f k l o qo r s sh t x y
+physically tested 7 certificates 1

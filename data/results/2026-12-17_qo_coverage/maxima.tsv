@@ -1,0 +1,17 @@
+metric	upper	working	id	all_six	collision	alphabet
+zl_all_read_types	858	856	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+zl_all_read_sites	1615	1613	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+zl_other_read_types	852	850	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+zl_other_read_sites	1242	1240	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+agreement_all_read_types	646	645	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+agreement_all_read_sites	1235	1234	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+agreement_other_read_types	640	639	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+agreement_other_read_sites	943	942	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+zl_all_unique_types	858	856	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+zl_all_unique_sites	1615	1613	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+zl_other_unique_types	852	850	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+zl_other_unique_sites	1242	1240	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+agreement_all_unique_types	646	645	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+agreement_all_unique_sites	1235	1234	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+agreement_other_unique_types	640	639	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y
+agreement_other_unique_sites	943	942	9811	1	-	a aiin am ch d e f k l o qo r s sh t x y

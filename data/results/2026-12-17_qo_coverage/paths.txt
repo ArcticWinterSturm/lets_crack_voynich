@@ -1,0 +1,8 @@
+19 zl 0 {'witness': 852, 'inventory': 520} {'witness': 1242, 'inventory': 600} max tries 35
+19 zl 1 {'witness': 6} {'witness': 373} max tries 6
+19 agreement 0 {'witness': 640, 'inventory': 368} {'witness': 943, 'inventory': 425} max tries 35
+19 agreement 1 {'witness': 6} {'witness': 292} max tries 6
+32 zl 0 {'witness': 852, 'inventory': 520} {'witness': 1242, 'inventory': 600} max tries 37
+32 zl 1 {'witness': 6} {'witness': 373} max tries 6
+32 agreement 0 {'witness': 640, 'inventory': 368} {'witness': 943, 'inventory': 425} max tries 37
+32 agreement 1 {'witness': 6} {'witness': 292} max tries 6
