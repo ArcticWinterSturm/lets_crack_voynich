@@ -1,0 +1,7 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+two {'family': 'follow', 'copy': 1, 'pieces': 'two', 'advance': -1, 'home': 143, 'even_run': 3, 'even_word': 2205, 'odd_run': 7, 'odd_word': 2133, 'max_odd_run': 7, 'max_even_run': 3, 'settings': 1, 'longest': 8}
+most even runs 3 longest 8
+three {'family': 'fixed', 'copy': 1, 'pieces': 'three', 'advance': 1, 'home': 1267, 'even_run': 0, 'even_word': 659, 'odd_run': 3, 'odd_word': 669, 'max_odd_run': 3, 'max_even_run': 1, 'settings': 287, 'longest': 9}
+most even runs 1 longest 9
+mixed {'family': 'follow', 'copy': 1, 'pieces': 'mixed', 'advance': 1, 'home': 2822, 'even_run': 47, 'even_word': 11210, 'odd_run': 61, 'odd_word': 10968, 'max_odd_run': 61, 'max_even_run': 47, 'settings': 734, 'longest': 45}
+most even runs 54 longest 56

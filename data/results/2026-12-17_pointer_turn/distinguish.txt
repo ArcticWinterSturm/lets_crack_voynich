@@ -1,0 +1,11 @@
+one fixed 12 0
+one any 17 316
+two fixed 17 5
+two any 17 3600
+three fixed 17 4336
+three any 17 3600
+forward fixed 17 28784
+forward any 17 3600
+free fixed 17 28800
+free any 17 3600
+8 x 1068 round trip {'h': 772, 'family': 'follow', 'offset': 0, 'arm': 1, 'input': 0, 'copy': 0, 'output': 's y'}
