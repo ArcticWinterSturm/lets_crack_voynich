@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="486" viewBox="0 0 960 486" role="img" aria-labelledby="title description">
+<title id="title">Two ways to write five steps from outer 53</title>
+<desc id="description">The demonstration key at home 32 writes k e d y qo for aebbr and ke e d y qo for debbm. The first step of the second path writes two signs. Both paths finish on outer 53.</desc>
+<style>
+text {font-family:'DejaVu Sans',sans-serif; fill:#183b3a; text-anchor:middle}
+.title {font-size:27px;font-weight:bold}
+.head {font-size:18px;font-weight:bold}
+.note {font-size:16px;fill:#485d59}
+.tag {font-size:14px;letter-spacing:1px;font-weight:bold}
+.mono {font-family:'DejaVu Sans Mono',monospace;font-size:26px}
+.accent {fill:#a33822;font-weight:bold}
+.light {fill:#fffefa}
+</style>
+<rect width="960" height="486" rx="18" fill="#f8f4e9"/>
+<text class="title" x="480" y="46">One more e in the same five turns</text>
+<text class="note" x="480" y="79">Demonstration key • home 32 • both readings begin just after qo</text>
+<path d="M75 180H885" stroke="#67827a" stroke-width="2.5"/>
+<circle cx="75" cy="180" r="26" fill="#a33822"/><text class="head light" x="75" y="187">53</text>
+<rect x="122" y="120" rx="7" width="68" height="44" fill="#f2d9bf"/>
+<text class="mono" x="156" y="150">k</text><text class="mono accent" x="156" y="226">a</text>
+<circle cx="237" cy="180" r="26" fill="#e1e9df"/><text class="head " x="237" y="187">39</text>
+<text class="mono" x="318" y="150">e</text><text class="mono accent" x="318" y="226">e</text>
+<circle cx="399" cy="180" r="26" fill="#e1e9df"/><text class="head " x="399" y="187">63</text>
+<text class="mono" x="480" y="150">d</text><text class="mono accent" x="480" y="226">b</text>
+<circle cx="561" cy="180" r="26" fill="#e1e9df"/><text class="head " x="561" y="187">50</text>
+<text class="mono" x="642" y="150">y</text><text class="mono accent" x="642" y="226">b</text>
+<circle cx="723" cy="180" r="26" fill="#e1e9df"/><text class="head " x="723" y="187">54</text>
+<text class="mono" x="804" y="150">qo</text><text class="mono accent" x="804" y="226">r</text>
+<circle cx="885" cy="180" r="26" fill="#a33822"/><text class="head light" x="885" y="187">53</text>
+<path d="M75 345H885" stroke="#67827a" stroke-width="2.5"/>
+<circle cx="75" cy="345" r="26" fill="#a33822"/><text class="head light" x="75" y="352">53</text>
+<rect x="122" y="285" rx="7" width="68" height="44" fill="#f2d9bf"/>
+<text class="mono" x="156" y="315">ke</text><text class="mono accent" x="156" y="391">d</text>
+<circle cx="237" cy="345" r="26" fill="#e1e9df"/><text class="head " x="237" y="352">8</text>
+<text class="mono" x="318" y="315">e</text><text class="mono accent" x="318" y="391">e</text>
+<circle cx="399" cy="345" r="26" fill="#e1e9df"/><text class="head " x="399" y="352">49</text>
+<text class="mono" x="480" y="315">d</text><text class="mono accent" x="480" y="391">b</text>
+<circle cx="561" cy="345" r="26" fill="#e1e9df"/><text class="head " x="561" y="352">36</text>
+<text class="mono" x="642" y="315">y</text><text class="mono accent" x="642" y="391">b</text>
+<circle cx="723" cy="345" r="26" fill="#e1e9df"/><text class="head " x="723" y="352">40</text>
+<text class="mono" x="804" y="315">qo</text><text class="mono accent" x="804" y="391">m</text>
+<circle cx="885" cy="345" r="26" fill="#a33822"/><text class="head light" x="885" y="352">53</text>
+<path d="M49 419H911" stroke="#cbc5b6"/>
+<text class="note" x="480" y="455">Circles show outer positions. The written units are above the line and the input letters below it.</text>
+</svg>

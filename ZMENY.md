@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 04:14 · **Write an extra e in the same number of turns.** Two constructed keys read six selected intervals uniquely through the next qo. Home 32 gives a single reading on 504 of 1,842 other ZL sites. [I564](data/results/2026-12-17_q_repeat/README.md) · [Two paths](remotefox/astra/working_machines.md)
+
 - 03:55 · **When q fixes the reader’s position.** On a one-unit wheel all starts agree after q. Even allowing free relabelling, at least 406 of 3,541 sites fail in every tested equal-length excerpt. The best full book misses 13. [I563](data/results/2026-12-17_unit_reset/README.md) · [Illustrated key](remotefox/astra/working_machines.md)
 
 - 03:10 · **How much must the first sign tell us?** Five labels distinguish 48 starts with the text in a constructed writer. Candidate manuscript initials give no reliable setting. → [I561](data/results/2026-12-17_start_marks/README.md) and [I562](data/results/2026-12-17_start_groups/README.md)

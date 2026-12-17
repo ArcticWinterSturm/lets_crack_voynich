@@ -153,3 +153,30 @@ I chose the message for illustration. The lookup table is large and
 allows any sequence of its 17 units. It does not explain the strong
 preference for `o` after `q`. That preference puts a testable demand
 on the input. [Try the key and see the comparison with 21 books](../../data/results/2026-12-17_unit_reset/README.md).
+
+## 5. Write an extra e without an extra turn
+
+Can `qokedy` and `qokeedy` use the same number of input letters?
+On this demonstration key, yes. Read from just after one `qo` up to
+and including the next. Use the same shared turn as in machine 4,
+with three additional cuts. The pointer can take `qo`, `ke` or `te`
+from a single inscription. Every q is now written as part of qo.
+
+![Paths for aebbr and debbm. In five turns one writes k e d y qo and the other ke e d y qo. Both finish at outer 53.](../../images/stroje/astra_two_e.svg)
+
+1. Begin at outer 53 and inner 32. For input `a`, turn both discs
+   to inner 18. Read `k` from ring 4. Return only the inner to 32.
+   The outer stays at 39.
+2. Try a different first input from the same start. For `d`, turn
+   to inner 55. The outer now points to the k in `okees` at 8.
+   Take `ke` together. Return the inner.
+3. Both paths next encode `e` and write `e`. We now have `ke` on
+   one path and `kee` on the other. The last three turns write
+   `d y qo`. Both readers are back at 53.
+
+The two messages were constructed for the diagram. The table
+distinguishes six selected intervals up to the next qo. Stop early
+at `ke` and there are two readings. On other spellings the home-32
+table gives one reading at 504 of 1,842 ZL sites. It fails to give
+any reading at 1,235. The [tables and the source-text test](../../data/results/2026-12-17_q_repeat/README.md)
+show why even a perfect count on selected gaps is insufficient.
