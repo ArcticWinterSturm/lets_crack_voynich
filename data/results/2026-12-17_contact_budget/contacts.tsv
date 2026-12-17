@@ -1,0 +1,873 @@
+sample	e	i	bench	basic	sites	branches	outputs
+zl	mark	mark	mark	a	4	1	a=4
+zl	mark	mark	mark	aiir	1	1	aiir=1
+zl	mark	mark	mark	ain	29	3	aiin=23 ain=6
+zl	mark	mark	mark	air	3	1	air=3
+zl	mark	mark	mark	al	5	1	al=5
+zl	mark	mark	mark	ar	8	2	ar=8
+zl	mark	mark	mark	c	3	1	c=3
+zl	mark	mark	mark	ch	29	2	ch=29
+zl	mark	mark	mark	d	127	5	d=127
+zl	mark	mark	mark	e	122	6	e=44 ee=62 eee=15 eeee=1
+zl	mark	mark	mark	f	41	3	cfh=1 f=40
+zl	mark	mark	mark	i	4	1	i=4
+zl	mark	mark	mark	ii	4	1	ii=4
+zl	mark	mark	mark	iii	4	1	iii=4
+zl	mark	mark	mark	k	3131	10	ckh=70 k=3061
+zl	mark	mark	mark	l	250	3	l=250
+zl	mark	mark	mark	o	36	2	o=36
+zl	mark	mark	mark	p	170	5	cph=7 p=163
+zl	mark	mark	mark	qo	9	1	qo=9
+zl	mark	mark	mark	r	31	2	r=31
+zl	mark	mark	mark	s	9	2	s=9
+zl	mark	mark	mark	sh	6	2	sh=6
+zl	mark	mark	mark	t	1114	6	cth=27 t=1087
+zl	mark	mark	mark	y	14	2	y=14
+zl	mark	mark	unit	a	4	1	a=4
+zl	mark	mark	unit	aiir	1	1	aiir=1
+zl	mark	mark	unit	ain	29	3	aiin=23 ain=6
+zl	mark	mark	unit	air	3	1	air=3
+zl	mark	mark	unit	al	5	1	al=5
+zl	mark	mark	unit	ar	8	2	ar=8
+zl	mark	mark	unit	c	3	1	c=3
+zl	mark	mark	unit	cfh	1	1	cfh=1
+zl	mark	mark	unit	ch	29	2	ch=29
+zl	mark	mark	unit	ckh	70	2	ckh=70
+zl	mark	mark	unit	cph	7	2	cph=7
+zl	mark	mark	unit	cth	27	1	cth=27
+zl	mark	mark	unit	d	127	5	d=127
+zl	mark	mark	unit	e	122	6	e=44 ee=62 eee=15 eeee=1
+zl	mark	mark	unit	f	40	2	f=40
+zl	mark	mark	unit	i	4	1	i=4
+zl	mark	mark	unit	ii	4	1	ii=4
+zl	mark	mark	unit	iii	4	1	iii=4
+zl	mark	mark	unit	k	3061	7	k=3061
+zl	mark	mark	unit	l	250	3	l=250
+zl	mark	mark	unit	o	36	2	o=36
+zl	mark	mark	unit	p	163	3	p=163
+zl	mark	mark	unit	qo	9	1	qo=9
+zl	mark	mark	unit	r	31	2	r=31
+zl	mark	mark	unit	s	9	2	s=9
+zl	mark	mark	unit	sh	6	2	sh=6
+zl	mark	mark	unit	t	1087	5	t=1087
+zl	mark	mark	unit	y	14	2	y=14
+zl	mark	unit	mark	a	4	1	a=4
+zl	mark	unit	mark	aiin	23	1	aiin=23
+zl	mark	unit	mark	aiir	1	1	aiir=1
+zl	mark	unit	mark	ain	6	1	ain=6
+zl	mark	unit	mark	air	3	1	air=3
+zl	mark	unit	mark	al	5	1	al=5
+zl	mark	unit	mark	ar	8	2	ar=8
+zl	mark	unit	mark	c	3	1	c=3
+zl	mark	unit	mark	ch	29	2	ch=29
+zl	mark	unit	mark	d	127	2	d=127
+zl	mark	unit	mark	e	122	6	e=44 ee=62 eee=15 eeee=1
+zl	mark	unit	mark	f	41	3	cfh=1 f=40
+zl	mark	unit	mark	i	4	1	i=4
+zl	mark	unit	mark	ii	4	1	ii=4
+zl	mark	unit	mark	iii	4	1	iii=4
+zl	mark	unit	mark	k	3131	10	ckh=70 k=3061
+zl	mark	unit	mark	l	250	2	l=250
+zl	mark	unit	mark	o	36	2	o=36
+zl	mark	unit	mark	p	170	5	cph=7 p=163
+zl	mark	unit	mark	qo	9	1	qo=9
+zl	mark	unit	mark	r	31	2	r=31
+zl	mark	unit	mark	s	9	1	s=9
+zl	mark	unit	mark	sh	6	2	sh=6
+zl	mark	unit	mark	t	1114	6	cth=27 t=1087
+zl	mark	unit	mark	y	14	2	y=14
+zl	mark	unit	unit	a	4	1	a=4
+zl	mark	unit	unit	aiin	23	1	aiin=23
+zl	mark	unit	unit	aiir	1	1	aiir=1
+zl	mark	unit	unit	ain	6	1	ain=6
+zl	mark	unit	unit	air	3	1	air=3
+zl	mark	unit	unit	al	5	1	al=5
+zl	mark	unit	unit	ar	8	2	ar=8
+zl	mark	unit	unit	c	3	1	c=3
+zl	mark	unit	unit	cfh	1	1	cfh=1
+zl	mark	unit	unit	ch	29	2	ch=29
+zl	mark	unit	unit	ckh	70	2	ckh=70
+zl	mark	unit	unit	cph	7	2	cph=7
+zl	mark	unit	unit	cth	27	1	cth=27
+zl	mark	unit	unit	d	127	2	d=127
+zl	mark	unit	unit	e	122	6	e=44 ee=62 eee=15 eeee=1
+zl	mark	unit	unit	f	40	2	f=40
+zl	mark	unit	unit	i	4	1	i=4
+zl	mark	unit	unit	ii	4	1	ii=4
+zl	mark	unit	unit	iii	4	1	iii=4
+zl	mark	unit	unit	k	3061	7	k=3061
+zl	mark	unit	unit	l	250	2	l=250
+zl	mark	unit	unit	o	36	2	o=36
+zl	mark	unit	unit	p	163	3	p=163
+zl	mark	unit	unit	qo	9	1	qo=9
+zl	mark	unit	unit	r	31	2	r=31
+zl	mark	unit	unit	s	9	1	s=9
+zl	mark	unit	unit	sh	6	2	sh=6
+zl	mark	unit	unit	t	1087	5	t=1087
+zl	mark	unit	unit	y	14	2	y=14
+zl	unit	mark	mark	a	4	1	a=4
+zl	unit	mark	mark	aiir	1	1	aiir=1
+zl	unit	mark	mark	ain	29	3	aiin=23 ain=6
+zl	unit	mark	mark	air	3	1	air=3
+zl	unit	mark	mark	al	5	1	al=5
+zl	unit	mark	mark	ar	8	2	ar=8
+zl	unit	mark	mark	c	3	1	c=3
+zl	unit	mark	mark	ch	29	2	ch=29
+zl	unit	mark	mark	d	127	4	d=127
+zl	unit	mark	mark	e	44	1	e=44
+zl	unit	mark	mark	ee	62	2	ee=62
+zl	unit	mark	mark	eee	15	1	eee=15
+zl	unit	mark	mark	eeee	1	1	eeee=1
+zl	unit	mark	mark	f	41	3	cfh=1 f=40
+zl	unit	mark	mark	i	4	1	i=4
+zl	unit	mark	mark	ii	4	1	ii=4
+zl	unit	mark	mark	iii	4	1	iii=4
+zl	unit	mark	mark	k	3131	9	ckh=70 k=3061
+zl	unit	mark	mark	l	250	3	l=250
+zl	unit	mark	mark	o	36	2	o=36
+zl	unit	mark	mark	p	170	3	cph=7 p=163
+zl	unit	mark	mark	qo	9	1	qo=9
+zl	unit	mark	mark	r	31	2	r=31
+zl	unit	mark	mark	s	9	2	s=9
+zl	unit	mark	mark	sh	6	1	sh=6
+zl	unit	mark	mark	t	1114	6	cth=27 t=1087
+zl	unit	mark	mark	y	14	1	y=14
+zl	unit	mark	unit	a	4	1	a=4
+zl	unit	mark	unit	aiir	1	1	aiir=1
+zl	unit	mark	unit	ain	29	3	aiin=23 ain=6
+zl	unit	mark	unit	air	3	1	air=3
+zl	unit	mark	unit	al	5	1	al=5
+zl	unit	mark	unit	ar	8	2	ar=8
+zl	unit	mark	unit	c	3	1	c=3
+zl	unit	mark	unit	cfh	1	1	cfh=1
+zl	unit	mark	unit	ch	29	1	ch=29
+zl	unit	mark	unit	ckh	70	2	ckh=70
+zl	unit	mark	unit	cph	7	1	cph=7
+zl	unit	mark	unit	cth	27	1	cth=27
+zl	unit	mark	unit	d	127	3	d=127
+zl	unit	mark	unit	e	44	1	e=44
+zl	unit	mark	unit	ee	62	2	ee=62
+zl	unit	mark	unit	eee	15	1	eee=15
+zl	unit	mark	unit	eeee	1	1	eeee=1
+zl	unit	mark	unit	f	40	2	f=40
+zl	unit	mark	unit	i	4	1	i=4
+zl	unit	mark	unit	ii	4	1	ii=4
+zl	unit	mark	unit	iii	4	1	iii=4
+zl	unit	mark	unit	k	3061	5	k=3061
+zl	unit	mark	unit	l	250	3	l=250
+zl	unit	mark	unit	o	36	2	o=36
+zl	unit	mark	unit	p	163	2	p=163
+zl	unit	mark	unit	qo	9	1	qo=9
+zl	unit	mark	unit	r	31	2	r=31
+zl	unit	mark	unit	s	9	2	s=9
+zl	unit	mark	unit	sh	6	1	sh=6
+zl	unit	mark	unit	t	1087	3	t=1087
+zl	unit	mark	unit	y	14	1	y=14
+zl	unit	unit	mark	a	4	1	a=4
+zl	unit	unit	mark	aiin	23	1	aiin=23
+zl	unit	unit	mark	aiir	1	1	aiir=1
+zl	unit	unit	mark	ain	6	1	ain=6
+zl	unit	unit	mark	air	3	1	air=3
+zl	unit	unit	mark	al	5	1	al=5
+zl	unit	unit	mark	ar	8	1	ar=8
+zl	unit	unit	mark	c	3	1	c=3
+zl	unit	unit	mark	ch	29	2	ch=29
+zl	unit	unit	mark	d	127	2	d=127
+zl	unit	unit	mark	e	44	1	e=44
+zl	unit	unit	mark	ee	62	2	ee=62
+zl	unit	unit	mark	eee	15	1	eee=15
+zl	unit	unit	mark	eeee	1	1	eeee=1
+zl	unit	unit	mark	f	41	2	cfh=1 f=40
+zl	unit	unit	mark	i	4	1	i=4
+zl	unit	unit	mark	ii	4	1	ii=4
+zl	unit	unit	mark	iii	4	1	iii=4
+zl	unit	unit	mark	k	3131	3	ckh=70 k=3061
+zl	unit	unit	mark	l	250	2	l=250
+zl	unit	unit	mark	o	36	1	o=36
+zl	unit	unit	mark	p	170	3	cph=7 p=163
+zl	unit	unit	mark	qo	9	1	qo=9
+zl	unit	unit	mark	r	31	1	r=31
+zl	unit	unit	mark	s	9	1	s=9
+zl	unit	unit	mark	sh	6	1	sh=6
+zl	unit	unit	mark	t	1114	3	cth=27 t=1087
+zl	unit	unit	mark	y	14	1	y=14
+zl	unit	unit	unit	a	4	1	a=4
+zl	unit	unit	unit	aiin	23	1	aiin=23
+zl	unit	unit	unit	aiir	1	1	aiir=1
+zl	unit	unit	unit	ain	6	1	ain=6
+zl	unit	unit	unit	air	3	1	air=3
+zl	unit	unit	unit	al	5	1	al=5
+zl	unit	unit	unit	ar	8	1	ar=8
+zl	unit	unit	unit	c	3	1	c=3
+zl	unit	unit	unit	cfh	1	1	cfh=1
+zl	unit	unit	unit	ch	29	1	ch=29
+zl	unit	unit	unit	ckh	70	1	ckh=70
+zl	unit	unit	unit	cph	7	1	cph=7
+zl	unit	unit	unit	cth	27	1	cth=27
+zl	unit	unit	unit	d	127	1	d=127
+zl	unit	unit	unit	e	44	1	e=44
+zl	unit	unit	unit	ee	62	1	ee=62
+zl	unit	unit	unit	eee	15	1	eee=15
+zl	unit	unit	unit	eeee	1	1	eeee=1
+zl	unit	unit	unit	f	40	1	f=40
+zl	unit	unit	unit	i	4	1	i=4
+zl	unit	unit	unit	ii	4	1	ii=4
+zl	unit	unit	unit	iii	4	1	iii=4
+zl	unit	unit	unit	k	3061	2	k=3061
+zl	unit	unit	unit	l	250	2	l=250
+zl	unit	unit	unit	o	36	1	o=36
+zl	unit	unit	unit	p	163	1	p=163
+zl	unit	unit	unit	qo	9	1	qo=9
+zl	unit	unit	unit	r	31	1	r=31
+zl	unit	unit	unit	s	9	1	s=9
+zl	unit	unit	unit	sh	6	1	sh=6
+zl	unit	unit	unit	t	1087	2	t=1087
+zl	unit	unit	unit	y	14	1	y=14
+zl	repeat	mark	mark	a	4	1	a=4
+zl	repeat	mark	mark	aiir	1	1	aiir=1
+zl	repeat	mark	mark	ain	29	3	aiin=23 ain=6
+zl	repeat	mark	mark	air	3	1	air=3
+zl	repeat	mark	mark	al	5	1	al=5
+zl	repeat	mark	mark	ar	8	2	ar=8
+zl	repeat	mark	mark	c	3	1	c=3
+zl	repeat	mark	mark	ch	29	2	ch=29
+zl	repeat	mark	mark	d	127	4	d=127
+zl	repeat	mark	mark	e	122	2	e=122
+zl	repeat	mark	mark	f	41	3	cfh=1 f=40
+zl	repeat	mark	mark	i	4	1	i=4
+zl	repeat	mark	mark	ii	4	1	ii=4
+zl	repeat	mark	mark	iii	4	1	iii=4
+zl	repeat	mark	mark	k	3131	9	ckh=70 k=3061
+zl	repeat	mark	mark	l	250	3	l=250
+zl	repeat	mark	mark	o	36	2	o=36
+zl	repeat	mark	mark	p	170	3	cph=7 p=163
+zl	repeat	mark	mark	qo	9	1	qo=9
+zl	repeat	mark	mark	r	31	2	r=31
+zl	repeat	mark	mark	s	9	2	s=9
+zl	repeat	mark	mark	sh	6	1	sh=6
+zl	repeat	mark	mark	t	1114	6	cth=27 t=1087
+zl	repeat	mark	mark	y	14	1	y=14
+zl	repeat	mark	unit	a	4	1	a=4
+zl	repeat	mark	unit	aiir	1	1	aiir=1
+zl	repeat	mark	unit	ain	29	3	aiin=23 ain=6
+zl	repeat	mark	unit	air	3	1	air=3
+zl	repeat	mark	unit	al	5	1	al=5
+zl	repeat	mark	unit	ar	8	2	ar=8
+zl	repeat	mark	unit	c	3	1	c=3
+zl	repeat	mark	unit	cfh	1	1	cfh=1
+zl	repeat	mark	unit	ch	29	1	ch=29
+zl	repeat	mark	unit	ckh	70	2	ckh=70
+zl	repeat	mark	unit	cph	7	1	cph=7
+zl	repeat	mark	unit	cth	27	1	cth=27
+zl	repeat	mark	unit	d	127	3	d=127
+zl	repeat	mark	unit	e	122	2	e=122
+zl	repeat	mark	unit	f	40	2	f=40
+zl	repeat	mark	unit	i	4	1	i=4
+zl	repeat	mark	unit	ii	4	1	ii=4
+zl	repeat	mark	unit	iii	4	1	iii=4
+zl	repeat	mark	unit	k	3061	5	k=3061
+zl	repeat	mark	unit	l	250	3	l=250
+zl	repeat	mark	unit	o	36	2	o=36
+zl	repeat	mark	unit	p	163	2	p=163
+zl	repeat	mark	unit	qo	9	1	qo=9
+zl	repeat	mark	unit	r	31	2	r=31
+zl	repeat	mark	unit	s	9	2	s=9
+zl	repeat	mark	unit	sh	6	1	sh=6
+zl	repeat	mark	unit	t	1087	3	t=1087
+zl	repeat	mark	unit	y	14	1	y=14
+zl	repeat	unit	mark	a	4	1	a=4
+zl	repeat	unit	mark	aiin	23	1	aiin=23
+zl	repeat	unit	mark	aiir	1	1	aiir=1
+zl	repeat	unit	mark	ain	6	1	ain=6
+zl	repeat	unit	mark	air	3	1	air=3
+zl	repeat	unit	mark	al	5	1	al=5
+zl	repeat	unit	mark	ar	8	1	ar=8
+zl	repeat	unit	mark	c	3	1	c=3
+zl	repeat	unit	mark	ch	29	2	ch=29
+zl	repeat	unit	mark	d	127	2	d=127
+zl	repeat	unit	mark	e	122	2	e=122
+zl	repeat	unit	mark	f	41	2	cfh=1 f=40
+zl	repeat	unit	mark	i	4	1	i=4
+zl	repeat	unit	mark	ii	4	1	ii=4
+zl	repeat	unit	mark	iii	4	1	iii=4
+zl	repeat	unit	mark	k	3131	3	ckh=70 k=3061
+zl	repeat	unit	mark	l	250	2	l=250
+zl	repeat	unit	mark	o	36	1	o=36
+zl	repeat	unit	mark	p	170	3	cph=7 p=163
+zl	repeat	unit	mark	qo	9	1	qo=9
+zl	repeat	unit	mark	r	31	1	r=31
+zl	repeat	unit	mark	s	9	1	s=9
+zl	repeat	unit	mark	sh	6	1	sh=6
+zl	repeat	unit	mark	t	1114	3	cth=27 t=1087
+zl	repeat	unit	mark	y	14	1	y=14
+zl	repeat	unit	unit	a	4	1	a=4
+zl	repeat	unit	unit	aiin	23	1	aiin=23
+zl	repeat	unit	unit	aiir	1	1	aiir=1
+zl	repeat	unit	unit	ain	6	1	ain=6
+zl	repeat	unit	unit	air	3	1	air=3
+zl	repeat	unit	unit	al	5	1	al=5
+zl	repeat	unit	unit	ar	8	1	ar=8
+zl	repeat	unit	unit	c	3	1	c=3
+zl	repeat	unit	unit	cfh	1	1	cfh=1
+zl	repeat	unit	unit	ch	29	1	ch=29
+zl	repeat	unit	unit	ckh	70	1	ckh=70
+zl	repeat	unit	unit	cph	7	1	cph=7
+zl	repeat	unit	unit	cth	27	1	cth=27
+zl	repeat	unit	unit	d	127	1	d=127
+zl	repeat	unit	unit	e	122	1	e=122
+zl	repeat	unit	unit	f	40	1	f=40
+zl	repeat	unit	unit	i	4	1	i=4
+zl	repeat	unit	unit	ii	4	1	ii=4
+zl	repeat	unit	unit	iii	4	1	iii=4
+zl	repeat	unit	unit	k	3061	2	k=3061
+zl	repeat	unit	unit	l	250	2	l=250
+zl	repeat	unit	unit	o	36	1	o=36
+zl	repeat	unit	unit	p	163	1	p=163
+zl	repeat	unit	unit	qo	9	1	qo=9
+zl	repeat	unit	unit	r	31	1	r=31
+zl	repeat	unit	unit	s	9	1	s=9
+zl	repeat	unit	unit	sh	6	1	sh=6
+zl	repeat	unit	unit	t	1087	2	t=1087
+zl	repeat	unit	unit	y	14	1	y=14
+zl	left	mark	mark	a	4	1	a=4
+zl	left	mark	mark	aiir	1	1	aiir=1
+zl	left	mark	mark	ain	29	3	aiin=23 ain=6
+zl	left	mark	mark	air	3	1	air=3
+zl	left	mark	mark	al	5	1	al=5
+zl	left	mark	mark	ar	8	2	ar=8
+zl	left	mark	mark	c	3	1	c=3
+zl	left	mark	mark	ch	29	2	ch=29
+zl	left	mark	mark	d	127	4	d=127
+zl	left	mark	mark	e	122	2	e=122
+zl	left	mark	mark	f	41	3	cfh=1 f=40
+zl	left	mark	mark	i	4	1	i=4
+zl	left	mark	mark	ii	4	1	ii=4
+zl	left	mark	mark	iii	4	1	iii=4
+zl	left	mark	mark	k	2358	9	ckh=70 k=2288
+zl	left	mark	mark	ke	773	2	ke=773
+zl	left	mark	mark	l	250	3	l=250
+zl	left	mark	mark	o	36	2	o=36
+zl	left	mark	mark	p	170	3	cph=7 p=163
+zl	left	mark	mark	qo	9	1	qo=9
+zl	left	mark	mark	r	31	2	r=31
+zl	left	mark	mark	s	9	2	s=9
+zl	left	mark	mark	sh	6	1	sh=6
+zl	left	mark	mark	t	956	6	cth=27 t=929
+zl	left	mark	mark	te	158	2	te=158
+zl	left	mark	mark	y	14	1	y=14
+zl	left	mark	unit	a	4	1	a=4
+zl	left	mark	unit	aiir	1	1	aiir=1
+zl	left	mark	unit	ain	29	3	aiin=23 ain=6
+zl	left	mark	unit	air	3	1	air=3
+zl	left	mark	unit	al	5	1	al=5
+zl	left	mark	unit	ar	8	2	ar=8
+zl	left	mark	unit	c	3	1	c=3
+zl	left	mark	unit	cfh	1	1	cfh=1
+zl	left	mark	unit	ch	29	1	ch=29
+zl	left	mark	unit	ckh	70	2	ckh=70
+zl	left	mark	unit	cph	7	1	cph=7
+zl	left	mark	unit	cth	27	1	cth=27
+zl	left	mark	unit	d	127	3	d=127
+zl	left	mark	unit	e	122	2	e=122
+zl	left	mark	unit	f	40	2	f=40
+zl	left	mark	unit	i	4	1	i=4
+zl	left	mark	unit	ii	4	1	ii=4
+zl	left	mark	unit	iii	4	1	iii=4
+zl	left	mark	unit	k	2288	5	k=2288
+zl	left	mark	unit	ke	773	2	ke=773
+zl	left	mark	unit	l	250	3	l=250
+zl	left	mark	unit	o	36	2	o=36
+zl	left	mark	unit	p	163	2	p=163
+zl	left	mark	unit	qo	9	1	qo=9
+zl	left	mark	unit	r	31	2	r=31
+zl	left	mark	unit	s	9	2	s=9
+zl	left	mark	unit	sh	6	1	sh=6
+zl	left	mark	unit	t	929	3	t=929
+zl	left	mark	unit	te	158	1	te=158
+zl	left	mark	unit	y	14	1	y=14
+zl	left	unit	mark	a	4	1	a=4
+zl	left	unit	mark	aiin	23	1	aiin=23
+zl	left	unit	mark	aiir	1	1	aiir=1
+zl	left	unit	mark	ain	6	1	ain=6
+zl	left	unit	mark	air	3	1	air=3
+zl	left	unit	mark	al	5	1	al=5
+zl	left	unit	mark	ar	8	1	ar=8
+zl	left	unit	mark	c	3	1	c=3
+zl	left	unit	mark	ch	29	2	ch=29
+zl	left	unit	mark	d	127	2	d=127
+zl	left	unit	mark	e	122	2	e=122
+zl	left	unit	mark	f	41	2	cfh=1 f=40
+zl	left	unit	mark	i	4	1	i=4
+zl	left	unit	mark	ii	4	1	ii=4
+zl	left	unit	mark	iii	4	1	iii=4
+zl	left	unit	mark	k	2358	3	ckh=70 k=2288
+zl	left	unit	mark	ke	773	2	ke=773
+zl	left	unit	mark	l	250	2	l=250
+zl	left	unit	mark	o	36	1	o=36
+zl	left	unit	mark	p	170	3	cph=7 p=163
+zl	left	unit	mark	qo	9	1	qo=9
+zl	left	unit	mark	r	31	1	r=31
+zl	left	unit	mark	s	9	1	s=9
+zl	left	unit	mark	sh	6	1	sh=6
+zl	left	unit	mark	t	956	3	cth=27 t=929
+zl	left	unit	mark	te	158	2	te=158
+zl	left	unit	mark	y	14	1	y=14
+zl	left	unit	unit	a	4	1	a=4
+zl	left	unit	unit	aiin	23	1	aiin=23
+zl	left	unit	unit	aiir	1	1	aiir=1
+zl	left	unit	unit	ain	6	1	ain=6
+zl	left	unit	unit	air	3	1	air=3
+zl	left	unit	unit	al	5	1	al=5
+zl	left	unit	unit	ar	8	1	ar=8
+zl	left	unit	unit	c	3	1	c=3
+zl	left	unit	unit	cfh	1	1	cfh=1
+zl	left	unit	unit	ch	29	1	ch=29
+zl	left	unit	unit	ckh	70	1	ckh=70
+zl	left	unit	unit	cph	7	1	cph=7
+zl	left	unit	unit	cth	27	1	cth=27
+zl	left	unit	unit	d	127	1	d=127
+zl	left	unit	unit	e	122	1	e=122
+zl	left	unit	unit	f	40	1	f=40
+zl	left	unit	unit	i	4	1	i=4
+zl	left	unit	unit	ii	4	1	ii=4
+zl	left	unit	unit	iii	4	1	iii=4
+zl	left	unit	unit	k	2288	2	k=2288
+zl	left	unit	unit	ke	773	1	ke=773
+zl	left	unit	unit	l	250	2	l=250
+zl	left	unit	unit	o	36	1	o=36
+zl	left	unit	unit	p	163	1	p=163
+zl	left	unit	unit	qo	9	1	qo=9
+zl	left	unit	unit	r	31	1	r=31
+zl	left	unit	unit	s	9	1	s=9
+zl	left	unit	unit	sh	6	1	sh=6
+zl	left	unit	unit	t	929	2	t=929
+zl	left	unit	unit	te	158	1	te=158
+zl	left	unit	unit	y	14	1	y=14
+agreement	mark	mark	mark	aiir	1	1	aiir=1
+agreement	mark	mark	mark	ain	22	2	aiin=18 ain=4
+agreement	mark	mark	mark	air	1	1	air=1
+agreement	mark	mark	mark	al	3	1	al=3
+agreement	mark	mark	mark	ar	7	2	ar=7
+agreement	mark	mark	mark	c	2	1	c=2
+agreement	mark	mark	mark	ch	23	2	ch=23
+agreement	mark	mark	mark	d	110	5	d=110
+agreement	mark	mark	mark	e	101	6	e=39 ee=49 eee=12 eeee=1
+agreement	mark	mark	mark	f	29	3	cfh=1 f=28
+agreement	mark	mark	mark	i	2	1	i=2
+agreement	mark	mark	mark	ii	3	1	ii=3
+agreement	mark	mark	mark	iii	3	1	iii=3
+agreement	mark	mark	mark	k	2596	10	ckh=59 k=2537
+agreement	mark	mark	mark	l	202	3	l=202
+agreement	mark	mark	mark	o	28	2	o=28
+agreement	mark	mark	mark	p	133	4	cph=6 p=127
+agreement	mark	mark	mark	qo	8	1	qo=8
+agreement	mark	mark	mark	r	26	2	r=26
+agreement	mark	mark	mark	s	6	1	s=6
+agreement	mark	mark	mark	sh	4	1	sh=4
+agreement	mark	mark	mark	t	897	6	cth=22 t=875
+agreement	mark	mark	mark	y	13	2	y=13
+agreement	mark	mark	unit	aiir	1	1	aiir=1
+agreement	mark	mark	unit	ain	22	2	aiin=18 ain=4
+agreement	mark	mark	unit	air	1	1	air=1
+agreement	mark	mark	unit	al	3	1	al=3
+agreement	mark	mark	unit	ar	7	2	ar=7
+agreement	mark	mark	unit	c	2	1	c=2
+agreement	mark	mark	unit	cfh	1	1	cfh=1
+agreement	mark	mark	unit	ch	23	2	ch=23
+agreement	mark	mark	unit	ckh	59	2	ckh=59
+agreement	mark	mark	unit	cph	6	2	cph=6
+agreement	mark	mark	unit	cth	22	1	cth=22
+agreement	mark	mark	unit	d	110	4	d=110
+agreement	mark	mark	unit	e	101	6	e=39 ee=49 eee=12 eeee=1
+agreement	mark	mark	unit	f	28	2	f=28
+agreement	mark	mark	unit	i	2	1	i=2
+agreement	mark	mark	unit	ii	3	1	ii=3
+agreement	mark	mark	unit	iii	3	1	iii=3
+agreement	mark	mark	unit	k	2537	7	k=2537
+agreement	mark	mark	unit	l	202	3	l=202
+agreement	mark	mark	unit	o	28	2	o=28
+agreement	mark	mark	unit	p	127	2	p=127
+agreement	mark	mark	unit	qo	8	1	qo=8
+agreement	mark	mark	unit	r	26	2	r=26
+agreement	mark	mark	unit	s	6	1	s=6
+agreement	mark	mark	unit	sh	4	1	sh=4
+agreement	mark	mark	unit	t	875	5	t=875
+agreement	mark	mark	unit	y	13	2	y=13
+agreement	mark	unit	mark	aiin	18	1	aiin=18
+agreement	mark	unit	mark	aiir	1	1	aiir=1
+agreement	mark	unit	mark	ain	4	1	ain=4
+agreement	mark	unit	mark	air	1	1	air=1
+agreement	mark	unit	mark	al	3	1	al=3
+agreement	mark	unit	mark	ar	7	2	ar=7
+agreement	mark	unit	mark	c	2	1	c=2
+agreement	mark	unit	mark	ch	23	2	ch=23
+agreement	mark	unit	mark	d	110	2	d=110
+agreement	mark	unit	mark	e	101	6	e=39 ee=49 eee=12 eeee=1
+agreement	mark	unit	mark	f	29	3	cfh=1 f=28
+agreement	mark	unit	mark	i	2	1	i=2
+agreement	mark	unit	mark	ii	3	1	ii=3
+agreement	mark	unit	mark	iii	3	1	iii=3
+agreement	mark	unit	mark	k	2596	10	ckh=59 k=2537
+agreement	mark	unit	mark	l	202	2	l=202
+agreement	mark	unit	mark	o	28	2	o=28
+agreement	mark	unit	mark	p	133	4	cph=6 p=127
+agreement	mark	unit	mark	qo	8	1	qo=8
+agreement	mark	unit	mark	r	26	2	r=26
+agreement	mark	unit	mark	s	6	1	s=6
+agreement	mark	unit	mark	sh	4	1	sh=4
+agreement	mark	unit	mark	t	897	6	cth=22 t=875
+agreement	mark	unit	mark	y	13	2	y=13
+agreement	mark	unit	unit	aiin	18	1	aiin=18
+agreement	mark	unit	unit	aiir	1	1	aiir=1
+agreement	mark	unit	unit	ain	4	1	ain=4
+agreement	mark	unit	unit	air	1	1	air=1
+agreement	mark	unit	unit	al	3	1	al=3
+agreement	mark	unit	unit	ar	7	2	ar=7
+agreement	mark	unit	unit	c	2	1	c=2
+agreement	mark	unit	unit	cfh	1	1	cfh=1
+agreement	mark	unit	unit	ch	23	2	ch=23
+agreement	mark	unit	unit	ckh	59	2	ckh=59
+agreement	mark	unit	unit	cph	6	2	cph=6
+agreement	mark	unit	unit	cth	22	1	cth=22
+agreement	mark	unit	unit	d	110	2	d=110
+agreement	mark	unit	unit	e	101	5	e=39 ee=49 eee=12 eeee=1
+agreement	mark	unit	unit	f	28	2	f=28
+agreement	mark	unit	unit	i	2	1	i=2
+agreement	mark	unit	unit	ii	3	1	ii=3
+agreement	mark	unit	unit	iii	3	1	iii=3
+agreement	mark	unit	unit	k	2537	7	k=2537
+agreement	mark	unit	unit	l	202	2	l=202
+agreement	mark	unit	unit	o	28	2	o=28
+agreement	mark	unit	unit	p	127	2	p=127
+agreement	mark	unit	unit	qo	8	1	qo=8
+agreement	mark	unit	unit	r	26	2	r=26
+agreement	mark	unit	unit	s	6	1	s=6
+agreement	mark	unit	unit	sh	4	1	sh=4
+agreement	mark	unit	unit	t	875	5	t=875
+agreement	mark	unit	unit	y	13	2	y=13
+agreement	unit	mark	mark	aiir	1	1	aiir=1
+agreement	unit	mark	mark	ain	22	2	aiin=18 ain=4
+agreement	unit	mark	mark	air	1	1	air=1
+agreement	unit	mark	mark	al	3	1	al=3
+agreement	unit	mark	mark	ar	7	2	ar=7
+agreement	unit	mark	mark	c	2	1	c=2
+agreement	unit	mark	mark	ch	23	1	ch=23
+agreement	unit	mark	mark	d	110	4	d=110
+agreement	unit	mark	mark	e	39	1	e=39
+agreement	unit	mark	mark	ee	49	2	ee=49
+agreement	unit	mark	mark	eee	12	1	eee=12
+agreement	unit	mark	mark	eeee	1	1	eeee=1
+agreement	unit	mark	mark	f	29	3	cfh=1 f=28
+agreement	unit	mark	mark	i	2	1	i=2
+agreement	unit	mark	mark	ii	3	1	ii=3
+agreement	unit	mark	mark	iii	3	1	iii=3
+agreement	unit	mark	mark	k	2596	9	ckh=59 k=2537
+agreement	unit	mark	mark	l	202	3	l=202
+agreement	unit	mark	mark	o	28	1	o=28
+agreement	unit	mark	mark	p	133	3	cph=6 p=127
+agreement	unit	mark	mark	qo	8	1	qo=8
+agreement	unit	mark	mark	r	26	2	r=26
+agreement	unit	mark	mark	s	6	1	s=6
+agreement	unit	mark	mark	sh	4	1	sh=4
+agreement	unit	mark	mark	t	897	6	cth=22 t=875
+agreement	unit	mark	mark	y	13	1	y=13
+agreement	unit	mark	unit	aiir	1	1	aiir=1
+agreement	unit	mark	unit	ain	22	2	aiin=18 ain=4
+agreement	unit	mark	unit	air	1	1	air=1
+agreement	unit	mark	unit	al	3	1	al=3
+agreement	unit	mark	unit	ar	7	2	ar=7
+agreement	unit	mark	unit	c	2	1	c=2
+agreement	unit	mark	unit	cfh	1	1	cfh=1
+agreement	unit	mark	unit	ch	23	1	ch=23
+agreement	unit	mark	unit	ckh	59	2	ckh=59
+agreement	unit	mark	unit	cph	6	1	cph=6
+agreement	unit	mark	unit	cth	22	1	cth=22
+agreement	unit	mark	unit	d	110	3	d=110
+agreement	unit	mark	unit	e	39	1	e=39
+agreement	unit	mark	unit	ee	49	2	ee=49
+agreement	unit	mark	unit	eee	12	1	eee=12
+agreement	unit	mark	unit	eeee	1	1	eeee=1
+agreement	unit	mark	unit	f	28	2	f=28
+agreement	unit	mark	unit	i	2	1	i=2
+agreement	unit	mark	unit	ii	3	1	ii=3
+agreement	unit	mark	unit	iii	3	1	iii=3
+agreement	unit	mark	unit	k	2537	5	k=2537
+agreement	unit	mark	unit	l	202	3	l=202
+agreement	unit	mark	unit	o	28	1	o=28
+agreement	unit	mark	unit	p	127	2	p=127
+agreement	unit	mark	unit	qo	8	1	qo=8
+agreement	unit	mark	unit	r	26	2	r=26
+agreement	unit	mark	unit	s	6	1	s=6
+agreement	unit	mark	unit	sh	4	1	sh=4
+agreement	unit	mark	unit	t	875	3	t=875
+agreement	unit	mark	unit	y	13	1	y=13
+agreement	unit	unit	mark	aiin	18	1	aiin=18
+agreement	unit	unit	mark	aiir	1	1	aiir=1
+agreement	unit	unit	mark	ain	4	1	ain=4
+agreement	unit	unit	mark	air	1	1	air=1
+agreement	unit	unit	mark	al	3	1	al=3
+agreement	unit	unit	mark	ar	7	1	ar=7
+agreement	unit	unit	mark	c	2	1	c=2
+agreement	unit	unit	mark	ch	23	1	ch=23
+agreement	unit	unit	mark	d	110	2	d=110
+agreement	unit	unit	mark	e	39	1	e=39
+agreement	unit	unit	mark	ee	49	2	ee=49
+agreement	unit	unit	mark	eee	12	1	eee=12
+agreement	unit	unit	mark	eeee	1	1	eeee=1
+agreement	unit	unit	mark	f	29	2	cfh=1 f=28
+agreement	unit	unit	mark	i	2	1	i=2
+agreement	unit	unit	mark	ii	3	1	ii=3
+agreement	unit	unit	mark	iii	3	1	iii=3
+agreement	unit	unit	mark	k	2596	3	ckh=59 k=2537
+agreement	unit	unit	mark	l	202	1	l=202
+agreement	unit	unit	mark	o	28	1	o=28
+agreement	unit	unit	mark	p	133	3	cph=6 p=127
+agreement	unit	unit	mark	qo	8	1	qo=8
+agreement	unit	unit	mark	r	26	1	r=26
+agreement	unit	unit	mark	s	6	1	s=6
+agreement	unit	unit	mark	sh	4	1	sh=4
+agreement	unit	unit	mark	t	897	3	cth=22 t=875
+agreement	unit	unit	mark	y	13	1	y=13
+agreement	unit	unit	unit	aiin	18	1	aiin=18
+agreement	unit	unit	unit	aiir	1	1	aiir=1
+agreement	unit	unit	unit	ain	4	1	ain=4
+agreement	unit	unit	unit	air	1	1	air=1
+agreement	unit	unit	unit	al	3	1	al=3
+agreement	unit	unit	unit	ar	7	1	ar=7
+agreement	unit	unit	unit	c	2	1	c=2
+agreement	unit	unit	unit	cfh	1	1	cfh=1
+agreement	unit	unit	unit	ch	23	1	ch=23
+agreement	unit	unit	unit	ckh	59	1	ckh=59
+agreement	unit	unit	unit	cph	6	1	cph=6
+agreement	unit	unit	unit	cth	22	1	cth=22
+agreement	unit	unit	unit	d	110	1	d=110
+agreement	unit	unit	unit	e	39	1	e=39
+agreement	unit	unit	unit	ee	49	1	ee=49
+agreement	unit	unit	unit	eee	12	1	eee=12
+agreement	unit	unit	unit	eeee	1	1	eeee=1
+agreement	unit	unit	unit	f	28	1	f=28
+agreement	unit	unit	unit	i	2	1	i=2
+agreement	unit	unit	unit	ii	3	1	ii=3
+agreement	unit	unit	unit	iii	3	1	iii=3
+agreement	unit	unit	unit	k	2537	2	k=2537
+agreement	unit	unit	unit	l	202	1	l=202
+agreement	unit	unit	unit	o	28	1	o=28
+agreement	unit	unit	unit	p	127	1	p=127
+agreement	unit	unit	unit	qo	8	1	qo=8
+agreement	unit	unit	unit	r	26	1	r=26
+agreement	unit	unit	unit	s	6	1	s=6
+agreement	unit	unit	unit	sh	4	1	sh=4
+agreement	unit	unit	unit	t	875	2	t=875
+agreement	unit	unit	unit	y	13	1	y=13
+agreement	repeat	mark	mark	aiir	1	1	aiir=1
+agreement	repeat	mark	mark	ain	22	2	aiin=18 ain=4
+agreement	repeat	mark	mark	air	1	1	air=1
+agreement	repeat	mark	mark	al	3	1	al=3
+agreement	repeat	mark	mark	ar	7	2	ar=7
+agreement	repeat	mark	mark	c	2	1	c=2
+agreement	repeat	mark	mark	ch	23	1	ch=23
+agreement	repeat	mark	mark	d	110	4	d=110
+agreement	repeat	mark	mark	e	101	2	e=101
+agreement	repeat	mark	mark	f	29	3	cfh=1 f=28
+agreement	repeat	mark	mark	i	2	1	i=2
+agreement	repeat	mark	mark	ii	3	1	ii=3
+agreement	repeat	mark	mark	iii	3	1	iii=3
+agreement	repeat	mark	mark	k	2596	9	ckh=59 k=2537
+agreement	repeat	mark	mark	l	202	3	l=202
+agreement	repeat	mark	mark	o	28	1	o=28
+agreement	repeat	mark	mark	p	133	3	cph=6 p=127
+agreement	repeat	mark	mark	qo	8	1	qo=8
+agreement	repeat	mark	mark	r	26	2	r=26
+agreement	repeat	mark	mark	s	6	1	s=6
+agreement	repeat	mark	mark	sh	4	1	sh=4
+agreement	repeat	mark	mark	t	897	6	cth=22 t=875
+agreement	repeat	mark	mark	y	13	1	y=13
+agreement	repeat	mark	unit	aiir	1	1	aiir=1
+agreement	repeat	mark	unit	ain	22	2	aiin=18 ain=4
+agreement	repeat	mark	unit	air	1	1	air=1
+agreement	repeat	mark	unit	al	3	1	al=3
+agreement	repeat	mark	unit	ar	7	2	ar=7
+agreement	repeat	mark	unit	c	2	1	c=2
+agreement	repeat	mark	unit	cfh	1	1	cfh=1
+agreement	repeat	mark	unit	ch	23	1	ch=23
+agreement	repeat	mark	unit	ckh	59	2	ckh=59
+agreement	repeat	mark	unit	cph	6	1	cph=6
+agreement	repeat	mark	unit	cth	22	1	cth=22
+agreement	repeat	mark	unit	d	110	3	d=110
+agreement	repeat	mark	unit	e	101	2	e=101
+agreement	repeat	mark	unit	f	28	2	f=28
+agreement	repeat	mark	unit	i	2	1	i=2
+agreement	repeat	mark	unit	ii	3	1	ii=3
+agreement	repeat	mark	unit	iii	3	1	iii=3
+agreement	repeat	mark	unit	k	2537	5	k=2537
+agreement	repeat	mark	unit	l	202	3	l=202
+agreement	repeat	mark	unit	o	28	1	o=28
+agreement	repeat	mark	unit	p	127	2	p=127
+agreement	repeat	mark	unit	qo	8	1	qo=8
+agreement	repeat	mark	unit	r	26	2	r=26
+agreement	repeat	mark	unit	s	6	1	s=6
+agreement	repeat	mark	unit	sh	4	1	sh=4
+agreement	repeat	mark	unit	t	875	3	t=875
+agreement	repeat	mark	unit	y	13	1	y=13
+agreement	repeat	unit	mark	aiin	18	1	aiin=18
+agreement	repeat	unit	mark	aiir	1	1	aiir=1
+agreement	repeat	unit	mark	ain	4	1	ain=4
+agreement	repeat	unit	mark	air	1	1	air=1
+agreement	repeat	unit	mark	al	3	1	al=3
+agreement	repeat	unit	mark	ar	7	1	ar=7
+agreement	repeat	unit	mark	c	2	1	c=2
+agreement	repeat	unit	mark	ch	23	1	ch=23
+agreement	repeat	unit	mark	d	110	2	d=110
+agreement	repeat	unit	mark	e	101	2	e=101
+agreement	repeat	unit	mark	f	29	2	cfh=1 f=28
+agreement	repeat	unit	mark	i	2	1	i=2
+agreement	repeat	unit	mark	ii	3	1	ii=3
+agreement	repeat	unit	mark	iii	3	1	iii=3
+agreement	repeat	unit	mark	k	2596	3	ckh=59 k=2537
+agreement	repeat	unit	mark	l	202	1	l=202
+agreement	repeat	unit	mark	o	28	1	o=28
+agreement	repeat	unit	mark	p	133	3	cph=6 p=127
+agreement	repeat	unit	mark	qo	8	1	qo=8
+agreement	repeat	unit	mark	r	26	1	r=26
+agreement	repeat	unit	mark	s	6	1	s=6
+agreement	repeat	unit	mark	sh	4	1	sh=4
+agreement	repeat	unit	mark	t	897	3	cth=22 t=875
+agreement	repeat	unit	mark	y	13	1	y=13
+agreement	repeat	unit	unit	aiin	18	1	aiin=18
+agreement	repeat	unit	unit	aiir	1	1	aiir=1
+agreement	repeat	unit	unit	ain	4	1	ain=4
+agreement	repeat	unit	unit	air	1	1	air=1
+agreement	repeat	unit	unit	al	3	1	al=3
+agreement	repeat	unit	unit	ar	7	1	ar=7
+agreement	repeat	unit	unit	c	2	1	c=2
+agreement	repeat	unit	unit	cfh	1	1	cfh=1
+agreement	repeat	unit	unit	ch	23	1	ch=23
+agreement	repeat	unit	unit	ckh	59	1	ckh=59
+agreement	repeat	unit	unit	cph	6	1	cph=6
+agreement	repeat	unit	unit	cth	22	1	cth=22
+agreement	repeat	unit	unit	d	110	1	d=110
+agreement	repeat	unit	unit	e	101	1	e=101
+agreement	repeat	unit	unit	f	28	1	f=28
+agreement	repeat	unit	unit	i	2	1	i=2
+agreement	repeat	unit	unit	ii	3	1	ii=3
+agreement	repeat	unit	unit	iii	3	1	iii=3
+agreement	repeat	unit	unit	k	2537	2	k=2537
+agreement	repeat	unit	unit	l	202	1	l=202
+agreement	repeat	unit	unit	o	28	1	o=28
+agreement	repeat	unit	unit	p	127	1	p=127
+agreement	repeat	unit	unit	qo	8	1	qo=8
+agreement	repeat	unit	unit	r	26	1	r=26
+agreement	repeat	unit	unit	s	6	1	s=6
+agreement	repeat	unit	unit	sh	4	1	sh=4
+agreement	repeat	unit	unit	t	875	1	t=875
+agreement	repeat	unit	unit	y	13	1	y=13
+agreement	left	mark	mark	aiir	1	1	aiir=1
+agreement	left	mark	mark	ain	22	2	aiin=18 ain=4
+agreement	left	mark	mark	air	1	1	air=1
+agreement	left	mark	mark	al	3	1	al=3
+agreement	left	mark	mark	ar	7	2	ar=7
+agreement	left	mark	mark	c	2	1	c=2
+agreement	left	mark	mark	ch	23	1	ch=23
+agreement	left	mark	mark	d	110	4	d=110
+agreement	left	mark	mark	e	101	2	e=101
+agreement	left	mark	mark	f	29	3	cfh=1 f=28
+agreement	left	mark	mark	i	2	1	i=2
+agreement	left	mark	mark	ii	3	1	ii=3
+agreement	left	mark	mark	iii	3	1	iii=3
+agreement	left	mark	mark	k	1943	9	ckh=59 k=1884
+agreement	left	mark	mark	ke	653	2	ke=653
+agreement	left	mark	mark	l	202	3	l=202
+agreement	left	mark	mark	o	28	1	o=28
+agreement	left	mark	mark	p	133	3	cph=6 p=127
+agreement	left	mark	mark	qo	8	1	qo=8
+agreement	left	mark	mark	r	26	2	r=26
+agreement	left	mark	mark	s	6	1	s=6
+agreement	left	mark	mark	sh	4	1	sh=4
+agreement	left	mark	mark	t	768	6	cth=22 t=746
+agreement	left	mark	mark	te	129	2	te=129
+agreement	left	mark	mark	y	13	1	y=13
+agreement	left	mark	unit	aiir	1	1	aiir=1
+agreement	left	mark	unit	ain	22	2	aiin=18 ain=4
+agreement	left	mark	unit	air	1	1	air=1
+agreement	left	mark	unit	al	3	1	al=3
+agreement	left	mark	unit	ar	7	2	ar=7
+agreement	left	mark	unit	c	2	1	c=2
+agreement	left	mark	unit	cfh	1	1	cfh=1
+agreement	left	mark	unit	ch	23	1	ch=23
+agreement	left	mark	unit	ckh	59	2	ckh=59
+agreement	left	mark	unit	cph	6	1	cph=6
+agreement	left	mark	unit	cth	22	1	cth=22
+agreement	left	mark	unit	d	110	3	d=110
+agreement	left	mark	unit	e	101	2	e=101
+agreement	left	mark	unit	f	28	2	f=28
+agreement	left	mark	unit	i	2	1	i=2
+agreement	left	mark	unit	ii	3	1	ii=3
+agreement	left	mark	unit	iii	3	1	iii=3
+agreement	left	mark	unit	k	1884	5	k=1884
+agreement	left	mark	unit	ke	653	2	ke=653
+agreement	left	mark	unit	l	202	3	l=202
+agreement	left	mark	unit	o	28	1	o=28
+agreement	left	mark	unit	p	127	2	p=127
+agreement	left	mark	unit	qo	8	1	qo=8
+agreement	left	mark	unit	r	26	2	r=26
+agreement	left	mark	unit	s	6	1	s=6
+agreement	left	mark	unit	sh	4	1	sh=4
+agreement	left	mark	unit	t	746	3	t=746
+agreement	left	mark	unit	te	129	1	te=129
+agreement	left	mark	unit	y	13	1	y=13
+agreement	left	unit	mark	aiin	18	1	aiin=18
+agreement	left	unit	mark	aiir	1	1	aiir=1
+agreement	left	unit	mark	ain	4	1	ain=4
+agreement	left	unit	mark	air	1	1	air=1
+agreement	left	unit	mark	al	3	1	al=3
+agreement	left	unit	mark	ar	7	1	ar=7
+agreement	left	unit	mark	c	2	1	c=2
+agreement	left	unit	mark	ch	23	1	ch=23
+agreement	left	unit	mark	d	110	2	d=110
+agreement	left	unit	mark	e	101	2	e=101
+agreement	left	unit	mark	f	29	2	cfh=1 f=28
+agreement	left	unit	mark	i	2	1	i=2
+agreement	left	unit	mark	ii	3	1	ii=3
+agreement	left	unit	mark	iii	3	1	iii=3
+agreement	left	unit	mark	k	1943	3	ckh=59 k=1884
+agreement	left	unit	mark	ke	653	2	ke=653
+agreement	left	unit	mark	l	202	2	l=202
+agreement	left	unit	mark	o	28	1	o=28
+agreement	left	unit	mark	p	133	3	cph=6 p=127
+agreement	left	unit	mark	qo	8	1	qo=8
+agreement	left	unit	mark	r	26	1	r=26
+agreement	left	unit	mark	s	6	1	s=6
+agreement	left	unit	mark	sh	4	1	sh=4
+agreement	left	unit	mark	t	768	3	cth=22 t=746
+agreement	left	unit	mark	te	129	2	te=129
+agreement	left	unit	mark	y	13	1	y=13
+agreement	left	unit	unit	aiin	18	1	aiin=18
+agreement	left	unit	unit	aiir	1	1	aiir=1
+agreement	left	unit	unit	ain	4	1	ain=4
+agreement	left	unit	unit	air	1	1	air=1
+agreement	left	unit	unit	al	3	1	al=3
+agreement	left	unit	unit	ar	7	1	ar=7
+agreement	left	unit	unit	c	2	1	c=2
+agreement	left	unit	unit	cfh	1	1	cfh=1
+agreement	left	unit	unit	ch	23	1	ch=23
+agreement	left	unit	unit	ckh	59	1	ckh=59
+agreement	left	unit	unit	cph	6	1	cph=6
+agreement	left	unit	unit	cth	22	1	cth=22
+agreement	left	unit	unit	d	110	1	d=110
+agreement	left	unit	unit	e	101	1	e=101
+agreement	left	unit	unit	f	28	1	f=28
+agreement	left	unit	unit	i	2	1	i=2
+agreement	left	unit	unit	ii	3	1	ii=3
+agreement	left	unit	unit	iii	3	1	iii=3
+agreement	left	unit	unit	k	1884	2	k=1884
+agreement	left	unit	unit	ke	653	1	ke=653
+agreement	left	unit	unit	l	202	2	l=202
+agreement	left	unit	unit	o	28	1	o=28
+agreement	left	unit	unit	p	127	1	p=127
+agreement	left	unit	unit	qo	8	1	qo=8
+agreement	left	unit	unit	r	26	1	r=26
+agreement	left	unit	unit	s	6	1	s=6
+agreement	left	unit	unit	sh	4	1	sh=4
+agreement	left	unit	unit	t	746	1	t=746
+agreement	left	unit	unit	te	129	1	te=129
+agreement	left	unit	unit	y	13	1	y=13

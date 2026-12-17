@@ -1,0 +1,35 @@
+subset checks 120
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl mark mark mark closed book 5154 10 1613 386 149 24 64
+zl mark mark unit closed book 5154 7 1492 247 50 28 63
+zl mark unit mark closed book 5154 10 1252 297 98 25 58
+zl mark unit unit closed book 5154 7 1119 169 34 29 57
+zl unit mark mark closed book 5154 9 603 149 22 27 57
+zl unit mark unit closed book 5154 5 470 27 2 31 51
+zl unit unit mark closed book 5154 3 223 74 0 28 39
+zl unit unit unit closed book 5154 3 80 1 0 32 35
+zl repeat mark mark closed book 5154 9 588 146 22 24 54
+zl repeat mark unit closed book 5154 5 451 24 2 28 48
+zl repeat unit mark closed book 5154 3 203 65 0 25 36
+zl repeat unit unit closed book 5154 2 55 0 0 29 32
+zl left mark mark closed book 5154 9 598 150 21 26 58
+zl left mark unit closed book 5154 5 468 29 2 30 51
+zl left unit mark closed book 5154 3 213 53 0 27 40
+zl left unit unit closed book 5154 2 74 0 0 31 34
+agreement mark mark mark closed book 4220 10 1306 297 105 23 59
+agreement mark mark unit closed book 4220 7 1205 181 36 27 57
+agreement mark unit mark closed book 4220 10 1014 233 71 24 55
+agreement mark unit unit closed book 4220 7 904 128 25 28 53
+agreement unit mark mark closed book 4220 9 473 116 16 26 52
+agreement unit mark unit closed book 4220 5 367 19 2 30 47
+agreement unit unit mark closed book 4220 3 166 51 0 27 36
+agreement unit unit unit closed book 4220 2 52 0 0 31 33
+agreement repeat mark mark closed book 4220 9 463 114 16 23 49
+agreement repeat mark unit closed book 4220 5 352 16 2 27 44
+agreement repeat unit mark closed book 4220 3 151 45 0 24 33
+agreement repeat unit unit closed book 4220 2 32 0 0 28 29
+agreement left mark mark closed book 4220 9 468 116 15 25 53
+agreement left mark unit closed book 4220 5 365 19 2 29 47
+agreement left unit mark closed book 4220 3 157 34 0 26 38
+agreement left unit unit closed book 4220 2 47 0 0 30 32
