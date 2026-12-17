@@ -1,0 +1,9 @@
+require	rule	family	offset	d	h	triple	even_run	even_word	odd_run	odd_word	keys	best_even
+0	pair	fixed	3	1	2826	0	2	2314	11	2105	8672	6
+0	clip	fixed	2	1	1226	1	2	2851	11	2635	2476	6
+1	clip	fixed	2	1	1226	1	2	2851	11	2635	12	5
+0	skip	fixed	1	-1	18	0	1	1759	11	1615	2476	5
+0	end	fixed	3	1	1154	0	7	3937	15	3714	2476	9
+1	end	fixed	2	1	1226	1	3	3843	11	3620	17	8
+0	short	follow	2	-1	3480	0	23	9204	29	8866	2476	23
+1	short	fixed	1	1	3167	1	6	4810	14	4599	19	8

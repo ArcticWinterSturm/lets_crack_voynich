@@ -1,0 +1,7 @@
+valid qokeedy qokedy qokeey qokaiin qokaldar all_five word triple interior left right flanked
+pair 8672 143 149 231 33 302 0 0 0 0 0 0 0
+clip 2476 55 79 137 6 167 0 22 12 12 0 0 0
+skip 2476 57 69 121 13 151 0 16 0 0 0 0 0
+end 2476 34 79 82 5 165 0 27 17 17 1 0 0
+short 2476 45 135 175 15 205 0 44 19 19 8 0 0
+individual flags can overlap, flanked requires one path

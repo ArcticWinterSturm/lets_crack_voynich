@@ -1,0 +1,4 @@
+arms    2 1 4 3 2 1 4 3 2 1 4 3 2 1 4 3 2 1
+slots   7 12 3 6 5 12 12 6 5 12 12 6 5 12 12 6 9 8
+pieces  sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+sheealqokeedyqokeedyqokeedyqotey

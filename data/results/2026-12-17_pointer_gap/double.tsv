@@ -1,0 +1,9 @@
+h	rule	src	odd_word	odd_run	even_word	even_run
+1314	base	zl	2748	9	2858	1
+1314	base	it	2667	5	2674	0
+1314	collapse	zl	3823	11	3918	2
+1314	collapse	it	3739	6	3728	1
+2264	base	zl	3343	6	3533	4
+2264	base	it	3176	2	3269	3
+2264	collapse	zl	3344	6	3535	4
+2264	collapse	it	3176	2	3271	3

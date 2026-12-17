@@ -1,0 +1,3 @@
+valid all_five interior left right1 right2 right3 right4 right5 both1 both2 both3 both4 both5
+pair 8672 215 424 170 424 424 129 127 109 170 170 43 43 42
+clip 2476 111 158 63 158 158 69 58 35 63 63 18 18 9

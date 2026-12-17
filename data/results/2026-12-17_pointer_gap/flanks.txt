@@ -1,0 +1,22 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl before 277 fit 264 Counter({'y': 240, 'l': 18, 'o': 3, 'r': 2, 'i': 1})
+zl after 304 fit 287 Counter({'q': 127, 'o': 52, 'ch': 42, 'l': 27, 'd': 13, 'r': 10, 's': 4, 'k': 4, 'y': 4, 't': 2, 'p': 1, 'e': 1})
+zl both 207 of 272
+zl ['daiin', 'sheeal', 'qokeedy', 'qokeedy', 'qokeedy', 'qotey', 'qokeey', 'qokeey', 'otedy', 'qotaiin']
+zl left 2 right 4 both True
+{'src': 'zl', 'reading': 'Xch', 'rule': 'pair', 'odd_word': 728, 'odd_run': 6, 'even_word': 842, 'even_run': 2}
+{'src': 'zl', 'reading': 'Xch', 'rule': 'clip', 'odd_word': 1441, 'odd_run': 8, 'even_word': 1593, 'even_run': 4}
+{'src': 'zl', 'reading': 'Xch', 'rule': 'skip', 'odd_word': 1087, 'odd_run': 8, 'even_word': 1228, 'even_run': 4}
+{'src': 'zl', 'reading': 'Xch', 'rule': 'end', 'odd_word': 1997, 'odd_run': 8, 'even_word': 2155, 'even_run': 4}
+{'src': 'zl', 'reading': 'Xch', 'rule': 'short', 'odd_word': 5041, 'odd_run': 15, 'even_word': 5278, 'even_run': 8}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it before 272 fit 259 Counter({'y': 235, 'l': 18, 'o': 3, 'r': 2, 'i': 1})
+it after 299 fit 282 Counter({'q': 123, 'o': 50, 'ch': 43, 'l': 27, 'd': 12, 'r': 10, 's': 5, 'k': 4, 'y': 4, 't': 2, 'p': 1, 'e': 1})
+it both 200 of 267
+it ['daiin', 'sheeal', 'qokeedy', 'qokeedy', 'qokeedy', 'qotey', 'qokeey', 'qokeey', 'otedy', 'qotaiin']
+it left 2 right 4 both True
+{'src': 'it', 'reading': 'Xch', 'rule': 'pair', 'odd_word': 693, 'odd_run': 1, 'even_word': 795, 'even_run': 1}
+{'src': 'it', 'reading': 'Xch', 'rule': 'clip', 'odd_word': 1388, 'odd_run': 2, 'even_word': 1524, 'even_run': 2}
+{'src': 'it', 'reading': 'Xch', 'rule': 'skip', 'odd_word': 1042, 'odd_run': 1, 'even_word': 1172, 'even_run': 2}
+{'src': 'it', 'reading': 'Xch', 'rule': 'end', 'odd_word': 1858, 'odd_run': 3, 'even_word': 1989, 'even_run': 2}
+{'src': 'it', 'reading': 'Xch', 'rule': 'short', 'odd_word': 4809, 'odd_run': 7, 'even_word': 5036, 'even_run': 3}

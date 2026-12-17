@@ -1,0 +1,10 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+0 21 16
+1 8 0
+2 8 0
+3 7 0
+4 5 0
+5 2 0
+{'rule': 'clip', 'g': 'follow', 'o': 1, 'd': -1, 'h': 2870, 'left': 0, 'right': 16, 'total': 16, 'sequence': 'sheealqokeedyqokeedyqokeedyqoteyqokeeyqokeeyoted', 'skip': 1, 'tail': 2, 'slots': '17 5 3 12 14 1 4 2 16 1 4 2 16 1 4 2 16 1 15 2 2 1 4 2 2 1 4 2 2 17 3 1', 'pieces': 'dsh e e a l q oke e dy q oke e dy q oke e dy q ot e y q oke e y q oke e y ot e dar'}
+{'rule': 'clip', 'g': 'follow', 'o': 1, 'd': -1, 'h': 2871, 'left': 0, 'right': 16, 'total': 16, 'sequence': 'sheealqokeedyqokeedyqokeedyqoteyqokeeyqokeeyoted', 'skip': 1, 'tail': 2, 'slots': '17 5 3 12 14 1 4 2 16 1 4 2 16 1 4 2 16 1 15 2 2 1 4 2 2 1 4 2 2 17 3 1', 'pieces': 'dsh e e a l q oke e dy q oke e dy q oke e dy q ot e y q oke e y q oke e y ot e dar'}

@@ -1,0 +1,12 @@
+['qokee'] 7388 16 1
+{'family': 'follow', 'offset': 0, 'home': 2013, 'direction': 1, 'minimum': 16, 'lost': 1, 'qokee': 1, 'qokedy': 0, 'qokeedy': 1, 'qokaiin': 0, 'qokaldar': 0}
+['qokedy'] 2683 17 0
+{'family': 'follow', 'offset': 1, 'home': 143, 'direction': 1, 'minimum': 17, 'lost': 0, 'qokee': 0, 'qokedy': 1, 'qokeedy': 0, 'qokaiin': 0, 'qokaldar': 1}
+['qokeedy'] 2131 16 1
+{'family': 'follow', 'offset': 0, 'home': 2013, 'direction': 1, 'minimum': 16, 'lost': 1, 'qokee': 1, 'qokedy': 0, 'qokeedy': 1, 'qokaiin': 0, 'qokaldar': 0}
+['qokaiin'] 910 16 1
+{'family': 'follow', 'offset': 2, 'home': 1006, 'direction': -1, 'minimum': 16, 'lost': 1, 'qokee': 0, 'qokedy': 1, 'qokeedy': 0, 'qokaiin': 1, 'qokaldar': 1}
+['qokaldar'] 6129 17 0
+{'family': 'follow', 'offset': 1, 'home': 143, 'direction': 1, 'minimum': 17, 'lost': 0, 'qokee': 0, 'qokedy': 1, 'qokeedy': 0, 'qokaiin': 0, 'qokaldar': 1}
+['qokee', 'qokedy', 'qokeedy', 'qokaiin', 'qokaldar'] 3 13 11
+{'family': 'follow', 'offset': 3, 'home': 1205, 'direction': 1, 'minimum': 13, 'lost': 11, 'qokee': 1, 'qokedy': 1, 'qokeedy': 1, 'qokaiin': 1, 'qokaldar': 1}

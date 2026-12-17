@@ -6685,3 +6685,27 @@ sekce = "I"
 fakt = "[Turning four pink v directions together against ring 1 and taking one to three signs around every nearest contact covers 40.8% of ZL prose in disjoint blocks. Taking all seven gives 0.43%](../data/results/2026-12-17_all_pointers/README.md)."
 cisla = "64,446 and 678 of 158,121 signs. At least two of four arms on ink with gaps silent cover 90.4%. Of 39 perturbed controls, 30 tie or beat that rule on a sample. At the drawn spacing, 467/5298 q sites admit a four-arm block, versus 469/5303 in IT."
 kontrola = "All 3600 angle cells, arbitrary starts and directions per block, joined readable words within lines, planted copies and independent matchers. A 2.2 degree extension on the first arm gives dy qol and dy qoky on adjacent cells, selected after inspection. Other rings and separate streams are open."
+
+[[fakt]]
+kod = "I582"
+stav = "⚠"
+sekce = "I"
+fakt = "[If four pink pointers write to separate streams the sign inventory fits, but lining up four consecutive prose lines gives about as many compatible columns as shifting them](../data/results/2026-12-17_pointer_streams/README.md)."
+cisla = "38,411 whole turns supply 153,644 of 153,645 in-alphabet ZL signs. Line columns 6511/89128 versus median 6503. All 199 shuffles of whole words within lines tie or beat the original four-word alignment."
+kontrola = "I581 drawn spacing, 199 perturbations, ZL and IT inventories and planted streams. Aligned ZL tests assume one output per arm. Unknown offsets and unequal copy lengths can break alignment."
+
+[[fakt]]
+kod = "I583"
+stav = "⚠"
+sekce = "I"
+fakt = "[Turn ring 2 to a letter, then read the next pink arrow on ring 1. Five settings distinguish all 17 input slots with two signs per turn. None admits qokee](../data/results/2026-12-17_pointer_turn/README.md)."
+cisla = "28,800 settings before direction. The 14.3 degree example reads qokaldar but fails on both neighbours. Among 54 one-collision repairs including directions, four permit qokeedy, only inside mq ok ee dy. Prior m at 0/277 known ZL sites and 0/272 IT."
+kontrola = "All 3600 angle cells, fixed quarter or fixed offset, both directions, partial boundary pairs, known keys, adjacent words and held folios. Broader flexible copies can admit the words without a unique inverse. The exclusion concerns the specific pair and repair rules."
+
+[[fakt]]
+kod = "I584"
+stav = "⚠"
+sekce = "I"
+fakt = "[A reversible fitted reader at 131.4 degrees on f57v writes the first six words of f108v.40 in 22 turns. The following q fails even under broader length choices](../data/results/2026-12-17_pointer_gap/README.md)."
+cisla = "124 paths for the five-word core from sheeal through qotey. All force period four across 13 input positions. None in 43 folded books. Eight settings include the actual preceding n, none of those admits the next q. The example fails on 279 ZL and 274 IT iin to q boundaries."
+kontrola = "Two starting rules, all 3600 reference cells, fixed quarter or fixed offset, both directions, one unique clockwise prefix of 1–3 signs per slot and arm. Of 199 perturbed crosses 32 fit the five-word core with minimum lengths 1122. The six-word rule was selected after inspection. No Latin reading established."

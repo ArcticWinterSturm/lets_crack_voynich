@@ -1,0 +1,20 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+1314 [(4, 5, 'ii', 'i')]
+1314 base six None next q False
+zl {'odd_word': 2748, 'odd_run': 9, 'even_word': 2858, 'even_run': 1}
+it {'odd_word': 2667, 'odd_run': 5, 'even_word': 2674, 'even_run': 0}
+1314 collapse six [9, 1, 4, 13, 5, 13, 1, 4, 3, 13, 10, 4, 3, 13, 10, 4, 3, 13, 10, 4, 7, 6] next q False
+zl {'odd_word': 3823, 'odd_run': 11, 'even_word': 3918, 'even_run': 2}
+it {'odd_word': 3739, 'odd_run': 6, 'even_word': 3728, 'even_run': 1}
+2264 [(3, 9, 'ee', 'e'), (4, 6, 'ii', 'i')]
+2264 base six None next q False
+zl {'odd_word': 3343, 'odd_run': 6, 'even_word': 3533, 'even_run': 4}
+it {'odd_word': 3176, 'odd_run': 2, 'even_word': 3269, 'even_run': 3}
+2264 collapse six None next q False
+zl {'odd_word': 3344, 'odd_run': 6, 'even_word': 3535, 'even_run': 4}
+it {'odd_word': 3176, 'odd_run': 2, 'even_word': 3271, 'even_run': 3}
+zl odd gain and loss 1121 -46
+zl even gain and loss 1109 -49
+it odd gain and loss 1114 -42
+it even gain and loss 1101 -47

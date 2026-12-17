@@ -1,0 +1,4 @@
+Counter({('pair', 'triple'): 424, ('pair', 'left'): 168, ('clip', 'triple'): 158, ('clip', 'left'): 60, ('pair', 'right5'): 30, ('pair', 'both5'): 17, ('clip', 'right5'): 13, ('clip', 'both5'): 4})
+solutions 124
+{'start': 'clip', 'g': 'follow', 'o': 1, 'd': -1, 'h': 2870, 'first': 4, 'skip': 1, 'tail': 0, 'slots': '17 5 3 12 14 1 4 2 16 1 4 2 16 1 4 2 16 1 15 2 2', 'pieces': 'dsh e e a l q oke e dy q oke e dy q oke e dy q ot e y', 'extensions': 1}
+{'start': 'clip', 'g': 'follow', 'o': 1, 'd': -1, 'h': 2871, 'first': 4, 'skip': 1, 'tail': 0, 'slots': '17 5 3 12 14 1 4 2 16 1 4 2 16 1 4 2 16 1 15 2 2', 'pieces': 'dsh e e a l q oke e dy q oke e dy q oke e dy q ot e y', 'extensions': 1}

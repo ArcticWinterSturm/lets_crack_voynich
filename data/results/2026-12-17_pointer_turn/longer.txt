@@ -1,0 +1,6 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+one-collision repairs 54 with qokeedy 4
+{'family': 'follow', 'offset': 0, 'h': 2013, 'd': 1, 'arm': 4, 'long': 'ara aro', 'qokee': 1, 'qokedy': 0, 'qokeedy': 1, 'qokaiin': 0, 'qokaldar': 0, 'odd': 6, 'even': 2}
+{'family': 'follow', 'offset': 0, 'h': 2013, 'd': -1, 'arm': 4, 'long': 'ara aro', 'qokee': 1, 'qokedy': 0, 'qokeedy': 1, 'qokaiin': 0, 'qokaldar': 0, 'odd': 7, 'even': 2}
+{'family': 'follow', 'offset': 0, 'h': 2014, 'd': 1, 'arm': 4, 'long': 'ara aro', 'qokee': 1, 'qokedy': 0, 'qokeedy': 1, 'qokaiin': 0, 'qokaldar': 0, 'odd': 6, 'even': 2}
+best held 2

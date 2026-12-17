@@ -1,0 +1,14 @@
+iin ['a', 'd', 'k', 'l', 'o', 'p', 'r', 's', 'sh', 't', 'y']
+aiin ['a', 'd', 'k', 'l', 'o', 'p', 'r', 's', 'sh', 't', 'y']
+daiin ['a', 'd', 'k', 'l', 'o', 'p', 'r', 's', 'sh', 't', 'y']
+qokaiin ['a', 'd', 'k', 'l', 'o', 'p', 'r', 's', 'sh', 't', 'y']
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl iin 3956 3517 279
+zl aiin 3620 3215 256
+zl daiin 1314 1127 123
+zl qokaiin 266 254 16
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it iin 3953 3536 274
+it aiin 3608 3227 253
+it daiin 1309 1133 119
+it qokaiin 262 249 17

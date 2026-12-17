@@ -6,6 +6,12 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 21:17 · **A fitted pointer reader writes the first six words of f108v.40 in 22 turns.** The next q fails and the four-letter input repetition is absent in 43 reference books. [I584](data/results/2026-12-17_pointer_gap/README.md) · [Walkthrough](remotefox/astra/working_machines.md#10-let-the-pointer-set-the-minimum-copy-length)
+
+- 20:43 · **Five reversible two-sign settings give 17 distinct pairs at each pointer, but none admits qokee.** The third-sign repair that permits qokeedy forces m before it, seen at 0/277 known ZL sites. [I583](data/results/2026-12-17_pointer_turn/README.md) · [Walkthrough](remotefox/astra/working_machines.md#9-turn-to-a-letter-then-change-the-reading-pointer)
+
+- 20:43 · **Separate pointer streams can supply the sign counts.** The aligned columns of four lines match 6511 times versus 6503 at the median relative shift. [I582](data/results/2026-12-17_pointer_streams/README.md)
+
 - 20:04 · **Four f57v arrows can spell dy qol and dy qoky in adjacent settings with a fitted window on one arm.** Mandatory copies of one to three signs at every pink pointer cover 40.8% of ZL prose. Silent gaps help perturbed crosses just as much. [I581](data/results/2026-12-17_all_pointers/README.md)
 
 - 18:40 · **Longer e runs after k or t put the next unit closer to the word end.** With matched beginnings, that unit ends the word in 21%, 48% and 71% of cases after e, ee and eee. Four wheel settings alternate, but the interior cases give little evidence for a return. [I580](data/results/2026-12-17_bench_e/README.md)

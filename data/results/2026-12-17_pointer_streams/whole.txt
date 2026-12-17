@@ -1,0 +1,7 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl literal 38411 turns 153645 available 23 combinations {'ch': 1}
+other full relaxations 199 of 199
+zl Xch 38909 turns 155638 available 21 combinations {'ch': 1, 'q': 1}
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it literal 38508 turns 154035 available 19 combinations {'q': 3}
+it Xch 39020 turns 156081 available 30 combinations {'ch': 1}
