@@ -1,0 +1,21 @@
+20 exhaustive checks, two positive controls
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+f49v 128 0839bdaeb18efaa651e299ff53afcd1751f20c2df86702434e2172966d22f8c7
+f66r 279 e170831fef5ef64510dd3cf08216af66d98d4580447d8cfe4b1cb200b9211df8
+f58r 360 d7ba9ca0ccb81a4b75b5e12cbde341b40ed5bd755d46a8350c75f84eaa9e5caa
+f85r1 323 47f86aa7e78043b2e89dee70ea1de3ec78a7ed01dbd4f82688eee0eee6f6a6d5
+zl 173513 [[3060, 1375, 773], [1087, 332, 158]]
+agree 173513 [[2536, 1159, 653], [875, 270, 129]]
+split 173513 [[2215, 1142, 648], [794, 268, 129]]
+initial 173513 [[2211, 1140, 647], [792, 268, 129]]
+Viterbo 29369 ibus [184 124 120] 1087.1 732.6 709.0
+Viterbo 29369 icis [245  73  35] 1447.5 431.3 206.8
+zl AEAD passes 0 best italianmed_lvii_ricette_libro_cucina_riccardiano 134.779 0.0325 etog eneg best over 50000 322.616
+zl AEFD passes 0 best latin_alphita 111.082 0.026786 dest dict best over 50000 111.082
+agree AEAD passes 0 best italianmed_lvii_ricette_libro_cucina_riccardiano 17.677 0.005182 etog eneg best over 50000 49.24
+agree AEFD passes 1 best latin_alphita 0.0 0.0 idem icum best over 50000 0.0
+split AEAD passes 0 best italianmed_lvii_ricette_libro_cucina_riccardiano 17.677 0.005875 etog eneg best over 50000 49.24
+split AEFD passes 1 best latin_alphita 0.0 0.0 idem icum best over 50000 0.0
+initial AEAD passes 0 best italianmed_lvii_ricette_libro_cucina_riccardiano 17.677 0.005886 etog eneg best over 50000 49.24
+initial AEFD passes 1 best latin_alphita 0.0 0.0 idem icum best over 50000 0.0
