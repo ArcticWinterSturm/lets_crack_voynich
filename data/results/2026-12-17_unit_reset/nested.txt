@@ -1,0 +1,15 @@
+small brute checks 1000 real writer plant 56
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl qo types 29 unmet 48 six sites 4585 unmet capacity 40
+agreement qo types 28 unmet 30 six sites 3541 unmet capacity 22
+zl_collapsed qo types 23 unmet 23 six sites 4585 unmet capacity 18
+agreement_collapsed qo types 22 unmet 12 six sites 3541 unmet capacity 8
+whole zl italian_boccaccio_comento_inferno 56 minimum beyond capacity 16
+whole agreement italian_boccaccio_comento_inferno 29 minimum beyond capacity 7
+whole zl_collapsed italian_boccaccio_comento_inferno 31 minimum beyond capacity 13
+whole agreement_collapsed italian_boccaccio_comento_inferno 13 minimum beyond capacity 5
+equal zl italian_jacopone_da_todi_laude_1490 733 minimum beyond capacity 693
+equal agreement italian_rusio_mascalcia_siciliano 463 minimum beyond capacity 441
+equal zl_collapsed italian_libro_di_sidrach 780 minimum beyond capacity 762
+equal agreement_collapsed italian_libro_di_sidrach 461 minimum beyond capacity 453
