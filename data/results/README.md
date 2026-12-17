@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-951 runs, 46 family envelopes; result written for 641, "not written" for 310.
+952 runs, 46 family envelopes; result written for 642, "not written" for 310.
 
 ## 2026-12-17
 
@@ -18,6 +18,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [start_groups](2026-12-17_start_groups/README.md) | astra | open | I562 | `data/results/2026-12-17_start_groups/starts.py` |
 | [start_marks](2026-12-17_start_marks/README.md) | astra | partly | I561 | `data/results/2026-12-17_start_marks/labels.py` |
 | [twospokes](2026-12-17_twospokes/README.md) | astra | partly | I560 | `data/results/2026-12-17_twospokes/writer_test.py` |
+| [unit_reset](2026-12-17_unit_reset/README.md) | astra | open | I563 | `data/results/2026-12-17_unit_reset/alphabet.py` |
 | [unwritten](2026-12-17_unwritten/README.md) | astra | partly | I558 | `data/results/2026-12-17_unwritten/commands.py` |
 | [westwyk_layout_fixture](2026-12-17_westwyk_layout_fixture/README.md) | — | exploratory | — | `` |
 | [wheel_continuity_controls](2026-12-17_wheel_continuity_controls/README.md) | — | exploratory | — | `data/results/2026-12-17_wheel_continuity_controls/overlap.py` |

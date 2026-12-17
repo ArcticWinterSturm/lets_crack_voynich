@@ -6435,3 +6435,11 @@ sekce = "I"
 fakt = "[A21 candidate opening signs do not reliably predict groups of starting positions in the flexible two-disc reader. Four lines drive a favourable t/y comparison](../data/results/2026-12-17_start_groups/README.md)."
 cisla = "668 regular and 263 paragraph openings. Three-word maximum against 999 matched deals p = 0.306 and 0.529. Selected two-word reset at 32 accepts 74.7 percent of 506 compatible regular lines against 64.9 percent. 11 of 18 favourable t/y comparisons reuse f80v.18."
 kontrola = "Plan d61a60bc. Two-word maximum p = 0.031, joint two and three p = 0.065. Selected reset on unseen bases p = 0.236. On IT agreement the eight-design maximum gives p = 0.123. Detects first compatible position plant but misses random compatible position plant."
+
+[[fakt]]
+kod = "I563"
+stav = "⚠"
+sekce = "I"
+fakt = "[A one-unit shared turn can encode every input, but q fixes the outer position at 53 and forces repeated input prefixes](../data/results/2026-12-17_unit_reset/README.md)."
+cisla = "322/1140 common alphabets work from all 68 states. 39 allow unique joined decoding, 21 include q. Across 4686141 equal excerpts from 21 books at least 706/4585 ZL sites fail, or 406/3541 with IT agreement and coarser units."
+kontrola = "VM2, independent matching, planted trace, brute force on small trees, interval bounds and direct counts. Giving the entire longest favourable book reduces the latter deficit to 13. Overlapping sites and a specific 131500-letter comparison cannot exclude a language or machines with extra state."

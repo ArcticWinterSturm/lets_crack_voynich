@@ -124,3 +124,32 @@ can be told apart even without spaces.
 [Try both decoders and see why four labels fail](../../data/results/2026-12-17_start_marks/README.md).
 The [separate manuscript test](../../data/results/2026-12-17_start_groups/README.md)
 did not establish an equivalent rule for the signs at line starts.
+
+## 4. Read one unit, converge at q
+
+Take an invented key with 17 input letters and 17 possible outputs
+at every outer position. Try to read `qotkks` even if you have lost
+the starting position.
+
+![Three readings of qotkks. Starts 1, 2 and 56 give t, s and n at q. They all reach outer 53 and read astra from otkks.](../../images/stroje/astra_q_reset.svg)
+
+1. Begin with the inner disc at 32 and the outer at 1. For input
+   `t` the key selects spoke 16. Turn both discs until that spoke
+   is at the pointer. Ring 1 gives `q`. Leave the outer at 53 and
+   return the inner to 32.
+2. For `a` use spoke 1. Read `o` from ring 1. The outer stays at
+   22 when the inner returns. For `s` use spoke 32. The discs stay
+   put and ring 4 supplies `t`.
+3. The next two inputs, `t` and `r`, both write `k`. The first
+   comes from ring 3 and the second from ring 1. Finish with `a`
+   on spoke 35, writing `s` from ring 4.
+
+To reverse a step, look up the unique row with this starting position
+and written unit. The input and next position follow. Start 2 would
+give `sastra` instead of `tastra`. **All 68 starts agree from the
+second letter on.** Only outer 53 supplies `q` on this grid.
+
+I chose the message for illustration. The lookup table is large and
+allows any sequence of its 17 units. It does not explain the strong
+preference for `o` after `q`. That preference puts a testable demand
+on the input. [Try the key and see the comparison with 21 books](../../data/results/2026-12-17_unit_reset/README.md).
