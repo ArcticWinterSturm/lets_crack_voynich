@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 16:50 · **Six literal gallows spellings preserve the prefix effect.** On the four manually read sides, unique cXh versus Xch counts are 23 to 0 after ch or sh and 13 to 61 after o. Current ZL and IT checked before applying corpus layers. [I577](data/results/2026-12-17_bench_literal/README.md)
+
 - 15:11 · **The previous sign predicts whether a gallows sits inside a bench.** Among cXh and Xch, 92% use cXh after ch or sh versus 20% after o. On the same side with the same gallows and suffix, 289 pairs differ in this direction and two in reverse. [I576](data/results/2026-12-17_bench_order/README.md)
 
 - 14:48 · **One rule lets all four gallows restore a wheel setting.** Allow the gallows immediately before an outer ch. All six placements of p and f beside ch work equally well. A two-step bench would force the same second input whenever its shape repeats under a fixed key and order. [I575](data/results/2026-12-17_bench_contact/README.md)

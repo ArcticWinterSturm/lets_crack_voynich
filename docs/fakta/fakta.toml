@@ -6645,3 +6645,11 @@ sekce = "I"
 fakt = "[Among cXh and Xch, the preceding unit strongly predicts whether the gallows sits inside the bench](../data/results/2026-12-17_bench_order/README.md)."
 cisla = "After ch or sh 522/568 use cXh against 338/1683 after o. Matched by side, X and entire suffix, 289 pairs differ in this direction, 2 in reverse and 131 tie. On IT agreement 171, 1 and 84."
 kontrola = "Exploratory contrast after inspecting held spelling scores. Raw strings, one spelling per side, both language groups and 192 known-order controls. Pairs can reuse words. I575 permits a literal return after ch but rules it out after sh. No established plaintext mapping."
+
+[[fakt]]
+kod = "I577"
+stav = "⚠"
+sekce = "I"
+fakt = "[The I576 prefix contrast survives all local choices among six written gallows forms in current ZL and IT](../data/results/2026-12-17_bench_literal/README.md)."
+cisla = "ZL cXh share among six possibilities is 556/800 to 556/695 after ch or sh versus 360/3450 to 360/3441 after o. Unique cXh versus Xch in the manual sample gives 23 to 0 and 13 to 61 respectively."
+kontrola = "Pre-layer IVTFF text, direct regex, source tables and four manual pages. With unique windows on ZL and IT agreement, paired by side, X and suffix, 171 forward, 0 reverse and 74 ties. Pairs can reuse words. No inferred equivalence of readings."

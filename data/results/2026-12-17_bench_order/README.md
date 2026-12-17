@@ -146,6 +146,15 @@ therefore return after ch and never after sh. Yet 137/147 sites
 after sh use cXh. **A literal return to the previous position alone
 cannot account for the observed spelling rule in this model.**
 
+## Related tests
+
+I218 had already identified a strong prefix effect for a bench versus
+spelled-out e. I216 compared shapes including ch on either side, and
+I221 compared ckhy, kchy and keey across pages. [I465](../2026-12-14_epicycle/README.md)
+tested both orders on a different reader. The matched side and suffix
+comparison here concerns the spelling choice. [I577](../2026-12-17_bench_literal/README.md)
+checks it directly in current transcriptions, including ambiguous cuts.
+
 ## Reproduction
 
 Read the [original plan](plan.md), [balance check](followup.md),
