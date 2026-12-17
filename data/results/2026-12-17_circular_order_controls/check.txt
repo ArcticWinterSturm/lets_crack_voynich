@@ -1,0 +1,5 @@
+wheel: ppff (66, 66)
+wheel: pfpf (64, 68)
+ZL d orders, matches at 17, tails at 17 and max: (210, 64, 4, 10)
+ZL j orders, matches at 17, tails at 17 and max: (840, 62, 16, 40)
+f68v1: same-position agreement before/after restoring the cut: 1 76 / 76
