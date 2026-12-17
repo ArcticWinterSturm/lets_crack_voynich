@@ -1,0 +1,25 @@
+sample	depth	sites	types	prefix	largest	ten
+zl	1	5298	15	o	5178	5291
+zl	2	5272	74	o k	3061	4987
+zl	3	5187	262	o k e	1375	3461
+zl	4	4943	706	o k e e	773	1951
+zl	5	4804	1343	o k e e d	338	1362
+zl	6	4585	2097	o k e e d y	306	816
+zl	7	4396	2720	o k e e d y q	126	519
+zl	8	4197	3112	o k e e d y q o	126	398
+zl	9	4018	3303	o k e e d y q o k	85	279
+zl	10	3793	3361	o k e e d y q o k e	50	171
+zl	11	3600	3329	o k e e d y q o k e e	28	122
+zl	12	3403	3241	o k e e d y q o k e e d	18	91
+agreement	1	4300	11	o	4221	4299
+agreement	2	4297	58	o k	2537	4093
+agreement	3	4231	214	o k e	1159	2881
+agreement	4	3945	563	o k e e	653	1633
+agreement	5	3803	1062	o k e e d	298	1152
+agreement	6	3541	1638	o k e e d y	272	685
+agreement	7	3338	2073	o k e e d y q	102	417
+agreement	8	3163	2341	o k e e d y q o	102	321
+agreement	9	3002	2462	o k e e d y q o k	70	231
+agreement	10	2788	2460	o k e e d y q o k e	42	145
+agreement	11	2620	2416	o k e e d y q o k e e	25	103
+agreement	12	2440	2317	o k e e d y q o k e e d	15	77

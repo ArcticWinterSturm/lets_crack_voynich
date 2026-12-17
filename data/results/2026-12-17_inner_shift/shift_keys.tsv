@@ -1,0 +1,14 @@
+sign	shift	parity	units
+1	0	odd	s al d sh m f y aiin e ar ch x r l t k o
+1	0	odd	s al d sh m f y aiin e o ch x r l t k ar
+1	0	odd	s al d sh m f y ar e aiin ch x r l t k o
+1	0	odd	s al d sh m r y aiin e ar ch x f l t k o
+1	0	odd	s al d sh m r y aiin e o ch x f l t k ar
+1	0	odd	s al d sh m r y ar e aiin ch x f l t k o
+1	2	odd	t sh m k aiin f y o e x ch l r ar d s al
+1	2	odd	t sh m k o f y aiin e x ch l r ar d s al
+1	2	odd	t sh m k o f y ar e x ch l r aiin d s al
+1	8	odd	aiin d t x f l y ar e s ch al sh m r k o
+1	8	odd	t ar d x f l y aiin e s ch al sh m r k o
+1	8	odd	t o d x f l y aiin e s ch al sh m r k ar
+-1	20	odd	sh d t s o f y l e x ch al r ar aiin k m

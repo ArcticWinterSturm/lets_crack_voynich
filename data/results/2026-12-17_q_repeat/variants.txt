@@ -1,0 +1,7 @@
+planted models 6
+q single 159 6 (70, 'italian_boccaccio_comento_inferno') median change 0 better 0
+q length 159 6 (26, 'italian_boccaccio_comento_inferno') median change -17 better 21
+q merged 159 3 (49, 'italian_sacchetti_trecentonovelle') median change -8 better 19
+qo single 159 6 (20, 'italian_boccaccio_comento_inferno') median change -47 better 21
+qo length 159 6 (8, 'italian_boccaccio_comento_inferno') median change -76 better 21
+qo merged 159 3 (27, 'italian_boccaccio_comento_inferno') median change -49 better 21

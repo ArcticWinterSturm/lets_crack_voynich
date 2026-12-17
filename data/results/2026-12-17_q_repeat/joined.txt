@@ -1,0 +1,10 @@
+{'home': 19, 'case': 'six', 'ke': 2, 'kedyqo': 1, 'keedyqo': 1, 'keyqo': 2, 'keeyqo': 1, 'tedyqo': 1, 'teedyqo': 2}
+home 19 completion attempts 3 unique on selected gaps True
+{'home': 19, 'case': 'completed', 'ke': 2, 'kedyqo': 1, 'keedyqo': 1, 'keyqo': 1, 'keeyqo': 1, 'tedyqo': 1, 'teedyqo': 1}
+{'home': 19, 'case': 'ellad', 'ke': 2, 'kedyqo': 1, 'keedyqo': 1, 'keyqo': 2, 'keeyqo': 0, 'tedyqo': 1, 'teedyqo': 1}
+{'home': 19, 'case': 'entem', 'ke': 2, 'kedyqo': 1, 'keedyqo': 1, 'keyqo': 2, 'keeyqo': 1, 'tedyqo': 1, 'teedyqo': 1}
+{'home': 32, 'case': 'six', 'ke': 2, 'kedyqo': 1, 'keedyqo': 2, 'keyqo': 1, 'keeyqo': 2, 'tedyqo': 1, 'teedyqo': 1}
+home 32 completion attempts 2 unique on selected gaps True
+{'home': 32, 'case': 'completed', 'ke': 2, 'kedyqo': 1, 'keedyqo': 1, 'keyqo': 1, 'keeyqo': 1, 'tedyqo': 1, 'teedyqo': 1}
+{'home': 32, 'case': 'ellad', 'ke': 2, 'kedyqo': 2, 'keedyqo': 1, 'keyqo': 0, 'keeyqo': 0, 'tedyqo': 1, 'teedyqo': 1}
+{'home': 32, 'case': 'entem', 'ke': 2, 'kedyqo': 1, 'keedyqo': 1, 'keyqo': 0, 'keeyqo': 1, 'tedyqo': 0, 'teedyqo': 1}

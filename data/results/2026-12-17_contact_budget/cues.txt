@@ -1,0 +1,27 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+active prefixes [(('t',), 18), (('k',), 22), (('l',), 18), ((), 29)]
+zl 5154 missed 55 Counter({'cph': 7, 'ain': 6, 'sh': 6, 'al': 5, 'i': 5, 'ii': 5, 'c': 4, 'iii': 4, 'a': 4, 'air': 3, 's': 2, 'h': 1, 'g': 1, 'aiir': 1, 'cfh': 1})
+zl prev 25
+zl qo2 51
+zl qo4 46
+zl step2 52
+zl step4 41
+zl line2 47
+zl word2 48
+active prefixes [(('k',), 19), ((), 28)]
+agreement 4220 missed 32 Counter({'s': 6, 'ain': 4, 'sh': 4, 'ii': 4, 'iii': 3, 'al': 3, 'c': 2, 'i': 2, 'air': 1, 'h': 1, 'aiir': 1, 'cfh': 1})
+agreement prev 13
+agreement qo2 30
+agreement qo4 28
+agreement step2 30
+agreement step4 27
+agreement line2 26
+agreement word2 27
+prev 23 13 20 7 2 8
+qo2 2 30 29 -1 910 999
+qo4 4 28 25 -3 976 999
+step2 2 30 29 -1 903 999
+step4 4 27 23 -4 989 999
+line2 2 26 29 3 96 516
+word2 2 27 29 2 234 807

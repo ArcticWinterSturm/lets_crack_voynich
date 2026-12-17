@@ -1,0 +1,7 @@
+id	alphabet	state	inputs	choices
+8794	a aiin ch d e f k l m o qo r s sh t x y	12	abcdfghilmnorstu	a aiin ch d e f k l o r s sh t x y
+8795	a aiin ch d e f k l m o qo r s sh t te y	12	abcdfghilmnorstu	a aiin ch d e f k l o r s sh t te y
+8839	a aiin ch d e f k ke l m o qo r s sh t y	12	abcdfghilmnorstu	a aiin ch d e f k ke l o r s sh t y
+9279	a aiin ar ch d e f k l m o qo r s sh t y	12	abcdfghilmnorstu	a aiin ar ch d e f k l o r s sh t y
+9839	a aiin am ch d e f k l m o qo r s sh t y	10	abcdfhilnorstu	aiin ch d e f k l o r s sh t y
+12219	a aiin al ch d e f k l m o qo r s sh t y	12	abcdfghilmnorstu	a aiin al ch d e f k l o r s sh t y

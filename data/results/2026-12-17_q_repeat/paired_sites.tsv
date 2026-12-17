@@ -1,0 +1,955 @@
+locus	start	stop	anchor	rule	gap	lcp
+f26r.8	7	20	q	single	o k e e d y q	1
+f26v.5	11	24	q	single	o t e e d y q	1
+f31r.10	17	29	q	single	o k e d y q	3
+f58v.7	4	16	q	single	o k e e y q	2
+f75r.9	12	24	q	single	o k e d y q	2
+f75r.13	17	29	q	single	o k e d y q	4
+f75r.36	9	22	q	single	o k e e d y q	3
+f75r.38	1	14	q	single	o k e e d y q	4
+f75r.38	15	27	q	single	o k e d y q	4
+f75r.46	1	12	q	single	o k e y q	3
+f75v.47	22	34	q	single	o k e d y q	3
+f75v.59	1	14	q	single	o k e e d y q	2
+f75v.60	8	20	q	single	o k e d y q	2
+f76r.3	5	17	q	single	o k e e y q	3
+f76r.6	8	21	q	single	o k e e d y q	1
+f76r.16	30	43	q	single	o k e e d y q	1
+f76r.26	8	19	q	single	o k e y q	1
+f76r.52	7	19	q	single	o k e d y q	3
+f76v.11	19	31	q	single	o k e e y q	3
+f76v.14	1	14	q	single	o k e e d y q	1
+f76v.29	8	21	q	single	o k e e d y q	1
+f77r.11	1	14	q	single	o t e e d y q	1
+f77r.12	9	22	q	single	o t e e d y q	1
+f77r.14	15	28	q	single	o t e e d y q	1
+f77r.17	1	14	q	single	o t e e d y q	4
+f77r.19	17	30	q	single	o k e e d y q	4
+f77r.21	9	22	q	single	o k e e d y q	3
+f77r.26	1	14	q	single	o t e e d y q	1
+f77r.29	8	21	q	single	o k e e d y q	4
+f77r.42	1	14	q	single	o k e e d y q	1
+f77v.16	14	26	q	single	o k e d y q	2
+f77v.18	14	25	q	single	o k e y q	2
+f77v.26	16	28	q	single	o k e d y q	2
+f77v.35	21	34	q	single	o k e e d y q	2
+f78r.4	1	14	q	single	o k e e d y q	3
+f78r.5	17	29	q	single	o k e d y q	2
+f78r.7	24	36	q	single	o k e d y q	4
+f78r.30	1	14	q	single	o k e e d y q	3
+f78r.34	6	19	q	single	o k e e d y q	1
+f78v.13	11	23	q	single	o k e d y q	3
+f79v.2	1	14	q	single	o t e e d y q	1
+f79v.4	1	14	q	single	o k e e d y q	4
+f79v.7	21	34	q	single	o k e e d y q	2
+f79v.8	27	39	q	single	o k e e y q	1
+f79v.9	9	22	q	single	o k e e d y q	3
+f79v.10	13	25	q	single	o k e e y q	2
+f79v.12	10	22	q	single	o k e d y q	1
+f79v.12	23	35	q	single	o k e d y q	1
+f79v.14	1	13	q	single	o k e e y q	3
+f79v.15	7	20	q	single	o k e e d y q	2
+f79v.19	15	27	q	single	o k e d y q	4
+f79v.31	14	27	q	single	o k e e d y q	2
+f80r.11	26	39	q	single	o k e e d y q	1
+f80r.15	1	13	q	single	o k e d y q	3
+f80r.16	8	21	q	single	o k e e d y q	2
+f80r.22	1	14	q	single	o k e e d y q	1
+f80r.39	1	14	q	single	o k e e d y q	2
+f80v.4	1	13	q	single	o k e d y q	2
+f80v.24	6	18	q	single	o k e e y q	3
+f80v.33	1	14	q	single	o k e e d y q	3
+f80v.33	23	34	q	single	o k e y q	3
+f81r.13	9	21	q	single	o t e d y q	1
+f81v.18	22	34	q	single	o k e d y q	4
+f82r.2	19	32	q	single	o k e e d y q	2
+f82r.7	25	37	q	single	o k e e y q	2
+f82r.11	7	19	q	single	o k e d y q	1
+f82r.13	12	25	q	single	o k e e d y q	1
+f82v.5	13	26	q	single	o k e e d y q	3
+f82v.8	20	31	q	single	o k e y q	3
+f82v.20	8	20	q	single	o k e d y q	1
+f83r.23	6	18	q	single	o t e d y q	1
+f83r.25	1	14	q	single	o k e e d y q	1
+f83r.26	6	18	q	single	o k e e y q	2
+f83v.2	30	42	q	single	o k e d y q	1
+f83v.4	20	32	q	single	o t e d y q	1
+f83v.16	20	32	q	single	o k e e y q	2
+f83v.19	16	29	q	single	o k e e d y q	2
+f83v.24	8	21	q	single	o k e e d y q	2
+f84r.17	19	31	q	single	o t e d y q	1
+f84r.19	21	33	q	single	o t e d y q	1
+f84r.31	30	42	q	single	o k e d y q	2
+f84r.37	1	14	q	single	o t e e d y q	1
+f84v.10	17	30	q	single	o k e e d y q	1
+f84v.16	21	33	q	single	o k e d y q	3
+f84v.33	5	16	q	single	o k e y q	3
+f85r1.3	21	33	q	single	o t e d y q	1
+f86v6.32	1	13	q	single	o k e e y q	1
+f86v3.1	6	19	q	single	o k e e d y q	1
+f89r2.24	12	24	q	single	o k e e y q	3
+f90v2.6	10	22	q	single	o k e e y q	3
+f103r.15	1	13	q	single	o t e d y q	1
+f103r.32	10	22	q	single	o k e d y q	2
+f103r.36	16	29	q	single	o k e e d y q	4
+f103r.37	6	18	q	single	o k e e y q	3
+f103r.45	1	14	q	single	o k e e d y q	4
+f103r.46	27	39	q	single	o k e e y q	4
+f103r.52	19	31	q	single	o k e e y q	1
+f103r.53	5	17	q	single	o k e d y q	2
+f104v.9	13	26	q	single	o k e e d y q	2
+f104v.20	13	25	q	single	o k e e y q	1
+f105r.1	8	20	q	single	o k e e y q	1
+f105r.3	41	54	q	single	o k e e d y q	4
+f106r.1	38	50	q	single	o t e d y q	4
+f106r.46	16	29	q	single	o k e e d y q	2
+f106v.30	39	52	q	single	o k e e d y q	1
+f107r.8	18	30	q	single	o k e e y q	3
+f107r.38	13	26	q	single	o t e e d y q	2
+f107v.6	19	31	q	single	o k e e y q	1
+f107v.29	20	32	q	single	o k e e y q	2
+f107v.40	7	18	q	single	o k e y q	2
+f107v.48	7	18	q	single	o k e y q	3
+f108r.26	23	35	q	single	o k e d y q	4
+f108r.31	10	22	q	single	o k e d y q	3
+f108r.31	39	51	q	single	o k e d y q	4
+f108r.42	6	18	q	single	o k e e y q	4
+f108r.49	12	25	q	single	o k e e d y q	4
+f108v.2	5	17	q	single	o k e d y q	1
+f108v.12	25	37	q	single	o k e d y q	3
+f108v.13	7	19	q	single	o k e e y q	4
+f108v.31	10	22	q	single	o k e d y q	4
+f108v.36	7	19	q	single	o k e d y q	2
+f108v.38	6	19	q	single	o k e e d y q	4
+f108v.38	23	36	q	single	o k e e d y q	3
+f108v.40	7	20	q	single	o k e e d y q	4
+f108v.40	21	34	q	single	o k e e d y q	1
+f108v.42	38	49	q	single	o k e y q	3
+f108v.45	22	35	q	single	o k e e d y q	4
+f108v.49	24	37	q	single	o k e e d y q	4
+f108v.52	7	20	q	single	o k e e d y q	4
+f111r.3	21	33	q	single	o k e e y q	3
+f111r.8	15	27	q	single	o k e e y q	3
+f111r.18	32	45	q	single	o k e e d y q	4
+f111r.23	24	36	q	single	o k e e y q	3
+f111r.27	7	19	q	single	o k e e y q	3
+f111r.29	32	45	q	single	o k e e d y q	3
+f111r.52	4	16	q	single	o k e e y q	2
+f111v.2	38	50	q	single	o k e d y q	1
+f111v.40	26	38	q	single	o k e e y q	4
+f112r.11	26	38	q	single	o k e e y q	3
+f112r.12	17	29	q	single	o k e e y q	1
+f112r.28	15	28	q	single	o k e e d y q	2
+f112v.12	21	34	q	single	o k e e d y q	1
+f112v.16	12	25	q	single	o t e e d y q	1
+f112v.16	28	40	q	single	o k e e y q	4
+f112v.20	19	31	q	single	o k e d y q	1
+f112v.26	20	33	q	single	o k e e d y q	1
+f112v.33	14	26	q	single	o k e d y q	3
+f113v.33	11	24	q	single	o k e e d y q	2
+f114v.8	8	21	q	single	o t e e d y q	1
+f115r.5	32	44	q	single	o k e d y q	3
+f115r.32	10	22	q	single	o k e e y q	4
+f115v.22	25	38	q	single	o k e e d y q	4
+f115v.29	11	24	q	single	o t e e d y q	1
+f115v.39	12	24	q	single	o k e d y q	2
+f115v.44	10	21	q	single	o k e y q	2
+f116r.8	13	25	q	single	o k e e y q	2
+f116r.13	24	37	q	single	o t e e d y q	1
+f116r.25	12	24	q	single	o k e e y q	4
+f116r.35	5	17	q	single	o k e e y q	2
+f26r.8	7	20	q	length	o k E2 d y q	1
+f26v.5	11	24	q	length	o t E2 d y q	1
+f31r.10	17	29	q	length	o k e d y q	2
+f58v.7	4	16	q	length	o k E2 y q	2
+f75r.9	12	24	q	length	o k e d y q	2
+f75r.13	17	29	q	length	o k e d y q	4
+f75r.36	9	22	q	length	o k E2 d y q	2
+f75r.38	1	14	q	length	o k E2 d y q	4
+f75r.38	15	27	q	length	o k e d y q	4
+f75r.46	1	12	q	length	o k e y q	3
+f75v.47	22	34	q	length	o k e d y q	2
+f75v.59	1	14	q	length	o k E2 d y q	2
+f75v.60	8	20	q	length	o k e d y q	2
+f76r.3	5	17	q	length	o k E2 y q	2
+f76r.6	8	21	q	length	o k E2 d y q	1
+f76r.16	30	43	q	length	o k E2 d y q	1
+f76r.26	8	19	q	length	o k e y q	1
+f76r.52	7	19	q	length	o k e d y q	2
+f76v.11	19	31	q	length	o k E2 y q	2
+f76v.14	1	14	q	length	o k E2 d y q	1
+f76v.29	8	21	q	length	o k E2 d y q	1
+f77r.11	1	14	q	length	o t E2 d y q	1
+f77r.12	9	22	q	length	o t E2 d y q	1
+f77r.14	15	28	q	length	o t E2 d y q	1
+f77r.17	1	14	q	length	o t E2 d y q	4
+f77r.19	17	30	q	length	o k E2 d y q	4
+f77r.21	9	22	q	length	o k E2 d y q	2
+f77r.26	1	14	q	length	o t E2 d y q	1
+f77r.29	8	21	q	length	o k E2 d y q	4
+f77r.42	1	14	q	length	o k E2 d y q	1
+f77v.16	14	26	q	length	o k e d y q	2
+f77v.18	14	25	q	length	o k e y q	2
+f77v.26	16	28	q	length	o k e d y q	2
+f77v.35	21	34	q	length	o k E2 d y q	2
+f78r.4	1	14	q	length	o k E2 d y q	2
+f78r.5	17	29	q	length	o k e d y q	2
+f78r.7	24	36	q	length	o k e d y q	4
+f78r.30	1	14	q	length	o k E2 d y q	2
+f78r.34	6	19	q	length	o k E2 d y q	1
+f78v.13	11	23	q	length	o k e d y q	3
+f79v.2	1	14	q	length	o t E2 d y q	1
+f79v.4	1	14	q	length	o k E2 d y q	4
+f79v.7	21	34	q	length	o k E2 d y q	2
+f79v.8	27	39	q	length	o k E2 y q	1
+f79v.9	9	22	q	length	o k E2 d y q	2
+f79v.10	13	25	q	length	o k E2 y q	2
+f79v.12	10	22	q	length	o k e d y q	1
+f79v.12	23	35	q	length	o k e d y q	1
+f79v.14	1	13	q	length	o k E2 y q	2
+f79v.15	7	20	q	length	o k E2 d y q	2
+f79v.19	15	27	q	length	o k e d y q	4
+f79v.31	14	27	q	length	o k E2 d y q	2
+f80r.11	26	39	q	length	o k E2 d y q	1
+f80r.15	1	13	q	length	o k e d y q	2
+f80r.16	8	21	q	length	o k E2 d y q	2
+f80r.22	1	14	q	length	o k E2 d y q	1
+f80r.39	1	14	q	length	o k E2 d y q	2
+f80v.4	1	13	q	length	o k e d y q	2
+f80v.24	6	18	q	length	o k E2 y q	2
+f80v.33	1	14	q	length	o k E2 d y q	2
+f80v.33	23	34	q	length	o k e y q	2
+f81r.13	9	21	q	length	o t e d y q	1
+f81v.18	22	34	q	length	o k e d y q	4
+f82r.2	19	32	q	length	o k E2 d y q	2
+f82r.7	25	37	q	length	o k E2 y q	2
+f82r.11	7	19	q	length	o k e d y q	1
+f82r.13	12	25	q	length	o k E2 d y q	1
+f82v.5	13	26	q	length	o k E2 d y q	2
+f82v.8	20	31	q	length	o k e y q	3
+f82v.20	8	20	q	length	o k e d y q	1
+f83r.23	6	18	q	length	o t e d y q	1
+f83r.25	1	14	q	length	o k E2 d y q	1
+f83r.26	6	18	q	length	o k E2 y q	2
+f83v.2	30	42	q	length	o k e d y q	1
+f83v.4	20	32	q	length	o t e d y q	1
+f83v.16	20	32	q	length	o k E2 y q	2
+f83v.19	16	29	q	length	o k E2 d y q	2
+f83v.24	8	21	q	length	o k E2 d y q	2
+f84r.17	19	31	q	length	o t e d y q	1
+f84r.19	21	33	q	length	o t e d y q	1
+f84r.31	30	42	q	length	o k e d y q	2
+f84r.37	1	14	q	length	o t E2 d y q	1
+f84v.10	17	30	q	length	o k E2 d y q	1
+f84v.16	21	33	q	length	o k e d y q	3
+f84v.33	5	16	q	length	o k e y q	3
+f85r1.3	21	33	q	length	o t e d y q	1
+f86v6.32	1	13	q	length	o k E2 y q	1
+f86v3.1	6	19	q	length	o k E2 d y q	1
+f89r2.24	12	24	q	length	o k E2 y q	2
+f90v2.6	10	22	q	length	o k E2 y q	2
+f103r.15	1	13	q	length	o t e d y q	1
+f103r.32	10	22	q	length	o k e d y q	2
+f103r.36	16	29	q	length	o k E2 d y q	3
+f103r.37	6	18	q	length	o k E2 y q	2
+f103r.45	1	14	q	length	o k E2 d y q	4
+f103r.46	27	39	q	length	o k E2 y q	4
+f103r.52	19	31	q	length	o k E2 y q	1
+f103r.53	5	17	q	length	o k e d y q	2
+f104v.9	13	26	q	length	o k E2 d y q	2
+f104v.20	13	25	q	length	o k E2 y q	1
+f105r.1	8	20	q	length	o k E2 y q	1
+f105r.3	41	54	q	length	o k E2 d y q	3
+f106r.1	38	50	q	length	o t e d y q	4
+f106r.46	16	29	q	length	o k E2 d y q	2
+f106v.30	39	52	q	length	o k E2 d y q	1
+f107r.8	18	30	q	length	o k E2 y q	2
+f107r.38	13	26	q	length	o t E2 d y q	2
+f107v.6	19	31	q	length	o k E2 y q	1
+f107v.29	20	32	q	length	o k E2 y q	2
+f107v.40	7	18	q	length	o k e y q	2
+f107v.48	7	18	q	length	o k e y q	2
+f108r.26	23	35	q	length	o k e d y q	4
+f108r.31	10	22	q	length	o k e d y q	2
+f108r.31	39	51	q	length	o k e d y q	4
+f108r.42	6	18	q	length	o k E2 y q	3
+f108r.49	12	25	q	length	o k E2 d y q	4
+f108v.2	5	17	q	length	o k e d y q	1
+f108v.12	25	37	q	length	o k e d y q	2
+f108v.13	7	19	q	length	o k E2 y q	3
+f108v.31	10	22	q	length	o k e d y q	4
+f108v.36	7	19	q	length	o k e d y q	2
+f108v.38	6	19	q	length	o k E2 d y q	4
+f108v.38	23	36	q	length	o k E2 d y q	2
+f108v.40	7	20	q	length	o k E2 d y q	4
+f108v.40	21	34	q	length	o k E2 d y q	1
+f108v.42	38	49	q	length	o k e y q	2
+f108v.45	22	35	q	length	o k E2 d y q	4
+f108v.49	24	37	q	length	o k E2 d y q	3
+f108v.52	7	20	q	length	o k E2 d y q	4
+f111r.3	21	33	q	length	o k E2 y q	2
+f111r.8	15	27	q	length	o k E2 y q	2
+f111r.18	32	45	q	length	o k E2 d y q	4
+f111r.23	24	36	q	length	o k E2 y q	2
+f111r.27	7	19	q	length	o k E2 y q	2
+f111r.29	32	45	q	length	o k E2 d y q	2
+f111r.52	4	16	q	length	o k E2 y q	2
+f111v.2	38	50	q	length	o k e d y q	1
+f111v.40	26	38	q	length	o k E2 y q	3
+f112r.11	26	38	q	length	o k E2 y q	2
+f112r.12	17	29	q	length	o k E2 y q	1
+f112r.28	15	28	q	length	o k E2 d y q	2
+f112v.12	21	34	q	length	o k E2 d y q	1
+f112v.16	12	25	q	length	o t E2 d y q	1
+f112v.16	28	40	q	length	o k E2 y q	4
+f112v.20	19	31	q	length	o k e d y q	1
+f112v.26	20	33	q	length	o k E2 d y q	1
+f112v.33	14	26	q	length	o k e d y q	2
+f113v.33	11	24	q	length	o k E2 d y q	2
+f114v.8	8	21	q	length	o t E2 d y q	1
+f115r.5	32	44	q	length	o k e d y q	2
+f115r.32	10	22	q	length	o k E2 y q	3
+f115v.22	25	38	q	length	o k E2 d y q	4
+f115v.29	11	24	q	length	o t E2 d y q	1
+f115v.39	12	24	q	length	o k e d y q	2
+f115v.44	10	21	q	length	o k e y q	2
+f116r.8	13	25	q	length	o k E2 y q	2
+f116r.13	24	37	q	length	o t E2 d y q	1
+f116r.25	12	24	q	length	o k E2 y q	3
+f116r.35	5	17	q	length	o k E2 y q	2
+f26r.8	7	20	q	merged	o k e d y q	1
+f26v.5	11	24	q	merged	o t e d y q	1
+f31r.10	17	29	q	merged	o k e d y q	4
+f58v.7	4	16	q	merged	o k e y q	2
+f75r.9	12	24	q	merged	o k e d y q	2
+f75r.13	17	29	q	merged	o k e d y q	4
+f75r.36	9	22	q	merged	o k e d y q	3
+f75r.38	1	14	q	merged	o k e d y q	4
+f75r.38	15	27	q	merged	o k e d y q	4
+f75r.46	1	12	q	merged	o k e y q	3
+f75v.47	22	34	q	merged	o k e d y q	4
+f75v.59	1	14	q	merged	o k e d y q	2
+f75v.60	8	20	q	merged	o k e d y q	2
+f76r.3	5	17	q	merged	o k e y q	4
+f76r.6	8	21	q	merged	o k e d y q	1
+f76r.16	30	43	q	merged	o k e d y q	1
+f76r.26	8	19	q	merged	o k e y q	1
+f76r.52	7	19	q	merged	o k e d y q	4
+f76v.11	19	31	q	merged	o k e y q	3
+f76v.14	1	14	q	merged	o k e d y q	1
+f76v.29	8	21	q	merged	o k e d y q	1
+f77r.11	1	14	q	merged	o t e d y q	1
+f77r.12	9	22	q	merged	o t e d y q	1
+f77r.14	15	28	q	merged	o t e d y q	1
+f77r.17	1	14	q	merged	o t e d y q	4
+f77r.19	17	30	q	merged	o k e d y q	4
+f77r.21	9	22	q	merged	o k e d y q	4
+f77r.26	1	14	q	merged	o t e d y q	1
+f77r.29	8	21	q	merged	o k e d y q	4
+f77r.42	1	14	q	merged	o k e d y q	1
+f77v.16	14	26	q	merged	o k e d y q	2
+f77v.18	14	25	q	merged	o k e y q	2
+f77v.26	16	28	q	merged	o k e d y q	2
+f77v.35	21	34	q	merged	o k e d y q	2
+f78r.4	1	14	q	merged	o k e d y q	4
+f78r.5	17	29	q	merged	o k e d y q	2
+f78r.7	24	36	q	merged	o k e d y q	4
+f78r.30	1	14	q	merged	o k e d y q	3
+f78r.34	6	19	q	merged	o k e d y q	1
+f78v.13	11	23	q	merged	o k e d y q	3
+f79v.2	1	14	q	merged	o t e d y q	1
+f79v.4	1	14	q	merged	o k e d y q	4
+f79v.7	21	34	q	merged	o k e d y q	2
+f79v.8	27	39	q	merged	o k e y q	1
+f79v.9	9	22	q	merged	o k e d y q	3
+f79v.10	13	25	q	merged	o k e y q	2
+f79v.12	10	22	q	merged	o k e d y q	1
+f79v.12	23	35	q	merged	o k e d y q	1
+f79v.14	1	13	q	merged	o k e y q	3
+f79v.15	7	20	q	merged	o k e d y q	2
+f79v.19	15	27	q	merged	o k e d y q	4
+f79v.31	14	27	q	merged	o k e d y q	2
+f80r.11	26	39	q	merged	o k e d y q	1
+f80r.15	1	13	q	merged	o k e d y q	4
+f80r.16	8	21	q	merged	o k e d y q	2
+f80r.22	1	14	q	merged	o k e d y q	1
+f80r.39	1	14	q	merged	o k e d y q	2
+f80v.4	1	13	q	merged	o k e d y q	2
+f80v.24	6	18	q	merged	o k e y q	4
+f80v.33	1	14	q	merged	o k e d y q	3
+f80v.33	23	34	q	merged	o k e y q	4
+f81r.13	9	21	q	merged	o t e d y q	1
+f81v.18	22	34	q	merged	o k e d y q	4
+f82r.2	19	32	q	merged	o k e d y q	2
+f82r.7	25	37	q	merged	o k e y q	2
+f82r.11	7	19	q	merged	o k e d y q	1
+f82r.13	12	25	q	merged	o k e d y q	1
+f82v.5	13	26	q	merged	o k e d y q	4
+f82v.8	20	31	q	merged	o k e y q	3
+f82v.20	8	20	q	merged	o k e d y q	1
+f83r.23	6	18	q	merged	o t e d y q	1
+f83r.25	1	14	q	merged	o k e d y q	1
+f83r.26	6	18	q	merged	o k e y q	2
+f83v.2	30	42	q	merged	o k e d y q	1
+f83v.4	20	32	q	merged	o t e d y q	1
+f83v.16	20	32	q	merged	o k e y q	2
+f83v.19	16	29	q	merged	o k e d y q	2
+f83v.24	8	21	q	merged	o k e d y q	2
+f84r.17	19	31	q	merged	o t e d y q	1
+f84r.19	21	33	q	merged	o t e d y q	1
+f84r.31	30	42	q	merged	o k e d y q	2
+f84r.37	1	14	q	merged	o t e d y q	1
+f84v.10	17	30	q	merged	o k e d y q	1
+f84v.16	21	33	q	merged	o k e d y q	3
+f84v.33	5	16	q	merged	o k e y q	3
+f85r1.3	21	33	q	merged	o t e d y q	1
+f86v6.32	1	13	q	merged	o k e y q	1
+f86v3.1	6	19	q	merged	o k e d y q	1
+f89r2.24	12	24	q	merged	o k e y q	3
+f90v2.6	10	22	q	merged	o k e y q	3
+f103r.15	1	13	q	merged	o t e d y q	1
+f103r.32	10	22	q	merged	o k e d y q	2
+f103r.36	16	29	q	merged	o k e d y q	3
+f103r.37	6	18	q	merged	o k e y q	3
+f103r.45	1	14	q	merged	o k e d y q	4
+f103r.46	27	39	q	merged	o k e y q	4
+f103r.52	19	31	q	merged	o k e y q	1
+f103r.53	5	17	q	merged	o k e d y q	2
+f104v.9	13	26	q	merged	o k e d y q	2
+f104v.20	13	25	q	merged	o k e y q	1
+f105r.1	8	20	q	merged	o k e y q	1
+f105r.3	41	54	q	merged	o k e d y q	3
+f106r.1	38	50	q	merged	o t e d y q	4
+f106r.46	16	29	q	merged	o k e d y q	2
+f106v.30	39	52	q	merged	o k e d y q	1
+f107r.8	18	30	q	merged	o k e y q	3
+f107r.38	13	26	q	merged	o t e d y q	2
+f107v.6	19	31	q	merged	o k e y q	1
+f107v.29	20	32	q	merged	o k e y q	2
+f107v.40	7	18	q	merged	o k e y q	2
+f107v.48	7	18	q	merged	o k e y q	3
+f108r.26	23	35	q	merged	o k e d y q	4
+f108r.31	10	22	q	merged	o k e d y q	4
+f108r.31	39	51	q	merged	o k e d y q	4
+f108r.42	6	18	q	merged	o k e y q	3
+f108r.49	12	25	q	merged	o k e d y q	4
+f108v.2	5	17	q	merged	o k e d y q	1
+f108v.12	25	37	q	merged	o k e d y q	4
+f108v.13	7	19	q	merged	o k e y q	3
+f108v.31	10	22	q	merged	o k e d y q	4
+f108v.36	7	19	q	merged	o k e d y q	2
+f108v.38	6	19	q	merged	o k e d y q	4
+f108v.38	23	36	q	merged	o k e d y q	4
+f108v.40	7	20	q	merged	o k e d y q	4
+f108v.40	21	34	q	merged	o k e d y q	1
+f108v.42	38	49	q	merged	o k e y q	3
+f108v.45	22	35	q	merged	o k e d y q	4
+f108v.49	24	37	q	merged	o k e d y q	3
+f108v.52	7	20	q	merged	o k e d y q	4
+f111r.3	21	33	q	merged	o k e y q	3
+f111r.8	15	27	q	merged	o k e y q	3
+f111r.18	32	45	q	merged	o k e d y q	4
+f111r.23	24	36	q	merged	o k e y q	3
+f111r.27	7	19	q	merged	o k e y q	3
+f111r.29	32	45	q	merged	o k e d y q	4
+f111r.52	4	16	q	merged	o k e y q	2
+f111v.2	38	50	q	merged	o k e d y q	1
+f111v.40	26	38	q	merged	o k e y q	3
+f112r.11	26	38	q	merged	o k e y q	3
+f112r.12	17	29	q	merged	o k e y q	1
+f112r.28	15	28	q	merged	o k e d y q	2
+f112v.12	21	34	q	merged	o k e d y q	1
+f112v.16	12	25	q	merged	o t e d y q	1
+f112v.16	28	40	q	merged	o k e y q	4
+f112v.20	19	31	q	merged	o k e d y q	1
+f112v.26	20	33	q	merged	o k e d y q	1
+f112v.33	14	26	q	merged	o k e d y q	4
+f113v.33	11	24	q	merged	o k e d y q	2
+f114v.8	8	21	q	merged	o t e d y q	1
+f115r.5	32	44	q	merged	o k e d y q	4
+f115r.32	10	22	q	merged	o k e y q	3
+f115v.22	25	38	q	merged	o k e d y q	4
+f115v.29	11	24	q	merged	o t e d y q	1
+f115v.39	12	24	q	merged	o k e d y q	2
+f115v.44	10	21	q	merged	o k e y q	2
+f116r.8	13	25	q	merged	o k e y q	2
+f116r.13	24	37	q	merged	o t e d y q	1
+f116r.25	12	24	q	merged	o k e y q	3
+f116r.35	5	17	q	merged	o k e y q	2
+f26r.8	7	20	qo	single	k e e d y Q	0
+f26v.5	11	24	qo	single	t e e d y Q	0
+f31r.10	17	29	qo	single	k e d y Q	2
+f58v.7	4	16	qo	single	k e e y Q	1
+f75r.9	12	24	qo	single	k e d y Q	1
+f75r.13	17	29	qo	single	k e d y Q	4
+f75r.36	9	22	qo	single	k e e d y Q	2
+f75r.38	1	14	qo	single	k e e d y Q	4
+f75r.38	15	27	qo	single	k e d y Q	4
+f75r.46	1	12	qo	single	k e y Q	2
+f75v.47	22	34	qo	single	k e d y Q	2
+f75v.59	1	14	qo	single	k e e d y Q	1
+f75v.60	8	20	qo	single	k e d y Q	1
+f76r.3	5	17	qo	single	k e e y Q	2
+f76r.6	8	21	qo	single	k e e d y Q	0
+f76r.16	30	43	qo	single	k e e d y Q	0
+f76r.26	8	19	qo	single	k e y Q	0
+f76r.52	7	19	qo	single	k e d y Q	2
+f76v.11	19	31	qo	single	k e e y Q	2
+f76v.14	1	14	qo	single	k e e d y Q	0
+f76v.29	8	21	qo	single	k e e d y Q	0
+f77r.11	1	14	qo	single	t e e d y Q	0
+f77r.12	9	22	qo	single	t e e d y Q	0
+f77r.14	15	28	qo	single	t e e d y Q	0
+f77r.17	1	14	qo	single	t e e d y Q	4
+f77r.19	17	30	qo	single	k e e d y Q	4
+f77r.21	9	22	qo	single	k e e d y Q	2
+f77r.26	1	14	qo	single	t e e d y Q	0
+f77r.29	8	21	qo	single	k e e d y Q	4
+f77r.42	1	14	qo	single	k e e d y Q	0
+f77v.16	14	26	qo	single	k e d y Q	1
+f77v.18	14	25	qo	single	k e y Q	1
+f77v.26	16	28	qo	single	k e d y Q	1
+f77v.35	21	34	qo	single	k e e d y Q	1
+f78r.4	1	14	qo	single	k e e d y Q	2
+f78r.5	17	29	qo	single	k e d y Q	1
+f78r.7	24	36	qo	single	k e d y Q	4
+f78r.30	1	14	qo	single	k e e d y Q	2
+f78r.34	6	19	qo	single	k e e d y Q	0
+f78v.13	11	23	qo	single	k e d y Q	2
+f79v.2	1	14	qo	single	t e e d y Q	0
+f79v.4	1	14	qo	single	k e e d y Q	4
+f79v.7	21	34	qo	single	k e e d y Q	1
+f79v.8	27	39	qo	single	k e e y Q	0
+f79v.9	9	22	qo	single	k e e d y Q	2
+f79v.10	13	25	qo	single	k e e y Q	1
+f79v.12	10	22	qo	single	k e d y Q	0
+f79v.12	23	35	qo	single	k e d y Q	0
+f79v.14	1	13	qo	single	k e e y Q	2
+f79v.15	7	20	qo	single	k e e d y Q	1
+f79v.19	15	27	qo	single	k e d y Q	4
+f79v.31	14	27	qo	single	k e e d y Q	1
+f80r.11	26	39	qo	single	k e e d y Q	0
+f80r.15	1	13	qo	single	k e d y Q	2
+f80r.16	8	21	qo	single	k e e d y Q	1
+f80r.22	1	14	qo	single	k e e d y Q	0
+f80r.39	1	14	qo	single	k e e d y Q	1
+f80v.4	1	13	qo	single	k e d y Q	1
+f80v.24	6	18	qo	single	k e e y Q	2
+f80v.33	1	14	qo	single	k e e d y Q	2
+f80v.33	23	34	qo	single	k e y Q	2
+f81r.13	9	21	qo	single	t e d y Q	0
+f81v.18	22	34	qo	single	k e d y Q	4
+f82r.2	19	32	qo	single	k e e d y Q	1
+f82r.7	25	37	qo	single	k e e y Q	1
+f82r.11	7	19	qo	single	k e d y Q	0
+f82r.13	12	25	qo	single	k e e d y Q	0
+f82v.5	13	26	qo	single	k e e d y Q	2
+f82v.8	20	31	qo	single	k e y Q	2
+f82v.20	8	20	qo	single	k e d y Q	0
+f83r.23	6	18	qo	single	t e d y Q	0
+f83r.25	1	14	qo	single	k e e d y Q	0
+f83r.26	6	18	qo	single	k e e y Q	1
+f83v.2	30	42	qo	single	k e d y Q	0
+f83v.4	20	32	qo	single	t e d y Q	0
+f83v.16	20	32	qo	single	k e e y Q	1
+f83v.19	16	29	qo	single	k e e d y Q	1
+f83v.24	8	21	qo	single	k e e d y Q	1
+f84r.17	19	31	qo	single	t e d y Q	0
+f84r.19	21	33	qo	single	t e d y Q	0
+f84r.31	30	42	qo	single	k e d y Q	1
+f84r.37	1	14	qo	single	t e e d y Q	0
+f84v.10	17	30	qo	single	k e e d y Q	0
+f84v.16	21	33	qo	single	k e d y Q	2
+f84v.33	5	16	qo	single	k e y Q	2
+f85r1.3	21	33	qo	single	t e d y Q	0
+f86v6.32	1	13	qo	single	k e e y Q	0
+f86v3.1	6	19	qo	single	k e e d y Q	0
+f89r2.24	12	24	qo	single	k e e y Q	2
+f90v2.6	10	22	qo	single	k e e y Q	2
+f103r.15	1	13	qo	single	t e d y Q	0
+f103r.32	10	22	qo	single	k e d y Q	1
+f103r.36	16	29	qo	single	k e e d y Q	3
+f103r.37	6	18	qo	single	k e e y Q	2
+f103r.45	1	14	qo	single	k e e d y Q	4
+f103r.46	27	39	qo	single	k e e y Q	4
+f103r.52	19	31	qo	single	k e e y Q	0
+f103r.53	5	17	qo	single	k e d y Q	1
+f104v.9	13	26	qo	single	k e e d y Q	1
+f104v.20	13	25	qo	single	k e e y Q	0
+f105r.1	8	20	qo	single	k e e y Q	0
+f105r.3	41	54	qo	single	k e e d y Q	3
+f106r.1	38	50	qo	single	t e d y Q	4
+f106r.46	16	29	qo	single	k e e d y Q	1
+f106v.30	39	52	qo	single	k e e d y Q	0
+f107r.8	18	30	qo	single	k e e y Q	2
+f107r.38	13	26	qo	single	t e e d y Q	1
+f107v.6	19	31	qo	single	k e e y Q	0
+f107v.29	20	32	qo	single	k e e y Q	1
+f107v.40	7	18	qo	single	k e y Q	1
+f107v.48	7	18	qo	single	k e y Q	2
+f108r.26	23	35	qo	single	k e d y Q	4
+f108r.31	10	22	qo	single	k e d y Q	2
+f108r.31	39	51	qo	single	k e d y Q	4
+f108r.42	6	18	qo	single	k e e y Q	3
+f108r.49	12	25	qo	single	k e e d y Q	4
+f108v.2	5	17	qo	single	k e d y Q	0
+f108v.12	25	37	qo	single	k e d y Q	2
+f108v.13	7	19	qo	single	k e e y Q	3
+f108v.31	10	22	qo	single	k e d y Q	3
+f108v.36	7	19	qo	single	k e d y Q	1
+f108v.38	6	19	qo	single	k e e d y Q	4
+f108v.38	23	36	qo	single	k e e d y Q	2
+f108v.40	7	20	qo	single	k e e d y Q	4
+f108v.40	21	34	qo	single	k e e d y Q	0
+f108v.42	38	49	qo	single	k e y Q	2
+f108v.45	22	35	qo	single	k e e d y Q	4
+f108v.49	24	37	qo	single	k e e d y Q	3
+f108v.52	7	20	qo	single	k e e d y Q	4
+f111r.3	21	33	qo	single	k e e y Q	2
+f111r.8	15	27	qo	single	k e e y Q	2
+f111r.18	32	45	qo	single	k e e d y Q	4
+f111r.23	24	36	qo	single	k e e y Q	2
+f111r.27	7	19	qo	single	k e e y Q	2
+f111r.29	32	45	qo	single	k e e d y Q	2
+f111r.52	4	16	qo	single	k e e y Q	1
+f111v.2	38	50	qo	single	k e d y Q	0
+f111v.40	26	38	qo	single	k e e y Q	3
+f112r.11	26	38	qo	single	k e e y Q	2
+f112r.12	17	29	qo	single	k e e y Q	0
+f112r.28	15	28	qo	single	k e e d y Q	1
+f112v.12	21	34	qo	single	k e e d y Q	0
+f112v.16	12	25	qo	single	t e e d y Q	0
+f112v.16	28	40	qo	single	k e e y Q	4
+f112v.20	19	31	qo	single	k e d y Q	0
+f112v.26	20	33	qo	single	k e e d y Q	0
+f112v.33	14	26	qo	single	k e d y Q	2
+f113v.33	11	24	qo	single	k e e d y Q	1
+f114v.8	8	21	qo	single	t e e d y Q	0
+f115r.5	32	44	qo	single	k e d y Q	2
+f115r.32	10	22	qo	single	k e e y Q	3
+f115v.22	25	38	qo	single	k e e d y Q	4
+f115v.29	11	24	qo	single	t e e d y Q	0
+f115v.39	12	24	qo	single	k e d y Q	1
+f115v.44	10	21	qo	single	k e y Q	1
+f116r.8	13	25	qo	single	k e e y Q	1
+f116r.13	24	37	qo	single	t e e d y Q	0
+f116r.25	12	24	qo	single	k e e y Q	3
+f116r.35	5	17	qo	single	k e e y Q	1
+f26r.8	7	20	qo	length	k E2 d y Q	0
+f26v.5	11	24	qo	length	t E2 d y Q	0
+f31r.10	17	29	qo	length	k e d y Q	1
+f58v.7	4	16	qo	length	k E2 y Q	1
+f75r.9	12	24	qo	length	k e d y Q	1
+f75r.13	17	29	qo	length	k e d y Q	4
+f75r.36	9	22	qo	length	k E2 d y Q	1
+f75r.38	1	14	qo	length	k E2 d y Q	4
+f75r.38	15	27	qo	length	k e d y Q	4
+f75r.46	1	12	qo	length	k e y Q	2
+f75v.47	22	34	qo	length	k e d y Q	1
+f75v.59	1	14	qo	length	k E2 d y Q	1
+f75v.60	8	20	qo	length	k e d y Q	1
+f76r.3	5	17	qo	length	k E2 y Q	1
+f76r.6	8	21	qo	length	k E2 d y Q	0
+f76r.16	30	43	qo	length	k E2 d y Q	0
+f76r.26	8	19	qo	length	k e y Q	0
+f76r.52	7	19	qo	length	k e d y Q	1
+f76v.11	19	31	qo	length	k E2 y Q	1
+f76v.14	1	14	qo	length	k E2 d y Q	0
+f76v.29	8	21	qo	length	k E2 d y Q	0
+f77r.11	1	14	qo	length	t E2 d y Q	0
+f77r.12	9	22	qo	length	t E2 d y Q	0
+f77r.14	15	28	qo	length	t E2 d y Q	0
+f77r.17	1	14	qo	length	t E2 d y Q	4
+f77r.19	17	30	qo	length	k E2 d y Q	4
+f77r.21	9	22	qo	length	k E2 d y Q	1
+f77r.26	1	14	qo	length	t E2 d y Q	0
+f77r.29	8	21	qo	length	k E2 d y Q	4
+f77r.42	1	14	qo	length	k E2 d y Q	0
+f77v.16	14	26	qo	length	k e d y Q	1
+f77v.18	14	25	qo	length	k e y Q	1
+f77v.26	16	28	qo	length	k e d y Q	1
+f77v.35	21	34	qo	length	k E2 d y Q	1
+f78r.4	1	14	qo	length	k E2 d y Q	1
+f78r.5	17	29	qo	length	k e d y Q	1
+f78r.7	24	36	qo	length	k e d y Q	4
+f78r.30	1	14	qo	length	k E2 d y Q	1
+f78r.34	6	19	qo	length	k E2 d y Q	0
+f78v.13	11	23	qo	length	k e d y Q	2
+f79v.2	1	14	qo	length	t E2 d y Q	0
+f79v.4	1	14	qo	length	k E2 d y Q	4
+f79v.7	21	34	qo	length	k E2 d y Q	1
+f79v.8	27	39	qo	length	k E2 y Q	0
+f79v.9	9	22	qo	length	k E2 d y Q	1
+f79v.10	13	25	qo	length	k E2 y Q	1
+f79v.12	10	22	qo	length	k e d y Q	0
+f79v.12	23	35	qo	length	k e d y Q	0
+f79v.14	1	13	qo	length	k E2 y Q	1
+f79v.15	7	20	qo	length	k E2 d y Q	1
+f79v.19	15	27	qo	length	k e d y Q	4
+f79v.31	14	27	qo	length	k E2 d y Q	1
+f80r.11	26	39	qo	length	k E2 d y Q	0
+f80r.15	1	13	qo	length	k e d y Q	1
+f80r.16	8	21	qo	length	k E2 d y Q	1
+f80r.22	1	14	qo	length	k E2 d y Q	0
+f80r.39	1	14	qo	length	k E2 d y Q	1
+f80v.4	1	13	qo	length	k e d y Q	1
+f80v.24	6	18	qo	length	k E2 y Q	1
+f80v.33	1	14	qo	length	k E2 d y Q	1
+f80v.33	23	34	qo	length	k e y Q	1
+f81r.13	9	21	qo	length	t e d y Q	0
+f81v.18	22	34	qo	length	k e d y Q	4
+f82r.2	19	32	qo	length	k E2 d y Q	1
+f82r.7	25	37	qo	length	k E2 y Q	1
+f82r.11	7	19	qo	length	k e d y Q	0
+f82r.13	12	25	qo	length	k E2 d y Q	0
+f82v.5	13	26	qo	length	k E2 d y Q	1
+f82v.8	20	31	qo	length	k e y Q	2
+f82v.20	8	20	qo	length	k e d y Q	0
+f83r.23	6	18	qo	length	t e d y Q	0
+f83r.25	1	14	qo	length	k E2 d y Q	0
+f83r.26	6	18	qo	length	k E2 y Q	1
+f83v.2	30	42	qo	length	k e d y Q	0
+f83v.4	20	32	qo	length	t e d y Q	0
+f83v.16	20	32	qo	length	k E2 y Q	1
+f83v.19	16	29	qo	length	k E2 d y Q	1
+f83v.24	8	21	qo	length	k E2 d y Q	1
+f84r.17	19	31	qo	length	t e d y Q	0
+f84r.19	21	33	qo	length	t e d y Q	0
+f84r.31	30	42	qo	length	k e d y Q	1
+f84r.37	1	14	qo	length	t E2 d y Q	0
+f84v.10	17	30	qo	length	k E2 d y Q	0
+f84v.16	21	33	qo	length	k e d y Q	2
+f84v.33	5	16	qo	length	k e y Q	2
+f85r1.3	21	33	qo	length	t e d y Q	0
+f86v6.32	1	13	qo	length	k E2 y Q	0
+f86v3.1	6	19	qo	length	k E2 d y Q	0
+f89r2.24	12	24	qo	length	k E2 y Q	1
+f90v2.6	10	22	qo	length	k E2 y Q	1
+f103r.15	1	13	qo	length	t e d y Q	0
+f103r.32	10	22	qo	length	k e d y Q	1
+f103r.36	16	29	qo	length	k E2 d y Q	2
+f103r.37	6	18	qo	length	k E2 y Q	1
+f103r.45	1	14	qo	length	k E2 d y Q	4
+f103r.46	27	39	qo	length	k E2 y Q	3
+f103r.52	19	31	qo	length	k E2 y Q	0
+f103r.53	5	17	qo	length	k e d y Q	1
+f104v.9	13	26	qo	length	k E2 d y Q	1
+f104v.20	13	25	qo	length	k E2 y Q	0
+f105r.1	8	20	qo	length	k E2 y Q	0
+f105r.3	41	54	qo	length	k E2 d y Q	2
+f106r.1	38	50	qo	length	t e d y Q	4
+f106r.46	16	29	qo	length	k E2 d y Q	1
+f106v.30	39	52	qo	length	k E2 d y Q	0
+f107r.8	18	30	qo	length	k E2 y Q	1
+f107r.38	13	26	qo	length	t E2 d y Q	1
+f107v.6	19	31	qo	length	k E2 y Q	0
+f107v.29	20	32	qo	length	k E2 y Q	1
+f107v.40	7	18	qo	length	k e y Q	1
+f107v.48	7	18	qo	length	k e y Q	1
+f108r.26	23	35	qo	length	k e d y Q	4
+f108r.31	10	22	qo	length	k e d y Q	1
+f108r.31	39	51	qo	length	k e d y Q	4
+f108r.42	6	18	qo	length	k E2 y Q	2
+f108r.49	12	25	qo	length	k E2 d y Q	4
+f108v.2	5	17	qo	length	k e d y Q	0
+f108v.12	25	37	qo	length	k e d y Q	1
+f108v.13	7	19	qo	length	k E2 y Q	2
+f108v.31	10	22	qo	length	k e d y Q	3
+f108v.36	7	19	qo	length	k e d y Q	1
+f108v.38	6	19	qo	length	k E2 d y Q	4
+f108v.38	23	36	qo	length	k E2 d y Q	1
+f108v.40	7	20	qo	length	k E2 d y Q	4
+f108v.40	21	34	qo	length	k E2 d y Q	0
+f108v.42	38	49	qo	length	k e y Q	1
+f108v.45	22	35	qo	length	k E2 d y Q	4
+f108v.49	24	37	qo	length	k E2 d y Q	2
+f108v.52	7	20	qo	length	k E2 d y Q	4
+f111r.3	21	33	qo	length	k E2 y Q	1
+f111r.8	15	27	qo	length	k E2 y Q	1
+f111r.18	32	45	qo	length	k E2 d y Q	4
+f111r.23	24	36	qo	length	k E2 y Q	1
+f111r.27	7	19	qo	length	k E2 y Q	1
+f111r.29	32	45	qo	length	k E2 d y Q	1
+f111r.52	4	16	qo	length	k E2 y Q	1
+f111v.2	38	50	qo	length	k e d y Q	0
+f111v.40	26	38	qo	length	k E2 y Q	2
+f112r.11	26	38	qo	length	k E2 y Q	1
+f112r.12	17	29	qo	length	k E2 y Q	0
+f112r.28	15	28	qo	length	k E2 d y Q	1
+f112v.12	21	34	qo	length	k E2 d y Q	0
+f112v.16	12	25	qo	length	t E2 d y Q	0
+f112v.16	28	40	qo	length	k E2 y Q	3
+f112v.20	19	31	qo	length	k e d y Q	0
+f112v.26	20	33	qo	length	k E2 d y Q	0
+f112v.33	14	26	qo	length	k e d y Q	1
+f113v.33	11	24	qo	length	k E2 d y Q	1
+f114v.8	8	21	qo	length	t E2 d y Q	0
+f115r.5	32	44	qo	length	k e d y Q	1
+f115r.32	10	22	qo	length	k E2 y Q	2
+f115v.22	25	38	qo	length	k E2 d y Q	4
+f115v.29	11	24	qo	length	t E2 d y Q	0
+f115v.39	12	24	qo	length	k e d y Q	1
+f115v.44	10	21	qo	length	k e y Q	1
+f116r.8	13	25	qo	length	k E2 y Q	1
+f116r.13	24	37	qo	length	t E2 d y Q	0
+f116r.25	12	24	qo	length	k E2 y Q	2
+f116r.35	5	17	qo	length	k E2 y Q	1
+f26r.8	7	20	qo	merged	k e d y Q	0
+f26v.5	11	24	qo	merged	t e d y Q	0
+f31r.10	17	29	qo	merged	k e d y Q	4
+f58v.7	4	16	qo	merged	k e y Q	1
+f75r.9	12	24	qo	merged	k e d y Q	1
+f75r.13	17	29	qo	merged	k e d y Q	4
+f75r.36	9	22	qo	merged	k e d y Q	2
+f75r.38	1	14	qo	merged	k e d y Q	4
+f75r.38	15	27	qo	merged	k e d y Q	4
+f75r.46	1	12	qo	merged	k e y Q	2
+f75v.47	22	34	qo	merged	k e d y Q	4
+f75v.59	1	14	qo	merged	k e d y Q	1
+f75v.60	8	20	qo	merged	k e d y Q	1
+f76r.3	5	17	qo	merged	k e y Q	4
+f76r.6	8	21	qo	merged	k e d y Q	0
+f76r.16	30	43	qo	merged	k e d y Q	0
+f76r.26	8	19	qo	merged	k e y Q	0
+f76r.52	7	19	qo	merged	k e d y Q	4
+f76v.11	19	31	qo	merged	k e y Q	2
+f76v.14	1	14	qo	merged	k e d y Q	0
+f76v.29	8	21	qo	merged	k e d y Q	0
+f77r.11	1	14	qo	merged	t e d y Q	0
+f77r.12	9	22	qo	merged	t e d y Q	0
+f77r.14	15	28	qo	merged	t e d y Q	0
+f77r.17	1	14	qo	merged	t e d y Q	4
+f77r.19	17	30	qo	merged	k e d y Q	4
+f77r.21	9	22	qo	merged	k e d y Q	4
+f77r.26	1	14	qo	merged	t e d y Q	0
+f77r.29	8	21	qo	merged	k e d y Q	4
+f77r.42	1	14	qo	merged	k e d y Q	0
+f77v.16	14	26	qo	merged	k e d y Q	1
+f77v.18	14	25	qo	merged	k e y Q	1
+f77v.26	16	28	qo	merged	k e d y Q	1
+f77v.35	21	34	qo	merged	k e d y Q	1
+f78r.4	1	14	qo	merged	k e d y Q	4
+f78r.5	17	29	qo	merged	k e d y Q	1
+f78r.7	24	36	qo	merged	k e d y Q	4
+f78r.30	1	14	qo	merged	k e d y Q	2
+f78r.34	6	19	qo	merged	k e d y Q	0
+f78v.13	11	23	qo	merged	k e d y Q	2
+f79v.2	1	14	qo	merged	t e d y Q	0
+f79v.4	1	14	qo	merged	k e d y Q	4
+f79v.7	21	34	qo	merged	k e d y Q	1
+f79v.8	27	39	qo	merged	k e y Q	0
+f79v.9	9	22	qo	merged	k e d y Q	2
+f79v.10	13	25	qo	merged	k e y Q	1
+f79v.12	10	22	qo	merged	k e d y Q	0
+f79v.12	23	35	qo	merged	k e d y Q	0
+f79v.14	1	13	qo	merged	k e y Q	2
+f79v.15	7	20	qo	merged	k e d y Q	1
+f79v.19	15	27	qo	merged	k e d y Q	4
+f79v.31	14	27	qo	merged	k e d y Q	1
+f80r.11	26	39	qo	merged	k e d y Q	0
+f80r.15	1	13	qo	merged	k e d y Q	4
+f80r.16	8	21	qo	merged	k e d y Q	1
+f80r.22	1	14	qo	merged	k e d y Q	0
+f80r.39	1	14	qo	merged	k e d y Q	1
+f80v.4	1	13	qo	merged	k e d y Q	1
+f80v.24	6	18	qo	merged	k e y Q	4
+f80v.33	1	14	qo	merged	k e d y Q	2
+f80v.33	23	34	qo	merged	k e y Q	3
+f81r.13	9	21	qo	merged	t e d y Q	0
+f81v.18	22	34	qo	merged	k e d y Q	4
+f82r.2	19	32	qo	merged	k e d y Q	1
+f82r.7	25	37	qo	merged	k e y Q	1
+f82r.11	7	19	qo	merged	k e d y Q	0
+f82r.13	12	25	qo	merged	k e d y Q	0
+f82v.5	13	26	qo	merged	k e d y Q	3
+f82v.8	20	31	qo	merged	k e y Q	2
+f82v.20	8	20	qo	merged	k e d y Q	0
+f83r.23	6	18	qo	merged	t e d y Q	0
+f83r.25	1	14	qo	merged	k e d y Q	0
+f83r.26	6	18	qo	merged	k e y Q	1
+f83v.2	30	42	qo	merged	k e d y Q	0
+f83v.4	20	32	qo	merged	t e d y Q	0
+f83v.16	20	32	qo	merged	k e y Q	1
+f83v.19	16	29	qo	merged	k e d y Q	1
+f83v.24	8	21	qo	merged	k e d y Q	1
+f84r.17	19	31	qo	merged	t e d y Q	0
+f84r.19	21	33	qo	merged	t e d y Q	0
+f84r.31	30	42	qo	merged	k e d y Q	1
+f84r.37	1	14	qo	merged	t e d y Q	0
+f84v.10	17	30	qo	merged	k e d y Q	0
+f84v.16	21	33	qo	merged	k e d y Q	2
+f84v.33	5	16	qo	merged	k e y Q	2
+f85r1.3	21	33	qo	merged	t e d y Q	0
+f86v6.32	1	13	qo	merged	k e y Q	0
+f86v3.1	6	19	qo	merged	k e d y Q	0
+f89r2.24	12	24	qo	merged	k e y Q	2
+f90v2.6	10	22	qo	merged	k e y Q	2
+f103r.15	1	13	qo	merged	t e d y Q	0
+f103r.32	10	22	qo	merged	k e d y Q	1
+f103r.36	16	29	qo	merged	k e d y Q	2
+f103r.37	6	18	qo	merged	k e y Q	2
+f103r.45	1	14	qo	merged	k e d y Q	4
+f103r.46	27	39	qo	merged	k e y Q	3
+f103r.52	19	31	qo	merged	k e y Q	0
+f103r.53	5	17	qo	merged	k e d y Q	1
+f104v.9	13	26	qo	merged	k e d y Q	1
+f104v.20	13	25	qo	merged	k e y Q	0
+f105r.1	8	20	qo	merged	k e y Q	0
+f105r.3	41	54	qo	merged	k e d y Q	2
+f106r.1	38	50	qo	merged	t e d y Q	4
+f106r.46	16	29	qo	merged	k e d y Q	1
+f106v.30	39	52	qo	merged	k e d y Q	0
+f107r.8	18	30	qo	merged	k e y Q	2
+f107r.38	13	26	qo	merged	t e d y Q	1
+f107v.6	19	31	qo	merged	k e y Q	0
+f107v.29	20	32	qo	merged	k e y Q	1
+f107v.40	7	18	qo	merged	k e y Q	1
+f107v.48	7	18	qo	merged	k e y Q	2
+f108r.26	23	35	qo	merged	k e d y Q	4
+f108r.31	10	22	qo	merged	k e d y Q	4
+f108r.31	39	51	qo	merged	k e d y Q	4
+f108r.42	6	18	qo	merged	k e y Q	2
+f108r.49	12	25	qo	merged	k e d y Q	4
+f108v.2	5	17	qo	merged	k e d y Q	0
+f108v.12	25	37	qo	merged	k e d y Q	4
+f108v.13	7	19	qo	merged	k e y Q	2
+f108v.31	10	22	qo	merged	k e d y Q	3
+f108v.36	7	19	qo	merged	k e d y Q	1
+f108v.38	6	19	qo	merged	k e d y Q	4
+f108v.38	23	36	qo	merged	k e d y Q	4
+f108v.40	7	20	qo	merged	k e d y Q	4
+f108v.40	21	34	qo	merged	k e d y Q	0
+f108v.42	38	49	qo	merged	k e y Q	2
+f108v.45	22	35	qo	merged	k e d y Q	4
+f108v.49	24	37	qo	merged	k e d y Q	2
+f108v.52	7	20	qo	merged	k e d y Q	4
+f111r.3	21	33	qo	merged	k e y Q	2
+f111r.8	15	27	qo	merged	k e y Q	2
+f111r.18	32	45	qo	merged	k e d y Q	4
+f111r.23	24	36	qo	merged	k e y Q	2
+f111r.27	7	19	qo	merged	k e y Q	2
+f111r.29	32	45	qo	merged	k e d y Q	4
+f111r.52	4	16	qo	merged	k e y Q	1
+f111v.2	38	50	qo	merged	k e d y Q	0
+f111v.40	26	38	qo	merged	k e y Q	2
+f112r.11	26	38	qo	merged	k e y Q	2
+f112r.12	17	29	qo	merged	k e y Q	0
+f112r.28	15	28	qo	merged	k e d y Q	1
+f112v.12	21	34	qo	merged	k e d y Q	0
+f112v.16	12	25	qo	merged	t e d y Q	0
+f112v.16	28	40	qo	merged	k e y Q	3
+f112v.20	19	31	qo	merged	k e d y Q	0
+f112v.26	20	33	qo	merged	k e d y Q	0
+f112v.33	14	26	qo	merged	k e d y Q	4
+f113v.33	11	24	qo	merged	k e d y Q	1
+f114v.8	8	21	qo	merged	t e d y Q	0
+f115r.5	32	44	qo	merged	k e d y Q	3
+f115r.32	10	22	qo	merged	k e y Q	2
+f115v.22	25	38	qo	merged	k e d y Q	4
+f115v.29	11	24	qo	merged	t e d y Q	0
+f115v.39	12	24	qo	merged	k e d y Q	1
+f115v.44	10	21	qo	merged	k e y Q	1
+f116r.8	13	25	qo	merged	k e y Q	1
+f116r.13	24	37	qo	merged	t e d y Q	0
+f116r.25	12	24	qo	merged	k e y Q	2
+f116r.35	5	17	qo	merged	k e y Q	1

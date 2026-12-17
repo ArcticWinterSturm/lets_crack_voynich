@@ -1,0 +1,1684 @@
+sample	locus	start	stop	units
+raw_all	f3r.16	18	30	o k e o m q o k o l d aiin
+raw_all	f3r.18	13	25	o p ch o r q o p o l o p
+raw_all	f3r.19	12	25	o e o r d air q o t e o l q
+raw_all	f4v.4	1	12	o k sh y q o cth y ch o t
+raw_all	f5r.5	8	25	o aiin ch o l o l s sh o q o t ch e o d
+raw_all	f5r.6	10	22	o e e e y q o y k e e e
+raw_all	f9r.8	1	12	o t ch o q o k ch y cth e
+raw_all	f9v.1	21	35	o p ch y p ch o q o f o l sh o
+raw_all	f10r.5	1	12	o k ch y q o t ch o l ch
+raw_all	f10v.5	10	21	o t ch y q o t o r ch o
+raw_all	f10v.6	11	21	o t y q o t o ii n q
+raw_all	f13v.3	1	12	o k ch y q o k o d ch y
+raw_all	f17r.4	8	19	o k o l q o r o l aiin o
+raw_all	f17v.11	1	13	o k ch e o q o k o ii r cth
+raw_all	f17v.17	1	17	o ain s ar sh e d o l q o p ch aiin cth o
+raw_all	f18v.2	18	29	o k ch y q o k ch y s g
+raw_all	f18v.4	1	12	o t ch y q o k a y q o
+raw_all	f18v.7	11	24	o k o l d aiin q o k o l d ar
+raw_all	f18v.9	6	17	o t ch y q o k ch y y t
+raw_all	f19r.1	5	16	o d ch y q o t sh y d y
+raw_all	f19r.1	20	31	o t ch y q o k y d aiin d
+raw_all	f19r.11	1	12	o t ch y q o l o d y ch
+raw_all	f19v.2	1	19	o k ch y k ch o l s o r q o k ch o s y
+raw_all	f19v.5	1	12	o t ch y q o t e e y d
+raw_all	f19v.8	8	20	o d ch o l q o k ch s d o
+raw_all	f20r.1	15	27	o t ch o l q o t o e e y
+raw_all	f20r.9	12	24	o t ch e y q o k ch e y q
+raw_all	f21r.10	14	24	o t aiin q o t ch o l t
+raw_all	f21v.2	8	23	o k ch y ch o d y q o t ch y q o
+raw_all	f22v.8	1	14	o t ch y cth y q o k o l d aiin
+raw_all	f23r.7	10	24	o k ch o l d ar q o k ch o l d
+raw_all	f23r.8	1	16	o k sh y ch ar d aiir q o k aiin o l o
+raw_all	f23v.8	1	13	o k aiin d ain q o k o r o k
+raw_all	f24r.12	1	12	o k ch y q o t ch y t o
+raw_all	f24r.14	1	14	o r ch e e y q o d ch ar cth al
+raw_all	f25r.3	1	12	o t ch y q o t sh y ch e
+raw_all	f25v.4	1	11	o k aiin q o k ch o sh o
+raw_all	f26r.8	7	20	o k e e d y q o t e e d ar
+raw_all	f26v.5	11	24	o t e e d y q o k o d y q
+raw_all	f28r.6	1	13	o k ch o l q o d aiin o t ch
+raw_all	f28v.2	15	33	o k ch o l ch o r t ch y q o k ch o d y
+raw_all	f28v.5	17	29	o t ch e y q o t sh e y d
+raw_all	f29r.1	16	27	o t ch y q o t y ch e e
+raw_all	f29r.3	1	12	o k ch y q o t y k ch aiin
+raw_all	f29r.9	1	12	o k sh e q o r ch e y k
+raw_all	f31r.10	17	29	o k e d y q o k e e d y
+raw_all	f32r.5	1	12	o t ch y q o k ch y d aiin
+raw_all	f32r.15	1	12	o k ch y q o t o l d o
+raw_all	f34v.6	9	21	o k ch d y q o k e e s ch
+raw_all	f35r.13	1	15	o k o ii n ch aiin q o k ch aiin l sh
+raw_all	f36r.2	10	20	o t aiin q o o l d y ch
+raw_all	f37r.5	4	15	o k ch y q o t ch o r ch
+raw_all	f37r.6	7	18	o k ch y q o t o m o d
+raw_all	f37v.1	6	16	o cth y q o t o l d y
+raw_all	f40v.15	1	13	o k ch e y q o d y o r aiiin
+raw_all	f41v.4	1	18	o k e o d y o k e y q o k e o d y
+raw_all	f41v.4	37	55	o k e e d y o k e e y q o k o l sh e
+raw_all	f42v.11	1	10	o aiin q o k e e y k
+raw_all	f43r.5	14	26	o t o d y q o t ar o k e
+raw_all	f43r.10	11	28	o t e d y y f ch d y q o ckh h d y o
+raw_all	f43v.4	19	34	o cth e d y ch e y q o k ar ch e ckh
+raw_all	f44r.9	12	22	o k y q o t ch y q o
+raw_all	f44r.10	1	17	o k ch o r o k ch y q o t o y k o
+raw_all	f45r.2	6	16	o k y q o k o l q o
+raw_all	f45r.3	1	18	o ch cth y k ch o l d aiin q o aiin cth y ch aiin
+raw_all	f46r.7	7	22	o k aiin y t ch d y q o k ch d y s
+raw_all	f46v.3	29	42	o k ar o t y q o t y sh e d
+raw_all	f48r.6	17	33	o k e d y l o t al q o t o l o t
+raw_all	f48v.5	6	23	o cth e d y t aiin sh e d q o k ar o t e
+raw_all	f49r.7	1	17	o k e o r ch e e y q o k ch y q o
+raw_all	f49r.14	1	11	o sh o q o k y sh o r
+raw_all	f49r.16	1	19	o ch o ch e e y d ch e y q o t ch o d y
+raw_all	f49v.4	1	12	o k ch y q o k ch o d sh
+raw_all	f50r.4	14	26	o k ch d y q o k aiin o r ar
+raw_all	f50r.5	10	22	o k ch d y q o k ch d y o
+raw_all	f50v.1	15	33	o k ch d y o p ch e d y q o k o l sh o
+raw_all	f50v.5	9	19	e k aiin q o d aiin o l ch
+raw_all	f51r.9	10	23	ch o d al d al q o d y q o e
+raw_all	f51v.7	1	16	o t o l ch o d aiin q o k ch e o d
+raw_all	f51v.8	9	19	o k al q o d aiin y k h
+raw_all	f52r.4	7	17	o k y q o t ch y o t
+raw_all	f53r.8	1	15	o t ch o l d ar q o t y ch t o
+raw_all	f53v.7	9	23	o t e a d ch y q o t o d o d
+raw_all	f54v.5	7	19	o d a i m q o k ar ch y s
+raw_all	f54v.9	4	15	o ckh e y q o d al y t am
+raw_all	f56v.2	7	20	o t e e e y q o t e e y d
+raw_all	f58r.11	1	13	o cph o d y q o k al am ch air
+raw_all	f58r.19	5	21	o t e y ch al y d al q o k al d y o
+raw_all	f58r.32	2	13	o t al y q o k aiin ch t al
+raw_all	f58r.39	21	31	o ckh y q o k al y s al
+raw_all	f58v.7	4	16	o k e e y q o k ar l ch e
+raw_all	f58v.9	18	28	o k aiin q o k aiin o s o
+raw_all	f58v.16	4	18	o k air o k al y q o k al ch al y
+raw_all	f58v.18	8	25	o ckh y d ar aiin o ckh e y q o k e e y q
+raw_all	f58v.23	27	40	o k ar al d aiin q o k al ar d al
+raw_all	f58v.27	1	15	o k ar s aiin al y q o k ch e d y
+raw_all	f58v.30	18	28	o k al q o k e e y o
+raw_all	f58v.32	6	16	o t y q o k ar q o k
+raw_all	f58v.38	8	18	o k ar q o k y k e e
+raw_all	f66v.8	14	26	o k ch d y q o k o l k e
+raw_all	f67r2.72	9	22	k o y y d aiin q o f air y p air
+raw_all	f68r2.4	13	25	o e e ckh y q o ckh e o l q
+raw_all	f70r2.12	1	18	o k al sh k al d al sh y q o k al ch d y
+raw_all	f75r.9	12	24	o k e d y q o k an ch e ckh
+raw_all	f75r.11	15	30	o k e e d y d y q o k al o k ar
+raw_all	f75r.13	17	29	o k e d y q o k e d y q
+raw_all	f75r.14	21	34	o k ain ch ckh y q o k ain o t ar
+raw_all	f75r.31	6	20	o k e y ch ckh y q o k ar sh e d
+raw_all	f75r.31	25	36	o k e d q o k e d y d
+raw_all	f75r.35	1	16	o k ain sh e e t y q o k ain d ar d
+raw_all	f75r.36	9	22	o k e e d y q o k e y o k
+raw_all	f75r.38	1	14	o k e e d y q o k e e d y
+raw_all	f75r.38	15	27	o k e d y q o k e d y q
+raw_all	f75r.42	19	31	o t e e y q o t e e d y
+raw_all	f75r.46	1	12	o k e y q o k e d y sh
+raw_all	f75v.7	1	13	o k ch d y q o k al d al o
+raw_all	f75v.12	1	17	o k e d y r sh e y q o l ch e y o
+raw_all	f75v.14	1	14	o l sh e ckh y q o k e d y q
+raw_all	f75v.39	1	9	o q o k e e y o
+raw_all	f75v.39	21	38	o k e o r sh e e d y q o k al o r ch
+raw_all	f75v.40	7	19	o k ain d al q o l q o l o
+raw_all	f75v.44	13	29	o k ain o l ch e d y q o l ch e d y
+raw_all	f75v.45	5	21	o k ar o l ch e d y q o r o ii n o
+raw_all	f75v.45	27	39	o k e e d q o k e e y q
+raw_all	f75v.46	5	19	o t ain sh e ckh y q o k e d y q
+raw_all	f75v.47	1	16	o k ain o l sh e y q o k ain d ar o
+raw_all	f75v.47	22	34	o k e d y q o k e e d y
+raw_all	f75v.59	1	14	o k e e d y q o k o l o l
+raw_all	f75v.60	8	20	o k e d y q o k y l p ch
+raw_all	f75v.64	5	16	o l d y q o k ar sh e y
+raw_all	f76r.3	5	17	o k e e y q o k e y q o
+raw_all	f76r.6	8	21	o k e e d y q o p ch e d y
+raw_all	f76r.8	1	19	o aiin ch e s o k e e d al q o k e d q o
+raw_all	f76r.11	1	16	o t e d sh e d y q o r ain o t e
+raw_all	f76r.16	1	19	o t e s ch e d y sh ckh y q o k e e y o
+raw_all	f76r.16	30	43	o k e e d y q o t e y q o
+raw_all	f76r.19	7	19	o l ch e y q o k e e y q
+raw_all	f76r.20	6	23	o ch e d y l ch e d y q o k e y q o
+raw_all	f76r.26	8	19	o k e y q o l ch e d y
+raw_all	f76r.26	20	34	o l ain ain ch e y q o k aiin o k ain
+raw_all	f76r.28	19	32	o k aiin ch e y q o k al ch e y
+raw_all	f76r.29	1	19	o k ar sh e d y sh e d y q o k ar sh e d
+raw_all	f76r.30	20	28	o q o k e y d al
+raw_all	f76r.39	19	36	o k a s y k sh e o l q o k e e d y
+raw_all	f76r.40	1	16	o l ch e y sh ckh y q o k e y l ch
+raw_all	f76r.41	34	50	o k y d ain ch e d y q o k ch d y l
+raw_all	f76r.42	18	28	o l ain q o t al sh e d
+raw_all	f76r.43	7	18	o k e y q o k ar sh e e
+raw_all	f76r.52	7	19	o k e d y q o k e e d y
+raw_all	f76r.56	1	17	o k aiin o l sh e d y q o k e e y o
+raw_all	f76v.11	19	31	o k e e y q o k e d y o
+raw_all	f76v.13	23	40	o t e e d y ch e d y q o t e d y o
+raw_all	f76v.14	1	14	o k e e d y q o l ch e e d
+raw_all	f76v.14	30	48	o t e e d y sh cth e d y q o e e k e e
+raw_all	f76v.17	24	36	e k ch d y q o e e e d y
+raw_all	f76v.18	5	17	o ckh e d y q o d e e y q
+raw_all	f76v.20	27	45	o k e e d y ch e e d y q o k e e d y
+raw_all	f76v.25	15	28	o k sh e d y q o k e d y d
+raw_all	f76v.29	8	21	o k e e d y q o l k e y l
+raw_all	f76v.32	7	21	o t ain ch e d y q o k aiin ch e d
+raw_all	f76v.41	11	27	o k e d y ch e d y q o l r aiin sh e
+raw_all	f77r.11	1	14	o t e e d y q o k aiin sh e d
+raw_all	f77r.12	9	22	o t e e d y q o d e e d y
+raw_all	f77r.14	15	28	o t e e d y q o k aiin sh e d
+raw_all	f77r.15	1	18	o k e e d y sh e d y q o t o l sh e
+raw_all	f77r.16	6	20	o t aiin ch e d y q o k aiin sh e d
+raw_all	f77r.16	22	36	o l ch e e d y q o k e e d y
+raw_all	f77r.17	1	14	o t e e d y q o t e e d y
+raw_all	f77r.17	15	31	o k e d y sh e e d q e e y s aiin sh
+raw_all	f77r.19	17	30	o k e e d y q o k e e d y
+raw_all	f77r.19	31	41	o k ar q o k e e y l
+raw_all	f77r.20	1	14	o t ain sh e al q o k e e d y
+raw_all	f77r.20	15	27	o t e e y q o k ain sh e e
+raw_all	f77r.21	9	22	o k e e d y q o k e d y q
+raw_all	f77r.26	1	14	o t e e d y q o k e e d y
+raw_all	f77r.27	8	25	o k ain o k aiin sh e d y q o k e e d y
+raw_all	f77r.28	6	17	o t e y q o k ain o l ch
+raw_all	f77r.29	8	21	o k e e d y q o k e e d y
+raw_all	f77r.31	1	14	o k ain ch ckh y q o k e e y q
+raw_all	f77r.35	15	30	o k ain sh e e d y q o k aiin ch e d
+raw_all	f77r.37	10	23	o t e e d y q o k ain ch e e
+raw_all	f77r.38	8	20	o e e d y q o k aiin ch cph e
+raw_all	f77r.41	4	16	o l ch e y q o t e d y q
+raw_all	f77r.42	1	14	o k e e d y q o t e d y q
+raw_all	f77r.44	5	18	e p ch e d y q o l ch e e d
+raw_all	f77v.6	1	17	e t e d y sh e d y q o t o l o d
+raw_all	f77v.6	23	36	o p sh e d y q o t e d y q
+raw_all	f77v.8	1	18	o k e e e y sh e d y q o k e e d y
+raw_all	f77v.8	19	32	o d y k e y q o k e d y r
+raw_all	f77v.10	18	32	o k al ch e d y q o k e d y q
+raw_all	f77v.12	23	41	o k al sh e d y ch e d y q o l ch d y l
+raw_all	f77v.13	28	42	o k al ch e d y q o k e y l sh
+raw_all	f77v.14	8	19	e e d y q e e d e e y
+raw_all	f77v.16	14	26	o k e d y q o k ain o t e
+raw_all	f77v.17	14	27	o k ch e d y q o k e e y d
+raw_all	f77v.18	14	25	o k e y q o k al d al d
+raw_all	f77v.22	6	20	o l ch e d y o q o k ain o l k
+raw_all	f77v.26	16	28	o k e d y q o k y ch ckh y
+raw_all	f77v.30	10	27	o k e d y l ch e d y q o k aiin d al d
+raw_all	f77v.31	9	22	o k aiin sh cth y q o t e d y r
+raw_all	f77v.35	9	19	o k ain q o k ain sh e o
+raw_all	f77v.35	21	34	o k e e d y q o k al d ar y
+raw_all	f77v.36	1	12	o t ch y q o k al sh e d
+raw_all	f77v.36	14	31	o k e d y l ch e d y q o k e d y q
+raw_all	f77v.39	18	28	o k al q o k al sh e d
+raw_all	f77v.40	18	34	o k aiin s aiin sh e d y q o k e e d y
+raw_all	f78r.3	11	24	o p ch e d y q o k e d y d
+raw_all	f78r.4	1	14	o k e e d y q o k e d y sh
+raw_all	f78r.5	17	29	o k e d y q o k ain o l k
+raw_all	f78r.7	1	16	o k al o t e d y q o k e d y q
+raw_all	f78r.7	24	36	o k e d y q o k e d y s
+raw_all	f78r.8	6	21	o k e d y o k ar q o k e d y sh
+raw_all	f78r.9	11	26	o k e d y ch ckh d q o k ain ch e d
+raw_all	f78r.15	7	19	o k ch d y q o k e d y o
+raw_all	f78r.24	1	18	o k e e d y k e d y q o k e e y q
+raw_all	f78r.30	1	14	o k e e d y q o k e y d aiin
+raw_all	f78r.32	1	16	o k e d y ckh d y q o k ain ch e d
+raw_all	f78r.34	6	19	o k e e d y q o p ch e d y
+raw_all	f78v.3	1	17	o k e d y ch e t y q o l sh e d y
+raw_all	f78v.8	1	18	o k e d y o t e d y q o k ain o t e
+raw_all	f78v.11	1	14	o l ch e d y q o l o k e e
+raw_all	f78v.12	7	24	o k aiin sh ckh y o t al y q o l sh e e y
+raw_all	f78v.13	11	23	o k e d y q o k e y q o
+raw_all	f78v.14	1	15	o l k e sh d y q o l sh e d y
+raw_all	f78v.17	1	15	o l sh e e d y q o l l ch e o
+raw_all	f78v.23	1	19	o l ch e d y o k e sh y q o t e e d y
+raw_all	f79r.4	22	38	o k e e y o k e y q o l sh y o l
+raw_all	f79r.7	8	21	o k ar sh e y q o k l o l ch
+raw_all	f79r.7	25	38	o k ain ch e y q o t y q o k
+raw_all	f79r.8	1	17	o k o l ch e e d y q o k al sh e d
+raw_all	f79r.9	13	27	o k ar sh e o l q o l ch e y q
+raw_all	f79r.10	1	14	o k sh e d y q o k ain ch e o
+raw_all	f79r.13	10	22	o t sh d y q o k al d y o
+raw_all	f79r.14	4	18	o k ain ch e ckh y q o t al q o l
+raw_all	f79r.15	1	14	o k l sh e y q o k al ch e d
+raw_all	f79r.18	11	24	o k aiin ch e y q o k ain o t ain
+raw_all	f79r.24	1	14	o k sh e d y q o l k e e y
+raw_all	f79r.24	15	29	o l k e e d y q o k e d y o
+raw_all	f79r.29	6	17	o ch e y q o d y q o k
+raw_all	f79r.41	1	15	o k ain sh e d y q o t ain o t e
+raw_all	f79v.2	1	14	o t e e d y q o k ch e y q
+raw_all	f79v.2	22	35	o k ain sh e y q o r ch e d y
+raw_all	f79v.4	1	14	o k e e d y q o k e e d y
+raw_all	f79v.7	1	13	o k sh e y q o k e e d y
+raw_all	f79v.7	21	34	o k e e d y q o k ain s o l
+raw_all	f79v.8	27	39	o k e e y q o t e e d y
+raw_all	f79v.9	9	22	o k e e d y q o k e ch e y
+raw_all	f79v.10	13	25	o k e e y q o k aiin o l k
+raw_all	f79v.11	12	26	o l k e e d y q o k ain ch ckh y
+raw_all	f79v.12	10	22	o k e d y q o t e e d y
+raw_all	f79v.12	23	35	o k e d y q o l t e d y
+raw_all	f79v.14	1	13	o k e e y q o k e d y o
+raw_all	f79v.14	18	34	o k o l sh e e d y q o k e e d y
+raw_all	f79v.15	7	20	o k e e d y q o k ain o l k
+raw_all	f79v.16	8	23	o l o l k sh e y q o k e e d y
+raw_all	f79v.17	15	31	o k aiin ch e e k e y q o k y o t ain
+raw_all	f79v.18	1	15	o k ain sh e e y q o k e e y t
+raw_all	f79v.19	15	27	o k e d y q o k e d y q
+raw_all	f79v.24	15	29	o t ain ch e d y q o k e e y o
+raw_all	f79v.31	14	27	o k e e d y q o k ar o t e
+raw_all	f79v.40	16	32	o k o i n sh e k y q o k e e d y
+raw_all	f80r.11	26	39	o k e e d y q o p ch e o l
+raw_all	f80r.13	6	20	o t air ch e o l q o k al q o k
+raw_all	f80r.13	31	41	o k ar q o k ain ch e d
+raw_all	f80r.14	14	24	o k ain q o t ch y q o
+raw_all	f80r.15	1	13	o k e d y q o k e e d y
+raw_all	f80r.15	24	37	o k ain ch e y q o k e ch ckh y
+raw_all	f80r.16	8	21	o k e e d y q o k ar o l ch
+raw_all	f80r.16	25	39	o k ain sh e cth y q o k e e d y
+raw_all	f80r.18	7	21	o k ain ch e t y q o k e e d y
+raw_all	f80r.18	22	35	o k ar sh cth y q o t o l sh e
+raw_all	f80r.19	16	33	o t aiin ch t al s ch cth y q o k al ch cth y
+raw_all	f80r.20	12	25	o k ain ch ckh y q o t y d al ch
+raw_all	f80r.21	5	20	o k e y sh ckh e y q o t ar ch ckh y
+raw_all	f80r.22	1	14	o k e e d y q o l sh e cth y
+raw_all	f80r.26	33	44	o t ch y q o k aiin o t air
+raw_all	f80r.28	15	26	o t e y q o t y r ch e
+raw_all	f80r.29	6	20	o k y ch e d y q o k ain sh e d
+raw_all	f80r.30	6	19	o k al ch cth y q o k ain sh e d
+raw_all	f80r.34	27	43	o ckh e y o l ch e y q o k e d y k
+raw_all	f80r.36	18	36	o k ain sh e k aiin sh e ckh y q o l sh e y q
+raw_all	f80r.39	1	14	o k e e d y q o k a i l o
+raw_all	f80r.40	20	33	o t ain sh cth y q o k e d y d
+raw_all	f80r.44	1	14	o k ain sh ckh y q o k o l k ain
+raw_all	f80r.45	8	22	o k an ch e d y q o t ain ch e k
+raw_all	f80v.3	6	19	o l ch e d y q o k aiin ch cth y
+raw_all	f80v.4	1	13	o k e d y q o k ar q o k
+raw_all	f80v.4	19	28	o l q o l sh e c t
+raw_all	f80v.6	21	35	o k aiin o t e y q o k e d y ch
+raw_all	f80v.7	11	26	o k o l sh e d y q o t sh e y s
+raw_all	f80v.8	8	22	o k aiin sh e d y q o k ain sh e o
+raw_all	f80v.8	24	36	o k ch d y q o k ch d y q
+raw_all	f80v.14	6	20	o k ain sh e d y q o k a s o t
+raw_all	f80v.14	22	35	o p sh e d y q o t y l ch e
+raw_all	f80v.16	8	20	o t ar d y q o t al d y k
+raw_all	f80v.23	15	28	o p sh e d y q o t e e d y
+raw_all	f80v.24	6	18	o k e e y q o k e y q o
+raw_all	f80v.25	6	24	o t y o l o l ch e e y q o k ain o k al
+raw_all	f80v.28	7	22	o k ain o r al ch ain q o k ain o l k
+raw_all	f80v.33	1	14	o k e e d y q o k e r o l
+raw_all	f80v.33	23	34	o k e y q o k e e y t
+raw_all	f80v.35	13	22	o l q o l k ain o k
+raw_all	f80v.39	8	26	o k ain ch e s o l ch ckh y q o k e e d y
+raw_all	f81r.8	6	21	o k e e y o t y q o t e y o t
+raw_all	f81r.9	1	14	o t e e s y q o t e d y q
+raw_all	f81r.13	9	21	o t e d y q o l ch e d y
+raw_all	f81r.16	7	19	o p ch o l q o k o r o l
+raw_all	f81r.20	1	14	o p ch e d y q o l ch e d y
+raw_all	f81r.22	1	15	o t al ch e d y q o l o l d aiin
+raw_all	f81r.26	6	22	o k e y o t e o l q o l sh e o r
+raw_all	f81r.28	1	18	o k e s d y ch e d y q o k ar ch e y
+raw_all	f81v.12	1	19	o l o l ch d y sh e d y q o k e d y y
+raw_all	f81v.14	24	36	o k e e d q o k e d y l
+raw_all	f81v.18	22	34	o k e d y q o k e d y ch
+raw_all	f81v.19	26	36	o k ar q o k al d o l
+raw_all	f81v.20	14	31	o k e d y l sh e t y q o l d y l t
+raw_all	f81v.22	1	11	o k al q o l o ii n ch
+raw_all	f81v.24	11	26	o k al o k e e y q o l ch e e d
+raw_all	f82r.2	19	32	o k e e d y q o k al l ch e
+raw_all	f82r.7	25	37	o k e e y q o k y l s ch
+raw_all	f82r.11	7	19	o k e d y q o p o l q o
+raw_all	f82r.12	6	20	o d ch e d o l q o d ar ch e ckh
+raw_all	f82r.13	12	25	o k e e d y q o t e d y ch
+raw_all	f82r.16	1	19	o k e e d y l ch e d y q o k e e d y
+raw_all	f82r.17	6	22	o t e e y ch e d y q o k e e e y
+raw_all	f82r.17	23	41	o k e d y l t e e d y q o k e e d y
+raw_all	f82r.21	23	36	o l ch e d y q o k e e y d
+raw_all	f82r.22	1	19	o k aiin ch e o r sh e e y q o k aiin sh ckh e
+raw_all	f82r.23	5	15	cth e y q o k e e y l
+raw_all	f82r.24	24	41	o k e e y l k e e y q o k e e y r
+raw_all	f82r.27	14	32	o k e e d y r sh e d y q o t e e d y
+raw_all	f82r.28	1	17	o k o ii n sh e d y q o k e e d y
+raw_all	f82r.30	1	19	o t e e y r aiin ch e o l q o t e e y sh
+raw_all	f82r.30	23	40	o k e e y l sh e d y q o k e e d y
+raw_all	f82r.31	18	34	o t y l ch e e o r q o k ain ch e e
+raw_all	f82v.5	13	26	o k e e d y q o k e d al sh
+raw_all	f82v.6	1	18	o k e d y l sh e d y q o t o l d o
+raw_all	f82v.8	1	15	o k ain sh e o l q o t e e d y
+raw_all	f82v.8	20	31	o k e y q o k e d y q
+raw_all	f82v.10	1	12	o t e y q o k al sh o k
+raw_all	f82v.12	10	20	o k y q o l ch e d y
+raw_all	f82v.12	21	31	o k ar q o t e y t y
+raw_all	f82v.13	6	17	o cth e s q o k ar ch ckh y
+raw_all	f82v.16	20	32	o k ch e y q o k ain o k al
+raw_all	f82v.18	7	24	o k e e d y ch e d y q o k ar o k e
+raw_all	f82v.18	32	49	o k al o l k e e d y q o k e e d y
+raw_all	f82v.20	8	20	o k e d y q o l k e d y
+raw_all	f82v.21	6	19	o k e e e y q o k y o k aiin
+raw_all	f82v.22	1	15	o k ain ch e d y q o l k sh e y
+raw_all	f82v.23	6	18	o l ch e y q o l aiin o t ain
+raw_all	f82v.24	6	22	o k aiin o l ch e d y q o k al sh e d
+raw_all	f82v.25	1	19	o k sh e o l k e ch e y q o t y r al t
+raw_all	f82v.26	6	20	o k o l ch o l q o l sh e e d
+raw_all	f82v.27	1	14	o k ain sh e al q o l ch e d y
+raw_all	f82v.28	13	25	o l ch e y q o k ar sh e y
+raw_all	f82v.29	6	20	o k y sh e d y q o k aiin o l k
+raw_all	f82v.33	1	18	o d y sh ar a i t h y q o k ch e y k
+raw_all	f82v.34	23	36	o l k e e y q o t ar o l k
+raw_all	f82v.35	7	16	s ain q o k e e y q
+raw_all	f82v.36	6	19	o k e e d y q o k ar sh e e
+raw_all	f83r.4	1	18	o k sh e d y ch e d y q o k e d y ch
+raw_all	f83r.5	6	20	o t aiin ch e ckh y q o t y ch e g
+raw_all	f83r.6	11	27	o k al o l ch e d y q o k aiin ch e d
+raw_all	f83r.9	11	29	o k e d y l sh e e d y q o k ch d y r
+raw_all	f83r.11	8	25	o k aiin ch k ain sh cth e y q o k e d y o
+raw_all	f83r.14	1	14	o k ch e d y q o k e e d y
+raw_all	f83r.20	9	22	o t e e d y q o k e e y q
+raw_all	f83r.21	32	45	o k ch e d y q o k e d y ch
+raw_all	f83r.23	6	18	o t e d y q o k al sh e d
+raw_all	f83r.25	1	14	o k e e d y q o l ch e y q
+raw_all	f83r.26	6	18	o k e e y q o k y t o l
+raw_all	f83v.2	8	24	o k e d y sh e d y q o t e d ar ch
+raw_all	f83v.2	30	42	o k e d y q o t al ch e y
+raw_all	f83v.3	20	32	o t al d y q o k aiin d air sh
+raw_all	f83v.4	20	32	o t e d y q o k e e d y
+raw_all	f83v.5	1	15	o k al sh e d y q o t ain ch e d
+raw_all	f83v.7	1	18	o k e e y o t e e y q o k al o l ch
+raw_all	f83v.7	27	44	o k al o l k sh e d y q o k e e d y
+raw_all	f83v.12	19	28	o al q o k e e d y
+raw_all	f83v.13	7	19	o l ch e d q o l k y q o
+raw_all	f83v.14	13	26	o l ch e d y q o l ch d y q
+raw_all	f83v.16	3	18	o k al sh e ckh e y q o k e e y ch
+raw_all	f83v.16	20	32	o k e e y q o k aiin ch e d
+raw_all	f83v.17	9	23	o k aiin sh e o l q o k e ar ch e
+raw_all	f83v.19	1	14	o l ch e d y q o l t e e d
+raw_all	f83v.19	16	29	o k e e d y q o k al o k aiin
+raw_all	f83v.21	1	13	o k e e d q o k aiin sh e o
+raw_all	f83v.24	8	21	o k e e d y q o k ain d al sh
+raw_all	f83v.26	9	23	o k ar sh e d y q o k ain o l l
+raw_all	f83v.28	1	18	o l sh o l ch e e d y q o l o q o q
+raw_all	f83v.30	1	15	o k aiin ch e d y q o k al o t al
+raw_all	f83v.31	6	15	o l q o k al ch e d
+raw_all	f83v.32	1	17	o l o l ain sh e o l q o q o k al sh
+raw_all	f84r.15	1	19	o k e e y d ar sh e d y q o k e d y q
+raw_all	f84r.17	19	31	o t e d y q o k e e d y
+raw_all	f84r.19	1	16	o k e y s o l y q o k ain q o l
+raw_all	f84r.19	21	33	o t e d y q o k ain sh e d
+raw_all	f84r.22	14	30	o k al o l sh e d y q o k e d y q
+raw_all	f84r.23	10	22	o k e o r q o t e d y r
+raw_all	f84r.23	27	44	o l ch e y o t e e y q o l sh e d y
+raw_all	f84r.25	28	38	o t y q o t e d y o
+raw_all	f84r.31	30	42	o k e d y q o k y ch e d
+raw_all	f84r.37	1	14	o t e e d y q o k o l o t
+raw_all	f84v.8	1	18	o k e d y o k e d y q o k e e d y
+raw_all	f84v.10	17	30	o k e e d y q o e e d y o
+raw_all	f84v.12	1	13	o k e e s q o k e d y o
+raw_all	f84v.16	21	33	o k e d y q o k e y d o
+raw_all	f84v.18	6	24	o k e e d y y k e d y q o k o r sh e
+raw_all	f84v.18	27	43	o k y d o l sh ckh y q o k ain o l k
+raw_all	f84v.20	6	16	o k y q o k e d y sh
+raw_all	f84v.30	1	18	o k e y o l k e e d q o k e d y q
+raw_all	f84v.33	5	16	o k e y q o k e d y ch
+raw_all	f84v.37	4	19	o k aiin sh e y d ain q o k e e y d
+raw_all	f84v.38	1	13	o k ch e y q o k e e d y
+raw_all	f85r1.3	21	33	o t e d y q o k ch d y o
+raw_all	f85r1.7	15	30	o p ar sh e e d y q o k e d y q
+raw_all	f85r1.8	7	24	o t ch d y o p ch s d q o k ch d y o
+raw_all	f85r1.27	12	27	o t ar o k e d y q o k al s aiin o
+raw_all	f85r2.10	7	17	o d ar q o t e d ar q
+raw_all	f85r2.19	1	14	o k sh e d y q o d ain ch ckh y
+raw_all	f85r2.21	1	14	o k e o d y q o e k e d y
+raw_all	f86v6.2	12	28	o t ch d y k ch d y q o p ch d ch p
+raw_all	f86v6.2	31	42	o p ch y q o k y ch e d
+raw_all	f86v6.16	24	34	o k ar q o k ain o k aiin
+raw_all	f86v6.17	9	25	ckh e ar sh o i f h y q o t e d y o
+raw_all	f86v6.25	7	21	o k ar o l k ar q o d ar y k aiin
+raw_all	f86v6.27	20	34	o d y sh e e y q o t e d y o
+raw_all	f86v6.28	1	11	o k aiin q o k ar o k ar
+raw_all	f86v6.28	12	25	o t ar l o r q o k ch d y d
+raw_all	f86v6.30	28	38	o p ar q o p ch e d y
+raw_all	f86v6.32	1	13	o k e e y q o e e ar ch s
+raw_all	f86v6.37	7	19	o e e d y q o t ar o t al
+raw_all	f86v5.2	11	23	o k ar sh y q o k ar sh o r
+raw_all	f86v5.7	4	22	o t e e d y o p ch e y q o p o r o t
+raw_all	f86v5.14	1	17	o ar aiiin al o d y ar aiin q o k e e e y
+raw_all	f86v5.21	16	34	o k e e s aiin y t e e y q o t e y l k
+raw_all	f86v5.29	6	19	o t e o d y q o k ar sh o d
+raw_all	f86v3.1	6	19	o k e e d y q o e d y q o
+raw_all	f86v3.18	11	23	o k ch d y q o p ch o l sh
+raw_all	f86v3.27	12	29	o t e e y o t ch e y q o t e e o d
+raw_all	f86v3.36	8	20	o t e e y q o d aiin o k e
+raw_all	f88r.27	1	15	o k o l ch o l q o k o l q o
+raw_all	f88v.8	15	33	o e k e o l ch o ch ckh y q o e e y k e
+raw_all	f88v.16	14	27	o k e o d y q o k y ch e e
+raw_all	f89r1.6	6	19	o p ch o l y q o k o d ch e
+raw_all	f89r1.8	1	16	o k e o l ch o l q o d aiin ch o l
+raw_all	f89r1.15	6	20	o e air sh e o l q o cph e y s aiin
+raw_all	f89r1.17	12	23	o t e y q o k e e o l
+raw_all	f89r2.24	12	24	o k e e y q o k e o l ch
+raw_all	f89r2.25	44	52	o q o l ch e o l
+raw_all	f89v2.20	33	50	o k o r ar sh e o d y q o k o l t ch
+raw_all	f89v2.21	3	13	o ckh y q o k al o k e
+raw_all	f90r1.2	12	24	o t ch o r q o k y d ar al
+raw_all	f90r1.8	8	26	o d ar o k o y k e e y q o k e e y q
+raw_all	f90r2.3	7	19	o k e o d q o k e o ch o
+raw_all	f90v2.6	10	22	o k e e y q o k e o l ch
+raw_all	f90v2.8	6	18	k e o d y q o k ch y o t
+raw_all	f93v.1	9	21	o t e e o q o sh o cph y o
+raw_all	f93v.2	8	20	o t o d y q o t ch o l q
+raw_all	f93v.4	11	23	o k ch o l q o k ch o d y
+raw_all	f94r.3	10	23	o k al sh d y q o k y o t o
+raw_all	f95r1.2	9	22	o k aiin sh d y q o k aiin ch d y
+raw_all	f95r2.6	12	28	o t ar ch d y ch d y q o k ar o k ar
+raw_all	f95v1.2	9	19	o k sh q o k ain o t ar
+raw_all	f96r.2	20	33	o k e o d y q o k e e o d
+raw_all	f99r.30	25	37	o k o l y q o k al o k ch
+raw_all	f99r.50	1	18	o k e e o o k e e y q o k e e y o
+raw_all	f99v.11	10	22	o k ch o l q o k e o l o
+raw_all	f99v.12	1	12	o k e o q o k e o l ch
+raw_all	f99v.23	17	28	o k o l q o k e o l o
+raw_all	f99v.32	13	27	o k e e o d y q o k e e o l
+raw_all	f99v.34	12	23	o ckh e y q o k o l o l
+raw_all	f100r.14	9	21	o t e e y q o k e o d y
+raw_all	f100r.14	22	35	o t e o l d q o k e o l s
+raw_all	f101v.22	51	65	e k e o l d y q o cth o r sh e
+raw_all	f101v.26	22	32	o o r q o k e o d y
+raw_all	f101v.27	61	75	o d aiin ch e o l q o k e e y d
+raw_all	f102r1.13	8	25	o e o l o l ch e o r q o k e y o k
+raw_all	f102r1.14	11	29	o k e o d a o r sh e y q o t e o l o
+raw_all	f102r2.9	13	29	o k e o l sh e o y q o o ch e y ckh
+raw_all	f102r2.17	12	27	o k e e o ckh e y q o k e y d e
+raw_all	f102v2.20	20	38	o k e o d y ch o ckh e y q o k e e y d
+raw_all	f102v1.13	9	25	k o l ch e o l d aiin q o k ar o aiin ch
+raw_all	f102v1.20	8	20	o k e e y q o e e o l q
+raw_all	f102v1.23	9	25	o k e y sh e o d y q o ckh e y o l
+raw_all	f103r.1	26	38	o t e e y q o t al sh e d
+raw_all	f103r.4	6	23	o k e d y o k e d y q o k e e y o
+raw_all	f103r.13	9	26	o t e d y o k e e y q o k ar ch e ckh
+raw_all	f103r.14	12	25	o k e e ch y q o k y sh e y
+raw_all	f103r.15	1	13	o t e d y q o k e e y sh
+raw_all	f103r.17	16	31	o k e e y ch ckh y q o k al o t y
+raw_all	f103r.19	7	19	o y sh e y q o k aiin ch e d
+raw_all	f103r.22	16	33	o k e e d y sh e d y q o t ar ch cth y
+raw_all	f103r.27	1	18	o k e ch y o k e e y q o k e e y l
+raw_all	f103r.29	15	26	o ch e y q o k e e y ch
+raw_all	f103r.32	10	22	o k e d y q o k al sh e t
+raw_all	f103r.33	1	17	o k e e y ch e ch y q o k e y sh ckh
+raw_all	f103r.36	16	29	o k e e d y q o k e e y sh
+raw_all	f103r.37	6	18	o k e e y q o k e o d air
+raw_all	f103r.37	19	30	o k sh y q o k e e d y
+raw_all	f103r.39	7	24	o k e e y l sh e e y q o t al sh e d
+raw_all	f103r.43	12	25	o t al sh e al q o k al sh e e
+raw_all	f103r.45	1	14	o k e e d y q o k e e d y
+raw_all	f103r.46	27	39	o k e e y q o k e e y o
+raw_all	f103r.48	11	23	o t o l aiin q o k e e y q
+raw_all	f103r.49	16	32	o k e e y sh e o l q o k e e d y
+raw_all	f103r.52	19	31	o k e e y q o t y ch e p
+raw_all	f103r.53	5	17	o k e d y q o k aiin sh d y
+raw_all	f103r.53	18	34	o k e e y ch e d y q o k e e y q
+raw_all	f103v.1	12	24	o k y d y q o k e e y q
+raw_all	f103v.2	6	20	o k al sh e d y q o k e e d y
+raw_all	f103v.2	21	36	o t e o r sh e y q o t y ch ckh y
+raw_all	f103v.3	1	16	o k o r ch e d y q o k e y d ar
+raw_all	f103v.5	16	28	o k sh d y q o k aiin o k e
+raw_all	f103v.6	6	23	o k e e d y ch e o l q o e e o r l
+raw_all	f103v.6	27	41	o k y sh e d y q o k aiin ch e d
+raw_all	f103v.9	29	42	o t ch e d y q o t ar o l l
+raw_all	f103v.14	12	29	o k e e d y sh e d y q o k e y o sh
+raw_all	f103v.17	1	18	o k e e d y ch e d y q o t e e y o
+raw_all	f103v.20	25	39	o t al sh e d y q o k e e y l
+raw_all	f103v.25	10	26	o k an o t e e d y q o t ain o t al
+raw_all	f103v.32	1	17	o k e e e y ch e y q o t e y ch o
+raw_all	f104r.1	11	29	o p ch e d y o cph e d y q o p ch e d y
+raw_all	f104r.5	5	15	o t aiin q o sh e d y o
+raw_all	f104r.7	21	39	o d ain sh e d y ch e d y q o d ain o k ar
+raw_all	f104r.9	7	19	o k e ch o q o k o l ch e
+raw_all	f104r.12	6	19	o t ch e d y q o k o e e y
+raw_all	f104r.17	17	28	o t e y q o k ar ch e d
+raw_all	f104r.18	11	21	o k ain q o l ar o r ch
+raw_all	f104r.20	6	17	o cth e y q o k ch d y q
+raw_all	f104r.27	6	16	o k aiin q o t aiin d l r
+raw_all	f104r.34	11	25	o k e sh e d y q o k al ch e d
+raw_all	f104r.34	27	45	o k aiin o t aiin ch e o d y q o k al t aiin ch
+raw_all	f104r.36	7	21	o t ar ch o p ar q o t al y q o
+raw_all	f104r.36	27	44	o t e ch y k aiin o k ar q o p ch ar o p
+raw_all	f104r.39	14	27	o t al ch o l q o ar aiin q o p
+raw_all	f104r.41	17	27	o t y q o k l l k aiin
+raw_all	f104r.43	7	17	o k aiin q o k ch e d y
+raw_all	f104r.44	12	24	o e e d aiin q o k e e y ar
+raw_all	f104v.3	27	40	o k e e d y q o t air o e e
+raw_all	f104v.4	16	27	o t o l q o t ch e d ch
+raw_all	f104v.4	33	46	o l ch e d y q o e e e y q
+raw_all	f104v.8	34	51	o t ch e d y ch e d y q o e k y q o
+raw_all	f104v.9	13	26	o k e e d y q o k aiin ch e o
+raw_all	f104v.10	9	19	o k aiin q o t e e d y
+raw_all	f104v.11	24	35	o k ch d q o t o l q o
+raw_all	f104v.13	11	24	o e e ch d y q o k e o l q
+raw_all	f104v.15	12	25	o k e o ch y q o k ch y q o
+raw_all	f104v.16	31	49	o k ch e d y o l k ch y q o k ain d a d
+raw_all	f104v.17	31	43	o t ch d y q o t o l sh e
+raw_all	f104v.18	7	17	o k aiiin q o k aiin l k ar
+raw_all	f104v.19	23	39	o t o l sh e e d y q o k ch y q o
+raw_all	f104v.20	13	25	o k e e y q o ch e y q o
+raw_all	f104v.20	32	45	o t ch e d y q o k o l ch o
+raw_all	f104v.21	10	26	o k aiin sh o k ch e y q o k e e y ch
+raw_all	f104v.22	7	20	o k ch e d y q o t ch y q o
+raw_all	f104v.23	5	17	o k ch e y q o ch e y q o
+raw_all	f104v.28	14	27	o k e e ch y q o k ch y d aiin
+raw_all	f104v.36	8	24	o iii n o k e e d y q o k ch e o d
+raw_all	f104v.38	14	24	o t ain q o k ain ch e y
+raw_all	f105r.1	8	20	o k e e y q o p aiin y p ch
+raw_all	f105r.3	41	54	o k e e d y q o k e e y r
+raw_all	f105r.6	14	27	o p ch e d y q o d y q o t
+raw_all	f105r.7	20	30	o d aiiin q o k e e d q
+raw_all	f105r.8	14	27	o k aiin ch e y q o k e e d y
+raw_all	f105r.13	22	37	o k e d sh e d y q o t e o d y
+raw_all	f105r.21	10	21	o e e y q o k e d y q
+raw_all	f105r.28	16	29	o t e e d y q o e e y q o
+raw_all	f105v.18	17	34	o l k aiin o l t ch d y q o p ch s d o
+raw_all	f105v.25	32	50	o t o r o e e e o d r q o p ar a i f
+raw_all	f105v.29	26	40	o e e d y sh o q o p ch e d y
+raw_all	f106r.1	38	50	o t e d y q o t e d y t
+raw_all	f106r.5	12	29	o k e e ch y ch e ckh y q o k e o d ar
+raw_all	f106r.7	6	21	o ii n y ch e d y q o k am sh e o
+raw_all	f106r.10	13	28	o k ain ch e o l y q o k e d y l
+raw_all	f106r.17	11	22	o ckh e y q o k e d ain o
+raw_all	f106r.18	39	50	o p ch y q o t o l ch y
+raw_all	f106r.19	7	23	o k e e y sh o s aiin q o k aiin o k ain
+raw_all	f106r.20	8	20	o k aiin sh aiin q o k e e d y
+raw_all	f106r.23	14	30	o k e d y sh e cph y q o k ch y o t
+raw_all	f106r.46	16	29	o k e e d y q o k aiin y k ar
+raw_all	f106v.16	17	29	o t ch d y q o t ar sh e d
+raw_all	f106v.18	8	20	o k sh d y q o k sh y o p
+raw_all	f106v.22	5	16	o k ch y q o k aiin o k sh
+raw_all	f106v.22	18	35	o k ar sh e d y sh e y q o p sh e d y
+raw_all	f106v.24	12	24	o k ch d y q o k o l ch d
+raw_all	f106v.30	39	52	o k e e d y q o t o k o d
+raw_all	f106v.32	18	30	o e e d y q o f ch e d y
+raw_all	f106v.38	8	25	o k e e y o t ch e y q o k e e y q
+raw_all	f107r.2	36	49	o t ain ch e y q e e e y l o
+raw_all	f107r.5	24	36	o k e e d q o k e ar ch e
+raw_all	f107r.8	18	30	o k e e y q o k e d y l
+raw_all	f107r.22	18	34	o t al al l sh e d y q o k al r aiiin o
+raw_all	f107r.25	13	27	o k aiin ch o d y q o k ch d y q
+raw_all	f107r.27	23	36	o f ch e d y q o f ch o l ch
+raw_all	f107r.35	16	34	o k o r l k aiin ch e d y q o t aiin al o l
+raw_all	f107r.36	21	33	o k ch e y q o k l ch e y
+raw_all	f107r.38	13	26	o t e e d y q o t aiin o p ch
+raw_all	f107r.45	10	20	o ckh y q o k e e d y
+raw_all	f107r.46	7	17	o d aiin q o k aiin o l ch
+raw_all	f107v.6	19	31	o k e e y q o t aiin o k y
+raw_all	f107v.8	10	25	o k air o k e o l q o k o l q o
+raw_all	f107v.9	10	20	o k ain q o k e d y q
+raw_all	f107v.10	8	18	o k air q o k aiin ch o k
+raw_all	f107v.11	13	28	o k ch e y ch k y q o k e e y q
+raw_all	f107v.12	25	43	o k al y o d ar ch o t y q o k aiin o t am
+raw_all	f107v.13	6	22	o k ain o ckh e o d y q o k air o t al
+raw_all	f107v.14	8	18	o k ar q o k al q o k
+raw_all	f107v.17	19	34	o k l aiin ch e o l q o k ar ch e y
+raw_all	f107v.18	1	11	o k ain q o k ch e y q
+raw_all	f107v.26	8	23	o k ain ch e o d y q o k ain o t al
+raw_all	f107v.29	20	32	o k e e y q o k ch e d y
+raw_all	f107v.35	28	42	o k aiin ch e d y q o k e e d y
+raw_all	f107v.38	8	20	o k ch e y q o k aiin o l k
+raw_all	f107v.40	7	18	o k e y q o k a iii l o
+raw_all	f107v.48	7	18	o k e y q o k e e d y
+raw_all	f108r.6	7	15	o q o k e e y q
+raw_all	f108r.6	38	49	o t e y q o k ch e y ch
+raw_all	f108r.7	11	28	o k ch e d y ch e d y q o k e d y o
+raw_all	f108r.8	26	42	o k ar ch o k e e y q aiin o k e e d
+raw_all	f108r.18	18	33	o k o l ch e d y q o k e d y l
+raw_all	f108r.24	9	24	o k al l k e d y q o t e d y q
+raw_all	f108r.26	23	35	o k e d y q o k e d y o
+raw_all	f108r.27	13	27	o aiin o k e e y q o k e e y ch
+raw_all	f108r.31	10	22	o k e d y q o k e e d y
+raw_all	f108r.31	39	51	o k e d y q o k e d y q
+raw_all	f108r.38	13	31	o k e e d y o t e d y q e e e y ch e
+raw_all	f108r.42	6	18	o k e e y q o k e e d y
+raw_all	f108r.49	12	25	o k e e d y q o k e e d y
+raw_all	f108r.49	26	42	o k e o l ch e d y q o k e y q o
+raw_all	f108v.1	6	24	o k e e d ar o t e d y q o k e e d y
+raw_all	f108v.2	5	17	o k e d y q o e e ch y o
+raw_all	f108v.6	26	39	o k e e d y q o k e e y q
+raw_all	f108v.12	25	37	o k e d y q o k e e d y
+raw_all	f108v.13	7	19	o k e e y q o k e e d y
+raw_all	f108v.17	31	43	o p ch d y q o k e sh d y
+raw_all	f108v.31	10	22	o k e d y q o k e d ain ch
+raw_all	f108v.33	13	31	o k e e d y o t e e y q o k e d y q
+raw_all	f108v.35	20	36	o k e e d y ch e y q o k e e y q
+raw_all	f108v.36	7	19	o k e d y q o k ain ch o r
+raw_all	f108v.38	6	19	o k e e d y q o k e e d y
+raw_all	f108v.38	23	36	o k e e d y q o k e d y sh
+raw_all	f108v.40	7	20	o k e e d y q o k e e d y
+raw_all	f108v.40	21	34	o k e e d y q o t e y q o
+raw_all	f108v.42	17	31	o l ch e e d y q o k e e d y
+raw_all	f108v.42	38	49	o k e y q o k e e d y
+raw_all	f108v.45	22	35	o k e e d y q o k e e d y
+raw_all	f108v.45	36	51	o k e y sh e e y q o k e al ar al
+raw_all	f108v.47	6	23	o k e e e y sh e d ain q o k e e d y
+raw_all	f108v.48	29	42	o k e e e y q o k e e d ar
+raw_all	f108v.49	24	37	o k e e d y q o k e e y ch
+raw_all	f108v.52	7	20	o k e e d y q o k e e d y
+raw_all	f111r.3	21	33	o k e e y q o k e ar ch al
+raw_all	f111r.6	7	21	o k y ch e d y q o k sh e d o
+raw_all	f111r.8	15	27	o k e e y q o k e d y ch
+raw_all	f111r.18	14	25	o ch e y q o k e e y ch
+raw_all	f111r.18	32	45	o k e e d y q o k e e d y
+raw_all	f111r.23	24	36	o k e e y q o k e d y o
+raw_all	f111r.27	7	19	o k e e y q o k e o d y
+raw_all	f111r.28	1	18	o k e e o l sh e d y q o k e o d ch
+raw_all	f111r.29	32	45	o k e e d y q o k e d y q
+raw_all	f111r.30	1	13	o ckh e d y q o k e e ch y
+raw_all	f111r.34	26	37	o k ain al q o k e e o d
+raw_all	f111r.40	18	33	o k e o k e d y q o k e e d y
+raw_all	f111r.41	13	25	o k e ch y q o k e e y o
+raw_all	f111r.47	6	22	o k e e y sh e e y q o t e e d y
+raw_all	f111r.49	11	22	o ckh e y q o k e e y l
+raw_all	f111r.52	4	16	o k e e y q o k aiin sh e al
+raw_all	f111v.2	17	31	o k air sh e cth y q o k e o l o
+raw_all	f111v.2	38	50	o k e d y q o p ch e d y
+raw_all	f111v.5	14	30	o k e d y ch e d y q o k e e y q
+raw_all	f111v.5	37	53	o k e o l sh e d y q o t e d al l
+raw_all	f111v.7	1	15	o k e e ch e y q o k aiin o t e
+raw_all	f111v.10	27	40	o k ain ch e ar q o t e o l sh
+raw_all	f111v.14	1	13	o ch e o l q o k ain ch e ar
+raw_all	f111v.14	23	33	o t aiin q o k e e ch y
+raw_all	f111v.19	1	16	o k aiin ch e al t ain q o k ain sh e y
+raw_all	f111v.19	17	33	o k ain ch ar sh cth e y q o k y ch y q
+raw_all	f111v.20	3	15	o k al sh ar q o t e al q o
+raw_all	f111v.20	22	35	o t ain sh cth y q o k sh e d y
+raw_all	f111v.21	31	39	o q o k ain ch e ar
+raw_all	f111v.23	1	15	o k aiin sh e ckh y q o k ar ch al k
+raw_all	f111v.24	26	40	o k l ch e d y q o k ar ch cth am
+raw_all	f111v.30	16	31	o k ain ch e ch e y q o k e e y q
+raw_all	f111v.39	6	23	o k al ch e d y ch cth y q o k ain ch e d
+raw_all	f111v.40	26	38	o k e e y q o k e e d y
+raw_all	f111v.50	3	19	o iii n o k ain ch e y q o k e e e y
+raw_all	f112r.11	6	18	o t e e y q e o l q o k
+raw_all	f112r.11	26	38	o k e e y q o k e d y ch
+raw_all	f112r.12	17	29	o k e e y q o t ain o t e
+raw_all	f112r.16	14	26	o k e e y q o k e e e y
+raw_all	f112r.17	19	37	o r ch e o r al ch e e y q o k e y t e
+raw_all	f112r.23	1	10	o ain q o ii n o l ch
+raw_all	f112r.28	15	28	o k e e d y q o k ain o t e
+raw_all	f112r.35	6	18	o p ch d y q o k y o k e
+raw_all	f112v.2	12	27	o k e e y o k ain q o k al o k e
+raw_all	f112v.4	19	37	o k e e d y o k e e y q o k e e d y
+raw_all	f112v.12	21	34	o k e e d y q o ch aiin o t e
+raw_all	f112v.15	26	40	o k ain sh e e y q o k e d ar aiin
+raw_all	f112v.16	12	25	o t e e d y q o k e y ch e
+raw_all	f112v.16	28	40	o k e e y q o k e e y ch
+raw_all	f112v.18	9	22	o k e e d y q o k e e e y
+raw_all	f112v.18	23	37	o k e e o d y q o t am o l aiin
+raw_all	f112v.20	19	31	o k e d y q o t aiin ch o cth
+raw_all	f112v.21	25	39	o k aiin sh e d y q o k e o l k
+raw_all	f112v.26	20	33	o k e e d y q o t e o s am
+raw_all	f112v.27	13	30	o e e y o k e e d y q o k e e ar al
+raw_all	f112v.28	21	36	o ii n y k e e y q o k e e e y
+raw_all	f112v.32	25	38	o p ch e d y q o p ch e e y
+raw_all	f112v.33	14	26	o k e d y q o k e e d y
+raw_all	f112v.37	16	29	o k e d aiin ar q o k aiin ch o l
+raw_all	f112v.39	29	41	o t e e y q o t ain ch cth d
+raw_all	f112v.44	1	12	o k ch al q o k e y q aiin
+raw_all	f113r.4	23	41	o k ch e d y ch ckh o d y q o k e d y q
+raw_all	f113r.16	14	30	o k e e d y sh d y q o f ch e d y
+raw_all	f113r.22	25	43	o k aiin ch o k ain sh e o r q o k ch y q o
+raw_all	f113r.30	32	49	ch ar t ar sh k ch e d y q o k ch d o p
+raw_all	f113r.34	19	34	o p ch e ar sh k air q o p ch d y q
+raw_all	f113r.45	29	44	o t o r sh e o l q o t o d y t
+raw_all	f113r.46	25	39	o k e e o d y q o k e e y ch
+raw_all	f113v.13	17	35	o k ch e d y o t ch d y q o t o r q o
+raw_all	f113v.19	3	17	o k e e o d y q o k ar o k aiin
+raw_all	f113v.33	11	24	o k e e d y q o k aiin o k al
+raw_all	f113v.33	25	38	o f ch e o l q o k aiin o p al
+raw_all	f113v.34	15	33	o k ain o t e ch e e d y q o k aiin ch ckh e
+raw_all	f114r.10	1	19	o k e e d y ch d o d aiin q o e d e e y
+raw_all	f114r.14	14	30	o d air o l d al d y q o p d ain o p
+raw_all	f114r.17	1	19	o k e e d ain ch e e d y q o k e y q o
+raw_all	f114r.18	18	31	o e e o d y q o d aiin d a i
+raw_all	f114r.25	8	25	o k e e d y ch e d y q o e e y q o
+raw_all	f114r.38	1	13	o e e d y q o k ch e d y
+raw_all	f114r.40	7	18	o t e y q o e d aiin q o
+raw_all	f114r.40	29	43	o t e e e d y q o t ar o t e
+raw_all	f114r.41	12	28	o t y ch e e y t aiin q o k aiin q o k
+raw_all	f114r.42	6	17	o t o l q o d aiin o t aiin
+raw_all	f114r.42	18	28	o t ar q o t ch e y q
+raw_all	f114r.43	29	41	o t ch d y q o t ar ch e o
+raw_all	f114r.44	8	21	o al ch e e y q o k air o k e
+raw_all	f114v.1	27	44	o cph d y o t d a d y q o t e d ar d
+raw_all	f114v.3	5	20	o t ch e o o d ain q o t ain o t ar
+raw_all	f114v.3	21	35	o t ch d d o l q o t ch e d y
+raw_all	f114v.4	14	25	o t e d q o t e d o l
+raw_all	f114v.6	14	27	o t ch e d y q o t aiin o p ch
+raw_all	f114v.8	8	21	o t e e d y q o k e d ain ch
+raw_all	f114v.8	24	40	o k e d y ch e d ain q o e e d y q
+raw_all	f114v.9	21	35	o t ch e e d y q o ckh e d s k
+raw_all	f114v.11	6	19	o t aiin ch d y q o t e d y t
+raw_all	f114v.14	13	26	o p ch e d y q o p ch e d y
+raw_all	f114v.14	27	44	o k ch e d y sh o d y q o t aiin o f ch
+raw_all	f114v.15	15	26	o k o d q o k o l ch e
+raw_all	f114v.20	6	19	o t ch o d y q o k o l sh e
+raw_all	f114v.20	22	37	o k ch e d y d aiin q o f ch d ar ch
+raw_all	f114v.22	9	19	o k aiin q o t ch e y ch
+raw_all	f114v.23	6	22	o p ch e o s o k aiin q o t ch e d y
+raw_all	f114v.24	10	23	o t e o d y q o k o d sh e
+raw_all	f114v.33	13	25	o t e e y q o k e e e d
+raw_all	f114v.36	20	32	o p ch o l q o p aiin q o t
+raw_all	f114v.38	14	26	o t ch e y q o t e e o d
+raw_all	f115r.1	6	18	o p ch o l q o ch e d ain o
+raw_all	f115r.2	11	23	o k e e o q o k y q o k
+raw_all	f115r.2	33	45	o k e e o q o k e o r o
+raw_all	f115r.5	21	31	o d ain q o t e e d y
+raw_all	f115r.5	32	44	o k e d y q o k e e d l
+raw_all	f115r.9	6	20	o t e e e d y q o k e e d y
+raw_all	f115r.10	23	40	o k o r ch e d aiin d air q o t ch e d y
+raw_all	f115r.11	20	34	o k ch e e d y q o t o t e e
+raw_all	f115r.13	6	21	o o l k e e d y q o k ch e d y
+raw_all	f115r.13	22	39	o t ch d l p ch e d y q o t ch o l ar
+raw_all	f115r.16	37	53	o t o r o t ch d y q o t o l ch d
+raw_all	f115r.17	1	14	o l ch e e y q o t ch y d aiin
+raw_all	f115r.19	7	19	o k ch e y q o t ch e d y
+raw_all	f115r.19	44	57	o t ch e d y q o f ch e d y
+raw_all	f115r.20	20	33	o k ch e d y q o k y ch o r
+raw_all	f115r.25	11	24	o t ch e d y q o k e e o d
+raw_all	f115r.29	16	29	o p ch e d y q o p ch e d y
+raw_all	f115r.31	23	34	o p o l q o k air o r l
+raw_all	f115r.32	10	22	o k e e y q o k e e d y
+raw_all	f115r.32	23	36	o aiin ch e d y q o t aiin ch e t
+raw_all	f115r.36	7	21	o e k ch o d y q o d ain sh e e
+raw_all	f115r.37	16	33	o k ch o r aiin ch k sh y q o s aiin o k ch
+raw_all	f115r.40	14	27	o k ch e d y q o k l sh e e
+raw_all	f115r.42	12	27	o k o l l ch d y q o r sh y q o
+raw_all	f115r.43	11	24	o t ch e d y q o k ch e d y
+raw_all	f115r.44	10	28	o o r ch e o r sh o d y q o k ain o t ar
+raw_all	f115v.2	23	33	o k ar q o r ch o d aiin
+raw_all	f115v.3	6	19	o k ch e d y q o k sh e d y
+raw_all	f115v.6	12	24	o k ch d ain q o t ain q o k
+raw_all	f115v.9	21	36	o t ch y ch o d y q o t ain l k ch
+raw_all	f115v.15	6	16	o t ain q o k ain ch l l
+raw_all	f115v.19	31	46	o t e o d y d ain q o k ch e d y
+raw_all	f115v.22	25	38	o k e e d y q o k e e d y
+raw_all	f115v.26	30	44	o k e e e o s q o l k e e d
+raw_all	f115v.29	11	24	o t e e d y q o k e ch y l
+raw_all	f115v.34	20	32	o t ch d y q o k y sh e d
+raw_all	f115v.39	12	24	o k e d y q o k ain l k aiin
+raw_all	f115v.44	10	21	o k e y q o k ch e y q
+raw_all	f116r.8	13	25	o k e e y q o k ain q o t
+raw_all	f116r.9	1	17	o k e e y l ch e y q o k e e d y
+raw_all	f116r.13	24	37	o t e e d y q o k ain sh e t
+raw_all	f116r.19	12	26	o t ain ch e t ar q o t ar ar ar o
+raw_all	f116r.23	17	31	o k al sh e d y q o t e e d y
+raw_all	f116r.25	12	24	o k e e y q o k e e d y
+raw_all	f116r.33	17	31	o k ain sh e e y q o l ch e d s
+raw_all	f116r.35	5	17	o k e e y q o k ain q o k
+raw_all	f116r.40	9	23	o k e y sh e y q o k ain sh ckh y
+raw_all	f116r.42	1	9	o q o k ain sh e ckh
+raw_all	f116r.47	7	21	o r ain ch ckh e y q o k e y l k
+raw_full	f23r.7	10	24	o k ch o l d ar q o k ch o l d
+raw_full	f41v.4	1	18	o k e o d y o k e y q o k e o d y
+raw_full	f75r.13	17	29	o k e d y q o k e d y q
+raw_full	f75r.38	1	14	o k e e d y q o k e e d y
+raw_full	f75r.38	15	27	o k e d y q o k e d y q
+raw_full	f75v.14	8	20	o k e d y q o k e d y q
+raw_full	f76r.29	1	19	o k ar sh e d y sh e d y q o k ar sh e d
+raw_full	f76v.20	27	45	o k e e d y ch e e d y q o k e e d y
+raw_full	f77r.17	1	14	o t e e d y q o t e e d y
+raw_full	f77r.19	17	30	o k e e d y q o k e e d y
+raw_full	f77r.29	8	21	o k e e d y q o k e e d y
+raw_full	f77r.31	14	26	o t e d y q o t e d y q
+raw_full	f77r.42	14	27	o k e e d y q o k e e d y
+raw_full	f77v.6	30	42	o t e d y q o t e d y q
+raw_full	f79v.4	1	14	o k e e d y q o k e e d y
+raw_full	f79v.19	15	27	o k e d y q o k e d y q
+raw_full	f80v.8	24	36	o k ch d y q o k ch d y q
+raw_full	f82r.16	1	19	o k e e d y l ch e d y q o k e e d y
+raw_full	f84r.22	30	43	o k e e d y q o k e e d y
+raw_full	f103r.45	1	14	o k e e d y q o k e e d y
+raw_full	f104r.1	11	29	o p ch e d y o cph e d y q o p ch e d y
+raw_full	f108r.6	9	21	o k e e y q o k e e y q
+raw_full	f108r.31	39	51	o k e d y q o k e d y q
+raw_full	f108r.49	12	25	o k e e d y q o k e e d y
+raw_full	f108v.38	6	19	o k e e d y q o k e e d y
+raw_full	f108v.40	7	20	o k e e d y q o k e e d y
+raw_full	f108v.45	22	35	o k e e d y q o k e e d y
+raw_full	f108v.52	7	20	o k e e d y q o k e e d y
+raw_full	f111r.18	32	45	o k e e d y q o k e e d y
+raw_full	f112v.4	19	37	o k e e d y o k e e y q o k e e d y
+raw_full	f114v.14	13	26	o p ch e d y q o p ch e d y
+raw_full	f115r.29	16	29	o p ch e d y q o p ch e d y
+raw_full	f115r.43	18	31	o k ch e d y q o k ch e d y
+raw_full	f115v.22	25	38	o k e e d y q o k e e d y
+normalized_all	f3r.16	18	30	o k e o m q o k o l d aiin
+normalized_all	f3r.18	13	25	o p ch o r q o p o l o p
+normalized_all	f3r.19	12	25	o e o r d aiir q o t e o l q
+normalized_all	f4v.4	1	12	o k sh y q o t y ch o t
+normalized_all	f5r.5	8	25	o aiin ch o l o l s sh o q o t ch e o d
+normalized_all	f5r.6	10	22	o e e e y q o y k e e e
+normalized_all	f9r.8	1	12	o t ch o q o k ch y t e
+normalized_all	f9v.1	21	35	o p ch y p ch o q o f o l sh o
+normalized_all	f10r.5	1	12	o k ch y q o t ch o l ch
+normalized_all	f10v.5	10	21	o t ch y q o t o r ch o
+normalized_all	f10v.6	11	21	o t y q o t o ii n q
+normalized_all	f13v.3	1	12	o k ch y q o k o d ch y
+normalized_all	f17r.4	8	19	o k o l q o r o l aiin o
+normalized_all	f17v.11	1	13	o k ch e o q o k o ii r t
+normalized_all	f17v.17	1	17	o aiin s ar sh e d o l q o p ch aiin t o
+normalized_all	f18v.2	18	29	o k ch y q o k ch y s g
+normalized_all	f18v.4	1	12	o t ch y q o k a y q o
+normalized_all	f18v.7	11	24	o k o l d aiin q o k o l d ar
+normalized_all	f18v.9	6	17	o t ch y q o k ch y y t
+normalized_all	f19r.1	5	16	o d ch y q o t sh y d y
+normalized_all	f19r.1	20	31	o t ch y q o k y d aiin d
+normalized_all	f19r.11	1	12	o t ch y q o l o d y ch
+normalized_all	f19v.2	1	19	o k ch y k ch o l s o r q o k ch o s y
+normalized_all	f19v.5	1	12	o t ch y q o t e e y d
+normalized_all	f19v.8	8	20	o d ch o l q o k ch s d o
+normalized_all	f20r.1	15	27	o t ch o l q o t o e e y
+normalized_all	f20r.9	12	24	o t ch e y q o k ch e y q
+normalized_all	f21r.10	14	24	o t aiin q o t ch o l t
+normalized_all	f21v.2	8	23	o k ch y ch o d y q o t ch y q o
+normalized_all	f22v.8	1	14	o t ch y t y q o k o l d aiin
+normalized_all	f23r.7	10	24	o k ch o l d ar q o k ch o l d
+normalized_all	f23r.8	1	16	o k sh y ch ar d aiir q o k aiin o l o
+normalized_all	f23v.8	1	13	o k aiin d aiin q o k o r o k
+normalized_all	f24r.12	1	12	o k ch y q o t ch y t o
+normalized_all	f24r.14	1	14	o r ch e e y q o d ch ar t al
+normalized_all	f25r.3	1	12	o t ch y q o t sh y ch e
+normalized_all	f25v.4	1	11	o k aiin q o k ch o sh o
+normalized_all	f26r.8	7	20	o k e e d y q o t e e d ar
+normalized_all	f26v.5	11	24	o t e e d y q o k o d y q
+normalized_all	f28r.6	1	13	o k ch o l q o d aiin o t ch
+normalized_all	f28v.2	15	33	o k ch o l ch o r t ch y q o k ch o d y
+normalized_all	f28v.5	17	29	o t ch e y q o t sh e y d
+normalized_all	f29r.1	16	27	o t ch y q o t y ch e e
+normalized_all	f29r.3	1	12	o k ch y q o t y k ch aiin
+normalized_all	f29r.9	1	12	o k sh e q o r ch e y k
+normalized_all	f31r.10	17	29	o k e d y q o k e e d y
+normalized_all	f32r.5	1	12	o t ch y q o k ch y d aiin
+normalized_all	f32r.15	1	12	o k ch y q o t o l d o
+normalized_all	f34v.6	9	21	o k ch d y q o k e e s ch
+normalized_all	f35r.13	1	15	o k o ii n ch aiin q o k ch aiin l sh
+normalized_all	f36r.2	10	20	o t aiin q o o l d y ch
+normalized_all	f37r.5	4	15	o k ch y q o t ch o r ch
+normalized_all	f37r.6	7	18	o k ch y q o t o m o d
+normalized_all	f37v.1	6	16	o t y q o t o l d y
+normalized_all	f40v.15	1	13	o k ch e y q o d y o r aiin
+normalized_all	f41v.4	1	18	o k e o d y o k e y q o k e o d y
+normalized_all	f41v.4	37	55	o k e e d y o k e e y q o k o l sh e
+normalized_all	f42v.11	1	10	o aiin q o k e e y k
+normalized_all	f43r.5	14	26	o t o d y q o t ar o k e
+normalized_all	f43r.10	11	28	o t e d y y f ch d y q o k h d y o
+normalized_all	f43v.4	19	34	o t e d y ch e y q o k ar ch e k
+normalized_all	f44r.9	12	22	o k y q o t ch y q o
+normalized_all	f44r.10	1	17	o k ch o r o k ch y q o t o y k o
+normalized_all	f45r.2	6	16	o k y q o k o l q o
+normalized_all	f45r.3	1	18	o ch t y k ch o l d aiin q o aiin t y ch aiin
+normalized_all	f46r.7	7	22	o k aiin y t ch d y q o k ch d y s
+normalized_all	f46v.3	29	42	o k ar o t y q o t y sh e d
+normalized_all	f48r.6	17	33	o k e d y l o t al q o t o l o t
+normalized_all	f48v.5	6	23	o t e d y t aiin sh e d q o k ar o t e
+normalized_all	f49r.7	1	17	o k e o r ch e e y q o k ch y q o
+normalized_all	f49r.14	1	11	o sh o q o k y sh o r
+normalized_all	f49r.16	1	19	o ch o ch e e y d ch e y q o t ch o d y
+normalized_all	f49v.4	1	12	o k ch y q o k ch o d sh
+normalized_all	f50r.4	14	26	o k ch d y q o k aiin o r ar
+normalized_all	f50r.5	10	22	o k ch d y q o k ch d y o
+normalized_all	f50v.1	15	33	o k ch d y o p ch e d y q o k o l sh o
+normalized_all	f50v.5	9	19	e k aiin q o d aiin o l ch
+normalized_all	f51r.9	10	23	ch o d al d al q o d y q o e
+normalized_all	f51v.7	1	16	o t o l ch o d aiin q o k ch e o d
+normalized_all	f51v.8	9	19	o k al q o d aiin y k h
+normalized_all	f52r.4	7	17	o k y q o t ch y o t
+normalized_all	f53r.8	1	15	o t ch o l d ar q o t y ch t o
+normalized_all	f53v.7	9	23	o t e a d ch y q o t o d o d
+normalized_all	f54v.5	7	19	o d a i m q o k ar ch y s
+normalized_all	f54v.9	4	15	o k e y q o d al y t am
+normalized_all	f56v.2	7	20	o t e e e y q o t e e y d
+normalized_all	f58r.11	1	13	o p o d y q o k al am ch aiir
+normalized_all	f58r.19	5	21	o t e y ch al y d al q o k al d y o
+normalized_all	f58r.32	2	13	o t al y q o k aiin ch t al
+normalized_all	f58r.39	21	31	o k y q o k al y s al
+normalized_all	f58v.7	4	16	o k e e y q o k ar l ch e
+normalized_all	f58v.9	18	28	o k aiin q o k aiin o s o
+normalized_all	f58v.16	4	18	o k aiir o k al y q o k al ch al y
+normalized_all	f58v.18	8	25	o k y d ar aiin o k e y q o k e e y q
+normalized_all	f58v.23	27	40	o k ar al d aiin q o k al ar d al
+normalized_all	f58v.27	1	15	o k ar s aiin al y q o k ch e d y
+normalized_all	f58v.30	18	28	o k al q o k e e y o
+normalized_all	f58v.32	6	16	o t y q o k ar q o k
+normalized_all	f58v.38	8	18	o k ar q o k y k e e
+normalized_all	f66v.8	14	26	o k ch d y q o k o l k e
+normalized_all	f67r2.72	9	22	k o y y d aiin q o f aiir y p aiir
+normalized_all	f68r2.4	13	25	o e e k y q o k e o l q
+normalized_all	f70r2.12	1	18	o k al sh k al d al sh y q o k al ch d y
+normalized_all	f75r.9	12	24	o k e d y q o k an ch e k
+normalized_all	f75r.11	15	30	o k e e d y d y q o k al o k ar
+normalized_all	f75r.13	17	29	o k e d y q o k e d y q
+normalized_all	f75r.14	21	34	o k aiin ch k y q o k aiin o t ar
+normalized_all	f75r.31	6	20	o k e y ch k y q o k ar sh e d
+normalized_all	f75r.31	25	36	o k e d q o k e d y d
+normalized_all	f75r.35	1	16	o k aiin sh e e t y q o k aiin d ar d
+normalized_all	f75r.36	9	22	o k e e d y q o k e y o k
+normalized_all	f75r.38	1	14	o k e e d y q o k e e d y
+normalized_all	f75r.38	15	27	o k e d y q o k e d y q
+normalized_all	f75r.42	19	31	o t e e y q o t e e d y
+normalized_all	f75r.46	1	12	o k e y q o k e d y sh
+normalized_all	f75v.7	1	13	o k ch d y q o k al d al o
+normalized_all	f75v.12	1	17	o k e d y r sh e y q o l ch e y o
+normalized_all	f75v.14	1	14	o l sh e k y q o k e d y q
+normalized_all	f75v.39	1	9	o q o k e e y o
+normalized_all	f75v.39	21	38	o k e o r sh e e d y q o k al o r ch
+normalized_all	f75v.40	7	19	o k aiin d al q o l q o l o
+normalized_all	f75v.44	13	29	o k aiin o l ch e d y q o l ch e d y
+normalized_all	f75v.45	5	21	o k ar o l ch e d y q o r o ii n o
+normalized_all	f75v.45	27	39	o k e e d q o k e e y q
+normalized_all	f75v.46	5	19	o t aiin sh e k y q o k e d y q
+normalized_all	f75v.47	1	16	o k aiin o l sh e y q o k aiin d ar o
+normalized_all	f75v.47	22	34	o k e d y q o k e e d y
+normalized_all	f75v.59	1	14	o k e e d y q o k o l o l
+normalized_all	f75v.60	8	20	o k e d y q o k y l p ch
+normalized_all	f75v.64	5	16	o l d y q o k ar sh e y
+normalized_all	f76r.3	5	17	o k e e y q o k e y q o
+normalized_all	f76r.6	8	21	o k e e d y q o p ch e d y
+normalized_all	f76r.8	1	19	o aiin ch e s o k e e d al q o k e d q o
+normalized_all	f76r.11	1	16	o t e d sh e d y q o r aiin o t e
+normalized_all	f76r.16	1	19	o t e s ch e d y sh k y q o k e e y o
+normalized_all	f76r.16	30	43	o k e e d y q o t e y q o
+normalized_all	f76r.19	7	19	o l ch e y q o k e e y q
+normalized_all	f76r.20	6	23	o ch e d y l ch e d y q o k e y q o
+normalized_all	f76r.26	8	19	o k e y q o l ch e d y
+normalized_all	f76r.26	20	34	o l aiin aiin ch e y q o k aiin o k aiin
+normalized_all	f76r.28	19	32	o k aiin ch e y q o k al ch e y
+normalized_all	f76r.29	1	19	o k ar sh e d y sh e d y q o k ar sh e d
+normalized_all	f76r.30	20	28	o q o k e y d al
+normalized_all	f76r.39	19	36	o k a s y k sh e o l q o k e e d y
+normalized_all	f76r.40	1	16	o l ch e y sh k y q o k e y l ch
+normalized_all	f76r.41	34	50	o k y d aiin ch e d y q o k ch d y l
+normalized_all	f76r.42	18	28	o l aiin q o t al sh e d
+normalized_all	f76r.43	7	18	o k e y q o k ar sh e e
+normalized_all	f76r.52	7	19	o k e d y q o k e e d y
+normalized_all	f76r.56	1	17	o k aiin o l sh e d y q o k e e y o
+normalized_all	f76v.11	19	31	o k e e y q o k e d y o
+normalized_all	f76v.13	23	40	o t e e d y ch e d y q o t e d y o
+normalized_all	f76v.14	1	14	o k e e d y q o l ch e e d
+normalized_all	f76v.14	30	48	o t e e d y sh t e d y q o e e k e e
+normalized_all	f76v.17	24	36	e k ch d y q o e e e d y
+normalized_all	f76v.18	5	17	o k e d y q o d e e y q
+normalized_all	f76v.20	27	45	o k e e d y ch e e d y q o k e e d y
+normalized_all	f76v.25	15	28	o k sh e d y q o k e d y d
+normalized_all	f76v.29	8	21	o k e e d y q o l k e y l
+normalized_all	f76v.32	7	21	o t aiin ch e d y q o k aiin ch e d
+normalized_all	f76v.41	11	27	o k e d y ch e d y q o l r aiin sh e
+normalized_all	f77r.11	1	14	o t e e d y q o k aiin sh e d
+normalized_all	f77r.12	9	22	o t e e d y q o d e e d y
+normalized_all	f77r.14	15	28	o t e e d y q o k aiin sh e d
+normalized_all	f77r.15	1	18	o k e e d y sh e d y q o t o l sh e
+normalized_all	f77r.16	6	20	o t aiin ch e d y q o k aiin sh e d
+normalized_all	f77r.16	22	36	o l ch e e d y q o k e e d y
+normalized_all	f77r.17	1	14	o t e e d y q o t e e d y
+normalized_all	f77r.17	15	31	o k e d y sh e e d q e e y s aiin sh
+normalized_all	f77r.19	17	30	o k e e d y q o k e e d y
+normalized_all	f77r.19	31	41	o k ar q o k e e y l
+normalized_all	f77r.20	1	14	o t aiin sh e al q o k e e d y
+normalized_all	f77r.20	15	27	o t e e y q o k aiin sh e e
+normalized_all	f77r.21	9	22	o k e e d y q o k e d y q
+normalized_all	f77r.26	1	14	o t e e d y q o k e e d y
+normalized_all	f77r.27	8	25	o k aiin o k aiin sh e d y q o k e e d y
+normalized_all	f77r.28	6	17	o t e y q o k aiin o l ch
+normalized_all	f77r.29	8	21	o k e e d y q o k e e d y
+normalized_all	f77r.31	1	14	o k aiin ch k y q o k e e y q
+normalized_all	f77r.35	15	30	o k aiin sh e e d y q o k aiin ch e d
+normalized_all	f77r.37	10	23	o t e e d y q o k aiin ch e e
+normalized_all	f77r.38	8	20	o e e d y q o k aiin ch p e
+normalized_all	f77r.41	4	16	o l ch e y q o t e d y q
+normalized_all	f77r.42	1	14	o k e e d y q o t e d y q
+normalized_all	f77r.44	5	18	e p ch e d y q o l ch e e d
+normalized_all	f77v.6	1	17	e t e d y sh e d y q o t o l o d
+normalized_all	f77v.6	23	36	o p sh e d y q o t e d y q
+normalized_all	f77v.8	1	18	o k e e e y sh e d y q o k e e d y
+normalized_all	f77v.8	19	32	o d y k e y q o k e d y r
+normalized_all	f77v.10	18	32	o k al ch e d y q o k e d y q
+normalized_all	f77v.12	23	41	o k al sh e d y ch e d y q o l ch d y l
+normalized_all	f77v.13	28	42	o k al ch e d y q o k e y l sh
+normalized_all	f77v.14	8	19	e e d y q e e d e e y
+normalized_all	f77v.16	14	26	o k e d y q o k aiin o t e
+normalized_all	f77v.17	14	27	o k ch e d y q o k e e y d
+normalized_all	f77v.18	14	25	o k e y q o k al d al d
+normalized_all	f77v.22	6	20	o l ch e d y o q o k aiin o l k
+normalized_all	f77v.26	16	28	o k e d y q o k y ch k y
+normalized_all	f77v.30	10	27	o k e d y l ch e d y q o k aiin d al d
+normalized_all	f77v.31	9	22	o k aiin sh t y q o t e d y r
+normalized_all	f77v.35	9	19	o k aiin q o k aiin sh e o
+normalized_all	f77v.35	21	34	o k e e d y q o k al d ar y
+normalized_all	f77v.36	1	12	o t ch y q o k al sh e d
+normalized_all	f77v.36	14	31	o k e d y l ch e d y q o k e d y q
+normalized_all	f77v.39	18	28	o k al q o k al sh e d
+normalized_all	f77v.40	18	34	o k aiin s aiin sh e d y q o k e e d y
+normalized_all	f78r.3	11	24	o p ch e d y q o k e d y d
+normalized_all	f78r.4	1	14	o k e e d y q o k e d y sh
+normalized_all	f78r.5	17	29	o k e d y q o k aiin o l k
+normalized_all	f78r.7	1	16	o k al o t e d y q o k e d y q
+normalized_all	f78r.7	24	36	o k e d y q o k e d y s
+normalized_all	f78r.8	6	21	o k e d y o k ar q o k e d y sh
+normalized_all	f78r.9	11	26	o k e d y ch k d q o k aiin ch e d
+normalized_all	f78r.15	7	19	o k ch d y q o k e d y o
+normalized_all	f78r.24	1	18	o k e e d y k e d y q o k e e y q
+normalized_all	f78r.30	1	14	o k e e d y q o k e y d aiin
+normalized_all	f78r.32	1	16	o k e d y k d y q o k aiin ch e d
+normalized_all	f78r.34	6	19	o k e e d y q o p ch e d y
+normalized_all	f78v.3	1	17	o k e d y ch e t y q o l sh e d y
+normalized_all	f78v.8	1	18	o k e d y o t e d y q o k aiin o t e
+normalized_all	f78v.11	1	14	o l ch e d y q o l o k e e
+normalized_all	f78v.12	7	24	o k aiin sh k y o t al y q o l sh e e y
+normalized_all	f78v.13	11	23	o k e d y q o k e y q o
+normalized_all	f78v.14	1	15	o l k e sh d y q o l sh e d y
+normalized_all	f78v.17	1	15	o l sh e e d y q o l l ch e o
+normalized_all	f78v.23	1	19	o l ch e d y o k e sh y q o t e e d y
+normalized_all	f79r.4	22	38	o k e e y o k e y q o l sh y o l
+normalized_all	f79r.7	8	21	o k ar sh e y q o k l o l ch
+normalized_all	f79r.7	25	38	o k aiin ch e y q o t y q o k
+normalized_all	f79r.8	1	17	o k o l ch e e d y q o k al sh e d
+normalized_all	f79r.9	13	27	o k ar sh e o l q o l ch e y q
+normalized_all	f79r.10	1	14	o k sh e d y q o k aiin ch e o
+normalized_all	f79r.13	10	22	o t sh d y q o k al d y o
+normalized_all	f79r.14	4	18	o k aiin ch e k y q o t al q o l
+normalized_all	f79r.15	1	14	o k l sh e y q o k al ch e d
+normalized_all	f79r.18	11	24	o k aiin ch e y q o k aiin o t aiin
+normalized_all	f79r.24	1	14	o k sh e d y q o l k e e y
+normalized_all	f79r.24	15	29	o l k e e d y q o k e d y o
+normalized_all	f79r.29	6	17	o ch e y q o d y q o k
+normalized_all	f79r.41	1	15	o k aiin sh e d y q o t aiin o t e
+normalized_all	f79v.2	1	14	o t e e d y q o k ch e y q
+normalized_all	f79v.2	22	35	o k aiin sh e y q o r ch e d y
+normalized_all	f79v.4	1	14	o k e e d y q o k e e d y
+normalized_all	f79v.7	1	13	o k sh e y q o k e e d y
+normalized_all	f79v.7	21	34	o k e e d y q o k aiin s o l
+normalized_all	f79v.8	27	39	o k e e y q o t e e d y
+normalized_all	f79v.9	9	22	o k e e d y q o k e ch e y
+normalized_all	f79v.10	13	25	o k e e y q o k aiin o l k
+normalized_all	f79v.11	12	26	o l k e e d y q o k aiin ch k y
+normalized_all	f79v.12	10	22	o k e d y q o t e e d y
+normalized_all	f79v.12	23	35	o k e d y q o l t e d y
+normalized_all	f79v.14	1	13	o k e e y q o k e d y o
+normalized_all	f79v.14	18	34	o k o l sh e e d y q o k e e d y
+normalized_all	f79v.15	7	20	o k e e d y q o k aiin o l k
+normalized_all	f79v.16	8	23	o l o l k sh e y q o k e e d y
+normalized_all	f79v.17	15	31	o k aiin ch e e k e y q o k y o t aiin
+normalized_all	f79v.18	1	15	o k aiin sh e e y q o k e e y t
+normalized_all	f79v.19	15	27	o k e d y q o k e d y q
+normalized_all	f79v.24	15	29	o t aiin ch e d y q o k e e y o
+normalized_all	f79v.31	14	27	o k e e d y q o k ar o t e
+normalized_all	f79v.40	16	32	o k o i n sh e k y q o k e e d y
+normalized_all	f80r.11	26	39	o k e e d y q o p ch e o l
+normalized_all	f80r.13	6	20	o t aiir ch e o l q o k al q o k
+normalized_all	f80r.13	31	41	o k ar q o k aiin ch e d
+normalized_all	f80r.14	14	24	o k aiin q o t ch y q o
+normalized_all	f80r.15	1	13	o k e d y q o k e e d y
+normalized_all	f80r.15	24	37	o k aiin ch e y q o k e ch k y
+normalized_all	f80r.16	8	21	o k e e d y q o k ar o l ch
+normalized_all	f80r.16	25	39	o k aiin sh e t y q o k e e d y
+normalized_all	f80r.18	7	21	o k aiin ch e t y q o k e e d y
+normalized_all	f80r.18	22	35	o k ar sh t y q o t o l sh e
+normalized_all	f80r.19	16	33	o t aiin ch t al s ch t y q o k al ch t y
+normalized_all	f80r.20	12	25	o k aiin ch k y q o t y d al ch
+normalized_all	f80r.21	5	20	o k e y sh k e y q o t ar ch k y
+normalized_all	f80r.22	1	14	o k e e d y q o l sh e t y
+normalized_all	f80r.26	33	44	o t ch y q o k aiin o t aiir
+normalized_all	f80r.28	15	26	o t e y q o t y r ch e
+normalized_all	f80r.29	6	20	o k y ch e d y q o k aiin sh e d
+normalized_all	f80r.30	6	19	o k al ch t y q o k aiin sh e d
+normalized_all	f80r.34	27	43	o k e y o l ch e y q o k e d y k
+normalized_all	f80r.36	18	36	o k aiin sh e k aiin sh e k y q o l sh e y q
+normalized_all	f80r.39	1	14	o k e e d y q o k a i l o
+normalized_all	f80r.40	20	33	o t aiin sh t y q o k e d y d
+normalized_all	f80r.44	1	14	o k aiin sh k y q o k o l k aiin
+normalized_all	f80r.45	8	22	o k an ch e d y q o t aiin ch e k
+normalized_all	f80v.3	6	19	o l ch e d y q o k aiin ch t y
+normalized_all	f80v.4	1	13	o k e d y q o k ar q o k
+normalized_all	f80v.4	19	28	o l q o l sh e c t
+normalized_all	f80v.6	21	35	o k aiin o t e y q o k e d y ch
+normalized_all	f80v.7	11	26	o k o l sh e d y q o t sh e y s
+normalized_all	f80v.8	8	22	o k aiin sh e d y q o k aiin sh e o
+normalized_all	f80v.8	24	36	o k ch d y q o k ch d y q
+normalized_all	f80v.14	6	20	o k aiin sh e d y q o k a s o t
+normalized_all	f80v.14	22	35	o p sh e d y q o t y l ch e
+normalized_all	f80v.16	8	20	o t ar d y q o t al d y k
+normalized_all	f80v.23	15	28	o p sh e d y q o t e e d y
+normalized_all	f80v.24	6	18	o k e e y q o k e y q o
+normalized_all	f80v.25	6	24	o t y o l o l ch e e y q o k aiin o k al
+normalized_all	f80v.28	7	22	o k aiin o r al ch aiin q o k aiin o l k
+normalized_all	f80v.33	1	14	o k e e d y q o k e r o l
+normalized_all	f80v.33	23	34	o k e y q o k e e y t
+normalized_all	f80v.35	13	22	o l q o l k aiin o k
+normalized_all	f80v.39	8	26	o k aiin ch e s o l ch k y q o k e e d y
+normalized_all	f81r.8	6	21	o k e e y o t y q o t e y o t
+normalized_all	f81r.9	1	14	o t e e s y q o t e d y q
+normalized_all	f81r.13	9	21	o t e d y q o l ch e d y
+normalized_all	f81r.16	7	19	o p ch o l q o k o r o l
+normalized_all	f81r.20	1	14	o p ch e d y q o l ch e d y
+normalized_all	f81r.22	1	15	o t al ch e d y q o l o l d aiin
+normalized_all	f81r.26	6	22	o k e y o t e o l q o l sh e o r
+normalized_all	f81r.28	1	18	o k e s d y ch e d y q o k ar ch e y
+normalized_all	f81v.12	1	19	o l o l ch d y sh e d y q o k e d y y
+normalized_all	f81v.14	24	36	o k e e d q o k e d y l
+normalized_all	f81v.18	22	34	o k e d y q o k e d y ch
+normalized_all	f81v.19	26	36	o k ar q o k al d o l
+normalized_all	f81v.20	14	31	o k e d y l sh e t y q o l d y l t
+normalized_all	f81v.22	1	11	o k al q o l o ii n ch
+normalized_all	f81v.24	11	26	o k al o k e e y q o l ch e e d
+normalized_all	f82r.2	19	32	o k e e d y q o k al l ch e
+normalized_all	f82r.7	25	37	o k e e y q o k y l s ch
+normalized_all	f82r.11	7	19	o k e d y q o p o l q o
+normalized_all	f82r.12	6	20	o d ch e d o l q o d ar ch e k
+normalized_all	f82r.13	12	25	o k e e d y q o t e d y ch
+normalized_all	f82r.16	1	19	o k e e d y l ch e d y q o k e e d y
+normalized_all	f82r.17	6	22	o t e e y ch e d y q o k e e e y
+normalized_all	f82r.17	23	41	o k e d y l t e e d y q o k e e d y
+normalized_all	f82r.21	23	36	o l ch e d y q o k e e y d
+normalized_all	f82r.22	1	19	o k aiin ch e o r sh e e y q o k aiin sh k e
+normalized_all	f82r.23	5	15	t e y q o k e e y l
+normalized_all	f82r.24	24	41	o k e e y l k e e y q o k e e y r
+normalized_all	f82r.27	14	32	o k e e d y r sh e d y q o t e e d y
+normalized_all	f82r.28	1	17	o k o ii n sh e d y q o k e e d y
+normalized_all	f82r.30	1	19	o t e e y r aiin ch e o l q o t e e y sh
+normalized_all	f82r.30	23	40	o k e e y l sh e d y q o k e e d y
+normalized_all	f82r.31	18	34	o t y l ch e e o r q o k aiin ch e e
+normalized_all	f82v.5	13	26	o k e e d y q o k e d al sh
+normalized_all	f82v.6	1	18	o k e d y l sh e d y q o t o l d o
+normalized_all	f82v.8	1	15	o k aiin sh e o l q o t e e d y
+normalized_all	f82v.8	20	31	o k e y q o k e d y q
+normalized_all	f82v.10	1	12	o t e y q o k al sh o k
+normalized_all	f82v.12	10	20	o k y q o l ch e d y
+normalized_all	f82v.12	21	31	o k ar q o t e y t y
+normalized_all	f82v.13	6	17	o t e s q o k ar ch k y
+normalized_all	f82v.16	20	32	o k ch e y q o k aiin o k al
+normalized_all	f82v.18	7	24	o k e e d y ch e d y q o k ar o k e
+normalized_all	f82v.18	32	49	o k al o l k e e d y q o k e e d y
+normalized_all	f82v.20	8	20	o k e d y q o l k e d y
+normalized_all	f82v.21	6	19	o k e e e y q o k y o k aiin
+normalized_all	f82v.22	1	15	o k aiin ch e d y q o l k sh e y
+normalized_all	f82v.23	6	18	o l ch e y q o l aiin o t aiin
+normalized_all	f82v.24	6	22	o k aiin o l ch e d y q o k al sh e d
+normalized_all	f82v.25	1	19	o k sh e o l k e ch e y q o t y r al t
+normalized_all	f82v.26	6	20	o k o l ch o l q o l sh e e d
+normalized_all	f82v.27	1	14	o k aiin sh e al q o l ch e d y
+normalized_all	f82v.28	13	25	o l ch e y q o k ar sh e y
+normalized_all	f82v.29	6	20	o k y sh e d y q o k aiin o l k
+normalized_all	f82v.33	1	18	o d y sh ar a i t h y q o k ch e y k
+normalized_all	f82v.34	23	36	o l k e e y q o t ar o l k
+normalized_all	f82v.35	7	16	s aiin q o k e e y q
+normalized_all	f82v.36	6	19	o k e e d y q o k ar sh e e
+normalized_all	f83r.4	1	18	o k sh e d y ch e d y q o k e d y ch
+normalized_all	f83r.5	6	20	o t aiin ch e k y q o t y ch e g
+normalized_all	f83r.6	11	27	o k al o l ch e d y q o k aiin ch e d
+normalized_all	f83r.9	11	29	o k e d y l sh e e d y q o k ch d y r
+normalized_all	f83r.11	8	25	o k aiin ch k aiin sh t e y q o k e d y o
+normalized_all	f83r.14	1	14	o k ch e d y q o k e e d y
+normalized_all	f83r.20	9	22	o t e e d y q o k e e y q
+normalized_all	f83r.21	32	45	o k ch e d y q o k e d y ch
+normalized_all	f83r.23	6	18	o t e d y q o k al sh e d
+normalized_all	f83r.25	1	14	o k e e d y q o l ch e y q
+normalized_all	f83r.26	6	18	o k e e y q o k y t o l
+normalized_all	f83v.2	8	24	o k e d y sh e d y q o t e d ar ch
+normalized_all	f83v.2	30	42	o k e d y q o t al ch e y
+normalized_all	f83v.3	20	32	o t al d y q o k aiin d aiir sh
+normalized_all	f83v.4	20	32	o t e d y q o k e e d y
+normalized_all	f83v.5	1	15	o k al sh e d y q o t aiin ch e d
+normalized_all	f83v.7	1	18	o k e e y o t e e y q o k al o l ch
+normalized_all	f83v.7	27	44	o k al o l k sh e d y q o k e e d y
+normalized_all	f83v.12	19	28	o al q o k e e d y
+normalized_all	f83v.13	7	19	o l ch e d q o l k y q o
+normalized_all	f83v.14	13	26	o l ch e d y q o l ch d y q
+normalized_all	f83v.16	3	18	o k al sh e k e y q o k e e y ch
+normalized_all	f83v.16	20	32	o k e e y q o k aiin ch e d
+normalized_all	f83v.17	9	23	o k aiin sh e o l q o k e ar ch e
+normalized_all	f83v.19	1	14	o l ch e d y q o l t e e d
+normalized_all	f83v.19	16	29	o k e e d y q o k al o k aiin
+normalized_all	f83v.21	1	13	o k e e d q o k aiin sh e o
+normalized_all	f83v.24	8	21	o k e e d y q o k aiin d al sh
+normalized_all	f83v.26	9	23	o k ar sh e d y q o k aiin o l l
+normalized_all	f83v.28	1	18	o l sh o l ch e e d y q o l o q o q
+normalized_all	f83v.30	1	15	o k aiin ch e d y q o k al o t al
+normalized_all	f83v.31	6	15	o l q o k al ch e d
+normalized_all	f83v.32	1	17	o l o l aiin sh e o l q o q o k al sh
+normalized_all	f84r.15	1	19	o k e e y d ar sh e d y q o k e d y q
+normalized_all	f84r.17	19	31	o t e d y q o k e e d y
+normalized_all	f84r.19	1	16	o k e y s o l y q o k aiin q o l
+normalized_all	f84r.19	21	33	o t e d y q o k aiin sh e d
+normalized_all	f84r.22	14	30	o k al o l sh e d y q o k e d y q
+normalized_all	f84r.23	10	22	o k e o r q o t e d y r
+normalized_all	f84r.23	27	44	o l ch e y o t e e y q o l sh e d y
+normalized_all	f84r.25	28	38	o t y q o t e d y o
+normalized_all	f84r.31	30	42	o k e d y q o k y ch e d
+normalized_all	f84r.37	1	14	o t e e d y q o k o l o t
+normalized_all	f84v.8	1	18	o k e d y o k e d y q o k e e d y
+normalized_all	f84v.10	17	30	o k e e d y q o e e d y o
+normalized_all	f84v.12	1	13	o k e e s q o k e d y o
+normalized_all	f84v.16	21	33	o k e d y q o k e y d o
+normalized_all	f84v.18	6	24	o k e e d y y k e d y q o k o r sh e
+normalized_all	f84v.18	27	43	o k y d o l sh k y q o k aiin o l k
+normalized_all	f84v.20	6	16	o k y q o k e d y sh
+normalized_all	f84v.30	1	18	o k e y o l k e e d q o k e d y q
+normalized_all	f84v.33	5	16	o k e y q o k e d y ch
+normalized_all	f84v.37	4	19	o k aiin sh e y d aiin q o k e e y d
+normalized_all	f84v.38	1	13	o k ch e y q o k e e d y
+normalized_all	f85r1.3	21	33	o t e d y q o k ch d y o
+normalized_all	f85r1.7	15	30	o p ar sh e e d y q o k e d y q
+normalized_all	f85r1.8	7	24	o t ch d y o p ch s d q o k ch d y o
+normalized_all	f85r1.27	12	27	o t ar o k e d y q o k al s aiin o
+normalized_all	f85r2.10	7	17	o d ar q o t e d ar q
+normalized_all	f85r2.19	1	14	o k sh e d y q o d aiin ch k y
+normalized_all	f85r2.21	1	14	o k e o d y q o e k e d y
+normalized_all	f86v6.2	12	28	o t ch d y k ch d y q o p ch d ch p
+normalized_all	f86v6.2	31	42	o p ch y q o k y ch e d
+normalized_all	f86v6.16	24	34	o k ar q o k aiin o k aiin
+normalized_all	f86v6.17	9	25	k e ar sh o i f h y q o t e d y o
+normalized_all	f86v6.25	7	21	o k ar o l k ar q o d ar y k aiin
+normalized_all	f86v6.27	20	34	o d y sh e e y q o t e d y o
+normalized_all	f86v6.28	1	11	o k aiin q o k ar o k ar
+normalized_all	f86v6.28	12	25	o t ar l o r q o k ch d y d
+normalized_all	f86v6.30	28	38	o p ar q o p ch e d y
+normalized_all	f86v6.32	1	13	o k e e y q o e e ar ch s
+normalized_all	f86v6.37	7	19	o e e d y q o t ar o t al
+normalized_all	f86v5.2	11	23	o k ar sh y q o k ar sh o r
+normalized_all	f86v5.7	4	22	o t e e d y o p ch e y q o p o r o t
+normalized_all	f86v5.14	1	17	o ar aiin al o d y ar aiin q o k e e e y
+normalized_all	f86v5.21	16	34	o k e e s aiin y t e e y q o t e y l k
+normalized_all	f86v5.29	6	19	o t e o d y q o k ar sh o d
+normalized_all	f86v3.1	6	19	o k e e d y q o e d y q o
+normalized_all	f86v3.18	11	23	o k ch d y q o p ch o l sh
+normalized_all	f86v3.27	12	29	o t e e y o t ch e y q o t e e o d
+normalized_all	f86v3.36	8	20	o t e e y q o d aiin o k e
+normalized_all	f88r.27	1	15	o k o l ch o l q o k o l q o
+normalized_all	f88v.8	15	33	o e k e o l ch o ch k y q o e e y k e
+normalized_all	f88v.16	14	27	o k e o d y q o k y ch e e
+normalized_all	f89r1.6	6	19	o p ch o l y q o k o d ch e
+normalized_all	f89r1.8	1	16	o k e o l ch o l q o d aiin ch o l
+normalized_all	f89r1.15	6	20	o e aiir sh e o l q o p e y s aiin
+normalized_all	f89r1.17	12	23	o t e y q o k e e o l
+normalized_all	f89r2.24	12	24	o k e e y q o k e o l ch
+normalized_all	f89r2.25	44	52	o q o l ch e o l
+normalized_all	f89v2.20	33	50	o k o r ar sh e o d y q o k o l t ch
+normalized_all	f89v2.21	3	13	o k y q o k al o k e
+normalized_all	f90r1.2	12	24	o t ch o r q o k y d ar al
+normalized_all	f90r1.8	8	26	o d ar o k o y k e e y q o k e e y q
+normalized_all	f90r2.3	7	19	o k e o d q o k e o ch o
+normalized_all	f90v2.6	10	22	o k e e y q o k e o l ch
+normalized_all	f90v2.8	6	18	k e o d y q o k ch y o t
+normalized_all	f93v.1	9	21	o t e e o q o sh o p y o
+normalized_all	f93v.2	8	20	o t o d y q o t ch o l q
+normalized_all	f93v.4	11	23	o k ch o l q o k ch o d y
+normalized_all	f94r.3	10	23	o k al sh d y q o k y o t o
+normalized_all	f95r1.2	9	22	o k aiin sh d y q o k aiin ch d y
+normalized_all	f95r2.6	12	28	o t ar ch d y ch d y q o k ar o k ar
+normalized_all	f95v1.2	9	19	o k sh q o k aiin o t ar
+normalized_all	f96r.2	20	33	o k e o d y q o k e e o d
+normalized_all	f99r.30	25	37	o k o l y q o k al o k ch
+normalized_all	f99r.50	1	18	o k e e o o k e e y q o k e e y o
+normalized_all	f99v.11	10	22	o k ch o l q o k e o l o
+normalized_all	f99v.12	1	12	o k e o q o k e o l ch
+normalized_all	f99v.23	17	28	o k o l q o k e o l o
+normalized_all	f99v.32	13	27	o k e e o d y q o k e e o l
+normalized_all	f99v.34	12	23	o k e y q o k o l o l
+normalized_all	f100r.14	9	21	o t e e y q o k e o d y
+normalized_all	f100r.14	22	35	o t e o l d q o k e o l s
+normalized_all	f101v.22	51	65	e k e o l d y q o t o r sh e
+normalized_all	f101v.26	22	32	o o r q o k e o d y
+normalized_all	f101v.27	61	75	o d aiin ch e o l q o k e e y d
+normalized_all	f102r1.13	8	25	o e o l o l ch e o r q o k e y o k
+normalized_all	f102r1.14	11	29	o k e o d a o r sh e y q o t e o l o
+normalized_all	f102r2.9	13	29	o k e o l sh e o y q o o ch e y k
+normalized_all	f102r2.17	12	27	o k e e o k e y q o k e y d e
+normalized_all	f102v2.20	20	38	o k e o d y ch o k e y q o k e e y d
+normalized_all	f102v1.13	9	25	k o l ch e o l d aiin q o k ar o aiin ch
+normalized_all	f102v1.20	8	20	o k e e y q o e e o l q
+normalized_all	f102v1.23	9	25	o k e y sh e o d y q o k e y o l
+normalized_all	f103r.1	26	38	o t e e y q o t al sh e d
+normalized_all	f103r.4	6	23	o k e d y o k e d y q o k e e y o
+normalized_all	f103r.13	9	26	o t e d y o k e e y q o k ar ch e k
+normalized_all	f103r.14	12	25	o k e e ch y q o k y sh e y
+normalized_all	f103r.15	1	13	o t e d y q o k e e y sh
+normalized_all	f103r.17	16	31	o k e e y ch k y q o k al o t y
+normalized_all	f103r.19	7	19	o y sh e y q o k aiin ch e d
+normalized_all	f103r.22	16	33	o k e e d y sh e d y q o t ar ch t y
+normalized_all	f103r.27	1	18	o k e ch y o k e e y q o k e e y l
+normalized_all	f103r.29	15	26	o ch e y q o k e e y ch
+normalized_all	f103r.32	10	22	o k e d y q o k al sh e t
+normalized_all	f103r.33	1	17	o k e e y ch e ch y q o k e y sh k
+normalized_all	f103r.36	16	29	o k e e d y q o k e e y sh
+normalized_all	f103r.37	6	18	o k e e y q o k e o d aiir
+normalized_all	f103r.37	19	30	o k sh y q o k e e d y
+normalized_all	f103r.39	7	24	o k e e y l sh e e y q o t al sh e d
+normalized_all	f103r.43	12	25	o t al sh e al q o k al sh e e
+normalized_all	f103r.45	1	14	o k e e d y q o k e e d y
+normalized_all	f103r.46	27	39	o k e e y q o k e e y o
+normalized_all	f103r.48	11	23	o t o l aiin q o k e e y q
+normalized_all	f103r.49	16	32	o k e e y sh e o l q o k e e d y
+normalized_all	f103r.52	19	31	o k e e y q o t y ch e p
+normalized_all	f103r.53	5	17	o k e d y q o k aiin sh d y
+normalized_all	f103r.53	18	34	o k e e y ch e d y q o k e e y q
+normalized_all	f103v.1	12	24	o k y d y q o k e e y q
+normalized_all	f103v.2	6	20	o k al sh e d y q o k e e d y
+normalized_all	f103v.2	21	36	o t e o r sh e y q o t y ch k y
+normalized_all	f103v.3	1	16	o k o r ch e d y q o k e y d ar
+normalized_all	f103v.5	16	28	o k sh d y q o k aiin o k e
+normalized_all	f103v.6	6	23	o k e e d y ch e o l q o e e o r l
+normalized_all	f103v.6	27	41	o k y sh e d y q o k aiin ch e d
+normalized_all	f103v.9	29	42	o t ch e d y q o t ar o l l
+normalized_all	f103v.14	12	29	o k e e d y sh e d y q o k e y o sh
+normalized_all	f103v.17	1	18	o k e e d y ch e d y q o t e e y o
+normalized_all	f103v.20	25	39	o t al sh e d y q o k e e y l
+normalized_all	f103v.25	10	26	o k an o t e e d y q o t aiin o t al
+normalized_all	f103v.32	1	17	o k e e e y ch e y q o t e y ch o
+normalized_all	f104r.1	11	29	o p ch e d y o p e d y q o p ch e d y
+normalized_all	f104r.5	5	15	o t aiin q o sh e d y o
+normalized_all	f104r.7	21	39	o d aiin sh e d y ch e d y q o d aiin o k ar
+normalized_all	f104r.9	7	19	o k e ch o q o k o l ch e
+normalized_all	f104r.12	6	19	o t ch e d y q o k o e e y
+normalized_all	f104r.17	17	28	o t e y q o k ar ch e d
+normalized_all	f104r.18	11	21	o k aiin q o l ar o r ch
+normalized_all	f104r.20	6	17	o t e y q o k ch d y q
+normalized_all	f104r.27	6	16	o k aiin q o t aiin d l r
+normalized_all	f104r.34	11	25	o k e sh e d y q o k al ch e d
+normalized_all	f104r.34	27	45	o k aiin o t aiin ch e o d y q o k al t aiin ch
+normalized_all	f104r.36	7	21	o t ar ch o p ar q o t al y q o
+normalized_all	f104r.36	27	44	o t e ch y k aiin o k ar q o p ch ar o p
+normalized_all	f104r.39	14	27	o t al ch o l q o ar aiin q o p
+normalized_all	f104r.41	17	27	o t y q o k l l k aiin
+normalized_all	f104r.43	7	17	o k aiin q o k ch e d y
+normalized_all	f104r.44	12	24	o e e d aiin q o k e e y ar
+normalized_all	f104v.3	27	40	o k e e d y q o t aiir o e e
+normalized_all	f104v.4	16	27	o t o l q o t ch e d ch
+normalized_all	f104v.4	33	46	o l ch e d y q o e e e y q
+normalized_all	f104v.8	34	51	o t ch e d y ch e d y q o e k y q o
+normalized_all	f104v.9	13	26	o k e e d y q o k aiin ch e o
+normalized_all	f104v.10	9	19	o k aiin q o t e e d y
+normalized_all	f104v.11	24	35	o k ch d q o t o l q o
+normalized_all	f104v.13	11	24	o e e ch d y q o k e o l q
+normalized_all	f104v.15	12	25	o k e o ch y q o k ch y q o
+normalized_all	f104v.16	31	49	o k ch e d y o l k ch y q o k aiin d a d
+normalized_all	f104v.17	31	43	o t ch d y q o t o l sh e
+normalized_all	f104v.18	7	17	o k aiin q o k aiin l k ar
+normalized_all	f104v.19	23	39	o t o l sh e e d y q o k ch y q o
+normalized_all	f104v.20	13	25	o k e e y q o ch e y q o
+normalized_all	f104v.20	32	45	o t ch e d y q o k o l ch o
+normalized_all	f104v.21	10	26	o k aiin sh o k ch e y q o k e e y ch
+normalized_all	f104v.22	7	20	o k ch e d y q o t ch y q o
+normalized_all	f104v.23	5	17	o k ch e y q o ch e y q o
+normalized_all	f104v.28	14	27	o k e e ch y q o k ch y d aiin
+normalized_all	f104v.36	8	24	o iii n o k e e d y q o k ch e o d
+normalized_all	f104v.38	14	24	o t aiin q o k aiin ch e y
+normalized_all	f105r.1	8	20	o k e e y q o p aiin y p ch
+normalized_all	f105r.3	41	54	o k e e d y q o k e e y r
+normalized_all	f105r.6	14	27	o p ch e d y q o d y q o t
+normalized_all	f105r.7	20	30	o d aiin q o k e e d q
+normalized_all	f105r.8	14	27	o k aiin ch e y q o k e e d y
+normalized_all	f105r.13	22	37	o k e d sh e d y q o t e o d y
+normalized_all	f105r.21	10	21	o e e y q o k e d y q
+normalized_all	f105r.28	16	29	o t e e d y q o e e y q o
+normalized_all	f105v.18	17	34	o l k aiin o l t ch d y q o p ch s d o
+normalized_all	f105v.25	32	50	o t o r o e e e o d r q o p ar a i f
+normalized_all	f105v.29	26	40	o e e d y sh o q o p ch e d y
+normalized_all	f106r.1	38	50	o t e d y q o t e d y t
+normalized_all	f106r.5	12	29	o k e e ch y ch e k y q o k e o d ar
+normalized_all	f106r.7	6	21	o ii n y ch e d y q o k am sh e o
+normalized_all	f106r.10	13	28	o k aiin ch e o l y q o k e d y l
+normalized_all	f106r.17	11	22	o k e y q o k e d aiin o
+normalized_all	f106r.18	39	50	o p ch y q o t o l ch y
+normalized_all	f106r.19	7	23	o k e e y sh o s aiin q o k aiin o k aiin
+normalized_all	f106r.20	8	20	o k aiin sh aiin q o k e e d y
+normalized_all	f106r.23	14	30	o k e d y sh e p y q o k ch y o t
+normalized_all	f106r.46	16	29	o k e e d y q o k aiin y k ar
+normalized_all	f106v.16	17	29	o t ch d y q o t ar sh e d
+normalized_all	f106v.18	8	20	o k sh d y q o k sh y o p
+normalized_all	f106v.22	5	16	o k ch y q o k aiin o k sh
+normalized_all	f106v.22	18	35	o k ar sh e d y sh e y q o p sh e d y
+normalized_all	f106v.24	12	24	o k ch d y q o k o l ch d
+normalized_all	f106v.30	39	52	o k e e d y q o t o k o d
+normalized_all	f106v.32	18	30	o e e d y q o f ch e d y
+normalized_all	f106v.38	8	25	o k e e y o t ch e y q o k e e y q
+normalized_all	f107r.2	36	49	o t aiin ch e y q e e e y l o
+normalized_all	f107r.5	24	36	o k e e d q o k e ar ch e
+normalized_all	f107r.8	18	30	o k e e y q o k e d y l
+normalized_all	f107r.22	18	34	o t al al l sh e d y q o k al r aiin o
+normalized_all	f107r.25	13	27	o k aiin ch o d y q o k ch d y q
+normalized_all	f107r.27	23	36	o f ch e d y q o f ch o l ch
+normalized_all	f107r.35	16	34	o k o r l k aiin ch e d y q o t aiin al o l
+normalized_all	f107r.36	21	33	o k ch e y q o k l ch e y
+normalized_all	f107r.38	13	26	o t e e d y q o t aiin o p ch
+normalized_all	f107r.45	10	20	o k y q o k e e d y
+normalized_all	f107r.46	7	17	o d aiin q o k aiin o l ch
+normalized_all	f107v.6	19	31	o k e e y q o t aiin o k y
+normalized_all	f107v.8	10	25	o k aiir o k e o l q o k o l q o
+normalized_all	f107v.9	10	20	o k aiin q o k e d y q
+normalized_all	f107v.10	8	18	o k aiir q o k aiin ch o k
+normalized_all	f107v.11	13	28	o k ch e y ch k y q o k e e y q
+normalized_all	f107v.12	25	43	o k al y o d ar ch o t y q o k aiin o t am
+normalized_all	f107v.13	6	22	o k aiin o k e o d y q o k aiir o t al
+normalized_all	f107v.14	8	18	o k ar q o k al q o k
+normalized_all	f107v.17	19	34	o k l aiin ch e o l q o k ar ch e y
+normalized_all	f107v.18	1	11	o k aiin q o k ch e y q
+normalized_all	f107v.26	8	23	o k aiin ch e o d y q o k aiin o t al
+normalized_all	f107v.29	20	32	o k e e y q o k ch e d y
+normalized_all	f107v.35	28	42	o k aiin ch e d y q o k e e d y
+normalized_all	f107v.38	8	20	o k ch e y q o k aiin o l k
+normalized_all	f107v.40	7	18	o k e y q o k a iii l o
+normalized_all	f107v.48	7	18	o k e y q o k e e d y
+normalized_all	f108r.6	7	15	o q o k e e y q
+normalized_all	f108r.6	38	49	o t e y q o k ch e y ch
+normalized_all	f108r.7	11	28	o k ch e d y ch e d y q o k e d y o
+normalized_all	f108r.8	26	42	o k ar ch o k e e y q aiin o k e e d
+normalized_all	f108r.18	18	33	o k o l ch e d y q o k e d y l
+normalized_all	f108r.24	9	24	o k al l k e d y q o t e d y q
+normalized_all	f108r.26	23	35	o k e d y q o k e d y o
+normalized_all	f108r.27	13	27	o aiin o k e e y q o k e e y ch
+normalized_all	f108r.31	10	22	o k e d y q o k e e d y
+normalized_all	f108r.31	39	51	o k e d y q o k e d y q
+normalized_all	f108r.38	13	31	o k e e d y o t e d y q e e e y ch e
+normalized_all	f108r.42	6	18	o k e e y q o k e e d y
+normalized_all	f108r.49	12	25	o k e e d y q o k e e d y
+normalized_all	f108r.49	26	42	o k e o l ch e d y q o k e y q o
+normalized_all	f108v.1	6	24	o k e e d ar o t e d y q o k e e d y
+normalized_all	f108v.2	5	17	o k e d y q o e e ch y o
+normalized_all	f108v.6	26	39	o k e e d y q o k e e y q
+normalized_all	f108v.12	25	37	o k e d y q o k e e d y
+normalized_all	f108v.13	7	19	o k e e y q o k e e d y
+normalized_all	f108v.17	31	43	o p ch d y q o k e sh d y
+normalized_all	f108v.31	10	22	o k e d y q o k e d aiin ch
+normalized_all	f108v.33	13	31	o k e e d y o t e e y q o k e d y q
+normalized_all	f108v.35	20	36	o k e e d y ch e y q o k e e y q
+normalized_all	f108v.36	7	19	o k e d y q o k aiin ch o r
+normalized_all	f108v.38	6	19	o k e e d y q o k e e d y
+normalized_all	f108v.38	23	36	o k e e d y q o k e d y sh
+normalized_all	f108v.40	7	20	o k e e d y q o k e e d y
+normalized_all	f108v.40	21	34	o k e e d y q o t e y q o
+normalized_all	f108v.42	17	31	o l ch e e d y q o k e e d y
+normalized_all	f108v.42	38	49	o k e y q o k e e d y
+normalized_all	f108v.45	22	35	o k e e d y q o k e e d y
+normalized_all	f108v.45	36	51	o k e y sh e e y q o k e al ar al
+normalized_all	f108v.47	6	23	o k e e e y sh e d aiin q o k e e d y
+normalized_all	f108v.48	29	42	o k e e e y q o k e e d ar
+normalized_all	f108v.49	24	37	o k e e d y q o k e e y ch
+normalized_all	f108v.52	7	20	o k e e d y q o k e e d y
+normalized_all	f111r.3	21	33	o k e e y q o k e ar ch al
+normalized_all	f111r.6	7	21	o k y ch e d y q o k sh e d o
+normalized_all	f111r.8	15	27	o k e e y q o k e d y ch
+normalized_all	f111r.18	14	25	o ch e y q o k e e y ch
+normalized_all	f111r.18	32	45	o k e e d y q o k e e d y
+normalized_all	f111r.23	24	36	o k e e y q o k e d y o
+normalized_all	f111r.27	7	19	o k e e y q o k e o d y
+normalized_all	f111r.28	1	18	o k e e o l sh e d y q o k e o d ch
+normalized_all	f111r.29	32	45	o k e e d y q o k e d y q
+normalized_all	f111r.30	1	13	o k e d y q o k e e ch y
+normalized_all	f111r.34	26	37	o k aiin al q o k e e o d
+normalized_all	f111r.40	18	33	o k e o k e d y q o k e e d y
+normalized_all	f111r.41	13	25	o k e ch y q o k e e y o
+normalized_all	f111r.47	6	22	o k e e y sh e e y q o t e e d y
+normalized_all	f111r.49	11	22	o k e y q o k e e y l
+normalized_all	f111r.52	4	16	o k e e y q o k aiin sh e al
+normalized_all	f111v.2	17	31	o k aiir sh e t y q o k e o l o
+normalized_all	f111v.2	38	50	o k e d y q o p ch e d y
+normalized_all	f111v.5	14	30	o k e d y ch e d y q o k e e y q
+normalized_all	f111v.5	37	53	o k e o l sh e d y q o t e d al l
+normalized_all	f111v.7	1	15	o k e e ch e y q o k aiin o t e
+normalized_all	f111v.10	27	40	o k aiin ch e ar q o t e o l sh
+normalized_all	f111v.14	1	13	o ch e o l q o k aiin ch e ar
+normalized_all	f111v.14	23	33	o t aiin q o k e e ch y
+normalized_all	f111v.19	1	16	o k aiin ch e al t aiin q o k aiin sh e y
+normalized_all	f111v.19	17	33	o k aiin ch ar sh t e y q o k y ch y q
+normalized_all	f111v.20	3	15	o k al sh ar q o t e al q o
+normalized_all	f111v.20	22	35	o t aiin sh t y q o k sh e d y
+normalized_all	f111v.21	31	39	o q o k aiin ch e ar
+normalized_all	f111v.23	1	15	o k aiin sh e k y q o k ar ch al k
+normalized_all	f111v.24	26	40	o k l ch e d y q o k ar ch t am
+normalized_all	f111v.30	16	31	o k aiin ch e ch e y q o k e e y q
+normalized_all	f111v.39	6	23	o k al ch e d y ch t y q o k aiin ch e d
+normalized_all	f111v.40	26	38	o k e e y q o k e e d y
+normalized_all	f111v.50	3	19	o iii n o k aiin ch e y q o k e e e y
+normalized_all	f112r.11	6	18	o t e e y q e o l q o k
+normalized_all	f112r.11	26	38	o k e e y q o k e d y ch
+normalized_all	f112r.12	17	29	o k e e y q o t aiin o t e
+normalized_all	f112r.16	14	26	o k e e y q o k e e e y
+normalized_all	f112r.17	19	37	o r ch e o r al ch e e y q o k e y t e
+normalized_all	f112r.23	1	10	o aiin q o ii n o l ch
+normalized_all	f112r.28	15	28	o k e e d y q o k aiin o t e
+normalized_all	f112r.35	6	18	o p ch d y q o k y o k e
+normalized_all	f112v.2	12	27	o k e e y o k aiin q o k al o k e
+normalized_all	f112v.4	19	37	o k e e d y o k e e y q o k e e d y
+normalized_all	f112v.12	21	34	o k e e d y q o ch aiin o t e
+normalized_all	f112v.15	26	40	o k aiin sh e e y q o k e d ar aiin
+normalized_all	f112v.16	12	25	o t e e d y q o k e y ch e
+normalized_all	f112v.16	28	40	o k e e y q o k e e y ch
+normalized_all	f112v.18	9	22	o k e e d y q o k e e e y
+normalized_all	f112v.18	23	37	o k e e o d y q o t am o l aiin
+normalized_all	f112v.20	19	31	o k e d y q o t aiin ch o t
+normalized_all	f112v.21	25	39	o k aiin sh e d y q o k e o l k
+normalized_all	f112v.26	20	33	o k e e d y q o t e o s am
+normalized_all	f112v.27	13	30	o e e y o k e e d y q o k e e ar al
+normalized_all	f112v.28	21	36	o ii n y k e e y q o k e e e y
+normalized_all	f112v.32	25	38	o p ch e d y q o p ch e e y
+normalized_all	f112v.33	14	26	o k e d y q o k e e d y
+normalized_all	f112v.37	16	29	o k e d aiin ar q o k aiin ch o l
+normalized_all	f112v.39	29	41	o t e e y q o t aiin ch t d
+normalized_all	f112v.44	1	12	o k ch al q o k e y q aiin
+normalized_all	f113r.4	23	41	o k ch e d y ch k o d y q o k e d y q
+normalized_all	f113r.16	14	30	o k e e d y sh d y q o f ch e d y
+normalized_all	f113r.22	25	43	o k aiin ch o k aiin sh e o r q o k ch y q o
+normalized_all	f113r.30	32	49	ch ar t ar sh k ch e d y q o k ch d o p
+normalized_all	f113r.34	19	34	o p ch e ar sh k aiir q o p ch d y q
+normalized_all	f113r.45	29	44	o t o r sh e o l q o t o d y t
+normalized_all	f113r.46	25	39	o k e e o d y q o k e e y ch
+normalized_all	f113v.13	17	35	o k ch e d y o t ch d y q o t o r q o
+normalized_all	f113v.19	3	17	o k e e o d y q o k ar o k aiin
+normalized_all	f113v.33	11	24	o k e e d y q o k aiin o k al
+normalized_all	f113v.33	25	38	o f ch e o l q o k aiin o p al
+normalized_all	f113v.34	15	33	o k aiin o t e ch e e d y q o k aiin ch k e
+normalized_all	f114r.10	1	19	o k e e d y ch d o d aiin q o e d e e y
+normalized_all	f114r.14	14	30	o d aiir o l d al d y q o p d aiin o p
+normalized_all	f114r.17	1	19	o k e e d aiin ch e e d y q o k e y q o
+normalized_all	f114r.18	18	31	o e e o d y q o d aiin d a i
+normalized_all	f114r.25	8	25	o k e e d y ch e d y q o e e y q o
+normalized_all	f114r.38	1	13	o e e d y q o k ch e d y
+normalized_all	f114r.40	7	18	o t e y q o e d aiin q o
+normalized_all	f114r.40	29	43	o t e e e d y q o t ar o t e
+normalized_all	f114r.41	12	28	o t y ch e e y t aiin q o k aiin q o k
+normalized_all	f114r.42	6	17	o t o l q o d aiin o t aiin
+normalized_all	f114r.42	18	28	o t ar q o t ch e y q
+normalized_all	f114r.43	29	41	o t ch d y q o t ar ch e o
+normalized_all	f114r.44	8	21	o al ch e e y q o k aiir o k e
+normalized_all	f114v.1	27	44	o p d y o t d a d y q o t e d ar d
+normalized_all	f114v.3	5	20	o t ch e o o d aiin q o t aiin o t ar
+normalized_all	f114v.3	21	35	o t ch d d o l q o t ch e d y
+normalized_all	f114v.4	14	25	o t e d q o t e d o l
+normalized_all	f114v.6	14	27	o t ch e d y q o t aiin o p ch
+normalized_all	f114v.8	8	21	o t e e d y q o k e d aiin ch
+normalized_all	f114v.8	24	40	o k e d y ch e d aiin q o e e d y q
+normalized_all	f114v.9	21	35	o t ch e e d y q o k e d s k
+normalized_all	f114v.11	6	19	o t aiin ch d y q o t e d y t
+normalized_all	f114v.14	13	26	o p ch e d y q o p ch e d y
+normalized_all	f114v.14	27	44	o k ch e d y sh o d y q o t aiin o f ch
+normalized_all	f114v.15	15	26	o k o d q o k o l ch e
+normalized_all	f114v.20	6	19	o t ch o d y q o k o l sh e
+normalized_all	f114v.20	22	37	o k ch e d y d aiin q o f ch d ar ch
+normalized_all	f114v.22	9	19	o k aiin q o t ch e y ch
+normalized_all	f114v.23	6	22	o p ch e o s o k aiin q o t ch e d y
+normalized_all	f114v.24	10	23	o t e o d y q o k o d sh e
+normalized_all	f114v.33	13	25	o t e e y q o k e e e d
+normalized_all	f114v.36	20	32	o p ch o l q o p aiin q o t
+normalized_all	f114v.38	14	26	o t ch e y q o t e e o d
+normalized_all	f115r.1	6	18	o p ch o l q o ch e d aiin o
+normalized_all	f115r.2	11	23	o k e e o q o k y q o k
+normalized_all	f115r.2	33	45	o k e e o q o k e o r o
+normalized_all	f115r.5	21	31	o d aiin q o t e e d y
+normalized_all	f115r.5	32	44	o k e d y q o k e e d l
+normalized_all	f115r.9	6	20	o t e e e d y q o k e e d y
+normalized_all	f115r.10	23	40	o k o r ch e d aiin d aiir q o t ch e d y
+normalized_all	f115r.11	20	34	o k ch e e d y q o t o t e e
+normalized_all	f115r.13	6	21	o o l k e e d y q o k ch e d y
+normalized_all	f115r.13	22	39	o t ch d l p ch e d y q o t ch o l ar
+normalized_all	f115r.16	37	53	o t o r o t ch d y q o t o l ch d
+normalized_all	f115r.17	1	14	o l ch e e y q o t ch y d aiin
+normalized_all	f115r.19	7	19	o k ch e y q o t ch e d y
+normalized_all	f115r.19	44	57	o t ch e d y q o f ch e d y
+normalized_all	f115r.20	20	33	o k ch e d y q o k y ch o r
+normalized_all	f115r.25	11	24	o t ch e d y q o k e e o d
+normalized_all	f115r.29	16	29	o p ch e d y q o p ch e d y
+normalized_all	f115r.31	23	34	o p o l q o k aiir o r l
+normalized_all	f115r.32	10	22	o k e e y q o k e e d y
+normalized_all	f115r.32	23	36	o aiin ch e d y q o t aiin ch e t
+normalized_all	f115r.36	7	21	o e k ch o d y q o d aiin sh e e
+normalized_all	f115r.37	16	33	o k ch o r aiin ch k sh y q o s aiin o k ch
+normalized_all	f115r.40	14	27	o k ch e d y q o k l sh e e
+normalized_all	f115r.42	12	27	o k o l l ch d y q o r sh y q o
+normalized_all	f115r.43	11	24	o t ch e d y q o k ch e d y
+normalized_all	f115r.44	10	28	o o r ch e o r sh o d y q o k aiin o t ar
+normalized_all	f115v.2	23	33	o k ar q o r ch o d aiin
+normalized_all	f115v.3	6	19	o k ch e d y q o k sh e d y
+normalized_all	f115v.6	12	24	o k ch d aiin q o t aiin q o k
+normalized_all	f115v.9	21	36	o t ch y ch o d y q o t aiin l k ch
+normalized_all	f115v.15	6	16	o t aiin q o k aiin ch l l
+normalized_all	f115v.19	31	46	o t e o d y d aiin q o k ch e d y
+normalized_all	f115v.22	25	38	o k e e d y q o k e e d y
+normalized_all	f115v.26	30	44	o k e e e o s q o l k e e d
+normalized_all	f115v.29	11	24	o t e e d y q o k e ch y l
+normalized_all	f115v.34	20	32	o t ch d y q o k y sh e d
+normalized_all	f115v.39	12	24	o k e d y q o k aiin l k aiin
+normalized_all	f115v.44	10	21	o k e y q o k ch e y q
+normalized_all	f116r.8	13	25	o k e e y q o k aiin q o t
+normalized_all	f116r.9	1	17	o k e e y l ch e y q o k e e d y
+normalized_all	f116r.13	24	37	o t e e d y q o k aiin sh e t
+normalized_all	f116r.19	12	26	o t aiin ch e t ar q o t ar ar ar o
+normalized_all	f116r.23	17	31	o k al sh e d y q o t e e d y
+normalized_all	f116r.25	12	24	o k e e y q o k e e d y
+normalized_all	f116r.33	17	31	o k aiin sh e e y q o l ch e d s
+normalized_all	f116r.35	5	17	o k e e y q o k aiin q o k
+normalized_all	f116r.40	9	23	o k e y sh e y q o k aiin sh k y
+normalized_all	f116r.42	1	9	o q o k aiin sh e k
+normalized_all	f116r.47	7	21	o r aiin ch k e y q o k e y l k
+normalized_full	f23r.7	10	24	o k ch o l d ar q o k ch o l d
+normalized_full	f41v.4	1	18	o k e o d y o k e y q o k e o d y
+normalized_full	f75r.13	17	29	o k e d y q o k e d y q
+normalized_full	f75r.38	1	14	o k e e d y q o k e e d y
+normalized_full	f75r.38	15	27	o k e d y q o k e d y q
+normalized_full	f75v.14	8	20	o k e d y q o k e d y q
+normalized_full	f76r.29	1	19	o k ar sh e d y sh e d y q o k ar sh e d
+normalized_full	f76v.20	27	45	o k e e d y ch e e d y q o k e e d y
+normalized_full	f77r.17	1	14	o t e e d y q o t e e d y
+normalized_full	f77r.19	17	30	o k e e d y q o k e e d y
+normalized_full	f77r.29	8	21	o k e e d y q o k e e d y
+normalized_full	f77r.31	14	26	o t e d y q o t e d y q
+normalized_full	f77r.42	14	27	o k e e d y q o k e e d y
+normalized_full	f77v.6	30	42	o t e d y q o t e d y q
+normalized_full	f79v.4	1	14	o k e e d y q o k e e d y
+normalized_full	f79v.19	15	27	o k e d y q o k e d y q
+normalized_full	f80v.8	24	36	o k ch d y q o k ch d y q
+normalized_full	f82r.16	1	19	o k e e d y l ch e d y q o k e e d y
+normalized_full	f84r.22	30	43	o k e e d y q o k e e d y
+normalized_full	f103r.45	1	14	o k e e d y q o k e e d y
+normalized_full	f104r.1	11	29	o p ch e d y o p e d y q o p ch e d y
+normalized_full	f108r.6	9	21	o k e e y q o k e e y q
+normalized_full	f108r.31	39	51	o k e d y q o k e d y q
+normalized_full	f108r.49	12	25	o k e e d y q o k e e d y
+normalized_full	f108v.38	6	19	o k e e d y q o k e e d y
+normalized_full	f108v.40	7	20	o k e e d y q o k e e d y
+normalized_full	f108v.45	22	35	o k e e d y q o k e e d y
+normalized_full	f108v.52	7	20	o k e e d y q o k e e d y
+normalized_full	f111r.18	32	45	o k e e d y q o k e e d y
+normalized_full	f112v.4	19	37	o k e e d y o k e e y q o k e e d y
+normalized_full	f114v.14	13	26	o p ch e d y q o p ch e d y
+normalized_full	f115r.29	16	29	o p ch e d y q o p ch e d y
+normalized_full	f115r.43	18	31	o k ch e d y q o k ch e d y
+normalized_full	f115v.22	25	38	o k e e d y q o k e e d y
+normalized_full	f116r.42	3	17	o k aiin sh e k y q o k aiin sh e k

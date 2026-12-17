@@ -6533,3 +6533,75 @@ sekce = "I"
 fakt = "[A21 candidate opening signs do not reliably predict groups of starting positions in the flexible two-disc reader. Four lines drive a favourable t/y comparison](../data/results/2026-12-17_start_groups/README.md)."
 cisla = "668 regular and 263 paragraph openings. Three-word maximum against 999 matched deals p = 0.306 and 0.529. Selected two-word reset at 32 accepts 74.7 percent of 506 compatible regular lines against 64.9 percent. 11 of 18 favourable t/y comparisons reuse f80v.18."
 kontrola = "Plan d61a60bc. Two-word maximum p = 0.031, joint two and three p = 0.065. Selected reset on unseen bases p = 0.236. On IT agreement the eight-design maximum gives p = 0.123. Detects first compatible position plant but misses random compatible position plant."
+
+[[fakt]]
+kod = "I563"
+stav = "⚠"
+sekce = "I"
+fakt = "[A one-unit shared turn can encode every input, but q fixes the outer position at 53 and forces repeated input prefixes](../data/results/2026-12-17_unit_reset/README.md)."
+cisla = "322/1140 common alphabets work from all 68 states. 39 allow unique joined decoding, 21 include q. Across 4686141 equal excerpts from 21 books at least 706/4585 ZL sites fail, or 406/3541 with IT agreement and coarser units."
+kontrola = "VM2, independent matching, planted trace, brute force on small trees, interval bounds and direct counts. Giving the entire longest favourable book reduces the latter deficit to 13. Overlapping sites and a specific 131500-letter comparison cannot exclude a language or machines with extra state."
+
+[[fakt]]
+kod = "I564"
+stav = "⚠"
+sekce = "I"
+fakt = "[Shared turns with qo, ke and te can write kee and ke in two turns and distinguish six selected intervals up to the next qo](../data/results/2026-12-17_q_repeat/README.md)."
+cisla = "Frozen home 32 gives one reading on 504/1842 other ZL sites, none on 1235. At fixed lengths a qo reset with e length on the preceding unit beats a central label in 20/21 books and ties once. Only Boccaccio passes the loose 156-site count."
+kontrola = "Matched four-step horizon, one per line, agreement with IT, exhaustive small cases, literal substring replay, physical VM2 traces. Boccaccio misses at least 10/90 sites when the order of two gaps is checked. Earlier divergence also relaxes prefix constraints. Constructed keys only."
+
+[[fakt]]
+kod = "I565"
+stav = "⚠"
+sekce = "I"
+fakt = "[A fixed shared-turn alphabet cannot offer both m and qo for all inputs. One 17-unit set uniquely reads 1613 of 2215 qo intervals](../data/results/2026-12-17_qo_coverage/README.md)."
+cisla = "Inner 5 for m and outer 53 for qo require one input at outer 12, 29, 46 and 63 with home 32. Every start forces that residue for some letter. Sole such pair of 231. With a separate key per spelling all 858 inventory-eligible types work."
+kontrola = "All 4624 home and start combinations, 20349 common sets, six matching obstructions and 58208 spelling replays. Every sequence over the best set is writable. Allowing m inside am removes the conflict. State-dependent alphabets can omit an output."
+
+[[fakt]]
+kod = "I566"
+stav = "⚠"
+sekce = "I"
+fakt = "[A fixed opposite pair preserves displacement modulo 34. Even turns keep outer 53 accessible on a closed half of the wheel with 17 distinct emissions per state](../data/results/2026-12-17_short_returns/README.md)."
+cisla = "131072 pair assignments for one order. Both homes admit all 34 odd states. If qo is always available, one- or two-step returns pooled across phases reach at least 1.759 percent on 21 whole books. ZL gives 15/4535 with physical cuts or 56/4535 including short unreadable gaps."
+kontrola = "Uniform phase bounds need not hold at selected starts. Short-rate threshold reached on 9/21 training halves but 0/21 second halves under both schedules. VM2 replay, exhaustive small permutations and two matching algorithms. A switch on doubles alone is a different rule."
+
+[[fakt]]
+kod = "I567"
+stav = "⚠"
+sekce = "I"
+fakt = "[A fixed inner contact per letter plus a half turn at outer 19 gives a reversible writer. Home 19 blocks qokeedy, home 7 admits it](../data/results/2026-12-17_inner_key/README.md)."
+cisla = "12 joined keys among 310 assignments at 19. ZL has 306 qokeedy, 272 on IT agreement. Key 52 at home 7 reads 1355/2215 and 256/448 held sites, 90/999 controls at least as good."
+kontrola = "298 collision pairs, 19652 VM2 transitions, all odd homes for the 12 codes. A free shared naming of nine letters misses at least 74 of 373 sites on 21 full books. Selected after inspecting the corpus. No plaintext claim."
+
+[[fakt]]
+kod = "I568"
+stav = "⚠"
+sekce = "I"
+fakt = "[Disabling qo by letter repairs qokeedy at home 19 but leaves the same number of other held sites readable](../data/results/2026-12-17_qo_switch/README.md)."
+cisla = "165/379 other held sites before and after the selected repair. With all odd homes available the held score changes from 256 to 252/448. All 131072 switches per setting."
+kontrola = "Six direct scans, VM2 replay, 999 common input rearrangements with reselection. 338 control changes at least as large as the 25-site gain at 19. Separate direct-only and opposite-only rules reach 140 and 166 held sites with home selection."
+
+[[fakt]]
+kod = "I569"
+stav = "⚠"
+sekce = "I"
+fakt = "[The I567 single-unit key works at four relative alignments of rings 3 and 4, all with the same 17 ordinary signs](../data/results/2026-12-17_inner_shift/README.md)."
+cisla = "Six joined keys at zero, three each at forward 2 and 8, one at reflected 20. Both immediate neighbours fail. Of 999 paired shuffles 119 work at zero and 17 match or beat 256/448 held sites."
+kontrola = "All 68 settings after identifying opposite offsets. Every rejected assignment has a collision that rejoins at 53. Searching all settings selects forward 2 on training, matched or beaten on held sites by 965/984 feasible shuffles. Conditional on the grid and cuts."
+
+[[fakt]]
+kod = "I570"
+stav = "⚠"
+sekce = "I"
+fakt = "[If e length is determined by the current setting and basic contact, f75r.13 and f75r.38 together require five starts after qo](../data/results/2026-12-17_copy_memory/README.md)."
+cisla = "111 and 22112 on the same side. One count edit would allow four starts. On ZL and IT agreement a single online rule requires at least 11 starts for e length, 5 for i in a…n, 3 for benches and 14 jointly."
+kontrola = "Two algorithms, explicit witnesses and 270 brute force checks. Four unrestricted response trees miss 105/4212 disjoint tails jointly, four with separate rules per side. Counts that consume an additional plaintext letter can evade this constraint."
+
+[[fakt]]
+kod = "I571"
+stav = "⚠"
+sekce = "I"
+fakt = "[With one e per input and separate i and bench forms, 17 choices exclude 32 of 4220 agreement tails after a fixed qo reset](../data/results/2026-12-17_contact_budget/README.md)."
+cisla = "28 first contacts and 19 after k. Two free starts or a new tree on each side suffice in this relaxation. The best binary split by preceding unit misses 24, matched by 272/999 boundary deals."
+kontrola = "One unrestricted response tree per preceding unit misses 13, matched by 3/999 boundary deals. Raw ZL misses 55/5154 with one tree. Refit each control. 120 subset and 120 binary exhaustive checks. Contact boundaries assumed known."

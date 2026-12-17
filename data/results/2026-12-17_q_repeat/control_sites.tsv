@@ -1,0 +1,937 @@
+locus	start	stop	first	join	side	gap	lcp
+f103r.15	1	13	1	qo	left	t e d y QO	0
+f103r.15	1	13	1	qo	center	t e d y QO	0
+f103r.15	1	13	1	qo	right	t e d y QO	0
+f103r.15	1	13	1	yq	left	o t e d YQ	1
+f103r.15	1	13	1	yq	center	o t e d YQ	1
+f103r.15	1	13	1	yq	right	o t e d YQ	1
+f103r.32	10	22	1	qo	left	k e d y QO	1
+f103r.32	10	22	1	qo	center	k e d y QO	1
+f103r.32	10	22	1	qo	right	k e d y QO	1
+f103r.32	10	22	1	yq	left	o k e d YQ	2
+f103r.32	10	22	1	yq	center	o k e d YQ	2
+f103r.32	10	22	1	yq	right	o k e d YQ	2
+f103r.36	16	29	1	qo	left	k+2 e d y QO	2
+f103r.36	16	29	1	qo	center	k e=2 d y QO	2
+f103r.36	16	29	1	qo	right	k e d-2 y QO	2
+f103r.36	16	29	1	yq	left	o k+2 e d YQ	3
+f103r.36	16	29	1	yq	center	o k e=2 d YQ	3
+f103r.36	16	29	1	yq	right	o k e d-2 YQ	3
+f103r.37	6	18	1	qo	left	k+2 e y QO	0
+f103r.37	6	18	1	qo	center	k e=2 y QO	1
+f103r.37	6	18	1	qo	right	k e y-2 QO	2
+f103r.37	6	18	1	yq	left	o k+2 e YQ	1
+f103r.37	6	18	1	yq	center	o k e=2 YQ	2
+f103r.37	6	18	1	yq	right	o k e YQ-2	3
+f103r.45	1	14	1	qo	left	k+2 e d y QO	4
+f103r.45	1	14	1	qo	center	k e=2 d y QO	4
+f103r.45	1	14	1	qo	right	k e d-2 y QO	4
+f103r.45	1	14	1	yq	left	o k+2 e d YQ	4
+f103r.45	1	14	1	yq	center	o k e=2 d YQ	4
+f103r.45	1	14	1	yq	right	o k e d-2 YQ	4
+f103r.46	27	39	1	qo	left	k+2 e y QO	3
+f103r.46	27	39	1	qo	center	k e=2 y QO	3
+f103r.46	27	39	1	qo	right	k e y-2 QO	3
+f103r.46	27	39	1	yq	left	o k+2 e YQ	3
+f103r.46	27	39	1	yq	center	o k e=2 YQ	3
+f103r.46	27	39	1	yq	right	o k e YQ-2	3
+f103r.52	19	31	1	qo	left	k+2 e y QO	0
+f103r.52	19	31	1	qo	center	k e=2 y QO	0
+f103r.52	19	31	1	qo	right	k e y-2 QO	0
+f103r.52	19	31	1	yq	left	o k+2 e YQ	1
+f103r.52	19	31	1	yq	center	o k e=2 YQ	1
+f103r.52	19	31	1	yq	right	o k e YQ-2	1
+f103r.53	5	17	1	qo	left	k e d y QO	1
+f103r.53	5	17	1	qo	center	k e d y QO	1
+f103r.53	5	17	1	qo	right	k e d y QO	1
+f103r.53	5	17	1	yq	left	o k e d YQ	2
+f103r.53	5	17	1	yq	center	o k e d YQ	2
+f103r.53	5	17	1	yq	right	o k e d YQ	2
+f104v.20	13	25	1	qo	left	k+2 e y QO	0
+f104v.20	13	25	1	qo	center	k e=2 y QO	0
+f104v.20	13	25	1	qo	right	k e y-2 QO	0
+f104v.20	13	25	1	yq	left	o k+2 e YQ	1
+f104v.20	13	25	1	yq	center	o k e=2 YQ	1
+f104v.20	13	25	1	yq	right	o k e YQ-2	1
+f104v.9	13	26	1	qo	left	k+2 e d y QO	0
+f104v.9	13	26	1	qo	center	k e=2 d y QO	1
+f104v.9	13	26	1	qo	right	k e d-2 y QO	1
+f104v.9	13	26	1	yq	left	o k+2 e d YQ	1
+f104v.9	13	26	1	yq	center	o k e=2 d YQ	2
+f104v.9	13	26	1	yq	right	o k e d-2 YQ	2
+f105r.1	8	20	1	qo	left	k+2 e y QO	0
+f105r.1	8	20	1	qo	center	k e=2 y QO	0
+f105r.1	8	20	1	qo	right	k e y-2 QO	0
+f105r.1	8	20	1	yq	left	o k+2 e YQ	1
+f105r.1	8	20	1	yq	center	o k e=2 YQ	1
+f105r.1	8	20	1	yq	right	o k e YQ-2	1
+f105r.3	41	54	1	qo	left	k+2 e d y QO	2
+f105r.3	41	54	1	qo	center	k e=2 d y QO	2
+f105r.3	41	54	1	qo	right	k e d-2 y QO	2
+f105r.3	41	54	1	yq	left	o k+2 e d YQ	3
+f105r.3	41	54	1	yq	center	o k e=2 d YQ	3
+f105r.3	41	54	1	yq	right	o k e d-2 YQ	3
+f106r.1	38	50	1	qo	left	t e d y QO	4
+f106r.1	38	50	1	qo	center	t e d y QO	4
+f106r.1	38	50	1	qo	right	t e d y QO	4
+f106r.1	38	50	1	yq	left	o t e d YQ	4
+f106r.1	38	50	1	yq	center	o t e d YQ	4
+f106r.1	38	50	1	yq	right	o t e d YQ	4
+f106r.46	16	29	1	qo	left	k+2 e d y QO	0
+f106r.46	16	29	1	qo	center	k e=2 d y QO	1
+f106r.46	16	29	1	qo	right	k e d-2 y QO	1
+f106r.46	16	29	1	yq	left	o k+2 e d YQ	1
+f106r.46	16	29	1	yq	center	o k e=2 d YQ	2
+f106r.46	16	29	1	yq	right	o k e d-2 YQ	2
+f106v.30	39	52	1	qo	left	k+2 e d y QO	0
+f106v.30	39	52	1	qo	center	k e=2 d y QO	0
+f106v.30	39	52	1	qo	right	k e d-2 y QO	0
+f106v.30	39	52	1	yq	left	o k+2 e d YQ	1
+f106v.30	39	52	1	yq	center	o k e=2 d YQ	1
+f106v.30	39	52	1	yq	right	o k e d-2 YQ	1
+f107r.38	13	26	1	qo	left	t+2 e d y QO	0
+f107r.38	13	26	1	qo	center	t e=2 d y QO	1
+f107r.38	13	26	1	qo	right	t e d-2 y QO	1
+f107r.38	13	26	1	yq	left	o t+2 e d YQ	1
+f107r.38	13	26	1	yq	center	o t e=2 d YQ	2
+f107r.38	13	26	1	yq	right	o t e d-2 YQ	2
+f107r.8	18	30	1	qo	left	k+2 e y QO	0
+f107r.8	18	30	1	qo	center	k e=2 y QO	1
+f107r.8	18	30	1	qo	right	k e y-2 QO	2
+f107r.8	18	30	1	yq	left	o k+2 e YQ	1
+f107r.8	18	30	1	yq	center	o k e=2 YQ	2
+f107r.8	18	30	1	yq	right	o k e YQ-2	3
+f107v.29	20	32	1	qo	left	k+2 e y QO	0
+f107v.29	20	32	1	qo	center	k e=2 y QO	1
+f107v.29	20	32	1	qo	right	k e y-2 QO	1
+f107v.29	20	32	1	yq	left	o k+2 e YQ	1
+f107v.29	20	32	1	yq	center	o k e=2 YQ	2
+f107v.29	20	32	1	yq	right	o k e YQ-2	2
+f107v.40	7	18	1	qo	left	k e y QO	1
+f107v.40	7	18	1	qo	center	k e y QO	1
+f107v.40	7	18	1	qo	right	k e y QO	1
+f107v.40	7	18	1	yq	left	o k e YQ	2
+f107v.40	7	18	1	yq	center	o k e YQ	2
+f107v.40	7	18	1	yq	right	o k e YQ	2
+f107v.48	7	18	1	qo	left	k e y QO	0
+f107v.48	7	18	1	qo	center	k e y QO	1
+f107v.48	7	18	1	qo	right	k e y QO	2
+f107v.48	7	18	1	yq	left	o k e YQ	1
+f107v.48	7	18	1	yq	center	o k e YQ	2
+f107v.48	7	18	1	yq	right	o k e YQ	3
+f107v.6	19	31	1	qo	left	k+2 e y QO	0
+f107v.6	19	31	1	qo	center	k e=2 y QO	0
+f107v.6	19	31	1	qo	right	k e y-2 QO	0
+f107v.6	19	31	1	yq	left	o k+2 e YQ	1
+f107v.6	19	31	1	yq	center	o k e=2 YQ	1
+f107v.6	19	31	1	yq	right	o k e YQ-2	1
+f108r.26	23	35	1	qo	left	k e d y QO	4
+f108r.26	23	35	1	qo	center	k e d y QO	4
+f108r.26	23	35	1	qo	right	k e d y QO	4
+f108r.26	23	35	1	yq	left	o k e d YQ	4
+f108r.26	23	35	1	yq	center	o k e d YQ	4
+f108r.26	23	35	1	yq	right	o k e d YQ	4
+f108r.31	10	22	1	qo	left	k e d y QO	0
+f108r.31	10	22	1	qo	center	k e d y QO	1
+f108r.31	10	22	1	qo	right	k e d y QO	2
+f108r.31	10	22	1	yq	left	o k e d YQ	1
+f108r.31	10	22	1	yq	center	o k e d YQ	2
+f108r.31	10	22	1	yq	right	o k e d YQ	3
+f108r.31	39	51	0	qo	left	k e d y QO	4
+f108r.31	39	51	0	qo	center	k e d y QO	4
+f108r.31	39	51	0	qo	right	k e d y QO	4
+f108r.31	39	51	0	yq	left	o k e d YQ	4
+f108r.31	39	51	0	yq	center	o k e d YQ	4
+f108r.31	39	51	0	yq	right	o k e d YQ	4
+f108r.42	6	18	1	qo	left	k+2 e y QO	2
+f108r.42	6	18	1	qo	center	k e=2 y QO	2
+f108r.42	6	18	1	qo	right	k e y-2 QO	2
+f108r.42	6	18	1	yq	left	o k+2 e YQ	3
+f108r.42	6	18	1	yq	center	o k e=2 YQ	3
+f108r.42	6	18	1	yq	right	o k e YQ-2	3
+f108r.49	12	25	1	qo	left	k+2 e d y QO	4
+f108r.49	12	25	1	qo	center	k e=2 d y QO	4
+f108r.49	12	25	1	qo	right	k e d-2 y QO	4
+f108r.49	12	25	1	yq	left	o k+2 e d YQ	4
+f108r.49	12	25	1	yq	center	o k e=2 d YQ	4
+f108r.49	12	25	1	yq	right	o k e d-2 YQ	4
+f108v.12	25	37	1	qo	left	k e d y QO	0
+f108v.12	25	37	1	qo	center	k e d y QO	1
+f108v.12	25	37	1	qo	right	k e d y QO	2
+f108v.12	25	37	1	yq	left	o k e d YQ	1
+f108v.12	25	37	1	yq	center	o k e d YQ	2
+f108v.12	25	37	1	yq	right	o k e d YQ	3
+f108v.13	7	19	1	qo	left	k+2 e y QO	2
+f108v.13	7	19	1	qo	center	k e=2 y QO	2
+f108v.13	7	19	1	qo	right	k e y-2 QO	2
+f108v.13	7	19	1	yq	left	o k+2 e YQ	3
+f108v.13	7	19	1	yq	center	o k e=2 YQ	3
+f108v.13	7	19	1	yq	right	o k e YQ-2	3
+f108v.2	5	17	1	qo	left	k e d y QO	0
+f108v.2	5	17	1	qo	center	k e d y QO	0
+f108v.2	5	17	1	qo	right	k e d y QO	0
+f108v.2	5	17	1	yq	left	o k e d YQ	0
+f108v.2	5	17	1	yq	center	o k e d YQ	1
+f108v.2	5	17	1	yq	right	o k e d YQ	1
+f108v.31	10	22	1	qo	left	k e d y QO	3
+f108v.31	10	22	1	qo	center	k e d y QO	3
+f108v.31	10	22	1	qo	right	k e d y QO	3
+f108v.31	10	22	1	yq	left	o k e d YQ	4
+f108v.31	10	22	1	yq	center	o k e d YQ	4
+f108v.31	10	22	1	yq	right	o k e d YQ	4
+f108v.36	7	19	1	qo	left	k e d y QO	1
+f108v.36	7	19	1	qo	center	k e d y QO	1
+f108v.36	7	19	1	qo	right	k e d y QO	1
+f108v.36	7	19	1	yq	left	o k e d YQ	2
+f108v.36	7	19	1	yq	center	o k e d YQ	2
+f108v.36	7	19	1	yq	right	o k e d YQ	2
+f108v.38	6	19	1	qo	left	k+2 e d y QO	4
+f108v.38	6	19	1	qo	center	k e=2 d y QO	4
+f108v.38	6	19	1	qo	right	k e d-2 y QO	4
+f108v.38	6	19	1	yq	left	o k+2 e d YQ	4
+f108v.38	6	19	1	yq	center	o k e=2 d YQ	4
+f108v.38	6	19	1	yq	right	o k e d-2 YQ	4
+f108v.38	23	36	0	qo	left	k+2 e d y QO	0
+f108v.38	23	36	0	qo	center	k e=2 d y QO	1
+f108v.38	23	36	0	qo	right	k e d-2 y QO	2
+f108v.38	23	36	0	yq	left	o k+2 e d YQ	1
+f108v.38	23	36	0	yq	center	o k e=2 d YQ	2
+f108v.38	23	36	0	yq	right	o k e d-2 YQ	3
+f108v.40	7	20	1	qo	left	k+2 e d y QO	4
+f108v.40	7	20	1	qo	center	k e=2 d y QO	4
+f108v.40	7	20	1	qo	right	k e d-2 y QO	4
+f108v.40	7	20	1	yq	left	o k+2 e d YQ	4
+f108v.40	7	20	1	yq	center	o k e=2 d YQ	4
+f108v.40	7	20	1	yq	right	o k e d-2 YQ	4
+f108v.40	21	34	0	qo	left	k+2 e d y QO	0
+f108v.40	21	34	0	qo	center	k e=2 d y QO	0
+f108v.40	21	34	0	qo	right	k e d-2 y QO	0
+f108v.40	21	34	0	yq	left	o k+2 e d YQ	1
+f108v.40	21	34	0	yq	center	o k e=2 d YQ	1
+f108v.40	21	34	0	yq	right	o k e d-2 YQ	1
+f108v.42	38	49	1	qo	left	k e y QO	0
+f108v.42	38	49	1	qo	center	k e y QO	1
+f108v.42	38	49	1	qo	right	k e y QO	2
+f108v.42	38	49	1	yq	left	o k e YQ	1
+f108v.42	38	49	1	yq	center	o k e YQ	2
+f108v.42	38	49	1	yq	right	o k e YQ	3
+f108v.45	22	35	1	qo	left	k+2 e d y QO	4
+f108v.45	22	35	1	qo	center	k e=2 d y QO	4
+f108v.45	22	35	1	qo	right	k e d-2 y QO	4
+f108v.45	22	35	1	yq	left	o k+2 e d YQ	4
+f108v.45	22	35	1	yq	center	o k e=2 d YQ	4
+f108v.45	22	35	1	yq	right	o k e d-2 YQ	4
+f108v.49	24	37	1	qo	left	k+2 e d y QO	2
+f108v.49	24	37	1	qo	center	k e=2 d y QO	2
+f108v.49	24	37	1	qo	right	k e d-2 y QO	2
+f108v.49	24	37	1	yq	left	o k+2 e d YQ	3
+f108v.49	24	37	1	yq	center	o k e=2 d YQ	3
+f108v.49	24	37	1	yq	right	o k e d-2 YQ	3
+f108v.52	7	20	1	qo	left	k+2 e d y QO	4
+f108v.52	7	20	1	qo	center	k e=2 d y QO	4
+f108v.52	7	20	1	qo	right	k e d-2 y QO	4
+f108v.52	7	20	1	yq	left	o k+2 e d YQ	4
+f108v.52	7	20	1	yq	center	o k e=2 d YQ	4
+f108v.52	7	20	1	yq	right	o k e d-2 YQ	4
+f111r.23	24	36	1	qo	left	k+2 e y QO	0
+f111r.23	24	36	1	qo	center	k e=2 y QO	1
+f111r.23	24	36	1	qo	right	k e y-2 QO	2
+f111r.23	24	36	1	yq	left	o k+2 e YQ	1
+f111r.23	24	36	1	yq	center	o k e=2 YQ	2
+f111r.23	24	36	1	yq	right	o k e YQ-2	3
+f111r.27	7	19	1	qo	left	k+2 e y QO	0
+f111r.27	7	19	1	qo	center	k e=2 y QO	1
+f111r.27	7	19	1	qo	right	k e y-2 QO	2
+f111r.27	7	19	1	yq	left	o k+2 e YQ	1
+f111r.27	7	19	1	yq	center	o k e=2 YQ	2
+f111r.27	7	19	1	yq	right	o k e YQ-2	3
+f111r.29	32	45	1	qo	left	k+2 e d y QO	0
+f111r.29	32	45	1	qo	center	k e=2 d y QO	1
+f111r.29	32	45	1	qo	right	k e d-2 y QO	2
+f111r.29	32	45	1	yq	left	o k+2 e d YQ	1
+f111r.29	32	45	1	yq	center	o k e=2 d YQ	2
+f111r.29	32	45	1	yq	right	o k e d-2 YQ	3
+f111r.3	21	33	1	qo	left	k+2 e y QO	0
+f111r.3	21	33	1	qo	center	k e=2 y QO	1
+f111r.3	21	33	1	qo	right	k e y-2 QO	2
+f111r.3	21	33	1	yq	left	o k+2 e YQ	1
+f111r.3	21	33	1	yq	center	o k e=2 YQ	2
+f111r.3	21	33	1	yq	right	o k e YQ-2	3
+f111r.52	4	16	1	qo	left	k+2 e y QO	0
+f111r.52	4	16	1	qo	center	k e=2 y QO	1
+f111r.52	4	16	1	qo	right	k e y-2 QO	1
+f111r.52	4	16	1	yq	left	o k+2 e YQ	1
+f111r.52	4	16	1	yq	center	o k e=2 YQ	2
+f111r.52	4	16	1	yq	right	o k e YQ-2	2
+f111r.8	15	27	1	qo	left	k+2 e y QO	0
+f111r.8	15	27	1	qo	center	k e=2 y QO	1
+f111r.8	15	27	1	qo	right	k e y-2 QO	2
+f111r.8	15	27	1	yq	left	o k+2 e YQ	1
+f111r.8	15	27	1	yq	center	o k e=2 YQ	2
+f111r.8	15	27	1	yq	right	o k e YQ-2	3
+f111v.2	38	50	1	qo	left	k e d y QO	0
+f111v.2	38	50	1	qo	center	k e d y QO	0
+f111v.2	38	50	1	qo	right	k e d y QO	0
+f111v.2	38	50	1	yq	left	o k e d YQ	1
+f111v.2	38	50	1	yq	center	o k e d YQ	1
+f111v.2	38	50	1	yq	right	o k e d YQ	1
+f111v.40	26	38	1	qo	left	k+2 e y QO	2
+f111v.40	26	38	1	qo	center	k e=2 y QO	2
+f111v.40	26	38	1	qo	right	k e y-2 QO	2
+f111v.40	26	38	1	yq	left	o k+2 e YQ	3
+f111v.40	26	38	1	yq	center	o k e=2 YQ	3
+f111v.40	26	38	1	yq	right	o k e YQ-2	3
+f112r.11	26	38	1	qo	left	k+2 e y QO	0
+f112r.11	26	38	1	qo	center	k e=2 y QO	1
+f112r.11	26	38	1	qo	right	k e y-2 QO	2
+f112r.11	26	38	1	yq	left	o k+2 e YQ	1
+f112r.11	26	38	1	yq	center	o k e=2 YQ	2
+f112r.11	26	38	1	yq	right	o k e YQ-2	3
+f112r.12	17	29	1	qo	left	k+2 e y QO	0
+f112r.12	17	29	1	qo	center	k e=2 y QO	0
+f112r.12	17	29	1	qo	right	k e y-2 QO	0
+f112r.12	17	29	1	yq	left	o k+2 e YQ	1
+f112r.12	17	29	1	yq	center	o k e=2 YQ	1
+f112r.12	17	29	1	yq	right	o k e YQ-2	1
+f112r.28	15	28	1	qo	left	k+2 e d y QO	0
+f112r.28	15	28	1	qo	center	k e=2 d y QO	1
+f112r.28	15	28	1	qo	right	k e d-2 y QO	1
+f112r.28	15	28	1	yq	left	o k+2 e d YQ	1
+f112r.28	15	28	1	yq	center	o k e=2 d YQ	2
+f112r.28	15	28	1	yq	right	o k e d-2 YQ	2
+f112v.12	21	34	1	qo	left	k+2 e d y QO	0
+f112v.12	21	34	1	qo	center	k e=2 d y QO	0
+f112v.12	21	34	1	qo	right	k e d-2 y QO	0
+f112v.12	21	34	1	yq	left	o k+2 e d YQ	1
+f112v.12	21	34	1	yq	center	o k e=2 d YQ	1
+f112v.12	21	34	1	yq	right	o k e d-2 YQ	1
+f112v.16	12	25	1	qo	left	t+2 e d y QO	0
+f112v.16	12	25	1	qo	center	t e=2 d y QO	0
+f112v.16	12	25	1	qo	right	t e d-2 y QO	0
+f112v.16	12	25	1	yq	left	o t+2 e d YQ	1
+f112v.16	12	25	1	yq	center	o t e=2 d YQ	1
+f112v.16	12	25	1	yq	right	o t e d-2 YQ	1
+f112v.16	28	40	0	qo	left	k+2 e y QO	3
+f112v.16	28	40	0	qo	center	k e=2 y QO	3
+f112v.16	28	40	0	qo	right	k e y-2 QO	3
+f112v.16	28	40	0	yq	left	o k+2 e YQ	3
+f112v.16	28	40	0	yq	center	o k e=2 YQ	3
+f112v.16	28	40	0	yq	right	o k e YQ-2	3
+f112v.20	19	31	1	qo	left	k e d y QO	0
+f112v.20	19	31	1	qo	center	k e d y QO	0
+f112v.20	19	31	1	qo	right	k e d y QO	0
+f112v.20	19	31	1	yq	left	o k e d YQ	1
+f112v.20	19	31	1	yq	center	o k e d YQ	1
+f112v.20	19	31	1	yq	right	o k e d YQ	1
+f112v.26	20	33	1	qo	left	k+2 e d y QO	0
+f112v.26	20	33	1	qo	center	k e=2 d y QO	0
+f112v.26	20	33	1	qo	right	k e d-2 y QO	0
+f112v.26	20	33	1	yq	left	o k+2 e d YQ	1
+f112v.26	20	33	1	yq	center	o k e=2 d YQ	1
+f112v.26	20	33	1	yq	right	o k e d-2 YQ	1
+f112v.33	14	26	1	qo	left	k e d y QO	0
+f112v.33	14	26	1	qo	center	k e d y QO	1
+f112v.33	14	26	1	qo	right	k e d y QO	2
+f112v.33	14	26	1	yq	left	o k e d YQ	1
+f112v.33	14	26	1	yq	center	o k e d YQ	2
+f112v.33	14	26	1	yq	right	o k e d YQ	3
+f113v.33	11	24	1	qo	left	k+2 e d y QO	0
+f113v.33	11	24	1	qo	center	k e=2 d y QO	1
+f113v.33	11	24	1	qo	right	k e d-2 y QO	1
+f113v.33	11	24	1	yq	left	o k+2 e d YQ	1
+f113v.33	11	24	1	yq	center	o k e=2 d YQ	2
+f113v.33	11	24	1	yq	right	o k e d-2 YQ	2
+f114v.8	8	21	1	qo	left	t+2 e d y QO	0
+f114v.8	8	21	1	qo	center	t e=2 d y QO	0
+f114v.8	8	21	1	qo	right	t e d-2 y QO	0
+f114v.8	8	21	1	yq	left	o t+2 e d YQ	1
+f114v.8	8	21	1	yq	center	o t e=2 d YQ	1
+f114v.8	8	21	1	yq	right	o t e d-2 YQ	1
+f115r.32	10	22	1	qo	left	k+2 e y QO	2
+f115r.32	10	22	1	qo	center	k e=2 y QO	2
+f115r.32	10	22	1	qo	right	k e y-2 QO	2
+f115r.32	10	22	1	yq	left	o k+2 e YQ	3
+f115r.32	10	22	1	yq	center	o k e=2 YQ	3
+f115r.32	10	22	1	yq	right	o k e YQ-2	3
+f115r.5	32	44	1	qo	left	k e d y QO	0
+f115r.5	32	44	1	qo	center	k e d y QO	1
+f115r.5	32	44	1	qo	right	k e d y QO	2
+f115r.5	32	44	1	yq	left	o k e d YQ	1
+f115r.5	32	44	1	yq	center	o k e d YQ	2
+f115r.5	32	44	1	yq	right	o k e d YQ	3
+f115v.22	25	38	1	qo	left	k+2 e d y QO	4
+f115v.22	25	38	1	qo	center	k e=2 d y QO	4
+f115v.22	25	38	1	qo	right	k e d-2 y QO	4
+f115v.22	25	38	1	yq	left	o k+2 e d YQ	4
+f115v.22	25	38	1	yq	center	o k e=2 d YQ	4
+f115v.22	25	38	1	yq	right	o k e d-2 YQ	4
+f115v.29	11	24	1	qo	left	t+2 e d y QO	0
+f115v.29	11	24	1	qo	center	t e=2 d y QO	0
+f115v.29	11	24	1	qo	right	t e d-2 y QO	0
+f115v.29	11	24	1	yq	left	o t+2 e d YQ	1
+f115v.29	11	24	1	yq	center	o t e=2 d YQ	1
+f115v.29	11	24	1	yq	right	o t e d-2 YQ	1
+f115v.39	12	24	1	qo	left	k e d y QO	1
+f115v.39	12	24	1	qo	center	k e d y QO	1
+f115v.39	12	24	1	qo	right	k e d y QO	1
+f115v.39	12	24	1	yq	left	o k e d YQ	2
+f115v.39	12	24	1	yq	center	o k e d YQ	2
+f115v.39	12	24	1	yq	right	o k e d YQ	2
+f115v.44	10	21	1	qo	left	k e y QO	1
+f115v.44	10	21	1	qo	center	k e y QO	1
+f115v.44	10	21	1	qo	right	k e y QO	1
+f115v.44	10	21	1	yq	left	o k e YQ	2
+f115v.44	10	21	1	yq	center	o k e YQ	2
+f115v.44	10	21	1	yq	right	o k e YQ	2
+f116r.13	24	37	1	qo	left	t+2 e d y QO	0
+f116r.13	24	37	1	qo	center	t e=2 d y QO	0
+f116r.13	24	37	1	qo	right	t e d-2 y QO	0
+f116r.13	24	37	1	yq	left	o t+2 e d YQ	1
+f116r.13	24	37	1	yq	center	o t e=2 d YQ	1
+f116r.13	24	37	1	yq	right	o t e d-2 YQ	1
+f116r.25	12	24	1	qo	left	k+2 e y QO	2
+f116r.25	12	24	1	qo	center	k e=2 y QO	2
+f116r.25	12	24	1	qo	right	k e y-2 QO	2
+f116r.25	12	24	1	yq	left	o k+2 e YQ	3
+f116r.25	12	24	1	yq	center	o k e=2 YQ	3
+f116r.25	12	24	1	yq	right	o k e YQ-2	3
+f116r.35	5	17	1	qo	left	k+2 e y QO	0
+f116r.35	5	17	1	qo	center	k e=2 y QO	1
+f116r.35	5	17	1	qo	right	k e y-2 QO	1
+f116r.35	5	17	1	yq	left	o k+2 e YQ	1
+f116r.35	5	17	1	yq	center	o k e=2 YQ	2
+f116r.35	5	17	1	yq	right	o k e YQ-2	2
+f116r.8	13	25	1	qo	left	k+2 e y QO	0
+f116r.8	13	25	1	qo	center	k e=2 y QO	1
+f116r.8	13	25	1	qo	right	k e y-2 QO	1
+f116r.8	13	25	1	yq	left	o k+2 e YQ	1
+f116r.8	13	25	1	yq	center	o k e=2 YQ	2
+f116r.8	13	25	1	yq	right	o k e YQ-2	2
+f26r.8	7	20	1	qo	left	k+2 e d y QO	0
+f26r.8	7	20	1	qo	center	k e=2 d y QO	0
+f26r.8	7	20	1	qo	right	k e d-2 y QO	0
+f26r.8	7	20	1	yq	left	o k+2 e d YQ	1
+f26r.8	7	20	1	yq	center	o k e=2 d YQ	1
+f26r.8	7	20	1	yq	right	o k e d-2 YQ	1
+f26v.5	11	24	1	qo	left	t+2 e d y QO	0
+f26v.5	11	24	1	qo	center	t e=2 d y QO	0
+f26v.5	11	24	1	qo	right	t e d-2 y QO	0
+f26v.5	11	24	1	yq	left	o t+2 e d YQ	1
+f26v.5	11	24	1	yq	center	o t e=2 d YQ	1
+f26v.5	11	24	1	yq	right	o t e d-2 YQ	1
+f31r.10	17	29	1	qo	left	k e d y QO	0
+f31r.10	17	29	1	qo	center	k e d y QO	1
+f31r.10	17	29	1	qo	right	k e d y QO	2
+f31r.10	17	29	1	yq	left	o k e d YQ	1
+f31r.10	17	29	1	yq	center	o k e d YQ	2
+f31r.10	17	29	1	yq	right	o k e d YQ	3
+f58v.7	4	16	1	qo	left	k+2 e y QO	0
+f58v.7	4	16	1	qo	center	k e=2 y QO	1
+f58v.7	4	16	1	qo	right	k e y-2 QO	1
+f58v.7	4	16	1	yq	left	o k+2 e YQ	1
+f58v.7	4	16	1	yq	center	o k e=2 YQ	2
+f58v.7	4	16	1	yq	right	o k e YQ-2	2
+f75r.13	17	29	1	qo	left	k e d y QO	4
+f75r.13	17	29	1	qo	center	k e d y QO	4
+f75r.13	17	29	1	qo	right	k e d y QO	4
+f75r.13	17	29	1	yq	left	o k e d YQ	4
+f75r.13	17	29	1	yq	center	o k e d YQ	4
+f75r.13	17	29	1	yq	right	o k e d YQ	4
+f75r.36	9	22	1	qo	left	k+2 e d y QO	0
+f75r.36	9	22	1	qo	center	k e=2 d y QO	1
+f75r.36	9	22	1	qo	right	k e d-2 y QO	2
+f75r.36	9	22	1	yq	left	o k+2 e d YQ	1
+f75r.36	9	22	1	yq	center	o k e=2 d YQ	2
+f75r.36	9	22	1	yq	right	o k e d-2 YQ	3
+f75r.38	1	14	1	qo	left	k+2 e d y QO	4
+f75r.38	1	14	1	qo	center	k e=2 d y QO	4
+f75r.38	1	14	1	qo	right	k e d-2 y QO	4
+f75r.38	1	14	1	yq	left	o k+2 e d YQ	4
+f75r.38	1	14	1	yq	center	o k e=2 d YQ	4
+f75r.38	1	14	1	yq	right	o k e d-2 YQ	4
+f75r.38	15	27	0	qo	left	k e d y QO	4
+f75r.38	15	27	0	qo	center	k e d y QO	4
+f75r.38	15	27	0	qo	right	k e d y QO	4
+f75r.38	15	27	0	yq	left	o k e d YQ	4
+f75r.38	15	27	0	yq	center	o k e d YQ	4
+f75r.38	15	27	0	yq	right	o k e d YQ	4
+f75r.46	1	12	1	qo	left	k e y QO	2
+f75r.46	1	12	1	qo	center	k e y QO	2
+f75r.46	1	12	1	qo	right	k e y QO	2
+f75r.46	1	12	1	yq	left	o k e YQ	3
+f75r.46	1	12	1	yq	center	o k e YQ	3
+f75r.46	1	12	1	yq	right	o k e YQ	3
+f75r.9	12	24	1	qo	left	k e d y QO	1
+f75r.9	12	24	1	qo	center	k e d y QO	1
+f75r.9	12	24	1	qo	right	k e d y QO	1
+f75r.9	12	24	1	yq	left	o k e d YQ	2
+f75r.9	12	24	1	yq	center	o k e d YQ	2
+f75r.9	12	24	1	yq	right	o k e d YQ	2
+f75v.59	1	14	1	qo	left	k+2 e d y QO	0
+f75v.59	1	14	1	qo	center	k e=2 d y QO	1
+f75v.59	1	14	1	qo	right	k e d-2 y QO	1
+f75v.59	1	14	1	yq	left	o k+2 e d YQ	1
+f75v.59	1	14	1	yq	center	o k e=2 d YQ	2
+f75v.59	1	14	1	yq	right	o k e d-2 YQ	2
+f75v.60	8	20	1	qo	left	k e d y QO	1
+f75v.60	8	20	1	qo	center	k e d y QO	1
+f75v.60	8	20	1	qo	right	k e d y QO	1
+f75v.60	8	20	1	yq	left	o k e d YQ	2
+f75v.60	8	20	1	yq	center	o k e d YQ	2
+f75v.60	8	20	1	yq	right	o k e d YQ	2
+f76r.16	30	43	1	qo	left	k+2 e d y QO	0
+f76r.16	30	43	1	qo	center	k e=2 d y QO	0
+f76r.16	30	43	1	qo	right	k e d-2 y QO	0
+f76r.16	30	43	1	yq	left	o k+2 e d YQ	1
+f76r.16	30	43	1	yq	center	o k e=2 d YQ	1
+f76r.16	30	43	1	yq	right	o k e d-2 YQ	1
+f76r.26	8	19	1	qo	left	k e y QO	0
+f76r.26	8	19	1	qo	center	k e y QO	0
+f76r.26	8	19	1	qo	right	k e y QO	0
+f76r.26	8	19	1	yq	left	o k e YQ	1
+f76r.26	8	19	1	yq	center	o k e YQ	1
+f76r.26	8	19	1	yq	right	o k e YQ	1
+f76r.3	5	17	1	qo	left	k+2 e y QO	0
+f76r.3	5	17	1	qo	center	k e=2 y QO	1
+f76r.3	5	17	1	qo	right	k e y-2 QO	2
+f76r.3	5	17	1	yq	left	o k+2 e YQ	1
+f76r.3	5	17	1	yq	center	o k e=2 YQ	2
+f76r.3	5	17	1	yq	right	o k e YQ-2	3
+f76r.52	7	19	1	qo	left	k e d y QO	0
+f76r.52	7	19	1	qo	center	k e d y QO	1
+f76r.52	7	19	1	qo	right	k e d y QO	2
+f76r.52	7	19	1	yq	left	o k e d YQ	1
+f76r.52	7	19	1	yq	center	o k e d YQ	2
+f76r.52	7	19	1	yq	right	o k e d YQ	3
+f76r.6	8	21	1	qo	left	k+2 e d y QO	0
+f76r.6	8	21	1	qo	center	k e=2 d y QO	0
+f76r.6	8	21	1	qo	right	k e d-2 y QO	0
+f76r.6	8	21	1	yq	left	o k+2 e d YQ	1
+f76r.6	8	21	1	yq	center	o k e=2 d YQ	1
+f76r.6	8	21	1	yq	right	o k e d-2 YQ	1
+f76v.11	19	31	1	qo	left	k+2 e y QO	0
+f76v.11	19	31	1	qo	center	k e=2 y QO	1
+f76v.11	19	31	1	qo	right	k e y-2 QO	2
+f76v.11	19	31	1	yq	left	o k+2 e YQ	1
+f76v.11	19	31	1	yq	center	o k e=2 YQ	2
+f76v.11	19	31	1	yq	right	o k e YQ-2	3
+f76v.14	1	14	1	qo	left	k+2 e d y QO	0
+f76v.14	1	14	1	qo	center	k e=2 d y QO	0
+f76v.14	1	14	1	qo	right	k e d-2 y QO	0
+f76v.14	1	14	1	yq	left	o k+2 e d YQ	1
+f76v.14	1	14	1	yq	center	o k e=2 d YQ	1
+f76v.14	1	14	1	yq	right	o k e d-2 YQ	1
+f76v.29	8	21	1	qo	left	k+2 e d y QO	0
+f76v.29	8	21	1	qo	center	k e=2 d y QO	0
+f76v.29	8	21	1	qo	right	k e d-2 y QO	0
+f76v.29	8	21	1	yq	left	o k+2 e d YQ	1
+f76v.29	8	21	1	yq	center	o k e=2 d YQ	1
+f76v.29	8	21	1	yq	right	o k e d-2 YQ	1
+f77r.11	1	14	1	qo	left	t+2 e d y QO	0
+f77r.11	1	14	1	qo	center	t e=2 d y QO	0
+f77r.11	1	14	1	qo	right	t e d-2 y QO	0
+f77r.11	1	14	1	yq	left	o t+2 e d YQ	1
+f77r.11	1	14	1	yq	center	o t e=2 d YQ	1
+f77r.11	1	14	1	yq	right	o t e d-2 YQ	1
+f77r.14	15	28	1	qo	left	t+2 e d y QO	0
+f77r.14	15	28	1	qo	center	t e=2 d y QO	0
+f77r.14	15	28	1	qo	right	t e d-2 y QO	0
+f77r.14	15	28	1	yq	left	o t+2 e d YQ	1
+f77r.14	15	28	1	yq	center	o t e=2 d YQ	1
+f77r.14	15	28	1	yq	right	o t e d-2 YQ	1
+f77r.17	1	14	1	qo	left	t+2 e d y QO	4
+f77r.17	1	14	1	qo	center	t e=2 d y QO	4
+f77r.17	1	14	1	qo	right	t e d-2 y QO	4
+f77r.17	1	14	1	yq	left	o t+2 e d YQ	4
+f77r.17	1	14	1	yq	center	o t e=2 d YQ	4
+f77r.17	1	14	1	yq	right	o t e d-2 YQ	4
+f77r.19	17	30	1	qo	left	k+2 e d y QO	4
+f77r.19	17	30	1	qo	center	k e=2 d y QO	4
+f77r.19	17	30	1	qo	right	k e d-2 y QO	4
+f77r.19	17	30	1	yq	left	o k+2 e d YQ	4
+f77r.19	17	30	1	yq	center	o k e=2 d YQ	4
+f77r.19	17	30	1	yq	right	o k e d-2 YQ	4
+f77r.21	9	22	1	qo	left	k+2 e d y QO	0
+f77r.21	9	22	1	qo	center	k e=2 d y QO	1
+f77r.21	9	22	1	qo	right	k e d-2 y QO	2
+f77r.21	9	22	1	yq	left	o k+2 e d YQ	1
+f77r.21	9	22	1	yq	center	o k e=2 d YQ	2
+f77r.21	9	22	1	yq	right	o k e d-2 YQ	3
+f77r.26	1	14	1	qo	left	t+2 e d y QO	0
+f77r.26	1	14	1	qo	center	t e=2 d y QO	0
+f77r.26	1	14	1	qo	right	t e d-2 y QO	0
+f77r.26	1	14	1	yq	left	o t+2 e d YQ	1
+f77r.26	1	14	1	yq	center	o t e=2 d YQ	1
+f77r.26	1	14	1	yq	right	o t e d-2 YQ	1
+f77r.29	8	21	1	qo	left	k+2 e d y QO	4
+f77r.29	8	21	1	qo	center	k e=2 d y QO	4
+f77r.29	8	21	1	qo	right	k e d-2 y QO	4
+f77r.29	8	21	1	yq	left	o k+2 e d YQ	4
+f77r.29	8	21	1	yq	center	o k e=2 d YQ	4
+f77r.29	8	21	1	yq	right	o k e d-2 YQ	4
+f77r.42	1	14	1	qo	left	k+2 e d y QO	0
+f77r.42	1	14	1	qo	center	k e=2 d y QO	0
+f77r.42	1	14	1	qo	right	k e d-2 y QO	0
+f77r.42	1	14	1	yq	left	o k+2 e d YQ	1
+f77r.42	1	14	1	yq	center	o k e=2 d YQ	1
+f77r.42	1	14	1	yq	right	o k e d-2 YQ	1
+f77v.16	14	26	1	qo	left	k e d y QO	1
+f77v.16	14	26	1	qo	center	k e d y QO	1
+f77v.16	14	26	1	qo	right	k e d y QO	1
+f77v.16	14	26	1	yq	left	o k e d YQ	2
+f77v.16	14	26	1	yq	center	o k e d YQ	2
+f77v.16	14	26	1	yq	right	o k e d YQ	2
+f77v.18	14	25	1	qo	left	k e y QO	1
+f77v.18	14	25	1	qo	center	k e y QO	1
+f77v.18	14	25	1	qo	right	k e y QO	1
+f77v.18	14	25	1	yq	left	o k e YQ	2
+f77v.18	14	25	1	yq	center	o k e YQ	2
+f77v.18	14	25	1	yq	right	o k e YQ	2
+f77v.26	16	28	1	qo	left	k e d y QO	1
+f77v.26	16	28	1	qo	center	k e d y QO	1
+f77v.26	16	28	1	qo	right	k e d y QO	1
+f77v.26	16	28	1	yq	left	o k e d YQ	2
+f77v.26	16	28	1	yq	center	o k e d YQ	2
+f77v.26	16	28	1	yq	right	o k e d YQ	2
+f77v.35	21	34	1	qo	left	k+2 e d y QO	0
+f77v.35	21	34	1	qo	center	k e=2 d y QO	1
+f77v.35	21	34	1	qo	right	k e d-2 y QO	1
+f77v.35	21	34	1	yq	left	o k+2 e d YQ	1
+f77v.35	21	34	1	yq	center	o k e=2 d YQ	2
+f77v.35	21	34	1	yq	right	o k e d-2 YQ	2
+f78r.30	1	14	1	qo	left	k+2 e d y QO	0
+f78r.30	1	14	1	qo	center	k e=2 d y QO	1
+f78r.30	1	14	1	qo	right	k e d-2 y QO	2
+f78r.30	1	14	1	yq	left	o k+2 e d YQ	1
+f78r.30	1	14	1	yq	center	o k e=2 d YQ	2
+f78r.30	1	14	1	yq	right	o k e d-2 YQ	3
+f78r.34	6	19	1	qo	left	k+2 e d y QO	0
+f78r.34	6	19	1	qo	center	k e=2 d y QO	0
+f78r.34	6	19	1	qo	right	k e d-2 y QO	0
+f78r.34	6	19	1	yq	left	o k+2 e d YQ	1
+f78r.34	6	19	1	yq	center	o k e=2 d YQ	1
+f78r.34	6	19	1	yq	right	o k e d-2 YQ	1
+f78r.4	1	14	1	qo	left	k+2 e d y QO	0
+f78r.4	1	14	1	qo	center	k e=2 d y QO	1
+f78r.4	1	14	1	qo	right	k e d-2 y QO	2
+f78r.4	1	14	1	yq	left	o k+2 e d YQ	1
+f78r.4	1	14	1	yq	center	o k e=2 d YQ	2
+f78r.4	1	14	1	yq	right	o k e d-2 YQ	3
+f78r.5	17	29	1	qo	left	k e d y QO	1
+f78r.5	17	29	1	qo	center	k e d y QO	1
+f78r.5	17	29	1	qo	right	k e d y QO	1
+f78r.5	17	29	1	yq	left	o k e d YQ	2
+f78r.5	17	29	1	yq	center	o k e d YQ	2
+f78r.5	17	29	1	yq	right	o k e d YQ	2
+f78r.7	24	36	1	qo	left	k e d y QO	4
+f78r.7	24	36	1	qo	center	k e d y QO	4
+f78r.7	24	36	1	qo	right	k e d y QO	4
+f78r.7	24	36	1	yq	left	o k e d YQ	4
+f78r.7	24	36	1	yq	center	o k e d YQ	4
+f78r.7	24	36	1	yq	right	o k e d YQ	4
+f78v.13	11	23	1	qo	left	k e d y QO	2
+f78v.13	11	23	1	qo	center	k e d y QO	2
+f78v.13	11	23	1	qo	right	k e d y QO	2
+f78v.13	11	23	1	yq	left	o k e d YQ	3
+f78v.13	11	23	1	yq	center	o k e d YQ	3
+f78v.13	11	23	1	yq	right	o k e d YQ	3
+f79v.10	13	25	1	qo	left	k+2 e y QO	0
+f79v.10	13	25	1	qo	center	k e=2 y QO	1
+f79v.10	13	25	1	qo	right	k e y-2 QO	1
+f79v.10	13	25	1	yq	left	o k+2 e YQ	1
+f79v.10	13	25	1	yq	center	o k e=2 YQ	2
+f79v.10	13	25	1	yq	right	o k e YQ-2	2
+f79v.12	10	22	1	qo	left	k e d y QO	0
+f79v.12	10	22	1	qo	center	k e d y QO	0
+f79v.12	10	22	1	qo	right	k e d y QO	0
+f79v.12	10	22	1	yq	left	o k e d YQ	1
+f79v.12	10	22	1	yq	center	o k e d YQ	1
+f79v.12	10	22	1	yq	right	o k e d YQ	1
+f79v.12	23	35	0	qo	left	k e d y QO	0
+f79v.12	23	35	0	qo	center	k e d y QO	0
+f79v.12	23	35	0	qo	right	k e d y QO	0
+f79v.12	23	35	0	yq	left	o k e d YQ	1
+f79v.12	23	35	0	yq	center	o k e d YQ	1
+f79v.12	23	35	0	yq	right	o k e d YQ	1
+f79v.14	1	13	1	qo	left	k+2 e y QO	0
+f79v.14	1	13	1	qo	center	k e=2 y QO	1
+f79v.14	1	13	1	qo	right	k e y-2 QO	2
+f79v.14	1	13	1	yq	left	o k+2 e YQ	1
+f79v.14	1	13	1	yq	center	o k e=2 YQ	2
+f79v.14	1	13	1	yq	right	o k e YQ-2	3
+f79v.15	7	20	1	qo	left	k+2 e d y QO	0
+f79v.15	7	20	1	qo	center	k e=2 d y QO	1
+f79v.15	7	20	1	qo	right	k e d-2 y QO	1
+f79v.15	7	20	1	yq	left	o k+2 e d YQ	1
+f79v.15	7	20	1	yq	center	o k e=2 d YQ	2
+f79v.15	7	20	1	yq	right	o k e d-2 YQ	2
+f79v.19	15	27	1	qo	left	k e d y QO	4
+f79v.19	15	27	1	qo	center	k e d y QO	4
+f79v.19	15	27	1	qo	right	k e d y QO	4
+f79v.19	15	27	1	yq	left	o k e d YQ	4
+f79v.19	15	27	1	yq	center	o k e d YQ	4
+f79v.19	15	27	1	yq	right	o k e d YQ	4
+f79v.2	1	14	1	qo	left	t+2 e d y QO	0
+f79v.2	1	14	1	qo	center	t e=2 d y QO	0
+f79v.2	1	14	1	qo	right	t e d-2 y QO	0
+f79v.2	1	14	1	yq	left	o t+2 e d YQ	1
+f79v.2	1	14	1	yq	center	o t e=2 d YQ	1
+f79v.2	1	14	1	yq	right	o t e d-2 YQ	1
+f79v.31	14	27	1	qo	left	k+2 e d y QO	0
+f79v.31	14	27	1	qo	center	k e=2 d y QO	1
+f79v.31	14	27	1	qo	right	k e d-2 y QO	1
+f79v.31	14	27	1	yq	left	o k+2 e d YQ	1
+f79v.31	14	27	1	yq	center	o k e=2 d YQ	2
+f79v.31	14	27	1	yq	right	o k e d-2 YQ	2
+f79v.4	1	14	1	qo	left	k+2 e d y QO	4
+f79v.4	1	14	1	qo	center	k e=2 d y QO	4
+f79v.4	1	14	1	qo	right	k e d-2 y QO	4
+f79v.4	1	14	1	yq	left	o k+2 e d YQ	4
+f79v.4	1	14	1	yq	center	o k e=2 d YQ	4
+f79v.4	1	14	1	yq	right	o k e d-2 YQ	4
+f79v.7	21	34	1	qo	left	k+2 e d y QO	0
+f79v.7	21	34	1	qo	center	k e=2 d y QO	1
+f79v.7	21	34	1	qo	right	k e d-2 y QO	1
+f79v.7	21	34	1	yq	left	o k+2 e d YQ	1
+f79v.7	21	34	1	yq	center	o k e=2 d YQ	2
+f79v.7	21	34	1	yq	right	o k e d-2 YQ	2
+f79v.8	27	39	1	qo	left	k+2 e y QO	0
+f79v.8	27	39	1	qo	center	k e=2 y QO	0
+f79v.8	27	39	1	qo	right	k e y-2 QO	0
+f79v.8	27	39	1	yq	left	o k+2 e YQ	1
+f79v.8	27	39	1	yq	center	o k e=2 YQ	1
+f79v.8	27	39	1	yq	right	o k e YQ-2	1
+f79v.9	9	22	1	qo	left	k+2 e d y QO	0
+f79v.9	9	22	1	qo	center	k e=2 d y QO	1
+f79v.9	9	22	1	qo	right	k e d-2 y QO	2
+f79v.9	9	22	1	yq	left	o k+2 e d YQ	1
+f79v.9	9	22	1	yq	center	o k e=2 d YQ	2
+f79v.9	9	22	1	yq	right	o k e d-2 YQ	3
+f80r.11	26	39	1	qo	left	k+2 e d y QO	0
+f80r.11	26	39	1	qo	center	k e=2 d y QO	0
+f80r.11	26	39	1	qo	right	k e d-2 y QO	0
+f80r.11	26	39	1	yq	left	o k+2 e d YQ	1
+f80r.11	26	39	1	yq	center	o k e=2 d YQ	1
+f80r.11	26	39	1	yq	right	o k e d-2 YQ	1
+f80r.15	1	13	1	qo	left	k e d y QO	0
+f80r.15	1	13	1	qo	center	k e d y QO	1
+f80r.15	1	13	1	qo	right	k e d y QO	2
+f80r.15	1	13	1	yq	left	o k e d YQ	1
+f80r.15	1	13	1	yq	center	o k e d YQ	2
+f80r.15	1	13	1	yq	right	o k e d YQ	3
+f80r.16	8	21	1	qo	left	k+2 e d y QO	0
+f80r.16	8	21	1	qo	center	k e=2 d y QO	1
+f80r.16	8	21	1	qo	right	k e d-2 y QO	1
+f80r.16	8	21	1	yq	left	o k+2 e d YQ	1
+f80r.16	8	21	1	yq	center	o k e=2 d YQ	2
+f80r.16	8	21	1	yq	right	o k e d-2 YQ	2
+f80r.22	1	14	1	qo	left	k+2 e d y QO	0
+f80r.22	1	14	1	qo	center	k e=2 d y QO	0
+f80r.22	1	14	1	qo	right	k e d-2 y QO	0
+f80r.22	1	14	1	yq	left	o k+2 e d YQ	1
+f80r.22	1	14	1	yq	center	o k e=2 d YQ	1
+f80r.22	1	14	1	yq	right	o k e d-2 YQ	1
+f80r.39	1	14	1	qo	left	k+2 e d y QO	0
+f80r.39	1	14	1	qo	center	k e=2 d y QO	1
+f80r.39	1	14	1	qo	right	k e d-2 y QO	1
+f80r.39	1	14	1	yq	left	o k+2 e d YQ	1
+f80r.39	1	14	1	yq	center	o k e=2 d YQ	2
+f80r.39	1	14	1	yq	right	o k e d-2 YQ	2
+f80v.24	6	18	1	qo	left	k+2 e y QO	0
+f80v.24	6	18	1	qo	center	k e=2 y QO	1
+f80v.24	6	18	1	qo	right	k e y-2 QO	2
+f80v.24	6	18	1	yq	left	o k+2 e YQ	1
+f80v.24	6	18	1	yq	center	o k e=2 YQ	2
+f80v.24	6	18	1	yq	right	o k e YQ-2	3
+f80v.33	1	14	1	qo	left	k+2 e d y QO	0
+f80v.33	1	14	1	qo	center	k e=2 d y QO	1
+f80v.33	1	14	1	qo	right	k e d-2 y QO	2
+f80v.33	1	14	1	yq	left	o k+2 e d YQ	1
+f80v.33	1	14	1	yq	center	o k e=2 d YQ	2
+f80v.33	1	14	1	yq	right	o k e d-2 YQ	3
+f80v.33	23	34	0	qo	left	k e y QO	0
+f80v.33	23	34	0	qo	center	k e y QO	1
+f80v.33	23	34	0	qo	right	k e y QO	2
+f80v.33	23	34	0	yq	left	o k e YQ	1
+f80v.33	23	34	0	yq	center	o k e YQ	2
+f80v.33	23	34	0	yq	right	o k e YQ	3
+f80v.4	1	13	1	qo	left	k e d y QO	1
+f80v.4	1	13	1	qo	center	k e d y QO	1
+f80v.4	1	13	1	qo	right	k e d y QO	1
+f80v.4	1	13	1	yq	left	o k e d YQ	2
+f80v.4	1	13	1	yq	center	o k e d YQ	2
+f80v.4	1	13	1	yq	right	o k e d YQ	2
+f81r.13	9	21	1	qo	left	t e d y QO	0
+f81r.13	9	21	1	qo	center	t e d y QO	0
+f81r.13	9	21	1	qo	right	t e d y QO	0
+f81r.13	9	21	1	yq	left	o t e d YQ	1
+f81r.13	9	21	1	yq	center	o t e d YQ	1
+f81r.13	9	21	1	yq	right	o t e d YQ	1
+f81v.18	22	34	1	qo	left	k e d y QO	4
+f81v.18	22	34	1	qo	center	k e d y QO	4
+f81v.18	22	34	1	qo	right	k e d y QO	4
+f81v.18	22	34	1	yq	left	o k e d YQ	4
+f81v.18	22	34	1	yq	center	o k e d YQ	4
+f81v.18	22	34	1	yq	right	o k e d YQ	4
+f82r.11	7	19	1	qo	left	k e d y QO	0
+f82r.11	7	19	1	qo	center	k e d y QO	0
+f82r.11	7	19	1	qo	right	k e d y QO	0
+f82r.11	7	19	1	yq	left	o k e d YQ	1
+f82r.11	7	19	1	yq	center	o k e d YQ	1
+f82r.11	7	19	1	yq	right	o k e d YQ	1
+f82r.13	12	25	1	qo	left	k+2 e d y QO	0
+f82r.13	12	25	1	qo	center	k e=2 d y QO	0
+f82r.13	12	25	1	qo	right	k e d-2 y QO	0
+f82r.13	12	25	1	yq	left	o k+2 e d YQ	1
+f82r.13	12	25	1	yq	center	o k e=2 d YQ	1
+f82r.13	12	25	1	yq	right	o k e d-2 YQ	1
+f82r.2	19	32	1	qo	left	k+2 e d y QO	0
+f82r.2	19	32	1	qo	center	k e=2 d y QO	1
+f82r.2	19	32	1	qo	right	k e d-2 y QO	1
+f82r.2	19	32	1	yq	left	o k+2 e d YQ	1
+f82r.2	19	32	1	yq	center	o k e=2 d YQ	2
+f82r.2	19	32	1	yq	right	o k e d-2 YQ	2
+f82r.7	25	37	1	qo	left	k+2 e y QO	0
+f82r.7	25	37	1	qo	center	k e=2 y QO	1
+f82r.7	25	37	1	qo	right	k e y-2 QO	1
+f82r.7	25	37	1	yq	left	o k+2 e YQ	1
+f82r.7	25	37	1	yq	center	o k e=2 YQ	2
+f82r.7	25	37	1	yq	right	o k e YQ-2	2
+f82v.20	8	20	1	qo	left	k e d y QO	0
+f82v.20	8	20	1	qo	center	k e d y QO	0
+f82v.20	8	20	1	qo	right	k e d y QO	0
+f82v.20	8	20	1	yq	left	o k e d YQ	1
+f82v.20	8	20	1	yq	center	o k e d YQ	1
+f82v.20	8	20	1	yq	right	o k e d YQ	1
+f82v.5	13	26	1	qo	left	k+2 e d y QO	0
+f82v.5	13	26	1	qo	center	k e=2 d y QO	1
+f82v.5	13	26	1	qo	right	k e d-2 y QO	2
+f82v.5	13	26	1	yq	left	o k+2 e d YQ	1
+f82v.5	13	26	1	yq	center	o k e=2 d YQ	2
+f82v.5	13	26	1	yq	right	o k e d-2 YQ	3
+f82v.8	20	31	1	qo	left	k e y QO	2
+f82v.8	20	31	1	qo	center	k e y QO	2
+f82v.8	20	31	1	qo	right	k e y QO	2
+f82v.8	20	31	1	yq	left	o k e YQ	3
+f82v.8	20	31	1	yq	center	o k e YQ	3
+f82v.8	20	31	1	yq	right	o k e YQ	3
+f83r.23	6	18	1	qo	left	t e d y QO	0
+f83r.23	6	18	1	qo	center	t e d y QO	0
+f83r.23	6	18	1	qo	right	t e d y QO	0
+f83r.23	6	18	1	yq	left	o t e d YQ	1
+f83r.23	6	18	1	yq	center	o t e d YQ	1
+f83r.23	6	18	1	yq	right	o t e d YQ	1
+f83r.25	1	14	1	qo	left	k+2 e d y QO	0
+f83r.25	1	14	1	qo	center	k e=2 d y QO	0
+f83r.25	1	14	1	qo	right	k e d-2 y QO	0
+f83r.25	1	14	1	yq	left	o k+2 e d YQ	1
+f83r.25	1	14	1	yq	center	o k e=2 d YQ	1
+f83r.25	1	14	1	yq	right	o k e d-2 YQ	1
+f83r.26	6	18	1	qo	left	k+2 e y QO	0
+f83r.26	6	18	1	qo	center	k e=2 y QO	1
+f83r.26	6	18	1	qo	right	k e y-2 QO	1
+f83r.26	6	18	1	yq	left	o k+2 e YQ	1
+f83r.26	6	18	1	yq	center	o k e=2 YQ	2
+f83r.26	6	18	1	yq	right	o k e YQ-2	2
+f83v.16	20	32	1	qo	left	k+2 e y QO	0
+f83v.16	20	32	1	qo	center	k e=2 y QO	1
+f83v.16	20	32	1	qo	right	k e y-2 QO	1
+f83v.16	20	32	1	yq	left	o k+2 e YQ	1
+f83v.16	20	32	1	yq	center	o k e=2 YQ	2
+f83v.16	20	32	1	yq	right	o k e YQ-2	2
+f83v.19	16	29	1	qo	left	k+2 e d y QO	0
+f83v.19	16	29	1	qo	center	k e=2 d y QO	1
+f83v.19	16	29	1	qo	right	k e d-2 y QO	1
+f83v.19	16	29	1	yq	left	o k+2 e d YQ	1
+f83v.19	16	29	1	yq	center	o k e=2 d YQ	2
+f83v.19	16	29	1	yq	right	o k e d-2 YQ	2
+f83v.2	30	42	1	qo	left	k e d y QO	0
+f83v.2	30	42	1	qo	center	k e d y QO	0
+f83v.2	30	42	1	qo	right	k e d y QO	0
+f83v.2	30	42	1	yq	left	o k e d YQ	1
+f83v.2	30	42	1	yq	center	o k e d YQ	1
+f83v.2	30	42	1	yq	right	o k e d YQ	1
+f83v.24	8	21	1	qo	left	k+2 e d y QO	0
+f83v.24	8	21	1	qo	center	k e=2 d y QO	1
+f83v.24	8	21	1	qo	right	k e d-2 y QO	1
+f83v.24	8	21	1	yq	left	o k+2 e d YQ	1
+f83v.24	8	21	1	yq	center	o k e=2 d YQ	2
+f83v.24	8	21	1	yq	right	o k e d-2 YQ	2
+f83v.4	20	32	1	qo	left	t e d y QO	0
+f83v.4	20	32	1	qo	center	t e d y QO	0
+f83v.4	20	32	1	qo	right	t e d y QO	0
+f83v.4	20	32	1	yq	left	o t e d YQ	1
+f83v.4	20	32	1	yq	center	o t e d YQ	1
+f83v.4	20	32	1	yq	right	o t e d YQ	1
+f84r.17	19	31	1	qo	left	t e d y QO	0
+f84r.17	19	31	1	qo	center	t e d y QO	0
+f84r.17	19	31	1	qo	right	t e d y QO	0
+f84r.17	19	31	1	yq	left	o t e d YQ	1
+f84r.17	19	31	1	yq	center	o t e d YQ	1
+f84r.17	19	31	1	yq	right	o t e d YQ	1
+f84r.19	21	33	1	qo	left	t e d y QO	0
+f84r.19	21	33	1	qo	center	t e d y QO	0
+f84r.19	21	33	1	qo	right	t e d y QO	0
+f84r.19	21	33	1	yq	left	o t e d YQ	1
+f84r.19	21	33	1	yq	center	o t e d YQ	1
+f84r.19	21	33	1	yq	right	o t e d YQ	1
+f84r.31	30	42	1	qo	left	k e d y QO	1
+f84r.31	30	42	1	qo	center	k e d y QO	1
+f84r.31	30	42	1	qo	right	k e d y QO	1
+f84r.31	30	42	1	yq	left	o k e d YQ	2
+f84r.31	30	42	1	yq	center	o k e d YQ	2
+f84r.31	30	42	1	yq	right	o k e d YQ	2
+f84r.37	1	14	1	qo	left	t+2 e d y QO	0
+f84r.37	1	14	1	qo	center	t e=2 d y QO	0
+f84r.37	1	14	1	qo	right	t e d-2 y QO	0
+f84r.37	1	14	1	yq	left	o t+2 e d YQ	1
+f84r.37	1	14	1	yq	center	o t e=2 d YQ	1
+f84r.37	1	14	1	yq	right	o t e d-2 YQ	1
+f84v.10	17	30	1	qo	left	k+2 e d y QO	0
+f84v.10	17	30	1	qo	center	k e=2 d y QO	0
+f84v.10	17	30	1	qo	right	k e d-2 y QO	0
+f84v.10	17	30	1	yq	left	o k+2 e d YQ	0
+f84v.10	17	30	1	yq	center	o k e=2 d YQ	1
+f84v.10	17	30	1	yq	right	o k e d-2 YQ	1
+f84v.16	21	33	1	qo	left	k e d y QO	2
+f84v.16	21	33	1	qo	center	k e d y QO	2
+f84v.16	21	33	1	qo	right	k e d y QO	2
+f84v.16	21	33	1	yq	left	o k e d YQ	3
+f84v.16	21	33	1	yq	center	o k e d YQ	3
+f84v.16	21	33	1	yq	right	o k e d YQ	3
+f84v.33	5	16	1	qo	left	k e y QO	2
+f84v.33	5	16	1	qo	center	k e y QO	2
+f84v.33	5	16	1	qo	right	k e y QO	2
+f84v.33	5	16	1	yq	left	o k e YQ	3
+f84v.33	5	16	1	yq	center	o k e YQ	3
+f84v.33	5	16	1	yq	right	o k e YQ	3
+f85r1.3	21	33	1	qo	left	t e d y QO	0
+f85r1.3	21	33	1	qo	center	t e d y QO	0
+f85r1.3	21	33	1	qo	right	t e d y QO	0
+f85r1.3	21	33	1	yq	left	o t e d YQ	1
+f85r1.3	21	33	1	yq	center	o t e d YQ	1
+f85r1.3	21	33	1	yq	right	o t e d YQ	1
+f86v3.1	6	19	1	qo	left	k+2 e d y QO	0
+f86v3.1	6	19	1	qo	center	k e=2 d y QO	0
+f86v3.1	6	19	1	qo	right	k e d-2 y QO	0
+f86v3.1	6	19	1	yq	left	o k+2 e d YQ	1
+f86v3.1	6	19	1	yq	center	o k e=2 d YQ	1
+f86v3.1	6	19	1	yq	right	o k e d-2 YQ	1
+f86v6.32	1	13	1	qo	left	k+2 e y QO	0
+f86v6.32	1	13	1	qo	center	k e=2 y QO	0
+f86v6.32	1	13	1	qo	right	k e y-2 QO	0
+f86v6.32	1	13	1	yq	left	o k+2 e YQ	0
+f86v6.32	1	13	1	yq	center	o k e=2 YQ	1
+f86v6.32	1	13	1	yq	right	o k e YQ-2	1
+f89r2.24	12	24	1	qo	left	k+2 e y QO	0
+f89r2.24	12	24	1	qo	center	k e=2 y QO	1
+f89r2.24	12	24	1	qo	right	k e y-2 QO	2
+f89r2.24	12	24	1	yq	left	o k+2 e YQ	1
+f89r2.24	12	24	1	yq	center	o k e=2 YQ	2
+f89r2.24	12	24	1	yq	right	o k e YQ-2	3
+f90v2.6	10	22	1	qo	left	k+2 e y QO	0
+f90v2.6	10	22	1	qo	center	k e=2 y QO	1
+f90v2.6	10	22	1	qo	right	k e y-2 QO	2
+f90v2.6	10	22	1	yq	left	o k+2 e YQ	1
+f90v2.6	10	22	1	yq	center	o k e=2 YQ	2
+f90v2.6	10	22	1	yq	right	o k e YQ-2	3

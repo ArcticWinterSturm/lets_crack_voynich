@@ -1,0 +1,13 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+inventory a aiin al am ar ch d e f k l m o q r s sh t x y
+units 131500 available 124440
+variable 68 68 68
+q 0 alphabets 171 max possible 68 universal 170
+19 nonempty 170 max closed 68 best coverage 118892
+32 nonempty 170 max closed 68 best coverage 118892
+q 1 alphabets 969 max possible 68 universal 152
+19 nonempty 152 max closed 68 best coverage 123845
+32 nonempty 152 max closed 68 best coverage 123845
+top 17 123845
+full 195 a aiin al am ar ch d e k l o q r s sh t y 123845
+full 999 aiin al am ar ch d e f k l o q r s sh t y 123684

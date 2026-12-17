@@ -1,0 +1,6 @@
+full independent mask scans 6
+held total, other, unseen [448 379 246]
+direct original key/home 34 19 held 128 all 717
+direct odd key/home 34 13 held 140 all 831
+opposite original key/home 37 19 held 155 all 820
+opposite odd key/home 37 29 held 166 all 956

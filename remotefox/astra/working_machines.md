@@ -124,3 +124,88 @@ can be told apart even without spaces.
 [Try both decoders and see why four labels fail](../../data/results/2026-12-17_start_marks/README.md).
 The [separate manuscript test](../../data/results/2026-12-17_start_groups/README.md)
 did not establish an equivalent rule for the signs at line starts.
+
+## 4. Read one unit, converge at q
+
+Take an invented key with 17 input letters and 17 possible outputs
+at every outer position. Try to read `qotkks` even if you have lost
+the starting position.
+
+![Three readings of qotkks. Starts 1, 2 and 56 give t, s and n at q. They all reach outer 53 and read astra from otkks.](../../images/stroje/astra_q_reset.svg)
+
+1. Begin with the inner disc at 32 and the outer at 1. For input
+   `t` the key selects spoke 16. Turn both discs until that spoke
+   is at the pointer. Ring 1 gives `q`. Leave the outer at 53 and
+   return the inner to 32.
+2. For `a` use spoke 1. Read `o` from ring 1. The outer stays at
+   22 when the inner returns. For `s` use spoke 32. The discs stay
+   put and ring 4 supplies `t`.
+3. The next two inputs, `t` and `r`, both write `k`. The first
+   comes from ring 3 and the second from ring 1. Finish with `a`
+   on spoke 35, writing `s` from ring 4.
+
+To reverse a step, look up the unique row with this starting position
+and written unit. The input and next position follow. Start 2 would
+give `sastra` instead of `tastra`. **All 68 starts agree from the
+second letter on.** Only outer 53 supplies `q` on this grid.
+
+I chose the message for illustration. The lookup table is large and
+allows any sequence of its 17 units. It does not explain the strong
+preference for `o` after `q`. That preference puts a testable demand
+on the input. [Try the key and see the comparison with 21 books](../../data/results/2026-12-17_unit_reset/README.md).
+
+## 5. Write an extra e without an extra turn
+
+Can `qokedy` and `qokeedy` use the same number of input letters?
+On this demonstration key, yes. Read from just after one `qo` up to
+and including the next. Use the same shared turn as in machine 4,
+with three additional cuts. The pointer can take `qo`, `ke` or `te`
+from a single inscription. Every q is now written as part of qo.
+
+![Paths for aebbr and debbm. In five turns one writes k e d y qo and the other ke e d y qo. Both finish at outer 53.](../../images/stroje/astra_two_e.svg)
+
+1. Begin at outer 53 and inner 32. For input `a`, turn both discs
+   to inner 18. Read `k` from ring 4. Return only the inner to 32.
+   The outer stays at 39.
+2. Try a different first input from the same start. For `d`, turn
+   to inner 55. The outer now points to the k in `okees` at 8.
+   Take `ke` together. Return the inner.
+3. Both paths next encode `e` and write `e`. We now have `ke` on
+   one path and `kee` on the other. The last three turns write
+   `d y qo`. Both readers are back at 53.
+
+The two messages were constructed for the diagram. The table
+distinguishes six selected intervals up to the next qo. Stop early
+at `ke` and there are two readings. On other spellings the home-32
+table gives one reading at 504 of 1,842 ZL sites. It fails to give
+any reading at 1,235. The [tables and the source-text test](../../data/results/2026-12-17_q_repeat/README.md)
+show why even a perfect count on selected gaps is insufficient.
+
+## 6. Keep one inner contact per letter and watch a diameter
+
+This key fits in 17 entries. Each letter has a permanent spoke and
+an inner sign. The outer disc can overrule it at just one diameter.
+[Download the standalone Python reader](../../data/results/2026-12-17_inner_key/solis.py)
+or follow [the five recorded turns](../../data/results/2026-12-17_inner_key/demo.txt).
+The message `solis` is an illustration.
+
+![At l in solis, inner 61 points to outer 19. A half turn selects the same l at 27. Outer 53 writes qo. The joined result is tfqoet.](../../images/stroje/astra_solis.svg)
+
+1. Begin at outer 53, inner 7. Turn both discs until the spoke for
+   the next letter reaches the pointer. Usually copy the assigned
+   inner sign. Return only the inner to 7 after each step.
+2. Watch outer 53. If it arrives at the pointer, write `qo` instead.
+   If 53 is opposite the pointer, turn both discs half a turn and
+   write `qo`. The spoke is another copy of the same input letter.
+3. For `s` and `o`, spokes 49 and 13 write `t` and `f`. Outer 33
+   is now at the pointer. For `l`, turn to 61. The pointer sees
+   outer 19. The extra half turn takes the inner to 27 and the
+   outer to 53. Write `qo`. Finish with `e` and `t` for `i` and `s`.
+4. Read `tfqoet` in reverse by looking up each ordinary unit. At
+   `qo`, turn both discs until outer 53 reaches the pointer and
+   read the letter of the inner spoke. Return only the inner.
+
+I selected home 7 after home 19 forced `qo` in place of the last
+`y` in `qokeedy`. Key 52 reads 1,355 of 2,215 intervals at home 7.
+On the evaluation pages 90 of 999 rearrangements equal or beat the
+selected score. [Which messages could it actually encode?](../../data/results/2026-12-17_inner_key/README.md)

@@ -1,0 +1,9 @@
+universal 322 unambiguous 39
+with q 152 unambiguous 21
+unique outer-only contacts ['q']
+id 195 coverage 123845 collision al = a l a aiin al am ar ch d e k l o q r s sh t y
+home 19 q count 68 first 3 readings through q 55 same suffix 1197
+home 32 q count 56 first 23 readings through q 54 same suffix 1177
+id 999 coverage 123684 collision - aiin al am ar ch d e f k l o q r s sh t y
+home 19 q count 68 first 3 readings through q 55 same suffix 1197
+home 32 q count 56 first 23 readings through q 61 same suffix 1177

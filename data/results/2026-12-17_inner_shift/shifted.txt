@@ -1,0 +1,9 @@
+different inventories 1
+fixed 1 8 key 10 home 19 train 1029 held 246 keedy 1
+fixed 1 2 key 7 home 19 train 894 held 210 keedy 0
+fixed 1 0 key 6 home 19 train 916 held 209 keedy 0
+fixed -1 20 key 13 home 19 train 1045 held 239 keedy 1
+all 1 8 key 10 home 11 train 1088 held 249 keedy 1
+all 1 2 key 8 home 7 train 1105 held 236 keedy 1
+all 1 0 key 5 home 7 train 1099 held 256 keedy 1
+all -1 20 key 13 home 13 train 1051 held 248 keedy 1

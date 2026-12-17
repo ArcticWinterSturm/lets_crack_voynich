@@ -1,0 +1,214 @@
+sample	mask	domain	key	start	base	actual
+zl	e	book	*	f75r.37.4/1	k e d y qo k e d y qo k e	k e d y qo k ee d y qo k e
+zl	e	book	*	f84r.22.6/1	k e d y qo k e d y qo k e	k e d y qo k ee d y qo k ee
+zl	e	book	*	f75r.13.4/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k e
+zl	e	book	*	f75r.38.3/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k ee
+zl	e	book	*	f41r.10.6/1	k e d y qo k e d y qo k e	k ee d y qo k e d y qo k e
+zl	e	book	*	f77r.21.3/1	k e d y qo k e d y qo k e	k ee d y qo k e d y qo k ee
+zl	e	book	*	f75r.38.1/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k e
+zl	e	book	*	f77r.42.3/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k ee
+zl	e	book	*	f112v.18.5/1	k e d y qo k e	k ee d y qo k eee
+zl	e	book	*	f68r1.2.3/1	k e d y ch e	k eee d y ch ee
+zl	e	book	*	f114v.33.6/1	k e d y ch e	k eee d y ch e
+zl	e	side	f75r	f75r.36.3/1	k e d y qo k e	k ee d y qo k e
+zl	e	side	f75r	f75r.38.1/1	k e d y qo k e	k ee d y qo k ee
+zl	e	side	f75r	f75r.13.4/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k e
+zl	e	side	f75r	f75r.38.3/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k ee
+zl	e	side	f75r	f75r.37.4/1	k e d y qo k e	k e d y qo k ee
+zl	e	side	f108v	f108v.40.3/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k ee
+zl	e	side	f108v	f108v.45.6/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k e
+zl	e	side	f108v	f108v.38.5/1	k e d y qo k e	k ee d y qo k e
+zl	e	side	f108v	f108v.12.6/1	k e d y qo k e	k e d y qo k ee
+zl	e	side	f108v	f108v.31.4/1	k e d y qo k e	k e d y qo k e
+zl	e	side	f108v	f108v.26.5/1	k e	k eee
+zl	e	line	f75r.38	f75r.38.1/1	k e d y qo k e	k ee d y qo k ee
+zl	e	line	f75r.38	f75r.38.2/1	k e d y qo k e	k ee d y qo k e
+zl	e	line	f75r.38	f75r.38.3/1	k e d y qo k e	k e d y qo k e
+zl	e	line	f75r.38	f75r.38.4/1	k e d y qo k e	k e d y qo k ee
+zl	i	book	*	f106v.12.5/1	k ain ch o k ain	k aiin ch o k aiin
+zl	i	book	*	f113r.22.6/1	k ain ch o k ain	k aiin ch o k ain
+zl	i	book	*	f75v.42.5/1	k ain o k ain	k ain o k aiin
+zl	i	book	*	f80r.19.9/1	k ain o k ain	k ain o k ain
+zl	i	book	*	f29r.6.6/1	k ain	k aiiin
+zl	i	side	f80v	f80v.3.3/1	k ain	k aiin
+zl	i	side	f80v	f80v.28.6/1	k ain o l k ain	k ain o l k aiin
+zl	i	side	f80v	f80v.29.1/1	k ain o l k ain	k ain o l k ain
+zl	i	line	f77r.35	f77r.35.4/1	k ain	k ain
+zl	i	line	f77r.35	f77r.35.6/1	k ain	k aiin
+zl	bench	book	*	f4r.7.1/1	t aiin t	t aiin cth
+zl	bench	book	*	f85r2.9.2/1	t aiin t	t aiin t
+zl	bench	book	*	f4v.4.2/1	t	cth
+zl	bench	side	f77v	f77v.32.4/1	k aiin ch e k	k aiin ch e ckh
+zl	bench	side	f77v	f77v.33.1/1	k aiin ch e k	k aiin ch e k
+zl	bench	side	f77v	f77v.11.1/1	k	ckh
+zl	bench	line	f37v.1	f37v.1.2/1	t	cth
+zl	bench	line	f37v.1	f37v.1.3/1	t	t
+zl	all	book	*	f75r.37.4/1	k e d y qo k e d y qo k e	k e d y qo k ee d y qo k e
+zl	all	book	*	f84r.22.6/1	k e d y qo k e d y qo k e	k e d y qo k ee d y qo k ee
+zl	all	book	*	f75r.13.4/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k e
+zl	all	book	*	f75r.38.3/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k ee
+zl	all	book	*	f41r.10.6/1	k e d y qo k e d y qo k e	k ee d y qo k e d y qo k e
+zl	all	book	*	f77r.21.3/1	k e d y qo k e d y qo k e	k ee d y qo k e d y qo k ee
+zl	all	book	*	f75r.38.1/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k e
+zl	all	book	*	f77r.42.3/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k ee
+zl	all	book	*	f112v.18.5/1	k e d y qo k e	k ee d y qo k eee
+zl	all	book	*	f68r1.2.3/1	k e d y ch e	k eee d y ch ee
+zl	all	book	*	f114v.33.6/1	k e d y ch e	k eee d y ch e
+zl	all	book	*	f106r.17.3/1	k e y qo k e	ckh e y qo k e
+zl	all	book	*	f111r.49.3/1	k e y qo k e	ckh e y qo k ee
+zl	all	book	*	f86v4.6.13/1	k e	ckh ee
+zl	all	side	f75r	f75r.36.3/1	k e d y qo k e	k ee d y qo k e
+zl	all	side	f75r	f75r.38.1/1	k e d y qo k e	k ee d y qo k ee
+zl	all	side	f75r	f75r.13.4/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k e
+zl	all	side	f75r	f75r.38.3/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k ee
+zl	all	side	f75r	f75r.37.4/1	k e d y qo k e	k e d y qo k ee
+zl	all	side	f77v	f77v.27.2/1	k ain ch e	k ain ch e
+zl	all	side	f77v	f77v.37.4/1	k ain ch e	k ain ch ee
+zl	all	side	f77v	f77v.32.4/1	k ain ch e k	k aiin ch e ckh
+zl	all	side	f77v	f77v.33.1/1	k ain ch e k	k aiin ch e k
+zl	all	side	f77v	f77v.11.1/1	k	ckh
+zl	all	side	f80r	f80r.18.3/1	k ain ch e t	k ain ch e t
+zl	all	side	f80r	f80r.42.5/1	k ain ch e t	k ain ch e cth
+zl	all	side	f80r	f80r.46.1/1	k ain ch e	k ain ch ee
+zl	all	side	f80r	f80r.13.7/1	k ain	k aiin
+zl	all	side	f80r	f80r.34.6/1	k	ckh
+zl	all	side	f82r	f82r.1.2/1	k e	k e
+zl	all	side	f82r	f82r.16.1/1	k e d y l ch e	k ee d y l ch e
+zl	all	side	f82r	f82r.24.1/1	k e d y l ch e	k ee d y l ch ee
+zl	all	side	f82r	f82r.17.4/1	k e	k eee
+zl	all	side	f82r	f82r.25.6/1	k	ckh
+zl	all	side	f104v	f104v.6.9/1	k ain ch e	k ain ch ee
+zl	all	side	f104v	f104v.38.5/1	k ain ch e	k ain ch e
+zl	all	side	f104v	f104v.9.5/1	k ain ch e	k aiin ch e
+zl	all	side	f104v	f104v.33.5/1	k ain ch e	k aiin ch ee
+zl	all	side	f104v	f104v.18.2/1	k ain	k aiiin
+zl	all	side	f104v	f104v.16.2/1	k	ckh
+zl	all	side	f105r	f105r.3.10/1	k e d y qo k e	k ee d y qo k ee
+zl	all	side	f105r	f105r.8.7/1	k e d y qo k e	k ee d y qo k e
+zl	all	side	f105r	f105r.4.8/1	k e	k eee
+zl	all	side	f105r	f105r.8.8/1	k e	k e
+zl	all	side	f105r	f105r.29.3/1	k	ckh
+zl	all	side	f108r	f108r.2.1/1	k e d y ch o k e	k ee d y ch o k e
+zl	all	side	f108r	f108r.41.2/1	k e d y ch o k e	k ee d y ch o k ee
+zl	all	side	f108r	f108r.26.7/1	k e d y qo k e	k e d y qo k e
+zl	all	side	f108r	f108r.31.3/1	k e d y qo k e	k e d y qo k ee
+zl	all	side	f108r	f108r.15.8/1	k	ckh
+zl	all	side	f108v	f108v.40.3/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k ee
+zl	all	side	f108v	f108v.45.6/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k e
+zl	all	side	f108v	f108v.38.5/1	k e d y qo k e	k ee d y qo k e
+zl	all	side	f108v	f108v.12.6/1	k e d y qo k e	k e d y qo k ee
+zl	all	side	f108v	f108v.31.4/1	k e d y qo k e	k e d y qo k e
+zl	all	side	f108v	f108v.26.5/1	k e	k eee
+zl	all	side	f111r	f111r.3.5/1	k e y qo k e	k ee y qo k e
+zl	all	side	f111r	f111r.20.1/1	k e y qo k e	k ee y qo k ee
+zl	all	side	f111r	f111r.31.3/5	k e ain	k e aiin
+zl	all	side	f111r	f111r.52.6/1	k e ain	k e ain
+zl	all	side	f111r	f111r.30.1/1	k	ckh
+zl	all	side	f116r	f116r.42.2/1	k ain sh e k	k ain sh e ckh
+zl	all	side	f116r	f116r.42.4/1	k ain sh e k	k ain sh e k
+zl	all	side	f116r	f116r.33.5/1	k ain sh e	k ain sh ee
+zl	all	side	f116r	f116r.26.2/1	k ain ch k	k aiin ch ckh
+zl	all	side	f116r	f116r.38.4/1	k ain ch k	k aiin ch k
+zl	all	line	f75r.38	f75r.38.1/1	k e d y qo k e	k ee d y qo k ee
+zl	all	line	f75r.38	f75r.38.2/1	k e d y qo k e	k ee d y qo k e
+zl	all	line	f75r.38	f75r.38.3/1	k e d y qo k e	k e d y qo k e
+zl	all	line	f75r.38	f75r.38.4/1	k e d y qo k e	k e d y qo k ee
+agreement	e	book	*	f75r.38.2/1	k e d y qo k e d y qo k e	k ee d y qo k e d y qo k e
+agreement	e	book	*	f77r.21.3/1	k e d y qo k e d y qo k e	k ee d y qo k e d y qo k ee
+agreement	e	book	*	f75r.38.1/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k e
+agreement	e	book	*	f77r.42.3/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k ee
+agreement	e	book	*	f112v.18.5/1	k e d y qo k e	k ee d y qo k eee
+agreement	e	book	*	f76r.52.2/1	k e d y qo k e d y qo k e	k e d y qo k ee d y qo k e
+agreement	e	book	*	f84r.22.6/1	k e d y qo k e d y qo k e	k e d y qo k ee d y qo k ee
+agreement	e	book	*	f75r.13.4/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k e
+agreement	e	book	*	f75r.38.3/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k ee
+agreement	e	book	*	f82r.17.4/1	k e y qo k e	k eee y qo k e
+agreement	e	book	*	f108v.48.9/1	k e y qo k e	k eee y qo k ee
+agreement	e	side	f75r	f75r.36.3/1	k e d y qo k e	k ee d y qo k e
+agreement	e	side	f75r	f75r.38.1/1	k e d y qo k e	k ee d y qo k ee
+agreement	e	side	f75r	f75r.13.4/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k e
+agreement	e	side	f75r	f75r.38.3/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k ee
+agreement	e	side	f75r	f75r.38.4/1	k e d y qo k e	k e d y qo k ee
+agreement	e	side	f108v	f108v.40.3/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k ee
+agreement	e	side	f108v	f108v.45.6/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k e
+agreement	e	side	f108v	f108v.38.5/1	k e d y qo k e	k ee d y qo k e
+agreement	e	side	f108v	f108v.12.6/1	k e d y qo k e	k e d y qo k ee
+agreement	e	side	f108v	f108v.31.4/1	k e d y qo k e	k e d y qo k e
+agreement	e	side	f108v	f108v.26.5/1	k e	k eee
+agreement	e	line	f75r.38	f75r.38.1/1	k e d y qo k e	k ee d y qo k ee
+agreement	e	line	f75r.38	f75r.38.2/1	k e d y qo k e	k ee d y qo k e
+agreement	e	line	f75r.38	f75r.38.3/1	k e d y qo k e	k e d y qo k e
+agreement	e	line	f75r.38	f75r.38.4/1	k e d y qo k e	k e d y qo k ee
+agreement	i	book	*	f55r.12.8/1	k ain o k ain	k aiin o k ain
+agreement	i	book	*	f83v.8.2/1	k ain o k ain	k aiin o k aiin
+agreement	i	book	*	f77r.27.2/1	k ain o k ain	k ain o k aiin
+agreement	i	book	*	f80r.19.9/1	k ain o k ain	k ain o k ain
+agreement	i	book	*	f29r.6.6/1	k ain	k aiiin
+agreement	i	side	f80v	f80v.3.3/1	k ain	k aiin
+agreement	i	side	f80v	f80v.28.6/1	k ain o l k ain	k ain o l k aiin
+agreement	i	side	f80v	f80v.29.1/1	k ain o l k ain	k ain o l k ain
+agreement	i	line	f77r.35	f77r.35.4/1	k ain	k ain
+agreement	i	line	f77r.35	f77r.35.6/1	k ain	k aiin
+agreement	bench	book	*	f4r.7.1/1	t aiin t	t aiin cth
+agreement	bench	book	*	f85r2.9.2/1	t aiin t	t aiin t
+agreement	bench	book	*	f4v.4.2/1	t	cth
+agreement	bench	side	f80r	f80r.18.3/1	k ain ch e t	k ain ch e t
+agreement	bench	side	f80r	f80r.44.5/1	k ain ch e t	k ain ch e cth
+agreement	bench	side	f80r	f80r.34.6/1	k	ckh
+agreement	bench	line	f37v.1	f37v.1.2/1	t	cth
+agreement	bench	line	f37v.1	f37v.1.3/1	t	t
+agreement	all	book	*	f75r.38.2/1	k e d y qo k e d y qo k e	k ee d y qo k e d y qo k e
+agreement	all	book	*	f77r.21.3/1	k e d y qo k e d y qo k e	k ee d y qo k e d y qo k ee
+agreement	all	book	*	f75r.38.1/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k e
+agreement	all	book	*	f77r.42.3/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k ee
+agreement	all	book	*	f112v.18.5/1	k e d y qo k e	k ee d y qo k eee
+agreement	all	book	*	f76r.52.2/1	k e d y qo k e d y qo k e	k e d y qo k ee d y qo k e
+agreement	all	book	*	f84r.22.6/1	k e d y qo k e d y qo k e	k e d y qo k ee d y qo k ee
+agreement	all	book	*	f75r.13.4/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k e
+agreement	all	book	*	f75r.38.3/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k ee
+agreement	all	book	*	f82r.17.4/1	k e y qo k e	k eee y qo k e
+agreement	all	book	*	f108v.48.9/1	k e y qo k e	k eee y qo k ee
+agreement	all	book	*	f106r.17.3/1	k e y qo k e	ckh e y qo k e
+agreement	all	book	*	f111r.49.3/1	k e y qo k e	ckh e y qo k ee
+agreement	all	book	*	f86v4.6.13/1	k e	ckh ee
+agreement	all	side	f75r	f75r.36.3/1	k e d y qo k e	k ee d y qo k e
+agreement	all	side	f75r	f75r.38.1/1	k e d y qo k e	k ee d y qo k ee
+agreement	all	side	f75r	f75r.13.4/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k e
+agreement	all	side	f75r	f75r.38.3/1	k e d y qo k e d y qo k e	k e d y qo k e d y qo k ee
+agreement	all	side	f75r	f75r.38.4/1	k e d y qo k e	k e d y qo k ee
+agreement	all	side	f80r	f80r.18.3/1	k ain ch e t	k ain ch e t
+agreement	all	side	f80r	f80r.44.5/1	k ain ch e t	k ain ch e cth
+agreement	all	side	f80r	f80r.46.1/1	k ain ch e	k ain ch ee
+agreement	all	side	f80r	f80r.26.9/1	k ain	k aiin
+agreement	all	side	f80r	f80r.34.6/1	k	ckh
+agreement	all	side	f82r	f82r.1.2/1	k e	k e
+agreement	all	side	f82r	f82r.16.1/1	k e d y l ch e	k ee d y l ch e
+agreement	all	side	f82r	f82r.24.1/1	k e d y l ch e	k ee d y l ch ee
+agreement	all	side	f82r	f82r.17.4/1	k e	k eee
+agreement	all	side	f82r	f82r.25.6/1	k	ckh
+agreement	all	side	f104v	f104v.6.9/1	k ain ch e	k ain ch ee
+agreement	all	side	f104v	f104v.38.5/1	k ain ch e	k ain ch e
+agreement	all	side	f104v	f104v.9.5/1	k ain ch e	k aiin ch e
+agreement	all	side	f104v	f104v.33.5/1	k ain ch e	k aiin ch ee
+agreement	all	side	f104v	f104v.18.2/1	k ain	k aiiin
+agreement	all	side	f104v	f104v.16.2/1	k	ckh
+agreement	all	side	f105r	f105r.3.10/1	k e d y qo k e	k ee d y qo k ee
+agreement	all	side	f105r	f105r.8.7/1	k e d y qo k e	k ee d y qo k e
+agreement	all	side	f105r	f105r.4.8/1	k e	k eee
+agreement	all	side	f105r	f105r.8.8/1	k e	k e
+agreement	all	side	f105r	f105r.29.3/1	k	ckh
+agreement	all	side	f108r	f108r.42.3/1	k e d y qo k e	k ee d y qo k ee
+agreement	all	side	f108r	f108r.49.4/1	k e d y qo k e	k ee d y qo k e
+agreement	all	side	f108r	f108r.26.7/1	k e d y qo k e	k e d y qo k e
+agreement	all	side	f108r	f108r.31.3/1	k e d y qo k e	k e d y qo k ee
+agreement	all	side	f108r	f108r.15.8/1	k	ckh
+agreement	all	side	f108v	f108v.40.3/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k ee
+agreement	all	side	f108v	f108v.45.6/1	k e d y qo k e d y qo k e	k ee d y qo k ee d y qo k e
+agreement	all	side	f108v	f108v.38.5/1	k e d y qo k e	k ee d y qo k e
+agreement	all	side	f108v	f108v.12.6/1	k e d y qo k e	k e d y qo k ee
+agreement	all	side	f108v	f108v.31.4/1	k e d y qo k e	k e d y qo k e
+agreement	all	side	f108v	f108v.26.5/1	k e	k eee
+agreement	all	line	f75r.38	f75r.38.1/1	k e d y qo k e	k ee d y qo k ee
+agreement	all	line	f75r.38	f75r.38.2/1	k e d y qo k e	k ee d y qo k e
+agreement	all	line	f75r.38	f75r.38.3/1	k e d y qo k e	k e d y qo k e
+agreement	all	line	f75r.38	f75r.38.4/1	k e d y qo k e	k e d y qo k ee

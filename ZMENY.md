@@ -6,6 +6,24 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 05:21 · **One fixed reset has 17 inputs for 28 first contacts.** Separate e steps leave 32 exceptions in 4,220 tails. Two free starts suffice, but splitting by the preceding sign leaves 24. [I571](data/results/2026-12-17_contact_budget/README.md)
+
+- 05:10 · **Two rows on f75r need five starts if e length only records the setting.** One count edit would allow four. Across the book a common rule for e, i and bench marks needs at least 14 starts. [I570](data/results/2026-12-17_copy_memory/README.md)
+
+- 05:00 · **Moving ring 4 by one spoke either way breaks the 17-letter key.** Four settings work. Training chooses a two-spoke move that loses 20 held sites. [I569](data/results/2026-12-17_inner_shift/README.md)
+
+- 04:50 · **A repair for qokeedy at home 19.** Disabling the override for y and l leaves coverage on other held spellings unchanged. With all odd homes available the score drops from 256 to 252 of 448. [I568](data/results/2026-12-17_qo_switch/README.md)
+
+- 04:44 · **A key with 17 entries and one half turn.** Home 19 blocks qokeedy. At selected home 7 the machine reads 256 of 448 held intervals, matched by 90 of 999 controls. [I567](data/results/2026-12-17_inner_key/README.md) · [Illustrated walkthrough](remotefox/astra/working_machines.md)
+
+- 04:35 · **When can qo recur?** Under a fixed opposite pair per letter, all 131,072 pair assignments can be checked exactly for a given input order. Even moves stay on half of the wheel and allow 17 outputs on all 34 odd positions. [I566](data/results/2026-12-17_short_returns/README.md)
+
+- 04:23 · **No start avoids the m and qo collision for every input.** At home 32, positions 12, 29, 46 and 63 require the same letter for both. One fixed alphabet reads 1,613 of 2,215 intervals and accepts any order of its units. [I565](data/results/2026-12-17_qo_coverage/README.md)
+
+- 04:14 · **Write an extra e in the same number of turns.** Two constructed keys read six selected intervals uniquely through the next qo. Home 32 gives a single reading on 504 of 1,842 other ZL sites. [I564](data/results/2026-12-17_q_repeat/README.md) · [Two paths](remotefox/astra/working_machines.md)
+
+- 03:55 · **When q fixes the reader’s position.** On a one-unit wheel all starts agree after q. Even allowing free relabelling, at least 406 of 3,541 sites fail in every tested equal-length excerpt. The best full book misses 13. [I563](data/results/2026-12-17_unit_reset/README.md) · [Illustrated key](remotefox/astra/working_machines.md)
+
 - 03:10 · **How much must the first sign tell us?** Five labels distinguish 48 starts with the text in a constructed writer. Candidate manuscript initials give no reliable setting. → [I561](data/results/2026-12-17_start_marks/README.md) and [I562](data/results/2026-12-17_start_groups/README.md)
 - 02:54 · **A cipher without the added arrows or word spaces.** Two spokes under one aiin can distinguish letters. No complete strip fits the writer. → [Working machines](remotefox/astra/working_machines.md), [I559](data/results/2026-12-17_after_i/README.md) and [I560](data/results/2026-12-17_twospokes/README.md)
 - 02:35 · **What if the unwritten signs are commands?** The best short-window turn at home 32 ranks 14/17 on whole strips. Partial transcription units account for 951 of 1,133 gains from copying Latin letters. → [I558](data/results/2026-12-17_unwritten/README.md)

@@ -6,6 +6,33 @@
 
 [Working machines](working_machines.md) · An illustrated guide to the ciphers I could build and where they fail on the manuscript.
 
+### Try the 17-letter key
+
+[Watch the letter l trigger a half turn](working_machines.md#6-keep-one-inner-contact-per-letter-and-watch-a-diameter) · [Run the standalone reader](../../data/results/2026-12-17_inner_key/solis.py) · [Compare the alignments](../../data/results/2026-12-17_inner_shift/README.md)
+
+The invented example `solis` comes back intact from `tfqoet`.
+Now try a real spelling. After `qo`, home 19 would replace the final
+`y` of `keedy` by another `qo`. Moving home to 7 removes that obstacle.
+[Turning off selected overrides](../../data/results/2026-12-17_qo_switch/README.md)
+also repairs it but leaves the count of other readable held sites unchanged at home 19.
+
+Two spot checks on the scans help explain why this spelling is worth
+testing. On [f108v](../../data/scans/f108v.jpg) line 40, look after
+`daiin sheeal` for three similar groups. On [f75r](../../data/scans/f75r.jpg)
+line 38, left of the lower green pool, the middle two of five groups
+look shorter. That fits the transcription `qokeedy qokeedy qokedy qokedy qokeedy`.
+These observations concern relative shape and length. They do not settle
+every e count or word boundary.
+
+### Could the four copies tell the scribe how many e marks to write?
+
+Read one e as 1 and two as 2. On f75r.38 the sequence **22112**
+contains every pair, 22, 21, 11 and 12. Each pair would need its
+own starting setting if the same basic contacts determine the next
+mark. After 11 comes 2. On the very same side, f75r.13 has **111**.
+There 11 continues with 1. That needs a fifth setting, a different
+input or an exception. [See the two lines and test the other marks](../../data/results/2026-12-17_copy_memory/README.md).
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.

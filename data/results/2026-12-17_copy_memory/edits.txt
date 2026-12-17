@@ -1,0 +1,27 @@
+brute force checks 270
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl e full raw book 5154 1 11 1150 262 66 4 0
+zl e gap raw book 5145 1 7 1066 154 34 0 0
+zl e first raw book 2946 1 8 619 142 30 0 0
+zl i full raw book 5154 1 5 430 17 2 0 0
+zl i gap raw book 5145 1 5 406 17 2 0 0
+zl i first raw book 2946 1 5 226 11 2 0 0
+zl bench full raw book 5154 1 3 172 62 0 0 0
+zl bench gap raw book 5145 1 3 168 59 0 0 0
+zl bench first raw book 2946 1 3 120 39 0 0 0
+zl all full raw book 5154 1 14 1690 514 180 17 0
+zl all gap raw book 5145 1 10 1587 380 149 6 0
+zl all first raw book 2946 1 11 936 293 101 5 0
+agreement e full raw book 4220 1 11 938 205 47 4 0
+agreement e gap raw book 4212 1 7 873 120 25 0 0
+agreement e first raw book 2560 1 7 533 110 25 0 0
+agreement i full raw book 4220 1 5 342 12 2 0 0
+agreement i gap raw book 4212 1 5 326 12 2 0 0
+agreement i first raw book 2560 1 5 189 9 2 0 0
+agreement bench full raw book 4220 1 3 136 44 0 0 0
+agreement bench gap raw book 4212 1 3 134 43 0 0 0
+agreement bench first raw book 2560 1 3 104 32 0 0 0
+agreement all full raw book 4220 1 14 1371 396 141 14 0
+agreement all gap raw book 4212 1 10 1294 295 105 5 0
+agreement all first raw book 2560 1 10 802 242 79 3 0

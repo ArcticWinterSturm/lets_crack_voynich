@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="574" viewBox="0 0 960 574" role="img" aria-labelledby="title description">
+<title id="title">Solis on the inner key</title>
+<desc id="description">At the third letter of solis, aim at spoke 61 for l. The pointer sees outer 19. A half turn brings the opposite copy of l at 27 to outer 53. Write qo in place of o. Five turns read tfqoet.</desc>
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#a33822"/></marker>
+<g id="disc">
+<circle r="124" fill="#e1e9df" stroke="#688780" stroke-width="2"/>
+<circle r="84" fill="#fffdf8" stroke="#688780" stroke-width="2"/>
+<path d="M0 -82V82" stroke="#95aaa2" stroke-width="2" stroke-dasharray="4 5"/>
+<circle r="6" fill="#183b3a"/>
+<path d="M-11 -144H11L0 -125Z" fill="#a33822"/>
+</g>
+</defs>
+<style>
+text {font-family:'DejaVu Sans',sans-serif; fill:#183b3a; text-anchor:middle}
+.title {font-size:27px;font-weight:bold}
+.head {font-size:19px;font-weight:bold}
+.note {font-size:16px;fill:#485d59}
+.tag {font-size:14px;letter-spacing:1px;font-weight:bold}
+.mono {font-family:'DejaVu Sans Mono',monospace;font-size:23px}
+.accent {fill:#a33822;font-weight:bold}
+.light {fill:#fffefa}
+</style>
+<rect width="960" height="574" rx="18" fill="#f8f4e9"/>
+<text class="title" x="480" y="46">A half turn at the third letter of solis</text>
+<text class="note" x="480" y="77">Key 52 • inner home 7 • outer start 53 • the pointer stays at the top</text>
+<g transform="translate(255 257)">
+<use href="#disc"/>
+<text class="head" y="-97">19</text><text class="head accent" y="110">53</text>
+<text class="mono" y="-45">61 · l</text><text class="mono" y="59">27 · l</text>
+<text class="tag" y="158">AIM AT 61</text>
+<text class="note" y="184">Outer 19 is opposite the qo contact.</text>
+</g>
+<g transform="translate(705 257)">
+<use href="#disc"/>
+<text class="head accent" y="-97">53</text><text class="head" y="110">19</text>
+<text class="mono" y="-45">27 · l</text><text class="mono" y="59">61 · l</text>
+<text class="tag" y="158">WRITE qo</text>
+<text class="note" y="184">Return only the inner disc to 7.</text>
+</g>
+<path d="M420 251A60 60 0 0 1 540 251" stroke="#a33822" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<text class="head accent" x="480" y="289">180°</text>
+<text class="note" x="480" y="316">Both discs</text>
+<rect x="76" y="471" width="808" height="78" rx="10" fill="#e1e9df"/>
+<rect x="503" y="471" width="82" height="78" rx="8" fill="#f1d8be"/>
+<text class="tag" x="196" y="501">INPUT</text><text class="tag" x="196" y="534">WRITTEN</text>
+<g class="mono">
+<text x="310" y="502">s</text><text x="427" y="502">o</text><text class="accent" x="544" y="502">l</text><text x="661" y="502">i</text><text x="778" y="502">s</text>
+<text x="310" y="535">t</text><text x="427" y="535">f</text><text class="accent" x="544" y="535">qo</text><text x="661" y="535">e</text><text x="778" y="535">t</text>
+</g></svg>

@@ -1,0 +1,14 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+19 zl target 6 373 (0, 0) (6, 373) (0, 0)
+19 zl other 1372 1842 (995, 1290) (269, 414) (108, 138)
+19 zl eligible_other 852 1242 (475, 690) (269, 414) (108, 138)
+19 agreement target 6 292 (0, 0) (6, 292) (0, 0)
+19 agreement other 1008 1368 (720, 934) (214, 334) (74, 100)
+19 agreement eligible_other 640 943 (352, 509) (214, 334) (74, 100)
+32 zl target 6 373 (0, 0) (6, 373) (0, 0)
+32 zl other 1372 1842 (969, 1235) (320, 504) (83, 103)
+32 zl eligible_other 852 1242 (449, 635) (320, 504) (83, 103)
+32 agreement target 6 292 (0, 0) (6, 292) (0, 0)
+32 agreement other 1008 1368 (694, 891) (249, 394) (65, 83)
+32 agreement eligible_other 640 943 (326, 466) (249, 394) (65, 83)

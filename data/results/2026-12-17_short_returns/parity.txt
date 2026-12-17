@@ -1,0 +1,18 @@
+physical 19 0 {17: 34} survival [34]
+physical 19 1 {17: 34} survival [34]
+physical 32 0 {17: 34} survival [34]
+physical 32 1 {17: 34} survival [34]
+continuous train_rate 0.03233 0.0327 0.0334 21 0
+continuous held_rate 0.02668 0.02951 0.03161 2 0
+continuous whole_rate 0.03148 0.03173 0.03246 21 0
+continuous low_all 497 1359 25231
+continuous low_both 45 247 7462
+continuous high_all 0 0 0
+continuous high_both 0 0 0
+restart train_rate 0.05737 0.05968 0.06187 21 21
+restart held_rate 0.05369 0.05649 0.06028 21 21
+restart whole_rate 0.05586 0.05818 0.06059 21 21
+restart low_all 131071 131071 131071
+restart low_both 131071 131071 131071
+restart high_all 20 28 101
+restart high_both 10 17 57

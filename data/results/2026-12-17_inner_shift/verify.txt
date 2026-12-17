@@ -1,0 +1,3 @@
+static Counter({'al = a l': 138, 'ar = a r': 40, '-': 13}) working fork positions by key and home Counter({14: 2670, 15: 356})
+families 13 sets of 17 vectors 13 distinct vectors 221 out of 221
+spellings considered 841 out of 1378

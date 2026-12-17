@@ -1,0 +1,13 @@
+planted reset checked 1200 letters 12 depths
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl units 131500 q 5298
+agreement units 101325 q 4300
+zl whole 21 deficits [0, 3, 6, 9, 6, 11, 4, 8, 6, 5, 5, 4]
+best ('italian_anonimo_romano_cronica', 0) passing 9
+zl equal 21 deficits [0, 18, 18, 21, 20, 19, 12, 16, 13, 9, 8, 5]
+best ('italian_rusio_mascalcia_siciliano', 207) passing 0
+agreement whole 21 deficits [0, 0, 3, 7, 6, 5, 3, 5, 6, 4, 5, 3]
+best ('italian_anonimo_romano_cronica', 0) passing 11
+agreement equal 21 deficits [0, 7, 15, 20, 17, 19, 9, 11, 9, 7, 6, 4]
+best ('italian_libro_di_sidrach', 59) passing 0

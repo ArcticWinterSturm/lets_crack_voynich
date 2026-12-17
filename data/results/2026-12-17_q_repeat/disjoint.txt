@@ -1,0 +1,9 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+raw_all 807 lines 722 pages 132 top [(('o', 'k', 'e', 'e', 'd', 'y', 'q', 'o', 'k', 'e', 'e', 'd', 'y'), 12)]
+raw_full 34 lines 33 pages 21 top [(('o', 'k', 'e', 'e', 'd', 'y', 'q', 'o', 'k', 'e', 'e', 'd', 'y'), 14)]
+normalized_all 807 lines 722 pages 132 top [(('o', 'k', 'e', 'e', 'd', 'y', 'q', 'o', 'k', 'e', 'e', 'd', 'y'), 12)]
+normalized_full 35 lines 34 pages 22 top [(('o', 'k', 'e', 'e', 'd', 'y', 'q', 'o', 'k', 'e', 'e', 'd', 'y'), 14)]
+raw_all {'plain': 0, 'reset': 3, 'extra': 3, 'two': 0, 'three': 0} italian_frezzi_quadriregio
+raw_full {'plain': 0, 'reset': 2, 'extra': 2, 'two': 0, 'three': 0} italian_frezzi_quadriregio
+normalized_all {'plain': 0, 'reset': 3, 'extra': 3, 'two': 0, 'three': 0} italian_frezzi_quadriregio
+normalized_full {'plain': 0, 'reset': 2, 'extra': 2, 'two': 0, 'three': 0} italian_frezzi_quadriregio

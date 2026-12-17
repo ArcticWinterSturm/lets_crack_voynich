@@ -1,0 +1,14 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+all qo center 156 min 8 change 0 better/tied/worse 0 21 0
+all qo left 156 min 0 change -4 better/tied/worse 20 1 0
+all qo right 156 min 14 change 16 better/tied/worse 0 0 21
+all yq center 156 min 35 change 50 better/tied/worse 0 0 21
+all yq left 156 min 14 change 16 better/tied/worse 0 0 21
+all yq right 156 min 38 change 62 better/tied/worse 0 0 21
+line qo center 149 min 5 change 0 better/tied/worse 0 21 0
+line qo left 149 min 0 change -4 better/tied/worse 20 1 0
+line qo right 149 min 11 change 14 better/tied/worse 0 0 21
+line yq center 149 min 31 change 48 better/tied/worse 0 0 21
+line yq left 149 min 14 change 16 better/tied/worse 0 0 21
+line yq right 149 min 34 change 60 better/tied/worse 0 0 21

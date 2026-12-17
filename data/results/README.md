@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-951 runs, 46 family envelopes; result written for 641, "not written" for 310.
+960 runs, 46 family envelopes; result written for 650, "not written" for 310.
 
 ## 2026-12-17
 
@@ -11,13 +11,22 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [after_i](2026-12-17_after_i/README.md) | astra | no | I559 | `data/results/2026-12-17_after_i/seam.py` |
 | [bench_incoming](2026-12-17_bench_incoming/README.md) | — | undecided | — | `data/results/2026-12-17_bench_incoming/replay.py` |
 | [centre_threshold](2026-12-17_centre_threshold/README.md) | — | undecided | — | `data/results/2026-12-17_centre_threshold/replay.py` |
+| [contact_budget](2026-12-17_contact_budget/README.md) | astra | open | I571 | `data/results/2026-12-17_contact_budget/capacity.py` |
+| [copy_memory](2026-12-17_copy_memory/README.md) | astra | open | I570 | `data/results/2026-12-17_copy_memory/counts.py` |
 | [copy_rule](2026-12-17_copy_rule/README.md) | astra | partly | I557 | `data/results/2026-12-17_copy_rule/choose.py` |
 | [i536_physical_seams](2026-12-17_i536_physical_seams/README.md) | — | holds | — | `data/results/2026-12-17_i536_physical_seams/physical_seams.py` |
+| [inner_key](2026-12-17_inner_key/README.md) | astra | open | I567 | `data/results/2026-12-17_inner_key/inner_keys.py` |
+| [inner_shift](2026-12-17_inner_shift/README.md) | astra | open | I569 | `data/results/2026-12-17_inner_shift/inner_shift.py` |
 | [pieces17_full](2026-12-17_pieces17_full/README.md) | — | no | — | `data/results/2026-12-17_pieces17_full/verify.py` |
+| [q_repeat](2026-12-17_q_repeat/README.md) | astra | open | I564 | `data/results/2026-12-17_q_repeat/reset_wheel.py` |
+| [qo_coverage](2026-12-17_qo_coverage/README.md) | astra | open | I565 | `data/results/2026-12-17_qo_coverage/qo_paths.py` |
+| [qo_switch](2026-12-17_qo_switch/README.md) | astra | open | I568 | `data/results/2026-12-17_qo_switch/qo_masks.py` |
 | [return_switch](2026-12-17_return_switch/README.md) | astra | partly | I556 | `data/results/2026-12-17_return_switch/switch.py` |
+| [short_returns](2026-12-17_short_returns/README.md) | astra | open | I566 | `data/results/2026-12-17_short_returns/qo_short.py` |
 | [start_groups](2026-12-17_start_groups/README.md) | astra | open | I562 | `data/results/2026-12-17_start_groups/starts.py` |
 | [start_marks](2026-12-17_start_marks/README.md) | astra | partly | I561 | `data/results/2026-12-17_start_marks/labels.py` |
 | [twospokes](2026-12-17_twospokes/README.md) | astra | partly | I560 | `data/results/2026-12-17_twospokes/writer_test.py` |
+| [unit_reset](2026-12-17_unit_reset/README.md) | astra | open | I563 | `data/results/2026-12-17_unit_reset/alphabet.py` |
 | [unwritten](2026-12-17_unwritten/README.md) | astra | partly | I558 | `data/results/2026-12-17_unwritten/commands.py` |
 | [westwyk_layout_fixture](2026-12-17_westwyk_layout_fixture/README.md) | — | exploratory | — | `` |
 | [wheel_continuity_controls](2026-12-17_wheel_continuity_controls/README.md) | — | exploratory | — | `data/results/2026-12-17_wheel_continuity_controls/overlap.py` |

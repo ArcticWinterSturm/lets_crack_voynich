@@ -1,0 +1,6 @@
+pairs 1 unavoidable 1
+home/start pairs checked 4624
+m additional outer contacts [19, 51]
+p additional outer contacts [38, 42]
+extra m fully feasible ['8794', '8795', '8839', '9279', '12219']
+p sets 54264 unchecked upper 1706 best physical 1704 tried 2 - a aiin am ch d e f k l o p qo r s sh t y

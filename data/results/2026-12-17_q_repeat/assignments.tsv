@@ -1,0 +1,631 @@
+book	anchor	rule	gap	sites	witness	matched
+italian_anonimo_romano_cronica	q	single	o k e d y q	37	estrad	11
+italian_anonimo_romano_cronica	q	single	o k e e d y q	55	estecos	21
+italian_anonimo_romano_cronica	q	single	o k e e y q	36	estett	8
+italian_anonimo_romano_cronica	q	single	o k e y q	10	estad	4
+italian_anonimo_romano_cronica	q	single	o t e d y q	8	elored	7
+italian_anonimo_romano_cronica	q	single	o t e e d y q	13	elocual	13
+italian_anonimo_romano_cronica	q	length	o k E2 d y q	55	allari	18
+italian_anonimo_romano_cronica	q	length	o k E2 y q	36	allor	29
+italian_anonimo_romano_cronica	q	length	o k e d y q	37	alaitr	8
+italian_anonimo_romano_cronica	q	length	o k e y q	10	alacu	7
+italian_anonimo_romano_cronica	q	length	o t E2 d y q	13	acoron	12
+italian_anonimo_romano_cronica	q	length	o t e d y q	8	acciau	7
+italian_anonimo_romano_cronica	q	merged	o k e d y q	92	ecuest	34
+italian_anonimo_romano_cronica	q	merged	o k e y q	46	ecual	11
+italian_anonimo_romano_cronica	q	merged	o t e d y q	21	eferch	20
+italian_anonimo_romano_cronica	qo	single	k e d y Q	37	echef	20
+italian_anonimo_romano_cronica	qo	single	k e e d y Q	55	ecuest	40
+italian_anonimo_romano_cronica	qo	single	k e e y Q	36	ecual	17
+italian_anonimo_romano_cronica	qo	single	k e y Q	10	ecos	9
+italian_anonimo_romano_cronica	qo	single	t e d y Q	8	lairo	8
+italian_anonimo_romano_cronica	qo	single	t e e d y Q	13	laccua	13
+italian_anonimo_romano_cronica	qo	length	k E2 d y Q	55	efres	43
+italian_anonimo_romano_cronica	qo	length	k E2 y Q	36	efec	36
+italian_anonimo_romano_cronica	qo	length	k e d y Q	37	ellad	33
+italian_anonimo_romano_cronica	qo	length	k e y Q	10	elid	9
+italian_anonimo_romano_cronica	qo	length	t E2 d y Q	13	aferl	13
+italian_anonimo_romano_cronica	qo	length	t e d y Q	8	aduno	8
+italian_anonimo_romano_cronica	qo	merged	k e d y Q	92	oferl	53
+italian_anonimo_romano_cronica	qo	merged	k e y Q	46	ofol	38
+italian_anonimo_romano_cronica	qo	merged	t e d y Q	21	ellod	21
+italian_boccaccio_comento_inferno	q	single	o k e d y q	37	acuest	22
+italian_boccaccio_comento_inferno	q	single	o k e e d y q	55	acualel	20
+italian_boccaccio_comento_inferno	q	single	o k e e y q	36	acuart	23
+italian_boccaccio_comento_inferno	q	single	o k e y q	10	acuil	4
+italian_boccaccio_comento_inferno	q	single	o t e d y q	8	adicel	7
+italian_boccaccio_comento_inferno	q	single	o t e e d y q	13	adisofr	13
+italian_boccaccio_comento_inferno	q	length	o k E2 d y q	55	tormen	43
+italian_boccaccio_comento_inferno	q	length	o k E2 y q	36	torna	29
+italian_boccaccio_comento_inferno	q	length	o k e d y q	37	tocues	30
+italian_boccaccio_comento_inferno	q	length	o k e y q	10	tocan	10
+italian_boccaccio_comento_inferno	q	length	o t E2 d y q	13	ticuan	13
+italian_boccaccio_comento_inferno	q	length	o t e d y q	8	timola	8
+italian_boccaccio_comento_inferno	q	merged	o k e d y q	92	icuest	52
+italian_boccaccio_comento_inferno	q	merged	o k e y q	46	icual	35
+italian_boccaccio_comento_inferno	q	merged	o t e d y q	21	iauant	19
+italian_boccaccio_comento_inferno	qo	single	k e d y Q	37	cuiui	30
+italian_boccaccio_comento_inferno	qo	single	k e e d y Q	55	cuanto	43
+italian_boccaccio_comento_inferno	qo	single	k e e y Q	36	cuale	35
+italian_boccaccio_comento_inferno	qo	single	k e y Q	10	cuna	10
+italian_boccaccio_comento_inferno	qo	single	t e d y Q	8	afers	8
+italian_boccaccio_comento_inferno	qo	single	t e e d y Q	13	afarte	13
+italian_boccaccio_comento_inferno	qo	length	k E2 d y Q	55	ellad	55
+italian_boccaccio_comento_inferno	qo	length	k E2 y Q	36	elch	33
+italian_boccaccio_comento_inferno	qo	length	k e d y Q	37	ecose	32
+italian_boccaccio_comento_inferno	qo	length	k e y Q	10	ecar	10
+italian_boccaccio_comento_inferno	qo	length	t E2 d y Q	13	aadun	13
+italian_boccaccio_comento_inferno	qo	length	t e d y Q	8	acret	8
+italian_boccaccio_comento_inferno	qo	merged	k e d y Q	92	entem	70
+italian_boccaccio_comento_inferno	qo	merged	k e y Q	46	enit	41
+italian_boccaccio_comento_inferno	qo	merged	t e d y Q	21	alicu	21
+italian_caterina_da_siena_dialogo	q	single	o k e d y q	37	efecor	8
+italian_caterina_da_siena_dialogo	q	single	o k e e d y q	55	eferoch	29
+italian_caterina_da_siena_dialogo	q	single	o k e e y q	36	eferch	23
+italian_caterina_da_siena_dialogo	q	single	o k e y q	10	efena	2
+italian_caterina_da_siena_dialogo	q	single	o t e d y q	8	econch	8
+italian_caterina_da_siena_dialogo	q	single	o t e e d y q	13	ecollum	12
+italian_caterina_da_siena_dialogo	q	length	o k E2 d y q	55	elloch	32
+italian_caterina_da_siena_dialogo	q	length	o k E2 y q	36	ellad	31
+italian_caterina_da_siena_dialogo	q	length	o k e d y q	37	elcual	24
+italian_caterina_da_siena_dialogo	q	length	o k e y q	10	elche	2
+italian_caterina_da_siena_dialogo	q	length	o t E2 d y q	13	eccati	12
+italian_caterina_da_siena_dialogo	q	length	o t e d y q	8	econch	8
+italian_caterina_da_siena_dialogo	q	merged	o k e d y q	92	elloch	40
+italian_caterina_da_siena_dialogo	q	merged	o k e y q	46	ellad	25
+italian_caterina_da_siena_dialogo	q	merged	o t e d y q	21	eferch	21
+italian_caterina_da_siena_dialogo	qo	single	k e d y Q	37	ellad	36
+italian_caterina_da_siena_dialogo	qo	single	k e e d y Q	55	elanim	41
+italian_caterina_da_siena_dialogo	qo	single	k e e y Q	36	elato	20
+italian_caterina_da_siena_dialogo	qo	single	k e y Q	10	elfr	10
+italian_caterina_da_siena_dialogo	qo	single	t e d y Q	8	altro	8
+italian_caterina_da_siena_dialogo	qo	single	t e e d y Q	13	aleecu	13
+italian_caterina_da_siena_dialogo	qo	length	k E2 d y Q	55	ellad	54
+italian_caterina_da_siena_dialogo	qo	length	k E2 y Q	36	elar	32
+italian_caterina_da_siena_dialogo	qo	length	k e d y Q	37	edell	32
+italian_caterina_da_siena_dialogo	qo	length	k e y Q	10	edio	10
+italian_caterina_da_siena_dialogo	qo	length	t E2 d y Q	13	accia	13
+italian_caterina_da_siena_dialogo	qo	length	t e d y Q	8	adrem	8
+italian_caterina_da_siena_dialogo	qo	merged	k e d y Q	92	ellad	70
+italian_caterina_da_siena_dialogo	qo	merged	k e y Q	46	elfr	40
+italian_caterina_da_siena_dialogo	qo	merged	t e d y Q	21	aferl	21
+italian_cecco_dascoli_acerba	q	single	o k e d y q	37	acuest	12
+italian_cecco_dascoli_acerba	q	single	o k e e d y q	55	acualit	16
+italian_cecco_dascoli_acerba	q	single	o k e e y q	36	acuacl	1
+italian_cecco_dascoli_acerba	q	single	o k e y q	10	acuif	2
+italian_cecco_dascoli_acerba	q	single	o t e d y q	8	alanim	8
+italian_cecco_dascoli_acerba	q	single	o t e e d y q	13	alaterr	9
+italian_cecco_dascoli_acerba	q	length	o k E2 d y q	55	estell	24
+italian_cecco_dascoli_acerba	q	length	o k E2 y q	36	estat	9
+italian_cecco_dascoli_acerba	q	length	o k e d y q	37	esemfr	14
+italian_cecco_dascoli_acerba	q	length	o k e y q	10	esecu	6
+italian_cecco_dascoli_acerba	q	length	o t E2 d y q	13	ecuest	12
+italian_cecco_dascoli_acerba	q	length	o t e d y q	8	ecioch	7
+italian_cecco_dascoli_acerba	q	merged	o k e d y q	92	esemfr	32
+italian_cecco_dascoli_acerba	q	merged	o k e y q	46	esent	9
+italian_cecco_dascoli_acerba	q	merged	o t e d y q	21	eferch	19
+italian_cecco_dascoli_acerba	qo	single	k e d y Q	37	aconl	21
+italian_cecco_dascoli_acerba	qo	single	k e e d y Q	55	acuest	35
+italian_cecco_dascoli_acerba	qo	single	k e e y Q	36	acuil	11
+italian_cecco_dascoli_acerba	qo	single	k e y Q	10	accu	10
+italian_cecco_dascoli_acerba	qo	single	t e d y Q	8	cuali	8
+italian_cecco_dascoli_acerba	qo	single	t e e d y Q	13	cuesta	13
+italian_cecco_dascoli_acerba	qo	length	k E2 d y Q	55	andol	43
+italian_cecco_dascoli_acerba	qo	length	k E2 y Q	36	anim	32
+italian_cecco_dascoli_acerba	qo	length	k e d y Q	37	aconl	27
+italian_cecco_dascoli_acerba	qo	length	k e y Q	10	acci	10
+italian_cecco_dascoli_acerba	qo	length	t E2 d y Q	13	entes	13
+italian_cecco_dascoli_acerba	qo	length	t e d y Q	8	estel	8
+italian_cecco_dascoli_acerba	qo	merged	k e d y Q	92	andol	53
+italian_cecco_dascoli_acerba	qo	merged	k e y Q	46	anim	23
+italian_cecco_dascoli_acerba	qo	merged	t e d y Q	21	entes	20
+italian_cennini_libro_dellarte	q	single	o k e d y q	37	ellich	11
+italian_cennini_libro_dellarte	q	single	o k e e d y q	55	ellodis	17
+italian_cennini_libro_dellarte	q	single	o k e e y q	36	elloch	7
+italian_cennini_libro_dellarte	q	single	o k e y q	10	ellat	4
+italian_cennini_libro_dellarte	q	single	o t e d y q	8	ettoch	6
+italian_cennini_libro_dellarte	q	single	o t e e d y q	13	ettiuid	11
+italian_cennini_libro_dellarte	q	length	o k E2 d y q	55	achiar	27
+italian_cennini_libro_dellarte	q	length	o k E2 y q	36	acheh	7
+italian_cennini_libro_dellarte	q	length	o k e d y q	37	aconbi	7
+italian_cennini_libro_dellarte	q	length	o k e y q	10	acoll	10
+italian_cennini_libro_dellarte	q	length	o t E2 d y q	13	abbiun	12
+italian_cennini_libro_dellarte	q	length	o t e d y q	8	abenfi	7
+italian_cennini_libro_dellarte	q	merged	o k e d y q	92	colore	33
+italian_cennini_libro_dellarte	q	merged	o k e y q	46	colla	14
+italian_cennini_libro_dellarte	q	merged	o t e d y q	21	cuella	18
+italian_cennini_libro_dellarte	qo	single	k e d y Q	37	condo	19
+italian_cennini_libro_dellarte	qo	single	k e e d y Q	55	colore	39
+italian_cennini_libro_dellarte	qo	single	k e e y Q	36	colla	22
+italian_cennini_libro_dellarte	qo	single	k e y Q	10	codi	10
+italian_cennini_libro_dellarte	qo	single	t e d y Q	8	afoco	8
+italian_cennini_libro_dellarte	qo	single	t e e d y Q	13	afrima	12
+italian_cennini_libro_dellarte	qo	length	k E2 d y Q	55	edett	42
+italian_cennini_libro_dellarte	qo	length	k E2 y Q	36	edis	29
+italian_cennini_libro_dellarte	qo	length	k e d y Q	37	estir	29
+italian_cennini_libro_dellarte	qo	length	k e y Q	10	esso	10
+italian_cennini_libro_dellarte	qo	length	t E2 d y Q	13	afoco	13
+italian_cennini_libro_dellarte	qo	length	t e d y Q	8	andon	8
+italian_cennini_libro_dellarte	qo	merged	k e d y Q	92	acoll	42
+italian_cennini_libro_dellarte	qo	merged	k e y Q	46	accu	41
+italian_cennini_libro_dellarte	qo	merged	t e d y Q	21	ellad	21
+italian_frezzi_quadriregio	q	single	o k e d y q	37	ntocua	18
+italian_frezzi_quadriregio	q	single	o k e e d y q	55	ntornoi	17
+italian_frezzi_quadriregio	q	single	o k e e y q	36	ntorme	10
+italian_frezzi_quadriregio	q	single	o k e y q	10	ntoha	2
+italian_frezzi_quadriregio	q	single	o t e d y q	8	ndogiu	7
+italian_frezzi_quadriregio	q	single	o t e e d y q	13	ndoalcu	11
+italian_frezzi_quadriregio	q	length	o k E2 d y q	55	alaltr	18
+italian_frezzi_quadriregio	q	length	o k E2 y q	36	alacu	28
+italian_frezzi_quadriregio	q	length	o k e d y q	37	allami	9
+italian_frezzi_quadriregio	q	length	o k e y q	10	allor	8
+italian_frezzi_quadriregio	q	length	o t E2 d y q	13	aallor	12
+italian_frezzi_quadriregio	q	length	o t e d y q	8	aahicu	7
+italian_frezzi_quadriregio	q	merged	o k e d y q	92	efoich	30
+italian_frezzi_quadriregio	q	merged	o k e y q	46	efors	13
+italian_frezzi_quadriregio	q	merged	o t e d y q	21	edanch	20
+italian_frezzi_quadriregio	qo	single	k e d y Q	37	alcun	27
+italian_frezzi_quadriregio	qo	single	k e e d y Q	55	allegr	28
+italian_frezzi_quadriregio	qo	single	k e e y Q	36	allor	25
+italian_frezzi_quadriregio	qo	single	k e y Q	10	altr	10
+italian_frezzi_quadriregio	qo	single	t e d y Q	8	estot	8
+italian_frezzi_quadriregio	qo	single	t e e d y Q	13	esserf	13
+italian_frezzi_quadriregio	qo	length	k E2 d y Q	55	anell	43
+italian_frezzi_quadriregio	qo	length	k E2 y Q	36	ando	36
+italian_frezzi_quadriregio	qo	length	k e d y Q	37	allor	32
+italian_frezzi_quadriregio	qo	length	k e y Q	10	alcu	10
+italian_frezzi_quadriregio	qo	length	t E2 d y Q	13	ellab	13
+italian_frezzi_quadriregio	qo	length	t e d y Q	8	eferu	8
+italian_frezzi_quadriregio	qo	merged	k e d y Q	92	allor	59
+italian_frezzi_quadriregio	qo	merged	k e y Q	46	alcu	38
+italian_frezzi_quadriregio	qo	merged	t e d y Q	21	entem	21
+italian_jacopone_da_todi_laude_1490	q	single	o k e d y q	37	entrar	12
+italian_jacopone_da_todi_laude_1490	q	single	o k e e d y q	55	entenon	4
+italian_jacopone_da_todi_laude_1490	q	single	o k e e y q	36	entech	15
+italian_jacopone_da_todi_laude_1490	q	single	o k e y q	10	entim	6
+italian_jacopone_da_todi_laude_1490	q	single	o t e d y q	8	efoich	7
+italian_jacopone_da_todi_laude_1490	q	single	o t e e d y q	13	efossed	12
+italian_jacopone_da_todi_laude_1490	q	length	o k E2 d y q	55	entech	25
+italian_jacopone_da_todi_laude_1490	q	length	o k E2 y q	36	entim	10
+italian_jacopone_da_todi_laude_1490	q	length	o k e d y q	37	ension	9
+italian_jacopone_da_todi_laude_1490	q	length	o k e y q	10	ensam	8
+italian_jacopone_da_todi_laude_1490	q	length	o t E2 d y q	13	eferch	12
+italian_jacopone_da_todi_laude_1490	q	length	o t e d y q	8	efarch	7
+italian_jacopone_da_todi_laude_1490	q	merged	o k e d y q	92	entech	33
+italian_jacopone_da_todi_laude_1490	q	merged	o k e y q	46	entim	11
+italian_jacopone_da_todi_laude_1490	q	merged	o t e d y q	21	eferch	19
+italian_jacopone_da_todi_laude_1490	qo	single	k e d y Q	37	enont	27
+italian_jacopone_da_todi_laude_1490	qo	single	k e e d y Q	55	entech	29
+italian_jacopone_da_todi_laude_1490	qo	single	k e e y Q	36	entir	19
+italian_jacopone_da_todi_laude_1490	qo	single	k e y Q	10	endo	10
+italian_jacopone_da_todi_laude_1490	qo	single	t e d y Q	8	fiore	8
+italian_jacopone_da_todi_laude_1490	qo	single	t e e d y Q	13	figlio	13
+italian_jacopone_da_todi_laude_1490	qo	length	k E2 d y Q	55	enons	43
+italian_jacopone_da_todi_laude_1490	qo	length	k E2 y Q	36	ente	35
+italian_jacopone_da_todi_laude_1490	qo	length	k e d y Q	37	eamor	35
+italian_jacopone_da_todi_laude_1490	qo	length	k e y Q	10	eacu	7
+italian_jacopone_da_todi_laude_1490	qo	length	t E2 d y Q	13	amore	13
+italian_jacopone_da_todi_laude_1490	qo	length	t e d y Q	8	adura	8
+italian_jacopone_da_todi_laude_1490	qo	merged	k e d y Q	92	enons	57
+italian_jacopone_da_todi_laude_1490	qo	merged	k e y Q	46	ente	42
+italian_jacopone_da_todi_laude_1490	qo	merged	t e d y Q	21	amore	21
+italian_libro_di_sidrach	q	single	o k e d y q	37	elloch	22
+italian_libro_di_sidrach	q	single	o k e e d y q	55	ellamed	17
+italian_libro_di_sidrach	q	single	o k e e y q	36	ellach	11
+italian_libro_di_sidrach	q	single	o k e y q	10	ellid	10
+italian_libro_di_sidrach	q	single	o t e d y q	8	ecolof	7
+italian_libro_di_sidrach	q	single	o t e e d y q	13	ecosech	12
+italian_libro_di_sidrach	q	length	o k E2 d y q	55	ellich	41
+italian_libro_di_sidrach	q	length	o k E2 y q	36	ellod	21
+italian_libro_di_sidrach	q	length	o k e d y q	37	eluomo	15
+italian_libro_di_sidrach	q	length	o k e y q	10	eluno	7
+italian_libro_di_sidrach	q	length	o t E2 d y q	13	egenti	12
+italian_libro_di_sidrach	q	length	o t e d y q	8	eglich	8
+italian_libro_di_sidrach	q	merged	o k e d y q	92	elloch	44
+italian_libro_di_sidrach	q	merged	o k e y q	46	ellid	31
+italian_libro_di_sidrach	q	merged	o t e d y q	21	eglich	20
+italian_libro_di_sidrach	qo	single	k e d y Q	37	annos	24
+italian_libro_di_sidrach	qo	single	k e e d y Q	55	andacu	42
+italian_libro_di_sidrach	qo	single	k e e y Q	36	andol	20
+italian_libro_di_sidrach	qo	single	k e y Q	10	angi	10
+italian_libro_di_sidrach	qo	single	t e d y Q	8	enone	8
+italian_libro_di_sidrach	qo	single	t e e d y Q	13	enulla	13
+italian_libro_di_sidrach	qo	length	k E2 d y Q	55	aegli	43
+italian_libro_di_sidrach	qo	length	k E2 y Q	36	aell	35
+italian_libro_di_sidrach	qo	length	k e d y Q	37	allor	29
+italian_libro_di_sidrach	qo	length	k e y Q	10	alen	10
+italian_libro_di_sidrach	qo	length	t E2 d y Q	13	ealta	13
+italian_libro_di_sidrach	qo	length	t e d y Q	8	ellab	8
+italian_libro_di_sidrach	qo	merged	k e d y Q	92	eches	50
+italian_libro_di_sidrach	qo	merged	k e y Q	46	ecos	46
+italian_libro_di_sidrach	qo	merged	t e d y Q	21	delle	21
+italian_matteo_villani_cronica_vol1	q	single	o k e d y q	37	ellost	11
+italian_matteo_villani_cronica_vol1	q	single	o k e e d y q	55	ellachi	17
+italian_matteo_villani_cronica_vol1	q	single	o k e e y q	36	ellalf	9
+italian_matteo_villani_cronica_vol1	q	single	o k e y q	10	ellid	10
+italian_matteo_villani_cronica_vol1	q	single	o t e d y q	8	eguerr	7
+italian_matteo_villani_cronica_vol1	q	single	o t e e d y q	13	eguardi	12
+italian_matteo_villani_cronica_vol1	q	length	o k E2 d y q	55	endoch	23
+italian_matteo_villani_cronica_vol1	q	length	o k E2 y q	36	endim	17
+italian_matteo_villani_cronica_vol1	q	length	o k e d y q	37	entrar	16
+italian_matteo_villani_cronica_vol1	q	length	o k e y q	10	entes	8
+italian_matteo_villani_cronica_vol1	q	length	o t E2 d y q	13	earmat	12
+italian_matteo_villani_cronica_vol1	q	length	o t e d y q	8	eaffar	7
+italian_matteo_villani_cronica_vol1	q	merged	o k e d y q	92	ellost	28
+italian_matteo_villani_cronica_vol1	q	merged	o k e y q	46	ellid	31
+italian_matteo_villani_cronica_vol1	q	merged	o t e d y q	21	egrand	19
+italian_matteo_villani_cronica_vol1	qo	single	k e d y Q	37	endos	23
+italian_matteo_villani_cronica_vol1	qo	single	k e e d y Q	55	entrar	37
+italian_matteo_villani_cronica_vol1	qo	single	k e e y Q	36	entes	25
+italian_matteo_villani_cronica_vol1	qo	single	k e y Q	10	eneu	8
+italian_matteo_villani_cronica_vol1	qo	single	t e d y Q	8	caual	8
+italian_matteo_villani_cronica_vol1	qo	single	t e e d y Q	13	camfoa	13
+italian_matteo_villani_cronica_vol1	qo	length	k E2 d y Q	55	arono	43
+italian_matteo_villani_cronica_vol1	qo	length	k E2 y Q	36	arel	36
+italian_matteo_villani_cronica_vol1	qo	length	k e d y Q	37	allor	29
+italian_matteo_villani_cronica_vol1	qo	length	k e y Q	10	alcu	10
+italian_matteo_villani_cronica_vol1	qo	length	t E2 d y Q	13	ellad	13
+italian_matteo_villani_cronica_vol1	qo	length	t e d y Q	8	efera	8
+italian_matteo_villani_cronica_vol1	qo	merged	k e d y Q	92	ontad	51
+italian_matteo_villani_cronica_vol1	qo	merged	k e y Q	46	onoc	44
+italian_matteo_villani_cronica_vol1	qo	merged	t e d y Q	21	caual	21
+italian_rusio_mascalcia_siciliano	q	single	o k e d y q	37	ucancr	12
+italian_rusio_mascalcia_siciliano	q	single	o k e e d y q	55	ucauall	41
+italian_rusio_mascalcia_siciliano	q	single	o k e e y q	36	ucauba	0
+italian_rusio_mascalcia_siciliano	q	single	o k e y q	10	ucall	4
+italian_rusio_mascalcia_siciliano	q	single	o t e d y q	8	uludel	7
+italian_rusio_mascalcia_siciliano	q	single	o t e e d y q	13	ulucorf	12
+italian_rusio_mascalcia_siciliano	q	length	o k E2 d y q	55	ecuest	42
+italian_rusio_mascalcia_siciliano	q	length	o k E2 y q	36	ecual	14
+italian_rusio_mascalcia_siciliano	q	length	o k e d y q	37	ecosed	12
+italian_rusio_mascalcia_siciliano	q	length	o k e y q	10	ecoct	4
+italian_rusio_mascalcia_siciliano	q	length	o t E2 d y q	13	eanman	12
+italian_rusio_mascalcia_siciliano	q	length	o t e d y q	8	eaffar	7
+italian_rusio_mascalcia_siciliano	q	merged	o k e d y q	92	ecuest	45
+italian_rusio_mascalcia_siciliano	q	merged	o k e y q	46	ecual	15
+italian_rusio_mascalcia_siciliano	q	merged	o t e d y q	21	eflagh	19
+italian_rusio_mascalcia_siciliano	qo	single	k e d y Q	37	eches	30
+italian_rusio_mascalcia_siciliano	qo	single	k e e d y Q	55	ecuest	42
+italian_rusio_mascalcia_siciliano	qo	single	k e e y Q	36	ecual	23
+italian_rusio_mascalcia_siciliano	qo	single	k e y Q	10	ecar	10
+italian_rusio_mascalcia_siciliano	qo	single	t e d y Q	8	alecu	8
+italian_rusio_mascalcia_siciliano	qo	single	t e e d y Q	13	alluet	13
+italian_rusio_mascalcia_siciliano	qo	length	k E2 d y Q	55	eches	43
+italian_rusio_mascalcia_siciliano	qo	length	k E2 y Q	36	ecos	36
+italian_rusio_mascalcia_siciliano	qo	length	k e d y Q	37	enasc	29
+italian_rusio_mascalcia_siciliano	qo	length	k e y Q	10	enem	10
+italian_rusio_mascalcia_siciliano	qo	length	t E2 d y Q	13	coctu	13
+italian_rusio_mascalcia_siciliano	qo	length	t e d y Q	8	cuala	8
+italian_rusio_mascalcia_siciliano	qo	merged	k e d y Q	92	luede	57
+italian_rusio_mascalcia_siciliano	qo	merged	k e y Q	46	lude	42
+italian_rusio_mascalcia_siciliano	qo	merged	t e d y Q	21	entem	21
+italian_sacchetti_trecentonovelle	q	single	o k e d y q	37	elloch	22
+italian_sacchetti_trecentonovelle	q	single	o k e e d y q	55	ellidic	19
+italian_sacchetti_trecentonovelle	q	single	o k e e y q	36	ellich	17
+italian_sacchetti_trecentonovelle	q	single	o k e y q	10	ellad	10
+italian_sacchetti_trecentonovelle	q	single	o t e d y q	8	ecuali	7
+italian_sacchetti_trecentonovelle	q	single	o t e e d y q	13	ecuesta	13
+italian_sacchetti_trecentonovelle	q	length	o k E2 d y q	55	elloch	43
+italian_sacchetti_trecentonovelle	q	length	o k E2 y q	36	ellad	31
+italian_sacchetti_trecentonovelle	q	length	o k e d y q	37	elgonn	17
+italian_sacchetti_trecentonovelle	q	length	o k e y q	10	elgli	2
+italian_sacchetti_trecentonovelle	q	length	o t E2 d y q	13	efarol	13
+italian_sacchetti_trecentonovelle	q	length	o t e d y q	8	eferch	8
+italian_sacchetti_trecentonovelle	q	merged	o k e d y q	92	elloch	53
+italian_sacchetti_trecentonovelle	q	merged	o k e y q	46	ellid	37
+italian_sacchetti_trecentonovelle	q	merged	o t e d y q	21	efarol	20
+italian_sacchetti_trecentonovelle	qo	single	k e d y Q	37	iched	29
+italian_sacchetti_trecentonovelle	qo	single	k e e d y Q	55	icuest	41
+italian_sacchetti_trecentonovelle	qo	single	k e e y Q	36	icual	23
+italian_sacchetti_trecentonovelle	qo	single	k e y Q	10	icar	10
+italian_sacchetti_trecentonovelle	qo	single	t e d y Q	8	aceaf	8
+italian_sacchetti_trecentonovelle	qo	single	t e e d y Q	13	acuest	13
+italian_sacchetti_trecentonovelle	qo	length	k E2 d y Q	55	echef	43
+italian_sacchetti_trecentonovelle	qo	length	k E2 y Q	36	ecom	36
+italian_sacchetti_trecentonovelle	qo	length	k e d y Q	37	ellad	36
+italian_sacchetti_trecentonovelle	qo	length	k e y Q	10	elas	10
+italian_sacchetti_trecentonovelle	qo	length	t E2 d y Q	13	afers	13
+italian_sacchetti_trecentonovelle	qo	length	t e d y Q	8	aceaf	8
+italian_sacchetti_trecentonovelle	qo	merged	k e d y Q	92	achef	59
+italian_sacchetti_trecentonovelle	qo	merged	k e y Q	46	acos	44
+italian_sacchetti_trecentonovelle	qo	merged	t e d y Q	21	buono	21
+latin_aegidius_corboliensis_medicaminum	q	single	o k e d y q	37	temcon	3
+latin_aegidius_corboliensis_medicaminum	q	single	o k e e d y q	55	temfera	23
+latin_aegidius_corboliensis_medicaminum	q	single	o k e e y q	36	temfta	3
+latin_aegidius_corboliensis_medicaminum	q	single	o k e y q	10	temar	1
+latin_aegidius_corboliensis_medicaminum	q	single	o t e d y q	8	treuma	7
+latin_aegidius_corboliensis_medicaminum	q	single	o t e e d y q	13	tresolu	10
+latin_aegidius_corboliensis_medicaminum	q	length	o k E2 d y q	55	contra	28
+latin_aegidius_corboliensis_medicaminum	q	length	o k E2 y q	36	confe	7
+latin_aegidius_corboliensis_medicaminum	q	length	o k e d y q	37	comfes	8
+latin_aegidius_corboliensis_medicaminum	q	length	o k e y q	10	comer	1
+latin_aegidius_corboliensis_medicaminum	q	length	o t E2 d y q	13	causis	12
+latin_aegidius_corboliensis_medicaminum	q	length	o t e d y q	8	calido	7
+latin_aegidius_corboliensis_medicaminum	q	merged	o k e d y q	92	contra	36
+latin_aegidius_corboliensis_medicaminum	q	merged	o k e y q	46	confe	8
+latin_aegidius_corboliensis_medicaminum	q	merged	o t e d y q	21	cumsuc	14
+latin_aegidius_corboliensis_medicaminum	qo	single	k e d y Q	37	coher	19
+latin_aegidius_corboliensis_medicaminum	qo	single	k e e d y Q	55	contra	41
+latin_aegidius_corboliensis_medicaminum	qo	single	k e e y Q	36	confe	16
+latin_aegidius_corboliensis_medicaminum	qo	single	k e y Q	10	coli	10
+latin_aegidius_corboliensis_medicaminum	qo	single	t e d y Q	8	eform	8
+latin_aegidius_corboliensis_medicaminum	qo	single	t e e d y Q	13	efatis	13
+latin_aegidius_corboliensis_medicaminum	qo	length	k E2 d y Q	55	emfor	43
+latin_aegidius_corboliensis_medicaminum	qo	length	k E2 y Q	36	emcu	34
+latin_aegidius_corboliensis_medicaminum	qo	length	k e d y Q	37	eumat	29
+latin_aegidius_corboliensis_medicaminum	qo	length	k e y Q	10	euat	7
+latin_aegidius_corboliensis_medicaminum	qo	length	t E2 d y Q	13	abore	12
+latin_aegidius_corboliensis_medicaminum	qo	length	t e d y Q	8	antes	8
+latin_aegidius_corboliensis_medicaminum	qo	merged	k e d y Q	92	emfor	56
+latin_aegidius_corboliensis_medicaminum	qo	merged	k e y Q	46	emcu	25
+latin_aegidius_corboliensis_medicaminum	qo	merged	t e d y Q	21	ntraa	20
+latin_bacon_secretum_secretorum	q	single	o k e d y q	37	etflan	11
+latin_bacon_secretum_secretorum	q	single	o k e e d y q	55	etfroft	17
+latin_bacon_secretum_secretorum	q	single	o k e e y q	36	etfrec	6
+latin_bacon_secretum_secretorum	q	single	o k e y q	10	etfid	2
+latin_bacon_secretum_secretorum	q	single	o t e d y q	8	ecomfl	7
+latin_bacon_secretum_secretorum	q	single	o t e e d y q	13	econsid	11
+latin_bacon_secretum_secretorum	q	length	o k E2 d y q	55	etconu	17
+latin_bacon_secretum_secretorum	q	length	o k E2 y q	36	etcau	8
+latin_bacon_secretum_secretorum	q	length	o k e d y q	37	etarum	21
+latin_bacon_secretum_secretorum	q	length	o k e y q	10	etate	5
+latin_bacon_secretum_secretorum	q	length	o t E2 d y q	13	eccion	12
+latin_bacon_secretum_secretorum	q	length	o t e d y q	8	ecomfl	7
+latin_bacon_secretum_secretorum	q	merged	o k e d y q	92	tatise	31
+latin_bacon_secretum_secretorum	q	merged	o k e y q	46	tatee	10
+latin_bacon_secretum_secretorum	q	merged	o t e d y q	21	tibuse	19
+latin_bacon_secretum_secretorum	qo	single	k e d y Q	37	ethab	26
+latin_bacon_secretum_secretorum	qo	single	k e e d y Q	55	etarum	30
+latin_bacon_secretum_secretorum	qo	single	k e e y Q	36	etate	13
+latin_bacon_secretum_secretorum	qo	single	k e y Q	10	etur	10
+latin_bacon_secretum_secretorum	qo	single	t e d y Q	8	alter	8
+latin_bacon_secretum_secretorum	qo	single	t e e d y Q	13	alibus	12
+latin_bacon_secretum_secretorum	qo	length	k E2 d y Q	55	issim	42
+latin_bacon_secretum_secretorum	qo	length	k E2 y Q	36	iscu	33
+latin_bacon_secretum_secretorum	qo	length	k e d y Q	37	incif	27
+latin_bacon_secretum_secretorum	qo	length	k e y Q	10	infr	10
+latin_bacon_secretum_secretorum	qo	length	t E2 d y Q	13	alter	13
+latin_bacon_secretum_secretorum	qo	length	t e d y Q	8	amali	8
+latin_bacon_secretum_secretorum	qo	merged	k e d y Q	92	cione	51
+latin_bacon_secretum_secretorum	qo	merged	k e y Q	46	cien	32
+latin_bacon_secretum_secretorum	qo	merged	t e d y Q	21	iuscu	21
+latin_bernard_gordon_de_crisi	q	single	o k e d y q	37	temuir	8
+latin_bernard_gordon_de_crisi	q	single	o k e e d y q	55	temfera	25
+latin_bernard_gordon_de_crisi	q	single	o k e e y q	36	temfar	2
+latin_bernard_gordon_de_crisi	q	single	o k e y q	10	temis	4
+latin_bernard_gordon_de_crisi	q	single	o t e d y q	8	turali	7
+latin_bernard_gordon_de_crisi	q	single	o t e e d y q	13	turfrof	11
+latin_bernard_gordon_de_crisi	q	length	o k E2 d y q	55	umestc	21
+latin_bernard_gordon_de_crisi	q	length	o k E2 y q	36	umetc	13
+latin_bernard_gordon_de_crisi	q	length	o k e d y q	37	umsign	22
+latin_bernard_gordon_de_crisi	q	length	o k e y q	10	umsal	1
+latin_bernard_gordon_de_crisi	q	length	o t E2 d y q	13	udinib	11
+latin_bernard_gordon_de_crisi	q	length	o t e d y q	8	udtemf	7
+latin_bernard_gordon_de_crisi	q	merged	o k e d y q	92	sangui	33
+latin_bernard_gordon_de_crisi	q	merged	o k e y q	46	sanie	11
+latin_bernard_gordon_de_crisi	q	merged	o t e d y q	21	sfecie	19
+latin_bernard_gordon_de_crisi	qo	single	k e d y Q	37	esion	26
+latin_bernard_gordon_de_crisi	qo	single	k e e d y Q	55	estion	33
+latin_bernard_gordon_de_crisi	qo	single	k e e y Q	36	estat	16
+latin_bernard_gordon_de_crisi	qo	single	k e y Q	10	esdi	7
+latin_bernard_gordon_de_crisi	qo	single	t e d y Q	8	alicu	8
+latin_bernard_gordon_de_crisi	qo	single	t e e d y Q	13	altera	12
+latin_bernard_gordon_de_crisi	qo	length	k E2 d y Q	55	ateri	42
+latin_bernard_gordon_de_crisi	qo	length	k E2 y Q	36	atur	33
+latin_bernard_gordon_de_crisi	qo	length	k e d y Q	37	alicu	30
+latin_bernard_gordon_de_crisi	qo	length	k e y Q	10	alef	7
+latin_bernard_gordon_de_crisi	qo	length	t E2 d y Q	13	indie	13
+latin_bernard_gordon_de_crisi	qo	length	t e d y Q	8	iissi	8
+latin_bernard_gordon_de_crisi	qo	merged	k e d y Q	92	inter	50
+latin_bernard_gordon_de_crisi	qo	merged	k e y Q	46	infr	41
+latin_bernard_gordon_de_crisi	qo	merged	t e d y Q	21	alicu	20
+latin_herbarium_egerton747	q	single	o k e d y q	37	temcon	10
+latin_herbarium_egerton747	q	single	o k e e d y q	55	temfera	30
+latin_herbarium_egerton747	q	single	o k e e y q	36	temfia	3
+latin_herbarium_egerton747	q	single	o k e y q	10	temin	6
+latin_herbarium_egerton747	q	single	o t e d y q	8	tiofac	7
+latin_herbarium_egerton747	q	single	o t e e d y q	13	tioneme	12
+latin_herbarium_egerton747	q	length	o k E2 d y q	55	cuando	25
+latin_herbarium_egerton747	q	length	o k E2 y q	36	cuasi	14
+latin_herbarium_egerton747	q	length	o k e d y q	37	cuidam	25
+latin_herbarium_egerton747	q	length	o k e y q	10	cuius	5
+latin_herbarium_egerton747	q	length	o t E2 d y q	13	contra	13
+latin_herbarium_egerton747	q	length	o t e d y q	8	cofeni	7
+latin_herbarium_egerton747	q	merged	o k e d y q	92	contra	52
+latin_herbarium_egerton747	q	merged	o k e y q	46	confe	8
+latin_herbarium_egerton747	q	merged	o t e d y q	21	ciatur	19
+latin_herbarium_egerton747	qo	single	k e d y Q	37	etcol	25
+latin_herbarium_egerton747	qo	single	k e e d y Q	55	eticam	42
+latin_herbarium_egerton747	qo	single	k e e y Q	36	etiam	17
+latin_herbarium_egerton747	qo	single	k e y Q	10	etum	10
+latin_herbarium_egerton747	qo	single	t e d y Q	8	aceto	8
+latin_herbarium_egerton747	qo	single	t e e d y Q	13	acuaet	13
+latin_herbarium_egerton747	qo	length	k E2 d y Q	55	tuida	42
+latin_herbarium_egerton747	qo	length	k E2 y Q	36	ture	35
+latin_herbarium_egerton747	qo	length	k e d y Q	37	taddi	30
+latin_herbarium_egerton747	qo	length	k e y Q	10	tate	10
+latin_herbarium_egerton747	qo	length	t E2 d y Q	13	aceto	13
+latin_herbarium_egerton747	qo	length	t e d y Q	8	affio	8
+latin_herbarium_egerton747	qo	merged	k e d y Q	92	etest	51
+latin_herbarium_egerton747	qo	merged	k e y Q	46	etur	41
+latin_herbarium_egerton747	qo	merged	t e d y Q	21	aturm	21
+latin_kalila_et_dimna	q	single	o k e d y q	37	temfac	8
+latin_kalila_et_dimna	q	single	o k e e d y q	55	temdisi	22
+latin_kalila_et_dimna	q	single	o k e e y q	36	temdba	0
+latin_kalila_et_dimna	q	single	o k e y q	10	temin	3
+latin_kalila_et_dimna	q	single	o t e d y q	8	tateme	7
+latin_kalila_et_dimna	q	single	o t e e d y q	13	tatuses	11
+latin_kalila_et_dimna	q	length	o k E2 d y q	55	umestc	18
+latin_kalila_et_dimna	q	length	o k E2 y q	36	umetc	13
+latin_kalila_et_dimna	q	length	o k e d y q	37	umsuor	14
+latin_kalila_et_dimna	q	length	o k e y q	10	umsec	2
+latin_kalila_et_dimna	q	length	o t E2 d y q	13	usestc	10
+latin_kalila_et_dimna	q	length	o t e d y q	8	usoris	5
+latin_kalila_et_dimna	q	merged	o k e d y q	92	erator	25
+latin_kalila_et_dimna	q	merged	o k e y q	46	erant	8
+latin_kalila_et_dimna	q	merged	o t e d y q	21	ensaut	18
+latin_kalila_et_dimna	qo	single	k e d y Q	37	erunt	22
+latin_kalila_et_dimna	qo	single	k e e d y Q	55	erator	31
+latin_kalila_et_dimna	qo	single	k e e y Q	36	erant	16
+latin_kalila_et_dimna	qo	single	k e y Q	10	ereu	10
+latin_kalila_et_dimna	qo	single	t e d y Q	8	amici	8
+latin_kalila_et_dimna	qo	single	t e e d y Q	13	amcuam	12
+latin_kalila_et_dimna	qo	length	k E2 d y Q	55	isite	43
+latin_kalila_et_dimna	qo	length	k E2 y Q	36	iscu	32
+latin_kalila_et_dimna	qo	length	k e d y Q	37	incif	27
+latin_kalila_et_dimna	qo	length	k e y Q	10	inem	10
+latin_kalila_et_dimna	qo	length	t E2 d y Q	13	secui	13
+latin_kalila_et_dimna	qo	length	t e d y Q	8	sfera	8
+latin_kalila_et_dimna	qo	merged	k e d y Q	92	isite	53
+latin_kalila_et_dimna	qo	merged	k e y Q	46	issu	26
+latin_kalila_et_dimna	qo	merged	t e d y Q	21	emita	20
+latin_kempis_imitatio_christi	q	single	o k e d y q	37	tiomul	4
+latin_kempis_imitatio_christi	q	single	o k e e d y q	55	tionese	17
+latin_kempis_imitatio_christi	q	single	o k e e y q	36	tionis	7
+latin_kempis_imitatio_christi	q	single	o k e y q	10	tioes	2
+latin_kempis_imitatio_christi	q	single	o t e d y q	8	tfecca	7
+latin_kempis_imitatio_christi	q	single	o t e e d y q	13	tferfec	11
+latin_kempis_imitatio_christi	q	length	o k E2 d y q	55	eritat	17
+latin_kempis_imitatio_christi	q	length	o k E2 y q	36	erint	8
+latin_kempis_imitatio_christi	q	length	o k e d y q	37	eredeb	10
+latin_kempis_imitatio_christi	q	length	o k e y q	10	erent	7
+latin_kempis_imitatio_christi	q	length	o t E2 d y q	13	ection	12
+latin_kempis_imitatio_christi	q	length	o t e d y q	8	ecuent	7
+latin_kempis_imitatio_christi	q	merged	o k e d y q	92	imflic	24
+latin_kempis_imitatio_christi	q	merged	o k e y q	46	imfed	16
+latin_kempis_imitatio_christi	q	merged	o t e d y q	21	ibulat	18
+latin_kempis_imitatio_christi	qo	single	k e d y Q	37	endum	19
+latin_kempis_imitatio_christi	qo	single	k e e d y Q	55	entiam	31
+latin_kempis_imitatio_christi	qo	single	k e e y Q	36	enter	16
+latin_kempis_imitatio_christi	qo	single	k e y Q	10	enit	7
+latin_kempis_imitatio_christi	qo	single	t e d y Q	8	alter	8
+latin_kempis_imitatio_christi	qo	single	t e e d y Q	13	alibus	12
+latin_kempis_imitatio_christi	qo	length	k E2 d y Q	55	tuses	41
+latin_kempis_imitatio_christi	qo	length	k E2 y Q	36	ture	34
+latin_kempis_imitatio_christi	qo	length	k e d y Q	37	tenta	28
+latin_kempis_imitatio_christi	qo	length	k e y Q	10	tees	10
+latin_kempis_imitatio_christi	qo	length	t E2 d y Q	13	aliis	13
+latin_kempis_imitatio_christi	qo	length	t e d y Q	8	aturn	8
+latin_kempis_imitatio_christi	qo	merged	k e d y Q	92	tiame	42
+latin_kempis_imitatio_christi	qo	merged	k e y Q	46	tien	42
+latin_kempis_imitatio_christi	qo	merged	t e d y Q	21	aliis	20
+latin_legenda_aurea	q	single	o k e d y q	37	istian	19
+latin_legenda_aurea	q	single	o k e e d y q	55	istribu	3
+latin_legenda_aurea	q	single	o k e e y q	36	istrad	1
+latin_legenda_aurea	q	single	o k e y q	10	istal	1
+latin_legenda_aurea	q	single	o t e d y q	8	ideret	3
+latin_legenda_aurea	q	single	o t e e d y q	13	idemchr	8
+latin_legenda_aurea	q	length	o k E2 d y q	55	erator	15
+latin_legenda_aurea	q	length	o k E2 y q	36	erant	7
+latin_legenda_aurea	q	length	o k e d y q	37	eribus	13
+latin_legenda_aurea	q	length	o k e y q	10	erint	2
+latin_legenda_aurea	q	length	o t E2 d y q	13	ecifer	11
+latin_legenda_aurea	q	length	o t e d y q	8	ection	7
+latin_legenda_aurea	q	merged	o k e d y q	92	sanctu	22
+latin_legenda_aurea	q	merged	o k e y q	46	sanni	6
+latin_legenda_aurea	q	merged	o t e d y q	21	stianu	15
+latin_legenda_aurea	qo	single	k e d y Q	37	isite	21
+latin_legenda_aurea	qo	single	k e e d y Q	55	istian	34
+latin_legenda_aurea	qo	single	k e e y Q	36	ister	13
+latin_legenda_aurea	qo	single	k e y Q	10	issu	7
+latin_legenda_aurea	qo	single	t e d y Q	8	nteri	8
+latin_legenda_aurea	qo	single	t e e d y Q	13	ntibus	12
+latin_legenda_aurea	qo	length	k E2 d y Q	55	erunt	41
+latin_legenda_aurea	qo	length	k E2 y Q	36	eret	29
+latin_legenda_aurea	qo	length	k e d y Q	37	entes	27
+latin_legenda_aurea	qo	length	k e y Q	10	enir	10
+latin_legenda_aurea	qo	length	t E2 d y Q	13	uscui	13
+latin_legenda_aurea	qo	length	t e d y Q	8	uitae	8
+latin_legenda_aurea	qo	merged	k e d y Q	92	entes	45
+latin_legenda_aurea	qo	merged	k e y Q	46	enit	30
+latin_legenda_aurea	qo	merged	t e d y Q	21	iuscu	20
+latin_michael_scot_liber_introductorius	q	single	o k e d y q	37	terfor	7
+latin_michael_scot_liber_introductorius	q	single	o k e e d y q	55	terrame	24
+latin_michael_scot_liber_introductorius	q	single	o k e e y q	36	terree	8
+latin_michael_scot_liber_introductorius	q	single	o k e y q	10	terce	6
+latin_michael_scot_liber_introductorius	q	single	o t e d y q	8	tramon	7
+latin_michael_scot_liber_introductorius	q	single	o t e e d y q	13	trariou	12
+latin_michael_scot_liber_introductorius	q	length	o k E2 d y q	55	cundum	40
+latin_michael_scot_liber_introductorius	q	length	o k E2 y q	36	cunte	1
+latin_michael_scot_liber_introductorius	q	length	o k e d y q	37	cuando	27
+latin_michael_scot_liber_introductorius	q	length	o k e y q	10	cuare	7
+latin_michael_scot_liber_introductorius	q	length	o t E2 d y q	13	ciendo	11
+latin_michael_scot_liber_introductorius	q	length	o t e d y q	8	ciosum	7
+latin_michael_scot_liber_introductorius	q	merged	o k e d y q	92	isibil	36
+latin_michael_scot_liber_introductorius	q	merged	o k e y q	46	isign	14
+latin_michael_scot_liber_introductorius	q	merged	o t e d y q	21	ilicet	19
+latin_michael_scot_liber_introductorius	qo	single	k e d y Q	37	cuedi	27
+latin_michael_scot_liber_introductorius	qo	single	k e e d y Q	55	cuidam	34
+latin_michael_scot_liber_introductorius	qo	single	k e e y Q	36	cuius	27
+latin_michael_scot_liber_introductorius	qo	single	k e y Q	10	cuam	10
+latin_michael_scot_liber_introductorius	qo	single	t e d y Q	8	errat	8
+latin_michael_scot_liber_introductorius	qo	single	t e e d y Q	13	eritet	13
+latin_michael_scot_liber_introductorius	qo	length	k E2 d y Q	55	esion	43
+latin_michael_scot_liber_introductorius	qo	length	k E2 y Q	36	estd	36
+latin_michael_scot_liber_introductorius	qo	length	k e d y Q	37	erius	29
+latin_michael_scot_liber_introductorius	qo	length	k e y Q	10	ereu	10
+latin_michael_scot_liber_introductorius	qo	length	t E2 d y Q	13	alisc	13
+latin_michael_scot_liber_introductorius	qo	length	t e d y Q	8	amari	8
+latin_michael_scot_liber_introductorius	qo	merged	k e d y Q	92	cuius	59
+latin_michael_scot_liber_introductorius	qo	merged	k e y Q	46	cuod	46
+latin_michael_scot_liber_introductorius	qo	merged	t e d y Q	21	iuscu	21
+latin_platearius_practica	q	single	o k e d y q	37	uelful	11
+latin_platearius_practica	q	single	o k e e d y q	55	uelsubr	17
+latin_platearius_practica	q	single	o k e e y q	36	uelsim	3
+latin_platearius_practica	q	single	o k e y q	10	uelac	4
+latin_platearius_practica	q	single	o t e d y q	8	ungant	7
+latin_platearius_practica	q	single	o t e e d y q	13	unguent	11
+latin_platearius_practica	q	length	o k E2 d y q	55	cuando	25
+latin_platearius_practica	q	length	o k E2 y q	36	cuade	7
+latin_platearius_practica	q	length	o k e d y q	37	cuibus	10
+latin_platearius_practica	q	length	o k e y q	10	cuius	7
+latin_platearius_practica	q	length	o t E2 d y q	13	coleri	12
+latin_platearius_practica	q	length	o t e d y q	8	cognos	7
+latin_platearius_practica	q	merged	o k e d y q	92	sangui	30
+latin_platearius_practica	q	merged	o k e y q	46	sanie	7
+latin_platearius_practica	q	merged	o t e d y q	21	sfecie	19
+latin_platearius_practica	qo	single	k e d y Q	37	erseu	24
+latin_platearius_practica	qo	single	k e e d y Q	55	eriset	18
+latin_platearius_practica	qo	single	k e e y Q	36	erint	24
+latin_platearius_practica	qo	single	k e y Q	10	erau	10
+latin_platearius_practica	qo	single	t e d y Q	8	detur	8
+latin_platearius_practica	qo	single	t e e d y Q	13	deinde	12
+latin_platearius_practica	qo	length	k E2 d y Q	55	sione	43
+latin_platearius_practica	qo	length	k E2 y Q	36	siti	33
+latin_platearius_practica	qo	length	k e d y Q	37	suffo	27
+latin_platearius_practica	qo	length	k e y Q	10	suel	10
+latin_platearius_practica	qo	length	t E2 d y Q	13	detur	13
+latin_platearius_practica	qo	length	t e d y Q	8	dolor	8
+latin_platearius_practica	qo	merged	k e d y Q	92	etiam	53
+latin_platearius_practica	qo	merged	k e y Q	46	etur	41
+latin_platearius_practica	qo	merged	t e d y Q	21	ferin	21
+latin_torrella_imaginibus_astrologicis	q	single	o k e d y q	37	atiuit	24
+latin_torrella_imaginibus_astrologicis	q	single	o k e e d y q	55	ationem	17
+latin_torrella_imaginibus_astrologicis	q	single	o k e e y q	36	atiocu	3
+latin_torrella_imaginibus_astrologicis	q	single	o k e y q	10	atisf	2
+latin_torrella_imaginibus_astrologicis	q	single	o t e d y q	8	acontr	7
+latin_torrella_imaginibus_astrologicis	q	single	o t e e d y q	13	acorfor	12
+latin_torrella_imaginibus_astrologicis	q	length	o k E2 d y q	55	tiuita	40
+latin_torrella_imaginibus_astrologicis	q	length	o k E2 y q	36	tiuae	8
+latin_torrella_imaginibus_astrologicis	q	length	o k e d y q	37	tibuse	10
+latin_torrella_imaginibus_astrologicis	q	length	o k e y q	10	tibie	1
+latin_torrella_imaginibus_astrologicis	q	length	o t E2 d y q	13	tellec	12
+latin_torrella_imaginibus_astrologicis	q	length	o t e d y q	8	teffec	7
+latin_torrella_imaginibus_astrologicis	q	merged	o k e d y q	92	tiuita	48
+latin_torrella_imaginibus_astrologicis	q	merged	o k e y q	46	tiuae	9
+latin_torrella_imaginibus_astrologicis	q	merged	o t e d y q	21	tellec	19
+latin_torrella_imaginibus_astrologicis	qo	single	k e d y Q	37	issim	30
+latin_torrella_imaginibus_astrologicis	qo	single	k e e d y Q	55	istent	35
+latin_torrella_imaginibus_astrologicis	qo	single	k e e y Q	36	istot	14
+latin_torrella_imaginibus_astrologicis	qo	single	k e y Q	10	ises	10
+latin_torrella_imaginibus_astrologicis	qo	single	t e d y Q	8	ateri	8
+latin_torrella_imaginibus_astrologicis	qo	single	t e e d y Q	13	atamen	12
+latin_torrella_imaginibus_astrologicis	qo	length	k E2 d y Q	55	ositi	42
+latin_torrella_imaginibus_astrologicis	qo	length	k E2 y Q	36	ostr	34
+latin_torrella_imaginibus_astrologicis	qo	length	k e d y Q	37	orumc	29
+latin_torrella_imaginibus_astrologicis	qo	length	k e y Q	10	orti	10
+latin_torrella_imaginibus_astrologicis	qo	length	t E2 d y Q	13	cause	13
+latin_torrella_imaginibus_astrologicis	qo	length	t e d y Q	8	cuoda	8
+latin_torrella_imaginibus_astrologicis	qo	merged	k e d y Q	92	esist	50
+latin_torrella_imaginibus_astrologicis	qo	merged	k e y Q	46	esse	37
+latin_torrella_imaginibus_astrologicis	qo	merged	t e d y Q	21	talis	21

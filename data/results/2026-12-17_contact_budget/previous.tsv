@@ -1,0 +1,9 @@
+sample	mode	n	one	free	two	second	free_median	free_as_good	two_median	two_as_good
+zl	boundaries	5154	55	25	42	- l al o d m t	33	4	45	80
+zl	next	5154	55	25	42	- l al o d m t	32	9	44	142
+zl	gap	4524	43	19	34	aiin ain r d s t	27	0	35	453
+zl	same	4505	37	17	29	aiin d r o s m t	23	20	30	466
+agreement	boundaries	4220	32	13	24	- l aiin o	19	3	25	272
+agreement	next	4220	32	13	24	- l aiin o	18	11	25	425
+agreement	gap	3498	23	9	18	al ain o	15	4	18	597
+agreement	same	3483	19	8	15	ain d o s	12	40	14	834

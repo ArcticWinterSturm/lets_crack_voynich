@@ -1,0 +1,2 @@
+zl 373 max independent 373 min missed (74, 'italian_boccaccio_comento_inferno') pair 155 min missed (24, 'latin_herbarium_egerton747')
+agreement 292 max independent 292 min missed (43, 'italian_boccaccio_comento_inferno') pair 126 min missed (13, 'italian_caterina_da_siena_dialogo')

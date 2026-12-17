@@ -1,0 +1,201 @@
+sample	mode	prev	sites	root	branches
+zl	boundaries	y	3312	24	t=15 k=18 l=17
+zl	boundaries	-	600	22	t=9 k=13 l=6
+zl	boundaries	l	261	16	t=9 k=9 l=5
+zl	boundaries	aiin	243	19	t=9 k=13 l=2
+zl	boundaries	al	125	15	t=9 k=11 l=6
+zl	boundaries	ar	118	12	t=9 k=9 l=3
+zl	boundaries	ain	102	8	t=9 k=11 l=3
+zl	boundaries	o	92	17	t=7 k=8 l=2
+zl	boundaries	r	89	9	t=7 k=11 l=0
+zl	boundaries	d	89	12	t=7 k=11 l=1
+zl	boundaries	s	29	9	t=2 k=9 l=1
+zl	boundaries	air	19	7	t=5 k=4 l=0
+zl	boundaries	am	15	5	t=2 k=6 l=0
+zl	boundaries	n	11	5	t=1 k=4 l=1
+zl	boundaries	aiiin	11	4	t=1 k=4 l=0
+zl	boundaries	m	10	5	t=0 k=5 l=1
+zl	boundaries	aiir	5	3	t=2 k=1 l=0
+zl	boundaries	e	5	5	t=1 k=1 l=0
+zl	boundaries	k	4	2	t=0 k=2 l=0
+zl	boundaries	sh	3	2	t=0 k=2 l=1
+zl	boundaries	g	2	1	t=0 k=2 l=0
+zl	boundaries	an	2	1	t=1 k=0 l=0
+zl	boundaries	t	2	2	t=1 k=0 l=1
+zl	boundaries	i	1	1	t=0 k=1 l=0
+zl	boundaries	b	1	1	t=1 k=0 l=0
+zl	boundaries	ch	1	1	t=0 k=1 l=0
+zl	boundaries	f	1	1	t=0 k=0 l=0
+zl	boundaries	u	1	1	t=1 k=0 l=0
+zl	next	y	3312	24	t=15 k=18 l=17
+zl	next	-	600	22	t=9 k=13 l=6
+zl	next	l	261	16	t=9 k=9 l=5
+zl	next	aiin	243	19	t=9 k=13 l=2
+zl	next	al	125	15	t=9 k=11 l=6
+zl	next	ar	118	12	t=9 k=9 l=3
+zl	next	ain	102	8	t=9 k=11 l=3
+zl	next	o	92	17	t=7 k=8 l=2
+zl	next	r	89	9	t=7 k=11 l=0
+zl	next	d	89	12	t=7 k=11 l=1
+zl	next	s	29	9	t=2 k=9 l=1
+zl	next	air	19	7	t=5 k=4 l=0
+zl	next	am	15	5	t=2 k=6 l=0
+zl	next	n	11	5	t=1 k=4 l=1
+zl	next	aiiin	11	4	t=1 k=4 l=0
+zl	next	m	10	5	t=0 k=5 l=1
+zl	next	aiir	5	3	t=2 k=1 l=0
+zl	next	e	5	5	t=1 k=1 l=0
+zl	next	k	4	2	t=0 k=2 l=0
+zl	next	sh	3	2	t=0 k=2 l=1
+zl	next	g	2	1	t=0 k=2 l=0
+zl	next	an	2	1	t=1 k=0 l=0
+zl	next	t	2	2	t=1 k=0 l=1
+zl	next	i	1	1	t=0 k=1 l=0
+zl	next	b	1	1	t=1 k=0 l=0
+zl	next	ch	1	1	t=0 k=1 l=0
+zl	next	f	1	1	t=0 k=0 l=0
+zl	next	u	1	1	t=1 k=0 l=0
+zl	gap	y	3301	24	k=18 l=17
+zl	gap	l	259	16	k=9 l=5
+zl	gap	aiin	243	19	k=13 l=2
+zl	gap	al	125	15	k=11 l=6
+zl	gap	ar	118	12	k=9 l=3
+zl	gap	ain	102	8	k=11 l=3
+zl	gap	r	89	9	k=11 l=0
+zl	gap	d	89	12	k=11 l=1
+zl	gap	o	76	16	k=7 l=2
+zl	gap	s	28	9	k=9 l=1
+zl	gap	air	19	7	k=4 l=0
+zl	gap	am	15	5	k=6 l=0
+zl	gap	n	11	5	k=4 l=1
+zl	gap	aiiin	11	4	k=4 l=0
+zl	gap	m	10	5	k=5 l=1
+zl	gap	aiir	5	3	k=1 l=0
+zl	gap	e	5	5	k=1 l=0
+zl	gap	k	4	2	k=2 l=0
+zl	gap	sh	3	2	k=2 l=1
+zl	gap	g	2	1	k=2 l=0
+zl	gap	an	2	1	k=0 l=0
+zl	gap	t	2	2	k=0 l=1
+zl	gap	i	1	1	k=1 l=0
+zl	gap	b	1	1	k=0 l=0
+zl	gap	ch	1	1	k=1 l=0
+zl	gap	f	1	1	k=0 l=0
+zl	gap	u	1	1	k=0 l=0
+zl	same	y	3290	23	k=18 l=17
+zl	same	l	257	15	k=9 l=5
+zl	same	aiin	242	19	k=13 l=2
+zl	same	al	125	15	k=11 l=6
+zl	same	ar	117	12	k=9 l=3
+zl	same	ain	102	8	k=11 l=3
+zl	same	d	89	12	k=11 l=1
+zl	same	r	88	9	k=11 l=0
+zl	same	o	73	15	k=7 l=1
+zl	same	s	28	9	k=9 l=1
+zl	same	air	19	7	k=4 l=0
+zl	same	am	15	5	k=6 l=0
+zl	same	n	11	5	k=4 l=1
+zl	same	aiiin	11	4	k=4 l=0
+zl	same	m	10	5	k=5 l=1
+zl	same	aiir	5	3	k=1 l=0
+zl	same	e	5	5	k=1 l=0
+zl	same	k	4	2	k=2 l=0
+zl	same	sh	3	2	k=2 l=1
+zl	same	g	2	1	k=2 l=0
+zl	same	an	2	1	k=0 l=0
+zl	same	t	2	2	k=0 l=1
+zl	same	i	1	1	k=1 l=0
+zl	same	b	1	1	k=0 l=0
+zl	same	ch	1	1	k=1 l=0
+zl	same	f	1	1	k=0 l=0
+zl	same	u	1	1	k=0 l=0
+agreement	boundaries	y	2574	24	k=18
+agreement	boundaries	-	708	21	k=14
+agreement	boundaries	l	221	16	k=9
+agreement	boundaries	aiin	182	17	k=11
+agreement	boundaries	al	93	12	k=9
+agreement	boundaries	ar	86	10	k=8
+agreement	boundaries	ain	73	6	k=9
+agreement	boundaries	d	72	10	k=10
+agreement	boundaries	r	68	8	k=8
+agreement	boundaries	o	65	14	k=7
+agreement	boundaries	s	21	9	k=8
+agreement	boundaries	air	13	4	k=3
+agreement	boundaries	am	11	5	k=4
+agreement	boundaries	aiiin	7	3	k=3
+agreement	boundaries	m	5	3	k=3
+agreement	boundaries	n	5	2	k=2
+agreement	boundaries	k	4	2	k=2
+agreement	boundaries	e	4	4	k=1
+agreement	boundaries	aiir	3	2	k=1
+agreement	boundaries	sh	2	2	k=1
+agreement	boundaries	g	1	1	k=1
+agreement	boundaries	an	1	1	k=0
+agreement	boundaries	t	1	1	k=0
+agreement	next	y	2574	24	k=18
+agreement	next	-	708	21	k=14
+agreement	next	l	221	16	k=9
+agreement	next	aiin	182	17	k=11
+agreement	next	al	93	12	k=9
+agreement	next	ar	86	10	k=8
+agreement	next	ain	73	6	k=9
+agreement	next	d	72	10	k=10
+agreement	next	r	68	8	k=8
+agreement	next	o	65	14	k=7
+agreement	next	s	21	9	k=8
+agreement	next	air	13	4	k=3
+agreement	next	am	11	5	k=4
+agreement	next	aiiin	7	3	k=3
+agreement	next	m	5	3	k=3
+agreement	next	n	5	2	k=2
+agreement	next	k	4	2	k=2
+agreement	next	e	4	4	k=1
+agreement	next	aiir	3	2	k=1
+agreement	next	sh	2	2	k=1
+agreement	next	g	1	1	k=1
+agreement	next	an	1	1	k=0
+agreement	next	t	1	1	k=0
+agreement	gap	y	2571	24	k=18
+agreement	gap	l	220	16	k=9
+agreement	gap	aiin	182	17	k=11
+agreement	gap	al	93	12	k=9
+agreement	gap	ar	86	10	k=8
+agreement	gap	ain	73	6	k=9
+agreement	gap	d	72	10	k=10
+agreement	gap	r	68	8	k=8
+agreement	gap	o	55	13	k=7
+agreement	gap	s	21	9	k=8
+agreement	gap	air	13	4	k=3
+agreement	gap	am	11	5	k=4
+agreement	gap	aiiin	7	3	k=3
+agreement	gap	m	5	3	k=3
+agreement	gap	n	5	2	k=2
+agreement	gap	k	4	2	k=2
+agreement	gap	e	4	4	k=1
+agreement	gap	aiir	3	2	k=1
+agreement	gap	sh	2	2	k=1
+agreement	gap	g	1	1	k=1
+agreement	gap	an	1	1	k=0
+agreement	gap	t	1	1	k=0
+agreement	same	y	2562	23	k=18
+agreement	same	l	218	15	k=9
+agreement	same	aiin	182	17	k=11
+agreement	same	al	93	12	k=9
+agreement	same	ar	86	10	k=8
+agreement	same	ain	73	6	k=9
+agreement	same	d	72	10	k=10
+agreement	same	r	67	8	k=8
+agreement	same	o	52	12	k=7
+agreement	same	s	21	9	k=8
+agreement	same	air	13	4	k=3
+agreement	same	am	11	5	k=4
+agreement	same	aiiin	7	3	k=3
+agreement	same	m	5	3	k=3
+agreement	same	n	5	2	k=2
+agreement	same	k	4	2	k=2
+agreement	same	e	4	4	k=1
+agreement	same	aiir	3	2	k=1
+agreement	same	sh	2	2	k=1
+agreement	same	g	1	1	k=1
+agreement	same	an	1	1	k=0
+agreement	same	t	1	1	k=0

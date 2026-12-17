@@ -1,0 +1,7 @@
+before input primary first_outer actual_spoke ring unit after
+53 s 49 27 49 4 t 27
+27 o 13 33 13 4 f 33
+33 l 61 19 27 1 qo 53
+53 i 9 55 9 3 e 55
+55 s 49 29 49 4 t 29
+input solis joined tfqoet

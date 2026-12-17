@@ -1,0 +1,3001 @@
+draw	mode	usable	maximum	total	train	held	home	sign	shift	units
+0	fixed	1	6	6	1099	256	7	1	0	s al d sh m r y aiin e o ch x f l t k ar
+0	forward	3	6	12	1105	236	7	1	2	t sh m k o f y aiin e x ch l r ar d s al
+0	both	4	6	13	1105	236	7	1	2	t sh m k o f y aiin e x ch l r ar d s al
+1	fixed	0	0	0	0	0	0	1	-1	-
+1	forward	4	2	8	1075	229	3	1	16	l al d s o m y f e aiin ch x r sh t k ar
+1	both	6	4	15	1089	255	11	-1	30	aiin sh t x o f y ar e m ch s r al l k d
+2	fixed	0	0	0	0	0	0	1	-1	-
+2	forward	4	4	9	1101	239	19	1	12	t o m x sh s y ar e aiin ch al f d r k l
+2	both	8	4	16	1101	239	19	1	12	t o m x sh s y ar e aiin ch al f d r k l
+3	fixed	1	1	1	1067	253	31	1	0	f d t sh o al y x e r ch m l s aiin k ar
+3	forward	5	3	8	1090	256	31	1	26	k d m l s f y aiin e t ch sh r al ar x o
+3	both	7	5	16	1112	253	9	-1	14	t s l m d r y x e al ch sh o aiin f k ar
+4	fixed	0	0	0	0	0	0	1	-1	-
+4	forward	3	8	17	1128	254	9	1	30	t f k d aiin x y sh e m ch al r o s l ar
+4	both	4	8	25	1128	254	9	1	30	t f k d aiin x y sh e m ch al r o s l ar
+5	fixed	0	0	0	0	0	0	1	-1	-
+5	forward	1	1	1	1075	255	9	1	16	aiin l t ar x f y m e d ch al r sh s k o
+5	both	1	1	1	1075	255	9	1	16	aiin l t ar x f y m e d ch al r sh s k o
+6	fixed	0	0	0	0	0	0	1	-1	-
+6	forward	1	4	4	1085	247	9	1	26	l x t sh d f y aiin e s ch al r ar m k o
+6	both	3	4	9	1085	247	9	1	26	l x t sh d f y aiin e s ch al r ar m k o
+7	fixed	0	0	0	0	0	0	1	-1	-
+7	forward	2	4	6	1079	248	13	1	28	t d s aiin x l y m e r ch al o ar f k sh
+7	both	5	5	19	1081	254	7	-1	10	sh al f ar d t y r e m ch l x aiin s k o
+8	fixed	1	1	1	1091	244	9	1	0	m r d ar sh f y l e aiin ch t o s al k x
+8	forward	2	2	3	1091	244	9	1	0	m r d ar sh f y l e aiin ch t o s al k x
+8	both	3	7	10	1105	246	27	-1	18	aiin m x f al s y t e d ch l r ar sh k o
+9	fixed	0	0	0	0	0	0	1	-1	-
+9	forward	2	3	5	1093	240	9	1	16	t m s ar d f y aiin e x ch al r l sh k o
+9	both	2	3	5	1093	240	9	1	16	t m s ar d f y aiin e x ch al r l sh k o
+10	fixed	0	0	0	0	0	0	1	-1	-
+10	forward	4	8	16	1136	259	9	1	2	t x al ar o f y aiin e d ch s r sh l k m
+10	both	6	8	22	1136	259	9	1	2	t x al ar o f y aiin e d ch s r sh l k m
+11	fixed	1	4	4	1102	243	9	1	0	aiin t sh f s d y x e o ch al r l m k ar
+11	forward	3	4	12	1102	243	9	1	0	aiin t sh f s d y x e o ch al r l m k ar
+11	both	5	13	27	1102	243	9	1	0	aiin t sh f s d y x e o ch al r l m k ar
+12	fixed	0	0	0	0	0	0	1	-1	-
+12	forward	2	9	12	1095	249	11	1	12	l m k ar o s y aiin e al ch sh r f x t d
+12	both	5	9	23	1108	253	7	-1	28	d t x f o sh y al e aiin ch s r ar k m l
+13	fixed	0	0	0	0	0	0	1	-1	-
+13	forward	2	4	6	1080	236	9	1	20	aiin ar l f x d y r e m ch al o s t k sh
+13	both	4	4	9	1080	236	9	1	20	aiin ar l f x d y r e m ch al o s t k sh
+14	fixed	0	0	0	0	0	0	1	-1	-
+14	forward	1	1	1	1071	254	11	1	20	sh d t s o f y m e aiin ch al r x l k ar
+14	both	2	4	5	1105	258	11	-1	2	aiin o l x ar f y t e m ch al r s d k sh
+15	fixed	0	0	0	0	0	0	1	-1	-
+15	forward	3	11	14	1107	245	9	1	28	t m al sh d f y s e r ch l o aiin x k ar
+15	both	4	11	18	1107	245	9	1	28	t m al sh d f y s e r ch l o aiin x k ar
+16	fixed	0	0	0	0	0	0	1	-1	-
+16	forward	3	5	8	1095	241	9	1	30	al r t m d f y aiin e sh ch l ar x s k o
+16	both	5	8	20	1110	255	9	-1	6	aiin sh d t o f y m e k ch al r s x ar l
+17	fixed	0	0	0	0	0	0	1	-1	-
+17	forward	1	2	2	1074	253	13	1	28	x d t sh o f y l e s ch al m aiin ar k r
+17	both	2	3	5	1079	239	3	-1	10	t d ar o m f y s e l ch al r sh aiin k x
+18	fixed	1	1	1	1063	241	9	1	0	d x t al s o y ar e aiin ch m l sh f k r
+18	forward	1	1	1	1063	241	9	1	0	d x t al s o y ar e aiin ch m l sh f k r
+18	both	3	4	7	1076	244	9	-1	30	sh l m ar t f y d e s ch al x aiin r k o
+19	fixed	0	0	0	0	0	0	1	-1	-
+19	forward	2	5	9	1072	246	31	1	26	s sh t aiin x f y k e d ch al r ar m l o
+19	both	3	6	15	1085	246	9	-1	10	sh s t l m f y aiin e d ch al r ar x k o
+20	fixed	0	0	0	0	0	0	1	-1	-
+20	forward	3	12	20	1091	250	11	1	28	aiin d sh al x f y s e m ch ar r k l t o
+20	both	6	12	33	1101	255	11	-1	10	aiin t l r o f y m e s ch al x ar sh k d
+21	fixed	0	0	0	0	0	0	1	-1	-
+21	forward	2	16	18	1114	244	9	1	22	sh m k l al o y f e t ch s r ar x d aiin
+21	both	4	16	24	1114	244	9	1	22	sh m k l al o y f e t ch s r ar x d aiin
+22	fixed	0	0	0	0	0	0	1	-1	-
+22	forward	1	3	3	1077	254	11	1	16	d s t ar l f y aiin e al ch r m x sh k o
+22	both	2	3	6	1089	250	7	-1	12	x m r d o f y aiin e l ch al s ar t k sh
+23	fixed	1	5	5	1090	259	7	1	0	m aiin s t d o y ar e sh ch al r x f k l
+23	forward	2	5	9	1098	251	11	1	12	t x f ar l m y s e aiin ch al o r sh k d
+23	both	4	5	13	1098	251	11	1	12	t x f ar l m y s e aiin ch al o r sh k d
+24	fixed	0	0	0	0	0	0	1	-1	-
+24	forward	3	8	11	1097	247	31	1	4	f d t x s l y ar e k ch al r aiin o m sh
+24	both	5	8	18	1097	247	31	1	4	f d t x s l y ar e k ch al r aiin o m sh
+25	fixed	0	0	0	0	0	0	1	-1	-
+25	forward	1	12	12	1094	237	9	1	18	aiin s m r d f y l e t ch al o x sh k ar
+25	both	3	12	17	1094	237	9	1	18	aiin s m r d f y l e t ch al o x sh k ar
+26	fixed	1	2	2	1102	248	7	1	0	sh d x o m s y aiin e l ch t r al f k ar
+26	forward	2	2	3	1102	248	7	1	0	sh d x o m s y aiin e l ch t r al f k ar
+26	both	4	4	8	1109	252	1	-1	18	d sh t ar o f y aiin e l ch al r s m k x
+27	fixed	0	0	0	0	0	0	1	-1	-
+27	forward	1	1	1	1073	255	31	1	8	t d x sh m f y s e aiin ch al r ar k l o
+27	both	3	6	9	1113	245	9	-1	24	f l r ar o al y aiin e s ch d m sh x k t
+28	fixed	0	0	0	0	0	0	1	-1	-
+28	forward	2	9	11	1122	254	9	1	32	al t aiin ar o f y m e l ch d r sh x k s
+28	both	2	9	11	1122	254	9	1	32	al t aiin ar o f y m e l ch d r sh x k s
+29	fixed	0	0	0	0	0	0	1	-1	-
+29	forward	2	5	7	1092	239	11	1	32	t d m l f x y ar e s ch al sh aiin r k o
+29	both	4	10	20	1104	252	13	-1	4	t x f l m d y aiin e r ch sh o al s k ar
+30	fixed	0	0	0	0	0	0	1	-1	-
+30	forward	0	0	0	0	0	0	1	-1	-
+30	both	1	4	4	1086	248	7	-1	4	t r m o s f y l e aiin ch al x sh d k ar
+31	fixed	0	0	0	0	0	0	1	-1	-
+31	forward	0	0	0	0	0	0	1	-1	-
+31	both	0	0	0	0	0	0	1	-1	-
+32	fixed	0	0	0	0	0	0	1	-1	-
+32	forward	1	4	4	1072	254	13	1	2	s d al l f sh y t e x ch aiin r ar o k m
+32	both	2	4	5	1072	254	13	1	2	s d al l f sh y t e x ch aiin r ar o k m
+33	fixed	1	4	4	1079	235	9	1	0	s al t ar d m y aiin e o ch k r sh l f x
+33	forward	2	4	8	1084	257	11	1	32	aiin x s al o f y m e t ch ar r k d sh l
+33	both	4	8	18	1096	253	7	-1	14	l sh d k o f y t e m ch al r aiin s x ar
+34	fixed	0	0	0	0	0	0	1	-1	-
+34	forward	2	7	8	1095	253	9	1	18	l s t x d f y ar e aiin ch al r sh m k o
+34	both	4	7	15	1103	253	9	-1	2	s l t f m sh y ar e d ch al r aiin k x o
+35	fixed	1	2	2	1095	255	7	1	0	s d ar k l f y aiin e x ch al r m t sh o
+35	forward	4	6	10	1095	255	7	1	0	s d ar k l f y aiin e x ch al r m t sh o
+35	both	7	6	20	1098	248	25	-1	22	t l r ar d s y sh e m ch al o x aiin k f
+36	fixed	0	0	0	0	0	0	1	-1	-
+36	forward	1	8	8	1094	245	1	1	16	d s al sh m f y aiin e l ch ar r t k x o
+36	both	4	8	14	1106	257	9	-1	0	s d t x k f y aiin e l ch al r ar m sh o
+37	fixed	0	0	0	0	0	0	1	-1	-
+37	forward	1	3	3	1083	253	7	1	14	x d s ar l m y aiin e sh ch al r f t k o
+37	both	5	10	19	1110	256	9	-1	0	aiin s al x o t y f e k ch sh r ar d m l
+38	fixed	0	0	0	0	0	0	1	-1	-
+38	forward	3	6	8	1087	258	7	1	4	aiin d sh m s x y ar e o ch al r k l t f
+38	both	6	6	15	1098	240	11	-1	20	t d l r al f y ar e aiin ch x s m sh k o
+39	fixed	0	0	0	0	0	0	1	-1	-
+39	forward	1	7	7	1122	253	25	1	30	k l t s o f y d e m ch al r ar x sh aiin
+39	both	4	7	11	1122	253	25	1	30	k l t s o f y d e m ch al r ar x sh aiin
+40	fixed	0	0	0	0	0	0	1	-1	-
+40	forward	3	3	7	1099	250	9	1	14	l s m ar o f y aiin e d ch al r sh x k t
+40	both	4	6	13	1099	250	9	1	14	l s m ar o f y aiin e d ch al r sh x k t
+41	fixed	0	0	0	0	0	0	1	-1	-
+41	forward	3	4	7	1097	258	7	1	12	s d m r al sh y ar e aiin ch x t l f k o
+41	both	5	4	10	1097	258	7	1	12	s d m r al sh y ar e aiin ch x t l f k o
+42	fixed	0	0	0	0	0	0	1	-1	-
+42	forward	1	2	2	1065	247	31	1	24	t d sh x o l y aiin e al ch r s f m k ar
+42	both	5	8	18	1091	241	19	-1	6	t d m f s r y al e aiin ch l ar x sh k o
+43	fixed	0	0	0	0	0	0	1	-1	-
+43	forward	3	4	7	1112	247	7	1	12	ar d s x o f y m e l ch al r aiin k t sh
+43	both	5	4	11	1112	247	7	1	12	ar d s x o f y m e l ch al r aiin k t sh
+44	fixed	0	0	0	0	0	0	1	-1	-
+44	forward	1	6	6	1082	247	25	1	16	aiin sh ar d o f y s e x ch m r al l k t
+44	both	2	6	7	1082	247	25	1	16	aiin sh ar d o f y s e x ch m r al l k t
+45	fixed	0	0	0	0	0	0	1	-1	-
+45	forward	2	4	5	1097	245	11	1	28	t sh l s x f y m e aiin ch al r ar d k o
+45	both	3	4	6	1097	245	11	1	28	t sh l s x f y m e aiin ch al r ar d k o
+46	fixed	0	0	0	0	0	0	1	-1	-
+46	forward	0	0	0	0	0	0	1	-1	-
+46	both	1	3	3	1066	239	11	-1	28	t sh x ar d f y m e aiin ch al r s l k o
+47	fixed	0	0	0	0	0	0	1	-1	-
+47	forward	3	4	8	1104	248	23	1	28	d s sh ar l o y f e aiin ch al r t k m x
+47	both	5	4	10	1104	248	23	1	28	d s sh ar l o y f e aiin ch al r t k m x
+48	fixed	0	0	0	0	0	0	1	-1	-
+48	forward	2	1	2	1050	239	19	1	24	x d t sh o k y aiin e m ch l r f s al ar
+48	both	5	4	12	1102	249	7	-1	4	s f aiin l d m y o e r ch sh t ar x k al
+49	fixed	0	0	0	0	0	0	1	-1	-
+49	forward	4	6	17	1124	250	7	1	26	aiin f ar t o s y k e l ch al r d m x sh
+49	both	5	6	23	1124	250	7	1	26	aiin f ar t o s y k e l ch al r d m x sh
+50	fixed	0	0	0	0	0	0	1	-1	-
+50	forward	1	1	1	1077	253	7	1	32	m d s aiin o k y f e sh ch t r al x l ar
+50	both	3	9	12	1103	252	1	-1	14	d l x ar o t y sh e f ch al r aiin s k m
+51	fixed	0	0	0	0	0	0	1	-1	-
+51	forward	2	4	7	1094	254	7	1	8	al x sh ar d f y aiin e s ch o r k t m l
+51	both	4	5	14	1094	254	7	1	8	al x sh ar d f y aiin e s ch o r k t m l
+52	fixed	0	0	0	0	0	0	1	-1	-
+52	forward	3	7	9	1105	251	27	1	6	k s aiin ar f sh y m e o ch al r d t x l
+52	both	6	7	15	1117	255	25	-1	22	l x t d al f y o e m ch sh r ar aiin s k
+53	fixed	1	1	1	1058	240	9	1	0	sh t o m l x y ar e d ch f r k aiin s al
+53	forward	3	10	12	1112	250	25	1	2	ar m l x o f y d e aiin ch k r s al sh t
+53	both	6	10	19	1112	250	25	1	2	ar m l x o f y d e aiin ch k r s al sh t
+54	fixed	0	0	0	0	0	0	1	-1	-
+54	forward	1	6	6	1094	234	25	1	6	t aiin m d o l y sh e f ch al r x s k ar
+54	both	3	6	11	1094	234	25	1	6	t aiin m d o l y sh e f ch al r x s k ar
+55	fixed	0	0	0	0	0	0	1	-1	-
+55	forward	4	6	12	1112	258	9	1	20	sh d x ar m l y aiin e t ch f r s k al o
+55	both	7	6	23	1125	256	7	-1	2	d al r s o f y t e aiin ch l m ar x k sh
+56	fixed	0	0	0	0	0	0	1	-1	-
+56	forward	3	5	10	1089	250	7	1	16	m x d sh o f y t e aiin ch al l s r k ar
+56	both	5	10	21	1089	250	7	1	16	m x d sh o f y t e aiin ch al l s r k ar
+57	fixed	0	0	0	0	0	0	1	-1	-
+57	forward	4	8	17	1124	256	7	1	14	o l aiin k m t y x e f ch al r ar s d sh
+57	both	6	8	29	1124	256	7	1	14	o l aiin k m t y x e f ch al r ar s d sh
+58	fixed	0	0	0	0	0	0	1	-1	-
+58	forward	0	0	0	0	0	0	1	-1	-
+58	both	0	0	0	0	0	0	1	-1	-
+59	fixed	0	0	0	0	0	0	1	-1	-
+59	forward	0	0	0	0	0	0	1	-1	-
+59	both	0	0	0	0	0	0	1	-1	-
+60	fixed	0	0	0	0	0	0	1	-1	-
+60	forward	2	2	3	1076	242	31	1	4	aiin s t d o f y l e sh ch m r x ar k al
+60	both	7	12	22	1096	260	7	-1	24	aiin d s ar al f y x e m ch sh r l t k o
+61	fixed	0	0	0	0	0	0	1	-1	-
+61	forward	1	4	4	1103	258	7	1	30	m o s sh d f y ar e aiin ch al r x k t l
+61	both	4	9	17	1103	258	7	1	30	m o s sh d f y ar e aiin ch al r x k t l
+62	fixed	1	2	2	1057	253	9	1	0	s m x ar l d y t e aiin ch sh f al o k r
+62	forward	2	2	4	1091	237	9	1	14	o d k s m x y l e aiin ch t r ar sh f al
+62	both	6	8	19	1112	245	25	-1	18	m s t d o f y sh e aiin ch al r ar l k x
+63	fixed	1	5	5	1094	251	27	1	0	t x sh m r f y l e d ch al o aiin ar k s
+63	forward	1	5	5	1094	251	27	1	0	t x sh m r f y l e d ch al o aiin ar k s
+63	both	3	14	21	1095	255	11	-1	4	aiin m sh x o s y ar e t ch al r f l k d
+64	fixed	0	0	0	0	0	0	1	-1	-
+64	forward	1	1	1	1061	245	1	1	30	sh d f x t m y ar e r ch aiin o l al k s
+64	both	3	2	4	1072	237	9	-1	14	aiin sh s d o l y ar e k ch al r m t x f
+65	fixed	0	0	0	0	0	0	1	-1	-
+65	forward	0	0	0	0	0	0	1	-1	-
+65	both	1	1	1	1045	246	7	-1	4	f o m ar l al y sh e aiin ch x s t d k r
+66	fixed	1	6	6	1102	244	9	1	0	t s o m sh f y aiin e x ch d r ar al k l
+66	forward	5	16	30	1102	244	9	1	0	t s o m sh f y aiin e x ch d r ar al k l
+66	both	6	16	31	1102	244	9	1	0	t s o m sh f y aiin e x ch d r ar al k l
+67	fixed	0	0	0	0	0	0	1	-1	-
+67	forward	1	2	2	1058	235	19	1	8	x f t ar l al y aiin e m ch s sh d r k o
+67	both	2	7	9	1096	247	7	-1	4	aiin sh s ar m d y o e l ch al f x t k r
+68	fixed	0	0	0	0	0	0	1	-1	-
+68	forward	2	7	9	1108	254	31	1	20	x d t sh s f y k e aiin ch al r ar m o l
+68	both	4	8	19	1108	254	31	1	20	x d t sh s f y k e aiin ch al r ar m o l
+69	fixed	0	0	0	0	0	0	1	-1	-
+69	forward	2	6	7	1081	246	7	1	24	aiin d m s sh l y ar e x ch al r t f k o
+69	both	4	6	16	1105	251	9	-1	6	al t f ar r aiin y x e d ch l sh s m k o
+70	fixed	1	3	3	1057	248	7	1	0	t sh l d x f y o e aiin ch al r m s k ar
+70	forward	1	3	3	1057	248	7	1	0	t sh l d x f y o e aiin ch al r m s k ar
+70	both	2	4	7	1093	249	9	-1	32	aiin s m al d f y ar e t ch x r l sh k o
+71	fixed	0	0	0	0	0	0	1	-1	-
+71	forward	2	6	9	1124	261	13	1	16	m d al ar o aiin y s e x ch r f t sh k l
+71	both	5	6	18	1124	261	13	1	16	m d al ar o aiin y s e x ch r f t sh k l
+72	fixed	0	0	0	0	0	0	1	-1	-
+72	forward	2	6	8	1088	254	13	1	10	m d t aiin x f y l e r ch ar o al sh k s
+72	both	4	6	12	1091	246	7	-1	28	t m s o sh al y f e aiin ch l r ar x k d
+73	fixed	0	0	0	0	0	0	1	-1	-
+73	forward	4	3	7	1090	253	7	1	8	r l al m o f y t e d ch sh x aiin s k ar
+73	both	5	6	13	1090	253	7	1	8	r l al m o f y t e d ch sh x aiin s k ar
+74	fixed	0	0	0	0	0	0	1	-1	-
+74	forward	2	4	5	1078	254	19	1	16	sh d m x l t y aiin e ar ch al r f s k o
+74	both	2	4	5	1078	254	19	1	16	sh d m x l t y aiin e ar ch al r f s k o
+75	fixed	0	0	0	0	0	0	1	-1	-
+75	forward	3	11	15	1108	252	17	1	18	sh k s aiin x f y d e l ch t r al m ar o
+75	both	4	11	26	1108	252	17	1	18	sh k s aiin x f y d e l ch t r al m ar o
+76	fixed	0	0	0	0	0	0	1	-1	-
+76	forward	2	4	6	1072	240	9	1	14	t l s ar d f y aiin e m ch al r o x k sh
+76	both	4	4	11	1115	264	21	-1	30	sh d x o k f y m e aiin ch al r ar s l t
+77	fixed	0	0	0	0	0	0	1	-1	-
+77	forward	2	3	5	1077	244	27	1	30	t d sh m al f y aiin e o ch ar r s l k x
+77	both	4	8	14	1093	249	9	-1	12	x t l s d f y ar e aiin ch al r m sh k o
+78	fixed	0	0	0	0	0	0	1	-1	-
+78	forward	2	5	6	1106	245	9	1	30	t o k d aiin sh y m e x ch s r ar l al f
+78	both	5	7	20	1110	248	9	-1	12	f al l d t s y x e m ch sh r aiin k ar o
+79	fixed	0	0	0	0	0	0	1	-1	-
+79	forward	4	5	11	1079	243	9	1	14	f sh t ar d al y aiin e l ch x o m s k r
+79	both	11	6	30	1101	252	25	-1	24	aiin l t ar o f y d e sh ch al r s m k x
+80	fixed	0	0	0	0	0	0	1	-1	-
+80	forward	1	2	2	1083	239	3	1	2	x d o t s sh y ar e al ch f r l aiin k m
+80	both	3	5	9	1088	249	9	-1	20	d x m ar aiin l y f e al ch t r sh s k o
+81	fixed	0	0	0	0	0	0	1	-1	-
+81	forward	4	3	8	1072	250	11	1	18	x d l t o r y aiin e sh ch s ar al f k m
+81	both	6	4	13	1095	246	25	-1	0	m t f al d s y sh e aiin ch r o ar l k x
+82	fixed	0	0	0	0	0	0	1	-1	-
+82	forward	0	0	0	0	0	0	1	-1	-
+82	both	0	0	0	0	0	0	1	-1	-
+83	fixed	1	4	4	1101	248	17	1	0	d k ar sh t f y m e aiin ch al r x s l o
+83	forward	3	4	10	1101	248	17	1	0	d k ar sh t f y m e aiin ch al r x s l o
+83	both	6	4	16	1101	248	17	1	0	d k ar sh t f y m e aiin ch al r x s l o
+84	fixed	0	0	0	0	0	0	1	-1	-
+84	forward	1	4	4	1107	259	13	1	30	s d t l o f y aiin e x ch al r ar m k sh
+84	both	2	5	9	1107	259	13	1	30	s d t l o f y aiin e x ch al r ar m k sh
+85	fixed	0	0	0	0	0	0	1	-1	-
+85	forward	1	2	2	1118	252	31	1	26	aiin d t l x f y r e sh ch m s o al k ar
+85	both	2	3	5	1118	252	31	1	26	aiin d t l x f y r e sh ch m s o al k ar
+86	fixed	0	0	0	0	0	0	1	-1	-
+86	forward	3	5	10	1082	235	27	1	16	m r x t sh f y l e s ch al d aiin ar k o
+86	both	7	6	24	1102	242	27	-1	20	sh t x r m f y aiin e d ch al s o l k ar
+87	fixed	0	0	0	0	0	0	1	-1	-
+87	forward	5	6	18	1101	245	9	1	24	aiin m d l s x y sh e f ch t r ar al k o
+87	both	9	8	36	1115	257	7	-1	30	r x s l o m y d e aiin ch al t ar f k sh
+88	fixed	0	0	0	0	0	0	1	-1	-
+88	forward	1	4	4	1077	248	17	1	28	d s t k m f y sh e x ch al r ar aiin l o
+88	both	3	4	8	1107	257	9	-1	16	aiin m k d s f y l e o ch al r x t sh ar
+89	fixed	0	0	0	0	0	0	1	-1	-
+89	forward	1	4	4	1077	249	19	1	30	x d ar sh l f y t e m ch al r aiin s k o
+89	both	3	4	7	1077	249	19	1	30	x d ar sh l f y t e m ch al r aiin s k o
+90	fixed	0	0	0	0	0	0	1	-1	-
+90	forward	3	3	6	1105	255	1	1	2	d sh t l o s y aiin e x ch al r m f k ar
+90	both	7	13	35	1117	251	9	-1	14	aiin r al x o f y s e l ch sh d t ar k m
+91	fixed	0	0	0	0	0	0	1	-1	-
+91	forward	4	3	9	1097	246	31	1	4	aiin d t sh m x y ar e l ch r al o s k f
+91	both	8	9	23	1099	252	13	-1	12	aiin d t x m sh y ar e f ch s o al r k l
+92	fixed	0	0	0	0	0	0	1	-1	-
+92	forward	2	6	7	1099	244	9	1	14	aiin m t r o d y ar e s ch al l sh x k f
+92	both	4	6	10	1099	244	9	1	14	aiin m t r o d y ar e s ch al l sh x k f
+93	fixed	0	0	0	0	0	0	1	-1	-
+93	forward	1	6	6	1069	233	21	1	30	d f t x sh k y aiin e l ch al r ar m s o
+93	both	2	6	9	1069	233	21	1	30	d f t x sh k y aiin e l ch al r ar m s o
+94	fixed	0	0	0	0	0	0	1	-1	-
+94	forward	2	2	4	1071	254	5	1	12	l m s k d f y sh e aiin ch al r o t x ar
+94	both	5	5	12	1123	265	7	-1	32	aiin s m l d x y o e f ch al r sh t k ar
+95	fixed	0	0	0	0	0	0	1	-1	-
+95	forward	0	0	0	0	0	0	1	-1	-
+95	both	1	2	2	1066	245	19	-1	6	r d t ar m sh y s e aiin ch al o x f k l
+96	fixed	0	0	0	0	0	0	1	-1	-
+96	forward	3	4	8	1108	243	9	1	18	f sh t s d m y r e l ch al o aiin x k ar
+96	both	6	4	14	1108	243	9	1	18	f sh t s d m y r e l ch al o aiin x k ar
+97	fixed	0	0	0	0	0	0	1	-1	-
+97	forward	2	3	4	1087	247	11	1	8	f d al ar sh s y t e aiin ch l r x m k o
+97	both	3	3	6	1087	247	11	1	8	f d al ar sh s y t e aiin ch l r x m k o
+98	fixed	0	0	0	0	0	0	1	-1	-
+98	forward	2	6	8	1082	247	31	1	32	s m t ar d f y x e aiin ch l r o k sh al
+98	both	6	10	27	1102	256	7	-1	16	m s al sh d f y l e aiin ch x r ar t k o
+99	fixed	0	0	0	0	0	0	1	-1	-
+99	forward	0	0	0	0	0	0	1	-1	-
+99	both	1	2	2	1107	243	9	-1	24	t r al ar m s y f e d ch sh x aiin l k o
+100	fixed	1	10	10	1102	252	7	1	0	sh k o l al f y t e aiin ch m r s x d ar
+100	forward	2	10	11	1102	252	7	1	0	sh k o l al f y t e aiin ch m r s x d ar
+100	both	4	10	15	1102	252	7	1	0	sh k o l al f y t e aiin ch m r s x d ar
+101	fixed	0	0	0	0	0	0	1	-1	-
+101	forward	2	5	9	1113	253	9	1	28	t s al f o sh y aiin e r ch d x ar m k l
+101	both	5	6	19	1113	253	9	1	28	t s al f o sh y aiin e r ch d x ar m k l
+102	fixed	0	0	0	0	0	0	1	-1	-
+102	forward	3	6	12	1104	248	11	1	16	l m t sh x f y ar e aiin ch s o r d k al
+102	both	5	13	29	1104	248	11	1	16	l m t sh x f y ar e aiin ch s o r d k al
+103	fixed	0	0	0	0	0	0	1	-1	-
+103	forward	2	5	9	1097	247	11	1	30	t d ar x l f y r e s ch al m aiin sh k o
+103	both	4	6	17	1097	247	11	1	30	t d ar x l f y r e s ch al m aiin sh k o
+104	fixed	0	0	0	0	0	0	1	-1	-
+104	forward	2	5	7	1094	245	9	1	30	aiin t r sh o s y ar e x ch al d m l k f
+104	both	3	5	11	1094	245	9	1	30	aiin t r sh o s y ar e x ch al d m l k f
+105	fixed	0	0	0	0	0	0	1	-1	-
+105	forward	1	1	1	1057	245	11	1	18	t d l ar o f y sh e aiin ch al r s x k m
+105	both	2	3	4	1057	245	11	1	18	t d l ar o f y sh e aiin ch al r s x k m
+106	fixed	0	0	0	0	0	0	1	-1	-
+106	forward	2	4	6	1089	248	25	1	2	m f l ar o sh y d e aiin ch al r s x k t
+106	both	5	5	13	1092	237	9	-1	18	t ar x s o f y al e d ch sh r aiin l k m
+107	fixed	0	0	0	0	0	0	1	-1	-
+107	forward	0	0	0	0	0	0	1	-1	-
+107	both	1	5	5	1096	258	13	-1	14	al d l x ar f y aiin e t ch s o r m k sh
+108	fixed	0	0	0	0	0	0	1	-1	-
+108	forward	0	0	0	0	0	0	1	-1	-
+108	both	0	0	0	0	0	0	1	-1	-
+109	fixed	0	0	0	0	0	0	1	-1	-
+109	forward	0	0	0	0	0	0	1	-1	-
+109	both	1	1	1	1060	243	11	-1	6	t d l ar o x y s e r ch al f sh aiin k m
+110	fixed	0	0	0	0	0	0	1	-1	-
+110	forward	2	4	6	1081	252	7	1	30	t al ar d sh f y x e aiin ch s r l m k o
+110	both	4	4	11	1107	247	9	-1	4	r x t ar sh f y al e d ch m l aiin s k o
+111	fixed	0	0	0	0	0	0	1	-1	-
+111	forward	2	3	4	1097	254	9	1	10	m d t l o f y ar e aiin ch sh r al x s k
+111	both	4	3	9	1122	246	25	-1	24	x al t sh o f y d e aiin ch l r ar m k s
+112	fixed	0	0	0	0	0	0	1	-1	-
+112	forward	4	4	10	1073	241	31	1	14	t d s ar f al y x e m ch r o aiin l k sh
+112	both	8	4	20	1109	250	9	-1	32	aiin t sh ar l d y r e m ch x o al f k s
+113	fixed	0	0	0	0	0	0	1	-1	-
+113	forward	1	1	1	1069	252	7	1	28	sh d x ar m o y r e aiin ch l s f t k al
+113	both	3	5	8	1117	249	25	-1	24	aiin s l ar o f y d e m ch x r sh al k t
+114	fixed	0	0	0	0	0	0	1	-1	-
+114	forward	2	4	7	1079	260	7	1	4	m f ar t sh r y s e aiin ch al l d x k o
+114	both	4	12	20	1093	247	9	-1	8	sh t o f m d y x e l ch al r aiin s k ar
+115	fixed	0	0	0	0	0	0	1	-1	-
+115	forward	4	4	8	1115	257	7	1	20	aiin s m l o f y ar e d ch al r t x k sh
+115	both	7	7	23	1115	257	7	1	20	aiin s m l o f y ar e d ch al r t x k sh
+116	fixed	0	0	0	0	0	0	1	-1	-
+116	forward	3	10	17	1109	242	25	1	22	aiin sh m s o f y d e x ch al r ar l k t
+116	both	4	10	20	1109	242	25	1	22	aiin sh m s o f y d e x ch al r ar l k t
+117	fixed	0	0	0	0	0	0	1	-1	-
+117	forward	3	11	14	1112	247	13	1	30	aiin d l r t sh y ar e s ch m o al x k f
+117	both	5	11	23	1112	247	13	1	30	aiin d l r t sh y ar e s ch m o al x k f
+118	fixed	0	0	0	0	0	0	1	-1	-
+118	forward	2	2	4	1078	259	13	1	18	x d t l o f y ar e s ch al r aiin sh k m
+118	both	2	2	4	1078	259	13	1	18	x d t l o f y ar e s ch al r aiin sh k m
+119	fixed	0	0	0	0	0	0	1	-1	-
+119	forward	1	4	4	1073	244	17	1	8	aiin s t ar l f y sh e d ch k r m al x o
+119	both	1	4	4	1073	244	17	1	8	aiin s t ar l f y sh e d ch k r m al x o
+120	fixed	0	0	0	0	0	0	1	-1	-
+120	forward	2	5	6	1097	253	31	1	16	t d al l s x y aiin e sh ch m r o k f ar
+120	both	5	8	21	1104	257	7	-1	22	aiin x s l o f y ar e r ch al m d sh k t
+121	fixed	0	0	0	0	0	0	1	-1	-
+121	forward	2	5	9	1107	252	7	1	30	al s m ar d f y aiin e o ch sh r l t k x
+121	both	4	8	19	1107	252	7	1	30	al s m ar d f y aiin e o ch sh r l t k x
+122	fixed	0	0	0	0	0	0	1	-1	-
+122	forward	2	9	10	1091	256	13	1	24	sh d t ar l f y m e x ch al o aiin s k r
+122	both	5	9	19	1103	248	31	-1	8	aiin sh r d s f y t e x ch m o al l k ar
+123	fixed	0	0	0	0	0	0	1	-1	-
+123	forward	2	8	11	1090	244	19	1	20	t d m al s f y ar e x ch l r aiin sh k o
+123	both	4	8	15	1090	244	19	1	20	t d m al s f y ar e x ch l r aiin sh k o
+124	fixed	0	0	0	0	0	0	1	-1	-
+124	forward	2	6	7	1111	245	27	1	12	k x t ar o f y aiin e s ch al r l d sh m
+124	both	5	6	13	1111	245	27	1	12	k x t ar o f y aiin e s ch al r l d sh m
+125	fixed	0	0	0	0	0	0	1	-1	-
+125	forward	2	4	7	1097	251	7	1	20	aiin x d o s t y f e l ch al r ar k m sh
+125	both	3	12	19	1103	246	9	-1	4	x t sh m k f y ar e l ch al r aiin s o d
+126	fixed	0	0	0	0	0	0	1	-1	-
+126	forward	2	4	7	1100	257	7	1	26	aiin al m ar sh f y d e l ch t r x s k o
+126	both	3	5	12	1100	257	7	1	26	aiin al m ar sh f y d e l ch t r x s k o
+127	fixed	1	1	1	1079	243	9	1	0	x l sh ar o f y m e aiin ch al r t d k s
+127	forward	4	5	12	1095	256	13	1	32	t s x l sh f y d e m ch al o aiin r k ar
+127	both	6	5	14	1095	256	13	1	32	t s x l sh f y d e m ch al o aiin r k ar
+128	fixed	0	0	0	0	0	0	1	-1	-
+128	forward	1	9	9	1115	240	9	1	20	sh x t s d f y r e l ch al o aiin m k ar
+128	both	2	9	13	1115	240	9	1	20	sh x t s d f y r e l ch al o aiin m k ar
+129	fixed	0	0	0	0	0	0	1	-1	-
+129	forward	2	3	6	1077	246	11	1	14	aiin d t s m x y l e sh ch al f ar r k o
+129	both	4	12	23	1112	251	9	-1	20	t x m s d f y ar e r ch al o aiin sh k l
+130	fixed	0	0	0	0	0	0	1	-1	-
+130	forward	1	6	6	1118	260	13	1	8	x d t l k f y aiin e s ch al r ar m o sh
+130	both	3	6	16	1118	260	13	1	8	x d t l k f y aiin e s ch al r ar m o sh
+131	fixed	0	0	0	0	0	0	1	-1	-
+131	forward	4	7	14	1090	252	13	1	26	t m l ar sh f y d e s ch al r aiin x k o
+131	both	6	7	17	1107	258	13	-1	10	m d t ar x f y r e s ch al o aiin sh k l
+132	fixed	0	0	0	0	0	0	1	-1	-
+132	forward	2	6	10	1104	244	9	1	28	m l d r x f y t e ar ch al aiin o s k sh
+132	both	5	6	20	1104	244	9	1	28	m l d r x f y t e ar ch al aiin o s k sh
+133	fixed	1	1	1	1099	255	7	1	0	m t x ar al f y sh e aiin ch s r l d k o
+133	forward	3	10	14	1099	255	7	1	0	m t x ar al f y sh e aiin ch s r l d k o
+133	both	7	10	26	1099	255	7	1	0	m t x ar al f y sh e aiin ch s r l d k o
+134	fixed	0	0	0	0	0	0	1	-1	-
+134	forward	1	1	1	1081	231	9	1	26	d m ar r s f y l e aiin ch al x sh t k o
+134	both	1	1	1	1081	231	9	1	26	d m ar r s f y l e aiin ch al x sh t k o
+135	fixed	0	0	0	0	0	0	1	-1	-
+135	forward	2	4	6	1082	244	25	1	10	l m t o d f y aiin e x ch al r sh ar k s
+135	both	4	4	11	1102	247	29	-1	24	f sh t d k x y aiin e al ch o r m l s ar
+136	fixed	1	7	7	1108	239	7	1	0	aiin ar al r o f y t e l ch d x m sh k s
+136	forward	2	7	8	1108	239	7	1	0	aiin ar al r o f y t e l ch d x m sh k s
+136	both	3	7	13	1108	239	7	1	0	aiin ar al r o f y t e l ch d x m sh k s
+137	fixed	0	0	0	0	0	0	1	-1	-
+137	forward	4	7	10	1081	243	7	1	22	s m al l d f y t e sh ch k r aiin o x ar
+137	both	7	7	20	1106	248	9	-1	2	aiin f t r o sh y ar e d ch l al m s k x
+138	fixed	0	0	0	0	0	0	1	-1	-
+138	forward	1	2	2	1068	245	31	1	8	al ar t m sh f y k e aiin ch d r s l x o
+138	both	3	7	12	1095	256	7	-1	8	al t x l s f y aiin e o ch d r sh m k ar
+139	fixed	0	0	0	0	0	0	1	-1	-
+139	forward	1	10	10	1127	248	9	1	16	aiin r t ar d f y m e x ch al o l sh k s
+139	both	5	10	19	1127	248	9	1	16	aiin r t ar d f y m e x ch al o l sh k s
+140	fixed	0	0	0	0	0	0	1	-1	-
+140	forward	2	2	3	1068	242	19	1	32	aiin d al m o k y t e sh ch x r s f l ar
+140	both	6	10	22	1102	248	25	-1	10	d x t sh aiin f y ar e m ch al r o l k s
+141	fixed	0	0	0	0	0	0	1	-1	-
+141	forward	2	1	2	1077	247	25	1	8	ar d t o r f y s e aiin ch al l sh x k m
+141	both	2	1	2	1077	247	25	1	8	ar d t o r f y s e aiin ch al l sh x k m
+142	fixed	0	0	0	0	0	0	1	-1	-
+142	forward	1	2	2	1067	259	13	1	16	t d m sh o f y aiin e l ch al r s x k ar
+142	both	2	2	4	1070	244	11	-1	32	t d x s o f y l e aiin ch al r sh m k ar
+143	fixed	0	0	0	0	0	0	1	-1	-
+143	forward	0	0	0	0	0	0	1	-1	-
+143	both	2	3	5	1106	257	7	-1	0	t x sh l d s y o e aiin ch al r m f k ar
+144	fixed	0	0	0	0	0	0	1	-1	-
+144	forward	2	5	7	1088	244	7	1	12	t l m ar o f y aiin e d ch al x s r k sh
+144	both	6	8	20	1090	243	3	-1	10	aiin r s x o f y ar e t ch al d m l k sh
+145	fixed	0	0	0	0	0	0	1	-1	-
+145	forward	3	3	7	1083	250	31	1	14	s d t m al f y l e aiin ch x r sh o k ar
+145	both	4	3	9	1083	250	31	1	14	s d t m al f y l e aiin ch x r sh o k ar
+146	fixed	0	0	0	0	0	0	1	-1	-
+146	forward	2	3	5	1099	242	7	1	16	t sh m f o al y ar e aiin ch l r d s k x
+146	both	5	6	14	1107	247	33	-1	32	x k s ar o l y d e aiin ch al r f m sh t
+147	fixed	1	2	2	1071	241	11	1	0	t al l m d f y s e aiin ch x r ar o k sh
+147	forward	2	4	6	1093	243	9	1	2	l m t ar d s y aiin e x ch al r f sh k o
+147	both	4	4	11	1096	245	9	-1	16	sh f t ar d x y aiin e s ch al r m l k o
+148	fixed	0	0	0	0	0	0	1	-1	-
+148	forward	3	3	7	1092	249	17	1	24	s f sh l k x y ar e aiin ch t r m d al o
+148	both	7	6	17	1092	252	7	-1	10	l sh ar s o f y m e t ch al r d aiin x k
+149	fixed	0	0	0	0	0	0	1	-1	-
+149	forward	3	4	8	1114	256	1	1	32	d sh s l o f y aiin e r ch al m x t k ar
+149	both	5	4	11	1114	256	1	1	32	d sh s l o f y aiin e r ch al m x t k ar
+150	fixed	0	0	0	0	0	0	1	-1	-
+150	forward	4	6	11	1100	254	7	1	20	o t s ar d f y sh e k ch m r aiin l al x
+150	both	7	6	20	1100	254	7	1	20	o t s ar d f y sh e k ch m r aiin l al x
+151	fixed	0	0	0	0	0	0	1	-1	-
+151	forward	2	4	8	1094	245	7	1	6	aiin t s x m l y ar e r ch al sh d f k o
+151	both	4	10	20	1110	247	11	-1	12	aiin l m x s t y ar e f ch sh o al r k d
+152	fixed	0	0	0	0	0	0	1	-1	-
+152	forward	2	6	9	1113	258	13	1	10	aiin sh t x f d y m e r ch al o ar s k l
+152	both	8	6	28	1113	258	13	1	10	aiin sh t x f d y m e r ch al o ar s k l
+153	fixed	0	0	0	0	0	0	1	-1	-
+153	forward	2	3	6	1093	250	25	1	24	x l s ar d m y o e sh ch al r aiin t k f
+153	both	4	8	17	1115	253	25	-1	8	l x t ar d f y aiin e sh ch o r m al k s
+154	fixed	1	4	4	1086	239	1	1	0	aiin o t x sh f y ar e d ch al r l s k m
+154	forward	1	4	4	1086	239	1	1	0	aiin o t x sh f y ar e d ch al r l s k m
+154	both	2	7	11	1086	239	1	1	0	aiin o t x sh f y ar e d ch al r l s k m
+155	fixed	0	0	0	0	0	0	1	-1	-
+155	forward	2	3	4	1086	254	7	1	16	l al d sh o f y t e aiin ch ar r x m s k
+155	both	5	8	17	1095	251	9	-1	30	m x t o d f y ar e aiin ch sh r al l k s
+156	fixed	0	0	0	0	0	0	1	-1	-
+156	forward	2	6	10	1100	253	7	1	30	aiin o s sh l f y m e x ch al r ar t k d
+156	both	6	8	24	1104	252	31	-1	2	al d l sh s f y aiin e t ch r o ar x k m
+157	fixed	0	0	0	0	0	0	1	-1	-
+157	forward	2	4	6	1100	258	9	1	30	s t d ar m f y x e l ch o r aiin al k sh
+157	both	4	7	16	1100	258	9	1	30	s t d ar m f y x e l ch o r aiin al k sh
+158	fixed	1	3	3	1090	251	25	1	0	k d t al f sh y x e ar ch m r aiin s l o
+158	forward	3	3	7	1090	251	25	1	0	k d t al f sh y x e ar ch m r aiin s l o
+158	both	5	3	13	1090	251	25	1	0	k d t al f sh y x e ar ch m r aiin s l o
+159	fixed	0	0	0	0	0	0	1	-1	-
+159	forward	0	0	0	0	0	0	1	-1	-
+159	both	1	4	4	1072	242	9	-1	32	t m d ar sh o y l e r ch al x s aiin k f
+160	fixed	0	0	0	0	0	0	1	-1	-
+160	forward	3	4	8	1090	256	19	1	18	l d m ar sh k y x e al ch s r aiin f t o
+160	both	7	8	21	1101	245	9	-1	2	aiin l t ar d f y s e al ch x o r sh k m
+161	fixed	0	0	0	0	0	0	1	-1	-
+161	forward	2	3	6	1079	250	31	1	28	m d t sh f al y x e l ch s r o aiin k ar
+161	both	5	3	11	1079	250	31	1	28	m d t sh f al y x e l ch s r o aiin k ar
+162	fixed	0	0	0	0	0	0	1	-1	-
+162	forward	2	4	7	1091	252	9	1	18	t f s ar l x y d e sh ch al o aiin r k m
+162	both	5	12	29	1119	254	11	-1	24	aiin x l o s f y m e r ch t al ar sh k d
+163	fixed	0	0	0	0	0	0	1	-1	-
+163	forward	3	6	12	1111	250	25	1	26	f sh t ar al m y d e aiin ch o r s k l x
+163	both	5	6	16	1111	250	25	1	26	f sh t ar al m y d e aiin ch o r s k l x
+164	fixed	0	0	0	0	0	0	1	-1	-
+164	forward	1	6	6	1085	249	7	1	20	t d m sh x f y ar e aiin ch al r s l k o
+164	both	2	6	8	1095	242	3	-1	20	al t d l s f y ar e aiin ch o r x sh m k
+165	fixed	0	0	0	0	0	0	1	-1	-
+165	forward	2	3	4	1079	246	9	1	12	m t l ar s aiin y d e x ch al r sh f k o
+165	both	5	5	11	1101	247	25	-1	32	d l t m o f y sh e aiin ch x r ar al k s
+166	fixed	0	0	0	0	0	0	1	-1	-
+166	forward	3	2	6	1103	247	7	1	28	t sh aiin s o f y ar e d ch k r x m l al
+166	both	9	6	21	1104	248	9	-1	6	aiin k o ar t f y d e s ch sh r al l m x
+167	fixed	0	0	0	0	0	0	1	-1	-
+167	forward	3	5	10	1096	248	9	1	8	t r s x d f y ar e m ch al sh aiin o k l
+167	both	5	5	16	1096	248	9	1	8	t r s x d f y ar e m ch al sh aiin o k l
+168	fixed	0	0	0	0	0	0	1	-1	-
+168	forward	1	1	1	1075	257	31	1	6	t d l f o sh y ar e aiin ch al r m k x s
+168	both	1	1	1	1075	257	31	1	6	t d l f o sh y ar e aiin ch al r m k x s
+169	fixed	0	0	0	0	0	0	1	-1	-
+169	forward	2	3	4	1090	233	11	1	28	t d x m l f y ar e aiin ch al r sh s k o
+169	both	4	7	16	1129	261	25	-1	10	r o s sh ar f y d e aiin ch al l m x k t
+170	fixed	0	0	0	0	0	0	1	-1	-
+170	forward	2	6	9	1113	239	9	1	24	t r s al o x y aiin e d ch sh m f l k ar
+170	both	4	6	17	1113	239	9	1	24	t r s al o x y aiin e d ch sh m f l k ar
+171	fixed	0	0	0	0	0	0	1	-1	-
+171	forward	1	2	2	1060	239	11	1	8	s d t l al f y x e aiin ch sh r ar m k o
+171	both	1	2	2	1060	239	11	1	8	s d t l al f y x e aiin ch sh r ar m k o
+172	fixed	0	0	0	0	0	0	1	-1	-
+172	forward	2	5	8	1080	242	9	1	12	l r t aiin x o y s e d ch al m f sh k ar
+172	both	3	5	12	1097	252	13	-1	16	x d t r l f y sh e m ch al o aiin s k ar
+173	fixed	0	0	0	0	0	0	1	-1	-
+173	forward	0	0	0	0	0	0	1	-1	-
+173	both	3	3	5	1094	253	11	-1	16	s l o ar m f y t e aiin ch al r sh x k d
+174	fixed	0	0	0	0	0	0	1	-1	-
+174	forward	4	6	13	1102	260	7	1	20	aiin d o t l sh y s e x ch m al ar f k r
+174	both	7	7	28	1102	260	7	1	20	aiin d o t l sh y s e x ch m al ar f k r
+175	fixed	0	0	0	0	0	0	1	-1	-
+175	forward	3	6	9	1090	247	9	1	18	sh al k m o f y aiin e s ch l r x t d ar
+175	both	5	6	16	1094	250	11	-1	32	t x f l o s y ar e aiin ch m r al sh k d
+176	fixed	0	0	0	0	0	0	1	-1	-
+176	forward	0	0	0	0	0	0	1	-1	-
+176	both	1	4	4	1099	258	11	-1	6	aiin l sh ar o t y m e f ch al r s x k d
+177	fixed	0	0	0	0	0	0	1	-1	-
+177	forward	3	7	10	1085	255	11	1	8	s sh x ar l r y al e aiin ch f d t m k o
+177	both	4	7	11	1085	255	11	1	8	s sh x ar l r y al e aiin ch f d t m k o
+178	fixed	0	0	0	0	0	0	1	-1	-
+178	forward	0	0	0	0	0	0	1	-1	-
+178	both	0	0	0	0	0	0	1	-1	-
+179	fixed	0	0	0	0	0	0	1	-1	-
+179	forward	2	2	4	1090	257	13	1	12	f d k l o s y sh e aiin ch al r t x ar m
+179	both	5	3	10	1090	257	13	1	12	f d k l o s y sh e aiin ch al r t x ar m
+180	fixed	0	0	0	0	0	0	1	-1	-
+180	forward	1	6	6	1096	253	7	1	24	d o x ar r al y m e aiin ch l t sh f k s
+180	both	4	6	13	1096	253	7	1	24	d o x ar r al y m e aiin ch l t sh f k s
+181	fixed	0	0	0	0	0	0	1	-1	-
+181	forward	1	2	2	1095	244	9	1	32	aiin t sh ar o m y s e f ch al r l d k x
+181	both	2	2	3	1095	244	9	1	32	aiin t sh ar o m y s e f ch al r l d k x
+182	fixed	0	0	0	0	0	0	1	-1	-
+182	forward	4	2	5	1110	250	11	1	20	aiin f t l x s y r e o ch al sh ar m k d
+182	both	7	8	17	1110	250	11	1	20	aiin f t l x s y r e o ch al sh ar m k d
+183	fixed	0	0	0	0	0	0	1	-1	-
+183	forward	0	0	0	0	0	0	1	-1	-
+183	both	1	1	1	1064	248	11	-1	24	t s r ar sh f y aiin e m ch al x l d k o
+184	fixed	0	0	0	0	0	0	1	-1	-
+184	forward	1	26	26	1106	244	9	1	32	t s o m al f y aiin e l ch d r x sh k ar
+184	both	3	26	31	1106	244	9	1	32	t s o m al f y aiin e l ch d r x sh k ar
+185	fixed	0	0	0	0	0	0	1	-1	-
+185	forward	1	11	11	1093	233	9	1	18	o t m sh aiin f y ar e x ch al r s l k d
+185	both	2	11	17	1093	233	9	1	18	o t m sh aiin f y ar e x ch al r s l k d
+186	fixed	0	0	0	0	0	0	1	-1	-
+186	forward	5	8	15	1115	252	21	1	32	sh d t o k l y f e aiin ch al r ar s x m
+186	both	8	10	29	1115	252	21	1	32	sh d t o k l y f e aiin ch al r ar s x m
+187	fixed	0	0	0	0	0	0	1	-1	-
+187	forward	1	4	4	1108	254	7	1	4	aiin x l k d f y s e t ch al r ar sh m o
+187	both	2	6	10	1108	254	7	1	4	aiin x l k d f y s e t ch al r ar sh m o
+188	fixed	0	0	0	0	0	0	1	-1	-
+188	forward	2	8	10	1106	241	19	1	20	t d al x s f y ar e aiin ch sh o l r k m
+188	both	4	8	15	1106	241	19	1	20	t d al x s f y ar e aiin ch sh o l r k m
+189	fixed	0	0	0	0	0	0	1	-1	-
+189	forward	5	4	14	1112	244	1	1	22	d l t sh o f y aiin e ar ch al r s m k x
+189	both	8	7	26	1112	244	1	1	22	d l t sh o f y aiin e ar ch al r s m k x
+190	fixed	0	0	0	0	0	0	1	-1	-
+190	forward	1	1	1	1045	238	19	1	2	s d t x l f y ar e aiin ch o r al sh k m
+190	both	4	3	6	1096	259	7	-1	18	m d sh ar r o y aiin e f ch al l x t k s
+191	fixed	0	0	0	0	0	0	1	-1	-
+191	forward	3	6	11	1104	260	7	1	30	ar d m al x f y sh e aiin ch r t l s k o
+191	both	6	6	19	1104	260	7	1	30	ar d m al x f y sh e aiin ch r t l s k o
+192	fixed	0	0	0	0	0	0	1	-1	-
+192	forward	5	10	21	1084	244	9	1	26	aiin sh k l o f y ar e d ch t r al s m x
+192	both	10	10	33	1095	255	25	-1	28	k sh o x m s y d e aiin ch al r ar f t l
+193	fixed	0	0	0	0	0	0	1	-1	-
+193	forward	1	1	1	1081	251	1	1	22	d x t l o f y sh e aiin ch m r ar s k al
+193	both	2	2	3	1081	251	1	1	22	d x t l o f y sh e aiin ch m r ar s k al
+194	fixed	0	0	0	0	0	0	1	-1	-
+194	forward	3	5	10	1089	257	13	1	32	t sh r x o ar y m e l ch f s aiin al k d
+194	both	8	6	26	1128	255	21	-1	14	d aiin t ar s f y l e m ch al r x k sh o
+195	fixed	0	0	0	0	0	0	1	-1	-
+195	forward	1	4	4	1080	238	19	1	24	sh s t ar f r y m e aiin ch al o d x k l
+195	both	3	6	13	1081	237	9	-1	8	s sh l t x d y aiin e al ch m o r f k ar
+196	fixed	0	0	0	0	0	0	1	-1	-
+196	forward	1	10	10	1122	237	9	1	20	t x l ar d f y aiin e m ch al o s sh k r
+196	both	3	10	12	1122	237	9	1	20	t x l ar d f y aiin e m ch al o s sh k r
+197	fixed	1	5	5	1087	248	1	1	0	al sh t l o m y x e d ch f r aiin s k ar
+197	forward	4	5	11	1087	248	1	1	0	al sh t l o m y x e d ch f r aiin s k ar
+197	both	6	6	19	1098	247	9	-1	4	t l aiin sh o f y s e k ch al r ar x d m
+198	fixed	1	9	9	1089	243	25	1	0	l f t aiin o x y d e sh ch m r s al k ar
+198	forward	3	9	17	1097	257	11	1	10	aiin m o s al f y l e t ch r x ar d k sh
+198	both	5	10	31	1097	257	11	1	10	aiin m o s al f y l e t ch r x ar d k sh
+199	fixed	0	0	0	0	0	0	1	-1	-
+199	forward	1	14	14	1096	254	11	1	28	t x s sh aiin f y ar e r ch al o l m k d
+199	both	2	14	22	1121	258	31	-1	10	aiin d m l f t y k e ar ch al r sh s x o
+200	fixed	0	0	0	0	0	0	1	-1	-
+200	forward	1	3	3	1112	260	7	1	16	s d ar sh m f y aiin e al ch x t l r k o
+200	both	2	3	6	1112	260	7	1	16	s d ar sh m f y aiin e al ch x t l r k o
+201	fixed	0	0	0	0	0	0	1	-1	-
+201	forward	2	5	6	1107	247	11	1	30	al s t sh x f y ar e l ch r o aiin m k d
+201	both	4	5	13	1113	250	31	-1	14	s d t aiin m f y k e l ch al r ar x sh o
+202	fixed	0	0	0	0	0	0	1	-1	-
+202	forward	2	6	10	1112	234	25	1	16	s al t sh m f y d e l ch r o ar aiin k x
+202	both	5	8	26	1112	234	25	1	16	s al t sh m f y d e l ch r o ar aiin k x
+203	fixed	0	0	0	0	0	0	1	-1	-
+203	forward	1	3	3	1095	244	25	1	2	al x t r sh f y d e l ch o m aiin ar k s
+203	both	3	3	6	1095	244	25	1	2	al x t r sh f y d e l ch o m aiin ar k s
+204	fixed	0	0	0	0	0	0	1	-1	-
+204	forward	3	7	15	1124	260	7	1	8	aiin s m t d l y x e k ch al r ar sh o f
+204	both	5	7	20	1124	260	7	1	8	aiin s m t d l y x e k ch al r ar sh o f
+205	fixed	0	0	0	0	0	0	1	-1	-
+205	forward	0	0	0	0	0	0	1	-1	-
+205	both	1	4	4	1067	241	3	-1	6	f d x ar o s y aiin e t ch al r sh l k m
+206	fixed	0	0	0	0	0	0	1	-1	-
+206	forward	2	4	5	1092	248	9	1	14	aiin s t ar x d y f e m ch al o l sh k r
+206	both	4	4	10	1116	259	7	-1	32	s t r aiin sh l y ar e m ch f al d x k o
+207	fixed	0	0	0	0	0	0	1	-1	-
+207	forward	1	1	1	1069	250	11	1	24	t d s l o r y ar e aiin ch x al sh f k m
+207	both	3	3	5	1109	258	25	-1	10	l s d ar m f y sh e x ch al r o aiin k t
+208	fixed	0	0	0	0	0	0	1	-1	-
+208	forward	4	4	12	1089	253	9	1	32	l s t k d f y ar e aiin ch al r x sh m o
+208	both	7	8	26	1114	236	9	-1	12	sh x f aiin t o y ar e d ch al r s l k m
+209	fixed	0	0	0	0	0	0	1	-1	-
+209	forward	2	4	6	1093	253	31	1	6	x d t s f sh y k e aiin ch l r ar m al o
+209	both	5	4	13	1093	253	31	1	6	x d t s f sh y k e aiin ch l r ar m al o
+210	fixed	1	8	8	1125	259	7	1	0	s k sh ar o f y m e aiin ch x r al l d t
+210	forward	3	8	12	1125	259	7	1	0	s k sh ar o f y m e aiin ch x r al l d t
+210	both	4	8	14	1125	259	7	1	0	s k sh ar o f y m e aiin ch x r al l d t
+211	fixed	0	0	0	0	0	0	1	-1	-
+211	forward	1	2	2	1059	248	11	1	28	sh d t f o s y ar e aiin ch al r x l k m
+211	both	1	2	2	1059	248	11	1	28	sh d t f o s y ar e aiin ch al r x l k m
+212	fixed	0	0	0	0	0	0	1	-1	-
+212	forward	1	5	5	1080	248	7	1	28	s f l t o m y aiin e k ch al r sh d ar x
+212	both	2	5	6	1098	247	23	-1	12	f s x o d sh y ar e k ch al r m aiin t l
+213	fixed	0	0	0	0	0	0	1	-1	-
+213	forward	1	3	3	1069	243	11	1	32	l d t m s f y ar e sh ch al r aiin x k o
+213	both	1	3	3	1069	243	11	1	32	l d t m s f y ar e sh ch al r aiin x k o
+214	fixed	0	0	0	0	0	0	1	-1	-
+214	forward	2	2	3	1081	247	7	1	26	x al f aiin o sh y t e l ch s r m d k ar
+214	both	4	8	12	1093	252	7	-1	12	aiin f al x d t y m e s ch l r ar k sh o
+215	fixed	0	0	0	0	0	0	1	-1	-
+215	forward	3	2	5	1085	247	25	1	28	aiin o t x d sh y ar e r ch al s l m k f
+215	both	4	6	11	1110	246	19	-1	10	t d m l s f y ar e aiin ch sh r x al k o
+216	fixed	0	0	0	0	0	0	1	-1	-
+216	forward	2	7	9	1087	237	25	1	18	t al m s d f y x e l ch sh o aiin ar k r
+216	both	5	7	19	1100	242	9	-1	4	s m al t o f y aiin e sh ch l r x d k ar
+217	fixed	0	0	0	0	0	0	1	-1	-
+217	forward	1	1	1	1073	243	11	1	10	aiin d t x sh f y ar e r ch al s m l k o
+217	both	1	1	1	1073	243	11	1	10	aiin d t x sh f y ar e r ch al s m l k o
+218	fixed	0	0	0	0	0	0	1	-1	-
+218	forward	2	6	9	1098	250	21	1	16	m o k d t f y l e x ch al r aiin s sh ar
+218	both	6	6	23	1098	250	21	1	16	m o k d t f y l e x ch al r aiin s sh ar
+219	fixed	0	0	0	0	0	0	1	-1	-
+219	forward	1	2	2	1070	245	9	1	8	s t d m sh f y ar e aiin ch al r l o k x
+219	both	3	4	7	1076	236	11	-1	24	x t o l r f y ar e aiin ch al sh m d k s
+220	fixed	0	0	0	0	0	0	1	-1	-
+220	forward	2	2	3	1070	248	7	1	18	sh al m o d f y ar e aiin ch x t r s k l
+220	both	4	4	8	1089	247	9	-1	14	r t x ar o d y aiin e f ch m al sh l k s
+221	fixed	0	0	0	0	0	0	1	-1	-
+221	forward	2	6	8	1100	246	25	1	6	d m t s o f y aiin e x ch al l ar sh k r
+221	both	7	6	18	1113	251	7	-1	12	t aiin f s d m y k e sh ch l r ar x al o
+222	fixed	0	0	0	0	0	0	1	-1	-
+222	forward	1	4	4	1086	245	9	1	8	t m f aiin x r y o e d ch s sh al l k ar
+222	both	3	4	11	1091	255	7	-1	6	aiin l al sh s t y ar e d ch x r f m k o
+223	fixed	0	0	0	0	0	0	1	-1	-
+223	forward	3	8	13	1104	251	25	1	30	aiin x ar sh o f y d e l ch al r m t k s
+223	both	4	8	18	1104	251	25	1	30	aiin x ar sh o f y d e l ch al r m t k s
+224	fixed	0	0	0	0	0	0	1	-1	-
+224	forward	1	6	6	1082	256	13	1	30	al d l s t f y aiin e o ch sh r x m k ar
+224	both	4	8	22	1093	249	7	-1	14	aiin al d ar m x y sh e o ch f r k t s l
+225	fixed	1	4	4	1091	251	7	1	0	al ar d r o f y l e aiin ch m s t x k sh
+225	forward	4	4	12	1102	249	9	1	32	t sh al ar o f y aiin e l ch d r m s k x
+225	both	6	6	21	1102	249	9	1	32	t sh al ar o f y aiin e l ch d r m s k x
+226	fixed	0	0	0	0	0	0	1	-1	-
+226	forward	4	3	8	1107	253	7	1	18	t l s d al sh y aiin e o ch f r ar m k x
+226	both	5	4	12	1107	253	7	1	18	t l s d al sh y aiin e o ch f r ar m k x
+227	fixed	0	0	0	0	0	0	1	-1	-
+227	forward	3	4	8	1098	245	25	1	26	sh m x d o l y aiin e f ch al r ar s k t
+227	both	5	4	11	1098	245	25	1	26	sh m x d o l y aiin e f ch al r ar s k t
+228	fixed	1	3	3	1070	240	25	1	0	r al x ar l f y d e sh ch aiin m t o k s
+228	forward	3	4	9	1108	257	7	1	22	aiin t d ar sh f y m e o ch s r al x k l
+228	both	5	4	14	1108	257	7	1	22	aiin t d ar sh f y m e o ch s r al x k l
+229	fixed	0	0	0	0	0	0	1	-1	-
+229	forward	1	2	2	1087	250	7	1	4	s f al k m l y aiin e d ch x r sh ar t o
+229	both	3	6	9	1087	250	7	1	4	s f al k m l y aiin e d ch x r sh ar t o
+230	fixed	0	0	0	0	0	0	1	-1	-
+230	forward	3	5	8	1116	245	7	1	24	x l s al o k y t e sh ch f r m ar d aiin
+230	both	5	10	20	1116	245	7	1	24	x l s al o k y t e sh ch f r m ar d aiin
+231	fixed	0	0	0	0	0	0	1	-1	-
+231	forward	1	1	1	1084	246	11	1	8	aiin d x l o t y s e al ch r sh m f k ar
+231	both	3	10	14	1122	258	7	-1	24	aiin d ar m sh f y al e s ch t r l x k o
+232	fixed	0	0	0	0	0	0	1	-1	-
+232	forward	1	4	4	1095	245	25	1	8	aiin al t o d f y x e s ch l r ar sh k m
+232	both	6	5	18	1096	246	9	-1	18	t s d x aiin f y ar e al ch m o sh r k l
+233	fixed	0	0	0	0	0	0	1	-1	-
+233	forward	3	2	4	1087	256	13	1	24	al d t ar l f y x e s ch sh r aiin m k o
+233	both	6	8	23	1087	242	9	-1	30	aiin r l t d f y ar e m ch al sh o s k x
+234	fixed	0	0	0	0	0	0	1	-1	-
+234	forward	5	7	15	1130	252	9	1	8	f d t l k s y aiin e x ch m r al ar sh o
+234	both	10	8	35	1130	252	9	1	8	f d t l k s y aiin e x ch m r al ar sh o
+235	fixed	0	0	0	0	0	0	1	-1	-
+235	forward	3	8	17	1107	256	7	1	6	x t aiin k d f y m e l ch al r ar o sh s
+235	both	6	8	29	1107	256	7	1	6	x t aiin k d f y m e l ch al r ar o sh s
+236	fixed	0	0	0	0	0	0	1	-1	-
+236	forward	3	2	4	1083	256	7	1	6	d l sh f o t y k e aiin ch al r ar s x m
+236	both	5	2	7	1103	255	9	-1	4	x s t ar o f y aiin e d ch al r sh l k m
+237	fixed	0	0	0	0	0	0	1	-1	-
+237	forward	2	3	5	1092	244	9	1	6	l m t ar d f y aiin e r ch al s x sh k o
+237	both	3	3	7	1092	244	9	1	6	l m t ar d f y aiin e r ch al s x sh k o
+238	fixed	0	0	0	0	0	0	1	-1	-
+238	forward	0	0	0	0	0	0	1	-1	-
+238	both	1	2	2	1090	249	11	-1	22	aiin l o ar s sh y t e f ch al r x d k m
+239	fixed	0	0	0	0	0	0	1	-1	-
+239	forward	2	3	5	1068	242	9	1	4	s x d aiin m f y ar e t ch al r o l k sh
+239	both	6	3	14	1112	259	27	-1	2	al l t k o f y ar e d ch m r aiin x s sh
+240	fixed	0	0	0	0	0	0	1	-1	-
+240	forward	3	4	8	1119	255	7	1	24	f s d ar o sh y aiin e al ch k r t x l m
+240	both	8	6	22	1119	255	7	1	24	f s d ar o sh y aiin e al ch k r t x l m
+241	fixed	0	0	0	0	0	0	1	-1	-
+241	forward	1	5	5	1120	252	9	1	2	aiin sh x ar o f y t e k ch al r m l d s
+241	both	3	5	11	1120	252	9	1	2	aiin sh x ar o f y t e k ch al r m l d s
+242	fixed	0	0	0	0	0	0	1	-1	-
+242	forward	2	5	7	1091	252	13	1	8	x d r sh o f y ar e t ch s al aiin m k l
+242	both	3	5	9	1099	250	31	-1	24	l d m ar o s y t e aiin ch al r sh k f x
+243	fixed	0	0	0	0	0	0	1	-1	-
+243	forward	0	0	0	0	0	0	1	-1	-
+243	both	2	3	4	1077	252	9	-1	8	d s t m sh f y aiin e x ch al r l ar k o
+244	fixed	0	0	0	0	0	0	1	-1	-
+244	forward	1	8	8	1089	246	9	1	22	m t d s al r y ar e l ch x f aiin sh k o
+244	both	2	8	9	1089	246	9	1	22	m t d s al r y ar e l ch x f aiin sh k o
+245	fixed	0	0	0	0	0	0	1	-1	-
+245	forward	2	5	9	1110	252	9	1	8	aiin sh t ar k d y m e x ch al r s f l o
+245	both	5	5	14	1110	252	9	1	8	aiin sh t ar k d y m e x ch al r s f l o
+246	fixed	0	0	0	0	0	0	1	-1	-
+246	forward	0	0	0	0	0	0	1	-1	-
+246	both	0	0	0	0	0	0	1	-1	-
+247	fixed	0	0	0	0	0	0	1	-1	-
+247	forward	2	4	7	1113	248	7	1	28	r d o sh f s y ar e aiin ch t al l x k m
+247	both	6	4	17	1113	248	7	1	28	r d o sh f s y ar e aiin ch t al l x k m
+248	fixed	0	0	0	0	0	0	1	-1	-
+248	forward	3	3	8	1096	263	7	1	26	x t m ar d l y k e aiin ch al r sh s o f
+248	both	5	4	13	1096	263	7	1	26	x t m ar d l y k e aiin ch al r sh s o f
+249	fixed	0	0	0	0	0	0	1	-1	-
+249	forward	3	3	6	1090	253	7	1	20	aiin d m o sh f y x e s ch al r ar t k l
+249	both	5	3	11	1102	250	11	-1	2	l d t r aiin f y s e x ch al sh ar m k o
+250	fixed	0	0	0	0	0	0	1	-1	-
+250	forward	3	3	9	1108	256	7	1	24	d s sh x o aiin y m e t ch al r l f k ar
+250	both	5	3	15	1108	256	7	1	24	d s sh x o aiin y m e t ch al r l f k ar
+251	fixed	0	0	0	0	0	0	1	-1	-
+251	forward	4	4	11	1099	257	13	1	26	sh al t ar l d y aiin e m ch x o r f k s
+251	both	6	9	27	1103	244	7	-1	10	aiin sh s t f k y x e m ch al r ar l d o
+252	fixed	1	1	1	1085	248	7	1	0	m t ar x o l y f e aiin ch al r sh d k s
+252	forward	3	1	3	1085	248	7	1	0	m t ar x o l y f e aiin ch al r sh d k s
+252	both	5	2	6	1095	251	9	-1	20	x d t m s f y sh e aiin ch al r ar k l o
+253	fixed	0	0	0	0	0	0	1	-1	-
+253	forward	2	2	3	1085	252	13	1	28	l d f ar sh s y aiin e t ch m o x r k al
+253	both	4	5	10	1101	249	11	-1	10	al d r x o m y t e aiin ch s sh ar f k l
+254	fixed	0	0	0	0	0	0	1	-1	-
+254	forward	2	5	7	1106	249	9	1	30	aiin s t sh d x y m e l ch al o r f k ar
+254	both	4	5	14	1123	246	25	-1	2	aiin x t sh o s y d e f ch al r ar l k m
+255	fixed	0	0	0	0	0	0	1	-1	-
+255	forward	3	7	11	1094	241	27	1	12	aiin l m k o f y sh e d ch al r s ar x t
+255	both	7	7	20	1099	246	25	-1	28	t x ar s d f y aiin e sh ch al r k m l o
+256	fixed	0	0	0	0	0	0	1	-1	-
+256	forward	3	8	17	1101	237	19	1	6	x ar r sh m f y t e aiin ch al o d s k l
+256	both	8	8	29	1106	253	9	-1	24	t x l d s f y ar e o ch al r aiin m sh k
+257	fixed	1	1	1	1077	242	9	1	0	s d t ar o f y x e al ch m r aiin sh l k
+257	forward	3	3	6	1081	252	11	1	32	l r s ar o t y aiin e x ch al f m d k sh
+257	both	5	4	12	1081	252	11	1	32	l r s ar o t y aiin e x ch al f m d k sh
+258	fixed	0	0	0	0	0	0	1	-1	-
+258	forward	2	5	8	1086	249	31	1	16	r d m al aiin f y ar e x ch t o sh l k s
+258	both	3	5	10	1086	249	31	1	16	r d m al aiin f y ar e x ch t o sh l k s
+259	fixed	1	1	1	1056	239	31	1	0	m d l sh o f y t e al ch s x ar aiin k r
+259	forward	3	2	5	1081	257	33	1	32	f k m ar l sh y aiin e t ch al r s x d o
+259	both	4	2	7	1081	257	33	1	32	f k m ar l sh y aiin e t ch al r s x d o
+260	fixed	0	0	0	0	0	0	1	-1	-
+260	forward	1	7	7	1096	250	11	1	4	x m t f l sh y ar e r ch al o aiin s k d
+260	both	2	7	10	1096	250	11	1	4	x m t f l sh y ar e r ch al o aiin s k d
+261	fixed	1	3	3	1092	248	9	1	0	aiin x t ar m d y sh e r ch al s f l k o
+261	forward	2	3	5	1097	261	7	1	22	aiin d sh ar o f y s e l ch al r x t k m
+261	both	3	6	11	1097	261	7	1	22	aiin d sh ar o f y s e l ch al r x t k m
+262	fixed	0	0	0	0	0	0	1	-1	-
+262	forward	1	4	4	1089	238	1	1	28	x sh t m l f y aiin e d ch al r ar s k o
+262	both	3	4	7	1092	240	11	-1	32	l m t sh x f y s e aiin ch al r ar d k o
+263	fixed	0	0	0	0	0	0	1	-1	-
+263	forward	1	1	1	1060	227	19	1	24	t d f ar l s y sh e aiin ch al r m x k o
+263	both	1	1	1	1060	227	19	1	24	t d f ar l s y sh e aiin ch al r m x k o
+264	fixed	0	0	0	0	0	0	1	-1	-
+264	forward	2	4	8	1097	238	9	1	10	d x t ar r f y l e sh ch al m aiin s k o
+264	both	3	4	9	1097	238	9	1	10	d x t ar r f y l e sh ch al m aiin s k o
+265	fixed	0	0	0	0	0	0	1	-1	-
+265	forward	2	25	30	1110	255	7	1	28	d sh f ar o l y x e aiin ch al m t r k s
+265	both	6	25	41	1110	255	7	1	28	d sh f ar o l y x e aiin ch al m t r k s
+266	fixed	0	0	0	0	0	0	1	-1	-
+266	forward	1	1	1	1072	249	25	1	22	x f sh ar d l y aiin e o ch s r m al k t
+266	both	2	1	2	1072	249	25	1	22	x f sh ar d l y aiin e o ch s r m al k t
+267	fixed	0	0	0	0	0	0	1	-1	-
+267	forward	2	4	5	1105	253	13	1	16	aiin d t s m f y l e x ch al o r ar k sh
+267	both	4	6	14	1105	253	13	1	16	aiin d t s m f y l e x ch al o r ar k sh
+268	fixed	0	0	0	0	0	0	1	-1	-
+268	forward	3	7	9	1099	256	31	1	24	x d sh al s t y m e aiin ch r o f l k ar
+268	both	5	8	20	1099	256	31	1	24	x d sh al s t y m e aiin ch r o f l k ar
+269	fixed	0	0	0	0	0	0	1	-1	-
+269	forward	5	4	12	1111	250	25	1	12	aiin sh t r o f y d e l ch ar x s al k m
+269	both	7	4	18	1111	250	25	1	12	aiin sh t r o f y d e l ch ar x s al k m
+270	fixed	0	0	0	0	0	0	1	-1	-
+270	forward	2	7	8	1096	249	9	1	18	t m l ar sh f y x e aiin ch al o d r k s
+270	both	6	7	20	1097	253	31	-1	22	sh d l m al s y k e t ch f r aiin x o ar
+271	fixed	0	0	0	0	0	0	1	-1	-
+271	forward	1	1	1	1086	251	11	1	6	l x t ar r f y aiin e sh ch m s al d k o
+271	both	3	3	6	1086	251	11	1	6	l x t ar r f y aiin e sh ch m s al d k o
+272	fixed	0	0	0	0	0	0	1	-1	-
+272	forward	4	3	9	1104	244	1	1	18	d l t x o f y aiin e s ch al sh ar m k r
+272	both	8	3	17	1104	244	1	1	18	d l t x o f y aiin e s ch al sh ar m k r
+273	fixed	0	0	0	0	0	0	1	-1	-
+273	forward	5	4	12	1101	251	25	1	22	k f d ar o al y aiin e sh ch l r x t s m
+273	both	8	6	22	1117	246	1	-1	0	d l t sh o aiin y al e ar ch f r m s k x
+274	fixed	0	0	0	0	0	0	1	-1	-
+274	forward	1	1	1	1058	238	19	1	28	t d m ar s f y l e aiin ch x r al o k sh
+274	both	4	5	9	1091	245	27	-1	12	t k sh ar o al y x e d ch l r f s aiin m
+275	fixed	0	0	0	0	0	0	1	-1	-
+275	forward	3	4	8	1098	260	13	1	28	t d s ar o f y r e l ch al m aiin x k sh
+275	both	5	8	23	1104	239	31	-1	0	t aiin al ar s f y sh e x ch m o d l k r
+276	fixed	0	0	0	0	0	0	1	-1	-
+276	forward	2	10	11	1093	250	27	1	22	r l t s m f y al e aiin ch sh d ar x k o
+276	both	3	10	12	1093	250	27	1	22	r l t s m f y al e aiin ch sh d ar x k o
+277	fixed	0	0	0	0	0	0	1	-1	-
+277	forward	1	3	3	1075	254	11	1	2	aiin r t x al l y f e m ch ar s sh d k o
+277	both	4	3	9	1095	252	9	-1	12	aiin m t f d l y x e k ch al r ar sh s o
+278	fixed	0	0	0	0	0	0	1	-1	-
+278	forward	3	9	20	1097	253	5	1	22	x t d sh o k y f e l ch ar r aiin s m al
+278	both	6	9	27	1108	251	7	-1	6	t x al m s f y o e l ch ar r k aiin sh d
+279	fixed	0	0	0	0	0	0	1	-1	-
+279	forward	0	0	0	0	0	0	1	-1	-
+279	both	2	5	10	1085	248	31	-1	6	t s f l x o y al e aiin ch m r d sh k ar
+280	fixed	1	2	2	1104	256	9	1	0	s d m ar t f y x e l ch al r aiin k sh o
+280	forward	5	6	15	1104	255	13	1	10	aiin d t ar r sh y s e m ch al o f x k l
+280	both	8	6	24	1127	259	9	-1	16	t sh k ar o f y l e x ch al r aiin m d s
+281	fixed	0	0	0	0	0	0	1	-1	-
+281	forward	2	4	5	1093	244	1	1	24	d o r sh s f y ar e aiin ch al l m t k x
+281	both	3	4	6	1093	244	1	1	24	d o r sh s f y ar e aiin ch al l m t k x
+282	fixed	0	0	0	0	0	0	1	-1	-
+282	forward	3	5	11	1096	250	9	1	30	aiin s t m d f y ar e x ch al r k sh l o
+282	both	6	7	25	1102	257	7	-1	10	sh k o ar d x y aiin e f ch m r s al t l
+283	fixed	0	0	0	0	0	0	1	-1	-
+283	forward	2	7	13	1080	245	17	1	22	aiin k x sh t s y d e ar ch al r f m l o
+283	both	2	7	13	1080	245	17	1	22	aiin k x sh t s y d e ar ch al r f m l o
+284	fixed	0	0	0	0	0	0	1	-1	-
+284	forward	1	2	2	1096	238	3	1	22	t d o r s f y m e l ch al sh x aiin k ar
+284	both	3	4	7	1096	238	3	1	22	t d o r s f y m e l ch al sh x aiin k ar
+285	fixed	0	0	0	0	0	0	1	-1	-
+285	forward	2	4	7	1079	246	7	1	24	aiin s m l ar f y t e sh ch d r k al x o
+285	both	5	6	21	1099	248	11	-1	12	t ar l m s f y x e r ch al o sh aiin k d
+286	fixed	0	0	0	0	0	0	1	-1	-
+286	forward	1	2	2	1092	247	25	1	26	aiin o d ar m f y sh e s ch r l t al k x
+286	both	4	4	9	1098	252	11	-1	8	x f t ar l r y s e sh ch al m aiin d k o
+287	fixed	0	0	0	0	0	0	1	-1	-
+287	forward	4	6	17	1114	261	7	1	4	x sh s ar d f y aiin e o ch al r t m k l
+287	both	7	6	24	1114	261	7	1	4	x sh s ar d f y aiin e o ch al r t m k l
+288	fixed	0	0	0	0	0	0	1	-1	-
+288	forward	1	6	6	1100	248	7	1	26	d al s sh o x y l e t ch f r aiin m k ar
+288	both	3	7	15	1116	257	7	-1	8	aiin k m ar d f y t e l ch x r sh s al o
+289	fixed	0	0	0	0	0	0	1	-1	-
+289	forward	2	2	3	1066	242	25	1	16	l d f aiin o s y ar e sh ch al r x m k t
+289	both	5	2	7	1086	249	11	-1	8	sh r t ar s f y aiin e l ch al m x d k o
+290	fixed	0	0	0	0	0	0	1	-1	-
+290	forward	1	5	5	1090	250	9	1	12	aiin t l m d f y ar e s ch al r sh x k o
+290	both	2	18	23	1093	247	11	-1	28	t ar x sh r f y s e aiin ch al o m l k d
+291	fixed	0	0	0	0	0	0	1	-1	-
+291	forward	0	0	0	0	0	0	1	-1	-
+291	both	3	3	5	1090	247	19	-1	18	t d x ar o sh y f e aiin ch al r l m k s
+292	fixed	0	0	0	0	0	0	1	-1	-
+292	forward	4	4	10	1095	253	31	1	30	aiin d t sh o x y k e s ch al r ar f l m
+292	both	7	8	22	1117	252	9	-1	14	aiin d m l o f y ar e s ch k r x t sh al
+293	fixed	0	0	0	0	0	0	1	-1	-
+293	forward	5	8	18	1098	249	9	1	24	aiin x t al o d y ar e f ch s l m r k sh
+293	both	11	8	36	1098	249	9	1	24	aiin x t al o d y ar e f ch s l m r k sh
+294	fixed	0	0	0	0	0	0	1	-1	-
+294	forward	0	0	0	0	0	0	1	-1	-
+294	both	1	2	2	1080	250	25	-1	22	f al o ar l s y d e aiin ch r x sh m k t
+295	fixed	1	2	2	1099	251	19	1	0	sh d s m l t y x e aiin ch al f o r k ar
+295	forward	1	2	2	1099	251	19	1	0	sh d s m l t y x e aiin ch al f o r k ar
+295	both	3	10	17	1099	251	19	1	0	sh d s m l t y x e aiin ch al f o r k ar
+296	fixed	0	0	0	0	0	0	1	-1	-
+296	forward	4	6	9	1101	255	11	1	26	f sh o al aiin m y ar e r ch t x s l k d
+296	both	6	6	15	1101	255	11	1	26	f sh o al aiin m y ar e r ch t x s l k d
+297	fixed	1	10	10	1104	243	9	1	0	x s t m d f y aiin e l ch al o ar r k sh
+297	forward	2	10	12	1104	243	9	1	0	x s t m d f y aiin e l ch al o ar r k sh
+297	both	3	10	16	1104	243	9	1	0	x s t m d f y aiin e l ch al o ar r k sh
+298	fixed	0	0	0	0	0	0	1	-1	-
+298	forward	0	0	0	0	0	0	1	-1	-
+298	both	1	3	3	1089	241	9	-1	0	al s t r l f y m e aiin ch d o x sh k ar
+299	fixed	0	0	0	0	0	0	1	-1	-
+299	forward	3	4	7	1102	250	19	1	20	t d x ar m f y sh e aiin ch l r al s k o
+299	both	5	7	15	1102	250	19	1	20	t d x ar m f y sh e aiin ch l r al s k o
+300	fixed	0	0	0	0	0	0	1	-1	-
+300	forward	1	1	1	1082	242	11	1	2	aiin d t ar x m y f e l ch al r s o k sh
+300	both	2	8	9	1114	262	11	-1	20	aiin al sh ar o s y t e l ch f r m x k d
+301	fixed	0	0	0	0	0	0	1	-1	-
+301	forward	3	6	14	1090	257	7	1	12	aiin sh s t o f y ar e d ch al r k m x l
+301	both	8	6	27	1104	246	9	-1	10	x m r ar d f y aiin e al ch t o s sh k l
+302	fixed	0	0	0	0	0	0	1	-1	-
+302	forward	2	2	3	1092	256	7	1	2	sh m d ar o f y aiin e l ch al r s t k x
+302	both	3	6	9	1092	256	7	1	2	sh m d ar o f y aiin e l ch al r s t k x
+303	fixed	0	0	0	0	0	0	1	-1	-
+303	forward	2	2	3	1073	246	19	1	18	l d f t o sh y aiin e x ch al r ar m k s
+303	both	4	3	7	1083	241	9	-1	2	t l s ar m d y aiin e x ch al r sh o k f
+304	fixed	0	0	0	0	0	0	1	-1	-
+304	forward	1	1	1	1070	251	19	1	12	f sh t m s l y ar e aiin ch r x d al k o
+304	both	1	1	1	1070	251	19	1	12	f sh t m s l y ar e aiin ch r x d al k o
+305	fixed	0	0	0	0	0	0	1	-1	-
+305	forward	2	3	5	1085	250	9	1	14	m r t ar l f y aiin e al ch d sh x s k o
+305	both	2	3	5	1085	250	9	1	14	m r t ar l f y aiin e al ch d sh x s k o
+306	fixed	0	0	0	0	0	0	1	-1	-
+306	forward	2	1	2	1082	254	7	1	12	sh d s ar o x y m e aiin ch l r al t k f
+306	both	6	4	10	1093	253	13	-1	28	f d t al o l y aiin e m ch x r ar s k sh
+307	fixed	0	0	0	0	0	0	1	-1	-
+307	forward	1	6	6	1087	247	31	1	4	o d s sh m f y t e l ch al r aiin k x ar
+307	both	3	8	18	1108	242	21	-1	22	d o t x k f y ar e l ch al r aiin m sh s
+308	fixed	1	1	1	1061	242	19	1	0	t d x s o m y sh e aiin ch f r ar al k l
+308	forward	3	9	11	1076	242	11	1	2	x s t m d sh y ar e f ch al r aiin l k o
+308	both	5	9	16	1092	239	9	-1	16	l r al t d f y aiin e sh ch m o s x k ar
+309	fixed	0	0	0	0	0	0	1	-1	-
+309	forward	2	3	5	1109	265	7	1	20	al f ar s d sh y aiin e m ch x r l t k o
+309	both	5	4	15	1109	265	7	1	20	al f ar s d sh y aiin e m ch x r l t k o
+310	fixed	0	0	0	0	0	0	1	-1	-
+310	forward	0	0	0	0	0	0	1	-1	-
+310	both	2	1	2	1095	261	7	-1	28	aiin s sh m d f y ar e x ch al l r t k o
+311	fixed	0	0	0	0	0	0	1	-1	-
+311	forward	3	3	7	1105	258	13	1	26	x d f l o sh y r e t ch s al aiin m k ar
+311	both	5	3	11	1105	258	13	1	26	x d f l o sh y r e t ch s al aiin m k ar
+312	fixed	0	0	0	0	0	0	1	-1	-
+312	forward	3	3	7	1096	259	7	1	6	aiin t s m d sh y ar e x ch f al l r k o
+312	both	6	6	19	1096	259	7	1	6	aiin t s m d sh y ar e x ch f al l r k o
+313	fixed	0	0	0	0	0	0	1	-1	-
+313	forward	2	1	2	1079	244	11	1	16	t r x l d f y ar e aiin ch s al o m k sh
+313	both	4	3	6	1079	244	11	1	16	t r x l d f y ar e aiin ch s al o m k sh
+314	fixed	0	0	0	0	0	0	1	-1	-
+314	forward	0	0	0	0	0	0	1	-1	-
+314	both	1	2	2	1061	254	13	-1	28	x d t l sh f y aiin e s ch al r ar m k o
+315	fixed	0	0	0	0	0	0	1	-1	-
+315	forward	1	1	1	1061	251	11	1	22	t d r ar o f y m e aiin ch al s sh l k x
+315	both	2	10	11	1080	241	27	-1	4	x aiin l sh s f y o e m ch al ar d r k t
+316	fixed	0	0	0	0	0	0	1	-1	-
+316	forward	1	14	14	1088	242	9	1	16	r sh t s d f y aiin e m ch al o l x k ar
+316	both	5	14	30	1092	240	7	-1	32	d ar x l o f y m e aiin ch t r s al sh k
+317	fixed	1	5	5	1078	248	7	1	0	m sh o s al d y aiin e l ch r x t f k ar
+317	forward	1	5	5	1078	248	7	1	0	m sh o s al d y aiin e l ch r x t f k ar
+317	both	2	5	7	1100	245	7	-1	16	d t f ar x k y l e aiin ch al r s o sh m
+318	fixed	0	0	0	0	0	0	1	-1	-
+318	forward	1	2	2	1076	252	13	1	24	aiin d t sh l m y ar e x ch al r f s k o
+318	both	2	6	8	1076	252	13	1	24	aiin d t sh l m y ar e x ch al r f s k o
+319	fixed	1	3	3	1066	253	11	1	0	f d s ar o x y m e aiin ch al r t l k sh
+319	forward	3	5	10	1100	258	13	1	32	t sh f ar s d y x e m ch al o aiin r k l
+319	both	4	5	13	1100	258	13	1	32	t sh f ar s d y x e m ch al o aiin r k l
+320	fixed	1	3	3	1082	247	7	1	0	d sh f ar x l y aiin e al ch t r s m k o
+320	forward	2	3	4	1102	255	11	1	18	sh ar t x l f y aiin e r ch al s m d k o
+320	both	3	3	6	1102	255	11	1	18	sh ar t x l f y aiin e r ch al s m d k o
+321	fixed	0	0	0	0	0	0	1	-1	-
+321	forward	2	5	7	1097	248	25	1	28	l x s ar o f y d e aiin ch al t m r k sh
+321	both	6	5	15	1097	248	25	1	28	l x s ar o f y d e aiin ch al t m r k sh
+322	fixed	0	0	0	0	0	0	1	-1	-
+322	forward	1	3	3	1099	244	9	1	4	o t x r sh d y m e aiin ch al f ar l k s
+322	both	5	6	17	1099	244	9	1	4	o t x r sh d y m e aiin ch al f ar l k s
+323	fixed	0	0	0	0	0	0	1	-1	-
+323	forward	1	1	1	1069	247	25	1	26	sh r d ar al f y x e l ch m o aiin t k s
+323	both	4	8	12	1084	246	19	-1	12	t d r sh s f y ar e m ch l o x aiin k al
+324	fixed	0	0	0	0	0	0	1	-1	-
+324	forward	3	4	8	1090	233	9	1	6	f d aiin k l t y al e s ch sh r ar m x o
+324	both	6	5	15	1090	233	9	1	6	f d aiin k l t y al e s ch sh r ar m x o
+325	fixed	0	0	0	0	0	0	1	-1	-
+325	forward	2	7	10	1066	254	19	1	26	sh x ar t o f y aiin e al ch m r d s k l
+325	both	5	8	20	1084	236	9	-1	10	x sh l ar s d y m e al ch aiin o r t k f
+326	fixed	0	0	0	0	0	0	1	-1	-
+326	forward	2	16	17	1106	253	9	1	6	aiin m t l d f y ar e x ch al r s sh k o
+326	both	4	16	22	1106	253	9	1	6	aiin m t l d f y ar e x ch al r s sh k o
+327	fixed	0	0	0	0	0	0	1	-1	-
+327	forward	4	2	6	1104	264	7	1	24	x d sh ar o f y l e aiin ch al r t m k s
+327	both	8	6	17	1118	242	9	-1	6	s t m ar al o y d e l ch f r aiin sh k x
+328	fixed	0	0	0	0	0	0	1	-1	-
+328	forward	1	4	4	1083	251	7	1	16	t l al d sh r y aiin e x ch ar s m f k o
+328	both	1	4	4	1083	251	7	1	16	t l al d sh r y aiin e x ch ar s m f k o
+329	fixed	0	0	0	0	0	0	1	-1	-
+329	forward	2	4	6	1099	252	25	1	12	aiin al x ar s l y sh e d ch m o t r k f
+329	both	3	12	18	1103	244	19	-1	30	al d f ar o t y m e aiin ch sh r l s k x
+330	fixed	0	0	0	0	0	0	1	-1	-
+330	forward	1	5	5	1071	246	11	1	14	m d t x s f y ar e aiin ch al o l sh k r
+330	both	4	5	13	1101	241	1	-1	14	m r t sh l f y aiin e d ch al ar s x k o
+331	fixed	1	3	3	1081	248	9	1	0	aiin l t x d f y r e m ch sh o ar s k al
+331	forward	4	9	15	1097	242	11	1	30	aiin s t al o l y x e f ch k r m d sh ar
+331	both	8	11	32	1106	256	9	-1	8	aiin r t f d x y l e al ch s o ar sh k m
+332	fixed	0	0	0	0	0	0	1	-1	-
+332	forward	0	0	0	0	0	0	1	-1	-
+332	both	0	0	0	0	0	0	1	-1	-
+333	fixed	1	2	2	1075	257	13	1	0	x d t m o s y aiin e f ch al r ar l k sh
+333	forward	4	6	13	1092	238	31	1	30	k l t sh x f y m e s ch al r aiin ar d o
+333	both	7	6	24	1106	248	7	-1	14	l k al ar d f y t e s ch m r aiin x sh o
+334	fixed	0	0	0	0	0	0	1	-1	-
+334	forward	4	8	14	1122	239	25	1	24	t l al d aiin f y m e x ch sh o ar s k r
+334	both	8	8	23	1122	239	25	1	24	t l al d aiin f y m e x ch sh o ar s k r
+335	fixed	1	5	5	1104	258	7	1	0	d s sh x f m y ar e aiin ch k r o al t l
+335	forward	2	16	21	1124	258	9	1	2	sh x ar m d f y aiin e r ch o al t l k s
+335	both	6	16	28	1124	258	9	1	2	sh x ar m d f y aiin e r ch o al t l k s
+336	fixed	0	0	0	0	0	0	1	-1	-
+336	forward	2	1	2	1101	262	21	1	20	d m t ar x f y s e k ch al r aiin l sh o
+336	both	3	5	7	1101	262	21	1	20	d m t ar x f y s e k ch al r aiin l sh o
+337	fixed	0	0	0	0	0	0	1	-1	-
+337	forward	4	3	7	1094	257	25	1	8	aiin t l ar r d y al e o ch m s f sh k x
+337	both	7	4	13	1124	244	25	-1	2	m aiin t d o f y r e l ch al x ar sh k s
+338	fixed	0	0	0	0	0	0	1	-1	-
+338	forward	2	4	7	1082	243	11	1	28	aiin d t ar x m y l e sh ch al r f s k o
+338	both	5	6	19	1108	251	9	-1	0	t m x r d f y ar e s ch al o aiin sh k l
+339	fixed	0	0	0	0	0	0	1	-1	-
+339	forward	0	0	0	0	0	0	1	-1	-
+339	both	1	4	4	1088	248	7	-1	4	t d al sh s f y ar e aiin ch x r l m k o
+340	fixed	0	0	0	0	0	0	1	-1	-
+340	forward	0	0	0	0	0	0	1	-1	-
+340	both	1	2	2	1086	260	7	-1	10	aiin al m f s l y ar e t ch x r d sh k o
+341	fixed	0	0	0	0	0	0	1	-1	-
+341	forward	2	8	10	1098	251	11	1	22	ar l m t al f y s e r ch x d aiin sh k o
+341	both	5	8	20	1109	252	7	-1	2	sh aiin d x o r y s e t ch al m l f k ar
+342	fixed	0	0	0	0	0	0	1	-1	-
+342	forward	2	2	4	1098	246	9	1	12	sh aiin t d o f y x e k ch al r l m s ar
+342	both	4	6	14	1122	247	31	-1	6	al d k ar x f y t e aiin ch sh r s m l o
+343	fixed	1	1	1	1067	247	25	1	0	m r d x l sh y ar e aiin ch al o s t k f
+343	forward	2	4	5	1097	258	9	1	4	l sh t ar o f y aiin e s ch al r m k d x
+343	both	4	4	7	1097	258	9	1	4	l sh t ar o f y aiin e s ch al r m k d x
+344	fixed	0	0	0	0	0	0	1	-1	-
+344	forward	4	6	14	1095	257	13	1	10	x d t l o m y sh e r ch al aiin ar s k f
+344	both	4	6	14	1095	257	13	1	10	x d t l o m y sh e r ch al aiin ar s k f
+345	fixed	0	0	0	0	0	0	1	-1	-
+345	forward	3	6	8	1083	247	7	1	4	d m x ar f l y sh e aiin ch al r s t k o
+345	both	4	6	13	1124	249	9	-1	26	l d t x m f y ar e s ch al r aiin k sh o
+346	fixed	1	3	3	1066	244	9	1	0	aiin m t ar d f y sh e k ch al r s x l o
+346	forward	1	3	3	1066	244	9	1	0	aiin m t ar d f y sh e k ch al r s x l o
+346	both	4	4	14	1104	245	7	-1	16	aiin l x s d f y k e sh ch t r ar o m al
+347	fixed	0	0	0	0	0	0	1	-1	-
+347	forward	3	7	11	1096	249	11	1	6	x s t sh d f y m e ar ch al r aiin l k o
+347	both	4	7	14	1096	249	11	1	6	x s t sh d f y m e ar ch al r aiin l k o
+348	fixed	0	0	0	0	0	0	1	-1	-
+348	forward	2	4	5	1073	248	27	1	32	sh al t m x f y o e aiin ch l r ar d k s
+348	both	2	4	5	1073	248	27	1	32	sh al t m x f y o e aiin ch l r ar d k s
+349	fixed	0	0	0	0	0	0	1	-1	-
+349	forward	2	2	3	1085	255	25	1	4	l k t ar d sh y aiin e f ch al r m s x o
+349	both	4	5	12	1097	245	25	-1	18	s m t ar d f y aiin e sh ch al o r l k x
+350	fixed	0	0	0	0	0	0	1	-1	-
+350	forward	3	2	5	1073	257	7	1	4	o f x al l sh y m e aiin ch s r ar d k t
+350	both	3	2	5	1073	257	7	1	4	o f x al l sh y m e aiin ch s r ar d k t
+351	fixed	0	0	0	0	0	0	1	-1	-
+351	forward	1	5	5	1101	257	11	1	6	f al s m d sh y l e t ch k r ar x aiin o
+351	both	5	5	13	1101	257	11	1	6	f al s m d sh y l e t ch k r ar x aiin o
+352	fixed	0	0	0	0	0	0	1	-1	-
+352	forward	1	4	4	1055	246	13	1	32	aiin o l d al f y s e t ch m r ar x k sh
+352	both	2	5	9	1122	264	11	-1	16	o aiin sh ar x f y m e t ch s d r al k l
+353	fixed	0	0	0	0	0	0	1	-1	-
+353	forward	3	4	11	1095	248	11	1	28	l x t al sh m y ar e s ch f r aiin d k o
+353	both	4	5	16	1102	247	11	-1	12	x l r aiin o t y f e s ch al d m sh k ar
+354	fixed	0	0	0	0	0	0	1	-1	-
+354	forward	1	4	4	1092	242	31	1	20	s d o l x f y sh e al ch t r aiin m k ar
+354	both	3	4	7	1106	235	9	-1	2	t r m ar d f y aiin e sh ch al x l o k s
+355	fixed	0	0	0	0	0	0	1	-1	-
+355	forward	3	3	7	1102	258	11	1	14	aiin l t s o m y ar e f ch al r x sh k d
+355	both	6	6	17	1104	255	9	-1	24	al f t ar aiin m y s e l ch d r sh x k o
+356	fixed	0	0	0	0	0	0	1	-1	-
+356	forward	3	6	13	1092	244	19	1	32	t d x ar r f y aiin e s ch al o sh m k l
+356	both	6	9	32	1092	244	19	1	32	t d x ar r f y aiin e s ch al o sh m k l
+357	fixed	0	0	0	0	0	0	1	-1	-
+357	forward	2	4	6	1089	259	11	1	8	t l m s o f y ar e aiin ch al r sh x k d
+357	both	5	5	16	1093	246	7	-1	24	d al x sh o f y aiin e t ch ar r s m l k
+358	fixed	0	0	0	0	0	0	1	-1	-
+358	forward	4	5	12	1117	255	11	1	24	l sh t ar m f y s e r ch al d aiin o k x
+358	both	6	5	17	1117	255	11	1	24	l sh t ar m f y s e r ch al d aiin o k x
+359	fixed	0	0	0	0	0	0	1	-1	-
+359	forward	0	0	0	0	0	0	1	-1	-
+359	both	1	2	2	1068	245	1	-1	22	d al t m x f y r e l ch sh s ar aiin k o
+360	fixed	0	0	0	0	0	0	1	-1	-
+360	forward	3	3	6	1094	247	9	1	24	aiin k t sh o f y x e d ch al r s l m ar
+360	both	6	4	14	1097	240	9	-1	6	d m l s t f y ar e x ch al r sh aiin k o
+361	fixed	0	0	0	0	0	0	1	-1	-
+361	forward	3	3	8	1089	248	11	1	16	t f al ar r m y l e x ch s sh aiin d k o
+361	both	6	4	16	1095	246	9	-1	24	t l d m o f y ar e aiin ch al r sh s k x
+362	fixed	0	0	0	0	0	0	1	-1	-
+362	forward	1	3	3	1094	256	9	1	4	aiin m t ar s f y x e d ch al r l sh k o
+362	both	2	3	6	1094	256	9	1	4	aiin m t ar s f y x e d ch al r l sh k o
+363	fixed	0	0	0	0	0	0	1	-1	-
+363	forward	3	6	11	1086	236	25	1	4	aiin al t s sh f y d e x ch m o ar l k r
+363	both	7	18	37	1106	261	7	-1	10	aiin t sh s d al y r e l ch f m ar x k o
+364	fixed	0	0	0	0	0	0	1	-1	-
+364	forward	1	3	3	1087	237	19	1	30	t d s l sh f y ar e m ch al r aiin x k o
+364	both	3	8	13	1105	249	9	-1	12	d r x ar t f y m e aiin ch al sh l s k o
+365	fixed	0	0	0	0	0	0	1	-1	-
+365	forward	3	3	6	1079	247	9	1	2	s t r m d f y ar e aiin ch al l x sh k o
+365	both	5	3	9	1079	247	9	1	2	s t r m d f y ar e aiin ch al l x sh k o
+366	fixed	0	0	0	0	0	0	1	-1	-
+366	forward	3	4	9	1084	240	11	1	18	aiin d t ar m f y s e x ch al r sh l k o
+366	both	6	5	20	1102	248	11	-1	0	t r l sh ar f y x e s ch al m aiin d k o
+367	fixed	0	0	0	0	0	0	1	-1	-
+367	forward	4	3	8	1109	267	13	1	28	t d f ar o l y r e m ch al sh aiin x k s
+367	both	7	7	18	1109	267	13	1	28	t d f ar o l y r e m ch al sh aiin x k s
+368	fixed	0	0	0	0	0	0	1	-1	-
+368	forward	3	10	13	1092	244	9	1	28	aiin s m l o f y ar e d ch al r sh t k x
+368	both	6	10	19	1092	244	9	1	28	aiin s m l o f y ar e d ch al r sh t k x
+369	fixed	0	0	0	0	0	0	1	-1	-
+369	forward	3	6	12	1112	253	9	1	26	aiin m t ar d f y r e l ch x o s sh k al
+369	both	7	7	28	1116	244	27	-1	6	sh s t x f l y r e o ch al d m aiin k ar
+370	fixed	1	2	2	1084	255	11	1	0	al ar r t sh f y s e m ch x o aiin d k l
+370	forward	3	8	12	1095	235	9	1	2	r t sh f o s y m e x ch al d aiin l k ar
+370	both	7	11	30	1096	258	21	-1	20	aiin k o al l d y ar e x ch m r s t f sh
+371	fixed	0	0	0	0	0	0	1	-1	-
+371	forward	2	2	4	1131	242	9	1	12	aiin f t s o sh y m e d ch x r al l k ar
+371	both	4	3	9	1131	242	9	1	12	aiin f t s o sh y m e d ch x r al l k ar
+372	fixed	0	0	0	0	0	0	1	-1	-
+372	forward	2	5	6	1101	247	9	1	2	l s x sh d r y f e t ch al o aiin m k ar
+372	both	5	5	14	1101	247	9	1	2	l s x sh d r y f e t ch al o aiin m k ar
+373	fixed	0	0	0	0	0	0	1	-1	-
+373	forward	1	8	8	1108	249	9	1	22	t s aiin x d f y ar e r ch al o m sh k l
+373	both	5	8	16	1108	249	9	1	22	t s aiin x d f y ar e r ch al o m sh k l
+374	fixed	0	0	0	0	0	0	1	-1	-
+374	forward	3	4	10	1098	245	9	1	26	aiin x t ar f m y sh e r ch al o d s k l
+374	both	7	5	22	1102	251	7	-1	8	l t s ar d f y k e sh ch m r aiin o x al
+375	fixed	0	0	0	0	0	0	1	-1	-
+375	forward	4	4	10	1097	255	7	1	2	aiin al l t o f y k e d ch x r sh m s ar
+375	both	8	9	28	1109	256	9	-1	30	x d t aiin k o y f e l ch al r s m sh ar
+376	fixed	0	0	0	0	0	0	1	-1	-
+376	forward	0	0	0	0	0	0	1	-1	-
+376	both	3	6	10	1080	237	9	-1	24	o k t sh d f y aiin e s ch al r ar x m l
+377	fixed	1	4	4	1074	236	9	1	0	s sh l d t f y ar e k ch al r aiin m x o
+377	forward	2	4	6	1081	257	7	1	18	sh l d t o f y ar e aiin ch al r m x k s
+377	both	4	4	10	1104	249	9	-1	14	m f t ar o r y aiin e d ch al l sh s k x
+378	fixed	0	0	0	0	0	0	1	-1	-
+378	forward	0	0	0	0	0	0	1	-1	-
+378	both	2	5	7	1085	241	3	-1	6	t d o x sh f y aiin e r ch s al l m k ar
+379	fixed	1	2	2	1095	256	25	1	0	x m t s o l y d e aiin ch al r sh k f ar
+379	forward	3	3	8	1109	253	25	1	4	aiin l t ar d f y o e sh ch al r x m k s
+379	both	7	10	22	1112	249	25	-1	14	t sh al ar o aiin y d e l ch s r m x k f
+380	fixed	0	0	0	0	0	0	1	-1	-
+380	forward	0	0	0	0	0	0	1	-1	-
+380	both	3	12	16	1108	263	11	-1	24	l r aiin m o f y t e x ch s d ar al k sh
+381	fixed	0	0	0	0	0	0	1	-1	-
+381	forward	2	3	4	1083	240	27	1	14	aiin f m t l x y ar e d ch al r sh s k o
+381	both	4	3	7	1086	246	1	-1	30	d r s sh o f y ar e aiin ch x l t m k al
+382	fixed	1	6	6	1117	256	9	1	0	aiin t s al o ar y x e d ch m l sh r k f
+382	forward	4	9	19	1117	256	9	1	0	aiin t s al o ar y x e d ch m l sh r k f
+382	both	6	16	38	1117	256	9	1	0	aiin t s al o ar y x e d ch m l sh r k f
+383	fixed	1	1	1	1098	239	19	1	0	f sh x ar l m y aiin e r ch al s d t k o
+383	forward	2	2	3	1098	239	19	1	0	f sh x ar l m y aiin e r ch al s d t k o
+383	both	2	2	3	1098	239	19	1	0	f sh x ar l m y aiin e r ch al s d t k o
+384	fixed	0	0	0	0	0	0	1	-1	-
+384	forward	2	4	5	1114	250	11	1	8	l sh al aiin m f y ar e t ch r d x s k o
+384	both	5	4	10	1114	250	11	1	8	l sh al aiin m f y ar e t ch r d x s k o
+385	fixed	0	0	0	0	0	0	1	-1	-
+385	forward	3	9	17	1102	252	13	1	14	t d l r aiin sh y f e x ch al o ar m k s
+385	both	5	18	39	1111	253	11	-1	20	aiin sh t r l f y s e m ch al d ar x k o
+386	fixed	0	0	0	0	0	0	1	-1	-
+386	forward	0	0	0	0	0	0	1	-1	-
+386	both	2	5	7	1097	254	9	-1	24	l m o ar d f y t e s ch al r aiin x k sh
+387	fixed	0	0	0	0	0	0	1	-1	-
+387	forward	2	3	4	1092	245	9	1	12	d f k ar sh x y aiin e s ch t r al m l o
+387	both	4	6	13	1092	245	9	1	12	d f k ar sh x y aiin e s ch t r al m l o
+388	fixed	0	0	0	0	0	0	1	-1	-
+388	forward	0	0	0	0	0	0	1	-1	-
+388	both	2	2	3	1060	247	9	-1	20	l sh t ar s aiin y x e d ch al r m f k o
+389	fixed	0	0	0	0	0	0	1	-1	-
+389	forward	1	8	8	1088	245	9	1	16	aiin x al r ar f y m e l ch t s sh d k o
+389	both	2	8	13	1091	248	9	-1	26	t l d m o f y k e x ch al r aiin sh s ar
+390	fixed	0	0	0	0	0	0	1	-1	-
+390	forward	3	3	6	1099	248	25	1	8	t x s ar o l y d e m ch al r aiin sh k f
+390	both	6	3	9	1099	248	25	1	8	t x s ar o l y d e m ch al r aiin sh k f
+391	fixed	1	8	8	1108	253	7	1	0	sh t x k o aiin y m e f ch al r d l s ar
+391	forward	1	8	8	1108	253	7	1	0	sh t x k o aiin y m e f ch al r d l s ar
+391	both	3	8	15	1112	243	9	-1	16	t s l ar d f y aiin e m ch al o r x k sh
+392	fixed	0	0	0	0	0	0	1	-1	-
+392	forward	1	4	4	1083	243	11	1	30	aiin d t s x f y l e sh ch al r ar m k o
+392	both	3	5	13	1105	251	9	-1	2	aiin t x s d f y r e m ch al o ar sh k l
+393	fixed	0	0	0	0	0	0	1	-1	-
+393	forward	3	4	9	1106	244	11	1	16	x l sh ar al f y m e aiin ch s o t d k r
+393	both	6	12	24	1109	251	11	-1	2	aiin sh l x r f y t e s ch al d m o k ar
+394	fixed	0	0	0	0	0	0	1	-1	-
+394	forward	1	1	1	1095	258	13	1	24	aiin d t x l f y ar e m ch al o r s k sh
+394	both	4	6	11	1096	254	13	-1	30	aiin d l x t f y sh e s ch al r ar m k o
+395	fixed	0	0	0	0	0	0	1	-1	-
+395	forward	2	4	6	1075	251	7	1	18	s t sh l x f y m e aiin ch al r ar d k o
+395	both	5	4	14	1092	254	25	-1	4	l sh t s d f y ar e aiin ch o r m al k x
+396	fixed	1	8	8	1137	251	5	1	0	sh m aiin x o f y s e t ch al r l ar d k
+396	forward	2	8	10	1137	251	5	1	0	sh m aiin x o f y s e t ch al r l ar d k
+396	both	4	8	15	1137	251	5	1	0	sh m aiin x o f y s e t ch al r l ar d k
+397	fixed	0	0	0	0	0	0	1	-1	-
+397	forward	1	2	2	1079	245	11	1	30	t s al ar x f y sh e aiin ch l m r d k o
+397	both	2	4	6	1079	245	11	1	30	t s al ar x f y sh e aiin ch l m r d k o
+398	fixed	0	0	0	0	0	0	1	-1	-
+398	forward	2	2	4	1103	250	27	1	28	t k s ar f sh y al e aiin ch m r d l x o
+398	both	4	2	8	1110	250	9	-1	12	r t d x l f y m e aiin ch al o sh ar k s
+399	fixed	0	0	0	0	0	0	1	-1	-
+399	forward	1	1	1	1074	242	11	1	10	sh d t m l f y r e s ch al x ar aiin k o
+399	both	2	2	3	1074	242	11	1	10	sh d t m l f y r e s ch al x ar aiin k o
+400	fixed	0	0	0	0	0	0	1	-1	-
+400	forward	0	0	0	0	0	0	1	-1	-
+400	both	2	3	4	1099	253	9	-1	24	m x t ar sh f y aiin e s ch al r l k d o
+401	fixed	0	0	0	0	0	0	1	-1	-
+401	forward	3	6	8	1102	256	7	1	26	d f aiin ar sh s y x e o ch al r k t m l
+401	both	3	6	8	1102	256	7	1	26	d f aiin ar sh s y x e o ch al r k t m l
+402	fixed	0	0	0	0	0	0	1	-1	-
+402	forward	1	4	4	1083	251	9	1	22	aiin x t ar f l y s e k ch d r sh m al o
+402	both	3	4	9	1094	235	19	-1	6	x d t al m sh y aiin e r ch s o l f k ar
+403	fixed	0	0	0	0	0	0	1	-1	-
+403	forward	2	7	13	1094	253	25	1	30	x t ar sh d f y o e l ch al r s aiin k m
+403	both	5	7	20	1096	250	31	-1	14	t x m d o s y k e l ch ar r aiin al sh f
+404	fixed	0	0	0	0	0	0	1	-1	-
+404	forward	1	1	1	1089	252	9	1	12	d s t r l f y m e aiin ch al o ar x k sh
+404	both	3	3	5	1101	244	9	-1	16	l r t s o sh y x e d ch al aiin f m k ar
+405	fixed	0	0	0	0	0	0	1	-1	-
+405	forward	3	4	9	1089	249	7	1	22	t ar m s f al y sh e aiin ch x r l d k o
+405	both	8	5	22	1113	251	7	-1	10	al ar s m d f y k e l ch x r aiin t sh o
+406	fixed	0	0	0	0	0	0	1	-1	-
+406	forward	3	18	27	1103	246	1	1	18	d f m x o t y aiin e l ch al r ar s k sh
+406	both	6	18	39	1103	253	7	-1	2	aiin d sh ar s f y o e l ch al r t k x m
+407	fixed	0	0	0	0	0	0	1	-1	-
+407	forward	0	0	0	0	0	0	1	-1	-
+407	both	2	3	5	1079	237	9	-1	6	aiin r sh ar x f y t e l ch al m s d k o
+408	fixed	0	0	0	0	0	0	1	-1	-
+408	forward	3	6	12	1082	244	17	1	14	t sh x k m d y aiin e s ch al r ar l f o
+408	both	5	6	16	1094	262	7	-1	32	sh t o f l aiin y ar e s ch al r d m k x
+409	fixed	0	0	0	0	0	0	1	-1	-
+409	forward	0	0	0	0	0	0	1	-1	-
+409	both	0	0	0	0	0	0	1	-1	-
+410	fixed	0	0	0	0	0	0	1	-1	-
+410	forward	1	10	10	1094	242	9	1	28	x r t l d f y s e sh ch al aiin ar m k o
+410	both	4	10	17	1094	242	9	1	28	x r t l d f y s e sh ch al aiin ar m k o
+411	fixed	0	0	0	0	0	0	1	-1	-
+411	forward	1	9	9	1096	242	9	1	2	t r l s d f y aiin e x ch al m sh o k ar
+411	both	2	9	11	1096	242	9	1	2	t r l s d f y aiin e x ch al m sh o k ar
+412	fixed	0	0	0	0	0	0	1	-1	-
+412	forward	1	1	1	1073	255	31	1	12	aiin d t m x f y s e al ch sh r ar k l o
+412	both	2	1	2	1096	256	9	-1	30	aiin d t l k f y sh e al ch s r ar x m o
+413	fixed	0	0	0	0	0	0	1	-1	-
+413	forward	6	4	17	1125	257	27	1	10	t s al k o f y aiin e d ch l r ar sh x m
+413	both	7	4	18	1125	257	27	1	10	t s al k o f y aiin e d ch l r ar sh x m
+414	fixed	0	0	0	0	0	0	1	-1	-
+414	forward	2	4	5	1078	235	5	1	26	f t k m o l y x e d ch al r ar aiin s sh
+414	both	5	5	14	1120	252	7	-1	8	sh s aiin o d al y ar e x ch l r m k t f
+415	fixed	0	0	0	0	0	0	1	-1	-
+415	forward	2	2	3	1075	242	25	1	12	t x d al m s y f e aiin ch sh r ar l k o
+415	both	4	6	13	1110	251	9	-1	30	x d t k l f y sh e aiin ch ar r s m al o
+416	fixed	0	0	0	0	0	0	1	-1	-
+416	forward	5	3	9	1091	245	25	1	18	k al t ar o f y d e aiin ch m r s sh x l
+416	both	8	4	17	1108	247	25	-1	32	sh s ar m o f y d e aiin ch t r al k l x
+417	fixed	1	3	3	1087	243	9	1	0	f t aiin s m o y ar e l ch sh r d x k al
+417	forward	2	6	9	1087	243	9	1	0	f t aiin s m o y ar e l ch sh r d x k al
+417	both	2	6	9	1087	243	9	1	0	f t aiin s m o y ar e l ch sh r d x k al
+418	fixed	0	0	0	0	0	0	1	-1	-
+418	forward	2	4	8	1093	261	7	1	32	s ar aiin t d x y al e sh ch l r f m k o
+418	both	5	10	23	1102	249	9	-1	12	m f k l t sh y ar e x ch al r aiin s d o
+419	fixed	1	1	1	1082	248	11	1	0	d m t l x f y s e aiin ch al r ar sh k o
+419	forward	3	6	10	1085	239	25	1	24	s r t al d f y sh e aiin ch m o l x k ar
+419	both	4	9	19	1085	239	25	1	24	s r t al d f y sh e aiin ch m o l x k ar
+420	fixed	0	0	0	0	0	0	1	-1	-
+420	forward	2	3	6	1087	253	31	1	26	l d t f o sh y s e aiin ch m r ar al k x
+420	both	4	4	11	1087	253	31	1	26	l d t f o sh y s e aiin ch m r ar al k x
+421	fixed	0	0	0	0	0	0	1	-1	-
+421	forward	2	9	13	1094	254	11	1	28	aiin al sh l o f y r e t ch x m ar s k d
+421	both	4	9	20	1094	254	11	1	28	aiin al sh l o f y r e t ch x m ar s k d
+422	fixed	0	0	0	0	0	0	1	-1	-
+422	forward	3	3	6	1093	239	1	1	18	o al t d x s y aiin e m ch k r ar l f sh
+422	both	6	6	17	1125	248	7	-1	2	aiin ar sh f l t y k e m ch al r s x d o
+423	fixed	0	0	0	0	0	0	1	-1	-
+423	forward	3	6	12	1077	245	7	1	12	t ar d k s f y aiin e l ch m r al x sh o
+423	both	5	9	23	1095	256	7	-1	30	f t aiin sh x al y m e l ch ar r d s k o
+424	fixed	0	0	0	0	0	0	1	-1	-
+424	forward	1	2	2	1064	237	9	1	14	t s sh m o f y x e aiin ch al r ar d k l
+424	both	4	12	22	1111	244	25	-1	30	l k t ar d f y o e x ch al r m sh s aiin
+425	fixed	0	0	0	0	0	0	1	-1	-
+425	forward	1	4	4	1088	250	31	1	12	m r s ar sh f y aiin e t ch x o d l k al
+425	both	4	4	12	1106	248	25	-1	10	t l d ar x f y aiin e o ch sh r s k m al
+426	fixed	0	0	0	0	0	0	1	-1	-
+426	forward	1	4	4	1117	242	7	1	10	aiin sh l ar d k y t e m ch al r s f x o
+426	both	3	4	6	1117	242	7	1	10	aiin sh l ar d k y t e m ch al r s f x o
+427	fixed	0	0	0	0	0	0	1	-1	-
+427	forward	1	2	2	1079	257	7	1	26	aiin l x ar r f y d e s ch al m sh t k o
+427	both	1	2	2	1079	257	7	1	26	aiin l x ar r f y d e s ch al m sh t k o
+428	fixed	0	0	0	0	0	0	1	-1	-
+428	forward	2	8	10	1106	254	9	1	20	t s x o d f y aiin e m ch al r ar l k sh
+428	both	5	8	17	1106	254	9	1	20	t s x o d f y aiin e m ch al r ar l k sh
+429	fixed	0	0	0	0	0	0	1	-1	-
+429	forward	2	2	3	1064	236	9	1	6	t f l ar o m y aiin e sh ch al x s d k r
+429	both	4	3	8	1087	248	25	-1	22	r al d s x f y sh e aiin ch m o ar l k t
+430	fixed	0	0	0	0	0	0	1	-1	-
+430	forward	1	5	5	1086	261	7	1	8	x f l m o k y t e aiin ch d r sh s al ar
+430	both	3	12	20	1093	255	9	-1	24	o al s sh d f y aiin e t ch k r m l ar x
+431	fixed	1	4	4	1073	252	13	1	0	t d o ar x al y l e aiin ch f r k m s sh
+431	forward	2	4	6	1082	255	13	1	2	t d x al o l y aiin e f ch r m s sh k ar
+431	both	4	4	12	1082	255	13	1	2	t d x al o l y aiin e f ch r m s sh k ar
+432	fixed	0	0	0	0	0	0	1	-1	-
+432	forward	1	4	4	1071	250	19	1	10	sh o t f m al y aiin e s ch d r l x k ar
+432	both	1	4	4	1071	250	19	1	10	sh o t f m al y aiin e s ch d r l x k ar
+433	fixed	0	0	0	0	0	0	1	-1	-
+433	forward	0	0	0	0	0	0	1	-1	-
+433	both	0	0	0	0	0	0	1	-1	-
+434	fixed	0	0	0	0	0	0	1	-1	-
+434	forward	2	4	6	1101	248	9	1	24	m x s ar o f y sh e aiin ch al r d l k t
+434	both	4	9	19	1101	248	9	1	24	m x s ar o f y sh e aiin ch al r d l k t
+435	fixed	0	0	0	0	0	0	1	-1	-
+435	forward	2	6	8	1074	261	13	1	16	m d sh ar r f y aiin e t ch al o s x k l
+435	both	5	6	19	1087	244	9	-1	0	d m l f x s y ar e t ch aiin o al r k sh
+436	fixed	0	0	0	0	0	0	1	-1	-
+436	forward	3	4	11	1116	255	27	1	6	k x t al o sh y ar e aiin ch m r d l s f
+436	both	5	4	16	1116	255	27	1	6	k x t al o sh y ar e aiin ch m r d l s f
+437	fixed	0	0	0	0	0	0	1	-1	-
+437	forward	2	6	10	1109	244	9	1	32	aiin l x d t f y s e k ch al r ar m sh o
+437	both	4	6	16	1109	244	9	1	32	aiin l x d t f y s e k ch al r ar m sh o
+438	fixed	0	0	0	0	0	0	1	-1	-
+438	forward	0	0	0	0	0	0	1	-1	-
+438	both	0	0	0	0	0	0	1	-1	-
+439	fixed	0	0	0	0	0	0	1	-1	-
+439	forward	3	4	9	1100	259	11	1	18	aiin f s ar o t y m e x ch al r sh l k d
+439	both	6	15	32	1105	255	7	-1	0	d k l sh o al y x e m ch t r ar s f aiin
+440	fixed	1	4	4	1062	240	9	1	0	ar sh d l aiin f y m e t ch r s x o k al
+440	forward	4	4	9	1107	247	33	1	32	d al f sh o l y aiin e m ch t r k s x ar
+440	both	7	6	18	1107	247	33	1	32	d al f sh o l y aiin e m ch t r k s x ar
+441	fixed	0	0	0	0	0	0	1	-1	-
+441	forward	0	0	0	0	0	0	1	-1	-
+441	both	1	2	2	1072	250	9	-1	32	aiin x t ar m d y f e l ch al r sh s k o
+442	fixed	0	0	0	0	0	0	1	-1	-
+442	forward	3	3	6	1085	253	9	1	26	al d t aiin k x y sh e o ch m r ar f s l
+442	both	5	7	15	1093	255	11	-1	10	t al l s ar f y m e aiin ch sh o x r k d
+443	fixed	1	4	4	1090	260	7	1	0	d aiin x m o t y sh e s ch al r l f k ar
+443	forward	2	6	10	1103	245	9	1	6	aiin sh t s d f y l e r ch al o x m k ar
+443	both	3	6	16	1103	245	9	1	6	aiin sh t s d f y l e r ch al o x m k ar
+444	fixed	0	0	0	0	0	0	1	-1	-
+444	forward	1	7	7	1091	240	9	1	16	l t sh f o k y d e al ch s r aiin x m ar
+444	both	3	8	22	1117	256	25	-1	30	x aiin t s o al y d e r ch f sh ar l k m
+445	fixed	0	0	0	0	0	0	1	-1	-
+445	forward	2	6	7	1105	240	9	1	12	x m t ar sh f y aiin e d ch al r s l k o
+445	both	3	6	13	1105	240	9	1	12	x m t ar sh f y aiin e d ch al r s l k o
+446	fixed	0	0	0	0	0	0	1	-1	-
+446	forward	1	7	7	1098	258	11	1	14	aiin f m l o t y ar e s ch al r x sh k d
+446	both	2	7	12	1098	258	11	1	14	aiin f m l o t y ar e s ch al r x sh k d
+447	fixed	1	1	1	1070	250	31	1	0	t d l s f k y sh e x ch al r ar aiin m o
+447	forward	4	8	12	1116	250	7	1	4	f k al sh o x y t e aiin ch m r ar d l s
+447	both	7	8	20	1116	250	7	1	4	f k al sh o x y t e aiin ch m r ar d l s
+448	fixed	0	0	0	0	0	0	1	-1	-
+448	forward	1	4	4	1089	246	25	1	16	l al d x m f y aiin e s ch sh o ar r k t
+448	both	2	4	7	1094	251	13	-1	2	x d al l o f y aiin e sh ch s r t ar k m
+449	fixed	0	0	0	0	0	0	1	-1	-
+449	forward	4	8	13	1103	249	25	1	12	m ar t al d f y aiin e r ch sh o s x k l
+449	both	7	8	20	1103	249	25	1	12	m ar t al d f y aiin e r ch sh o s x k l
+450	fixed	0	0	0	0	0	0	1	-1	-
+450	forward	1	2	2	1070	241	9	1	32	sh x t ar s f y m e aiin ch al r d l k o
+450	both	3	2	5	1093	249	17	-1	16	x sh t k l f y d e aiin ch m r ar s al o
+451	fixed	0	0	0	0	0	0	1	-1	-
+451	forward	2	2	3	1095	252	9	1	12	aiin s t ar k m y d e x ch al r sh l f o
+451	both	3	2	4	1095	252	9	1	12	aiin s t ar k m y d e x ch al r sh l f o
+452	fixed	0	0	0	0	0	0	1	-1	-
+452	forward	2	3	4	1115	243	17	1	2	d k t ar l f y sh e al ch s r aiin m x o
+452	both	4	4	10	1115	243	17	1	2	d k t ar l f y sh e al ch s r aiin m x o
+453	fixed	0	0	0	0	0	0	1	-1	-
+453	forward	2	6	7	1090	247	11	1	4	t s r ar m sh y x e aiin ch l al f d k o
+453	both	3	6	9	1090	247	11	1	4	t s r ar m sh y x e aiin ch l al f d k o
+454	fixed	0	0	0	0	0	0	1	-1	-
+454	forward	3	3	8	1117	259	1	1	8	d l r f o m y s e sh ch al x aiin t k ar
+454	both	7	5	17	1117	259	1	1	8	d l r f o m y s e sh ch al x aiin t k ar
+455	fixed	0	0	0	0	0	0	1	-1	-
+455	forward	4	5	14	1119	244	9	1	28	sh r l ar d f y t e m ch al o s aiin k x
+455	both	6	5	21	1119	244	9	1	28	sh r l ar d f y t e m ch al o s aiin k x
+456	fixed	0	0	0	0	0	0	1	-1	-
+456	forward	2	4	6	1097	245	25	1	26	aiin d k al m l y o e f ch x r ar sh s t
+456	both	4	6	16	1097	245	25	1	26	aiin d k al m l y o e f ch x r ar sh s t
+457	fixed	1	1	1	1084	251	9	1	0	f d m ar o sh y t e x ch al r s l aiin k
+457	forward	1	1	1	1084	251	9	1	0	f d m ar o sh y t e x ch al r s l aiin k
+457	both	2	5	6	1084	251	9	1	0	f d m ar o sh y t e x ch al r s l aiin k
+458	fixed	0	0	0	0	0	0	1	-1	-
+458	forward	1	3	3	1037	238	27	1	8	s al k t o sh y l e aiin ch x r ar f d m
+458	both	4	4	10	1106	244	27	-1	26	al s m ar f o y x e aiin ch l r sh d t k
+459	fixed	0	0	0	0	0	0	1	-1	-
+459	forward	3	11	13	1101	256	9	1	24	s m t x ar f y aiin e d ch al r l sh k o
+459	both	7	11	26	1115	242	7	-1	6	al k sh l d f y ar e aiin ch t r x o m s
+460	fixed	0	0	0	0	0	0	1	-1	-
+460	forward	3	9	13	1104	243	7	1	26	aiin m o k l f y x e ar ch al r d sh t s
+460	both	6	9	28	1104	243	7	1	26	aiin m o k l f y x e ar ch al r d sh t s
+461	fixed	0	0	0	0	0	0	1	-1	-
+461	forward	2	5	7	1089	248	7	1	26	aiin sh f ar x s y t e d ch al r l m k o
+461	both	2	5	7	1089	248	7	1	26	aiin sh f ar x s y t e d ch al r l m k o
+462	fixed	0	0	0	0	0	0	1	-1	-
+462	forward	3	4	7	1091	257	7	1	14	d ar x t s f y l e k ch al r aiin sh m o
+462	both	6	4	15	1111	260	13	-1	8	t d r aiin l f y s e x ch al o m sh k ar
+463	fixed	0	0	0	0	0	0	1	-1	-
+463	forward	4	12	16	1102	248	25	1	12	x l r m d sh y aiin e s ch al o ar f k t
+463	both	6	12	22	1108	251	7	-1	32	m k l x d f y t e aiin ch s r ar al sh o
+464	fixed	0	0	0	0	0	0	1	-1	-
+464	forward	2	2	3	1094	242	9	1	6	l s t ar d f y aiin e m ch al r x sh k o
+464	both	4	2	7	1094	242	9	1	6	l s t ar d f y aiin e m ch al r x sh k o
+465	fixed	0	0	0	0	0	0	1	-1	-
+465	forward	2	10	12	1107	267	11	1	26	aiin al m sh o f y l e x ch t r ar s k d
+465	both	3	10	22	1107	267	11	1	26	aiin al m sh o f y l e x ch t r ar s k d
+466	fixed	0	0	0	0	0	0	1	-1	-
+466	forward	3	5	10	1087	246	9	1	12	sh s t x o f y ar e d ch al r aiin l k m
+466	both	7	5	21	1109	254	25	-1	14	aiin s sh m o l y al e d ch f r t ar k x
+467	fixed	0	0	0	0	0	0	1	-1	-
+467	forward	2	3	4	1070	238	19	1	16	sh d t f s r y m e aiin ch al l ar x k o
+467	both	3	8	12	1083	248	9	-1	20	s f t ar sh aiin y x e l ch d r al m k o
+468	fixed	0	0	0	0	0	0	1	-1	-
+468	forward	2	2	4	1091	251	7	1	20	s d o sh l f y aiin e x ch al r m t k ar
+468	both	3	2	6	1091	251	7	1	20	s d o sh l f y aiin e x ch al r m t k ar
+469	fixed	0	0	0	0	0	0	1	-1	-
+469	forward	2	10	11	1102	240	23	1	26	o d l sh t f y aiin e k ch al r m s x ar
+469	both	4	10	22	1111	243	9	-1	8	t x s m o f y aiin e d ch al r sh l k ar
+470	fixed	0	0	0	0	0	0	1	-1	-
+470	forward	0	0	0	0	0	0	1	-1	-
+470	both	0	0	0	0	0	0	1	-1	-
+471	fixed	1	2	2	1073	254	25	1	0	m sh d aiin o f y ar e al ch s r t l k x
+471	forward	3	2	5	1073	254	25	1	0	m sh d aiin o f y ar e al ch s r t l k x
+471	both	6	3	10	1100	251	11	-1	18	sh m x ar l f y s e aiin ch al r t d k o
+472	fixed	0	0	0	0	0	0	1	-1	-
+472	forward	2	9	10	1083	243	7	1	18	d r x l m t y ar e s ch al f aiin sh k o
+472	both	5	10	24	1096	251	7	-1	24	aiin t m l x r y ar e sh ch f al d s k o
+473	fixed	0	0	0	0	0	0	1	-1	-
+473	forward	1	3	3	1085	256	7	1	22	aiin s x al d f y ar e l ch t r sh m k o
+473	both	2	4	7	1088	248	9	-1	4	aiin d m sh k t y l e f ch al r ar x s o
+474	fixed	0	0	0	0	0	0	1	-1	-
+474	forward	1	4	4	1100	248	9	1	8	r t al ar o s y aiin e m ch d f sh x k l
+474	both	3	4	8	1100	248	9	1	8	r t al ar o s y aiin e m ch d f sh x k l
+475	fixed	0	0	0	0	0	0	1	-1	-
+475	forward	2	3	4	1095	251	9	1	28	al l t ar sh x y aiin e m ch d r f s k o
+475	both	3	3	7	1095	251	9	1	28	al l t ar sh x y aiin e m ch d r f s k o
+476	fixed	0	0	0	0	0	0	1	-1	-
+476	forward	3	2	5	1101	249	25	1	30	t r x m d f y sh e aiin ch al o ar s k l
+476	both	3	2	5	1101	249	25	1	30	t r x m d f y sh e aiin ch al o ar s k l
+477	fixed	0	0	0	0	0	0	1	-1	-
+477	forward	3	4	10	1102	243	31	1	30	aiin d l r ar f y al e sh ch m o x t k s
+477	both	5	4	15	1102	243	31	1	30	aiin d l r ar f y al e sh ch m o x t k s
+478	fixed	0	0	0	0	0	0	1	-1	-
+478	forward	2	4	7	1082	249	9	1	24	t r sh s d f y l e aiin ch al o x m k ar
+478	both	3	4	10	1082	249	9	1	24	t r sh s d f y l e aiin ch al o x m k ar
+479	fixed	0	0	0	0	0	0	1	-1	-
+479	forward	2	2	3	1061	254	33	1	16	t f s ar m x y o e k ch al r aiin d sh l
+479	both	4	7	12	1094	245	9	-1	0	aiin t l sh d f y ar e r ch al o x m k s
+480	fixed	0	0	0	0	0	0	1	-1	-
+480	forward	1	2	2	1053	245	7	1	6	r d x aiin s t y ar e l ch al m f sh k o
+480	both	4	4	9	1095	245	7	-1	22	t d sh f m o y l e aiin ch al s ar x k r
+481	fixed	0	0	0	0	0	0	1	-1	-
+481	forward	2	4	5	1069	240	1	1	8	sh l d x m f y aiin e s ch al r ar t k o
+481	both	4	4	10	1101	245	7	-1	12	m x d l sh f y ar e al ch t s aiin r k o
+482	fixed	0	0	0	0	0	0	1	-1	-
+482	forward	4	8	19	1121	249	9	1	28	t x m ar o f y sh e al ch d r aiin s k l
+482	both	5	12	31	1121	249	9	1	28	t x m ar o f y sh e al ch d r aiin s k l
+483	fixed	0	0	0	0	0	0	1	-1	-
+483	forward	4	6	13	1117	252	7	1	6	ar d s t l f y sh e m ch al r aiin k x o
+483	both	7	6	25	1117	252	7	1	6	ar d s t l f y sh e m ch al r aiin k x o
+484	fixed	0	0	0	0	0	0	1	-1	-
+484	forward	3	6	12	1117	243	9	1	26	f x t ar o al y l e m ch d r aiin sh k s
+484	both	7	6	22	1117	243	9	1	26	f x t ar o al y l e m ch d r aiin sh k s
+485	fixed	0	0	0	0	0	0	1	-1	-
+485	forward	3	6	10	1090	245	31	1	26	t l sh d m f y ar e k ch al r aiin x s o
+485	both	5	6	17	1094	241	11	-1	10	l d t s x f y ar e r ch al o aiin m k sh
+486	fixed	0	0	0	0	0	0	1	-1	-
+486	forward	1	1	1	1071	234	9	1	2	t x l ar o f y sh e m ch al r aiin d k s
+486	both	3	8	11	1120	252	9	-1	8	r t d ar l x y s e aiin ch al o f m k sh
+487	fixed	0	0	0	0	0	0	1	-1	-
+487	forward	1	1	1	1090	255	13	1	32	aiin sh t ar l d y m e s ch al o r f k x
+487	both	3	9	12	1108	247	7	-1	16	sh al x ar f k y t e s ch m r d l aiin o
+488	fixed	0	0	0	0	0	0	1	-1	-
+488	forward	1	3	3	1084	254	11	1	12	aiin s t ar l f y x e sh ch al r m d k o
+488	both	1	3	3	1084	254	11	1	12	aiin s t ar l f y x e sh ch al r m d k o
+489	fixed	0	0	0	0	0	0	1	-1	-
+489	forward	2	9	11	1114	243	9	1	26	t f l ar r d y m e aiin ch al o sh s k x
+489	both	4	9	22	1114	243	9	1	26	t f l ar r d y m e aiin ch al o sh s k x
+490	fixed	0	0	0	0	0	0	1	-1	-
+490	forward	1	6	6	1091	246	9	1	30	m l t x d f y aiin e r ch al o ar sh k s
+490	both	3	6	11	1091	246	9	1	30	m l t x d f y aiin e r ch al o ar sh k s
+491	fixed	0	0	0	0	0	0	1	-1	-
+491	forward	2	6	8	1096	248	7	1	6	s sh d l x f y ar e aiin ch t r o m k al
+491	both	5	6	15	1122	244	7	-1	24	sh s al k m f y ar e d ch t r aiin x l o
+492	fixed	0	0	0	0	0	0	1	-1	-
+492	forward	6	7	18	1120	253	9	1	10	aiin m t r d s y l e f ch al o ar x k sh
+492	both	12	7	26	1120	253	9	1	10	aiin m t r d s y l e f ch al o ar x k sh
+493	fixed	0	0	0	0	0	0	1	-1	-
+493	forward	2	3	5	1086	256	7	1	32	s d r l m f y ar e aiin ch al t sh x k o
+493	both	4	6	14	1086	256	7	1	32	s d r l m f y ar e aiin ch al t sh x k o
+494	fixed	0	0	0	0	0	0	1	-1	-
+494	forward	2	5	9	1081	247	25	1	22	l f x d o m y ar e aiin ch s r sh al k t
+494	both	4	5	12	1081	247	25	1	22	l f x d o m y ar e aiin ch s r sh al k t
+495	fixed	0	0	0	0	0	0	1	-1	-
+495	forward	3	4	8	1113	257	11	1	24	t x ar r s f y m e l ch al sh aiin d k o
+495	both	5	10	20	1113	257	11	1	24	t x ar r s f y m e l ch al sh aiin d k o
+496	fixed	0	0	0	0	0	0	1	-1	-
+496	forward	1	3	3	1109	261	7	1	32	m al x sh d f y ar e aiin ch s r l k t o
+496	both	4	3	10	1109	261	7	1	32	m al x sh d f y ar e aiin ch s r l k t o
+497	fixed	0	0	0	0	0	0	1	-1	-
+497	forward	2	5	9	1101	250	11	1	16	r l m t o f y ar e aiin ch al s x sh k d
+497	both	4	9	20	1101	250	11	1	16	r l m t o f y ar e aiin ch al s x sh k d
+498	fixed	0	0	0	0	0	0	1	-1	-
+498	forward	1	5	5	1088	243	25	1	12	t m s d al f y aiin e x ch sh o l r k ar
+498	both	3	5	8	1088	243	25	1	12	t m s d al f y aiin e x ch sh o l r k ar
+499	fixed	0	0	0	0	0	0	1	-1	-
+499	forward	2	3	5	1090	251	27	1	22	r s t l m f y ar e d ch al sh o aiin k x
+499	both	5	6	16	1103	251	27	-1	26	m l f s r x y aiin e sh ch al d ar t k o
+500	fixed	0	0	0	0	0	0	1	-1	-
+500	forward	2	3	5	1105	247	9	1	26	f r x ar o s y aiin e d ch t sh m l k al
+500	both	4	4	10	1105	247	9	1	26	f r x ar o s y aiin e d ch t sh m l k al
+501	fixed	0	0	0	0	0	0	1	-1	-
+501	forward	2	1	2	1065	247	31	1	28	f d t l o s y sh e aiin ch m al ar r k x
+501	both	4	1	4	1091	255	25	-1	10	x t r d al m y ar e sh ch s o l aiin k f
+502	fixed	0	0	0	0	0	0	1	-1	-
+502	forward	2	14	16	1104	258	7	1	20	s ar sh x d f y r e aiin ch al t l m k o
+502	both	5	14	32	1104	258	7	1	20	s ar sh x d f y r e aiin ch al t l m k o
+503	fixed	0	0	0	0	0	0	1	-1	-
+503	forward	2	15	17	1109	247	9	1	8	ar x s t d f y aiin e m ch al r l sh k o
+503	both	3	15	22	1118	257	7	-1	26	x o aiin d sh l y ar e m ch al r k f t s
+504	fixed	0	0	0	0	0	0	1	-1	-
+504	forward	4	5	11	1093	262	25	1	22	aiin k t x al f y ar e m ch sh r s d l o
+504	both	6	5	19	1093	262	25	1	22	aiin k t x al f y ar e m ch sh r s d l o
+505	fixed	0	0	0	0	0	0	1	-1	-
+505	forward	1	1	1	1073	250	11	1	20	s l t ar m f y aiin e r ch x sh al d k o
+505	both	2	4	5	1078	250	7	-1	16	t sh x o r aiin y ar e m ch al l s f k d
+506	fixed	0	0	0	0	0	0	1	-1	-
+506	forward	0	0	0	0	0	0	1	-1	-
+506	both	1	2	2	1061	237	11	-1	24	aiin d t ar s f y l e x ch al r sh o k m
+507	fixed	1	4	4	1102	255	9	1	0	l s t x d f y m e aiin ch al r ar sh k o
+507	forward	3	4	6	1102	255	9	1	0	l s t x d f y m e aiin ch al r ar sh k o
+507	both	4	4	8	1102	255	9	1	0	l s t x d f y m e aiin ch al r ar sh k o
+508	fixed	0	0	0	0	0	0	1	-1	-
+508	forward	2	6	8	1106	258	13	1	14	al d t ar m f y l e x ch s o aiin sh k r
+508	both	4	9	25	1106	258	13	1	14	al d t ar m f y l e x ch s o aiin sh k r
+509	fixed	0	0	0	0	0	0	1	-1	-
+509	forward	2	7	8	1107	243	9	1	10	r x d ar s l y m e t ch sh al f aiin k o
+509	both	4	7	14	1107	243	9	1	10	r x d ar s l y m e t ch sh al f aiin k o
+510	fixed	0	0	0	0	0	0	1	-1	-
+510	forward	0	0	0	0	0	0	1	-1	-
+510	both	1	3	3	1076	248	1	-1	28	d al t x l f y ar e s ch m sh aiin r k o
+511	fixed	0	0	0	0	0	0	1	-1	-
+511	forward	1	5	5	1105	249	7	1	20	d l al s m f y aiin e sh ch o r t x k ar
+511	both	1	5	5	1105	249	7	1	20	d l al s m f y aiin e sh ch o r t x k ar
+512	fixed	0	0	0	0	0	0	1	-1	-
+512	forward	3	10	15	1098	231	3	1	8	t x s ar d f y m e sh ch al r aiin l k o
+512	both	6	10	32	1107	254	13	-1	26	x d t ar l f y aiin e sh ch m o al r k s
+513	fixed	0	0	0	0	0	0	1	-1	-
+513	forward	3	2	6	1095	248	9	1	28	ar m t r x f y d e aiin ch al s sh l k o
+513	both	5	6	16	1095	248	9	1	28	ar m t r x f y d e aiin ch al s sh l k o
+514	fixed	0	0	0	0	0	0	1	-1	-
+514	forward	2	3	5	1115	234	3	1	28	aiin d o l sh f y ar e s ch al t m r k x
+514	both	4	4	10	1115	234	3	1	28	aiin d o l sh f y ar e s ch al t m r k x
+515	fixed	0	0	0	0	0	0	1	-1	-
+515	forward	2	4	5	1089	234	3	1	8	sh s d ar o f y m e l ch al aiin x t k r
+515	both	4	6	13	1109	250	19	-1	28	t d s sh r f y x e aiin ch l o m al k ar
+516	fixed	0	0	0	0	0	0	1	-1	-
+516	forward	2	2	3	1080	236	11	1	16	l d ar x o f y t e aiin ch sh r m s k al
+516	both	2	2	3	1080	236	11	1	16	l d ar x o f y t e aiin ch sh r m s k al
+517	fixed	0	0	0	0	0	0	1	-1	-
+517	forward	2	4	6	1080	249	7	1	2	o d x ar s f y aiin e m ch al r k t l sh
+517	both	5	8	22	1103	238	9	-1	32	k al t d m f y aiin e s ch x r o sh l ar
+518	fixed	0	0	0	0	0	0	1	-1	-
+518	forward	2	2	4	1078	238	25	1	10	t x s d o l y aiin e r ch al sh m f k ar
+518	both	4	2	6	1079	249	31	-1	26	o d t m sh f y k e aiin ch l r ar s x al
+519	fixed	0	0	0	0	0	0	1	-1	-
+519	forward	0	0	0	0	0	0	1	-1	-
+519	both	1	4	4	1090	251	11	-1	10	x l t r m f y aiin e al ch s sh o d k ar
+520	fixed	0	0	0	0	0	0	1	-1	-
+520	forward	4	3	9	1097	257	11	1	4	ar l al m o f y s e aiin ch t r x d k sh
+520	both	5	4	13	1101	254	13	-1	24	m al l f sh d y x e t ch r o s aiin k ar
+521	fixed	0	0	0	0	0	0	1	-1	-
+521	forward	2	3	5	1084	251	13	1	22	t d l ar x sh y f e s ch al o aiin m k r
+521	both	4	11	26	1086	247	25	-1	6	d o t ar m f y aiin e s ch al r sh x k l
+522	fixed	0	0	0	0	0	0	1	-1	-
+522	forward	1	3	3	1070	253	13	1	24	s d t x o f y aiin e m ch al r ar sh k l
+522	both	3	3	6	1076	248	11	-1	6	l d sh ar r f y m e t ch al o x aiin k s
+523	fixed	0	0	0	0	0	0	1	-1	-
+523	forward	1	2	2	1087	244	11	1	20	r d t m aiin f y x e s ch al sh ar l k o
+523	both	3	4	8	1113	258	9	-1	28	al x t ar o m y aiin e d ch l r sh f k s
+524	fixed	0	0	0	0	0	0	1	-1	-
+524	forward	3	13	19	1101	255	27	1	24	k s t l o f y aiin e m ch al r d sh ar x
+524	both	4	13	21	1101	255	27	1	24	k s t l o f y aiin e m ch al r d sh ar x
+525	fixed	0	0	0	0	0	0	1	-1	-
+525	forward	1	2	2	1082	252	27	1	30	m k t x o f y sh e ar ch al r aiin d s l
+525	both	2	2	3	1082	252	27	1	30	m k t x o f y sh e ar ch al r aiin d s l
+526	fixed	1	3	3	1077	259	7	1	0	sh t o d al m y aiin e l ch x r s f k ar
+526	forward	1	3	3	1077	259	7	1	0	sh t o d al m y aiin e l ch x r s f k ar
+526	both	5	5	15	1099	254	9	-1	14	f s t x d l y ar e m ch al r aiin sh k o
+527	fixed	0	0	0	0	0	0	1	-1	-
+527	forward	2	3	5	1104	249	11	1	22	f sh t ar l r y x e m ch al s aiin d k o
+527	both	3	7	12	1117	255	25	-1	26	l ar t sh o f y d e s ch al m aiin x k r
+528	fixed	0	0	0	0	0	0	1	-1	-
+528	forward	2	7	11	1096	238	9	1	28	s l aiin ar d f y r e t ch al x m sh k o
+528	both	4	7	18	1121	260	7	-1	8	sh m x ar d t y k e aiin ch al r l s f o
+529	fixed	0	0	0	0	0	0	1	-1	-
+529	forward	2	5	8	1084	246	7	1	32	x d m k sh t y ar e f ch l r aiin al s o
+529	both	3	5	9	1089	247	9	-1	16	aiin x t s d o y l e f ch al r ar sh k m
+530	fixed	0	0	0	0	0	0	1	-1	-
+530	forward	3	6	13	1090	241	1	1	32	d l r x al f y aiin e s ch sh o m t k ar
+530	both	6	6	26	1108	249	13	-1	20	t al x r l d y ar e m ch sh o s aiin k f
+531	fixed	0	0	0	0	0	0	1	-1	-
+531	forward	1	3	3	1069	257	19	1	18	l sh m ar s t y aiin e f ch d o x r k al
+531	both	5	6	15	1094	246	25	-1	2	sh l t ar o x y d e f ch al r aiin s k m
+532	fixed	0	0	0	0	0	0	1	-1	-
+532	forward	1	4	4	1079	247	1	1	4	d r t f sh ar y aiin e al ch s l x m k o
+532	both	1	4	4	1079	247	1	1	4	d r t f sh ar y aiin e al ch s l x m k o
+533	fixed	0	0	0	0	0	0	1	-1	-
+533	forward	1	8	8	1100	251	13	1	10	t d aiin x l sh y m e s ch al r ar f k o
+533	both	4	14	29	1115	247	7	-1	16	aiin sh l x o k y t e f ch al r ar s d m
+534	fixed	0	0	0	0	0	0	1	-1	-
+534	forward	2	2	4	1087	254	7	1	32	s l f ar o sh y t e aiin ch al r m d k x
+534	both	4	2	7	1087	254	7	1	32	s l f ar o sh y t e aiin ch al r m d k x
+535	fixed	0	0	0	0	0	0	1	-1	-
+535	forward	3	4	8	1119	257	25	1	24	l al t s o f y ar e m ch k r aiin d x sh
+535	both	7	4	20	1119	257	25	1	24	l al t s o f y ar e m ch k r aiin d x sh
+536	fixed	0	0	0	0	0	0	1	-1	-
+536	forward	1	2	2	1112	241	9	1	28	aiin s sh ar x f y m e k ch al r t d l o
+536	both	2	5	7	1112	241	9	1	28	aiin s sh ar x f y m e k ch al r t d l o
+537	fixed	0	0	0	0	0	0	1	-1	-
+537	forward	2	5	8	1106	241	9	1	20	sh f t ar d x y aiin e l ch al o m s k r
+537	both	3	5	10	1106	241	9	1	20	sh f t ar d x y aiin e l ch al o m s k r
+538	fixed	0	0	0	0	0	0	1	-1	-
+538	forward	1	1	1	1096	246	31	1	2	t d sh o al l y ar e aiin ch m r s x k f
+538	both	1	1	1	1096	246	31	1	2	t d sh o al l y ar e aiin ch m r s x k f
+539	fixed	0	0	0	0	0	0	1	-1	-
+539	forward	3	2	4	1103	248	11	1	14	f x t ar k o y aiin e l ch s r al sh m d
+539	both	5	7	14	1103	248	11	1	14	f x t ar k o y aiin e l ch s r al sh m d
+540	fixed	0	0	0	0	0	0	1	-1	-
+540	forward	2	4	7	1124	247	31	1	6	t d sh l ar m y aiin e f ch s o al x k r
+540	both	5	4	15	1124	247	31	1	6	t d sh l ar m y aiin e f ch s o al x k r
+541	fixed	0	0	0	0	0	0	1	-1	-
+541	forward	2	4	6	1076	241	9	1	28	aiin r l t o f y m e s ch d x sh al k ar
+541	both	5	6	16	1079	238	9	-1	8	al sh x ar o s y m e aiin ch t l r d k f
+542	fixed	1	14	14	1112	255	31	1	0	t d r sh al f y l e s ch x aiin o m k ar
+542	forward	2	14	15	1112	255	31	1	0	t d r sh al f y l e s ch x aiin o m k ar
+542	both	4	14	24	1112	257	7	-1	16	d f m ar aiin x y s e l ch al r sh k t o
+543	fixed	1	2	2	1081	258	7	1	0	aiin d al x o sh y ar e m ch s r l f k t
+543	forward	2	2	4	1081	258	7	1	0	aiin d al x o sh y ar e m ch s r l f k t
+543	both	5	6	14	1122	247	9	-1	10	aiin m t ar o sh y x e d ch al r f l k s
+544	fixed	0	0	0	0	0	0	1	-1	-
+544	forward	1	6	6	1082	249	7	1	28	f d l sh m al y aiin e s ch t r ar k x o
+544	both	3	6	16	1101	250	11	-1	16	al m sh l o f y x e aiin ch t r s ar k d
+545	fixed	0	0	0	0	0	0	1	-1	-
+545	forward	3	4	6	1089	255	7	1	6	aiin l s sh r al y d e f ch t m ar x k o
+545	both	5	13	20	1100	255	7	-1	12	d al r sh s l y o e x ch m t aiin f k ar
+546	fixed	0	0	0	0	0	0	1	-1	-
+546	forward	2	4	7	1115	249	25	1	10	sh al t s o f y x e l ch k r d aiin m ar
+546	both	5	5	16	1115	249	25	1	10	sh al t s o f y x e l ch k r d aiin m ar
+547	fixed	0	0	0	0	0	0	1	-1	-
+547	forward	4	6	12	1112	257	7	1	20	m sh aiin l d f y ar e t ch s r al k x o
+547	both	7	6	17	1112	257	7	1	20	m sh aiin l d f y ar e t ch s r al k x o
+548	fixed	0	0	0	0	0	0	1	-1	-
+548	forward	3	6	8	1093	247	9	1	14	aiin s t r sh d y l e al ch o x ar m k f
+548	both	6	6	16	1101	255	13	-1	20	t d sh r o s y f e m ch x ar aiin al k l
+549	fixed	0	0	0	0	0	0	1	-1	-
+549	forward	0	0	0	0	0	0	1	-1	-
+549	both	2	2	4	1101	250	7	-1	20	o sh f s d l y aiin e x ch al r ar t m k
+550	fixed	0	0	0	0	0	0	1	-1	-
+550	forward	3	6	11	1082	252	25	1	26	m ar x sh d f y o e r ch al l aiin s k t
+550	both	7	6	23	1098	242	9	-1	28	x f m t o s y l e d ch aiin r ar al k sh
+551	fixed	0	0	0	0	0	0	1	-1	-
+551	forward	2	8	9	1072	252	13	1	24	al d t x s f y aiin e l ch sh o r m k ar
+551	both	4	8	11	1099	248	31	-1	8	o d t ar m k y sh e l ch al r aiin s x f
+552	fixed	0	0	0	0	0	0	1	-1	-
+552	forward	2	3	4	1086	268	11	1	24	l al m ar o k y aiin e sh ch x r s f t d
+552	both	6	7	19	1093	261	7	-1	6	d t f s o x y sh e aiin ch k r ar m al l
+553	fixed	0	0	0	0	0	0	1	-1	-
+553	forward	1	2	2	1056	238	9	1	30	al d t k l sh y aiin e x ch f r ar s m o
+553	both	3	2	5	1088	242	9	-1	12	aiin m s ar o f y x e t ch sh l r d k al
+554	fixed	1	3	3	1072	234	9	1	0	t ar m sh o d y x e k ch al r aiin f s l
+554	forward	3	5	10	1099	254	25	1	32	s l al ar m sh y d e x ch r o aiin t k f
+554	both	4	5	14	1099	254	25	1	32	s l al ar m sh y d e x ch r o aiin t k f
+555	fixed	1	1	1	1053	238	9	1	0	t x m ar l f y d e aiin ch sh r al s k o
+555	forward	2	2	3	1071	244	31	1	14	s d t o x m y l e k ch al r aiin sh f ar
+555	both	4	4	8	1085	254	7	-1	32	t s al ar sh f y d e aiin ch l r m x k o
+556	fixed	0	0	0	0	0	0	1	-1	-
+556	forward	2	4	6	1102	264	13	1	32	t d aiin ar l m y x e s ch al o f sh k r
+556	both	5	9	21	1105	246	9	-1	4	t m l ar d f y r e sh ch al o aiin s k x
+557	fixed	0	0	0	0	0	0	1	-1	-
+557	forward	1	1	1	1059	248	11	1	32	t al s m sh f y r e aiin ch x l ar d k o
+557	both	3	3	5	1078	251	27	-1	4	t f sh m s al y ar e d ch l x o aiin k r
+558	fixed	0	0	0	0	0	0	1	-1	-
+558	forward	2	7	9	1101	245	31	1	30	l d s sh m r y aiin e t ch f o al x k ar
+558	both	3	7	10	1101	245	31	1	30	l d s sh m r y aiin e t ch f o al x k ar
+559	fixed	0	0	0	0	0	0	1	-1	-
+559	forward	2	10	12	1103	246	11	1	18	t o l ar s f y m e aiin ch al r sh x k d
+559	both	3	10	15	1103	246	11	1	18	t o l ar s f y m e aiin ch al r sh x k d
+560	fixed	0	0	0	0	0	0	1	-1	-
+560	forward	2	5	8	1101	250	9	1	28	sh x t ar r f y m e d ch al l aiin s k o
+560	both	4	6	20	1101	250	9	1	28	sh x t ar r f y m e d ch al l aiin s k o
+561	fixed	0	0	0	0	0	0	1	-1	-
+561	forward	4	5	12	1105	249	9	1	26	aiin s t ar o sh y f e al ch d r x m k l
+561	both	5	5	14	1105	249	9	1	26	aiin s t ar o sh y f e al ch d r x m k l
+562	fixed	0	0	0	0	0	0	1	-1	-
+562	forward	1	1	1	1077	246	7	1	30	t s o d sh l y ar e aiin ch al r m f x k
+562	both	2	3	4	1077	246	7	1	30	t s o d sh l y ar e aiin ch al r m f x k
+563	fixed	1	1	1	1056	255	13	1	0	f d t ar o m y r e sh ch al s aiin l k x
+563	forward	3	8	15	1089	258	27	1	30	t l al x ar f y aiin e m ch r d sh o k s
+563	both	4	8	18	1089	258	27	1	30	t l al x ar f y aiin e m ch r d sh o k s
+564	fixed	0	0	0	0	0	0	1	-1	-
+564	forward	1	1	1	1057	242	21	1	20	aiin m t ar s d y sh e k ch al r x l f o
+564	both	2	5	6	1085	251	19	-1	4	m al ar f l x y aiin e r ch sh t d s k o
+565	fixed	0	0	0	0	0	0	1	-1	-
+565	forward	2	3	5	1111	247	9	1	6	sh f x d o l y s e t ch al r m k aiin ar
+565	both	5	5	14	1111	247	9	1	6	sh f x d o l y s e t ch al r m k aiin ar
+566	fixed	0	0	0	0	0	0	1	-1	-
+566	forward	1	6	6	1090	248	31	1	32	t l k ar aiin f y x e s ch al r d o m sh
+566	both	5	6	15	1105	248	9	-1	14	sh m t d o f y s e x ch al r aiin k l ar
+567	fixed	0	0	0	0	0	0	1	-1	-
+567	forward	2	6	7	1086	231	3	1	26	t m s ar d x y sh e f ch al r aiin l k o
+567	both	4	6	11	1086	231	3	1	26	t m s ar d x y sh e f ch al r aiin l k o
+568	fixed	0	0	0	0	0	0	1	-1	-
+568	forward	1	5	5	1083	252	7	1	30	o l al sh x f y ar e s ch r m aiin t k d
+568	both	1	5	5	1083	252	7	1	30	o l al sh x f y ar e s ch r m aiin t k d
+569	fixed	0	0	0	0	0	0	1	-1	-
+569	forward	2	8	11	1094	242	9	1	22	x k t d o aiin y sh e s ch al r ar l f m
+569	both	3	8	14	1094	242	9	1	22	x k t d o aiin y sh e s ch al r ar l f m
+570	fixed	0	0	0	0	0	0	1	-1	-
+570	forward	3	6	13	1089	249	25	1	30	aiin f x sh o d y m e l ch al r t ar k s
+570	both	6	9	27	1091	244	31	-1	2	al d t sh x f y s e aiin ch r o ar l k m
+571	fixed	0	0	0	0	0	0	1	-1	-
+571	forward	3	10	16	1104	255	25	1	22	x l al ar o f y d e aiin ch sh r t s k m
+571	both	7	10	26	1104	255	25	1	22	x l al ar o f y d e aiin ch sh r t s k m
+572	fixed	0	0	0	0	0	0	1	-1	-
+572	forward	4	4	13	1107	245	31	1	26	t d l r al f y ar e s ch m o aiin sh k x
+572	both	6	5	21	1120	258	19	-1	22	t o m ar s f y aiin e al ch l r d x k sh
+573	fixed	0	0	0	0	0	0	1	-1	-
+573	forward	4	1	4	1073	238	9	1	8	x d t ar o m y aiin e al ch k r l f sh s
+573	both	7	4	15	1114	249	7	-1	22	f l o k d al y aiin e m ch t r ar x s sh
+574	fixed	0	0	0	0	0	0	1	-1	-
+574	forward	2	3	5	1096	250	27	1	2	t x al k o sh y s e d ch m r aiin l f ar
+574	both	3	6	11	1110	244	25	-1	18	aiin f l ar o m y d e s ch sh r k al x t
+575	fixed	0	0	0	0	0	0	1	-1	-
+575	forward	2	4	6	1117	248	25	1	12	sh t s aiin x f y d e k ch al r ar l m o
+575	both	5	5	14	1117	248	25	1	12	sh t s aiin x f y d e k ch al r ar l m o
+576	fixed	0	0	0	0	0	0	1	-1	-
+576	forward	1	4	4	1113	253	11	1	18	aiin ar al l m t y x e s ch f sh r d k o
+576	both	2	4	5	1113	253	11	1	18	aiin ar al l m t y x e s ch f sh r d k o
+577	fixed	0	0	0	0	0	0	1	-1	-
+577	forward	0	0	0	0	0	0	1	-1	-
+577	both	3	6	14	1104	253	25	-1	24	l r t aiin d f y ar e sh ch al o x m k s
+578	fixed	0	0	0	0	0	0	1	-1	-
+578	forward	2	12	14	1134	252	7	1	18	al sh f s m k y x e o ch t r aiin l d ar
+578	both	5	12	31	1134	252	7	1	18	al sh f s m k y x e o ch t r aiin l d ar
+579	fixed	0	0	0	0	0	0	1	-1	-
+579	forward	1	7	7	1088	252	11	1	32	m l t s o f y ar e aiin ch al r x sh k d
+579	both	1	7	7	1088	252	11	1	32	m l t s o f y ar e aiin ch al r x sh k d
+580	fixed	0	0	0	0	0	0	1	-1	-
+580	forward	3	16	28	1088	245	27	1	30	l o sh t aiin f y x e d ch r s ar m k al
+580	both	6	16	45	1101	241	9	-1	12	al d m f s k y aiin e x ch t r ar sh o l
+581	fixed	1	7	7	1088	238	7	1	0	aiin m sh x o f y t e s ch al r ar k d l
+581	forward	3	7	10	1088	238	7	1	0	aiin m sh x o f y t e s ch al r ar k d l
+581	both	5	7	14	1088	238	7	1	0	aiin m sh x o f y t e s ch al r ar k d l
+582	fixed	0	0	0	0	0	0	1	-1	-
+582	forward	0	0	0	0	0	0	1	-1	-
+582	both	2	7	8	1115	242	9	-1	14	t l f ar al x y aiin e sh ch d o m s k r
+583	fixed	0	0	0	0	0	0	1	-1	-
+583	forward	3	7	10	1100	234	7	1	18	aiin ar s k d f y sh e m ch al r t x l o
+583	both	6	15	28	1100	234	7	1	18	aiin ar s k d f y sh e m ch al r t x l o
+584	fixed	1	6	6	1078	241	11	1	0	r d t m x f y l e aiin ch al s ar sh k o
+584	forward	2	6	7	1078	241	11	1	0	r d t m x f y l e aiin ch al s ar sh k o
+584	both	5	6	13	1087	236	11	-1	4	x m t ar r f y sh e s ch al d aiin l k o
+585	fixed	0	0	0	0	0	0	1	-1	-
+585	forward	1	1	1	1054	251	11	1	26	x d m f o t y sh e aiin ch al r ar l k s
+585	both	4	4	11	1081	250	7	-1	30	aiin f m ar x s y l e t ch d r al sh k o
+586	fixed	1	2	2	1080	247	7	1	0	o t s ar sh f y m e r ch x al aiin d k l
+586	forward	3	12	15	1130	256	7	1	2	s f sh aiin d m y k e x ch al r t l o ar
+586	both	5	12	19	1130	256	7	1	2	s f sh aiin d m y k e x ch al r t l o ar
+587	fixed	0	0	0	0	0	0	1	-1	-
+587	forward	3	5	9	1089	246	31	1	14	l d o ar r x y t e al ch f sh aiin m k s
+587	both	4	5	11	1089	246	31	1	14	l d o ar r x y t e al ch f sh aiin m k s
+588	fixed	0	0	0	0	0	0	1	-1	-
+588	forward	1	6	6	1079	251	13	1	8	k d l sh ar m y x e al ch f r aiin s t o
+588	both	5	6	18	1118	249	7	-1	24	aiin t s ar o f y al e x ch m r sh l d k
+589	fixed	0	0	0	0	0	0	1	-1	-
+589	forward	1	10	10	1111	249	25	1	14	aiin x t d o f y ar e l ch al r m sh k s
+589	both	3	10	13	1111	249	25	1	14	aiin x t d o f y ar e l ch al r m sh k s
+590	fixed	0	0	0	0	0	0	1	-1	-
+590	forward	2	6	9	1110	247	11	1	14	al ar t sh r f y s e m ch l d aiin x k o
+590	both	4	6	16	1110	247	11	1	14	al ar t sh r f y s e m ch l d aiin x k o
+591	fixed	0	0	0	0	0	0	1	-1	-
+591	forward	3	3	5	1096	249	13	1	2	aiin sh t ar o d y m e s ch al x f r k l
+591	both	5	3	8	1110	253	9	-1	18	l d k ar x f y s e m ch al r aiin t sh o
+592	fixed	0	0	0	0	0	0	1	-1	-
+592	forward	1	3	3	1081	249	27	1	6	o s l ar k f y aiin e sh ch x r d t m al
+592	both	2	3	5	1081	249	27	1	6	o s l ar k f y aiin e sh ch x r d t m al
+593	fixed	0	0	0	0	0	0	1	-1	-
+593	forward	3	4	10	1100	254	7	1	4	aiin d m k o f y x e s ch al r ar l t sh
+593	both	5	7	21	1100	254	7	1	4	aiin d m k o f y x e s ch al r ar l t sh
+594	fixed	1	9	9	1094	255	11	1	0	t x s l o r y aiin e m ch al ar sh f k d
+594	forward	1	9	9	1094	255	11	1	0	t x s l o r y aiin e m ch al ar sh f k d
+594	both	3	9	13	1105	251	11	-1	14	f sh t ar al m y aiin e r ch l s x d k o
+595	fixed	0	0	0	0	0	0	1	-1	-
+595	forward	3	2	5	1086	245	9	1	14	t al s ar o f y x e l ch d r aiin m sh k
+595	both	6	4	11	1102	239	25	-1	32	al t r sh m f y d e l ch x o ar aiin k s
+596	fixed	0	0	0	0	0	0	1	-1	-
+596	forward	1	1	1	1099	250	9	1	4	aiin x t ar d s y al e l ch m r f sh k o
+596	both	3	4	8	1105	253	25	-1	12	t al r s d f y x e aiin ch sh o ar m k l
+597	fixed	0	0	0	0	0	0	1	-1	-
+597	forward	1	3	3	1065	251	13	1	14	r sh aiin d l f y ar e x ch al o t s k m
+597	both	2	12	15	1089	240	27	-1	32	sh r m t s f y aiin e x ch al d o l k ar
+598	fixed	1	4	4	1098	264	11	1	0	aiin d m l o f y k e t ch x r s sh al ar
+598	forward	2	5	9	1114	259	11	1	2	m l ar f o r y t e x ch s sh al aiin k d
+598	both	4	9	20	1115	250	7	-1	16	aiin al sh s o x y t e k ch f r l m d ar
+599	fixed	0	0	0	0	0	0	1	-1	-
+599	forward	1	12	12	1082	238	25	1	20	s x t ar sh f y d e aiin ch al r m l k o
+599	both	3	12	17	1089	245	9	-1	4	x s d ar l m y t e r ch al o aiin sh k f
+600	fixed	0	0	0	0	0	0	1	-1	-
+600	forward	2	6	8	1128	261	7	1	10	x l sh ar d f y al e s ch t r aiin k m o
+600	both	5	6	17	1128	261	7	1	10	x l sh ar d f y al e s ch t r aiin k m o
+601	fixed	0	0	0	0	0	0	1	-1	-
+601	forward	2	8	12	1114	252	7	1	12	d l al x o m y t e f ch s r ar k sh aiin
+601	both	5	8	22	1114	252	7	1	12	d l al x o m y t e f ch s r ar k sh aiin
+602	fixed	0	0	0	0	0	0	1	-1	-
+602	forward	0	0	0	0	0	0	1	-1	-
+602	both	3	9	16	1083	252	11	-1	14	r m t f s sh y ar e l ch x o aiin al k d
+603	fixed	0	0	0	0	0	0	1	-1	-
+603	forward	3	13	16	1106	252	25	1	26	ar r t al d f y aiin e x ch sh o s m k l
+603	both	7	13	29	1123	249	9	-1	2	aiin x t ar d f y al e r ch l o m s k sh
+604	fixed	0	0	0	0	0	0	1	-1	-
+604	forward	0	0	0	0	0	0	1	-1	-
+604	both	1	5	5	1090	238	9	-1	28	sh m t ar d l y f e s ch al x aiin r k o
+605	fixed	0	0	0	0	0	0	1	-1	-
+605	forward	1	6	6	1078	233	9	1	20	l o sh m d f y x e ar ch k r aiin s t al
+605	both	4	6	14	1135	262	7	-1	2	aiin t s ar d k y f e x ch al r m sh o l
+606	fixed	0	0	0	0	0	0	1	-1	-
+606	forward	1	1	1	1045	236	19	1	14	f d t ar x sh y aiin e l ch al r m s k o
+606	both	3	6	8	1101	249	9	-1	32	d f ar t s m y aiin e l ch al r sh x k o
+607	fixed	0	0	0	0	0	0	1	-1	-
+607	forward	2	2	3	1067	238	1	1	12	aiin sh x ar l f y r e d ch al s m t k o
+607	both	2	2	3	1067	238	1	1	12	aiin sh x ar l f y r e d ch al s m t k o
+608	fixed	0	0	0	0	0	0	1	-1	-
+608	forward	1	3	3	1089	237	11	1	12	x d t r s f y ar e m ch al sh aiin l k o
+608	both	2	3	4	1089	237	11	1	12	x d t r s f y ar e m ch al sh aiin l k o
+609	fixed	0	0	0	0	0	0	1	-1	-
+609	forward	5	2	8	1095	255	9	1	24	o l t m d s y al e aiin ch k r ar x f sh
+609	both	8	5	15	1095	255	9	1	24	o l t m d s y al e aiin ch k r ar x f sh
+610	fixed	1	1	1	1093	240	9	1	0	aiin s t sh o x y f e d ch al r m l k ar
+610	forward	5	16	26	1114	262	7	1	32	o t aiin s d sh y x e f ch al r ar k m l
+610	both	7	16	29	1114	262	7	1	32	o t aiin s d sh y x e f ch al r ar k m l
+611	fixed	0	0	0	0	0	0	1	-1	-
+611	forward	1	1	1	1084	248	25	1	10	sh s f ar m l y d e k ch al r aiin t x o
+611	both	3	4	9	1091	243	9	-1	28	s sh t x d f y aiin e r ch al o l m k ar
+612	fixed	0	0	0	0	0	0	1	-1	-
+612	forward	1	2	2	1038	222	15	1	26	sh s t o m x y aiin e r ch al l ar d k f
+612	both	2	2	4	1060	239	11	-1	30	m o t s sh f y ar e l ch al r aiin d k x
+613	fixed	0	0	0	0	0	0	1	-1	-
+613	forward	3	6	11	1106	254	9	1	20	t x m l d s y ar e aiin ch al o f sh k r
+613	both	3	6	11	1106	254	9	1	20	t x m l d s y ar e aiin ch al o f sh k r
+614	fixed	1	3	3	1085	245	1	1	0	s f t r m l y sh e x ch al o d aiin k ar
+614	forward	4	7	13	1102	257	7	1	4	m l ar sh o x y aiin e d ch al t s f k r
+614	both	6	7	19	1102	257	7	1	4	m l ar sh o x y aiin e d ch al t s f k r
+615	fixed	0	0	0	0	0	0	1	-1	-
+615	forward	3	5	9	1123	240	25	1	8	x m f o d l y al e sh ch aiin t ar s k r
+615	both	4	5	10	1123	240	25	1	8	x m f o d l y al e sh ch aiin t ar s k r
+616	fixed	0	0	0	0	0	0	1	-1	-
+616	forward	2	3	4	1089	235	9	1	26	d x m ar l f y aiin e s ch al o sh t k r
+616	both	4	3	9	1089	235	9	1	26	d x m ar l f y aiin e s ch al o sh t k r
+617	fixed	0	0	0	0	0	0	1	-1	-
+617	forward	2	4	5	1084	247	11	1	26	s d o ar x f y t e aiin ch r al sh m k l
+617	both	6	12	28	1099	245	25	-1	22	sh al t aiin o f y d e x ch ar r s l k m
+618	fixed	0	0	0	0	0	0	1	-1	-
+618	forward	1	2	2	1096	248	31	1	28	sh d m l ar f y k e x ch t r aiin al s o
+618	both	4	5	12	1126	251	9	-1	10	aiin s t ar d f y x e r ch al o l m k sh
+619	fixed	1	4	4	1092	248	1	1	0	aiin r m sh t f y l e d ch al s x ar k o
+619	forward	1	4	4	1092	248	1	1	0	aiin r m sh t f y l e d ch al s x ar k o
+619	both	3	4	7	1092	248	1	1	0	aiin r m sh t f y l e d ch al s x ar k o
+620	fixed	0	0	0	0	0	0	1	-1	-
+620	forward	3	4	8	1100	258	7	1	22	d al aiin m sh f y l e s ch t r ar x k o
+620	both	5	22	32	1100	258	7	1	22	d al aiin m sh f y l e s ch t r ar x k o
+621	fixed	0	0	0	0	0	0	1	-1	-
+621	forward	2	3	4	1077	238	19	1	30	sh ar t m l f y x e aiin ch al s d r k o
+621	both	3	5	9	1101	244	11	-1	0	l m t ar sh f y r e s ch al d aiin x k o
+622	fixed	1	2	2	1073	243	9	1	0	x s f ar o t y l e al ch sh r aiin d k m
+622	forward	2	2	4	1073	243	9	1	0	x s f ar o t y l e al ch sh r aiin d k m
+622	both	3	4	8	1088	257	7	-1	20	aiin d s x m f y ar e sh ch al r l t k o
+623	fixed	0	0	0	0	0	0	1	-1	-
+623	forward	2	6	8	1098	261	13	1	8	x d t l o r y m e f ch al s aiin sh k ar
+623	both	3	6	12	1098	261	13	1	8	x d t l o r y m e f ch al s aiin sh k ar
+624	fixed	1	2	2	1071	249	9	1	0	m x d ar l sh y aiin e t ch s r f o k al
+624	forward	2	6	8	1092	245	9	1	4	l sh k aiin o t y s e f ch al r m x d ar
+624	both	4	6	14	1098	261	11	-1	18	x m t ar o f y s e aiin ch al r sh l k d
+625	fixed	0	0	0	0	0	0	1	-1	-
+625	forward	2	4	8	1089	255	9	1	26	sh d k ar t f y aiin e m ch al r l s o x
+625	both	5	6	17	1099	256	7	-1	8	x o s l d al y m e aiin ch f t ar r k sh
+626	fixed	1	5	5	1082	248	25	1	0	ar t sh d o f y aiin e m ch r s l al k x
+626	forward	3	5	10	1100	250	9	1	32	d x ar t sh f y o e aiin ch m r k s l al
+626	both	5	5	14	1100	250	9	1	32	d x ar t sh f y o e aiin ch m r k s l al
+627	fixed	0	0	0	0	0	0	1	-1	-
+627	forward	0	0	0	0	0	0	1	-1	-
+627	both	1	2	2	1069	244	11	-1	18	aiin d t l s f y r e sh ch al m x ar k o
+628	fixed	0	0	0	0	0	0	1	-1	-
+628	forward	3	3	7	1083	244	19	1	20	t d f al s x y m e sh ch aiin r l ar k o
+628	both	4	3	9	1084	257	11	-1	12	sh t m ar x s y f e aiin ch al o l d k r
+629	fixed	0	0	0	0	0	0	1	-1	-
+629	forward	0	0	0	0	0	0	1	-1	-
+629	both	0	0	0	0	0	0	1	-1	-
+630	fixed	0	0	0	0	0	0	1	-1	-
+630	forward	3	6	14	1110	253	9	1	12	k t al o m f y d e x ch ar r aiin l sh s
+630	both	6	15	32	1116	260	7	-1	30	aiin k s sh l t y f e x ch d r ar m o al
+631	fixed	0	0	0	0	0	0	1	-1	-
+631	forward	0	0	0	0	0	0	1	-1	-
+631	both	1	2	2	1067	242	9	-1	20	x r l sh o f y aiin e al ch m s t d k ar
+632	fixed	0	0	0	0	0	0	1	-1	-
+632	forward	5	7	16	1139	250	7	1	24	s t m x d l y al e k ch f r aiin o sh ar
+632	both	10	7	27	1139	250	7	1	24	s t m x d l y al e k ch f r aiin o sh ar
+633	fixed	0	0	0	0	0	0	1	-1	-
+633	forward	1	9	9	1103	252	7	1	22	m f x l sh o y aiin e s ch t r al k d ar
+633	both	3	9	17	1117	247	21	-1	6	f m t d k al y ar e s ch aiin r o sh l x
+634	fixed	0	0	0	0	0	0	1	-1	-
+634	forward	3	5	10	1076	245	9	1	6	l m sh ar d f y s e t ch al r aiin x k o
+634	both	5	6	17	1081	257	13	-1	10	aiin d sh m l f y x e t ch al o r s k ar
+635	fixed	0	0	0	0	0	0	1	-1	-
+635	forward	1	5	5	1113	251	21	1	2	aiin l t d k f y x e sh ch al r s m o ar
+635	both	2	8	13	1113	251	21	1	2	aiin l t d k f y x e sh ch al r s m o ar
+636	fixed	1	1	1	1065	240	11	1	0	sh d t ar s f y x e aiin ch al r m l k o
+636	forward	2	1	2	1067	231	11	1	10	aiin d t m l f y sh e al ch s r ar x k o
+636	both	4	8	11	1093	263	13	-1	16	t d l m o f y ar e x ch r s aiin al k sh
+637	fixed	1	1	1	1104	248	13	1	0	s d t l o f y ar e aiin ch x r k al sh m
+637	forward	3	2	4	1104	248	13	1	0	s d t l o f y ar e aiin ch x r k al sh m
+637	both	6	3	12	1104	248	13	1	0	s d t l o f y ar e aiin ch x r k al sh m
+638	fixed	0	0	0	0	0	0	1	-1	-
+638	forward	1	1	1	1067	243	11	1	28	t sh l f o m y ar e aiin ch al r s d k x
+638	both	2	2	3	1076	246	9	-1	14	f l sh t x o y s e aiin ch al r ar k m d
+639	fixed	0	0	0	0	0	0	1	-1	-
+639	forward	1	2	2	1090	248	19	1	12	t d f aiin s l y ar e x ch al r sh m k o
+639	both	3	2	5	1090	248	19	1	12	t d f aiin s l y ar e x ch al r sh m k o
+640	fixed	1	1	1	1087	251	7	1	0	aiin sh l ar o s y k e d ch al r f t m x
+640	forward	3	4	7	1087	251	7	1	0	aiin sh l ar o s y k e d ch al r f t m x
+640	both	6	5	16	1101	246	25	-1	16	x m t ar al f y d e k ch s r aiin l sh o
+641	fixed	0	0	0	0	0	0	1	-1	-
+641	forward	2	3	5	1086	254	13	1	24	m d t l o f y aiin e sh ch al r x ar k s
+641	both	3	3	6	1086	254	13	1	24	m d t l o f y aiin e sh ch al r x ar k s
+642	fixed	1	2	2	1093	254	9	1	0	l x t ar sh f y aiin e r ch d al m s k o
+642	forward	1	2	2	1093	254	9	1	0	l x t ar sh f y aiin e r ch d al m s k o
+642	both	1	2	2	1093	254	9	1	0	l x t ar sh f y aiin e r ch d al m s k o
+643	fixed	0	0	0	0	0	0	1	-1	-
+643	forward	2	3	5	1096	247	11	1	4	t x sh f l m y ar e aiin ch al r s d k o
+643	both	4	3	9	1096	247	11	1	4	t x sh f l m y ar e aiin ch al r s d k o
+644	fixed	0	0	0	0	0	0	1	-1	-
+644	forward	2	3	5	1106	255	25	1	8	k d t s x f y ar e sh ch l r aiin m al o
+644	both	4	4	10	1111	245	17	-1	26	d k t ar m f y l e sh ch al r aiin x s o
+645	fixed	1	1	1	1052	233	11	1	0	x d t ar l f y m e aiin ch al r s sh k o
+645	forward	2	6	7	1108	258	7	1	10	d t o s sh f y x e aiin ch l al r m k ar
+645	both	3	6	11	1108	258	7	1	10	d t o s sh f y x e aiin ch l al r m k ar
+646	fixed	0	0	0	0	0	0	1	-1	-
+646	forward	2	4	7	1097	251	7	1	6	ar t x l m f y al e aiin ch s r sh d k o
+646	both	4	6	17	1118	248	9	-1	28	aiin m l x t o y ar e sh ch s r k f al d
+647	fixed	0	0	0	0	0	0	1	-1	-
+647	forward	2	1	2	1074	246	9	1	2	d sh t l f x y o e aiin ch al r ar m k s
+647	both	6	5	12	1100	252	1	-1	2	d s t m o f y aiin e r ch al x ar l k sh
+648	fixed	0	0	0	0	0	0	1	-1	-
+648	forward	0	0	0	0	0	0	1	-1	-
+648	both	1	2	2	1077	256	11	-1	0	aiin d m s o f y l e t ch al r ar sh k x
+649	fixed	0	0	0	0	0	0	1	-1	-
+649	forward	2	7	11	1114	242	25	1	16	t aiin m sh o f y d e s ch al r ar l k x
+649	both	4	7	18	1114	242	25	1	16	t aiin m sh o f y d e s ch al r ar l k x
+650	fixed	0	0	0	0	0	0	1	-1	-
+650	forward	3	10	18	1105	252	13	1	16	r al f ar m d y l e x ch sh o t s k aiin
+650	both	7	10	27	1105	252	13	1	16	r al f ar m d y l e x ch sh o t s k aiin
+651	fixed	0	0	0	0	0	0	1	-1	-
+651	forward	1	1	1	1071	237	9	1	4	t m f ar sh l y d e aiin ch al r s o x k
+651	both	4	3	7	1095	242	9	-1	4	aiin r x o s f y ar e d ch al l sh t k m
+652	fixed	0	0	0	0	0	0	1	-1	-
+652	forward	2	3	4	1110	252	9	1	6	l t s x d f y ar e r ch al m aiin sh k o
+652	both	5	3	12	1110	252	9	1	6	l t s x d f y ar e r ch al m aiin sh k o
+653	fixed	0	0	0	0	0	0	1	-1	-
+653	forward	1	1	1	1064	234	19	1	32	x f t ar l s y aiin e sh ch al r d m k o
+653	both	2	8	9	1093	255	7	-1	16	ar x al d m f y aiin e sh ch t r s l k o
+654	fixed	0	0	0	0	0	0	1	-1	-
+654	forward	1	1	1	1049	237	11	1	12	f o t ar m sh y x e aiin ch al r l d k s
+654	both	3	6	9	1089	257	7	-1	30	aiin f s ar d l y al e t ch x r sh m k o
+655	fixed	1	1	1	1083	256	7	1	0	x d s ar l f y o e aiin ch al r t sh k m
+655	forward	5	3	9	1106	248	21	1	14	sh al m x o s y l e t ch k r f aiin d ar
+655	both	9	4	18	1106	248	21	1	14	sh al m x o s y l e t ch k r f aiin d ar
+656	fixed	0	0	0	0	0	0	1	-1	-
+656	forward	1	1	1	1065	251	9	1	14	aiin d t l m f y x e k ch al r ar sh s o
+656	both	3	4	6	1104	256	7	-1	30	d s sh aiin o f y r e x ch al m l t k ar
+657	fixed	0	0	0	0	0	0	1	-1	-
+657	forward	1	3	3	1092	248	17	1	14	sh k d ar t m y l e aiin ch x r al s f o
+657	both	4	5	12	1094	242	9	-1	30	t f s al o x y ar e l ch m r aiin d k sh
+658	fixed	0	0	0	0	0	0	1	-1	-
+658	forward	1	4	4	1072	245	7	1	10	t d sh l o f y s e aiin ch al m x r k ar
+658	both	2	7	11	1072	245	7	1	10	t d sh l o f y s e aiin ch al m x r k ar
+659	fixed	0	0	0	0	0	0	1	-1	-
+659	forward	1	6	6	1094	248	7	1	4	r x aiin l m f y t e ar ch al sh d s k o
+659	both	2	6	11	1094	248	7	1	4	r x aiin l m f y t e ar ch al sh d s k o
+660	fixed	0	0	0	0	0	0	1	-1	-
+660	forward	2	4	5	1087	250	7	1	4	t l sh ar o f y k e m ch al r aiin s d x
+660	both	5	5	12	1087	250	7	1	4	t l sh ar o f y k e m ch al r aiin s d x
+661	fixed	0	0	0	0	0	0	1	-1	-
+661	forward	2	3	5	1072	249	9	1	14	ar l s t o f y sh e aiin ch al r x d k m
+661	both	3	8	13	1090	249	13	-1	30	m d t x k f y ar e sh ch al r aiin s l o
+662	fixed	0	0	0	0	0	0	1	-1	-
+662	forward	4	18	26	1088	254	9	1	12	aiin t s ar d f y l e r ch o sh m x k al
+662	both	6	18	35	1088	254	9	1	12	aiin t s ar d f y l e r ch o sh m x k al
+663	fixed	0	0	0	0	0	0	1	-1	-
+663	forward	3	3	7	1086	248	25	1	14	sh d s ar m f y o e aiin ch al r l x k t
+663	both	4	3	9	1101	241	3	-1	6	t d o ar al m y s e sh ch aiin x l f k r
+664	fixed	0	0	0	0	0	0	1	-1	-
+664	forward	2	3	5	1085	252	7	1	6	s d r l o f y sh e ar ch t aiin m x k al
+664	both	3	3	6	1085	252	7	1	6	s d r l o f y sh e ar ch t aiin m x k al
+665	fixed	0	0	0	0	0	0	1	-1	-
+665	forward	1	4	4	1089	245	7	1	20	d m r l s al y o e aiin ch sh x ar f k t
+665	both	3	4	9	1105	242	19	-1	26	aiin al s l r m y ar e f ch x sh d t k o
+666	fixed	1	1	1	1052	251	11	1	0	r d t ar o x y m e sh ch al f aiin l k s
+666	forward	1	1	1	1052	251	11	1	0	r d t ar o x y m e sh ch al f aiin l k s
+666	both	5	6	14	1111	256	9	-1	6	aiin x al ar d t y s e l ch f r o sh k m
+667	fixed	0	0	0	0	0	0	1	-1	-
+667	forward	2	6	10	1089	239	9	1	20	t m x s l d y aiin e f ch al o r sh k ar
+667	both	6	6	19	1089	239	9	1	20	t m x s l d y aiin e f ch al o r sh k ar
+668	fixed	0	0	0	0	0	0	1	-1	-
+668	forward	2	5	8	1096	253	11	1	14	aiin d t m o f y s e x ch al sh ar r k l
+668	both	3	5	11	1096	253	11	1	14	aiin d t m o f y s e x ch al sh ar r k l
+669	fixed	0	0	0	0	0	0	1	-1	-
+669	forward	3	6	12	1104	251	7	1	12	m k o sh d f y ar e al ch x r l t aiin s
+669	both	4	6	18	1104	251	7	1	12	m k o sh d f y ar e al ch x r l t aiin s
+670	fixed	0	0	0	0	0	0	1	-1	-
+670	forward	4	4	11	1080	235	7	1	4	t l x sh o f y m e aiin ch al r s d k ar
+670	both	6	4	16	1128	263	31	-1	20	aiin d t s ar f y k e m ch al r sh x l o
+671	fixed	0	0	0	0	0	0	1	-1	-
+671	forward	4	8	14	1113	249	31	1	12	t d r l ar al y aiin e x ch s o f sh k m
+671	both	8	8	25	1113	249	31	1	12	t d r l ar al y aiin e x ch s o f sh k m
+672	fixed	0	0	0	0	0	0	1	-1	-
+672	forward	2	3	4	1089	248	31	1	2	s d t al m l y ar e aiin ch r f sh o k x
+672	both	2	3	4	1089	248	31	1	2	s d t al m l y ar e aiin ch r f sh o k x
+673	fixed	0	0	0	0	0	0	1	-1	-
+673	forward	2	6	7	1107	261	7	1	8	aiin t ar s d f y k e l ch sh r x m al o
+673	both	4	6	10	1118	253	9	-1	18	aiin l d ar o f y s e t ch al r m x k sh
+674	fixed	0	0	0	0	0	0	1	-1	-
+674	forward	1	1	1	1062	255	9	1	2	o d t sh l f y ar e aiin ch al r s k m x
+674	both	5	18	25	1097	250	11	-1	2	t x m r s f y ar e aiin ch al o l sh k d
+675	fixed	0	0	0	0	0	0	1	-1	-
+675	forward	4	7	17	1089	254	7	1	10	aiin l d t o f y sh e k ch al r x s ar m
+675	both	8	7	27	1089	254	7	1	10	aiin l d t o f y sh e k ch al r x s ar m
+676	fixed	0	0	0	0	0	0	1	-1	-
+676	forward	1	5	5	1099	246	7	1	26	sh d f m o aiin y ar e x ch al r s l t k
+676	both	3	8	17	1104	244	9	-1	8	r t l s d f y x e aiin ch al o m ar k sh
+677	fixed	1	6	6	1069	238	15	1	0	f x l sh o s y d e aiin ch m r t al k ar
+677	forward	1	6	6	1069	238	15	1	0	f x l sh o s y d e aiin ch m r t al k ar
+677	both	3	6	11	1111	248	27	-1	16	t k al ar o m y aiin e d ch s r sh l x f
+678	fixed	1	3	3	1069	243	9	1	0	m l t x d f y sh e s ch al r aiin ar k o
+678	forward	3	3	8	1085	238	9	1	4	aiin f t sh o s y ar e r ch al d m l k x
+678	both	3	3	8	1085	238	9	1	4	aiin f t sh o s y ar e r ch al d m l k x
+679	fixed	0	0	0	0	0	0	1	-1	-
+679	forward	2	1	2	1101	255	7	1	8	t d s x sh f y ar e aiin ch al r l m k o
+679	both	4	4	7	1101	255	7	1	8	t d s x sh f y ar e aiin ch al r l m k o
+680	fixed	0	0	0	0	0	0	1	-1	-
+680	forward	1	1	1	1075	239	11	1	2	l d t m sh f y ar e aiin ch al s x r k o
+680	both	2	6	7	1076	238	11	-1	2	l d t ar x s y f e aiin ch al r sh m k o
+681	fixed	0	0	0	0	0	0	1	-1	-
+681	forward	2	3	4	1099	259	7	1	28	aiin d x m al f y ar e sh ch s r l t k o
+681	both	4	3	8	1099	259	7	1	28	aiin d x m al f y ar e sh ch s r l t k o
+682	fixed	0	0	0	0	0	0	1	-1	-
+682	forward	1	3	3	1055	243	27	1	30	k s t ar m f y x e aiin ch al r d l sh o
+682	both	2	6	9	1116	250	17	-1	14	s k t sh l f y d e al ch x r ar m aiin o
+683	fixed	0	0	0	0	0	0	1	-1	-
+683	forward	1	1	1	1060	250	7	1	4	sh d ar m s f y o e l ch al x aiin t k r
+683	both	3	1	3	1060	250	7	1	4	sh d ar m s f y o e l ch al x aiin t k r
+684	fixed	1	1	1	1061	241	27	1	0	s x t ar m f y l e aiin ch al r d o k sh
+684	forward	2	2	3	1068	241	29	1	20	al m t f l d y k e aiin ch o r sh s x ar
+684	both	3	2	5	1068	241	29	1	20	al m t f l d y k e aiin ch o r sh s x ar
+685	fixed	1	5	5	1090	247	9	1	0	al x t s d f y aiin e sh ch m r ar l k o
+685	forward	4	5	12	1090	247	9	1	0	al x t s d f y aiin e sh ch m r ar l k o
+685	both	8	5	23	1103	256	25	-1	14	l f t m d sh y ar e aiin ch s o x al k r
+686	fixed	0	0	0	0	0	0	1	-1	-
+686	forward	2	1	2	1080	245	25	1	8	m d r al x f y ar e aiin ch l o sh t k s
+686	both	5	8	15	1121	259	25	-1	24	s aiin t sh o l y d e ar ch f x al r k m
+687	fixed	0	0	0	0	0	0	1	-1	-
+687	forward	2	4	7	1116	260	7	1	14	al x sh m d t y l e aiin ch f r ar s k o
+687	both	6	7	18	1116	260	7	1	14	al x sh m d t y l e aiin ch f r ar s k o
+688	fixed	0	0	0	0	0	0	1	-1	-
+688	forward	3	7	11	1094	262	7	1	30	x ar aiin r o f y d e l ch al m s t k sh
+688	both	7	7	19	1106	263	7	-1	10	aiin s m t d l y ar e al ch k r o x sh f
+689	fixed	0	0	0	0	0	0	1	-1	-
+689	forward	2	3	4	1085	248	11	1	6	t aiin r sh o f y ar e x ch al s m l k d
+689	both	4	3	8	1085	248	11	1	6	t aiin r sh o f y ar e x ch al s m l k d
+690	fixed	0	0	0	0	0	0	1	-1	-
+690	forward	5	4	12	1106	248	31	1	4	t d l al s f y ar e m ch r o aiin sh k x
+690	both	8	5	22	1106	248	31	1	4	t d l al s f y ar e m ch r o aiin sh k x
+691	fixed	0	0	0	0	0	0	1	-1	-
+691	forward	2	6	7	1110	251	31	1	6	aiin d t l m sh y f e r ch x o ar s k al
+691	both	5	11	26	1110	251	31	1	6	aiin d t l m sh y f e r ch x o ar s k al
+692	fixed	0	0	0	0	0	0	1	-1	-
+692	forward	3	5	8	1109	254	25	1	28	aiin x al ar o d y sh e r ch l m s f k t
+692	both	6	5	13	1109	254	25	1	28	aiin x al ar o d y sh e r ch l m s f k t
+693	fixed	0	0	0	0	0	0	1	-1	-
+693	forward	2	6	10	1100	244	7	1	2	al l s sh o f y m e aiin ch k r d x t ar
+693	both	6	10	27	1111	251	7	-1	6	d sh s l o ar y x e t ch al r aiin m k f
+694	fixed	0	0	0	0	0	0	1	-1	-
+694	forward	3	10	21	1106	250	9	1	18	aiin s l m sh d y t e x ch al o ar f k r
+694	both	6	10	32	1106	250	9	1	18	aiin s l m sh d y t e x ch al o ar f k r
+695	fixed	0	0	0	0	0	0	1	-1	-
+695	forward	1	3	3	1077	249	7	1	22	t d sh s o f y ar e aiin ch al r l x k m
+695	both	4	5	11	1082	241	25	-1	6	t d m f x l y o e aiin ch al r ar k s sh
+696	fixed	0	0	0	0	0	0	1	-1	-
+696	forward	4	4	12	1111	247	1	1	4	d aiin t s l f y m e o ch al sh ar r k x
+696	both	7	5	22	1111	247	1	1	4	d aiin t s l f y m e o ch al sh ar r k x
+697	fixed	0	0	0	0	0	0	1	-1	-
+697	forward	2	2	3	1080	249	3	1	10	t d x l sh m y ar e o ch s al r aiin k f
+697	both	4	2	7	1080	235	11	-1	26	f d t r al s y ar e aiin ch m sh l x k o
+698	fixed	0	0	0	0	0	0	1	-1	-
+698	forward	2	3	5	1089	256	25	1	16	aiin t sh ar o f y d e r ch x al l s k m
+698	both	2	3	5	1089	256	25	1	16	aiin t sh ar o f y d e r ch x al l s k m
+699	fixed	0	0	0	0	0	0	1	-1	-
+699	forward	2	3	4	1073	250	11	1	22	aiin l t ar r f y x e sh ch s al m o k d
+699	both	5	5	12	1110	245	25	-1	32	aiin sh t x o f y d e l ch al r ar m k s
+700	fixed	0	0	0	0	0	0	1	-1	-
+700	forward	1	16	16	1101	241	25	1	16	t d sh s f aiin y o e m ch al r ar l k x
+700	both	5	16	27	1117	239	9	-1	32	x t l ar d f y m e aiin ch al o s sh k r
+701	fixed	0	0	0	0	0	0	1	-1	-
+701	forward	3	2	6	1069	245	11	1	30	d sh t ar s m y l e aiin ch al r f o k x
+701	both	4	2	8	1080	246	9	-1	4	aiin l t m s d y sh e x ch o f r al k ar
+702	fixed	0	0	0	0	0	0	1	-1	-
+702	forward	1	3	3	1106	251	9	1	8	m f s ar t d y aiin e x ch al r l o k sh
+702	both	3	5	10	1106	251	9	1	8	m f s ar t d y aiin e x ch al r l o k sh
+703	fixed	1	4	4	1079	256	25	1	0	aiin t ar f d s y m e r ch al l sh x k o
+703	forward	5	8	20	1111	259	11	1	28	aiin l sh x o f y t e ar ch s r m d k al
+703	both	7	8	25	1111	259	11	1	28	aiin l sh x o f y t e ar ch s r m d k al
+704	fixed	0	0	0	0	0	0	1	-1	-
+704	forward	2	5	8	1116	256	9	1	12	t s f ar m d y l e r ch al o aiin sh k x
+704	both	5	9	21	1116	256	9	1	12	t s f ar m d y l e r ch al o aiin sh k x
+705	fixed	0	0	0	0	0	0	1	-1	-
+705	forward	2	3	4	1084	242	19	1	4	l d al x s f y ar e aiin ch sh r o t k m
+705	both	3	3	6	1084	242	19	1	4	l d al x s f y ar e aiin ch sh r o t k m
+706	fixed	0	0	0	0	0	0	1	-1	-
+706	forward	0	0	0	0	0	0	1	-1	-
+706	both	0	0	0	0	0	0	1	-1	-
+707	fixed	0	0	0	0	0	0	1	-1	-
+707	forward	4	6	16	1109	235	7	1	24	t d aiin l o f y m e sh ch al r x k s ar
+707	both	7	6	24	1109	235	7	1	24	t d aiin l o f y m e sh ch al r x k s ar
+708	fixed	0	0	0	0	0	0	1	-1	-
+708	forward	4	4	11	1104	256	7	1	26	x d aiin t o ar y l e s ch al r sh f m k
+708	both	7	7	28	1104	256	7	1	26	x d aiin t o ar y l e s ch al r sh f m k
+709	fixed	0	0	0	0	0	0	1	-1	-
+709	forward	1	2	2	1058	247	19	1	8	aiin al t ar s f y m e sh ch d r l x k o
+709	both	3	7	11	1108	243	17	-1	2	t k sh ar m f y s e d ch al r aiin x l o
+710	fixed	0	0	0	0	0	0	1	-1	-
+710	forward	4	5	11	1095	259	7	1	16	sh l x m d r y ar e aiin ch al t s f k o
+710	both	7	5	17	1096	256	9	-1	30	ar s t al d f y aiin e r ch m x l sh k o
+711	fixed	0	0	0	0	0	0	1	-1	-
+711	forward	2	2	3	1085	253	7	1	32	l s sh ar d f y o e aiin ch al r m x k t
+711	both	5	8	14	1098	252	9	-1	12	x m t r d f y aiin e ar ch al sh s l k o
+712	fixed	1	1	1	1079	250	11	1	0	s t al m l f y x e aiin ch r sh ar d k o
+712	forward	1	1	1	1079	250	11	1	0	s t al m l f y x e aiin ch r sh ar d k o
+712	both	3	1	3	1087	248	9	-1	4	l m t ar s f y d e sh ch al r aiin x k o
+713	fixed	1	10	10	1108	243	9	1	0	t m aiin x o s y f e sh ch d al ar r k l
+713	forward	5	12	25	1116	247	9	1	2	aiin x t s o f y sh e d ch al r ar l k m
+713	both	10	12	34	1116	255	9	-1	6	aiin s t x d m y l e r ch al o ar sh k f
+714	fixed	0	0	0	0	0	0	1	-1	-
+714	forward	2	3	5	1113	260	7	1	24	x d s ar sh m y aiin e al ch o r f t k l
+714	both	3	3	6	1113	260	7	1	24	x d s ar sh m y aiin e al ch o r f t k l
+715	fixed	0	0	0	0	0	0	1	-1	-
+715	forward	4	7	15	1118	237	9	1	24	aiin r t x o f y al e d ch sh m ar l k s
+715	both	7	7	19	1118	237	9	1	24	aiin r t x o f y al e d ch sh m ar l k s
+716	fixed	0	0	0	0	0	0	1	-1	-
+716	forward	4	6	15	1111	255	25	1	10	aiin x t ar d o y sh e l ch m r al s k f
+716	both	7	6	29	1111	255	25	1	10	aiin x t ar d o y sh e l ch m r al s k f
+717	fixed	0	0	0	0	0	0	1	-1	-
+717	forward	1	1	1	1061	242	31	1	30	t d x m o f y al e r ch s l aiin sh k ar
+717	both	2	4	5	1069	242	13	-1	2	f o t m x d y ar e sh ch l s aiin r k al
+718	fixed	0	0	0	0	0	0	1	-1	-
+718	forward	4	6	13	1089	244	7	1	26	sh f s l d x y ar e t ch al r aiin m k o
+718	both	7	6	21	1104	262	7	-1	28	s f sh ar d m y aiin e o ch al r t x k l
+719	fixed	0	0	0	0	0	0	1	-1	-
+719	forward	2	2	4	1072	256	13	1	18	x d t ar sh f y aiin e r ch al o l m k s
+719	both	5	8	15	1119	256	25	-1	14	l al t ar d f y aiin e sh ch o r x s k m
+720	fixed	0	0	0	0	0	0	1	-1	-
+720	forward	1	4	4	1095	242	11	1	28	t sh r ar x f y m e aiin ch al o l d k s
+720	both	1	4	4	1095	242	11	1	28	t sh r ar x f y m e aiin ch al o l d k s
+721	fixed	0	0	0	0	0	0	1	-1	-
+721	forward	2	6	11	1095	244	9	1	12	t f x s o sh y ar e l ch al r aiin d k m
+721	both	5	6	17	1100	247	7	-1	30	aiin t m ar d f y k e l ch o r sh al s x
+722	fixed	0	0	0	0	0	0	1	-1	-
+722	forward	2	6	7	1073	237	9	1	28	aiin sh s m d f y ar e r ch al o t l k x
+722	both	5	6	13	1108	252	31	-1	0	f d t m s sh y x e l ch al r aiin k o ar
+723	fixed	0	0	0	0	0	0	1	-1	-
+723	forward	2	4	5	1091	244	9	1	32	l k t x f d y aiin e sh ch al r ar m s o
+723	both	4	4	7	1091	244	9	1	32	l k t x f d y aiin e sh ch al r ar m s o
+724	fixed	0	0	0	0	0	0	1	-1	-
+724	forward	1	12	12	1084	231	19	1	6	s o t sh m f y aiin e x ch al r d l k ar
+724	both	2	12	15	1084	231	19	1	6	s o t sh m f y aiin e x ch al r d l k ar
+725	fixed	0	0	0	0	0	0	1	-1	-
+725	forward	1	2	2	1080	247	11	1	32	al l t ar o m y f e aiin ch k r s sh x d
+725	both	3	3	6	1092	242	7	-1	14	d x sh s o k y ar e f ch m r aiin t l al
+726	fixed	0	0	0	0	0	0	1	-1	-
+726	forward	1	2	2	1082	247	9	1	8	aiin x t ar m s y sh e o ch d f al r k l
+726	both	3	3	7	1090	256	11	-1	16	aiin sh t s m f y x e l ch al r ar d k o
+727	fixed	0	0	0	0	0	0	1	-1	-
+727	forward	2	12	13	1110	255	17	1	22	d sh k t aiin ar y m e f ch al r s x l o
+727	both	4	18	33	1110	255	17	1	22	d sh k t aiin ar y m e f ch al r s x l o
+728	fixed	0	0	0	0	0	0	1	-1	-
+728	forward	3	6	10	1071	247	9	1	32	l s m ar o sh y aiin e f ch al r d x k t
+728	both	5	6	16	1074	250	7	-1	2	ar d m s l f y x e aiin ch al o r t k sh
+729	fixed	0	0	0	0	0	0	1	-1	-
+729	forward	0	0	0	0	0	0	1	-1	-
+729	both	2	4	7	1075	236	9	-1	4	d x t f m sh y ar e aiin ch al r s l k o
+730	fixed	0	0	0	0	0	0	1	-1	-
+730	forward	1	2	2	1075	253	9	1	30	x r t l m f y d e aiin ch al sh ar s k o
+730	both	4	3	10	1101	247	25	-1	30	x t ar s o sh y d e aiin ch al f m l k r
+731	fixed	0	0	0	0	0	0	1	-1	-
+731	forward	0	0	0	0	0	0	1	-1	-
+731	both	1	3	3	1070	245	7	-1	32	t d s ar o m y aiin e sh ch al r l x k f
+732	fixed	0	0	0	0	0	0	1	-1	-
+732	forward	2	5	8	1097	244	31	1	8	aiin d sh l s r y al e x ch f o ar t k m
+732	both	6	11	26	1107	249	7	-1	14	aiin r s l sh f y m e t ch al ar d x k o
+733	fixed	0	0	0	0	0	0	1	-1	-
+733	forward	2	20	21	1095	255	7	1	20	m l x sh o t y r e aiin ch al f ar d k s
+733	both	5	20	31	1099	267	21	-1	2	s o t ar f d y aiin e k ch al r sh x l m
+734	fixed	0	0	0	0	0	0	1	-1	-
+734	forward	1	3	3	1072	245	9	1	14	s al f ar o x y aiin e d ch sh r t l k m
+734	both	2	3	4	1075	239	11	-1	32	t s m ar l f y sh e aiin ch al r x d k o
+735	fixed	0	0	0	0	0	0	1	-1	-
+735	forward	2	6	11	1111	257	13	1	18	aiin d r ar l f y s e m ch t o x sh k al
+735	both	6	15	43	1111	257	13	1	18	aiin d r ar l f y s e m ch t o x sh k al
+736	fixed	0	0	0	0	0	0	1	-1	-
+736	forward	1	4	4	1079	239	9	1	16	k s t sh o f y ar e x ch al r aiin m d l
+736	both	4	5	12	1112	260	25	-1	26	aiin x f ar o d y sh e s ch l r m al k t
+737	fixed	0	0	0	0	0	0	1	-1	-
+737	forward	3	6	11	1092	239	19	1	6	t r s ar l x y aiin e m ch al sh d f k o
+737	both	4	6	13	1092	239	19	1	6	t r s ar l x y aiin e m ch al sh d f k o
+738	fixed	0	0	0	0	0	0	1	-1	-
+738	forward	1	2	2	1075	246	19	1	18	l sh t ar x f y aiin e m ch al r d s k o
+738	both	2	3	5	1075	246	19	1	18	l sh t ar x f y aiin e m ch al r d s k o
+739	fixed	1	2	2	1077	254	13	1	0	aiin d t s o f y l e m ch al x ar r k sh
+739	forward	4	4	10	1083	261	7	1	28	f x d k o sh y aiin e s ch ar r l al m t
+739	both	7	7	22	1094	240	7	-1	8	al l d ar o s y aiin e sh ch k r x f t m
+740	fixed	0	0	0	0	0	0	1	-1	-
+740	forward	2	2	4	1086	244	7	1	30	x o d al sh f y m e aiin ch t r ar k s l
+740	both	4	6	11	1086	244	7	1	30	x o d al sh f y m e aiin ch t r ar k s l
+741	fixed	0	0	0	0	0	0	1	-1	-
+741	forward	2	6	8	1088	248	27	1	28	s l m x t f y aiin e ar ch al r d sh k o
+741	both	5	6	13	1088	248	27	1	28	s l m x t f y aiin e ar ch al r d sh k o
+742	fixed	0	0	0	0	0	0	1	-1	-
+742	forward	3	4	9	1092	257	27	1	16	aiin t k ar o sh y f e s ch x r d al l m
+742	both	5	4	12	1122	252	7	-1	32	m l al d o x y s e f ch sh r aiin k t ar
+743	fixed	0	0	0	0	0	0	1	-1	-
+743	forward	2	7	10	1088	259	7	1	4	d s x m o f y k e aiin ch sh r ar l t al
+743	both	3	7	17	1093	249	7	-1	20	al t l f o sh y aiin e k ch d r m x s ar
+744	fixed	0	0	0	0	0	0	1	-1	-
+744	forward	3	7	18	1097	251	25	1	30	ar m t s d f y aiin e sh ch al r o x k l
+744	both	5	7	24	1126	255	31	-1	10	x d t ar o sh y k e aiin ch s r m f l al
+745	fixed	0	0	0	0	0	0	1	-1	-
+745	forward	0	0	0	0	0	0	1	-1	-
+745	both	1	9	9	1080	248	7	-1	10	t al s sh o x y ar e f ch l r aiin m k d
+746	fixed	0	0	0	0	0	0	1	-1	-
+746	forward	2	4	5	1117	252	25	1	18	t l al m d f y s e aiin ch sh o ar r k x
+746	both	5	5	12	1117	252	25	1	18	t l al m d f y s e aiin ch sh o ar r k x
+747	fixed	0	0	0	0	0	0	1	-1	-
+747	forward	1	1	1	1085	250	11	1	20	sh x t ar r f y aiin e l ch al m s d k o
+747	both	1	1	1	1085	250	11	1	20	sh x t ar r f y aiin e l ch al m s d k o
+748	fixed	0	0	0	0	0	0	1	-1	-
+748	forward	2	2	4	1069	256	13	1	24	t d l ar o sh y x e s ch al r aiin f k m
+748	both	5	2	9	1074	235	7	-1	8	t aiin m ar o f y k e s ch x r sh d al l
+749	fixed	0	0	0	0	0	0	1	-1	-
+749	forward	3	3	6	1077	253	7	1	18	m s o aiin sh t y ar e d ch al r x f k l
+749	both	6	4	15	1125	248	25	-1	14	x al t ar d r y aiin e sh ch o s m l k f
+750	fixed	0	0	0	0	0	0	1	-1	-
+750	forward	2	3	4	1086	259	13	1	26	m d t s o f y r e l ch al sh aiin x k ar
+750	both	3	3	5	1086	259	13	1	26	m d t s o f y r e l ch al sh aiin x k ar
+751	fixed	0	0	0	0	0	0	1	-1	-
+751	forward	1	2	2	1063	244	1	1	6	o x t m r f y ar e sh ch al s l aiin k d
+751	both	1	2	2	1063	244	1	1	6	o x t m r f y ar e sh ch al s l aiin k d
+752	fixed	0	0	0	0	0	0	1	-1	-
+752	forward	3	3	6	1085	244	25	1	30	aiin s t sh o al y d e m ch x r k l f ar
+752	both	8	5	24	1121	255	25	-1	10	l r ar x d m y aiin e al ch sh o s t k f
+753	fixed	0	0	0	0	0	0	1	-1	-
+753	forward	2	9	15	1095	251	31	1	6	t d x al f sh y o e s ch m r aiin l k ar
+753	both	5	9	23	1095	251	31	1	6	t d x al f sh y o e s ch m r aiin l k ar
+754	fixed	0	0	0	0	0	0	1	-1	-
+754	forward	2	5	10	1098	248	25	1	28	t al ar x d f y o e aiin ch l r sh m k s
+754	both	4	7	19	1098	248	25	1	28	t al ar x d f y o e aiin ch l r sh m k s
+755	fixed	0	0	0	0	0	0	1	-1	-
+755	forward	0	0	0	0	0	0	1	-1	-
+755	both	2	2	3	1104	240	11	-1	4	t s m l o f y ar e r ch sh x aiin d k al
+756	fixed	0	0	0	0	0	0	1	-1	-
+756	forward	1	1	1	1053	236	19	1	24	f d r al x l y ar e aiin ch m s t sh k o
+756	both	3	2	4	1089	257	1	-1	30	d l x al r f y ar e sh ch s m t aiin k o
+757	fixed	0	0	0	0	0	0	1	-1	-
+757	forward	2	6	8	1068	242	25	1	30	aiin l s al o f y d e x ch sh r t m k ar
+757	both	3	6	13	1084	258	11	-1	2	f r t al s l y ar e m ch o sh aiin x k d
+758	fixed	0	0	0	0	0	0	1	-1	-
+758	forward	1	8	8	1085	252	11	1	26	aiin l sh x o f y ar e m ch al r t s k d
+758	both	3	8	11	1085	252	11	1	26	aiin l sh x o f y ar e m ch al r t s k d
+759	fixed	0	0	0	0	0	0	1	-1	-
+759	forward	1	2	2	1089	254	7	1	26	t d sh ar f x y aiin e s ch o m al r k l
+759	both	2	3	5	1089	254	7	1	26	t d sh ar f x y aiin e s ch o m al r k l
+760	fixed	0	0	0	0	0	0	1	-1	-
+760	forward	1	1	1	1079	250	19	1	10	t d al o f sh y ar e aiin ch l r m s k x
+760	both	3	2	4	1079	250	19	1	10	t d al o f sh y ar e aiin ch l r m s k x
+761	fixed	0	0	0	0	0	0	1	-1	-
+761	forward	1	4	4	1078	247	27	1	18	l al t m x f y aiin e sh ch s o d r k ar
+761	both	2	4	5	1091	253	13	-1	4	m d al l o f y aiin e s ch sh r t ar k x
+762	fixed	0	0	0	0	0	0	1	-1	-
+762	forward	0	0	0	0	0	0	1	-1	-
+762	both	2	3	4	1086	242	19	-1	24	t d x ar f m y al e aiin ch s sh o r k l
+763	fixed	0	0	0	0	0	0	1	-1	-
+763	forward	2	13	16	1124	249	7	1	24	aiin sh s k d f y l e x ch al r ar m o t
+763	both	5	13	23	1124	249	7	1	24	aiin sh s k d f y l e x ch al r ar m o t
+764	fixed	0	0	0	0	0	0	1	-1	-
+764	forward	3	4	8	1096	251	31	1	14	sh l t d f k y ar e aiin ch al r m s o x
+764	both	6	4	14	1096	251	31	1	14	sh l t d f k y ar e aiin ch al r m s o x
+765	fixed	0	0	0	0	0	0	1	-1	-
+765	forward	1	6	6	1096	251	19	1	8	t d m aiin o sh y f e s ch al r l x k ar
+765	both	2	6	8	1096	251	19	1	8	t d m aiin o sh y f e s ch al r l x k ar
+766	fixed	0	0	0	0	0	0	1	-1	-
+766	forward	0	0	0	0	0	0	1	-1	-
+766	both	2	4	6	1072	241	9	-1	16	aiin al t m l f y sh e k ch d r o ar s x
+767	fixed	0	0	0	0	0	0	1	-1	-
+767	forward	2	3	5	1130	253	11	1	8	t f l r s m y x e ar ch al d aiin sh k o
+767	both	4	6	14	1130	253	11	1	8	t f l r s m y x e ar ch al d aiin sh k o
+768	fixed	0	0	0	0	0	0	1	-1	-
+768	forward	2	8	12	1094	242	7	1	12	f al sh aiin d o y x e m ch l r ar s t k
+768	both	6	8	25	1106	256	9	-1	28	r t s ar d l y m e x ch al o aiin sh k f
+769	fixed	0	0	0	0	0	0	1	-1	-
+769	forward	0	0	0	0	0	0	1	-1	-
+769	both	2	4	5	1075	238	25	-1	8	sh o t d r l y aiin e s ch al x ar f k m
+770	fixed	0	0	0	0	0	0	1	-1	-
+770	forward	1	7	7	1077	254	25	1	30	aiin s t al d f y sh e ar ch l r x m k o
+770	both	3	7	13	1088	252	13	-1	6	aiin d t sh o f y ar e s ch al r m x k l
+771	fixed	0	0	0	0	0	0	1	-1	-
+771	forward	0	0	0	0	0	0	1	-1	-
+771	both	2	4	7	1094	244	11	-1	12	f r t l al s y ar e m ch x sh aiin d k o
+772	fixed	0	0	0	0	0	0	1	-1	-
+772	forward	1	4	4	1100	251	25	1	16	aiin al s x o f y d e ar ch m r sh l k t
+772	both	3	4	10	1100	251	25	1	16	aiin al s x o f y d e ar ch m r sh l k t
+773	fixed	0	0	0	0	0	0	1	-1	-
+773	forward	1	3	3	1091	244	23	1	26	al d l m o x y k e aiin ch sh r t s f ar
+773	both	3	6	10	1091	244	23	1	26	al d l m o x y k e aiin ch sh r t s f ar
+774	fixed	0	0	0	0	0	0	1	-1	-
+774	forward	1	3	3	1073	249	25	1	30	s l t ar d f y sh e aiin ch al r m x k o
+774	both	3	3	6	1102	255	25	-1	14	l s d ar x m y aiin e f ch sh r o al k t
+775	fixed	0	0	0	0	0	0	1	-1	-
+775	forward	0	0	0	0	0	0	1	-1	-
+775	both	1	1	1	1075	246	7	-1	28	al aiin d x sh f y ar e l ch o r s t k m
+776	fixed	0	0	0	0	0	0	1	-1	-
+776	forward	4	8	20	1111	251	25	1	16	o al sh aiin s f y d e r ch l ar t m k x
+776	both	9	8	33	1111	251	25	1	16	o al sh aiin s f y d e r ch l ar t m k x
+777	fixed	1	5	5	1087	252	13	1	0	t d aiin r sh f y x e s ch al o ar l k m
+777	forward	2	5	9	1087	252	13	1	0	t d aiin r sh f y x e s ch al o ar l k m
+777	both	6	5	19	1096	258	11	-1	4	sh r t al f m y l e aiin ch o s ar x k d
+778	fixed	1	1	1	1088	245	11	1	0	t al l s sh f y ar e aiin ch x r m d k o
+778	forward	4	3	7	1095	254	9	1	6	f d t ar k x y m e aiin ch al r l s sh o
+778	both	6	3	10	1103	247	19	-1	32	t d m ar x r y aiin e f ch sh s l al k o
+779	fixed	0	0	0	0	0	0	1	-1	-
+779	forward	2	5	8	1108	265	7	1	4	d m sh o f l y ar e aiin ch al t x r k s
+779	both	4	9	20	1108	265	7	1	4	d m sh o f l y ar e aiin ch al t x r k s
+780	fixed	0	0	0	0	0	0	1	-1	-
+780	forward	0	0	0	0	0	0	1	-1	-
+780	both	2	4	7	1113	255	11	-1	0	aiin m t s l r y ar e f ch al x sh o k d
+781	fixed	0	0	0	0	0	0	1	-1	-
+781	forward	2	2	3	1072	243	11	1	8	m s t ar l f y sh e aiin ch al r k d x o
+781	both	5	6	13	1101	255	9	-1	26	s m t x d f y al e ar ch sh r aiin l k o
+782	fixed	0	0	0	0	0	0	1	-1	-
+782	forward	2	2	3	1089	242	9	1	8	aiin d t ar k m y l e sh ch s r f x al o
+782	both	5	6	16	1105	249	1	-1	18	d sh t l o m y aiin e ar ch al r x f k s
+783	fixed	0	0	0	0	0	0	1	-1	-
+783	forward	4	8	15	1098	260	11	1	20	aiin x f l o s y sh e r ch t d ar m k al
+783	both	6	8	31	1098	260	11	1	20	aiin x f l o s y sh e r ch t d ar m k al
+784	fixed	0	0	0	0	0	0	1	-1	-
+784	forward	1	6	6	1102	256	7	1	20	m ar d k sh f y x e t ch o r al l aiin s
+784	both	4	6	14	1102	256	7	1	20	m ar d k sh f y x e t ch o r al l aiin s
+785	fixed	0	0	0	0	0	0	1	-1	-
+785	forward	0	0	0	0	0	0	1	-1	-
+785	both	1	4	4	1074	261	13	-1	24	m d t s o x y f e l ch al r aiin sh k ar
+786	fixed	0	0	0	0	0	0	1	-1	-
+786	forward	3	2	4	1089	243	9	1	32	aiin t x m o al y ar e f ch r sh l d k s
+786	both	5	4	9	1089	243	9	1	32	aiin t x m o al y ar e f ch r sh l d k s
+787	fixed	1	6	6	1079	249	9	1	0	sh s t l d f y aiin e x ch al r m ar k o
+787	forward	3	6	11	1089	249	9	1	4	aiin r t f d x y ar e m ch al o sh s k l
+787	both	4	6	14	1089	249	9	1	4	aiin r t f d x y ar e m ch al o sh s k l
+788	fixed	0	0	0	0	0	0	1	-1	-
+788	forward	3	4	9	1097	245	1	1	12	s sh d ar o f y aiin e l ch m r al t k x
+788	both	4	4	13	1097	245	1	1	12	s sh d ar o f y aiin e l ch m r al t k x
+789	fixed	0	0	0	0	0	0	1	-1	-
+789	forward	3	4	10	1090	253	7	1	14	sh s al ar d f y t e aiin ch m r l x k o
+789	both	4	4	14	1090	253	7	1	14	sh s al ar d f y t e aiin ch m r l x k o
+790	fixed	0	0	0	0	0	0	1	-1	-
+790	forward	1	3	3	1089	260	7	1	14	s d sh l o f y ar e r ch al t x m k aiin
+790	both	4	4	11	1101	251	9	-1	28	m x t ar d r y f e al ch l sh aiin s k o
+791	fixed	1	4	4	1093	254	13	1	0	m d aiin r ar f y sh e t ch al o s x k l
+791	forward	3	5	10	1099	253	11	1	32	t l m ar o k y aiin e sh ch al r f d s x
+791	both	5	5	15	1109	253	25	-1	16	l t x s d f y ar e sh ch al o r aiin k m
+792	fixed	0	0	0	0	0	0	1	-1	-
+792	forward	1	1	1	1069	251	9	1	20	aiin sh t ar m f y x e d ch l s al r k o
+792	both	2	4	5	1104	247	9	-1	28	aiin x t ar m f y sh e d ch al r s l k o
+793	fixed	0	0	0	0	0	0	1	-1	-
+793	forward	1	4	4	1098	248	9	1	18	t s m aiin o f y x e d ch al r sh l k ar
+793	both	2	4	5	1098	248	9	1	18	t s m aiin o f y x e d ch al r sh l k ar
+794	fixed	1	2	2	1077	253	7	1	0	t o x l d f y ar e aiin ch al m s r k sh
+794	forward	2	3	5	1077	253	7	1	0	t o x l d f y ar e aiin ch al m s r k sh
+794	both	5	5	16	1114	247	7	-1	0	aiin sh d k s m y f e t ch al r ar l x o
+795	fixed	0	0	0	0	0	0	1	-1	-
+795	forward	1	2	2	1086	247	7	1	16	o s x t m f y aiin e r ch sh l ar d k al
+795	both	3	2	4	1086	247	7	1	16	o s x t m f y aiin e r ch sh l ar d k al
+796	fixed	0	0	0	0	0	0	1	-1	-
+796	forward	1	4	4	1102	253	9	1	8	d m t ar s f y aiin e l ch al x sh r k o
+796	both	2	4	5	1102	253	9	1	8	d m t ar s f y aiin e l ch al x sh r k o
+797	fixed	0	0	0	0	0	0	1	-1	-
+797	forward	2	2	3	1088	253	7	1	16	aiin d m al o sh y s e f ch l r ar k x t
+797	both	4	4	8	1091	254	7	-1	30	r d ar l o f y s e sh ch al m aiin t k x
+798	fixed	0	0	0	0	0	0	1	-1	-
+798	forward	2	5	6	1084	244	31	1	32	x d o sh t al y aiin e m ch r l s f k ar
+798	both	4	5	12	1099	244	27	-1	12	f s l r t m y aiin e al ch sh o d x k ar
+799	fixed	0	0	0	0	0	0	1	-1	-
+799	forward	2	5	6	1092	249	27	1	12	k sh m t o f y aiin e d ch al r ar l x s
+799	both	6	5	14	1092	249	27	1	12	k sh m t o f y aiin e d ch al r ar l x s
+800	fixed	0	0	0	0	0	0	1	-1	-
+800	forward	1	2	2	1100	239	9	1	30	aiin x m ar o f y r e l ch al s sh d k t
+800	both	3	2	4	1100	239	9	1	30	aiin x m ar o f y r e l ch al s sh d k t
+801	fixed	0	0	0	0	0	0	1	-1	-
+801	forward	2	5	7	1092	242	25	1	14	t al m sh o s y d e l ch f r aiin x k ar
+801	both	6	14	27	1092	242	25	1	14	t al m sh o s y d e l ch f r aiin x k ar
+802	fixed	0	0	0	0	0	0	1	-1	-
+802	forward	0	0	0	0	0	0	1	-1	-
+802	both	2	9	11	1094	248	11	-1	4	l d t s al f y aiin e m ch ar sh x r k o
+803	fixed	0	0	0	0	0	0	1	-1	-
+803	forward	3	7	15	1102	246	31	1	20	t d al sh r f y ar e s ch m o aiin l k x
+803	both	5	7	22	1102	246	31	1	20	t d al sh r f y ar e s ch m o aiin l k x
+804	fixed	0	0	0	0	0	0	1	-1	-
+804	forward	2	3	4	1081	253	11	1	24	s d r ar x f y t e sh ch al o m aiin k l
+804	both	6	8	19	1096	257	25	-1	8	f s l ar d m y aiin e sh ch al o t x k r
+805	fixed	0	0	0	0	0	0	1	-1	-
+805	forward	1	2	2	1085	247	9	1	12	al s t ar l f y sh e aiin ch d x r m k o
+805	both	2	2	4	1085	247	9	1	12	al s t ar l f y sh e aiin ch d x r m k o
+806	fixed	0	0	0	0	0	0	1	-1	-
+806	forward	1	7	7	1076	237	19	1	30	sh d t x m f y l e aiin ch al o r s k ar
+806	both	3	7	9	1089	256	31	-1	14	aiin sh t d s k y al e f ch l r ar m x o
+807	fixed	0	0	0	0	0	0	1	-1	-
+807	forward	2	8	10	1108	250	23	1	14	o d l sh s f y aiin e k ch t r x m al ar
+807	both	3	8	11	1108	250	23	1	14	o d l sh s f y aiin e k ch t r x m al ar
+808	fixed	1	2	2	1087	248	13	1	0	r x aiin l o d y ar e t ch m s f al k sh
+808	forward	2	10	12	1094	252	25	1	32	t sh k x o l y d e aiin ch al r m s f ar
+808	both	4	10	17	1094	252	25	1	32	t sh k x o l y d e aiin ch al r m s f ar
+809	fixed	0	0	0	0	0	0	1	-1	-
+809	forward	1	1	1	1063	247	7	1	16	sh d m ar o l y f e aiin ch al r x t k s
+809	both	2	8	9	1093	246	25	-1	32	s al t x o f y d e aiin ch l r ar m k sh
+810	fixed	0	0	0	0	0	0	1	-1	-
+810	forward	3	4	8	1088	240	1	1	32	sh l d ar k m y aiin e f ch al r t x s o
+810	both	6	9	21	1106	250	11	-1	16	l sh t s x f y ar e aiin ch al o m r k d
+811	fixed	0	0	0	0	0	0	1	-1	-
+811	forward	2	2	3	1094	244	9	1	18	x m sh ar o f y l e aiin ch al r s d k t
+811	both	4	3	8	1094	244	9	1	18	x m sh ar o f y l e aiin ch al r s d k t
+812	fixed	0	0	0	0	0	0	1	-1	-
+812	forward	3	2	4	1070	244	11	1	14	aiin l t ar o f y x e sh ch al r k d m s
+812	both	5	3	8	1092	257	7	-1	30	s m d k o f y sh e x ch al r aiin t l ar
+813	fixed	0	0	0	0	0	0	1	-1	-
+813	forward	0	0	0	0	0	0	1	-1	-
+813	both	2	3	6	1079	251	7	-1	6	x m sh d o f y ar e s ch al r aiin t k l
+814	fixed	1	4	4	1102	247	9	1	0	l t m ar r f y d e aiin ch al o sh x k s
+814	forward	2	4	7	1102	247	9	1	0	l t m ar r f y d e aiin ch al o sh x k s
+814	both	5	4	16	1102	247	9	1	0	l t m ar r f y d e aiin ch al o sh x k s
+815	fixed	0	0	0	0	0	0	1	-1	-
+815	forward	2	2	3	1088	246	31	1	4	sh d t x o f y l e ar ch m r aiin s k al
+815	both	2	2	3	1088	246	31	1	4	sh d t x o f y l e ar ch m r aiin s k al
+816	fixed	0	0	0	0	0	0	1	-1	-
+816	forward	1	6	6	1081	250	11	1	20	o aiin l ar al sh y t e x ch s r f m k d
+816	both	4	6	15	1100	250	25	-1	0	m f t s d x y aiin e sh ch al l ar o k r
+817	fixed	0	0	0	0	0	0	1	-1	-
+817	forward	1	3	3	1067	244	1	1	30	x f t d s k y aiin e l ch al r ar sh m o
+817	both	3	14	18	1095	255	7	-1	14	f x d m sh t y ar e l ch al r aiin s k o
+818	fixed	0	0	0	0	0	0	1	-1	-
+818	forward	2	2	3	1075	244	19	1	14	t d s m o l y r e aiin ch sh x ar f k al
+818	both	3	3	6	1090	249	19	-1	30	al d f ar x sh y t e aiin ch l r m s k o
+819	fixed	0	0	0	0	0	0	1	-1	-
+819	forward	3	2	4	1069	240	7	1	28	t d x k m f y aiin e l ch al r ar sh s o
+819	both	5	3	9	1107	262	7	-1	10	d s sh ar o f y l e aiin ch al m r x k t
+820	fixed	0	0	0	0	0	0	1	-1	-
+820	forward	0	0	0	0	0	0	1	-1	-
+820	both	1	2	2	1087	240	1	-1	24	aiin ar m f r l y x e d ch al o s t k sh
+821	fixed	0	0	0	0	0	0	1	-1	-
+821	forward	2	6	7	1106	249	11	1	24	aiin l t sh s f y x e m ch ar o al r k d
+821	both	5	6	14	1106	249	11	1	24	aiin l t sh s f y x e m ch ar o al r k d
+822	fixed	0	0	0	0	0	0	1	-1	-
+822	forward	3	6	12	1102	246	9	1	32	s m ar x sh f y aiin e o ch al t r d k l
+822	both	7	6	21	1102	246	9	1	32	s m ar x sh f y aiin e o ch al t r d k l
+823	fixed	0	0	0	0	0	0	1	-1	-
+823	forward	2	5	8	1070	242	13	1	14	t d aiin l k f y sh e s ch al r ar o x m
+823	both	5	8	23	1093	247	9	-1	26	aiin f t s d sh y ar e l ch al r m x k o
+824	fixed	0	0	0	0	0	0	1	-1	-
+824	forward	1	10	10	1094	241	9	1	10	r t f l sh o y x e aiin ch al d s m k ar
+824	both	2	10	12	1094	241	9	1	10	r t f l sh o y x e aiin ch al d s m k ar
+825	fixed	0	0	0	0	0	0	1	-1	-
+825	forward	0	0	0	0	0	0	1	-1	-
+825	both	4	6	11	1121	242	17	-1	24	al k sh ar t f y d e l ch m r aiin s x o
+826	fixed	0	0	0	0	0	0	1	-1	-
+826	forward	3	3	7	1096	251	13	1	16	x d m sh o f y aiin e t ch al s ar r k l
+826	both	6	5	17	1096	251	13	1	16	x d m sh o f y aiin e t ch al s ar r k l
+827	fixed	0	0	0	0	0	0	1	-1	-
+827	forward	2	4	6	1108	256	7	1	12	aiin l d ar sh o y x e s ch m r al t k f
+827	both	6	7	21	1108	256	7	1	12	aiin l d ar sh o y x e s ch m r al t k f
+828	fixed	1	5	5	1104	242	11	1	0	al sh t f x s y r e aiin ch l d ar m k o
+828	forward	2	5	7	1104	242	11	1	0	al sh t f x s y r e aiin ch l d ar m k o
+828	both	4	5	14	1104	242	11	1	0	al sh t f x s y r e aiin ch l d ar m k o
+829	fixed	0	0	0	0	0	0	1	-1	-
+829	forward	6	6	20	1109	250	7	1	24	sh l x k o ar y aiin e f ch al r s d m t
+829	both	9	6	28	1109	250	7	1	24	sh l x k o ar y aiin e f ch al r s d m t
+830	fixed	0	0	0	0	0	0	1	-1	-
+830	forward	2	22	23	1113	260	7	1	14	aiin m s sh o f y k e x ch al r ar l d t
+830	both	6	22	40	1113	260	7	1	14	aiin m s sh o f y k e x ch al r ar l d t
+831	fixed	0	0	0	0	0	0	1	-1	-
+831	forward	1	8	8	1089	255	9	1	30	k al s ar aiin m y l e o ch d r f sh t x
+831	both	4	8	17	1089	255	9	1	30	k al s ar aiin m y l e o ch d r f sh t x
+832	fixed	0	0	0	0	0	0	1	-1	-
+832	forward	1	1	1	1068	241	31	1	4	t s f ar k x y aiin e m ch d r sh al l o
+832	both	2	1	2	1105	255	13	-1	22	s d t l al sh y aiin e m ch ar o x r k f
+833	fixed	0	0	0	0	0	0	1	-1	-
+833	forward	1	4	4	1090	247	9	1	32	s t l m d f y ar e aiin ch al r x sh k o
+833	both	2	4	8	1090	247	9	1	32	s t l m d f y ar e aiin ch al r x sh k o
+834	fixed	0	0	0	0	0	0	1	-1	-
+834	forward	3	8	16	1089	252	7	1	32	x d m aiin l f y s e o ch ar r k sh al t
+834	both	6	8	21	1089	252	7	1	32	x d m aiin l f y s e o ch ar r k sh al t
+835	fixed	0	0	0	0	0	0	1	-1	-
+835	forward	0	0	0	0	0	0	1	-1	-
+835	both	2	9	16	1101	257	7	-1	6	r d s l aiin f y ar e o ch m sh x t k al
+836	fixed	0	0	0	0	0	0	1	-1	-
+836	forward	1	10	10	1103	254	1	1	8	d sh t ar o f y x e l ch aiin r al s k m
+836	both	5	10	21	1121	256	9	-1	24	m d s ar t f y l e x ch al r aiin k sh o
+837	fixed	1	5	5	1081	250	9	1	0	al sh t s d l y x e aiin ch m r ar f k o
+837	forward	2	5	9	1104	250	9	1	4	aiin l t x d f y m e r ch al o ar sh k s
+837	both	5	5	17	1118	248	7	-1	10	ar d aiin x o l y s e sh ch al r f k t m
+838	fixed	0	0	0	0	0	0	1	-1	-
+838	forward	2	3	5	1098	249	7	1	22	l s sh ar d al y aiin e o ch x r f t k m
+838	both	5	11	25	1106	257	7	-1	6	s l m ar d f y x e o ch al r aiin t k sh
+839	fixed	0	0	0	0	0	0	1	-1	-
+839	forward	2	2	4	1067	245	7	1	28	l k sh ar d f y x e aiin ch o r t s m al
+839	both	4	2	7	1070	244	9	-1	8	s t d ar o f y x e aiin ch al sh r l k m
+840	fixed	0	0	0	0	0	0	1	-1	-
+840	forward	1	2	2	1061	243	19	1	2	sh d t m o f y r e aiin ch al x l s k ar
+840	both	1	2	2	1061	243	19	1	2	sh d t m o f y r e aiin ch al x l s k ar
+841	fixed	0	0	0	0	0	0	1	-1	-
+841	forward	2	12	17	1111	241	9	1	28	t m x s o f y aiin e d ch al r sh l k ar
+841	both	4	12	23	1111	241	9	1	28	t m x s o f y aiin e d ch al r sh l k ar
+842	fixed	0	0	0	0	0	0	1	-1	-
+842	forward	1	3	3	1065	244	11	1	12	x d ar m f l y s e aiin ch al r t sh k o
+842	both	4	3	9	1098	263	7	-1	26	sh t al ar d f y s e l ch m r aiin x k o
+843	fixed	0	0	0	0	0	0	1	-1	-
+843	forward	0	0	0	0	0	0	1	-1	-
+843	both	1	6	6	1092	238	17	-1	18	aiin sh t k l f y ar e s ch al r m x d o
+844	fixed	0	0	0	0	0	0	1	-1	-
+844	forward	1	10	10	1087	256	13	1	6	t d m l s aiin y f e sh ch al o x r k ar
+844	both	4	10	19	1112	250	25	-1	26	l m t d o f y x e aiin ch sh r ar al k s
+845	fixed	0	0	0	0	0	0	1	-1	-
+845	forward	2	2	4	1095	248	9	1	6	x m t s d f y ar e sh ch l r aiin al k o
+845	both	3	2	6	1100	257	7	-1	20	al f o l d sh y ar e aiin ch s r m x k t
+846	fixed	0	0	0	0	0	0	1	-1	-
+846	forward	2	3	5	1096	246	11	1	8	s d o t r f y ar e aiin ch al sh x m k l
+846	both	4	6	15	1106	249	25	-1	4	x sh t ar o f y d e aiin ch al r s l k m
+847	fixed	0	0	0	0	0	0	1	-1	-
+847	forward	1	1	1	1062	257	7	1	8	s al o ar m x y aiin e l ch f r d t k sh
+847	both	2	4	5	1064	249	9	-1	26	aiin s sh ar t d y f e l ch al r x m k o
+848	fixed	0	0	0	0	0	0	1	-1	-
+848	forward	3	6	13	1103	254	7	1	24	d m al sh o aiin y ar e t ch l r f x s k
+848	both	5	6	15	1103	254	7	1	24	d m al sh o aiin y ar e t ch l r f x s k
+849	fixed	0	0	0	0	0	0	1	-1	-
+849	forward	1	6	6	1076	246	9	1	18	s f t m r aiin y o e x ch al l d sh k ar
+849	both	3	6	8	1107	256	7	-1	0	aiin d sh ar l f y x e o ch al r m t k s
+850	fixed	0	0	0	0	0	0	1	-1	-
+850	forward	1	7	7	1086	257	11	1	6	l x k ar d f y aiin e s ch t r al sh m o
+850	both	4	7	16	1095	235	7	-1	22	t m sh ar o f y s e d ch al r aiin k x l
+851	fixed	0	0	0	0	0	0	1	-1	-
+851	forward	1	4	4	1086	242	1	1	26	d s sh x o f y aiin e m ch t l r ar k al
+851	both	2	4	6	1086	242	1	1	26	d s sh x o f y aiin e m ch t l r ar k al
+852	fixed	0	0	0	0	0	0	1	-1	-
+852	forward	1	4	4	1071	240	9	1	12	sh m t ar s o y x e aiin ch d r al l k f
+852	both	2	4	6	1071	240	9	1	12	sh m t ar s o y x e aiin ch d r al l k f
+853	fixed	0	0	0	0	0	0	1	-1	-
+853	forward	4	7	19	1103	257	7	1	8	x sh s d m l y ar e t ch al r aiin f k o
+853	both	5	7	20	1103	257	7	1	8	x sh s d m l y ar e t ch al r aiin f k o
+854	fixed	0	0	0	0	0	0	1	-1	-
+854	forward	1	2	2	1091	261	13	1	16	r d t o l x y s e m ch f al aiin sh k ar
+854	both	5	6	11	1103	238	31	-1	32	aiin d sh ar al f y m e s ch x l o t k r
+855	fixed	0	0	0	0	0	0	1	-1	-
+855	forward	1	3	3	1084	248	19	1	16	sh d m t l f y x e ar ch al r aiin s k o
+855	both	4	4	11	1084	248	19	1	16	sh d m t l f y x e ar ch al r aiin s k o
+856	fixed	0	0	0	0	0	0	1	-1	-
+856	forward	2	7	9	1090	239	9	1	30	l f k d s m y sh e al ch t r aiin x o ar
+856	both	5	7	20	1097	248	25	-1	14	f l t ar x d y aiin e al ch sh o m s k r
+857	fixed	0	0	0	0	0	0	1	-1	-
+857	forward	3	5	8	1101	242	9	1	10	m r s ar t f y d e aiin ch al x l sh k o
+857	both	5	6	18	1107	255	7	-1	8	aiin sh l x d f y ar e t ch al r s k m o
+858	fixed	1	1	1	1069	250	9	1	0	al f s x sh l y ar e aiin ch d r o t k m
+858	forward	2	5	6	1087	248	9	1	20	x sh l ar d f y r e aiin ch t o m al k s
+858	both	4	8	18	1090	245	7	-1	2	s ar al m o f y d e k ch t r aiin l sh x
+859	fixed	0	0	0	0	0	0	1	-1	-
+859	forward	4	12	20	1090	245	9	1	14	x sh s d o f y t e m ch al r aiin k ar l
+859	both	6	12	24	1098	244	9	-1	32	sh x l ar r f y d e m ch al o aiin t k s
+860	fixed	0	0	0	0	0	0	1	-1	-
+860	forward	1	3	3	1068	248	11	1	24	aiin d s sh o x y t e m ch al r k l f ar
+860	both	3	10	16	1114	250	25	-1	4	l r al d o m y aiin e x ch sh s ar t k f
+861	fixed	0	0	0	0	0	0	1	-1	-
+861	forward	2	5	7	1083	249	7	1	6	t x al ar sh d y r e f ch l s aiin m k o
+861	both	3	5	8	1090	248	9	-1	4	aiin m t s l f y ar e d ch sh r al x k o
+862	fixed	0	0	0	0	0	0	1	-1	-
+862	forward	2	4	7	1091	248	7	1	24	t x sh al s d y k e ar ch m r l aiin f o
+862	both	5	6	21	1101	247	9	-1	10	aiin sh x ar o f y l e m ch al d r t k s
+863	fixed	0	0	0	0	0	0	1	-1	-
+863	forward	2	9	10	1095	242	13	1	20	t d o f al l y sh e x ch m r aiin s k ar
+863	both	4	9	12	1095	242	13	1	20	t d o f al l y sh e x ch m r aiin s k ar
+864	fixed	0	0	0	0	0	0	1	-1	-
+864	forward	0	0	0	0	0	0	1	-1	-
+864	both	4	4	11	1133	261	7	-1	4	aiin m s ar o t y k e x ch al r d sh f l
+865	fixed	0	0	0	0	0	0	1	-1	-
+865	forward	4	4	12	1112	257	25	1	16	s al t ar d f y sh e aiin ch o x l m k r
+865	both	6	6	20	1112	257	25	1	16	s al t ar d f y sh e aiin ch o x l m k r
+866	fixed	0	0	0	0	0	0	1	-1	-
+866	forward	2	4	7	1081	249	11	1	32	t l o al s f y m e aiin ch x d ar r k sh
+866	both	4	4	12	1081	249	11	1	32	t l o al s f y m e aiin ch x d ar r k sh
+867	fixed	0	0	0	0	0	0	1	-1	-
+867	forward	0	0	0	0	0	0	1	-1	-
+867	both	0	0	0	0	0	0	1	-1	-
+868	fixed	0	0	0	0	0	0	1	-1	-
+868	forward	1	2	2	1069	243	9	1	28	sh m o t x f y aiin e r ch al l ar d k s
+868	both	3	8	11	1105	257	11	-1	24	aiin l al ar r f y t e x ch o m sh s k d
+869	fixed	0	0	0	0	0	0	1	-1	-
+869	forward	4	3	10	1081	238	25	1	22	al d l t x f y sh e aiin ch s o ar m k r
+869	both	6	3	14	1110	251	25	-1	6	t al r d m f y s e aiin ch sh o ar x k l
+870	fixed	1	2	2	1055	246	19	1	0	o d t r l sh y ar e al ch s m aiin f k x
+870	forward	2	2	3	1063	241	11	1	24	aiin d t ar s m y f e x ch al r k l sh o
+870	both	5	4	10	1080	246	11	-1	6	t sh l r d f y x e ar ch m s aiin al k o
+871	fixed	0	0	0	0	0	0	1	-1	-
+871	forward	1	11	11	1089	247	9	1	28	m t al s aiin f y d e r ch x ar sh l k o
+871	both	2	11	16	1092	239	25	-1	8	l sh f x o r y d e t ch s al aiin m k ar
+872	fixed	0	0	0	0	0	0	1	-1	-
+872	forward	3	7	14	1101	256	7	1	10	aiin d f l s sh y ar e o ch al r t x k m
+872	both	8	7	33	1101	256	7	1	10	aiin d f l s sh y ar e o ch al r t x k m
+873	fixed	0	0	0	0	0	0	1	-1	-
+873	forward	2	3	5	1087	243	25	1	6	s r t x f sh y d e aiin ch o l ar al k m
+873	both	5	9	19	1112	241	9	-1	8	aiin r s m d f y l e t ch al o ar sh k x
+874	fixed	0	0	0	0	0	0	1	-1	-
+874	forward	1	1	1	1073	244	11	1	8	x l t sh o f y r e s ch al m aiin d k ar
+874	both	2	8	9	1073	244	11	1	8	x l t sh o f y r e s ch al m aiin d k ar
+875	fixed	0	0	0	0	0	0	1	-1	-
+875	forward	2	6	7	1069	233	11	1	22	r x l ar t f y sh e aiin ch al s m d k o
+875	both	4	6	13	1096	251	25	-1	2	d m s ar o f y sh e aiin ch al l x r k t
+876	fixed	1	1	1	1084	250	7	1	0	aiin d x sh o f y l e al ch ar r m t k s
+876	forward	2	1	2	1089	256	7	1	2	x sh d ar f l y al e o ch m r aiin s k t
+876	both	4	4	9	1089	256	7	1	2	x sh d ar f l y al e o ch m r aiin s k t
+877	fixed	0	0	0	0	0	0	1	-1	-
+877	forward	4	6	13	1108	248	9	1	32	aiin r al x o s y ar e l ch f m t d k sh
+877	both	7	8	24	1108	248	9	1	32	aiin r al x o s y ar e l ch f m t d k sh
+878	fixed	0	0	0	0	0	0	1	-1	-
+878	forward	3	4	7	1083	252	21	1	8	l m t ar al f y aiin e s ch k r o x d sh
+878	both	6	4	14	1101	246	9	-1	22	x d t k f s y ar e aiin ch al r m l sh o
+879	fixed	0	0	0	0	0	0	1	-1	-
+879	forward	3	11	17	1114	241	25	1	28	ar l s sh aiin f y d e m ch al o x t k r
+879	both	6	11	23	1114	241	25	1	28	ar l s sh aiin f y d e m ch al o x t k r
+880	fixed	0	0	0	0	0	0	1	-1	-
+880	forward	5	10	27	1108	261	7	1	16	aiin m o t d l y s e sh ch al r ar f k x
+880	both	8	10	37	1108	261	7	1	16	aiin m o t d l y s e sh ch al r ar f k x
+881	fixed	0	0	0	0	0	0	1	-1	-
+881	forward	3	4	8	1110	251	9	1	14	l d s m t f y sh e aiin ch x r ar k al o
+881	both	6	10	23	1110	251	9	1	14	l d s m t f y sh e aiin ch x r ar k al o
+882	fixed	0	0	0	0	0	0	1	-1	-
+882	forward	3	12	18	1127	249	7	1	20	o aiin sh s m f y ar e t ch al r x l d k
+882	both	6	12	23	1127	249	7	1	20	o aiin sh s m f y ar e t ch al r x l d k
+883	fixed	0	0	0	0	0	0	1	-1	-
+883	forward	2	6	12	1093	247	19	1	22	s r x sh l f y al e aiin ch o t d m k ar
+883	both	6	6	18	1098	249	9	-1	6	k s t ar m d y o e aiin ch al r f l sh x
+884	fixed	0	0	0	0	0	0	1	-1	-
+884	forward	3	8	12	1110	254	7	1	2	ar m al t o f y aiin e x ch sh r l s k d
+884	both	6	8	20	1110	254	7	1	2	ar m al t o f y aiin e x ch sh r l s k d
+885	fixed	1	14	14	1087	241	9	1	0	t f l m sh d y aiin e o ch s r x al k ar
+885	forward	4	14	18	1096	250	19	1	16	t d f l m sh y r e aiin ch al s ar x k o
+885	both	6	14	24	1096	250	19	1	16	t d f l m sh y r e aiin ch al s ar x k o
+886	fixed	1	2	2	1062	245	13	1	0	aiin d t l o f y s e al ch m r x sh k ar
+886	forward	2	2	3	1070	242	3	1	28	m d x sh o f y aiin e l ch al r s ar k t
+886	both	4	3	8	1070	242	3	1	28	m d x sh o f y aiin e l ch al r s ar k t
+887	fixed	0	0	0	0	0	0	1	-1	-
+887	forward	2	4	5	1116	250	9	1	30	m d t ar k l y sh e aiin ch al r x f s o
+887	both	5	8	21	1137	253	27	-1	14	t m al s f x y aiin e o ch sh d l r k ar
+888	fixed	0	0	0	0	0	0	1	-1	-
+888	forward	1	1	1	1039	231	17	1	10	aiin d t s x f y l e k ch al r ar o m sh
+888	both	2	5	6	1106	254	7	-1	28	d al sh m o f y aiin e k ch l r t x s ar
+889	fixed	0	0	0	0	0	0	1	-1	-
+889	forward	4	7	16	1127	246	9	1	6	t s l ar d f y x e aiin ch al o r sh k m
+889	both	5	7	17	1127	246	9	1	6	t s l ar d f y x e aiin ch al o r sh k m
+890	fixed	0	0	0	0	0	0	1	-1	-
+890	forward	3	3	6	1101	253	7	1	10	aiin d sh l x m y f e s ch al r ar t k o
+890	both	6	4	13	1101	253	7	1	10	aiin d sh l x m y f e s ch al r ar t k o
+891	fixed	0	0	0	0	0	0	1	-1	-
+891	forward	3	6	12	1094	245	11	1	2	t s l x m f y ar e sh ch al r aiin d k o
+891	both	5	6	15	1094	245	11	1	2	t s l x m f y ar e sh ch al r aiin d k o
+892	fixed	0	0	0	0	0	0	1	-1	-
+892	forward	1	8	8	1086	246	9	1	14	s d m sh l f y x e t ch al r aiin k ar o
+892	both	3	8	18	1102	244	9	-1	30	t f r ar o d y aiin e x ch al l sh m k s
+893	fixed	0	0	0	0	0	0	1	-1	-
+893	forward	3	14	19	1109	257	9	1	18	aiin al s x o f y t e k ch sh r ar l d m
+893	both	5	14	26	1109	257	9	1	18	aiin al s x o f y t e k ch sh r ar l d m
+894	fixed	1	6	6	1080	248	9	1	0	m r t ar d f y s e aiin ch sh al x l k o
+894	forward	2	6	9	1080	248	9	1	0	m r t ar d f y s e aiin ch sh al x l k o
+894	both	4	6	16	1102	241	9	-1	14	l x t sh d f y s e aiin ch al o r m k ar
+895	fixed	0	0	0	0	0	0	1	-1	-
+895	forward	2	3	4	1066	238	19	1	30	aiin sh t ar m f y r e x ch al l d s k o
+895	both	4	6	12	1093	249	9	-1	2	t f m al d sh y ar e s ch l o aiin x k r
+896	fixed	0	0	0	0	0	0	1	-1	-
+896	forward	1	2	2	1055	241	19	1	10	t d m ar sh l y aiin e f ch al r x o k s
+896	both	2	2	4	1081	259	25	-1	28	aiin t s d o x y ar e f ch al r l sh k m
+897	fixed	1	1	1	1042	245	31	1	0	aiin f t d x s y ar e l ch sh r m o k al
+897	forward	4	3	6	1091	243	9	1	4	x s d ar t l y sh e m ch al r aiin f k o
+897	both	5	3	7	1091	243	9	1	4	x s d ar t l y sh e m ch al r aiin f k o
+898	fixed	0	0	0	0	0	0	1	-1	-
+898	forward	2	2	3	1071	255	7	1	8	al d s x o f y ar e aiin ch sh l r m k t
+898	both	5	5	12	1104	251	7	-1	24	t d m ar l sh y aiin e o ch f r x s k al
+899	fixed	0	0	0	0	0	0	1	-1	-
+899	forward	2	4	5	1091	237	9	1	2	aiin d t f o m y s e l ch al r k x sh ar
+899	both	6	4	18	1114	260	7	-1	14	aiin d ar l o s y m e f ch al r t sh x k
+900	fixed	1	1	1	1069	248	7	1	0	x d m ar o s y f e aiin ch al r l sh k t
+900	forward	2	3	4	1103	252	7	1	10	aiin r d l sh t y x e m ch al s ar f k o
+900	both	3	7	11	1103	252	7	1	10	aiin r d l sh t y x e m ch al s ar f k o
+901	fixed	0	0	0	0	0	0	1	-1	-
+901	forward	2	13	14	1090	252	13	1	22	t r sh l m f y d e s ch al o aiin x k ar
+901	both	5	13	21	1090	252	13	1	22	t r sh l m f y d e s ch al o aiin x k ar
+902	fixed	0	0	0	0	0	0	1	-1	-
+902	forward	2	6	7	1121	246	21	1	32	aiin k f o d s y ar e x ch l r m al sh t
+902	both	5	8	21	1121	246	21	1	32	aiin k f o d s y ar e x ch l r m al sh t
+903	fixed	1	1	1	1064	230	1	1	0	aiin x d ar l sh y f e r ch al s m t k o
+903	forward	1	1	1	1064	230	1	1	0	aiin x d ar l sh y f e r ch al s m t k o
+903	both	2	1	2	1069	240	11	-1	8	aiin ar t sh l f y x e o ch al m s d k r
+904	fixed	0	0	0	0	0	0	1	-1	-
+904	forward	3	2	4	1077	250	9	1	16	aiin t s al o x y ar e m ch l r sh d k f
+904	both	6	7	13	1112	254	7	-1	32	f k d sh o l y m e aiin ch x r al s t ar
+905	fixed	0	0	0	0	0	0	1	-1	-
+905	forward	3	4	8	1070	252	9	1	12	m sh x s o f y ar e aiin ch al r d t k l
+905	both	6	4	17	1131	253	9	-1	16	f s x sh m l y t e k ch o r d aiin al ar
+906	fixed	0	0	0	0	0	0	1	-1	-
+906	forward	1	2	2	1094	244	1	1	2	d sh l s o f y aiin e r ch x m al t k ar
+906	both	1	2	2	1094	244	1	1	2	d sh l s o f y aiin e r ch x m al t k ar
+907	fixed	0	0	0	0	0	0	1	-1	-
+907	forward	4	7	14	1089	246	27	1	16	t m f s l r y x e d ch al o aiin sh k ar
+907	both	6	10	27	1091	247	25	-1	20	l s t m d f y sh e aiin ch al o ar x k r
+908	fixed	0	0	0	0	0	0	1	-1	-
+908	forward	3	3	7	1085	260	13	1	24	al d t x o f y aiin e r ch s m ar l k sh
+908	both	4	3	9	1085	260	13	1	24	al d t x o f y aiin e r ch s m ar l k sh
+909	fixed	0	0	0	0	0	0	1	-1	-
+909	forward	2	8	10	1103	252	13	1	28	aiin d t s sh f y r e m ch al o x ar k l
+909	both	3	8	12	1103	252	13	1	28	aiin d t s sh f y r e m ch al o x ar k l
+910	fixed	1	3	3	1073	258	7	1	0	ar x s m d f y r e sh ch al l aiin t k o
+910	forward	3	6	13	1105	251	17	1	22	t d k ar sh f y l e aiin ch al r x s m o
+910	both	6	7	22	1105	251	17	1	22	t d k ar sh f y l e aiin ch al r x s m o
+911	fixed	0	0	0	0	0	0	1	-1	-
+911	forward	1	2	2	1075	238	19	1	30	l aiin o x d f y t e r ch sh s m ar k al
+911	both	3	4	7	1110	252	7	-1	10	f m s sh d k y t e aiin ch x r ar l al o
+912	fixed	0	0	0	0	0	0	1	-1	-
+912	forward	2	2	4	1087	258	11	1	12	sh d al x o f y t e aiin ch m r s l k ar
+912	both	4	3	8	1087	258	11	1	12	sh d al x o f y t e aiin ch m r s l k ar
+913	fixed	0	0	0	0	0	0	1	-1	-
+913	forward	3	4	7	1092	253	9	1	18	aiin sh t s d f y m e r ch al o ar x k l
+913	both	4	4	9	1092	253	9	1	18	aiin sh t s d f y m e r ch al o ar x k l
+914	fixed	0	0	0	0	0	0	1	-1	-
+914	forward	3	5	7	1108	246	11	1	16	l r sh ar t f y m e aiin ch al o x s k d
+914	both	5	5	12	1108	246	11	1	16	l r sh ar t f y m e aiin ch al o x s k d
+915	fixed	0	0	0	0	0	0	1	-1	-
+915	forward	4	8	13	1093	253	7	1	6	t d x ar sh f y aiin e s ch al r l m k o
+915	both	6	8	21	1093	253	7	1	6	t d x ar sh f y aiin e s ch al r l m k o
+916	fixed	0	0	0	0	0	0	1	-1	-
+916	forward	4	8	15	1090	255	11	1	26	aiin s k m o t y l e f ch al r ar sh x d
+916	both	5	8	19	1122	250	7	-1	8	aiin x sh t d f y ar e l ch al r m k s o
+917	fixed	0	0	0	0	0	0	1	-1	-
+917	forward	3	6	11	1095	246	9	1	6	aiin r t ar f sh y l e x ch al o d s k m
+917	both	6	6	26	1114	249	7	-1	12	t sh f ar d k y m e s ch o r aiin x al l
+918	fixed	0	0	0	0	0	0	1	-1	-
+918	forward	2	5	7	1099	244	9	1	22	o d k t sh s y aiin e l ch f r ar x al m
+918	both	5	8	22	1099	244	9	1	22	o d k t sh s y aiin e l ch f r ar x al m
+919	fixed	0	0	0	0	0	0	1	-1	-
+919	forward	2	4	7	1082	244	11	1	2	m x t sh d f y s e aiin ch al o ar r k l
+919	both	4	9	18	1095	243	1	-1	6	f sh t x m l y aiin e d ch al r ar s k o
+920	fixed	0	0	0	0	0	0	1	-1	-
+920	forward	2	9	10	1118	253	11	1	20	l sh x m al t y f e k ch s r ar o aiin d
+920	both	5	9	25	1118	253	11	1	20	l sh x m al t y f e k ch s r ar o aiin d
+921	fixed	1	4	4	1065	248	11	1	0	l d sh r x f y t e aiin ch al o ar s k m
+921	forward	4	4	13	1093	236	19	1	12	t d s ar m l y sh e x ch al r aiin f k o
+921	both	9	7	29	1093	236	19	1	12	t d s ar m l y sh e x ch al r aiin f k o
+922	fixed	0	0	0	0	0	0	1	-1	-
+922	forward	1	6	6	1090	244	3	1	28	t m d x sh f y ar e r ch al o s l k aiin
+922	both	2	6	9	1090	244	3	1	28	t m d x sh f y ar e r ch al o s l k aiin
+923	fixed	0	0	0	0	0	0	1	-1	-
+923	forward	4	4	8	1085	256	25	1	22	aiin k d m o f y sh e s ch al r t x l ar
+923	both	7	5	18	1092	252	11	-1	0	f al t s d sh y aiin e m ch k r ar l x o
+924	fixed	0	0	0	0	0	0	1	-1	-
+924	forward	3	4	9	1105	250	19	1	6	sh al f ar r t y aiin e m ch s l d x k o
+924	both	4	4	13	1111	252	21	-1	2	aiin l s o m f y ar e k ch al r sh t d x
+925	fixed	0	0	0	0	0	0	1	-1	-
+925	forward	3	3	7	1088	243	25	1	8	sh l m x d f y al e aiin ch s o ar t k r
+925	both	4	3	8	1088	243	25	1	8	sh l m x d f y al e aiin ch s o ar t k r
+926	fixed	0	0	0	0	0	0	1	-1	-
+926	forward	2	2	3	1090	250	7	1	22	sh d aiin x o t y ar e m ch al r k s l f
+926	both	4	3	9	1095	253	9	-1	4	ar l s r o f y m e d ch t al x aiin k sh
+927	fixed	1	4	4	1095	262	7	1	0	ar d x t o s y l e aiin ch al m r f k sh
+927	forward	4	4	12	1095	262	7	1	0	ar d x t o s y l e aiin ch al m r f k sh
+927	both	5	4	15	1113	253	9	-1	4	aiin t x ar o sh y f e m ch d r al l k s
+928	fixed	0	0	0	0	0	0	1	-1	-
+928	forward	1	9	9	1090	252	13	1	12	l d t m sh f y r e s ch al o aiin x k ar
+928	both	3	9	15	1100	241	9	-1	16	sh m t f l d y x e o ch al s aiin r k ar
+929	fixed	0	0	0	0	0	0	1	-1	-
+929	forward	1	1	1	1068	259	21	1	18	d f s ar k o y x e aiin ch al r l t sh m
+929	both	2	5	6	1077	243	11	-1	0	m sh t l d f y ar e x ch al r aiin s k o
+930	fixed	0	0	0	0	0	0	1	-1	-
+930	forward	2	2	4	1084	251	1	1	4	d m t sh o f y ar e aiin ch x al l s k r
+930	both	4	2	7	1084	251	1	1	4	d m t sh o f y ar e aiin ch x al l s k r
+931	fixed	0	0	0	0	0	0	1	-1	-
+931	forward	2	2	3	1066	233	9	1	28	s r m ar o f y sh e l ch al t aiin d k x
+931	both	5	5	13	1097	245	9	-1	12	aiin s x ar o f y t e l ch sh r d al k m
+932	fixed	0	0	0	0	0	0	1	-1	-
+932	forward	4	3	9	1098	242	9	1	22	aiin s sh ar o f y m e x ch t r l d k al
+932	both	7	3	12	1098	242	9	1	22	aiin s sh ar o f y m e x ch t r l d k al
+933	fixed	0	0	0	0	0	0	1	-1	-
+933	forward	2	3	6	1083	259	13	1	26	sh d t l o f y aiin e m ch al r ar s k x
+933	both	3	3	8	1083	259	13	1	26	sh d t l o f y aiin e m ch al r ar s k x
+934	fixed	0	0	0	0	0	0	1	-1	-
+934	forward	3	3	5	1086	252	7	1	10	s k sh ar x f y aiin e t ch d r m al l o
+934	both	7	5	17	1095	251	5	-1	8	l al m t d f y aiin e ar ch x r sh k s o
+935	fixed	0	0	0	0	0	0	1	-1	-
+935	forward	4	3	7	1080	251	9	1	14	l s t ar o f y d e aiin ch al r m sh x k
+935	both	9	4	19	1096	244	25	-1	28	sh m t ar o f y d e aiin ch al r s l k x
+936	fixed	0	0	0	0	0	0	1	-1	-
+936	forward	3	8	10	1089	252	7	1	22	aiin o s x m f y t e d ch ar sh al r k l
+936	both	5	8	13	1089	252	7	1	22	aiin o s x m f y t e d ch ar sh al r k l
+937	fixed	0	0	0	0	0	0	1	-1	-
+937	forward	2	4	6	1074	251	11	1	8	l ar t s sh f y aiin e al ch x r m d k o
+937	both	2	4	6	1074	251	11	1	8	l ar t s sh f y aiin e al ch x r m d k o
+938	fixed	0	0	0	0	0	0	1	-1	-
+938	forward	1	7	7	1095	253	15	1	4	x sh s r t d y ar e l ch al m f o k aiin
+938	both	3	7	10	1095	253	15	1	4	x sh s r t d y ar e l ch al m f o k aiin
+939	fixed	0	0	0	0	0	0	1	-1	-
+939	forward	1	4	4	1110	249	9	1	12	m t al ar o f y l e s ch d r sh x k aiin
+939	both	1	4	4	1110	249	9	1	12	m t al ar o f y l e s ch d r sh x k aiin
+940	fixed	0	0	0	0	0	0	1	-1	-
+940	forward	2	3	5	1082	245	19	1	8	l d x ar m f y aiin e s ch sh o al t k r
+940	both	7	6	24	1102	249	25	-1	4	al ar sh aiin s f y d e m ch x o l r k t
+941	fixed	0	0	0	0	0	0	1	-1	-
+941	forward	1	2	2	1091	237	11	1	24	al d t x s f y ar e aiin ch m sh l r k o
+941	both	1	2	2	1091	237	11	1	24	al d t x s f y ar e aiin ch m sh l r k o
+942	fixed	0	0	0	0	0	0	1	-1	-
+942	forward	5	9	18	1106	250	9	1	30	d r l m s f y ar e aiin ch al o t x k sh
+942	both	9	9	33	1106	250	9	1	30	d r l m s f y ar e aiin ch al o t x k sh
+943	fixed	0	0	0	0	0	0	1	-1	-
+943	forward	0	0	0	0	0	0	1	-1	-
+943	both	1	2	2	1057	236	9	-1	18	r l t ar d f y x e m ch al sh s aiin k o
+944	fixed	1	5	5	1057	237	9	1	0	l x sh aiin d o y ar e f ch t r m s k al
+944	forward	2	5	9	1094	240	7	1	16	aiin l x sh o f y k e t ch al r d m s ar
+944	both	5	7	18	1106	257	9	-1	32	aiin s m d o f y t e k ch al r sh x l ar
+945	fixed	0	0	0	0	0	0	1	-1	-
+945	forward	2	2	4	1072	242	31	1	28	aiin x t d s f y k e sh ch o r ar al m l
+945	both	3	10	14	1093	250	9	-1	12	x t l m d f y aiin e sh ch al r ar s k o
+946	fixed	0	0	0	0	0	0	1	-1	-
+946	forward	4	8	16	1099	246	9	1	6	m d x l k f y ar e sh ch al r aiin t s o
+946	both	8	8	25	1099	246	9	1	6	m d x l k f y ar e sh ch al r aiin t s o
+947	fixed	0	0	0	0	0	0	1	-1	-
+947	forward	3	6	9	1125	262	25	1	18	k m l ar d sh y al e aiin ch o r f x s t
+947	both	5	6	15	1125	262	25	1	18	k m l ar d sh y al e aiin ch o r f x s t
+948	fixed	0	0	0	0	0	0	1	-1	-
+948	forward	3	2	5	1101	250	11	1	14	l sh t ar x f y s e m ch al r aiin d k o
+948	both	6	6	15	1103	248	25	-1	32	sh l al o d f y aiin e m ch s r ar x k t
+949	fixed	0	0	0	0	0	0	1	-1	-
+949	forward	4	15	25	1108	253	25	1	16	aiin x t s d l y ar e o ch al r sh f k m
+949	both	5	15	28	1108	253	25	1	16	aiin x t s d l y ar e o ch al r sh f k m
+950	fixed	0	0	0	0	0	0	1	-1	-
+950	forward	2	3	4	1082	240	9	1	28	al sh x m d t y ar e aiin ch l s f r k o
+950	both	5	4	13	1094	251	11	-1	26	d r t s l f y ar e aiin ch al m x sh k o
+951	fixed	0	0	0	0	0	0	1	-1	-
+951	forward	1	2	2	1073	242	27	1	20	l x r s o f y aiin e m ch al sh ar d k t
+951	both	2	2	4	1089	261	27	-1	24	t s r x l f y ar e sh ch al m d aiin k o
+952	fixed	0	0	0	0	0	0	1	-1	-
+952	forward	1	3	3	1085	247	31	1	32	t d al l m k y ar e f ch s r aiin sh x o
+952	both	3	6	10	1109	247	9	-1	14	aiin x sh ar d s y f e t ch r m l al k o
+953	fixed	0	0	0	0	0	0	1	-1	-
+953	forward	2	3	5	1075	255	13	1	24	t d l al x sh y f e r ch aiin o s m k ar
+953	both	4	5	12	1085	252	13	-1	6	t d m s o aiin y r e f ch sh x al l k ar
+954	fixed	0	0	0	0	0	0	1	-1	-
+954	forward	3	18	21	1084	244	9	1	26	o al l m d sh y k e x ch s r aiin f t ar
+954	both	5	18	26	1099	252	31	-1	6	f d t s aiin x y r e sh ch m l al o k ar
+955	fixed	0	0	0	0	0	0	1	-1	-
+955	forward	2	8	11	1119	260	7	1	14	aiin sh o k d m y ar e s ch al r l f t x
+955	both	4	8	16	1119	260	7	1	14	aiin sh o k d m y ar e s ch al r l f t x
+956	fixed	0	0	0	0	0	0	1	-1	-
+956	forward	3	4	9	1088	235	3	1	18	r ar d aiin o f y m e x ch s l al t k sh
+956	both	4	4	12	1088	235	3	1	18	r ar d aiin o f y m e x ch s l al t k sh
+957	fixed	0	0	0	0	0	0	1	-1	-
+957	forward	4	7	12	1098	256	11	1	8	aiin sh t ar f r y l e x ch al d o s k m
+957	both	7	7	20	1107	252	13	-1	14	t d f aiin o sh y m e s ch al r ar x k l
+958	fixed	0	0	0	0	0	0	1	-1	-
+958	forward	4	5	15	1111	253	33	1	30	sh k x ar o f y d e aiin ch al r m l s t
+958	both	8	5	25	1111	253	33	1	30	sh k x ar o f y d e aiin ch al r m l s t
+959	fixed	0	0	0	0	0	0	1	-1	-
+959	forward	1	5	5	1072	250	7	1	2	l s d sh x f y al e r ch aiin m o t k ar
+959	both	1	5	5	1072	250	7	1	2	l s d sh x f y al e r ch aiin m o t k ar
+960	fixed	0	0	0	0	0	0	1	-1	-
+960	forward	2	6	10	1081	247	21	1	26	x s m d k aiin y l e sh ch al r ar t f o
+960	both	5	11	23	1102	246	9	-1	12	t m s x d f y aiin e ar ch sh o l al k r
+961	fixed	0	0	0	0	0	0	1	-1	-
+961	forward	1	1	1	1083	248	7	1	32	s x m d al f y l e k ch t r aiin ar sh o
+961	both	4	12	23	1099	252	7	-1	14	aiin sh f ar o t y k e l ch al r d m x s
+962	fixed	1	6	6	1108	243	25	1	0	x al t o d f y aiin e l ch m r ar sh k s
+962	forward	4	6	10	1108	243	25	1	0	x al t o d f y aiin e l ch m r ar sh k s
+962	both	7	6	16	1108	243	25	1	0	x al t o d f y aiin e l ch m r ar sh k s
+963	fixed	0	0	0	0	0	0	1	-1	-
+963	forward	3	6	9	1118	244	7	1	14	s f al m o l y aiin e sh ch t r x k d ar
+963	both	7	6	20	1118	244	7	1	14	s f al m o l y aiin e sh ch t r x k d ar
+964	fixed	1	5	5	1108	256	7	1	0	d al s l o sh y ar e r ch t f aiin x k m
+964	forward	4	7	16	1110	252	9	1	32	t m d al s l y sh e ar ch r o aiin f k x
+964	both	8	7	29	1110	252	9	1	32	t m d al s l y sh e ar ch r o aiin f k x
+965	fixed	0	0	0	0	0	0	1	-1	-
+965	forward	3	4	9	1089	246	9	1	8	r x l ar d m y t e aiin ch sh o s f k al
+965	both	6	6	20	1089	246	9	1	8	r x l ar d m y t e aiin ch sh o s f k al
+966	fixed	0	0	0	0	0	0	1	-1	-
+966	forward	1	6	6	1108	244	9	1	30	aiin t d m l f y r e x ch sh o s al k ar
+966	both	1	6	6	1108	244	9	1	30	aiin t d m l f y r e x ch sh o s al k ar
+967	fixed	0	0	0	0	0	0	1	-1	-
+967	forward	1	3	3	1067	246	7	1	20	s d sh x al f y ar e aiin ch l r t m k o
+967	both	1	3	3	1067	246	7	1	20	s d sh x al f y ar e aiin ch l r t m k o
+968	fixed	1	5	5	1092	250	9	1	0	o l m ar d f y t e s ch al r aiin sh k x
+968	forward	1	5	5	1092	250	9	1	0	o l m ar d f y t e s ch al r aiin sh k x
+968	both	4	7	17	1092	250	9	1	0	o l m ar d f y t e s ch al r aiin sh k x
+969	fixed	1	1	1	1079	243	11	1	0	t d s ar al x y l e aiin ch r sh f m k o
+969	forward	2	1	2	1079	243	11	1	0	t d s ar al x y l e aiin ch r sh f m k o
+969	both	4	4	8	1115	258	7	-1	16	aiin t m f sh r y ar e l ch x al d s k o
+970	fixed	0	0	0	0	0	0	1	-1	-
+970	forward	1	5	5	1087	246	25	1	8	t ar x o d f y sh e aiin ch al r s l k m
+970	both	2	6	11	1096	249	9	-1	24	m t l s d f y ar e sh ch al r aiin x k o
+971	fixed	0	0	0	0	0	0	1	-1	-
+971	forward	0	0	0	0	0	0	1	-1	-
+971	both	2	2	3	1090	236	9	-1	26	l t d ar o f y sh e aiin ch al r s m k x
+972	fixed	0	0	0	0	0	0	1	-1	-
+972	forward	0	0	0	0	0	0	1	-1	-
+972	both	1	5	5	1071	247	9	-1	24	s f t r x al y aiin e l ch ar m d sh k o
+973	fixed	0	0	0	0	0	0	1	-1	-
+973	forward	4	6	14	1096	252	7	1	28	d r sh l o aiin y m e s ch al x ar f k t
+973	both	6	8	24	1102	243	1	-1	32	d l sh r o t y f e x ch al s ar m k aiin
+974	fixed	0	0	0	0	0	0	1	-1	-
+974	forward	5	5	13	1123	252	7	1	16	o f m x d sh y al e k ch s r aiin t l ar
+974	both	9	5	17	1123	252	7	1	16	o f m x d sh y al e k ch s r aiin t l ar
+975	fixed	0	0	0	0	0	0	1	-1	-
+975	forward	3	4	9	1096	251	13	1	10	x d sh r t s y ar e m ch l o aiin al k f
+975	both	5	4	13	1105	251	33	-1	26	f t al ar o l y m e aiin ch s r k sh d x
+976	fixed	0	0	0	0	0	0	1	-1	-
+976	forward	2	8	14	1096	240	9	1	18	sh f t r o d y m e x ch al s aiin l k ar
+976	both	4	8	21	1097	247	9	-1	32	l t s ar d x y m e aiin ch al r f sh k o
+977	fixed	1	4	4	1128	254	7	1	0	x sh al t d f y aiin e ar ch s r m o l k
+977	forward	5	4	14	1128	254	7	1	0	x sh al t d f y aiin e ar ch s r m o l k
+977	both	8	5	24	1128	254	7	1	0	x sh al t d f y aiin e ar ch s r m o l k
+978	fixed	0	0	0	0	0	0	1	-1	-
+978	forward	1	8	8	1087	248	11	1	18	k d l m x f y ar e sh ch al r aiin s t o
+978	both	4	8	19	1099	258	25	-1	2	aiin k d ar s f y o e sh ch al r t x m l
+979	fixed	0	0	0	0	0	0	1	-1	-
+979	forward	3	3	7	1083	255	7	1	16	aiin s d sh o r y m e x ch al f l t k ar
+979	both	5	14	24	1109	257	7	-1	26	d x aiin m o k y sh e s ch al r ar l f t
+980	fixed	0	0	0	0	0	0	1	-1	-
+980	forward	3	4	7	1092	245	9	1	10	t sh s ar o m y l e aiin ch al r d f x k
+980	both	5	4	12	1092	245	9	1	10	t sh s ar o m y l e aiin ch al r d f x k
+981	fixed	0	0	0	0	0	0	1	-1	-
+981	forward	1	4	4	1069	238	19	1	22	t d x s o f y aiin e al ch l r sh m k ar
+981	both	2	4	5	1091	249	11	-1	20	t m sh r l f y ar e aiin ch al s x d k o
+982	fixed	0	0	0	0	0	0	1	-1	-
+982	forward	4	3	10	1112	250	3	1	22	l ar s x o sh y f e aiin ch al r d k m t
+982	both	8	8	27	1119	255	25	-1	4	t m r ar d al y aiin e f ch sh o x s k l
+983	fixed	1	9	9	1107	262	7	1	0	aiin o s t l f y ar e x ch al r d m k sh
+983	forward	4	9	18	1107	262	7	1	0	aiin o s t l f y ar e x ch al r d m k sh
+983	both	8	9	33	1107	262	7	1	0	aiin o s t l f y ar e x ch al r d m k sh
+984	fixed	0	0	0	0	0	0	1	-1	-
+984	forward	3	4	8	1107	256	7	1	10	d al x t o l y f e r ch aiin ar s m k sh
+984	both	4	4	12	1107	256	7	1	10	d al x t o l y f e r ch aiin ar s m k sh
+985	fixed	0	0	0	0	0	0	1	-1	-
+985	forward	2	1	2	1056	233	31	1	2	x d l sh o f y m e aiin ch t r s ar k al
+985	both	5	5	12	1081	236	7	-1	24	t d sh l o x y aiin e s ch al r ar f m k
+986	fixed	0	0	0	0	0	0	1	-1	-
+986	forward	4	9	16	1112	263	11	1	10	x r m l o t y f e aiin ch al d ar s k sh
+986	both	8	9	25	1112	256	25	-1	28	k x sh o s f y d e aiin ch al r ar t l m
+987	fixed	0	0	0	0	0	0	1	-1	-
+987	forward	1	4	4	1088	244	9	1	18	aiin s t ar m f y r e d ch al sh x l k o
+987	both	2	9	13	1122	248	1	-1	16	d l x sh o al y aiin e f ch m r ar s k t
+988	fixed	0	0	0	0	0	0	1	-1	-
+988	forward	3	16	25	1110	253	7	1	28	f l d s al t y ar e k ch o r aiin sh x m
+988	both	4	16	26	1110	253	7	1	28	f l d s al t y ar e k ch o r aiin sh x m
+989	fixed	0	0	0	0	0	0	1	-1	-
+989	forward	1	4	4	1103	249	3	1	30	t d ar s l f y m e o ch al r aiin sh x k
+989	both	2	4	6	1103	249	3	1	30	t d ar s l f y m e o ch al r aiin sh x k
+990	fixed	0	0	0	0	0	0	1	-1	-
+990	forward	2	9	10	1094	250	11	1	28	m s t sh r f y ar e l ch al o aiin x k d
+990	both	5	9	15	1094	250	11	1	28	m s t sh r f y ar e l ch al o aiin x k d
+991	fixed	0	0	0	0	0	0	1	-1	-
+991	forward	1	14	14	1084	253	7	1	16	d al r s sh f y l e aiin ch o ar m x k t
+991	both	2	14	25	1093	245	9	-1	32	aiin t x m f o y d e l ch al sh s r k ar
+992	fixed	0	0	0	0	0	0	1	-1	-
+992	forward	1	1	1	1065	246	11	1	12	sh d t x l m y ar e aiin ch f o s r k al
+992	both	4	6	10	1078	250	9	-1	30	aiin sh t ar k s y f e d ch al r m l x o
+993	fixed	0	0	0	0	0	0	1	-1	-
+993	forward	1	7	7	1105	250	9	1	2	d x r f m aiin y sh e t ch al o l s k ar
+993	both	1	7	7	1105	250	9	1	2	d x r f m aiin y sh e t ch al o l s k ar
+994	fixed	0	0	0	0	0	0	1	-1	-
+994	forward	3	9	15	1130	245	21	1	2	m o t d k x y sh e aiin ch al r s f l ar
+994	both	5	9	18	1130	245	21	1	2	m o t d k x y sh e aiin ch al r s f l ar
+995	fixed	0	0	0	0	0	0	1	-1	-
+995	forward	1	2	2	1071	239	19	1	8	sh d t ar f s y m e aiin ch al r l x k o
+995	both	4	8	19	1115	263	7	-1	24	ar al x l o f y d e m ch s r aiin t k sh
+996	fixed	1	7	7	1094	253	7	1	0	aiin d r al sh x y ar e o ch f s m l k t
+996	forward	2	7	8	1094	253	7	1	0	aiin d r al sh x y ar e o ch f s m l k t
+996	both	3	7	12	1094	253	7	1	0	aiin d r al sh x y ar e o ch f s m l k t
+997	fixed	0	0	0	0	0	0	1	-1	-
+997	forward	1	6	6	1092	249	7	1	26	t f s m r al y aiin e sh ch o x l d k ar
+997	both	1	6	6	1092	249	7	1	26	t f s m r al y aiin e sh ch o x l d k ar
+998	fixed	0	0	0	0	0	0	1	-1	-
+998	forward	3	6	11	1093	250	11	1	26	m s aiin sh r x y ar e t ch al o f d k l
+998	both	7	6	24	1101	249	7	-1	28	t s m l o f y ar e d ch al r aiin x k sh
+999	fixed	0	0	0	0	0	0	1	-1	-
+999	forward	1	2	2	1100	259	13	1	30	s d t ar o f y l e m ch x r aiin sh k al
+999	both	3	4	9	1113	249	11	-1	14	t s al ar sh f y x e m ch l r aiin d k o
