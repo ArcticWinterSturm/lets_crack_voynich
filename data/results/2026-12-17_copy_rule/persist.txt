@@ -1,0 +1,8 @@
+Blocked active state-letter cells 150 input places [15]
+checked 54281 collisions {(2, 17): 1, (5, 6): 4, (7, 8): 5, (8, 9): 100, (10, 11): 6, (11, 12): 5, (11, 13): 1, (15, 16): 4, (15, 17): 4}
+eligible 751
+SCC 67 terminal 16 switch on cycle 1 terminal switch 0
+reaches switch 2428 from eligible 519 from I555 False
+terminal union 765
+switches 312 on cycles 2
+pairs 8095 exact 146 joined 216

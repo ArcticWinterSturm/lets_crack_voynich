@@ -1,0 +1,9 @@
+most common [('ar al', 12), ('daiin daiin', 10), ('ol ol', 9), ('or ar', 8), ('al ar', 8)]
+original {'states': 50, 'types': 1, 'hits': 1}
+example {'states': 382, 'types': 16, 'hits': 47}
+eligible {'states': 2353, 'types': 49, 'hits': 144}
+all {'states': 3193, 'types': 51, 'hits': 146}
+eligible single starts min median max 0 17 76
+best terminal {'states': 46, 'types': 4, 'hits': 24}
+different original actions 0
+cycle (6, 31) glfms

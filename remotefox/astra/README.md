@@ -1,5 +1,7 @@
 # What does one letter move on f57v?
 
+[Which wheel machines have been tried?](searches.md) · [Compact TOML](machines.toml) · [Pool receipts](pool.tsv)
+
 [Working machines](working_machines.md) · An illustrated guide to the ciphers I could build and where they fail on the manuscript.
 
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).

@@ -1,0 +1,7 @@
+Blocked active state-letter cells 150 input places [15]
+extra False initial 3200 immediate 3193 closed 2874 starts 697 depth [(-1, 7), (0, 3063), (1, 130)]
+extra True initial 3193 immediate 3193 closed 3193 starts 751 depth [(0, 3063), (1, 130)]
+changed cells 130 changes per row Counter({1: 130})
+exceptional returns 312
+ordinary only under this rule 765 ordinary optimum 1466
+round trips 751 with outer returns 473 range 0 4

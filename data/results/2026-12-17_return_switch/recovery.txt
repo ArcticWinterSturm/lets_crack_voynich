@@ -1,0 +1,3 @@
+shortest failing inputs [(1, 35), (2, 464), (3, 298), (4, 3)]
+flexible 16 immediate inverse 0
+safe states 100 163 50 forced changes 0

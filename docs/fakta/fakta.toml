@@ -6379,3 +6379,19 @@ sekce = "I"
 fakt = "[Turning both discs to a letter and returning one supports a reversible cipher with two added arrows. A single stroke per word fails on long agreed runs even with a fresh setting per run](../data/results/2026-12-16_return/README.md)."
 cisla = "Inner home 32, priority 1234. In all 50 readable states the 17 letters give distinct whole strings. Recovered 1,200 folded Latin letters with known boundaries. Only 1/8,095 ZL pairs passes, or 22 with spaces ignored. Even with flexible fragments, any plaintext, either returning disc and arbitrary initial positions, 236/1,529 agreed runs of three or more words fail, including 21/22 of length eight or more."
 kontrola = "Plan bf875e1c. Outside f57v and f66r, outer return covers 5,417 pairs against 5,440.70 shuffled. Inner covers 5,319 against 5,197.38, reached by 4/499 refits, but 88/499 on agreed readings. At selected inner 19 the order surplus is 76.13 over the fixed expectation. 32/199 shuffled layouts reach that surplus. Writer and long runs are later checks. Added marks are hypothetical. No original key inferred."
+
+[[fakt]]
+kod = "I556"
+stav = "⚠"
+sekce = "I"
+fakt = "[After a shared turn to a letter, undoing the outer turn once can block the I555 writer. Choosing a copy by state restores some complete alphabets. A change at a benched gallows has no measured advantage](../data/results/2026-12-17_return_switch/README.md)."
+cisla = "800 nonzero exceptions from the two-arrow writer. 765 allow every next letter. All have a blocking continuation of at most four letters under the original priority, ending in input 15. State-dependent copies allow immediate decoding indefinitely from 396/800, or 751 if either disc can return on later strokes. Three constructed tables recover all 1,200 folded letters each."
+kontrola = "Plan a26d2b9e. In 43 strata matched on hand and collapsed middle word, 148 marked and 224 bare ZL windows. Marked minus bare change in compatible homes −1.22, 822/999 shuffles at least as high. IT −0.27, agreed −2.91. All 32 planted panels positive. Sparse sample. Adaptive copies are a follow-up with independent matching. No original key inferred."
+
+[[fakt]]
+kod = "I557"
+stav = "⚠"
+sekce = "I"
+fakt = "[A compact copy rule reaches all 751 immediately decodable starts of I556. The original I555 setting never switches and still writes one manuscript pair](../data/results/2026-12-17_copy_rule/README.md)."
+cisla = "Checking the next y with 1234 and ordinary returns first sustains writing from 755 of 800 starts but immediate reading from one. Four forbidden relative offsets and seven more pairs with a single local repair in 130 states admit 3,193 states. The constructed code returns all 1,200 folded letters from each of 751 starts."
+kontrola = "Plan cc8a1d41. Compact rule chosen after seeing the exclusions. All 54,281 choices checked. Two of 312 outer returns lie on cycles and none in closed components. Allowing a fresh position per pair gives 146/8,095. Reachable positions per single start give a median of 17 and a maximum of 76 over the 751. No bench locations predicted."

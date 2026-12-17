@@ -1,0 +1,198 @@
+family	title	receipts	distinct_names	first_collected	last_collected
+hruba_s3c_plant	hruba s3c · controls	117	117	2026-10-22	2026-10-23
+hruba_s3c_prevring_inrowring4sign	hruba s3c · prevring · row+ring4_sign	0	0	-	-
+hruba_s3c_prevring_inrowring4any	hruba s3c · prevring · row+ring4_any	0	0	-	-
+hruba_s3c_prevring_inrowring3any	hruba s3c · prevring · row+ring3_any	0	0	-	-
+hruba_s3c_prevring_inrowring1any	hruba s3c · prevring · row+ring1_any	0	0	-	-
+hruba_s3c_prevring_inring4sign	hruba s3c · prevring · ring4_sign	0	0	-	-
+hruba_s3c_prevring_inrowhook311	hruba s3c · prevring · row_hook3+11	0	0	-	-
+hruba_s3c_ind_k0	hruba s3c · indicator · step 0	900	900	2026-10-23	2026-10-23
+hruba_s3c_ind_k0_rev	hruba s3c · indicator · step 0 · rev	900	900	2026-10-23	2026-10-23
+hruba_s3c_ind_k1	hruba s3c · indicator · step +1	900	900	2026-10-23	2026-10-23
+hruba_s3c_ind_k1_rev	hruba s3c · indicator · step +1 · rev	900	900	2026-10-23	2026-10-23
+hruba_s3c_ind_km1	hruba s3c · indicator · step −1	900	900	2026-10-23	2026-10-23
+hruba_s3c_ind_km1_rev	hruba s3c · indicator · step −1 · rev	900	900	2026-10-23	2026-10-23
+hruba_s3c_ind_k2	hruba s3c · indicator · step +2	900	900	2026-10-23	2026-10-23
+hruba_s3c_ind_k2_rev	hruba s3c · indicator · step +2 · rev	399	399	2026-10-23	2026-10-26
+hruba_s3c_ind_km2	hruba s3c · indicator · step −2	0	0	-	-
+hruba_s3c_ind_km2_rev	hruba s3c · indicator · step −2 · rev	0	0	-	-
+hruba_s3c_ind_k3	hruba s3c · indicator · step +3	0	0	-	-
+hruba_s3c_ind_k3_rev	hruba s3c · indicator · step +3 · rev	0	0	-	-
+hruba_s3c_page_cov20to40	hruba s3c · page · cover 0.2 to 0.4	0	0	-	-
+hruba_s3c	hruba s3c · other	0	0	-	-
+hruba_s3_plant	hruba s3 · controls	73	73	2026-10-21	2026-10-22
+hruba_s3_prevword_k0	hruba s3 · prev word · step 0	900	900	2026-10-21	2026-10-21
+hruba_s3_prevword_k0_rev	hruba s3 · prev word · step 0 · rev	900	900	2026-10-21	2026-10-21
+hruba_s3_prevword_k1	hruba s3 · prev word · step +1	900	900	2026-10-21	2026-10-21
+hruba_s3_prevword_k1_rev	hruba s3 · prev word · step +1 · rev	59	59	2026-10-21	2026-10-21
+hruba_s3_prevword_km1	hruba s3 · prev word · step −1	900	900	2026-10-21	2026-10-21
+hruba_s3_prevword_km1_rev	hruba s3 · prev word · step −1 · rev	0	0	-	-
+hruba_s3_page	hruba s3 · page	900	900	2026-10-21	2026-10-21
+hruba_s3_ind_k0	hruba s3 · indicator · step 0	0	0	-	-
+hruba_s3_ind_k0_rev	hruba s3 · indicator · step 0 · rev	0	0	-	-
+hruba_s3_ind_k1	hruba s3 · indicator · step +1	0	0	-	-
+hruba_s3_ind_k1_rev	hruba s3 · indicator · step +1 · rev	0	0	-	-
+hruba_s3_ind_km1	hruba s3 · indicator · step −1	1	1	2026-10-21	2026-10-21
+hruba_s3_ind_km1_rev	hruba s3 · indicator · step −1 · rev	0	0	-	-
+hruba_s3_ind_k2	hruba s3 · indicator · step +2	0	0	-	-
+hruba_s3_ind_k2_rev	hruba s3 · indicator · step +2 · rev	0	0	-	-
+hruba_s3_ind_km2	hruba s3 · indicator · step −2	0	0	-	-
+hruba_s3_ind_km2_rev	hruba s3 · indicator · step −2 · rev	0	0	-	-
+hruba_s3_ind_k3	hruba s3 · indicator · step +3	1	1	2026-10-21	2026-10-21
+hruba_s3_ind_k3_rev	hruba s3 · indicator · step +3 · rev	0	0	-	-
+hruba_s3_page_cov20to40	hruba s3 · page · cover 0.2 to 0.4	0	0	-	-
+hruba_s3	hruba s3 · other	0	0	-	-
+hruba_s3_broken	hruba s3 · broken null	422	422	2026-10-20	2026-10-21
+hruba_plant_ind	hruba · controls · indicator	108	108	2026-10-20	2026-10-20
+hruba_plant_prevword	hruba · controls · prev word	54	54	2026-10-20	2026-10-20
+hruba_plant	hruba · controls	27	27	2026-10-20	2026-10-20
+hruba_ind_km2	hruba · indicator · step −2	180	180	2026-10-20	2026-10-20
+hruba_ind_km2_rev	hruba · indicator · step −2 · rev	180	180	2026-10-20	2026-10-20
+hruba_ind_km1	hruba · indicator · step −1	180	180	2026-10-20	2026-10-20
+hruba_ind_km1_rev	hruba · indicator · step −1 · rev	180	180	2026-10-20	2026-10-20
+hruba_ind_k0	hruba · indicator · step 0	180	180	2026-10-20	2026-10-20
+hruba_ind_k0_rev	hruba · indicator · step 0 · rev	180	180	2026-10-20	2026-10-20
+hruba_ind_k1	hruba · indicator · step +1	180	180	2026-10-20	2026-10-20
+hruba_ind_k1_rev	hruba · indicator · step +1 · rev	180	180	2026-10-20	2026-10-20
+hruba_ind_k2	hruba · indicator · step +2	180	180	2026-10-20	2026-10-20
+hruba_ind_k2_rev	hruba · indicator · step +2 · rev	180	180	2026-10-20	2026-10-20
+hruba_ind_k3	hruba · indicator · step +3	180	180	2026-10-20	2026-10-20
+hruba_ind_k3_rev	hruba · indicator · step +3 · rev	180	180	2026-10-20	2026-10-20
+hruba_ind	hruba · indicator · other steps	0	0	-	-
+hruba_prevword_km1	hruba · prev word · step −1	180	180	2026-10-20	2026-10-20
+hruba_prevword_km1_rev	hruba · prev word · step −1 · rev	180	180	2026-10-20	2026-10-20
+hruba_prevword_k0	hruba · prev word · step 0	180	180	2026-10-20	2026-10-20
+hruba_prevword_k0_rev	hruba · prev word · step 0 · rev	180	180	2026-10-20	2026-10-20
+hruba_prevword_k1	hruba · prev word · step +1	180	180	2026-10-20	2026-10-20
+hruba_prevword_k1_rev	hruba · prev word · step +1 · rev	180	180	2026-10-20	2026-10-20
+hruba_prevword	hruba · prev word · other steps	0	0	-	-
+hruba_glyph	hruba · as written	0	0	-	-
+hruba_cap1	hruba · cap1	180	180	2026-10-20	2026-10-20
+hruba_cap2	hruba · cap2	186	186	2026-10-20	2026-10-20
+hruba_old	hruba · old score	166	166	2026-10-20	2026-10-20
+resplit_hruba	hruba · coarse shards (resplit)	0	0	-	-
+kostra_p1_check	kostra p1 · check	1	1	2026-10-16	2026-10-16
+kostra_p1_s8	kostra p1 · small grid	0	0	-	-
+kostra_p1	kostra p1	2837	2837	2026-10-16	2026-10-19
+kostra_p1null_s8	kostra p1 null · small grid	0	0	-	-
+kostra_p1null	kostra p1 null	0	0	-	-
+kostra_p2v4_check	kostra p2v4 · check	0	0	-	-
+kostra_p2v4_s8_g24	kostra p2v4 · sieve · 2-4	0	0	-	-
+kostra_p2v3_check	kostra p2v3 · check	1	1	2026-10-21	2026-10-21
+kostra_p2v3_s8_g24	kostra p2v3 · small grid · 2-4	310	310	2026-10-21	2026-10-21
+kostra_p2e1	kostra p2e1	0	0	-	-
+kostra_p2v2_close	kostra p2v2 · close	0	0	-	-
+kostra_p2v2_weak	kostra p2v2 · weak	0	0	-	-
+kostra_p2v2_check	kostra p2v2 · check	3	3	2026-10-17	2026-10-20
+kostra_p2v2_s8_word	kostra p2v2 · small grid · word	309	309	2026-10-20	2026-10-20
+kostra_p2v2_s8_g24	kostra p2v2 · small grid · 2-4	512	512	2026-10-20	2026-10-20
+kostra_p2v2_s8	kostra p2v2 · small grid · other	0	0	-	-
+kostra_p2v2_sb	kostra p2v2 · all configs (old)	37	37	2026-10-20	2026-10-20
+kostra_p2v2	kostra p2v2 · before tags	3388	3388	2026-10-17	2026-10-19
+kostra_p2_check	kostra p2 · check	1	1	2026-10-17	2026-10-17
+kostra_p2_s8	kostra p2 · small grid	0	0	-	-
+kostra_p2	kostra p2	699	699	2026-10-17	2026-10-17
+kostra_p3v2_sv	kostra p3v2 · silent vowels	0	0	-	-
+kostra_p3v4_check	kostra p3v4 · check	0	0	-	-
+kostra_p3v4_s8_g24	kostra p3v4 · after p2v4 · 2-4	0	0	-	-
+kostra_p3v2_check	kostra p3v2 · check	0	0	-	-
+kostra_p3v2_s8_word	kostra p3v2 · small grid · word	0	0	-	-
+kostra_p3v2_s8_g24	kostra p3v2 · small grid · 2-4	0	0	-	-
+kostra_p3v2_s8	kostra p3v2 · small grid · other	0	0	-	-
+kostra_p3v2_sb	kostra p3v2 · all configs (old)	0	0	-	-
+kostra_p3v2	kostra p3v2 · before tags	0	0	-	-
+kostra_p3	kostra p3	0	0	-	-
+kostra_p4v	kostra p4v	1537	1537	2026-10-17	2026-10-17
+kostra_p4s	kostra p4s	768	768	2026-10-19	2026-10-19
+kostra_p4	kostra p4	385	385	2026-10-16	2026-10-17
+kostra_p4c	kostra p4c · Rosetta f66r in the canon	4006	4006	2026-10-22	2026-10-23
+kostra_p5	kostra p5	0	0	-	-
+p2_repro	kostra p2 · repro (one-off)	0	0	-	-
+p3cov	kostra p3 · coverage (one-off)	0	0	-	-
+f66r	Rosetta (f66r stateful)	724	715	2026-10-16	2026-10-17
+sitostav	sieve with state (fingerprints)	9	9	2026-10-16	2026-10-16
+sito	sieve	1060	1058	2026-10-15	2026-10-20
+solver	reverse solver	144	144	2026-10-16	2026-10-16
+old_teorie	theories of the wheel, old runs	0	0	-	-
+teorie	theories of the wheel	785	736	2026-10-15	2026-10-16
+jadro	word core	0	0	-	-
+seamc	seam constraints	37	30	2026-10-16	2026-10-18
+kolo	kolo · older wheel tests	40	40	2026-11-08	2026-11-08
+try	try (one-off scripts)	4162	4140	2026-10-17	2026-12-12
+solverkolo	solver kolo · soft wheel HMM	12240	12240	2026-10-21	2026-10-22
+solvermotion	solver kolo · learned motion	306	306	2026-10-22	2026-10-22
+ramstav_check	ramstav · controls	24	24	2026-10-21	2026-10-21
+ramstav	ramstav · frame state, core content	7	7	2026-10-21	2026-10-21
+verdictg_check	verdict by gain · controls	36	36	2026-10-21	2026-10-21
+verdictg	verdict by gain · new s3b programs	156	156	2026-10-21	2026-10-21
+verdict_check	verdict · controls	81	81	2026-10-21	2026-10-21
+verdict	verdict · s3b families without null	576	576	2026-10-21	2026-10-21
+sieve_pool_cut	sieve pool · l2 · readback cut	0	0	-	-
+sieve_pool_compl	sieve pool · l2 · cut complement	0	0	-	-
+sieve_pool_l2x_cut	sieve pool · l2x · readback cut	594	327	2026-10-23	2026-10-24
+sieve_pool_l2x_compl	sieve pool · l2x · cut complement	0	0	-	-
+sieve_pool_l2xd_cut	sieve pool · l2xd · readback cut	3739	3739	2026-10-24	2026-10-24
+sieve_pool_l2xd_compl	sieve pool · l2xd · cut complement	0	0	-	-
+sieve_pool_l2xd2_cut	sieve pool · l2xd2 · readback cut	2595	2595	2026-10-24	2026-10-24
+sieve_pool_l2xd2_compl	sieve pool · l2xd2 · cut complement	0	0	-	-
+sieve_pool_l2xd3_cut	sieve pool · l2xd3 · language reader	52	52	2026-10-24	2026-10-26
+sieve_pool_l2xd4_cut	sieve pool · l2xd4 · F to 0.89	0	0	-	-
+sieve_pool_l2xd3des_cut	sieve pool · l2xd3 · designed key	0	0	-	-
+sieve_pool_l2xd3merge_cut	sieve pool · l2xd3 · merge alphabet	1	1	2026-10-24	2026-10-24
+sieve_pool_l2xd3mergedes_cut	sieve pool · l2xd3 · merge, designed	1	1	2026-10-24	2026-10-24
+sieve_pool_l2xd3drop_cut	sieve pool · l2xd3 · drop alphabet	0	0	-	-
+sieve_pool_l2xd3dropdes_cut	sieve pool · l2xd3 · drop, designed	0	0	-	-
+sieve_pool_l2u3_cut	sieve pool · l2u3 · from the entry unit	4666	4666	2026-10-25	2026-10-26
+sieve_pool_l2u3merge_cut	sieve pool · l2u3 · merge alphabet	1263	1263	2026-10-26	2026-10-26
+sieve_pool_l2xd2merge_cut	sieve pool · l2xd2 · merge alphabet	1421	1421	2026-10-24	2026-10-24
+sieve_pool_l2xd2drop_cut	sieve pool · l2xd2 · drop alphabet	2254	2248	2026-10-24	2026-10-25
+survdl_null	survivor read v2 · null machines	21	21	2026-10-24	2026-10-24
+survdl	survivor read v2 · dl a unit	299	299	2026-10-24	2026-10-24
+survread_null	survivor read · null machines	32	32	2026-10-24	2026-10-24
+survread	survivor read · l2xd2 fold survivors	199	199	2026-10-24	2026-10-24
+sieve_pool	sieve pool · every axis, per hand	0	0	-	-
+geo_readback	geo readback · f66r · wave 1	55	55	2026-10-26	2026-10-26
+geo_readback2e	geo readback · f66r · wave 2, input 4	653	653	2026-10-29	2026-10-29
+geo_readback2f	geo readback · f66r · wave 2, all read.	0	0	-	-
+geo_readback2	geo readback · f66r · wave 2	2027	2027	2026-10-26	2026-10-28
+geo_readback3d	geo readback · f66r · wave 3, input 4	674	664	2026-10-29	2026-10-29
+geo_readback3e	geo readback · f66r · wave 3, all read.	0	0	-	-
+geo_readback3	geo readback · f66r · wave 3	995	995	2026-10-27	2026-10-28
+label_readback	label readback · labels · wave 1	66	66	2026-10-26	2026-10-26
+wheel_vm_power	wheel_vm power · floor 1 over many draws	160	160	2026-10-27	2026-10-27
+short_programs_w5abz	short programs · word grammar A:B:Z	36	36	2026-11-06	2026-11-06
+short_programs_w4rotpara	short programs · two turns · one quarter	14	14	2026-11-05	2026-11-05
+short_programs_w4rotsum	short programs · two turns · one angle	12	12	2026-11-05	2026-11-05
+short_programs_w4rotany	short programs · two turns · any quarter	88	88	2026-11-05	2026-11-05
+short_programs_w4rotcut	short programs · two turns · fixed cuts	198	198	2026-11-05	2026-11-05
+short_programs_w4rotvis	short programs · two turns · visible	103	103	2026-11-05	2026-11-05
+short_programs_w4rothid	short programs · two turns · hidden	116	116	2026-11-05	2026-11-05
+short_programs_f66rcol	short programs · f66r by lines · column	0	0	-	-
+short_programs_w3cutfirst	short programs · state cut · A then B	428	428	2026-11-04	2026-11-04
+short_programs_w3cutturns	short programs · state cut · A/B turns	206	206	2026-11-04	2026-11-04
+short_programs_w3eifix	short programs · e/i clock · one quarter	20	20	2026-11-04	2026-11-05
+short_programs_w3eicut	short programs · e/i clock · fixed cuts	139	139	2026-11-04	2026-11-05
+short_programs_w3eistep	short programs · e/i clock · walks	188	188	2026-11-05	2026-11-05
+short_programs_w3eidrive	short programs · e/i clock · driven	0	0	-	-
+short_programs_w2cut	short programs · e/i step · fixed cuts	55	55	2026-11-04	2026-11-04
+short_programs_w2walk	short programs · e/i step · walks	80	80	2026-11-04	2026-11-04
+short_programs_w2	short programs · e/i step · one quarter	5	5	2026-11-04	2026-11-04
+short_programs_w1cutpara	short programs · para · fixed cuts	25	25	2026-11-03	2026-11-03
+short_programs_w1cut	short programs · fixed cuts	99	99	2026-11-03	2026-11-03
+short_programs_w1walk	short programs · quarter walks · items	71	71	2026-11-03	2026-11-03
+round_trip	round trip · cipher of Latin · battery	350	350	2026-11-20	2026-11-20
+round_trip_prefix	round trip · prefix · q · two pieces	177	177	2026-11-21	2026-11-21
+last_orders	last orders · seen turn, alphabet given	672	672	2026-11-24	2026-11-24
+autokey_orders	autokey orders · alphabet given	0	0	-	-
+untwist_tongues	untwist tongues · triples, 27 languages	1451	1451	2026-11-23	2026-11-23
+untwist_sweep	untwist sweep · through the battery	601	601	2026-11-20	2026-11-20
+state_more	state more · two discs, two rules	253	253	2026-11-20	2026-11-20
+state_sweep	state sweep · states of a wheel	631	631	2026-11-20	2026-11-20
+reader_sweep	reader sweep · word cuts × readers	263	263	2026-11-19	2026-11-19
+bench_sieve	bench sieve · state across the seam	1072	1072	2026-11-17	2026-11-17
+dial_sweep	dial sweep · two discs · any copy	1420	1420	2026-11-13	2026-11-13
+dial_sieve	dial sieve · two discs · line starts	1	1	2026-11-13	2026-11-13
+thread_envelope	thread envelope · last layer · 12|34+	0	0	-	-
+short_programs	short programs · f58r · 1-3 steps	8	8	2026-11-03	2026-11-03
+f58r_blind	f58r blind · VM2 · paragraph 1	0	0	-	-
+probe	agent probes (one-off)	0	0	-	-

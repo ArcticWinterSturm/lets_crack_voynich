@@ -1,0 +1,3 @@
+feedback 0 flag 0 states 1466 eligible 396 start (2, 1) recovered 1200
+feedback 1 flag 0 states 3193 eligible 751 start (1, 1) recovered 1200
+feedback 1 flag 1 states 3248 eligible 765 start (1, 1) recovered 1200

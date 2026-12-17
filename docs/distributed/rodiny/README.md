@@ -1,5 +1,7 @@
 # Families of experiments with the wheel
 
+[Machine search guide](../../../remotefox/astra/searches.md) · [Compact TOML](../../../remotefox/astra/machines.toml) · [Pool receipts by family](../../../remotefox/astra/pool.tsv)
+
 A **family** is one idea of how the wheel from f57v (or a key that sets the wheel) enciphers, together with a tool that tries it in full: all wheel programs, all turns, all keys. A **check** is our own text enciphered with a known key, which the tool has to find blind; until it finds it, its "the manuscript is not read" means nothing and the verdict is only "weak".
 
 Every number is read as a distance from the **null**: the same computation on a wheel whose items are shuffled (or on a shuffled text). The wheel terms (program, cut, item) are explained in [Cipher: what we estimate about it](../../../remotefox/remotefox_sifra_zjisteni.md#brute-force-through-the-wheel-14-to-23-oct).
