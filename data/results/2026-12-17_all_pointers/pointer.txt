@@ -1,0 +1,31 @@
+179fc10f3c7f1aa0fd07d00d4b84564ccdffb372ea7c122b21d3494c8c5ba2c2 157 signs
+(3297, 651, 1550, 2355) [('soeos', 's'), ('ofol', 'o'), ('pchchy', 'ch'), ('okal', 'k')] (3091, 2939, 3071)
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl pink hit one 10 51 5298 35 2924
+zl pink hit forward 27 226 5298 122 2924
+zl pink near one 15 53 5298 36 2924
+zl pink near two 35 1 5298 1 2924
+zl pink near three 49 0 5298 0 2924
+zl pink near forward 49 251 5298 139 2924
+zl pink near free 69 467 5298 276 2924
+zl pink near omit_v 69 467 5298 276 2924
+zl quarter hit one 4 0 5298 0 2924
+zl quarter hit forward 12 8 5298 5 2924
+zl quarter near one 12 2 5298 1 2924
+zl quarter near two 28 0 5298 0 2924
+zl quarter near three 44 0 5298 0 2924
+zl quarter near forward 44 6 5298 2 2924
+zl quarter near free 68 103 5298 62 2924
+zl quarter near omit_v 68 103 5298 62 2924
+zl seven hit one 9 0 5298 0 890
+zl seven hit forward 27 0 5298 0 890
+zl seven near one 45 0 5298 0 890
+zl seven near two 91 0 5298 0 890
+zl seven near three 119 0 5298 0 890
+zl seven near forward 119 2 5298 1 890
+zl seven near free 172 8 5298 2 890
+zl seven near omit_v 172 8 5298 2 890
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it pink near free 69 469 5303 277 2962
+it quarter near free 68 109 5303 69 2962
+it seven near free 172 10 5303 2 904
