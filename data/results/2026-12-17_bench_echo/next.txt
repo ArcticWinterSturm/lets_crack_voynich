@@ -1,0 +1,18 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+f49v 128 0839bdaeb18efaa651e299ff53afcd1751f20c2df86702434e2172966d22f8c7
+f66r 279 e170831fef5ef64510dd3cf08216af66d98d4580447d8cfe4b1cb200b9211df8
+f58r 360 d7ba9ca0ccb81a4b75b5e12cbde341b40ed5bd755d46a8350c75f84eaa9e5caa
+f85r1 323 47f86aa7e78043b2e89dee70ea1de3ec78a7ed01dbd4f82688eee0eee6f6a6d5
+denominators 173513 73965
+d and y needs {('qoke', 'd'): 262, ('qoke', 'y'): 88, ('qokee', 'd'): 295, ('qokee', 'y'): 260, ('qote', 'd'): 82, ('qote', 'y'): 23, ('qotee', 'd'): 70, ('qotee', 'y'): 33}
+icum qoke ide [('s', 515), ('m', 428), ('i', 7), ('f', 6)]
+icum qokee idem [('c', 76), ('a', 45), ('s', 43), ('f', 41)]
+icum qote icu [('m', 87), ('s', 51), ('n', 43), ('l', 32)]
+icum qotee icum [('i', 31), ('e', 13), ('c', 11), ('s', 7)]
+icum best {'t': 'icum', 'd': 's', 'y': 'c', 'shortfall': 442.923, 'qoked': 1208.128, 'qokey': 4.692, 'qokeed': 100.873, 'qokeey': 178.287, 'qoted': 119.64, 'qotey': 0.0, 'qoteed': 16.421, 'qoteey': 25.805} passes 0
+inum qoke ide [('s', 515), ('m', 428), ('i', 7), ('f', 6)]
+inum qokee idem [('c', 76), ('a', 45), ('s', 43), ('f', 41)]
+inum qote inu [('m', 74), ('s', 43), ('e', 33), ('t', 13)]
+inum qotee inum [('i', 13), ('e', 12), ('d', 10), ('a', 7)]
+inum best {'t': 'inum', 'd': 's', 'y': 'c', 'shortfall': 456.998, 'qoked': 1208.128, 'qokey': 4.692, 'qokeed': 100.873, 'qokeey': 178.287, 'qoted': 100.873, 'qotey': 4.692, 'qoteed': 14.075, 'qoteey': 9.384} passes 0
