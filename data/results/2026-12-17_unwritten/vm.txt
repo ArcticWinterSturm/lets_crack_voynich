@@ -1,0 +1,2 @@
+home 19 step checks 27744 commands ('none', 'next', 'prev', 'opposite', 'plus1', 'minus1')
+home 32 step checks 27744 commands ('none', 'next', 'prev', 'opposite', 'plus1', 'minus1')

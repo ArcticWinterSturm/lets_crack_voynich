@@ -1,0 +1,1 @@
+planted {'pairs': 2400, 'triples': 1200, 'assignments': '1/-1/17/-17/34 1/-1/17/-17/34 1/-1/17/-17/34 1/-1/17/-17/34 1/-1/17/-17/34'} correct folds 5 baseline {'pairs': 2010, 'triples': 817, 'assignments': 'none none none none none'}

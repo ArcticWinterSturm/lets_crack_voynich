@@ -1,0 +1,17 @@
+; s is the retained outer place. The input disc returns to H.
+; MOVE is the toolkit move index for this input class.
+program shared
+reg S state 68
+reg H hole 68
+reg OP hole 6
+reg Q aux
+reg P aux
+reg D aux
+letter:
+  CHOOSE Q, 4
+  ADD P, letter, Q, #17, 68
+  ADD S, S, H, #-1, 68
+  ADD S, S, P, #1, 68
+  TAB D, MOVE, OP
+  ADD S, S, D, #1, 68
+  READ ZERO, S, P
