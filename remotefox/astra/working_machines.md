@@ -269,3 +269,33 @@ bench from the two o destinations increases errors on held folios.
 Try `python3 trace.py q o k e e` and `python3 trace.py ch o p k k`.
 Both examples end in the same four input letters. [I579 tests this
 prediction on the manuscript and encrypted books](../../data/results/2026-12-17_bench_echo/README.md).
+
+## 9. Turn to a letter, then change the reading pointer
+
+![Four pink v directions on the second ring and three green reference marks on f57v](../../images/teorie/f57v_v_sipky.jpg)
+
+Use the measured drawing. Number the pink arrows clockwise from
+the upper left. Set a reference mark just clockwise of the top
+at 14.3 degrees. Each input tells you where to turn ring 2.
+Take two consecutive outer signs starting at the one whose centre
+is closest to the active arrow. Keep ring 1 fixed.
+
+| Step | Turn this input place to the mark | Look at arrow | Write |
+|---|---|---:|---|
+| 1 | Place 15 in quarter 2 | 1 | qo |
+| 2 | Place 14 in quarter 1 | 4 | ka |
+| 3 | Place 10 in quarter 4 | 3 | ld |
+| 4 | Place 16 in quarter 3 | 2 | ar |
+
+Each new input uses the next pointer counterclockwise. Choose its
+letter in the quarter immediately clockwise of that pointer's own
+quarter. To read backwards from the writing, look up each pair
+under its pointer in the [key](../../data/results/2026-12-17_pointer_turn/key143.tsv).
+Add one to the zero-based input column to recover the places above.
+
+The sequence qokaldar occurs at f39r.11.9. Its neighbours on
+either side fail. A different setting with an extra sign to
+distinguish two colliding inputs allows qokeedy inside the sequence
+**mq | ok | ee | dy**. The m is compulsory and is absent at all
+277 ZL sites with a visible predecessor.
+[Follow the checks and the alternative settings in I583](../../data/results/2026-12-17_pointer_turn/README.md).

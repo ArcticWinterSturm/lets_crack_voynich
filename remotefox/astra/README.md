@@ -92,6 +92,15 @@ A slightly longer window at one arrow can switch from **dy qol** to
 one to three signs independently covers only 40.8% of the prose
 when every arrow has to contribute.
 
+### What if each pointer writes somewhere else?
+
+[Separate streams](../../data/results/2026-12-17_pointer_streams/README.md)
+can supply the overall counts. Lining up four written lines does
+about as well after shifting the lines independently. Another
+procedure turns to a new input at each pointer.
+[Write qokaldar in four turns](working_machines.md#9-turn-to-a-letter-then-change-the-reading-pointer)
+and [see why qokee causes trouble](../../data/results/2026-12-17_pointer_turn/README.md).
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.
