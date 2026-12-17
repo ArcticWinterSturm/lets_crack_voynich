@@ -1,0 +1,2632 @@
+sample	locus	first_word	first_unit	second_word	second_unit	d	lcp	units
+zl	f3r.13	4	1	5	1	6	2	o k o d y q o k sh e y ch
+zl	f3r.16	6	1	7	1	6	2	o k e o m q o k o l d aiin
+zl	f3r.18	3	1	4	1	6	2	o p ch o r q o p o l o p
+zl	f3r.19	4	1	6	1	7	1	o e o r d air q o t e o l q
+zl	f4v.4	1	1	2	1	5	1	o k sh y q o cth y ch o t
+zl	f5r.5	3	1	6	1	11	1	o aiin ch o l o l s sh o q o t ch e o d
+zl	f5r.6	4	1	5	1	6	1	o e e e y q o y k e e e
+zl	f5r.6	5	1	6	1	8	1	o y k e e e y q o e o r cth y
+zl	f9r.8	1	1	2	1	5	1	o t ch o q o k ch y cth e
+zl	f9v.1	6	1	7	1	8	1	o p ch y p ch o q o f o l sh o
+zl	f10r.5	1	1	2	1	5	1	o k ch y q o t ch o l ch
+zl	f10r.11	2	1	3	1	4	2	o t y q o t o r cth y
+zl	f10v.5	4	1	5	1	5	2	o t ch y q o t o r ch o
+zl	f10v.6	4	1	5	1	4	2	o t y q o t o ii n q
+zl	f10v.6	5	1	6	1	6	1	o t o ii n q o k o l ch o
+zl	f11v.6	2	1	3	1	6	2	o t e e y q o t ch o r d
+zl	f13v.3	1	1	2	1	5	2	o k ch y q o k o d ch y
+zl	f17r.4	3	1	4	1	5	1	o k o l q o r o l aiin o
+zl	f17v.11	1	1	2	1	6	2	o k ch e o q o k o ii r cth
+zl	f17v.17	1	1	5	1	10	1	o ain s ar sh e d o l q o p ch aiin cth o
+zl	f18v.2	6	1	7	1	5	4	o k ch y q o k ch y s g
+zl	f18v.3	2	1	3	1	4	3	o k y q o k y ch k ch
+zl	f18v.3	3	1	5	1	8	2	o k y ch k ch y q o k sh y q o
+zl	f18v.4	1	1	2	1	5	1	o t ch y q o k a y q o
+zl	f18v.4	2	1	3	1	5	2	o k a y q o k ch y y k
+zl	f18v.5	3	1	5	1	6	1	o l k ch y q o t ch o l d
+zl	f18v.7	4	1	6	1	7	5	o k o l d aiin q o k o l d ar
+zl	f18v.9	2	1	3	1	5	1	o t ch y q o k ch y y t
+zl	f19r.1	2	1	3	1	5	1	o d ch y q o t sh y d y
+zl	f19r.1	3	1	6	1	10	2	o t sh y d y t ch y q o t ch y q o
+zl	f19r.1	6	1	7	1	5	1	o t ch y q o k y d aiin d
+zl	f19r.11	1	1	2	1	5	1	o t ch y q o l o d y ch
+zl	f19v.2	1	1	4	1	12	3	o k ch y k ch o l s o r q o k ch o s y
+zl	f19v.5	1	1	2	1	5	2	o t ch y q o t e e y d
+zl	f19v.8	3	1	5	1	6	1	o d ch o l q o k ch s d o
+zl	f20r.1	4	1	5	1	6	2	o t ch o l q o t o e e y
+zl	f20r.9	3	1	4	1	6	1	o t ch e y q o k ch e y q
+zl	f20r.9	4	1	5	1	6	1	o k ch e y q o cph y ch o k
+zl	f21r.10	5	1	6	1	4	2	o t aiin q o t ch o l t
+zl	f21v.2	2	1	4	1	9	1	o k ch y ch o d y q o t ch y q o
+zl	f21v.2	4	1	5	1	5	1	o t ch y q o k ch y ch o
+zl	f22v.8	1	1	3	1	7	1	o t ch y cth y q o k o l d aiin
+zl	f23r.7	4	1	6	1	8	6	o k ch o l d ar q o k ch o l d
+zl	f23r.8	1	1	4	1	9	2	o k sh y ch ar d aiir q o k aiin o l o
+zl	f23r.8	4	1	6	1	8	1	o k aiin o l o l q o aiin y k ch y
+zl	f23v.8	1	1	3	1	6	2	o k aiin d ain q o k o r o k
+zl	f24r.12	1	1	2	1	5	1	o k ch y q o t ch y t o
+zl	f24r.14	1	1	3	1	7	1	o r ch e e y q o d ch ar cth al
+zl	f25r.3	1	1	2	1	5	2	o t ch y q o t sh y ch e
+zl	f25v.4	1	1	2	1	4	2	o k aiin q o k ch o sh o
+zl	f26r.5	9	1	10	1	7	3	o k e e d y q o k e d y cth
+zl	f26r.8	3	1	4	1	7	1	o k e e d y q o t e e d ar
+zl	f26v.5	3	1	4	1	7	1	o t e e d y q o k o d y q
+zl	f26v.5	4	1	5	1	6	1	o k o d y q o t e d y q
+zl	f26v.5	5	1	6	1	6	5	o t e d y q o t e d y o
+zl	f28r.6	1	1	2	1	6	1	o k ch o l q o d aiin o t ch
+zl	f28v.2	5	1	8	1	12	4	o k ch o l ch o r t ch y q o k ch o d y
+zl	f28v.5	6	1	7	1	6	2	o t ch e y q o t sh e y d
+zl	f29r.1	7	1	8	1	5	2	o t ch y q o t y ch e e
+zl	f29r.3	1	1	2	1	5	1	o k ch y q o t y k ch aiin
+zl	f29r.9	1	1	2	1	5	1	o k sh e q o r ch e y k
+zl	f30r.4	1	1	2	1	6	2	o k e ch y q o k o q o p
+zl	f30r.4	2	1	3	1	4	1	o k o q o p ch ar s o
+zl	f31r.3	1	1	4	1	11	5	o k e e y ch e y d aiin q o k e e y s
+zl	f31r.6	2	1	3	1	6	1	o k e d y q o t e d y ch
+zl	f31r.10	5	1	6	1	6	3	o k e d y q o k e e d y
+zl	f32r.5	1	1	2	1	5	1	o t ch y q o k ch y d aiin
+zl	f32r.15	1	1	2	1	5	1	o k ch y q o t o l d o
+zl	f34v.6	3	1	4	1	6	2	o k ch d y q o k e e s ch
+zl	f35r.13	1	1	3	1	8	2	o k o ii n ch aiin q o k ch aiin l sh
+zl	f36r.2	4	1	5	1	4	1	o t aiin q o o l d y ch
+zl	f37r.5	2	1	3	1	5	1	o k ch y q o t ch o r ch
+zl	f37r.6	3	1	4	1	5	1	o k ch y q o t o m o d
+zl	f37r.9	2	1	5	1	10	2	o t ch y y k aiin ch y q o t o r d y
+zl	f37v.1	2	1	3	1	4	1	o cth y q o t o l d y
+zl	f39r.2	3	1	5	1	12	1	o k e d y sh e k sh e y q o l ain ch ckh h
+zl	f40v.15	1	1	2	1	6	1	o k ch e y q o d y o r aiiin
+zl	f40v.17	2	1	3	1	7	2	o k e e d y q o k aiin o k e
+zl	f41r.2	9	1	11	1	9	3	o k e e d ch p y q o k e d y d
+zl	f41r.3	1	1	3	1	6	2	o k s a y q o k e d y y
+zl	f41r.3	5	1	6	1	6	5	o k e d y q o k e d y sh
+zl	f41r.8	6	1	7	1	6	2	o k e d y q o k al ch e k
+zl	f41r.10	6	1	7	1	7	3	o k e e d y q o k e d y q
+zl	f41v.4	1	1	3	1	11	6	o k e o d y o k e y q o k e o d y
+zl	f41v.4	7	1	9	1	12	2	o k e e d y o k e e y q o k o l sh e
+zl	f42v.11	1	1	3	1	3	1	o aiin q o k e e y k
+zl	f43r.5	4	1	5	1	6	2	o t o d y q o t ar o k e
+zl	f43r.10	4	1	6	1	11	1	o t e d y y f ch d y q o ckh h d y o
+zl	f43r.12	5	1	6	1	6	1	o t e d y q o k e e d y
+zl	f43r.12	6	1	7	1	7	2	o k e e d y q o k o d y o
+zl	f43r.13	4	1	5	1	7	0	e o k e e y q o t e d y d
+zl	f43v.4	6	1	8	1	9	1	o cth e d y ch e y q o k ar ch e ckh
+zl	f44r.7	1	1	2	2	5	0	o t ch o q d sh o l q o
+zl	f44r.7	2	2	4	1	5	0	d sh o l q o t sh y o y
+zl	f44r.9	4	1	5	1	4	1	o k y q o t ch y q o
+zl	f44r.9	5	1	6	1	5	1	o t ch y q o k ch y q o
+zl	f44r.10	1	1	3	1	10	1	o k ch o r o k ch y q o t o y k o
+zl	f45r.2	3	1	4	1	4	2	o k y q o k o l q o
+zl	f45r.2	4	1	5	1	5	2	o k o l q o k aiin ch o l
+zl	f45r.3	1	1	5	1	11	1	o ch cth y k ch o l d aiin q o aiin cth y ch aiin
+zl	f46r.7	3	1	5	1	9	2	o k aiin y t ch d y q o k ch d y s
+zl	f46v.3	7	1	9	1	7	1	o k ar o t y q o t y sh e d
+zl	f46v.6	5	1	7	1	11	1	o t e d y sh e e d y q o k al d y q
+zl	f46v.6	7	1	8	1	6	2	o k al d y q o k e d y d
+zl	f48r.6	4	1	6	1	10	1	o k e d y l o t al q o t o l o t
+zl	f48v.5	2	1	5	1	11	1	o cth e d y t aiin sh e d q o k ar o t e
+zl	f49r.2	5	1	6	1	5	1	o p ch ar q o d o r d aiin
+zl	f49r.7	1	1	3	1	10	2	o k e o r ch e e y q o k ch y q o
+zl	f49r.14	1	1	2	3	4	1	o sh o q o k y sh o r
+zl	f49r.16	1	1	4	1	12	1	o ch o ch e e y d ch e y q o t ch o d y
+zl	f49v.4	1	1	2	1	5	3	o k ch y q o k ch o d sh
+zl	f50r.4	2	1	4	1	9	2	o k a s ch e d y q o k ch d y q
+zl	f50r.4	4	1	5	1	6	2	o k ch d y q o k aiin o r ar
+zl	f50r.5	3	1	4	1	6	5	o k ch d y q o k ch d y o
+zl	f50r.5	4	1	8	1	11	5	o k ch d y o k ar ar y q o k ch d y k
+zl	f50v.1	5	1	7	1	12	2	o k ch d y o p ch e d y q o k o l sh o
+zl	f50v.5	5	1	6	1	4	0	e k aiin q o d aiin o l ch
+zl	f51r.5	2	1	4	1	9	1	o d aiin o k e e y q o ckh e y t aiin
+zl	f51r.9	4	1	6	1	7	0	ch o d al d al q o d y q o e
+zl	f51v.6	3	1	4	1	4	1	o cph y q o k al q o t
+zl	f51v.7	1	1	3	1	9	1	o t o l ch o d aiin q o k ch e o d
+zl	f51v.8	2	1	3	1	4	1	o k al q o d aiin y k h
+zl	f52r.4	3	1	4	1	4	1	o k y q o t ch y o t
+zl	f52r.7	1	1	2	1	5	1	o k ch y q o ckh o m d al
+zl	f53r.8	1	1	3	1	8	2	o t ch o l d ar q o t y ch t o
+zl	f53v.7	3	1	5	1	8	2	o t e a d ch y q o t o d o d
+zl	f54v.5	3	1	4	1	6	1	o d a i m q o k ar ch y s
+zl	f54v.9	2	1	3	1	5	1	o ckh e y q o d al y t am
+zl	f55r.7	6	1	7	1	6	1	o t ch d y q o k ch d y o
+zl	f56v.2	2	1	3	1	7	4	o t e e e y q o t e e y d
+zl	f56v.2	3	1	5	1	8	5	o t e e y d aiin q o t e e y cth
+zl	f58r.11	1	1	2	1	6	1	o cph o d y q o k al am ch air
+zl	f58r.11	2	1	4	1	8	1	o k al am ch air al q o c t aiin o t
+zl	f58r.19	2	1	5	1	10	1	o t e y ch al y d al q o k al d y o
+zl	f58r.32	1	2	2	1	5	1	o t al y q o k aiin ch t al
+zl	f58r.32	2	1	4	1	9	2	o k aiin ch t al d y q o k y d ar al
+zl	f58r.39	6	1	7	1	4	1	o ckh y q o k al y s al
+zl	f58v.3	4	1	6	1	10	2	o k e o l o k e y q o k al ch al d
+zl	f58v.4	7	1	8	1	4	2	o k al q o k aiin q o k
+zl	f58v.4	8	1	9	1	4	2	o k aiin q o k al y o k
+zl	f58v.5	4	1	6	1	8	3	o t aiin sh o l y q o t aiin y q o
+zl	f58v.5	6	1	7	2	5	1	o t aiin y q o k al y o k
+zl	f58v.5	7	2	9	1	8	6	o k al y o k al q o k al y o k
+zl	f58v.7	3	1	4	1	6	2	o k e e y q o k ar l ch e
+zl	f58v.7	4	1	6	1	9	2	o k ar l ch e d y q o k al o r sh
+zl	f58v.9	5	1	6	1	4	3	o k aiin q o k aiin o s o
+zl	f58v.10	5	1	6	1	6	1	o t al o m q o k al s q o
+zl	f58v.10	6	1	7	1	5	2	o k al s q o k aiin o k al
+zl	f58v.16	2	1	4	1	8	2	o k air o k al y q o k al ch al y
+zl	f58v.17	4	1	7	1	12	2	o k ar o t al ch o d o l q o k e al ch e
+zl	f58v.18	4	1	8	1	11	1	o ckh y d ar aiin o ckh e y q o k e e y q
+zl	f58v.23	5	1	7	1	7	2	o k ar al d aiin q o k al ar d al
+zl	f58v.24	1	1	3	1	6	3	o k al d aiin q o k al ch am q
+zl	f58v.24	3	1	5	1	6	4	o k al ch am q o k al ch e al
+zl	f58v.25	4	1	6	1	12	2	o k e o l o k e o l y q o k al y q o
+zl	f58v.27	1	1	6	1	8	2	o k ar s aiin al y q o k ch e d y
+zl	f58v.27	6	1	7	1	7	1	o k ch e d y q o e k al y o
+zl	f58v.30	5	1	6	1	4	2	o k al q o k e e y o
+zl	f58v.31	5	1	6	1	6	2	o k e e y q o k al sh o l
+zl	f58v.31	6	1	8	1	7	2	o k al sh o l q o k ain ar o e
+zl	f58v.32	2	1	3	1	4	1	o t y q o k ar q o k
+zl	f58v.32	3	1	4	1	4	2	o k ar q o k e y k y
+zl	f58v.38	2	1	3	1	4	2	o k ar q o k y k e e
+zl	f58v.38	3	1	5	1	8	2	o k y k e e y q o k o l o k
+zl	f66v.8	3	1	4	1	6	2	o k ch d y q o k o l k e
+zl	f67r2.72	4	1	6	1	7	0	k o y y d aiin q o f air y p air
+zl	f68r2.4	4	1	5	1	6	1	o e e ckh y q o ckh e o l q
+zl	f68r2.4	5	1	6	1	6	1	o ckh e o l q o k e o l ch
+zl	f70r2.12	1	1	5	1	11	3	o k al sh k al d al sh y q o k al ch d y
+zl	f75r.6	5	1	7	1	7	2	o k ain ch cth y q o k e e d y
+zl	f75r.9	4	1	5	1	6	2	o k e d y q o k an ch e ckh
+zl	f75r.9	5	1	7	1	8	2	o k an ch e ckh y q o k ar o l ch
+zl	f75r.11	1	1	2	1	7	2	o k e e d y q o k air o l y
+zl	f75r.11	4	1	6	1	9	2	o k e e d y d y q o k al o k ar
+zl	f75r.13	4	1	5	1	6	6	o k e d y q o k e d y q
+zl	f75r.13	5	1	6	1	6	6	o k e d y q o k e d y q
+zl	f75r.13	6	1	7	1	6	2	o k e d y q o k ain o l sh
+zl	f75r.14	7	1	9	1	7	3	o k ain ch ckh y q o k ain o t ar
+zl	f75r.15	2	1	3	1	4	1	o k ain q o l k e e o
+zl	f75r.29	7	7	10	1	10	1	o l d ain o l ch e y q o k e e d y
+zl	f75r.30	4	1	5	1	5	2	o k e y q o k ain ch e k
+zl	f75r.30	5	1	7	1	8	2	o k ain ch e k y q o k al d ain ch
+zl	f75r.31	2	1	4	1	8	2	o k e y ch ckh y q o k ar sh e d
+zl	f75r.31	4	1	7	1	11	2	o k ar sh e d y ch e y q o k e d q o
+zl	f75r.31	7	1	8	1	5	4	o k e d q o k e d y d
+zl	f75r.35	1	1	3	1	9	3	o k ain sh e e t y q o k ain d ar d
+zl	f75r.35	3	1	7	1	12	3	o k ain d ar d ar sh e d y q o k ain o l d
+zl	f75r.36	3	1	4	1	7	3	o k e e d y q o k e y o k
+zl	f75r.37	4	1	5	1	6	3	o k e d y q o k e e d y
+zl	f75r.37	5	1	6	1	7	3	o k e e d y q o k e ch d y
+zl	f75r.38	1	1	2	1	7	6	o k e e d y q o k e e d y
+zl	f75r.38	2	1	3	1	7	3	o k e e d y q o k e d y q
+zl	f75r.38	3	1	4	1	6	6	o k e d y q o k e d y q
+zl	f75r.38	4	1	5	1	6	3	o k e d y q o k e e d y
+zl	f75r.39	2	1	3	1	7	6	o k e e d y q o k e e d y
+zl	f75r.42	2	1	3	1	6	3	o k e d y q o k e e d y
+zl	f75r.42	3	1	4	1	7	1	o k e e d y q o t e e y q
+zl	f75r.42	4	1	5	1	6	4	o t e e y q o t e e d y
+zl	f75r.46	1	1	2	1	5	3	o k e y q o k e d y sh
+zl	f75r.46	2	1	4	1	10	5	o k e d y sh e o l q o k e d y d
+zl	f75v.7	1	1	2	1	6	2	o k ch d y q o k al d al o
+zl	f75v.12	1	1	3	1	10	1	o k e d y r sh e y q o l ch e y o
+zl	f75v.14	1	1	3	1	7	1	o l sh e ckh y q o k e d y q
+zl	f75v.14	3	1	4	1	6	6	o k e d y q o k e d y q
+zl	f75v.15	7	1	9	1	8	2	o k ar ch e d y q o k ain t y l
+zl	f75v.39	1	1	1	3	2	1	o q o k e e y o
+zl	f75v.39	5	1	7	1	11	2	o k e o r sh e e d y q o k al o r ch
+zl	f75v.39	7	1	10	1	9	2	o k al o r ch e y q o k ar o l aiin
+zl	f75v.40	2	1	4	1	6	1	o k ain d al q o l q o l o
+zl	f75v.40	4	1	5	1	3	2	o l q o l o l sh e
+zl	f75v.42	4	1	5	1	6	1	o l sh e y q o k ain o k aiin
+zl	f75v.43	6	1	7	1	6	1	o k e e y q o t e d y o
+zl	f75v.44	4	1	7	1	10	1	o k ain o l ch e d y q o l ch e d y
+zl	f75v.45	2	1	4	1	10	1	o k ar o l ch e d y q o r o ii n o
+zl	f75v.45	4	1	7	1	12	1	o r o ii n o k e e d y q o k e e d q
+zl	f75v.45	7	1	8	1	6	4	o k e e d q o k e e y q
+zl	f75v.45	8	1	9	1	6	5	o k e e y q o k e e y o
+zl	f75v.46	2	1	4	1	8	1	o t ain sh e ckh y q o k e d y q
+zl	f75v.46	4	1	5	1	6	5	o k e d y q o k e d y l
+zl	f75v.46	5	1	7	1	11	2	o k e d y l sh e ckh y q o k ain d al t
+zl	f75v.47	1	1	3	1	9	3	o k ain o l sh e y q o k ain d ar o
+zl	f75v.47	3	1	7	1	12	2	o k ain d ar o l sh e d y q o k e d y q
+zl	f75v.47	7	1	8	1	6	3	o k e d y q o k e e d y
+zl	f75v.47	8	1	9	1	7	1	o k e e d y q o t ar o l sh
+zl	f75v.59	1	1	2	1	7	2	o k e e d y q o k o l o l
+zl	f75v.60	2	1	3	1	6	2	o k e d y q o k y l p ch
+zl	f75v.60	3	1	5	1	9	1	o k y l p ch d y q o t ch d y l
+zl	f75v.64	2	1	4	1	5	1	o l d y q o k ar sh e y
+zl	f76r.2	7	1	9	1	10	1	o k e o r sh e d y q o l ain sh e al
+zl	f76r.3	2	1	3	1	6	3	o k e e y q o k e y q o
+zl	f76r.3	3	1	4	1	5	3	o k e y q o k e e d o
+zl	f76r.5	1	1	2	1	6	3	o k e d y q o k e e y o
+zl	f76r.5	11	1	12	1	6	2	o k ch d y q o k al ch d am
+zl	f76r.6	2	1	3	1	7	1	o k e e d y q o p ch e d y
+zl	f76r.6	3	1	4	1	7	1	o p ch e d y q o k e e o r
+zl	f76r.8	1	1	4	1	12	1	o aiin ch e s o k e e d al q o k e d q o
+zl	f76r.8	4	1	5	1	5	3	o k e d q o k e e y sh
+zl	f76r.11	1	1	2	1	9	1	o t e d sh e d y q o r ain o t e
+zl	f76r.12	2	1	3	1	4	0	o o l q cth e e d sh d
+zl	f76r.12	3	1	5	1	8	0	cth e e d sh d y q a o l k e e
+zl	f76r.16	1	1	4	1	12	1	o t e s ch e d y sh ckh y q o k e e y o
+zl	f76r.16	8	1	9	1	7	1	o k e e d y q o t e y q o
+zl	f76r.16	9	1	10	1	5	2	o t e y q o t ain ch e k
+zl	f76r.19	2	1	3	1	6	1	o l ch e y q o k e e y q
+zl	f76r.19	3	1	4	1	6	5	o k e e y q o k e e y ch
+zl	f76r.19	4	1	6	1	10	2	o k e e y ch e d y q o k ar sh e d
+zl	f76r.20	2	1	5	1	11	1	o ch e d y l ch e d y q o k e y q o
+zl	f76r.20	5	1	6	1	5	1	o k e y q o l ch e y q
+zl	f76r.20	6	1	7	1	6	1	o l ch e y q o t ain ch ckh y
+zl	f76r.21	4	1	8	1	11	1	o o l ain o t sh e d y q o t al y d ar
+zl	f76r.25	1	1	3	1	9	1	o l o i n ch e y q o k e e y l
+zl	f76r.26	3	1	4	1	5	1	o k e y q o l ch e d y
+zl	f76r.26	4	1	5	1	7	2	o l ch e d y q o l ain ain ch e
+zl	f76r.26	5	1	8	1	8	1	o l ain ain ch e y q o k aiin o k ain
+zl	f76r.28	7	1	9	1	7	2	o k aiin ch e y q o k al ch e y
+zl	f76r.29	1	1	4	1	12	6	o k ar sh e d y sh e d y q o k ar sh e d
+zl	f76r.29	4	1	6	1	8	2	o k ar sh e d y q o k ain d ar sh
+zl	f76r.30	5	1	6	1	2	1	o q o k e y d al
+zl	f76r.39	4	1	6	1	11	2	o k a s y k sh e o l q o k e e d y
+zl	f76r.40	1	1	3	1	9	1	o l ch e y sh ckh y q o k e y l ch
+zl	f76r.41	10	1	13	1	10	2	o k y d ain ch e d y q o k ch d y l
+zl	f76r.42	7	1	8	1	4	1	o l ain q o t al sh e d
+zl	f76r.43	3	1	4	1	5	2	o k e y q o k ar sh e e
+zl	f76r.45	3	1	7	1	10	1	o o r o k ain sh e y q o k aiin o k e
+zl	f76r.45	7	1	9	1	10	1	o k aiin o k e e d y q o ch y a s o
+zl	f76r.52	2	1	3	1	6	3	o k e d y q o k e e d y
+zl	f76r.52	3	1	4	1	7	3	o k e e d y q o k e d y l
+zl	f76r.56	1	1	4	1	10	2	o k aiin o l sh e d y q o k e e y o
+zl	f76v.11	5	1	6	1	6	3	o k e e y q o k e d y o
+zl	f76v.12	4	1	5	1	7	1	o k e e d y q o t al ch e d
+zl	f76v.13	6	1	8	1	11	3	o t e e d y ch e d y q o t e d y o
+zl	f76v.14	1	1	2	1	7	1	o k e e d y q o l ch e e d
+zl	f76v.14	7	1	9	1	12	1	o t e e d y sh cth e d y q o e e k e e
+zl	f76v.17	6	1	7	1	6	0	e k ch d y q o e e e d y
+zl	f76v.17	7	1	8	1	7	1	o e e e d y q o k e d y l
+zl	f76v.18	2	1	3	1	6	1	o ckh e d y q o d e e y q
+zl	f76v.18	3	1	4	1	6	1	o d e e y q o l k e e d
+zl	f76v.18	4	1	5	1	8	1	o l k e e d y q o k e d y ch
+zl	f76v.20	7	1	9	1	12	6	o k e e d y ch e e d y q o k e e d y
+zl	f76v.23	2	1	3	1	7	1	o k e e d y q o t ch y q o
+zl	f76v.23	3	1	4	1	5	1	o t ch y q o k o l sh e
+zl	f76v.25	3	1	4	1	7	2	o k sh e d y q o k e d y d
+zl	f76v.29	3	1	4	1	7	1	o k e e d y q o l k e y l
+zl	f76v.32	3	1	5	1	8	1	o t ain ch e d y q o k aiin ch e d
+zl	f76v.41	4	1	6	1	10	1	o k e d y ch e d y q o l r aiin sh e
+zl	f77r.9	3	1	5	1	8	1	o k o l ch e y q o p ch e d y
+zl	f77r.9	5	1	6	1	7	6	o p ch e d y q o p ch e d y
+zl	f77r.10	4	1	5	1	4	2	o t aiin q o t e d y q
+zl	f77r.10	5	1	6	1	6	1	o t e d y q o k o l ch d
+zl	f77r.10	6	1	8	1	8	2	o k o l ch d y q o k ain ch e t
+zl	f77r.11	1	1	2	1	7	1	o t e e d y q o k aiin sh e d
+zl	f77r.12	2	1	3	1	7	1	o t e e d y q o d e e d y
+zl	f77r.13	8	1	9	1	6	1	o k e d y q o l al ch e d
+zl	f77r.14	4	1	5	1	7	1	o t e e d y q o k aiin sh e d
+zl	f77r.14	5	1	7	1	8	2	o k aiin sh e d y q o k e e d y
+zl	f77r.15	1	1	3	1	11	1	o k e e d y sh e d y q o t o l sh e
+zl	f77r.15	3	1	5	1	9	1	o t o l sh e d y q o k aiin sh e e
+zl	f77r.16	2	1	4	1	8	1	o t aiin ch e d y q o k aiin sh e d
+zl	f77r.16	4	1	6	1	8	1	o k aiin sh e d y q o l ch e e d
+zl	f77r.16	6	1	7	1	8	1	o l ch e e d y q o k e e d y
+zl	f77r.17	1	1	2	1	7	6	o t e e d y q o t e e d y
+zl	f77r.17	2	1	3	1	7	1	o t e e d y q o k e d y sh
+zl	f77r.17	3	1	5	1	10	0	o k e d y sh e e d q e e y s aiin sh
+zl	f77r.17	5	1	8	1	11	0	e e y s aiin sh e e t y q o k e e d y
+zl	f77r.19	4	1	5	1	7	6	o k e e d y q o k e e d y
+zl	f77r.19	5	1	6	1	7	2	o k e e d y q o k ar q o k
+zl	f77r.19	6	1	7	1	4	2	o k ar q o k e e y l
+zl	f77r.20	1	1	3	1	7	1	o t ain sh e al q o k e e d y
+zl	f77r.20	3	1	4	1	7	1	o k e e d y q o t e e y q
+zl	f77r.20	4	1	5	1	6	1	o t e e y q o k ain sh e e
+zl	f77r.20	5	1	7	1	8	1	o k ain sh e e y q o t e d y d
+zl	f77r.21	3	1	4	1	7	3	o k e e d y q o k e d y q
+zl	f77r.21	4	1	5	1	6	3	o k e d y q o k e e y ch
+zl	f77r.26	1	1	2	1	7	1	o t e e d y q o k e e d y
+zl	f77r.26	2	1	3	1	7	2	o k e e d y q o k aiin ch cth y
+zl	f77r.27	2	1	5	1	11	2	o k ain o k aiin sh e d y q o k e e d y
+zl	f77r.28	2	1	3	1	5	1	o t e y q o k ain o l ch
+zl	f77r.29	3	1	4	1	7	6	o k e e d y q o k e e d y
+zl	f77r.31	1	1	3	1	7	2	o k ain ch ckh y q o k e e y q
+zl	f77r.31	3	1	4	1	6	1	o k e e y q o t e d y q
+zl	f77r.31	4	1	5	1	6	6	o t e d y q o t e d y q
+zl	f77r.34	1	1	4	1	12	1	o k aiin sh e d y ch e d y q o l ch e d y
+zl	f77r.34	4	1	5	1	7	1	o l ch e d y q o k aiin q o k
+zl	f77r.34	5	1	6	1	4	3	o k aiin q o k aiin ch e ckh
+zl	f77r.35	4	1	6	1	9	2	o k ain sh e e d y q o k aiin ch e d
+zl	f77r.37	3	1	4	1	7	1	o t e e d y q o k ain ch e e
+zl	f77r.38	3	1	4	1	6	1	o e e d y q o k aiin ch cph e
+zl	f77r.38	4	1	6	1	8	1	o k aiin ch cph e y q o l l t aiin sh
+zl	f77r.41	3	1	4	1	6	1	o l ch e y q o t e d y q
+zl	f77r.42	1	1	2	1	7	1	o k e e d y q o t e d y q
+zl	f77r.42	2	1	3	1	6	1	o t e d y q o k e e d y
+zl	f77r.42	3	1	4	1	7	6	o k e e d y q o k e e d y
+zl	f77r.42	4	1	5	1	7	4	o k e e d y q o k e e y s
+zl	f77r.43	5	1	6	1	4	2	o t aiin q o t e e d y
+zl	f77r.43	6	1	7	1	7	3	o t e e d y q o t e d y r
+zl	f77r.44	2	1	3	1	7	0	e p ch e d y q o l ch e e d
+zl	f77r.44	3	1	5	1	8	1	o l ch e e d y q o k e ar ch e
+zl	f77v.6	1	1	3	1	10	0	e t e d y sh e d y q o t o l o d
+zl	f77v.6	3	1	7	1	12	1	o t o l o d al ch al d ar q o p sh e d y
+zl	f77v.6	7	1	8	1	7	1	o p sh e d y q o t e d y q
+zl	f77v.6	8	1	9	1	6	6	o t e d y q o t e d y q
+zl	f77v.6	9	1	10	1	6	1	o t e d y q o k e d y d
+zl	f77v.8	1	1	3	1	11	4	o k e e e y sh e d y q o k e e d y
+zl	f77v.8	3	1	4	1	7	1	o k e e d y q o d y k e y
+zl	f77v.8	4	1	5	1	7	1	o d y k e y q o k e d y r
+zl	f77v.10	6	1	8	1	8	2	o k al ch e d y q o k e d y q
+zl	f77v.10	8	1	9	1	6	1	o k e d y q o l sh e d y
+zl	f77v.12	6	1	9	1	12	1	o k al sh e d y ch e d y q o l ch d y l
+zl	f77v.13	8	1	10	1	8	2	o k al ch e d y q o k e y l sh
+zl	f77v.14	2	1	3	1	5	3	e e d y q e e d e e y
+zl	f77v.16	5	1	6	1	6	2	o k e d y q o k ain o t e
+zl	f77v.17	4	1	5	1	7	2	o k ch e d y q o k e e y d
+zl	f77v.18	4	1	5	1	5	2	o k e y q o k al d al d
+zl	f77v.20	3	1	4	1	6	2	o k e d y q o k al sh e d
+zl	f77v.22	2	1	4	2	8	1	o l ch e d y o q o k ain o l k
+zl	f77v.24	6	1	7	1	6	5	o k e d y q o k e d y r
+zl	f77v.26	5	1	6	1	6	2	o k e d y q o k y ch ckh y
+zl	f77v.26	6	1	8	1	7	2	o k y ch ckh y q o k ch y l d
+zl	f77v.28	2	1	3	1	6	4	o k e d y q o k e d o l
+zl	f77v.30	4	1	6	1	11	2	o k e d y l ch e d y q o k aiin d al d
+zl	f77v.31	1	1	3	1	8	1	o a s sh e d y q o k aiin sh cth y
+zl	f77v.31	3	1	5	1	7	1	o k aiin sh cth y q o t e d y r
+zl	f77v.32	2	1	3	1	7	1	o l sh e d y q o k al ch e d
+zl	f77v.32	3	1	4	1	8	2	o k al ch e d y q o k aiin ch e ckh
+zl	f77v.33	5	1	8	1	7	1	o k al d ar y q o t al d al r
+zl	f77v.35	3	1	4	1	4	3	o k ain q o k ain sh e o
+zl	f77v.35	4	1	6	1	8	2	o k ain sh e o l q o k e e d y
+zl	f77v.35	6	1	7	1	7	2	o k e e d y q o k al d ar y
+zl	f77v.36	1	1	2	1	5	1	o t ch y q o k al sh e d
+zl	f77v.36	2	1	4	1	8	2	o k al sh e d y q o k e d y l
+zl	f77v.36	4	1	6	1	11	5	o k e d y l ch e d y q o k e d y q
+zl	f77v.36	6	1	7	1	6	1	o k e d y q o l r aiin ch e
+zl	f77v.38	3	1	4	1	6	2	o k e d y q o k ain d o l
+zl	f77v.39	4	1	5	1	4	3	o k al q o k al sh e d
+zl	f77v.40	5	1	8	1	10	2	o k aiin s aiin sh e d y q o k e e d y
+zl	f77v.42	2	1	3	1	6	2	o k e e y q o k al l ch e
+zl	f78r.3	3	1	4	1	7	1	o p ch e d y q o k e d y d
+zl	f78r.4	1	1	2	1	7	3	o k e e d y q o k e d y sh
+zl	f78r.5	5	1	6	1	6	2	o k e d y q o k ain o l k
+zl	f78r.7	1	1	3	1	9	2	o k al o t e d y q o k e d y q
+zl	f78r.7	3	1	4	1	6	5	o k e d y q o k e d y d
+zl	f78r.7	4	1	6	1	8	5	o k e d y d al q o k e d y q
+zl	f78r.7	6	1	7	1	6	5	o k e d y q o k e d y s
+zl	f78r.8	2	1	4	1	9	5	o k e d y o k ar q o k e d y sh
+zl	f78r.9	3	1	5	1	9	2	o k e d y ch ckh d q o k ain ch e d
+zl	f78r.9	5	1	7	1	8	1	o k ain ch e d y q o t e d y d
+zl	f78r.15	2	1	3	1	6	2	o k ch d y q o k e d y o
+zl	f78r.24	1	1	3	1	11	4	o k e e d y k e d y q o k e e y q
+zl	f78r.24	3	1	4	1	6	3	o k e e y q o k e d y o
+zl	f78r.30	1	1	2	1	7	3	o k e e d y q o k e y d aiin
+zl	f78r.32	1	1	3	1	9	2	o k e d y ckh d y q o k ain ch e d
+zl	f78r.34	2	1	3	1	7	1	o k e e d y q o p ch e d y
+zl	f78r.34	3	1	4	1	7	1	o p ch e d y q o k al y d ar
+zl	f78r.39	1	1	2	1	4	1	o t aiin q o k aiin o t e
+zl	f78v.3	1	1	3	1	10	1	o k e d y ch e t y q o l sh e d y
+zl	f78v.7	6	1	7	1	7	3	o k e e d y q o k e d y o
+zl	f78v.8	1	1	3	1	11	2	o k e d y o t e d y q o k ain o t e
+zl	f78v.8	3	1	5	1	10	2	o k ain o t e e d y q o k e e d y
+zl	f78v.11	1	1	3	1	7	2	o l ch e d y q o l o k e e
+zl	f78v.12	3	1	6	1	11	1	o k aiin sh ckh y o t al y q o l sh e e y
+zl	f78v.13	3	1	4	1	6	3	o k e d y q o k e y q o
+zl	f78v.13	4	1	5	1	5	1	o k e y q o l ch e d y
+zl	f78v.13	5	1	7	1	7	1	o l ch e d y q o k e e d y
+zl	f78v.14	1	1	2	1	8	2	o l k e sh d y q o l sh e d y
+zl	f78v.15	2	1	3	1	7	1	o l ch e d y q o k e y o r
+zl	f78v.17	1	1	3	1	8	2	o l sh e e d y q o l l ch e o
+zl	f78v.23	1	1	4	1	12	1	o l ch e d y o k e sh y q o t e e d y
+zl	f79r.4	6	1	8	1	10	1	o k e e y o k e y q o l sh y o l
+zl	f79r.7	2	1	4	1	7	2	o k ar sh e y q o k l o l ch
+zl	f79r.7	4	1	7	1	10	2	o k l o l ch e e y q o k ain ch e y
+zl	f79r.7	7	1	9	1	7	1	o k ain ch e y q o t y q o k
+zl	f79r.8	1	1	3	1	10	2	o k o l ch e e d y q o k al sh e d
+zl	f79r.9	4	1	6	1	8	1	o k ar sh e o l q o l ch e y q
+zl	f79r.9	6	1	7	1	6	1	o l ch e y q o t y q o k
+zl	f79r.9	7	1	8	1	4	1	o t y q o k al q o k
+zl	f79r.10	1	1	2	1	7	2	o k sh e d y q o k ain ch e o
+zl	f79r.12	1	1	2	1	5	1	o k ch y q o t ch e y l
+zl	f79r.13	3	1	4	1	6	1	o t sh d y q o k al d y o
+zl	f79r.14	2	1	4	1	8	1	o k ain ch e ckh y q o t al q o l
+zl	f79r.14	4	1	5	1	4	1	o t al q o l ch e e y
+zl	f79r.15	1	1	3	1	7	2	o k l sh e y q o k al ch e d
+zl	f79r.18	3	1	5	1	7	2	o k aiin ch e y q o k ain o t ain
+zl	f79r.24	1	1	2	1	7	1	o k sh e d y q o l k e e y
+zl	f79r.24	2	1	3	1	7	5	o l k e e y q o l k e e d
+zl	f79r.24	3	1	4	1	8	1	o l k e e d y q o k e d y o
+zl	f79r.29	2	1	3	1	5	1	o ch e y q o d y q o k
+zl	f79r.29	3	1	4	1	4	1	o d y q o k al o l o
+zl	f79r.35	3	1	4	1	7	2	o t e e d y q o t ain o d y
+zl	f79r.41	1	1	3	1	8	1	o k ain sh e d y q o t ain o t e
+zl	f79r.43	3	1	5	1	8	2	o k ain ch e o l q o k y d aiin ch
+zl	f79v.2	1	1	2	1	7	1	o t e e d y q o k ch e y q
+zl	f79v.2	2	1	3	1	6	1	o k ch e y q o t y l sh e
+zl	f79v.2	3	1	5	1	8	1	o t y l sh e y q o k ain sh e y
+zl	f79v.2	5	1	7	1	7	1	o k ain sh e y q o r ch e d y
+zl	f79v.3	3	1	5	1	9	2	o k ain sh e e d y q o k sh e d y
+zl	f79v.3	5	1	6	1	7	2	o k sh e d y q o k e e d y
+zl	f79v.4	1	1	2	1	7	6	o k e e d y q o k e e d y
+zl	f79v.4	2	1	3	1	7	1	o k e e d y q o t ain s o l
+zl	f79v.5	1	1	2	1	8	1	o l k e e d y q o k e d y q
+zl	f79v.5	2	1	3	1	6	1	o k e d y q o t al s aiin o
+zl	f79v.5	3	1	6	1	9	1	o t al s aiin o r y q o k e d y o
+zl	f79v.7	1	1	2	1	6	2	o k sh e y q o k e e d y
+zl	f79v.7	5	1	6	1	7	2	o k e e d y q o k ain s o l
+zl	f79v.8	6	1	7	1	6	1	o k e e y q o t e e d y
+zl	f79v.9	4	1	5	1	7	3	o k e e d y q o k e ch e y
+zl	f79v.10	3	1	4	1	6	2	o k e e y q o k aiin o l k
+zl	f79v.11	3	1	4	1	8	1	o l k e e d y q o k ain ch ckh y
+zl	f79v.12	3	1	4	1	6	1	o k e d y q o t e e d y
+zl	f79v.12	4	1	5	1	7	1	o t e e d y q o k e d y q
+zl	f79v.12	5	1	6	1	6	1	o k e d y q o l t e d y
+zl	f79v.12	6	1	7	1	7	1	o l t e d y q o t e d y o
+zl	f79v.14	1	1	2	1	6	3	o k e e y q o k e d y o
+zl	f79v.14	2	1	4	1	11	2	o k e d y o k e e y q o k o l sh e
+zl	f79v.14	4	1	6	1	10	2	o k o l sh e e d y q o k e e d y
+zl	f79v.15	2	1	3	1	7	2	o k e e d y q o k ain o l k
+zl	f79v.16	3	1	5	1	9	1	o l o l k sh e y q o k e e d y
+zl	f79v.17	6	1	8	1	10	2	o k aiin ch e e k e y q o k y o t ain
+zl	f79v.18	1	1	3	1	8	2	o k ain sh e e y q o k e e y t
+zl	f79v.19	5	1	6	1	6	6	o k e d y q o k e d y q
+zl	f79v.19	6	1	7	1	6	5	o k e d y q o k e d y d
+zl	f79v.24	5	1	7	1	8	1	o t ain ch e d y q o k e e y o
+zl	f79v.31	5	1	6	1	7	2	o k e e d y q o k ar o t e
+zl	f79v.40	6	1	8	1	10	2	o k o i n sh e k y q o k e e d y
+zl	f80r.11	6	1	7	1	7	1	o k e e d y q o p ch e o l
+zl	f80r.12	4	1	5	1	4	1	o k ain q o t ain ch ckh e
+zl	f80r.12	5	1	7	1	8	1	o t ain ch ckh e y q o k ain o k al
+zl	f80r.12	7	1	9	1	7	1	o k ain o k al q o t ain o k e
+zl	f80r.13	2	1	4	1	8	1	o t air ch e o l q o k al q o k
+zl	f80r.13	4	1	5	1	4	3	o k al q o k al ch e e
+zl	f80r.13	5	1	7	1	9	2	o k al ch e e t y q o k aiin q o k
+zl	f80r.13	7	1	8	1	4	2	o k aiin q o k ar q o k
+zl	f80r.13	8	1	9	1	4	2	o k ar q o k ain ch e d
+zl	f80r.14	5	1	6	1	4	1	o k ain q o t ch y q o
+zl	f80r.14	6	1	7	1	5	2	o t ch y q o t al d y ch
+zl	f80r.15	1	1	2	1	6	3	o k e d y q o k e e d y
+zl	f80r.15	5	1	7	1	7	2	o k ain ch e y q o k e ch ckh y
+zl	f80r.16	2	1	3	1	7	2	o k e e d y q o k ar o l ch
+zl	f80r.16	3	1	6	1	10	2	o k ar o l ch e d y q o k ain sh e cth
+zl	f80r.16	6	1	8	1	8	2	o k ain sh e cth y q o k e e d y
+zl	f80r.18	3	1	5	1	8	2	o k ain ch e t y q o k e e d y
+zl	f80r.18	5	1	6	1	7	2	o k e e d y q o k ar sh cth y
+zl	f80r.18	6	1	8	1	7	1	o k ar sh cth y q o t o l sh e
+zl	f80r.18	8	1	10	1	9	1	o t o l sh e cth y q o k ain o l k
+zl	f80r.19	3	1	4	1	6	1	o k e e l q o t aiin ch t al
+zl	f80r.19	4	1	7	1	11	1	o t aiin ch t al s ch cth y q o k al ch cth y
+zl	f80r.19	7	1	9	1	7	2	o k al ch cth y q o k ain o k ain
+zl	f80r.20	3	1	5	1	7	1	o k ain ch ckh y q o t y d al ch
+zl	f80r.21	2	1	4	1	9	1	o k e y sh ckh e y q o t ar ch ckh y
+zl	f80r.22	1	1	2	1	7	1	o k e e d y q o l sh e cth y
+zl	f80r.22	2	1	4	1	7	1	o l sh e cth y q o k al k e o
+zl	f80r.22	4	1	5	1	8	2	o k al k e o l q o k y q o k
+zl	f80r.22	5	1	6	1	4	2	o k y q o k al sh e d
+zl	f80r.26	8	1	9	1	5	1	o t ch y q o k aiin o t air
+zl	f80r.28	4	1	5	1	5	2	o t e y q o t y r ch e
+zl	f80r.28	5	1	7	1	9	1	o t y r ch e d y q o k al o l k
+zl	f80r.29	2	1	4	1	8	2	o k y ch e d y q o k ain sh e d
+zl	f80r.29	4	1	6	1	8	1	o k ain sh e d y q o l sh e e y
+zl	f80r.30	2	1	4	1	7	2	o k al ch cth y q o k ain sh e d
+zl	f80r.34	4	1	6	1	6	1	o k ar o l q o ckh e y o l
+zl	f80r.34	6	1	8	1	10	1	o ckh e y o l ch e y q o k e d y k
+zl	f80r.35	4	1	6	1	10	1	o k e e y sh e d y q o l sh e d y
+zl	f80r.35	6	1	8	1	7	1	o l sh e d y q o k ain sh e y
+zl	f80r.35	8	1	10	1	7	1	o k ain sh e y q o t y q o k
+zl	f80r.35	10	1	11	1	4	1	o t y q o k ain q o k
+zl	f80r.36	5	1	8	1	12	1	o k ain sh e k aiin sh e ckh y q o l sh e y q
+zl	f80r.36	8	1	9	1	6	1	o l sh e y q o k ain o l l
+zl	f80r.39	1	1	2	1	7	2	o k e e d y q o k a i l o
+zl	f80r.40	4	1	6	1	7	1	o t ain sh cth y q o k e d y d
+zl	f80r.42	4	1	5	1	4	3	o k ain q o k ain ch e cth
+zl	f80r.44	1	1	3	1	7	2	o k ain sh ckh y q o k o l k ain
+zl	f80r.44	3	1	5	1	11	2	o k o l k ain ch e d y q o k ain ch e cth
+zl	f80r.45	3	1	5	1	8	1	o k an ch e d y q o t ain ch e k
+zl	f80v.1	3	1	4	1	7	1	o k e e d y q o t e d y q
+zl	f80v.1	4	1	5	1	6	2	o t e d y q o t o l f ch
+zl	f80v.3	2	1	3	1	7	1	o l ch e d y q o k aiin ch cth y
+zl	f80v.4	1	1	2	1	6	2	o k e d y q o k ar q o k
+zl	f80v.4	2	1	3	1	4	2	o k ar q o k ain ch e d
+zl	f80v.4	3	1	5	1	8	1	o k ain ch e d y q o l q o l sh
+zl	f80v.4	5	1	6	1	3	2	o l q o l sh e c t
+zl	f80v.6	6	1	8	1	8	2	o k aiin o t e y q o k e d y ch
+zl	f80v.7	3	1	5	1	9	1	o k o l sh e d y q o t sh e y s
+zl	f80v.8	2	1	4	1	8	2	o k aiin sh e d y q o k ain sh e o
+zl	f80v.8	4	1	6	1	8	2	o k ain sh e o l q o k ch d y q
+zl	f80v.8	6	1	7	1	6	6	o k ch d y q o k ch d y q
+zl	f80v.12	4	1	6	1	8	2	o k ain ch e d y q o k o l o l
+zl	f80v.14	2	1	4	1	8	2	o k ain sh e d y q o k a s o t
+zl	f80v.14	4	1	6	1	8	1	o k a s o t al q o p sh e d y
+zl	f80v.14	6	1	7	1	7	1	o p sh e d y q o t y l ch e
+zl	f80v.16	3	1	5	1	6	2	o t ar d y q o t al d y k
+zl	f80v.16	5	1	8	1	11	1	o t al d y k e e d y q o k ain o t y
+zl	f80v.17	2	1	4	1	8	2	o k aiin sh e cth y q o k al ch e o
+zl	f80v.23	4	1	5	1	7	1	o p sh e d y q o t e e d y
+zl	f80v.23	5	1	6	1	7	2	o t e e d y q o t o l sh y
+zl	f80v.24	2	1	3	1	6	3	o k e e y q o k e y q o
+zl	f80v.24	3	1	4	1	5	1	o k e y q o t y q o t
+zl	f80v.24	4	1	5	1	4	2	o t y q o t o l o t
+zl	f80v.25	2	1	5	1	12	1	o t y o l o l ch e e y q o k ain o k al
+zl	f80v.26	1	1	2	4	7	0	o t y ch e y q y t aiin ch e y
+zl	f80v.28	2	1	6	1	9	4	o k ain o r al ch ain q o k ain o l k
+zl	f80v.33	1	1	2	1	7	3	o k e e d y q o k e r o l
+zl	f80v.33	5	1	6	1	5	3	o k e y q o k e e y t
+zl	f80v.35	5	1	6	1	3	2	o l q o l k ain o k
+zl	f80v.39	4	1	8	1	12	2	o k ain ch e s o l ch ckh y q o k e e d y
+zl	f81r.8	2	1	4	1	9	1	o k e e y o t y q o t e y o t
+zl	f81r.9	1	1	2	1	7	3	o t e e s y q o t e d y q
+zl	f81r.9	2	1	3	1	6	1	o t e d y q o k e e d y
+zl	f81r.13	3	1	4	1	6	1	o t e d y q o l ch e d y
+zl	f81r.14	1	1	2	1	8	1	o k e ch e d y q o l sh e e d
+zl	f81r.16	2	1	3	1	6	1	o p ch o l q o k o r o l
+zl	f81r.20	1	1	2	1	7	1	o p ch e d y q o l ch e d y
+zl	f81r.20	2	1	4	1	7	1	o l ch e d y q o k e e y o
+zl	f81r.22	1	1	3	1	8	1	o t al ch e d y q o l o l d aiin
+zl	f81r.26	2	1	4	1	10	1	o k e y o t e o l q o l sh e o r
+zl	f81r.28	1	1	3	1	11	2	o k e s d y ch e d y q o k ar ch e y
+zl	f81v.12	1	1	5	1	12	1	o l o l ch d y sh e d y q o k e d y y
+zl	f81v.14	6	1	7	1	6	3	o k e e d q o k e d y l
+zl	f81v.17	5	1	6	1	7	1	o l ch e d y q o k ain ch ckh y
+zl	f81v.18	7	1	8	1	6	5	o k e d y q o k e d y ch
+zl	f81v.19	4	1	7	1	12	3	o k ar sh ckh y d ch e d y q o k ar q o k
+zl	f81v.19	7	1	8	1	4	2	o k ar q o k al d o l
+zl	f81v.20	4	1	6	1	11	1	o k e d y l sh e t y q o l d y l t
+zl	f81v.22	1	1	2	1	4	1	o k al q o l o ii n ch
+zl	f81v.24	3	1	5	1	9	1	o k al o k e e y q o l ch e e d
+zl	f82r.1	1	1	2	1	7	1	o sh e e d y q o k e o l d
+zl	f82r.2	5	1	6	1	7	2	o k e e d y q o k al l ch e
+zl	f82r.7	6	1	7	1	6	2	o k e e y q o k y l s ch
+zl	f82r.8	1	1	3	1	11	0	e k e e y sh e e d y q o k e d y l
+zl	f82r.8	7	1	8	1	5	1	o k e y q o t al ch e d
+zl	f82r.11	2	1	3	1	6	1	o k e d y q o p o l q o
+zl	f82r.11	3	1	4	1	5	1	o p o l q o t e d o r
+zl	f82r.12	2	1	3	3	8	2	o d ch e d o l q o d ar ch e ckh
+zl	f82r.13	3	1	4	1	7	1	o k e e d y q o t e d y ch
+zl	f82r.14	3	1	5	1	7	2	o k al ch e y q o k ain d e e
+zl	f82r.14	5	1	7	1	10	2	o k ain d e e e d y q o k e e y q
+zl	f82r.14	7	1	8	1	6	2	o k e e y q o k aiin o l ch
+zl	f82r.15	3	1	4	1	6	3	o k e d y q o k e e d y
+zl	f82r.16	1	1	3	1	12	6	o k e e d y l ch e d y q o k e e d y
+zl	f82r.17	2	1	4	1	10	1	o t e e y ch e d y q o k e e e y
+zl	f82r.17	4	1	5	1	7	3	o k e e e y q o k e d y l
+zl	f82r.17	5	1	7	1	12	3	o k e d y l t e e d y q o k e e d y
+zl	f82r.21	7	1	9	1	7	1	o l ch e d y q o k e e y d
+zl	f82r.22	1	1	4	1	12	3	o k aiin ch e o r sh e e y q o k aiin sh ckh e
+zl	f82r.23	2	1	3	1	4	0	cth e y q o k e e y l
+zl	f82r.24	3	1	6	1	10	3	o k e o y s al r aiin q o k e e y l
+zl	f82r.24	6	1	8	1	11	5	o k e e y l k e e y q o k e e y r
+zl	f82r.27	4	1	6	1	12	1	o k e e d y r sh e d y q o t e e d y
+zl	f82r.27	6	1	7	1	7	1	o t e e d y q o k e e d y
+zl	f82r.28	1	1	3	1	10	2	o k o ii n sh e d y q o k e e d y
+zl	f82r.28	3	1	4	1	7	1	o k e e d y q o t aiin ch cth e
+zl	f82r.28	4	1	6	1	8	2	o t aiin ch cth e y q o t e e o l
+zl	f82r.29	8	1	9	1	6	2	o t e d y q o t y q o t
+zl	f82r.30	1	1	4	1	12	5	o t e e y r aiin ch e o l q o t e e y sh
+zl	f82r.30	4	1	6	1	10	1	o t e e y sh e d y q o k e e y l
+zl	f82r.30	6	1	8	1	11	4	o k e e y l sh e d y q o k e e d y
+zl	f82r.31	5	1	7	1	10	1	o t y l ch e e o r q o k ain ch e e
+zl	f82v.5	3	1	4	1	7	3	o k e e d y q o k e d al sh
+zl	f82v.5	4	1	6	1	9	1	o k e d al sh o l q o t al o t d
+zl	f82v.6	1	1	3	1	11	1	o k e d y l sh e d y q o t o l d o
+zl	f82v.7	5	1	6	1	6	5	o t e d y q o t e d y ch
+zl	f82v.7	6	1	8	1	10	2	o t e d y ch s d y q o t al q o t
+zl	f82v.7	8	1	9	1	4	2	o t al q o t y q o k
+zl	f82v.7	9	1	10	1	4	1	o t y q o k al q o k
+zl	f82v.7	10	1	11	1	4	2	o k al q o k e d y l
+zl	f82v.8	1	1	3	1	8	1	o k ain sh e o l q o t e e d y
+zl	f82v.8	3	1	5	1	11	1	o t e e d y ch e d y q o k e y q o
+zl	f82v.8	5	1	6	1	5	3	o k e y q o k e d y q
+zl	f82v.8	6	1	7	1	6	2	o k e d y q o k o l ch e
+zl	f82v.10	1	1	2	1	5	1	o t e y q o k al sh o k
+zl	f82v.10	2	1	4	1	8	3	o k al sh o k y q o k al ch e d
+zl	f82v.10	4	1	6	1	8	1	o k al ch e d y q o t al ch e d
+zl	f82v.11	3	1	5	1	11	2	o k e e y ch e e k y q o k al d al sh
+zl	f82v.12	5	1	6	1	4	1	o k y q o l ch e d y
+zl	f82v.12	6	1	8	1	7	1	o l ch e d y q o k ar q o t
+zl	f82v.12	8	1	9	1	4	1	o k ar q o t e y t y
+zl	f82v.12	9	1	9	8	7	1	o t e y t y q o k y ch cth y
+zl	f82v.13	2	1	3	1	5	1	o cth e s q o k ar ch ckh y
+zl	f82v.13	3	1	5	1	7	2	o k ar ch ckh y q o k ain ch o l
+zl	f82v.15	3	1	4	1	4	2	o k al q o k ain ch e o
+zl	f82v.16	6	1	7	1	6	2	o k ch e y q o k ain o k al
+zl	f82v.17	7	1	9	1	12	1	o k e e d y r ch e e y q o t e d y ch
+zl	f82v.18	2	1	4	1	11	2	o k e e d y ch e d y q o k ar o k e
+zl	f82v.18	7	1	9	1	11	2	o k al o l k e e d y q o k e e d y
+zl	f82v.20	2	1	3	1	6	1	o k e d y q o l k e d y
+zl	f82v.20	3	1	5	1	12	1	o l k e d y r sh e d y q o k e d y r
+zl	f82v.21	3	1	4	1	7	2	o k e e e y q o k y o k aiin
+zl	f82v.22	1	1	3	1	8	1	o k ain ch e d y q o l k sh e y
+zl	f82v.22	3	1	4	1	7	1	o l k sh e y q o t al sh e y
+zl	f82v.23	2	1	3	1	6	2	o l ch e y q o l aiin o t ain
+zl	f82v.24	2	1	4	1	10	2	o k aiin o l ch e d y q o k al sh e d
+zl	f82v.24	4	1	6	1	8	1	o k al sh e d y q o t al d y t
+zl	f82v.25	1	1	4	1	12	1	o k sh e o l k e ch e y q o t y r al t
+zl	f82v.26	3	1	5	1	8	1	o k o l ch o l q o l sh e e d
+zl	f82v.26	5	1	7	1	8	1	o l sh e e d y q o k al sh e d
+zl	f82v.27	1	1	3	1	7	1	o k ain sh e al q o l ch e d y
+zl	f82v.27	3	1	4	1	7	1	o l ch e d y q o k aiir o l k
+zl	f82v.28	4	1	5	1	6	1	o l ch e y q o k ar sh e y
+zl	f82v.28	5	1	7	1	7	2	o k ar sh e y q o k ain o t sh
+zl	f82v.29	3	1	5	1	8	2	o k y sh e d y q o k aiin o l k
+zl	f82v.29	5	1	7	1	11	2	o k aiin o l k e e d y q o k e ch e d
+zl	f82v.30	4	1	6	1	8	2	o k ain sh e d y q o k aiin o l ch
+zl	f82v.33	1	1	4	1	11	1	o d y sh ar a i t h y q o k ch e y k
+zl	f82v.34	7	1	8	1	7	1	o l k e e y q o t ar o l k
+zl	f82v.35	3	1	4	1	3	0	s ain q o k e e y q
+zl	f82v.35	4	1	5	1	6	2	o k e e y q o k ain o t ain
+zl	f82v.36	3	1	4	1	7	2	o k e e d y q o k ar sh e e
+zl	f82v.36	4	1	6	1	10	2	o k ar sh e e cth e y q o k aiin d al t
+zl	f83r.4	1	1	3	1	11	2	o k sh e d y ch e d y q o k e d y ch
+zl	f83r.5	2	1	4	1	8	2	o t aiin ch e ckh y q o t y ch e g
+zl	f83r.5	4	1	7	1	11	1	o t y ch e g sh e d y q o k e e y r
+zl	f83r.5	7	1	9	1	11	1	o k e e y r ch e d y q o t e e d y
+zl	f83r.6	3	1	5	1	10	2	o k al o l ch e d y q o k aiin ch e d
+zl	f83r.6	5	1	7	1	8	2	o k aiin ch e d y q o k e e d y
+zl	f83r.7	6	1	8	1	9	1	o l r sh e e d y q o k e d y q
+zl	f83r.7	8	1	9	1	6	1	o k e d y q o t e e d y
+zl	f83r.7	9	1	10	1	7	6	o t e e d y q o t e e d y
+zl	f83r.9	3	1	5	1	12	2	o k e d y l sh e e d y q o k ch d y r
+zl	f83r.11	3	1	6	1	11	2	o k aiin ch k ain sh cth e y q o k e d y o
+zl	f83r.12	1	1	4	1	12	1	o ckh o l sh e ckh y o t al q o k e al sh e
+zl	f83r.13	7	1	8	1	6	0	o k e d y q cph h e d y l
+zl	f83r.14	1	1	2	1	7	2	o k ch e d y q o k e e d y
+zl	f83r.14	2	1	4	1	11	2	o k e e d y sh e d y q o k sh e d y
+zl	f83r.20	2	1	3	1	7	1	o t e e d y q o k e e y q
+zl	f83r.20	3	1	4	1	6	3	o k e e y q o k e d y s
+zl	f83r.21	7	1	8	1	7	2	o k ch e d y q o k e d y ch
+zl	f83r.23	2	1	3	1	6	1	o t e d y q o k al sh e d
+zl	f83r.23	3	1	5	1	8	2	o k al sh e d y q o k e d y sh
+zl	f83r.25	1	1	2	1	7	1	o k e e d y q o l ch e y q
+zl	f83r.25	2	1	3	1	6	1	o l ch e y q o k e e y q
+zl	f83r.25	3	1	4	1	6	3	o k e e y q o k e d y ch
+zl	f83r.26	2	1	3	1	6	2	o k e e y q o k y t o l
+zl	f83r.26	3	1	6	1	11	3	o k y t o l sh e d y q o k y l d d
+zl	f83v.2	3	1	5	1	10	1	o k e d y sh e d y q o t e d ar ch
+zl	f83v.2	5	1	7	1	12	1	o t e d ar ch e cth e d y q o k e d y q
+zl	f83v.2	7	1	8	1	6	1	o k e d y q o t al ch e y
+zl	f83v.3	6	1	7	1	6	1	o t al d y q o k aiin d air sh
+zl	f83v.4	5	1	6	1	6	1	o t e d y q o k e e d y
+zl	f83v.4	6	1	7	1	7	3	o k e e d y q o k e d ar sh
+zl	f83v.5	1	1	3	1	8	1	o k al sh e d y q o t ain ch e d
+zl	f83v.7	1	1	3	1	11	2	o k e e y o t e e y q o k al o l ch
+zl	f83v.7	7	1	9	1	11	2	o k al o l k sh e d y q o k e e d y
+zl	f83v.12	6	1	7	1	3	1	o al q o k e e d y
+zl	f83v.13	3	1	5	1	6	2	o l ch e d q o l k y q o
+zl	f83v.13	5	1	6	1	5	1	o l k y q o k al ch e d
+zl	f83v.14	4	1	5	1	7	3	o l ch e d y q o l ch d y q
+zl	f83v.14	5	1	6	1	6	2	o l ch d y q o l r ch e d
+zl	f83v.15	1	1	4	1	11	2	o k aiin ch e o l sh e y q o k e e y ch
+zl	f83v.16	2	1	4	1	9	2	o k al sh e ckh e y q o k e e y ch
+zl	f83v.16	4	1	6	1	8	5	o k e e y ch al q o k e e y q
+zl	f83v.16	6	1	7	1	6	2	o k e e y q o k aiin ch e d
+zl	f83v.17	1	1	3	1	8	2	o k ain ch e e al q o k aiin sh e o
+zl	f83v.17	3	1	5	1	8	2	o k aiin sh e o l q o k e ar ch e
+zl	f83v.18	3	1	4	1	7	6	o k e e d y q o k e e d y
+zl	f83v.18	8	1	9	1	7	1	o k e e d y q o l k e e d
+zl	f83v.19	1	1	2	1	7	2	o l ch e d y q o l t e e d
+zl	f83v.19	2	1	3	1	8	1	o l t e e d y q o k e e d y
+zl	f83v.19	3	1	4	1	7	2	o k e e d y q o k al o k aiin
+zl	f83v.21	1	1	2	1	6	2	o k e e d q o k aiin sh e o
+zl	f83v.24	3	1	4	1	7	2	o k e e d y q o k ain d al sh
+zl	f83v.26	4	1	6	1	8	2	o k ar sh e d y q o k ain o l l
+zl	f83v.28	1	1	4	1	11	2	o l sh o l ch e e d y q o l o q o q
+zl	f83v.28	4	1	5	2	4	1	o l o q o q o k ain o
+zl	f83v.28	5	2	6	1	2	1	o q o k ain o l sh
+zl	f83v.30	1	1	3	1	8	2	o k aiin ch e d y q o k al o t al
+zl	f83v.31	2	1	3	1	3	1	o l q o k al ch e d
+zl	f83v.32	1	1	4	1	10	1	o l o l ain sh e o l q o q o k al sh
+zl	f83v.32	4	1	5	1	2	1	o q o k al sh e o
+zl	f84r.14	10	1	14	1	11	1	o l o r o l e e d y q o k e e y o
+zl	f84r.15	1	1	4	1	12	3	o k e e y d ar sh e d y q o k e d y q
+zl	f84r.15	4	1	5	1	6	3	o k e d y q o k e e d y
+zl	f84r.15	5	1	6	1	7	3	o k e e d y q o k e d y ch
+zl	f84r.17	6	1	7	1	6	1	o t e d y q o k e e d y
+zl	f84r.17	7	1	8	1	7	4	o k e e d y q o k e e y o
+zl	f84r.17	11	4	12	1	6	1	o k e d y q o p o r o l
+zl	f84r.19	1	1	3	2	9	2	o k e y s o l y q o k ain q o l
+zl	f84r.19	3	2	4	1	4	1	o k ain q o l k e e y
+zl	f84r.19	4	1	5	1	7	1	o l k e e y q o t e d y q
+zl	f84r.19	5	1	6	1	6	1	o t e d y q o k ain sh e d
+zl	f84r.20	2	1	4	1	9	3	o k e e d y d y q o k e d y d
+zl	f84r.22	3	1	6	1	10	2	o k al o l sh e d y q o k e d y q
+zl	f84r.22	6	1	7	1	6	3	o k e d y q o k e e d y
+zl	f84r.22	7	1	8	1	7	6	o k e e d y q o k e e d y
+zl	f84r.23	4	1	5	1	6	1	o k e o r q o t e d y r
+zl	f84r.23	5	1	7	1	11	1	o t e d y r sh e d y q o l ch e y o
+zl	f84r.23	7	1	9	1	11	2	o l ch e y o t e e y q o l sh e d y
+zl	f84r.25	7	1	8	1	4	2	o t y q o t e d y o
+zl	f84r.31	9	1	10	1	6	2	o k e d y q o k y ch e d
+zl	f84r.37	1	1	2	1	7	1	o t e e d y q o k o l o t
+zl	f84r.42	3	1	5	1	8	2	o k ain sh e d y q o k e e y q
+zl	f84v.8	1	1	3	1	11	3	o k e d y o k e d y q o k e e d y
+zl	f84v.10	4	1	5	1	7	1	o k e e d y q o e e d y o
+zl	f84v.12	1	1	2	1	6	3	o k e e s q o k e d y o
+zl	f84v.16	4	1	7	1	10	1	o l t e d y sh e y q o k e d y q
+zl	f84v.16	7	1	8	1	6	3	o k e d y q o k e y d o
+zl	f84v.18	2	1	4	1	12	2	o k e e d y y k e d y q o k o r sh e
+zl	f84v.18	4	1	6	1	9	2	o k o r sh e d y q o k y d o l
+zl	f84v.18	6	1	9	1	10	2	o k y d o l sh ckh y q o k ain o l k
+zl	f84v.20	2	1	3	1	4	2	o k y q o k e d y sh
+zl	f84v.20	3	1	5	1	10	1	o k e d y sh e d y q o t e e d y
+zl	f84v.26	2	1	4	1	7	1	o k ar sh d y q o l o t e d
+zl	f84v.30	1	1	4	1	11	3	o k e y o l k e e d q o k e d y q
+zl	f84v.30	4	1	5	1	6	3	o k e d y q o k e y q o
+zl	f84v.30	5	1	6	1	5	3	o k e y q o k e o l y
+zl	f84v.33	2	1	3	1	5	3	o k e y q o k e d y ch
+zl	f84v.37	2	1	5	1	9	2	o k aiin sh e y d ain q o k e e y d
+zl	f84v.37	5	1	8	1	11	2	o k e e y d aiin o k aiin q o k al d y s
+zl	f84v.38	1	1	2	1	6	2	o k ch e y q o k e e d y
+zl	f85r1.3	6	1	7	1	6	1	o t e d y q o k ch d y o
+zl	f85r1.7	4	1	6	1	9	1	o p ar sh e e d y q o k e d y q
+zl	f85r1.7	6	1	7	1	6	1	o k e d y q o t ch e d y
+zl	f85r1.8	3	1	5	1	11	1	o t ch d y o p ch s d q o k ch d y o
+zl	f85r1.8	5	1	7	1	10	1	o k ch d y o t ch y q o d al d aiin d
+zl	f85r1.18	3	1	4	1	6	1	o k e d y q o d aiin ch c t
+zl	f85r1.20	4	1	5	1	5	1	o cph d y q o f o l sh d
+zl	f85r1.26	4	1	6	1	12	1	o p ch e d y o p ch d y q o f ch d y d
+zl	f85r1.27	3	1	5	1	9	1	o t ar o k e d y q o k al s aiin o
+zl	f85r1.29	8	1	9	1	6	1	o k ch d y q o t o l o k
+zl	f85r1.34	7	1	8	1	6	1	o t o d y q o k ar sh t y
+zl	f85r2.10	2	1	3	1	4	1	o d ar q o t e d ar q
+zl	f85r2.10	3	1	4	1	6	1	o t e d ar q o k ar q o t
+zl	f85r2.10	4	1	5	1	4	1	o k ar q o t ch d q o
+zl	f85r2.19	1	1	2	1	7	1	o k sh e d y q o d ain ch ckh y
+zl	f85r2.21	1	1	2	1	7	1	o k e o d y q o e k e d y
+zl	f86v6.2	4	1	6	1	10	1	o t ch d y k ch d y q o p ch d ch p
+zl	f86v6.2	6	1	8	1	9	3	o p ch d ch p ch y q o p ch y q o
+zl	f86v6.2	8	1	9	1	5	1	o p ch y q o k y ch e d
+zl	f86v6.2	9	1	11	1	8	2	o k y ch e d y q o k o l l r
+zl	f86v6.11	1	1	3	1	10	2	o k aiin o l k e e y q o k e o r o
+zl	f86v6.16	8	1	9	1	4	2	o k ar q o k ain o k aiin
+zl	f86v6.17	6	1	8	1	10	0	ckh e ar sh o i f h y q o t e d y o
+zl	f86v6.25	2	1	4	1	8	1	o k ar o l k ar q o d ar y k aiin
+zl	f86v6.27	7	1	9	1	8	1	o d y sh e e y q o t e d y o
+zl	f86v6.27	9	1	11	1	12	1	o t e d y o l k e e y q o k ch d y r
+zl	f86v6.28	1	1	2	1	4	2	o k aiin q o k ar o k ar
+zl	f86v6.28	2	1	4	1	7	1	o k ar o k ar q o t ar l o r
+zl	f86v6.28	4	1	6	1	7	1	o t ar l o r q o k ch d y d
+zl	f86v6.30	6	1	7	1	4	2	o p ar q o p ch e d y
+zl	f86v6.30	7	1	8	1	7	2	o p ch e d y q o p y d aiin q
+zl	f86v6.32	1	1	2	1	6	1	o k e e y q o e e ar ch s
+zl	f86v6.35	5	1	6	1	4	1	o t aiin q o k aiin o l t
+zl	f86v6.35	6	1	9	1	9	4	o k aiin o l t e y q o k aiin o k ar
+zl	f86v6.37	3	1	4	1	6	1	o e e d y q o t ar o t al
+zl	f86v6.37	4	1	7	1	11	1	o t ar o t al o l k y q o k al o l k
+zl	f86v6.39	5	1	6	1	4	2	o k ain q o k y l k o
+zl	f86v5.2	3	1	5	1	6	4	o k ar sh y q o k ar sh o r
+zl	f86v5.2	5	1	7	1	7	1	o k ar sh o r q o p ch o l t
+zl	f86v5.4	4	1	5	1	4	2	o t y q o t aiin s a i
+zl	f86v5.7	2	1	4	1	12	1	o t e e d y o p ch e y q o p o r o t
+zl	f86v5.14	1	1	7	1	10	1	o ar aiiin al o d y ar aiin q o k e e e y
+zl	f86v5.14	7	1	9	1	11	1	o k e e e y ch e e y q o t aiin y k ar
+zl	f86v5.21	7	1	10	1	12	1	o k e e s aiin y t e e y q o t e y l k
+zl	f86v5.29	2	1	3	1	7	1	o t e o d y q o k ar sh o d
+zl	f86v5.29	3	1	5	1	8	2	o k ar sh o d y q o k al t ch e
+zl	f86v3.1	2	1	3	1	7	1	o k e e d y q o e d y q o
+zl	f86v3.1	3	1	4	1	5	1	o e d y q o p ch y r aiin
+zl	f86v3.4	2	1	3	1	6	0	o e e d y q ar aiin y t e e
+zl	f86v3.10	3	1	4	1	7	1	o t ch e d y q o k e e y q
+zl	f86v3.10	4	1	5	1	6	1	o k e e y q o t ch e d ar
+zl	f86v3.10	5	1	7	1	12	1	o t ch e d ar sh e e d y q o k aiin q o k
+zl	f86v3.10	7	1	8	1	4	2	o k aiin q o k e d y y
+zl	f86v3.10	8	1	10	1	9	1	o k e d y y k aiin q o t a ii o r
+zl	f86v3.13	4	1	5	1	4	1	o k ain q o d aiin o l k
+zl	f86v3.18	3	1	4	1	6	1	o k ch d y q o p ch o l sh
+zl	f86v3.25	4	1	5	1	6	1	o t ch e y q o k y d aiin ch
+zl	f86v3.27	4	1	6	1	11	4	o t e e y o t ch e y q o t e e o d
+zl	f86v3.36	2	1	3	1	6	1	o t e e y q o d aiin o k e
+zl	f88r.19	4	1	5	1	6	6	o e k o l q o e k o l q
+zl	f88r.19	5	1	6	1	6	1	o e k o l q o ckh o l o k
+zl	f88r.27	1	1	3	1	8	4	o k o l ch o l q o k o l q o
+zl	f88r.27	3	1	4	1	5	4	o k o l q o k o l ch o
+zl	f88v.8	4	1	7	1	12	2	o e k e o l ch o ch ckh y q o e e y k e
+zl	f88v.16	4	1	5	1	7	2	o k e o d y q o k y ch e e
+zl	f88v.17	1	1	2	1	6	3	o k e e y q o k e o d y
+zl	f89r1.6	3	1	4	1	7	1	o p ch o l y q o k o d ch e
+zl	f89r1.8	1	1	3	1	9	1	o k e o l ch o l q o d aiin ch o l
+zl	f89r1.8	3	1	6	1	12	1	o d aiin ch o l ch e o d y q o k e ch y d
+zl	f89r1.9	5	1	8	1	11	2	o k e e y d aiin ckh o l q o k ain ch e am
+zl	f89r1.15	2	1	4	1	8	1	o e air sh e o l q o cph e y s aiin
+zl	f89r1.17	1	1	4	1	11	0	e aiin ch e y l s e e y q o t e y q o
+zl	f89r1.17	4	1	5	1	5	1	o t e y q o k e e o l
+zl	f89r2.8	5	1	7	1	12	1	o k e e y ch e o l d y q o d y ch e o
+zl	f89r2.24	3	1	4	1	6	3	o k e e y q o k e o l ch
+zl	f89r2.25	6	1	8	1	8	1	o ch e e y d aiiin q o k e e y l
+zl	f89r2.25	8	1	9	1	7	3	o k e e y l q o k e o d y
+zl	f89r2.25	13	1	14	1	2	1	o q o l ch e o l
+zl	f89v2.7	9	1	11	1	8	1	o f o ii n d y q o p d al d o
+zl	f89v2.20	11	1	13	1	11	3	o k o r ar sh e o d y q o k o l t ch
+zl	f89v2.21	2	1	3	1	4	1	o ckh y q o k al o k e
+zl	f89v1.16	1	1	3	1	9	1	o k aiin y k ch o l q o ckh y o k al
+zl	f89v1.18	1	1	3	1	9	4	o k o l sh e o l q o k o l d al
+zl	f90r1.1	2	1	3	1	6	2	o k e o l q o k ch o d ch
+zl	f90r1.2	4	1	5	1	6	1	o t ch o r q o k y d ar al
+zl	f90r1.7	3	1	4	1	4	1	o cth y q o k ch a sh k
+zl	f90r1.7	4	1	6	1	8	2	o k ch a sh k o q o k o l o t
+zl	f90r1.8	3	1	6	1	12	1	o d ar o k o y k e e y q o k e e y q
+zl	f90r1.8	6	1	7	1	6	1	o k e e y q o d ar q o k
+zl	f90r1.8	7	1	8	1	4	1	o d ar q o k e e d s
+zl	f90r2.3	2	1	3	1	6	4	o k e o d q o k e o ch o
+zl	f90v2.6	4	1	5	1	6	3	o k e e y q o k e o l ch
+zl	f90v2.8	2	1	3	1	6	0	k e o d y q o k ch y o t
+zl	f90v1.2	3	1	4	1	4	1	o d aiin q o k e o r s
+zl	f93v.1	2	1	3	1	6	1	o t e e o q o sh o cph y o
+zl	f93v.2	2	1	3	1	6	2	o t o d y q o t ch o l q
+zl	f93v.2	3	1	4	1	6	1	o t ch o l q o cth o d y y
+zl	f93v.4	4	1	5	1	6	4	o k ch o l q o k ch o d y
+zl	f94r.3	3	1	5	1	7	2	o k al sh d y q o k y o t o
+zl	f94r.3	5	1	7	1	9	2	o k y o t o d y q o k o l ch e
+zl	f94r.3	7	1	8	1	8	2	o k o l ch e y q o k air o p ar
+zl	f95r1.2	4	1	6	1	7	3	o k aiin sh d y q o k aiin ch d y
+zl	f95r1.8	4	1	5	1	7	2	o k e e d y q o k y ch e y
+zl	f95r2.6	5	1	8	1	10	1	o t ar ch d y ch d y q o k ar o k ar
+zl	f95r2.6	8	1	10	1	7	4	o k ar o k ar q o k ar o d al
+zl	f95v1.2	3	1	4	1	4	2	o k sh q o k ain o t ar
+zl	f95v1.2	4	1	7	1	10	2	o k ain o t ar o t y q o k e d y o
+zl	f95v1.9	7	1	9	1	9	4	o k e e o d r aiin q o k e e y q
+zl	f95v1.9	9	1	10	1	6	2	o k e e y q o k o s k ch
+zl	f96r.2	5	1	6	1	7	3	o k e o d y q o k e e o d
+zl	f99r.30	6	1	7	1	6	2	o k o l y q o k al o k ch
+zl	f99r.50	1	1	3	1	11	4	o k e e o o k e e y q o k e e y o
+zl	f99r.50	3	1	5	1	11	4	o k e e y o k e s y q o k e e o s
+zl	f99v.10	4	1	5	1	5	0	o ckh h y q k o l d y s
+zl	f99v.11	3	1	4	1	6	2	o k ch o l q o k e o l o
+zl	f99v.12	1	1	2	1	5	4	o k e o q o k e o l ch
+zl	f99v.22	8	1	10	1	10	5	o k e o l cth e o l q o k e o l d
+zl	f99v.23	4	1	5	1	5	2	o k o l q o k e o l o
+zl	f99v.32	1	1	3	1	12	5	o k e e o y ch o k o l q o k e e o d
+zl	f99v.32	3	1	5	1	8	5	o k e e o d y q o k e e o l
+zl	f99v.34	5	1	6	1	5	1	o ckh e y q o k o l o l
+zl	f99v.34	6	1	8	1	9	2	o k o l o l sh y q o k e e o r
+zl	f99v.41	1	1	4	1	12	1	o ckh o l o ii n sh o d y q o k o l a ii
+zl	f100r.14	3	1	4	1	6	1	o t e e y q o k e o d y
+zl	f100r.14	4	1	5	1	7	1	o k e o d y q o t e o l d
+zl	f100r.14	5	1	6	1	7	1	o t e o l d q o k e o l s
+zl	f101r.9	16	1	19	1	12	1	o d ar s o ii n ch o k o q o k e o l d
+zl	f101v.20	15	1	17	1	8	0	o o r ch e e y q y k e o d o
+zl	f101v.22	14	1	15	1	8	0	e k e o l d y q o cth o r sh e
+zl	f101v.22	15	1	17	1	10	1	o cth o r sh e o d y q o ckh h e y o
+zl	f101v.26	7	1	8	1	4	1	o o r q o k e o d y
+zl	f101v.27	15	1	17	1	11	1	o k e e e y s o ii n q o d aiin ch e o
+zl	f101v.27	17	1	19	1	8	1	o d aiin ch e o l q o k e e y d
+zl	f102r1.13	2	1	4	1	11	1	o e o l o l ch e o r q o k e y o k
+zl	f102r1.13	4	1	6	1	10	3	o k e y o k sh e y q o k e o l sh
+zl	f102r1.14	3	1	6	1	12	1	o k e o d a o r sh e y q o t e o l o
+zl	f102r2.9	4	1	6	1	10	1	o k e o l sh e o y q o o ch e y ckh
+zl	f102r2.16	6	1	7	1	6	1	o k e e y q o t ch y s o
+zl	f102r2.17	3	1	5	1	9	3	o k e e o ckh e y q o k e y d e
+zl	f102r2.17	5	1	7	1	10	0	o k e y d e s e y q y o e e y d
+zl	f102r2.19	8	1	9	1	6	0	k h o d y q o k e y o d
+zl	f102v2.20	5	1	7	1	12	3	o k e o d y ch o ckh e y q o k e e y d
+zl	f102v2.37	7	1	8	1	6	1	o e e e y q o k e e y o
+zl	f102v1.9	3	1	5	1	10	1	o k e o l sh e k y q o ckh e o r o
+zl	f102v1.11	3	1	4	1	5	1	o o ii n q o k o l ch e
+zl	f102v1.13	4	1	7	1	10	0	k o l ch e o l d aiin q o k ar o aiin ch
+zl	f102v1.20	3	1	4	1	6	1	o k e e y q o e e o l q
+zl	f102v1.20	4	1	5	1	6	1	o e e o l q o k e o d y
+zl	f102v1.20	5	1	7	1	12	1	o k e o d y sh e o d y q o e t e e y
+zl	f102v1.22	3	1	5	1	10	1	o k e o s ch e o l q o o l ch s e
+zl	f102v1.23	3	1	5	1	10	1	o k e y sh e o d y q o ckh e y o l
+zl	f103r.1	6	1	7	1	6	2	o t e e y q o t al sh e d
+zl	f103r.4	2	1	4	1	11	3	o k e d y o k e d y q o k e e y o
+zl	f103r.11	7	1	10	1	11	1	o r ain sh e y o t o y q o k e o l k
+zl	f103r.13	3	1	5	1	11	1	o t e d y o k e e y q o k ar ch e ckh
+zl	f103r.13	5	1	7	1	8	2	o k ar ch e ckh y q o k ain ch e d
+zl	f103r.14	4	1	5	1	7	2	o k e e ch y q o k y sh e y
+zl	f103r.15	1	1	2	1	6	1	o t e d y q o k e e y sh
+zl	f103r.15	2	1	4	1	9	1	o k e e y sh o l q o t e y sh k
+zl	f103r.17	5	1	7	1	9	2	o k e e y ch ckh y q o k al o t y
+zl	f103r.18	7	1	8	1	4	2	o k ain q o k al sh e d
+zl	f103r.19	3	1	5	1	6	1	o y sh e y q o k aiin ch e d
+zl	f103r.19	5	1	7	1	8	2	o k aiin ch e d y q o k ain o t e
+zl	f103r.20	3	1	5	1	7	5	o k aiin sh e y q o k aiin sh e d
+zl	f103r.22	5	1	7	1	11	1	o k e e d y sh e d y q o t ar ch cth y
+zl	f103r.27	1	1	3	1	11	3	o k e ch y o k e e y q o k e e y l
+zl	f103r.29	3	1	4	1	5	1	o ch e y q o k e e y ch
+zl	f103r.32	3	1	4	1	6	2	o k e d y q o k al sh e t
+zl	f103r.33	1	1	3	1	10	3	o k e e y ch e ch y q o k e y sh ckh
+zl	f103r.36	4	1	5	1	7	4	o k e e d y q o k e e y sh
+zl	f103r.37	2	1	3	1	6	3	o k e e y q o k e o d air
+zl	f103r.37	3	1	4	1	7	2	o k e o d air q o k sh y q o
+zl	f103r.37	4	1	5	1	5	2	o k sh y q o k e e d y
+zl	f103r.37	5	1	6	1	7	2	o k e e d y q o k ch d y ch
+zl	f103r.39	2	1	4	1	11	1	o k e e y l sh e e y q o t al sh e d
+zl	f103r.43	5	1	7	1	7	1	o t al sh e al q o k al sh e e
+zl	f103r.45	1	1	2	1	7	6	o k e e d y q o k e e d y
+zl	f103r.46	7	1	8	1	6	5	o k e e y q o k e e y o
+zl	f103r.48	3	1	4	1	6	1	o t o l aiin q o k e e y q
+zl	f103r.48	4	1	5	1	6	5	o k e e y q o k e e y sh
+zl	f103r.49	7	1	9	1	10	4	o k e e y sh e o l q o k e e d y
+zl	f103r.49	9	1	11	1	11	2	o k e e d y sh e d y q o k y l e e
+zl	f103r.50	4	1	7	1	10	1	o l ch e e y ch e y q o k e e y o
+zl	f103r.50	7	1	9	1	11	2	o k e e y o k e e y q o k ain ch e e
+zl	f103r.52	5	1	6	1	6	1	o k e e y q o t y ch e p
+zl	f103r.52	6	1	8	1	9	1	o t y ch e p ch y q o p ch e y l
+zl	f103r.53	2	1	3	1	6	2	o k e d y q o k aiin sh d y
+zl	f103r.53	3	1	5	1	7	2	o k aiin sh d y q o k e e y ch
+zl	f103r.53	5	1	7	1	10	5	o k e e y ch e d y q o k e e y q
+zl	f103r.53	7	1	8	1	6	5	o k e e y q o k e e y l
+zl	f103v.1	4	1	6	1	6	2	o k y d y q o k e e y q
+zl	f103v.1	6	1	7	1	6	5	o k e e y q o k e e y d
+zl	f103v.2	3	1	5	1	8	2	o k al sh e d y q o k e e d y
+zl	f103v.2	5	1	6	1	7	1	o k e e d y q o t e o r sh
+zl	f103v.2	6	1	8	1	9	2	o t e o r sh e y q o t y ch ckh y
+zl	f103v.2	8	1	10	1	7	2	o t y ch ckh y q o t ain ch al r
+zl	f103v.3	1	1	4	1	9	2	o k o r ch e d y q o k e y d ar
+zl	f103v.3	4	1	8	1	12	1	o k e y d ar ch cth y ch ar q o t y sh d y
+zl	f103v.5	4	1	5	1	6	2	o k sh d y q o k aiin o k e
+zl	f103v.5	5	1	7	1	10	1	o k aiin o k e ch d y q o p ch d y q
+zl	f103v.5	7	1	8	1	6	1	o p ch d y q o t e d y q
+zl	f103v.5	8	1	9	1	6	1	o t e d y q o k aiin o l y
+zl	f103v.6	3	1	5	1	11	1	o k e e d y ch e o l q o e e o r l
+zl	f103v.6	5	1	7	1	10	1	o e e o r l sh o r q o k y sh e d
+zl	f103v.6	7	1	9	1	8	2	o k y sh e d y q o k aiin ch e d
+zl	f103v.9	8	1	9	1	7	2	o t ch e d y q o t ar o l l
+zl	f103v.14	4	1	6	1	11	3	o k e e d y sh e d y q o k e y o sh
+zl	f103v.17	1	1	3	1	11	1	o k e e d y ch e d y q o t e e y o
+zl	f103v.20	8	1	10	1	8	1	o t al sh e d y q o k e e y l
+zl	f103v.22	2	1	3	1	5	1	o k sh y q o t al sh e e
+zl	f103v.25	3	1	5	1	10	1	o k an o t e e d y q o t ain o t al
+zl	f103v.31	6	1	8	1	10	0	o k e e y ch e d y q e k ch y d aiin
+zl	f103v.32	1	1	3	1	10	1	o k e e e y ch e y q o t e y ch o
+zl	f103v.37	2	1	5	1	9	2	o k ain o l sh e y q o k e sh e l
+zl	f103v.40	4	1	7	1	9	1	o ain o l k e e y q o k aiin sh ckh y
+zl	f104r.1	4	1	6	1	12	6	o p ch e d y o cph e d y q o p ch e d y
+zl	f104r.4	4	1	6	1	11	1	o k e e d y ch e d al q o d aiin q o d
+zl	f104r.4	6	1	7	1	4	3	o d aiin q o d aiin ch r y
+zl	f104r.5	2	1	3	1	4	1	o t aiin q o sh e d y o
+zl	f104r.6	8	1	9	1	7	1	o k e e d y q o t ain o t ch
+zl	f104r.7	5	1	8	1	12	3	o d ain sh e d y ch e d y q o d ain o k ar
+zl	f104r.8	5	1	7	1	8	2	o k aiin ch e d al q o k ar o d ar
+zl	f104r.8	7	1	9	1	7	2	o k ar o d ar q o k al o k ar
+zl	f104r.9	2	1	3	1	6	2	o k e ch o q o k o l ch e
+zl	f104r.12	2	1	3	1	7	1	o t ch e d y q o k o e e y
+zl	f104r.12	3	1	4	1	7	1	o k o e e y q o t e o d e
+zl	f104r.14	3	1	4	1	6	1	o k e ch y q o t al ch e o
+zl	f104r.17	3	1	4	1	5	1	o t e y q o k ar ch e d
+zl	f104r.17	4	1	6	1	8	2	o k ar ch e d y q o k e d y o
+zl	f104r.18	2	1	3	1	4	1	o k ain q o l ar o r ch
+zl	f104r.20	2	1	3	1	5	1	o cth e y q o k ch d y q
+zl	f104r.20	3	1	4	1	6	2	o k ch d y q o k aiin ch o l
+zl	f104r.27	2	1	3	1	4	1	o k aiin q o t aiin d l r
+zl	f104r.34	3	1	4	1	8	2	o k e sh e d y q o k al ch e d
+zl	f104r.34	4	1	6	1	8	2	o k al ch e d y q o k aiin o t aiin
+zl	f104r.34	6	1	9	1	12	2	o k aiin o t aiin ch e o d y q o k al t aiin ch
+zl	f104r.35	2	1	4	1	10	1	o ch e o l ch e d aiin q o d al ch e y
+zl	f104r.36	2	1	4	1	8	2	o t ar ch o p ar q o t al y q o
+zl	f104r.36	4	1	5	1	5	2	o t al y q o t sh e o d
+zl	f104r.36	5	1	6	1	7	2	o t sh e o d q o t e ch y k
+zl	f104r.36	6	1	9	1	11	1	o t e ch y k aiin o k ar q o p ch ar o p
+zl	f104r.39	5	1	7	1	7	1	o t al ch o l q o ar aiin q o p
+zl	f104r.39	7	1	9	1	4	1	o ar aiin q o p ch e e d
+zl	f104r.39	9	1	10	1	8	1	o p ch e e d y q o t air o f aiin
+zl	f104r.41	1	1	2	1	6	1	o t e e y q o k e o r s
+zl	f104r.41	2	1	4	1	10	1	o k e o r s o ii r q o t y q o k
+zl	f104r.41	4	1	5	1	4	1	o t y q o k l l k aiin
+zl	f104r.43	2	1	3	1	4	2	o k aiin q o k ch e d y
+zl	f104r.43	6	1	8	1	12	2	o k e e d y o t e e y q o k ain o t e
+zl	f104r.44	3	1	4	1	6	1	o e e d aiin q o k e e y ar
+zl	f104v.3	8	1	9	1	7	1	o k e e d y q o t air o e e
+zl	f104v.4	4	1	5	1	5	2	o t o l q o t ch e d ch
+zl	f104v.4	5	1	8	1	12	1	o t ch e d ch o l ch e y q o l ch e d y
+zl	f104v.4	8	1	10	1	7	1	o l ch e d y q o e e e y q
+zl	f104v.4	10	1	11	1	6	1	o e e e y q o k e e d y
+zl	f104v.6	4	1	5	1	5	2	o k ch y q o k a l ch e
+zl	f104v.8	8	1	10	1	11	1	o t ch e d y ch e d y q o e k y q o
+zl	f104v.8	10	1	11	1	5	1	o e k y q o t e e o l
+zl	f104v.9	4	1	5	1	7	2	o k e e d y q o k aiin ch e o
+zl	f104v.10	3	1	4	1	4	1	o k aiin q o t e e d y
+zl	f104v.11	5	1	6	1	5	1	o k ch d q o t o l q o
+zl	f104v.11	6	1	7	1	5	1	o t o l q o k o l q o
+zl	f104v.11	7	1	8	1	5	4	o k o l q o k o l d aiin
+zl	f104v.13	3	1	4	1	7	1	o e e ch d y q o k e o l q
+zl	f104v.13	4	1	5	1	6	1	o k e o l q o t aiin ch e d
+zl	f104v.15	3	1	4	1	7	2	o k e o ch y q o k ch y q o
+zl	f104v.15	4	1	5	1	5	1	o k ch y q o t ch e o q
+zl	f104v.15	5	1	6	1	6	5	o t ch e o q o t ch e o d
+zl	f104v.16	9	1	11	1	12	2	o k ch e d y o l k ch y q o k ain d a d
+zl	f104v.17	7	1	8	1	6	2	o t ch d y q o t o l sh e
+zl	f104v.18	2	1	3	1	4	2	o k aiiin q o k aiin l k ar
+zl	f104v.19	5	1	7	1	10	1	o t o l sh e e d y q o k ch y q o
+zl	f104v.19	7	1	8	1	5	1	o k ch y q o t ch e d sh
+zl	f104v.20	4	1	5	1	6	1	o k e e y q o ch e y q o
+zl	f104v.20	5	1	6	1	5	1	o ch e y q o t ch e e d
+zl	f104v.20	6	1	7	1	8	4	o t ch e e d y q o t ch e d y
+zl	f104v.20	7	1	8	1	7	1	o t ch e d y q o k o l ch o
+zl	f104v.21	3	1	5	1	10	2	o k aiin sh o k ch e y q o k e e y ch
+zl	f104v.22	2	1	3	1	7	1	o k ch e d y q o t ch y q o
+zl	f104v.22	3	1	4	1	5	1	o t ch y q o k ch e d y
+zl	f104v.22	4	1	5	1	7	3	o k ch e d y q o k ch d l s
+zl	f104v.23	2	1	3	1	6	1	o k ch e y q o ch e y q o
+zl	f104v.23	3	1	4	1	5	1	o ch e y q o d e e y q
+zl	f104v.23	4	1	5	1	6	2	o d e e y q o d aiin ch o d
+zl	f104v.25	2	1	4	1	12	1	o y k e e y l ch e d y q o k e d aiin ar
+zl	f104v.28	4	1	5	1	7	2	o k e e ch y q o k ch y d aiin
+zl	f104v.28	5	1	8	1	11	1	o k ch y d aiin ch o d y q o d aiin ch e o
+zl	f104v.31	6	1	7	1	4	1	o k air q o e e y ch e
+zl	f104v.36	4	1	6	1	10	1	o iii n o k e e d y q o k ch e o d
+zl	f104v.38	4	1	5	1	4	1	o t ain q o k ain ch e y
+zl	f104v.41	6	1	9	1	11	2	o t y r aiin ch e e d y q o t aiin o t ch
+zl	f105r.1	4	1	5	1	6	1	o k e e y q o p aiin y p ch
+zl	f105r.3	10	1	11	1	7	4	o k e e d y q o k e e y r
+zl	f105r.6	4	1	5	1	7	1	o p ch e d y q o d y q o t
+zl	f105r.6	5	1	6	1	4	1	o d y q o t e o d y
+zl	f105r.7	6	1	7	1	4	1	o d aiiin q o k e e d q
+zl	f105r.7	7	1	8	1	6	4	o k e e d q o k e e y s
+zl	f105r.8	5	1	7	1	7	2	o k aiin ch e y q o k e e d y
+zl	f105r.8	7	1	8	1	7	3	o k e e d y q o k e d y o
+zl	f105r.12	4	1	5	1	7	3	o e e o d y q o e e d y k
+zl	f105r.12	5	1	7	1	11	1	o e e d y k ch e d y q o t ch d y o
+zl	f105r.13	6	1	8	1	9	1	o k e d sh e d y q o t e o d y
+zl	f105r.21	3	1	4	1	5	1	o e e y q o k e d y q
+zl	f105r.21	4	1	5	1	6	4	o k e d y q o k e d al s
+zl	f105r.28	4	1	5	1	7	1	o t e e d y q o e e y q o
+zl	f105r.28	5	1	6	1	5	1	o e e y q o k e e d y
+zl	f105r.32	4	1	7	1	11	0	k air o l k ch e y d ar q o p ch d y d
+zl	f105v.18	5	1	7	1	11	1	o l k aiin o l t ch d y q o p ch s d o
+zl	f105v.25	7	1	9	1	12	1	o t o r o e e e o d r q o p ar a i f
+zl	f105v.29	7	1	9	1	8	1	o e e d y sh o q o p ch e d y
+zl	f105v.32	3	1	6	1	11	1	o air ar a i p h h e y q o e e d e o
+zl	f105v.32	6	1	7	1	9	1	o e e d e o d y q o k aiin q o t
+zl	f105v.32	7	1	8	1	4	1	o k aiin q o t e d air a
+zl	f106r.1	9	1	10	1	6	5	o t e d y q o t e d y t
+zl	f106r.5	5	1	7	1	11	3	o k e e ch y ch e ckh y q o k e o d ar
+zl	f106r.5	7	1	9	1	7	4	o k e o d ar q o k e o l k
+zl	f106r.6	6	1	8	1	8	5	o k e e o r aiin q o k e e o l
+zl	f106r.7	2	1	4	1	9	1	o ii n y ch e d y q o k am sh e o
+zl	f106r.7	4	1	6	1	8	2	o k am sh e o l q o k o r ch e
+zl	f106r.8	7	1	8	1	5	2	o t o r q o t e e d o
+zl	f106r.8	8	1	9	1	7	5	o t e e d o q o t e e d y
+zl	f106r.10	3	1	5	1	9	2	o k ain ch e o l y q o k e d y l
+zl	f106r.10	5	1	7	1	11	5	o k e d y l ch e d y q o k e d y o
+zl	f106r.17	3	1	4	1	5	1	o ckh e y q o k e d ain o
+zl	f106r.18	8	1	9	1	5	1	o p ch y q o t o l ch y
+zl	f106r.18	9	1	10	1	7	2	o t o l ch y q o t y ch d y
+zl	f106r.19	2	1	4	1	10	2	o k e e y sh o s aiin q o k aiin o k ain
+zl	f106r.20	3	1	5	1	6	2	o k aiin sh aiin q o k e e d y
+zl	f106r.23	5	1	7	1	10	2	o k e d y sh e cph y q o k ch y o t
+zl	f106r.32	7	1	10	1	11	1	o p ch e r al k ar ch y q o t e d ar y
+zl	f106r.46	4	1	5	1	7	2	o k e e d y q o k aiin y k ar
+zl	f106r.46	5	1	7	1	7	2	o k aiin y k ar q o k ain ch e e
+zl	f106v.9	6	1	7	1	6	3	o p ch d y q o p ch y l o
+zl	f106v.11	5	1	6	1	6	2	o t ch d y q o t ar sh e d
+zl	f106v.11	6	1	8	1	8	2	o t ar sh e d y q o t e d y o
+zl	f106v.12	5	1	8	1	12	2	o k aiin ch o k aiin ch o d y q o k al o t al
+zl	f106v.15	3	1	5	1	12	1	o f ch d y o t sh e d y q o k ch d y q
+zl	f106v.15	5	1	6	1	6	1	o k ch d y q o t sh d y q
+zl	f106v.15	6	1	7	1	6	1	o t sh d y q o k ch d y k
+zl	f106v.16	6	1	7	1	6	2	o t ch d y q o t ar sh e d
+zl	f106v.18	2	1	3	1	6	3	o k sh d y q o k sh y o p
+zl	f106v.18	3	1	5	1	10	3	o k sh y o p ch d y q o k sh d ar sh
+zl	f106v.22	2	1	3	1	5	2	o k ch y q o k aiin o k sh
+zl	f106v.22	3	1	5	1	8	2	o k aiin o k sh y q o k ar sh e d
+zl	f106v.22	5	1	8	1	11	1	o k ar sh e d y sh e y q o p sh e d y
+zl	f106v.24	3	1	4	1	6	2	o k ch d y q o k o l ch d
+zl	f106v.30	8	1	9	1	7	1	o k e e d y q o t o k o d
+zl	f106v.32	5	1	6	1	6	1	o e e d y q o f ch e d y
+zl	f106v.38	2	1	4	1	11	5	o k e e y o t ch e y q o k e e y q
+zl	f106v.38	4	1	5	1	6	4	o k e e y q o k e e d al
+zl	f106v.38	5	1	6	1	7	1	o k e e d al q o t ch k e e
+zl	f106v.38	6	1	7	1	8	1	o t ch k e e y q o l r o d y
+zl	f106v.41	2	1	5	1	9	1	o ar ch e e y k aiin q o k e e o d
+zl	f107r.2	10	1	12	1	7	0	o t ain ch e y q e e e y l o
+zl	f107r.4	3	1	4	1	6	1	o t e e y q o k ar d e e
+zl	f107r.5	5	1	6	1	6	3	o k e e d q o k e ar ch e
+zl	f107r.8	4	1	5	1	6	3	o k e e y q o k e d y l
+zl	f107r.8	5	1	7	1	9	2	o k e d y l k aiin q o k aiin q o k
+zl	f107r.22	5	1	7	1	10	1	o t al al l sh e d y q o k al r aiiin o
+zl	f107r.25	5	1	7	1	8	2	o k aiin ch o d y q o k ch d y q
+zl	f107r.25	7	1	8	1	6	2	o k ch d y q o k al ch ar ch
+zl	f107r.27	6	1	7	1	7	3	o f ch e d y q o f ch o l ch
+zl	f107r.32	3	1	5	1	7	1	o k aiin o k al q o ckh e d y o
+zl	f107r.35	5	1	8	1	12	1	o k o r l k aiin ch e d y q o t aiin al o l
+zl	f107r.36	8	1	9	1	6	2	o k ch e y q o k l ch e y
+zl	f107r.38	4	1	5	1	7	2	o t e e d y q o t aiin o p ch
+zl	f107r.38	5	1	7	1	10	1	o t aiin o p ch e d y q o k ch e y o
+zl	f107r.41	1	1	4	1	9	2	o k aiin ar o ckh e y q o k al o t al
+zl	f107r.45	3	1	4	1	4	1	o ckh y q o k e e d y
+zl	f107r.45	4	1	5	1	7	2	o k e e d y q o k o k i l
+zl	f107r.46	3	1	4	1	4	1	o d aiin q o k aiin o l ch
+zl	f107v.6	5	1	6	1	6	1	o k e e y q o t aiin o k y
+zl	f107v.8	2	1	4	1	9	2	o k air o k e o l q o k o l q o
+zl	f107v.8	4	1	5	1	5	2	o k o l q o k aiin o p ch
+zl	f107v.8	5	1	7	1	10	1	o k aiin o p ch e o l q o t e d y l
+zl	f107v.9	4	1	5	1	4	2	o k ain q o k e d y q
+zl	f107v.10	3	1	4	1	4	2	o k air q o k aiin ch o k
+zl	f107v.11	4	1	6	1	9	2	o k ch e y ch k y q o k e e y q
+zl	f107v.11	6	1	7	1	6	1	o k e e y q o t aiin o t o
+zl	f107v.11	7	1	9	1	8	2	o t aiin o t o l q o t e e d y
+zl	f107v.12	7	1	10	1	12	2	o k al y o d ar ch o t y q o k aiin o t am
+zl	f107v.13	2	1	4	1	10	2	o k ain o ckh e o d y q o k air o t al
+zl	f107v.13	4	1	6	1	7	2	o k air o t al q o k aiin o t al
+zl	f107v.13	6	1	9	1	12	3	o k aiin o t al sh o c k y q o k aiin d al am
+zl	f107v.14	4	1	5	1	4	2	o k ar q o k al q o k
+zl	f107v.14	5	1	6	1	4	3	o k al q o k al ch e o
+zl	f107v.14	6	1	8	1	9	2	o k al ch e o d y q o k ain o k ch
+zl	f107v.17	7	1	9	1	9	2	o k l aiin ch e o l q o k ar ch e y
+zl	f107v.18	1	1	2	1	4	2	o k ain q o k ch e y q
+zl	f107v.18	2	1	3	1	6	0	o k ch e y q e k ch d y o
+zl	f107v.26	3	1	5	1	9	3	o k ain ch e o d y q o k ain o t al
+zl	f107v.29	4	1	5	1	6	2	o k e e y q o k ch e d y
+zl	f107v.29	5	1	6	1	7	1	o k ch e d y q o t y sh e y
+zl	f107v.29	6	1	7	1	7	0	o t y sh e y q cth h y l t y
+zl	f107v.31	5	1	7	1	8	0	e o k e o d y q o k e e d y
+zl	f107v.35	7	1	9	1	8	2	o k aiin ch e d y q o k e e d y
+zl	f107v.38	3	1	4	1	6	2	o k ch e y q o k aiin o l k
+zl	f107v.38	4	1	6	1	10	2	o k aiin o l k e e y q o k o l o t
+zl	f107v.40	2	1	3	1	5	2	o k e y q o k a iii l o
+zl	f107v.46	8	1	10	1	11	1	o t e e y o t e e y q o k e e y l
+zl	f107v.47	5	1	6	1	5	6	o k e y q o k e y q o
+zl	f107v.47	6	1	7	1	5	3	o k e y q o k e e y d
+zl	f107v.48	2	1	3	1	5	3	o k e y q o k e e d y
+zl	f108r.6	3	1	4	1	2	1	o q o k e e y q
+zl	f108r.6	4	1	5	1	6	6	o k e e y q o k e e y q
+zl	f108r.6	5	1	6	1	6	4	o k e e y q o k e e d y
+zl	f108r.6	9	1	10	1	5	1	o t e y q o k ch e y ch
+zl	f108r.7	3	1	5	1	11	2	o k ch e d y ch e d y q o k e d y o
+zl	f108r.8	7	1	10	1	10	0	o k ar ch o k e e y q aiin o k e e d
+zl	f108r.18	5	1	7	1	9	2	o k o l ch e d y q o k e d y l
+zl	f108r.21	1	1	2	1	5	1	o l sh y q o e e d y l
+zl	f108r.21	6	1	7	1	6	1	o t e d y q o p ch e d y
+zl	f108r.24	3	1	5	1	9	1	o k al l k e d y q o t e d y q
+zl	f108r.24	5	1	6	1	6	1	o t e d y q o k e d q o
+zl	f108r.24	6	1	7	1	5	1	o k e d q o t e d y o
+zl	f108r.26	7	1	8	1	6	5	o k e d y q o k e d y o
+zl	f108r.27	3	1	5	1	8	1	o aiin o k e e y q o k e e y ch
+zl	f108r.31	3	1	4	1	6	3	o k e d y q o k e e d y
+zl	f108r.31	4	1	5	1	7	2	o k e e d y q o k o y q o
+zl	f108r.31	5	1	6	1	5	1	o k o y q o ii e d y o
+zl	f108r.31	6	1	8	1	11	1	o ii e d y o t e d y q o k e d y q
+zl	f108r.31	8	1	9	1	6	6	o k e d y q o k e d y q
+zl	f108r.38	3	1	5	1	12	0	o k e e d y o t e d y q e e e y ch e
+zl	f108r.42	2	1	3	1	6	4	o k e e y q o k e e d y
+zl	f108r.42	3	1	4	1	7	4	o k e e d y q o k e e y ch
+zl	f108r.48	9	1	10	1	6	3	o k e d y q o k e e d y
+zl	f108r.48	10	1	11	1	7	6	o k e e d y q o k e e d y
+zl	f108r.49	3	1	4	1	7	6	o k e e d y q o k e e d y
+zl	f108r.49	4	1	5	1	7	3	o k e e d y q o k e o l ch
+zl	f108r.49	5	1	7	1	10	3	o k e o l ch e d y q o k e y q o
+zl	f108r.49	7	1	8	1	5	3	o k e y q o k e e y l
+zl	f108v.1	2	1	4	1	12	5	o k e e d ar o t e d y q o k e e d y
+zl	f108v.2	3	1	4	1	6	1	o k e d y q o e e ch y o
+zl	f108v.4	3	1	4	1	6	1	o k e e d q o t e e d y
+zl	f108v.4	4	1	5	1	7	6	o t e e d y q o t e e d y
+zl	f108v.6	6	1	7	1	7	4	o k e e d y q o k e e y q
+zl	f108v.6	7	1	8	1	6	2	o k e e y q o k ar o k e
+zl	f108v.12	6	1	7	1	6	3	o k e d y q o k e e d y
+zl	f108v.13	3	1	4	1	6	4	o k e e y q o k e e d y
+zl	f108v.13	4	1	5	1	7	4	o k e e d y q o k e e y r
+zl	f108v.17	7	1	8	1	6	1	o p ch d y q o k e sh d y
+zl	f108v.23	1	1	3	1	12	1	o k e e o r o k e e y q o e e y ch o
+zl	f108v.25	11	1	12	1	6	4	o k e e y q o k e e aiin al
+zl	f108v.28	4	1	5	1	5	1	o k e y q o l e e e s
+zl	f108v.30	5	1	6	1	6	3	o t e d y q o t e e d y
+zl	f108v.31	4	1	5	1	6	4	o k e d y q o k e d ain ch
+zl	f108v.31	5	1	7	1	11	1	o k e d ain ch e ckh e d q o t e e d y
+zl	f108v.33	6	1	8	1	12	3	o k e e d y o t e e y q o k e d y q
+zl	f108v.33	8	1	9	1	6	3	o k e d y q o k e e d y
+zl	f108v.33	9	1	11	1	12	5	o k e e d y ch e e d y q o k e e d ar
+zl	f108v.34	3	1	4	1	6	1	o k e e y q o t e d y ch
+zl	f108v.34	4	1	6	1	12	1	o t e d y ch o t e e y q o k e y ch o
+zl	f108v.35	5	1	7	1	10	4	o k e e d y ch e y q o k e e y q
+zl	f108v.35	7	1	8	1	6	4	o k e e y q o k e e d y
+zl	f108v.36	3	1	4	1	6	2	o k e d y q o k ain ch o r
+zl	f108v.38	2	1	3	1	7	6	o k e e d y q o k e e d y
+zl	f108v.38	3	1	5	1	10	6	o k e e d y ch e y q o k e e d y
+zl	f108v.38	5	1	6	1	7	3	o k e e d y q o k e d y sh
+zl	f108v.40	3	1	4	1	7	6	o k e e d y q o k e e d y
+zl	f108v.40	4	1	5	1	7	6	o k e e d y q o k e e d y
+zl	f108v.40	5	1	6	1	7	1	o k e e d y q o t e y q o
+zl	f108v.40	6	1	7	1	5	1	o t e y q o k e e y q
+zl	f108v.40	7	1	8	1	6	5	o k e e y q o k e e y o
+zl	f108v.42	5	1	6	1	8	1	o l ch e e d y q o k e e d y
+zl	f108v.42	8	1	9	1	5	3	o k e y q o k e e d y
+zl	f108v.42	9	1	10	1	7	1	o k e e d y q o t e e d y
+zl	f108v.44	3	1	6	1	10	1	o l l ch e y sh e y q o k e ar sh e
+zl	f108v.44	6	1	8	1	8	3	o k e ar sh e y q o k e e y l
+zl	f108v.45	6	1	7	1	7	6	o k e e d y q o k e e d y
+zl	f108v.45	7	1	8	1	7	3	o k e e d y q o k e y sh e
+zl	f108v.45	8	1	10	1	9	3	o k e y sh e e y q o k e al ar al
+zl	f108v.46	3	1	5	1	8	0	k ain o k e e y q o k al o r ch
+zl	f108v.46	9	1	10	1	6	5	o k e e y q o k e e y r
+zl	f108v.47	2	1	4	1	11	4	o k e e e y sh e d ain q o k e e d y
+zl	f108v.47	4	1	5	1	7	4	o k e e d y q o k e e y o
+zl	f108v.48	9	1	10	1	7	4	o k e e e y q o k e e d ar
+zl	f108v.49	8	1	9	1	7	4	o k e e d y q o k e e y ch
+zl	f108v.51	2	1	4	1	11	2	o k e e o o k e e y q o k sh e e d
+zl	f108v.52	3	1	4	1	7	6	o k e e d y q o k e e d y
+zl	f108v.52	4	1	6	1	11	4	o k e e d y ch e d y q o k e e y ch
+zl	f111r.3	5	1	6	1	6	3	o k e e y q o k e ar ch al
+zl	f111r.3	6	1	8	1	7	3	o k e ar ch al q o k e e ar ch
+zl	f111r.6	3	1	5	1	8	2	o k y ch e d y q o k sh e d o
+zl	f111r.6	5	1	8	1	12	2	o k sh e d o l ch e d y q o k e e d y
+zl	f111r.8	6	1	7	1	6	3	o k e e y q o k e d y ch
+zl	f111r.18	4	1	5	1	5	1	o ch e y q o k e e y ch
+zl	f111r.18	8	1	9	1	7	6	o k e e d y q o k e e d y
+zl	f111r.20	1	1	2	1	6	5	o k e e y q o k e e y l
+zl	f111r.23	5	1	6	1	6	3	o k e e y q o k e d y o
+zl	f111r.26	11	1	12	1	7	1	o k e e d y q o t e e d aiin
+zl	f111r.27	3	1	4	1	6	3	o k e e y q o k e o d y
+zl	f111r.28	1	1	3	1	11	3	o k e e o l sh e d y q o k e o d ch
+zl	f111r.29	10	1	11	1	7	3	o k e e d y q o k e d y q
+zl	f111r.29	11	1	12	1	6	1	o k e d y q o t e e d y
+zl	f111r.30	1	1	2	1	6	1	o ckh e d y q o k e e ch y
+zl	f111r.30	2	1	3	1	7	1	o k e e ch y q o t ch e y ch
+zl	f111r.31	3	5	5	1	11	3	o k e aiin sh k e o d y q o k e e y q
+zl	f111r.31	5	1	6	1	6	4	o k e e y q o k e e d y
+zl	f111r.34	8	1	10	1	5	2	o k ain al q o k e e o d
+zl	f111r.40	6	1	7	1	9	3	o k e o k e d y q o k e e d y
+zl	f111r.41	4	1	5	1	6	3	o k e ch y q o k e e y o
+zl	f111r.42	1	1	2	1	6	2	o k e o l q o k al q o k
+zl	f111r.42	2	1	3	1	4	2	o k al q o k e e o l
+zl	f111r.47	2	1	4	1	10	1	o k e e y sh e e y q o t e e d y
+zl	f111r.47	4	1	5	1	7	0	o t e e d y q e e ar al ch e
+zl	f111r.49	3	1	4	1	5	1	o ckh e y q o k e e y l
+zl	f111r.52	3	1	4	1	6	2	o k e e y q o k aiin sh e al
+zl	f111r.52	4	1	6	1	7	2	o k aiin sh e al q o k e ain sh ckh
+zl	f111v.2	4	1	6	1	8	2	o k air sh e cth y q o k e o l o
+zl	f111v.2	8	1	9	1	6	1	o k e d y q o p ch e d y
+zl	f111v.4	7	1	8	1	6	1	o t e d y q o k e d ar o
+zl	f111v.5	5	1	7	1	10	3	o k e d y ch e d y q o k e e y q
+zl	f111v.5	7	1	8	1	6	4	o k e e y q o k e e d y
+zl	f111v.5	8	1	9	1	7	3	o k e e d y q o k e o l sh
+zl	f111v.5	9	1	11	1	10	1	o k e o l sh e d y q o t e d al l
+zl	f111v.7	1	1	2	1	8	2	o k e e ch e y q o k aiin o t e
+zl	f111v.9	9	1	10	1	6	3	o k e e y q o k e y q o
+zl	f111v.10	9	1	11	1	7	1	o k ain ch e ar q o t e o l sh
+zl	f111v.14	1	1	2	1	6	1	o ch e o l q o k ain ch e ar
+zl	f111v.14	7	1	8	1	4	1	o t aiin q o k e e ch y
+zl	f111v.16	1	1	3	1	8	4	o k ain sh e o l q o k ain sh ckh e
+zl	f111v.19	1	1	4	1	9	2	o k aiin ch e al t ain q o k ain sh e y
+zl	f111v.19	4	1	6	1	7	3	o k ain sh e y q o k ain ch ar sh
+zl	f111v.19	6	1	9	1	10	2	o k ain ch ar sh cth e y q o k y ch y q
+zl	f111v.20	2	1	4	1	6	1	o k al sh ar q o t e al q o
+zl	f111v.20	4	1	5	1	5	2	o t e al q o t ain ch e d
+zl	f111v.20	5	1	7	1	8	3	o t ain ch e d y q o t ain sh cth y
+zl	f111v.20	7	1	9	1	7	1	o t ain sh cth y q o k sh e d y
+zl	f111v.21	12	1	13	1	2	1	o q o k ain ch e ar
+zl	f111v.23	1	1	3	1	8	2	o k aiin sh e ckh y q o k ar ch al k
+zl	f111v.24	8	1	10	1	8	2	o k l ch e d y q o k ar ch cth am
+zl	f111v.26	8	1	9	1	7	4	o p ch e d y q o p ch e y l
+zl	f111v.27	9	1	11	1	7	5	o k l ch e y q o k l ch e o
+zl	f111v.30	4	1	6	1	9	2	o k ain ch e ch e y q o k e e y q
+zl	f111v.30	6	1	7	1	6	0	o k e e y q e t ain o t ain
+zl	f111v.38	6	1	9	1	11	1	o t l ch e ar ch e d y q o k e e y o
+zl	f111v.39	2	1	5	1	11	2	o k al ch e d y ch cth y q o k ain ch e d
+zl	f111v.40	7	1	8	1	6	4	o k e e y q o k e e d y
+zl	f111v.50	2	1	5	1	10	1	o iii n o k ain ch e y q o k e e e y
+zl	f112r.8	5	1	7	1	11	1	o t ch e d y d o d y q o k e e e y
+zl	f112r.11	2	1	3	1	6	0	o t e e y q e o l q o k
+zl	f112r.11	3	1	4	1	4	0	e o l q o k e e y o
+zl	f112r.11	4	1	6	1	10	5	o k e e y o t e y q o k e e y q
+zl	f112r.11	6	1	7	1	6	3	o k e e y q o k e d y ch
+zl	f112r.12	5	1	6	1	6	1	o k e e y q o t ain o t e
+zl	f112r.16	4	1	5	1	6	4	o k e e y q o k e e e y
+zl	f112r.16	5	1	6	1	7	3	o k e e e y q o k e d ain o
+zl	f112r.17	5	1	9	1	12	1	o r ch e o r al ch e e y q o k e y t e
+zl	f112r.19	8	1	9	1	4	0	e e y q o k e y q o
+zl	f112r.19	9	1	10	1	5	3	o k e y q o k e e y q
+zl	f112r.21	6	1	7	1	7	0	o t e e d y q e e y r air al
+zl	f112r.23	1	1	2	1	3	1	o ain q o ii n o l ch
+zl	f112r.28	3	1	4	1	7	2	o k e e d y q o k ain o t e
+zl	f112r.34	8	1	10	1	8	1	o t e d y ar aiin q o k ch d y o
+zl	f112r.35	3	1	4	1	6	1	o p ch d y q o k y o k e
+zl	f112r.42	4	1	7	1	11	1	o k aiin y o k e e d y q o t al ch o d
+zl	f112v.2	4	1	6	1	9	2	o k e e y o k ain q o k al o k e
+zl	f112v.4	5	1	7	1	12	6	o k e e d y o k e e y q o k e e d y
+zl	f112v.12	6	1	7	1	7	1	o k e e d y q o ch aiin o t e
+zl	f112v.15	5	1	7	1	8	2	o k ain sh e e y q o k e d ar aiin
+zl	f112v.16	4	1	5	1	7	1	o t e e d y q o k e y ch e
+zl	f112v.16	5	1	7	1	9	3	o k e y ch e d y q o k e e y q
+zl	f112v.16	7	1	8	1	6	5	o k e e y q o k e e y ch
+zl	f112v.18	5	1	6	1	7	4	o k e e d y q o k e e e y
+zl	f112v.18	6	1	7	1	7	4	o k e e e y q o k e e o d
+zl	f112v.18	7	1	8	1	8	1	o k e e o d y q o t am o l aiin
+zl	f112v.19	5	1	6	1	6	1	o e e e y q o t e o ar aiiin
+zl	f112v.20	5	1	6	1	6	1	o k e d y q o t aiin ch o cth
+zl	f112v.21	7	1	9	1	8	2	o k aiin sh e d y q o k e o l k
+zl	f112v.26	5	1	6	1	7	1	o k e e d y q o t e o s am
+zl	f112v.27	4	1	6	1	11	1	o e e y o k e e d y q o k e e ar al
+zl	f112v.28	6	1	8	1	9	1	o ii n y k e e y q o k e e e y
+zl	f112v.28	8	1	10	1	12	1	o k e e e y y k e e y q o e e y q o
+zl	f112v.32	6	1	7	1	7	4	o p ch e d y q o p ch e e y
+zl	f112v.33	4	1	5	1	6	3	o k e d y q o k e e d y
+zl	f112v.37	6	1	8	1	7	2	o k e d aiin ar q o k aiin ch o l
+zl	f112v.39	7	1	8	1	6	2	o t e e y q o t ain ch cth d
+zl	f112v.44	1	1	2	1	5	2	o k ch al q o k e y q aiin
+zl	f112v.44	2	1	3	1	5	0	o k e y q aiin o t o l t
+zl	f113r.4	5	1	7	1	12	2	o k ch e d y ch ckh o d y q o k e d y q
+zl	f113r.4	7	1	8	1	6	1	o k e d y q o t al y l k
+zl	f113r.8	3	1	5	1	11	2	o k e e y l k ch e y q o k ar ch o s
+zl	f113r.8	5	1	8	1	10	1	o k ar ch o s sh e y q o p ch y r ch
+zl	f113r.12	3	1	4	1	5	1	o e e y q o aiin sh o l l
+zl	f113r.14	6	1	7	1	7	2	o k sh e o y q o k ch e o d
+zl	f113r.16	3	1	5	1	10	1	o k e e d y sh d y q o f ch e d y
+zl	f113r.22	6	1	9	1	12	2	o k aiin ch o k ain sh e o r q o k ch y q o
+zl	f113r.30	7	1	10	1	11	0	ch ar t ar sh k ch e d y q o k ch d o p
+zl	f113r.34	5	1	7	1	9	3	o p ch e ar sh k air q o p ch d y q
+zl	f113r.34	7	1	8	1	6	1	o p ch d y q o t e e d y
+zl	f113r.45	8	1	10	1	9	3	o t o r sh e o l q o t o d y t
+zl	f113r.46	7	1	8	1	8	4	o k e e o d y q o k e e y ch
+zl	f113v.5	5	1	7	1	11	1	o k e e y r ch e e y q o e e ar o t
+zl	f113v.5	7	1	9	1	11	1	o e e ar o t e e d y q o k e e d y
+zl	f113v.13	6	1	8	1	12	1	o k ch e d y o t ch d y q o t o r q o
+zl	f113v.13	8	1	9	1	5	2	o t o r q o t e e d ar
+zl	f113v.19	2	1	3	1	8	2	o k e e o d y q o k ar o k aiin
+zl	f113v.19	3	1	5	1	7	2	o k ar o k aiin q o k aiin o k ar
+zl	f113v.33	3	1	4	1	7	2	o k e e d y q o k aiin o k al
+zl	f113v.33	4	1	6	1	7	1	o k aiin o k al q o f ch e o l
+zl	f113v.33	6	1	7	1	7	1	o f ch e o l q o k aiin o p al
+zl	f113v.34	5	1	7	1	12	2	o k ain o t e ch e e d y q o k aiin ch ckh e
+zl	f113v.48	4	1	6	1	9	1	o l l sh e e d y q o k aiin ch e d
+zl	f114r.10	1	1	3	1	12	1	o k e e d y ch d o d aiin q o e d e e y
+zl	f114r.14	4	1	7	1	10	1	o d air o l d al d y q o p d ain o p
+zl	f114r.17	1	1	3	1	12	3	o k e e d ain ch e e d y q o k e y q o
+zl	f114r.17	3	1	4	1	5	3	o k e y q o k e e o d
+zl	f114r.18	5	1	6	1	7	1	o e e o d y q o d aiin d a i
+zl	f114r.25	3	1	5	1	11	1	o k e e d y ch e d y q o e e y q o
+zl	f114r.25	5	1	6	1	5	1	o e e y q o k o d aiin ch
+zl	f114r.36	6	1	7	1	6	1	o e e d aiin q o k al s ain o
+zl	f114r.38	1	1	2	1	6	1	o e e d y q o k ch e d y
+zl	f114r.40	2	1	3	1	5	1	o t e y q o e d aiin q o
+zl	f114r.40	3	1	4	1	5	1	o e d aiin q o k ch e d y
+zl	f114r.40	4	1	6	1	12	1	o k ch e d y t e e d y q o t e e e d
+zl	f114r.40	6	1	7	1	8	2	o t e e e d y q o t ar o t e
+zl	f114r.41	4	1	7	1	10	1	o t y ch e e y t aiin q o k aiin q o k
+zl	f114r.41	7	1	8	1	4	2	o k aiin q o k e e e d
+zl	f114r.42	2	1	3	1	5	1	o t o l q o d aiin o t aiin
+zl	f114r.42	3	1	5	1	7	1	o d aiin o t aiin q o t ar q o t
+zl	f114r.42	5	1	6	1	4	2	o t ar q o t ch e y q
+zl	f114r.42	6	1	7	1	6	2	o t ch e y q o t aiin ch e o
+zl	f114r.42	7	1	9	1	9	1	o t aiin ch e o p y q o p aiin ch e o
+zl	f114r.43	8	1	9	1	6	2	o t ch d y q o t ar ch e o
+zl	f114r.44	3	1	5	1	7	1	o al ch e e y q o k air o k e
+zl	f114v.1	7	1	9	1	11	1	o cph d y o t d a d y q o t e d ar d
+zl	f114v.3	2	1	4	1	9	2	o t ch e o o d ain q o t ain o t ar
+zl	f114v.3	4	1	6	1	7	2	o t ain o t ar q o t ch d d o
+zl	f114v.3	6	1	8	1	8	3	o t ch d d o l q o t ch e d y
+zl	f114v.4	3	1	4	1	5	4	o t e d q o t e d o l
+zl	f114v.4	4	1	6	1	11	4	o t e d o l ch e d ar q o t e d y o
+zl	f114v.6	4	1	5	1	7	2	o t ch e d y q o t aiin o p ch
+zl	f114v.8	2	1	3	1	7	1	o t e e d y q o k e d ain ch
+zl	f114v.8	3	1	5	1	9	4	o k e d ain ch d aiin q o k e d y ch
+zl	f114v.8	5	1	7	1	10	1	o k e d y ch e d ain q o e e d y q
+zl	f114v.8	7	1	8	1	6	1	o e e d y q o t e y q o
+zl	f114v.9	6	1	7	1	8	1	o t ch e e d y q o ckh e d s k
+zl	f114v.11	2	1	4	1	7	2	o t aiin ch d y q o t e d y t
+zl	f114v.14	4	1	5	1	7	6	o p ch e d y q o p ch e d y
+zl	f114v.14	5	1	6	1	7	1	o p ch e d y q o k ch e d y
+zl	f114v.14	6	1	8	1	11	1	o k ch e d y sh o d y q o t aiin o f ch
+zl	f114v.15	5	1	6	1	5	3	o k o d q o k o l ch e
+zl	f114v.15	6	1	8	1	10	1	o k o l ch e e d y q o t o d y ch
+zl	f114v.18	4	1	6	1	9	1	o t aiin o t o d y q o k al sh e o
+zl	f114v.20	2	1	3	1	7	1	o t ch o d y q o k o l sh e
+zl	f114v.20	3	1	5	1	9	2	o k o l sh e d y q o k ch e d y
+zl	f114v.20	5	1	7	1	9	1	o k ch e d y d aiin q o f ch d ar ch
+zl	f114v.22	3	1	4	1	4	1	o k aiin q o t ch e y ch
+zl	f114v.23	2	1	4	1	10	1	o p ch e o s o k aiin q o t ch e d y
+zl	f114v.23	4	1	5	1	7	3	o t ch e d y q o t ch d ar ch
+zl	f114v.24	3	1	4	1	7	1	o t e o d y q o k o d sh e
+zl	f114v.24	4	1	6	1	11	1	o k o d sh e o e e d q o d e e d y
+zl	f114v.30	3	1	4	1	6	1	o o e e y q o l ch e e y
+zl	f114v.30	4	1	5	1	7	1	o l ch e e y q o t e e y q
+zl	f114v.30	5	1	6	1	6	2	o t e e y q o t aiin o t al
+zl	f114v.33	5	1	6	1	6	1	o t e e y q o k e e e d
+zl	f114v.36	6	1	7	1	6	2	o p ch o l q o p aiin q o t
+zl	f114v.38	4	1	5	1	6	2	o t ch e y q o t e e o d
+zl	f115r.1	2	1	3	1	6	1	o p ch o l q o ch e d ain o
+zl	f115r.2	3	1	4	1	6	2	o k e e o q o k y q o k
+zl	f115r.2	4	1	5	1	4	2	o k y q o k e e o r
+zl	f115r.2	5	1	7	1	12	5	o k e e o r ch e o d y q o k e e o q
+zl	f115r.2	7	1	8	1	6	3	o k e e o q o k e o r o
+zl	f115r.5	5	1	6	1	4	1	o d ain q o t e e d y
+zl	f115r.5	6	1	7	1	7	1	o t e e d y q o k e d y q
+zl	f115r.5	7	1	8	1	6	3	o k e d y q o k e e d l
+zl	f115r.5	8	1	10	1	11	1	o k e e d l ch e d ar q o t ch e d y
+zl	f115r.6	3	1	4	1	6	1	o t ch d y q o k e d y q
+zl	f115r.6	4	1	5	1	6	2	o k e d y q o k ar o k e
+zl	f115r.8	8	1	9	1	4	1	o k ain q o t e e o l
+zl	f115r.9	2	1	3	1	8	1	o t e e e d y q o k e e d y
+zl	f115r.9	3	1	4	1	7	1	o k e e d y q o t e o l o
+zl	f115r.10	5	1	8	1	11	1	o k o r ch e d aiin d air q o t ch e d y
+zl	f115r.10	8	1	9	1	7	4	o t ch e d y q o t ch e e d
+zl	f115r.11	5	1	6	1	6	2	o k o ii n q o k ch e e d
+zl	f115r.11	6	1	7	1	8	1	o k ch e e d y q o t o t e e
+zl	f115r.12	2	1	3	1	7	3	o k e e d aiin q o k e ch d y
+zl	f115r.12	3	1	4	1	7	1	o k e ch d y q o d aiin o r ch
+zl	f115r.13	2	1	3	1	9	1	o o l k e e d y q o k ch e d y
+zl	f115r.13	3	1	4	1	7	1	o k ch e d y q o t ch d l p
+zl	f115r.13	4	1	6	1	11	3	o t ch d l p ch e d y q o t ch o l ar
+zl	f115r.15	5	1	7	1	8	1	o k ar ch e d y q o t ain ch o d
+zl	f115r.15	7	1	9	1	8	4	o t ain ch o d y q o t ain ch e o
+zl	f115r.16	9	1	11	1	10	3	o t o r o t ch d y q o t o l ch d
+zl	f115r.17	1	1	3	1	7	1	o l ch e e y q o t ch y d aiin
+zl	f115r.19	2	1	3	1	6	1	o k ch e y q o t ch e d y
+zl	f115r.19	8	1	9	1	7	1	o t ch e d y q o f ch e d y
+zl	f115r.20	5	1	6	1	7	2	o k ch e d y q o k y ch o r
+zl	f115r.23	3	1	5	1	10	2	o k e o d ch o d y q o k ch o s ch
+zl	f115r.23	5	1	8	1	10	2	o k ch o s ch e cth y q o k e e e y
+zl	f115r.25	4	1	5	1	7	1	o t ch e d y q o k e e o d
+zl	f115r.27	8	1	10	1	7	1	o k aiin sh e y q o e t ar ch o
+zl	f115r.29	4	1	5	1	7	6	o p ch e d y q o p ch e d y
+zl	f115r.30	7	1	8	1	5	1	o k ch ar q o l ch e e y
+zl	f115r.31	7	1	8	1	5	1	o p o l q o k air o r l
+zl	f115r.32	4	1	5	1	6	4	o k e e y q o k e e d y
+zl	f115r.32	5	1	6	1	7	1	o k e e d y q o aiin ch e d y
+zl	f115r.32	6	1	8	1	7	1	o aiin ch e d y q o t aiin ch e t
+zl	f115r.36	3	1	5	1	8	1	o e k ch o d y q o d ain sh e e
+zl	f115r.37	4	1	7	1	11	1	o k ch o r aiin ch k sh y q o s aiin o k ch
+zl	f115r.38	4	1	5	1	5	1	o t ch y q o k ch y s o
+zl	f115r.40	4	1	5	1	7	2	o k ch e d y q o k l sh e e
+zl	f115r.42	4	1	6	1	9	1	o k o l l ch d y q o r sh y q o
+zl	f115r.42	6	1	7	1	5	1	o r sh y q o k ain q o k
+zl	f115r.42	7	1	8	1	4	3	o k ain q o k ain ch e p
+zl	f115r.43	4	1	5	1	7	1	o t ch e d y q o k ch e d y
+zl	f115r.43	5	1	6	1	7	6	o k ch e d y q o k ch e d y
+zl	f115r.44	3	1	6	1	12	1	o o r ch e o r sh o d y q o k ain o t ar
+zl	f115v.1	3	1	5	1	9	2	o t e e s y t ain q o t y q o t
+zl	f115v.1	5	1	6	1	4	2	o t y q o t ar o p o
+zl	f115v.1	6	1	8	1	9	2	o t ar o p o l aiin q o t d ain o l
+zl	f115v.2	4	1	5	1	4	1	o k ar q o r ch o d aiin
+zl	f115v.2	5	1	7	1	7	1	o r ch o d aiin q o k ch d y ch
+zl	f115v.3	2	1	3	1	7	2	o k ch e d y q o k sh e d y
+zl	f115v.3	3	1	4	1	7	1	o k sh e d y q o t ch e y o
+zl	f115v.3	4	1	6	1	9	2	o t ch e y o t aiin q o t e d y l
+zl	f115v.6	4	1	5	1	6	1	o k ch d ain q o t ain q o k
+zl	f115v.6	5	1	6	1	4	1	o t ain q o k o r sh e
+zl	f115v.9	5	1	7	1	9	2	o t ch y ch o d y q o t ain l k ch
+zl	f115v.11	6	1	7	1	6	4	o t ch e d q o t ch e y d
+zl	f115v.14	7	1	8	1	7	1	o ckh e e d y q o k e ch y l
+zl	f115v.15	3	1	4	1	4	1	o t ain q o k ain ch l l
+zl	f115v.15	4	1	8	1	11	1	o k ain ch l l r ch d ain q o t e e y r
+zl	f115v.16	9	1	10	1	4	2	o k ar q o k e y l k
+zl	f115v.18	7	1	8	1	9	1	o t o l ch e d y q o p ch e d y
+zl	f115v.19	7	1	9	1	9	1	o t e o d y d ain q o k ch e d y
+zl	f115v.22	6	1	7	1	7	6	o k e e d y q o k e e d y
+zl	f115v.22	7	1	8	1	7	1	o k e e d y q o t e d y r
+zl	f115v.26	8	1	9	1	8	1	o k e e e o s q o l k e e d
+zl	f115v.29	3	1	4	1	7	1	o t e e d y q o k e ch y l
+zl	f115v.34	6	1	7	1	6	1	o t ch d y q o k y sh e d
+zl	f115v.34	7	1	9	1	8	2	o k y sh e d y q o k ar ch ckh y
+zl	f115v.39	4	1	5	1	6	2	o k e d y q o k ain l k aiin
+zl	f115v.43	5	1	7	1	8	2	o k ar ch e o s q o k aiin a k y
+zl	f115v.44	3	1	4	1	5	2	o k e y q o k ch e y q
+zl	f115v.44	4	1	5	1	6	5	o k ch e y q o k ch e y r
+zl	f116r.7	4	1	5	1	2	1	o q o k ain q o t
+zl	f116r.7	5	1	6	1	4	1	o k ain q o t e e y t
+zl	f116r.8	4	1	5	1	6	2	o k e e y q o k ain q o t
+zl	f116r.8	5	1	6	1	4	1	o k ain q o t o d y o
+zl	f116r.9	1	1	3	1	10	4	o k e e y l ch e y q o k e e d y
+zl	f116r.9	3	1	4	1	7	2	o k e e d y q o k ain o k e
+zl	f116r.13	8	1	9	1	7	1	o t e e d y q o k ain sh e t
+zl	f116r.19	3	1	5	1	8	2	o t ain ch e t ar q o t ar ar ar o
+zl	f116r.23	5	1	7	1	8	1	o k al sh e d y q o t e e d y
+zl	f116r.25	4	1	5	1	6	4	o k e e y q o k e e d y
+zl	f116r.25	5	1	7	1	10	2	o k e e d y sh ckh y q o k ain o t al
+zl	f116r.33	5	1	7	1	8	1	o k ain sh e e y q o l ch e d s
+zl	f116r.35	2	1	3	1	6	2	o k e e y q o k ain q o k
+zl	f116r.35	3	1	4	1	4	2	o k ain q o k e e y l
+zl	f116r.38	2	1	4	1	10	2	o k e e y l sh e y q o k aiin ch k ar
+zl	f116r.40	3	1	5	1	8	2	o k e y sh e y q o k ain sh ckh y
+zl	f116r.42	1	1	2	1	2	1	o q o k ain sh e ckh
+zl	f116r.42	2	1	4	1	8	5	o k ain sh e ckh y q o k ain sh e k
+zl	f116r.46	1	2	4	1	8	2	o k aiin al sh e y q o k ar o k ar
+zl	f116r.47	3	1	5	1	8	1	o r ain ch ckh e y q o k e y l k
+zl	f116r.49	6	1	9	1	9	1	o l o r ch e e y q o r ar o m o
+agreement	f3r.16	6	1	7	1	6	2	o k e o m q o k o l d aiin
+agreement	f3r.18	3	1	4	1	6	2	o p ch o r q o p o l o p
+agreement	f3r.19	4	1	6	1	7	1	o e o r d air q o t e o l q
+agreement	f4v.4	1	1	2	1	5	1	o k sh y q o cth y ch o t
+agreement	f5r.5	3	1	6	1	11	1	o aiin ch o l o l s sh o q o t ch e o d
+agreement	f5r.6	4	1	5	1	6	1	o e e e y q o y k e e e
+agreement	f5r.6	5	1	6	1	8	1	o y k e e e y q o e o r cth y
+agreement	f9r.8	1	1	2	1	5	1	o t ch o q o k ch y cth e
+agreement	f9v.1	6	1	7	1	8	1	o p ch y p ch o q o f o l sh o
+agreement	f10r.5	1	1	2	1	5	1	o k ch y q o t ch o l ch
+agreement	f10v.5	4	1	5	1	5	2	o t ch y q o t o r ch o
+agreement	f10v.6	4	1	5	1	4	2	o t y q o t o ii n q
+agreement	f13v.3	1	1	2	1	5	2	o k ch y q o k o d ch y
+agreement	f17r.4	3	1	4	1	5	1	o k o l q o r o l aiin o
+agreement	f17v.11	1	1	2	1	6	2	o k ch e o q o k o ii r cth
+agreement	f17v.17	1	1	5	1	10	1	o ain s ar sh e d o l q o p ch aiin cth o
+agreement	f18v.2	6	1	7	1	5	4	o k ch y q o k ch y s g
+agreement	f18v.4	1	1	2	1	5	1	o t ch y q o k a y q o
+agreement	f18v.4	2	1	3	1	5	2	o k a y q o k ch y y k
+agreement	f18v.7	4	1	6	1	7	5	o k o l d aiin q o k o l d ar
+agreement	f18v.9	2	1	3	1	5	1	o t ch y q o k ch y y t
+agreement	f19r.1	2	1	3	1	5	1	o d ch y q o t sh y d y
+agreement	f19r.1	3	1	6	1	10	2	o t sh y d y t ch y q o t ch y q o
+agreement	f19r.1	6	1	7	1	5	1	o t ch y q o k y d aiin d
+agreement	f19r.11	1	1	2	1	5	1	o t ch y q o l o d y ch
+agreement	f19v.2	1	1	4	1	12	3	o k ch y k ch o l s o r q o k ch o s y
+agreement	f19v.5	1	1	2	1	5	2	o t ch y q o t e e y d
+agreement	f19v.8	3	1	5	1	6	1	o d ch o l q o k ch s d o
+agreement	f20r.1	4	1	5	1	6	2	o t ch o l q o t o e e y
+agreement	f20r.9	3	1	4	1	6	1	o t ch e y q o k ch e y q
+agreement	f20r.9	4	1	5	1	6	1	o k ch e y q o cph y ch o k
+agreement	f21r.10	5	1	6	1	4	2	o t aiin q o t ch o l t
+agreement	f21v.2	2	1	4	1	9	1	o k ch y ch o d y q o t ch y q o
+agreement	f21v.2	4	1	5	1	5	1	o t ch y q o k ch y ch o
+agreement	f22v.8	1	1	3	1	7	1	o t ch y cth y q o k o l d aiin
+agreement	f23r.7	4	1	6	1	8	6	o k ch o l d ar q o k ch o l d
+agreement	f23r.8	1	1	4	1	9	2	o k sh y ch ar d aiir q o k aiin o l o
+agreement	f23r.8	4	1	6	1	8	1	o k aiin o l o l q o aiin y k ch y
+agreement	f23v.8	1	1	3	1	6	2	o k aiin d ain q o k o r o k
+agreement	f24r.12	1	1	2	1	5	1	o k ch y q o t ch y t o
+agreement	f24r.14	1	1	3	1	7	1	o r ch e e y q o d ch ar cth al
+agreement	f25r.3	1	1	2	1	5	2	o t ch y q o t sh y ch e
+agreement	f25v.4	1	1	2	1	4	2	o k aiin q o k ch o sh o
+agreement	f26r.8	3	1	4	1	7	1	o k e e d y q o t e e d ar
+agreement	f26v.5	3	1	4	1	7	1	o t e e d y q o k o d y q
+agreement	f26v.5	4	1	5	1	6	1	o k o d y q o t e d y q
+agreement	f26v.5	5	1	6	1	6	5	o t e d y q o t e d y o
+agreement	f28r.6	1	1	2	1	6	1	o k ch o l q o d aiin o t ch
+agreement	f28v.2	5	1	8	1	12	4	o k ch o l ch o r t ch y q o k ch o d y
+agreement	f28v.5	6	1	7	1	6	2	o t ch e y q o t sh e y d
+agreement	f29r.1	7	1	8	1	5	2	o t ch y q o t y ch e e
+agreement	f29r.3	1	1	2	1	5	1	o k ch y q o t y k ch aiin
+agreement	f29r.9	1	1	2	1	5	1	o k sh e q o r ch e y k
+agreement	f31r.10	5	1	6	1	6	3	o k e d y q o k e e d y
+agreement	f32r.5	1	1	2	1	5	1	o t ch y q o k ch y d aiin
+agreement	f32r.15	1	1	2	1	5	1	o k ch y q o t o l d o
+agreement	f34v.6	3	1	4	1	6	2	o k ch d y q o k e e s ch
+agreement	f35r.13	1	1	3	1	8	2	o k o ii n ch aiin q o k ch aiin l sh
+agreement	f36r.2	4	1	5	1	4	1	o t aiin q o o l d y ch
+agreement	f37r.5	2	1	3	1	5	1	o k ch y q o t ch o r ch
+agreement	f37r.6	3	1	4	1	5	1	o k ch y q o t o m o d
+agreement	f37v.1	2	1	3	1	4	1	o cth y q o t o l d y
+agreement	f40v.15	1	1	2	1	6	1	o k ch e y q o d y o r aiiin
+agreement	f41v.4	1	1	3	1	11	6	o k e o d y o k e y q o k e o d y
+agreement	f41v.4	7	1	9	1	12	2	o k e e d y o k e e y q o k o l sh e
+agreement	f42v.11	1	1	3	1	3	1	o aiin q o k e e y k
+agreement	f43r.5	4	1	5	1	6	2	o t o d y q o t ar o k e
+agreement	f43r.10	4	1	6	1	11	1	o t e d y y f ch d y q o ckh h d y o
+agreement	f43v.4	6	1	8	1	9	1	o cth e d y ch e y q o k ar ch e ckh
+agreement	f44r.9	4	1	5	1	4	1	o k y q o t ch y q o
+agreement	f44r.10	1	1	3	1	10	1	o k ch o r o k ch y q o t o y k o
+agreement	f45r.2	3	1	4	1	4	2	o k y q o k o l q o
+agreement	f45r.2	4	1	5	1	5	2	o k o l q o k aiin ch o l
+agreement	f45r.3	1	1	5	1	11	1	o ch cth y k ch o l d aiin q o aiin cth y ch aiin
+agreement	f46r.7	3	1	5	1	9	2	o k aiin y t ch d y q o k ch d y s
+agreement	f46v.3	7	1	9	1	7	1	o k ar o t y q o t y sh e d
+agreement	f48r.6	4	1	6	1	10	1	o k e d y l o t al q o t o l o t
+agreement	f48v.5	2	1	5	1	11	1	o cth e d y t aiin sh e d q o k ar o t e
+agreement	f49r.7	1	1	3	1	10	2	o k e o r ch e e y q o k ch y q o
+agreement	f49r.14	1	1	2	3	4	1	o sh o q o k y sh o r
+agreement	f49r.16	1	1	4	1	12	1	o ch o ch e e y d ch e y q o t ch o d y
+agreement	f49v.4	1	1	2	1	5	3	o k ch y q o k ch o d sh
+agreement	f50r.4	4	1	5	1	6	2	o k ch d y q o k aiin o r ar
+agreement	f50r.5	3	1	4	1	6	5	o k ch d y q o k ch d y o
+agreement	f50r.5	4	1	8	1	11	5	o k ch d y o k ar ar y q o k ch d y k
+agreement	f50v.1	5	1	7	1	12	2	o k ch d y o p ch e d y q o k o l sh o
+agreement	f50v.5	5	1	6	1	4	0	e k aiin q o d aiin o l ch
+agreement	f51r.9	4	1	6	1	7	0	ch o d al d al q o d y q o e
+agreement	f51v.7	1	1	3	1	9	1	o t o l ch o d aiin q o k ch e o d
+agreement	f51v.8	2	1	3	1	4	1	o k al q o d aiin y k h
+agreement	f52r.4	3	1	4	1	4	1	o k y q o t ch y o t
+agreement	f53r.8	1	1	3	1	8	2	o t ch o l d ar q o t y ch t o
+agreement	f53v.7	3	1	5	1	8	2	o t e a d ch y q o t o d o d
+agreement	f54v.5	3	1	4	1	6	1	o d a i m q o k ar ch y s
+agreement	f54v.9	2	1	3	1	5	1	o ckh e y q o d al y t am
+agreement	f56v.2	2	1	3	1	7	4	o t e e e y q o t e e y d
+agreement	f56v.2	3	1	5	1	8	5	o t e e y d aiin q o t e e y cth
+agreement	f58r.11	1	1	2	1	6	1	o cph o d y q o k al am ch air
+agreement	f58r.11	2	1	4	1	8	1	o k al am ch air al q o c t aiin o t
+agreement	f58r.19	2	1	5	1	10	1	o t e y ch al y d al q o k al d y o
+agreement	f58r.32	1	2	2	1	5	1	o t al y q o k aiin ch t al
+agreement	f58r.32	2	1	4	1	9	2	o k aiin ch t al d y q o k y d ar al
+agreement	f58r.39	6	1	7	1	4	1	o ckh y q o k al y s al
+agreement	f58v.7	3	1	4	1	6	2	o k e e y q o k ar l ch e
+agreement	f58v.7	4	1	6	1	9	2	o k ar l ch e d y q o k al o r sh
+agreement	f58v.9	5	1	6	1	4	3	o k aiin q o k aiin o s o
+agreement	f58v.16	2	1	4	1	8	2	o k air o k al y q o k al ch al y
+agreement	f58v.18	4	1	8	1	11	1	o ckh y d ar aiin o ckh e y q o k e e y q
+agreement	f58v.23	5	1	7	1	7	2	o k ar al d aiin q o k al ar d al
+agreement	f58v.27	1	1	6	1	8	2	o k ar s aiin al y q o k ch e d y
+agreement	f58v.27	6	1	7	1	7	1	o k ch e d y q o e k al y o
+agreement	f58v.30	5	1	6	1	4	2	o k al q o k e e y o
+agreement	f58v.32	2	1	3	1	4	1	o t y q o k ar q o k
+agreement	f58v.32	3	1	4	1	4	2	o k ar q o k e y k y
+agreement	f58v.38	2	1	3	1	4	2	o k ar q o k y k e e
+agreement	f66v.8	3	1	4	1	6	2	o k ch d y q o k o l k e
+agreement	f67r2.72	4	1	6	1	7	0	k o y y d aiin q o f air y p air
+agreement	f68r2.4	4	1	5	1	6	1	o e e ckh y q o ckh e o l q
+agreement	f68r2.4	5	1	6	1	6	1	o ckh e o l q o k e o l ch
+agreement	f70r2.12	1	1	5	1	11	3	o k al sh k al d al sh y q o k al ch d y
+agreement	f75r.9	4	1	5	1	6	2	o k e d y q o k an ch e ckh
+agreement	f75r.9	5	1	7	1	8	2	o k an ch e ckh y q o k ar o l ch
+agreement	f75r.11	4	1	6	1	9	2	o k e e d y d y q o k al o k ar
+agreement	f75r.13	4	1	5	1	6	6	o k e d y q o k e d y q
+agreement	f75r.13	5	1	6	1	6	6	o k e d y q o k e d y q
+agreement	f75r.13	6	1	7	1	6	2	o k e d y q o k ain o l sh
+agreement	f75r.14	7	1	9	1	7	3	o k ain ch ckh y q o k ain o t ar
+agreement	f75r.31	2	1	4	1	8	2	o k e y ch ckh y q o k ar sh e d
+agreement	f75r.31	4	1	7	1	11	2	o k ar sh e d y ch e y q o k e d q o
+agreement	f75r.31	7	1	8	1	5	4	o k e d q o k e d y d
+agreement	f75r.35	1	1	3	1	9	3	o k ain sh e e t y q o k ain d ar d
+agreement	f75r.36	3	1	4	1	7	3	o k e e d y q o k e y o k
+agreement	f75r.38	1	1	2	1	7	6	o k e e d y q o k e e d y
+agreement	f75r.38	2	1	3	1	7	3	o k e e d y q o k e d y q
+agreement	f75r.38	3	1	4	1	6	6	o k e d y q o k e d y q
+agreement	f75r.38	4	1	5	1	6	3	o k e d y q o k e e d y
+agreement	f75r.42	4	1	5	1	6	4	o t e e y q o t e e d y
+agreement	f75r.46	1	1	2	1	5	3	o k e y q o k e d y sh
+agreement	f75r.46	2	1	4	1	10	5	o k e d y sh e o l q o k e d y d
+agreement	f75v.7	1	1	2	1	6	2	o k ch d y q o k al d al o
+agreement	f75v.12	1	1	3	1	10	1	o k e d y r sh e y q o l ch e y o
+agreement	f75v.14	1	1	3	1	7	1	o l sh e ckh y q o k e d y q
+agreement	f75v.14	3	1	4	1	6	6	o k e d y q o k e d y q
+agreement	f75v.39	1	1	1	3	2	1	o q o k e e y o
+agreement	f75v.39	5	1	7	1	11	2	o k e o r sh e e d y q o k al o r ch
+agreement	f75v.39	7	1	10	1	9	2	o k al o r ch e y q o k ar o l aiin
+agreement	f75v.40	2	1	4	1	6	1	o k ain d al q o l q o l o
+agreement	f75v.40	4	1	5	1	3	2	o l q o l o l sh e
+agreement	f75v.44	4	1	7	1	10	1	o k ain o l ch e d y q o l ch e d y
+agreement	f75v.45	2	1	4	1	10	1	o k ar o l ch e d y q o r o ii n o
+agreement	f75v.45	4	1	7	1	12	1	o r o ii n o k e e d y q o k e e d q
+agreement	f75v.45	7	1	8	1	6	4	o k e e d q o k e e y q
+agreement	f75v.45	8	1	9	1	6	5	o k e e y q o k e e y o
+agreement	f75v.46	2	1	4	1	8	1	o t ain sh e ckh y q o k e d y q
+agreement	f75v.46	4	1	5	1	6	5	o k e d y q o k e d y l
+agreement	f75v.46	5	1	7	1	11	2	o k e d y l sh e ckh y q o k ain d al t
+agreement	f75v.47	1	1	3	1	9	3	o k ain o l sh e y q o k ain d ar o
+agreement	f75v.47	3	1	7	1	12	2	o k ain d ar o l sh e d y q o k e d y q
+agreement	f75v.47	7	1	8	1	6	3	o k e d y q o k e e d y
+agreement	f75v.59	1	1	2	1	7	2	o k e e d y q o k o l o l
+agreement	f75v.60	2	1	3	1	6	2	o k e d y q o k y l p ch
+agreement	f75v.60	3	1	5	1	9	1	o k y l p ch d y q o t ch d y l
+agreement	f75v.64	2	1	4	1	5	1	o l d y q o k ar sh e y
+agreement	f76r.3	2	1	3	1	6	3	o k e e y q o k e y q o
+agreement	f76r.3	3	1	4	1	5	3	o k e y q o k e e d o
+agreement	f76r.6	2	1	3	1	7	1	o k e e d y q o p ch e d y
+agreement	f76r.8	1	1	4	1	12	1	o aiin ch e s o k e e d al q o k e d q o
+agreement	f76r.8	4	1	5	1	5	3	o k e d q o k e e y sh
+agreement	f76r.11	1	1	2	1	9	1	o t e d sh e d y q o r ain o t e
+agreement	f76r.16	1	1	4	1	12	1	o t e s ch e d y sh ckh y q o k e e y o
+agreement	f76r.16	8	1	9	1	7	1	o k e e d y q o t e y q o
+agreement	f76r.19	2	1	3	1	6	1	o l ch e y q o k e e y q
+agreement	f76r.19	3	1	4	1	6	5	o k e e y q o k e e y ch
+agreement	f76r.19	4	1	6	1	10	2	o k e e y ch e d y q o k ar sh e d
+agreement	f76r.20	2	1	5	1	11	1	o ch e d y l ch e d y q o k e y q o
+agreement	f76r.20	5	1	6	1	5	1	o k e y q o l ch e y q
+agreement	f76r.20	6	1	7	1	6	1	o l ch e y q o t ain ch ckh y
+agreement	f76r.26	3	1	4	1	5	1	o k e y q o l ch e d y
+agreement	f76r.26	4	1	5	1	7	2	o l ch e d y q o l ain ain ch e
+agreement	f76r.26	5	1	8	1	8	1	o l ain ain ch e y q o k aiin o k ain
+agreement	f76r.28	7	1	9	1	7	2	o k aiin ch e y q o k al ch e y
+agreement	f76r.29	1	1	4	1	12	6	o k ar sh e d y sh e d y q o k ar sh e d
+agreement	f76r.29	4	1	6	1	8	2	o k ar sh e d y q o k ain d ar sh
+agreement	f76r.30	5	1	6	1	2	1	o q o k e y d al
+agreement	f76r.39	4	1	6	1	11	2	o k a s y k sh e o l q o k e e d y
+agreement	f76r.40	1	1	3	1	9	1	o l ch e y sh ckh y q o k e y l ch
+agreement	f76r.41	10	1	13	1	10	2	o k y d ain ch e d y q o k ch d y l
+agreement	f76r.42	7	1	8	1	4	1	o l ain q o t al sh e d
+agreement	f76r.43	3	1	4	1	5	2	o k e y q o k ar sh e e
+agreement	f76r.52	2	1	3	1	6	3	o k e d y q o k e e d y
+agreement	f76r.52	3	1	4	1	7	3	o k e e d y q o k e d y l
+agreement	f76r.56	1	1	4	1	10	2	o k aiin o l sh e d y q o k e e y o
+agreement	f76v.11	5	1	6	1	6	3	o k e e y q o k e d y o
+agreement	f76v.13	6	1	8	1	11	3	o t e e d y ch e d y q o t e d y o
+agreement	f76v.14	1	1	2	1	7	1	o k e e d y q o l ch e e d
+agreement	f76v.14	7	1	9	1	12	1	o t e e d y sh cth e d y q o e e k e e
+agreement	f76v.17	6	1	7	1	6	0	e k ch d y q o e e e d y
+agreement	f76v.17	7	1	8	1	7	1	o e e e d y q o k e d y l
+agreement	f76v.18	2	1	3	1	6	1	o ckh e d y q o d e e y q
+agreement	f76v.18	3	1	4	1	6	1	o d e e y q o l k e e d
+agreement	f76v.18	4	1	5	1	8	1	o l k e e d y q o k e d y ch
+agreement	f76v.20	7	1	9	1	12	6	o k e e d y ch e e d y q o k e e d y
+agreement	f76v.25	3	1	4	1	7	2	o k sh e d y q o k e d y d
+agreement	f76v.29	3	1	4	1	7	1	o k e e d y q o l k e y l
+agreement	f76v.32	3	1	5	1	8	1	o t ain ch e d y q o k aiin ch e d
+agreement	f76v.41	4	1	6	1	10	1	o k e d y ch e d y q o l r aiin sh e
+agreement	f77r.11	1	1	2	1	7	1	o t e e d y q o k aiin sh e d
+agreement	f77r.12	2	1	3	1	7	1	o t e e d y q o d e e d y
+agreement	f77r.14	4	1	5	1	7	1	o t e e d y q o k aiin sh e d
+agreement	f77r.14	5	1	7	1	8	2	o k aiin sh e d y q o k e e d y
+agreement	f77r.15	1	1	3	1	11	1	o k e e d y sh e d y q o t o l sh e
+agreement	f77r.15	3	1	5	1	9	1	o t o l sh e d y q o k aiin sh e e
+agreement	f77r.16	2	1	4	1	8	1	o t aiin ch e d y q o k aiin sh e d
+agreement	f77r.16	4	1	6	1	8	1	o k aiin sh e d y q o l ch e e d
+agreement	f77r.16	6	1	7	1	8	1	o l ch e e d y q o k e e d y
+agreement	f77r.17	1	1	2	1	7	6	o t e e d y q o t e e d y
+agreement	f77r.17	2	1	3	1	7	1	o t e e d y q o k e d y sh
+agreement	f77r.17	3	1	5	1	10	0	o k e d y sh e e d q e e y s aiin sh
+agreement	f77r.17	5	1	8	1	11	0	e e y s aiin sh e e t y q o k e e d y
+agreement	f77r.19	4	1	5	1	7	6	o k e e d y q o k e e d y
+agreement	f77r.19	5	1	6	1	7	2	o k e e d y q o k ar q o k
+agreement	f77r.19	6	1	7	1	4	2	o k ar q o k e e y l
+agreement	f77r.20	1	1	3	1	7	1	o t ain sh e al q o k e e d y
+agreement	f77r.20	3	1	4	1	7	1	o k e e d y q o t e e y q
+agreement	f77r.20	4	1	5	1	6	1	o t e e y q o k ain sh e e
+agreement	f77r.20	5	1	7	1	8	1	o k ain sh e e y q o t e d y d
+agreement	f77r.21	3	1	4	1	7	3	o k e e d y q o k e d y q
+agreement	f77r.21	4	1	5	1	6	3	o k e d y q o k e e y ch
+agreement	f77r.26	1	1	2	1	7	1	o t e e d y q o k e e d y
+agreement	f77r.26	2	1	3	1	7	2	o k e e d y q o k aiin ch cth y
+agreement	f77r.27	2	1	5	1	11	2	o k ain o k aiin sh e d y q o k e e d y
+agreement	f77r.28	2	1	3	1	5	1	o t e y q o k ain o l ch
+agreement	f77r.29	3	1	4	1	7	6	o k e e d y q o k e e d y
+agreement	f77r.31	1	1	3	1	7	2	o k ain ch ckh y q o k e e y q
+agreement	f77r.31	3	1	4	1	6	1	o k e e y q o t e d y q
+agreement	f77r.31	4	1	5	1	6	6	o t e d y q o t e d y q
+agreement	f77r.35	4	1	6	1	9	2	o k ain sh e e d y q o k aiin ch e d
+agreement	f77r.37	3	1	4	1	7	1	o t e e d y q o k ain ch e e
+agreement	f77r.38	3	1	4	1	6	1	o e e d y q o k aiin ch cph e
+agreement	f77r.38	4	1	6	1	8	1	o k aiin ch cph e y q o l l t aiin sh
+agreement	f77r.41	3	1	4	1	6	1	o l ch e y q o t e d y q
+agreement	f77r.42	1	1	2	1	7	1	o k e e d y q o t e d y q
+agreement	f77r.42	2	1	3	1	6	1	o t e d y q o k e e d y
+agreement	f77r.42	3	1	4	1	7	6	o k e e d y q o k e e d y
+agreement	f77r.44	2	1	3	1	7	0	e p ch e d y q o l ch e e d
+agreement	f77r.44	3	1	5	1	8	1	o l ch e e d y q o k e ar ch e
+agreement	f77v.6	1	1	3	1	10	0	e t e d y sh e d y q o t o l o d
+agreement	f77v.6	3	1	7	1	12	1	o t o l o d al ch al d ar q o p sh e d y
+agreement	f77v.6	7	1	8	1	7	1	o p sh e d y q o t e d y q
+agreement	f77v.6	8	1	9	1	6	6	o t e d y q o t e d y q
+agreement	f77v.6	9	1	10	1	6	1	o t e d y q o k e d y d
+agreement	f77v.8	1	1	3	1	11	4	o k e e e y sh e d y q o k e e d y
+agreement	f77v.8	3	1	4	1	7	1	o k e e d y q o d y k e y
+agreement	f77v.8	4	1	5	1	7	1	o d y k e y q o k e d y r
+agreement	f77v.10	6	1	8	1	8	2	o k al ch e d y q o k e d y q
+agreement	f77v.10	8	1	9	1	6	1	o k e d y q o l sh e d y
+agreement	f77v.12	6	1	9	1	12	1	o k al sh e d y ch e d y q o l ch d y l
+agreement	f77v.13	8	1	10	1	8	2	o k al ch e d y q o k e y l sh
+agreement	f77v.14	2	1	3	1	5	3	e e d y q e e d e e y
+agreement	f77v.16	5	1	6	1	6	2	o k e d y q o k ain o t e
+agreement	f77v.17	4	1	5	1	7	2	o k ch e d y q o k e e y d
+agreement	f77v.18	4	1	5	1	5	2	o k e y q o k al d al d
+agreement	f77v.22	2	1	4	2	8	1	o l ch e d y o q o k ain o l k
+agreement	f77v.26	5	1	6	1	6	2	o k e d y q o k y ch ckh y
+agreement	f77v.26	6	1	8	1	7	2	o k y ch ckh y q o k ch y l d
+agreement	f77v.30	4	1	6	1	11	2	o k e d y l ch e d y q o k aiin d al d
+agreement	f77v.31	3	1	5	1	7	1	o k aiin sh cth y q o t e d y r
+agreement	f77v.35	3	1	4	1	4	3	o k ain q o k ain sh e o
+agreement	f77v.35	4	1	6	1	8	2	o k ain sh e o l q o k e e d y
+agreement	f77v.35	6	1	7	1	7	2	o k e e d y q o k al d ar y
+agreement	f77v.36	1	1	2	1	5	1	o t ch y q o k al sh e d
+agreement	f77v.36	2	1	4	1	8	2	o k al sh e d y q o k e d y l
+agreement	f77v.36	4	1	6	1	11	5	o k e d y l ch e d y q o k e d y q
+agreement	f77v.36	6	1	7	1	6	1	o k e d y q o l r aiin ch e
+agreement	f77v.39	4	1	5	1	4	3	o k al q o k al sh e d
+agreement	f77v.40	5	1	8	1	10	2	o k aiin s aiin sh e d y q o k e e d y
+agreement	f78r.3	3	1	4	1	7	1	o p ch e d y q o k e d y d
+agreement	f78r.4	1	1	2	1	7	3	o k e e d y q o k e d y sh
+agreement	f78r.5	5	1	6	1	6	2	o k e d y q o k ain o l k
+agreement	f78r.7	1	1	3	1	9	2	o k al o t e d y q o k e d y q
+agreement	f78r.7	3	1	4	1	6	5	o k e d y q o k e d y d
+agreement	f78r.7	4	1	6	1	8	5	o k e d y d al q o k e d y q
+agreement	f78r.7	6	1	7	1	6	5	o k e d y q o k e d y s
+agreement	f78r.8	2	1	4	1	9	5	o k e d y o k ar q o k e d y sh
+agreement	f78r.9	3	1	5	1	9	2	o k e d y ch ckh d q o k ain ch e d
+agreement	f78r.9	5	1	7	1	8	1	o k ain ch e d y q o t e d y d
+agreement	f78r.15	2	1	3	1	6	2	o k ch d y q o k e d y o
+agreement	f78r.24	1	1	3	1	11	4	o k e e d y k e d y q o k e e y q
+agreement	f78r.24	3	1	4	1	6	3	o k e e y q o k e d y o
+agreement	f78r.30	1	1	2	1	7	3	o k e e d y q o k e y d aiin
+agreement	f78r.32	1	1	3	1	9	2	o k e d y ckh d y q o k ain ch e d
+agreement	f78r.34	2	1	3	1	7	1	o k e e d y q o p ch e d y
+agreement	f78r.34	3	1	4	1	7	1	o p ch e d y q o k al y d ar
+agreement	f78v.3	1	1	3	1	10	1	o k e d y ch e t y q o l sh e d y
+agreement	f78v.8	1	1	3	1	11	2	o k e d y o t e d y q o k ain o t e
+agreement	f78v.8	3	1	5	1	10	2	o k ain o t e e d y q o k e e d y
+agreement	f78v.11	1	1	3	1	7	2	o l ch e d y q o l o k e e
+agreement	f78v.12	3	1	6	1	11	1	o k aiin sh ckh y o t al y q o l sh e e y
+agreement	f78v.13	3	1	4	1	6	3	o k e d y q o k e y q o
+agreement	f78v.13	4	1	5	1	5	1	o k e y q o l ch e d y
+agreement	f78v.13	5	1	7	1	7	1	o l ch e d y q o k e e d y
+agreement	f78v.14	1	1	2	1	8	2	o l k e sh d y q o l sh e d y
+agreement	f78v.17	1	1	3	1	8	2	o l sh e e d y q o l l ch e o
+agreement	f78v.23	1	1	4	1	12	1	o l ch e d y o k e sh y q o t e e d y
+agreement	f79r.4	6	1	8	1	10	1	o k e e y o k e y q o l sh y o l
+agreement	f79r.7	2	1	4	1	7	2	o k ar sh e y q o k l o l ch
+agreement	f79r.7	4	1	7	1	10	2	o k l o l ch e e y q o k ain ch e y
+agreement	f79r.7	7	1	9	1	7	1	o k ain ch e y q o t y q o k
+agreement	f79r.8	1	1	3	1	10	2	o k o l ch e e d y q o k al sh e d
+agreement	f79r.9	4	1	6	1	8	1	o k ar sh e o l q o l ch e y q
+agreement	f79r.9	6	1	7	1	6	1	o l ch e y q o t y q o k
+agreement	f79r.9	7	1	8	1	4	1	o t y q o k al q o k
+agreement	f79r.10	1	1	2	1	7	2	o k sh e d y q o k ain ch e o
+agreement	f79r.13	3	1	4	1	6	1	o t sh d y q o k al d y o
+agreement	f79r.14	2	1	4	1	8	1	o k ain ch e ckh y q o t al q o l
+agreement	f79r.14	4	1	5	1	4	1	o t al q o l ch e e y
+agreement	f79r.15	1	1	3	1	7	2	o k l sh e y q o k al ch e d
+agreement	f79r.18	3	1	5	1	7	2	o k aiin ch e y q o k ain o t ain
+agreement	f79r.24	1	1	2	1	7	1	o k sh e d y q o l k e e y
+agreement	f79r.24	2	1	3	1	7	5	o l k e e y q o l k e e d
+agreement	f79r.24	3	1	4	1	8	1	o l k e e d y q o k e d y o
+agreement	f79r.29	2	1	3	1	5	1	o ch e y q o d y q o k
+agreement	f79r.29	3	1	4	1	4	1	o d y q o k al o l o
+agreement	f79r.41	1	1	3	1	8	1	o k ain sh e d y q o t ain o t e
+agreement	f79v.2	1	1	2	1	7	1	o t e e d y q o k ch e y q
+agreement	f79v.2	2	1	3	1	6	1	o k ch e y q o t y l sh e
+agreement	f79v.2	3	1	5	1	8	1	o t y l sh e y q o k ain sh e y
+agreement	f79v.2	5	1	7	1	7	1	o k ain sh e y q o r ch e d y
+agreement	f79v.4	1	1	2	1	7	6	o k e e d y q o k e e d y
+agreement	f79v.4	2	1	3	1	7	1	o k e e d y q o t ain s o l
+agreement	f79v.7	1	1	2	1	6	2	o k sh e y q o k e e d y
+agreement	f79v.7	5	1	6	1	7	2	o k e e d y q o k ain s o l
+agreement	f79v.8	6	1	7	1	6	1	o k e e y q o t e e d y
+agreement	f79v.9	4	1	5	1	7	3	o k e e d y q o k e ch e y
+agreement	f79v.10	3	1	4	1	6	2	o k e e y q o k aiin o l k
+agreement	f79v.11	3	1	4	1	8	1	o l k e e d y q o k ain ch ckh y
+agreement	f79v.12	3	1	4	1	6	1	o k e d y q o t e e d y
+agreement	f79v.12	4	1	5	1	7	1	o t e e d y q o k e d y q
+agreement	f79v.12	5	1	6	1	6	1	o k e d y q o l t e d y
+agreement	f79v.12	6	1	7	1	7	1	o l t e d y q o t e d y o
+agreement	f79v.14	1	1	2	1	6	3	o k e e y q o k e d y o
+agreement	f79v.14	2	1	4	1	11	2	o k e d y o k e e y q o k o l sh e
+agreement	f79v.14	4	1	6	1	10	2	o k o l sh e e d y q o k e e d y
+agreement	f79v.15	2	1	3	1	7	2	o k e e d y q o k ain o l k
+agreement	f79v.16	3	1	5	1	9	1	o l o l k sh e y q o k e e d y
+agreement	f79v.17	6	1	8	1	10	2	o k aiin ch e e k e y q o k y o t ain
+agreement	f79v.18	1	1	3	1	8	2	o k ain sh e e y q o k e e y t
+agreement	f79v.19	5	1	6	1	6	6	o k e d y q o k e d y q
+agreement	f79v.19	6	1	7	1	6	5	o k e d y q o k e d y d
+agreement	f79v.24	5	1	7	1	8	1	o t ain ch e d y q o k e e y o
+agreement	f79v.31	5	1	6	1	7	2	o k e e d y q o k ar o t e
+agreement	f79v.40	6	1	8	1	10	2	o k o i n sh e k y q o k e e d y
+agreement	f80r.11	6	1	7	1	7	1	o k e e d y q o p ch e o l
+agreement	f80r.13	2	1	4	1	8	1	o t air ch e o l q o k al q o k
+agreement	f80r.13	4	1	5	1	4	3	o k al q o k al ch e e
+agreement	f80r.13	8	1	9	1	4	2	o k ar q o k ain ch e d
+agreement	f80r.14	5	1	6	1	4	1	o k ain q o t ch y q o
+agreement	f80r.14	6	1	7	1	5	2	o t ch y q o t al d y ch
+agreement	f80r.15	1	1	2	1	6	3	o k e d y q o k e e d y
+agreement	f80r.15	5	1	7	1	7	2	o k ain ch e y q o k e ch ckh y
+agreement	f80r.16	2	1	3	1	7	2	o k e e d y q o k ar o l ch
+agreement	f80r.16	3	1	6	1	10	2	o k ar o l ch e d y q o k ain sh e cth
+agreement	f80r.16	6	1	8	1	8	2	o k ain sh e cth y q o k e e d y
+agreement	f80r.18	3	1	5	1	8	2	o k ain ch e t y q o k e e d y
+agreement	f80r.18	5	1	6	1	7	2	o k e e d y q o k ar sh cth y
+agreement	f80r.18	6	1	8	1	7	1	o k ar sh cth y q o t o l sh e
+agreement	f80r.18	8	1	10	1	9	1	o t o l sh e cth y q o k ain o l k
+agreement	f80r.19	4	1	7	1	11	1	o t aiin ch t al s ch cth y q o k al ch cth y
+agreement	f80r.19	7	1	9	1	7	2	o k al ch cth y q o k ain o k ain
+agreement	f80r.20	3	1	5	1	7	1	o k ain ch ckh y q o t y d al ch
+agreement	f80r.21	2	1	4	1	9	1	o k e y sh ckh e y q o t ar ch ckh y
+agreement	f80r.22	1	1	2	1	7	1	o k e e d y q o l sh e cth y
+agreement	f80r.26	8	1	9	1	5	1	o t ch y q o k aiin o t air
+agreement	f80r.28	4	1	5	1	5	2	o t e y q o t y r ch e
+agreement	f80r.29	2	1	4	1	8	2	o k y ch e d y q o k ain sh e d
+agreement	f80r.30	2	1	4	1	7	2	o k al ch cth y q o k ain sh e d
+agreement	f80r.34	6	1	8	1	10	1	o ckh e y o l ch e y q o k e d y k
+agreement	f80r.36	5	1	8	1	12	1	o k ain sh e k aiin sh e ckh y q o l sh e y q
+agreement	f80r.36	8	1	9	1	6	1	o l sh e y q o k ain o l l
+agreement	f80r.39	1	1	2	1	7	2	o k e e d y q o k a i l o
+agreement	f80r.40	4	1	6	1	7	1	o t ain sh cth y q o k e d y d
+agreement	f80r.44	1	1	3	1	7	2	o k ain sh ckh y q o k o l k ain
+agreement	f80r.44	3	1	5	1	11	2	o k o l k ain ch e d y q o k ain ch e cth
+agreement	f80r.45	3	1	5	1	8	1	o k an ch e d y q o t ain ch e k
+agreement	f80v.3	2	1	3	1	7	1	o l ch e d y q o k aiin ch cth y
+agreement	f80v.4	1	1	2	1	6	2	o k e d y q o k ar q o k
+agreement	f80v.4	2	1	3	1	4	2	o k ar q o k ain ch e d
+agreement	f80v.4	3	1	5	1	8	1	o k ain ch e d y q o l q o l sh
+agreement	f80v.4	5	1	6	1	3	2	o l q o l sh e c t
+agreement	f80v.6	6	1	8	1	8	2	o k aiin o t e y q o k e d y ch
+agreement	f80v.7	3	1	5	1	9	1	o k o l sh e d y q o t sh e y s
+agreement	f80v.8	2	1	4	1	8	2	o k aiin sh e d y q o k ain sh e o
+agreement	f80v.8	4	1	6	1	8	2	o k ain sh e o l q o k ch d y q
+agreement	f80v.8	6	1	7	1	6	6	o k ch d y q o k ch d y q
+agreement	f80v.14	2	1	4	1	8	2	o k ain sh e d y q o k a s o t
+agreement	f80v.14	4	1	6	1	8	1	o k a s o t al q o p sh e d y
+agreement	f80v.14	6	1	7	1	7	1	o p sh e d y q o t y l ch e
+agreement	f80v.16	3	1	5	1	6	2	o t ar d y q o t al d y k
+agreement	f80v.16	5	1	8	1	11	1	o t al d y k e e d y q o k ain o t y
+agreement	f80v.23	4	1	5	1	7	1	o p sh e d y q o t e e d y
+agreement	f80v.23	5	1	6	1	7	2	o t e e d y q o t o l sh y
+agreement	f80v.24	2	1	3	1	6	3	o k e e y q o k e y q o
+agreement	f80v.24	3	1	4	1	5	1	o k e y q o t y q o t
+agreement	f80v.24	4	1	5	1	4	2	o t y q o t o l o t
+agreement	f80v.25	2	1	5	1	12	1	o t y o l o l ch e e y q o k ain o k al
+agreement	f80v.28	2	1	6	1	9	4	o k ain o r al ch ain q o k ain o l k
+agreement	f80v.33	1	1	2	1	7	3	o k e e d y q o k e r o l
+agreement	f80v.33	5	1	6	1	5	3	o k e y q o k e e y t
+agreement	f80v.35	5	1	6	1	3	2	o l q o l k ain o k
+agreement	f80v.39	4	1	8	1	12	2	o k ain ch e s o l ch ckh y q o k e e d y
+agreement	f81r.8	2	1	4	1	9	1	o k e e y o t y q o t e y o t
+agreement	f81r.9	1	1	2	1	7	3	o t e e s y q o t e d y q
+agreement	f81r.9	2	1	3	1	6	1	o t e d y q o k e e d y
+agreement	f81r.13	3	1	4	1	6	1	o t e d y q o l ch e d y
+agreement	f81r.16	2	1	3	1	6	1	o p ch o l q o k o r o l
+agreement	f81r.20	1	1	2	1	7	1	o p ch e d y q o l ch e d y
+agreement	f81r.20	2	1	4	1	7	1	o l ch e d y q o k e e y o
+agreement	f81r.22	1	1	3	1	8	1	o t al ch e d y q o l o l d aiin
+agreement	f81r.26	2	1	4	1	10	1	o k e y o t e o l q o l sh e o r
+agreement	f81r.28	1	1	3	1	11	2	o k e s d y ch e d y q o k ar ch e y
+agreement	f81v.12	1	1	5	1	12	1	o l o l ch d y sh e d y q o k e d y y
+agreement	f81v.14	6	1	7	1	6	3	o k e e d q o k e d y l
+agreement	f81v.18	7	1	8	1	6	5	o k e d y q o k e d y ch
+agreement	f81v.19	7	1	8	1	4	2	o k ar q o k al d o l
+agreement	f81v.20	4	1	6	1	11	1	o k e d y l sh e t y q o l d y l t
+agreement	f81v.22	1	1	2	1	4	1	o k al q o l o ii n ch
+agreement	f81v.24	3	1	5	1	9	1	o k al o k e e y q o l ch e e d
+agreement	f82r.2	5	1	6	1	7	2	o k e e d y q o k al l ch e
+agreement	f82r.7	6	1	7	1	6	2	o k e e y q o k y l s ch
+agreement	f82r.11	2	1	3	1	6	1	o k e d y q o p o l q o
+agreement	f82r.11	3	1	4	1	5	1	o p o l q o t e d o r
+agreement	f82r.12	2	1	3	3	8	2	o d ch e d o l q o d ar ch e ckh
+agreement	f82r.13	3	1	4	1	7	1	o k e e d y q o t e d y ch
+agreement	f82r.16	1	1	3	1	12	6	o k e e d y l ch e d y q o k e e d y
+agreement	f82r.17	2	1	4	1	10	1	o t e e y ch e d y q o k e e e y
+agreement	f82r.17	4	1	5	1	7	3	o k e e e y q o k e d y l
+agreement	f82r.17	5	1	7	1	12	3	o k e d y l t e e d y q o k e e d y
+agreement	f82r.21	7	1	9	1	7	1	o l ch e d y q o k e e y d
+agreement	f82r.22	1	1	4	1	12	3	o k aiin ch e o r sh e e y q o k aiin sh ckh e
+agreement	f82r.23	2	1	3	1	4	0	cth e y q o k e e y l
+agreement	f82r.24	6	1	8	1	11	5	o k e e y l k e e y q o k e e y r
+agreement	f82r.27	4	1	6	1	12	1	o k e e d y r sh e d y q o t e e d y
+agreement	f82r.27	6	1	7	1	7	1	o t e e d y q o k e e d y
+agreement	f82r.28	1	1	3	1	10	2	o k o ii n sh e d y q o k e e d y
+agreement	f82r.30	1	1	4	1	12	5	o t e e y r aiin ch e o l q o t e e y sh
+agreement	f82r.30	4	1	6	1	10	1	o t e e y sh e d y q o k e e y l
+agreement	f82r.30	6	1	8	1	11	4	o k e e y l sh e d y q o k e e d y
+agreement	f82r.31	5	1	7	1	10	1	o t y l ch e e o r q o k ain ch e e
+agreement	f82v.5	3	1	4	1	7	3	o k e e d y q o k e d al sh
+agreement	f82v.5	4	1	6	1	9	1	o k e d al sh o l q o t al o t d
+agreement	f82v.6	1	1	3	1	11	1	o k e d y l sh e d y q o t o l d o
+agreement	f82v.8	1	1	3	1	8	1	o k ain sh e o l q o t e e d y
+agreement	f82v.8	3	1	5	1	11	1	o t e e d y ch e d y q o k e y q o
+agreement	f82v.8	5	1	6	1	5	3	o k e y q o k e d y q
+agreement	f82v.8	6	1	7	1	6	2	o k e d y q o k o l ch e
+agreement	f82v.10	1	1	2	1	5	1	o t e y q o k al sh o k
+agreement	f82v.10	2	1	4	1	8	3	o k al sh o k y q o k al ch e d
+agreement	f82v.12	5	1	6	1	4	1	o k y q o l ch e d y
+agreement	f82v.12	6	1	8	1	7	1	o l ch e d y q o k ar q o t
+agreement	f82v.12	8	1	9	1	4	1	o k ar q o t e y t y
+agreement	f82v.12	9	1	9	8	7	1	o t e y t y q o k y ch cth y
+agreement	f82v.13	2	1	3	1	5	1	o cth e s q o k ar ch ckh y
+agreement	f82v.13	3	1	5	1	7	2	o k ar ch ckh y q o k ain ch o l
+agreement	f82v.16	6	1	7	1	6	2	o k ch e y q o k ain o k al
+agreement	f82v.18	2	1	4	1	11	2	o k e e d y ch e d y q o k ar o k e
+agreement	f82v.18	7	1	9	1	11	2	o k al o l k e e d y q o k e e d y
+agreement	f82v.20	2	1	3	1	6	1	o k e d y q o l k e d y
+agreement	f82v.20	3	1	5	1	12	1	o l k e d y r sh e d y q o k e d y r
+agreement	f82v.21	3	1	4	1	7	2	o k e e e y q o k y o k aiin
+agreement	f82v.22	1	1	3	1	8	1	o k ain ch e d y q o l k sh e y
+agreement	f82v.22	3	1	4	1	7	1	o l k sh e y q o t al sh e y
+agreement	f82v.23	2	1	3	1	6	2	o l ch e y q o l aiin o t ain
+agreement	f82v.24	2	1	4	1	10	2	o k aiin o l ch e d y q o k al sh e d
+agreement	f82v.25	1	1	4	1	12	1	o k sh e o l k e ch e y q o t y r al t
+agreement	f82v.26	3	1	5	1	8	1	o k o l ch o l q o l sh e e d
+agreement	f82v.26	5	1	7	1	8	1	o l sh e e d y q o k al sh e d
+agreement	f82v.27	1	1	3	1	7	1	o k ain sh e al q o l ch e d y
+agreement	f82v.27	3	1	4	1	7	1	o l ch e d y q o k aiir o l k
+agreement	f82v.28	4	1	5	1	6	1	o l ch e y q o k ar sh e y
+agreement	f82v.28	5	1	7	1	7	2	o k ar sh e y q o k ain o t sh
+agreement	f82v.29	3	1	5	1	8	2	o k y sh e d y q o k aiin o l k
+agreement	f82v.29	5	1	7	1	11	2	o k aiin o l k e e d y q o k e ch e d
+agreement	f82v.33	1	1	4	1	11	1	o d y sh ar a i t h y q o k ch e y k
+agreement	f82v.34	7	1	8	1	7	1	o l k e e y q o t ar o l k
+agreement	f82v.35	3	1	4	1	3	0	s ain q o k e e y q
+agreement	f82v.35	4	1	5	1	6	2	o k e e y q o k ain o t ain
+agreement	f82v.36	3	1	4	1	7	2	o k e e d y q o k ar sh e e
+agreement	f82v.36	4	1	6	1	10	2	o k ar sh e e cth e y q o k aiin d al t
+agreement	f83r.4	1	1	3	1	11	2	o k sh e d y ch e d y q o k e d y ch
+agreement	f83r.5	2	1	4	1	8	2	o t aiin ch e ckh y q o t y ch e g
+agreement	f83r.5	4	1	7	1	11	1	o t y ch e g sh e d y q o k e e y r
+agreement	f83r.6	3	1	5	1	10	2	o k al o l ch e d y q o k aiin ch e d
+agreement	f83r.6	5	1	7	1	8	2	o k aiin ch e d y q o k e e d y
+agreement	f83r.9	3	1	5	1	12	2	o k e d y l sh e e d y q o k ch d y r
+agreement	f83r.11	3	1	6	1	11	2	o k aiin ch k ain sh cth e y q o k e d y o
+agreement	f83r.14	1	1	2	1	7	2	o k ch e d y q o k e e d y
+agreement	f83r.14	2	1	4	1	11	2	o k e e d y sh e d y q o k sh e d y
+agreement	f83r.20	2	1	3	1	7	1	o t e e d y q o k e e y q
+agreement	f83r.20	3	1	4	1	6	3	o k e e y q o k e d y s
+agreement	f83r.21	7	1	8	1	7	2	o k ch e d y q o k e d y ch
+agreement	f83r.23	2	1	3	1	6	1	o t e d y q o k al sh e d
+agreement	f83r.23	3	1	5	1	8	2	o k al sh e d y q o k e d y sh
+agreement	f83r.25	1	1	2	1	7	1	o k e e d y q o l ch e y q
+agreement	f83r.25	2	1	3	1	6	1	o l ch e y q o k e e y q
+agreement	f83r.25	3	1	4	1	6	3	o k e e y q o k e d y ch
+agreement	f83r.26	2	1	3	1	6	2	o k e e y q o k y t o l
+agreement	f83r.26	3	1	6	1	11	3	o k y t o l sh e d y q o k y l d d
+agreement	f83v.2	3	1	5	1	10	1	o k e d y sh e d y q o t e d ar ch
+agreement	f83v.2	5	1	7	1	12	1	o t e d ar ch e cth e d y q o k e d y q
+agreement	f83v.2	7	1	8	1	6	1	o k e d y q o t al ch e y
+agreement	f83v.3	6	1	7	1	6	1	o t al d y q o k aiin d air sh
+agreement	f83v.4	5	1	6	1	6	1	o t e d y q o k e e d y
+agreement	f83v.4	6	1	7	1	7	3	o k e e d y q o k e d ar sh
+agreement	f83v.5	1	1	3	1	8	1	o k al sh e d y q o t ain ch e d
+agreement	f83v.7	1	1	3	1	11	2	o k e e y o t e e y q o k al o l ch
+agreement	f83v.7	7	1	9	1	11	2	o k al o l k sh e d y q o k e e d y
+agreement	f83v.12	6	1	7	1	3	1	o al q o k e e d y
+agreement	f83v.13	3	1	5	1	6	2	o l ch e d q o l k y q o
+agreement	f83v.13	5	1	6	1	5	1	o l k y q o k al ch e d
+agreement	f83v.14	4	1	5	1	7	3	o l ch e d y q o l ch d y q
+agreement	f83v.14	5	1	6	1	6	2	o l ch d y q o l r ch e d
+agreement	f83v.16	2	1	4	1	9	2	o k al sh e ckh e y q o k e e y ch
+agreement	f83v.16	4	1	6	1	8	5	o k e e y ch al q o k e e y q
+agreement	f83v.16	6	1	7	1	6	2	o k e e y q o k aiin ch e d
+agreement	f83v.17	3	1	5	1	8	2	o k aiin sh e o l q o k e ar ch e
+agreement	f83v.19	1	1	2	1	7	2	o l ch e d y q o l t e e d
+agreement	f83v.19	2	1	3	1	8	1	o l t e e d y q o k e e d y
+agreement	f83v.19	3	1	4	1	7	2	o k e e d y q o k al o k aiin
+agreement	f83v.21	1	1	2	1	6	2	o k e e d q o k aiin sh e o
+agreement	f83v.24	3	1	4	1	7	2	o k e e d y q o k ain d al sh
+agreement	f83v.26	4	1	6	1	8	2	o k ar sh e d y q o k ain o l l
+agreement	f83v.28	1	1	4	1	11	2	o l sh o l ch e e d y q o l o q o q
+agreement	f83v.30	1	1	3	1	8	2	o k aiin ch e d y q o k al o t al
+agreement	f83v.31	2	1	3	1	3	1	o l q o k al ch e d
+agreement	f83v.32	1	1	4	1	10	1	o l o l ain sh e o l q o q o k al sh
+agreement	f83v.32	4	1	5	1	2	1	o q o k al sh e o
+agreement	f84r.15	1	1	4	1	12	3	o k e e y d ar sh e d y q o k e d y q
+agreement	f84r.15	4	1	5	1	6	3	o k e d y q o k e e d y
+agreement	f84r.15	5	1	6	1	7	3	o k e e d y q o k e d y ch
+agreement	f84r.17	6	1	7	1	6	1	o t e d y q o k e e d y
+agreement	f84r.17	7	1	8	1	7	4	o k e e d y q o k e e y o
+agreement	f84r.19	1	1	3	2	9	2	o k e y s o l y q o k ain q o l
+agreement	f84r.19	3	2	4	1	4	1	o k ain q o l k e e y
+agreement	f84r.19	4	1	5	1	7	1	o l k e e y q o t e d y q
+agreement	f84r.19	5	1	6	1	6	1	o t e d y q o k ain sh e d
+agreement	f84r.22	3	1	6	1	10	2	o k al o l sh e d y q o k e d y q
+agreement	f84r.22	6	1	7	1	6	3	o k e d y q o k e e d y
+agreement	f84r.22	7	1	8	1	7	6	o k e e d y q o k e e d y
+agreement	f84r.23	4	1	5	1	6	1	o k e o r q o t e d y r
+agreement	f84r.23	5	1	7	1	11	1	o t e d y r sh e d y q o l ch e y o
+agreement	f84r.23	7	1	9	1	11	2	o l ch e y o t e e y q o l sh e d y
+agreement	f84r.25	7	1	8	1	4	2	o t y q o t e d y o
+agreement	f84r.31	9	1	10	1	6	2	o k e d y q o k y ch e d
+agreement	f84r.37	1	1	2	1	7	1	o t e e d y q o k o l o t
+agreement	f84v.8	1	1	3	1	11	3	o k e d y o k e d y q o k e e d y
+agreement	f84v.10	4	1	5	1	7	1	o k e e d y q o e e d y o
+agreement	f84v.12	1	1	2	1	6	3	o k e e s q o k e d y o
+agreement	f84v.16	7	1	8	1	6	3	o k e d y q o k e y d o
+agreement	f84v.18	2	1	4	1	12	2	o k e e d y y k e d y q o k o r sh e
+agreement	f84v.18	4	1	6	1	9	2	o k o r sh e d y q o k y d o l
+agreement	f84v.18	6	1	9	1	10	2	o k y d o l sh ckh y q o k ain o l k
+agreement	f84v.20	2	1	3	1	4	2	o k y q o k e d y sh
+agreement	f84v.30	1	1	4	1	11	3	o k e y o l k e e d q o k e d y q
+agreement	f84v.30	4	1	5	1	6	3	o k e d y q o k e y q o
+agreement	f84v.30	5	1	6	1	5	3	o k e y q o k e o l y
+agreement	f84v.33	2	1	3	1	5	3	o k e y q o k e d y ch
+agreement	f84v.37	2	1	5	1	9	2	o k aiin sh e y d ain q o k e e y d
+agreement	f84v.37	5	1	8	1	11	2	o k e e y d aiin o k aiin q o k al d y s
+agreement	f84v.38	1	1	2	1	6	2	o k ch e y q o k e e d y
+agreement	f85r1.3	6	1	7	1	6	1	o t e d y q o k ch d y o
+agreement	f85r1.7	4	1	6	1	9	1	o p ar sh e e d y q o k e d y q
+agreement	f85r1.7	6	1	7	1	6	1	o k e d y q o t ch e d y
+agreement	f85r1.8	3	1	5	1	11	1	o t ch d y o p ch s d q o k ch d y o
+agreement	f85r1.8	5	1	7	1	10	1	o k ch d y o t ch y q o d al d aiin d
+agreement	f85r1.27	3	1	5	1	9	1	o t ar o k e d y q o k al s aiin o
+agreement	f85r2.10	2	1	3	1	4	1	o d ar q o t e d ar q
+agreement	f85r2.10	3	1	4	1	6	1	o t e d ar q o k ar q o t
+agreement	f85r2.10	4	1	5	1	4	1	o k ar q o t ch d q o
+agreement	f85r2.19	1	1	2	1	7	1	o k sh e d y q o d ain ch ckh y
+agreement	f85r2.21	1	1	2	1	7	1	o k e o d y q o e k e d y
+agreement	f86v6.2	4	1	6	1	10	1	o t ch d y k ch d y q o p ch d ch p
+agreement	f86v6.2	6	1	8	1	9	3	o p ch d ch p ch y q o p ch y q o
+agreement	f86v6.2	8	1	9	1	5	1	o p ch y q o k y ch e d
+agreement	f86v6.16	8	1	9	1	4	2	o k ar q o k ain o k aiin
+agreement	f86v6.17	6	1	8	1	10	0	ckh e ar sh o i f h y q o t e d y o
+agreement	f86v6.25	2	1	4	1	8	1	o k ar o l k ar q o d ar y k aiin
+agreement	f86v6.27	7	1	9	1	8	1	o d y sh e e y q o t e d y o
+agreement	f86v6.27	9	1	11	1	12	1	o t e d y o l k e e y q o k ch d y r
+agreement	f86v6.28	1	1	2	1	4	2	o k aiin q o k ar o k ar
+agreement	f86v6.28	2	1	4	1	7	1	o k ar o k ar q o t ar l o r
+agreement	f86v6.28	4	1	6	1	7	1	o t ar l o r q o k ch d y d
+agreement	f86v6.30	6	1	7	1	4	2	o p ar q o p ch e d y
+agreement	f86v6.30	7	1	8	1	7	2	o p ch e d y q o p y d aiin q
+agreement	f86v6.32	1	1	2	1	6	1	o k e e y q o e e ar ch s
+agreement	f86v6.37	3	1	4	1	6	1	o e e d y q o t ar o t al
+agreement	f86v6.37	4	1	7	1	11	1	o t ar o t al o l k y q o k al o l k
+agreement	f86v5.2	3	1	5	1	6	4	o k ar sh y q o k ar sh o r
+agreement	f86v5.2	5	1	7	1	7	1	o k ar sh o r q o p ch o l t
+agreement	f86v5.7	2	1	4	1	12	1	o t e e d y o p ch e y q o p o r o t
+agreement	f86v5.14	1	1	7	1	10	1	o ar aiiin al o d y ar aiin q o k e e e y
+agreement	f86v5.14	7	1	9	1	11	1	o k e e e y ch e e y q o t aiin y k ar
+agreement	f86v5.21	7	1	10	1	12	1	o k e e s aiin y t e e y q o t e y l k
+agreement	f86v5.29	2	1	3	1	7	1	o t e o d y q o k ar sh o d
+agreement	f86v5.29	3	1	5	1	8	2	o k ar sh o d y q o k al t ch e
+agreement	f86v3.1	2	1	3	1	7	1	o k e e d y q o e d y q o
+agreement	f86v3.1	3	1	4	1	5	1	o e d y q o p ch y r aiin
+agreement	f86v3.18	3	1	4	1	6	1	o k ch d y q o p ch o l sh
+agreement	f86v3.27	4	1	6	1	11	4	o t e e y o t ch e y q o t e e o d
+agreement	f86v3.36	2	1	3	1	6	1	o t e e y q o d aiin o k e
+agreement	f88r.27	1	1	3	1	8	4	o k o l ch o l q o k o l q o
+agreement	f88r.27	3	1	4	1	5	4	o k o l q o k o l ch o
+agreement	f88v.8	4	1	7	1	12	2	o e k e o l ch o ch ckh y q o e e y k e
+agreement	f88v.16	4	1	5	1	7	2	o k e o d y q o k y ch e e
+agreement	f89r1.6	3	1	4	1	7	1	o p ch o l y q o k o d ch e
+agreement	f89r1.8	1	1	3	1	9	1	o k e o l ch o l q o d aiin ch o l
+agreement	f89r1.8	3	1	6	1	12	1	o d aiin ch o l ch e o d y q o k e ch y d
+agreement	f89r1.15	2	1	4	1	8	1	o e air sh e o l q o cph e y s aiin
+agreement	f89r1.17	4	1	5	1	5	1	o t e y q o k e e o l
+agreement	f89r2.24	3	1	4	1	6	3	o k e e y q o k e o l ch
+agreement	f89r2.25	13	1	14	1	2	1	o q o l ch e o l
+agreement	f89v2.20	11	1	13	1	11	3	o k o r ar sh e o d y q o k o l t ch
+agreement	f89v2.21	2	1	3	1	4	1	o ckh y q o k al o k e
+agreement	f90r1.2	4	1	5	1	6	1	o t ch o r q o k y d ar al
+agreement	f90r1.8	3	1	6	1	12	1	o d ar o k o y k e e y q o k e e y q
+agreement	f90r1.8	6	1	7	1	6	1	o k e e y q o d ar q o k
+agreement	f90r1.8	7	1	8	1	4	1	o d ar q o k e e d s
+agreement	f90r2.3	2	1	3	1	6	4	o k e o d q o k e o ch o
+agreement	f90v2.6	4	1	5	1	6	3	o k e e y q o k e o l ch
+agreement	f90v2.8	2	1	3	1	6	0	k e o d y q o k ch y o t
+agreement	f93v.1	2	1	3	1	6	1	o t e e o q o sh o cph y o
+agreement	f93v.2	2	1	3	1	6	2	o t o d y q o t ch o l q
+agreement	f93v.2	3	1	4	1	6	1	o t ch o l q o cth o d y y
+agreement	f93v.4	4	1	5	1	6	4	o k ch o l q o k ch o d y
+agreement	f94r.3	3	1	5	1	7	2	o k al sh d y q o k y o t o
+agreement	f95r1.2	4	1	6	1	7	3	o k aiin sh d y q o k aiin ch d y
+agreement	f95r2.6	5	1	8	1	10	1	o t ar ch d y ch d y q o k ar o k ar
+agreement	f95r2.6	8	1	10	1	7	4	o k ar o k ar q o k ar o d al
+agreement	f95v1.2	3	1	4	1	4	2	o k sh q o k ain o t ar
+agreement	f95v1.2	4	1	7	1	10	2	o k ain o t ar o t y q o k e d y o
+agreement	f96r.2	5	1	6	1	7	3	o k e o d y q o k e e o d
+agreement	f99r.30	6	1	7	1	6	2	o k o l y q o k al o k ch
+agreement	f99r.50	1	1	3	1	11	4	o k e e o o k e e y q o k e e y o
+agreement	f99r.50	3	1	5	1	11	4	o k e e y o k e s y q o k e e o s
+agreement	f99v.11	3	1	4	1	6	2	o k ch o l q o k e o l o
+agreement	f99v.12	1	1	2	1	5	4	o k e o q o k e o l ch
+agreement	f99v.23	4	1	5	1	5	2	o k o l q o k e o l o
+agreement	f99v.32	3	1	5	1	8	5	o k e e o d y q o k e e o l
+agreement	f99v.34	5	1	6	1	5	1	o ckh e y q o k o l o l
+agreement	f99v.34	6	1	8	1	9	2	o k o l o l sh y q o k e e o r
+agreement	f100r.14	3	1	4	1	6	1	o t e e y q o k e o d y
+agreement	f100r.14	4	1	5	1	7	1	o k e o d y q o t e o l d
+agreement	f100r.14	5	1	6	1	7	1	o t e o l d q o k e o l s
+agreement	f101v.22	14	1	15	1	8	0	e k e o l d y q o cth o r sh e
+agreement	f101v.26	7	1	8	1	4	1	o o r q o k e o d y
+agreement	f101v.27	17	1	19	1	8	1	o d aiin ch e o l q o k e e y d
+agreement	f102r1.13	2	1	4	1	11	1	o e o l o l ch e o r q o k e y o k
+agreement	f102r1.14	3	1	6	1	12	1	o k e o d a o r sh e y q o t e o l o
+agreement	f102r2.9	4	1	6	1	10	1	o k e o l sh e o y q o o ch e y ckh
+agreement	f102r2.17	3	1	5	1	9	3	o k e e o ckh e y q o k e y d e
+agreement	f102r2.17	5	1	7	1	10	0	o k e y d e s e y q y o e e y d
+agreement	f102v2.20	5	1	7	1	12	3	o k e o d y ch o ckh e y q o k e e y d
+agreement	f102v1.13	4	1	7	1	10	0	k o l ch e o l d aiin q o k ar o aiin ch
+agreement	f102v1.20	3	1	4	1	6	1	o k e e y q o e e o l q
+agreement	f102v1.20	4	1	5	1	6	1	o e e o l q o k e o d y
+agreement	f102v1.20	5	1	7	1	12	1	o k e o d y sh e o d y q o e t e e y
+agreement	f102v1.23	3	1	5	1	10	1	o k e y sh e o d y q o ckh e y o l
+agreement	f103r.1	6	1	7	1	6	2	o t e e y q o t al sh e d
+agreement	f103r.4	2	1	4	1	11	3	o k e d y o k e d y q o k e e y o
+agreement	f103r.13	3	1	5	1	11	1	o t e d y o k e e y q o k ar ch e ckh
+agreement	f103r.13	5	1	7	1	8	2	o k ar ch e ckh y q o k ain ch e d
+agreement	f103r.14	4	1	5	1	7	2	o k e e ch y q o k y sh e y
+agreement	f103r.15	1	1	2	1	6	1	o t e d y q o k e e y sh
+agreement	f103r.17	5	1	7	1	9	2	o k e e y ch ckh y q o k al o t y
+agreement	f103r.19	3	1	5	1	6	1	o y sh e y q o k aiin ch e d
+agreement	f103r.19	5	1	7	1	8	2	o k aiin ch e d y q o k ain o t e
+agreement	f103r.22	5	1	7	1	11	1	o k e e d y sh e d y q o t ar ch cth y
+agreement	f103r.27	1	1	3	1	11	3	o k e ch y o k e e y q o k e e y l
+agreement	f103r.29	3	1	4	1	5	1	o ch e y q o k e e y ch
+agreement	f103r.32	3	1	4	1	6	2	o k e d y q o k al sh e t
+agreement	f103r.33	1	1	3	1	10	3	o k e e y ch e ch y q o k e y sh ckh
+agreement	f103r.36	4	1	5	1	7	4	o k e e d y q o k e e y sh
+agreement	f103r.37	2	1	3	1	6	3	o k e e y q o k e o d air
+agreement	f103r.37	3	1	4	1	7	2	o k e o d air q o k sh y q o
+agreement	f103r.37	4	1	5	1	5	2	o k sh y q o k e e d y
+agreement	f103r.39	2	1	4	1	11	1	o k e e y l sh e e y q o t al sh e d
+agreement	f103r.43	5	1	7	1	7	1	o t al sh e al q o k al sh e e
+agreement	f103r.45	1	1	2	1	7	6	o k e e d y q o k e e d y
+agreement	f103r.46	7	1	8	1	6	5	o k e e y q o k e e y o
+agreement	f103r.48	3	1	4	1	6	1	o t o l aiin q o k e e y q
+agreement	f103r.48	4	1	5	1	6	5	o k e e y q o k e e y sh
+agreement	f103r.49	7	1	9	1	10	4	o k e e y sh e o l q o k e e d y
+agreement	f103r.49	9	1	11	1	11	2	o k e e d y sh e d y q o k y l e e
+agreement	f103r.52	5	1	6	1	6	1	o k e e y q o t y ch e p
+agreement	f103r.52	6	1	8	1	9	1	o t y ch e p ch y q o p ch e y l
+agreement	f103r.53	2	1	3	1	6	2	o k e d y q o k aiin sh d y
+agreement	f103r.53	3	1	5	1	7	2	o k aiin sh d y q o k e e y ch
+agreement	f103r.53	5	1	7	1	10	5	o k e e y ch e d y q o k e e y q
+agreement	f103r.53	7	1	8	1	6	5	o k e e y q o k e e y l
+agreement	f103v.1	4	1	6	1	6	2	o k y d y q o k e e y q
+agreement	f103v.1	6	1	7	1	6	5	o k e e y q o k e e y d
+agreement	f103v.2	3	1	5	1	8	2	o k al sh e d y q o k e e d y
+agreement	f103v.2	5	1	6	1	7	1	o k e e d y q o t e o r sh
+agreement	f103v.2	6	1	8	1	9	2	o t e o r sh e y q o t y ch ckh y
+agreement	f103v.2	8	1	10	1	7	2	o t y ch ckh y q o t ain ch al r
+agreement	f103v.3	1	1	4	1	9	2	o k o r ch e d y q o k e y d ar
+agreement	f103v.5	4	1	5	1	6	2	o k sh d y q o k aiin o k e
+agreement	f103v.5	5	1	7	1	10	1	o k aiin o k e ch d y q o p ch d y q
+agreement	f103v.6	3	1	5	1	11	1	o k e e d y ch e o l q o e e o r l
+agreement	f103v.6	5	1	7	1	10	1	o e e o r l sh o r q o k y sh e d
+agreement	f103v.6	7	1	9	1	8	2	o k y sh e d y q o k aiin ch e d
+agreement	f103v.9	8	1	9	1	7	2	o t ch e d y q o t ar o l l
+agreement	f103v.14	4	1	6	1	11	3	o k e e d y sh e d y q o k e y o sh
+agreement	f103v.17	1	1	3	1	11	1	o k e e d y ch e d y q o t e e y o
+agreement	f103v.20	8	1	10	1	8	1	o t al sh e d y q o k e e y l
+agreement	f103v.25	3	1	5	1	10	1	o k an o t e e d y q o t ain o t al
+agreement	f103v.32	1	1	3	1	10	1	o k e e e y ch e y q o t e y ch o
+agreement	f104r.1	4	1	6	1	12	6	o p ch e d y o cph e d y q o p ch e d y
+agreement	f104r.5	2	1	3	1	4	1	o t aiin q o sh e d y o
+agreement	f104r.7	5	1	8	1	12	3	o d ain sh e d y ch e d y q o d ain o k ar
+agreement	f104r.9	2	1	3	1	6	2	o k e ch o q o k o l ch e
+agreement	f104r.12	2	1	3	1	7	1	o t ch e d y q o k o e e y
+agreement	f104r.12	3	1	4	1	7	1	o k o e e y q o t e o d e
+agreement	f104r.17	3	1	4	1	5	1	o t e y q o k ar ch e d
+agreement	f104r.17	4	1	6	1	8	2	o k ar ch e d y q o k e d y o
+agreement	f104r.18	2	1	3	1	4	1	o k ain q o l ar o r ch
+agreement	f104r.20	2	1	3	1	5	1	o cth e y q o k ch d y q
+agreement	f104r.20	3	1	4	1	6	2	o k ch d y q o k aiin ch o l
+agreement	f104r.27	2	1	3	1	4	1	o k aiin q o t aiin d l r
+agreement	f104r.34	3	1	4	1	8	2	o k e sh e d y q o k al ch e d
+agreement	f104r.34	4	1	6	1	8	2	o k al ch e d y q o k aiin o t aiin
+agreement	f104r.34	6	1	9	1	12	2	o k aiin o t aiin ch e o d y q o k al t aiin ch
+agreement	f104r.36	2	1	4	1	8	2	o t ar ch o p ar q o t al y q o
+agreement	f104r.36	4	1	5	1	5	2	o t al y q o t sh e o d
+agreement	f104r.36	5	1	6	1	7	2	o t sh e o d q o t e ch y k
+agreement	f104r.36	6	1	9	1	11	1	o t e ch y k aiin o k ar q o p ch ar o p
+agreement	f104r.39	5	1	7	1	7	1	o t al ch o l q o ar aiin q o p
+agreement	f104r.39	7	1	9	1	4	1	o ar aiin q o p ch e e d
+agreement	f104r.39	9	1	10	1	8	1	o p ch e e d y q o t air o f aiin
+agreement	f104r.41	4	1	5	1	4	1	o t y q o k l l k aiin
+agreement	f104r.43	2	1	3	1	4	2	o k aiin q o k ch e d y
+agreement	f104r.44	3	1	4	1	6	1	o e e d aiin q o k e e y ar
+agreement	f104v.3	8	1	9	1	7	1	o k e e d y q o t air o e e
+agreement	f104v.4	4	1	5	1	5	2	o t o l q o t ch e d ch
+agreement	f104v.4	5	1	8	1	12	1	o t ch e d ch o l ch e y q o l ch e d y
+agreement	f104v.4	8	1	10	1	7	1	o l ch e d y q o e e e y q
+agreement	f104v.4	10	1	11	1	6	1	o e e e y q o k e e d y
+agreement	f104v.8	8	1	10	1	11	1	o t ch e d y ch e d y q o e k y q o
+agreement	f104v.8	10	1	11	1	5	1	o e k y q o t e e o l
+agreement	f104v.9	4	1	5	1	7	2	o k e e d y q o k aiin ch e o
+agreement	f104v.10	3	1	4	1	4	1	o k aiin q o t e e d y
+agreement	f104v.11	5	1	6	1	5	1	o k ch d q o t o l q o
+agreement	f104v.11	6	1	7	1	5	1	o t o l q o k o l q o
+agreement	f104v.11	7	1	8	1	5	4	o k o l q o k o l d aiin
+agreement	f104v.13	3	1	4	1	7	1	o e e ch d y q o k e o l q
+agreement	f104v.13	4	1	5	1	6	1	o k e o l q o t aiin ch e d
+agreement	f104v.15	3	1	4	1	7	2	o k e o ch y q o k ch y q o
+agreement	f104v.15	4	1	5	1	5	1	o k ch y q o t ch e o q
+agreement	f104v.15	5	1	6	1	6	5	o t ch e o q o t ch e o d
+agreement	f104v.16	9	1	11	1	12	2	o k ch e d y o l k ch y q o k ain d a d
+agreement	f104v.17	7	1	8	1	6	2	o t ch d y q o t o l sh e
+agreement	f104v.18	2	1	3	1	4	2	o k aiiin q o k aiin l k ar
+agreement	f104v.19	5	1	7	1	10	1	o t o l sh e e d y q o k ch y q o
+agreement	f104v.19	7	1	8	1	5	1	o k ch y q o t ch e d sh
+agreement	f104v.20	4	1	5	1	6	1	o k e e y q o ch e y q o
+agreement	f104v.20	5	1	6	1	5	1	o ch e y q o t ch e e d
+agreement	f104v.20	6	1	7	1	8	4	o t ch e e d y q o t ch e d y
+agreement	f104v.20	7	1	8	1	7	1	o t ch e d y q o k o l ch o
+agreement	f104v.21	3	1	5	1	10	2	o k aiin sh o k ch e y q o k e e y ch
+agreement	f104v.22	2	1	3	1	7	1	o k ch e d y q o t ch y q o
+agreement	f104v.22	3	1	4	1	5	1	o t ch y q o k ch e d y
+agreement	f104v.23	2	1	3	1	6	1	o k ch e y q o ch e y q o
+agreement	f104v.23	3	1	4	1	5	1	o ch e y q o d e e y q
+agreement	f104v.23	4	1	5	1	6	2	o d e e y q o d aiin ch o d
+agreement	f104v.28	4	1	5	1	7	2	o k e e ch y q o k ch y d aiin
+agreement	f104v.28	5	1	8	1	11	1	o k ch y d aiin ch o d y q o d aiin ch e o
+agreement	f104v.36	4	1	6	1	10	1	o iii n o k e e d y q o k ch e o d
+agreement	f104v.38	4	1	5	1	4	1	o t ain q o k ain ch e y
+agreement	f105r.1	4	1	5	1	6	1	o k e e y q o p aiin y p ch
+agreement	f105r.3	10	1	11	1	7	4	o k e e d y q o k e e y r
+agreement	f105r.6	4	1	5	1	7	1	o p ch e d y q o d y q o t
+agreement	f105r.6	5	1	6	1	4	1	o d y q o t e o d y
+agreement	f105r.7	6	1	7	1	4	1	o d aiiin q o k e e d q
+agreement	f105r.8	5	1	7	1	7	2	o k aiin ch e y q o k e e d y
+agreement	f105r.8	7	1	8	1	7	3	o k e e d y q o k e d y o
+agreement	f105r.13	6	1	8	1	9	1	o k e d sh e d y q o t e o d y
+agreement	f105r.21	3	1	4	1	5	1	o e e y q o k e d y q
+agreement	f105r.21	4	1	5	1	6	4	o k e d y q o k e d al s
+agreement	f105r.28	4	1	5	1	7	1	o t e e d y q o e e y q o
+agreement	f105r.28	5	1	6	1	5	1	o e e y q o k e e d y
+agreement	f105v.18	5	1	7	1	11	1	o l k aiin o l t ch d y q o p ch s d o
+agreement	f105v.25	7	1	9	1	12	1	o t o r o e e e o d r q o p ar a i f
+agreement	f105v.29	7	1	9	1	8	1	o e e d y sh o q o p ch e d y
+agreement	f106r.1	9	1	10	1	6	5	o t e d y q o t e d y t
+agreement	f106r.5	5	1	7	1	11	3	o k e e ch y ch e ckh y q o k e o d ar
+agreement	f106r.5	7	1	9	1	7	4	o k e o d ar q o k e o l k
+agreement	f106r.7	2	1	4	1	9	1	o ii n y ch e d y q o k am sh e o
+agreement	f106r.7	4	1	6	1	8	2	o k am sh e o l q o k o r ch e
+agreement	f106r.10	3	1	5	1	9	2	o k ain ch e o l y q o k e d y l
+agreement	f106r.10	5	1	7	1	11	5	o k e d y l ch e d y q o k e d y o
+agreement	f106r.17	3	1	4	1	5	1	o ckh e y q o k e d ain o
+agreement	f106r.18	8	1	9	1	5	1	o p ch y q o t o l ch y
+agreement	f106r.18	9	1	10	1	7	2	o t o l ch y q o t y ch d y
+agreement	f106r.19	2	1	4	1	10	2	o k e e y sh o s aiin q o k aiin o k ain
+agreement	f106r.20	3	1	5	1	6	2	o k aiin sh aiin q o k e e d y
+agreement	f106r.23	5	1	7	1	10	2	o k e d y sh e cph y q o k ch y o t
+agreement	f106r.46	4	1	5	1	7	2	o k e e d y q o k aiin y k ar
+agreement	f106r.46	5	1	7	1	7	2	o k aiin y k ar q o k ain ch e e
+agreement	f106v.16	6	1	7	1	6	2	o t ch d y q o t ar sh e d
+agreement	f106v.18	2	1	3	1	6	3	o k sh d y q o k sh y o p
+agreement	f106v.18	3	1	5	1	10	3	o k sh y o p ch d y q o k sh d ar sh
+agreement	f106v.22	2	1	3	1	5	2	o k ch y q o k aiin o k sh
+agreement	f106v.22	3	1	5	1	8	2	o k aiin o k sh y q o k ar sh e d
+agreement	f106v.22	5	1	8	1	11	1	o k ar sh e d y sh e y q o p sh e d y
+agreement	f106v.24	3	1	4	1	6	2	o k ch d y q o k o l ch d
+agreement	f106v.30	8	1	9	1	7	1	o k e e d y q o t o k o d
+agreement	f106v.32	5	1	6	1	6	1	o e e d y q o f ch e d y
+agreement	f106v.38	2	1	4	1	11	5	o k e e y o t ch e y q o k e e y q
+agreement	f106v.38	4	1	5	1	6	4	o k e e y q o k e e d al
+agreement	f107r.2	10	1	12	1	7	0	o t ain ch e y q e e e y l o
+agreement	f107r.5	5	1	6	1	6	3	o k e e d q o k e ar ch e
+agreement	f107r.8	4	1	5	1	6	3	o k e e y q o k e d y l
+agreement	f107r.22	5	1	7	1	10	1	o t al al l sh e d y q o k al r aiiin o
+agreement	f107r.25	5	1	7	1	8	2	o k aiin ch o d y q o k ch d y q
+agreement	f107r.25	7	1	8	1	6	2	o k ch d y q o k al ch ar ch
+agreement	f107r.27	6	1	7	1	7	3	o f ch e d y q o f ch o l ch
+agreement	f107r.35	5	1	8	1	12	1	o k o r l k aiin ch e d y q o t aiin al o l
+agreement	f107r.36	8	1	9	1	6	2	o k ch e y q o k l ch e y
+agreement	f107r.38	4	1	5	1	7	2	o t e e d y q o t aiin o p ch
+agreement	f107r.38	5	1	7	1	10	1	o t aiin o p ch e d y q o k ch e y o
+agreement	f107r.45	3	1	4	1	4	1	o ckh y q o k e e d y
+agreement	f107r.45	4	1	5	1	7	2	o k e e d y q o k o k i l
+agreement	f107r.46	3	1	4	1	4	1	o d aiin q o k aiin o l ch
+agreement	f107v.6	5	1	6	1	6	1	o k e e y q o t aiin o k y
+agreement	f107v.8	2	1	4	1	9	2	o k air o k e o l q o k o l q o
+agreement	f107v.8	4	1	5	1	5	2	o k o l q o k aiin o p ch
+agreement	f107v.8	5	1	7	1	10	1	o k aiin o p ch e o l q o t e d y l
+agreement	f107v.9	4	1	5	1	4	2	o k ain q o k e d y q
+agreement	f107v.10	3	1	4	1	4	2	o k air q o k aiin ch o k
+agreement	f107v.11	4	1	6	1	9	2	o k ch e y ch k y q o k e e y q
+agreement	f107v.11	6	1	7	1	6	1	o k e e y q o t aiin o t o
+agreement	f107v.11	7	1	9	1	8	2	o t aiin o t o l q o t e e d y
+agreement	f107v.12	7	1	10	1	12	2	o k al y o d ar ch o t y q o k aiin o t am
+agreement	f107v.13	2	1	4	1	10	2	o k ain o ckh e o d y q o k air o t al
+agreement	f107v.13	4	1	6	1	7	2	o k air o t al q o k aiin o t al
+agreement	f107v.14	4	1	5	1	4	2	o k ar q o k al q o k
+agreement	f107v.14	5	1	6	1	4	3	o k al q o k al ch e o
+agreement	f107v.14	6	1	8	1	9	2	o k al ch e o d y q o k ain o k ch
+agreement	f107v.17	7	1	9	1	9	2	o k l aiin ch e o l q o k ar ch e y
+agreement	f107v.18	1	1	2	1	4	2	o k ain q o k ch e y q
+agreement	f107v.18	2	1	3	1	6	0	o k ch e y q e k ch d y o
+agreement	f107v.26	3	1	5	1	9	3	o k ain ch e o d y q o k ain o t al
+agreement	f107v.29	4	1	5	1	6	2	o k e e y q o k ch e d y
+agreement	f107v.29	5	1	6	1	7	1	o k ch e d y q o t y sh e y
+agreement	f107v.35	7	1	9	1	8	2	o k aiin ch e d y q o k e e d y
+agreement	f107v.38	3	1	4	1	6	2	o k ch e y q o k aiin o l k
+agreement	f107v.38	4	1	6	1	10	2	o k aiin o l k e e y q o k o l o t
+agreement	f107v.40	2	1	3	1	5	2	o k e y q o k a iii l o
+agreement	f107v.48	2	1	3	1	5	3	o k e y q o k e e d y
+agreement	f108r.6	3	1	4	1	2	1	o q o k e e y q
+agreement	f108r.6	4	1	5	1	6	6	o k e e y q o k e e y q
+agreement	f108r.6	5	1	6	1	6	4	o k e e y q o k e e d y
+agreement	f108r.6	9	1	10	1	5	1	o t e y q o k ch e y ch
+agreement	f108r.7	3	1	5	1	11	2	o k ch e d y ch e d y q o k e d y o
+agreement	f108r.8	7	1	10	1	10	0	o k ar ch o k e e y q aiin o k e e d
+agreement	f108r.18	5	1	7	1	9	2	o k o l ch e d y q o k e d y l
+agreement	f108r.24	3	1	5	1	9	1	o k al l k e d y q o t e d y q
+agreement	f108r.24	5	1	6	1	6	1	o t e d y q o k e d q o
+agreement	f108r.24	6	1	7	1	5	1	o k e d q o t e d y o
+agreement	f108r.26	7	1	8	1	6	5	o k e d y q o k e d y o
+agreement	f108r.27	3	1	5	1	8	1	o aiin o k e e y q o k e e y ch
+agreement	f108r.31	3	1	4	1	6	3	o k e d y q o k e e d y
+agreement	f108r.31	8	1	9	1	6	6	o k e d y q o k e d y q
+agreement	f108r.38	3	1	5	1	12	0	o k e e d y o t e d y q e e e y ch e
+agreement	f108r.42	2	1	3	1	6	4	o k e e y q o k e e d y
+agreement	f108r.42	3	1	4	1	7	4	o k e e d y q o k e e y ch
+agreement	f108r.49	3	1	4	1	7	6	o k e e d y q o k e e d y
+agreement	f108r.49	4	1	5	1	7	3	o k e e d y q o k e o l ch
+agreement	f108r.49	5	1	7	1	10	3	o k e o l ch e d y q o k e y q o
+agreement	f108r.49	7	1	8	1	5	3	o k e y q o k e e y l
+agreement	f108v.1	2	1	4	1	12	5	o k e e d ar o t e d y q o k e e d y
+agreement	f108v.2	3	1	4	1	6	1	o k e d y q o e e ch y o
+agreement	f108v.6	6	1	7	1	7	4	o k e e d y q o k e e y q
+agreement	f108v.6	7	1	8	1	6	2	o k e e y q o k ar o k e
+agreement	f108v.12	6	1	7	1	6	3	o k e d y q o k e e d y
+agreement	f108v.13	3	1	4	1	6	4	o k e e y q o k e e d y
+agreement	f108v.13	4	1	5	1	7	4	o k e e d y q o k e e y r
+agreement	f108v.17	7	1	8	1	6	1	o p ch d y q o k e sh d y
+agreement	f108v.31	4	1	5	1	6	4	o k e d y q o k e d ain ch
+agreement	f108v.31	5	1	7	1	11	1	o k e d ain ch e ckh e d q o t e e d y
+agreement	f108v.33	6	1	8	1	12	3	o k e e d y o t e e y q o k e d y q
+agreement	f108v.33	8	1	9	1	6	3	o k e d y q o k e e d y
+agreement	f108v.33	9	1	11	1	12	5	o k e e d y ch e e d y q o k e e d ar
+agreement	f108v.35	5	1	7	1	10	4	o k e e d y ch e y q o k e e y q
+agreement	f108v.35	7	1	8	1	6	4	o k e e y q o k e e d y
+agreement	f108v.36	3	1	4	1	6	2	o k e d y q o k ain ch o r
+agreement	f108v.38	2	1	3	1	7	6	o k e e d y q o k e e d y
+agreement	f108v.38	3	1	5	1	10	6	o k e e d y ch e y q o k e e d y
+agreement	f108v.38	5	1	6	1	7	3	o k e e d y q o k e d y sh
+agreement	f108v.40	3	1	4	1	7	6	o k e e d y q o k e e d y
+agreement	f108v.40	4	1	5	1	7	6	o k e e d y q o k e e d y
+agreement	f108v.40	5	1	6	1	7	1	o k e e d y q o t e y q o
+agreement	f108v.40	6	1	7	1	5	1	o t e y q o k e e y q
+agreement	f108v.40	7	1	8	1	6	5	o k e e y q o k e e y o
+agreement	f108v.42	5	1	6	1	8	1	o l ch e e d y q o k e e d y
+agreement	f108v.42	8	1	9	1	5	3	o k e y q o k e e d y
+agreement	f108v.42	9	1	10	1	7	1	o k e e d y q o t e e d y
+agreement	f108v.45	6	1	7	1	7	6	o k e e d y q o k e e d y
+agreement	f108v.45	7	1	8	1	7	3	o k e e d y q o k e y sh e
+agreement	f108v.45	8	1	10	1	9	3	o k e y sh e e y q o k e al ar al
+agreement	f108v.47	2	1	4	1	11	4	o k e e e y sh e d ain q o k e e d y
+agreement	f108v.47	4	1	5	1	7	4	o k e e d y q o k e e y o
+agreement	f108v.48	9	1	10	1	7	4	o k e e e y q o k e e d ar
+agreement	f108v.49	8	1	9	1	7	4	o k e e d y q o k e e y ch
+agreement	f108v.52	3	1	4	1	7	6	o k e e d y q o k e e d y
+agreement	f108v.52	4	1	6	1	11	4	o k e e d y ch e d y q o k e e y ch
+agreement	f111r.3	5	1	6	1	6	3	o k e e y q o k e ar ch al
+agreement	f111r.6	3	1	5	1	8	2	o k y ch e d y q o k sh e d o
+agreement	f111r.6	5	1	8	1	12	2	o k sh e d o l ch e d y q o k e e d y
+agreement	f111r.8	6	1	7	1	6	3	o k e e y q o k e d y ch
+agreement	f111r.18	4	1	5	1	5	1	o ch e y q o k e e y ch
+agreement	f111r.18	8	1	9	1	7	6	o k e e d y q o k e e d y
+agreement	f111r.23	5	1	6	1	6	3	o k e e y q o k e d y o
+agreement	f111r.27	3	1	4	1	6	3	o k e e y q o k e o d y
+agreement	f111r.28	1	1	3	1	11	3	o k e e o l sh e d y q o k e o d ch
+agreement	f111r.29	10	1	11	1	7	3	o k e e d y q o k e d y q
+agreement	f111r.29	11	1	12	1	6	1	o k e d y q o t e e d y
+agreement	f111r.30	1	1	2	1	6	1	o ckh e d y q o k e e ch y
+agreement	f111r.30	2	1	3	1	7	1	o k e e ch y q o t ch e y ch
+agreement	f111r.34	8	1	10	1	5	2	o k ain al q o k e e o d
+agreement	f111r.40	6	1	7	1	9	3	o k e o k e d y q o k e e d y
+agreement	f111r.41	4	1	5	1	6	3	o k e ch y q o k e e y o
+agreement	f111r.47	2	1	4	1	10	1	o k e e y sh e e y q o t e e d y
+agreement	f111r.47	4	1	5	1	7	0	o t e e d y q e e ar al ch e
+agreement	f111r.49	3	1	4	1	5	1	o ckh e y q o k e e y l
+agreement	f111r.52	3	1	4	1	6	2	o k e e y q o k aiin sh e al
+agreement	f111r.52	4	1	6	1	7	2	o k aiin sh e al q o k e ain sh ckh
+agreement	f111v.2	4	1	6	1	8	2	o k air sh e cth y q o k e o l o
+agreement	f111v.2	8	1	9	1	6	1	o k e d y q o p ch e d y
+agreement	f111v.5	5	1	7	1	10	3	o k e d y ch e d y q o k e e y q
+agreement	f111v.5	7	1	8	1	6	4	o k e e y q o k e e d y
+agreement	f111v.5	8	1	9	1	7	3	o k e e d y q o k e o l sh
+agreement	f111v.5	9	1	11	1	10	1	o k e o l sh e d y q o t e d al l
+agreement	f111v.7	1	1	2	1	8	2	o k e e ch e y q o k aiin o t e
+agreement	f111v.10	9	1	11	1	7	1	o k ain ch e ar q o t e o l sh
+agreement	f111v.14	1	1	2	1	6	1	o ch e o l q o k ain ch e ar
+agreement	f111v.14	7	1	8	1	4	1	o t aiin q o k e e ch y
+agreement	f111v.19	1	1	4	1	9	2	o k aiin ch e al t ain q o k ain sh e y
+agreement	f111v.19	4	1	6	1	7	3	o k ain sh e y q o k ain ch ar sh
+agreement	f111v.19	6	1	9	1	10	2	o k ain ch ar sh cth e y q o k y ch y q
+agreement	f111v.20	2	1	4	1	6	1	o k al sh ar q o t e al q o
+agreement	f111v.20	4	1	5	1	5	2	o t e al q o t ain ch e d
+agreement	f111v.20	5	1	7	1	8	3	o t ain ch e d y q o t ain sh cth y
+agreement	f111v.20	7	1	9	1	7	1	o t ain sh cth y q o k sh e d y
+agreement	f111v.21	12	1	13	1	2	1	o q o k ain ch e ar
+agreement	f111v.23	1	1	3	1	8	2	o k aiin sh e ckh y q o k ar ch al k
+agreement	f111v.24	8	1	10	1	8	2	o k l ch e d y q o k ar ch cth am
+agreement	f111v.30	4	1	6	1	9	2	o k ain ch e ch e y q o k e e y q
+agreement	f111v.30	6	1	7	1	6	0	o k e e y q e t ain o t ain
+agreement	f111v.39	2	1	5	1	11	2	o k al ch e d y ch cth y q o k ain ch e d
+agreement	f111v.40	7	1	8	1	6	4	o k e e y q o k e e d y
+agreement	f111v.50	2	1	5	1	10	1	o iii n o k ain ch e y q o k e e e y
+agreement	f112r.11	2	1	3	1	6	0	o t e e y q e o l q o k
+agreement	f112r.11	3	1	4	1	4	0	e o l q o k e e y o
+agreement	f112r.11	4	1	6	1	10	5	o k e e y o t e y q o k e e y q
+agreement	f112r.11	6	1	7	1	6	3	o k e e y q o k e d y ch
+agreement	f112r.12	5	1	6	1	6	1	o k e e y q o t ain o t e
+agreement	f112r.16	4	1	5	1	6	4	o k e e y q o k e e e y
+agreement	f112r.16	5	1	6	1	7	3	o k e e e y q o k e d ain o
+agreement	f112r.17	5	1	9	1	12	1	o r ch e o r al ch e e y q o k e y t e
+agreement	f112r.23	1	1	2	1	3	1	o ain q o ii n o l ch
+agreement	f112r.28	3	1	4	1	7	2	o k e e d y q o k ain o t e
+agreement	f112r.35	3	1	4	1	6	1	o p ch d y q o k y o k e
+agreement	f112v.2	4	1	6	1	9	2	o k e e y o k ain q o k al o k e
+agreement	f112v.4	5	1	7	1	12	6	o k e e d y o k e e y q o k e e d y
+agreement	f112v.12	6	1	7	1	7	1	o k e e d y q o ch aiin o t e
+agreement	f112v.15	5	1	7	1	8	2	o k ain sh e e y q o k e d ar aiin
+agreement	f112v.16	4	1	5	1	7	1	o t e e d y q o k e y ch e
+agreement	f112v.16	5	1	7	1	9	3	o k e y ch e d y q o k e e y q
+agreement	f112v.16	7	1	8	1	6	5	o k e e y q o k e e y ch
+agreement	f112v.18	5	1	6	1	7	4	o k e e d y q o k e e e y
+agreement	f112v.18	6	1	7	1	7	4	o k e e e y q o k e e o d
+agreement	f112v.18	7	1	8	1	8	1	o k e e o d y q o t am o l aiin
+agreement	f112v.20	5	1	6	1	6	1	o k e d y q o t aiin ch o cth
+agreement	f112v.21	7	1	9	1	8	2	o k aiin sh e d y q o k e o l k
+agreement	f112v.26	5	1	6	1	7	1	o k e e d y q o t e o s am
+agreement	f112v.27	4	1	6	1	11	1	o e e y o k e e d y q o k e e ar al
+agreement	f112v.28	6	1	8	1	9	1	o ii n y k e e y q o k e e e y
+agreement	f112v.28	8	1	10	1	12	1	o k e e e y y k e e y q o e e y q o
+agreement	f112v.32	6	1	7	1	7	4	o p ch e d y q o p ch e e y
+agreement	f112v.33	4	1	5	1	6	3	o k e d y q o k e e d y
+agreement	f112v.37	6	1	8	1	7	2	o k e d aiin ar q o k aiin ch o l
+agreement	f112v.39	7	1	8	1	6	2	o t e e y q o t ain ch cth d
+agreement	f112v.44	1	1	2	1	5	2	o k ch al q o k e y q aiin
+agreement	f112v.44	2	1	3	1	5	0	o k e y q aiin o t o l t
+agreement	f113r.4	5	1	7	1	12	2	o k ch e d y ch ckh o d y q o k e d y q
+agreement	f113r.4	7	1	8	1	6	1	o k e d y q o t al y l k
+agreement	f113r.16	3	1	5	1	10	1	o k e e d y sh d y q o f ch e d y
+agreement	f113r.22	6	1	9	1	12	2	o k aiin ch o k ain sh e o r q o k ch y q o
+agreement	f113r.30	7	1	10	1	11	0	ch ar t ar sh k ch e d y q o k ch d o p
+agreement	f113r.34	5	1	7	1	9	3	o p ch e ar sh k air q o p ch d y q
+agreement	f113r.34	7	1	8	1	6	1	o p ch d y q o t e e d y
+agreement	f113r.45	8	1	10	1	9	3	o t o r sh e o l q o t o d y t
+agreement	f113r.46	7	1	8	1	8	4	o k e e o d y q o k e e y ch
+agreement	f113v.13	6	1	8	1	12	1	o k ch e d y o t ch d y q o t o r q o
+agreement	f113v.13	8	1	9	1	5	2	o t o r q o t e e d ar
+agreement	f113v.19	2	1	3	1	8	2	o k e e o d y q o k ar o k aiin
+agreement	f113v.19	3	1	5	1	7	2	o k ar o k aiin q o k aiin o k ar
+agreement	f113v.33	3	1	4	1	7	2	o k e e d y q o k aiin o k al
+agreement	f113v.33	4	1	6	1	7	1	o k aiin o k al q o f ch e o l
+agreement	f113v.33	6	1	7	1	7	1	o f ch e o l q o k aiin o p al
+agreement	f113v.34	5	1	7	1	12	2	o k ain o t e ch e e d y q o k aiin ch ckh e
+agreement	f114r.10	1	1	3	1	12	1	o k e e d y ch d o d aiin q o e d e e y
+agreement	f114r.14	4	1	7	1	10	1	o d air o l d al d y q o p d ain o p
+agreement	f114r.17	1	1	3	1	12	3	o k e e d ain ch e e d y q o k e y q o
+agreement	f114r.17	3	1	4	1	5	3	o k e y q o k e e o d
+agreement	f114r.18	5	1	6	1	7	1	o e e o d y q o d aiin d a i
+agreement	f114r.25	3	1	5	1	11	1	o k e e d y ch e d y q o e e y q o
+agreement	f114r.25	5	1	6	1	5	1	o e e y q o k o d aiin ch
+agreement	f114r.38	1	1	2	1	6	1	o e e d y q o k ch e d y
+agreement	f114r.40	2	1	3	1	5	1	o t e y q o e d aiin q o
+agreement	f114r.40	3	1	4	1	5	1	o e d aiin q o k ch e d y
+agreement	f114r.40	4	1	6	1	12	1	o k ch e d y t e e d y q o t e e e d
+agreement	f114r.40	6	1	7	1	8	2	o t e e e d y q o t ar o t e
+agreement	f114r.41	4	1	7	1	10	1	o t y ch e e y t aiin q o k aiin q o k
+agreement	f114r.41	7	1	8	1	4	2	o k aiin q o k e e e d
+agreement	f114r.42	2	1	3	1	5	1	o t o l q o d aiin o t aiin
+agreement	f114r.42	3	1	5	1	7	1	o d aiin o t aiin q o t ar q o t
+agreement	f114r.42	5	1	6	1	4	2	o t ar q o t ch e y q
+agreement	f114r.42	6	1	7	1	6	2	o t ch e y q o t aiin ch e o
+agreement	f114r.43	8	1	9	1	6	2	o t ch d y q o t ar ch e o
+agreement	f114r.44	3	1	5	1	7	1	o al ch e e y q o k air o k e
+agreement	f114v.1	7	1	9	1	11	1	o cph d y o t d a d y q o t e d ar d
+agreement	f114v.3	2	1	4	1	9	2	o t ch e o o d ain q o t ain o t ar
+agreement	f114v.3	4	1	6	1	7	2	o t ain o t ar q o t ch d d o
+agreement	f114v.3	6	1	8	1	8	3	o t ch d d o l q o t ch e d y
+agreement	f114v.4	3	1	4	1	5	4	o t e d q o t e d o l
+agreement	f114v.6	4	1	5	1	7	2	o t ch e d y q o t aiin o p ch
+agreement	f114v.8	2	1	3	1	7	1	o t e e d y q o k e d ain ch
+agreement	f114v.8	3	1	5	1	9	4	o k e d ain ch d aiin q o k e d y ch
+agreement	f114v.8	5	1	7	1	10	1	o k e d y ch e d ain q o e e d y q
+agreement	f114v.8	7	1	8	1	6	1	o e e d y q o t e y q o
+agreement	f114v.9	6	1	7	1	8	1	o t ch e e d y q o ckh e d s k
+agreement	f114v.11	2	1	4	1	7	2	o t aiin ch d y q o t e d y t
+agreement	f114v.14	4	1	5	1	7	6	o p ch e d y q o p ch e d y
+agreement	f114v.14	5	1	6	1	7	1	o p ch e d y q o k ch e d y
+agreement	f114v.14	6	1	8	1	11	1	o k ch e d y sh o d y q o t aiin o f ch
+agreement	f114v.15	5	1	6	1	5	3	o k o d q o k o l ch e
+agreement	f114v.15	6	1	8	1	10	1	o k o l ch e e d y q o t o d y ch
+agreement	f114v.20	2	1	3	1	7	1	o t ch o d y q o k o l sh e
+agreement	f114v.20	3	1	5	1	9	2	o k o l sh e d y q o k ch e d y
+agreement	f114v.20	5	1	7	1	9	1	o k ch e d y d aiin q o f ch d ar ch
+agreement	f114v.22	3	1	4	1	4	1	o k aiin q o t ch e y ch
+agreement	f114v.23	2	1	4	1	10	1	o p ch e o s o k aiin q o t ch e d y
+agreement	f114v.23	4	1	5	1	7	3	o t ch e d y q o t ch d ar ch
+agreement	f114v.24	3	1	4	1	7	1	o t e o d y q o k o d sh e
+agreement	f114v.24	4	1	6	1	11	1	o k o d sh e o e e d q o d e e d y
+agreement	f114v.33	5	1	6	1	6	1	o t e e y q o k e e e d
+agreement	f114v.36	6	1	7	1	6	2	o p ch o l q o p aiin q o t
+agreement	f114v.38	4	1	5	1	6	2	o t ch e y q o t e e o d
+agreement	f115r.1	2	1	3	1	6	1	o p ch o l q o ch e d ain o
+agreement	f115r.2	3	1	4	1	6	2	o k e e o q o k y q o k
+agreement	f115r.2	4	1	5	1	4	2	o k y q o k e e o r
+agreement	f115r.2	5	1	7	1	12	5	o k e e o r ch e o d y q o k e e o q
+agreement	f115r.2	7	1	8	1	6	3	o k e e o q o k e o r o
+agreement	f115r.5	5	1	6	1	4	1	o d ain q o t e e d y
+agreement	f115r.5	6	1	7	1	7	1	o t e e d y q o k e d y q
+agreement	f115r.5	7	1	8	1	6	3	o k e d y q o k e e d l
+agreement	f115r.5	8	1	10	1	11	1	o k e e d l ch e d ar q o t ch e d y
+agreement	f115r.9	2	1	3	1	8	1	o t e e e d y q o k e e d y
+agreement	f115r.9	3	1	4	1	7	1	o k e e d y q o t e o l o
+agreement	f115r.10	5	1	8	1	11	1	o k o r ch e d aiin d air q o t ch e d y
+agreement	f115r.10	8	1	9	1	7	4	o t ch e d y q o t ch e e d
+agreement	f115r.11	6	1	7	1	8	1	o k ch e e d y q o t o t e e
+agreement	f115r.13	2	1	3	1	9	1	o o l k e e d y q o k ch e d y
+agreement	f115r.13	3	1	4	1	7	1	o k ch e d y q o t ch d l p
+agreement	f115r.13	4	1	6	1	11	3	o t ch d l p ch e d y q o t ch o l ar
+agreement	f115r.16	9	1	11	1	10	3	o t o r o t ch d y q o t o l ch d
+agreement	f115r.17	1	1	3	1	7	1	o l ch e e y q o t ch y d aiin
+agreement	f115r.19	2	1	3	1	6	1	o k ch e y q o t ch e d y
+agreement	f115r.19	8	1	9	1	7	1	o t ch e d y q o f ch e d y
+agreement	f115r.20	5	1	6	1	7	2	o k ch e d y q o k y ch o r
+agreement	f115r.25	4	1	5	1	7	1	o t ch e d y q o k e e o d
+agreement	f115r.29	4	1	5	1	7	6	o p ch e d y q o p ch e d y
+agreement	f115r.31	7	1	8	1	5	1	o p o l q o k air o r l
+agreement	f115r.32	4	1	5	1	6	4	o k e e y q o k e e d y
+agreement	f115r.32	5	1	6	1	7	1	o k e e d y q o aiin ch e d y
+agreement	f115r.32	6	1	8	1	7	1	o aiin ch e d y q o t aiin ch e t
+agreement	f115r.36	3	1	5	1	8	1	o e k ch o d y q o d ain sh e e
+agreement	f115r.37	4	1	7	1	11	1	o k ch o r aiin ch k sh y q o s aiin o k ch
+agreement	f115r.40	4	1	5	1	7	2	o k ch e d y q o k l sh e e
+agreement	f115r.42	4	1	6	1	9	1	o k o l l ch d y q o r sh y q o
+agreement	f115r.42	6	1	7	1	5	1	o r sh y q o k ain q o k
+agreement	f115r.42	7	1	8	1	4	3	o k ain q o k ain ch e p
+agreement	f115r.43	4	1	5	1	7	1	o t ch e d y q o k ch e d y
+agreement	f115r.43	5	1	6	1	7	6	o k ch e d y q o k ch e d y
+agreement	f115r.44	3	1	6	1	12	1	o o r ch e o r sh o d y q o k ain o t ar
+agreement	f115v.2	4	1	5	1	4	1	o k ar q o r ch o d aiin
+agreement	f115v.2	5	1	7	1	7	1	o r ch o d aiin q o k ch d y ch
+agreement	f115v.3	2	1	3	1	7	2	o k ch e d y q o k sh e d y
+agreement	f115v.6	4	1	5	1	6	1	o k ch d ain q o t ain q o k
+agreement	f115v.6	5	1	6	1	4	1	o t ain q o k o r sh e
+agreement	f115v.9	5	1	7	1	9	2	o t ch y ch o d y q o t ain l k ch
+agreement	f115v.15	3	1	4	1	4	1	o t ain q o k ain ch l l
+agreement	f115v.15	4	1	8	1	11	1	o k ain ch l l r ch d ain q o t e e y r
+agreement	f115v.19	7	1	9	1	9	1	o t e o d y d ain q o k ch e d y
+agreement	f115v.22	6	1	7	1	7	6	o k e e d y q o k e e d y
+agreement	f115v.22	7	1	8	1	7	1	o k e e d y q o t e d y r
+agreement	f115v.26	8	1	9	1	8	1	o k e e e o s q o l k e e d
+agreement	f115v.29	3	1	4	1	7	1	o t e e d y q o k e ch y l
+agreement	f115v.34	6	1	7	1	6	1	o t ch d y q o k y sh e d
+agreement	f115v.39	4	1	5	1	6	2	o k e d y q o k ain l k aiin
+agreement	f115v.44	3	1	4	1	5	2	o k e y q o k ch e y q
+agreement	f115v.44	4	1	5	1	6	5	o k ch e y q o k ch e y r
+agreement	f116r.8	4	1	5	1	6	2	o k e e y q o k ain q o t
+agreement	f116r.8	5	1	6	1	4	1	o k ain q o t o d y o
+agreement	f116r.9	1	1	3	1	10	4	o k e e y l ch e y q o k e e d y
+agreement	f116r.13	8	1	9	1	7	1	o t e e d y q o k ain sh e t
+agreement	f116r.19	3	1	5	1	8	2	o t ain ch e t ar q o t ar ar ar o
+agreement	f116r.23	5	1	7	1	8	1	o k al sh e d y q o t e e d y
+agreement	f116r.25	4	1	5	1	6	4	o k e e y q o k e e d y
+agreement	f116r.25	5	1	7	1	10	2	o k e e d y sh ckh y q o k ain o t al
+agreement	f116r.33	5	1	7	1	8	1	o k ain sh e e y q o l ch e d s
+agreement	f116r.35	2	1	3	1	6	2	o k e e y q o k ain q o k
+agreement	f116r.35	3	1	4	1	4	2	o k ain q o k e e y l
+agreement	f116r.40	3	1	5	1	8	2	o k e y sh e y q o k ain sh ckh y
+agreement	f116r.42	1	1	2	1	2	1	o q o k ain sh e ckh
+agreement	f116r.42	2	1	4	1	8	5	o k ain sh e ckh y q o k ain sh e k
+agreement	f116r.47	3	1	5	1	8	1	o r ain ch ckh e y q o k e y l k

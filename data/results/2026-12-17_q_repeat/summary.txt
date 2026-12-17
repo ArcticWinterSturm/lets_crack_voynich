@@ -1,0 +1,8 @@
+equal agreement 1128 {'plain': 0, 'reset': 36, 'extra': 24, 'two': 0, 'three': 0} italian_frezzi_quadriregio
+equal agreement_collapsed 1128 {'plain': 0, 'reset': 38, 'extra': 26, 'two': 0, 'three': 0} italian_frezzi_quadriregio
+equal zl 1503 {'plain': 0, 'reset': 54, 'extra': 34, 'two': 0, 'three': 0} italian_frezzi_quadriregio
+equal zl_collapsed 1503 {'plain': 0, 'reset': 56, 'extra': 36, 'two': 0, 'three': 0} italian_frezzi_quadriregio
+whole agreement 1128 {'plain': 0, 'reset': 8, 'extra': 8, 'two': 0, 'three': 0} italian_boccaccio_comento_inferno
+whole agreement_collapsed 1128 {'plain': 0, 'reset': 8, 'extra': 8, 'two': 0, 'three': 0} italian_boccaccio_comento_inferno
+whole zl 1503 {'plain': 0, 'reset': 11, 'extra': 11, 'two': 0, 'three': 0} italian_boccaccio_comento_inferno
+whole zl_collapsed 1503 {'plain': 0, 'reset': 11, 'extra': 11, 'two': 0, 'three': 0} italian_boccaccio_comento_inferno
