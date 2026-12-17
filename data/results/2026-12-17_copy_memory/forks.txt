@@ -1,0 +1,26 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl e book 1 1 1 1 11 *
+zl e side 204 88 35 2 6 f108v
+zl e line 2643 166 9 0 4 f75r.38
+zl i book 1 1 1 1 5 *
+zl i side 204 47 3 0 3 f80v
+zl i line 2643 21 0 0 2 f77r.35
+zl bench book 1 1 1 0 3 *
+zl bench side 204 67 4 0 3 f77v
+zl bench line 2643 45 0 0 2 f37v.1
+zl all book 1 1 1 1 14 *
+zl all side 204 118 59 10 6 f104v
+zl all line 2643 230 11 0 4 f75r.38
+agreement e book 1 1 1 1 11 *
+agreement e side 200 82 31 2 6 f108v
+agreement e line 2276 129 8 0 4 f75r.38
+agreement i book 1 1 1 1 5 *
+agreement i side 200 41 2 0 3 f80v
+agreement i line 2276 15 0 0 2 f77r.35
+agreement bench book 1 1 1 0 3 *
+agreement bench side 200 58 2 0 3 f80r
+agreement bench line 2276 39 0 0 2 f37v.1
+agreement all book 1 1 1 1 14 *
+agreement all side 200 111 51 7 6 f104v
+agreement all line 2276 183 8 0 4 f75r.38
