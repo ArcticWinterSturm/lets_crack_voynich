@@ -1,0 +1,27 @@
+limits {'gross': 173513, 'reduced': 157271, 'complete': 142231} readable 30093
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+f49v 128 0839bdaeb18efaa651e299ff53afcd1751f20c2df86702434e2172966d22f8c7
+f66r 279 e170831fef5ef64510dd3cf08216af66d98d4580447d8cfe4b1cb200b9211df8
+f58r 360 d7ba9ca0ccb81a4b75b5e12cbde341b40ed5bd755d46a8350c75f84eaa9e5caa
+f85r1 323 47f86aa7e78043b2e89dee70ea1de3ec78a7ed01dbd4f82688eee0eee6f6a6d5
+zl [[3060, 1375, 773, 41], [1087, 332, 158, 9]]
+agree [[2536, 1159, 653, 30], [875, 270, 129, 9]]
+split [[2215, 1142, 648, 30], [794, 268, 129, 9]]
+initial [[2211, 1140, 647, 30], [792, 268, 129, 9]]
+latin_alphita 73965 idem icum [[1198, 984, 428, 15], [1012, 262, 87, 3]]
+literal idem 424
+latin_alphita 73965 idem inum [[1198, 984, 428, 15], [1383, 172, 74, 6]]
+literal idem 424
+zl gross assignments through 4 and 5 0 0
+zl reduced assignments through 4 and 5 0 0
+zl complete assignments through 4 and 5 0 0
+agree gross assignments through 4 and 5 2 1
+agree reduced assignments through 4 and 5 2 1
+agree complete assignments through 4 and 5 0 0
+split gross assignments through 4 and 5 2 1
+split reduced assignments through 4 and 5 2 1
+split complete assignments through 4 and 5 2 0
+initial gross assignments through 4 and 5 2 1
+initial reduced assignments through 4 and 5 2 1
+initial complete assignments through 4 and 5 2 0
