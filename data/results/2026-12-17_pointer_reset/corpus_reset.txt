@@ -1,0 +1,18 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl literal new word 3861 10 9 90 0
+zl literal new any 3861 114 14 4358 97
+zl literal new q 3861 6 5 5 0
+zl literal prior word 3861 6 8 59 0
+zl literal prior any 3861 35 13 1229 16
+zl literal prior q 3861 4 6 3 0
+zl Xch new word 3861 10 9 90 0
+zl chX new word 3861 11 9 97 0
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it literal new word 3968 10 7 78 0
+it literal new any 3968 105 13 4030 78
+it literal new q 3968 5 5 3 0
+it literal prior word 3968 4 8 45 0
+it literal prior any 3968 35 12 1138 17
+it literal prior q 3968 2 4 0 0
+it Xch new word 3968 10 7 79 0
+it chX new word 3968 11 7 87 0

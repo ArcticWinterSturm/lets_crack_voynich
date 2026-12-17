@@ -6709,3 +6709,19 @@ sekce = "I"
 fakt = "[A reversible fitted reader at 131.4 degrees on f57v writes the first six words of f108v.40 in 22 turns. The following q fails even under broader length choices](../data/results/2026-12-17_pointer_gap/README.md)."
 cisla = "124 paths for the five-word core from sheeal through qotey. All force period four across 13 input positions. None in 43 folded books. Eight settings include the actual preceding n, none of those admits the next q. The example fails on 279 ZL and 274 IT iin to q boundaries."
 kontrola = "Two starting rules, all 3600 reference cells, fixed quarter or fixed offset, both directions, one unique clockwise prefix of 1–3 signs per slot and arm. Of 199 perturbed crosses 32 fit the five-word core with minimum lengths 1122. The six-word rule was selected after inspection. No Latin reading established."
+
+[[fakt]]
+kod = "I585"
+stav = "⚠"
+sekce = "I"
+fakt = "[A fitted 107.9 degree table writes all ten words of f108v.40 in 36 turns with three pointer resets. The original I584 table stops inside word seven even with free resets](../data/results/2026-12-17_pointer_reset/README.md)."
+cisla = "One of 115,200 tested settings admits a consistent table at cost three. Changes before words 2, 3 and 9. The witness uses 12/68 contacts. Outside f108v, 10/3861 complete ZL lines and 10/3968 IT lines pass with word resets."
+kontrola = "Same table in both directions of the demonstration. One minimum path with recorded spaces, six with arbitrary reset sites. Keeping words intact, 161280/302400 different word orders cost at most three. Free lengths at the 56 unused contacts raise coverage to at most 11 lines per source. The writer's reset rule and plaintext remain unknown."
+
+[[fakt]]
+kod = "I586"
+stav = "⚠"
+sekce = "I"
+fakt = "[A fitted 17.5 degree reader can write qokain and qokaiin by changing the second input and looking ahead at q. The last two turns stay the same](../data/results/2026-12-17_pointer_cost/README.md)."
+cisla = "With free word resets and variable lengths, at least 7489/73722 signs on even ZL require outside help among the 11148 I585 settings. For isolated words at 17.5 degrees the fitted lookahead covers 8326/16145 tokens versus 8036 for the optimized fixed table. Two tokens collide even with both endpoint pointers supplied."
+kontrola = "Odd versus even folios, IT, bench readings, planted traces and exact adjacent counts. Omitting both target words moves the selected exception. A half turn joins 1744/4138 readable even ZL pairs versus 1754.6 expected with matched successor initials. The initial pointer is free and the input letters remain unknown."

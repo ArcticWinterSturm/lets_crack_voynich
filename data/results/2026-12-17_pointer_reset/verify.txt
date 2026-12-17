@@ -1,0 +1,8 @@
+python3 line.py --write @4 7 11 / @4 17 4 16 / @2 1 4 1 8 / 1 4 1 8 / 1 4 1 8 / 1 15 1 15 / 1 4 1 15 / 1 4 1 15 / @3 15 1 8 / 1 15 11 11
+used slots 12 longer than minimum 3
+none (None, 0)
+q (None, 0)
+word (3, 1)
+any (3, 6)
+word-boundary permutations [(1, 6720), (2, 36960), (3, 117600), (4, 141120)] at most three 161280
+4 unbroken round trips

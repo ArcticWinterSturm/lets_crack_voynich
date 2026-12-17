@@ -1,0 +1,41 @@
+word	count	path	start	next
+daiin	346	3.10=d 2.12=ai 1.9=i 4.8=n	3	3
+chedy	231	1.13=ch 4.1=e 3.10=d 2.16=y	1	1
+aiin	212	2.12=ai 1.9=i 4.8=n	2	3
+qokedy	132	2.1=qo 1.16=k 4.1=e 3.10=d 2.16=y	2	1
+qokeedy	128	3.1=q 2.6=ok 1.2=e 4.1=e 3.10=d 2.16=y	3	1
+qokain	127	3.1=qo 2.10=ka 1.9=i 4.8=n	3	3
+qokaiin	119	3.1=qok 2.12=ai 1.9=i 4.8=n	3	3
+qokeey	118	2.1=qo 1.16=k 4.1=e 3.4=e 2.16=y	2	1
+qokal	84	3.1=q 2.6=ok 1.11=a 4.14=l	3	3
+qokal	84	3.1=qo 2.10=ka 1.7=l	3	4
+qokar	82	2.1=qo 1.16=k 4.11=a 3.12=r	2	2
+qokar	82	3.1=q 2.6=ok 1.11=a 4.10=r	3	3
+qokar	82	3.1=qok 2.14=ar	3	1
+qotedy	45	2.1=qo 1.14=t 4.1=e 3.10=d 2.16=y	2	1
+qokedar	4	2.1=qo 1.16=k 4.1=e 3.10=d 2.14=ar	2	1
+qokedar	4	3.1=q 2.6=ok 1.2=e 4.7=da 3.12=r	3	2
+qokedar	4	3.1=qok 2.5=e 1.1=dar	3	4
+qokeeody	4	3.1=q 2.6=ok 1.2=e 4.1=e 3.8=od 2.16=y	3	1
+qokeeody	4	3.1=qok 2.5=e 1.2=e 4.5=ody	3	3
+qok	3	2.1=qo 1.16=k	2	4
+qok	3	3.1=q 2.6=ok	3	1
+qok	3	3.1=qok	3	2
+qoka	2	2.1=qo 1.16=k 4.11=a	2	3
+qoka	2	3.1=q 2.6=ok 1.11=a	3	4
+qoka	2	3.1=qo 2.10=ka	3	1
+qokch	1	2.1=qo 1.16=k 4.12=ch	2	3
+qokch	1	3.1=q 2.6=ok 1.13=ch	3	4
+qokch	1	3.1=qok 2.15=ch	3	1
+qokalar	1	3.1=q 2.6=ok 1.11=a 4.14=l 3.3=ar	3	2
+qokalar	1	3.1=qo 2.10=ka 1.7=l 4.11=a 3.12=r	3	2
+qokchdar	1	2.1=qo 1.16=k 4.12=ch 3.10=d 2.14=ar	2	1
+qokchdar	1	3.1=q 2.6=ok 1.13=ch 4.7=da 3.12=r	3	2
+qokchdar	1	3.1=qok 2.15=ch 1.1=dar	3	4
+qokail	1	3.1=qo 2.10=ka 1.9=i 4.14=l	3	3
+qokail	1	3.1=qok 2.12=ai 1.7=l	3	4
+qokcha	1	3.1=q 2.6=ok 1.13=ch 4.11=a	3	3
+qokcha	1	3.1=qok 2.15=ch 1.11=a	3	4
+qokeear	1	2.1=qo 1.16=k 4.1=e 3.4=e 2.14=ar	2	1
+qokeear	1	3.1=q 2.6=ok 1.2=e 4.1=e 3.3=ar	3	2
+qokeear	1	3.1=qok 2.5=e 1.2=e 4.11=a 3.12=r	3	2

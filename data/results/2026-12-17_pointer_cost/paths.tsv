@@ -1,0 +1,31 @@
+word	path	short	fixed	one	manual	trim	freeQ
+qokain	3.1=qo 2.10=ka 1.9=i 4.8=n	0	0	1	0	1	1
+qokain	3.1=qo 2.10=ka 1.9=in	0	0	0	0	0	0
+qokaiin	3.1=qok 2.12=ai 1.9=i 4.8=n	0	0	1	0	1	1
+qokaiin	3.1=qok 2.12=ai 1.9=in	0	0	0	0	0	0
+qokeedy	2.1=qo 1.16=k 4.1=ee 3.10=d 2.16=y	0	0	0	0	0	0
+qokeedy	2.1=qok 1.2=e 4.1=e 3.10=d 2.16=y	0	0	0	0	0	0
+qokeedy	3.1=q 2.6=ok 1.2=e 4.1=e 3.10=d 2.16=y	1	1	1	1	1	1
+qokeedy	3.1=qo 2.10=k 1.2=e 4.1=e 3.10=d 2.16=y	0	0	0	0	0	0
+qokeey	2.1=q 1.10=o 4.6=k 3.4=e 2.5=ey	0	0	0	0	0	0
+qokeey	2.1=qo 1.16=k 4.1=e 3.4=e 2.16=y	0	1	1	1	1	1
+qokeey	2.1=qo 1.16=k 4.1=e 3.4=ey	0	0	0	0	0	0
+qokeey	2.1=qo 1.16=k 4.1=eey	0	0	0	0	0	0
+qokeey	3.1=q 2.6=oke 1.2=ey	0	0	0	0	0	0
+qokeey	3.1=qok 2.5=e 1.2=ey	0	0	0	0	0	0
+qokedy	2.1=qo 1.16=k 4.1=e 3.10=d 2.16=y	0	1	1	1	1	1
+qokey	2.1=q 1.10=o 4.6=k 3.4=e 2.16=y	1	0	0	0	0	0
+qokey	2.1=q 1.10=o 4.6=k 3.4=ey	0	0	0	0	0	0
+qokey	2.1=qok 1.2=ey	0	0	0	0	0	0
+qokey	3.1=q 2.6=ok 1.2=ey	0	0	0	0	0	0
+qokey	3.1=qo 2.10=k 1.2=ey	0	0	0	0	0	0
+qokey	3.1=qok 2.5=ey	0	0	0	0	0	0
+qotey	3.1=q 2.17=ot 1.2=ey	0	0	0	0	0	0
+qotedy	2.1=qo 1.14=t 4.1=e 3.10=d 2.16=y	0	1	1	1	1	1
+qotaiin		0	0	0	0	0	0
+daiin	3.10=d 2.12=ai 1.9=i 4.8=n	1	1	1	1	1	1
+daiin	3.10=d 2.12=ai 1.9=in	0	0	0	0	0	0
+aiin	2.12=ai 1.9=i 4.8=n	1	1	1	1	1	1
+aiin	2.12=ai 1.9=in	0	0	0	0	0	0
+chedy	1.13=ch 4.1=e 3.10=d 2.16=y	1	1	1	1	1	1
+shedy		0	0	0	0	0	0

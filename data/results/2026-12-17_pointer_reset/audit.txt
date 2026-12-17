@@ -1,0 +1,26 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl f77r.42 qokeedy qotedy qokeedy qokeedy qokeey (0, 1)
+zl f77r.42 qokeedy qotedy qokeedy qokeedy qokeey s aiin al (None, 0)
+zl word [(('other', 'fixed'), 10), (('other', 'longest_full'), 4), (('other', 'upper'), 11)]
+ZL f58r.5 3 11 4 am otar otar char ar al char ar ary
+zl word left rl []
+zl word right dshedy []
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it f77r.42 qokeedy qotedy qokeedy qokeedy qokeey (0, 1)
+it f77r.42 qokeedy qotedy qokeedy qokeedy qokeey raiin al (2, 3)
+it word [(('other', 'fixed'), 10), (('other', 'longest_full'), 7), (('other', 'upper'), 11)]
+common f111r.27 3 9 5 qokeey qokeody otey lkeedy chl lkeey daiin
+it word left rl []
+it word right dshedy []
+common max length 7
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+zl any [(('near', 'fixed'), 1), (('near', 'longest_full'), 10), (('near', 'upper'), 2), (('other', 'fixed'), 114), (('other', 'longest_full'), 14), (('other', 'upper'), 129)]
+ZL f33v.8 1 14 8 dar ar sheey keedy okchy okar okedy chy daiin dy dy dar aiin okary
+zl any left rl [('fixed', 1, 5), ('upper', 1, 4), ('fixed', 2, 7), ('upper', 2, 6), ('fixed', 3, 8), ('upper', 3, 6), ('fixed', 4, 9), ('upper', 4, 7)]
+zl any right dshedy [('upper', 1, 5)]
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+it any [(('near', 'upper'), 1), (('other', 'fixed'), 105), (('other', 'longest_full'), 13), (('other', 'upper'), 118)]
+common f116r.2 3 14 10 ain okeey okeey shy lar ar aiiin oky char ar okain ykanam
+it any left rl [('fixed', 1, 5), ('upper', 1, 4), ('fixed', 2, 7), ('upper', 2, 6), ('fixed', 3, 8), ('upper', 3, 6), ('fixed', 4, 8), ('upper', 4, 6), ('fixed', 5, 9), ('upper', 5, 7)]
+it any right dshedy [('upper', 1, 5)]
+common max length 12

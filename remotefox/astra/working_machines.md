@@ -350,3 +350,149 @@ You are back at pointer 2 and can continue through the five
 words above. This addition was fitted to the preceding word.
 The first six words now work, but iin followed by q remains
 impossible at all 279 observed ZL boundaries.
+
+## 11. Reset the pointer three times on f108v
+
+**One fitted table writes all ten words of f108v.40 in 36 turns.**
+Watch the middle six words. Each takes exactly four turns, so the
+same pointer is ready for the next q. The operator intervenes only
+before words 2, 3 and 9.
+
+This uses a **different setting from section 10**. With the previous
+table, even free pointer changes only get through qokee in word 7.
+Shortening an unused entry from ys to y and switching from the expected pointer 4 to pointer 3
+before word 7 extends the old example to eight words.
+
+### Set the wheel
+
+[Use the same four pink arrows on f57v](../../images/teorie/f57v_v_sipky.jpg).
+Label them 1 to 4 clockwise from the upper left. Keep the labels
+attached to the moving ring. Mark **107.9° clockwise from the top**
+on the fixed outer ring. This mark was chosen by searching the drawing.
+
+1. Start on pointer 4. For pointers 1, 2, 3 and 4 use input quarters
+   4, 1, 2 and 3 respectively. Turn ring 2 until the chosen slot in
+   that quarter meets the mark.
+2. Copy the piece in the [table](../../data/results/2026-12-17_pointer_reset/key.tsv)
+   for that pointer and slot. For instance, pointer 4 and slot 7 give
+   **da**. Move clockwise to the next pointer, wrapping from 4 to 1.
+   Pointer 1 and slot 11 now give **iin**. Together they write daiin.
+3. Continue in order. At a reset, replace the expected pointer with
+   the one indicated. Keep the mark, alphabet and table unchanged.
+
+The pieces start at the nearest outer sign. If the arrow falls in
+the gap just after that sign and before the next inscription, start
+at the next sign. Copy clockwise until the piece identifies one of
+the 17 slots at that pointer. Mark three longer copies in advance.
+Use **ee** and **iin** at pointer 1, slots 4 and 11, and **oke** at
+pointer 3, slot 4. The example uses only 12 of the 68 entries.
+
+| Word | Reset | Pointers | Input slots | Copy | Written |
+|---:|---|---|---|---|---|
+| 1 | Start at 4 | 4 1 | 7 11 | da · iin | daiin |
+| 2 | **2 → 4** | 4 1 2 | 17 4 16 | sh · ee · al | sheeal |
+| 3 | **3 → 2** | 2 3 4 1 | 1 4 1 8 | q · oke · e · dy | qokeedy |
+| 4 | | 2 3 4 1 | 1 4 1 8 | q · oke · e · dy | qokeedy |
+| 5 | | 2 3 4 1 | 1 4 1 8 | q · oke · e · dy | qokeedy |
+| 6 | | 2 3 4 1 | 1 15 1 15 | q · ot · e · y | qotey |
+| 7 | | 2 3 4 1 | 1 4 1 15 | q · oke · e · y | qokeey |
+| 8 | | 2 3 4 1 | 1 4 1 15 | q · oke · e · y | qokeey |
+| 9 | **2 → 3** | 3 4 1 | 15 1 8 | ot · e · dy | otedy |
+| 10 | | 2 3 4 1 | 1 15 11 11 | q · ot · a · iin | qotaiin |
+
+Save [line.py](../../data/results/2026-12-17_pointer_reset/line.py).
+Run `python3 line.py` to read the words back. The reader tries the
+expected pointer first. If it cannot finish a word it tries the
+others. Each word here has just one possible start. To write the
+line, use @ for a pointer selection and / for a space.
+
+`python3 line.py --write @4 7 11 / @4 17 4 16 / @2 1 4 1 8 / 1 4 1 8 / 1 4 1 8 / 1 15 1 15 / 1 4 1 15 / 1 4 1 15 / @3 15 1 8 / 1 15 11 11`
+
+### Try another page
+
+Run `python3 line.py --read "qokeedy qotedy qokeedy qokeedy qokeey"`.
+Both transcriptions of **f77r.42** begin this way. The same table
+reads the five words without a reset. The second word takes slots
+1 15 1 8, combining the **ot** of qotey with the **dy** of qokeedy.
+
+Then ZL has **s aiin al**. The table cannot supply the standalone s.
+IT has **raiin al**. Two resets suffice, but the last word has three
+possible readings. This disagreement gives no basis for choosing
+between the transcriptions.
+
+### What the operator still needs to know
+
+The reader can spot a failed word after seeing the writing. A writer
+still needs a reason to switch pointers at those three places.
+With spaces ignored, six equally short reset paths fit f108v.40.
+Even keeping whole words intact, over half of their distinct orders
+need at most three resets. The original order is easy to fit.
+
+Outside f108v, only **10 of 3,861** complete ZL prose lines pass
+with resets between words. All ten are four words or shorter.
+The repeated input 1 4 1 8 three times in a row also needs explaining.
+[See the search, neighbouring lines and controls in I585](../../data/results/2026-12-17_pointer_reset/README.md).
+
+## 12. Look one input ahead at q
+
+Change just the second input from **10** to **12**. The first
+pointer writes one more sign and the word gains an i. The two
+final turns stay exactly the same.
+
+| First pointer | Input slots | Pieces | Word | Next pointer |
+|---:|---|---|---|---:|
+| 3 | 1 **10** 9 8 | qo · ka · i · n | qokain | 3 |
+| 3 | 1 **12** 9 8 | qok · ai · i · n | qokaiin | 3 |
+| 3 | 10 12 9 8 | d · ai · i · n | daiin | 3 |
+| 2 | 12 9 8 | ai · i · n | aiin | 3 |
+| 3 | 1 6 2 1 10 16 | q · ok · e · e · d · y | qokeedy | 1 |
+
+### Write the two words
+
+Use the [four pink arrows](../../images/teorie/f57v_v_sipky.jpg)
+in their original clockwise numbering from the upper left.
+The [table in lookahead.py](../../data/results/2026-12-17_pointer_cost/lookahead.py)
+gives the pieces for each of the 17 slots on each pointer.
+
+1. Mark **17.5° clockwise from the top** on the fixed rim. Select
+   the input in the opposite quarter. Pointers 1, 2, 3 and 4 use
+   quarters 3, 4, 1 and 2. Turn the input slot to the mark.
+   Copy clockwise starting from the nearest outer sign. The table
+   gives the fitted length. Advance one pointer counterclockwise.
+2. Start on pointer 3, slot 1. Its outer inscription starts with
+   **qok**. Look up the next input on pointer 2 before writing.
+   Stop just before **o** if the next piece starts with o, or just
+   before **k** if it starts with k. Otherwise take all of qok.
+   At the end of a word take all three.
+3. With slot 10 next, the piece is **ka**, so write **qo**.
+   With slot 12 next, the piece is **ai**, so write **qok**.
+   In either case finish with slot 9 on pointer 1 and slot 8 on
+   pointer 4. You are back at pointer 3.
+
+Save the script and run `python3 lookahead.py --write 1 10 9 8`
+and `python3 lookahead.py --write 1 12 9 8`. The writer defaults
+to pointer 3. Try `python3 lookahead.py --read qokalar shedy` to
+see both failure modes.
+
+### What these examples cost
+
+The angle came from searching ordinary lines outside f108v.
+At this angle every allowed reading of qokain starts with **qo**
+on pointer 3, slot 1. Every reading of qokaiin requires **qok**
+there. Letting one contact change length picked that very slot.
+Removing the two words from training moved the exception elsewhere.
+
+The fitted rule writes **8,326 of 16,145** isolated words on even
+ZL folios with a free first pointer. It misses shedy. It gives
+two ways to write qokalar from pointer 3, both ending ready for
+pointer 2. Even knowing both pointers cannot separate these inputs.
+
+| Slots | Pieces |
+|---|---|
+| 1 6 11 14 3 | q · ok · a · l · ar |
+| 1 10 7 11 12 | qo · ka · l · a · r |
+
+The rule still needs a way to choose the first pointer. Carrying
+the pointer straight across spaces works less often than expected
+after qokain and qokaiin. [I586 measures where a second operation
+would have to help](../../data/results/2026-12-17_pointer_cost/README.md).
