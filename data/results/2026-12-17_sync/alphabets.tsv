@@ -1,0 +1,11 @@
+drop	coverage	offsets	collision	alphabet
+aiin	121311	68	-	al am ar ch d e f k l o p q r s sh t y
+al	122355	68	-	aiin am ar ch d e f k l o p q r s sh t y
+am	124265	68	-	aiin al ar ch d e f k l o p q r s sh t y
+ar	122137	68	-	aiin al am ch d e f k l o p q r s sh t y
+ch	114903	68	-	aiin al am ar d e f k l o p q r s sh t y
+e	107049	68	-	aiin al am ar ch d f k l o p q r s sh t y
+l	118188	68	-	aiin al am ar ch d e f k o p q r s sh t y
+o	102812	68	-	aiin al am ar ch d e f k l p q r s sh t y
+r	121905	68	-	aiin al am ar ch d e f k l o p q s sh t y
+sh	120780	68	-	aiin al am ar ch d e f k l o p q r s t y
