@@ -6499,3 +6499,11 @@ sekce = "I"
 fakt = "[If e length is determined by the current setting and basic contact, f75r.13 and f75r.38 together require five starts after qo](../data/results/2026-12-17_copy_memory/README.md)."
 cisla = "111 and 22112 on the same side. One count edit would allow four starts. On ZL and IT agreement a single online rule requires at least 11 starts for e length, 5 for i in a…n, 3 for benches and 14 jointly."
 kontrola = "Two algorithms, explicit witnesses and 270 brute force checks. Four unrestricted response trees miss 105/4212 disjoint tails jointly, four with separate rules per side. Counts that consume an additional plaintext letter can evade this constraint."
+
+[[fakt]]
+kod = "I571"
+stav = "⚠"
+sekce = "I"
+fakt = "[With one e per input and separate i and bench forms, 17 choices exclude 32 of 4220 agreement tails after a fixed qo reset](../data/results/2026-12-17_contact_budget/README.md)."
+cisla = "28 first contacts and 19 after k. Two free starts or a new tree on each side suffice in this relaxation. The best binary split by preceding unit misses 24, matched by 272/999 boundary deals."
+kontrola = "One unrestricted response tree per preceding unit misses 13, matched by 3/999 boundary deals. Raw ZL misses 55/5154 with one tree. Refit each control. 120 subset and 120 binary exhaustive checks. Contact boundaries assumed known."

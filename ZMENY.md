@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 05:21 · **One fixed reset has 17 inputs for 28 first contacts.** Separate e steps leave 32 exceptions in 4,220 tails. Two free starts suffice, but splitting by the preceding sign leaves 24. [I571](data/results/2026-12-17_contact_budget/README.md)
+
 - 05:10 · **Two rows on f75r need five starts if e length only records the setting.** One count edit would allow four. Across the book a common rule for e, i and bench marks needs at least 14 starts. [I570](data/results/2026-12-17_copy_memory/README.md)
 
 - 05:00 · **Moving ring 4 by one spoke either way breaks the 17-letter key.** Four settings work. Training chooses a two-spoke move that loses 20 held sites. [I569](data/results/2026-12-17_inner_shift/README.md)

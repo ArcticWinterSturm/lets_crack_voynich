@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-959 runs, 46 family envelopes; result written for 649, "not written" for 310.
+960 runs, 46 family envelopes; result written for 650, "not written" for 310.
 
 ## 2026-12-17
 
@@ -11,6 +11,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [after_i](2026-12-17_after_i/README.md) | astra | no | I559 | `data/results/2026-12-17_after_i/seam.py` |
 | [bench_incoming](2026-12-17_bench_incoming/README.md) | — | undecided | — | `data/results/2026-12-17_bench_incoming/replay.py` |
 | [centre_threshold](2026-12-17_centre_threshold/README.md) | — | undecided | — | `data/results/2026-12-17_centre_threshold/replay.py` |
+| [contact_budget](2026-12-17_contact_budget/README.md) | astra | open | I571 | `data/results/2026-12-17_contact_budget/capacity.py` |
 | [copy_memory](2026-12-17_copy_memory/README.md) | astra | open | I570 | `data/results/2026-12-17_copy_memory/counts.py` |
 | [copy_rule](2026-12-17_copy_rule/README.md) | astra | partly | I557 | `data/results/2026-12-17_copy_rule/choose.py` |
 | [i536_physical_seams](2026-12-17_i536_physical_seams/README.md) | — | holds | — | `data/results/2026-12-17_i536_physical_seams/physical_seams.py` |
