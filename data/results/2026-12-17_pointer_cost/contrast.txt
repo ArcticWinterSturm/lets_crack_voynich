@@ -1,0 +1,5 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+optimum True 8391 1.2
+{'case': 'excludeQ', 'free': '1.2', 'train': 8391, 'even': 8301, 'pair': 0, 'code': 'dar * rok vro yv rod l dal i o a ya ch t s k yd qo m ra dar e ok rok v od k dal ai rop ar ch y ot q m ar e ok vro yv od k d pai r yar pch ot al yd e oke vro yv ody k da n p r a ch ypch l dk sh yd'}
+optimum True 8391 1.2
+{'case': 'omitPair', 'free': '1.2', 'train': 8391, 'even': 8303, 'pair': 0, 'code': 'dar * rok vro yv rod l dal i o a ya ch t s k yd qo m ra dar e ok rok v od k dal ai rop ar ch y ot q m ar e ok vro yv od k d pa r yar pch ot al yd e oke vro yv ody k da n p r a ch ypch l dk sh yd'}

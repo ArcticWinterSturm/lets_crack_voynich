@@ -1,0 +1,7 @@
+src	group	sites	readable	readable_expected	joins	joins_expected	one_path	one_path_expected
+zl	all	7436	4138	3977.821	1583	1599.612	1416	1455.947
+zl	pair	235	141	130.206	31	45.915	31	45.915
+zl	ambiguous	175	96	93.568	58	55.969	49	49.52
+it	all	7395	4009	3847.076	1480	1522.752	1319	1389.565
+it	pair	241	141	129.031	31	46.24	31	46.24
+it	ambiguous	173	88	89.84	56	54.408	46	48.775

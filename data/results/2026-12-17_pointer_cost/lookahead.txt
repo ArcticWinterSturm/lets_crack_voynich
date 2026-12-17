@@ -1,0 +1,8 @@
+daiin   start 3   slots 10 12 9 8   pieces d · ai · i · n   next 3
+aiin   start 2   slots 12 9 8   pieces ai · i · n   next 3
+qokain   start 3   slots 1 10 9 8   pieces qo · ka · i · n   next 3
+qokaiin   start 3   slots 1 12 9 8   pieces qok · ai · i · n   next 3
+qokeedy   start 3   slots 1 6 2 1 10 16   pieces q · ok · e · e · d · y   next 1
+qokalar   start 3   slots 1 6 11 14 3   pieces q · ok · a · l · ar   next 2
+qokalar   start 3   slots 1 10 7 11 12   pieces qo · ka · l · a · r   next 2
+shedy   no reading

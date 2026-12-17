@@ -1,0 +1,9 @@
+table	mode	fold	lines	signs	start	schedule	offset	direction	tenths	chosen	full	previous	refit	per_line	possible	ties
+relax	word	odd	1937	74153	pair	follow	2	-1	175	7442	83	13981	7442	3438	612	1
+relax	word	even	1915	73722	pair	follow	2	-1	175	7489	67	13982	7489	3477	570	1
+relax	any	odd	1937	74153	pair	fixed	0	1	2342	2062	1131	9119	2062	2062	1131	14
+relax	any	even	1915	73722	pair	fixed	0	1	2342	2134	1093	9375	2134	2134	1093	14
+short	word	odd	1937	74153	pair	follow	2	-1	175	10048	25	16730	10048	5640	286	1
+short	word	even	1915	73722	pair	follow	2	-1	175	10106	25	16594	10106	5603	248	1
+short	any	odd	1937	74153	pair	fixed	0	1	2342	2062	1131	9900	2062	2062	1131	14
+short	any	even	1915	73722	pair	fixed	0	1	2342	2134	1093	10179	2134	2134	1093	14
