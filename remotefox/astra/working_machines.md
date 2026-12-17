@@ -180,3 +180,32 @@ at `ke` and there are two readings. On other spellings the home-32
 table gives one reading at 504 of 1,842 ZL sites. It fails to give
 any reading at 1,235. The [tables and the source-text test](../../data/results/2026-12-17_q_repeat/README.md)
 show why even a perfect count on selected gaps is insufficient.
+
+## 6. Keep one inner contact per letter and watch a diameter
+
+This key fits in 17 entries. Each letter has a permanent spoke and
+an inner sign. The outer disc can overrule it at just one diameter.
+[Download the standalone Python reader](../../data/results/2026-12-17_inner_key/solis.py)
+or follow [the five recorded turns](../../data/results/2026-12-17_inner_key/demo.txt).
+The message `solis` is an illustration.
+
+![At l in solis, inner 61 points to outer 19. A half turn selects the same l at 27. Outer 53 writes qo. The joined result is tfqoet.](../../images/stroje/astra_solis.svg)
+
+1. Begin at outer 53, inner 7. Turn both discs until the spoke for
+   the next letter reaches the pointer. Usually copy the assigned
+   inner sign. Return only the inner to 7 after each step.
+2. Watch outer 53. If it arrives at the pointer, write `qo` instead.
+   If 53 is opposite the pointer, turn both discs half a turn and
+   write `qo`. The spoke is another copy of the same input letter.
+3. For `s` and `o`, spokes 49 and 13 write `t` and `f`. Outer 33
+   is now at the pointer. For `l`, turn to 61. The pointer sees
+   outer 19. The extra half turn takes the inner to 27 and the
+   outer to 53. Write `qo`. Finish with `e` and `t` for `i` and `s`.
+4. Read `tfqoet` in reverse by looking up each ordinary unit. At
+   `qo`, turn both discs until outer 53 reaches the pointer and
+   read the letter of the inner spoke. Return only the inner.
+
+I selected home 7 after home 19 forced `qo` in place of the last
+`y` in `qokeedy`. Key 52 reads 1,355 of 2,215 intervals at home 7.
+On the evaluation pages 90 of 999 rearrangements equal or beat the
+selected score. [Which messages could it actually encode?](../../data/results/2026-12-17_inner_key/README.md)
