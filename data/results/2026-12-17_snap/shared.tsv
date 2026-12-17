@@ -1,0 +1,10 @@
+sample	mode	contacts	types	loss	options	words
+zl	loose	9	20	27	60/53 60/54 60/55 61/53 61/54 61/55 62/53 62/54 62/55	qokeedy=306 qokedy=275 qoteedy=76 qokeody=27 qoeedy=19 qody=16 qokeeody=14 qokody=8 qoedy=5 qoteeo=5 qoteeody=5 qokdy=4 qoeeody=3 qoteed=3 qeedy=2 qedy=1 qkeeody=1 qkeody=1 qokardy=1 qoody=1
+agreement	loose	9	19	21	60/53 60/54 60/55 61/53 61/54 61/55 62/53 62/54 62/55	qokeedy=272 qokedy=245 qoteedy=63 qokeody=23 qoeedy=16 qody=14 qokeeody=11 qokody=8 qoedy=4 qoteeody=4 qokdy=3 qoteed=3 qoteeo=3 qeedy=2 qoeeody=2 qedy=1 qkeeody=1 qkeody=1 qoody=1
+zl	loose	6	9	3	16/53 16/54 16/55 17/53 17/54 17/55	qokol=95 qokeol=50 qokeeol=8 qoeol=5 qool=4 qoeeol=2 qeol=1 qkol=1 qokeel=1
+zl	loose	9	11	2	45/53 45/54 45/55 46/53 46/54 46/55 47/53 47/54 47/55	qokor=31 qokcho=11 qotchor=11 qoor=10 qotcho=9 qokchor=8 qocho=2 qcho=1 qchor=1 qkor=1 qotch=1
+agreement	loose	6	8	2	16/53 16/54 16/55 17/53 17/54 17/55	qokol=87 qokeol=39 qokeeol=7 qoeol=5 qool=3 qoeeol=2 qeol=1 qkol=1
+zl	exact	9	10	1	45/53 45/54 45/55 46/53 46/54 46/55 47/53 47/54 47/55	qokor=31 qokcho=11 qotchor=11 qoor=10 qotcho=9 qokchor=8 qocho=2 qcho=1 qchor=1 qotch=1
+zl	exact	6	7	1	16/53 16/54 16/55 17/53 17/54 17/55	qokol=95 qokeol=50 qokeeol=8 qoeol=5 qool=4 qoeeol=2 qeol=1
+zl	exact	9	10	1	60/53 60/54 60/55 61/53 61/54 61/55 62/53 62/54 62/55	qokeody=27 qody=16 qokeeody=14 qokody=8 qoteeo=5 qoteeody=5 qokdy=4 qoeeody=3 qokardy=1 qoody=1
+agreement	exact	6	7	1	16/53 16/54 16/55 17/53 17/54 17/55	qokol=87 qokeol=39 qokeeol=7 qoeol=5 qool=3 qoeeol=2 qeol=1
