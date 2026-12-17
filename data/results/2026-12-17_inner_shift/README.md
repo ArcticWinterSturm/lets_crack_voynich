@@ -13,7 +13,7 @@ skript = "data/results/2026-12-17_inner_shift/inner_shift.py"
 verdikt = "open"
 vysledek = "Six usable keys at zero. Three other alignments admit any. At zero 17/119 feasible shuffles match 256/448 held. Searching all alignments selects shift 2 with 236/448, matched by 965/984 feasible shuffles."
 fakta = ["I569"]
-commit = "be6baa73"
+commit = "31d43c23"
 skripty = ["data/results/2026-12-17_inner_shift/diameters.py", "data/results/2026-12-17_inner_shift/inner_shift.py", "data/results/2026-12-17_inner_shift/shifted_text.py", "data/results/2026-12-17_inner_shift/verify_shift.py"]
 soubory = ["diameter_plan.md", "diameters.tsv", "diameters.txt", "grid.tsv", "grid.txt", "plan.md", "shift_keys.tsv", "shift_scores.tsv", "shifted.txt", "verify.txt", "winners.tsv"]
 data_v_gitu = true
@@ -83,7 +83,7 @@ permuted column and retain the parity of that ring-4 spoke before
 permutation. Take both ends of the resulting diameter. Use one
 permutation per draw across all comparisons. Repeat the entire
 selection on training sites. Resolve ties by the ordered unit tuple,
-then the smaller home. An unavailable draw has score zero.
+then the smaller home. An unavailable draw has score zero and a dash in the units field.
 
 | Search allowed | Usable draws / 999 | At least six keys at one setting | Actual held | Draws matching or beating held |
 |---|---:|---:|---:|---:|
