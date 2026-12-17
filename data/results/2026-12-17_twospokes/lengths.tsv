@@ -1,0 +1,7 @@
+home	context	supported	single_only	first_only	second_only	both_only	mixed_single	short_first	short_second	constant	first	second	gain
+19	left	1181	90	72	71	521	427	29	12	804	1074	1036	270
+19	right	1212	0	0	0	93	1119	0	0	812	1212	1212	400
+19	both	330	28	48	35	137	82	14	9	220	272	273	53
+32	left	1218	15	178	95	542	388	45	34	828	1045	1107	279
+32	right	1234	0	0	0	107	1127	0	0	823	1234	1234	411
+32	both	357	6	75	62	148	66	25	22	240	279	292	52
