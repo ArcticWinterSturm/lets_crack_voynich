@@ -6403,3 +6403,19 @@ sekce = "I"
 fakt = "[Commands at five row positions lead a short-window test at home 32 but rank 14/17 on whole strips. Copying Latin letters at output marks mostly gains paths by splitting transcription units](../data/results/2026-12-17_unwritten/README.md)."
 cisla = "VM2 on the I555 shared turn. At 32 all five fits select +17, +17, −17, +34, +17. Held 5722/8095 pairs and 1552/3726 triples, then 1759/4946 strips against 1731 without commands. At 19 output-triggered Latin copies raise 1750 to 2883, falling to 1932 when only complete single-character units may be copied."
 kontrola = "Plan f9d80b7f. All 16 displaced flag sets fitted independently. The 32 transfer and Latin boundaries are exploratory. Partial copies inside the named unit were necessary in 398/398 accepted strips containing ain, 202/202 with a benched gallows and 1/1273 with aiin. The grid already supplies aiin at 11 contacts and ain at zero. No plaintext recovered."
+
+[[fakt]]
+kod = "I559"
+stav = "✖"
+sekce = "I"
+fakt = "[Distinct outer turns after ain and aiin add at most nine of 4503 pairs under four shared-turn readers. Matched deals often do as well](../data/results/2026-12-17_after_i/README.md)."
+cisla = "Mask n-family lengths. Six boundary motions, homes 19 and 32, one stroke or multiple strokes per word. Best gain 9, mean maximum 6.473 in 1999 deals within page and target spelling, p = 0.2755. Before the target the gain is 10 of 3955, p = 0.6005."
+kontrola = "Plan 10d8af36. Holding the next initial unit too gives p = 0.182. A favourable reassignment gains 24. A planted quarter turn admits 2000 pairs against 1917 with a shared command. Direct forward checks on 1096 masks."
+
+[[fakt]]
+kod = "I560"
+stav = "⚠"
+sekce = "I"
+fakt = "[An i stroke and a numbered copy command can replace both arrows in I555. The resulting cipher works without spaces but fails on complete manuscript strips](../data/results/2026-12-17_twospokes/README.md)."
+cisla = "Of 63 distinct tables, 24 without arrows are complete and uniquely decodable from a known start. Writer 57 has 48 positions, 17 inputs and 11 prefix pairs resolved with at most two extra EVA characters. It admits 1 of 8095 manuscript pairs, 4 joined and 0 of 4946 strips."
+kontrola = "Post hoc construction after 18 collisions. Plan 5ba155c8. Exhaust finite unmatched suffixes. A flexible fragment reader with short on the second spoke admits 2008 strips at 19, with 352 of the 371 gains also admitted under the opposite orientation. Joint maximum against 1999 matched deals gives p = 0.179."

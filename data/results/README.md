@@ -2,18 +2,20 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-947 runs, 46 family envelopes; result written for 637, "not written" for 310.
+949 runs, 46 family envelopes; result written for 639, "not written" for 310.
 
 ## 2026-12-17
 
 | run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
+| [after_i](2026-12-17_after_i/README.md) | astra | no | I559 | `data/results/2026-12-17_after_i/seam.py` |
 | [bench_incoming](2026-12-17_bench_incoming/README.md) | — | undecided | — | `data/results/2026-12-17_bench_incoming/replay.py` |
 | [centre_threshold](2026-12-17_centre_threshold/README.md) | — | undecided | — | `data/results/2026-12-17_centre_threshold/replay.py` |
 | [copy_rule](2026-12-17_copy_rule/README.md) | astra | partly | I557 | `data/results/2026-12-17_copy_rule/choose.py` |
 | [i536_physical_seams](2026-12-17_i536_physical_seams/README.md) | — | holds | — | `data/results/2026-12-17_i536_physical_seams/physical_seams.py` |
 | [pieces17_full](2026-12-17_pieces17_full/README.md) | — | no | — | `data/results/2026-12-17_pieces17_full/verify.py` |
 | [return_switch](2026-12-17_return_switch/README.md) | astra | partly | I556 | `data/results/2026-12-17_return_switch/switch.py` |
+| [twospokes](2026-12-17_twospokes/README.md) | astra | partly | I560 | `data/results/2026-12-17_twospokes/writer_test.py` |
 | [unwritten](2026-12-17_unwritten/README.md) | astra | partly | I558 | `data/results/2026-12-17_unwritten/commands.py` |
 | [westwyk_layout_fixture](2026-12-17_westwyk_layout_fixture/README.md) | — | exploratory | — | `` |
 | [wheel_continuity_controls](2026-12-17_wheel_continuity_controls/README.md) | — | exploratory | — | `data/results/2026-12-17_wheel_continuity_controls/overlap.py` |
