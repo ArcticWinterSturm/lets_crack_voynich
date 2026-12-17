@@ -1,0 +1,3 @@
+different starts, character pairs 46995 visited 93041
+overlap 191 different readings 175 rounds 3
+cues checked 306
