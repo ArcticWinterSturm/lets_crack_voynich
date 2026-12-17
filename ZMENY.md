@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 14:48 · **One rule lets all four gallows restore a wheel setting.** Allow the gallows immediately before an outer ch. All six placements of p and f beside ch work equally well. A two-step bench would force the same second input whenever its shape repeats under a fixed key and order. [I575](data/results/2026-12-17_bench_contact/README.md)
+
 - 13:51 · **Two wheel readers can meet again at p after one misses a unit.** With p allowed just left of the pointer, 68 starts narrow to at most two. The next d in pdaiin merges them at home 19 but only one of 128 alternative keys repeats this. [I574](data/results/2026-12-17_sync/README.md) · [Walkthrough](remotefox/astra/working_machines.md#7-recover-after-missing-a-unit)
 
 - 13:17 · **Writing q can bring the pointer to the same three places from many starts.** A mandatory return to 13 does no better than matched deals. The apparent five-place starting sector disappears with several strokes per word. [I573](data/results/2026-12-17_snap/README.md)
