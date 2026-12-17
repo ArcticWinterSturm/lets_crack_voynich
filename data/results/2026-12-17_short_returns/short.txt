@@ -1,0 +1,12 @@
+60 exhaustive small instances and 1156 physical transitions verified
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl set 1613 one/two 9 5 with unknown 14 extreme 456
+zl adjacent 2215 one/two 9 5 with unknown 56 extreme 498
+zl room 4535 one/two 9 5 with unknown 56 extreme 497
+agreement set 1234 one/two 8 5 with unknown 13 extreme 361
+agreement adjacent 1660 one/two 8 5 with unknown 41 extreme 389
+agreement room 3495 one/two 8 5 with unknown 41 extreme 388
+whole lowest pooled (0.017587786492275093, 'italian_rusio_mascalcia_siciliano') lowest tested phase (np.float64(0.015474224115448144), 'latin_bernard_gordon_de_crisi')
+equal lowest pooled (0.01800774150373767, 'italian_rusio_mascalcia_siciliano') lowest tested phase (np.float64(0.014789383335534135), 'latin_bernard_gordon_de_crisi')
+block misses 0 0 zero-short block capacity 16872 17491
