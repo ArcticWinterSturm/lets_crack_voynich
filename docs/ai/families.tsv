@@ -1,0 +1,198 @@
+id	status	title
+hruba_s3c_plant	control	hruba s3c · controls
+hruba_s3c_prevring_inrowring4sign	old	hruba s3c · prevring · row+ring4_sign
+hruba_s3c_prevring_inrowring4any	old	hruba s3c · prevring · row+ring4_any
+hruba_s3c_prevring_inrowring3any	old	hruba s3c · prevring · row+ring3_any
+hruba_s3c_prevring_inrowring1any	old	hruba s3c · prevring · row+ring1_any
+hruba_s3c_prevring_inring4sign	old	hruba s3c · prevring · ring4_sign
+hruba_s3c_prevring_inrowhook311	old	hruba s3c · prevring · row_hook3+11
+hruba_s3c_ind_k0	old	hruba s3c · indicator · step 0
+hruba_s3c_ind_k0_rev	old	hruba s3c · indicator · step 0 · rev
+hruba_s3c_ind_k1	old	hruba s3c · indicator · step +1
+hruba_s3c_ind_k1_rev	old	hruba s3c · indicator · step +1 · rev
+hruba_s3c_ind_km1	old	hruba s3c · indicator · step −1
+hruba_s3c_ind_km1_rev	old	hruba s3c · indicator · step −1 · rev
+hruba_s3c_ind_k2	old	hruba s3c · indicator · step +2
+hruba_s3c_ind_k2_rev	old	hruba s3c · indicator · step +2 · rev
+hruba_s3c_ind_km2	old	hruba s3c · indicator · step −2
+hruba_s3c_ind_km2_rev	old	hruba s3c · indicator · step −2 · rev
+hruba_s3c_ind_k3	old	hruba s3c · indicator · step +3
+hruba_s3c_ind_k3_rev	old	hruba s3c · indicator · step +3 · rev
+hruba_s3c_page_cov20to40	old	hruba s3c · page · cover 0.2 to 0.4
+hruba_s3c	old	hruba s3c · other
+hruba_s3_plant	control	hruba s3 · controls
+hruba_s3_prevword_k0	reads	hruba s3 · prev word · step 0
+hruba_s3_prevword_k0_rev	reads	hruba s3 · prev word · step 0 · rev
+hruba_s3_prevword_k1	reads	hruba s3 · prev word · step +1
+hruba_s3_prevword_k1_rev	reads	hruba s3 · prev word · step +1 · rev
+hruba_s3_prevword_km1	reads	hruba s3 · prev word · step −1
+hruba_s3_prevword_km1_rev	reads	hruba s3 · prev word · step −1 · rev
+hruba_s3_page	reads	hruba s3 · page
+hruba_s3_ind_k0	reads	hruba s3 · indicator · step 0
+hruba_s3_ind_k0_rev	reads	hruba s3 · indicator · step 0 · rev
+hruba_s3_ind_k1	reads	hruba s3 · indicator · step +1
+hruba_s3_ind_k1_rev	reads	hruba s3 · indicator · step +1 · rev
+hruba_s3_ind_km1	reads	hruba s3 · indicator · step −1
+hruba_s3_ind_km1_rev	reads	hruba s3 · indicator · step −1 · rev
+hruba_s3_ind_k2	reads	hruba s3 · indicator · step +2
+hruba_s3_ind_k2_rev	reads	hruba s3 · indicator · step +2 · rev
+hruba_s3_ind_km2	reads	hruba s3 · indicator · step −2
+hruba_s3_ind_km2_rev	reads	hruba s3 · indicator · step −2 · rev
+hruba_s3_ind_k3	reads	hruba s3 · indicator · step +3
+hruba_s3_ind_k3_rev	reads	hruba s3 · indicator · step +3 · rev
+hruba_s3_page_cov20to40	reads	hruba s3 · page · cover 0.2 to 0.4
+hruba_s3	reads	hruba s3 · other
+hruba_s3_broken	old	hruba s3 · broken null
+hruba_plant_ind	control	hruba · controls · indicator
+hruba_plant_prevword	control	hruba · controls · prev word
+hruba_plant	control	hruba · controls
+hruba_ind_km2	old	hruba · indicator · step −2
+hruba_ind_km2_rev	old	hruba · indicator · step −2 · rev
+hruba_ind_km1	old	hruba · indicator · step −1
+hruba_ind_km1_rev	old	hruba · indicator · step −1 · rev
+hruba_ind_k0	old	hruba · indicator · step 0
+hruba_ind_k0_rev	old	hruba · indicator · step 0 · rev
+hruba_ind_k1	old	hruba · indicator · step +1
+hruba_ind_k1_rev	old	hruba · indicator · step +1 · rev
+hruba_ind_k2	old	hruba · indicator · step +2
+hruba_ind_k2_rev	old	hruba · indicator · step +2 · rev
+hruba_ind_k3	old	hruba · indicator · step +3
+hruba_ind_k3_rev	old	hruba · indicator · step +3 · rev
+hruba_ind	old	hruba · indicator · other steps
+hruba_prevword_km1	old	hruba · prev word · step −1
+hruba_prevword_km1_rev	old	hruba · prev word · step −1 · rev
+hruba_prevword_k0	old	hruba · prev word · step 0
+hruba_prevword_k0_rev	old	hruba · prev word · step 0 · rev
+hruba_prevword_k1	old	hruba · prev word · step +1
+hruba_prevword_k1_rev	old	hruba · prev word · step +1 · rev
+hruba_prevword	old	hruba · prev word · other steps
+hruba_glyph	old	hruba · as written
+hruba_cap1	old	hruba · cap1
+hruba_cap2	old	hruba · cap2
+hruba_old	old	hruba · old score
+resplit_hruba	old	hruba · coarse shards (resplit)
+kostra_p1_check	control	kostra p1 · check
+kostra_p1_s8	old	kostra p1 · small grid
+kostra_p1	old	kostra p1
+kostra_p1null_s8	old	kostra p1 null · small grid
+kostra_p1null	old	kostra p1 null
+kostra_p2v4_check	control	kostra p2v4 · check
+kostra_p2v4_s8_g24	reads	kostra p2v4 · sieve · 2-4
+kostra_p2v3_check	control	kostra p2v3 · check
+kostra_p2v3_s8_g24	reads	kostra p2v3 · small grid · 2-4
+kostra_p2e1	old	kostra p2e1
+kostra_p2v2_close	old	kostra p2v2 · close
+kostra_p2v2_weak	old	kostra p2v2 · weak
+kostra_p2v2_check	control	kostra p2v2 · check
+kostra_p2v2_s8_word	old	kostra p2v2 · small grid · word
+kostra_p2v2_s8_g24	old	kostra p2v2 · small grid · 2-4
+kostra_p2v2_s8	reads	kostra p2v2 · small grid · other
+kostra_p2v2_sb	old	kostra p2v2 · all configs (old)
+kostra_p2v2	old	kostra p2v2 · before tags
+kostra_p2_check	control	kostra p2 · check
+kostra_p2_s8	old	kostra p2 · small grid
+kostra_p2	old	kostra p2
+kostra_p3v2_sv	old	kostra p3v2 · silent vowels
+kostra_p3v4_check	control	kostra p3v4 · check
+kostra_p3v4_s8_g24	reads	kostra p3v4 · after p2v4 · 2-4
+kostra_p3v2_check	control	kostra p3v2 · check
+kostra_p3v2_s8_word	old	kostra p3v2 · small grid · word
+kostra_p3v2_s8_g24	reads	kostra p3v2 · small grid · 2-4
+kostra_p3v2_s8	reads	kostra p3v2 · small grid · other
+kostra_p3v2_sb	old	kostra p3v2 · all configs (old)
+kostra_p3v2	old	kostra p3v2 · before tags
+kostra_p3	old	kostra p3
+kostra_p4v	old	kostra p4v
+kostra_p4s	old	kostra p4s
+kostra_p4	old	kostra p4
+kostra_p4c	reads	kostra p4c · Rosetta f66r in the canon
+kostra_p5	old	kostra p5
+p2_repro	old	kostra p2 · repro (one-off)
+p3cov	old	kostra p3 · coverage (one-off)
+f66r	old	Rosetta (f66r stateful)
+sitostav	old	sieve with state (fingerprints)
+sito	old	sieve
+solver	old	reverse solver
+old_teorie	old	theories of the wheel, old runs
+teorie	old	theories of the wheel
+jadro	old	word core
+seamc	old	seam constraints
+kolo	old	kolo · older wheel tests
+try	control	try (one-off scripts)
+solverkolo	reads	solver kolo · soft wheel HMM
+solvermotion	reads	solver kolo · learned motion
+ramstav_check	control	ramstav · controls
+ramstav	reads	ramstav · frame state, core content
+verdictg_check	control	verdict by gain · controls
+verdictg	reads	verdict by gain · new s3b programs
+verdict_check	control	verdict · controls
+verdict	reads	verdict · s3b families without null
+sieve_pool_cut	reads	sieve pool · l2 · readback cut
+sieve_pool_compl	reads	sieve pool · l2 · cut complement
+sieve_pool_l2x_cut	reads	sieve pool · l2x · readback cut
+sieve_pool_l2x_compl	reads	sieve pool · l2x · cut complement
+sieve_pool_l2xd_cut	old	sieve pool · l2xd · readback cut
+sieve_pool_l2xd_compl	old	sieve pool · l2xd · cut complement
+sieve_pool_l2xd2_cut	old	sieve pool · l2xd2 · readback cut
+sieve_pool_l2xd2_compl	old	sieve pool · l2xd2 · cut complement
+sieve_pool_l2xd3_cut	old	sieve pool · l2xd3 · language reader
+sieve_pool_l2xd4_cut	reads	sieve pool · l2xd4 · F to 0.89
+sieve_pool_l2xd3des_cut	old	sieve pool · l2xd3 · designed key
+sieve_pool_l2xd3merge_cut	old	sieve pool · l2xd3 · merge alphabet
+sieve_pool_l2xd3mergedes_cut	old	sieve pool · l2xd3 · merge, designed
+sieve_pool_l2xd3drop_cut	old	sieve pool · l2xd3 · drop alphabet
+sieve_pool_l2xd3dropdes_cut	old	sieve pool · l2xd3 · drop, designed
+sieve_pool_l2u3_cut	reads	sieve pool · l2u3 · from the entry unit
+sieve_pool_l2u3merge_cut	reads	sieve pool · l2u3 · merge alphabet
+sieve_pool_l2xd2merge_cut	old	sieve pool · l2xd2 · merge alphabet
+sieve_pool_l2xd2drop_cut	old	sieve pool · l2xd2 · drop alphabet
+survdl_null	reads	survivor read v2 · null machines
+survdl	reads	survivor read v2 · dl a unit
+survread_null	reads	survivor read · null machines
+survread	reads	survivor read · l2xd2 fold survivors
+sieve_pool	reads	sieve pool · every axis, per hand
+geo_readback	reads	geo readback · f66r · wave 1
+geo_readback2e	control	geo readback · f66r · wave 2, input 4
+geo_readback2f	control	geo readback · f66r · wave 2, all read.
+geo_readback2	reads	geo readback · f66r · wave 2
+geo_readback3d	control	geo readback · f66r · wave 3, input 4
+geo_readback3e	control	geo readback · f66r · wave 3, all read.
+geo_readback3	control	geo readback · f66r · wave 3
+label_readback	reads	label readback · labels · wave 1
+wheel_vm_power	control	wheel_vm power · floor 1 over many draws
+short_programs_w5abz	reads	short programs · word grammar A:B:Z
+short_programs_w4rotpara	reads	short programs · two turns · one quarter
+short_programs_w4rotsum	reads	short programs · two turns · one angle
+short_programs_w4rotany	reads	short programs · two turns · any quarter
+short_programs_w4rotcut	reads	short programs · two turns · fixed cuts
+short_programs_w4rotvis	reads	short programs · two turns · visible
+short_programs_w4rothid	reads	short programs · two turns · hidden
+short_programs_f66rcol	reads	short programs · f66r by lines · column
+short_programs_w3cutfirst	reads	short programs · state cut · A then B
+short_programs_w3cutturns	reads	short programs · state cut · A/B turns
+short_programs_w3eifix	reads	short programs · e/i clock · one quarter
+short_programs_w3eicut	reads	short programs · e/i clock · fixed cuts
+short_programs_w3eistep	reads	short programs · e/i clock · walks
+short_programs_w3eidrive	reads	short programs · e/i clock · driven
+short_programs_w2cut	reads	short programs · e/i step · fixed cuts
+short_programs_w2walk	reads	short programs · e/i step · walks
+short_programs_w2	reads	short programs · e/i step · one quarter
+short_programs_w1cutpara	reads	short programs · para · fixed cuts
+short_programs_w1cut	reads	short programs · fixed cuts
+short_programs_w1walk	reads	short programs · quarter walks · items
+round_trip	reads	round trip · cipher of Latin · battery
+round_trip_prefix	control	round trip · prefix · q · two pieces
+last_orders	reads	last orders · seen turn, alphabet given
+autokey_orders	reads	autokey orders · alphabet given
+untwist_tongues	reads	untwist tongues · triples, 27 languages
+untwist_sweep	reads	untwist sweep · through the battery
+state_more	reads	state more · two discs, two rules
+state_sweep	reads	state sweep · states of a wheel
+reader_sweep	reads	reader sweep · word cuts × readers
+bench_sieve	reads	bench sieve · state across the seam
+dial_sweep	reads	dial sweep · two discs · any copy
+dial_sieve	reads	dial sieve · two discs · line starts
+thread_envelope	reads	thread envelope · last layer · 12|34+
+short_programs	reads	short programs · f58r · 1-3 steps
+f58r_blind	control	f58r blind · VM2 · paragraph 1
+probe	old	agent probes (one-off)

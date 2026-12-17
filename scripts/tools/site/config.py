@@ -49,6 +49,9 @@ GIT_ONLY_DIRS = ("workbench",)
 # Pages written from registers before every build: page -> the module whose generate(root) writes it and its pictures
 # (scripts/tools/loupani_obalky.py: remotefox/loupani_obalky.md and images/loupani/ from its two toml registers).
 GENERATED_PAGES = {"remotefox/loupani_obalky.md": "tools.loupani_obalky"}
+# Files written from the registries before every build by the module's generate(root): the map for AI agents
+# (llms.txt in the root and the digests in docs/ai/).
+GENERATED_FILES = ("tools.ai_digest",)
 
 
 # The menu is a tree of the folders that hold documents, each folder inside the nearest folder above it that is in

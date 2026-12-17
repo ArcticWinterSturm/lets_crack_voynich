@@ -20,6 +20,7 @@ def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     monkeypatch.setattr(config, "ROOT", tmp_path)
     monkeypatch.setattr(config, "IMAGE_ORIGINS", [])
     monkeypatch.setattr(config, "GENERATED_PAGES", {})
+    monkeypatch.setattr(config, "GENERATED_FILES", ())
     monkeypatch.setattr(config, "MENU_PLACEMENTS", {})
     monkeypatch.setattr(config, "GIT_ONLY_FILES", set())
     monkeypatch.setattr(config, "GIT_ONLY_DIRS", ())

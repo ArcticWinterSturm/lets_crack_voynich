@@ -1,0 +1,823 @@
+code	state	section	sentence	result_folder
+A1	✔	A	Signs have a fixed place in the word	
+A2	✔*	A	The text is as predictable as a syllable spelling, not as a phonemic script	
+A3	✔*	A	Position rigidity 0.80	
+A4	✔	A	Word = prefix + core + ending from a small set	
+A5	✔	A	The word is almost completely described by the rule "which sign may follow which"	
+A6	✔*	A	Words are almost equally long	
+A7	✔	A	Gallows (`k t p f`) at most once in a word	
+A8	✔	A	Almost no doubled consonants and the fewest consonant clusters	
+A9	✔	A	Sukhotin: vowels `o e a y (n)`, consonants `k ch d l i r q s p ckh m`	
+A10	✔	A	Parts of the word carry information unevenly	
+A11	✔	A	Decomposition of the word's information (B)	
+A12	✔*	A	`p` and `f` do not stand before `e`	
+A13	✔	A	The word can be cut into ten places, but the places are not free	2026-10-02_slot_rings
+A14	✔	A	The word behaves as three parts (front piece, count of `e`, rear piece), but even these are not independent	2026-10-02_slot_pieces
+A15	✔	A	Counts of `e` and `i` between neighbouring words do not march in step; the places of the word are not held from word to word	
+A16		A	The vocabulary has two layers: words with one setting and words with a short appendage	2026-10-03_long_discs
+A17		A	Glued words are a habit of spacing short pieces and make up half of the words written once	2026-10-03_glued_words
+A18		A	Glued words can be split back with an error of about a tenth of the boundaries; the cautious cut takes only pieces that the manuscript also writes separately	
+A19		A	After splitting the glued words: vocabulary, word length, four cores, piece linkage and zero word linkage in B were largely a matter of gluing; words once, sheet, line margins and locality hold	
+A20	⚠	A	Words written once pile up at line margins and next to each other; that they are glued words, not typos, rests on a weak check.	
+A21		A	Before the first word of a line and of a paragraph stands an extra sign, after which a common word remains	2026-12-16_attached
+A22		A	Normalization shrinks the vocabulary to a half to a third, the share of words written once hardly Holds for the cut in two; after splitting all the way the share falls to 37 to 39% (A36).	
+A23		A	Extra signs before lines do not form a sequence; they follow the word before which they stand	
+A24		A	The line sign and the page are not two keys: within the page, lines with the same sign are not more similar	
+A25	⚠	A	The first word of a line has a start more often than a word inside (75% against 51%), but the whole excess is `d`/`y`/`s`, that is, the same phenomenon as A21	
+A26		A	The place of the word in the line says something about the word mainly at the line margins	
+A27		A	The second word of the line has fewer starts and it does not follow from the seam; against the hand's habit it shifts the same in all three hands (−6.2 / −7.3 / −5.6 points)	
+A28	⚠	A	At the end of the line stand three to four times more words ending in `am`, `m`, `ry`, `ly`; that a sign is added or swapped there, the test did not show; shortening is not visible	
+A29		A	The excess of words written once at the line end does not disappear with the line-end rule, the cut or the word length	
+A30	⚠	A	At the end of the line there are more words in `-am` and fewer in `-ol`, `-or`; that `m` stands in place of `r` or `l` does not follow from the counts and is not excluded	
+A31		A	Whether `m` at the line end stands for `r` or for `l` cannot be guessed from the text; the `ends` layer only marks the word	
+A32		A	Words in `-ly`, `-ry` stand everywhere where the writing ends; words in `-m` mainly at the right margin	
+A33		A	Words in `-ol`, `-or` avoid the line end in all hands, words in `-al`, `-ar`, `-am` become more frequent there	
+A34		A	The share of words in `-am` by sheet does not follow the line length; for hand 2 it differs by section in what the line ends with	
+A35	⚠	A	The first word after a mid-line drawing starts with `d`, `y`, `s` almost as often as a line's first word, so the special start is not tied to the left margin.	
+A36	⚠	A	After splitting the words outside the formula all the way, 37 to 42% of words written once remain; a text with shuffled signs gives the same, so it is not a property of the manuscript	
+A37	⚠	A	A finite set of word parts with gluing gives as many words written once in the written text as the manuscript; a list of whole written words does not	
+A38		A	Gluing is not just an omitted space: pieces inside a glued word written once link to each other differently than words across a space	
+A39		A	Around a long word written once there are no shorter words and it does not recur on the page; the spaces are not a division into equally long pieces	
+A40		A	A chain written once stands mainly at the paragraph start and in labels	
+A41		A	Glued words made of the shortest pieces stand at the line end	
+A42	⚠	A	Scribal errors are not enough for the words written once	
+A43	✖	A	"The word can be composed of common words" does not distinguish glued words from others	
+A44		A	On the scans long words written once are written without a space	
+A45	✖	A	Splitting words "all the way" is not a corpus: after it all vocabulary measures lie within the manuscript's range for texts without words	
+A46		A	How many measures distinguish the manuscript from a text without words, by form of the text	
+A47	▽	A	Word boundaries found from the text alone: the scribe's spaces are not chopping into equal pieces, but spaces in words drawn sign by sign are found just as well	2026-10-05_found_spaces
+A48	⚠	A	The difference between languages A and B is not the difference between chopped and continuous text	
+A49		A	Bucket corpus	2026-10-06_word_bits
+B1	✔	B	`k/t`, `p/f`, `ckh/cth`, `ch/sh` are interchangeable	
+B2	✔	B	The choice between them is not predicted by anything	
+B3	✔	B	It is not a dice roll: the hand has inertia	
+B4	✔	B	The number of strokes of `i` (`ain/aiin`) is a scribe's habit (only for hand 1; for hands 2 and 3 it goes with the sheet, see P29)	
+B5	✔	B	The count of `e` and the choice of `a/o` in the ending are NOT free	
+B6	✔	B	Images: `k/t` and `ch/sh` differ in shape, the same in behaviour; `a/o` two letters; the strokes of `i` are real strokes	
+B7	✔	B	A hidden letter (one sign = two letters) was not found	
+B8	~	B	Free variants do not carry a code with a fixed number of choices per letter — only with an error-free spelling	
+B9		B	Free shapes carry no letter code in bits: the gain from longer context comes from line composition, not order (reliable in eight long streams, weak in four).	2026-10-06_variant_code
+C1	✔*	C	The word carries as much information as a natural word	
+C2	✔*	C	A lot of one-off words	
+C3	✔	C	The vocabulary is open	
+C4	✔*	C	The 10 most frequent words cover 20–23%	
+C5	✔*	C	Frequent words are not shorter (Zipf does not hold on words, it holds on cores)	
+C6	✔	C	The most frequent cores	
+C7	✔	C	Hapaxes are longer and less probable by the rules of the script	
+C9	✔	C	The richness of the vocabulary in a small window lies in the band of real texts; people writing nonsense are scattered around it	
+C8	✔	C	The results do not depend on merging variants or on uncertain spaces	
+C10	⚠	C	After splitting the glued words the manuscript has a vocabulary as large as syllables; the only sure thing that distinguishes it from syllables is that pairs of neighbours almost do not repeat	
+C11		C	Sanskrit does not fit by words or by syllables; it fails on repeated neighbours like the other languages	
+C12		C	Gluing words by the manuscript's habit does not make a language into the manuscript	
+C13	⚠	C	The cut gives a language its word linkage back even when it returns only part of the spaces; the manuscript's zero linkage after the cut is therefore not the work of the cut	
+C14	⚠	C	A few languages have the seam and the narrow range of word lengths too; "no language has it" holds only for word linkage	
+C15	▽	C	Languages A and B are as close to each other as two works in the same language	
+C16		C	The seam in six languages differs from the manuscript's: there a whole word follows a few carrier words, in the manuscript it is one sign and spread out.	
+C17		C	The seam and the narrow range of word length of Amharic and Ge'ez are made by the syllabic script; a syllabic spelling makes a seam in other languages too and overshoots	
+C18	⚠	C	The six with a seam are no closer to the manuscript than languages without a seam, and "within the range of the manuscript" is shaky between works of the same language	
+D1	✔*	D	The start of a word depends on the end of the preceding one	
+D2	✔*	D	Cores in `k` have three forms depending on the neighbour	
+D3	✔*	D	Cores in `ch` never get a prefix	
+D4	✔	D	It is a whole system, not a single rule	
+D5	✔*	D	The last sign decides, not the identity of the word	
+D6	⚠	D	The direction is forward (the start of the next word changes)	
+D7	✔	D	Holds also for words that occur once	
+D8	✔	D	The same for all scribes	
+D9	✔	D	An isolated word has the default form `ok-`	
+D10	✔	D	About half of the linkage is optional spaces at short bits	
+D11	✔	D	The prefix rule explains only a quarter of the linkage; the rest is the choice of the kind of word by the end of the preceding one	
+D12	✔	D	The contextual helper vowel	
+D14	✔	D	The seam	
+D15	✔	D	After which ending what comes (B, 20,606 pairs)	
+D16	✔	D	The ending depends on whether anything follows the word	
+D17	⚠	D	In labels the cores that take `-ey/-eey` mid-line appear without an ending	
+D13	✔	D	No published generator produces the linkage across a space	
+D18		D	The seam reaches beyond the first sign: the word ending governs whether the next word gets a gallows	
+D19		D	The start of a word belongs to its own word, not to the word before it: the space does not stand only before the core	
+E1	✔*	E	Across the line end the linkage disappears	
+E2	✔	E	The lines nevertheless fill the width	
+E3	✔	E	The first word of a line has a protruding sign	
+E4	✔	E	Last word of the line: `-am` and `g`	
+E5	✔	E	The ornamented `p/f` marks the start of a paragraph	
+E6	✔	E	It is not verse	
+E7	⚠	E	The word order in the line is not scrambled	
+E8	✔	E	No column transposition	
+E9	✔	E	The first word of a herbal page is not a plant name	
+E11	✔	E	The space is largely given by the surrounding signs	2026-10-01_space_info
+E10	✔	E	No formulas	
+E12	✔	E	The line start follows the start of the line above it (by one line only)	
+E13	✔	E	Lines inside a paragraph begin almost only with `o s d y q t sh`; the second line avoids `q`	
+E14	✔	E	The extra letter before the first word of a line is chosen by the word it sticks to	2026-12-16_attached
+E15	✔	E	The text is not read downwards or diagonally	
+E16	~	E	First signs of lines: a rule across one line; acrostic only weakly excluded	
+E17	✔	E	The columns of letters in the margin are not an alphabet; numbering in a cycle is not excluded	
+E18	✔	E	There are no special signs for digits in the text; three places behave like a row of signs	
+E19	✔	E	There is no other place with a row of signs in a fixed order, neither in the transcription nor in the margins of the scans	2026-10-02_setting_marks
+E20	✔	E	The first sign of a line alternates one under another with a prevailing direction	
+E21	~	E	Line starts one under another do not go around one ring; but mere avoidance of the same sign is not enough either (T6)	2026-10-02_todo_mechanism
+E22	✔	E	The column on f49v, the ring on f57v and the column on f66r share a stock of shapes; the column on f49v does not keep the order of the ring	
+E23	✔	E	The signal of the grille test after splitting the glued words is the place of the word in the line	
+E24	○	E	A grille changed per sheet is not decided by the period test from the sheet start: nothing found, but the test misses a planted grille under manuscript conditions.	
+E25	▽	E	Hand 3: a grille by sheets above a word-by-word text with an exact word count is weakly excluded; the signal from the paragraph start was the first line of the paragraph	
+F1	✔*	F	**The identity of the preceding word does not help to guess the next**	
+F2	✔	F	Holds also on cores and by sections	
+F3	✔	F	A zero word gain is also had by the cipher "letter per word" and the copying generator	
+F4	✔	F	The linkage of neighbours is almost entirely at the boundary	
+F5	✔*	F	The fewest repeated word pairs of all texts	
+F6	✔*	F	Mild repetition of a word every other one (ABA)	
+F7	✔	F	Locally like an individual text, not like copying	
+F8	✔	F	Aligned repetitions: only a bump at distance 2	
+F9	✔	F	No stream of letters in one feature of the word, not even by lines	
+F11	✔	F	Real lists and tables do have word linkage	
+F12	✔	F	More random spellings of the same word will not make Voynich out of any text	2026-10-01_homophone_scan
+F13	✔	F	Even a stream of rare words has no linkage	2026-10-01_rare_stream
+F14	✔	F	The word order has a weak direction, half of it given by the seam	2026-10-01_order_asymmetry
+F15	✔	F	A line is not a record with fields	
+F10	✔	F	Class syntax after the neighbour is within the range of languages	
+F16	✔	F	Word linkage exists only at distance 1	
+F17	✔	F	The only linkage between words leads from the end of a word to the start of the immediately next one	
+F18	✔	F	Repeated runs of words: hands 1 and 3 below all texts, hand 2 after normalization within their range	
+F19	✔	F	Neighbouring words do not count	
+F20	✔	F	No key that shifts by words	
+F21	✔	F	Places that return with a variation are an order of magnitude fewer than in real texts, and they are not verbatim	
+F22		F	Second-order information in the streams of word classes is made by the composition of the line, not by the order: there is no hidden wheel over one word feature in the text	2026-10-06_hidden_wheel
+F23	⚠	F	Frequent word forms have neighbours above the seam, but largely it is done by words from the line margins, not by the order	2026-10-06_type_neighbours
+F24	⚠	F	In hands 2 and 3 no word piece behaves as a letter carrier with at most a quarter null words; with half nulls and for hand 1 the test does not decide.	2026-10-06_shape_or_word
+F25		F	Above the seam the order of inner line words carries little: hand 3 below resolution, hand 2 only through repetition, hand 1 about 20 mbit at the neighbour.	2026-10-06_tie_by_distance
+F26		F	In the stream of words there is no fixed rearrangement up to distance 24: no peak of linkage outside the neighbour	
+F27		F	The cracker of the "letter per word" table	2026-10-06_table_solver
+F28		F	Composition of the line	2026-10-06_line_composition
+F29		F	The cracker over words without a start	2026-10-06_table_solver
+F30		F	The cracker after undoing the swapping of words in the line	2026-10-06_table_solver
+G1	✔*	G	Neighbouring words have no agreement of endings (measured by the last sign; specification P30)	
+G2	✔	G	The preceding word does not govern the ending	
+G3	✔	G	The ending nevertheless carries a quarter of the word's information and something about the kind of word	
+G4	✔	G	Word ends: almost only `y n l r`, no `-s`, `-t`	
+G5	✔	G	**Few distinct ends × every stem takes almost all of them**	
+G6	✔	G	Typologically outside all groups	
+G8	✔	G	The ending depends on the rest of the word less than in a language, more than in a code from coordinates	
+G7	⚠*	G	Endings change with the place in the text as in texts in entry form	
+G9	✔	G	The stream of endings has no order	
+G10	✔	G	The start and end of the same word hardly know about each other	
+G11	✔	G	The word is a cell in a grid around a few cores	
+G12	✔	G	The end and the start belong to the word less than in languages	
+H1	✔	H	A and B are one vocabulary in two forms	
+H2	✔	H	The A–B distance is smaller than the fluctuation within A	
+H3	✔*	H	**Frequent words cluster**	
+H4	✔	H	Families of forms cluster, not individual words	
+H5	✔	H	**The unit is the sheet of parchment**	
+H6	✔	H	The text follows the production batch, not the picture	
+H7	✔	H	The "weather" of the sheet has several directions; the main one is the smooth transition A→B	
+H8	✔	H	No part of the word and no sign is spread evenly	
+H9	✔	H	With the sheet it is the minor spelling choices that change most	
+H11	✔	H	Common core of the script, the hand's personal style	
+H12	✔	H	The main results hold for each hand separately; the hands divide into two groups by the seam	
+H10	✔	H	Herbal A: vocabulary of pages without a slow drift in reading order	
+H13	✔	H	The text in the rings of hand 4 has the common script, but a ring is not a line	
+H14	✔	H	The writing order of the sheets cannot be estimated from the preference for endings; clusters by section are visible	
+H15	✔	H	A and B are one vocabulary, farther apart than two pieces of one book and closer than two books in one language	
+H16	✔	H	The ranges of the sieve are not narrower than the measures' own variance; the variance is made by the differences between hands	
+H17		H	The weather of the sheet is a preference, not a key: shapes are not renamed between groups	2026-10-03_group_keys
+I1	✔	I	Labels	
+I2	✔	I	Labels are not made of frequent words	
+I3	✔	I	Zodiac labels are not day numbers written the same way	
+I4	⚠	I	A plant label in the pharmacy resembles a word on the page of the same plant in the herbal — only for strong pairs	
+I5	✔	I	Labels hardly refer to the text of their own page	
+I6	✔	I	Image pairing pharmacy ↔ herbal narrows the search, does not determine the pairs	
+I7	✔	I	f57v: a row of 17 signs 4× in succession, with signs that are not found elsewhere	
+I9	✔	I	Gallows is not a word separator	2026-10-01_gallows_split
+I10	⚠	I	The text of a page refers to the labels of the same page only in the baths and weakly	
+I11	✔	I	How many labels can be found in the text	
+I12	✔	I	In the baths the labels of figures and the labels of pipes and water do not differ in form	
+I13	✔	I	A linkage to the text of their own page is had in the baths by the labels of figures, not by the labels of water	
+I14	✔	I	Bath labels are of all sections the closest to the common words of the text	
+I8	✔	I	Zodiac: 966 words of circular text on 12 pages	
+I15	✔	I	Zodiac labels do not count	
+I16	✔	I	A repeated first word of a page stands above different plants	
+I17	~	I	On plant pairs determined in advance from pictures alone, the label does not resemble the words of the herbal page	
+I18	✔	I	Zodiac labels are not a uniformly written numerical series (degrees, days, order); numbers mixed with words or variably abbreviated are not seen by the test.	
+I19	~	I	The label of a piece of a plant does not reliably resemble the words on the other side of the herbal folio	
+I20	✔	I	Zodiac and astronomy labels are not known names under simple substitution without prefix; one changed letter drops recovery of planted names from 10/10 to 0–3/10.	
+I21	✔	I	With Ponzi (2016) there is no contradiction: "47%" is for us the share of occurrences that are not found, for him the share of types that are found	
+I22	✔	I	Syllables of real texts cluster less than the words of the manuscript	
+I23	✔	I	f57v: in the rings outside the row a third of the pieces is a single sign and the signs go in twos before the word	
+I24	✔	I	f57v is not a table read along a ray: the rings are not aligned with one another	
+I25	~	I	The column of words	2026-10-02_glossary_f66r
+I26	✔	I	The scales inside drawings do not count: no series of counts grows by one and the seventeen is nowhere	
+I27	✔	I	Labels of one drawing are not siblings	
+I28		I	The same word stands as a label at completely different things in 62% of repeated labels; even on one page	
+I29	⚠	I	No conversion rule links labels across pages: a per-page key over endings with a shared zodiac list is excluded; whole-word keys or per-page lists are not seen.	
+I30	⚠	I	Six readers of the year 1450 over the baths: the description of the drawings is repeatable, predictions about the script gave nothing new	
+I31	⚠	I	On f57v the word after a group of marks is not composed of those marks; the marks stand before long words and repeat the end of the word before them.	
+I32	▽	I	A wheel built exactly by f57v: almost no reading can be read back and the real wheel does not do better than the control ones (a trial run)	
+I33		I	Centre of f57v: the four figures are not four views of one; the hands do not connect the figures around	
+I34		I	Labels are not common words with an extra sign in front	
+I35		I	Skeletons of words from the signs of the f57v wheel or from signs outside the wheel do not carry speech order: reduction to a skeleton lowers the linkage to the next word	2026-10-06_wheel_skeleton
+I36		I	A table turned by the seam	2026-10-06_state_from_seam
+I37		I	Pairs of single signs in the rings of f57v (`o d`, `l g`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k`, `l o`) are not signs only from word starts and do not come out as a swap at the word edge	2026-10-06_f57v_mark_pairs
+I38	⚠	I	In f57v ring items, the last mark of a group pairs with the first sign of the following word like neighbouring signs; seam versus in-word is not distinguished.	2026-10-06_f57v_marks_seam
+I39		I	An aid by the wheel theory	2026-10-06_wheel_device_trial
+I40		I	An aid with step 2	2026-10-06_wheel_device_step2
+I41		I	The first cracker	2026-10-06_wheel_device_solver
+I42		I	The layers of the wheel theory individually	2026-10-06_state_kinds
+I43		I	The seam is not one distribution of starts shifted around a circle	2026-10-06_seam_as_shift
+I44		I	The sign set of the f57v sign rings equals the set of signs standing at margins in the book; setting marks versus full letters is not distinguished.	2026-10-06_wheel_alphabet
+I45	⚠	I	Lone signs in ordinary text: two thirds hang on the neighbouring word on the scans, a third stand as separate words; uncertain spaces are as narrow as in-word gaps.	2026-10-07_glyph_gaps
+I46		I	The first sign of a line avoids the first sign of the line above it for all three hands; it belongs to the first sign of the line as such, not to an added extra sign	2026-10-07_line_start_under
+I47		I	A word start is omitted where it would double the sign before it, for `o` and `s`; for `y` only for hand 1, for `d` unsteadily; the seam also has equally strong avoidances without doubling	2026-10-07_doubled_start
+I48	⚠	I	A one-word line has an extra sign like longer lines; the first sign of a label is not a key to the word end	2026-10-07_label_first_glyph_key
+I49		I	More text will not help the first cracker with wheels turning fully; with wheels turning little it helps slowly (11 → 21% at eight times the text); one deal per length	2026-10-07_wheel_device_solver_scale
+I50		I	A wheel of the page as a simple division of pages into groups does not stand out above random divisions for hands 2 and 3	2026-10-07_state_groups_power2
+I51		I	A schedule of settings by lines	2026-10-07_state_line_cycle
+I52		I	Searching for a division of sheets into groups without guessing did not succeed; undecided, the experiment says nothing about the manuscript	2026-10-07_state_groups_search
+I53		I	A test of both wheels at once (table by sheet and seam) would need two to four times more words per sheet; more sheets will not help, the manuscript cannot be decided by this measure	2026-10-07_state_kinds_size
+I54		I	The second cracker (by linkage) partly cracks its own aid: with a known quadrant of the page and 48 thousand words; without knowing the quadrant not	2026-10-07_wheel_device_solver2
+I55		I	A word's start is not fully given by the previous word's end plus its own remainder; the previous end decides partly for hands 2 and 3, more weakly for hand 1.	2026-10-07_start_given_state
+I56		I	The word ending is determined neither by the remainder of the word nor by the end of the preceding word	2026-10-07_ending_given_state
+I57		I	Of the states readable from the text, the preceding word says something about the word start, the page about the ending; the first sign of the line nothing for hands 2 and 3, for hand 1 a weak trace	2026-10-07_parts_given_states
+I58		I	The third cracker finds the settings of pages only sometimes; the numbers of one run fluctuate by tens of points	2026-10-07_wheel_device_solver3
+I59	⚠	I	The first sign of the line and the word starts of the line: open for hand 1, nothing for hands 2 and 3; the first conclusion "chain across the first word" withdrawn	2026-10-07_line_glyph_reach
+I60		I	Marks on the wheel of f57v do not stand farther from their neighbours than words on the wheel and stand like short words; the distance does not distinguish a mark from a short word	2026-10-07_f57v_mark_gaps
+I61		I	The sign `v` stands almost only on the wheel of f57v; with signs 169 to 172 it is the fifth sign of the row with which the book does not write	2026-10-07_theory_page_figures
+I62	⚠	I	At the start of the rings of f57v a line is drawn: three strokes on one straight line that does not point to the centre; the boundaries of the quadrants of the row go elsewhere through words	2026-10-08_f57v_quarters
+I63	⚠	I	The rings of f57v are not aligned against the row; lines from the sign `d` of the row through the inscriptions of the centre meet at one point	2026-10-08_f57v_quarters
+I64		I	Of the 60 distinct words of the f57v wheel 24 stand only here, 11 elsewhere at most five times, 25 are common	2026-10-08_f57v_words
+I65	⚠	I	`dairal`, a word outside the wheel, does not open a paragraph or a page; it has the shape of a word from a line start	2026-10-08_f57v_words
+I66	⚠	I	Rare words of the wheel gather on pages with circles, not on pages where `dairal` stands	2026-10-08_f57v_words
+I67	⚠	I	Rings 1 and 3 of the f57v wheel are bound at the start by repetition; that the text did not fit into the third does not fit	2026-10-08_f57v_ring_order
+I68	⚠	I	Only two mark groups on f57v (`o d` `okeeod`, `l o` `lkeeol`) clothe the following word; in the book they share cores only after merging `k`/`t`; no general rule.	2026-10-08_f57v_rewrite_rule
+I69		I	Rings 1 and 3 of the f57v wheel are not read from right to left: neither the letters in words nor the items one after another	2026-10-08_f57v_reading_direction
+I70	▽	I	Laying the f66r word column counterclockwise on ring 4 is not a finding: the two matches sit on hooks of one shape and with one reading such matches are common.	2026-10-08_f66r_match_calibration
+I71	⚠	I	The column of signs on f66r has `sh`, 169 and 172; where from the wheel it takes them cannot be decided; `169v` are two signs	
+I72	⚠	I	The sign before a line on f66r and f49v does nothing with the words of the line that could be read off	2026-10-08_f66r_line_parts
+I73		I	The quadrants of the f57v wheel do not differ in content more than the number of tested features bears; the inscriptions of the centre do not go with the quadrants they connect	2026-10-08_f57v_quarter_words
+I74	⚠	I	Transitions in one scribe's text do not form a diagonal in the order of the wheel row (weak); for ring 4 the test cannot see (open).	2026-10-08_scribe_transitions
+I75	⚠	I	The seam is not a step along a ring of the f57v wheel for hands 2, 3 and 5; hand 1 shows only a weak, reading-dependent trace on ring 4.	2026-10-08_wheel_rotation_search
+I76	⚠	I	Pairs of f57v marks are in-word neighbours in the text in both orders, but do not stand out as swaps, seams or clothing (weak).	2026-10-08_mark_pairs_in_text
+I77	⚠	I	The columns of f66r among themselves	2026-10-08_f66r_column_alone
+I78	⚠	I	The lines of f66r are not variants of one sentence more than the lines of other pages; the same number of words is given by the line width (weak)	2026-10-08_f66r_lines_alike
+I79	⚠	I	The hooks of the fourth ring of the f57v wheel that the transcription reads `r` and `s`, are one shape; whether `r` or `s`, the sheet did not decide	2026-10-08_f57v_hook_shapes
+I80	⚠	I	The seam is not the row and the fourth ring of the f57v wheel turned against each other: from 10 to 20% of words it holds, below that open	2026-10-08_wheel_two_rings
+I81	⚠	I	A step of two places along the fourth ring of the f57v wheel is told by the seam of hand 1 only thanks to one word of the ring, `teodar` two places after `y`; a weak trace, one cell of the family I75	2026-10-08_wheel_ring4_step
+I82	⚠	I	The numbered signs of the f66r column stand at the second lines of paragraphs on `t` two of three; lines in `sair` are on the folio the second lines of paragraphs, in the book not (weak)	2026-10-08_f66r_paragraphs
+I83	⚠	I	The sign of the f66r column as a count reckoned from the end of the first ring: a trace on the edge (3.6% over all measures), not repeated on f49v; as an angle in the row nothing	2026-10-08_f66r_counting
+I84	⚠	I	Three f66r column words are written whole on the f57v wheel and have a sibling one glyph away in the column; the other eight are no closer than rare book words.	2026-10-08_f66r_words_from_wheel
+I85	⚠	I	The f66r word column is the nearest of 26 circular texts to the f57v wheel, but only through marks written side by side, carried by `sa` `l` `y`.	2026-10-08_f66r_words_from_circles
+I86	⚠	I	The seven-word template of the f66r column mostly ends in `-ry`/`-ly`, a line-end ending in the book; that the column carries margin words does not follow.	2026-10-08_f66r_column_line_edges
+I87	⚠	I	Marks in groups on the f57v wheel stand apart from each other more than the letters of a word and less than other items: the groups are groups on the scan	2026-10-07_f57v_mark_gaps
+I88	⚠	I	Words of the f57v wheel are built like book words but not like paragraphs of hands 1, 2, 3 and 5; they cannot be told apart from hand 4 (circle pages).	
+I89	⚠	I	Words that stand only on the f57v wheel do not differ in the order of glyphs from words the book writes once; they stand at groups of marks (weak) and neighbouring words have no fixed relation	
+I90	✔	I	A mark group on rings 1 and 3 of f57v followed by a word reads as an example of the seam rule: the last mark is the previous word's end, the word has the commonest start after it.	2026-10-26_wheel_inversion_seam
+I91	⚠	I	A setting own to each line and written nowhere is not there for hands 2 and 3 if it governed half the words or more; a seam set by lines is not there; for hand 1 a trace at word starts	
+I92	⚠	I	The word column of f66r is not a word of any of 19 European languages transcribed sign by letter; a language under a substitution the test would recognize	
+I93		I	The f57v row as an ordered alphabet with the ring-4 beak `v` as a setting does not read the text under any rotation, start, per-word setting or `vo` pointer.	
+I94	⚠	I	Pairs of marks of the wheel are of two kinds at word edges: `o d`, `o k` at the front do not meet on the same remainders, `l o` at the front and `l m`, `o d` at the back alternate on them	
+I95	⚠	I	Word classes by quadrants of the wheel (`e` without family `a` → both → family `a` without `e`) go forward along the line, but only as a place in the line, not as a state drawn by the words before	
+I96	⚠	I	The choice `k`/`t` follows the word's place in the line: `t` grows from line start to end in all hands; the count of `e` does not follow the place.	
+I97	✔	I	The eight inscriptions of the wheel centre are not a language transcribed sign by letter in 10 languages and 6 readings of signs	
+I98	⚠	I	Words of the wheel rings are not a language transcribed sign by letter: rings 3 and 4 with the centre never match in 10 languages and 4 readings.	
+I99	⚠	I	The extra letter at a line start pushes the first word like the seam but more sharply and never before `q`; undecided whether it is more than word construction.	
+I100	✔	I	No theory of the form 'set the wheel by the sign and read' produces the word next to the sign: 825 theories over f49v, f76r, f66r, the wheel and the book.	
+I101	✔	I	The transition graph of the centre is not a step along the line; the class of the previous word adds nothing above the seam; `k` → `t` follows line position.	
+I102	✔	I	No text set aside (126 circles, rays, labels, f66r, f57v) is a language transcribed sign by letter in 20 languages	
+I103	⚠	I	Repeated words hold a state almost only through the seam; a word's key features are its start and gallows, the least tied are last glyph, count of `e` and ending.	
+I104	✔	I	The sign before a line on f49v, f76r, f66r says nothing about the whole line (first glyphs, endings, share of `e`, share of `t`)	
+I105	⚠	I	Gallows and benches interrupt the memory of the text more than a visible space: share of the entropy of the glyph after g explained by the glyph before g	
+I106	⚠	I	A gallows in a bench behaves like a gallows carrying an `e`: such words sit between `e` words and bare-gallows words in line position and seam.	
+I107	⚠	I	Benches behave like runs of `e`: `ch` → `ee`/`e` has a twin in 41–42% of occurrences, `sh` → `eye` never (`eye` is not written), `sh` → `ee`/`e` 45–49%; words with `sh` stand at the front of the line	
+I108	✔	I	The unbound part of the word carries no language as one letter per word: last glyphs, endings, `e` counts and cores show no structure in word order.	
+I109	✔	I	The row as an ordered alphabet with rotation does not read f66r: 7,040 hypotheses, best 3.8 bits and a word salad.	
+I110	⚠	I	Word content has a small structure along the line above the seam and drift, linking neighbours up to about four words; the 'line colour' is the page colour (I112).	
+I111	✔	I	The bare `c` of the transcription is not `e`, it is a begun bench around a gallows: 48% at the word start, 64% before `t`/`k`, profile nearest to `cth`	
+I112	✔	I	The colour of a line (loop share, `e` count, share of A words) is the colour of the page: page and paragraph explain 22–28% of variance, the line above adds nothing.	
+I113	✔	I	Sudoku by states with a bench read `e e` (alternative): a free key glyph → letter separately for each of 64 states (class × half of the line × sign before) does not read the text	
+I114	✔	I	Primitive rewriting rules from pairs of wheel marks (`o d` = `o` → `d`) do not produce book words more often than random pairs.	
+I115	✔	I	A cracker with sign → 0–3 letters and a state-dependent key does not read the text; its gain over the null is only the key's freedom on sign frequencies.	
+I116	✔	I	The wheel as a table of rules by angle (ring items ↔ row places, many variants) does not bring the text closer to a language.	
+I117	✔	I	The rest of the family "key by state" against the right null and word = letter do not read the text	
+I118	✔	I	The frame of the word (start × ending) and the core: the frame is not an independent mark of setting and cycling through quadrants by words is not in it	2026-10-13_frame_core_counts
+I119	✔	I	Information budget of the word: the word carries 10 bits, the size of a language's word, and neighbours take almost nothing off it	2026-10-14_information_budget
+I120	⚠	I	Withdrawn pending recomputation: the cracker's planted-cipher check did not return the key, so the brute force over wheel procedures that read nothing has no verdict.	2026-10-14_lamac_teorie_proj_kalibrace
+I122	✖	I	A sieve of 111,859 and then 631,256 wheel programs that encrypt and measure found none reaching the manuscript's ranges; the planted cipher check passed.	2026-10-15_lamac_sito
+I121	✔	I	The word core as a letter or a 1–3 letter syllable does not read the text: the check passed, the manuscript stays within the range of nulls.	
+I123	✔	I	A machine built from the theory, with a passed check, does not read the text in Old French, Latin or eight other period languages.	
+I124	✖	I	A homophone sieve (letter → 2 or 3 items of the starting circle) does not beat the same sieve without homophones.	
+I125	✖	I	A reverse solver chopping words into wheel items with a turn shared per line separates no recipe from the nulls; median lines read 0.	
+I126	✖	I	A reverse solver with an annealed table of up to 10 recipes per word does not separate the manuscript from nulls (1 stuck shard of 144).	
+I127	✔	I	The sieve finds the right program on an unseen text, but a French cipher does not fall into the manuscript's ranges, so the manuscript is not such a cipher.	2026-10-16_sito
+I128	⚠	I	The sieve with a state (145 turning rules) is weak: its check failed, the planted rule ranked 126th of 145.	2026-10-16_sito_stateful
+I129	⚠	I	A stateful wheel does not compose the f66r Rosetta (`ykeeschem`) from 370,678 programs: 0 of billions of configurations, shuffled wheels and random targets also 0.	2026-10-17_f66r_rosetta_summary
+I130	✔	I	A stateful wheel skeleton does not compose the Latin-script f66r inscription from any of 300 readings: 0 of 2,950,272 configurations.	2026-10-17_kostra_inscription_report
+I131	✔	I	A stateful wheel skeleton does not compose the f66r inscription even letter by letter: 0 of 11,801,088 configurations over 1,920 readings.	2026-10-17_kostra_inscription_variants_report
+I139	✔	I	Checks of the skeleton tiers in the alphabet of units pass: tier 1 13 of 13 branches, tier 2 13 of 13, tier 3 10 of 13.	2026-10-16_kostra
+I140	✔	I	Brute-force score s2 does not see a partial cipher, so every s2 family's 'no' on the manuscript is weak.	2026-10-19_hruba_old
+I141	✔	I	The score s3b finds a partial cipher against a shuffled text of the manuscript's shape; the manuscript without a verdict	2026-10-19_hruba_old
+I142	⚠	I	Tier 2 of the skeleton on a small grid, group 2 to 4: nothing measurable, the grid does not decide	2026-10-18_kostra_p2v2
+I143	⚠	I	Undecided: a wheel turned once per page reads nothing, but brute force does not anneal a planted program in manuscript mode, so this says nothing about the wheel.	2026-10-19_hruba_old
+I144	⚠	I	In skeleton tier 2 the manuscript does not unwind onto the wheel better than onto shuffled wheels; the shift below the floor comes from word order, not the wheel.	2026-10-16_kostra
+I145	⚠	I	Seam table in the wheel alphabet (family `a` one unit, `ee`, bench `e`+X+`e`, `k` ≠ `t`, reading by occurrence): strong seams hold and sharpen, groups of marks of rings 1 and 3 (I90) fit 12 of 14	2026-10-21_seam_table_canon
+I146	⚠	I	A step +1 along the row of seventeen between the first units of neighbouring words (front frames of ring 3 `o` → `l` → `d` → `r`): the manuscript does not have it	2026-10-21_seam_row_step
+I147	⚠	I	A soft HMM solver over ring 2 finds no step k per word in the manuscript; the trace in hand 2 is most likely chance.	2026-10-21_solver
+I148	⚠	I	Undecided: brute force s3b with a turn per page or from the previous word reads nothing, but its check would fail in manuscript mode.	2026-10-19_hruba_old
+I149	✔	I	The frame is the state, the core is the content (cracker core → letter in the wheel alphabet, variant `cap1`): no in 9 languages	2026-10-21_lamac_ramstav
+I150	⚠	I	Rosetta f66r: a skeleton of the wheel with a substitution table of marks of rings 1 and 3 (`kostra_p4s`, 12 pairs) does not compose the inscription from the Latin reading, in the old reading	2026-10-22_kostra_p4s_canon_check
+I151	⚠	I	The seam (I145) as a hard condition on wheel programs without a key: it does not narrow the brute-force space; for a program with a state the seam carries the key, not the program's table	2026-10-22_navrh_sev_jako_podminka_2026-10-22
+I152	✔	I	A sieve of machines over the grammar lets 21.6% through tiers 1 and 2, nothing through tier 3; none reaches the manuscript's `q` share or hapax share.	2026-10-22_sieve_grammar
+I153	⚠	I	The turning rule prevring (last unit of the previous word looked up on a ring) cannot be measured by score s3c on the manuscript; undecided.	2026-10-19_hruba_old
+I154	⚠	I	I75 and I81 in the wheel alphabet (the place of the last unit on ring 1, 3, 4 → the first unit of the next word): nothing	2026-10-22_seam_ring_place
+I155	✖	I	Rosetta f66r in the canon with one scribal error (`kostra_p4c`), in progress: the device `copy4proj_above` at cut 34 does not compose the inscription without a slipped state; the whole is running	2026-10-22_kostra_p4c
+I156	⚠	I	A solver with a learned wheel movement is weak; the end of the previous word does not govern the movement.	2026-10-21_solver
+I157	✔	I	The row of seventeen: `o l r k t` at places 0, 1, 3, 6, 10 (triangular numbers) is a property of the wheel, not of the text; the shifts 1, 3, 6, 10 of the solver are the pairs `ol`, `or`, `ok`, `ot`	2026-10-22_row_shift_geometry
+I158	⚠	I	Reading back as a condition of the sieve (a reader with a wheel, key and setting must split the text unambiguously): it cuts 13 of the 15 surviving tier 1 to 3	2026-10-22_sieve_readback
+I159	⚠	I	The first sign of a line carries a state for the rest of the line: weakly in hands 1 and 2, not in hand 3	2026-10-22_line_start_state
+I160	✔	I	`q` at the word start is not a free prefix: it depends on the end of the preceding word (the seam goes across `q`) and on the unit after `o`	2026-10-22_q_origin
+I161	✔	I	Labels need no stateful cipher: the same word at different things proves no state; per-page state is refuted, a state reset at line start cannot be refuted.	2026-10-22_label_state
+I162	✔	I	The word → next word linkage measure works for read texts but is blind to the key: it measures correctness of state and turn, not the key.	2026-10-23_word_link_check
+I163	⚠	I	Under the word-link measure the manuscript is near zero on five pages and only weakly above a seam null overall; all cracker readings so far are degenerate.	2026-10-23_word_link_check
+I164	✖	I	The f66r Rosetta with one scribal error: no device composes the inscription without a slipped state; the 104 hits all need a slipped turn and read mush.	2026-10-22_kostra_p4c
+I165	⚠	I	No position behaves as a pseudo-random setting mark; the first sign of a line carries only the rest of the first word, most likely word construction (undecided).	2026-10-22_marker_position
+I166	⚠	I	The wheel centre as an automaton over four quadrants gives no or indistinguishable results on five pages; it stays an axis of the sieve.	2026-10-22_quarter_automaton
+I167	⚠	I	A seam from the wheel alone (after the last unit the wheel stands on an item, the next word begins with an item on the ray, in the quadrant, beside): none of 102 rules	2026-10-22_seam_physics
+I168	✔	I	Sieve of machines in the pool (`sieve_pool`, all axes, by hands): the check passed, the pilot `l2` gives the cost; reading back as a cut shrinks the computation ~13×	2026-10-23_sieve_pool
+I169	✔	I	In the wheel alphabet hand 2 does not reach the range of real texts in repeated word runs even after equalizing spaces; order above the seam is smaller still.	2026-10-23_canon_recount
+I170	✔	I	Word length in the wheel alphabet (changes A6 and A48): words are not almost equally long and herbal A and B do not differ in length; the seam differs still	2026-10-23_canon_recount
+I171	⚠	I	Sign and word measures of 5–6 Oct hold in the wheel alphabet except endings by hand; 'hands 2 and 3 have few endings' held only in EVA.	2026-10-23_canon_recount
+I132	✔	I	Skeleton tier 3 recognizes vowel-less Latin only with a silent set (12 of 13 seams); without it 0 of 4, though Latin is still detected as a language.	2026-10-18_silent_vowels_calibration
+I172	⚠	I	A periodic skipped turn is not refuted, only indistinguishable: the f66r inscription composes with slipped keys, but null tables compose too.	2026-10-22_kostra_p4c
+I173	⚠	I	A bare bench (ZL `ch`) as `ee`, or `e`: the wheel does not distinguish, the sieve takes both; a bench stands at the start of a run of `e`, the choice is predicted by the sign before the run	2026-10-22_sieve_targets
+I174	✔	I	A fixed random seed per page (`page_seed`) and recomputation of analyses of five pages under ZL and under RemoteFox's readings (f49v, f66r): no verdict of FAKTA flipped	
+I175	✔	I	Sieve: M11 for hand 2 only marks, does not cut (RemoteFox 23 Oct); hands 1 and 3 bit for bit unchanged	2026-10-22_sieve_targets
+I176	✖	I	Two-phase sieve (a sample of texts cuts a core before the full measurement): dangerous	2026-10-24_sieve_two_phase
+I177	✔	I	Sieve accelerated (class of blind cores once, tiers 2+3 up to the first failed condition, twins of programs, core in C for x86_64 and aarch64): verdicts bit for bit the same	
+I178	✖	I	Inverse sieve without a key (text back through a machine without a key, score word linkage of the reading): the check failed	2026-10-24_inverse_sieve
+I179	⚠	I	Survivors `l2xd` of hand 2 (6 cores with M11 as a cut, measurement 1): none reads hand 2; reading back 0.0 is blind to the key	2026-10-24_hand2_survivor_read
+I180	✔	I	Two faults of the sieve (reading back on cells instead of letters, fillers from words of the manuscript): measurement 1 overstated the survivors, measurement 2 corrects them	2026-10-24_sieve_fix_impact
+I181	✔	I	Check of the sieve, measurement 2: passed, 16 conditions M1 M2 M4 M6 M7 M8 M9e M9a M11 M13 M15 M16 M21 M27h M27x M28	2026-10-23_sieve_pool
+I182	✖	I	The manuscript decomposes into pieces, but they fit f57v no better than a shuffled wheel; the row of seventeen is not recovered from transitions.	2026-10-24_cipher_units
+I183	⚠	I	Verification of the survivors of the sieve of measurement 2 (`l2xd2`, fold, cut) by cracking, version 1: none reads its hand, most unverifiable	2026-10-24_sieve_survivor_read
+I184	⚠	I	Undecided: verifying sieve survivors by cracking reads no hand, but the sieve allowed only up to 0.5 foreign pieces against the manuscript's 82–89%.	2026-10-24_sieve_survivor_read
+I185	✔	I	Alphabet axis of the sieve (an open alphabet reduced to the number of cells of the input, fold / merge / drop): lossy plants under merge and drop read back, fold unchanged	2026-10-24_sieve_alphabet
+I186	⚠	I	Audit of the sieve's reading back: the ambiguity is the wheel's, but the cut measured a reader without a language	
+I187	✔	I	Check of the sieve, measurement 3 (reading back by a reader with a language, lmcer ≤ 0.10; key random / proposed, alphabet fold / merge / drop) and output axes from the input unit (`l2u`): both passed	2026-10-23_sieve_pool
+I188	✔	I	The wheel's unit inventory covers 98–99% of text units, but longer pieces fit no better than random book words; program coverage measures the turn model, not the inventory.	2026-10-25_wheel_coverage_bound
+I189	✖	I	A wheel turned after every letter (letter machine or counter machine) does not produce text with the manuscript's word construction.	2026-10-25_wheel_letter_turn
+I190	⚠	I	Frame or content (step 4 of the building-blocks theory; word slots beginning / core / ending): partly, four constraints; the rule against transfer undecided (mixture)	2026-10-25_cipher_units_slots
+I191	✖	I	Frame as state with the core read by one key shifted per frame class reads nothing up to 60% filler words; above that the test is blind.	2026-10-21_lamac_ramstav
+I192	✖	I	Rings 1 and 3 of wheel f57v do not carry the seam table any more than a wheel with dealt items: from all places ending → beginning fits the I145 seam as much as by chance	2026-10-26_wheel_inversion_seam
+I193	⚠	I	Pairs of marks of rings 1 and 3 are seam pairs clockwise: 5 of 9 at lift ≥ 2	2026-10-26_wheel_inversion_seam
+I194	✖	I	Signs the wheel writes but the book does not are not letter swaps: book words differing from a wheel word in that sign have no stable replacement.	2026-10-26_wheel_inversion_seam
+I195	⚠	I	In place of signs that the book writes rarely or not at all (`v`, `x`, 169 to 172), the book more often writes nothing: weak, most at `v` and ‹172›	2026-10-26_wheel_inversion_seam
+I196	⚠	I	Cores without the seam form a vocabulary the size of a language's words but with fewer forms than Latin; not Latin, not syllables; weak.	2026-10-26_core_vocabulary
+I197	✖	I	No shared rule composes words from pieces of f57v over 23 wheel relations (same item, neighbour, ray, row shift, ring, frame).	2026-10-26_wheel_atlas_rules
+I198	✖	I	One row shift per page over the wheel atlas (an outer wheel set per page as a row shift): no	2026-10-26_wheel_atlas_page_turn
+I199	✖	I	Brute force over programs cannot handle a partial cipher: a planted program in manuscript mode is not annealed from F 0.4 and recognized only at F 0.5.	2026-10-19_hruba_old
+I200	⚠	I	Word linkage is erased by any shuffling from the line up; in-word entropy and page colour are not explained by any language-based candidate (partly).	2026-10-26_word_order_operations
+I201	✔	I	Page colour lies both in the frame and in the word core; the page changes the core outside the path through the frame; whether as a setting or as the page vocabulary, the test does not distinguish	2026-10-26_page_colour_slots
+I202	✔	I	The count of `e` at a gallows and the `k`/`t` choice are page properties, not per-line settings, consistent with a per-page wheel setting with a small step.	
+I203	✖	I	Swapping Latin letter by letter with a fixed pattern does not reproduce the manuscript's in-word entropy, word length and vocabulary at once.	2026-10-26_low_entropy_substitution
+I204	✔	I	Manuscript words carry 9.1–10.0 bits as types and are spelled almost fully by a positional grammar; a word unit carries only 0.4 bit beyond the type.	2026-10-26_low_entropy_substitution
+I205	✖	I	Sieve of measure 4 in manuscript mode failed its check; the kept set reflects the scribe, not the mechanism.	2026-10-23_sieve_pool
+I206	✖	I	Code words from a positional grammar fit no point in all 11 columns; what decides is length–frequency assignment and the frame pair, not composing from the wheel.	2026-10-26_codeword_grammar
+I207	✔	I	The manuscript follows an abbreviation law like Latin, but so does every product generator; what it shares with language is the shape of the length distribution.	2026-10-26_abbreviation_law_a_glyphs
+I208	⚠	I	The linkage of the manuscript's words does not rule out a cipher with a fixed state	
+I209	✖	I	Page memory is not per double leaf	2026-10-26_bifolio_page_memory
+I210	⚠	I	The extra sign before a line is indistinguishable beyond the seam, with a hint at the first unit of the second word (+3.2 sd), most cheaply explained by word construction.	2026-10-26_column_char_line_info
+I211	✔	I	Output ring as a hidden state	2026-10-26_wheel_ring_state
+I212	✖	I	Graph of centre figures as state transitions	2026-10-26_wheel_ring_state
+I213	⚠	I	Babble as a step on the wheel	2026-10-26_neighbour_wheel_steps
+I214	✔	I	The seam of hands 2 and 3 is not produced by any cipher without a state per letter	2026-10-26_seam_without_state
+I215	✔	I	A gallows in a bench behaves like a gallows with `e` after it	2026-10-30_analysis_remotefox_canon
+I216	⚠	I	The shape of a gallows is tied per page beyond the number of `e`	2026-10-26_bench_shape_page
+I217	⚠	I	No jump of the wheel is visible around a bench	2026-10-26_bench_event
+I218	⚠	I	The choice of a bench against a spelled-out `e` in the same word goes weakly per page	2026-10-26_bench_written_out
+I219	✔	I	The number of `e` in a word changes with the page everywhere, not only at a gallows	2026-10-26_e_state_mark
+I220	✔	I	The number of `i` in the family `a` goes per page	2026-10-26_i_state_mark
+I221	⚠	I	The forms `ckhy` / `kchy` / `keey` of the same core are distributed differently per page	2026-10-26_bench_three_forms
+I222	⚠	I	The shift of the number of `e` and the shift of the number of `i` per page are almost unrelated	2026-10-26_e_i_one_knob
+I223	⚠	I	Wave 1 of the geometric search did not read f66r	2026-10-26_geo_readback_floor
+I224	✔	I	Copying pieces of the wheel cannot produce the per-page number of `i` and the number of `e` only by cutting off an item	2026-10-26_wheel_e_inverse
+I225	✔	I	After a run of `i` stands `n` (85.7%) or `r` (9.7%), before it `a` (94.6%): `a` + 1–3 `i` + `n`/`r` is a closed construction with two values.	
+I226	⚠	I	Peeling off the runs of `e` brings back the linkage between words, but it is the seam and words split before `ain`, not a plaintext linkage	2026-10-26_peel_page_layer
+I227	⚠	I	The labels of hands 1 and 4 and the rosette maps with a key from the first letter were not read by wave 1	2026-10-26_label_readback
+I228	✔	I	Signs `169` and `172` occur only on f57v and f66r, which share one scribe; for tests the wheel counts as hand 5.	
+I229	⚠	I	A known-text attack on the rosette map found nothing, but its machines do not test the theory	
+I230	⚠	I	The `wheel_vm` interpreter on a known answer: two defects fixed, remeasurement weak	2026-10-26_wheel_vm_known_overlap
+I231	⚠	I	Beaks of ring 1 as boundaries of the book's output sections: undecided	2026-10-26_beak_window_words
+I232	⚠	I	`q` as a mark of transition to the next quadrant of the row not supported	2026-10-26_q_quarter_sign
+I233	⚠	I	Word beginnings from ring 1: weak, rather against	
+I234	⚠	I	The linkage `-y` → `qo-` is the same per page within the limits of sampling	2026-10-26_qo_after_y_pages
+I235	✔	I	`q` stands on the wheel once, in `qokar` on ring 1 behind the beak `v`; in the book 5,434 words have it, almost always at the start.	
+I236	✔	I	No ring of the wheel has all 17 row signs, so 'find the same sign on a ring' cannot write 3 to 5 of the 17 letters at any turn.	
+I237		I	A dial in the lower left of the rosette map has 8 inscriptions separated by triple strokes at 45°, one of them rotating.	
+I238	⚠	I	Wave 2 of the geometric search with the anchor `q` did not read f66r	2026-10-27_geo_readback2
+I239	⚠	I	The ending `n` / `r` of the family `a` changes with the page (wheel configuration) with the stem and the number of `i` held	2026-10-27_icount_instruction
+I240	✔	I	The number of `i` does not determine the ring of the next word on the wheel in hands 1 and 2	2026-10-27_icount_instruction
+I241	✔	I	A bench does not stand on a ring switch more often than the null	2026-10-27_bench_switch
+I242	⚠	I	Grammar of moves from `qokar` on the q-lines of f66r: weak	2026-10-28_qline_moves
+I243	⚠	I	The centre of the wheel as a map of jumps: the text does not confirm it	2026-10-28_jump_map
+I244	⚠	I	Wave 3 of the geometric search (a wheel step by the number of `i` or `e`) did not read f66r	2026-10-27_geo_readback3
+I245	⚠	I	The sign at a line of f66r as a turn of the inner disc: weak, in practice no	2026-10-28_line_sign_turn
+I246	⚠	I	Wave 2 with input on ring 4 did not read f66r	2026-10-29_geo_readback2e_controls
+I247	⚠	I	Wave 3 with input on ring 4 did not read f66r	2026-10-29_geo_readback3d
+I248	✔	I	A fixed reading of a word worsens a plant with benches in a different order, all readings find it	2026-10-30_geo_readback_readings_control
+O/H5, H6	**known**	O	H5, H6 sheet as a unit; late herbal A goes with pharmacy	
+O/H7, H1	**known, with a counterexample**	O	H7, H1 transition A→B	
+O/G5 (slabiky)	**known**	O	G5, section M words as syllables, Chinese	
+O/G5, G6	partly known	O	G5, G6 few endings × every stem	
+O/E11	**known**	O	E11 spaces from surrounding signs	
+O/I1–I3, I11	**known**	O	I1–I3, I11 labels	
+O/I9	new (nobody seriously defends the hypothesis)	O	I9 gallows as a separator	
+O/L (zkratka)	hypothesis known (Feely 1943, Gibbs 2017, Davis 2022), test not found	O	abbreviation "beginning + ending class"	
+O/D14–D17, F11, F12, G8, H3, H4, C9	not verified in the survey	O	D14–D17, F11, F12, G8, H3, H4, C9	
+P1		P	The first word of a line is an ordinary word with an extra letter; `p/f` gather in a paragraph's first line, `-m`/`-g` at line ends; each page has its own ending colour.	
+P2		P	Morphology yes, syntax no: a word = compartments filled independently, no irregular word; word order distinguishes nothing, no class has its own endings, no stable function words, no formulae	
+P3		P	The ending is controlled not by the neighbouring word but by the page; for the same stem a series of endings alternates within one line (`qokal qokal cheety qokaiin qokar qokain chedy qokam`, f80r.13)	
+P4		P	The word boundary is unstable: `cheol kain` / `cheo lkain` / `cheo l kain`; standalone little words are endings written separately (`otaram` / `otar am`)	
+P5		P	The unbroken rules are all positional: no line mark before `q`, `daiin/saiin` never open a paragraph, standalone `am` only at line end, standalone `s` only before a vowel.	
+P6		P	Echo (`qotcham cham`, `tedy otedy tedy`) and chains of twins differing by one letter (`dain dail dair`; labels `otar am / otar al / otalar / otalam`)	
+P7		P	Labels are ordinary words of the text of the same page; they almost never begin with `qo-`, in the baths almost never with `ch-/sh-`	
+P8		P	To verify (one reader only): `-edy` as `-ed` plus an exchangeable ending, and several recurring line openers and closers in the recipes.	
+P9		P	`chol daiin` in hand 1 is a seam of signs, not a word order	
+P10	~	P	A label in the baths is a longer word in the shape of both the first and the last word of a line	
+P11	~	P	Word classes are not distributed differently per page; the test sees only a strong signal	
+P12		P	The ending does not sort a word into a class	
+P13		P	`-edy` in B is not the free `d` of A glued on	
+P14		P	In the recipes a word does not stick to one paragraph	
+P15		P	Reading the baths "via things"	
+P16		P	A rare word from the label of a plant part does not stand at a plant	
+P17		P	The labels of one drawing are not a series of one core	
+P18		P	The text of a page does not speak about its labels	
+P19		P	The same word stands as a label at different kinds of things	
+P20		P	Label words do not stand in the text mainly at the edge of a line or close to each other	
+P21		P	Before a word in `q` at the start of a line no line mark stands, nor a decorated paragraph sign	
+P22		P	`dy` and bare `aiin`/`ain` do not open a line; a standalone `am` and `-ain` + `y` stand at the end of a line	
+P23		P	A free `s` stands before `a`/`o` and never before a word in `q`	
+P24		P	`Xedal`, `Xedar`, `Xedaiin` belong to `Xedy` (the same cores, the same pages), but the ending after `ed` is not freely exchangeable	
+P25		P	In the recipes the line opener `y cheeo l` + a word in `k`/`t` repeats	
+P26		P	A free `s` between two words is not a conjunction	
+P27		P	`dain`/`daiin`/`daiiin` is not a counter; the number of strokes goes with the page for all stems at once	
+P28		P	Lines full of words with the same first sign ("list of forms") are extra in hand 3	
+P29		P	The number of strokes in `ain`/`aiin` in hands 2 and 3 is a matter of the sheet and the page, not a habit of the scribe (refines B4)	
+P30		P	Neighbours share an ending about 1.2× more often than the composition of the page gives, but equally so at every other word (refines G1)	
+P31		P	The second line of a paragraph begins in `d` more often, the third in `q` (extends E13)	
+P32		P	`p`/`f` in the first line of a paragraph is partly a swap for `k`/`t`, partly an inserted sign	
+P33		P	Drawings of the baths: two types of pages and three repeated arrangements	
+P34		P	The text of a ring often begins with a word that is a label of the same page, but it is the shape of the word that does it	
+P35		P	Corrections are very few and none changes an ordinary word into another ordinary one	
+P36		P	Plant parts with the same label are not more similar than random ones	
+P37		P	The column of signs	
+P38		P	The ten strongest parallels on the scans: copying none, perhaps three	
+P39		P	A herbal page has no repeated word of its own	
+P40		P	None of 505 texts has the clusters and weather of endings like the manuscript	
+P41		P	Repeated series of words of hand 2	
+P42		P	The scribe's manual fits form A	
+P43		P	Word locality	
+P44		P	The grammar tests P9 to P14 hold also after splitting the fused words	
+P45		P	A word beginning does not sort a word into a class, just like the ending; not even after the cut	
+P46	⚠	P	The order of classes above the seam is, even after the cut, a quarter of the weakest language and grows only inside written words	
+P47		P	Cut-off pieces are, after the cut, a quarter of the words and form their own classes, but they are not function words of a language	
+P48	▽	P	Fusing is a habit in writing spaces: the same pair piece + word is written once together and another time separately	
+P49	▽	P	Parallel places do not increase after the cut; "fused here, separate there" cannot be counted in them	
+P50	▽	P	The transcription sign `b` and `n` do not meet in the same surroundings: `b` stands only at the end of a word after a run of `e`, `n` after a run of `i`	
+P51	▽	P	Three word endings in two forms: on a stroke `n`, `r`, `m`, on a little arc `b`, `s`, `g`; the form is determined by the sign before the ending, only after `o` both stand	
+P52	▽	P	RemoteFox's theory: `a` with zero to three `i` strokes and one ending `n`, `r`, `l`, `m` is one family of signs, covering almost all `a` in the book.	
+N1		N	"a word carries ½ of the information"	
+N2		N	"a language written word by word", the hypothesis of a North Italian dialect	
+N3		N	"endings `n/l/r` = dropped vowels of a northern dialect"	
+N4		N	"B has a non-Romance word order"	
+N5		N	"merging `qok-` or variants brings Voynich closer to a language"	
+N6		N	"a letter-to-word cipher strongly weakened"	
+N7		N	"endings change with place 1.5–4× more than in herbals"	
+N8		N	"pages have a content vocabulary like a herbal" as evidence of content	
+N9		N	"languages have a local repetition of pairs 4.5–11×"	
+N11		N	"no text has predictable signs and a fixed place of signs"	
+N10		N	"a good agreement with a notation without vowels + final forms"	
+N12		N	"A plain letter swap ruled out by the cracker" (2 Oct)	
+N13		N	"The text lacks repeated series of four or more words" (2 Oct)	
+N14		N	"The acrostic fails in A and in B" (2 Oct)	
+N15		N	"A word hardly holds its beginning at all; the ending 3× against at least 7×" (2 Oct)	
+N16		N	"A manual without content hits 19–21 of 21" as evidence (2 Oct)	
+N17		N	Absolute bits from `part_attention.gain` on words (seam "0.02–0.05", grid "≤ 0.008")	
+N18		N	"A line of one word has no extra sign (1 of 29); the extra sign belongs to the beginning of a piece of text, not to the beginning of writing" (I48, 7 Oct)	
+N19		N	"Tier 2 of the skeleton: connected devices no (21 of 21), with reach nearest nothing stands, tier 3 has nothing to read" (I133, I134, 18 and 19 Oct)	
+N20		N	"Tier 2 of the skeleton, connected devices: not measurable; word coverage is the shape of the skeleton, the same on a shuffled wheel" (I133, 18 and 19 Oct)	
+N21		N	"Tier 2 of the skeleton with reach nearest lets no configuration stand" (I134, 19 Oct)	
+N22		N	"The forward gate of the skeleton lets no device through (IN 0 of 1,536 runs); these skeleton shapes are closed" (I135, 19 Oct)	
+N23		N	"A slot machine with content does not reach the shape of the manuscript (at most 20 of 36 measures, ceiling 34)" (I136, 19 Oct)	
+N24		N	"You cannot compose word parts (beginning / core / ending) from the texts of wheel items better than from a shuffled wheel" (I137, 19 Oct)	
+N25		N	"The trace of ring 3 from I137 is eight single-sign items" (I138, 19 Oct)	
+N26		N	"Score s3: manuscript s18 diff median +0.006, p90 +0.064, max +0.108; null s6 gain −0.038 ± 0.108; checks F 0.7 to 0.85 rank 1" (I141 in the wording of s3, 20 Oct)	
+I249	✖	I	Similar neighbours in a line are not the same word with the order preserved in which 1–2 units shift by a fixed step along the row	2026-10-31_neighbour_swap_steps
+I250	✖	I	A bench gallows does not continue into the letters that stand on the wheel around the ligature of a gallows with `ch`/`ee`	2026-11-01_bench_ligature_opener
+I251	✖	I	At a bench gallows the wheel does not jump	2026-11-01_bench_flag
+I252	✔	I	Across a bench gallows the linkage of the unit before and after is much weaker than across a bare gallows	2026-11-01_bench_flag
+I253	✖	I	`q` at the beginning of a word is not a rule from the item `qokar`	2026-11-01_wheel_rules
+I254	⚠	I	Pairs of standalone signs of ring 1 (`a r`, `o d`, `f o`, `o k`, `l m`, `l o`, `s y`) are swapped between words in a line more than other pairs of letters	2026-11-01_wheel_rules
+I255	✔	E	`p`/`f` carries the whole first line of a paragraph, not just the first sign	2026-11-01_wheel_rules
+I256	✖	E	Program 0 on VM2 under the drawing does not read the manuscript	2026-11-02_vm2_l34
+I257	⚠	E	Blind reading of one paragraph via VM2 and languages in 17 classes has no resolution	2026-11-02_f58r_blind
+I258	✔	E	How many letters blind recognition of a language in 17 classes needs	2026-11-02_lang_power
+I259	✔	I	The cracker of short programs reads the state per quadrants	2026-11-03_short_programs_walks
+I260	⚠	I	Practical test of the short-program cracker	2026-11-03_short_programs_walks
+I261	✔	I	With scribal errors the cracker does not read a planted text, even with the true key	2026-11-03_short_programs_walks
+I262	✔	I	Free cuts across the thread read anything	2026-11-03_short_programs_walks
+I263	⚠	I	Fixed cuts as families	2026-11-03_short_programs_cuts
+I264	✔	I	Control numbers of f58r for the short-program cracker	2026-11-03_short_programs_cuts
+I265	⚠	I	Neighbouring words differing only in the number of `e`/`i` are explained by items opposite only for `okey`/`okeey`	2026-11-03_ei_wheel
+I266	✔	I	After a word in `-y` a word begins in `q` 1.81× more often than elsewhere	2026-11-03_ei_wheel
+I267	✔	I	The e/i step with a per-paragraph state is wired into the short-program cracker	2026-11-03_ei_wave2
+I268	⚠	I	Wave 1 of short programs did not read anything readable on f58r	2026-11-03_short_programs_w1
+I269	⚠	I	Wave 2 of short programs with an e/i step per paragraph did not read anything readable on f58r	2026-11-04_short_programs_w2
+I270	✔	I	The cracker reads a text planted with a state-driven cut among all families of wave 3	2026-11-04_short_programs_statecuts
+I271	✔	I	The cracker reads a text planted with an e/i step by a reading clock (letter, word, line, quadrant of the path) among the families of wave 3	2026-11-04_short_programs_eiclocks
+I272	⚠	I	Scribal error tolerance as a second stage of the cracker	2026-11-04_short_programs_tolerance
+I273	✖	I	Splitting the wheel into discs from the envelope	2026-11-04_envelope_ring_offsets
+I274	⚠	I	Wave 3 of short programs with state-driven cuts did not read anything readable on f58r	2026-11-04_short_programs_statecuts
+I275	⚠	I	The agreement of the line setting with the column sign of f66r is found by the cracker when the text carries it	2026-11-04_f66r_column_agreement
+I276	⚠	I	The cracker reads two turns against the static ring 1 when the text carries them	2026-11-04_short_programs_tworot
+I277	⚠	I	The column of f66r as a sequence of wheel operations (same sign = same setting step, `o` = the same position) was not found by reading per lines	2026-11-04_f66r_colops
+I278	⚠	I	Wheel state rules as VM operations: the check recognizes them, f58r and f66r on two programs nothing above the null	2026-11-04_wheel_rules
+I279	⚠	I	The e/i clock wave of short programs (word and line with period 2) did not read anything readable on f58r	2026-11-04_short_programs_eiclocks
+I280	⚠	I	Wave 4 of short programs (two turns against the static ring 1) did not read anything readable on f58r and two turns add nothing above the freedom	2026-11-04_short_programs_tworot
+I281	⚠	I	In a model without filler (RemoteFox 6 Nov) the programs of waves 1 to 4 of short programs are ruled out	2026-11-06_null_power
+I282	⚠	I	A word is not composed along one straight line of the wheel	2026-11-06_ring1_splice
+I283	✔	I	The manuscript does not write a piece between two threads with a fixed quadrant	2026-11-06_spans
+I284	✔	I	The manuscript does not read composition of a word in steps (first, middle and last letter of the word each by a different wheel operation)	2026-11-06_word_grammar
+I285	✔	I	The manuscript does not write a piece up to a beak	2026-11-06_beak
+I286	⚠	I	Frames and seams across rings are not unified by turning a disc	2026-11-06_frame_seam_turn
+I287	✔	I	The manuscript does not write a numbered sign or a bench as an instruction	2026-11-06_instructions
+I288	✔	I	The manuscript does not write a beak aimed at the written sign (seam as a fingerprint of an autokey)	2026-11-06_seam_autokey
+I289	✔	I	In the space of short programs a step table (last unit of a piece → beak place) did not write f58r above 0.90	2026-11-06_seam_shape
+I290		I	Thread path: on f66r, paragraph 1, line 4 the first four words `qokeeody qokeody qokeody qokar` are composed by one position of the wheel; as a rule of the whole page it does not hold	2026-11-07_thread_path
+I291	✖	I	Thread point in a sign of the row (beginning / middle / end) as the scribe's choice per letter	2026-11-07_thread_point
+I292	✖	I	A stepping shift rule (±1, ±17, +34 after k words or per line) does not beat on f58r or f66r the static rule above both nulls in any of the three families	2026-11-07_positions
+I293	⚠	I	Rings 1 and 2 are drawn in register and the stepping went by the signs of the row, not by degrees	2026-11-07_ring1_cut_angles
+I294	✖	I	A thread walk by signs does not explain the outer layer	2026-11-07_thread_walk
+I295	⚠	I	A dealt null is biased against the drawn wheel (thread-walk reader)	2026-11-07_thread_walk
+I296	✖	I	The shape of I290 is not a rule of the last layer (one thread per word, disc turn per line or paragraph)	2026-11-08_thread_envelope
+I297	⚠	I	The cut of a piece under the thread: why left, why right, why one sign	2026-11-08_thread_envelope
+I298	⚠	I	The modes of page turns are one to two matches of pieces of the most frequent words (−113°: `shedy`, `qokain`)	2026-11-08_thread_envelope
+I299	✖	I	A fixed table letter → piece (without a state, one wheel setting per section) cannot be the cipher of the book	2026-11-13_forward_sieve
+I300	✖	I	A corner with a state (the beak of a rotating part on the sign of the just-encrypted letter) does not write the book	2026-11-13_forward_sieve
+I301	✖	I	Two fixed marks as knives (without a thread) with one rotating disc do not write the words of the pages and special signs in that role are no better than a mark anywhere	2026-11-10_knife_sieve
+I302	✖	I	Three discs, two set once per line, the third carries the words: at one setting of a line it holds as many words as a wheel with shuffled items	2026-11-10_knife_hold
+I303	⚠	I	A line as a series of ways (wheel `12|3|4`, a word of one to three pieces at one position, between neighbouring words at most one disc turns): a quarter to a third of words are written by no way and the series breaks at roughly every second place	2026-11-10_line_ways
+I304	⚠	I	Close neighbours (differing by at most one sign) are not made by the wheel with one piece more often than words dealt per page	2026-11-10_line_ways
+I305	✖	I	`q` (nor `ch`) as an instruction to a fixed place of the wheel: the remainders of words after it have no common place that other words would not have	2026-11-11_orders
+I306	✖	I	An autokey between words (a mark of one ring on the sign with which the preceding word ends or begins) carries nothing above the same keys dealt again	2026-11-11_autokey
+I307	⚠	I	The floor of the shape "all pieces of a word at one position": about a fifth of the words are written by no layout, rule or wiring of a three-disc wheel	2026-11-11_layouts
+I308	⚠	I	`ch` and `sh` inside a word: without them the remainder is an ordinary word of the wheel; whether they are added, or copied from the wheel from another position, the shape does not decide	2026-11-11_left_out
+I309	⚠	I	A fixed step of one disc at `ch` or `sh` inside a word is not seen by the two-section shape	2026-11-11_stepped
+I310	✖	I	A piece from the middle of an item (between the marks of two other discs) is not missing for the words that the wheel does not write at one position	2026-11-11_between
+I311	✖	I	Wheel motion within a word tied by an autokey, a fixed human turn or a spelled-out bench does not write the words that the wheel does not write at one position	2026-11-11_inner
+I312	⚠	I	A sign under the mark as a separate piece: a weak trace at `ch` and `sh`	2026-11-11_inner
+I313	✖	I	What the marks lie on: which disc turns between words is a property of the solver, not of the text; a skipped sign under the second mark nor all special signs as marks at once write the words	2026-11-11_marks
+I314	✖	I	Two rotating discs set by letters (wheel `12|3|4`, one knife and one kind of piece per disc, the letter on any copy of the sign) do not write the book and the special signs of the wheel as marks give nothing in that	2026-11-13_dial_sieve
+I315	✖	I	Alphabets with distinguishable letters of two discs set by letters are not a finding about the marks of the wheel: marks at drawn angles give them just the same	2026-11-13_dial_sieve
+I316	⚠	I	In the shape of two discs set by letters the position from the previous word restricts nothing for procedures that write the beginning of l. 5 of f66r; it is given by `q` on the standing ring 1, not by the shape	2026-11-13_dial_sieve
+I317	⚠	I	Pieces cut from rings 1, 3 and 4 at places given by signs of the row do not supply `ch`; the marks do not stand on it	2026-11-13_dial_sieve
+I318	⚠	I	Growth by one step: with a second part on a disc (beginnings of items of ring 3) `ch` is not a break; what remains is `ch` in the middle of a word and the endings `-edy` / `-eedy`	2026-11-13_dial_sieve
+I319	✖	I	Two discs set by letters, where the first piece of a word is cut by a knife between both rotating discs: the position from the previous word forbids at most a couple of words and the word order in the direction of the text (the seam) this shape does not see	2026-11-13_dial_sieve
+I320	✖	I	One setting of two rotating discs does not give a word ending and the beginning of the next better than a wheel with marks at drawn angles: the seam from one setting no	2026-11-13_dial_seam
+I321	✖	I	A paragraph beginning does not stand on whole words of the wheel that crumble only after a few steps: the first line of a paragraph is the most fragmented with respect to the wheel	2026-11-14_paragraph_start
+I322	⚠	I	A bench as a place where the quarter of the row or the disc with which a word begins changes does not write in the family of two rotating discs more words than the same number of changes at drawn words	2026-11-14_dial_quarters
+I323	⚠	I	A gallows in a bench is not, in the family of two rotating discs, a letter that is visible: the piece right after the bench is not the one that the disc copies with the mark on the sign from the bench, more than for other signs of the row	2026-11-14_bench_letter
+I324	✔	I	The sieves of the family of two rotating discs find on a planted text the procedure that wrote it, in coverage, in the state of the quarter (except the one-sign procedure) and in the letter in a bench, where the test has power; a single reading of a word at a letter on any copy of the sign is not had even by it	2026-11-14_dial_plant
+I325	✖	I	The family of two rotating discs has no alphabet that the reader reads: with a mark in its own quarter no procedure of the shape own piece for each of the 17 letters is given, at most 12	2026-11-14_dial_alphabets
+I326	✖	I	Even with two knives per disc, the second as a fallback, the family of two rotating discs has no alphabet above random marks: a full alphabet exists only as a fixed table letter → piece for each disc and the wheel does not have more of them than marks at drawn angles	2026-11-14_dial_alphabets
+I327	⚠	I	The order of items on ring 1 is visible in the text: a window that does not look at the end of an item writes across the boundaries of neighbouring items more words than the same ring with items in a different order	2026-11-16_ring_windows
+I328	⚠	I	Neighbouring items of rings 1 and 4 give pairs of signs that the text writes inside a word; on ring 4 moreover ending signs stand before beginning ones, the seam as a linkage no	2026-11-16_ring_windows
+I329	✖	I	The position of ring 4 against ring 3 the text does not support: one thread for the seam on ring 4 and the beginning of the next word on ring 3 writes only as much as the counts of signs alone give	2026-11-16_seam_thread
+I330	✔	I	A bench at the beginning of a word is governed by the end of the previous word: after `-n`, `-r`, `-s` it is almost always there, after `-y` and `-o` rarely and the first word of a line does not have it	2026-11-16_bench_seam
+I331		N	The candidate of the family `bench_sieve` `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line` holds the bench rule of I330 also at other draws and it is carried by the state "the beak points where the just-copied piece lies", not by the step	2026-11-16_bench_sieve
+I332	✖	I	Candidate I331 (the beak points where the just-copied piece lies) does not read the manuscript as a language: it reads a quarter of the words of language A, fewer than the same step with random aiming, and the Latin from its reading does not stand above words shuffled whole	2026-11-17_bench_battery
+I333	⚠	I	A bench gallows read through (a word with a bench is one member of the row of ways, written entirely from the wheel) shows in a solver without a program neither the place where the setting changes nor a switch of the gallows source: weak no, without planted text	2026-11-14_bench_through
+I334	⚠	I	Close neighbouring pairs of words of six pages with the difference placed on the wheel: the piece by which the words differ does not lie next to each other on the wheel more often than in the same pages dealt again; a view without a verdict	2026-11-14_neighbour_look
+I335	✖	I	The turn read back from each word separately: the same word ending with a different beginning is not one setting, and a word with few ways mostly does not hold a wheel position but a free piece of one sign; the position is read only by words from two long pieces, the shape of line 5 of f66r	2026-11-15_settings
+I336	✖	I	Four letters at once, each in its own copy of the row (the k-th letter of a foursome only in the k-th quadrant of the order): in the family of two rotating discs with one knife per disc, the cyclic order of quadrants does not write more words than the orders that cross the row; no, only for this family	2026-11-17_dial_foursome
+I337	✖	I	The wheel stands, the k-th letter of a foursome is the sign of the k-th quadrant of the row and the whole item which its ray crosses on ring 1, 3 or 4 is copied: the cyclic order of quadrants does not write more words than other orders; no for whole items, cut pieces the measure does not see	2026-11-17_foursome_rays
+I338	✖	I	A word as a shift of the wheel no: a reader for whom a symbol of the text means a shift along the row (the open letter is the place reached) finds in the manuscript about a tenth of what it finds in planted Latin, and a text drawn only from the linkage of neighbouring symbols of the manuscript gives the same or more; a mixed reader by the seam finds nothing	2026-11-18_move_reader
+I339	✖	I	Two discs set by letters alternately no: a reader for whom a symbol means the difference of a letter and the letter one removed finds in the manuscript as much as in a text drawn only from the linkage of neighbouring symbols of the manuscript, about a twenty-fifth of what it finds in planted Latin	2026-11-18_disc_reader
+I340	✖	I	A setting at the beginning of a line or page as a hidden turn of the wheel no: the marks (first sign of a line, page) sort the lines for the letter reader, but 17 random orders of the table rows serve it just as well, and the order of words below that carries no language	2026-11-18_setting_reader
+I341	✖	I	No splitting of a word into two symbols under any of five readers with a state gives more than a few hundredths of a bit per symbol over a text from the manuscript's own chain of symbols; no	2026-11-18_reader_sweep
+I342	✖	I	A fixed step of the wheel after every word no: a reader who reads the n-th word of a section with the table turned by n × step finds in the manuscript under the best step at most +0.016 bits per symbol over no step (in six cases of eight the best step is 0), and a text with the words of a line in a different order finds up to +0.020	2026-11-19_step_reader
+I343	⚠	I	A bench gallows in the text changes nothing further than by one word and `p`/`f` does not switch across it: a bench as a change of quadrant or of the wheel setting is not visible in the surrounding words; weak no, without planted text	2026-11-19_bench_sides
+I344	✔	I	Inside a word 0.84 / 0.80 / 0.88 of pairs of signs stand inside some item of the wheel; the rest (joints) is a short list of forms, the same on four pages, in language A and B, and the text has fixed prohibitions; holds as a description	2026-11-19_joints
+I345	⚠	I	No turn of two rings puts the joints onto a ray better than a wheel with the items of the turned ring in a different order, and a joint is not a boundary of neighbouring items along the circumference: weak no, without planted text	2026-11-19_joints
+I346	⚠	I	When the gallows, `ch`/`sh`, the count of `e` and the count of `i` are free places of the word, more pairs stand inside an item of the wheel, but triples only about 0.6: the text is not a word of the wheel with a swapped sign; no (description)	2026-11-19_joints
+I347	✔	I	After `l` in a joint inside a word follows almost the same as after `l` at the end of a word across a space, after `y` the opposite: inside a word a bare gallows, across a space `q` or `o`; holds as a description	2026-11-19_joints
+I348	✔	I	A word can be cut into 2.07 to 2.25 pieces of the wheel on average (piece = a run of signs inside one item); a third of the pieces is one sign, the first piece of a word tends to be one sign, the last a short ending; holds as a description	2026-11-19_joint_pieces
+I349	⚠	I	Hypotheses by pieces at angles of the wheel (a thread between neighbouring pieces, a cut of an item above a sign of the row, a sign of the row + a piece from its ray) nothing above a wheel with the items in a different order or turned; no, and a procedure cannot stand on exact angles	2026-11-19_joint_pieces
+I350	⚠	I	In units that survive redrawing the wheel (the order of items along a ring, a turn by whole signs of the row, 68 positions), the next piece of a word does not come from an item a few places further or from an item that lies under the item of the previous piece; weak no, without planted text	2026-11-19_joint_pieces
+I351	⚠	I	An item of the wheel is cut at a prevailing place: the head (the first n signs of the item) has 3 signs in 0.53 / 0.51 / 0.54 of cases, 2 or 3 in 0.80 to 0.91; nothing outside the word (the end of the previous word, the first word of a line) determines the count	2026-11-19_joint_pieces
+I352	⚠	I	The place where an item is cut is not determined by the quadrant or ring in which the item lies: weak no, without planted text	2026-11-19_joint_pieces
+I353	⚠	I	One fixed seam per item of the wheel (word = front + ending) does not write forward many more words than randomly placed seams and "after the 3rd sign" writes fewer: the wheel agent's reading "the seam is a property of the item" did not hold as a procedure; weak no, without planted text	2026-11-19_joint_pieces
+I354	⚠	I	The initial `q`, `ch` anywhere and the final `dy` behave as marks outside a piece of the wheel: without them a word is one run of one item almost twice as often, and among triples of marks that take out a similar number of signs this one is 3rd of 397, 90th of 791 and 1st of 259; weak yes, without planted text	2026-11-19_word_marks
+I355	⚠	I	The marks `q`, `ch`, `sh`, `dy` do not say the ring or quadrant of the item the rest of the word comes from, nor a change of ring or quadrant against the word before: weak no, without planted text	2026-11-19_word_marks
+I356	⚠	I	The high place of a word (`k t p f ch sh`) has four main values `ok`, `ot`, `ch`, `sh`: in the frame of an item of the wheel only `k` or `t` stands after `o`, without `o` almost only `ch` or `sh`; merging the six into one place raises words as one run only slightly above other sixes	2026-11-19_word_marks
+I357	⚠	I	The beginning of a word (up to the high place) and the end of a word are not from items of the wheel that would lie next to each other along a ring or under each other when turned by whole signs of the row; across a space only ring 4 repeats, which is the same thing as I327 / I328; weak no, without planted text	2026-11-19_word_marks
+I358	✖	I	No simple rule of the state of the wheel reads the text: the reader's table turned for each word by a multiple of one visible property of the preceding words and by a hidden multiple of the preceding letter has for no rule a sharp peak of one multiple (at most +0.029 bit per symbol, the planted rule +0.3 to +0.5); no	2026-11-19_state_sweep
+I359	✖	I	No rule of a rotating wheel with a visible turn and no cut of a word without a rule gives Latin from the manuscript, even when the order of the alphabet on the row is not assumed and the reading is judged by a battery of tests; no	2026-11-20_untwist_sweep
+I360	✖	I	Neither a stronger search (letter triples) nor the 27 medieval languages of the battery gives from the manuscript a text under any rule with a visible turn or a cut of a word; the highest pieces of the pool are search noise; no	2026-11-22_untwist_tongues
+I361	✖	I	No short program with a state that returns its Latin reads the manuscript: of 1,045,580 members (1 to 3 steps × operation × beak family × state rule × section) 3 passed the battery and none stands, the ceiling around half the words of its pages; no	2026-11-20_round_trip
+I362	✖	I	A prefix of a word from ring 1 or 3 and the rest from one or two pieces, cut by marks of the rotating discs without a thread, do not read the manuscript: ceiling 0.34 of the words of its pages, none through the battery; no	2026-11-21_round_trip_prefix
+I363	⚠	I	The envelope (the share of words that a base composes with the turn free at every letter) 0.77 is also composed by a wheel with the items dealt within the ring: the gap envelope–member says nothing about the wheel and the reading "pieces suffice, the rule of the turn is missing" does not hold; only the seam predicts the forced turn	2026-11-21_envelope_turns
+I364	⚠	I	The null "wheel with dealt items" by free dealing stretches the signs of short items over a foreign arc; against the null `matched` (an item only to the place of an item with the same count of signs) the drawn wheel does not read more clearly and the envelope `pair` stands above all draws only for 50 of 96 bases; a methodological rule: every comparison with a dealt wheel against `matched`	2026-11-22_pair_readable
+I365	⚠	I	The ending `-edy` is written by the best base `pair` at one position as a prefix + `d` (a one-sign item of ring 4) + `y` (the ending `saly` of ring 1), but a wheel with equally long items elsewhere (`matched`) writes almost as much: the wheel does not prefer `-edy`; weak no	2026-11-22_edy_line
+I366	✖	I	An autokey on the preceding open letter, with the order of the alphabet on the row given from a list of 191 orders that a person remembers, does not read the manuscript: no on eight pages, weak no on his four	2026-11-23_autokey_orders
+I367	⚠	I	An autokey on the open letter: the order of the alphabet on the row and the table symbol → place together are not found from a random start by any of six searches, with a given order EM finds the table; a methodological rule: the order is not searched for, it is taken from a list	2026-11-23_autokey_probes
+I368	✖	I	A cut across a space, where the ending of a word and the front piece of the next word are one symbol (`across`), does not read the manuscript, not even with a fixed step per page or per line: no	2026-11-23_autokey_probes
+I369	✖	I	Rules where the position of the wheel follows from a property of the word right before (gallows, its place, the place of the last or first sign, ending in `y`, beginning in `q`, a word with `a`), read with the order of the alphabet from a list of 191 orders, do not read the manuscript: no	2026-11-24_last_orders
+I370	⚠	I	A cut by count: the beak on a sign of the row selects an item of ring 1, 3 or 4 and the count of its signs is copied, not what the thread cuts off; weak no	2026-11-24_count_cuts
+I371	✔	I	The lines of f66r on which the example I290 stands are an exception on the page: `f66r.54` and `.55` have words on `-eody` and almost none on `-edy`, the four lines above them the opposite	2026-11-24_count_cuts
+I372	✔	I	The space between words is largely an output of a rule over a stream of signs: the surroundings of two signs on each side return it with a precision of 0.90 and a recall of 0.88, much better than in languages; holds largely	2026-11-24_spaces_rule
+I373	⚠	I	The measures by which "the book is a fingerprint of the wheel" is documented (I327, I344) give almost the same on circular texts of other pages and on stretches of ordinary text rolled into a circle: the wheel behaves in them as a sample of the text of the book	2026-11-24_foreign_circles
+I374	✔	I	A word with `l` in the middle is two words written without a space; holds	2026-11-24_joint_spaces
+I375	✖	I	A space after a completed item of the wheel as a property of the drawn wheel: no; a joint as an unwritten space in general: weak	2026-11-24_joint_spaces
+I376	✖	I	`y` before a gallows at the beginning of a word is not the final `y` of the previous word skipped over a space or over the end of a line: no; it is the beginning of a word in the place of `o`	2026-11-24_joint_spaces
+I377	✖	I	A reader who finds a piece of a word on ring 1, 3 or 4 and along the ray reads the sign of the row under it has in the drawn position an unambiguous reading for only a small part of the words and no single piece of information per line fixes it: no	2026-11-24_reader_table
+I378	⚠	I	Turning a disc as a line setting does not make the reading unambiguous, but the check has no power: undecided, with a caveat	2026-11-24_reader_table
+I379	✖	I	A word as one letter (one piece with a single place on the wheel) and the rest of the word as spelling: no	2026-11-24_reader_table
+I380	⚠	I	A run of `e` as a placeholder for signs of the row that the text does not write (`v x 169v 170 171 172`): in language A the row of f57v bounds the length of runs of `e` better than rearranged rows, in B and on his pages weak; the direct prediction does not hold anywhere; partly	2026-11-24_e_placeholder
+I381	⚠	I	The row as the order of writing (signs of a word ascend by the row read from a chosen start, a return = the next copy of the row): weak; the row of f57v is not among the best orders	2026-11-24_write_order
+I382	✔	I	The length of a run of `e` is almost not determined by neighbouring signs and the place in a word; it is free after a gallows, after `ch`/`sh` almost always one `e` stands; in language B the length goes with the page, with the previous run in a line and with the beginning of a line; holds with a limit	2026-11-24_run_length
+I383	⚠	I	A bench gallows is for the most part the spelling of the surroundings and of the seam, about 0.2 bit of choice per occurrence remains; `ch` against `ee` is spelling; the tuft `sh` against `ch` is an almost free choice; which gallows, the surroundings do not determine; partly	2026-11-24_bench_choice
+I384	✔	I	The seam governs the bench even in the middle of a word: in frames of words written both ways the bench stands more often after a previous word in `-n`, `-r`, `-s`, less after `-y`, `-o` and almost never in the first word of a line, even when the bench is not at the beginning of a word	2026-11-24_bench_choice
+I385	✔	I	A bench gallows absorbs `e` on the right in all hands, on the left only in hands 2 and 3 (language B); in hand 1 (language A) it stands on the left as a bare gallows; an opener (sign of place 16 + gallows) no	2026-11-24_bench_choice
+I386	✔	I	A limit of the gauge: a battery with the null "words of a line in a different order" does not see any cipher without a state that holds a word of the plaintext as a word of the cipher, nor perfectly read Latin prose; holds as a limit	2026-11-24_battery_limits
+I387	✖	I	A word of the manuscript as a code entry without a state (a codebook of words or syllables) does not give the seam of the book together with its other features: no	2026-11-24_codebook_unit
+I388	⚠	I	A line is a planned unit, not just a wrap: the drift of word classes E→A goes by the absolute position of a word, the drift `k`→`t` by the relative one; extra signs at the beginning of a line are mainly signs of the row; the choice of `o` / `y` / `qo` / nothing before `k`, `t` is determined neither by the position nor by the end of the previous word; partly	2026-11-24_line_plan
+I389	✖	I	A codebook of words with the state of one unit across a space (the end of a word writes the head of the next word, the body is a code word of the plaintext) does not give all features of the book at once: no in this family	2026-11-24_codebook_state
+I390	⚠	I	A word as a small change of the previous word (babble as the main mechanism): no, a description with nulls; the closeness of neighbouring words is almost entirely the vocabulary of the line and the page	2026-11-24_codebook_state
+I391	✖	I	The column of signs of f66r as a record of changes with a carried state of the wheel (a special sign selects a disc, an ordinary sign resets its beak, the other discs hold): no	2026-11-24_column_state
+I392	⚠	I	`f` and `p`: on the wheel items with `f` lie only above the quadrants of the row where place 9 has `f`, and items with `p` only above the quadrant with `p` (9 of 9; against dealt items it holds weakly); in the text words with `f` / `p` stand almost only on the first lines of paragraphs and the choice between them goes with the hand and the language, not with the column	2026-11-24_column_state
+I393	✖	I	Ring 4 is not the same sequence as the column of signs of f66r or f49v: no	2026-11-24_ring4_column
+I394	✔	I	Words near each other more often have the same gallows and the same length of the run of `e` after it; the first unit and the ending almost not; the unit is not a line but a stretch of text that changes slowly and breaks at a paragraph boundary; it does not go with the column sign of f66r	2026-11-24_line_centre
+I395	✖	I	A paragraph is not a unit of the setting: the break of the gallows at a paragraph boundary (I394) is entirely in the first line of a paragraph and without it vanishes; the beginning of a paragraph does not predict its rest	2026-11-24_paragraph_unit
+I396	✔	I	The first line of a paragraph writes `p` and `f` in the same proportion in which the rest of the text writes `k` and `t`, but it is not the same text of the page with letters swapped: it is a different content	2026-11-24_paragraph_unit
+I397	✖	I	Members without a turn in the families `untwist` (a cut of a word into two pieces, without a state) do not read the manuscript: the share of letters in Latin forms around 0.60 is a trap, every text with the same pairs of symbols gives it; no	2026-11-24_wordwise_null
+I398	✖	I	The manuscript as a cipher without a state word by word, where a canon unit is a letter and more units may be the same letter (homophones), is not read: no, on none of the four forms of the text	2026-11-24_wordwise_units
+I399	✖	I	The column sign of f66r as a choice of a ring by membership (the ring that has that sign as an item is set, and the line is written from the ray at the set sign) does not explain the lines: no	2026-11-24_column_ring_choice
+I400	✖	I	The inscription of a block on the margin of f66r does not name the place on ring 1 from which the lines of the block are written: no	2026-11-24_column_ring_choice
+I401	✖	I	The inscription on the margin of f66r is not what the wheel yields when set by the signs of its block: no	2026-11-25_margin_examples
+I402	⚠	I	The whole procedure with the wheel as a cipher with a writer and a reader, without a thread, a piece of an item given by a count of signs: procedures that read an item of one circle by a sign of another circle are fragile against redrawing the wheel; on f66r not judged	2026-11-25_thread_beak_flow
+I403	✖	I	A word of three pieces by counting (the beginning of an item of ring 1 or 3 + one sign of the row by itself + the end of an item of ring 4): the middle piece of the words of f66r is not one written sign of the row more often than on a dealt wheel; no	2026-11-25_three_piece_flow
+I404	✖	I	The beginnings of consecutive words of a line do not walk along ring 1 over neighbouring items; no	2026-11-25_ring1_word_order
+I405	✖	I	The gallows of an inscription of ring 1 does not stand above the same sign of the row under it; no	2026-11-30_wheel_second_reading
+I406	✔	I	On the wheel of f57v `dy` is not right after `e`, like in language A and unlike B; as a whole however the inscriptions of the wheel do not write like A	2026-11-30_wheel_second_reading
+I407	✔	I	The fifteen inscriptions on the margin of f66r are not a sample of words of the body of the page or of the labels of the book; whether it is a sample of inscriptions of ring 1, undecided	2026-11-30_wheel_second_reading
+I408	⚠	I	In quires 13 and 20 the opposite folios of the same double leaf have a more similar share of `ch` against `sh` than other folios of the quire; it cannot be distinguished from the position in the quire; weak	2026-12-02_bifolio_i_bench
+I409	⚠	I	In quires 13 and 20 the count of `i` and the share of `ch` go together by pages, but for the most part it is the same course through the quire as in I408; what remains after subtracting the position is undecided; weak	2026-12-02_bifolio_i_bench
+I410	⚠	I	The share of `k` against `t` mirrors across double leaves in language A and B; it cannot be distinguished from a course symmetric around the middle of the quire; weak	2026-12-02_bifolio_i_bench
+I411	✖	I	The stems of consecutive words of a line do not go over neighbouring items of any ring of the wheel of f57v	2026-12-04_carrier_stem_walk
+I412	⚠	I	The edit of a word for words with the same stem is not the spelling of the surroundings, but it carries little	2026-12-04_stem_edit_capacity
+I413	⚠	I	The order of the edits of words does not decide whether the edit carries a message; in hand 2 the edits of neighbouring words repeat	2026-12-04_edit_sequence
+I414	⚠	I	When the same sequence of stems returns on another page, the edits of words do not return with it more than the seam from both sides of a word gives	2026-12-04_repeated_stem_runs
+I415	✖	I	The word ending `dy` against `y` is not a setting held along a line or paragraph and switched by a jump	2026-12-04_ending_held_by_stretch
+I416	✖	I	An inserted `o` before `dy` is not in B hands 2 and 3 a setting of a stretch of text that would be carried by words of different bodies	2026-12-04_inserted_o_across_bodies
+I417	✔	I	The first paragraph of f57r, the verso of the folio with the wheel, is the only paragraph of language B where `o` stands almost always between a run of `e` and `d`	2026-12-04_e_o_d_by_paragraph
+I418	✔	I	The words of the first paragraph of f57r on `-eody` are a common vocabulary of languages A and B and the same combination (density of `e` + `d` like B, `o` almost always) lies once more in A, on f88v.15 to .20	2026-12-04_f57r_two_knobs
+I419	✖	I	One fixed substitution of word classes for letters does not read twelve pages of hand 2 or of hand 3, even when half of the words are discarded: no	2026-12-05_homofon_reader
+I420	✖	I	Reading only words with a gallows (the rest as guiding steps) does not read twelve pages of hand 2 or of hand 3; for words on `qo-`, with a bench, on `-dy` and after `daiin` the gauge is blind: no	2026-12-05_selection_sieve
+I421	✖	I	A letter spread over the edits of two to four neighbouring words (the stem only as a carrier) does not read hand 2 or hand 3: no	2026-12-07_grouped_edit_reader
+I422	✖	I	A word as one letter at a place of the row "place of the stem + shift of the edit" does not read hand 2 or hand 3, even when the place of the stem is given by the row of ring 2: no	2026-12-07_anchor_shift_reader
+I423	✖	I	A summing key with a setting that changes per section of the text (row shift, edit mode, setting read from the first word of the section) does not read hand 2 or hand 3: no	2026-12-07_section_setting_reader
+I424	✖	I	A wheel of two discs with one turn of the inner disc per section of the text does not write the words of a section from the rays: as a whole procedure no; the reading of the manuscript did not run, undecided	2026-12-07_two_disc_section_reader
+I425	⚠	I	A step that omits a sign when copying the inner piece is not the copying rule on a wheel of two discs; the turn that writes `qokeody` and `qokeeody` writes `qokedy` and `qokeedy` from the same ray as well with the `o` omitted, and wheels with dealt items do not do that: partly	2026-12-08_skip_step_two_discs
+I426	✖	I	`qok-` as one fixed place of the wheel of two discs, where after each word only the turn of the inner disc changes, does not write the words in `qok-` any more than a wheel with a dealt inner disc, and the turns of neighbouring words do not go by small steps: no	2026-12-08_qok_fixed_place
+I427	⚠	I	The word ending as a selection from the signs `e e o d y` of the item `oteeody` (mask), or a single sign of the family `a`: `oteeody` is, for such a mask, the first among the items of the wheel with a gap, and the drawn order of five signs does not write less than any other, but the mask with the family `a` writes only 35 to 48% of the words and stem and ending are not independent: partly	2026-12-08_qok_fixed_place
+I428	✖	I	A stem as an anchor on the row of ring 2 and the edits of words as an instruction where to go from it (digits of the edits of two and three words, the ring on the ray of the stem, a run of words on the same anchor as one letter, pairs of every other word) does not read hand 2 or hand 3, and the drawn wheel does not read better than a shuffled row or a dealt wheel: no	2026-12-07_anchor_over_words
+I429	⚠	I	A word every other one stands on the same anchor (the sign of the stem on the row of ring 2) more often than a shuffled line gives, in hand 2 and in hand 3, and the position of the word in the line is not it; direct neighbours are, on the contrary, on the same anchor less often in hand 2 and a "finger held on the stem" cannot be seen in the order of words: partly	2026-12-07_anchor_over_words
+I430	✖	I	A word as two letters of the same alphabet of seventeen, the first in the choice of the stem and the second in the choice of the edit, does not read hand 2 or hand 3; planted text written with two letters per word is not seen by readers of one letter and this one sees it: no	2026-12-08_two_letters_per_word
+I431	⚠	I	A search for a many-to-one map over hundreds of classes with an annealing start of 6 bits does not find the planted key and returns a key with a worse score than the planted one has; two stages with a hot start find it: a limit of the search, unverified for older readers	2026-12-08_two_letters_per_word
+I432	✖	I	The views of the readers "anchor over words" (I428) that were undecided and are decidable after the swap of the key search do not read hand 2 or hand 3: no	2026-12-08_undecided_views_staged_search
+I433	✖	I	The section with f66r is decided for the first time: a word as one letter at a place of the row "anchor of the stem + shift of the edit" (the reader of I422 with an anchor from the wheel), a key learned on f57r + f88v, does not read f66r: no	2026-12-08_undecided_views_staged_search
+I434	⚠	I	Which undecided cells of the readers from 5 and 7 Dec were held by the limit of the search and which by the limit of the text: the swap of the search unlocks 36 of 91 views of I428 and no view of I422 and I423, I419 and I421 are by a sample a limit; with a key found whole the edge of the Latin battery lies between 87 and 174 held-out letters: a finding about the gauge, partly only on a sample	2026-12-08_undecided_views_staged_search
+I435	✖	I	A composite procedure of two beats and two pointers on the wheel of two discs (a beat of the outer stem from the ray of a letter, a beat `ch` / `sh` from the window of the second pointer on the inner disc, the state of the section, the bench as a resetting of the turn, alternation of beats per word) does not write more words than a wheel with a drawn ring 1 and a dealt inner disc, and the bench as a resetting adds nothing: as a procedure no	2026-12-08_two_beats_two_pointers
+I436	✖	I	The section where the text itself switches `-eody` / `-edy` (f57r + f66r + f88v), with a key learned on f57r + f88v and f66r read: none of the readers of recent days with a key of tens of numbers that are decidable here reads it (ring by edit, run on an anchor, given setting of the section, two axes of edits of several words), not even with the anchor taken otherwise; a setting searched per section, B, S and I430 remain undecided: no	2026-12-08_f66r_stretch_all_readers
+I437	⚠	I	The draws of the nulls of the Latin battery, and exceptionally the key search too, do not come out the same on another machine, so a cell at the edge (19 to 20 of 20 draws) cannot be read from one run; and the reader of family R in `spoj_more.read` discards the variant of the anchor that its plant uses: a finding about the gauge, cause unmeasured	2026-12-08_f66r_stretch_all_readers
+I438	✖	I	A word read in a state that the end of the word before left (the state shifts the key, or selects a table) does not read hand 2 or hand 3, on raw or on cleaned text: no	2026-12-08_state_across_seam
+I439	⚠	I	None of the tested rules with a state across the seam writes a seam of the strength of the book, and the largest piece of the seam of the book is a single pair, after a word in `-y` a word in `q-`, which their planted texts do not have: a description with a plant as the yardstick	2026-12-08_state_across_seam
+I440	⚠	I	Which unread plants of the readers with a state are held by the key search and which by the limit of the text: S1 with the shift of the edit, S2K except one view and S1A with the state `anchor` stand on the search, S2P and S2M on the text, and on the 218 learning words of the section with f66r none of 30 views passes the probe: a finding about the gauge	2026-12-08_state_across_seam
+I441	⚠	I	The prefix of a word as a record of the transition from the word before: 0.45 of the seam of hand 2 and 0.29 of the seam of hand 3 lie on `q` and no other first unit carries so much, but the prefix is determined by the word's own core, not by the end of the word before, `o` does not carry the seam and more than half of the seam remains on the cores: partly; in the form as posed, no	2026-12-09_prefix_as_transition
+I442	✖	I	A word as 2 to 4 letters of the same alphabet of seventeen, one for each unit of the word, does not read hand 2 or hand 3, and a letter as a step of the anchor on the row of ring 2 between words (from the word before or every other one) does not either, on raw or on cleaned text: no	2026-12-08_units_per_word_and_step
+I443	⚠	I	With the words of the section "unit of the word = letter" cannot be written: Latin, Italian, Occitan and Middle High German written by units to the word lengths of the manuscript do not give its vocabulary, a third to nine tenths of the words have to be composed anew and the section would need 1.2× to 3.0× more different words: a description with a plant in four languages	2026-12-08_units_per_word_and_step
+I444	⚠	I	The surplus "same anchor every other word" from I429 is an alternation of classes of words (stem with a gallows against stem `ch` / `sh`), not a return to a place of the row, and after cutting the glued `l`-words it strengthens: a description with a null, partly	2026-12-08_units_per_word_and_step
+I445	⚠	I	The beginning of a word as what on the wheel lies above the item of the inner disc whose end has just been written: with the pointer at the end of the item, as the hypothesis says, other endings at the turn that puts `oteeody` under `qokar` do not hold better than on wheels with dealt items; with the point at the beginning of the item (turns 64 to 66) it holds per paragraph in hand 2 and 3 for 3 to 6 seams of a hundred more often, in hand 2 by a single pair of items: weak; in the stated form no	2026-12-09_end_sets_next_start
+I446	✖	I	A word of the manuscript (the glued `l`-words cut) as ONE SYLLABLE of the plaintext from a fixed list of output forms, a catalogue of the 128 or 256 most frequent words → a syllable of Latin with one key per hand, does not read the whole hand 2 or the whole hand 3, on cleaned or on raw text: none of 10 registered views reads, 0 of 20 cells; the full catalogue, the structured form and Italian are undecided: no	2026-12-09_syllable_reader
+I447	⚠	I	The rule "above every draw of the null `line`" is also passed by plants of which the reader gives back nothing, so from this build a plant counts as read only when the key gives back what was written and the manuscript must exceed a floor on a measure of order; and I386 is a limit of its solver, not of the battery: a syllable solver reads its texts: a finding about the gauge, holds as a limit	2026-12-09_syllable_reader
+I448	⚠	I	A catalogue without a state cannot write the manuscript even if it were read: the same word stands next to itself in 0.8 to 1.8% of the neighbours inside a line in hand 2 and hand 3, whereas a reading "one word = one symbol of a language" without a state gives at most as many as the language has of the same neighbouring syllable, Latin 0.38 to 0.48% and Italian 0.58 to 0.62%; and a syllable plant has the number of types and the bits per word of the book but a tenth of its seam: description	2026-12-09_syllable_reader
+I449	✖	I	The builder’s exploratory projection of position differences fails to beat all controls (no)	2026-12-13_astra
+I450	⚠	I	In an exploratory search, adding `qo` can preserve the input in 64 of 420 pairs (description)	2026-12-13_astra
+I451	✔	I	With frozen outer prefixes, no initial `t` can share a first input with `qot` (holds)	2026-12-13_astra
+I452	⚠	I	A retrospectively selected moving-pointer route for `t` and `qot` does no better than the previous final sign (description)	2026-12-13_astra
+I453	⚠	I	A `qokeedy` cycle exists on the drawn wheel and on 157 of 199 matched deals (weak)	2026-12-13_astra
+I454	⚠	I	On a table selected using a variant reading, 1,275 of 1,484 eligible repeated spellings admit a common input (description)	2026-12-13_astra
+I455	✔	I	None of the complete groups `ain`, `aiin` and `aiiin` starts a paragraph-text line in the ZL3b count (description)	2026-12-13_astra
+I456	⚠	I	In selected windows the same relative setting and movement require different numbers of `i` strokes (description)	2026-12-13_astra
+I457	✖	I	Does pointer feedback in table 3528 improve on reset and rewiring on the manuscript? (no)	2026-12-13_astra
+I458	⚠	I	A blind Latin17 reader recovers a planted key, but agreement across manuscript halves also occurs after one shuffle (weak)	2026-12-13_astra
+I459	✖	I	Does the first sign identify a persistent wheel offset on manuscript lines as it does on planted lines? (no)	2026-12-13_astra
+I460	⚠	I	Under continuous UNIT reading at offset 32, the compulsory opposite copy gives upper bounds of 0.582% on project readings and 0.584% on ZL (holds under these choices)	2026-12-13_astra
+I461	✖	I	Does the actual pointer geometry predict switching better than permuted lookups? (no)	2026-12-13_astra
+I462	⚠	I	On five selected lines of f83r one input for `qekaiin` and `qokaiin` passes, and so do 20 of 39 shuffles (weak)	2026-12-13_astra
+I463	✖	I	A two-vector clock choosing the nearest copy on ring 2 fails to predict step order consistently (no)	2026-12-14_epicycle
+I464	⚠	I	Two fixed speeds cover 53 of the 54 recurrent types between successive q markers, tied by 19 of 39 rotated wheels (weak)	2026-12-14_epicycle
+I465	✖	I	A bench gallows as a marked empty move ties omission and its location is not predicted (no)	2026-12-14_epicycle
+I466	⚠	I	At offset 32 and either fixed speed of I464, every Latin17 key on each of 25 reference books forces too many dk and shk heads with a common start (holds under these choices)	2026-12-14_forced
+I467	⚠	I	Three available starts can evade the two-head bound at a previously fitted key when the writer sees the whole fragment, as they often can at shuffled keys (weak)	2026-12-14_forced
+I468	✖	I	In the nearest-copy model at offset 32 and speeds 12 and 13, does the first sign predict the relative start when a repeated initial is written once? (no)	2026-12-14_entry
+I469	⚠	I	A fixed speed cannot replay identical inputs for doubled qokeedy or doubled qokeey under the moving window rule (holds under these choices)	2026-12-14_echo
+I470	⚠	I	Four excerpts on f108 and f111 rule out a common offset for fixed inputs of qokeedy and qokeey in the two-ring reader (holds under these choices)	2026-12-14_echo
+I471	⚠	I	None of 352 ten-word Latin vocabulary fits transfers to all additional closed pairs after the split-offset screen (holds under these choices)	2026-12-14_echo
+I472	⚠	I	The 38 base assignments in I471 can keep a fixed input for each of ten spellings across 65 readable spans (holds under these choices)	2026-12-14_join
+I473	⚠	I	At a five-token threshold one base fits sixteen q spellings and ten additional sites if the second input of each spelling is omitted from its Latin word (holds under these choices)	2026-12-14_join
+I474	⚠	I	No common input for qoty on f58v.32 and f79r.9 extends the sixteen-spelling fits of I473 (holds under these choices)	2026-12-14_join
+I475	⚠	I	Before applying the Latin word list, four qoty contexts extend all 28 bases at (13,32) and none of ten at (19,32) from I472 (holds under these choices)	2026-12-14_loose
+I476	⚠	I	Given the fitted neighbours of I474, one outer slot and ring sequence for qoty passes all five sites (holds under these choices)	2026-12-14_qoty
+I477	⚠	I	A choice of inner ring on a repeated spoke changes qok into qot and restores the entire state (holds under these choices)	2026-12-14_qoty
+I478	⚠	I	Four independent k/t choices on one path produce sixteen outputs for f104v.4 even with literal n runs (holds under these choices)	2026-12-14_qoty
+I479	⚠	I	The next visible k or t beyond a written group helps predict the choice after qo on other folios (holds under these choices)	2026-12-14_following
+I480	⚠	I	The page test usually detects a uniform association of the size seen across all eligible sites in simulations on the switch sample (holds under these choices)	2026-12-14_strength
+I481	⚠	I	The same-page comparison leaves open whether the association across a gap differs at switch sites (undecided)	2026-12-14_paired
+I482	⚠	I	Malia’s two groups uniquely maximize alternation on intact f57v items and on the rest of the text. Ordinary groups of matching length often reproduce the result (holds under these choices)	2026-12-14_classes
+I483	⚠	I	Neither two-move reader predicts the full within-group transition table well enough to distinguish the drawn arrangement from redealt rings at the chosen threshold (weak no)	2026-12-14_classes
+I484	✖	I	A fixed Latin input with learned copy and ring priorities fails the planned transfer test on the manuscript. The planted control passes (no)	2026-12-14_clear
+I485	⚠	I	After t or o, each e beyond the first forces an advance of 11 in the literal UNIT reader. Neither primary I484 fit can write tee (partly)	2026-12-14_estep
+I486	✖	I	The joint +11 claim fails across twelve cuts. All twelve require it for oee, only the six without run completion require it for tee (no)	2026-12-14_cutstep
+I487	⚠	I	Exploratory UNIT reading of fixed Latin reaches the joint qokeey and qokeedy rate in five of 25 books per character and none at the marker-inclusive rate per unit (partly)	2026-12-14_cutstep
+I488	⚠	I	Doubling e on a transfer reaches four spelling minima on the Latin Egerton 747 herbal, as do four of nine other settings, shuffled Latin and a second alphabet (partly)	2026-12-14_length
+I489	⚠	I	One qokee transfer suffices for the combined rate on the Latin Egerton 747 input under mask 2. On f108v.40 it can serve only two of five sites and is never required (exploratory, partly)	2026-12-14_length
+I490	⚠	I	Double e is slightly more frequent where the prior six characters admit state 112 within page and ending. The difference weakens after matching the preceding character (partly)	2026-12-14_length
+I491	⚠	I	Only 28 sites inform the qokee exit test, with power 0.069 at odds ratio two (undecided)	2026-12-14_outgoing
+I492	✖	I	At offsets (13,32) the I489 reader cannot match the rate of adjacent long repeats on the 25 project Latin books (exploratory, no)	2026-12-14_outgoing
+I493	✖	I	Changing both offsets cannot supply the two adjacent repeat counts from one continuous excerpt of a project Latin book (exploratory, no)	2026-12-14_outgoing
+I494	✖	I	A mandatory or optional half-turn at the second q of adjacent long repeats still leaves too few pairs in every tested Latin book (exploratory, no)	2026-12-14_outgoing
+I495	✖	I	Optional extra half-turns at doubled input letters fit both repeat counts in 0 of 115,600 project Latin settings. I496 rejects the only alternate-order fit (exploratory, no)	2026-12-14_double
+I496	✖	I	In the sole alternate-order half-turn count fit, 0 of 10 observable qokeey-pair continuations match the forced endings in up to 12 moves (exploratory, no)	2026-12-14_double
+I497	⚠	I	Under I489 mask 2 at (13,32), 185 of 57,024 internal positions in writable stretches require one state and 932 require one input difference (exploratory, model only)	2026-12-14_anchors
+I498	⚠	I	Full input matching leaves 2,941 of 58,477,184 run and start pairs in a 16-run Latin screen. All hits are in the shortest band, also in both controls (exploratory, selective)	2026-12-14_anchors
+I499	✖	I	At (13,32) with mask 2, none of 157 core matches in the 25 Latin books survives the flanks on f111r.17, even allowing any fixed alphabet order (exploratory, selected after I497)	2026-12-14_anchors
+I500	⚠	I	The I497 reader forces a single state 9.76 or 16.89 times as often on admitted manuscript text as on two length-matched simulated writers (exploratory)	2026-12-14_forcing
+I501	⚠	I	Shuffling groups keeps the high singleton count. The original order gives no excess over 184,898 writable proposals out of 185,913 (exploratory)	2026-12-14_forcing
+I502	⚠	I	After shuffling, the same state persists at a mean 23.96% of changed writable orders at 182 sites, compared with 88.08% for +11 at 521 sites (exploratory, post hoc after I500–I501)	2026-12-14_forcing
+I503	⚠	I	Of 4,624 offsets, 738 write f111r.17 and only (13,32) forces exactly the two patterns discovered there (exploratory, post hoc after I502)	2026-12-14_offsets
+I504	✖	I	Six offset pairs cover the same 746 of 2,460 long stretches. No pair writes a majority with the I489 reader (exploratory)	2026-12-14_intersection
+I505	⚠	I	Offset coverage transfers across folios, but the paired advantage over shuffled groups does not pass either held-out test (exploratory)	2026-12-14_intersection
+I506	⚠	I	All 1,714 failures persist even with arbitrary concatenation of the reader's emissions. The most frequent blocker is `ain` (exploratory, post hoc after I504–I505)	2026-12-14_intersection
+I507	✖	I	Under an added reading of one outer item, the drawn position of daiir ranks 50th and 56th of 68 for the literal tail aiir (exploratory, post hoc after I506)	2026-12-14_outer
+I508	✖	I	Move probabilities do not improve held-out prediction of ain versus aiin beyond hand and masked spelling under the tested reader (exploratory)	2026-12-15_icount
+I509	✖	I	Four silent gap shifts do not improve held-out prediction of bench identity or position beyond spelling and metadata (exploratory)	2026-12-15_benchturn
+I510	⚠	I	At (13,32) joint bench constraints leave zero gap shift for ckh and a half-turn for cth on the feasible stretches. Key identification is undecided (exploratory, post hoc after I509)	2026-12-15_benchchain
+I511	⚠	I	Only six of 1,169 single-bench stretches distinguish commands. All 24 mappings score 940 to 943 and both I510 candidates tie at rank four (exploratory, post hoc after I510)	2026-12-15_singlebench
+I512	⚠	I	Other lines' n endings improve predictions of air versus aiir slightly but miss the folio criterion in both directions (exploratory)	2026-12-15_crossending
+I513	⚠	I	Comparing the same side, reverse and facing page cannot locate a reset of i length in hands 2 and 3. Same-side gains are descriptive (exploratory, post hoc after I512)	2026-12-15_leaf
+I514	⚠	I	Line order within pages carries information about terminal i length in hands 2 and 3. The maximum over cuts exceeds shuffles, smooth variation also passes, and the neighbor contrast falls short (exploratory, post hoc after I512–513)	2026-12-15_localcount
+I515	⚠	I	A division selected on alternating lines fails to predict i length on the other lines better than one page rate (exploratory, post hoc after I514)	2026-12-15_split
+I516	⚠	I	A local excess of ch over its page share among ch and sh on nearby disjoint lines fails to improve terminal i length predictions in M and T (exploratory, post hoc after I409 and I512–I515)	2026-12-15_localbench
+I517	⚠	I	A smooth local rate from other lines and stems improves terminal i length forecasts slightly but fails the shared two-hand rule (exploratory, post hoc after I514–I515)	2026-12-15_nearby
+I518	⚠	I	Bench expansions admit many complete paths but coverage cannot reliably identify the reading. Two local input constraints follow from the table (exploratory, post hoc after I506 and I510)	2026-12-15_ligature
+I519	⚠	I	Under arbitrary offsets, 2,627 four-character windows force one input difference in the reader. Adjacent forced starts in the manuscript do not exceed group shuffles (exploratory, post hoc after I518)	2026-12-15_laws
+I520	⚠	I	Only two keem sites, one disputed, distinguish second offset 52 from 33, 37 and 65 among 875 local constraints. The three-folio criterion fails (exploratory, post hoc after I519)	2026-12-15_headfilter
+I521	⚠	I	Without m the four leading second offsets tie on every measured four-character window under the free first offset reader (exploratory, post hoc after I519–I520)	2026-12-15_nomb
+I522	⚠	I	No m-free substring in the P panel separates 33, 37, 52 and 65 when the first offset can vary by move (exploratory, post hoc after I519–I521)	2026-12-15_suffixes
+I523	⚠	I	The arbitrary-input bound leaves uniform edge choice undecided. The manuscript falls short of the conservative threshold (exploratory, post hoc after I519/I520)	2026-12-15_inputbound
+I524	⚠	I	Under uniform compatible moves at (15,52), no continuous interval of the 25 Latin sources clears the nominal input test for 573 tee hits under any fixed alphabet order (exploratory, post hoc after I519/I520/I523)	2026-12-15_latinbudget
+I525	⚠	I	The best four-quadrant cycle misses 61 of 4,088 readable q windows at (15,52) and 52 of 3,977 on shuffled groups (exploratory, post hoc after I524)	2026-12-15_quadrants
+I526	⚠	I	At 16 recorded r/s marks the reader accepts both choices nine times and neither seven times. It detects only one of 1,000 planted swaps (exploratory, post hoc after I525)	2026-12-15_uncertainty
+I527	⚠	I	37 of 199 fresh matched layouts beat the drawn wheel on loss under a refitted quadrant cycle (exploratory, post hoc after I525 and I526)	2026-12-15_cycledeals
+I528	⚠	I	A fixed quadrant rule at daiir reaches the free-choice ceiling on original and shuffled stretches (exploratory, post hoc after I507, I525 and I526)	2026-12-15_outerchoice
+I529	⚠	I	G9 without plaintext passes the boundary information test in all 16 draws. The 1234 cycle barely passes on held-out B (T167, exploratory)	2026-12-15_g9control
+I530	⚠	I	1234 ranks fifth of six cycles on B and all 16 G9 draws, despite benefiting most from the manuscript word order (exploratory after I529)	2026-12-15_sixorders
+I531	⚠	I	No additional ordering of word interiors detected at fixed raw boundaries before q (exploratory follow-up to I530)	2026-12-15_qinterior
+I532	⚠	I	No shared direct key found for the f57v centre in 24 combinations of canonical units, dictionaries and folds (exploratory audit of I97 and I98)	2026-12-15_centrekey
+I533	⚠	I	Blind fitting of three static word tracks places 5 of 51 words within one place of f57v, equal to the matched median (exploratory, inconclusive)	2026-12-15_blindrings
+I534	⚠	I	The room left by the line above raises p / f in a paragraph's first line in language B (hand 3), not in A; I396 stands under the text alone	2026-12-16_space_above
+I535	✔	I	I394, I395, I396 / I534, I412, I441 and I448 hold on a second transcription (Takahashi's IT)	2026-12-16_transcription_check
+I536	✔	I	The pair -y then qo- (I266, I439, I441) is not made by uncertain spaces, lost spaces or the choice of lines	2026-12-16_transcription_check
+I537	⚠	I	Naibbe has none of I394, I395, I441 and I448; a word Markov chain over ZL has the pair statistics by construction and about half of I394, not I395	2026-12-16_transcription_check
+I538	⚠	I	Ring 4 recovered on eight known wheels after a correction on the same examples. The rigid one-token model covers at most 10.14% of B training tokens (exploratory)	2026-12-16_inverse
+I539	✖	I	A fixed reversible table of 17 wheel pieces covers at most 73.99% of B training tokens with two to four letters per written word (exact fit excluded)	2026-12-16_pieces17
+I540	⚠	I	The shift in sign mix across benched gallows also occurs in G9. No shared change in signed pair order was detected (exploratory)	2026-12-16_benchshift
+I541	⚠	I	In Currier B, sign repetition pairs continuations more often across bare gallows than across benches. The physical mechanism remains open (exploratory)	2026-12-16_benchreset
+I542	⚠	I	Ending composition accounts for most of the excess qo after a benched gallows. No residual increase detected with matched endings (exploratory)	2026-12-16_benchqo
+I543	⚠	I	Continuity across benches after matching both endings is undecided. The test detected only half the planted resets	2026-12-16_endingreset
+I544	✖	I	A mandatory bench on crossing home in three hand-built 17-place bands fails the B coverage screen in both pointer modes	2026-12-16_benchreader
+I545	⚠	I	Earlier writing and the bench in cheky and sheky pairs, undecided	2026-12-16_benchchoice
+I546	✖	I	Neither position nor three memories of previous writing reliably predict the bench in 260 matched B sites	2026-12-16_benchwide
+I547	✔	I	The three f49v rows identified by the October K2 review contain cth in each of RemoteFox, ZL and IT	2026-12-16_column49
+I548	✖	I	No exact common additive pointer fits the retained margin positions on f49v, f76r and f66r in either counting scheme	2026-12-16_pointer17
+I549	⚠	I	With page left free, A21 signs on ordinary lines are associated with the start of word three when hand, language and the remaining base match	2026-12-16_signs
+I550	⚠	I	After an attached opening `y`, a third word starting in `o` is about as frequent after a final `y` above as after other endings. Whether the opening erases a previous state remains unresolved	2026-12-16_prior
+I551	⚠	I	A fixed ray after two quarter turns fails as a general source of third-word initials. The selected `y` to `o` alignment on f57v holds for the drawn angles and disappears when counting 34 places	2026-12-16_aim
+I552	⚠	I	Setting both 17-place windows by the opening sign falls short of fixed windows. The gain over one moving window changes sign across readings	2026-12-16_twosettings
+I553	⚠	I	A word made in one opposed turn from two nonempty contiguous CANON fragments on different inscription rings fits only 13 of 745 complete line continuations, even with a setting per line	2026-12-16_opposed
+I554	⚠	I	A quarter turn per word fails with eight distinct edit actions in four sectors. Allowing free waits and either direction fits most pairs but so do shuffled distances	2026-12-16_rotor
+I555	⚠	I	Turning both discs to a letter and returning one supports a reversible cipher with two added arrows. A single stroke per word fails on long agreed runs even with a fresh setting per run	2026-12-16_return
+I556	⚠	I	After a shared turn to a letter, undoing the outer turn once can block the I555 writer. Choosing a copy by state restores some complete alphabets. A change at a benched gallows has no measured advantage	2026-12-17_return_switch
+I557	⚠	I	A compact copy rule reaches all 751 immediately decodable starts of I556. The original I555 setting never switches and still writes one manuscript pair	2026-12-17_copy_rule
+I558	⚠	I	Commands at five row positions lead a short-window test at home 32 but rank 14/17 on whole strips. Copying Latin letters at output marks mostly gains paths by splitting transcription units	2026-12-17_unwritten
+I559	✖	I	Distinct outer turns after ain and aiin add at most nine of 4503 pairs under four shared-turn readers. Matched deals often do as well	2026-12-17_after_i
+I560	⚠	I	An i stroke and a numbered copy command can replace both arrows in I555. The resulting cipher works without spaces but fails on complete manuscript strips	2026-12-17_twospokes
+I561	⚠	I	Five external opening labels suffice and are necessary to decode the constructed I560 writer 57 from an unknown start. A fixed pair of input letters can replace the labels	2026-12-17_start_marks
+I562	⚠	I	A21 candidate opening signs do not reliably predict groups of starting positions in the flexible two-disc reader. Four lines drive a favourable t/y comparison	2026-12-17_start_groups

@@ -72,10 +72,20 @@ def main() -> None:
 
 
 def generate_pages() -> None:
-    """Write the pages of config.GENERATED_PAGES (and their pictures) from their registers before the build reads them."""
+    """Write the pages of config.GENERATED_PAGES (and their pictures) and config.GENERATED_FILES before the build reads them."""
     for page, module in config.GENERATED_PAGES.items():
         done = importlib.import_module(module).generate(config.ROOT)
-        log.info("%s: %s, pictures %d (drawn now %d, stale deleted %d)", page, "written" if done.written else "unchanged", len(done.pictures), done.drawn, len(done.removed))
+        log.info(
+            "%s: %s, pictures %d (drawn now %d, stale deleted %d)",
+            page,
+            "written" if done.written else "unchanged",
+            len(done.pictures),
+            done.drawn,
+            len(done.removed),
+        )
+    for module in config.GENERATED_FILES:
+        written = importlib.import_module(module).generate(config.ROOT)
+        log.info("%s: %d files written", module, len(written))
 
 
 def build(jobs: int = DEFAULT_JOBS, full: bool = False) -> Site:
