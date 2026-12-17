@@ -75,3 +75,12 @@ First allow literal copying only for a complete one-character unit.
 Then also require every stroke to start and end at a unit boundary.
 Neither check constrains the internal join of two pieces within a stroke.
 Compare all 17 alphabet rotations with ordinary reading in each case.
+
+## Exploratory attribution after the boundary check
+
+Of the 1133 gains, 951 require at least one literal copy of part of a
+transcription unit. Individually protect each family of multi-character
+units from such copies while permitting the others. Count losses from
+2883. Families may overlap in the same path or substitute for each
+other. Save one reproducible path on a lost strip for each family.
+This is an audit of transcription dependence, not a reconstruction.
