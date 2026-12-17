@@ -1,6 +1,6 @@
 """Standard-library demonstration of the 131.4 degree f57v input reader."""
 from pathlib import Path
-import argparse,csv
+import argparse,csv,re
 
 HERE=Path(__file__).resolve().parent
 
@@ -23,6 +23,14 @@ CODES = {
 
 def embedded(h):
     return [s.split() for s in CODES[h]]
+
+
+def collapse(table):
+    def compact(row):
+        signs=[re.findall('ch|sh|.',w) for w in row]
+        return [v[0] if len(v)==2 and v[0]==v[1] and sum(t[0]==v[0] for t in signs)==1
+                else ''.join(v) for v in signs]
+    return [compact(row) for row in table]
 
 
 def read_table(path=HERE/'dial.tsv'):
@@ -67,9 +75,14 @@ if __name__=='__main__':
     group.add_argument('--read',type=str)
     group.add_argument('--write',type=int,nargs='+')
     parser.add_argument('--key',type=int,choices=(1314,2264),default=1314,help='reference mark in tenths of a degree')
+    parser.add_argument('--collapse',action='store_true',help='shorten identical pairs when unambiguous')
     a=parser.parse_args()
     table=embedded(a.key)
     text='sheeal qokeedy qokeedy qokeedy qotey'
+    if a.collapse:
+        table=collapse(table)
+        if a.key==1314:
+            text='daiin '+text
     result=list(encode(table,a.arm,a.write) if a.write else decode(table,a.arm,a.read or text))
     print('arms   ',*[p for p,x,w in result])
     print('slots  ',*[x for p,x,w in result])

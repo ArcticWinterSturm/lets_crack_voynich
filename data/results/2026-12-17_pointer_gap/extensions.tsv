@@ -1,0 +1,52 @@
+rule	g	o	d	h	left	right	total	sequence	skip	tail	slots	pieces
+clip	fixed	2	-1	2264	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	7 12 3 6 5 12 12 6 5 12 12 6 5 12 12 6 9 8	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+clip	fixed	2	-1	2264	1	0	1	nsheealqokeedyqokeedyqokeedyqotey	0	0	15 7 12 3 6 5 12 12 6 5 12 12 6 5 12 12 6 9 8	n sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+clip	fixed	2	-1	2264	2	0	2	insheealqokeedyqokeedyqokeedyqotey	0	0	6 15 7 12 3 6 5 12 12 6 5 12 12 6 5 12 12 6 9 8	i n sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+clip	fixed	2	-1	2264	3	0	3	iinsheealqokeedyqokeedyqokeedyqotey	0	0	6 15 7 12 3 6 5 12 12 6 5 12 12 6 5 12 12 6 9 8	ii n sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+clip	fixed	2	-1	2265	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	7 12 3 6 5 12 12 6 5 12 12 6 5 12 12 6 9 8	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+clip	fixed	2	-1	2265	1	0	1	nsheealqokeedyqokeedyqokeedyqotey	0	0	15 7 12 3 6 5 12 12 6 5 12 12 6 5 12 12 6 9 8	n sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+clip	fixed	2	-1	2265	2	0	2	insheealqokeedyqokeedyqokeedyqotey	0	0	6 15 7 12 3 6 5 12 12 6 5 12 12 6 5 12 12 6 9 8	i n sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+clip	fixed	2	-1	2265	3	0	3	iinsheealqokeedyqokeedyqokeedyqotey	0	0	6 15 7 12 3 6 5 12 12 6 5 12 12 6 5 12 12 6 9 8	ii n sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+clip	follow	1	-1	2870	0	16	16	sheealqokeedyqokeedyqokeedyqoteyqokeeyqokeeyoted	1	2	17 5 3 12 14 1 4 2 16 1 4 2 16 1 4 2 16 1 15 2 2 1 4 2 2 1 4 2 2 17 3 1	dsh e e a l q oke e dy q oke e dy q oke e dy q ot e y q oke e y q oke e y ot e dar
+clip	follow	1	-1	2871	0	16	16	sheealqokeedyqokeedyqokeedyqoteyqokeeyqokeeyoted	1	2	17 5 3 12 14 1 4 2 16 1 4 2 16 1 4 2 16 1 15 2 2 1 4 2 2 1 4 2 2 17 3 1	dsh e e a l q oke e dy q oke e dy q oke e dy q ot e y q oke e y q oke e y ot e dar
+pair	fixed	1	-1	1314	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7	sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey
+pair	fixed	1	-1	1314	1	0	1	nsheealqokeedyqokeedyqokeedyqotey	1	0	14 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7	in sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey
+pair	fixed	1	-1	1314	2	0	2	insheealqokeedyqokeedyqokeedyqotey	0	0	14 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7	in sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey
+pair	fixed	1	-1	1314	3	0	3	iinsheealqokeedyqokeedyqokeedyqotey	0	0	5 14 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7	i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey
+pair	fixed	1	-1	1314	4	0	4	aiinsheealqokeedyqokeedyqokeedyqotey	0	0	2 5 14 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7	a i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey
+pair	fixed	1	-1	1314	5	0	5	daiinsheealqokeedyqokeedyqokeedyqotey	0	0	10 2 5 14 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7	d a i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey
+pair	fixed	1	-1	2373	0	0	0	sheealqokeedyqokeedyqokeedyqotey	1	0	9 16 16 8 6 16 15 8 6 16 15 8 6 16 15 8 10 9	dsh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	1	-1	2374	0	0	0	sheealqokeedyqokeedyqokeedyqotey	1	0	9 16 16 8 6 16 15 8 6 16 15 8 6 16 15 8 10 9	dsh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	1	-1	2375	0	0	0	sheealqokeedyqokeedyqokeedyqotey	1	0	9 16 16 8 6 16 15 8 6 16 15 8 6 16 15 8 10 9	dsh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	1	-1	2376	0	0	0	sheealqokeedyqokeedyqokeedyqotey	1	0	9 16 16 8 6 16 15 8 6 16 15 8 6 16 15 8 10 9	dsh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	1	-1	2377	0	0	0	sheealqokeedyqokeedyqokeedyqotey	1	0	9 16 16 8 6 16 15 8 6 16 15 8 6 16 15 8 10 9	dsh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1413	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	8 14 5 5 6 14 14 5 6 14 14 5 6 14 14 5 10 10	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1414	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	8 14 5 5 6 14 14 5 6 14 14 5 6 14 14 5 10 10	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1415	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	8 14 5 5 6 14 14 5 6 14 14 5 6 14 14 5 10 10	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1470	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1470	1	0	1	nsheealqokeedyqokeedyqokeedyqotey	2	0	16 9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1470	2	0	2	insheealqokeedyqokeedyqokeedyqotey	1	0	16 9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1470	3	0	3	iinsheealqokeedyqokeedyqokeedyqotey	0	0	16 9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1470	4	0	4	aiinsheealqokeedyqokeedyqokeedyqotey	2	0	8 16 9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	vsa iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1471	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1471	1	0	1	nsheealqokeedyqokeedyqokeedyqotey	1	0	16 9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	in sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1471	2	0	2	insheealqokeedyqokeedyqokeedyqotey	0	0	16 9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	in sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1471	3	0	3	iinsheealqokeedyqokeedyqokeedyqotey	0	0	9 16 9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1471	4	0	4	aiinsheealqokeedyqokeedyqokeedyqotey	0	0	2 9 16 9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	a i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1471	5	0	5	daiinsheealqokeedyqokeedyqokeedyqotey	0	0	8 2 9 16 9 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	d a i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1472	0	0	0	sheealqokeedyqokeedyqokeedyqotey	2	0	10 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	ydsh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1473	0	0	0	sheealqokeedyqokeedyqokeedyqotey	2	0	10 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	ydsh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	1474	0	0	0	sheealqokeedyqokeedyqokeedyqotey	1	0	10 15 16 6 7 15 15 6 7 15 15 6 7 15 15 6 11 11	dsh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	2369	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	9 14 15 8 7 14 14 8 7 14 14 8 7 14 14 8 11 10	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	2369	1	0	1	nsheealqokeedyqokeedyqokeedyqotey	0	0	17 9 14 15 8 7 14 14 8 7 14 14 8 7 14 14 8 11 10	n sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	2369	2	0	2	insheealqokeedyqokeedyqokeedyqotey	0	0	8 17 9 14 15 8 7 14 14 8 7 14 14 8 7 14 14 8 11 10	i n sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3070	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3070	1	0	1	nsheealqokeedyqokeedyqokeedyqotey	2	0	14 4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3070	2	0	2	insheealqokeedyqokeedyqokeedyqotey	1	0	14 4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3070	3	0	3	iinsheealqokeedyqokeedyqokeedyqotey	0	0	14 4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3070	4	0	4	aiinsheealqokeedyqokeedyqokeedyqotey	1	0	4 14 4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	sa iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3071	0	0	0	sheealqokeedyqokeedyqokeedyqotey	0	0	4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3071	1	0	1	nsheealqokeedyqokeedyqokeedyqotey	2	0	14 4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3071	2	0	2	insheealqokeedyqokeedyqokeedyqotey	1	0	14 4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3071	3	0	3	iinsheealqokeedyqokeedyqokeedyqotey	0	0	14 4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
+pair	fixed	2	-1	3071	4	0	4	aiinsheealqokeedyqokeedyqokeedyqotey	1	0	4 14 4 13 3 4 2 13 12 4 2 13 12 4 2 13 12 4 6 5	sa iin sh ee al qo k ee dy qo k ee dy qo k ee dy qo te y
