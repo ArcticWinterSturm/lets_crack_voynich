@@ -21,6 +21,7 @@ alphabet = "I324–326 dial_alphabets. One knife gives at most 12/17 distinct le
 lag = "I339, I341 disc_reader, reader_sweep. Alternating discs, letter differences two steps apart. Chain controls mimic the gain."
 common_turn = "I555 return. Both turn to the letter, inner returns to 32. Two invented arrows give 17 distinct outputs in 50 states. Only 1/8095 manuscript pairs, 22 gapless."
 other_turn = "I556 return_switch. Swap the undo once. Fixed priority fails universal continuation. Adaptive copies admit 396/800 decodable starts. No matched bench gain."
+compact = "I557 copy_rule. Four forbidden offsets, seven pairs and one local repair reach 751/800 starts. Original I555 start never switches. Best other start admits 76/8095 pairs."
 opposed = "I553 opposed. Opposite turns with two pieces per word pass 13/745 line continuations."
 double = "I495–496 double. Half-turn to the opposite copy on a repeated input misses required pairs."
 copies = "I525, I530 quadrants, sixorders. Cycling copies 1234 loses to alternatives even in controls."

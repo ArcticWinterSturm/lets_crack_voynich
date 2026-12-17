@@ -6,6 +6,7 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 02:09 · **Four offsets and seven pairs replace the I556 table.** All 751 eligible starts recover folded Latin, but the original setting never changes the return. → [I557](data/results/2026-12-17_copy_rule/README.md) and [the five-letter loop](remotefox/astra/working_machines.md)
 - 00:22 · **Which disc returns after a bench?** With the I555 copy order, each of 800 nonzero changes has a blocking input of at most four further letters. Adaptive copies admit 396 immediately decodable starts. No advantage at matched bench sites. → [I556](data/results/2026-12-17_return_switch/README.md) and [machine search map](remotefox/astra/searches.md)
 
 ## 16 Dec 2026
