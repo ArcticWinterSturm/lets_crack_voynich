@@ -102,7 +102,7 @@ def summarize(idx, items, mode):
         home=home,
         sign=1 - 2 * flip,
         shift=d,
-        units=" ".join(key),
+        units=" ".join(key) or "-",
     )
 
 
