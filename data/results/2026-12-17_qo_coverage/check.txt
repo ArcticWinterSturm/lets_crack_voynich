@@ -1,0 +1,3 @@
+full replays 58208 higher-scoring sets refuted 6 random sequences 1000
+zl failed 600 single additions [181, 24, 92, 161, 244] first four 521 all 569
+agreement failed 425 single additions [129, 15, 69, 123, 169] first four 384 all 413
