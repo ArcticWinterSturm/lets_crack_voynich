@@ -184,20 +184,20 @@ reader also tests commands at output contacts.
   Coverage does not establish a unique decryption, a usable encoder
   or a historically plausible distribution of input letters.
 
-Run these in this directory with the repository environment and
-`scripts` on PYTHONPATH. The transfer stage reads rotations.tsv.
+## Reproduction
 
-```bash
-export PYTHONPATH="$(git rev-parse --show-toplevel)/scripts"
-python3 vm_contacts.py
-python3 commands.py
-python3 commands.py --out .
-python3 continuous.py transfer
-python3 continuous.py uniform
-python3 continuous.py rotated
-python3 continuous.py keys
-python3 literal.py
-python3 boundaries.py
-python3 audit.py
-python3 verify.py
-```
+Use the repository Python environment in this directory with the
+repository's scripts directory on the Python import path. Keep outputs
+in the current directory so that the transfer stage sees rotations.tsv.
+
+1. Run `vm_contacts.py` to check the VM2 transition tables against arithmetic. The saved output is vm.txt.
+2. Run `commands.py` without options to recover the planted settings in plant.txt.
+3. Run `commands.py` with `--out .` for rotations.tsv and the report in commands.txt.
+4. Run `continuous.py` with stage `transfer` for transfer.tsv at home 32.
+5. Use stage `uniform` for uniform.tsv at home 19.
+6. Use stage `rotated` for the displaced layouts in rotated.tsv.
+7. Use stage `keys` for both substitution grids in keys.tsv.
+8. Run `literal.py` for literal.tsv with rotated alphabets and suppressed letters.
+9. Run `boundaries.py` for the restrictions in boundaries.tsv.
+10. Run `audit.py` for audit.tsv, individual.tsv and the witnesses in paths.tsv.
+11. Run `verify.py` for the path checks recorded in verify.txt.
