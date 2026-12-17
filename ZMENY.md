@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 13:51 · **Two wheel readers can meet again at p after one misses a unit.** With p allowed just left of the pointer, 68 starts narrow to at most two. The next d in pdaiin merges them at home 19 but only one of 128 alternative keys repeats this. [I574](data/results/2026-12-17_sync/README.md) · [Walkthrough](remotefox/astra/working_machines.md#7-recover-after-missing-a-unit)
+
 - 13:17 · **Writing q can bring the pointer to the same three places from many starts.** A mandatory return to 13 does no better than matched deals. The apparent five-place starting sector disappears with several strokes per word. [I573](data/results/2026-12-17_snap/README.md)
 
 - 12:51 · **Random page groups pass the 17-input test too.** First contacts after qo recur across lines on a side. On agreement the difference weakens when exchanging lines only between recto and verso. [I572](data/results/2026-12-17_page_capacity/README.md)

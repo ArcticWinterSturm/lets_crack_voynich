@@ -209,3 +209,32 @@ I selected home 7 after home 19 forced `qo` in place of the last
 `y` in `qokeedy`. Key 52 reads 1,355 of 2,215 intervals at home 7.
 On the evaluation pages 90 of 999 rearrangements equal or beat the
 selected score. [Which messages could it actually encode?](../../data/results/2026-12-17_inner_key/README.md)
+
+## 7. Recover after missing a unit
+
+Take the [example table](../../data/results/2026-12-17_sync/example_key.tsv)
+and the [standalone reader](../../data/results/2026-12-17_sync/missed.py).
+Put them in the same directory and run the reader with Python.
+This is a deliberately constructed key. It uses the I565 convention
+that also lets the writer take p immediately left of the pointer.
+
+Start both readers at 12. The invented message `solislumen` gives
+`d q o t t p q ar o e`. Skip the third written unit in one reader.
+
+| Written | True letter | Damaged reading | Correct outer | Damaged outer |
+|---|---|---|---:|---:|
+| d q | so | so | 53 | 53 |
+| o | l | missed | 44 | 53 |
+| t | i | i | 68 | 9 |
+| t | s | c | 13 | 61 |
+| **p** | **l** | **o** | **38** | **38** |
+| q ar o e | umen | umen | 24 | 24 |
+
+At the first t the two readers happen to give the same letter
+while their positions still differ. At p they give **different**
+letters but reach the same position. Every subsequent unit now has
+the same reading on both copies. The lost letter remains lost.
+
+The table imposes this behaviour at p, d, k, s, y and q. With an
+ordinary assignment p narrows 68 starts to at most two positions.
+[See what happens on real openings, including pdaiin](../../data/results/2026-12-17_sync/README.md).

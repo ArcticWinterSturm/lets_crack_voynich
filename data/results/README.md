@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-962 runs, 46 family envelopes; result written for 652, "not written" for 310.
+964 runs, 46 family envelopes; result written for 654, "not written" for 310.
 
 ## 2026-12-17
 
@@ -14,6 +14,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [contact_budget](2026-12-17_contact_budget/README.md) | astra | open | I571 | `data/results/2026-12-17_contact_budget/capacity.py` |
 | [copy_memory](2026-12-17_copy_memory/README.md) | astra | open | I570 | `data/results/2026-12-17_copy_memory/counts.py` |
 | [copy_rule](2026-12-17_copy_rule/README.md) | astra | partly | I557 | `data/results/2026-12-17_copy_rule/choose.py` |
+| [f115r_crop_word_alignment](2026-12-17_f115r_crop_word_alignment/README.md) | — | no | — | `` |
 | [i536_physical_seams](2026-12-17_i536_physical_seams/README.md) | — | holds | — | `data/results/2026-12-17_i536_physical_seams/physical_seams.py` |
 | [inner_key](2026-12-17_inner_key/README.md) | astra | open | I567 | `data/results/2026-12-17_inner_key/inner_keys.py` |
 | [inner_shift](2026-12-17_inner_shift/README.md) | astra | open | I569 | `data/results/2026-12-17_inner_shift/inner_shift.py` |
@@ -27,6 +28,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [snap](2026-12-17_snap/README.md) | astra | open | I573 | `data/results/2026-12-17_snap/snap.py` |
 | [start_groups](2026-12-17_start_groups/README.md) | astra | open | I562 | `data/results/2026-12-17_start_groups/starts.py` |
 | [start_marks](2026-12-17_start_marks/README.md) | astra | partly | I561 | `data/results/2026-12-17_start_marks/labels.py` |
+| [sync](2026-12-17_sync/README.md) | astra | open | I574 | `data/results/2026-12-17_sync/recovery.py` |
 | [twospokes](2026-12-17_twospokes/README.md) | astra | partly | I560 | `data/results/2026-12-17_twospokes/writer_test.py` |
 | [unit_reset](2026-12-17_unit_reset/README.md) | astra | open | I563 | `data/results/2026-12-17_unit_reset/alphabet.py` |
 | [unwritten](2026-12-17_unwritten/README.md) | astra | partly | I558 | `data/results/2026-12-17_unwritten/commands.py` |
