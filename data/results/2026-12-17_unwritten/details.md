@@ -84,3 +84,9 @@ units from such copies while permitting the others. Count losses from
 2883. Families may overlap in the same path or substitute for each
 other. Save one reproducible path on a lost strip for each family.
 This is an audit of transcription dependence, not a reconstruction.
+
+## Exploratory split after the family audit
+
+Protect each multi-character a unit other than aiin separately.
+The grouped loss was 652, compared with one for aiin. Keep the same
+operator, paths and definition of loss. No claims about visual readings.

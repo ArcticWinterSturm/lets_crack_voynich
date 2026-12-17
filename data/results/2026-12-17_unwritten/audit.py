@@ -68,10 +68,8 @@ def trace(seq, tags, focus):
 def run(out):
     groups = strips(corpus("zl"))
     ids, rows = index(["".join(t["word"] for t in seq) for seq in groups])
-    tags = [
-        ["-" if len(unit) == 1 else family(unit) for t in seq for unit in UNIT.findall(t["word"]) for c in unit]
-        for seq in groups
-    ]
+    units = [[unit for t in seq for unit in UNIT.findall(t["word"]) for c in unit] for seq in groups]
+    tags = [["-" if len(unit) == 1 else family(unit) for unit in seq] for seq in units]
     graph = compile_graph(ids, edges("output5", 0, "literal"))
     full = match(graph, rows)
     assert sum(full) == 2883
@@ -89,6 +87,17 @@ def run(out):
         if lost:
             i = min(lost, key=lambda x: len(tags[x]))
             traces.extend(trace(groups[i], tags[i], group))
+    separate = []
+    for unit in sorted({u for seq in units for u in seq if len(u) > 1 and family(u) == "other_a"}):
+        keep = [
+            [[(j, k) for j, k in words if j > i + 1] if label[i] == unit else words for i, words in enumerate(row)]
+            for row, label in zip(rows, units)
+        ]
+        hits = match(graph, keep)
+        separate.append(
+            dict(unit=unit, contains=sum(unit in row for row in units), real=sum(hits), lost=sum(full) - sum(hits))
+        )
+    save(out / "individual.tsv", separate)
     save(out / "audit.tsv", table)
     save(out / "paths.tsv", traces)
 
