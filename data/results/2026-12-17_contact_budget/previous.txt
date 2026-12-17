@@ -1,0 +1,40 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+agreement Counter({(True, True, True): 4182, (True, True, False): 24, (False, True, True): 12, (False, True, False): 2})
+active prefixes [(('k',), 19), ((), 28)]
+agreement boundaries 4220 32 13 24 - l aiin o 19 3 25 272
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+agreement Counter({(True, True, True): 4182, (True, True, False): 24, (False, True, True): 12, (False, True, False): 2})
+active prefixes [(('k',), 19), ((), 28)]
+agreement next 4220 32 13 24 - l aiin o 18 11 25 425
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+agreement Counter({(True, True, True): 4182, (True, True, False): 24, (False, True, True): 12, (False, True, False): 2})
+active prefixes [(('k',), 18), ((), 26)]
+agreement gap 3498 23 9 18 al ain o 15 4 18 597
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+agreement Counter({(True, True, True): 4182, (True, True, False): 24, (False, True, True): 12, (False, True, False): 2})
+active prefixes [(('k',), 18), ((), 25)]
+agreement same 3483 19 8 15 ain d o s 12 40 14 834
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl Counter({(True, True, True): 5097, (True, True, False): 27, (False, True, True): 27, (False, True, False): 3})
+active prefixes [(('t',), 18), (('k',), 22), (('l',), 18), ((), 29)]
+zl boundaries 5154 55 25 42 - l al o d m t 33 4 45 80
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl Counter({(True, True, True): 5097, (True, True, False): 27, (False, True, True): 27, (False, True, False): 3})
+active prefixes [(('t',), 18), (('k',), 22), (('l',), 18), ((), 29)]
+zl next 5154 55 25 42 - l al o d m t 32 9 44 142
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl Counter({(True, True, True): 5097, (True, True, False): 27, (False, True, True): 27, (False, True, False): 3})
+active prefixes [(('k',), 21), (('l',), 18), ((), 28)]
+zl gap 4524 43 19 34 aiin ain r d s t 27 0 35 453
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl Counter({(True, True, True): 5097, (True, True, False): 27, (False, True, True): 27, (False, True, False): 3})
+active prefixes [(('k',), 21), (('l',), 18), ((), 27)]
+zl same 4505 37 17 29 aiin d r o s m t 23 20 30 466
