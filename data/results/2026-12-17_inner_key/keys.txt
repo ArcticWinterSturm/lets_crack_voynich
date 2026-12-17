@@ -1,0 +1,4 @@
+19 single assignments 24 physical 24 joined 6 joined physical 6
+19 extended assignments 310 physical 334 joined 12 joined physical 12
+32 single assignments 0 physical 0 joined 0 joined physical 0
+32 extended assignments 0 physical 0 joined 0 joined physical 0
