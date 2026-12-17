@@ -1,0 +1,6 @@
+continuous train_rate min median max 0.05977 0.06047 0.061352 at least lower 21 at least upper 21
+continuous second_rate min median max 0.054846 0.058618 0.06093 at least lower 21 at least upper 21
+continuous all_rate min median max 0.059688 0.060129 0.061042 at least lower 21 at least upper 21
+restart train_rate min median max 0.062842 0.063907 0.066173 at least lower 21 at least upper 21
+restart second_rate min median max 0.061112 0.062055 0.06528 at least lower 21 at least upper 21
+restart all_rate min median max 0.062228 0.063194 0.065072 at least lower 21 at least upper 21
