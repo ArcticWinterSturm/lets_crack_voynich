@@ -1,0 +1,3 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+sites 4869 movable 2097 max lengths per strip 7
+max 2008 mean 2003.356 p 0.179
