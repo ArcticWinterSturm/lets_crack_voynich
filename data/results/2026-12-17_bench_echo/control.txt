@@ -1,0 +1,16 @@
+31 0 books 1 48 gap range [-0.028866  0.        0.032175] above 0 max TV 0.164515
+31 0 books 50 44 gap range [-0.028866 -0.00041   0.032175] above 0 max TV 0.164515
+31 0 uniform 1 16 gap range [-0.046203 -0.00615   0.037263] above 0 max TV 0.071187
+31 0 uniform 50 16 gap range [-0.046203 -0.00615   0.037263] above 0 max TV 0.071187
+31 1 books 1 48 gap range [-0.035587  0.        0.044357] above 0 max TV 0.15252
+31 1 books 50 44 gap range [-0.035587  0.        0.044357] above 0 max TV 0.15252
+31 1 uniform 1 16 gap range [-0.052934 -0.00097   0.064822] above 0 max TV 0.101178
+31 1 uniform 50 16 gap range [-0.052934 -0.00097   0.064822] above 0 max TV 0.101178
+19 0 books 1 48 gap range [-0.165489 -0.042888  0.104798] above 0 max TV 0.327354
+19 0 books 50 48 gap range [-0.165489 -0.042888  0.104798] above 0 max TV 0.327354
+19 0 uniform 1 16 gap range [-0.029933 -0.01188   0.018799] above 0 max TV 0.034142
+19 0 uniform 50 16 gap range [-0.029933 -0.01188   0.018799] above 0 max TV 0.034142
+19 1 books 1 48 gap range [-0.217857 -0.04402   0.164103] above 0 max TV 0.439008
+19 1 books 50 44 gap range [-0.217857 -0.04402   0.143646] above 0 max TV 0.439008
+19 1 uniform 1 16 gap range [-0.027705 -0.01098   0.02237 ] above 0 max TV 0.068055
+19 1 uniform 50 16 gap range [-0.027705 -0.01098   0.02237 ] above 0 max TV 0.068055
