@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-954 runs, 46 family envelopes; result written for 644, "not written" for 310.
+955 runs, 46 family envelopes; result written for 645, "not written" for 310.
 
 ## 2026-12-17
 
@@ -17,6 +17,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [q_repeat](2026-12-17_q_repeat/README.md) | astra | open | I564 | `data/results/2026-12-17_q_repeat/reset_wheel.py` |
 | [qo_coverage](2026-12-17_qo_coverage/README.md) | astra | open | I565 | `data/results/2026-12-17_qo_coverage/qo_paths.py` |
 | [return_switch](2026-12-17_return_switch/README.md) | astra | partly | I556 | `data/results/2026-12-17_return_switch/switch.py` |
+| [short_returns](2026-12-17_short_returns/README.md) | astra | open | I566 | `data/results/2026-12-17_short_returns/qo_short.py` |
 | [start_groups](2026-12-17_start_groups/README.md) | astra | open | I562 | `data/results/2026-12-17_start_groups/starts.py` |
 | [start_marks](2026-12-17_start_marks/README.md) | astra | partly | I561 | `data/results/2026-12-17_start_marks/labels.py` |
 | [twospokes](2026-12-17_twospokes/README.md) | astra | partly | I560 | `data/results/2026-12-17_twospokes/writer_test.py` |

@@ -6459,3 +6459,11 @@ sekce = "I"
 fakt = "[A fixed shared-turn alphabet cannot offer both m and qo for all inputs. One 17-unit set uniquely reads 1613 of 2215 qo intervals](../data/results/2026-12-17_qo_coverage/README.md)."
 cisla = "Inner 5 for m and outer 53 for qo require one input at outer 12, 29, 46 and 63 with home 32. Every start forces that residue for some letter. Sole such pair of 231. With a separate key per spelling all 858 inventory-eligible types work."
 kontrola = "All 4624 home and start combinations, 20349 common sets, six matching obstructions and 58208 spelling replays. Every sequence over the best set is writable. Allowing m inside am removes the conflict. State-dependent alphabets can omit an output."
+
+[[fakt]]
+kod = "I566"
+stav = "⚠"
+sekce = "I"
+fakt = "[A fixed opposite pair preserves displacement modulo 34. Even turns keep outer 53 accessible on a closed half of the wheel with 17 distinct emissions per state](../data/results/2026-12-17_short_returns/README.md)."
+cisla = "131072 pair assignments for one order. Both homes admit all 34 odd states. If qo is always available, one- or two-step returns pooled across phases reach at least 1.759 percent on 21 whole books. ZL gives 15/4535 with physical cuts or 56/4535 including short unreadable gaps."
+kontrola = "Uniform phase bounds need not hold at selected starts. Short-rate threshold reached on 9/21 training halves but 0/21 second halves under both schedules. VM2 replay, exhaustive small permutations and two matching algorithms. A switch on doubles alone is a different rule."

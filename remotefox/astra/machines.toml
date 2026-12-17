@@ -28,6 +28,7 @@ start = "I561 start_marks. Writer 57 needs five arbitrary labels to recover 48 s
 unit_reset = "I563 unit_reset. One unit per shared turn. 39 uniquely decodable universal sets. Outer 53 forced by q. Fixed reset misses at least 406/3541 normalized agreement sites per equal excerpt, only 13 on the best whole book."
 q_repeat = "I564 q_repeat. VM2 shared turn with physical qo, ke, te. Six selected gaps have unique joined readings up to qo, 504/1842 other ZL sites unique at home 32. The only whole-book count fit fails on cross-gap order."
 qo_coverage = "I565 qo_coverage. Fixed 17-unit set 9811 reads 1613/2215 qo intervals uniquely but accepts every ordering. Single m at inner 5 conflicts with qo at outer 53 in one unavoidable residue. State-dependent sets may omit one."
+short_returns = "I566 short_returns. Always-offered qo marks first zero sums mod 17. Pooled rates need not hold at one start. Fixed opposite pairs preserve mod 34. Even displacements support 17 units on all odd states at homes 19 and 32."
 opposed = "I553 opposed. Opposite turns with two pieces per word pass 13/745 line continuations."
 double = "I495–496 double. Half-turn to the opposite copy on a repeated input misses required pairs."
 copies = "I525, I530 quadrants, sixorders. Cycling copies 1234 loses to alternatives even in controls."

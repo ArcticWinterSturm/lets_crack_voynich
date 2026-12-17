@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 04:35 · **When can qo recur?** Under a fixed opposite pair per letter, all 131,072 pair assignments can be checked exactly for a given input order. Even moves stay on half of the wheel and allow 17 outputs on all 34 odd positions. [I566](data/results/2026-12-17_short_returns/README.md)
+
 - 04:23 · **No start avoids the m and qo collision for every input.** At home 32, positions 12, 29, 46 and 63 require the same letter for both. One fixed alphabet reads 1,613 of 2,215 intervals and accepts any order of its units. [I565](data/results/2026-12-17_qo_coverage/README.md)
 
 - 04:14 · **Write an extra e in the same number of turns.** Two constructed keys read six selected intervals uniquely through the next qo. Home 32 gives a single reading on 504 of 1,842 other ZL sites. [I564](data/results/2026-12-17_q_repeat/README.md) · [Two paths](remotefox/astra/working_machines.md)
