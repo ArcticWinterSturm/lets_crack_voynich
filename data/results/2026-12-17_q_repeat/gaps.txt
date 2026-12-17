@@ -1,0 +1,6 @@
+whole zl 333 {'free': 0, 'local': 124, 'joint': 161} italian_sacchetti_trecentonovelle
+whole agreement 256 {'free': 0, 'local': 84, 'joint': 126} italian_boccaccio_comento_inferno
+whole raw_all 169 {'free': 0, 'local': 41, 'joint': 75} italian_boccaccio_comento_inferno
+equal zl 333 {'free': 0, 'local': 152, 'joint': 213} italian_rusio_mascalcia_siciliano
+equal agreement 256 {'free': 0, 'local': 110, 'joint': 157} italian_rusio_mascalcia_siciliano
+equal raw_all 169 {'free': 0, 'local': 59, 'joint': 95} italian_rusio_mascalcia_siciliano
