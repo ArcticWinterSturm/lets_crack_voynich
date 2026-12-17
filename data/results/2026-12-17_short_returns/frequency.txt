@@ -1,0 +1,13 @@
+fixed-copy permutations checked 5000
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl Counter({'qo': 9, 'lqo': 4, 'aiinqo': 1, 'alqo': 1})
+zl original 0 3603 1706 39222 43281 3.942 4.35
+zl original 1 7367 5178 130852 167192 3.097 3.957
+zl expanded 0 6306 4337 97574 106846 4.059 4.445
+zl expanded 1 7367 5178 121837 167192 3.097 4.25
+agreement Counter({'qo': 8, 'lqo': 4, 'aiinqo': 1, 'alqo': 1})
+agreement original 0 3531 1675 36649 40343 4.152 4.57
+agreement original 1 6502 4221 100365 128509 3.285 4.206
+agreement expanded 0 5900 3777 81088 88492 4.268 4.658
+agreement expanded 1 6502 4221 93554 128509 3.285 4.512
