@@ -6395,3 +6395,11 @@ sekce = "I"
 fakt = "[A compact copy rule reaches all 751 immediately decodable starts of I556. The original I555 setting never switches and still writes one manuscript pair](../data/results/2026-12-17_copy_rule/README.md)."
 cisla = "Checking the next y with 1234 and ordinary returns first sustains writing from 755 of 800 starts but immediate reading from one. Four forbidden relative offsets and seven more pairs with a single local repair in 130 states admit 3,193 states. The constructed code returns all 1,200 folded letters from each of 751 starts."
 kontrola = "Plan cc8a1d41. Compact rule chosen after seeing the exclusions. All 54,281 choices checked. Two of 312 outer returns lie on cycles and none in closed components. Allowing a fresh position per pair gives 146/8,095. Reachable positions per single start give a median of 17 and a maximum of 76 over the 751. No bench locations predicted."
+
+[[fakt]]
+kod = "I558"
+stav = "⚠"
+sekce = "I"
+fakt = "[Commands at five row positions lead a short-window test at home 32 but rank 14/17 on whole strips. Copying Latin letters at output marks mostly gains paths by splitting transcription units](../data/results/2026-12-17_unwritten/README.md)."
+cisla = "VM2 on the I555 shared turn. At 32 all five fits select +17, +17, −17, +34, +17. Held 5722/8095 pairs and 1552/3726 triples, then 1759/4946 strips against 1731 without commands. At 19 output-triggered Latin copies raise 1750 to 2883, falling to 1932 when only complete single-character units may be copied."
+kontrola = "Plan f9d80b7f. All 16 displaced flag sets fitted independently. The 32 transfer and Latin boundaries are exploratory. Partial copies inside the named unit were necessary in 398/398 accepted strips containing ain, 202/202 with a benched gallows and 1/1273 with aiin. The grid already supplies aiin at 11 contacts and ain at zero. No plaintext recovered."
