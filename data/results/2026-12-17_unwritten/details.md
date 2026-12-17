@@ -44,3 +44,12 @@ Do not pick a winner on the subset and call the remainder held out.
   replay. Compare ordinary reading with I555. Report raw counts and
   differences with shuffled order. No significance claim for search
   maxima. These controls do not match plaintext statistics.
+
+## Exploratory follow-up after the pair run
+
+Home 32 led both ranks with a stable setting in the five folds. Before
+scoring strips, add a transfer diagnostic at 32. For each of the 17 flag
+layouts take its most frequent pair-selected assignment (first fold in
+case of ties) and run it without word boundaries. Compare the no-command
+baseline and report all 17, including the number of strips gained and lost
+against the baseline. This reuses the same text and is exploratory.
