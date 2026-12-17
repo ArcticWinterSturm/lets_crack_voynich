@@ -1,0 +1,5 @@
+sample	mode	sites	types	eligible	eligible_types	best_one	best_two	all_starts	fit_types	per_side	max_group_loss
+zl	loose	5265	810	2601	113	846	1318	2569	97	2601	27
+zl	exact	5265	810	1875	92	595	944	1872	89	1875	1
+agreement	loose	4285	639	2160	97	735	1130	2137	85	2160	21
+agreement	exact	4285	639	1524	79	494	760	1523	78	1524	1

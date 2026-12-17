@@ -1,0 +1,16 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl q clean 5265 eligible 2601 best 2569
+1 forced 0 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+1 minimum 27 [61]
+selected {'sample': 'zl', 'subset': 'q', 'width': 1, 'start': 62, 'at19': 13, 'at32': 26, 'sites': 5265, 'eligible': 2601, 'forced': 0, 'best': 2569, 'minimum': 13, 'maximum': 846, 'without': 2556}
+5 forced 773 [59]
+5 minimum 746 [59]
+selected {'sample': 'zl', 'subset': 'q', 'width': 5, 'start': 59, 'at19': 10, 'at32': 23, 'sites': 5265, 'eligible': 2601, 'forced': 773, 'best': 2569, 'minimum': 746, 'maximum': 1323, 'without': 1823}
+agreement q clean 4285 eligible 2160 best 2137
+1 forced 0 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+1 minimum 23 [61]
+selected {'sample': 'agreement', 'subset': 'q', 'width': 1, 'start': 62, 'at19': 13, 'at32': 26, 'sites': 4285, 'eligible': 2160, 'forced': 0, 'best': 2137, 'minimum': 12, 'maximum': 735, 'without': 2125}
+5 forced 677 [59]
+5 minimum 656 [59]
+selected {'sample': 'agreement', 'subset': 'q', 'width': 5, 'start': 59, 'at19': 10, 'at32': 23, 'sites': 4285, 'eligible': 2160, 'forced': 677, 'best': 2137, 'minimum': 656, 'maximum': 1133, 'without': 1481}

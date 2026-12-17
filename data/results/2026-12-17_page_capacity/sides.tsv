@@ -1,0 +1,405 @@
+sample	page	hand	sites	first	need	prefix	choices
+zl	f100r	1	12	4	4	-	ckh cph k t
+zl	f100v	1	7	3	3	-	k o t
+zl	f101r	1	11	4	4	-	ckh d k t
+zl	f101v	1	19	7	7	-	ckh cth d e k l o
+zl	f102r1	1	15	5	5	-	ckh e k o t
+zl	f102r2	1	16	5	5	-	ckh e k o t
+zl	f102v1	1	21	5	5	-	ckh e k o t
+zl	f102v2	1	16	4	4	-	ckh e k t
+zl	f103r	3	113	10	10	-	ch e i k l o p r t y
+zl	f103v	3	75	7	9	k	aiin ain al am an e o sh y
+zl	f104r	3	92	12	13	t	aiiin aiin ain air al am ar ch e i o sh y
+zl	f104v	3	103	13	13	-	c ch ckh cth d e iii k l p s t y
+zl	f105r	3	48	6	7	k	aiin air al ch d e o
+zl	f105v	3	31	8	8	-	aiin air d e k l p t
+zl	f106r	3	68	6	9	k	aiin ain al am ar ch e o y
+zl	f106v	3	68	9	9	-	ar ckh d e f k l p t
+zl	f107r	3	62	8	10	k	aiin ain al ar ch e ii l o y
+zl	f107v	3	89	6	13	k	a aiin ain air al am ar ch e l o sh y
+zl	f108r	3	94	12	12	-	aiin al ckh d e f ii k l p qo t
+zl	f108v	3	121	5	8	k e	al ar ch d e o sh y
+zl	f10r	1	12	3	3	-	cth k t
+zl	f10v	1	11	2	3	t	ch o y
+zl	f111r	3	98	10	10	-	ch ckh d e f i k p sh t
+zl	f111v	3	94	9	10	k	aiin ain air al an ar e l sh y
+zl	f112r	3	58	12	12	-	aiin ain d e i ii iii k l p r t
+zl	f112v	3	70	8	8	-	ch e ii k o p r t
+zl	f113r	3	65	7	8	k	aiin al am ar ch e sh y
+zl	f113v	3	58	6	7	k	aiin ain air ar ch e o
+zl	f114r	3	71	9	9	-	aiin ain al d e k o p t
+zl	f114v	3	83	10	10	-	ckh cph d e f k l o p t
+zl	f115r	-	112	13	13	-	aiin ch ckh d e f k l o p r s t
+zl	f115v	3	74	7	9	k	aiin ain am ar ch e o sh y
+zl	f116r	3	84	6	10	k	aiin ain al am an ar ch e l y
+zl	f11r	1	3	2	2	-	d t
+zl	f11v	1	6	2	3	t	ch e y
+zl	f13r	1	7	4	4	-	d k p t
+zl	f13v	1	8	4	4	-	c cth k t
+zl	f14r	1	6	2	3	t	ch o y
+zl	f14v	1	2	1	2	t	ch y
+zl	f15r	1	7	2	2	-	k t
+zl	f15v	1	5	2	3	k	aiin o y
+zl	f16r	1	6	3	3	-	k p y
+zl	f16v	1	5	2	2	-	k t
+zl	f17r	1	9	4	4	-	d f k r
+zl	f17v	1	7	4	4	-	aiin ain k p
+zl	f18r	1	6	1	3	k ch o l	ch d o
+zl	f18v	1	18	4	7	k	a am ch e o sh y
+zl	f19r	1	10	4	4	-	d k l t
+zl	f19v	1	11	3	3	-	d k t
+zl	f1v	1	1	1	1	-	o
+zl	f20r	1	11	4	4	-	ch cph k t
+zl	f20v	1	4	2	2	-	p t
+zl	f21r	1	11	4	4	-	cth k p t
+zl	f21v	1	6	3	3	-	f k t
+zl	f22r	1	7	2	3	k	ch o y
+zl	f22v	1	10	3	3	-	d k t
+zl	f23r	1	12	2	5	k	aiin ch e o sh
+zl	f23v	1	8	2	3	k	aiin ch o
+zl	f24r	1	14	6	6	-	cth d e k r t
+zl	f24v	1	2	2	2	-	d k
+zl	f25r	1	6	2	3	t	aiin ch sh
+zl	f25v	1	8	5	5	-	ch f k p t
+zl	f26r	2	11	3	3	-	k t y
+zl	f26v	2	10	4	4	-	d k p t
+zl	f27r	1	2	2	2	-	k t
+zl	f27v	1	1	1	1	-	k
+zl	f28r	1	5	3	3	-	d k t
+zl	f28v	1	9	3	4	t	ch o sh y
+zl	f29r	1	11	4	4	-	k o r t
+zl	f29v	1	4	2	3	t ch	e o y
+zl	f2r	1	4	3	3	-	k t y
+zl	f2v	1	3	1	3	t	ch e y
+zl	f30r	1	9	5	5	-	ch k p r t
+zl	f30v	1	4	2	2	-	k t
+zl	f31r	2	17	5	5	-	aiin e f k t
+zl	f31v	2	4	4	4	-	e k p t
+zl	f32r	1	8	3	3	-	k p t
+zl	f32v	1	5	2	2	-	k t
+zl	f33r	2	7	3	4	k	al ar ch e
+zl	f33v	2	1	1	1	-	k
+zl	f34r	2	13	3	5	k	al ar ch e y
+zl	f34v	2	10	3	3	-	k l p
+zl	f35r	1	8	2	3	k	ch e o
+zl	f35v	1	5	2	2	-	k t
+zl	f36r	1	7	4	4	-	o r t y
+zl	f36v	1	7	5	5	-	d f k p t
+zl	f37r	1	12	2	3	k	aiin ch o
+zl	f37v	1	11	3	3	-	cth k t
+zl	f38r	1	1	1	1	-	k
+zl	f38v	1	4	3	3	-	k l t
+zl	f39r	2	14	4	4	-	ckh f k l
+zl	f39v	2	8	3	5	k	aiin ain ar ch e
+zl	f3r	1	21	7	7	-	ch d e k p s t
+zl	f3v	1	5	3	3	-	d k t
+zl	f40r	2	8	1	6	k	al am ar ch o y
+zl	f40v	2	16	3	7	k	aiin am ar ch e o y
+zl	f41r	5	20	3	5	k e	d e g o y
+zl	f41v	5	8	3	3	-	f k t
+zl	f42r	1	5	4	4	-	d k p t
+zl	f42v	1	6	4	4	-	aiin ch k t
+zl	f43r	2	16	5	5	-	ckh iii k sh t
+zl	f43v	2	10	5	5	-	cth d k l t
+zl	f44r	1	12	4	4	-	ckh k p t
+zl	f44v	1	6	2	3	t	o sh y
+zl	f45r	1	10	7	7	-	aiin ch d k p r t
+zl	f45v	1	7	3	3	-	ckh k t
+zl	f46r	2	14	4	7	k	aiin al am ar ch d o
+zl	f46v	2	8	2	3	k	al ar e
+zl	f47r	1	2	1	2	k	ch o
+zl	f47v	1	3	1	3	t	ch o y
+zl	f48r	5	8	3	3	-	e k t
+zl	f48v	5	3	2	2	-	cth k
+zl	f49r	1	16	7	7	-	ch d k l p sh t
+zl	f49v	1	11	2	4	k	ch e g sh
+zl	f4r	1	7	1	4	t	aiin ch e y
+zl	f4v	1	8	5	5	-	cth d k o t
+zl	f50r	2	12	3	6	k	a aiin ain ch e y
+zl	f50v	2	11	4	4	-	ain d k t
+zl	f51r	1	14	5	5	-	ckh d e k t
+zl	f51v	1	16	5	5	-	ckh cph d k t
+zl	f52r	1	9	5	5	-	ckh d f k t
+zl	f52v	1	6	4	4	-	d e k t
+zl	f53r	1	9	4	4	-	k o t y
+zl	f53v	1	8	5	5	-	ckh d k p t
+zl	f54r	1	3	3	3	-	ckh k p
+zl	f54v	1	14	5	5	-	ckh cth d k t
+zl	f55r	2	11	3	6	k	aiin al ar ch e o
+zl	f55v	2	8	4	4	-	aiin k l o
+zl	f56r	1	6	2	3	k	ch e o
+zl	f56v	1	9	2	2	-	k t
+zl	f57r	5	7	3	3	-	e k t
+zl	f58r	3	29	9	9	-	aiir ar c ckh cph k p r t
+zl	f58v	3	72	9	9	-	aiin air al ckh e f k l t
+zl	f5r	1	9	5	5	-	aiin e k t y
+zl	f5v	1	3	2	2	-	d t
+zl	f65v	3	5	3	3	-	k p y
+zl	f66v	5	8	3	3	-	f k t
+zl	f67r1	4	1	1	1	-	e
+zl	f67r2	4	6	4	4	-	ckh f k p
+zl	f68r1	4	2	2	2	-	ch k
+zl	f68r2	4	4	3	3	-	ckh e k
+zl	f68v2	4	4	3	3	-	e k t
+zl	f68v3	4	3	3	3	-	ckh k o
+zl	f69r	4	1	1	1	-	k
+zl	f6r	1	2	2	2	-	cth d
+zl	f6v	1	7	4	4	-	air e k o
+zl	f70r2	4	7	2	2	-	k t
+zl	f75r	2	108	4	10	k	ain air al am an ar ch e sh y
+zl	f75v	2	91	7	7	-	i k l p qo r t
+zl	f76r	2	108	11	11	-	aiin ch ckh f k l o p qo r t
+zl	f76v	2	71	11	11	-	ch ckh d e f k l o p t y
+zl	f77r	2	108	7	7	-	d e k l p r t
+zl	f77v	2	97	8	8	-	a ckh d k l p r t
+zl	f78r	2	60	4	8	k	aiin ain al an ch e o y
+zl	f78v	2	55	5	7	k e d y	ch d l o qo r s
+zl	f79r	2	78	6	11	k	aiin ain al am ar ch e l o sh y
+zl	f79v	2	91	4	10	k	aiin ain al an ar ch e o sh y
+zl	f7r	1	6	3	3	-	k o t
+zl	f7v	1	7	4	4	-	k p s t
+zl	f80r	2	108	5	12	k	a aiin ain air al am an ar e l o y
+zl	f80v	2	94	5	9	k	a aiin ain al ar ch e o y
+zl	f81r	2	38	4	6	k	ain al ar ch e o
+zl	f81v	2	42	7	7	-	cth e f k l p t
+zl	f82r	2	86	8	8	-	ckh d e k l p sh t
+zl	f82v	2	98	5	10	k	aiin aiir ain al ar ch e o sh y
+zl	f83r	2	79	6	8	k	aiin ain al ch e o sh y
+zl	f83v	2	84	6	7	k	aiin ain al ar e o y
+zl	f84r	2	73	6	8	k	aiin ain al ar ch e o y
+zl	f84v	2	62	4	9	k	aiin ain al ar ch e o sh y
+zl	f85r1	2	41	7	7	-	cph cth d f k p t
+zl	f85r2	2	20	6	6	-	cth d e k r t
+zl	f86v3	2	42	6	10	k	a aiin ain al am ar ch e sh y
+zl	f86v4	2	7	4	4	-	ain ckh e k
+zl	f86v5	2	37	7	7	-	ar d e k o p t
+zl	f86v6	2	88	9	9	-	aiin al d e f k l p t
+zl	f87r	1	4	3	3	-	ckh e t
+zl	f87v	1	10	6	6	-	ar ch cth k s t
+zl	f88r	1	17	4	4	-	ckh e k o
+zl	f88v	1	23	5	5	-	aiin ckh e k t
+zl	f89r1	1	22	10	10	-	a ar ckh cph cth d e k p t
+zl	f89r2	1	27	11	11	-	a aiin ch ckh d e k l o qo t
+zl	f89v1	1	18	7	7	-	ckh e k o p t y
+zl	f89v2	1	14	8	8	-	aiin ckh d e f k l p
+zl	f8r	1	2	2	2	-	k t
+zl	f8v	1	1	1	1	-	d
+zl	f90r1	1	17	6	6	-	cth d e f k t
+zl	f90r2	1	8	4	4	-	ckh e k t
+zl	f90v1	1	9	5	5	-	ch ckh d k t
+zl	f90v2	1	7	4	4	-	ar cfh d k
+zl	f93r	1	9	2	2	-	k t
+zl	f93v	1	11	6	6	-	ch ckh cth k sh t
+zl	f94r	3	10	4	5	k	aiin air al o y
+zl	f94v	3	13	3	6	k	aiin ar ch e sh y
+zl	f95r1	3	14	3	4	k	aiin ar e y
+zl	f95r2	3	10	4	4	-	d k p t
+zl	f95v1	3	17	4	7	k	aiin ain al ar e o sh
+zl	f95v2	3	6	3	3	-	f k t
+zl	f96r	1	6	2	2	-	k t
+zl	f96v	1	2	2	2	-	ch e
+zl	f99r	1	17	3	4	k	al e o y
+zl	f99v	1	28	3	5	k	aiin ch e o y
+zl	f9r	1	4	2	2	-	k t
+zl	f9v	1	7	6	6	-	aiin ch f k p t
+zl	fRos	4	4	2	2	-	k l
+agreement	f100r	1	12	4	4	-	ckh cph k t
+agreement	f100v	1	6	3	3	-	k o t
+agreement	f101r	1	5	2	2	-	ckh k
+agreement	f101v	1	14	7	7	-	ckh cth d e k l o
+agreement	f102r1	1	13	5	5	-	ckh e k o t
+agreement	f102r2	1	13	4	4	-	ckh e k o
+agreement	f102v1	1	18	5	5	-	ckh e k o t
+agreement	f102v2	1	12	2	3	k e o	d l r
+agreement	f103r	3	91	7	7	-	ch k l o p t y
+agreement	f103v	3	62	6	9	k	aiin ain al am an e o sh y
+agreement	f104r	3	76	11	12	t	aiiin aiin air al am ar ch e i o sh y
+agreement	f104v	3	92	11	11	-	c ch ckh d e iii k l p t y
+agreement	f105r	3	39	6	6	-	ckh d e k p t
+agreement	f105v	3	23	7	7	-	aiin d e k l p t
+agreement	f106r	3	57	6	9	k	aiin ain al am ar ch e o y
+agreement	f106v	3	44	8	8	-	ar d e f k l p t
+agreement	f107r	3	55	7	9	k	aiin ain al ar ch e ii l o
+agreement	f107v	3	73	5	13	k	a aiin ain air al am ar ch e l o sh y
+agreement	f108r	3	77	11	11	-	aiin al ckh d e f k l p qo t
+agreement	f108v	3	95	5	6	k e	al ch d e sh y
+agreement	f10r	1	8	3	3	-	cth k t
+agreement	f10v	1	10	2	3	t	ch o y
+agreement	f111r	3	76	10	10	-	ch ckh d e f i k p sh t
+agreement	f111v	3	74	8	9	k	aiin ain air al ar e l sh y
+agreement	f112r	3	37	9	9	-	aiin ain d ii k l p r t
+agreement	f112v	3	65	8	8	-	ch e ii k o p r t
+agreement	f113r	3	41	5	5	-	e f k p t
+agreement	f113v	3	46	6	7	k	aiin ain air ar ch e o
+agreement	f114r	3	58	6	6	-	al d e k p t
+agreement	f114v	3	67	9	9	-	ckh cph d e f k o p t
+agreement	f115r	-	82	12	12	-	aiin ch d e f k l o p r s t
+agreement	f115v	3	57	6	8	k	ain am ar ch e o sh y
+agreement	f116r	3	65	6	8	k	aiin ain al an ar ch e y
+agreement	f11r	1	3	2	2	-	d t
+agreement	f11v	1	5	2	2	-	k t
+agreement	f13r	1	7	4	4	-	d k p t
+agreement	f13v	1	7	3	3	-	cth k t
+agreement	f14r	1	6	2	3	t	ch o y
+agreement	f14v	1	2	1	2	t	ch y
+agreement	f15r	1	7	2	2	-	k t
+agreement	f15v	1	5	2	3	k	aiin o y
+agreement	f16r	1	4	3	3	-	k p y
+agreement	f16v	1	4	2	2	-	k t
+agreement	f17r	1	7	3	4	d	am ar cth y
+agreement	f17v	1	7	4	4	-	aiin ain k p
+agreement	f18r	1	5	1	2	k ch	o y
+agreement	f18v	1	13	3	5	k	a ch e o y
+agreement	f19r	1	9	4	4	-	d k l t
+agreement	f19v	1	11	3	3	-	d k t
+agreement	f1v	1	1	1	1	-	o
+agreement	f20r	1	10	4	4	-	ch cph k t
+agreement	f20v	1	3	2	2	-	p t
+agreement	f21r	1	6	2	3	t	aiin ch o
+agreement	f21v	1	6	3	3	-	f k t
+agreement	f22r	1	6	1	3	k	ch o y
+agreement	f22v	1	9	3	3	-	d k t
+agreement	f23r	1	11	2	5	k	aiin ch e o sh
+agreement	f23v	1	5	2	3	k	aiin ch o
+agreement	f24r	1	13	6	6	-	cth d e k r t
+agreement	f24v	1	2	2	2	-	d k
+agreement	f25r	1	6	2	3	t	aiin ch sh
+agreement	f25v	1	5	3	3	-	ch k t
+agreement	f26r	2	8	3	3	-	k t y
+agreement	f26v	2	8	3	3	-	d k t
+agreement	f27r	1	2	2	2	-	k t
+agreement	f27v	1	1	1	1	-	k
+agreement	f28r	1	5	3	3	-	d k t
+agreement	f28v	1	9	3	4	t	ch o sh y
+agreement	f29r	1	10	4	4	-	k o r t
+agreement	f29v	1	4	2	3	t ch	e o y
+agreement	f2r	1	3	3	3	-	k t y
+agreement	f2v	1	3	1	3	t	ch e y
+agreement	f30r	1	7	4	4	-	ch k r t
+agreement	f30v	1	4	2	2	-	k t
+agreement	f31r	2	17	5	5	-	aiin e f k t
+agreement	f31v	2	4	4	4	-	e k p t
+agreement	f32r	1	8	3	3	-	k p t
+agreement	f32v	1	5	2	2	-	k t
+agreement	f33r	2	4	1	4	k	al ar ch e
+agreement	f34r	2	13	3	5	k	al ar ch e y
+agreement	f34v	2	9	3	3	-	k l p
+agreement	f35r	1	7	2	3	k	ch e o
+agreement	f35v	1	4	2	2	-	k t
+agreement	f36r	1	7	4	4	-	o r t y
+agreement	f36v	1	4	3	3	-	k p t
+agreement	f37r	1	9	2	3	k	aiin ch o
+agreement	f37v	1	11	3	3	-	cth k t
+agreement	f38r	1	1	1	1	-	k
+agreement	f38v	1	3	3	3	-	k l t
+agreement	f39r	2	13	4	4	-	ckh f k l
+agreement	f39v	2	6	2	4	k	ain ar ch e
+agreement	f3r	1	19	7	7	-	ch d e k p s t
+agreement	f3v	1	5	3	3	-	d k t
+agreement	f40r	2	5	1	4	k	al ar ch o
+agreement	f40v	2	14	2	6	k	aiin ar ch e o y
+agreement	f41r	5	9	2	3	k e	d e y
+agreement	f41v	5	7	3	3	-	f k t
+agreement	f42r	1	4	4	4	-	d k p t
+agreement	f42v	1	6	4	4	-	aiin ch k t
+agreement	f43r	2	13	4	4	-	ckh iii k t
+agreement	f43v	2	7	4	4	-	cth k l t
+agreement	f44r	1	9	4	4	-	ckh k p t
+agreement	f44v	1	5	2	3	t	o sh y
+agreement	f45r	1	9	7	7	-	aiin ch d k p r t
+agreement	f45v	1	6	3	3	-	ckh k t
+agreement	f46r	2	13	3	7	k	aiin al am ar ch d o
+agreement	f46v	2	8	2	3	k	al ar e
+agreement	f47r	1	2	1	2	k	ch o
+agreement	f47v	1	2	1	2	t	o y
+agreement	f48r	5	8	3	3	-	e k t
+agreement	f48v	5	3	2	2	-	cth k
+agreement	f49r	1	13	6	6	-	ch d k l sh t
+agreement	f49v	1	9	2	4	t ch	ar e o y
+agreement	f4r	1	7	1	4	t	aiin ch e y
+agreement	f4v	1	7	5	5	-	cth d k o t
+agreement	f50r	2	9	3	4	k	aiin ain ch e
+agreement	f50v	2	11	4	4	-	ain d k t
+agreement	f51r	1	11	5	5	-	ckh d e k t
+agreement	f51v	1	15	5	5	-	ckh cph d k t
+agreement	f52r	1	7	4	4	-	ckh d k t
+agreement	f52v	1	6	4	4	-	d e k t
+agreement	f53r	1	9	4	4	-	k o t y
+agreement	f53v	1	7	5	5	-	ckh d k p t
+agreement	f54r	1	1	1	1	-	p
+agreement	f54v	1	13	5	5	-	ckh cth d k t
+agreement	f55r	2	8	2	5	k	aiin al ar ch o
+agreement	f55v	2	7	4	4	-	aiin k l o
+agreement	f56r	1	4	2	3	k	ch e o
+agreement	f56v	1	9	2	2	-	k t
+agreement	f57r	5	4	1	3	k e	d e o
+agreement	f58r	3	25	8	8	-	aiir ar c ckh cph k r t
+agreement	f58v	3	51	6	9	k	aiin ain air al ar ch e o y
+agreement	f5r	1	8	5	5	-	aiin e k t y
+agreement	f5v	1	3	2	2	-	d t
+agreement	f65v	3	4	3	3	-	k p y
+agreement	f66v	5	7	3	3	-	f k t
+agreement	f67r2	4	4	3	3	-	ckh f k
+agreement	f68r1	4	2	2	2	-	ch k
+agreement	f68r2	4	4	3	3	-	ckh e k
+agreement	f68v2	4	4	3	3	-	e k t
+agreement	f68v3	4	1	1	1	-	ckh
+agreement	f6r	1	2	2	2	-	cth d
+agreement	f6v	1	5	3	3	-	air e k
+agreement	f70r2	4	6	2	2	-	k t
+agreement	f75r	2	81	4	9	k	ain al am an ar ch e sh y
+agreement	f75v	2	73	7	7	-	i k l p qo r t
+agreement	f76r	2	94	10	10	-	aiin ch f k l o p qo r t
+agreement	f76v	2	62	11	11	-	ch ckh d e f k l o p t y
+agreement	f77r	2	88	7	7	-	d e k l p r t
+agreement	f77v	2	82	7	7	-	ckh d k l p r t
+agreement	f78r	2	55	4	8	k	aiin ain al an ch e o y
+agreement	f78v	2	43	5	6	k e d y	ch d o qo r s
+agreement	f79r	2	67	6	11	k	aiin ain al am ar ch e l o sh y
+agreement	f79v	2	84	4	10	k	aiin ain al an ar ch e o sh y
+agreement	f7r	1	5	3	3	-	k o t
+agreement	f7v	1	5	3	3	-	k p t
+agreement	f80r	2	86	5	12	k	a aiin ain air al am an ar e l o y
+agreement	f80v	2	84	4	9	k	a aiin ain al ar ch e o y
+agreement	f81r	2	35	4	6	k	ain al ar ch e o
+agreement	f81v	2	39	7	7	-	cth e f k l p t
+agreement	f82r	2	70	7	7	-	ckh d e k l p t
+agreement	f82v	2	85	5	10	k	aiin aiir ain al ar ch e o sh y
+agreement	f83r	2	68	6	8	k	aiin ain al ch e o sh y
+agreement	f83v	2	76	6	7	l	ch k o qo r sh t
+agreement	f84r	2	57	3	8	k	aiin ain al ar ch e o y
+agreement	f84v	2	57	4	9	k	aiin ain al ar ch e o sh y
+agreement	f85r1	2	27	5	6	k	aiin al ar ch e sh
+agreement	f85r2	2	18	5	5	-	cth d e k t
+agreement	f86v3	2	29	6	6	-	ch d e k p t
+agreement	f86v4	2	5	3	3	-	ckh e k
+agreement	f86v5	2	33	7	7	-	ar d e k o p t
+agreement	f86v6	2	65	7	9	k	aiin ain al ar ch e o sh y
+agreement	f87r	1	3	3	3	-	ckh e t
+agreement	f87v	1	8	5	5	-	ar cth k s t
+agreement	f88r	1	16	4	4	-	ckh e k o
+agreement	f88v	1	18	5	5	-	aiin ckh e k t
+agreement	f89r1	1	18	9	9	-	ar ckh cph cth d e k p t
+agreement	f89r2	1	20	9	9	-	aiin ch ckh e k l o qo t
+agreement	f89v1	1	14	6	6	-	ckh e k p t y
+agreement	f89v2	1	10	5	5	-	ckh e f k l
+agreement	f8r	1	2	2	2	-	k t
+agreement	f8v	1	1	1	1	-	d
+agreement	f90r1	1	13	5	5	-	cth d e k t
+agreement	f90r2	1	7	4	4	-	ckh e k t
+agreement	f90v1	1	6	4	4	-	ckh d k t
+agreement	f90v2	1	6	4	4	-	ar cfh d k
+agreement	f93r	1	9	2	2	-	k t
+agreement	f93v	1	10	5	5	-	ckh cth k sh t
+agreement	f94r	3	8	4	4	-	f k p t
+agreement	f94v	3	10	2	6	k	aiin ar ch e sh y
+agreement	f95r1	3	12	3	4	k	aiin ar e y
+agreement	f95r2	3	10	4	4	-	d k p t
+agreement	f95v1	3	13	4	6	k	aiin ain al ar e sh
+agreement	f95v2	3	5	3	3	-	f k t
+agreement	f96r	1	5	1	2	k	ch e
+agreement	f96v	1	1	1	1	-	ch
+agreement	f99r	1	17	3	4	k	al e o y
+agreement	f99v	1	22	3	4	k	ch e o y
+agreement	f9r	1	3	2	2	-	k t
+agreement	f9v	1	6	5	5	-	aiin f k p t

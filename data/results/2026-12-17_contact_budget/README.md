@@ -37,6 +37,11 @@ chosen start suffices for all of them. One table of responses
 per page side also suffices. Neither tells an operator which
 physical letter to select.
 
+[The page control in I572](../2026-12-17_page_capacity/README.md)
+finds that every one of 999 random deals within hand also fits at
+17 choices on agreement. The perfect page fit gives little evidence
+for a change of setting at a page boundary.
+
 [The 32 sites](outliers.tsv) give one optimum on agreement and a
 separate solution on ZL. Ties use lexical order. The first-contact
 cutoff can retain cph or s, both seen six times. The chosen sites

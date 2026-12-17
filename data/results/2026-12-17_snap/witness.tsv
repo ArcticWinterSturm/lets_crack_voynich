@@ -1,0 +1,49 @@
+home	mode	cut	word	starts	outside	example
+19	loose	one	qokeedy	5	0	10>62/53=qokeedy
+19	loose	one	qokedy	5	0	10>62/53=qokedy
+19	loose	one	qoteedy	5	0	10>62/53=qoteedy
+19	loose	unit	qokeedy	60	55	19>55/55=qok 55>13/49=ee 49>3/33=dy
+19	loose	unit	qokedy	64	59	19>55/55=qoke 55>23/59=dy
+19	loose	unit	qoteedy	51	46	19>53/53=qot 53>39/5=ee 5>5/59=dy
+19	loose	raw	qokeedy	60	55	19>55/55=qok 55>13/49=ee 49>3/33=dy
+19	loose	raw	qokedy	64	59	19>55/55=qoke 55>23/59=dy
+19	loose	raw	qoteedy	51	46	19>53/53=qot 53>39/5=ee 5>5/59=dy
+19	loose	restart	qokeedy	64	59	19>55/55=qoke 34>3/18=edy
+19	loose	restart	qokedy	64	59	19>55/55=qoke 34>3/18=dy
+19	loose	restart	qoteedy	56	51	19>53/53=qot 31>60/4=eedy
+19	exact	one	qokeedy	0	0	-
+19	exact	one	qokedy	0	0	-
+19	exact	one	qoteedy	0	0	-
+19	exact	unit	qokeedy	60	55	19>55/55=qok 55>13/49=ee 49>3/33=dy
+19	exact	unit	qokedy	64	59	19>55/55=qoke 55>23/59=dy
+19	exact	unit	qoteedy	51	46	19>53/53=qot 53>39/5=ee 5>5/59=dy
+19	exact	raw	qokeedy	60	55	19>55/55=qok 55>13/49=ee 49>3/33=dy
+19	exact	raw	qokedy	64	59	19>55/55=qoke 55>23/59=dy
+19	exact	raw	qoteedy	51	46	19>53/53=qot 53>39/5=ee 5>5/59=dy
+19	exact	restart	qokeedy	64	59	19>55/55=qoke 34>3/18=edy
+19	exact	restart	qokedy	64	59	19>55/55=qoke 34>3/18=dy
+19	exact	restart	qoteedy	56	51	19>53/53=qot 35>60/8=eedy
+32	loose	one	qokeedy	5	0	23>62/53=qokeedy
+32	loose	one	qokedy	5	0	23>62/53=qokedy
+32	loose	one	qoteedy	5	0	23>62/53=qoteedy
+32	loose	unit	qokeedy	64	59	32>55/55=qok 55>8/31=ee 31>31/30=dy
+32	loose	unit	qokedy	64	59	32>55/55=qoke 55>3/26=dy
+32	loose	unit	qoteedy	56	51	32>53/53=qot 53>61/14=eedy
+32	loose	raw	qokeedy	64	59	32>55/55=qok 55>8/31=ee 31>31/30=dy
+32	loose	raw	qokedy	64	59	32>55/55=qoke 55>3/26=dy
+32	loose	raw	qoteedy	56	51	32>53/53=qot 53>61/14=eedy
+32	loose	restart	qokeedy	64	59	32>55/55=qoke 47>3/18=edy
+32	loose	restart	qokedy	64	59	32>55/55=qoke 47>3/18=dy
+32	loose	restart	qoteedy	56	51	32>53/53=qot 44>60/4=eedy
+32	exact	one	qokeedy	0	0	-
+32	exact	one	qokedy	0	0	-
+32	exact	one	qoteedy	0	0	-
+32	exact	unit	qokeedy	64	59	32>55/55=qok 55>8/31=ee 31>31/30=dy
+32	exact	unit	qokedy	64	59	32>55/55=qoke 55>3/26=dy
+32	exact	unit	qoteedy	56	51	32>53/53=qot 53>40/61=ee 61>4/33=dy
+32	exact	raw	qokeedy	64	59	32>55/55=qok 55>8/31=ee 31>31/30=dy
+32	exact	raw	qokedy	64	59	32>55/55=qoke 55>3/26=dy
+32	exact	raw	qoteedy	56	51	32>53/53=qot 53>40/61=ee 61>4/33=dy
+32	exact	restart	qokeedy	64	59	32>55/55=qoke 47>3/18=edy
+32	exact	restart	qokedy	64	59	32>55/55=qoke 47>3/18=dy
+32	exact	restart	qoteedy	56	51	32>53/53=qot 48>60/8=eedy

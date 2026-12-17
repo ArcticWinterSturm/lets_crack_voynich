@@ -1,0 +1,18 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl 19 loose one 2601 113 773 20 773 116 773 59
+zl 19 loose unit 4532 589 0 0 0 0 42 6
+zl 19 loose raw 4532 589 0 0 0 0 42 6
+zl 19 loose restart 4587 624 0 0 0 0 2 10
+zl 19 exact one 1875 92 84 10 84 84 165 35
+zl 19 exact unit 4528 585 0 0 0 0 42 6
+zl 19 exact raw 4528 585 0 0 0 0 42 6
+zl 19 exact restart 4584 621 0 0 0 0 2 10
+zl 32 loose one 2601 113 773 20 773 116 773 59
+zl 32 loose unit 4354 556 0 0 0 0 6 46
+zl 32 loose raw 4354 556 0 0 0 0 6 46
+zl 32 loose restart 4587 624 0 0 0 0 2 10
+zl 32 exact one 1875 92 84 10 84 84 165 35
+zl 32 exact unit 4351 553 0 0 0 0 6 46
+zl 32 exact raw 4351 553 0 0 0 0 6 46
+zl 32 exact restart 4584 621 0 0 0 0 2 10

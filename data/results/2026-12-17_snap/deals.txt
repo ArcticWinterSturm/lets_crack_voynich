@@ -1,0 +1,12 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+{'draw': 0, 'snap_home': 19, 'snap_parameter': 13, 'snap_train': 3644, 'snap_held': 2576, 'snap_base': 2220, 'snap_gain': 356, 'snap_q': 134, 'turn_home': 19, 'turn_parameter': 49, 'turn_train': 3800, 'turn_held': 2660, 'turn_base': 2220, 'turn_gain': 440, 'turn_q': 108, 'difference': -84, 'q_difference': 26}
+snap_held 2576 median 2575.0 at least real 488
+turn_held 2660 median 2693.0 at least real 970
+snap_gain 356 median 387.0 at least real 593
+turn_gain 440 median 449.0 at least real 703
+difference -84 median -72.0 at least real 557
+snap_q 134 median 148.0 at least real 535
+turn_q 108 median 99.0 at least real 254
+q_difference 26 median 43.0 at least real 702
+snap [((32, 23), 505), ((19, 13), 492), ((32, 26), 2)]
+turn [((19, 49), 710), ((19, 15), 140), ((19, 51), 72), ((19, 52), 31), ((19, 14), 28), ((19, 53), 9)]

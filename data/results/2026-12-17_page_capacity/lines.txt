@@ -1,0 +1,8 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl hand 5154 2643 5024 898 966 0 467 524 0
+zl quire 5154 2643 4967 898 928 0 467 494 23
+zl leaf 5154 2643 3990 898 910 7 467 490 7
+agreement hand 4220 2276 4127 800 862 0 417 471 0
+agreement quire 4220 2276 4084 800 826 0 417 441 34
+agreement leaf 4220 2276 3230 800 805 172 417 430 96
