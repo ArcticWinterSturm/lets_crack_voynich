@@ -1,0 +1,17 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl 8095 4771 3324 1515
+agreement 6227 3693 2534 1115
+zl 19 baseline 5319 1302
+zl 32 baseline 5101 1224
+agreement 19 baseline 4035 946
+agreement 32 baseline 3889 900
+zl 0 snap 19 13 62 3644 2576 2220 362 6 135 1 755 570
+agreement 0 snap 19 13 62 2819 1946 1661 287 2 112 0 545 410
+zl 0 turn 19 49 - 3800 2660 2220 446 6 109 1 774 570
+agreement 0 turn 19 49 - 2955 2014 1661 356 3 92 0 563 410
+zl optional snap 19 13 62 3671 2587 2220 367 0 136 0 836 570
+agreement optional snap 19 13 62 2839 1952 1661 291 0 113 0 610 410
+zl optional turn 19 49 - 3828 2678 2220 458 0 110 0 900 570
+agreement optional turn 19 49 - 2969 2026 1661 365 0 93 0 655 410
+forced Counter({('zl', 19, 'train'): 1, ('zl', 32, 'train'): 1, ('agreement', 19, 'train'): 1, ('agreement', 32, 'train'): 1})
