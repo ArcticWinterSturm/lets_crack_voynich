@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 04:50 · **A repair for qokeedy at home 19.** Disabling the override for y and l leaves coverage on other held spellings unchanged. With all odd homes available the score drops from 256 to 252 of 448. [I568](data/results/2026-12-17_qo_switch/README.md)
+
 - 04:44 · **A key with 17 entries and one half turn.** Home 19 blocks qokeedy. At selected home 7 the machine reads 256 of 448 held intervals, matched by 90 of 999 controls. [I567](data/results/2026-12-17_inner_key/README.md) · [Illustrated walkthrough](remotefox/astra/working_machines.md)
 
 - 04:35 · **When can qo recur?** Under a fixed opposite pair per letter, all 131,072 pair assignments can be checked exactly for a given input order. Even moves stay on half of the wheel and allow 17 outputs on all 34 odd positions. [I566](data/results/2026-12-17_short_returns/README.md)

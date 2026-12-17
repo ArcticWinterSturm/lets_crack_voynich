@@ -6475,3 +6475,11 @@ sekce = "I"
 fakt = "[A fixed inner contact per letter plus a half turn at outer 19 gives a reversible writer. Home 19 blocks qokeedy, home 7 admits it](../data/results/2026-12-17_inner_key/README.md)."
 cisla = "12 joined keys among 310 assignments at 19. ZL has 306 qokeedy, 272 on IT agreement. Key 52 at home 7 reads 1355/2215 and 256/448 held sites, 90/999 controls at least as good."
 kontrola = "298 collision pairs, 19652 VM2 transitions, all odd homes for the 12 codes. A free shared naming of nine letters misses at least 74 of 373 sites on 21 full books. Selected after inspecting the corpus. No plaintext claim."
+
+[[fakt]]
+kod = "I568"
+stav = "⚠"
+sekce = "I"
+fakt = "[Disabling qo by letter repairs qokeedy at home 19 but leaves the same number of other held sites readable](../data/results/2026-12-17_qo_switch/README.md)."
+cisla = "165/379 other held sites before and after the selected repair. With all odd homes available the held score changes from 256 to 252/448. All 131072 switches per setting."
+kontrola = "Six direct scans, VM2 replay, 999 common input rearrangements with reselection. 338 control changes at least as large as the 25-site gain at 19. Separate direct-only and opposite-only rules reach 140 and 166 held sites with home selection."
