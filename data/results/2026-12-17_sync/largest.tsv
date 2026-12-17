@@ -1,0 +1,26 @@
+mode	targets
+999	d=25 k=56 s=4 y=3 q=53
+999	d=25 k=56 s=6 y=3 q=53
+999	d=25 k=56 s=23 y=3 q=53
+999	d=59 k=56 s=4 y=3 q=53
+999	d=59 k=56 s=6 y=3 q=53
+999	d=59 k=56 s=23 y=3 q=53
+left_p	p=38 d=25 k=56 s=6 y=3 q=53
+left_p	p=38 d=25 k=56 s=6 y=27 q=53
+left_p	p=38 d=25 k=56 s=13 y=27 q=53
+left_p	p=38 d=25 k=56 s=23 y=3 q=53
+left_p	p=38 d=25 k=56 s=23 y=27 q=53
+left_p	p=38 d=25 k=56 s=64 y=27 q=53
+left_p	p=38 d=25 k=56 s=68 y=3 q=53
+left_p	p=38 d=30 k=8 s=5 y=27 q=53
+left_p	p=38 d=30 k=18 s=5 y=27 q=53
+left_p	p=38 d=30 k=35 s=5 y=27 q=53
+left_p	p=38 d=59 k=56 s=6 y=3 q=53
+left_p	p=38 d=59 k=56 s=6 y=27 q=53
+left_p	p=38 d=59 k=56 s=13 y=27 q=53
+left_p	p=38 d=59 k=56 s=23 y=3 q=53
+left_p	p=38 d=59 k=56 s=23 y=27 q=53
+left_p	p=38 d=59 k=56 s=64 y=27 q=53
+left_p	p=38 d=59 k=56 s=68 y=3 q=53
+left_p	p=42 d=30 k=14 s=5 y=27 q=53
+left_p	p=42 d=30 k=56 s=4 y=27 q=53
