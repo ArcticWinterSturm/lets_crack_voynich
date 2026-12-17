@@ -117,6 +117,13 @@ run by themselves. [I585](../../data/results/2026-12-17_pointer_reset/README.md)
 checks how often the same table works elsewhere and why a writer
 would still need instructions.
 
+### Can an extra i start with a decision at q?
+
+[Change the second input from 10 to 12](working_machines.md#12-look-one-input-ahead-at-q).
+The last two turns stay the same in qokain and qokaiin.
+[I586](../../data/results/2026-12-17_pointer_cost/README.md) checks
+the fitted rule against both transcriptions and the next word.
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.

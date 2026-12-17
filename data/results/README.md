@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-975 runs, 46 family envelopes; result written for 665, "not written" for 310.
+976 runs, 46 family envelopes; result written for 666, "not written" for 310.
 
 ## 2026-12-17
 
@@ -27,6 +27,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [inner_shift](2026-12-17_inner_shift/README.md) | astra | open | I569 | `data/results/2026-12-17_inner_shift/inner_shift.py` |
 | [page_capacity](2026-12-17_page_capacity/README.md) | astra | open | I572 | `data/results/2026-12-17_page_capacity/page_capacity.py` |
 | [pieces17_full](2026-12-17_pieces17_full/README.md) | — | no | — | `data/results/2026-12-17_pieces17_full/verify.py` |
+| [pointer_cost](2026-12-17_pointer_cost/README.md) | astra | open | I586 | `data/results/2026-12-17_pointer_cost/cost.py` |
 | [pointer_gap](2026-12-17_pointer_gap/README.md) | astra | open | I584 | `data/results/2026-12-17_pointer_gap/gaps.py` |
 | [pointer_reset](2026-12-17_pointer_reset/README.md) | astra | open | I585 | `data/results/2026-12-17_pointer_reset/screen.py` |
 | [pointer_streams](2026-12-17_pointer_streams/README.md) | astra | open | I582 | `data/results/2026-12-17_pointer_streams/inventory.py` |

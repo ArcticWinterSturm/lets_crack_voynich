@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 22:30 · **One change of input gives qokain or qokaiin with the same final two turns.** A fitted table looks ahead at q. Removing both words from training moves the preferred exception. [I586](data/results/2026-12-17_pointer_cost/README.md) · [Walkthrough](remotefox/astra/working_machines.md#12-look-one-input-ahead-at-q)
+
 - 21:49 · **Three pointer resets let a new table write all ten words of f108v.40 in 36 turns.** Six consecutive q words need no intervention. Only 10 of 3,861 complete ZL lines outside f108v pass with resets between words. [I585](data/results/2026-12-17_pointer_reset/README.md) · [Walkthrough](remotefox/astra/working_machines.md#11-reset-the-pointer-three-times-on-f108v)
 
 - 21:17 · **A fitted pointer reader writes the first six words of f108v.40 in 22 turns.** The next q fails and the four-letter input repetition is absent in 43 reference books. [I584](data/results/2026-12-17_pointer_gap/README.md) · [Walkthrough](remotefox/astra/working_machines.md#10-let-the-pointer-set-the-minimum-copy-length)

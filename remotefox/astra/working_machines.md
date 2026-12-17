@@ -432,3 +432,67 @@ Outside f108v, only **10 of 3,861** complete ZL prose lines pass
 with resets between words. All ten are four words or shorter.
 The repeated input 1 4 1 8 three times in a row also needs explaining.
 [See the search, neighbouring lines and controls in I585](../../data/results/2026-12-17_pointer_reset/README.md).
+
+## 12. Look one input ahead at q
+
+Change just the second input from **10** to **12**. The first
+pointer writes one more sign and the word gains an i. The two
+final turns stay exactly the same.
+
+| First pointer | Input slots | Pieces | Word | Next pointer |
+|---:|---|---|---|---:|
+| 3 | 1 **10** 9 8 | qo · ka · i · n | qokain | 3 |
+| 3 | 1 **12** 9 8 | qok · ai · i · n | qokaiin | 3 |
+| 3 | 10 12 9 8 | d · ai · i · n | daiin | 3 |
+| 2 | 12 9 8 | ai · i · n | aiin | 3 |
+| 3 | 1 6 2 1 10 16 | q · ok · e · e · d · y | qokeedy | 1 |
+
+### Write the two words
+
+Use the [four pink arrows](../../images/teorie/f57v_v_sipky.jpg)
+in their original clockwise numbering from the upper left.
+The [table in lookahead.py](../../data/results/2026-12-17_pointer_cost/lookahead.py)
+gives the pieces for each of the 17 slots on each pointer.
+
+1. Mark **17.5° clockwise from the top** on the fixed rim. Select
+   the input in the opposite quarter. Pointers 1, 2, 3 and 4 use
+   quarters 3, 4, 1 and 2. Turn the input slot to the mark.
+   Copy clockwise starting from the nearest outer sign. The table
+   gives the fitted length. Advance one pointer counterclockwise.
+2. Start on pointer 3, slot 1. Its outer inscription starts with
+   **qok**. Look up the next input on pointer 2 before writing.
+   Stop just before **o** if the next piece starts with o, or just
+   before **k** if it starts with k. Otherwise take all of qok.
+   At the end of a word take all three.
+3. With slot 10 next, the piece is **ka**, so write **qo**.
+   With slot 12 next, the piece is **ai**, so write **qok**.
+   In either case finish with slot 9 on pointer 1 and slot 8 on
+   pointer 4. You are back at pointer 3.
+
+Save the script and run `python3 lookahead.py --write 1 10 9 8`
+and `python3 lookahead.py --write 1 12 9 8`. The writer defaults
+to pointer 3. Try `python3 lookahead.py --read qokalar shedy` to
+see both failure modes.
+
+### What these examples cost
+
+The angle came from searching ordinary lines outside f108v.
+At this angle every allowed reading of qokain starts with **qo**
+on pointer 3, slot 1. Every reading of qokaiin requires **qok**
+there. Letting one contact change length picked that very slot.
+Removing the two words from training moved the exception elsewhere.
+
+The fitted rule writes **8,326 of 16,145** isolated words on even
+ZL folios with a free first pointer. It misses shedy. It gives
+two ways to write qokalar from pointer 3, both ending ready for
+pointer 2. Even knowing both pointers cannot separate these inputs.
+
+| Slots | Pieces |
+|---|---|
+| 1 6 11 14 3 | q · ok · a · l · ar |
+| 1 10 7 11 12 | qo · ka · l · a · r |
+
+The rule still needs a way to choose the first pointer. Carrying
+the pointer straight across spaces works less often than expected
+after qokain and qokaiin. [I586 measures where a second operation
+would have to help](../../data/results/2026-12-17_pointer_cost/README.md).
