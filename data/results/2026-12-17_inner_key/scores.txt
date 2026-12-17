@@ -1,0 +1,10 @@
+available {'train': 1767, 'held': 448, 'all': 2215, 'agreement': 1660, 'types': 1378, 'design': 6, 'design_sites': 373, 'other': 1842}
+joined checks 204 best 1355
+original single held 55 19 209 median 219.0 at least 621 of 999
+original single all 51 19 1125 median 1175.0 at least 620 of 999
+original extended held 55 19 209 median 219.0 at least 621 of 999
+original extended all 51 19 1125 median 1175.0 at least 620 of 999
+odd single held 52 7 256 median 245.0 at least 90 of 999
+odd single all 52 7 1355 median 1329.0 at least 156 of 999
+odd extended held 52 7 256 median 245.0 at least 90 of 999
+odd extended all 52 7 1355 median 1329.0 at least 156 of 999
