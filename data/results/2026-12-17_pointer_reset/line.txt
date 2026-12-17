@@ -1,0 +1,14 @@
+ 1  daiin      arm 4  (7, 11)              da | iin
+Reset 2 -> 4
+ 2  sheeal     arm 4  (17, 4, 16)          sh | ee | al
+Reset 3 -> 2
+ 3  qokeedy    arm 2  (1, 4, 1, 8)         q | oke | e | dy
+ 4  qokeedy    arm 2  (1, 4, 1, 8)         q | oke | e | dy
+ 5  qokeedy    arm 2  (1, 4, 1, 8)         q | oke | e | dy
+ 6  qotey      arm 2  (1, 15, 1, 15)       q | ot | e | y
+ 7  qokeey     arm 2  (1, 4, 1, 15)        q | oke | e | y
+ 8  qokeey     arm 2  (1, 4, 1, 15)        q | oke | e | y
+Reset 2 -> 3
+ 9  otedy      arm 3  (15, 1, 8)           ot | e | dy
+10  qotaiin    arm 2  (1, 15, 11, 11)      q | ot | a | iin
+Resets 3

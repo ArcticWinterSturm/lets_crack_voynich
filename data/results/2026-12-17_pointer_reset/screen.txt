@@ -1,0 +1,19 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+none 11148 3592 639 24 15 15 3 0 0 0 0
+q 11148 3592 639 59 59 59 8 8 8 1 1
+word 11148 3592 1174 108 108 108 29 20 20 4 2
+any 11148 6462 5066 1716 1716 1716 1434 1404 1404 1284 1104
+frozen none endpoints [0, 1, 2, 3, 4, 5, 6] furthest 36
+frozen q endpoints [0, 1, 2, 3, 4, 5, 6] furthest 41
+frozen word endpoints [0, 1, 2, 3, 4, 5, 6] furthest 41
+frozen any endpoints [0, 1, 2, 3, 4, 5, 6] furthest 41
+keepsix none endpoints [0, 1, 2, 3, 4, 5, 6] furthest 36
+keepsix q endpoints [0, 1, 2, 3, 4, 5, 6, 7, 8] furthest 48
+keepsix word endpoints [0, 1, 2, 3, 4, 5, 6, 7, 8] furthest 50
+keepsix any endpoints [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] furthest 60
+adjust none endpoints [0, 1, 2, 3, 4, 5, 6] furthest 36
+adjust q endpoints [0, 1, 2, 3, 4, 5, 6, 7, 8] furthest 48
+adjust word endpoints [0, 1, 2, 3, 4, 5, 6, 7, 8] furthest 50
+adjust any endpoints [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] furthest 60
+60 [0, 5, 10, 17, 24, 31, 36, 42, 48, 53, 60]

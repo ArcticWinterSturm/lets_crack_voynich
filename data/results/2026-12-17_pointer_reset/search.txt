@@ -1,0 +1,17 @@
+pair fixed 0 -1 905 q None
+pair fixed 0 -1 905 word None
+clip follow 3 1 1079 word {'cost': 3, 'edits': '-', 'first': 4, 'resets': '5 10 48', 'boundary': 3, 'arms': '414122341234123412341234123413412341', 'slots': '7 11 17 4 16 1 4 1 8 1 4 1 8 1 4 1 8 1 15 1 15 1 4 1 15 1 4 1 15 15 1 8 1 15 11 11', 'pieces': 'da iin sh ee al q oke e dy q oke e dy q oke e dy q ot e y q oke e y q oke e y ot e dy q ot a iin'}
+relaxed at most Counter({3: 3, 2: 1, 0: 0, 1: 0})
+Counter({('word', 3): 1, ('any', 3): 1})
+{'rule': 'clip', 'g': 'follow', 'o': 3, 'd': 1, 'h': 1079, 'mode': 'word', 'cost': 3, 'resets': '5 10 48', 'pieces': 'da iin sh ee al q oke e dy q oke e dy q oke e dy q ot e y q oke e y q oke e y ot e dy q ot a iin'}
+{'rule': 'clip', 'g': 'follow', 'o': 3, 'd': 1, 'h': 1079, 'mode': 'any', 'cost': 3, 'resets': '5 10 48', 'pieces': 'da iin sh ee al q oke e dy q oke e dy q oke e dy q ot e y q oke e y q oke e y ot e dy q ot a iin'}
+keepsix q 8 {'cost': 1, 'edits': 1, 'first': 2, 'resets': '36', 'boundary': 1, 'arms': '214321432143214321432132143214', 'slots': '10 2 5 14 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7 5 4 14 1 5 4 14 1', 'pieces': 'd a i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey qo k ee y qo k ee y'}
+[(4, 1, 'ys', 'y')]
+keepsix q 10 None
+keepsix word 8 {'cost': 1, 'edits': 1, 'first': 2, 'resets': '36', 'boundary': 1, 'arms': '214321432143214321432132143214', 'slots': '10 2 5 14 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7 5 4 14 1 5 4 14 1', 'pieces': 'd a i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey qo k ee y qo k ee y'}
+[(4, 1, 'ys', 'y')]
+keepsix word 10 None
+keepsix any 8 {'cost': 1, 'edits': 1, 'first': 2, 'resets': '36', 'boundary': 1, 'arms': '214321432143214321432132143214', 'slots': '10 2 5 14 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7 5 4 14 1 5 4 14 1', 'pieces': 'd a i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey qo k ee y qo k ee y'}
+[(4, 1, 'ys', 'y')]
+keepsix any 10 {'cost': 4, 'edits': 2, 'first': 2, 'resets': '36 48 50 52', 'boundary': 2, 'arms': '214321432143214321432132143214232432143', 'slots': '10 2 5 14 6 14 2 5 4 14 11 5 4 14 11 5 4 14 11 5 8 7 5 4 14 1 5 4 14 1 2 8 10 1 5 8 2 5 14', 'pieces': 'd a i in sh ee al qo k ee dy qo k ee dy qo k ee dy qo t ey qo k ee y qo k ee y ot e d y qo t a i in'}
+[(4, 1, 'ys', 'y'), (3, 8, 'ey', 'e')]
