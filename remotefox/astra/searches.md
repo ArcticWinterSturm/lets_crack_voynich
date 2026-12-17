@@ -35,17 +35,13 @@ if the command changed. A zero means no receipt under that registry
 pattern in this snapshot. Some work ran locally or under other names.
 
 For example, the [bench sieve log](../../data/results/2026-11-16_bench_sieve/pool_summary_all_run.txt)
-reports 1,072 finished parts for 3,215 bases and 298,995 variants
-including controls. The pool table independently counts 1,072 names.
+reports 1,072 finished parts for 3,215 bases. The [experiment report](../../data/results/2026-11-16_bench_sieve/README.md)
+counts 298,995 variants including controls. The pool table independently counts 1,072 names.
 The [candidate was withdrawn](../../data/results/2026-11-16_bench_sieve/README.md)
 after a jump from a gap was found to create spurious signs.
 
 [Snapshot code](../../scripts/tools/machine_pool.py) uses the dashboard's
-first matching family at registry revision 98b9ddf5. The private
-collector log is outside git. Its SHA-256 at this snapshot is
-`5e0b1ddee2e0e1412c903a1a6db3138223948706f20829d60f223e0cfb39c956`.
-To refresh with a local copy run
-`PYTHONPATH=scripts python -m tools.machine_pool data/results_log.jsonl /tmp/pool.tsv`
-from the repository root. Check dates, counts and digest before replacing
-the snapshot. Keep the TOML small by adding a short entry with the
-nearest predecessor, changed operation, result and control.
+first matching family at registry revision 98b9ddf5. The public
+snapshot contains only family identifiers, titles, counts and dates.
+Keep the TOML small by adding a short entry with the nearest
+predecessor, changed operation, result and control.
