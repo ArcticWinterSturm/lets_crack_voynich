@@ -1,0 +1,13 @@
+ch [11, 38, 39] beaked [39] f=11 p=38
+actual 0 f=11 p=38 1 2 k=18 t=37 p=38 f=11 ch=39 q=53 | k=35 t=37 p=38 f=11 ch=39 q=53
+direct 0 - 1 0 -
+omit_beak 1 f=11 p=38 1 0 -
+omit_beak 0 f=11 p=38 0 2 k=18 t=37 p=38 f=11 q=53 | k=35 t=37 p=38 f=11 q=53
+paired 0 p=11 f=38 1 2 k=18 t=37 p=11 f=38 ch=39 q=53 | k=35 t=37 p=11 f=38 ch=39 q=53
+paired 1 p=11 f=39 1 2 k=18 t=37 p=11 f=39 ch=38 q=53 | k=35 t=37 p=11 f=39 ch=38 q=53
+paired 2 p=38 f=11 1 2 k=18 t=37 p=38 f=11 ch=39 q=53 | k=35 t=37 p=38 f=11 ch=39 q=53
+paired 3 p=38 f=39 1 2 k=18 t=37 p=38 f=39 ch=11 q=53 | k=35 t=37 p=38 f=39 ch=11 q=53
+paired 4 p=39 f=11 1 2 k=18 t=37 p=39 f=11 ch=38 q=53 | k=35 t=37 p=39 f=11 ch=38 q=53
+paired 5 p=39 f=38 1 2 k=18 t=37 p=39 f=38 ch=11 q=53 | k=35 t=37 p=39 f=38 ch=11 q=53
+paired 6 positive 6 at least observed 6 maximum 2
+rotate 68 positive 48 at least observed 48 maximum 6
