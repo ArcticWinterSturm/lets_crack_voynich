@@ -1,0 +1,4 @@
+Blocked active state-letter cells 150 input places [15]
+blocked relative offsets [16, 51, 60]
+{'order': '1234', 'mode': 'normal-first', 'guard': 1, 'tie': 1, 'immediate': 3198, 'unique': 3198, 'writable': 388, 'decodable': 388, 'write_starts': 98, 'read_starts': 98}
+recovered 1200 switches 0
