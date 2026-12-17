@@ -32,6 +32,7 @@ short_returns = "I566 short_returns. Always-offered qo marks first zero sums mod
 inner_key = "I567 inner_key. One inner contact per letter. Override with qo at 53, half turn at 19. Home 19 blocks qokeedy. Home 7 key 52 reads 256/448 held intervals, 90/999 controls tie or beat. Standalone solis.py."
 qo_switch = "I568 qo_switch. Disable I567 override by letter. All masks refit on 999 controls. At 19 disabling y and l recovers qokeedy but gives the same 165/379 other held sites. Free homes go from 256 to 252/448."
 inner_shift = "I569 inner_shift. I567 single units, ring 4 rotated or reflected. Four viable settings of 68, always the same inventory. Fixed zero scores 256/448, matched by 17/119 feasible shuffles. Searching selects shift 2 at 236, matched by 965/984."
+copy_memory = "I570 copy_memory. After qo a common online rule needs 11 starts for e, 5 for i, 3 for bench and 14 jointly. Four response trees miss 105/4212 disjoint agreement tails jointly, four with page-specific trees. Additional plaintext choices evade this bound."
 opposed = "I553 opposed. Opposite turns with two pieces per word pass 13/745 line continuations."
 double = "I495–496 double. Half-turn to the opposite copy on a repeated input misses required pairs."
 copies = "I525, I530 quadrants, sixorders. Cycling copies 1234 loses to alternatives even in controls."

@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 05:10 · **Two rows on f75r need five starts if e length only records the setting.** One count edit would allow four. Across the book a common rule for e, i and bench marks needs at least 14 starts. [I570](data/results/2026-12-17_copy_memory/README.md)
+
 - 05:00 · **Moving ring 4 by one spoke either way breaks the 17-letter key.** Four settings work. Training chooses a two-spoke move that loses 20 held sites. [I569](data/results/2026-12-17_inner_shift/README.md)
 
 - 04:50 · **A repair for qokeedy at home 19.** Disabling the override for y and l leaves coverage on other held spellings unchanged. With all odd homes available the score drops from 256 to 252 of 448. [I568](data/results/2026-12-17_qo_switch/README.md)
