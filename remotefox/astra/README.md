@@ -40,6 +40,40 @@ then 49, then 33. The first movement reaches the item carrying q.
 Starting at 13 is optional. [See the three strokes and the test
 of a compulsory jump](../../data/results/2026-12-17_snap/README.md).
 
+### Does an opening help a reader recover?
+
+[Skip one written unit and watch two readers meet again at p](working_machines.md#7-recover-after-missing-a-unit).
+That key deliberately makes p bring both readers to the same place.
+If we allow p just left of the pointer, even an ordinary key leaves
+at most two positions. On pdaiin the next d brings them together
+at home 19 and leaves them apart at home 32. Across keys, manuscript
+openings have no consistent advantage over similar words inside a line.
+[Follow all 68 readings in I574](../../data/results/2026-12-17_sync/README.md).
+
+### Why does k sit inside the bench here?
+
+Look at [okchy](https://voynich.rfox.eu/site/g/i/data/scans/f13r.jpg.html#f13r.6.5)
+and [chckhy](https://voynich.rfox.eu/site/g/i/data/scans/f13r.jpg.html#f13r.6.8)
+on the same line. When comparing cXh with Xch, the gallows sits
+inside the bench 92% of the time after ch or sh and 20% after o.
+A return trip on the I575 reader misses the sh cases.
+[Compare the sites and both reversals in I576](../../data/results/2026-12-17_bench_order/README.md).
+
+### Can o carry an earlier setting?
+
+[Turn the wheel through qo and cho](working_machines.md#8-keep-two-readings-apart-through-o).
+The same o move can preserve a gap of 14 positions until the next k.
+On the manuscript, keeping these positions apart does little to predict
+the bench spelling. [I578 and its same-side comparisons](../../data/results/2026-12-17_bench_o/README.md).
+
+### Why does the home-31 reader struggle with qokee?
+
+At this setting, qokee and chopkk require exactly the same four
+inputs after the first stroke. The first spelling appears 773 times
+in the clean ZL sample and the second never appears. Different
+frequencies are possible. [I579 compares the gap to reference texts
+and counts what every alphabet assignment would need](../../data/results/2026-12-17_bench_echo/README.md).
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.

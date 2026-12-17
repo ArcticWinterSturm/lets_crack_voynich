@@ -1,0 +1,17 @@
+form	side	n	counts
+kch	left	689	o=490 y=80 l=63 e=23 ch=13 sh=6 al=5 r=3 d=2 q=2 s=1 t=1
+kch	right	916	e=314 y=213 o=212 d=141 aiin=10 al=9 ar=7 s=6 r=2 k=1 cfh=1
+ckh	left	650	ch=228 o=169 e=141 sh=91 y=8 q=6 d=4 s=1 al=1 l=1
+ckh	right	811	y=428 e=236 o=87 d=32 al=11 aiin=7 ar=5 s=4 ch=1
+tch	left	631	o=489 y=97 e=20 l=13 ch=8 sh=4
+tch	right	875	e=311 o=228 y=194 d=97 ar=15 al=9 aiin=7 s=6 t=3 k=2 l=1 cth=1 ch=1
+cth	left	373	o=126 ch=124 e=67 sh=42 q=5 y=3 l=3 d=2 s=1
+cth	right	802	y=343 o=202 e=180 d=26 ar=19 aiin=14 al=13 r=2 s=2 l=1
+pch	left	439	o=306 y=55 e=26 l=25 ch=14 d=5 r=2 ar=2 al=2 s=1 aiin=1
+pch	right	650	e=368 o=102 d=79 y=63 ar=11 al=11 s=6 aiin=4 sh=2 cfh=2 t=1 k=1
+cph	left	65	o=32 ch=22 e=6 sh=2 l=1 y=1 q=1
+cph	right	173	e=63 o=47 y=40 ar=6 aiin=6 d=5 al=4 ch=1 k=1
+fch	left	107	o=60 l=23 y=12 e=10 al=1 ch=1
+fch	right	163	e=77 o=35 d=27 y=16 ar=2 al=2 aiin=1 t=1 cfh=1 r=1
+cfh	left	30	o=11 ch=11 e=3 sh=2 l=1 t=1 al=1
+cfh	right	60	y=21 e=15 o=12 d=6 aiin=2 ar=2 al=1 s=1

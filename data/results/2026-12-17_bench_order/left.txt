@@ -1,0 +1,4 @@
+ch [('chckhy', 135), ('chcthy', 79), ('chckhey', 30), ('chckhdy', 13), ('chcphy', 10)]
+sh [('shckhy', 59), ('shcthy', 29), ('shckhey', 11), ('shckhedy', 6), ('shcthey', 5)]
+o [('qokchy', 67), ('qotchy', 62), ('qokchdy', 49), ('opchedy', 48), ('otchy', 41)]
+e [('checkhy', 48), ('sheckhy', 33), ('checthy', 30), ('shecthy', 18), ('checkhey', 11)]

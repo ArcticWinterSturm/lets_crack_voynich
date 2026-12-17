@@ -1,0 +1,48 @@
+p contacts [38, 42] replacement ('aiin', 'al', 'ar', 'ch', 'd', 'e', 'f', 'k', 'l', 'o', 'p', 'q', 'r', 's', 'sh', 't', 'y')
+any p 0 []
+any d 68 [25, 30, 46, 59]
+any f 2 []
+any k 68 [8, 14, 18, 35, 56]
+any s 68 [4, 5, 6, 9, 13, 23, 36, 64, 68]
+any t 68 [37]
+any y 68 [3, 27, 63]
+any q 68 [53]
+any_left_p p 68 [38, 42]
+any_left_p d 68 [25, 30, 46, 59]
+any_left_p f 2 []
+any_left_p k 68 [8, 14, 18, 35, 56]
+any_left_p s 68 [4, 5, 6, 9, 13, 23, 36, 64, 68]
+any_left_p t 68 [37]
+any_left_p y 68 [3, 27, 63]
+any_left_p q 68 [53]
+999 p 0 []
+999 d 68 [25, 30, 59]
+999 f 2 []
+999 k 68 [8, 14, 18, 35, 56]
+999 s 68 [4, 5, 6, 13, 23, 64]
+999 t 68 [37]
+999 y 68 [3]
+999 q 68 [53]
+left_p p 68 [38, 42]
+left_p d 68 [25, 30, 59]
+left_p f 2 []
+left_p k 68 [8, 14, 18, 35, 56]
+left_p s 68 [4, 5, 6, 13, 23, 64, 68]
+left_p t 68 [37]
+left_p y 68 [3, 27]
+left_p q 68 [53]
+999 d 34 11
+999 f 46 2
+999 k 28 12
+999 q 1 68
+999 s 16 17
+999 t 43 8
+999 y 33 13
+left_p d 28 10
+left_p f 49 2
+left_p k 29 10
+left_p p 2 45
+left_p q 1 68
+left_p s 21 10
+left_p t 40 12
+left_p y 39 8

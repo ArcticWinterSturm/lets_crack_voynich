@@ -1,0 +1,4 @@
+Constructed I578 key. Each unit is followed by the new position.
+31 q 53 o 31 k 18 ch 39 y 27    example inputs biaab
+31 ch 39 o 17 k 18 ch 39 y 27    example inputs eisab
+31 ch 39 k 18 ch 39 y 27    example inputs elab

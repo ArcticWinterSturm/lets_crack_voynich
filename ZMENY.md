@@ -6,6 +6,18 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 18:08 · **The home-31 reader gives qokee and chopkk the same last four inputs.** The gap between k after qo and p after cho is 60.3 percentage points in ZL and at most 4.44 in 48 encrypted reference runs. [I579](data/results/2026-12-17_bench_echo/README.md)
+
+- 17:43 · **One o movement can keep two readings 14 positions apart.** In exact same-side pairs with o after ch or sh, 15 change from cXh to Xch, none reverse and 16 tie. The example reader still makes more spelling errors on held folios. [I578](data/results/2026-12-17_bench_o/README.md) · [Walkthrough](remotefox/astra/working_machines.md#8-keep-two-readings-apart-through-o)
+
+- 16:50 · **Six literal gallows spellings preserve the prefix effect.** On the four manually read sides, unique cXh versus Xch counts are 23 to 0 after ch or sh and 13 to 61 after o. Current ZL and IT checked before applying corpus layers. [I577](data/results/2026-12-17_bench_literal/README.md)
+
+- 15:11 · **The previous sign predicts whether a gallows sits inside a bench.** Among cXh and Xch, 92% use cXh after ch or sh versus 20% after o. On the same side with the same gallows and suffix, 289 pairs differ in this direction and two in reverse. [I576](data/results/2026-12-17_bench_order/README.md)
+
+- 14:48 · **One rule lets all four gallows restore a wheel setting.** Allow the gallows immediately before an outer ch. All six placements of p and f beside ch work equally well. A two-step bench would force the same second input whenever its shape repeats under a fixed key and order. [I575](data/results/2026-12-17_bench_contact/README.md)
+
+- 13:51 · **Two wheel readers can meet again at p after one misses a unit.** With p allowed just left of the pointer, 68 starts narrow to at most two. The next d in pdaiin merges them at home 19 but only one of 128 alternative keys repeats this. [I574](data/results/2026-12-17_sync/README.md) · [Walkthrough](remotefox/astra/working_machines.md#7-recover-after-missing-a-unit)
+
 - 13:17 · **Writing q can bring the pointer to the same three places from many starts.** A mandatory return to 13 does no better than matched deals. The apparent five-place starting sector disappears with several strokes per word. [I573](data/results/2026-12-17_snap/README.md)
 
 - 12:51 · **Random page groups pass the 17-input test too.** First contacts after qo recur across lines on a side. On agreement the difference weakens when exchanging lines only between recto and verso. [I572](data/results/2026-12-17_page_capacity/README.md)

@@ -1,0 +1,17 @@
+before Counter({'inside': 13941, 'line': 796, 'paragraph': 322})
+999 19 paragraph all 138 1 repair 0.276
+999 19 line all 713 1 repair 0.288
+999 19 inside_q q 3936 3936 repair 1.0
+999 32 paragraph all 138 1 repair 0.241
+999 32 line all 713 1 repair 0.229
+999 32 inside_q q 3936 3936 repair 1.0
+left_p 19 paragraph p 161 12 repair 0.577
+left_p 19 paragraph all 299 12 repair 0.427
+left_p 19 line p 34 0 repair 0.543
+left_p 19 line all 746 0 repair 0.276
+left_p 19 inside_q q 4046 4046 repair 1.0
+left_p 32 paragraph p 161 50 repair 0.698
+left_p 32 paragraph all 299 50 repair 0.463
+left_p 32 line p 34 6 repair 0.639
+left_p 32 line all 746 6 repair 0.207
+left_p 32 inside_q q 4046 4046 repair 1.0

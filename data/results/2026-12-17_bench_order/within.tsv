@@ -1,0 +1,6 @@
+panel	groups	folios	pairs	expected_direction	reverse	positive	negative	flips
+all	178	75	629	435	6	57	1	0
+agreement	135	64	372	248	3	49	1	0
+distinct	177	74	428	268	6	56	1	0
+A	61	39	136	78	3	26	1	0
+B	116	35	492	357	3	31	0	0

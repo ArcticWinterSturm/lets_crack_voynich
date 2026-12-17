@@ -1,0 +1,14 @@
+step  written  true  damaged  good state  damaged state
+   1        d     s        s          25             25
+   2        q     o        o          53             53
+   3        o     l        -          44             53
+   4        t     i        i          68              9
+   5        t     s        c          13             61
+   6        p     l        o          38             38
+   7        q     u        u          53             53
+   8       ar     m        m          45             45
+   9        o     e        e          31             31
+  10        e     n        n          24             24
+units d q o t t p q ar o e
+true     solislumen
+damaged  so-icoumen

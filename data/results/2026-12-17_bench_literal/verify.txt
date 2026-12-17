@@ -1,0 +1,7 @@
+zl 35075 pre-layer words 7874 windows bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+it 34491 pre-layer words 7950 windows 7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+manual exact words 97
+f49v Counter({1: 10}) 6 distinct discordant spelling pairs
+f58r Counter({1: 1}) 1 distinct discordant spelling pairs
+f66r Counter({0: 4, 1: 4}) 4 distinct discordant spelling pairs
+f85r1 Counter({1: 21, 0: 2}) 7 distinct discordant spelling pairs

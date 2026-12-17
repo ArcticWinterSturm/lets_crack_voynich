@@ -1,0 +1,64 @@
+mode	signs	count	example
+999	dkqsy	6	d=25 k=56 s=4 y=3 q=53
+999	dkqs	24	d=25 k=14 s=5 q=53
+999	dkqy	2	d=25 k=56 y=3 q=53
+999	dqsy	8	d=25 s=4 y=3 q=53
+999	kqst	4	k=18 s=6 t=37 q=53
+999	kqsy	16	k=8 s=4 y=3 q=53
+999	dkq	9	d=25 k=14 q=53
+999	dqs	14	d=25 s=4 q=53
+999	dqt	2	d=25 t=37 q=53
+999	dqy	2	d=25 y=3 q=53
+999	kqs	26	k=8 s=4 q=53
+999	kqt	2	k=18 t=37 q=53
+999	kqy	5	k=8 y=3 q=53
+999	qst	2	s=6 t=37 q=53
+999	qsy	4	s=4 y=3 q=53
+999	dq	3	d=25 q=53
+999	kq	5	k=8 q=53
+999	qs	6	s=4 q=53
+999	qt	1	t=37 q=53
+999	qy	1	y=3 q=53
+999	q	1	q=53
+left_p	dkpqsy	19	p=38 d=25 k=56 s=6 y=3 q=53
+left_p	dkpqs	21	p=38 d=25 k=56 s=6 q=53
+left_p	dkpqy	10	p=38 d=25 k=56 y=3 q=53
+left_p	dkqsy	19	d=25 k=56 s=6 y=3 q=53
+left_p	dpqsy	21	p=38 d=25 s=5 y=3 q=53
+left_p	kpqst	4	p=38 k=18 s=6 t=37 q=53
+left_p	kpqsy	47	p=38 k=8 s=5 y=3 q=53
+left_p	dkpq	8	p=38 d=25 k=56 q=53
+left_p	dkqs	20	d=25 k=56 s=6 q=53
+left_p	dkqy	9	d=25 k=56 y=3 q=53
+left_p	dpqs	17	p=38 d=25 s=5 q=53
+left_p	dpqt	2	p=38 d=25 t=37 q=53
+left_p	dpqy	6	p=38 d=25 y=3 q=53
+left_p	dqsy	20	d=25 s=5 y=3 q=53
+left_p	kpqs	33	p=38 k=8 s=5 q=53
+left_p	kpqt	2	p=38 k=18 t=37 q=53
+left_p	kpqy	12	p=38 k=8 y=3 q=53
+left_p	kqst	4	k=18 s=6 t=37 q=53
+left_p	kqsy	41	k=8 s=5 y=3 q=53
+left_p	pqst	4	p=38 s=6 t=37 q=53
+left_p	pqsy	20	p=38 s=5 y=3 q=53
+left_p	dkq	7	d=25 k=56 q=53
+left_p	dpq	4	p=38 d=25 q=53
+left_p	dqs	15	d=25 s=5 q=53
+left_p	dqt	2	d=25 t=37 q=53
+left_p	dqy	5	d=25 y=3 q=53
+left_p	kpq	6	p=38 k=8 q=53
+left_p	kqs	28	k=8 s=5 q=53
+left_p	kqt	2	k=18 t=37 q=53
+left_p	kqy	10	k=8 y=3 q=53
+left_p	pqs	13	p=38 s=5 q=53
+left_p	pqt	2	p=38 t=37 q=53
+left_p	pqy	4	p=38 y=3 q=53
+left_p	qst	2	s=6 t=37 q=53
+left_p	qsy	11	s=4 y=3 q=53
+left_p	dq	3	d=25 q=53
+left_p	kq	5	k=8 q=53
+left_p	pq	2	p=38 q=53
+left_p	qs	7	s=4 q=53
+left_p	qt	1	t=37 q=53
+left_p	qy	2	y=3 q=53
+left_p	q	1	q=53

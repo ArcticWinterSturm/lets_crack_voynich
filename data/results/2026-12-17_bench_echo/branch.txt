@@ -1,0 +1,14 @@
+10 exact small checks
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+f49v 128 0839bdaeb18efaa651e299ff53afcd1751f20c2df86702434e2172966d22f8c7
+f66r 279 e170831fef5ef64510dd3cf08216af66d98d4580447d8cfe4b1cb200b9211df8
+f58r 360 d7ba9ca0ccb81a4b75b5e12cbde341b40ed5bd755d46a8350c75f84eaa9e5caa
+f85r1 323 47f86aa7e78043b2e89dee70ea1de3ec78a7ed01dbd4f82688eee0eee6f6a6d5
+173513 [2211 1140  647  262   88  295  260]
+books 43
+{'book': 'italianmed_pronostichi_ippocrate_volgarizzati', 'letters': 26750, 'shortfall': 139.056, 'k': 'ferm', 'd': 'i', 'y': 'o', 'peak_word': 'infe', 'peak_two': 100, 'projected_peak': 648.647}
+{'book': 'italianmed_lvii_ricette_libro_cucina_riccardiano', 'letters': 38966, 'shortfall': 327.735, 'k': 'cuan', 'd': 'd', 'y': 't', 'peak_word': 'togl', 'peak_two': 284, 'projected_peak': 1264.633}
+books 28
+{'book': 'latin_torrella_imaginibus_astrologicis', 'letters': 294867, 'shortfall': 293.73, 'k': 'enti', 'd': 'e', 'y': 'a', 'peak_word': 'tion', 'peak_two': 918, 'projected_peak': 540.192}
+{'book': 'latin_alphita', 'letters': 73965, 'shortfall': 311.028, 'k': 'estc', 'd': 'a', 'y': 'u', 'peak_word': 'ides', 'peak_two': 507, 'projected_peak': 1189.361}

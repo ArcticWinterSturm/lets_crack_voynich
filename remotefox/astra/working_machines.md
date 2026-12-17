@@ -209,3 +209,63 @@ I selected home 7 after home 19 forced `qo` in place of the last
 `y` in `qokeedy`. Key 52 reads 1,355 of 2,215 intervals at home 7.
 On the evaluation pages 90 of 999 rearrangements equal or beat the
 selected score. [Which messages could it actually encode?](../../data/results/2026-12-17_inner_key/README.md)
+
+## 7. Recover after missing a unit
+
+Take the [example table](../../data/results/2026-12-17_sync/example_key.tsv)
+and the [standalone reader](../../data/results/2026-12-17_sync/missed.py).
+Put them in the same directory and run the reader with Python.
+This is a deliberately constructed key. It uses the I565 convention
+that also lets the writer take p immediately left of the pointer.
+
+Start both readers at 12. The invented message `solislumen` gives
+`d q o t t p q ar o e`. Skip the third written unit in one reader.
+
+| Written | True letter | Damaged reading | Correct outer | Damaged outer |
+|---|---|---|---:|---:|
+| d q | so | so | 53 | 53 |
+| o | l | missed | 44 | 53 |
+| t | i | i | 68 | 9 |
+| t | s | c | 13 | 61 |
+| **p** | **l** | **o** | **38** | **38** |
+| q ar o e | umen | umen | 24 | 24 |
+
+At the first t the two readers happen to give the same letter
+while their positions still differ. At p they give **different**
+letters but reach the same position. Every subsequent unit now has
+the same reading on both copies. The lost letter remains lost.
+
+The table imposes this behaviour at p, d, k, s, y and q. With an
+ordinary assignment p narrows 68 starts to at most two positions.
+[See what happens on real openings, including pdaiin](../../data/results/2026-12-17_sync/README.md).
+
+## 8. Keep two readings apart through o
+
+Download [trace.py](../../data/results/2026-12-17_bench_o/trace.py)
+and [home31.tsv](../../data/results/2026-12-17_bench_o/home31.tsv)
+to the same folder and run the script with Python. You can also
+pass individual units as arguments, for example `python3 trace.py ch o k ch y`.
+This key is a constructed demonstration.
+
+1. Return the inner disc to 31 after each stroke. Reading q leaves
+   the outer disc at 53. Reading ch leaves it at 39.
+2. In both cases the next input points to spoke 9. Both discs turn
+   back 22 places. The two outer contacts are o in otey at 31 and
+   the standalone o at 17.
+3. The next k uses a different input on each path. Both readers land
+   at 18. The following ch now has the same reading on both paths.
+
+| Written units | Start | After first | After o | After k | After ch | After y |
+|---|---:|---:|---:|---:|---:|---:|
+| q o k ch y | 31 | 53 | 31 | 18 | 39 | 27 |
+| ch o k ch y | 31 | 39 | 17 | 18 | 39 | 27 |
+
+Normally o takes the reader to 31. Four positions per turn require
+a second destination if e always goes to 49. In this example 39
+is one of those positions. Predicting how the scribe writes the
+bench from the two o destinations increases errors on held folios.
+[Compare the handwriting and both repairs in I578](../../data/results/2026-12-17_bench_o/README.md).
+
+Try `python3 trace.py q o k e e` and `python3 trace.py ch o p k k`.
+Both examples end in the same four input letters. [I579 tests this
+prediction on the manuscript and encrypted books](../../data/results/2026-12-17_bench_echo/README.md).

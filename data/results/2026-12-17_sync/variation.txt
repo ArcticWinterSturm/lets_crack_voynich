@@ -1,0 +1,16 @@
+999 19 paragraph all 138 1 1.0 1 matched median -0.01055 positive 0
+999 19 line all 713 1 1.0 4 matched median -0.02143 positive 0
+999 19 reset sets Counter({'amq': 128})
+999 32 paragraph all 138 1 1.0 3 matched median -0.01055 positive 0
+999 32 line all 713 1 1.0 4 matched median -0.02143 positive 0
+999 32 reset sets Counter({'amq': 128})
+left_p 19 paragraph all 299 4 21.0 133 matched median -0.00597 positive 51
+left_p 19 line all 746 0 3.0 26 matched median -0.00234 positive 36
+left_p 19 paragraph p 161 4 21.0 132 matched median -0.00993 positive 51
+p traces Counter({'2 2 2': 127, '2 1 1': 1})
+left_p 19 reset sets Counter({'q': 128})
+left_p 32 paragraph all 299 2 25.0 133 matched median -0.00246 positive 58
+left_p 32 line all 746 0 3.0 26 matched median -0.00329 positive 27
+left_p 32 paragraph p 161 2 25.0 132 matched median -0.0039 positive 58
+p traces Counter({'2 2 2': 121, '2 1 1': 5, '2 2 1': 2})
+left_p 32 reset sets Counter({'q': 128})

@@ -36,11 +36,17 @@ copy_memory = "I570 copy_memory. After qo a common online rule needs 11 starts f
 contact_budget = "I571 contact_budget. One contact per letter, 17 choices. Separate e steps and distinct i and bench forms leave 32/4220 misses at one reset. Two freely chosen starts suffice. Best binary split by preceding UNIT misses 24, matched by 272/999 boundary deals."
 page_capacity = "I572 page_capacity. I571 separate e steps by side need 13 inputs. All 999 equal-size within-hand agreement deals fit at 17. First-contact clustering weakens under recto-verso controls (172/999)."
 snap = "I573 snap. After a marked input snap outer to 13 at home 19. Held gain 356, matched by 593/999 predecessor deals. Outer 53–55 supplies initial q. The 773 sites requiring starts 10–14 in one stroke can all escape with multiple strokes."
+sync = "I574 sync. With the extra p contact, p leaves only 38 or 42. At home 19 pdaiin merges on d, repeated by 1/128 variants. Six simultaneous resets possible by design. A21 openings show no consistent advantage over matched interior words."
 opposed = "I553 opposed. Opposite turns with two pieces per word pass 13/745 line continuations."
 double = "I495–496 double. Half-turn to the opposite copy on a repeated input misses required pairs."
 copies = "I525, I530 quadrants, sixorders. Cycling copies 1234 loses to alternatives even in controls."
 
 [bench]
+echo = "I579 bench_echo. I578 o repair at homes 14/31/48/65 forces equal inputs after the first stroke in qokee and chopkk. Gap for k after qo versus p after cho 60.3 points, up to 4.44 in 48 reference runs at 31. Across all homes the best k-only reference rate falls short by 139/2211. Arbitrary plaintext remains possible."
+intervening_o = "I578 bench_o. Same frame and side, add o after ch/sh. 15 cXh to Xch, 0 reverse, 16 ties. Keeping I575 resets with o=31 and e=49 fails at offset 8 mod 17. Repair with outer o=17 or inner e=9. First repair separates qo and cho in 8 homes. Held errors 223 vs 171."
+literal = "I577 bench_literal. Current written windows cXh Xch chX Xee eXe eeX, no reader. After ch/sh ZL 69.5–80.0% cXh vs 10.4–10.5% after o. Unique cXh/Xch suffix pairs on agreement 171 forward, 0 reverse, 74 ties. See I218 and I221 for older prefix work."
+order = "I576 bench_order. X then ch beats ch then X on flanks but signs are not unique. Among cXh vs Xch after ch/sh 522/568 use cXh, after o 338/1683. Exact suffix pairs 289 to 2 with 131 ties. Literal return in I575 impossible after sh."
+contact = "I575 bench_contact. Allow a gallows immediately before outer ch. Two sets of joint resets for k t p f ch q. All six placements tie. Either two-step order of cXh would force a fixed second input per shape."
 jump = "I241, I251–252 bench_switch, bench_flag. No excess switch or quadrant jump against matched controls."
 ring = "I287 instructions. Bench as output-ring toggle or a copy of the row sign. Below planted coverage."
 first_disc = "I322 dial_quarters. 1159 procedures. Next quarter, reset quarters or swap starting disc. 20/200 draws match or beat the swap."

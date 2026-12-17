@@ -1,0 +1,79 @@
+mode	index	extra	require_ch	count	solutions
+actual	0	f=11 p=38	1	2	k=18 t=37 p=38 f=11 ch=39 q=53 | k=35 t=37 p=38 f=11 ch=39 q=53
+direct	0	-	1	0	-
+omit_beak	1	f=11 p=38	1	0	-
+omit_beak	0	f=11 p=38	0	2	k=18 t=37 p=38 f=11 q=53 | k=35 t=37 p=38 f=11 q=53
+paired	0	p=11 f=38	1	2	k=18 t=37 p=11 f=38 ch=39 q=53 | k=35 t=37 p=11 f=38 ch=39 q=53
+paired	1	p=11 f=39	1	2	k=18 t=37 p=11 f=39 ch=38 q=53 | k=35 t=37 p=11 f=39 ch=38 q=53
+paired	2	p=38 f=11	1	2	k=18 t=37 p=38 f=11 ch=39 q=53 | k=35 t=37 p=38 f=11 ch=39 q=53
+paired	3	p=38 f=39	1	2	k=18 t=37 p=38 f=39 ch=11 q=53 | k=35 t=37 p=38 f=39 ch=11 q=53
+paired	4	p=39 f=11	1	2	k=18 t=37 p=39 f=11 ch=38 q=53 | k=35 t=37 p=39 f=11 ch=38 q=53
+paired	5	p=39 f=38	1	2	k=18 t=37 p=39 f=38 ch=11 q=53 | k=35 t=37 p=39 f=38 ch=11 q=53
+rotate	0	f=11 p=38	1	2	k=18 t=37 p=38 f=11 ch=39 q=53 | k=35 t=37 p=38 f=11 ch=39 q=53
+rotate	1	f=12 p=39	1	4	k=18 t=37 p=39 f=12 ch=11 q=53 | k=18 t=37 p=39 f=12 ch=38 q=53 | k=35 t=37 p=39 f=12 ch=11 q=53 | k=35 t=37 p=39 f=12 ch=38 q=53
+rotate	2	f=13 p=40	1	6	k=18 t=37 p=40 f=13 ch=11 q=53 | k=18 t=37 p=40 f=13 ch=38 q=53 | k=18 t=37 p=40 f=13 ch=39 q=53 | k=35 t=37 p=40 f=13 ch=11 q=53 | k=35 t=37 p=40 f=13 ch=38 q=53 | k=35 t=37 p=40 f=13 ch=39 q=53
+rotate	3	f=14 p=41	1	6	k=18 t=37 p=41 f=14 ch=11 q=53 | k=18 t=37 p=41 f=14 ch=38 q=53 | k=18 t=37 p=41 f=14 ch=39 q=53 | k=35 t=37 p=41 f=14 ch=11 q=53 | k=35 t=37 p=41 f=14 ch=38 q=53 | k=35 t=37 p=41 f=14 ch=39 q=53
+rotate	4	f=15 p=42	1	4	k=18 t=37 p=42 f=15 ch=11 q=53 | k=18 t=37 p=42 f=15 ch=38 q=53 | k=35 t=37 p=42 f=15 ch=11 q=53 | k=35 t=37 p=42 f=15 ch=38 q=53
+rotate	5	f=16 p=43	1	4	k=18 t=37 p=43 f=16 ch=38 q=53 | k=18 t=37 p=43 f=16 ch=39 q=53 | k=35 t=37 p=43 f=16 ch=38 q=53 | k=35 t=37 p=43 f=16 ch=39 q=53
+rotate	6	f=17 p=44	1	6	k=18 t=37 p=44 f=17 ch=11 q=53 | k=18 t=37 p=44 f=17 ch=38 q=53 | k=18 t=37 p=44 f=17 ch=39 q=53 | k=35 t=37 p=44 f=17 ch=11 q=53 | k=35 t=37 p=44 f=17 ch=38 q=53 | k=35 t=37 p=44 f=17 ch=39 q=53
+rotate	7	f=18 p=45	1	5	k=8 t=37 p=45 f=18 ch=38 q=53 | k=8 t=37 p=45 f=18 ch=39 q=53 | k=14 t=37 p=45 f=18 ch=38 q=53 | k=14 t=37 p=45 f=18 ch=39 q=53 | k=56 t=37 p=45 f=18 ch=38 q=53
+rotate	8	f=19 p=46	1	0	-
+rotate	9	f=20 p=47	1	0	-
+rotate	10	f=21 p=48	1	4	k=18 t=37 p=48 f=21 ch=11 q=53 | k=18 t=37 p=48 f=21 ch=39 q=53 | k=35 t=37 p=48 f=21 ch=11 q=53 | k=35 t=37 p=48 f=21 ch=39 q=53
+rotate	11	f=22 p=49	1	0	-
+rotate	12	f=23 p=50	1	6	k=18 t=37 p=50 f=23 ch=11 q=53 | k=18 t=37 p=50 f=23 ch=38 q=53 | k=18 t=37 p=50 f=23 ch=39 q=53 | k=35 t=37 p=50 f=23 ch=11 q=53 | k=35 t=37 p=50 f=23 ch=38 q=53 | k=35 t=37 p=50 f=23 ch=39 q=53
+rotate	13	f=24 p=51	1	6	k=18 t=37 p=51 f=24 ch=11 q=53 | k=18 t=37 p=51 f=24 ch=38 q=53 | k=18 t=37 p=51 f=24 ch=39 q=53 | k=35 t=37 p=51 f=24 ch=11 q=53 | k=35 t=37 p=51 f=24 ch=38 q=53 | k=35 t=37 p=51 f=24 ch=39 q=53
+rotate	14	f=25 p=52	1	5	k=14 t=37 p=52 f=25 ch=11 q=53 | k=14 t=37 p=52 f=25 ch=38 q=53 | k=14 t=37 p=52 f=25 ch=39 q=53 | k=56 t=37 p=52 f=25 ch=11 q=53 | k=56 t=37 p=52 f=25 ch=38 q=53
+rotate	15	f=26 p=53	1	0	-
+rotate	16	f=27 p=54	1	0	-
+rotate	17	f=28 p=55	1	2	k=18 t=37 p=55 f=28 ch=39 q=53 | k=35 t=37 p=55 f=28 ch=39 q=53
+rotate	18	f=29 p=56	1	4	k=18 t=37 p=56 f=29 ch=11 q=53 | k=18 t=37 p=56 f=29 ch=38 q=53 | k=35 t=37 p=56 f=29 ch=11 q=53 | k=35 t=37 p=56 f=29 ch=38 q=53
+rotate	19	f=30 p=57	1	6	k=18 t=37 p=57 f=30 ch=11 q=53 | k=18 t=37 p=57 f=30 ch=38 q=53 | k=18 t=37 p=57 f=30 ch=39 q=53 | k=35 t=37 p=57 f=30 ch=11 q=53 | k=35 t=37 p=57 f=30 ch=38 q=53 | k=35 t=37 p=57 f=30 ch=39 q=53
+rotate	20	f=31 p=58	1	6	k=18 t=37 p=58 f=31 ch=11 q=53 | k=18 t=37 p=58 f=31 ch=38 q=53 | k=18 t=37 p=58 f=31 ch=39 q=53 | k=35 t=37 p=58 f=31 ch=11 q=53 | k=35 t=37 p=58 f=31 ch=38 q=53 | k=35 t=37 p=58 f=31 ch=39 q=53
+rotate	21	f=32 p=59	1	4	k=18 t=37 p=59 f=32 ch=11 q=53 | k=18 t=37 p=59 f=32 ch=38 q=53 | k=35 t=37 p=59 f=32 ch=11 q=53 | k=35 t=37 p=59 f=32 ch=38 q=53
+rotate	22	f=33 p=60	1	4	k=18 t=37 p=60 f=33 ch=38 q=53 | k=18 t=37 p=60 f=33 ch=39 q=53 | k=35 t=37 p=60 f=33 ch=38 q=53 | k=35 t=37 p=60 f=33 ch=39 q=53
+rotate	23	f=34 p=61	1	6	k=18 t=37 p=61 f=34 ch=11 q=53 | k=18 t=37 p=61 f=34 ch=38 q=53 | k=18 t=37 p=61 f=34 ch=39 q=53 | k=35 t=37 p=61 f=34 ch=11 q=53 | k=35 t=37 p=61 f=34 ch=38 q=53 | k=35 t=37 p=61 f=34 ch=39 q=53
+rotate	24	f=35 p=62	1	5	k=8 t=37 p=62 f=35 ch=38 q=53 | k=8 t=37 p=62 f=35 ch=39 q=53 | k=14 t=37 p=62 f=35 ch=38 q=53 | k=14 t=37 p=62 f=35 ch=39 q=53 | k=56 t=37 p=62 f=35 ch=38 q=53
+rotate	25	f=36 p=63	1	0	-
+rotate	26	f=37 p=64	1	0	-
+rotate	27	f=38 p=65	1	4	k=18 t=37 p=65 f=38 ch=11 q=53 | k=18 t=37 p=65 f=38 ch=39 q=53 | k=35 t=37 p=65 f=38 ch=11 q=53 | k=35 t=37 p=65 f=38 ch=39 q=53
+rotate	28	f=39 p=66	1	0	-
+rotate	29	f=40 p=67	1	6	k=18 t=37 p=67 f=40 ch=11 q=53 | k=18 t=37 p=67 f=40 ch=38 q=53 | k=18 t=37 p=67 f=40 ch=39 q=53 | k=35 t=37 p=67 f=40 ch=11 q=53 | k=35 t=37 p=67 f=40 ch=38 q=53 | k=35 t=37 p=67 f=40 ch=39 q=53
+rotate	30	f=41 p=68	1	6	k=18 t=37 p=68 f=41 ch=11 q=53 | k=18 t=37 p=68 f=41 ch=38 q=53 | k=18 t=37 p=68 f=41 ch=39 q=53 | k=35 t=37 p=68 f=41 ch=11 q=53 | k=35 t=37 p=68 f=41 ch=38 q=53 | k=35 t=37 p=68 f=41 ch=39 q=53
+rotate	31	f=42 p=1	1	5	k=14 t=37 p=1 f=42 ch=11 q=53 | k=14 t=37 p=1 f=42 ch=38 q=53 | k=14 t=37 p=1 f=42 ch=39 q=53 | k=56 t=37 p=1 f=42 ch=11 q=53 | k=56 t=37 p=1 f=42 ch=38 q=53
+rotate	32	f=43 p=2	1	0	-
+rotate	33	f=44 p=3	1	0	-
+rotate	34	f=45 p=4	1	2	k=18 t=37 p=4 f=45 ch=39 q=53 | k=35 t=37 p=4 f=45 ch=39 q=53
+rotate	35	f=46 p=5	1	4	k=18 t=37 p=5 f=46 ch=11 q=53 | k=18 t=37 p=5 f=46 ch=38 q=53 | k=35 t=37 p=5 f=46 ch=11 q=53 | k=35 t=37 p=5 f=46 ch=38 q=53
+rotate	36	f=47 p=6	1	6	k=18 t=37 p=6 f=47 ch=11 q=53 | k=18 t=37 p=6 f=47 ch=38 q=53 | k=18 t=37 p=6 f=47 ch=39 q=53 | k=35 t=37 p=6 f=47 ch=11 q=53 | k=35 t=37 p=6 f=47 ch=38 q=53 | k=35 t=37 p=6 f=47 ch=39 q=53
+rotate	37	f=48 p=7	1	6	k=18 t=37 p=7 f=48 ch=11 q=53 | k=18 t=37 p=7 f=48 ch=38 q=53 | k=18 t=37 p=7 f=48 ch=39 q=53 | k=35 t=37 p=7 f=48 ch=11 q=53 | k=35 t=37 p=7 f=48 ch=38 q=53 | k=35 t=37 p=7 f=48 ch=39 q=53
+rotate	38	f=49 p=8	1	4	k=18 t=37 p=8 f=49 ch=11 q=53 | k=18 t=37 p=8 f=49 ch=38 q=53 | k=35 t=37 p=8 f=49 ch=11 q=53 | k=35 t=37 p=8 f=49 ch=38 q=53
+rotate	39	f=50 p=9	1	4	k=18 t=37 p=9 f=50 ch=38 q=53 | k=18 t=37 p=9 f=50 ch=39 q=53 | k=35 t=37 p=9 f=50 ch=38 q=53 | k=35 t=37 p=9 f=50 ch=39 q=53
+rotate	40	f=51 p=10	1	6	k=18 t=37 p=10 f=51 ch=11 q=53 | k=18 t=37 p=10 f=51 ch=38 q=53 | k=18 t=37 p=10 f=51 ch=39 q=53 | k=35 t=37 p=10 f=51 ch=11 q=53 | k=35 t=37 p=10 f=51 ch=38 q=53 | k=35 t=37 p=10 f=51 ch=39 q=53
+rotate	41	f=52 p=11	1	5	k=8 t=37 p=11 f=52 ch=38 q=53 | k=8 t=37 p=11 f=52 ch=39 q=53 | k=14 t=37 p=11 f=52 ch=38 q=53 | k=14 t=37 p=11 f=52 ch=39 q=53 | k=56 t=37 p=11 f=52 ch=38 q=53
+rotate	42	f=53 p=12	1	0	-
+rotate	43	f=54 p=13	1	0	-
+rotate	44	f=55 p=14	1	4	k=18 t=37 p=14 f=55 ch=11 q=53 | k=18 t=37 p=14 f=55 ch=39 q=53 | k=35 t=37 p=14 f=55 ch=11 q=53 | k=35 t=37 p=14 f=55 ch=39 q=53
+rotate	45	f=56 p=15	1	0	-
+rotate	46	f=57 p=16	1	6	k=18 t=37 p=16 f=57 ch=11 q=53 | k=18 t=37 p=16 f=57 ch=38 q=53 | k=18 t=37 p=16 f=57 ch=39 q=53 | k=35 t=37 p=16 f=57 ch=11 q=53 | k=35 t=37 p=16 f=57 ch=38 q=53 | k=35 t=37 p=16 f=57 ch=39 q=53
+rotate	47	f=58 p=17	1	6	k=18 t=37 p=17 f=58 ch=11 q=53 | k=18 t=37 p=17 f=58 ch=38 q=53 | k=18 t=37 p=17 f=58 ch=39 q=53 | k=35 t=37 p=17 f=58 ch=11 q=53 | k=35 t=37 p=17 f=58 ch=38 q=53 | k=35 t=37 p=17 f=58 ch=39 q=53
+rotate	48	f=59 p=18	1	5	k=14 t=37 p=18 f=59 ch=11 q=53 | k=14 t=37 p=18 f=59 ch=38 q=53 | k=14 t=37 p=18 f=59 ch=39 q=53 | k=56 t=37 p=18 f=59 ch=11 q=53 | k=56 t=37 p=18 f=59 ch=38 q=53
+rotate	49	f=60 p=19	1	0	-
+rotate	50	f=61 p=20	1	0	-
+rotate	51	f=62 p=21	1	2	k=18 t=37 p=21 f=62 ch=39 q=53 | k=35 t=37 p=21 f=62 ch=39 q=53
+rotate	52	f=63 p=22	1	4	k=18 t=37 p=22 f=63 ch=11 q=53 | k=18 t=37 p=22 f=63 ch=38 q=53 | k=35 t=37 p=22 f=63 ch=11 q=53 | k=35 t=37 p=22 f=63 ch=38 q=53
+rotate	53	f=64 p=23	1	6	k=18 t=37 p=23 f=64 ch=11 q=53 | k=18 t=37 p=23 f=64 ch=38 q=53 | k=18 t=37 p=23 f=64 ch=39 q=53 | k=35 t=37 p=23 f=64 ch=11 q=53 | k=35 t=37 p=23 f=64 ch=38 q=53 | k=35 t=37 p=23 f=64 ch=39 q=53
+rotate	54	f=65 p=24	1	6	k=18 t=37 p=24 f=65 ch=11 q=53 | k=18 t=37 p=24 f=65 ch=38 q=53 | k=18 t=37 p=24 f=65 ch=39 q=53 | k=35 t=37 p=24 f=65 ch=11 q=53 | k=35 t=37 p=24 f=65 ch=38 q=53 | k=35 t=37 p=24 f=65 ch=39 q=53
+rotate	55	f=66 p=25	1	4	k=18 t=37 p=25 f=66 ch=11 q=53 | k=18 t=37 p=25 f=66 ch=38 q=53 | k=35 t=37 p=25 f=66 ch=11 q=53 | k=35 t=37 p=25 f=66 ch=38 q=53
+rotate	56	f=67 p=26	1	4	k=18 t=37 p=26 f=67 ch=38 q=53 | k=18 t=37 p=26 f=67 ch=39 q=53 | k=35 t=37 p=26 f=67 ch=38 q=53 | k=35 t=37 p=26 f=67 ch=39 q=53
+rotate	57	f=68 p=27	1	6	k=18 t=37 p=27 f=68 ch=11 q=53 | k=18 t=37 p=27 f=68 ch=38 q=53 | k=18 t=37 p=27 f=68 ch=39 q=53 | k=35 t=37 p=27 f=68 ch=11 q=53 | k=35 t=37 p=27 f=68 ch=38 q=53 | k=35 t=37 p=27 f=68 ch=39 q=53
+rotate	58	f=1 p=28	1	5	k=8 t=37 p=28 f=1 ch=38 q=53 | k=8 t=37 p=28 f=1 ch=39 q=53 | k=14 t=37 p=28 f=1 ch=38 q=53 | k=14 t=37 p=28 f=1 ch=39 q=53 | k=56 t=37 p=28 f=1 ch=38 q=53
+rotate	59	f=2 p=29	1	0	-
+rotate	60	f=3 p=30	1	0	-
+rotate	61	f=4 p=31	1	4	k=18 t=37 p=31 f=4 ch=11 q=53 | k=18 t=37 p=31 f=4 ch=39 q=53 | k=35 t=37 p=31 f=4 ch=11 q=53 | k=35 t=37 p=31 f=4 ch=39 q=53
+rotate	62	f=5 p=32	1	0	-
+rotate	63	f=6 p=33	1	6	k=18 t=37 p=33 f=6 ch=11 q=53 | k=18 t=37 p=33 f=6 ch=38 q=53 | k=18 t=37 p=33 f=6 ch=39 q=53 | k=35 t=37 p=33 f=6 ch=11 q=53 | k=35 t=37 p=33 f=6 ch=38 q=53 | k=35 t=37 p=33 f=6 ch=39 q=53
+rotate	64	f=7 p=34	1	6	k=18 t=37 p=34 f=7 ch=11 q=53 | k=18 t=37 p=34 f=7 ch=38 q=53 | k=18 t=37 p=34 f=7 ch=39 q=53 | k=35 t=37 p=34 f=7 ch=11 q=53 | k=35 t=37 p=34 f=7 ch=38 q=53 | k=35 t=37 p=34 f=7 ch=39 q=53
+rotate	65	f=8 p=35	1	5	k=14 t=37 p=35 f=8 ch=11 q=53 | k=14 t=37 p=35 f=8 ch=38 q=53 | k=14 t=37 p=35 f=8 ch=39 q=53 | k=56 t=37 p=35 f=8 ch=11 q=53 | k=56 t=37 p=35 f=8 ch=38 q=53
+rotate	66	f=9 p=36	1	0	-
+rotate	67	f=10 p=37	1	0	-

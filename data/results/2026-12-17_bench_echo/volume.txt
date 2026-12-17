@@ -1,0 +1,23 @@
+planted 31 1 50 50 1.0
+planted 31 2 50 50 1.0
+planted 11 1 50 50 1.0
+planted 11 2 50 50 1.0
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+f49v 128 0839bdaeb18efaa651e299ff53afcd1751f20c2df86702434e2172966d22f8c7
+f66r 279 e170831fef5ef64510dd3cf08216af66d98d4580447d8cfe4b1cb200b9211df8
+f58r 360 d7ba9ca0ccb81a4b75b5e12cbde341b40ed5bd755d46a8350c75f84eaa9e5caa
+f85r1 323 47f86aa7e78043b2e89dee70ea1de3ec78a7ed01dbd4f82688eee0eee6f6a6d5
+zl 173513 773 158
+agree 173513 653 129
+split 173513 648 129
+initial 173513 647 129
+Counter({('ABCD', 'AEAD'): 128, ('ABCD', 'AEFD'): 8})
+zl AEAD 43 pass 0 best latin_viterbo_de_balneis 0.917159 ibus icis shortfall 46.677
+zl AEFD 43 pass 7 best italianmed_aldobrandino_libro_segrete_cose_donne 1.296304 uest uant shortfall 0.0
+agree AEAD 43 pass 1 best latin_viterbo_de_balneis 1.085703 ibus icis shortfall 0.0
+agree AEFD 43 pass 8 best latin_alphita 1.537575 idem icum shortfall 0.0
+split AEAD 43 pass 1 best latin_viterbo_de_balneis 1.09408 ibus icis shortfall 0.0
+split AEFD 43 pass 8 best latin_alphita 1.549439 idem icum shortfall 0.0
+initial AEAD 43 pass 1 best latin_viterbo_de_balneis 1.095771 ibus icis shortfall 0.0
+initial AEFD 43 pass 8 best latin_alphita 1.551834 idem icum shortfall 0.0

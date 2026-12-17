@@ -1,0 +1,15 @@
+sample	selection	groups	forward	reverse	ties
+zl	any	151	289	2	134
+zl	unique	140	289	1	115
+it	any	153	316	2	138
+it	unique	143	316	1	120
+agreement	any	110	171	1	85
+agreement	unique	102	171	0	74
+ordinary	any	109	171	1	84
+ordinary	unique	101	171	0	73
+manual	any	14	36	0	6
+manual	unique	14	36	0	6
+manual_without_f66r	any	10	32	0	2
+manual_without_f66r	unique	10	32	0	2
+manual_f66r	any	4	4	0	4
+manual_f66r	unique	4	4	0	4
