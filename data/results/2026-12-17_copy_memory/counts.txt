@@ -1,0 +1,26 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens_it.tsv 96a9bd0426ad (it; built from data/IT2a-n.txt (Takahashi) by corpus.py build it) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+zl e book 8 *:k e d y qo k e d y qo k e 643 41 6
+zl e side 5 f75r:k e d y qo k e d y qo k e 27 5 1
+zl e line 4 f75r.38:k e d y qo k e 3 2 0
+zl i book 4 *:k ain o k ain 270 5 0
+zl i side 3 f104v:k ain 9 1 0
+zl i line 2 f114r.30:ain 2 0 0
+zl bench book 2 *:k 70 0 0
+zl bench side 2 f80r:k 3 0 0
+zl bench line 2 f101v.23:k 1 0 0
+zl all book 9 *:k e y qo k e 675 73 7
+zl all side 5 f75r:k e d y qo k e d y qo k e 28 5 1
+zl all line 4 f75r.38:k e d y qo k e 3 2 0
+agreement e book 8 *:k e d y qo k e d y qo k e 536 31 5
+agreement e side 4 f108v:k e d y qo k e 23 3 0
+agreement e line 4 f75r.38:k e d y qo k e 3 2 0
+agreement i book 4 *:k ain o k ain 222 4 0
+agreement i side 3 f104v:k ain 8 1 0
+agreement i line 2 f111v.19:k ain 2 0 0
+agreement bench book 2 *:k 59 0 0
+agreement bench side 2 f80r:k 3 0 0
+agreement bench line 2 f104r.41:k 1 0 0
+agreement all book 9 *:k e y qo k e 563 57 7
+agreement all side 4 f82r:k e 24 4 0
+agreement all line 4 f75r.38:k e d y qo k e 3 2 0

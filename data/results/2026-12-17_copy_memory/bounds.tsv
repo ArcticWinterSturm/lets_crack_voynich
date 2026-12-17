@@ -1,0 +1,25 @@
+sample	mask	domain	conflicts	variants	variants_at	miss1	miss1_at	miss2	miss2_at	miss4	miss4_at
+zl	e	book	228	8	*:k e d y qo k e d y qo k e	643	*:k e	41	*:k e	6	*:k e d y qo k e d y qo k e
+zl	e	side	284	5	f75r:k e d y qo k e d y qo k e	27	f108r:k e	5	f75r:k e d y qo k e	1	f75r:k e d y qo k e d y qo k e
+zl	e	line	185	4	f75r.38:k e d y qo k e	3	f75r.38:k e d y qo k e	2	f75r.38:k e d y qo k e	0	-
+zl	i	book	72	4	*:k ain o k ain	270	*:k ain	5	*:k ain o k ain	0	-
+zl	i	side	73	3	f104v:k ain	9	f107v:k ain	1	f104v:k ain	0	-
+zl	i	line	21	2	f114r.30:ain	2	f111v.19:k ain	0	-	0	-
+zl	bench	book	85	2	*:k	70	*:k	0	-	0	-
+zl	bench	side	85	2	f80r:k	3	f107r:k	0	-	0	-
+zl	bench	line	45	2	f101v.23:k	1	f101v.23:k	0	-	0	-
+zl	all	book	570	9	*:k e y qo k e	675	*:k e	73	*:k e	7	*:k e y qo k e
+zl	all	side	594	5	f75r:k e d y qo k e d y qo k e	28	f108r:k e	5	f75r:k e d y qo k e	1	f75r:k e d y qo k e d y qo k e
+zl	all	line	285	4	f75r.38:k e d y qo k e	3	f75r.38:k e d y qo k e	2	f75r.38:k e d y qo k e	0	-
+agreement	e	book	178	8	*:k e d y qo k e d y qo k e	536	*:k e	31	*:k e d y qo k e	5	*:k e y qo k e
+agreement	e	side	240	4	f108v:k e d y qo k e	23	f108r:k e	3	f108v:k e	0	-
+agreement	e	line	144	4	f75r.38:k e d y qo k e	3	f75r.38:k e d y qo k e	2	f75r.38:k e d y qo k e	0	-
+agreement	i	book	50	4	*:k ain o k ain	222	*:k ain	4	*:k ain o k ain	0	-
+agreement	i	side	57	3	f104v:k ain	8	f107v:k ain	1	f104v:k ain	0	-
+agreement	i	line	15	2	f111v.19:k ain	2	f111v.19:k ain	0	-	0	-
+agreement	bench	book	64	2	*:k	59	*:k	0	-	0	-
+agreement	bench	side	67	2	f80r:k	3	f107r:k	0	-	0	-
+agreement	bench	line	39	2	f104r.41:k	1	f104r.41:k	0	-	0	-
+agreement	all	book	439	9	*:k e y qo k e	563	*:k e	57	*:k e	7	*:k e y qo k e
+agreement	all	side	477	4	f82r:k e	24	f108r:k e	4	f82r:k e	0	-
+agreement	all	line	224	4	f75r.38:k e d y qo k e	3	f75r.38:k e d y qo k e	2	f75r.38:k e d y qo k e	0	-
