@@ -6483,3 +6483,11 @@ sekce = "I"
 fakt = "[Disabling qo by letter repairs qokeedy at home 19 but leaves the same number of other held sites readable](../data/results/2026-12-17_qo_switch/README.md)."
 cisla = "165/379 other held sites before and after the selected repair. With all odd homes available the held score changes from 256 to 252/448. All 131072 switches per setting."
 kontrola = "Six direct scans, VM2 replay, 999 common input rearrangements with reselection. 338 control changes at least as large as the 25-site gain at 19. Separate direct-only and opposite-only rules reach 140 and 166 held sites with home selection."
+
+[[fakt]]
+kod = "I569"
+stav = "⚠"
+sekce = "I"
+fakt = "[The I567 single-unit key works at four relative alignments of rings 3 and 4, all with the same 17 ordinary signs](../data/results/2026-12-17_inner_shift/README.md)."
+cisla = "Six joined keys at zero, three each at forward 2 and 8, one at reflected 20. Both immediate neighbours fail. Of 999 paired shuffles 119 work at zero and 17 match or beat 256/448 held sites."
+kontrola = "All 68 settings after identifying opposite offsets. Every rejected assignment has a collision that rejoins at 53. Searching all settings selects forward 2 on training, matched or beaten on held sites by 965/984 feasible shuffles. Conditional on the grid and cuts."

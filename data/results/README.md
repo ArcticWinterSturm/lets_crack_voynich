@@ -2,7 +2,7 @@
 
 Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-957 runs, 46 family envelopes; result written for 647, "not written" for 310.
+958 runs, 46 family envelopes; result written for 648, "not written" for 310.
 
 ## 2026-12-17
 
@@ -14,6 +14,7 @@ Catalog of the folders of `data/results/`, generated from the headers of their R
 | [copy_rule](2026-12-17_copy_rule/README.md) | astra | partly | I557 | `data/results/2026-12-17_copy_rule/choose.py` |
 | [i536_physical_seams](2026-12-17_i536_physical_seams/README.md) | — | holds | — | `data/results/2026-12-17_i536_physical_seams/physical_seams.py` |
 | [inner_key](2026-12-17_inner_key/README.md) | astra | open | I567 | `data/results/2026-12-17_inner_key/inner_keys.py` |
+| [inner_shift](2026-12-17_inner_shift/README.md) | astra | open | I569 | `data/results/2026-12-17_inner_shift/inner_shift.py` |
 | [pieces17_full](2026-12-17_pieces17_full/README.md) | — | no | — | `data/results/2026-12-17_pieces17_full/verify.py` |
 | [q_repeat](2026-12-17_q_repeat/README.md) | astra | open | I564 | `data/results/2026-12-17_q_repeat/reset_wheel.py` |
 | [qo_coverage](2026-12-17_qo_coverage/README.md) | astra | open | I565 | `data/results/2026-12-17_qo_coverage/qo_paths.py` |
