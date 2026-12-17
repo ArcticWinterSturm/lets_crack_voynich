@@ -1,0 +1,23 @@
+2013 pair Counter({2: 66, 3: 2}) ['qookeeyv', 'mqokeedy', 'mqokeedy', 'raokeedy']
+2013 clip Counter({2: 48, 3: 16, 1: 4}) ['qookeev', 'mqokeedy', 'qokeedy', 'raokeedy']
+2013 skip Counter({2: 52, 3: 16}) ['qookeevr', 'mqokeedy', 'qookeedy', 'raokeedy']
+2013 end Counter({2: 39, 3: 16, 1: 13}) ['qookeev', 'mokeedy', 'qokeedy', 'raokeedy']
+2013 short Counter({1: 31, 2: 21, 3: 16}) ['qokev', 'mokedy', 'qokedy', 'raokedy']
+2014 pair Counter({2: 66, 3: 2}) ['qookeeyv', 'mqokeedy', 'mqokeedy', 'raokeedy']
+2014 clip Counter({2: 48, 3: 16, 1: 4}) ['qookeev', 'mqokeedy', 'qokeedy', 'raokeedy']
+2014 skip Counter({2: 52, 3: 16}) ['qookeevr', 'mqokeedy', 'qookeedy', 'raokeedy']
+2014 end Counter({2: 39, 3: 16, 1: 13}) ['qookeev', 'mokeedy', 'qokeedy', 'raokeedy']
+2014 short Counter({1: 31, 2: 21, 3: 16}) ['qokev', 'mokedy', 'qokedy', 'raokedy']
+1 qo am da ee ok vr dy rod kar nd op rop chy yp so kal yd
+2 mq ra dar ee ok vr dy ro k dal ii op ar chch ty so dk
+3 q ra dar ee ok vr dy rod k dal ai op rop ya pch ty ls
+4 ra ara dar ee ok rok v od ka dal ai rop aro chch ty ot ls
+qokeedy [(3, 1, [0, 4, 3, 6])] [True, True]
+yqokeedy [] [True, False]
+qokeedyqokeedyqokeedy [(3, 1, [0, 4, 3, 6, 0, 4, 3, 6, 0, 4, 3, 6])] [True, False]
+qokedy [] [False, False]
+qokeey [] [True, True]
+qokaiin [] [False, False]
+qokaldar [] [False, False]
+qotey [] [False, False]
+sheeal [] [False, False]
