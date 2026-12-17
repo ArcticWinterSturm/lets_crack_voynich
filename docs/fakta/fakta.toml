@@ -6613,3 +6613,11 @@ sekce = "I"
 fakt = "[A separate I571 response tree per side needs 13 choices, and all 999 random groups of matching sizes within hand also fit at 17 on agreement](../data/results/2026-12-17_page_capacity/README.md)."
 cisla = "4220 starts on 200 sides. The sum of distinct first contacts per side is 800. Whole-line deals within hand and quire give a median of 826, with 0/999 at most 800."
 kontrola = "Same-hand recto-verso deals give 172/999 at most 800 on agreement and 7/999 at most the observed 898 in raw ZL. Local reuse need not mean a page-specific setting."
+
+[[fakt]]
+kod = "I573"
+stav = "⚠"
+sekce = "I"
+fakt = "[A return to 13 after marked inputs at home 19 gains 356 held pairs, matched by 593 of 999 within-side predecessor deals](../data/results/2026-12-17_snap/README.md)."
+cisla = "Three outer spokes supply initial q under the I555 cuts. Of 5265 clean q starts, 2601 admit one stroke and 773 of those require a relative start from −9 to −5. None require this sector with several connected strokes at homes 19 or 32."
+kontrola = "VM2, 136 simulated destinations recovered, all cyclic marker placements, matching IT slots, exact cuts and deterministic contact bounds. This tests where a stroke starts separately from where it lands. Word starts assumed to be stroke boundaries."

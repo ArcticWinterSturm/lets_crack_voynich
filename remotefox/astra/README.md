@@ -33,6 +33,13 @@ mark. After 11 comes 2. On the very same side, f75r.13 has **111**.
 There 11 continues with 1. That needs a fifth setting, a different
 input or an exception. [See the two lines and test the other marks](../../data/results/2026-12-17_copy_memory/README.md).
 
+### Must the writer return before writing q?
+
+At home 19 try `qok | ee | dy`. The outer moves from 19 to 55,
+then 49, then 33. The first movement reaches the item carrying q.
+Starting at 13 is optional. [See the three strokes and the test
+of a compulsory jump](../../data/results/2026-12-17_snap/README.md).
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.
