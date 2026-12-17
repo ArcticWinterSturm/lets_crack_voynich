@@ -1,0 +1,26 @@
+plant 4 near one 15
+plant 4 near forward 49
+plant 4 near free 69
+plant 4 hit forward 27
+plant 4 skip2 free 62
+plant 7 near one 47
+plant 7 near forward 130
+plant 7 near free 189
+plant 7 hit forward 28
+plant 7 skip2 free 175
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+4 round skip1 63 5298 2164
+4 round skip2 62 5298 2163
+4 round skip3 53 5298 1706
+4 round skip4 33 5298 421
+4 any near 69 5298 957
+4 round near 69 5298 467
+7 round skip1 170 5298 441
+7 round skip2 169 5298 432
+7 round skip3 167 5298 432
+7 round skip4 159 5298 309
+7 round skip5 131 5298 149
+7 round skip6 78 5298 34
+7 round skip7 34 5298 0
+7 round near 172 5298 8
+observed 467 as high 98 of 199, other min median max 28 465.0 3584

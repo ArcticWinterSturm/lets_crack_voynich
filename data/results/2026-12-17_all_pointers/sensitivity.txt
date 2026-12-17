@@ -1,0 +1,8 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+one substitution per four, maximum coverage and minimum changes 131328 28422
+near {'draw': 0, 'arms': '3297,651,1550,2355', 'kind': 'near', 'total': 11945, 'local': 5222, 'packed': 4840, 'fraction': 0.40519, 'q': 35}
+packed median 5038 at least as high 25 of 39
+q median 40 at least as high 25 of 39
+skip2 {'draw': 0, 'arms': '3297,651,1550,2355', 'kind': 'skip2', 'total': 11945, 'local': 10864, 'packed': 10750, 'fraction': 0.89996, 'q': 160}
+packed median 10823 at least as high 30 of 39
+q median 239 at least as high 34 of 39

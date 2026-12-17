@@ -84,6 +84,14 @@ hard to identify a return from what follows.
 [I580 traces the path](../../data/results/2026-12-17_bench_e/README.md)
 and [lists the 139 triples](../../data/results/2026-12-17_bench_e/sites.tsv).
 
+### What if every arrow supplies a little text?
+
+[Turn all four pink arrows together](../../data/results/2026-12-17_all_pointers/README.md).
+A slightly longer window at one arrow can switch from **dy qol** to
+**dy qoky**. Both appear on f75r. Even allowing every arm to take
+one to three signs independently covers only 40.8% of the prose
+when every arrow has to contribute.
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.
