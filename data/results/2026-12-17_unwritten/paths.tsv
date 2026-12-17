@@ -1,0 +1,31 @@
+family	locus	start_word	strip	first_char	start	input	outer	inner_ring	copy	emitted	partial_unit
+aiin	f111r.51	5	kar r aiin char	1	13	51	45	3	-	kar	-
+aiin	f111r.51	5	kar r aiin char	4	45	41	67	4	-	ra	-
+aiin	f111r.51	5	kar r aiin char	6	67	26	6	3	outer	i	aiin
+aiin	f111r.51	5	kar r aiin char	7	6	26	13	4	inner	i	aiin
+aiin	f111r.51	5	kar r aiin char	8	13	12	6	3	outer	n	aiin
+aiin	f111r.51	5	kar r aiin char	9	6	51	38	3	-	char	-
+bench	f11r.5	6	daiin cthy d	1	1	1	51	3	-	daiin	-
+bench	f11r.5	6	daiin cthy d	6	51	37	1	4	outer	c	bench
+bench	f11r.5	6	daiin cthy d	7	1	67	49	3	inner	t	bench
+bench	f11r.5	6	daiin cthy d	8	49	25	55	4	inner	h	bench
+bench	f11r.5	6	daiin cthy d	9	55	1	37	3	-	yd	-
+ch	f9r.7	1	or chol chy	1	13	23	17	4	-	or	-
+ch	f9r.7	1	or chol chy	3	17	3	1	3	outer	c	ch
+ch	f9r.7	1	or chol chy	4	1	25	7	4	inner	h	ch
+ch	f9r.7	1	or chol chy	5	7	65	53	4	-	ol	-
+ch	f9r.7	1	or chol chy	7	53	4	38	3	-	chy	-
+i_run	f37v.10	1	soiin chey o	1	1	29	11	4	-	so	-
+i_run	f37v.10	1	soiin chey o	3	11	9	1	3	outer	i	i_run
+i_run	f37v.10	1	soiin chey o	4	1	26	8	4	inner	i	i_run
+i_run	f37v.10	1	soiin chey o	5	8	12	1	3	outer	n	-
+i_run	f37v.10	1	soiin chey o	6	1	56	38	4	-	che	-
+i_run	f37v.10	1	soiin chey o	9	38	12	31	3	-	yo	-
+other_a	f67r2.27	2	r aiin am	1	7	31	19	3	-	raiin	-
+other_a	f67r2.27	2	r aiin am	6	19	1	1	3	outer	a	other_a
+other_a	f67r2.27	2	r aiin am	7	1	11	61	4	inner	m	other_a
+sh	f23r.1	6	shy opyaiin y	1	39	49	1	4	outer	s	sh
+sh	f23r.1	6	shy opyaiin y	2	1	25	7	4	inner	h	sh
+sh	f23r.1	6	shy opyaiin y	3	7	7	63	3	-	yo	-
+sh	f23r.1	6	shy opyaiin y	5	63	62	38	4	-	py	-
+sh	f23r.1	6	shy opyaiin y	7	38	23	42	3	-	aiiny	-
