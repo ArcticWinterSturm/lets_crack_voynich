@@ -1,0 +1,22 @@
+fixed {'draw': 0, 'mode': 'fixed', 'usable': 1, 'maximum': 6, 'total': 6, 'train': 1099, 'held': 256, 'home': 7, 'sign': 1, 'shift': 0, 'units': 's al d sh m r y aiin e o ch x f l t k ar'}
+usable 119
+usable at least reference 119 max 1
+maximum at least reference 21 max 14
+total at least reference 21 max 14
+train at least reference 25 max 1137
+held at least reference 17 max 264
+forward {'draw': 0, 'mode': 'forward', 'usable': 3, 'maximum': 6, 'total': 12, 'train': 1105, 'held': 236, 'home': 7, 'sign': 1, 'shift': 2, 'units': 't sh m k o f y aiin e x ch l r ar d s al'}
+usable 920
+usable at least reference 320 max 6
+maximum at least reference 316 max 26
+total at least reference 171 max 30
+train at least reference 197 max 1139
+held at least reference 887 max 268
+both {'draw': 0, 'mode': 'both', 'usable': 4, 'maximum': 6, 'total': 13, 'train': 1105, 'held': 236, 'home': 7, 'sign': 1, 'shift': 2, 'units': 't sh m k o f y aiin e x ch l r ar d s al'}
+usable 984
+usable at least reference 628 max 12
+maximum at least reference 525 max 26
+total at least reference 539 max 45
+train at least reference 356 max 1139
+held at least reference 965 max 267
+different scored keys 14083 unit sets 1
