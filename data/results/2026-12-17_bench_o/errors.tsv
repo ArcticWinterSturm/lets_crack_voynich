@@ -1,0 +1,26 @@
+panel	doubled	choices	total	always_merged	always_separate	split_double	merge_double	unrestricted
+agreement	-	88	615	131	484	131	484	114
+agreement	cho-f	22	615	131	484	131	484	114
+agreement	cho-k	16	615	131	484	129	486	114
+agreement	che-f	10	615	131	484	130	485	114
+agreement	che-f cho-k	2	615	131	484	128	487	114
+it	-	88	777	157	620	157	620	137
+it	cho-f	22	777	157	620	157	620	137
+it	cho-k	16	777	157	620	154	623	137
+it	che-f	10	777	157	620	155	622	137
+it	che-f cho-k	2	777	157	620	152	625	137
+manual	-	88	36	16	20	16	20	4
+manual	cho-f	22	36	16	20	15	21	4
+manual	cho-k	16	36	16	20	13	23	4
+manual	che-f	10	36	16	20	15	21	4
+manual	che-f cho-k	2	36	16	20	12	24	4
+ordinary	-	88	597	130	467	130	467	113
+ordinary	cho-f	22	597	130	467	130	467	113
+ordinary	cho-k	16	597	130	467	127	470	113
+ordinary	che-f	10	597	130	467	129	468	113
+ordinary	che-f cho-k	2	597	130	467	126	471	113
+zl	-	88	772	155	617	155	617	136
+zl	cho-f	22	772	155	617	156	616	136
+zl	cho-k	16	772	155	617	154	618	136
+zl	che-f	10	772	155	617	153	619	136
+zl	che-f cho-k	2	772	155	617	152	620	136
