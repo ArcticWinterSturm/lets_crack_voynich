@@ -1,0 +1,4 @@
+test	observed	null_mean	q95	p
+after	9	6.473	14	0.2755
+after+first	9	5.81	11	0.182
+before	10	10.23	15	0.6005
