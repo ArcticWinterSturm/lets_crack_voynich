@@ -1,0 +1,28 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+{'subset': 'all', 'home': 19, 'target': 13, 'train': 556, 'train_fit': 350, 'held': 362, 'by_train': 207, 'oracle': 214, 'types': 72, 'fit_types': 13}
+{'subset': 'q', 'home': 19, 'target': 13, 'train': 218, 'train_fit': 155, 'held': 135, 'by_train': 85, 'oracle': 85, 'types': 20, 'fit_types': 3}
+selected by fixed training {'subset': 'all', 'home': 32, 'target': 26, 'train': 668, 'train_fit': 432, 'held': 426, 'by_train': 273, 'oracle': 274, 'types': 77, 'fit_types': 13}
+best held oracle {'subset': 'all', 'home': 32, 'target': 26, 'train': 668, 'train_fit': 432, 'held': 426, 'by_train': 273, 'oracle': 274, 'types': 77, 'fit_types': 13}
+selected by fixed training {'subset': 'q', 'home': 32, 'target': 25, 'train': 296, 'train_fit': 224, 'held': 179, 'by_train': 118, 'oracle': 123, 'types': 25, 'fit_types': 3}
+best held oracle {'subset': 'q', 'home': 32, 'target': 25, 'train': 296, 'train_fit': 224, 'held': 179, 'by_train': 118, 'oracle': 123, 'types': 25, 'fit_types': 3}
+q alternatives
+qokedy 44 [60, 61]
+qokeedy 31 [60, 61]
+qoteedy 14 [60, 61]
+qokaiin 10 [59, 61]
+qoky 7 [60, 61]
+qodaiin 6 [59]
+qody 3 [60, 61]
+qokeed 3 [60, 61]
+qokeody 3 [60, 61]
+qoedy 2 [60, 61]
+qoeedy 2 [60, 61]
+qokody 2 [60, 61]
+qkeeody 1 [60, 61]
+qoaiin 1 [59, 61]
+qoeeody 1 [60, 61]
+qokeeod 1 [60, 61]
+qokeeody 1 [60, 61]
+qokeo 1 [60, 61]
+qoteeo 1 [60, 61]
+qoteeody 1 [60, 61]
