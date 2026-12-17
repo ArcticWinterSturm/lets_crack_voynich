@@ -1,0 +1,4 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+I555 home 19 matched 4946 accepted 1750
+I555 home 32 matched 4946 accepted 1731
+path checks 1176

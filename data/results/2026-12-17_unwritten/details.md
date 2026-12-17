@@ -64,3 +64,14 @@ Also isolate the outer and inner triggers. Compare with adding only
 a literal i, a repeated character whose input index coincides with
 inner vo at spoke 43. This is a diagnosis of a selected action on
 the same material, with no independent validation.
+
+## Exploratory check after rotating the Latin key
+
+The original assignment led the 17 rotations. Removing literal i alone
+cost 698 strips. A single Latin character in EVA transcription could be
+only part of a sign. For the manuscript, keep the UNIT boundaries from
+canon_alphabet inside each original word. Join the words as before.
+First allow literal copying only for a complete one-character unit.
+Then also require every stroke to start and end at a unit boundary.
+Neither check constrains the internal join of two pieces within a stroke.
+Compare all 17 alphabet rotations with ordinary reading in each case.
