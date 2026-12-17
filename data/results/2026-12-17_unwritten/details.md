@@ -53,3 +53,14 @@ layouts take its most frequent pair-selected assignment (first fold in
 case of ties) and run it without word boundaries. Compare the no-command
 baseline and report all 17, including the number of strips gained and lost
 against the baseline. This reuses the same text and is exploratory.
+
+## Exploratory check after the uniform actions
+
+Output-triggered literal copying at home 19 raised coverage to 2883,
+also raising shuffled coverage to 431. Check all 17 cyclic placements
+of the demonstration alphabet and suppress one literal character at a
+time in the original placement. Keep the rest of the rules unchanged.
+Also isolate the outer and inner triggers. Compare with adding only
+a literal i, a repeated character whose input index coincides with
+inner vo at spoke 43. This is a diagnosis of a selected action on
+the same material, with no independent validation.
