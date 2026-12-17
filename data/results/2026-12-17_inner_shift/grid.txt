@@ -1,0 +1,5 @@
+1 odd any 6 joined 3 max keys 6 total 12
+1 even any 3 joined 0 max keys 0 total 0
+-1 odd any 5 joined 1 max keys 1 total 1
+-1 even any 2 joined 0 max keys 0 total 0
+distinct joined keys 13
