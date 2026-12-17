@@ -1,0 +1,12 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+checked 264
+line 668 Counter({'y': 205, 'd': 189, 't': 128, 's': 117, 'p': 29})
+joined 19 [622, 594, 567]
+joined 32 [622, 587, 563]
+bound 19 [622, 520, 415]
+bound 32 [622, 506, 407]
+paragraph 263 Counter({'p': 144, 't': 79, 'k': 30, 'f': 10})
+joined 19 [246, 225, 196]
+joined 32 [246, 217, 194]
+bound 19 [246, 194, 142]
+bound 32 [246, 190, 141]

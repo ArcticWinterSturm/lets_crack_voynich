@@ -1,0 +1,13 @@
+scope	kind	strict	words	n	movable	winner	z	p
+line	observed	0	3	668	427	joined19_reset	1.5946	0.306
+line	observed	1	3	668	101	joined19_group	2.2564	0.065
+line	observed	0	1	668	427	joined19_group	0.0	1.0
+line	observed	0	2	668	427	bound32_reset	2.5538	0.031
+line	first	0	3	668	347	joined19_group	4.2921	0.001
+line	random	0	3	668	480	bound19_reset	1.5683	0.356
+paragraph	observed	0	3	263	113	joined19_group	1.08	0.529
+paragraph	observed	1	3	263	0	joined19_group	0.0	1.0
+paragraph	observed	0	1	263	113	joined19_group	0.0	1.0
+paragraph	observed	0	2	263	113	joined32_group	1.5132	0.334
+paragraph	first	0	3	263	103	joined19_group	3.703	0.001
+paragraph	random	0	3	263	138	joined32_reset	0.894	0.699
