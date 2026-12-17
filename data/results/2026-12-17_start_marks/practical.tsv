@@ -1,0 +1,273 @@
+goal	rule	cut	symbols	conflicts	example
+start	mod2	1	2	90	2/m 8/e okeeym
+start	equal2	25	2	127	2/g 3/g karodyain
+start	mod3	1	3	50	2/m 8/e okeeym
+start	equal3	13	3	101	2/g 3/g karodyain
+start	mod4	1	4	25	2/f 22/d shkealr
+start	equal4	12	4	83	2/g 3/g karodyain
+start	mod5	1	5	35	2/t 17/b qokarl
+start	equal5	22	5	71	2/g 3/g karodyain
+start	mod6	1	6	32	2/m 8/e okeeym
+start	equal6	11	6	67	2/g 3/g karodyain
+start	mod7	1	7	32	3/t 17/b qokarl
+start	equal7	11	7	58	2/g 3/g karodyain
+start	mod8	1	8	10	3/i 67/o okeyteodar
+start	equal8	9	8	54	2/g 3/g karodyain
+start	mod9	1	9	12	2/b 56/t al
+start	equal9	26	9	50	2/g 3/g karodyain
+start	mod10	1	10	10	2/f 22/d shkealr
+start	equal10	2	10	45	2/g 3/g karodyain
+start	mod11	1	11	2	2/l 68/n okeyteodar
+start	equal11	12	11	39	2/g 3/g karodyain
+start	mod12	1	12	2	8/b 56/d karodyl
+start	equal12	14	12	37	2/l 67/o okeyteodar
+start	mod13	1	13	11	2/l 67/o okeyteodar
+start	equal13	10	13	36	2/g 3/g karodyain
+start	mod14	1	13	17	3/t 17/b qokarl
+start	equal14	6	14	34	2/g 3/g karodyain
+start	mod15	1	15	7	2/t 17/b qokarl
+start	equal15	23	15	27	2/g 3/g karodyain
+start	mod16	1	16	9	3/i 67/o okeyteodar
+start	equal16	14	16	30	2/g 3/g karodyain
+start	mod17	1	17	3	8/t 42/b ll
+start	equal17	2	17	31	2/g 3/g karodyain
+start	mod18	1	17	8	2/b 56/t al
+start	equal18	4	18	29	2/g 3/g karodyain
+start	mod19	1	19	9	3/d 22/b ll
+start	equal19	1	19	26	2/g 3/g karodyain
+start	mod20	1	20	9	2/f 22/d shkealr
+start	equal20	5	20	26	2/g 3/g karodyain
+start	mod21	1	21	2	4/e 67/m karodym
+start	equal21	3	21	26	2/l 68/n okeyteodar
+start	mod22	1	20	1	2/l 68/n okeyteodar
+start	equal22	5	22	25	2/g 3/g karodyain
+start	mod23	1	21	0	-
+start	equal23	10	23	21	2/g 3/g karodyain
+start	mod24	1	23	2	8/b 56/d karodyl
+start	equal24	14	24	22	2/l 68/n okeyteodar
+start	mod25	1	25	1	5/d 55/f karodyr
+start	equal25	9	25	21	2/g 3/g karodyain
+start	mod26	1	24	4	8/r 60/o okals
+start	equal26	6	26	21	2/g 3/g karodyain
+start	mod27	1	25	8	2/b 56/t al
+start	equal27	20	27	19	2/l 68/n okeyteodar
+start	mod28	1	24	0	-
+start	equal28	4	28	19	2/g 3/g karodyain
+start	mod29	1	26	0	-
+start	equal29	1	29	18	2/g 3/g karodyain
+start	mod30	1	30	0	-
+start	equal30	6	29	17	2/g 3/g karodyain
+start	mod31	1	28	2	4/e 66/m karodym
+start	equal31	9	30	16	3/f 4/f karodyofchey
+start	mod32	1	30	2	3/i 67/o okeyteodar
+start	equal32	14	32	15	2/g 3/g karodyain
+start	mod33	1	29	1	2/l 68/n okeyteodar
+start	equal33	31	32	14	3/f 4/f karodyofchey
+start	mod34	1	32	1	8/t 42/b ll
+start	equal34	2	33	15	2/g 3/g karodyain
+start	mod35	1	32	0	-
+start	equal35	1	34	14	3/f 4/f karodyofchey
+start	mod36	1	32	0	-
+start	equal36	4	36	12	4/e 5/e karodym
+start	mod37	1	31	0	-
+start	equal37	14	36	12	3/f 4/f karodyofchey
+start	mod38	1	34	0	-
+start	equal38	3	36	12	3/f 4/f karodyofchey
+start	mod39	1	37	1	3/d 42/b ll
+start	equal39	5	36	12	2/g 3/g karodyain
+start	mod40	1	35	0	-
+start	equal40	14	37	11	4/e 5/e karodym
+start	mod41	1	33	1	12/l 53/c okald
+start	equal41	27	39	9	4/e 5/e karodym
+start	mod42	1	33	0	-
+start	equal42	3	38	10	3/f 4/f karodyofchey
+start	mod43	1	36	0	-
+start	equal43	49	39	9	2/g 3/g karodyain
+start	mod44	1	35	0	-
+start	equal44	12	40	8	3/f 4/f karodyofchey
+start	mod45	1	37	0	-
+start	equal45	27	40	8	3/f 4/f karodyofchey
+start	mod46	1	36	0	-
+start	equal46	28	41	7	3/f 4/f karodyofchey
+start	mod47	1	36	1	8/r 55/a okals
+start	equal47	40	41	7	4/e 5/e karodym
+start	mod48	1	37	2	8/b 56/d karodyl
+start	equal48	4	41	7	4/e 5/e karodym
+start	mod49	1	36	6	5/d 54/f karodyr
+start	equal49	6	41	7	2/g 3/g karodyain
+start	mod50	1	37	1	5/d 55/f karodyr
+start	equal50	5	42	6	8/a 9/a karodydain
+start	mod51	1	37	1	12/r 63/o shkeals
+start	equal51	4	43	5	4/e 5/e karodym
+start	mod52	1	39	3	8/r 60/o okals
+start	equal52	6	45	3	18/g 19/g shkealain
+start	mod53	1	39	3	7/a 60/t shkealk
+start	equal53	20	46	2	38/b 39/b okeesl
+start	mod54	1	39	5	2/b 56/t al
+start	equal54	20	44	4	39/a 40/a okeesdain
+start	mod55	1	39	1	7/b 62/t karodyl
+start	equal55	16	45	3	26/a 27/a dydasdain
+start	mod56	1	40	0	-
+start	equal56	12	45	3	12/e 13/e qokarm
+start	mod57	1	41	0	-
+start	equal57	3	46	2	3/f 4/f karodyofchey
+start	mod58	1	42	0	-
+start	equal58	3	45	3	3/f 4/f karodyofchey
+start	mod59	1	41	0	-
+start	equal59	5	46	2	12/e 13/e qokarm
+start	mod60	1	43	0	-
+start	equal60	6	48	0	-
+start	mod61	1	44	1	5/e 66/m karodym
+start	equal61	5	46	2	53/d 54/d ddalr
+start	mod62	1	45	2	4/e 66/m karodym
+start	equal62	9	47	1	54/c 55/c ddalotey
+start	mod63	1	45	1	4/e 67/m karodym
+start	equal63	29	48	0	-
+start	mod64	1	45	1	3/i 67/o okeyteodar
+start	equal64	6	48	0	-
+start	mod65	1	46	2	2/l 67/o okeyteodar
+start	equal65	1	48	0	-
+start	mod66	1	47	1	2/l 68/n okeyteodar
+start	equal66	6	48	0	-
+start	mod67	1	48	0	-
+start	equal67	1	48	0	-
+start	mod68	1	48	0	-
+start	equal68	1	48	0	-
+start	contiguous	2	38	0	-
+start	quarter	1	4	92	2/g 3/g karodyain
+message	mod2	1	2	74	2/m 8/e okeeym
+message	equal2	25	2	119	2/l 3/i okeyteodar
+message	mod3	1	3	49	2/m 8/e okeeym
+message	equal3	13	3	94	2/l 3/i okeyteodar
+message	mod4	1	4	16	2/f 22/d shkealr
+message	equal4	12	4	77	2/l 3/i okeyteodar
+message	mod5	1	5	27	2/t 17/b qokarl
+message	equal5	22	5	65	2/l 3/i okeyteodar
+message	mod6	1	6	31	2/m 8/e okeeym
+message	equal6	11	6	61	2/l 3/i okeyteodar
+message	mod7	1	7	32	3/t 17/b qokarl
+message	equal7	11	7	51	2/l 3/i okeyteodar
+message	mod8	1	8	9	3/i 67/o okeyteodar
+message	equal8	9	8	49	2/l 3/i okeyteodar
+message	mod9	1	9	12	2/b 56/t al
+message	equal9	26	9	46	2/l 3/i okeyteodar
+message	mod10	1	10	2	2/f 22/d shkealr
+message	equal10	31	10	39	2/l 3/i okeyteodar
+message	mod11	1	11	2	2/l 68/n okeyteodar
+message	equal11	12	11	35	2/l 3/i okeyteodar
+message	mod12	1	12	1	8/b 56/d karodyl
+message	equal12	14	12	34	2/l 67/o okeyteodar
+message	mod13	1	13	11	2/l 67/o okeyteodar
+message	equal13	10	13	30	2/l 3/i okeyteodar
+message	mod14	1	13	17	3/t 17/b qokarl
+message	equal14	6	14	28	2/l 3/i okeyteodar
+message	mod15	1	15	7	2/t 17/b qokarl
+message	equal15	23	15	24	2/l 3/i okeyteodar
+message	mod16	1	16	8	3/i 67/o okeyteodar
+message	equal16	14	16	27	2/l 3/i okeyteodar
+message	mod17	1	17	3	8/t 42/b ll
+message	equal17	2	17	28	2/l 3/i okeyteodar
+message	mod18	1	17	8	2/b 56/t al
+message	equal18	2	18	26	2/l 3/i okeyteodar
+message	mod19	1	19	9	3/d 22/b ll
+message	equal19	1	19	24	2/l 3/i okeyteodar
+message	mod20	1	20	1	2/f 22/d shkealr
+message	equal20	5	20	23	2/l 3/i okeyteodar
+message	mod21	1	21	2	4/e 67/m karodym
+message	equal21	7	21	22	2/l 3/i okeyteodar
+message	mod22	1	20	1	2/l 68/n okeyteodar
+message	equal22	5	22	23	2/l 3/i okeyteodar
+message	mod23	1	21	0	-
+message	equal23	28	23	19	2/l 3/i okeyteodar
+message	mod24	1	23	1	8/b 56/d karodyl
+message	equal24	5	24	21	2/l 68/n okeyteodar
+message	mod25	1	25	1	5/d 55/f karodyr
+message	equal25	20	25	18	2/l 3/i okeyteodar
+message	mod26	1	24	4	8/r 60/o okals
+message	equal26	6	26	19	2/l 3/i okeyteodar
+message	mod27	1	25	8	2/b 56/t al
+message	equal27	20	27	18	2/l 68/n okeyteodar
+message	mod28	1	24	0	-
+message	equal28	6	27	18	2/l 3/i okeyteodar
+message	mod29	1	26	0	-
+message	equal29	1	29	18	2/l 3/i okeyteodar
+message	mod30	1	30	0	-
+message	equal30	6	29	16	2/l 3/i okeyteodar
+message	mod31	1	28	2	4/e 66/m karodym
+message	equal31	9	30	15	3/o 4/n rkedamteodar
+message	mod32	1	30	2	3/i 67/o okeyteodar
+message	equal32	5	32	15	3/o 4/n rkedamteodar
+message	mod33	1	29	1	2/l 68/n okeyteodar
+message	equal33	31	32	14	3/o 4/n rkedamteodar
+message	mod34	1	32	1	8/t 42/b ll
+message	equal34	2	33	15	2/l 3/i okeyteodar
+message	mod35	1	32	0	-
+message	equal35	1	34	14	3/o 4/n rkedamteodar
+message	mod36	1	32	0	-
+message	equal36	4	36	12	4/h 5/g okeyas
+message	mod37	1	31	0	-
+message	equal37	14	36	12	3/o 4/n rkedamteodar
+message	mod38	1	34	0	-
+message	equal38	3	36	12	3/o 4/n rkedamteodar
+message	mod39	1	37	1	3/d 42/b ll
+message	equal39	5	36	12	2/l 3/i okeyteodar
+message	mod40	1	35	0	-
+message	equal40	14	37	11	4/h 5/g okeyas
+message	mod41	1	33	1	12/l 53/c okald
+message	equal41	27	39	9	4/h 5/g okeyas
+message	mod42	1	33	0	-
+message	equal42	3	38	10	3/o 4/n rkedamteodar
+message	mod43	1	36	0	-
+message	equal43	49	39	9	2/l 3/i okeyteodar
+message	mod44	1	35	0	-
+message	equal44	12	40	8	3/o 4/n rkedamteodar
+message	mod45	1	37	0	-
+message	equal45	27	40	8	3/o 4/n rkedamteodar
+message	mod46	1	36	0	-
+message	equal46	28	41	7	3/o 4/n rkedamteodar
+message	mod47	1	36	1	8/r 55/a okals
+message	equal47	40	41	7	4/h 5/g okeyas
+message	mod48	1	37	1	8/b 56/d karodyl
+message	equal48	4	41	7	4/h 5/g okeyas
+message	mod49	1	36	6	5/d 54/f karodyr
+message	equal49	6	41	7	2/l 3/i okeyteodar
+message	mod50	1	37	1	5/d 55/f karodyr
+message	equal50	5	42	6	8/h 9/g rkedamas
+message	mod51	1	37	1	12/r 63/o shkeals
+message	equal51	4	43	5	4/h 5/g okeyas
+message	mod52	1	39	3	8/r 60/o okals
+message	equal52	6	45	3	18/iu 19/it dydasshesokeyotodal
+message	mod53	1	39	3	7/a 60/t shkealk
+message	equal53	20	46	2	38/bh 39/bg okeeslrkedamas
+message	mod54	1	39	5	2/b 56/t al
+message	equal54	20	44	4	39/h 40/g okeeyas
+message	mod55	1	39	1	7/b 62/t karodyl
+message	equal55	16	45	3	26/au 27/at dydasdainokeyotodal
+message	mod56	1	40	0	-
+message	equal56	12	45	3	12/egm 13/egl qokarmkarodygokalteodar
+message	mod57	1	41	0	-
+message	equal57	3	46	2	3/o 4/n rkedamteodar
+message	mod58	1	42	0	-
+message	equal58	3	45	3	3/o 4/n rkedamteodar
+message	mod59	1	41	0	-
+message	equal59	5	46	2	12/egm 13/egl qokarmkarodygokalteodar
+message	mod60	1	43	0	-
+message	equal60	6	48	0	-
+message	mod61	1	44	1	5/e 66/m karodym
+message	equal61	5	46	2	53/gm 54/gl karodygokalteodar
+message	mod62	1	45	2	4/e 66/m karodym
+message	equal62	9	47	1	54/fm 55/fl karodyrokalteodar
+message	mod63	1	45	1	4/e 67/m karodym
+message	equal63	29	48	0	-
+message	mod64	1	45	1	3/i 67/o okeyteodar
+message	equal64	6	48	0	-
+message	mod65	1	46	2	2/l 67/o okeyteodar
+message	equal65	1	48	0	-
+message	mod66	1	47	1	2/l 68/n okeyteodar
+message	equal66	6	48	0	-
+message	mod67	1	48	0	-
+message	equal67	1	48	0	-
+message	mod68	1	48	0	-
+message	equal68	1	48	0	-
+message	contiguous	2	37	0	-
+message	quarter	1	4	86	2/l 3/i okeyteodar
