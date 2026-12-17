@@ -36,13 +36,14 @@ def transitions(table, node, split):
 
 
 class Compare:
-    def __init__(self, table, split):
+    def __init__(self, table, split, extra=()):
         self.table = table
         self.split = split
         self.roots = {(s, t): (s, t, "", "") for s, t in combinations(table, 2)}
         self.edges = {}
         reverse = defaultdict(list)
         todo = deque(self.roots.values())
+        todo.extend(extra)
         completion = {}
         while todo:
             node = todo.popleft()

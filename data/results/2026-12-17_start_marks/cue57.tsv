@@ -1,0 +1,307 @@
+cue	low	high	total	same_opening	prefix_pairs	shared	ambiguous	example
+a	4	13	373	7	7	7	7	8/m 9/l karodydainokalteodar
+b	2	12	346	7	7	7	5	7/m 8/l karodylokalteodar
+c	2	13	352	5	5	5	4	22/fn 23/fm shkealoteydkalsofcheyokeeyteodar
+d	2	10	265	8	9	8	7	13/gm 14/gl qokarrkarodygokalteodar
+e	2	13	338	10	10	10	8	4/m 5/l karodymokalteodar
+f	4	15	444	9	9	9	7	3/m 4/l karodyofcheyokalteodar
+g	2	12	331	7	7	7	6	2/m 3/l karodyainokalteodar
+h	2	13	374	8	8	8	6	17/fn 18/fm shkealaiindkalsofcheyokeeyteodar
+i	2	12	372	6	6	6	5	8/gm 9/gl qokarsheskarodygokalteodar
+l	2	11	291	8	8	8	7	7/gm 8/gl qokardkarodygokalteodar
+m	2	13	340	8	8	8	6	7/fm 8/fl qokarmkarodyrokalteodar
+n	2	12	276	8	11	8	7	13/fn 14/fm shkealedkalsofcheyokeeyteodar
+o	2	12	273	7	7	7	5	4/gm 5/gl qokarfkarodygokalteodar
+r	2	8	263	10	15	10	9	3/gm 4/gl qokarskarodygokalteodar
+s	2	10	256	16	18	16	13	2/l 3/i salytokeyteodar
+t	2	12	282	5	5	5	5	2/fm 3/fl qokarlkarodyrokalteodar
+u	6	15	490	9	9	9	6	8/fn 9/fm shkeallkeeoldkalsofcheyokeeyteodar
+aa	9	23	747	2	2	2	2	39/m 40/l okeesdainkarodydainokalteodar
+ab	9	21	733	0	0	0	0	-
+ac	11	19	726	1	1	1	1	17/bu 18/bt qokardainddaloteydydaslokeyotodal
+ad	7	20	645	1	1	1	1	26/n 27/m dydasdaindkalsrokeeyteodar
+ae	7	26	706	4	4	4	4	8/iu 9/it karodydainrkedammdydasshesokeyotodal
+af	9	24	799	1	1	1	1	17/m 18/l qokardainkarodyrokalteodar
+ag	10	21	702	1	1	1	1	26/bh 27/bg dydasdainpchchyainokeeslrkedamas
+ah	7	22	739	0	0	0	0	-
+ai	10	21	739	1	1	1	1	39/gm 40/gl okeesdainqokarsheskarodygokalteodar
+al	7	22	666	1	1	1	1	39/fm 40/fl okeesdainqokardkarodyrokalteodar
+am	9	21	728	0	0	0	0	-
+an	7	21	654	2	2	2	2	8/bu 9/bt karodydainddaledydaslokeyotodal
+ao	7	19	643	2	2	2	2	17/n 18/m qokardaindkalsfokeeyteodar
+ar	7	20	631	2	2	2	2	26/m 27/l dydasdainkarodysokalteodar
+as	7	23	635	7	7	7	7	8/m 9/l karodydainkarodytokalteodar
+at	7	21	657	1	1	1	1	17/bh 18/bg qokardainpchchylokeeslrkedamas
+au	11	24	857	1	1	1	1	39/fn 40/fm okeesdainshkeallkeeoldkalsofcheyokeeyteodar
+ba	8	21	722	1	1	1	1	38/m 39/l okeeslkarodydainokalteodar
+bb	7	23	722	1	1	1	1	55/u 56/t ddalldydaslokeyotodal
+bc	10	21	714	0	0	0	0	-
+bd	4	19	607	1	1	1	1	25/n 26/m dydasldkalsrokeeyteodar
+be	6	22	674	3	3	3	3	7/iu 8/it karodylrkedammdydasshesokeyotodal
+bf	8	24	764	0	0	0	0	-
+bg	8	21	689	1	1	1	1	25/bh 26/bg dydaslpchchyainokeeslrkedamas
+bh	8	22	705	0	0	0	0	-
+bi	7	23	725	2	2	2	2	38/gm 39/gl okeeslqokarsheskarodygokalteodar
+bl	7	22	656	1	1	1	1	38/fm 39/fl okeeslqokardkarodyrokalteodar
+bm	4	23	690	1	1	1	1	55/h 56/g ddallsoeosmokeyas
+bn	4	19	607	2	2	2	2	7/bu 8/bt karodylddaledydaslokeyotodal
+bo	7	20	632	0	0	0	0	-
+br	7	19	600	1	1	1	1	25/m 26/l dydaslkarodysokalteodar
+bs	4	19	606	7	7	7	5	7/m 8/l karodylkarodytokalteodar
+bt	5	21	633	0	0	0	0	-
+bu	10	23	832	1	1	1	1	38/fn 39/fm okeeslshkeallkeeoldkalsofcheyokeeyteodar
+ca	9	23	726	1	1	1	1	37/m 38/l okeesoteykarodydainokalteodar
+cb	8	21	709	2	2	2	2	54/u 55/t ddaloteydydaslokeyotodal
+cc	10	19	695	0	0	0	0	-
+cd	8	20	632	0	0	0	0	-
+ce	7	26	690	1	1	1	1	54/an 55/am ddaloteyshermdkalsdainokeeyteodar
+cf	8	24	784	1	1	1	1	22/n 23/m shkealoteydkalsofcheyokeeyteodar
+cg	9	21	684	0	0	0	0	-
+ch	7	22	724	0	0	0	0	-
+ci	9	21	725	3	3	3	3	22/bh 23/bg shkealoteypchchyshesokeeslrkedamas
+cl	7	22	654	1	1	1	1	37/fm 38/fl okeesoteyqokardkarodyrokalteodar
+cm	8	21	663	1	1	1	1	54/h 55/g ddaloteysoeosmokeyas
+cn	4	21	631	1	1	1	1	67/iu 68/it pchchyoteyrkedamedydasshesokeyotodal
+co	7	19	621	0	0	0	0	-
+cr	7	20	608	0	0	0	0	-
+cs	4	23	611	5	5	5	4	22/fn 23/fm shkealoteyshkealtdkalsofcheyokeeyteodar
+ct	7	19	624	1	1	1	1	22/m 23/l shkealoteykarodylokalteodar
+cu	11	24	836	1	1	1	1	37/fn 38/fm okeesoteyshkeallkeeoldkalsofcheyokeeyteodar
+da	9	20	663	3	3	3	3	26/n 27/m sherrdkalsdainokeeyteodar
+db	7	21	641	2	2	2	2	53/u 54/t ddalrdydaslokeyotodal
+dc	10	19	625	0	0	0	0	-
+dd	4	17	524	2	2	2	2	13/bu 14/bt qokarrddalrdydaslokeyotodal
+de	6	23	590	2	2	2	2	53/an 54/am ddalrshermdkalsdainokeeyteodar
+df	8	21	691	0	0	0	0	-
+dg	6	18	592	2	2	2	2	13/m 14/l qokarrkarodygokalteodar
+dh	7	23	646	0	0	0	0	-
+di	7	18	632	2	2	2	2	36/gm 37/gl okeesrqokarsheskarodygokalteodar
+dl	6	19	545	1	1	1	1	36/fm 37/fl okeesrqokardkarodyrokalteodar
+dm	4	22	610	2	2	2	2	26/m 27/l sherrkarodymokalteodar
+dn	4	21	537	1	1	1	1	66/iu 67/it pchchyrrkedamedydasshesokeyotodal
+do	4	17	536	0	0	0	0	-
+dr	7	17	516	1	1	1	1	13/n 14/m qokarrdkalssokeeyteodar
+ds	4	20	518	8	8	8	7	13/gm 14/gl qokarrqokartkarodygokalteodar
+dt	4	20	562	1	1	1	1	30/fm 31/fl salyrqokarlkarodyrokalteodar
+du	10	21	757	2	2	2	2	13/bh 14/bg qokarrpchchylkeeolokeeslrkedamas
+ea	8	22	715	3	3	3	3	25/n 26/m shermdkalsdainokeeyteodar
+eb	7	24	703	0	0	0	0	-
+ec	8	22	689	1	1	1	1	13/bu 14/bt qokarmddaloteydydaslokeyotodal
+ed	4	19	603	3	3	3	3	12/bu 13/bt qokarmddalrdydaslokeyotodal
+ee	6	23	658	2	2	2	2	4/iu 5/it karodymrkedammdydasshesokeyotodal
+ef	8	24	787	1	1	1	1	13/m 14/l qokarmkarodyrokalteodar
+eg	8	22	672	3	3	3	3	12/m 13/l qokarmkarodygokalteodar
+eh	7	23	714	0	0	0	0	-
+ei	7	23	704	2	2	2	2	35/gm 36/gl okeesmqokarsheskarodygokalteodar
+el	6	20	631	1	1	1	1	35/fm 36/fl okeesmqokardkarodyrokalteodar
+em	4	24	679	1	1	1	1	25/m 26/l shermkarodymokalteodar
+en	4	22	616	2	2	2	2	4/bu 5/bt karodymddaledydaslokeyotodal
+eo	4	19	613	1	1	1	1	13/n 14/m qokarmdkalsfokeeyteodar
+er	7	20	597	2	2	2	2	12/n 13/m qokarmdkalssokeeyteodar
+es	4	20	598	10	10	10	8	4/m 5/l karodymkarodytokalteodar
+et	4	24	637	2	2	2	2	13/bh 14/bg qokarmpchchylokeeslrkedamas
+eu	11	24	829	2	2	2	2	12/bh 13/bg qokarmpchchylkeeolokeeslrkedamas
+fa	12	25	819	1	1	1	1	61/h 62/g dkalsofcheysoeosdainokeyas
+fb	9	23	813	0	0	0	0	-
+fc	11	21	803	1	1	1	1	12/bu 13/bt qokarofcheyddaloteydydaslokeyotodal
+fd	9	21	701	1	1	1	1	11/bu 12/bt qokarofcheyddalrdydaslokeyotodal
+fe	7	28	787	4	4	4	4	3/iu 4/it karodyofcheyrkedammdydasshesokeyotodal
+ff	10	26	891	2	2	2	2	12/m 13/l qokarofcheykarodyrokalteodar
+fg	10	23	779	1	1	1	1	11/m 12/l qokarofcheykarodygokalteodar
+fh	7	24	804	0	0	0	0	-
+fi	10	23	813	1	1	1	1	19/bh 20/bg shkealofcheypchchyshesokeeslrkedamas
+fl	7	24	738	0	0	0	0	-
+fm	8	23	772	0	0	0	0	-
+fn	7	23	718	2	2	2	2	3/bu 4/bt karodyofcheyddaledydaslokeyotodal
+fo	9	21	721	2	2	2	2	12/n 13/m qokarofcheydkalsfokeeyteodar
+fr	7	22	703	2	2	2	2	11/n 12/m qokarofcheydkalssokeeyteodar
+fs	8	25	708	9	9	9	7	3/m 4/l karodyofcheykarodytokalteodar
+ft	8	23	736	2	2	2	2	12/bh 13/bg qokarofcheypchchylokeeslrkedamas
+fu	11	26	933	1	1	1	1	11/bh 12/bg qokarofcheypchchylkeeolokeeslrkedamas
+ga	9	22	702	1	1	1	1	60/h 61/g dkalsainsoeosdainokeyas
+gb	8	20	692	1	1	1	1	63/h 64/g pchchyainokeeslrkedamas
+gc	10	18	677	1	1	1	1	11/bu 12/bt qokarainddaloteydydaslokeyotodal
+gd	7	19	601	0	0	0	0	-
+ge	7	25	666	3	3	3	3	2/iu 3/it karodyainrkedammdydasshesokeyotodal
+gf	8	23	747	2	2	2	2	11/m 12/l qokarainkarodyrokalteodar
+gg	8	20	659	0	0	0	0	-
+gh	7	21	708	0	0	0	0	-
+gi	9	20	692	1	1	1	1	18/bh 19/bg shkealainpchchyshesokeeslrkedamas
+gl	7	21	625	0	0	0	0	-
+gm	6	20	659	0	0	0	0	-
+gn	4	19	597	3	3	3	3	2/bu 3/bt karodyainddaledydaslokeyotodal
+go	7	18	603	1	1	1	1	11/n 12/m qokaraindkalsfokeeyteodar
+gr	7	19	596	0	0	0	0	-
+gs	4	22	595	7	7	7	6	2/m 3/l karodyainkarodytokalteodar
+gt	7	20	618	2	2	2	2	11/bh 12/bg qokarainpchchylokeeslrkedamas
+gu	11	23	823	0	0	0	0	-
+ha	9	23	751	2	2	2	2	22/n 23/m sheraiindkalsdainokeeyteodar
+hb	8	21	723	1	1	1	1	62/h 63/g pchchyaiinokeeslrkedamas
+hc	10	19	728	0	0	0	0	-
+hd	7	20	650	2	2	2	2	19/n 20/m dydasaiindkalsrokeeyteodar
+he	8	26	712	1	1	1	1	59/h 60/g dkalsaiinokeesmrkedamas
+hf	8	24	806	1	1	1	1	17/n 18/m shkealaiindkalsofcheyokeeyteodar
+hg	10	21	716	2	2	2	2	19/bh 20/bg dydasaiinpchchyainokeeslrkedamas
+hh	10	22	744	0	0	0	0	-
+hi	9	21	744	1	1	1	1	17/bh 18/bg shkealaiinpchchyshesokeeslrkedamas
+hl	8	22	671	0	0	0	0	-
+hm	7	21	718	1	1	1	1	22/m 23/l sheraiinkarodymokalteodar
+hn	4	20	644	1	1	1	1	62/iu 63/it pchchyaiinrkedamedydasshesokeyotodal
+ho	7	20	651	0	0	0	0	-
+hr	9	20	636	1	1	1	1	19/m 20/l dydasaiinkarodysokalteodar
+hs	4	23	642	8	8	8	6	17/fn 18/fm shkealaiinshkealtdkalsofcheyokeeyteodar
+ht	7	19	654	2	2	2	2	17/m 18/l shkealaiinkarodylokalteodar
+hu	13	24	855	0	0	0	0	-
+ia	9	21	751	1	1	1	1	58/h 59/g dkalsshessoeosdainokeyas
+ib	8	21	732	1	1	1	1	61/h 62/g pchchyshesokeeslrkedamas
+ic	10	19	739	0	0	0	0	-
+id	7	20	643	2	2	2	2	8/bu 9/bt qokarshesddalrdydaslokeyotodal
+ie	7	20	672	1	1	1	1	58/h 59/g dkalsshesokeesmrkedamas
+if	8	22	814	0	0	0	0	-
+ig	9	21	702	3	3	3	3	8/m 9/l qokarsheskarodygokalteodar
+ih	7	22	729	0	0	0	0	-
+ii	9	21	745	0	0	0	0	-
+il	7	19	651	0	0	0	0	-
+im	7	23	716	0	0	0	0	-
+in	4	21	653	1	1	1	1	61/iu 62/it pchchyshesrkedamedydasshesokeyotodal
+io	7	20	659	0	0	0	0	-
+ir	7	18	637	2	2	2	2	8/n 9/m qokarshesdkalssokeeyteodar
+is	4	19	622	6	6	6	5	8/gm 9/gl qokarshesqokartkarodygokalteodar
+it	7	21	648	1	1	1	1	25/fm 26/fl salyshesqokarlkarodyrokalteodar
+iu	11	23	865	1	1	1	1	8/bh 9/bg qokarshespchchylkeeolokeeslrkedamas
+la	7	21	659	1	1	1	1	30/m 31/l okeesdkarodydainokalteodar
+lb	7	22	668	1	1	1	1	60/h 61/g pchchydokeeslrkedamas
+lc	8	19	640	1	1	1	1	8/bu 9/bt qokardddaloteydydaslokeyotodal
+ld	4	18	559	2	2	2	2	7/bu 8/bt qokardddalrdydaslokeyotodal
+le	6	23	619	2	2	2	2	26/m 27/l soeosdkarodymokalteodar
+lf	8	21	706	1	1	1	1	8/m 9/l qokardkarodyrokalteodar
+lg	6	18	622	2	2	2	2	7/m 8/l qokardkarodygokalteodar
+lh	8	19	659	0	0	0	0	-
+li	7	19	653	1	1	1	1	30/gm 31/gl okeesdqokarsheskarodygokalteodar
+ll	6	19	585	1	1	1	1	30/fm 31/fl okeesdqokardkarodyrokalteodar
+lm	6	23	638	0	0	0	0	-
+ln	4	18	572	2	2	2	2	60/iu 61/it pchchydrkedamedydasshesokeyotodal
+lo	4	17	570	2	2	2	2	8/n 9/m qokarddkalsfokeeyteodar
+lr	7	17	552	3	3	3	3	7/n 8/m qokarddkalssokeeyteodar
+ls	4	20	553	8	8	8	7	7/gm 8/gl qokardqokartkarodygokalteodar
+lt	4	18	577	1	1	1	1	8/bh 9/bg qokardpchchylokeeslrkedamas
+lu	11	21	780	2	2	2	2	7/bh 8/bg qokardpchchylkeeolokeeslrkedamas
+ma	8	22	732	1	1	1	1	19/n 20/m shermdkalsdainokeeyteodar
+mb	7	23	689	1	1	1	1	59/h 60/g pchchymokeeslrkedamas
+mc	8	21	695	1	1	1	1	7/bu 8/bt qokarmddaloteydydaslokeyotodal
+md	4	19	605	1	1	1	1	19/bh 20/bg shermpchchyrokeeslrkedamas
+me	6	25	678	2	2	2	2	25/m 26/l soeosmkarodymokalteodar
+mf	8	24	780	1	1	1	1	7/m 8/l qokarmkarodyrokalteodar
+mg	6	21	664	1	1	1	1	39/fn 40/fm rkedammshkealaindkalsofcheyokeeyteodar
+mh	7	24	716	0	0	0	0	-
+mi	7	23	699	1	1	1	1	39/u 40/t rkedammdydasshesokeyotodal
+ml	6	22	634	0	0	0	0	-
+mm	4	23	667	1	1	1	1	19/m 20/l shermkarodymokalteodar
+mn	4	22	636	3	3	3	3	39/an 40/am rkedammsheredkalsdainokeeyteodar
+mo	4	21	618	2	2	2	2	7/n 8/m qokarmdkalsfokeeyteodar
+mr	7	19	583	1	1	1	1	25/fm 26/fl soeosmqokarskarodyrokalteodar
+ms	4	20	597	8	8	8	6	7/fm 8/fl qokarmqokartkarodyrokalteodar
+mt	4	23	637	2	2	2	2	7/bh 8/bg qokarmpchchylokeeslrkedamas
+mu	11	25	822	0	0	0	0	-
+na	7	21	650	2	2	2	2	18/n 19/m sheredkalsdainokeeyteodar
+nb	7	21	619	2	2	2	2	45/u 46/t ddaledydaslokeyotodal
+nc	8	19	639	0	0	0	0	-
+nd	4	18	538	1	1	1	1	18/bh 19/bg sherepchchyrokeeslrkedamas
+ne	6	23	612	2	2	2	2	45/an 46/am ddaleshermdkalsdainokeeyteodar
+nf	8	21	697	1	1	1	1	13/n 14/m shkealedkalsofcheyokeeyteodar
+ng	6	21	612	2	2	2	2	22/m 23/l salyekarodyainokalteodar
+nh	7	22	650	0	0	0	0	-
+ni	7	21	642	3	3	3	3	13/bh 14/bg shkealepchchyshesokeeslrkedamas
+nl	6	19	575	0	0	0	0	-
+nm	6	23	608	2	2	2	2	18/m 19/l sherekarodymokalteodar
+nn	4	18	549	2	2	2	2	38/an 39/am rkedamesheredkalsdainokeeyteodar
+no	4	17	541	0	0	0	0	-
+nr	7	18	546	0	0	0	0	-
+ns	4	20	532	8	8	8	7	13/fn 14/fm shkealeshkealtdkalsofcheyokeeyteodar
+nt	4	18	553	3	3	3	3	13/m 14/l shkealekarodylokalteodar
+nu	10	22	770	0	0	0	0	-
+oa	7	21	645	2	2	2	2	17/n 18/m sherfdkalsdainokeeyteodar
+ob	7	21	622	0	0	0	0	-
+oc	8	19	624	0	0	0	0	-
+od	4	17	536	2	2	2	2	4/bu 5/bt qokarfddalrdydaslokeyotodal
+oe	6	23	589	1	1	1	1	54/h 55/g dkalsfokeesmrkedamas
+of	8	21	700	1	1	1	1	12/n 13/m shkealfdkalsofcheyokeeyteodar
+og	6	21	610	2	2	2	2	4/m 5/l qokarfkarodygokalteodar
+oh	7	22	649	0	0	0	0	-
+oi	7	21	652	2	2	2	2	12/bh 13/bg shkealfpchchyshesokeeslrkedamas
+ol	7	19	565	0	0	0	0	-
+om	4	22	603	1	1	1	1	17/m 18/l sherfkarodymokalteodar
+on	4	18	536	1	1	1	1	37/an 38/am rkedamfsheredkalsdainokeeyteodar
+oo	7	17	558	0	0	0	0	-
+or	7	18	537	1	1	1	1	4/n 5/m qokarfdkalssokeeyteodar
+os	4	20	531	7	7	7	5	4/gm 5/gl qokarfqokartkarodygokalteodar
+ot	5	18	546	2	2	2	2	12/m 13/l shkealfkarodylokalteodar
+ou	10	22	769	1	1	1	1	4/bh 5/bg qokarfpchchylkeeolokeeslrkedamas
+ra	7	20	641	2	2	2	2	26/m 27/l okeesskarodydainokalteodar
+rb	7	18	612	0	0	0	0	-
+rc	8	16	612	1	1	1	1	4/bu 5/bt qokarsddaloteydydaslokeyotodal
+rd	4	15	525	2	2	2	2	3/bu 4/bt qokarsddalrdydaslokeyotodal
+re	6	19	583	3	3	3	3	22/m 23/l soeosskarodymokalteodar
+rf	8	19	685	2	2	2	2	4/m 5/l qokarskarodyrokalteodar
+rg	6	18	596	3	3	3	3	3/m 4/l qokarskarodygokalteodar
+rh	7	19	637	0	0	0	0	-
+ri	7	18	651	3	3	3	3	11/bh 12/bg shkealspchchyshesokeeslrkedamas
+rl	6	17	550	1	1	1	1	26/fm 27/fl okeessqokardkarodyrokalteodar
+rm	4	19	603	0	0	0	0	-
+rn	4	18	546	2	2	2	2	36/an 37/am rkedamssheredkalsdainokeeyteodar
+ro	4	15	545	2	2	2	2	4/n 5/m qokarsdkalsfokeeyteodar
+rr	7	14	512	3	3	3	3	3/n 4/m qokarsdkalssokeeyteodar
+rs	4	15	521	10	10	10	9	3/gm 4/gl qokarsqokartkarodygokalteodar
+rt	4	18	556	3	3	3	3	4/bh 5/bg qokarspchchylokeeslrkedamas
+ru	10	19	743	2	2	2	2	3/bh 4/bg qokarspchchylkeeolokeeslrkedamas
+sa	7	20	629	3	3	3	3	8/m 9/l okeestkarodydainokalteodar
+sb	7	18	602	2	2	2	2	25/u 26/t ddaltdydaslokeyotodal
+sc	8	16	608	1	1	1	1	54/bu 55/bt qokartddaloteydydaslokeyotodal
+sd	4	17	521	3	3	3	3	53/bu 54/bt qokartddalrdydaslokeyotodal
+se	6	23	594	4	4	4	4	4/m 5/l soeostkarodymokalteodar
+sf	8	21	700	2	2	2	2	54/m 55/l qokartkarodyrokalteodar
+sg	6	18	587	4	4	4	4	2/m 3/l salytkarodyainokalteodar
+sh	7	19	630	0	0	0	0	-
+si	7	18	628	4	4	4	4	8/gm 9/gl okeestqokarsheskarodygokalteodar
+sl	6	19	547	1	1	1	1	8/fm 9/fl okeestqokardkarodyrokalteodar
+sm	4	18	596	2	2	2	2	25/h 26/g ddaltsoeosmokeyas
+sn	4	18	532	3	3	3	3	18/an 19/am rkedamtsheredkalsdainokeeyteodar
+so	4	17	529	2	2	2	2	4/gm 5/gl soeostqokarfkarodygokalteodar
+sr	7	17	519	3	3	3	3	4/fm 5/fl soeostqokarskarodyrokalteodar
+ss	4	20	512	16	16	16	13	2/l 3/i salytsalytokeyteodar
+st	4	18	538	4	4	4	4	2/fm 3/fl salytqokarlkarodyrokalteodar
+su	10	21	746	2	2	2	2	8/fn 9/fm okeestshkeallkeeoldkalsofcheyokeeyteodar
+ta	7	21	644	0	0	0	0	-
+tb	7	22	629	1	1	1	1	54/h 55/g pchchylokeeslrkedamas
+tc	8	19	637	1	1	1	1	2/bu 3/bt qokarlddaloteydydaslokeyotodal
+td	4	18	544	1	1	1	1	11/n 12/m dydasldkalsrokeeyteodar
+te	6	23	623	1	1	1	1	61/iu 62/it karodylrkedammdydasshesokeyotodal
+tf	8	21	717	1	1	1	1	2/m 3/l qokarlkarodyrokalteodar
+tg	6	21	616	2	2	2	2	11/bh 12/bg dydaslpchchyainokeeslrkedamas
+th	7	22	663	0	0	0	0	-
+ti	7	21	647	0	0	0	0	-
+tl	6	19	588	0	0	0	0	-
+tm	8	23	604	0	0	0	0	-
+tn	4	18	548	2	2	2	2	54/iu 55/it pchchylrkedamedydasshesokeyotodal
+to	4	17	563	1	1	1	1	2/n 3/m qokarldkalsfokeeyteodar
+tr	7	18	545	1	1	1	1	11/m 12/l dydaslkarodysokalteodar
+ts	4	20	539	5	5	5	5	2/fm 3/fl qokarlqokartkarodyrokalteodar
+tt	4	17	555	2	2	2	2	2/bh 3/bg qokarlpchchylokeeslrkedamas
+tu	10	22	775	0	0	0	0	-
+ua	12	21	862	1	1	1	1	13/n 14/m sherlkeeoldkalsdainokeeyteodar
+ub	12	23	858	1	1	1	1	53/h 54/g pchchylkeeolokeeslrkedamas
+uc	13	21	847	0	0	0	0	-
+ud	9	22	765	1	1	1	1	13/bh 14/bg sherlkeeolpchchyrokeeslrkedamas
+ue	11	28	819	2	2	2	2	19/m 20/l soeoslkeeolkarodymokalteodar
+uf	12	26	907	1	1	1	1	8/n 9/m shkeallkeeoldkalsofcheyokeeyteodar
+ug	13	23	838	1	1	1	1	17/m 18/l salylkeeolkarodyainokalteodar
+uh	12	24	848	0	0	0	0	-
+ui	12	23	861	1	1	1	1	8/bh 9/bg shkeallkeeolpchchyshesokeeslrkedamas
+ul	11	24	787	0	0	0	0	-
+um	9	23	827	1	1	1	1	13/m 14/l sherlkeeolkarodymokalteodar
+un	8	23	760	2	2	2	2	53/iu 54/it pchchylkeeolrkedamedydasshesokeyotodal
+uo	11	22	774	1	1	1	1	19/gm 20/gl soeoslkeeolqokarfkarodygokalteodar
+ur	11	22	747	1	1	1	1	19/fm 20/fl soeoslkeeolqokarskarodyrokalteodar
+us	8	25	749	9	9	9	6	8/fn 9/fm shkeallkeeolshkealtdkalsofcheyokeeyteodar
+ut	10	21	776	2	2	2	2	8/m 9/l shkeallkeeolkarodylokalteodar
+uu	15	26	966	0	0	0	0	-

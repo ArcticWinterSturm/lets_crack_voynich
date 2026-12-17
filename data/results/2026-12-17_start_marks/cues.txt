@@ -1,0 +1,4 @@
+{'writer': 57, 'n': 1, 'goal': 'message', 'count': 0, 'best': '-', 'low': '-', 'high': '-', 'total': '-', 'minimum': 4}
+{'writer': 57, 'n': 1, 'goal': 'start', 'count': 0, 'best': '-', 'low': '-', 'high': '-', 'total': '-', 'minimum': 5}
+{'writer': 57, 'n': 2, 'goal': 'message', 'count': 73, 'best': 'do', 'low': 4, 'high': 17, 'total': 536, 'minimum': 0}
+{'writer': 57, 'n': 2, 'goal': 'start', 'count': 73, 'best': 'do', 'low': 4, 'high': 17, 'total': 536, 'minimum': 0}
