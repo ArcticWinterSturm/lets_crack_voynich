@@ -66,6 +66,14 @@ The same o move can preserve a gap of 14 positions until the next k.
 On the manuscript, keeping these positions apart does little to predict
 the bench spelling. [I578 and its same-side comparisons](../../data/results/2026-12-17_bench_o/README.md).
 
+### Why does the home-31 reader struggle with qokee?
+
+At this setting, qokee and chopkk require exactly the same four
+inputs after the first stroke. The first spelling appears 773 times
+in the clean ZL sample and the second never appears. Different
+frequencies are possible. [I579 compares the gap to reference texts
+and counts what every alphabet assignment would need](../../data/results/2026-12-17_bench_echo/README.md).
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.

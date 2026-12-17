@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 18:08 · **The home-31 reader gives qokee and chopkk the same last four inputs.** The gap between k after qo and p after cho is 60.3 percentage points in ZL and at most 4.44 in 48 encrypted reference runs. [I579](data/results/2026-12-17_bench_echo/README.md)
+
 - 17:43 · **One o movement can keep two readings 14 positions apart.** In exact same-side pairs with o after ch or sh, 15 change from cXh to Xch, none reverse and 16 tie. The example reader still makes more spelling errors on held folios. [I578](data/results/2026-12-17_bench_o/README.md) · [Walkthrough](remotefox/astra/working_machines.md#8-keep-two-readings-apart-through-o)
 
 - 16:50 · **Six literal gallows spellings preserve the prefix effect.** On the four manually read sides, unique cXh versus Xch counts are 23 to 0 after ch or sh and 13 to 61 after o. Current ZL and IT checked before applying corpus layers. [I577](data/results/2026-12-17_bench_literal/README.md)

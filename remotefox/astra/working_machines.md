@@ -265,3 +265,7 @@ a second destination if e always goes to 49. In this example 39
 is one of those positions. Predicting how the scribe writes the
 bench from the two o destinations increases errors on held folios.
 [Compare the handwriting and both repairs in I578](../../data/results/2026-12-17_bench_o/README.md).
+
+Try `python3 trace.py q o k e e` and `python3 trace.py ch o p k k`.
+Both examples end in the same four input letters. [I579 tests this
+prediction on the manuscript and encrypted books](../../data/results/2026-12-17_bench_echo/README.md).

@@ -6661,3 +6661,11 @@ sekce = "I"
 fakt = "[Adding o after ch or sh in otherwise matched words coincides with cXh becoming Xch in 15 same-side pairs, none reverse and 16 tie](../data/results/2026-12-17_bench_o/README.md)."
 cisla = "24 matched frames on 20 folios, eight with nonzero direction. Agreement gives 9 forward, 0 reverse and 10 ties. With the six I575 resets, o=31 and e=49 together fail at four offsets per turn. Alternate outer o=17 separates qo and cho in 8/68 homes."
 kontrola = "Literal windows, IT and manual sources, e controls, VM2 and independent matching. Pairs can reuse words. In the qo and cho comparison, predicting the spelling by separate o positions raises held errors from 171 to 223 of 846. Exploratory."
+
+[[fakt]]
+kod = "I579"
+stav = "⚠"
+sekce = "I"
+fakt = "[Under the I578 o repair at homes 14, 31, 48 and 65, qokee and chopkk require the same final four inputs. The paired continuations differ sharply in the manuscript](../data/results/2026-12-17_bench_echo/README.md)."
+cisla = "Expanded ZL gives k after qo 3130/5095 and p after cho 29/2500. Gap 60.3 percentage points versus at most 4.44 in 48 within-word runs at home 31. With one fixed key at any home the best k-only reference profile falls short by 139 of 2211 initial agreement sites."
+kontrola = "VM2, two k targets, direct expansion, IT, manual readings, joined lines, exhaustive letter assignments and rates from 43 folded books. The input equality is exact. The frequency comparison depends on plaintext style and does not exclude arbitrary messages."
