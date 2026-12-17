@@ -6,6 +6,8 @@ Linear log: newest on top, a bullet starts with a time (`date +%H:%M`), for bull
 
 ## 17 Dec 2026
 
+- 17:43 · **One o movement can keep two readings 14 positions apart.** In exact same-side pairs with o after ch or sh, 15 change from cXh to Xch, none reverse and 16 tie. The example reader still makes more spelling errors on held folios. [I578](data/results/2026-12-17_bench_o/README.md) · [Walkthrough](remotefox/astra/working_machines.md#8-keep-two-readings-apart-through-o)
+
 - 16:50 · **Six literal gallows spellings preserve the prefix effect.** On the four manually read sides, unique cXh versus Xch counts are 23 to 0 after ch or sh and 13 to 61 after o. Current ZL and IT checked before applying corpus layers. [I577](data/results/2026-12-17_bench_literal/README.md)
 
 - 15:11 · **The previous sign predicts whether a gallows sits inside a bench.** Among cXh and Xch, 92% use cXh after ch or sh versus 20% after o. On the same side with the same gallows and suffix, 289 pairs differ in this direction and two in reverse. [I576](data/results/2026-12-17_bench_order/README.md)

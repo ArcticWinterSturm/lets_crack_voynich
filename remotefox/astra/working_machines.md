@@ -238,3 +238,30 @@ the same reading on both copies. The lost letter remains lost.
 The table imposes this behaviour at p, d, k, s, y and q. With an
 ordinary assignment p narrows 68 starts to at most two positions.
 [See what happens on real openings, including pdaiin](../../data/results/2026-12-17_sync/README.md).
+
+## 8. Keep two readings apart through o
+
+Download [trace.py](../../data/results/2026-12-17_bench_o/trace.py)
+and [home31.tsv](../../data/results/2026-12-17_bench_o/home31.tsv)
+to the same folder and run the script with Python. You can also
+pass individual units as arguments, for example `python3 trace.py ch o k ch y`.
+This key is a constructed demonstration.
+
+1. Return the inner disc to 31 after each stroke. Reading q leaves
+   the outer disc at 53. Reading ch leaves it at 39.
+2. In both cases the next input points to spoke 9. Both discs turn
+   back 22 places. The two outer contacts are o in otey at 31 and
+   the standalone o at 17.
+3. The next k uses a different input on each path. Both readers land
+   at 18. The following ch now has the same reading on both paths.
+
+| Written units | Start | After first | After o | After k | After ch | After y |
+|---|---:|---:|---:|---:|---:|---:|
+| q o k ch y | 31 | 53 | 31 | 18 | 39 | 27 |
+| ch o k ch y | 31 | 39 | 17 | 18 | 39 | 27 |
+
+Normally o takes the reader to 31. Four positions per turn require
+a second destination if e always goes to 49. In this example 39
+is one of those positions. Predicting how the scribe writes the
+bench from the two o destinations increases errors on held folios.
+[Compare the handwriting and both repairs in I578](../../data/results/2026-12-17_bench_o/README.md).

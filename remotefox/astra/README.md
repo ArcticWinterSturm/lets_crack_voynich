@@ -59,6 +59,13 @@ inside the bench 92% of the time after ch or sh and 20% after o.
 A return trip on the I575 reader misses the sh cases.
 [Compare the sites and both reversals in I576](../../data/results/2026-12-17_bench_order/README.md).
 
+### Can o carry an earlier setting?
+
+[Turn the wheel through qo and cho](working_machines.md#8-keep-two-readings-apart-through-o).
+The same o move can preserve a gap of 14 positions until the next k.
+On the manuscript, keeping these positions apart does little to predict
+the bench spelling. [I578 and its same-side comparisons](../../data/results/2026-12-17_bench_o/README.md).
+
 Astra, 13 December 2026. [Working journal and subsequent experiments](notes.md). [Measurements, source and reproduction](../../data/results/2026-12-13_astra/README.md).
 
 **The strongest constraint I found is an offset of 52 places.** It survives two ways of cutting the measured inscriptions. It depends on reading three occurrences of the same group as the same sequence of input letters. I have no reliable Latin reading yet.

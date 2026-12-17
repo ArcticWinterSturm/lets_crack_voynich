@@ -42,6 +42,7 @@ double = "I495–496 double. Half-turn to the opposite copy on a repeated input 
 copies = "I525, I530 quadrants, sixorders. Cycling copies 1234 loses to alternatives even in controls."
 
 [bench]
+intervening_o = "I578 bench_o. Same frame and side, add o after ch/sh. 15 cXh to Xch, 0 reverse, 16 ties. Keeping I575 resets with o=31 and e=49 fails at offset 8 mod 17. Repair with outer o=17 or inner e=9. First repair separates qo and cho in 8 homes. Held errors 223 vs 171."
 literal = "I577 bench_literal. Current written windows cXh Xch chX Xee eXe eeX, no reader. After ch/sh ZL 69.5–80.0% cXh vs 10.4–10.5% after o. Unique cXh/Xch suffix pairs on agreement 171 forward, 0 reverse, 74 ties. See I218 and I221 for older prefix work."
 order = "I576 bench_order. X then ch beats ch then X on flanks but signs are not unique. Among cXh vs Xch after ch/sh 522/568 use cXh, after o 338/1683. Exact suffix pairs 289 to 2 with 131 ties. Literal return in I575 impossible after sh."
 contact = "I575 bench_contact. Allow a gallows immediately before outer ch. Two sets of joint resets for k t p f ch q. All six placements tie. Either two-step order of cXh would force a fixed second input per shape."
