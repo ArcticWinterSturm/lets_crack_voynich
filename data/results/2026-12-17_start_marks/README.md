@@ -135,7 +135,7 @@ The sender and reader share the full key and procedure throughout.
 ## Reproduction
 
 Use this directory, the repository Python environment and scripts on
-the import path. The earlier experiments must be present. See the
+the import path. The earlier experiments must be present. The graph scripts use NetworkX 3.7. Colour IDs can vary with tie order. The sample decoder uses the saved assignment in labels.tsv. See the
 [initial plan](plan.md) and [cue follow-up](cue_plan.md).
 
 1. Run `labels.py` to build the graphs, colourings, bounds and simple partitions.

@@ -108,3 +108,19 @@ characters or the end of the message resolve the choice. Continue
 from the chosen position. No spaces are needed for this machine.
 
 [Try the encoder and decoder or inspect all 816 settings](../../data/results/2026-12-17_twospokes/README.md).
+
+### What if the starting position is hidden?
+
+From position 2, b gives `al`. From 56, t gives the same `al`.
+Both finish at 40. Continuing the message cannot settle the difference.
+
+One solution is to paint one of **five labels** at each eligible
+outer position. Copy the label before writing. In this example
+`2al` gives b and `4al` gives t. The label alone leaves several
+possible starts. The text picks out the right one. Another solution
+is always to encode the known input `do` first. Its 48 possible outputs
+can be told apart even without spaces.
+
+[Try both decoders and see why four labels fail](../../data/results/2026-12-17_start_marks/README.md).
+The [separate manuscript test](../../data/results/2026-12-17_start_groups/README.md)
+did not establish an equivalent rule for the signs at line starts.

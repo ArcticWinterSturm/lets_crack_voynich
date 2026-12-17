@@ -6419,3 +6419,19 @@ sekce = "I"
 fakt = "[An i stroke and a numbered copy command can replace both arrows in I555. The resulting cipher works without spaces but fails on complete manuscript strips](../data/results/2026-12-17_twospokes/README.md)."
 cisla = "Of 63 distinct tables, 24 without arrows are complete and uniquely decodable from a known start. Writer 57 has 48 positions, 17 inputs and 11 prefix pairs resolved with at most two extra EVA characters. It admits 1 of 8095 manuscript pairs, 4 joined and 0 of 4946 strips."
 kontrola = "Post hoc construction after 18 collisions. Plan 5ba155c8. Exhaust finite unmatched suffixes. A flexible fragment reader with short on the second spoke admits 2008 strips at 19, with 352 of the 371 gains also admitted under the opposite orientation. Joint maximum against 1999 matched deals gives p = 0.179."
+
+[[fakt]]
+kod = "I561"
+stav = "⚠"
+sekce = "I"
+fakt = "[Five external opening labels suffice and are necessary to decode the constructed I560 writer 57 from an unknown start. A fixed pair of input letters can replace the labels](../data/results/2026-12-17_start_marks/README.md)."
+cisla = "48 starts, 191 pairs with overlapping outputs and 175 with different inputs. Clique and colouring both give 5. A single contiguous sector per label requires 37 for the message or 38 to recover the start too. No one-letter cue works. 73 of 289 two-letter cues recover both."
+kontrola = "Plan c796b330. Re-encode witnesses, compare 93041 character pairs independently and verify 306 cues. 1008 hidden-start round trips per method. Known constructed key only. No assignment to manuscript signs."
+
+[[fakt]]
+kod = "I562"
+stav = "⚠"
+sekce = "I"
+fakt = "[A21 candidate opening signs do not reliably predict groups of starting positions in the flexible two-disc reader. Four lines drive a favourable t/y comparison](../data/results/2026-12-17_start_groups/README.md)."
+cisla = "668 regular and 263 paragraph openings. Three-word maximum against 999 matched deals p = 0.306 and 0.529. Selected two-word reset at 32 accepts 74.7 percent of 506 compatible regular lines against 64.9 percent. 11 of 18 favourable t/y comparisons reuse f80v.18."
+kontrola = "Plan d61a60bc. Two-word maximum p = 0.031, joint two and three p = 0.065. Selected reset on unseen bases p = 0.236. On IT agreement the eight-design maximum gives p = 0.123. Detects first compatible position plant but misses random compatible position plant."

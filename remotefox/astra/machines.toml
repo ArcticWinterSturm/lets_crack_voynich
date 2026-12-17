@@ -24,6 +24,7 @@ other_turn = "I556 return_switch. Swap the undo once. Fixed priority fails unive
 compact = "I557 copy_rule. Four forbidden offsets, seven pairs and one local repair reach 751/800 starts. Original I555 start never switches. Best other start admits 76/8095 pairs."
 unwritten = "I558 unwritten. VM2 tests v, 169v, 170, 171 and 172 as commands. Home 32 wins pairs but ranks 14/17 on strips. Output-triggered Latin copying needs partial units for 951/1133 gains."
 length = "I559 after_i. Six boundary turns conditioned on ain or aiin gain at most 9/4503. I560 twospokes. First or second spoke shortens aiin, number mark copies input. Gapless inverse, 0/4946 strips. Right neighbour alone cannot force a spoke from a free start."
+start = "I561 start_marks. Writer 57 needs five arbitrary labels to recover 48 starts or a known two-letter cue. I562 start_groups. A21 three-word held maximum p = 0.306. Two-word t/y advantage repeats f80v.18 eleven times."
 opposed = "I553 opposed. Opposite turns with two pieces per word pass 13/745 line continuations."
 double = "I495–496 double. Half-turn to the opposite copy on a repeated input misses required pairs."
 copies = "I525, I530 quadrants, sixorders. Cycling copies 1234 loses to alternatives even in controls."
