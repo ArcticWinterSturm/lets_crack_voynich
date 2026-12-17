@@ -1,0 +1,11 @@
+known targets 136 unique 136 turn also perfect 0
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+snap q rescues [('qokedy', 44), ('qokeedy', 31), ('qoteedy', 14), ('qokaiin', 10), ('qoky', 7), ('qodaiin', 6), ('qody', 3), ('qokeed', 3)]
+snap q paths [((60, 54), 118), ((59, 53), 17)]
+turn q rescues [('qokedy', 19), ('qokeedy', 16), ('qol', 12), ('qoteedy', 10), ('qokar', 10), ('qoky', 7), ('qokaiin', 5), ('qokal', 5)]
+turn q paths [((60, 55), 37), ((60, 53), 15), ((14, 55), 12), ((25, 53), 10), ((39, 54), 9), ((36, 53), 8), ((58, 53), 3), ((61, 53), 3)]
+direct decisions 4480
+snap held translated groups at least original 2
+snap triples translated groups at least original 1
+turn held translated groups at least original 3
+turn triples translated groups at least original 4
