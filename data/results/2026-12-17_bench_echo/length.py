@@ -1,5 +1,6 @@
 """List all surviving pairs, then check length budgets and the next e."""
-from nested import ROOT,SIB,Path,ABC,LETTERS,csv,panels,segment,latin17,Counter,save,np,argparse
+from echo import ROOT,SIB,Path,ABC,LETTERS,csv,panels,segment,Counter,save,np,argparse
+from box.plaintext import latin17
 from echo import BEN
 from collections import defaultdict
 import re
