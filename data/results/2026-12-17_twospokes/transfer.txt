@@ -1,0 +1,4 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+home 19 sites 1667 direct length checks 198
+home 32 sites 1669 direct length checks 198
+best excess over half 6.0 p 0.3405
