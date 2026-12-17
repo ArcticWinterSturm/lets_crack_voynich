@@ -1,0 +1,4 @@
+key 1 home 19 blocked [10, 27, 44, 61] common alternate destinations {'o': [17], 'e': []}
+key 1 home 32 blocked [6, 23, 40, 57] common alternate destinations {'o': [17], 'e': []}
+key 2 home 19 blocked [10, 27, 44, 61] common alternate destinations {'o': [17], 'e': []}
+key 2 home 32 blocked [6, 23, 40, 57] common alternate destinations {'o': [17], 'e': []}
