@@ -840,3 +840,6 @@ I578	⚠	I	Adding o after ch or sh in otherwise matched words coincides with cXh
 I579	⚠	I	Under the I578 o repair at homes 14, 31, 48 and 65, qokee and chopkk require the same final four inputs. The paired continuations differ sharply in the manuscript	2026-12-17_bench_echo
 I580	⚠	I	After k or t, longer e runs are increasingly likely to leave exactly one more unit before a recorded space. The second I578 repair can alternate between two positions	2026-12-17_bench_e
 I581	⚠	I	Turning four pink v directions together against ring 1 and taking one to three signs around every nearest contact covers 40.8% of ZL prose in disjoint blocks. Taking all seven gives 0.43%	2026-12-17_all_pointers
+I582	⚠	I	If four pink pointers write to separate streams the sign inventory fits, but lining up four consecutive prose lines gives about as many compatible columns as shifting them	2026-12-17_pointer_streams
+I583	⚠	I	Turn ring 2 to a letter, then read the next pink arrow on ring 1. Five settings distinguish all 17 input slots with two signs per turn. None admits qokee	2026-12-17_pointer_turn
+I584	⚠	I	A reversible fitted reader at 131.4 degrees on f57v writes the first six words of f108v.40 in 22 turns. The following q fails even under broader length choices	2026-12-17_pointer_gap
