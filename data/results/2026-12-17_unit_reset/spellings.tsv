@@ -1,0 +1,323 @@
+id	coverage	q	collision	alphabet
+195	123845	1	al = a l	a aiin al am ar ch d e k l o q r s sh t y
+999	123684	1	-	aiin al am ar ch d e f k l o q r s sh t y
+590	123489	1	al = a l	a aiin al ar ch d e f k l o q r s sh t y
+1033	123358	1	-	aiin al am ar ch d e k l o q r s sh t x y
+624	123163	1	al = a l	a aiin al ar ch d e k l o q r s sh t x y
+1098	123002	1	-	aiin al ar ch d e f k l o q r s sh t x y
+64	121945	1	al = a l	a aiin al am ar ch d e f k l o q r sh t y
+198	121619	1	al = a l	a aiin al am ar ch d e k l o q r sh t x y
+710	121579	1	ar = a r	a aiin am ar ch d e f k l o q r s sh t y
+1002	121458	1	-	aiin al am ar ch d e f k l o q r sh t x y
+485	121361	1	al = a l	a aiin al am ch d e f k l o q r s sh t y
+593	121263	1	al = a l	a aiin al ar ch d e f k l o q r sh t x y
+744	121253	1	ar = a r	a aiin am ar ch d e k l o q r s sh t x y
+68	121129	1	al = a l	a aiin al am ar ch d e f k l o q s sh t y
+1114	121092	1	-	aiin am ar ch d e f k l o q r s sh t x y
+519	121035	1	al = a l	a aiin al am ch d e k l o q r s sh t x y
+809	120897	1	ar = a r	a aiin ar ch d e f k l o q r s sh t x y
+1083	120874	1	-	aiin al am ch d e f k l o q r s sh t x y
+199	120803	1	al = a l	a aiin al am ar ch d e k l o q s sh t x y
+674	120679	1	al = a l	a aiin al ch d e f k l o q r s sh t x y
+1003	120642	1	-	aiin al am ar ch d e f k l o q s sh t x y
+846	120535	1	al = a l	a al am ar ch d e f k l o q r s sh t y
+594	120447	1	al = a l	a aiin al ar ch d e f k l o q s sh t x y
+880	120209	1	al = a l	a al am ar ch d e k l o q r s sh t x y
+1131	120048	1	-	al am ar ch d e f k l o q r s sh t x y
+61	120004	1	al = a l	a aiin al am ar ch d e f k l o q r s t y
+945	119853	1	al = a l	a al ar ch d e f k l o q r s sh t x y
+197	119678	1	al = a l	a aiin al am ar ch d e k l o q r s t x y
+1001	119517	1	-	aiin al am ar ch d e f k l o q r s t x y
+713	119353	1	ar = a r	a aiin am ar ch d e f k l o q r sh t x y
+592	119322	1	al = a l	a aiin al ar ch d e f k l o q r s t x y
+488	119135	1	al = a l	a aiin al am ch d e f k l o q r sh t x y
+59	119083	1	al = a l	a aiin al am ar ch d e f k l o q r s sh y
+71	118903	1	al = a l	a aiin al am ar ch d e f k l o q sh t x y
+73	118892	0	al = a l	a aiin al am ar ch d e f k l o r s sh t y
+182	118778	0	al = a l	a aiin al am ar ch d e k l m o r s sh t y
+794	118769	1	-	a aiin am ch d e f k l o q r s sh t x y
+196	118757	1	al = a l	a aiin al am ar ch d e k l o q r s sh x y
+986	118617	0	-	aiin al am ar ch d e f k l m o r s sh t y
+1000	118596	1	-	aiin al am ar ch d e f k l o q r s sh x y
+200	118566	0	al = a l	a aiin al am ar ch d e k l o r s sh t x y
+714	118537	1	-	a aiin am ar ch d e f k l o q s sh t x y
+577	118422	0	al = a l	a aiin al ar ch d e f k l m o r s sh t y
+1004	118405	0	-	aiin al am ar ch d e f k l o r s sh t x y
+591	118401	1	al = a l	a aiin al ar ch d e f k l o q r s sh x y
+489	118319	1	al = a l	a aiin al am ch d e f k l o q s sh t x y
+849	118309	1	al = a l	a al am ar ch d e f k l o q r sh t x y
+1031	118291	0	-	aiin al am ar ch d e k l m o r s sh t x y
+595	118210	0	al = a l	a aiin al ar ch d e f k l o r s sh t x y
+622	118096	0	al = a l	a aiin al ar ch d e k l m o r s sh t x y
+961	117943	1	ar = a r	a am ar ch d e f k l o q r s sh t x y
+1096	117935	0	-	aiin al ar ch d e f k l m o r s sh t x y
+66	117778	1	al = a l	a aiin al am ar ch d e f k l o q r t x y
+930	117725	1	al = a l	a al am ch d e f k l o q r s sh t x y
+850	117493	1	al = a l	a al am ar ch d e f k l o q s sh t x y
+114	117412	1	ar = a r	a aiin al am ar ch d e f k o q r s sh t y
+712	117412	1	ar = a r	a aiin am ar ch d e f k l o q r s t x y
+487	117194	1	al = a l	a aiin al am ch d e f k l o q r s t x y
+210	117086	1	ar = a r	a aiin al am ar ch d e k o q r s sh t x y
+70	116962	1	al = a l	a aiin al am ar ch d e f k l o q s t x y
+1014	116925	1	-	aiin al am ar ch d e f k o q r s sh t x y
+28	116878	0	al = a l	a aiin al am ar ch d e f k l m o r sh t y
+65	116857	1	al = a l	a aiin al am ar ch d e f k l o q r sh x y
+605	116730	1	ar = a r	a aiin al ar ch d e f k o q r s sh t x y
+76	116666	0	al = a l	a aiin al am ar ch d e f k l o r sh t x y
+185	116552	0	al = a l	a aiin al am ar ch d e k l m o r sh t x y
+697	116512	0	am = a m	a aiin am ar ch d e f k l m o r s sh t y
+711	116491	1	ar = a r	a aiin am ar ch d e f k l o q r s sh x y
+989	116391	0	-	aiin al am ar ch d e f k l m o r sh t x y
+848	116368	1	al = a l	a al am ar ch d e f k l o q r s t x y
+715	116300	0	ar = a r	a aiin am ar ch d e f k l o r s sh t x y
+472	116294	0	al = a l	a aiin al am ch d e f k l m o r s sh t y
+486	116273	1	al = a l	a aiin al am ch d e f k l o q r s sh x y
+580	116196	0	al = a l	a aiin al ar ch d e f k l m o r sh t x y
+742	116186	0	am = a m	a aiin am ar ch d e k l m o r s sh t x y
+490	116082	0	al = a l	a aiin al am ch d e f k l o r s sh t x y
+32	116062	0	al = a l	a aiin al am ar ch d e f k l m o s sh t y
+69	116041	1	al = a l	a aiin al am ar ch d e f k l o q s sh x y
+1112	116025	0	-	aiin am ar ch d e f k l m o r s sh t x y
+517	115968	0	al = a l	a aiin al am ch d e k l m o r s sh t x y
+77	115850	0	al = a l	a aiin al am ar ch d e f k l o s sh t x y
+807	115830	0	ar = a r	a aiin ar ch d e f k l m o r s sh t x y
+1081	115807	0	-	aiin al am ch d e f k l m o r s sh t x y
+186	115736	0	al = a l	a aiin al am ar ch d e k l m o s sh t x y
+672	115612	0	al = a l	a aiin al ch d e f k l m o r s sh t x y
+990	115575	0	-	aiin al am ar ch d e f k l m o s sh t x y
+833	115468	0	al = a l	a al am ar ch d e f k l m o r s sh t y
+847	115447	1	al = a l	a al am ar ch d e f k l o q r s sh x y
+581	115380	0	al = a l	a aiin al ar ch d e f k l m o s sh t x y
+851	115256	0	al = a l	a al am ar ch d e f k l o r s sh t x y
+117	115186	1	ar = a r	a aiin al am ar ch d e f k o q r sh t x y
+878	115142	0	al = a l	a al am ar ch d e k l m o r s sh t x y
+150	115096	1	al = a l	a aiin al am ar ch d e f l o q r s sh t y
+1129	114981	0	-	al am ar ch d e f k l m o r s sh t x y
+25	114937	0	al = a l	a aiin al am ar ch d e f k l m o r s t y
+62	114916	1	al = a l	a aiin al am ar ch d e f k l o q r s x y
+725	114820	1	ar = a r	a aiin am ar ch d e f k o q r s sh t x y
+943	114786	0	al = a l	a al ar ch d e f k l m o r s sh t x y
+219	114770	1	al = a l	a aiin al am ar ch d e l o q r s sh t x y
+75	114725	0	al = a l	a aiin al am ar ch d e f k l o r s t x y
+184	114611	0	al = a l	a aiin al am ar ch d e k l m o r s t x y
+1023	114609	1	-	aiin al am ar ch d e f l o q r s sh t x y
+500	114602	1	-	a aiin al am ch d e f k o q r s sh t x y
+988	114450	0	-	aiin al am ar ch d e f k l m o r s t x y
+614	114414	1	al = a l	a aiin al ar ch d e f l o q r s sh t x y
+118	114370	1	-	a aiin al am ar ch d e f k o q s sh t x y
+700	114286	0	am = a m	a aiin am ar ch d e f k l m o r sh t x y
+579	114255	0	al = a l	a aiin al ar ch d e f k l m o r s t x y
+394	114127	1	al = a l	a aiin al am ar d e f k l o q r s sh t y
+475	114068	0	al = a l	a aiin al am ch d e f k l m o r sh t x y
+23	114016	0	al = a l	a aiin al am ar ch d e f k l m o r s sh y
+35	113836	0	al = a l	a aiin al am ar ch d e f k l m o sh t x y
+74	113804	0	al = a l	a aiin al am ar ch d e f k l o r s sh x y
+428	113801	1	al = a l	a aiin al am ar d e k l o q r s sh t x y
+861	113776	1	ar = a r	a al am ar ch d e f k o q r s sh t x y
+792	113702	0	am = a m	a aiin am ch d e f k l m o r s sh t x y
+183	113690	0	al = a l	a aiin al am ar ch d e k l m o r s sh x y
+1069	113640	1	-	aiin al am ar d e f k l o q r s sh t x y
+987	113529	0	-	aiin al am ar ch d e f k l m o r s sh x y
+701	113470	0	am = a m	a aiin am ar ch d e f k l m o s sh t x y
+660	113445	1	al = a l	a aiin al ar d e f k l o q r s sh t x y
+578	113334	0	al = a l	a aiin al ar ch d e f k l m o r s sh x y
+476	113252	0	al = a l	a aiin al am ch d e f k l m o s sh t x y
+116	113245	1	ar = a r	a aiin al am ar ch d e f k o q r s t x y
+836	113242	0	al = a l	a al am ar ch d e f k l m o r sh t x y
+959	112876	0	am = a m	a am ar ch d e f k l m o r s sh t x y
+153	112870	1	al = a l	a aiin al am ar ch d e f l o q r sh t x y
+30	112711	0	al = a l	a aiin al am ar ch d e f k l m o r t x y
+928	112658	0	al = a l	a al am ch d e f k l m o r s sh t x y
+734	112504	1	ar = a r	a aiin am ar ch d e f l o q r s sh t x y
+316	112485	1	al = a l	a aiin al am ar ch e f k l o q r s sh t y
+837	112426	0	al = a l	a al am ar ch d e f k l m o s sh t x y
+101	112345	0	am = a m	a aiin al am ar ch d e f k m o r s sh t y
+699	112345	0	am = a m	a aiin am ar ch d e f k l m o r s t x y
+115	112324	1	ar = a r	a aiin al am ar ch d e f k o q r s sh x y
+509	112286	1	al = a l	a aiin al am ch d e f l o q r s sh t x y
+350	112159	1	al = a l	a aiin al am ar ch e k l o q r s sh t x y
+119	112133	0	ar = a r	a aiin al am ar ch d e f k o r s sh t x y
+474	112127	0	al = a l	a aiin al am ch d e f k l m o r s t x y
+154	112054	1	al = a l	a aiin al am ar ch d e f l o q s sh t x y
+208	112019	0	am = a m	a aiin al am ar ch d e k m o r s sh t x y
+1056	111998	1	-	aiin al am ar ch e f k l o q r s sh t x y
+397	111901	1	al = a l	a aiin al am ar d e f k l o q r sh t x y
+34	111895	0	al = a l	a aiin al am ar ch d e f k l m o s t x y
+1012	111858	0	-	aiin al am ar ch d e f k m o r s sh t x y
+647	111803	1	al = a l	a aiin al ar ch e f k l o q r s sh t x y
+29	111790	0	al = a l	a aiin al am ar ch d e f k l m o r sh x y
+603	111663	0	ar = a r	a aiin al ar ch d e f k m o r s sh t x y
+780	111535	1	ar = a r	a aiin am ar d e f k l o q r s sh t x y
+870	111460	1	al = a l	a al am ar ch d e f l o q r s sh t x y
+698	111424	0	am = a m	a aiin am ar ch d e f k l m o r s sh x y
+555	111317	1	al = a l	a aiin al am d e f k l o q r s sh t x y
+835	111301	0	al = a l	a al am ar ch d e f k l m o r s t x y
+473	111206	0	al = a l	a aiin al am ch d e f k l m o r s sh x y
+398	111085	1	al = a l	a aiin al am ar d e f k l o q s sh t x y
+33	110974	0	al = a l	a aiin al am ar ch d e f k l m o s sh x y
+152	110929	1	al = a l	a aiin al am ar ch d e f l o q r s t x y
+916	110491	1	al = a l	a al am ar d e f k l o q r s sh t x y
+834	110380	0	al = a l	a al am ar ch d e f k l m o r s sh x y
+319	110259	1	al = a l	a aiin al am ar ch e f k l o q r sh t x y
+104	110119	0	am = a m	a aiin al am ar ch d e f k m o r sh t x y
+137	110029	0	al = a l	a aiin al am ar ch d e f l m o r s sh t y
+396	109960	1	al = a l	a aiin al am ar d e f k l o q r s t x y
+767	109893	1	ar = a r	a aiin am ar ch e f k l o q r s sh t x y
+26	109849	0	al = a l	a aiin al am ar ch d e f k l m o r s x y
+155	109817	0	al = a l	a aiin al am ar ch d e f l o r s sh t x y
+723	109753	0	am = a m	a aiin am ar ch d e f k m o r s sh t x y
+217	109703	0	al = a l	a aiin al am ar ch d e l m o r s sh t x y
+542	109675	1	al = a l	a aiin al am ch e f k l o q r s sh t x y
+1021	109542	0	-	aiin al am ar ch d e f l m o r s sh t x y
+498	109535	0	am = a m	a aiin al am ch d e f k m o r s sh t x y
+320	109443	1	al = a l	a aiin al am ar ch e f k l o q s sh t x y
+612	109347	0	al = a l	a aiin al ar ch d e f l m o r s sh t x y
+105	109303	0	am = a m	a aiin al am ar ch d e f k m o s sh t x y
+381	109060	0	al = a l	a aiin al am ar d e f k l m o r s sh t y
+395	109039	1	al = a l	a aiin al am ar d e f k l o q r s sh x y
+903	108849	1	al = a l	a al am ar ch e f k l o q r s sh t x y
+399	108848	0	al = a l	a aiin al am ar d e f k l o r s sh t x y
+426	108734	0	al = a l	a aiin al am ar d e k l m o r s sh t x y
+859	108709	0	am = a m	a al am ar ch d e f k m o r s sh t x y
+1067	108573	0	-	aiin al am ar d e f k l m o r s sh t x y
+658	108378	0	al = a l	a aiin al ar d e f k l m o r s sh t x y
+165	108337	1	ar = a r	a aiin al am ar ch d e f o q r s sh t x y
+318	108318	1	al = a l	a aiin al am ar ch e f k l o q r s t x y
+57	108255	1	al = a l	a aiin al am ar ch d e f k l o q r s sh t
+103	108178	0	am = a m	a aiin al am ar ch d e f k m o r s t x y
+194	107929	1	al = a l	a aiin al am ar ch d e k l o q r s sh t x
+140	107803	0	al = a l	a aiin al am ar ch d e f l m o r sh t x y
+998	107768	1	-	aiin al am ar ch d e f k l o q r s sh t x
+589	107573	1	al = a l	a aiin al ar ch d e f k l o q r s sh t x
+732	107437	0	am = a m	a aiin am ar ch d e f l m o r s sh t x y
+303	107418	0	al = a l	a aiin al am ar ch e f k l m o r s sh t y
+317	107397	1	al = a l	a aiin al am ar ch e f k l o q r s sh x y
+409	107368	1	ar = a r	a aiin al am ar d e f k o q r s sh t x y
+102	107257	0	am = a m	a aiin al am ar ch d e f k m o r s sh x y
+507	107219	0	al = a l	a aiin al am ch d e f l m o r s sh t x y
+321	107206	0	al = a l	a aiin al am ar ch e f k l o r s sh t x y
+348	107092	0	al = a l	a aiin al am ar ch e k l m o r s sh t x y
+141	106987	0	al = a l	a aiin al am ar ch d e f l m o s sh t x y
+1054	106931	0	-	aiin al am ar ch e f k l m o r s sh t x y
+384	106834	0	al = a l	a aiin al am ar d e f k l m o r sh t x y
+645	106736	0	al = a l	a aiin al ar ch e f k l m o r s sh t x y
+778	106468	0	am = a m	a aiin am ar d e f k l m o r s sh t x y
+868	106393	0	al = a l	a al am ar ch d e f l m o r s sh t x y
+250	106273	1	al = a l	a aiin al am ar ch d f k l o q r s sh t y
+553	106250	0	al = a l	a aiin al am d e f k l m o r s sh t x y
+63	106029	1	al = a l	a aiin al am ar ch d e f k l o q r sh t x
+385	106018	0	al = a l	a aiin al am ar d e f k l m o s sh t x y
+284	105947	1	al = a l	a aiin al am ar ch d k l o q r s sh t x y
+139	105862	0	al = a l	a aiin al am ar ch d e f l m o r s t x y
+1044	105786	1	-	aiin al am ar ch d f k l o q r s sh t x y
+331	105726	1	ar = a r	a aiin al am ar ch e f k o q r s sh t x y
+709	105663	1	ar = a r	a aiin am ar ch d e f k l o q r s sh t x
+635	105591	1	al = a l	a aiin al ar ch d f k l o q r s sh t x y
+484	105445	1	al = a l	a aiin al am ch d e f k l o q r s sh t x
+914	105424	0	al = a l	a al am ar d e f k l m o r s sh t x y
+67	105213	1	al = a l	a aiin al am ar ch d e f k l o q s sh t x
+306	105192	0	al = a l	a aiin al am ar ch e f k l m o r sh t x y
+418	105052	1	al = a l	a aiin al am ar d e f l o q r s sh t x y
+383	104893	0	al = a l	a aiin al am ar d e f k l m o r s t x y
+765	104826	0	am = a m	a aiin am ar ch e f k l m o r s sh t x y
+845	104619	1	al = a l	a al am ar ch d e f k l o q r s sh t x
+540	104608	0	al = a l	a aiin al am ch e f k l m o r s sh t x y
+307	104376	0	al = a l	a aiin al am ar ch e f k l m o s sh t x y
+60	104088	1	al = a l	a aiin al am ar ch d e f k l o q r s t x
+253	104047	1	al = a l	a aiin al am ar ch d f k l o q r sh t x y
+382	103972	0	al = a l	a aiin al am ar d e f k l m o r s sh x y
+901	103782	0	al = a l	a al am ar ch e f k l m o r s sh t x y
+755	103681	1	ar = a r	a aiin am ar ch d f k l o q r s sh t x y
+530	103463	1	al = a l	a aiin al am ch d f k l o q r s sh t x y
+340	103410	1	al = a l	a aiin al am ar ch e f l o q r s sh t x y
+163	103270	0	am = a m	a aiin al am ar ch d e f m o r s sh t x y
+305	103251	0	al = a l	a aiin al am ar ch e f k l m o r s t x y
+254	103231	1	al = a l	a aiin al am ar ch d f k l o q s sh t x y
+21	103188	0	al = a l	a aiin al am ar ch d e f k l m o r s sh t
+58	103167	1	al = a l	a aiin al am ar ch d e f k l o q r s sh x
+72	102976	0	al = a l	a aiin al am ar ch d e f k l o r s sh t x
+181	102862	0	al = a l	a aiin al am ar ch d e k l m o r s sh t x
+985	102701	0	-	aiin al am ar ch d e f k l m o r s sh t x
+891	102637	1	al = a l	a al am ar ch d f k l o q r s sh t x y
+576	102506	0	al = a l	a aiin al ar ch d e f k l m o r s sh t x
+451	102441	1	al = a l	a aiin al am ar e f k l o q r s sh t x y
+304	102330	0	al = a l	a aiin al am ar ch e f k l m o r s sh x y
+407	102301	0	am = a m	a aiin al am ar d e f k m o r s sh t x y
+252	102106	1	al = a l	a aiin al am ar ch d f k l o q r s t x y
+79	102036	1	al = a l	a aiin al am ar ch d e f k l q r s sh t y
+201	101710	1	al = a l	a aiin al am ar ch d e k l q r s sh t x y
+1005	101549	1	-	aiin al am ar ch d e f k l q r s sh t x y
+113	101496	1	ar = a r	a aiin al am ar ch d e f k o q r s sh t x
+596	101354	1	al = a l	a aiin al ar ch d e f k l q r s sh t x y
+237	101206	0	al = a l	a aiin al am ar ch d f k l m o r s sh t y
+251	101185	1	al = a l	a aiin al am ar ch d f k l o q r s sh x y
+255	100994	0	al = a l	a aiin al am ar ch d f k l o r s sh t x y
+27	100962	0	al = a l	a aiin al am ar ch d e f k l m o r sh t x
+282	100880	0	al = a l	a aiin al am ar ch d k l m o r s sh t x y
+1042	100719	0	-	aiin al am ar ch d f k l m o r s sh t x y
+329	100659	0	am = a m	a aiin al am ar ch e f k m o r s sh t x y
+696	100596	0	am = a m	a aiin am ar ch d e f k l m o r s sh t x
+633	100524	0	al = a l	a aiin al ar ch d f k l m o r s sh t x y
+471	100378	0	al = a l	a aiin al am ch d e f k l m o r s sh t x
+31	100146	0	al = a l	a aiin al am ar ch d e f k l m o s sh t x
+416	99985	0	al = a l	a aiin al am ar d e f l m o r s sh t x y
+82	99810	1	al = a l	a aiin al am ar ch d e f k l q r sh t x y
+832	99552	0	al = a l	a al am ar ch d e f k l m o r s sh t x
+265	99514	1	ar = a r	a aiin al am ar ch d f k o q r s sh t x y
+716	99444	1	ar = a r	a aiin am ar ch d e f k l q r s sh t x y
+491	99226	1	al = a l	a aiin al am ch d e f k l q r s sh t x y
+149	99180	1	al = a l	a aiin al am ar ch d e f l o q r s sh t x
+24	99021	0	al = a l	a aiin al am ar ch d e f k l m o r s t x
+83	98994	1	al = a l	a aiin al am ar ch d e f k l q s sh t x y
+240	98980	0	al = a l	a aiin al am ar ch d f k l m o r sh t x y
+753	98614	0	am = a m	a aiin am ar ch d f k l m o r s sh t x y
+852	98400	1	al = a l	a al am ar ch d e f k l q r s sh t x y
+528	98396	0	al = a l	a aiin al am ch d f k l m o r s sh t x y
+338	98343	0	al = a l	a aiin al am ar ch e f l m o r s sh t x y
+393	98211	1	al = a l	a aiin al am ar d e f k l o q r s sh t x
+241	98164	0	al = a l	a aiin al am ar ch d f k l m o s sh t x y
+22	98100	0	al = a l	a aiin al am ar ch d e f k l m o r s sh x
+81	97869	1	al = a l	a aiin al am ar ch d e f k l q r s t x y
+889	97570	0	al = a l	a al am ar ch d f k l m o r s sh t x y
+449	97374	0	al = a l	a aiin al am ar e f k l m o r s sh t x y
+274	97198	1	al = a l	a aiin al am ar ch d f l o q r s sh t x y
+239	97039	0	al = a l	a aiin al am ar ch d f k l m o r s t x y
+52	96969	0	al = a l	a aiin al am ar ch d e f k l m r s sh t y
+80	96948	1	al = a l	a aiin al am ar ch d e f k l q r s sh x y
+84	96757	0	al = a l	a aiin al am ar ch d e f k l r s sh t x y
+193	96643	0	al = a l	a aiin al am ar ch d e k l m r s sh t x y
+315	96569	1	al = a l	a aiin al am ar ch e f k l o q r s sh t x
+997	96482	0	-	aiin al am ar ch d e f k l m r s sh t x y
+100	96429	0	am = a m	a aiin al am ar ch d e f k m o r s sh t x
+588	96287	0	al = a l	a aiin al ar ch d e f k l m r s sh t x y
+439	96229	1	al = a l	a aiin al am ar d f k l o q r s sh t x y
+238	96118	0	al = a l	a aiin al am ar ch d f k l m o r s sh x y
+120	95277	1	ar = a r	a aiin al am ar ch d e f k q r s sh t x y
+55	94743	0	al = a l	a aiin al am ar ch d e f k l m r sh t x y
+361	94587	1	al = a l	a aiin al am ar ch f k l o q r s sh t x y
+263	94447	0	am = a m	a aiin al am ar ch d f k m o r s sh t x y
+708	94377	0	am = a m	a aiin am ar ch d e f k l m r s sh t x y
+483	94159	0	al = a l	a aiin al am ch d e f k l m r s sh t x y
+136	94113	0	al = a l	a aiin al am ar ch d e f l m o r s sh t x
+56	93927	0	al = a l	a aiin al am ar ch d e f k l m s sh t x y
+844	93333	0	al = a l	a al am ar ch d e f k l m r s sh t x y
+380	93144	0	al = a l	a aiin al am ar d e f k l m o r s sh t x
+156	92961	1	al = a l	a aiin al am ar ch d e f l q r s sh t x y
+54	92802	0	al = a l	a aiin al am ar ch d e f k l m r s t x y
+272	92131	0	al = a l	a aiin al am ar ch d f l m o r s sh t x y
+400	91992	1	al = a l	a aiin al am ar d e f k l q r s sh t x y
+53	91881	0	al = a l	a aiin al am ar ch d e f k l m r s sh x y
+302	91502	0	al = a l	a aiin al am ar ch e f k l m o r s sh t x
+437	91162	0	al = a l	a aiin al am ar d f k l m o r s sh t x y
+249	90357	1	al = a l	a aiin al am ar ch d f k l o q r s sh t x
+322	90350	1	al = a l	a aiin al am ar ch e f k l q r s sh t x y
+112	90210	0	am = a m	a aiin al am ar ch d e f k m r s sh t x y
+359	89520	0	al = a l	a aiin al am ar ch f k l m o r s sh t x y
+148	87894	0	al = a l	a aiin al am ar ch d e f l m r s sh t x y
+392	86925	0	al = a l	a aiin al am ar d e f k l m r s sh t x y
+78	86120	1	al = a l	a aiin al am ar ch d e f k l q r s sh t x
+236	85290	0	al = a l	a aiin al am ar ch d f k l m o r s sh t x
+314	85283	0	al = a l	a aiin al am ar ch e f k l m r s sh t x y
+256	84138	1	al = a l	a aiin al am ar ch d f k l q r s sh t x y
+51	81053	0	al = a l	a aiin al am ar ch d e f k l m r s sh t x
+248	79071	0	al = a l	a aiin al am ar ch d f k l m r s sh t x y
