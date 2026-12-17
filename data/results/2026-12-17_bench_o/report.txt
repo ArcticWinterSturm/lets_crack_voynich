@@ -1,0 +1,21 @@
+zl 35075 1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f
+it 34491 96a9bd0426ad0a767c43dbc3767b37538dcd259089bace67131e431d0db8ae84
+f49v 128 0839bdaeb18efaa651e299ff53afcd1751f20c2df86702434e2172966d22f8c7
+f66r 279 e170831fef5ef64510dd3cf08216af66d98d4580447d8cfe4b1cb200b9211df8
+f58r 360 d7ba9ca0ccb81a4b75b5e12cbde341b40ed5bd755d46a8350c75f84eaa9e5caa
+f85r1 323 47f86aa7e78043b2e89dee70ea1de3ec78a7ed01dbd4f82688eee0eee6f6a6d5
+zl book 43 groups 3858 228 5048 mean shares 0.869612 0.460659
+zl side 24 groups 15 0 16 mean shares 0.979167 0.583333
+zl line 2 groups 2 0 0 mean shares 1.0 0.0
+it book 38 groups 3774 210 4976 mean shares 0.875456 0.459662
+it side 23 groups 15 0 15 mean shares 0.978261 0.565217
+it line 2 groups 2 0 0 mean shares 1.0 0.0
+agreement book 34 groups 2665 153 3457 mean shares 0.88829 0.455851
+agreement side 16 groups 9 0 10 mean shares 0.9375 0.5625
+agreement line 1 groups 1 0 0 mean shares 1.0 0.0
+ordinary book 32 groups 2665 153 3453 mean shares 0.881308 0.421841
+ordinary side 16 groups 9 0 10 mean shares 0.9375 0.5625
+ordinary line 1 groups 1 0 0 mean shares 1.0 0.0
+manual book 2 groups 12 0 1 mean shares 1.0 0.125
+manual side 1 groups 3 0 0 mean shares 1.0 0.0
+manual line 1 groups 1 0 0 mean shares 1.0 0.0
