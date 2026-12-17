@@ -648,6 +648,7 @@ folder	date	verdict	question	result	facts
 2026-12-16_twosettings	2026-12-16	open	Does moving both windows with the opening sign improve held-out coverage over moving one?	On 745 lines two moving windows cover 345.5, one covers 338.8 and fixed windows cover 364.	I552
 2026-12-17_after_i	2026-12-17	no	Do distinct commands after ain and aiin admit more pairs than a shared command on matched pages and spellings?	Separate commands gain at most nine of 4503 pairs.	I559
 2026-12-17_bench_contact	2026-12-17	open	Can k, t, p, f, ch and q each bring every reader to a fixed place in a single key?	Two assignments work.	I575
+2026-12-17_bench_e	2026-12-17	open	Does a third e restore the setting after the first? Can one key supply both qok and qot branches?	Four homes alternate after k or t.	I580
 2026-12-17_bench_echo	2026-12-17	open	Do the matched continuations after qo and cho occur like those in encrypted references?	At home 31 the inputs after the first stroke of qokee and chopkk agree.	I579
 2026-12-17_bench_incoming	2026-12-17	undecided	Does the preceding tail improve compatibility on this panel?	Starting every group at home passes 98 segments instead of 84.	
 2026-12-17_bench_literal	2026-12-17	open	Does I576 depend on word segmentation, ambiguous overlaps or a specific transcription?	With six spelling options ZL bounds are 69.5 to 80.0 percent after ch or sh against 10.4 to 10.5 percent after o.	I577
